@@ -110,18 +110,23 @@ export const CompanyRow = Schema.Struct({
 });
 export type CompanyRow = typeof CompanyRow.Type;
 
+export const PAGE_SIZE = 50;
+
+export const paged = <S extends Schema.Top>(row: S) =>
+  Schema.Struct({ rows: Schema.Array(row), total: Schema.Int });
+
+export interface Page<Row> {
+  readonly rows: readonly Row[];
+  readonly total: number;
+}
+
 export const CompanyDetail = Schema.Struct({
   company: CompanyRow,
   investors: Schema.Array(Investor),
   /** The newest page of the company's jobs, with the count of all of them. */
-  jobs: Schema.Struct({ rows: Schema.Array(JobRow), total: Schema.Int }),
+  jobs: paged(JobRow),
 });
 export type CompanyDetail = typeof CompanyDetail.Type;
 
-export const PAGE_SIZE = 50;
-
 /** Days since the Unix epoch, the snapshot's unit for posting dates. */
 export const epochDay = (millis: number) => Math.floor(millis / 86_400_000);
-
-export const paged = <S extends Schema.Top>(row: S) =>
-  Schema.Struct({ rows: Schema.Array(row), total: Schema.Int });

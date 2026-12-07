@@ -3,7 +3,6 @@ import {
   classifyLevel,
   classifyWorkplace,
 } from "@portfolio/core/classify";
-import { epochDay } from "@portfolio/core/domain";
 import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
@@ -14,11 +13,7 @@ import type { Posting } from "./ats/connector.ts";
 import type { BoardRef } from "./ats/detect.ts";
 import { describe } from "./description.ts";
 
-const DAY = 86_400_000;
 const LOCATIONS = 3;
-
-const isoDay = (day: number) =>
-  DateTime.formatIso(DateTime.makeUnsafe(day * DAY)).slice(0, 10);
 
 // Each ATS spells these its own way: "FullTime", "Full time", "SALARIED_FT".
 const EMPLOYMENT = [
@@ -35,8 +30,7 @@ const oneLine = (value: string) => value.replaceAll(/\s+/gu, " ").trim();
 
 export interface NormalizedJob {
   readonly detail: JobDetail;
-  /** `at` is the posting time in milliseconds, finer than the index's day. */
-  readonly job: Omit<IndexedJob, "company"> & { readonly at: number };
+  readonly job: Omit<IndexedJob, "company">;
   readonly key: string;
 }
 
@@ -51,7 +45,7 @@ export const normalize = (
   const location = [...new Set(posting.locations.map(oneLine).filter(Boolean))]
     .slice(0, LOCATIONS)
     .join(" · ");
-  const at = Math.min(
+  const postedAtMillis = Math.min(
     now,
     Option.match(
       posting.postedAt === undefined
@@ -60,7 +54,6 @@ export const normalize = (
       { onNone: () => now, onSome: DateTime.toEpochMillis }
     )
   );
-  const posted = epochDay(at);
   // Anything smaller is a rate nobody annualised, not a salary.
   const salary =
     posting.salary && posting.salary.max >= 1000 ? posting.salary : null;
@@ -80,13 +73,16 @@ export const normalize = (
       description: describe(posting.description),
       employment: employmentOf(posting.employment),
       location,
-      posted: isoDay(posted),
+      posted: DateTime.formatIso(DateTime.makeUnsafe(postedAtMillis)).slice(
+        0,
+        10
+      ),
       salary: salary
         ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
         : "",
       title,
     },
-    job: { ...classified, at, id, location, posted, salary, title },
+    job: { ...classified, id, location, postedAtMillis, salary, title },
     key: jobKey(company.slug, id),
   };
 };

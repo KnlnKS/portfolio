@@ -111,14 +111,15 @@ const AppNoDeps = Html.component({
               props: { saved: prefs.saved, slug: params.slug },
             }),
           Investors: () => InvestorsPage(h, { key }),
-          Job: ({ params }) => {
-            const job = `${params.company}/${params.id}`;
-            return JobPage(h, {
+          Job: ({ params }) =>
+            JobPage(h, {
               key,
               onEmit: changedPrefs,
-              props: { job, saved: prefs.saved.includes(job) },
-            });
-          },
+              props: {
+                job: params.key,
+                saved: prefs.saved.includes(params.key),
+              },
+            }),
           Jobs: (jobs) =>
             JobsPage(h, {
               key,

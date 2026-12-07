@@ -15,9 +15,7 @@ export const AppRoute = Route.union({
     params: { slug: Schema.String },
   }),
   Investors: Route.make("/investors"),
-  Job: Route.make("/jobs/:company/:id", {
-    params: { company: Schema.String, id: Schema.String },
-  }),
+  Job: Route.make("/jobs/:key", { params: { key: Schema.String } }),
   Jobs: Route.make("/", {
     search: {
       company: text,

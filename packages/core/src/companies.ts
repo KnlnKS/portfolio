@@ -4,12 +4,14 @@ import { Investor, PAGE_SIZE, STATUSES } from "./domain.ts";
 import type { CompanyRow } from "./domain.ts";
 import { investorMask, investorSlugs } from "./mask.ts";
 import {
+  code,
   decodeTable,
   encodeTable,
   stringAt,
   strings,
   u32,
   u8,
+  uncode,
 } from "./table.ts";
 import { foldable, lazy, markHits, tokens } from "./text.ts";
 
@@ -20,6 +22,13 @@ export const CompanyQuery = Schema.Struct({
   q: Schema.String,
 });
 export type CompanyQuery = typeof CompanyQuery.Type;
+
+export const ALL_COMPANIES: CompanyQuery = {
+  hiring: false,
+  investors: [],
+  page: 1,
+  q: "",
+};
 
 const DirectoryMeta = Schema.Struct({ investors: Schema.Array(Investor) });
 
@@ -39,10 +48,7 @@ export const encodeDirectory = (
     jobs: Uint32Array.from(rows, (row) => row.jobs),
     name: rows.map((row) => foldable(row.name)),
     slug: rows.map((row) => row.slug),
-    // 0 is "not stated".
-    status: Uint8Array.from(rows, ({ status }) =>
-      status ? STATUSES.indexOf(status) + 1 : 0
-    ),
+    status: Uint8Array.from(rows, ({ status }) => code(STATUSES, status)),
   });
 };
 
@@ -75,7 +81,7 @@ const rowAt = (directory: Directory, at: number): CompanyRow => ({
   jobs: directory.jobs[at] ?? 0,
   name: stringAt(directory.name, at),
   slug: stringAt(directory.slug, at),
-  status: STATUSES[(directory.status[at] ?? 0) - 1] ?? null,
+  status: uncode(STATUSES, directory.status[at]),
 });
 
 /** Rows are stored by open roles, so results come out most-hiring first. */

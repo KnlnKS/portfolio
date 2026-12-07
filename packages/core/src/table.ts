@@ -32,6 +32,12 @@ interface Table<Meta> {
 
 const align = (offset: number) => Math.ceil(offset / 4) * 4;
 
+export const code = <A>(values: readonly A[], value: A | null) =>
+  value === null ? 0 : values.indexOf(value) + 1;
+
+export const uncode = <A>(values: readonly A[], stored: number | undefined) =>
+  values[(stored ?? 0) - 1] ?? null;
+
 const kindOf = (column: Numeric): NumericKind => {
   if (column instanceof Uint8Array) {
     return "u8";

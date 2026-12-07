@@ -84,16 +84,13 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       ...company,
       jobs: jobs.length,
     }));
-    const hiring = companies.filter(({ jobs }) => jobs > 0);
+    const hiring = input.results.filter(({ jobs }) => jobs.length > 0);
     const indexBytes = encodeJobIndex({
-      companies: hiring,
+      companies: hiring.map(({ company }) => company),
       investors: input.investors,
-      jobs: input.results
-        .filter(({ jobs }) => jobs.length > 0)
-        .flatMap(({ jobs }, company) =>
-          jobs.map((job) => ({ ...job, company }))
-        )
-        .toSorted((a, b) => b.at - a.at),
+      jobs: hiring.flatMap(({ jobs }, company) =>
+        jobs.map((job) => ({ ...job, company }))
+      ),
       syncedAt: input.syncedAt,
     });
     const index = decodeJobIndex(indexBytes.buffer);

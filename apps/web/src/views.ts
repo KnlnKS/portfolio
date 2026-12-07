@@ -25,11 +25,6 @@ const age = (days: number) => {
   return days < 60 ? `${days}d` : `${Math.floor(days / 30)}mo`;
 };
 
-const jobHref = (key: string) => {
-  const [company = "", id = ""] = key.split("/");
-  return AppRoute.Job.href({ params: { company, id } });
-};
-
 export const Favicon = <M>(h: Html.H<M>, domain: string) =>
   h.img.class("favicon").attrs({
     alt: "",
@@ -66,7 +61,10 @@ export const JobList = <M>(
         .class("row")
         .children(
           Favicon(h, row.company.domain),
-          h.a.class("title").attr("href", jobHref(row.key)).children(row.title),
+          h.a
+            .class("title")
+            .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
+            .children(row.title),
           h.span.class("company").children(row.company.name),
           h.span.class("where").children(
             [

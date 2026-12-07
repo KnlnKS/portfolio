@@ -3,6 +3,7 @@ import { Schema } from "effect";
 import {
   FUNCTIONS,
   Investor,
+  epochDay,
   JobFunction,
   LEVELS,
   Level,
@@ -16,6 +17,7 @@ import { bitmask, investorMask, investorSlugs } from "./mask.ts";
 import { formatSalary, usdRate } from "./salary.ts";
 import type { Salary } from "./salary.ts";
 import {
+  code,
   decodeTable,
   encodeTable,
   stringAt,
@@ -23,6 +25,7 @@ import {
   u16,
   u32,
   u8,
+  uncode,
 } from "./table.ts";
 import { foldable, lazy, markHits, tokens } from "./text.ts";
 
@@ -88,18 +91,13 @@ export interface IndexedJob {
   readonly id: number;
   readonly level: Level | null;
   readonly location: string;
-  /** Days since the Unix epoch. */
-  readonly posted: number;
+  readonly postedAtMillis: number;
   readonly salary: Salary | null;
   readonly title: string;
   readonly workplace: Workplace | null;
 }
 
-// Enum columns store 0 for "unknown" and `index + 1` otherwise.
-const code = <A>(values: readonly A[], value: A | null) =>
-  value === null ? 0 : values.indexOf(value) + 1;
-const uncode = <A>(values: readonly A[], stored: number | undefined) =>
-  values[(stored ?? 0) - 1] ?? null;
+const MAX_COMPANIES = 2 ** 16;
 
 const dictionary = () => {
   const ids = new Map<string, number>();
@@ -127,7 +125,14 @@ export const encodeJobIndex = (input: {
   readonly jobs: readonly IndexedJob[];
   readonly syncedAt: string;
 }) => {
-  const jobs = input.jobs.toSorted((a, b) => b.posted - a.posted);
+  if (input.companies.length > MAX_COMPANIES) {
+    throw new RangeError(
+      `${input.companies.length} hiring companies do not fit the 16-bit company column. Larger indexes wrap onto the first companies. Fix: widen the column to 32 bits.`
+    );
+  }
+  const jobs = input.jobs.toSorted(
+    (a, b) => b.postedAtMillis - a.postedAtMillis
+  );
   const locations = dictionary();
   const currencies = dictionary();
 
@@ -148,7 +153,7 @@ export const encodeJobIndex = (input: {
     location: Uint32Array.from(jobs, (job) =>
       locations.id(foldable(job.location))
     ),
-    posted: Uint16Array.from(jobs, (job) => job.posted),
+    posted: Uint16Array.from(jobs, (job) => epochDay(job.postedAtMillis)),
     salaryMax: Uint32Array.from(jobs, (job) =>
       Math.round((job.salary?.max ?? 0) / 1000)
     ),

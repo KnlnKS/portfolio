@@ -10,6 +10,8 @@ import { jobKey, shardLine, shardRecord } from "../src/ids.ts";
 import { decodeJobIndex, encodeJobIndex, searchJobs } from "../src/jobs.ts";
 import type { IndexedJob, JobQuery } from "../src/jobs.ts";
 
+const DAY = 86_400_000;
+
 const investors = [
   { name: "Alpha", slug: "alpha", url: "https://alpha.vc" },
   { name: "Beta", slug: "beta", url: "https://beta.vc" },
@@ -35,7 +37,7 @@ const job = (overrides: Partial<IndexedJob>): IndexedJob => ({
   id: 1,
   level: "senior",
   location: "New York, NY",
-  posted: 100,
+  postedAtMillis: 100 * DAY,
   salary: null,
   title: "Software Engineer",
   workplace: null,
@@ -47,20 +49,24 @@ const index = decodeJobIndex(
     companies,
     investors,
     jobs: [
-      job({ id: 1, posted: 90, title: "Staff Software Engineer" }),
+      job({
+        id: 1,
+        postedAtMillis: 90 * DAY,
+        title: "Staff Software Engineer",
+      }),
       job({
         company: 1,
         fn: "design",
         id: 2,
         location: "Remote · Europe",
-        posted: 100,
+        postedAtMillis: 100 * DAY,
         salary: { currency: "EUR", max: 140_000, min: 110_000 },
         title: "Product Designer",
         workplace: "remote",
       }),
       job({
         id: 3,
-        posted: 95,
+        postedAtMillis: 95 * DAY,
         salary: { currency: "USD", max: 240_000, min: 180_000 },
         title: "Senior Data Engineer",
       }),
@@ -120,7 +126,7 @@ describe("searchJobs", () => {
 
   it("narrows to saved keys and drops hidden ones", () => {
     const saved = jobKey("ramp", 3);
-    expect(titles({ only: [saved, "gone/zz"] })).toEqual([
+    expect(titles({ only: [saved, "gone-zz"] })).toEqual([
       "Senior Data Engineer",
     ]);
     expect(titles({ hide: [saved] })).toHaveLength(2);
@@ -131,7 +137,7 @@ describe("searchJobs", () => {
       age: 3,
       company: linear,
       fn: "design",
-      key: "linear/2",
+      key: "linear-2",
       level: "senior",
       location: "Remote · Europe",
       salary: "€110–140k",
@@ -192,11 +198,11 @@ describe("classifiers", () => {
 describe("shards", () => {
   it("finds one record without parsing its neighbours", () => {
     const shard = [
-      shardLine("acme/1", { title: "a\nb" }),
-      shardLine("acme/12", { title: "c" }),
+      shardLine("acme-1", { title: "a\nb" }),
+      shardLine("acme-12", { title: "c" }),
     ].join("");
-    expect(shardRecord(shard, "acme/12")).toBe('{"title":"c"}');
-    expect(shardRecord(shard, "acme/1")).toBe(String.raw`{"title":"a\nb"}`);
-    expect(shardRecord(shard, "acme/2")).toBeUndefined();
+    expect(shardRecord(shard, "acme-12")).toBe('{"title":"c"}');
+    expect(shardRecord(shard, "acme-1")).toBe(String.raw`{"title":"a\nb"}`);
+    expect(shardRecord(shard, "acme-2")).toBeUndefined();
   });
 });
