@@ -38,7 +38,7 @@ export const isSettled = (
   detected !== undefined &&
   (detected.boards.length > 0 || today - detected.day < RETRY_AFTER_DAYS);
 
-export const withoutGone = (
+const withoutGone = (
   detected: Detected,
   gone: readonly BoardRef[]
 ): Detected => {
