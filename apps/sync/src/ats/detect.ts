@@ -1,5 +1,5 @@
 import { slugify } from "@portfolio/core/ids";
-import { Effect, Semaphore } from "effect";
+import { Context, Effect, Layer, Semaphore } from "effect";
 
 import { fetchPage, isMissing } from "../http.ts";
 import { domainOf, squash } from "../url.ts";
@@ -126,9 +126,14 @@ const owns = (prospect: Prospect, owner: BoardOwner | undefined) => {
 };
 
 // Guesses from every company in flight land on the same two hosts.
-const guessing = Semaphore.makeUnsafe(8);
+export class Guessing extends Context.Service<Guessing, Semaphore.Semaphore>()(
+  "sync/Guessing"
+) {
+  static readonly layer = Layer.effect(Guessing, Semaphore.make(8));
+}
 
-const guess = (prospect: Prospect) => {
+const guess = Effect.fn("detect.guess")(function* guess(prospect: Prospect) {
+  const guessing = yield* Guessing;
   const slugs = new Set(
     [
       label(prospect),
@@ -141,7 +146,7 @@ const guess = (prospect: Prospect) => {
   const guesses = Object.values(connectors).flatMap(({ ats, owner }) =>
     owner ? [...slugs].map((board) => ({ ats, board, owner })) : []
   );
-  return Effect.filter(
+  const confirmed = yield* Effect.filter(
     guesses,
     ({ board, owner }) =>
       guessing
@@ -152,10 +157,9 @@ const guess = (prospect: Prospect) => {
           Effect.catchIf(isMissing, () => Effect.succeed(false))
         ),
     { concurrency: 4 }
-  ).pipe(
-    Effect.map((found) => found.map(({ ats, board }) => ({ ats, board })))
   );
-};
+  return confirmed.map(({ ats, board }) => ({ ats, board }));
+});
 
 /**
  * Candidate boards for a company, best first. Several can be live at once

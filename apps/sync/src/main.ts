@@ -3,6 +3,7 @@ import { ATS } from "@portfolio/core/domain";
 import { Console, Effect, Layer, Option } from "effect";
 import { Argument, Command, Flag } from "effect/cli";
 
+import { Guessing } from "./ats/detect.ts";
 import { connectors } from "./ats/registry.ts";
 import { statusCounts } from "./companies.ts";
 import { HttpLive } from "./http.ts";
@@ -71,7 +72,7 @@ NodeRuntime.runMain(
     Command.withSubcommands([run, portfolio, board]),
     Command.run({ version: "0.1.0" }),
     Effect.provide(
-      Layer.mergeAll(HttpLive, Store.layer(".cache")).pipe(
+      Layer.mergeAll(HttpLive, Store.layer(".cache"), Guessing.layer).pipe(
         Layer.provideMerge(NodeServices.layer)
       )
     )

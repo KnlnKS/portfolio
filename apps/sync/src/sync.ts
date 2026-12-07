@@ -1,18 +1,12 @@
-import { JobDetail, epochDay, isClosed } from "@portfolio/core/domain";
+import { JobDetail, epochDay } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
 import { shardPath } from "@portfolio/core/ids";
-import { DateTime, Effect, Result, Schema } from "effect";
+import { DateTime, Effect, Schema } from "effect";
 
-import { BoardRef } from "./ats/connector.ts";
-import type { Posting } from "./ats/connector.ts";
-import { detect } from "./ats/detect.ts";
-import { connectors } from "./ats/registry.ts";
+import { Detected, liveBoard } from "./board.ts";
 import { settleClaims } from "./claims.ts";
 import { mergeCompanies, statusCounts } from "./companies.ts";
-import type { Company } from "./companies.ts";
-import { isMissing } from "./http.ts";
 import { normalize } from "./normalize.ts";
-import { BOARDS } from "./overrides.ts";
 import { openSnapshot } from "./snapshot.ts";
 import { Store } from "./store.ts";
 import { PortfolioCompany } from "./vc/connector.ts";
@@ -21,18 +15,8 @@ import { investors } from "./vc/registry.ts";
 
 const CONCURRENCY = 16;
 const CHECKPOINT = 500;
-// How long a company with no detectable board waits before being re-scanned.
-const RETRY_DAYS = 14;
 
-const Detection = Schema.Record(
-  Schema.String,
-  Schema.Struct({
-    boards: Schema.Array(BoardRef),
-    day: Schema.Int,
-    guessed: Schema.Boolean,
-  })
-);
-type Detected = (typeof Detection.Type)[string];
+const Detection = Schema.Record(Schema.String, Detected);
 
 const encodeDetail = Schema.encodeSync(JobDetail);
 
@@ -62,78 +46,6 @@ const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
   return { companies, investor };
 });
 
-// Looked for again next run.
-const NO_BOARD: {
-  readonly detected: Detected;
-  readonly postings: readonly Posting[];
-  readonly ref: BoardRef | undefined;
-} = {
-  detected: { boards: [], day: 0, guessed: false },
-  postings: [],
-  ref: undefined,
-};
-
-/** The company's live board and postings: the first candidate with any. */
-const boardOf = Effect.fn("boardOf")(function* boardOf(
-  company: Company,
-  remembered: Detected | undefined,
-  today: number
-) {
-  const pinned = BOARDS[company.domain];
-  const cached = pinned
-    ? { boards: [pinned], day: remembered?.day ?? today, guessed: false }
-    : remembered;
-  const fresh =
-    cached && (cached.boards.length > 0 || today - cached.day < RETRY_DAYS);
-  const found = fresh
-    ? cached
-    : yield* detect(company).pipe(Effect.orElseSucceed(() => null));
-  // Detection that could not finish is not remembered.
-  if (found === null) {
-    return NO_BOARD;
-  }
-  const { boards: candidates, guessed } = found;
-  const gone = new Set<BoardRef>();
-
-  for (const ref of candidates) {
-    const result = yield* Effect.result(
-      connectors[ref.ats].postings(ref.board)
-    );
-    if (Result.isSuccess(result) && result.success.length > 0) {
-      return {
-        detected: {
-          boards: candidates,
-          day: fresh ? cached.day : today,
-          guessed,
-        },
-        postings: result.success,
-        ref,
-      };
-    }
-    if (Result.isFailure(result)) {
-      if (isMissing(result.failure)) {
-        gone.add(ref);
-      } else {
-        yield* Effect.logWarning(
-          `${company.name}: ${ref.ats} board ${ref.board} answered ${result.failure.status ?? "nothing"}`
-        );
-      }
-    }
-  }
-  const boards = candidates.filter((ref) => !gone.has(ref));
-  // A board that vanished means the company moved: look again next run.
-  const day = gone.size > 0 && boards.length === 0 ? 0 : today;
-  return {
-    detected: {
-      boards,
-      day: fresh && gone.size === 0 ? cached.day : day,
-      guessed,
-    },
-    postings: [],
-    ref: undefined,
-  };
-});
-
 export const sync = Effect.fn("sync")(function* sync(options: {
   readonly limit: number | undefined;
   readonly only: readonly string[];
@@ -161,11 +73,11 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   const found = yield* Effect.forEach(
     companies,
     Effect.fnUntraced(function* index(company) {
-      // Acquired and shut-down companies are listed, but any jobs on their
-      // site belong to someone else.
-      const { detected, postings, ref } = isClosed(company.status)
-        ? NO_BOARD
-        : yield* boardOf(company, detection[company.domain], today);
+      const { detected, postings, ref } = yield* liveBoard(
+        company,
+        detection[company.domain],
+        today
+      );
       detection[company.domain] = detected;
       const owner: CompanyRef = {
         domain: company.domain,
