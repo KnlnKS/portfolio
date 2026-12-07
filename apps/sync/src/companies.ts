@@ -39,9 +39,28 @@ const ownSite = (name: string, domain: string) =>
   squash(domain).includes(squash(name)) ||
   squash(name).includes(squash(domain.split(".")[0] ?? ""));
 
-/** One company per domain, carrying every investor that lists it. */
+type Listing = Omit<Company, "slug">;
+
+const combine = (known: Listing | undefined, next: Listing): Listing =>
+  known
+    ? {
+        description: known.description || next.description,
+        domain: known.domain,
+        hints: [...known.hints, ...next.hints],
+        investors: [...new Set([...known.investors, ...next.investors])],
+        name: known.name,
+        status:
+          rank(next.status) > rank(known.status) ? next.status : known.status,
+      }
+    : next;
+
+/**
+ * One company per domain, carrying every investor that lists it. A name that
+ * appears on several hosts of one site (roblox.com, corp.roblox.com) is one
+ * company too, kept under the shortest.
+ */
 export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
-  const byDomain = new Map<string, Omit<Company, "slug">>();
+  const byDomain = new Map<string, Listing>();
   for (const { companies, investor } of portfolios) {
     for (const listed of companies) {
       const domain = companyDomain(listed.website);
@@ -53,24 +72,30 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
       ) {
         continue;
       }
-      const known = byDomain.get(domain);
-      byDomain.set(domain, {
-        description: known?.description || brief(listed.description),
+      byDomain.set(
         domain,
-        hints: [...(known?.hints ?? []), ...(listed.hints ?? [])],
-        investors: [...new Set([...(known?.investors ?? []), investor.slug])],
-        name: known?.name ?? name,
-        status:
-          (rank(listed.status) > rank(known?.status)
-            ? listed.status
-            : known?.status) ?? null,
-      });
+        combine(byDomain.get(domain), {
+          description: brief(listed.description),
+          domain,
+          hints: listed.hints ?? [],
+          investors: [investor.slug],
+          name,
+          status: listed.status ?? null,
+        })
+      );
     }
+  }
+  const bySite = new Map<string, Listing>();
+  for (const company of [...byDomain.values()].toSorted(
+    (a, b) => a.domain.length - b.domain.length
+  )) {
+    const site = `${squash(company.name)} ${company.domain.split(".").slice(-2).join(".")}`;
+    bySite.set(site, combine(bySite.get(site), company));
   }
 
   // Slugs are handed out in domain order so they survive membership changes.
   const taken = new Set<string>();
-  return [...byDomain.values()]
+  return [...bySite.values()]
     .toSorted((a, b) => a.domain.localeCompare(b.domain))
     .map((company) => {
       const named = slugify(company.name);
