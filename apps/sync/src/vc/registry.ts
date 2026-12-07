@@ -1,4 +1,5 @@
 import { a16z } from "./a16z.ts";
+import { accel } from "./accel.ts";
 import { bainCapitalVentures } from "./bain-capital-ventures.ts";
 import { battery } from "./battery.ts";
 import { bedrock } from "./bedrock.ts";
@@ -47,4 +48,5 @@ export const investors: readonly VcConnector[] = [
   eightVc,
   bedrock,
   coatue,
+  accel,
 ];

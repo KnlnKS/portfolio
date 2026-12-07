@@ -66,7 +66,7 @@ Only Y Combinator reports all four. What the others detail:
 | Investor | Active | Public | Acquired | Inactive | Notes |
 | --- | --- | --- | --- | --- | --- |
 | Y Combinator | ✓ | ✓ | ✓ | ✓ |  |
-| a16z, Greylock, Bessemer | ✓ | ✓ | ✓ |  |  |
+| a16z, Greylock, Bessemer, Accel | ✓ | ✓ | ✓ |  |  |
 | Lightspeed | ✓ | ✓ | ✓ |  | No status for about a quarter of its list |
 | General Catalyst, Battery | ✓ | ✓ | ✓ |  | Battery's "Exited" and "Sold to" are left unmapped |
 | Salesforce Ventures | ✓ | ✓ | ✓ |  | Exits read from each company's page; some say only "Private" |

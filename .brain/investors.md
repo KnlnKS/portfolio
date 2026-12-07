@@ -28,6 +28,7 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 ## Firm by firm
 
 - **a16z**: an exit names its buyer or its ticker, and the company may still be listed "Active".
+- **Accel**: a public Sanity dataset. An archived company is hidden on the site and its page redirects. An exit is typed loosely ("Acquired", "Acquired ", "acquired", "IPO", "SPAC"); a second exit, when there is one, is the later. "Current status" is unset for some companies plainly still running, so its absence says nothing.
 - **Bain Capital Ventures**: the list arrives as serialized React elements. A company with a website links to it under the label "Name - what it does"; every company has a title, and one that exited has a tag beside it saying how. The page shows nine companies and loads nine more at a time through a server action whose id changes with every site deploy. Some entries link to the firm's own write-up instead of the company.
 - **Battery**: a card's last line is free text: "Active", "NASDAQ: AFRM", "Acquired by Intel", "Aquired by Adobe" (their spelling), "Acquired by Meta; Active", "Private", "Exited".
 - **Bedrock**: a company is named only by its logo's alt text, as "Vercel logo". Bitcoin is listed too, and is not a company.
