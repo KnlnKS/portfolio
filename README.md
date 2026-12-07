@@ -48,6 +48,27 @@ node src/main.ts board ashby ramp            # what one job board lists
 
 A company appears with jobs only when one of those five boards is found for it. Workday sits behind a bot wall that turns away most automated requests, so few Workday boards are indexed.
 
+## Company status
+
+Each investor connector reports a company's status as its site gives it: `active`, `public`, `inactive` or `acquired`, or nothing when the site does not say. When investors disagree the later one in that order wins, since sites are slow to record an exit. Acquired and inactive companies stay in the company list with their label, but their jobs are not indexed. A listing that links an acquired company to its buyer's website is ignored.
+
+Only Y Combinator reports all four. What the others detail:
+
+| Investor | Active | Public | Acquired | Inactive | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Y Combinator | ✓ | ✓ | ✓ | ✓ |  |
+| a16z, Greylock, Bessemer | ✓ | ✓ | ✓ |  |  |
+| Lightspeed | ✓ | ✓ | ✓ |  | No status for about a quarter of its list |
+| General Catalyst, Battery | ✓ | ✓ | ✓ |  | Battery's "Exited" and "Sold to" are left unmapped |
+| Salesforce Ventures | ✓ | ✓ | ✓ |  | Exits read from each company's page; some say only "Private" |
+| Insight Partners | ✓ |  |  |  | "Prior investment" does not say how it ended |
+| Coatue | ✓ |  |  |  | "Exit" covers IPOs and acquisitions alike |
+| Sequoia, Bain Capital Ventures, Menlo, Khosla, Lux, Obvious, Craft |  | ✓ | ✓ |  | Exits only |
+| Index Ventures |  | ✓ |  |  | Tickers only; acquirers are named without saying so |
+| South Park Commons |  |  | ✓ |  | Other values are funding stages |
+| 8VC |  |  |  |  | "Exited" only, without saying how |
+| Founders Fund, Ribbit, Bedrock |  |  |  |  | No status at all |
+
 ## Deploying
 
 `apps/web/alchemy.run.ts` declares the site: one Worker with the built client and the snapshot as its static assets.
