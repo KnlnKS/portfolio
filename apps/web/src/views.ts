@@ -68,13 +68,17 @@ export const JobList = <M>(
           Favicon(h, row.company.domain),
           h.a.class("title").attr("href", jobHref(row.key)).children(row.title),
           h.span.class("company").children(row.company.name),
-          h.span
-            .class("where")
-            .children(
-              [row.workplace && titled(row.workplace), row.location]
-                .filter(Boolean)
-                .join(" · ")
-            ),
+          h.span.class("where").children(
+            [
+              // "Remote · Remote - US" says it twice.
+              row.workplace &&
+                !row.location.toLowerCase().startsWith(row.workplace) &&
+                titled(row.workplace),
+              row.location,
+            ]
+              .filter(Boolean)
+              .join(" · ")
+          ),
           h.span.class("pay").children(row.salary),
           h.span.class("age").children(age(row.age)),
           Star(h, options.saved.includes(row.key), options.onSave(row.key)),
