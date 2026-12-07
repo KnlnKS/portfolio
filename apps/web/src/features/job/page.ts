@@ -3,10 +3,10 @@ import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html, Markdown } from "effect/ui/html";
 
-import { PrefsEvent } from "../prefs.ts";
-import { GetJob } from "../queries.ts";
-import { AppRoute } from "../routes.ts";
-import { Favicon, Star, titled } from "../views.ts";
+import { PrefsEvent } from "../../prefs.ts";
+import { AppRoute } from "../../routes.ts";
+import { Favicon, Star, titled } from "../../views.ts";
+import { GetJob } from "./query.ts";
 
 const JobMessage = UiSchema.TaggedEnum({ ClickedSave: {} });
 

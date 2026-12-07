@@ -2,11 +2,11 @@ import { Layer, Schema } from "effect";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
 
-import { CompaniesPage } from "./pages/companies-page.ts";
-import { CompanyPage } from "./pages/company-page.ts";
-import { InvestorsPage } from "./pages/investors-page.ts";
-import { JobPage } from "./pages/job-page.ts";
-import { JobsPage } from "./pages/jobs-page.ts";
+import { CompaniesPage } from "./features/companies/page.ts";
+import { CompanyPage } from "./features/company/page.ts";
+import { InvestorsPage } from "./features/investors/page.ts";
+import { JobPage } from "./features/job/page.ts";
+import { JobsPage } from "./features/jobs/page.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
 import { AppRoute } from "./routes.ts";
 import { toggled } from "./views.ts";

@@ -1,38 +1,22 @@
 import { FUNCTIONS, LEVELS, WORKPLACES } from "@portfolio/core/domain";
-import type { JobQuery } from "@portfolio/core/jobs";
-import { Effect, Layer, Schema } from "effect";
+import { ALL_JOBS } from "@portfolio/core/jobs";
+import { Effect, Equal, Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlCommand, HtmlHead, HtmlSubscription } from "effect/ui/html";
 
-import { NO_PREFS, Prefs, PrefsEvent } from "../prefs.ts";
-import { GetOverview, SearchJobs } from "../queries.ts";
-import { AppRoute } from "../routes.ts";
+import { answerable } from "../../catalog.ts";
+import { GetOverview } from "../../overview.ts";
+import { NO_PREFS, Prefs, PrefsEvent } from "../../prefs.ts";
 import {
-  JobList,
-  Menu,
-  Pager,
-  count,
-  list,
-  titled,
-  toggled,
-} from "../views.ts";
-
-const JobsRoute = AppRoute.subset(["Jobs"]);
-type Search = (typeof JobsRoute.Type)["search"];
-
-const FILTERS = [
-  "company",
-  "days",
-  "fn",
-  "inv",
-  "level",
-  "loc",
-  "pay",
-  "q",
-  "saved",
-  "wp",
-] as const;
+  AppRoute,
+  JOB_FILTERS,
+  JobsRoute,
+  goToPage,
+  setFilter,
+} from "../../routes.ts";
+import { Check, JobList, Menu, Pager, count, titled } from "../../views.ts";
+import { SearchJobs, toJobQuery } from "./query.ts";
 
 const PAY = [
   ["", "Any salary"],
@@ -50,28 +34,7 @@ const POSTED = [
   ["30", "Past month"],
 ] as const;
 
-const among = <A extends string>(values: readonly A[], value?: string) =>
-  values.filter((known) => list(value).includes(known));
-
-const int = (value?: string) => Math.trunc(Number(value)) || 0;
-
-const filtered = (search: Search) =>
-  search.page > 1 || FILTERS.some((name) => search[name]);
-
-const toQuery = (search: Search, prefs: Prefs): JobQuery => ({
-  company: search.company ?? "",
-  days: int(search.days),
-  fn: among(FUNCTIONS, search.fn),
-  hide: prefs.hidden,
-  investors: list(search.inv),
-  level: among(LEVELS, search.level),
-  location: search.loc ?? "",
-  minSalary: int(search.pay),
-  only: search.saved ? prefs.saved : null,
-  page: search.page,
-  q: search.q ?? "",
-  workplace: among(WORKPLACES, search.wp),
-});
+const AppNavigation = Router.navigable(AppRoute);
 
 const SearchBox = Html.ref("SearchBox", "input");
 
@@ -111,7 +74,7 @@ class RowAction extends Command.Service<RowAction>()("RowAction", {
 }
 
 const JobsMessage = UiSchema.TaggedEnum({
-  ChangedFilter: { name: Schema.Literals(FILTERS), value: Schema.String },
+  ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
   ClickedClear: {},
   ClickedHide: { key: Schema.String },
   ClickedPage: { page: Schema.Int },
@@ -120,6 +83,11 @@ const JobsMessage = UiSchema.TaggedEnum({
   PressedRowKey: { action: Schema.Literals(ROW_ACTIONS) },
   PressedSlash: {},
 });
+
+const set =
+  (name: (typeof JOB_FILTERS)[number]) =>
+  ({ value }: { readonly value: string }) =>
+    JobsMessage.ChangedFilter({ name, value });
 
 const JobsPageNoDeps = Html.component({
   events: PrefsEvent,
@@ -132,17 +100,9 @@ const JobsPageNoDeps = Html.component({
     route: JobsRoute,
   }),
   queries: {
-    // Until the page runs in the browser, only the precomputed first page
-    // can be answered; see `Catalog.layerFirstPage`.
     jobs: {
-      args: ({ props }) => {
-        if (props.live) {
-          return toQuery(props.route.search, props.prefs);
-        }
-        return filtered(props.route.search)
-          ? undefined
-          : toQuery(props.route.search, NO_PREFS);
-      },
+      args: ({ props: { live, prefs, route } }) =>
+        answerable(live, toJobQuery(route.search, prefs), ALL_JOBS),
       query: SearchJobs,
     },
     overview: { args: () => ({}), query: GetOverview },
@@ -177,24 +137,11 @@ const JobsPageNoDeps = Html.component({
   ],
   update: {
     ChangedFilter: ($, { name, value }) =>
-      $.run(
-        Router.patchSearch(AppRoute, $.props.route, {
-          [name]: value || undefined,
-          page: undefined,
-        }).pipe(Command.asNoop)
-      ),
+      $.run(setFilter($.props.route, name, value)),
     ClickedClear: ($) =>
       $.run(AppNavigation.Jobs.replace().pipe(Command.asNoop)),
     ClickedHide: ($, { key }) => $.emit(PrefsEvent.ToggledHidden({ key })),
-    ClickedPage: ($, { page }) =>
-      $.run(
-        Router.patchSearch(
-          AppRoute,
-          $.props.route,
-          { page },
-          { history: "push", scroll: true }
-        ).pipe(Command.asNoop)
-      ),
+    ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
     ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
     ClickedUnhide: ($) => $.emit(PrefsEvent.ClearedHidden()),
     PressedRowKey: ($, { action }) =>
@@ -205,15 +152,18 @@ const JobsPageNoDeps = Html.component({
   view: (h) => {
     const { prefs, route } = h.props;
     const { search } = route;
-    const set =
-      (name: (typeof FILTERS)[number]) =>
-      ({ value }: { readonly value: string }) =>
-        JobsMessage.ChangedFilter({ name, value });
-    const toggle = (name: "fn" | "inv" | "level" | "wp") => (value: string) =>
-      JobsMessage.ChangedFilter({
-        name,
-        value: toggled(list(search[name]), value).join(","),
-      });
+    const menu = (
+      name: "fn" | "level" | "wp",
+      title: string,
+      values: readonly string[]
+    ) =>
+      Menu(
+        h,
+        title,
+        values.map((value) => [value, titled(value)]),
+        search[name],
+        set(name)
+      );
     const overview = AsyncResult.isSuccess(h.queries.overview)
       ? h.queries.overview.value
       : undefined;
@@ -266,49 +216,20 @@ const JobsPageNoDeps = Html.component({
                 h.option.key(place).attr("value", place)
               )
             ),
-          Menu(
-            h,
-            "Workplace",
-            WORKPLACES.map((value) => [value, titled(value)]),
-            list(search.wp),
-            toggle("wp")
-          ),
-          Menu(
-            h,
-            "Function",
-            FUNCTIONS.map((value) => [value, titled(value)]),
-            list(search.fn),
-            toggle("fn")
-          ),
-          Menu(
-            h,
-            "Level",
-            LEVELS.map((value) => [value, titled(value)]),
-            list(search.level),
-            toggle("level")
-          ),
+          menu("wp", "Workplace", WORKPLACES),
+          menu("fn", "Function", FUNCTIONS),
+          menu("level", "Level", LEVELS),
           Menu(
             h,
             "Investor",
             (overview?.investors ?? []).map(({ name, slug }) => [slug, name]),
-            list(search.inv),
-            toggle("inv")
+            search.inv,
+            set("inv")
           ),
           select("pay", "Salary", PAY),
           select("days", "Posted", POSTED),
-          h.label.class("check", search.saved && "on").children(
-            h.input
-              .attr("type", "checkbox")
-              .checked(Boolean(search.saved))
-              .on("change", ({ checked }) =>
-                JobsMessage.ChangedFilter({
-                  name: "saved",
-                  value: checked ? "1" : "",
-                })
-              ),
-            `Saved · ${prefs.saved.length}`
-          ),
-          filtered(search) &&
+          Check(h, `Saved · ${prefs.saved.length}`, search.saved, set("saved")),
+          !Equal.equals(toJobQuery(search, NO_PREFS), ALL_JOBS) &&
             h.button
               .class("clear")
               .attr("type", "button")
@@ -350,8 +271,6 @@ const JobsPageNoDeps = Html.component({
     );
   },
 });
-
-const AppNavigation = Router.navigable(AppRoute);
 
 export const JobsPage = JobsPageNoDeps.pipe(
   Component.provide(

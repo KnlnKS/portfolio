@@ -1,35 +1,56 @@
-import { Effect, Schema } from "effect";
-import { Route } from "effect/ui";
+import { Effect, Schema, Struct } from "effect";
+import { Command, Route, Router } from "effect/ui";
 
-// Every filter is a short string in the URL; multi-selects are comma lists.
 const text = Schema.optional(Schema.String);
 const page = Schema.Int.check(Schema.isGreaterThanOrEqualTo(1)).pipe(
   Schema.withDecodingDefaultKey(Effect.succeed(1))
 );
 
+const companyFilters = { hiring: text, inv: text, q: text };
+const jobFilters = {
+  company: text,
+  days: text,
+  fn: text,
+  inv: text,
+  level: text,
+  loc: text,
+  pay: text,
+  q: text,
+  saved: text,
+  wp: text,
+};
+
+export const COMPANY_FILTERS = Struct.keys(companyFilters);
+export const JOB_FILTERS = Struct.keys(jobFilters);
+
 export const AppRoute = Route.union({
-  Companies: Route.make("/companies", {
-    search: { hiring: text, inv: text, page, q: text },
-  }),
+  Companies: Route.make("/companies", { search: { ...companyFilters, page } }),
   Company: Route.make("/companies/:slug", {
     params: { slug: Schema.String },
   }),
   Investors: Route.make("/investors"),
   Job: Route.make("/jobs/:key", { params: { key: Schema.String } }),
-  Jobs: Route.make("/", {
-    search: {
-      company: text,
-      days: text,
-      fn: text,
-      inv: text,
-      level: text,
-      loc: text,
-      page,
-      pay: text,
-      q: text,
-      saved: text,
-      wp: text,
-    },
-  }),
+  Jobs: Route.make("/", { search: { ...jobFilters, page } }),
   NotFound: Route.make("/*"),
 });
+
+export const CompaniesRoute = AppRoute.subset(["Companies"]);
+export const JobsRoute = AppRoute.subset(["Jobs"]);
+type ListRoute = typeof CompaniesRoute.Type | typeof JobsRoute.Type;
+
+export const list = (value: string | undefined) =>
+  value?.split(",").filter(Boolean) ?? [];
+
+export const setFilter = (route: ListRoute, name: string, value: string) =>
+  Router.patchSearch(AppRoute, route, {
+    [name]: value || undefined,
+    page: undefined,
+  }).pipe(Command.asNoop);
+
+export const goToPage = (route: ListRoute, to: number) =>
+  Router.patchSearch(
+    AppRoute,
+    route,
+    { page: to },
+    { history: "push", scroll: true }
+  ).pipe(Command.asNoop);

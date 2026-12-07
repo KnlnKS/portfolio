@@ -1,38 +1,34 @@
-import type { CompanyQuery } from "@portfolio/core/companies";
+import { ALL_COMPANIES } from "@portfolio/core/companies";
 import type { CompanyRow } from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
-import { Command, Component, Head, Router, UiSchema } from "effect/ui";
+import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
-import { GetOverview, SearchCompanies } from "../queries.ts";
-import { AppRoute } from "../routes.ts";
+import { answerable } from "../../catalog.ts";
+import { GetOverview } from "../../overview.ts";
 import {
-  Favicon,
-  Menu,
-  Pager,
-  count,
-  list,
-  titled,
-  toggled,
-} from "../views.ts";
-
-const CompaniesRoute = AppRoute.subset(["Companies"]);
-type Search = (typeof CompaniesRoute.Type)["search"];
-
-const FILTERS = ["hiring", "inv", "q"] as const;
-
-const toQuery = (search: Search): CompanyQuery => ({
-  hiring: Boolean(search.hiring),
-  investors: list(search.inv),
-  page: search.page,
-  q: search.q ?? "",
-});
+  AppRoute,
+  COMPANY_FILTERS,
+  CompaniesRoute,
+  goToPage,
+  setFilter,
+} from "../../routes.ts";
+import { Check, Favicon, Menu, Pager, count, titled } from "../../views.ts";
+import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
 const CompaniesMessage = UiSchema.TaggedEnum({
-  ChangedFilter: { name: Schema.Literals(FILTERS), value: Schema.String },
+  ChangedFilter: {
+    name: Schema.Literals(COMPANY_FILTERS),
+    value: Schema.String,
+  },
   ClickedPage: { page: Schema.Int },
 });
+
+const set =
+  (name: (typeof COMPANY_FILTERS)[number]) =>
+  ({ value }: { readonly value: string }) =>
+    CompaniesMessage.ChangedFilter({ name, value });
 
 const CompanyList = <M>(h: Html.H<M>, rows: readonly CompanyRow[]) =>
   h.ol.class("rows").children(
@@ -61,14 +57,9 @@ const CompaniesPageNoDeps = Html.component({
   name: "CompaniesPage",
   props: Schema.Struct({ live: Schema.Boolean, route: CompaniesRoute }),
   queries: {
-    // As on the jobs page, the server only has the unfiltered first page.
     companies: {
       args: ({ props: { live, route } }) =>
-        live ||
-        (route.search.page === 1 &&
-          FILTERS.every((name) => !route.search[name]))
-          ? toQuery(route.search)
-          : undefined,
+        answerable(live, toCompanyQuery(route.search), ALL_COMPANIES),
       query: SearchCompanies,
     },
     overview: { args: () => ({}), query: GetOverview },
@@ -78,21 +69,8 @@ const CompaniesPageNoDeps = Html.component({
   init: () => ({}),
   update: {
     ChangedFilter: ($, { name, value }) =>
-      $.run(
-        Router.patchSearch(AppRoute, $.props.route, {
-          [name]: value || undefined,
-          page: undefined,
-        }).pipe(Command.asNoop)
-      ),
-    ClickedPage: ($, { page }) =>
-      $.run(
-        Router.patchSearch(
-          AppRoute,
-          $.props.route,
-          { page },
-          { history: "push", scroll: true }
-        ).pipe(Command.asNoop)
-      ),
+      $.run(setFilter($.props.route, name, value)),
+    ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
   },
   view: (h) => {
     const { search } = h.props.route;
@@ -112,32 +90,15 @@ const CompaniesPageNoDeps = Html.component({
               type: "search",
             })
             .value(search.q ?? "")
-            .on("input", ({ value }) =>
-              CompaniesMessage.ChangedFilter({ name: "q", value })
-            ),
+            .on("input", set("q")),
           Menu(
             h,
             "Investor",
             investors.map(({ name, slug }) => [slug, name]),
-            list(search.inv),
-            (slug) =>
-              CompaniesMessage.ChangedFilter({
-                name: "inv",
-                value: toggled(list(search.inv), slug).join(","),
-              })
+            search.inv,
+            set("inv")
           ),
-          h.label.class("check", search.hiring && "on").children(
-            h.input
-              .attr("type", "checkbox")
-              .checked(Boolean(search.hiring))
-              .on("change", ({ checked }) =>
-                CompaniesMessage.ChangedFilter({
-                  name: "hiring",
-                  value: checked ? "1" : "",
-                })
-              ),
-            "Hiring now"
-          )
+          Check(h, "Hiring now", search.hiring, set("hiring"))
         ),
       AsyncResult.match(h.queries.companies, {
         onFailure: () =>

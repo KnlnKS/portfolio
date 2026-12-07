@@ -10,10 +10,20 @@ import {
   FIRST_JOBS,
   JOB_INDEX,
 } from "@portfolio/core/snapshot";
-import { Clock, Context, Effect, Layer } from "effect";
+import { Clock, Context, Effect, Equal, Layer } from "effect";
 
 import { Data } from "./data.ts";
 import type { DataError } from "./data.ts";
+
+/**
+ * Until a page is live in the browser its catalog holds only the unfiltered
+ * first page, so any other query waits rather than being asked.
+ */
+export const answerable = <Query>(
+  live: boolean,
+  query: Query,
+  unfiltered: Query
+) => (live || Equal.equals(query, unfiltered) ? query : undefined);
 
 /** Search over the snapshot. */
 export class Catalog extends Context.Service<

@@ -2,7 +2,7 @@ import { PAGE_SIZE } from "@portfolio/core/domain";
 import type { JobRow } from "@portfolio/core/domain";
 import type { Html } from "effect/ui/html";
 
-import { AppRoute } from "./routes.ts";
+import { AppRoute, list } from "./routes.ts";
 
 export const titled = (value: string) =>
   value === "onsite"
@@ -11,9 +11,6 @@ export const titled = (value: string) =>
 
 // A fixed locale keeps server and browser output identical.
 export const count = (value: number) => value.toLocaleString("en-US");
-
-export const list = (value: string | undefined) =>
-  value?.split(",").filter(Boolean) ?? [];
 
 export const toggled = (keys: readonly string[], key: string) =>
   keys.includes(key) ? keys.filter((kept) => kept !== key) : [...keys, key];
@@ -118,32 +115,51 @@ export const Pager = <M>(
     );
 };
 
+interface Change {
+  readonly value: string;
+}
+
+export const Check = <M>(
+  h: Html.H<M>,
+  title: string,
+  value: string | undefined,
+  set: (change: Change) => M
+) =>
+  h.label.class("check", value && "on").children(
+    h.input
+      .attr("type", "checkbox")
+      .checked(Boolean(value))
+      .on("change", ({ checked }) => set({ value: checked ? "1" : "" })),
+    title
+  );
+
 /** A dropdown of checkboxes; native `<details>` keeps it script-free. */
 export const Menu = <M>(
   h: Html.H<M>,
   title: string,
   options: readonly (readonly [value: string, name: string])[],
-  selected: readonly string[],
-  toggle: (value: string) => M
-) =>
-  h.details
+  value: string | undefined,
+  set: (change: Change) => M
+) => {
+  const selected = list(value);
+  return h.details
     .class("menu", selected.length > 0 && "on")
     .attr("name", "filter")
     .children(
       h.summary(selected.length > 0 ? `${title} · ${selected.length}` : title),
-      h.div
-        .class("options")
-        .children(
-          options.map(([value, name]) =>
-            h.label
-              .key(value)
-              .children(
-                h.input
-                  .attr("type", "checkbox")
-                  .checked(selected.includes(value))
-                  .on("change", toggle(value)),
-                name
-              )
+      h.div.class("options").children(
+        options.map(([option, name]) =>
+          h.label.key(option).children(
+            h.input
+              .attr("type", "checkbox")
+              .checked(selected.includes(option))
+              .on(
+                "change",
+                set({ value: toggled(selected, option).join(",") })
+              ),
+            name
           )
         )
+      )
     );
+};

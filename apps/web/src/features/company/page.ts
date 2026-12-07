@@ -4,10 +4,10 @@ import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
-import { PrefsEvent } from "../prefs.ts";
-import { GetCompany } from "../queries.ts";
-import { AppRoute } from "../routes.ts";
-import { Favicon, JobList, count, titled } from "../views.ts";
+import { PrefsEvent } from "../../prefs.ts";
+import { AppRoute } from "../../routes.ts";
+import { Favicon, JobList, count, titled } from "../../views.ts";
+import { GetCompany } from "./query.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
   ClickedSave: { key: Schema.String },

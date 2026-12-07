@@ -3,9 +3,9 @@ import { AsyncResult } from "effect/reactivity";
 import { Component, Head } from "effect/ui";
 import { Html } from "effect/ui/html";
 
-import { GetOverview } from "../queries.ts";
-import { AppRoute } from "../routes.ts";
-import { count } from "../views.ts";
+import { GetOverview } from "../../overview.ts";
+import { AppRoute } from "../../routes.ts";
+import { count } from "../../views.ts";
 
 const InvestorsPageNoDeps = Html.component({
   message: Schema.Never,
