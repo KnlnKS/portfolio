@@ -17,6 +17,7 @@
 Each was checked by hand, and is keyed by the domain a company is listed under.
 
 - `ALIASES`: other domains a company is listed under, folded into its main one.
+  - interaction.co is Poke. General Catalyst lists The Interaction Company of California, which makes Poke, as a second company.
 - `BOARDS`: boards that several same-named companies claim, given to the one whose jobs they actually list; and boards detection gets wrong.
   - outbrain.com is pinned to Teads' Greenhouse board. Outbrain took the Teads name after buying it and kept the old site up; its careers links point at teads.com, and detection does not take a board that is not the company's namesake from another site.
 - `CORRECTED_STATUSES`: statuses the sites have wrong.
@@ -25,7 +26,7 @@ Each was checked by hand, and is keyed by the domain a company is listed under.
   - docker.com is active. Mirantis bought Docker Enterprise in 2019; Docker itself is independent.
   - paloaltonetworks.com is public. Companies it bought are listed under its domain.
   - paypal.com is public. Sites record eBay's purchase in 2002, not the 2015 spin-off.
-  - poke.cx and interaction.co are acquired. General Catalyst lists Poke and its maker, The Interaction Company of California, as two companies, the first with no status and the second as active. Their jobs page points at an Ashby board that no longer exists.
+  - poke.cx is acquired. General Catalyst lists it with no status, and its jobs page points at an Ashby board that no longer exists.
   - reddit.com is public. Sites record Condé Nast's purchase in 2006; it has been public since 2024.
 
 ## Who owns a board (`claims.ts`)
