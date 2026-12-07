@@ -27,5 +27,6 @@ export const CORRECTED_STATUSES: Readonly<Record<string, CompanyStatus>> = {
   "docker.com": "active",
   "paloaltonetworks.com": "public",
   "paypal.com": "public",
+  "poke.cx": "acquired",
   "reddit.com": "public",
 };

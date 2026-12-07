@@ -25,6 +25,7 @@ Each was checked by hand, and is keyed by the domain a company is listed under.
   - docker.com is active. Mirantis bought Docker Enterprise in 2019; Docker itself is independent.
   - paloaltonetworks.com is public. Companies it bought are listed under its domain.
   - paypal.com is public. Sites record eBay's purchase in 2002, not the 2015 spin-off.
+  - poke.cx is acquired. General Catalyst lists it with no status, and its jobs page points at an Ashby board that no longer exists.
   - reddit.com is public. Sites record Condé Nast's purchase in 2006; it has been public since 2024.
 
 ## Who owns a board (`claims.ts`)
