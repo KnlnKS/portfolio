@@ -9,7 +9,7 @@
     "plan": "alchemy plan --stage prod",
     "deploy": "alchemy deploy --stage prod",
     "check": "effect-tsgo tsc -p tsconfig.json",
-    "test": "vitest run --passWithNoTests"
+    "test": "vitest run"
   },
   "dependencies": {
     "@portfolio/core": "workspace:*",

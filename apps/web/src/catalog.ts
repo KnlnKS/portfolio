@@ -10,7 +10,7 @@ import {
   FIRST_JOBS,
   JOB_INDEX,
 } from "@portfolio/core/snapshot";
-import { Clock, Context, Effect, Equal, Layer } from "effect";
+import { Clock, Context, Duration, Effect, Equal, Exit, Layer } from "effect";
 
 import { Data } from "./data.ts";
 import type { DataError } from "./data.ts";
@@ -35,7 +35,9 @@ export class Catalog extends Context.Service<
     Effect.gen(function* layerIndex() {
       const data = yield* Data;
       const open = <A>(file: string, decode: (buffer: ArrayBuffer) => A) =>
-        Effect.cached(Effect.map(data.unzipped(file), decode));
+        Effect.cachedWithTTL(Effect.map(data.unzipped(file), decode), (exit) =>
+          Exit.isSuccess(exit) ? Duration.infinity : Duration.zero
+        );
       const index = yield* open(JOB_INDEX, decodeJobIndex);
       const directory = yield* open(COMPANY_DIRECTORY, decodeDirectory);
       return Catalog.of({

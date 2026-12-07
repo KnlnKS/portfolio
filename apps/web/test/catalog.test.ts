@@ -1,0 +1,130 @@
+import { describe, expect, it } from "@effect/vitest";
+import { ALL_COMPANIES, encodeDirectory } from "@portfolio/core/companies";
+import { ALL_JOBS, encodeJobIndex } from "@portfolio/core/jobs";
+import { gzip } from "@portfolio/core/snapshot";
+import { Effect, Layer } from "effect";
+
+import { Catalog, answerable } from "../src/catalog.ts";
+import { site } from "./support.ts";
+
+const ramp = { domain: "ramp.com", investors: [], name: "Ramp", slug: "ramp" };
+const linear = {
+  domain: "linear.app",
+  investors: [],
+  name: "Linear",
+  slug: "linear",
+};
+
+const job = (company: number, id: number, title: string) => ({
+  company,
+  fn: null,
+  id,
+  level: null,
+  location: "",
+  postedAtMillis: 0,
+  salary: null,
+  title,
+  workplace: null,
+});
+
+const indexes = Effect.all({
+  "companies.bin": gzip(
+    encodeDirectory(
+      [],
+      [
+        { ...ramp, description: "", jobs: 2, status: null },
+        { ...linear, description: "", jobs: 0, status: null },
+      ]
+    )
+  ),
+  "index.bin": gzip(
+    encodeJobIndex({
+      companies: [ramp, linear],
+      investors: [],
+      jobs: [job(0, 1, "Engineer"), job(0, 2, "Designer")],
+      syncedAt: "2026-01-01",
+    })
+  ),
+});
+
+const searching = (files: Readonly<Record<string, BodyInit>>) => {
+  const served = site(files);
+  return Effect.map(
+    Effect.provide(
+      Catalog,
+      Catalog.layerIndex.pipe(Layer.provide(served.layer))
+    ),
+    (catalog) => ({ asked: served.asked, catalog })
+  );
+};
+
+describe("Catalog.layerIndex", () => {
+  it.effect("downloads an index on the first search, and only then", () =>
+    Effect.gen(function* once() {
+      const { asked, catalog } = yield* searching(yield* indexes);
+      expect(asked).toStrictEqual([]);
+
+      const jobs = yield* catalog.jobs(ALL_JOBS);
+      const designers = yield* catalog.jobs({ ...ALL_JOBS, q: "designer" });
+      expect([jobs.total, designers.total]).toStrictEqual([2, 1]);
+      expect(designers.rows[0]).toMatchObject({ company: ramp, key: "ramp-2" });
+      expect(asked).toStrictEqual(["index.bin"]);
+
+      const companies = yield* catalog.companies(ALL_COMPANIES);
+      const hiring = yield* catalog.companies({
+        ...ALL_COMPANIES,
+        hiring: true,
+      });
+      expect(companies.rows.map(({ slug }) => slug)).toStrictEqual([
+        "ramp",
+        "linear",
+      ]);
+      expect(hiring.rows.map(({ slug }) => slug)).toStrictEqual(["ramp"]);
+      expect(asked).toStrictEqual(["index.bin", "companies.bin"]);
+    })
+  );
+
+  it.effect("downloads an index again after a download failed", () =>
+    Effect.gen(function* retried() {
+      const files: Record<string, BodyInit> = {};
+      const { catalog } = yield* searching(files);
+      const failure = yield* Effect.flip(catalog.jobs(ALL_JOBS));
+      expect(failure.path).toBe("index.bin");
+
+      Object.assign(files, yield* indexes);
+      expect((yield* catalog.jobs(ALL_JOBS)).total).toBe(2);
+    })
+  );
+});
+
+describe("Catalog.layerFirstPage", () => {
+  it.effect("answers with the first page the sync wrote", () =>
+    Effect.gen(function* firstPage() {
+      const served = site({
+        "companies.json": '{"rows":[],"total":7}',
+        "jobs.json": '{"rows":[],"total":9}',
+      });
+      const catalog = yield* Effect.provide(
+        Catalog,
+        Catalog.layerFirstPage.pipe(Layer.provide(served.layer))
+      );
+      expect(yield* catalog.jobs(ALL_JOBS)).toStrictEqual({
+        rows: [],
+        total: 9,
+      });
+      expect(yield* catalog.companies(ALL_COMPANIES)).toStrictEqual({
+        rows: [],
+        total: 7,
+      });
+    })
+  );
+});
+
+describe("answerable", () => {
+  it("lets the first page answer only the unfiltered query", () => {
+    const filtered = { ...ALL_JOBS, fn: ["design" as const] };
+    expect(answerable(false, { ...ALL_JOBS, fn: [] }, ALL_JOBS)).toBeDefined();
+    expect(answerable(false, filtered, ALL_JOBS)).toBeUndefined();
+    expect(answerable(true, filtered, ALL_JOBS)).toBe(filtered);
+  });
+});
