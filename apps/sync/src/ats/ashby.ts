@@ -1,7 +1,7 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
-import { fetchJson, maybe } from "../http.ts";
+import { capture, fetchJson, fetchText, maybe, parseJson } from "../http.ts";
 import { annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -42,16 +42,15 @@ const Board = Schema.Struct({
   ),
 });
 
+// A board's public page names its organization in the data it boots from.
 const Organization = Schema.Struct({
-  data: Schema.Struct({
-    organization: Schema.NullOr(
-      Schema.Struct({
-        name: Schema.String,
-        publicWebsite: maybe(Schema.String),
-      })
-    ),
+  organization: Schema.Struct({
+    name: Schema.String,
+    publicWebsite: maybe(Schema.String),
   }),
 });
+const ORGANIZATION =
+  /("organization":\{"organizationId":.*?"publicWebsite":(?:null|"[^"]*"))/u;
 
 type Job = (typeof Board.Type)["jobs"][number];
 
@@ -71,9 +70,6 @@ const salaryOf = ({ compensation }: Job) => {
 const workplaceOf = ({ isRemote, workplaceType }: Job) =>
   classifyWorkplace(workplaceType ?? "") ?? (isRemote ? "remote" : null);
 
-const OWNER_QUERY =
-  "query($name: String!) { organization: organizationFromHostedJobsPageName(organizationHostedJobsPageName: $name) { name publicWebsite } }";
-
 export const ashby: AtsConnector = {
   ats: "ashby",
   find: (html) =>
@@ -81,21 +77,17 @@ export const ashby: AtsConnector = {
       html,
       /(?:jobs\.ashbyhq\.com|api\.ashbyhq\.com\/posting-api\/job-board)\/(?!api\/)((?:[\w.-]|%20)+)/giu
     ),
-  owner: (board) =>
-    fetchJson(
-      "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiOrganizationFromHostedJobsPageName",
-      Organization,
-      { body: { query: OWNER_QUERY, variables: { name: board } } }
-    ).pipe(
-      Effect.map(({ data: { organization } }) =>
-        organization
-          ? {
-              name: organization.name,
-              website: organization.publicWebsite ?? undefined,
-            }
-          : undefined
-      )
-    ),
+  owner: (board) => {
+    const url = `https://jobs.ashbyhq.com/${board}`;
+    return fetchText(url).pipe(
+      Effect.flatMap((html) => capture(url, html, ORGANIZATION)),
+      Effect.flatMap((found) => parseJson(url, Organization)(`{${found}}}`)),
+      Effect.map(({ organization }) => ({
+        name: organization.name,
+        website: organization.publicWebsite ?? undefined,
+      }))
+    );
+  },
   postings: (board) =>
     fetchJson(
       `https://api.ashbyhq.com/posting-api/job-board/${board}?includeCompensation=true`,

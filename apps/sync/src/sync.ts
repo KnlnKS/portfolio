@@ -79,7 +79,13 @@ const boardOf = Effect.fn("boardOf")(function* boardOf(
 ) {
   const fresh =
     cached && (cached.boards.length > 0 || today - cached.day < RETRY_DAYS);
-  const candidates = fresh ? cached.boards : yield* detect(company);
+  const candidates = fresh
+    ? cached.boards
+    : yield* detect(company).pipe(Effect.orElseSucceed(() => null));
+  // Detection that could not finish is not remembered: look again next run.
+  if (candidates === null) {
+    return { detected: { boards: [], day: 0 }, postings: [], ref: undefined };
+  }
   const gone = new Set<BoardRef>();
 
   for (const ref of candidates) {

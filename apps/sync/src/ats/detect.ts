@@ -1,8 +1,8 @@
 import { Ats } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
-import { Effect, Schema } from "effect";
+import { Effect, Schema, Semaphore } from "effect";
 
-import { fetchPage } from "../http.ts";
+import { fetchPage, isMissing } from "../http.ts";
 import { domainOf, squash } from "../url.ts";
 import type { BoardOwner } from "./connector.ts";
 import { connectors } from "./registry.ts";
@@ -121,6 +121,9 @@ const owns = (prospect: Prospect, owner: BoardOwner | undefined) => {
     : squash(owner.name) === squash(prospect.name);
 };
 
+// Guesses from every company in flight land on the same two hosts.
+const guessing = Semaphore.makeUnsafe(8);
+
 const guess = (prospect: Prospect) => {
   const slugs = new Set(
     [
@@ -137,10 +140,13 @@ const guess = (prospect: Prospect) => {
   return Effect.filter(
     guesses,
     ({ board, owner }) =>
-      owner(board).pipe(
-        Effect.map((found) => owns(prospect, found)),
-        Effect.orElseSucceed(() => false)
-      ),
+      guessing
+        .withPermits(1)(owner(board))
+        .pipe(
+          Effect.map((found) => owns(prospect, found)),
+          // Only "no such board" is an answer; anything else is still unknown.
+          Effect.catchIf(isMissing, () => Effect.succeed(false))
+        ),
     { concurrency: 4 }
   ).pipe(
     Effect.map((found) => found.map(({ ats, board }) => ({ ats, board })))
@@ -150,7 +156,8 @@ const guess = (prospect: Prospect) => {
 /**
  * Candidate boards for a company, best first. Several can be live at once
  * (a stale board left behind after a migration), so the caller keeps the
- * first one that actually has postings.
+ * first one that actually has postings. Fails when a guess went unanswered,
+ * so that "none" always means the company was looked for properly.
  */
 export const detect = Effect.fn("detect")(function* detect(prospect: Prospect) {
   const hinted = findBoards(prospect.hints.join("\n"), prospect);
