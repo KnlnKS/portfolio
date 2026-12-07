@@ -42,7 +42,7 @@ export class Data extends Context.Service<
     Layer.effect(
       Data,
       Effect.gen(function* layer() {
-        const client = HttpClient.filterStatusOk(yield* HttpClient.HttpClient);
+        const client = yield* HttpClient.HttpClient;
         const get = <A, E>(
           path: string,
           read: (
