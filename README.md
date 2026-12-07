@@ -21,13 +21,18 @@ There is no database. `apps/sync` writes a **snapshot** of static files into `ap
 
 The Worker renders the first page and detail pages from those files and never opens an index. Once a page is running in the browser it downloads the index and answers every search and filter locally.
 
+A job lives at `/jobs/<company>-<id>`, for example `/jobs/ramp-1x2y3z`, and a company at `/companies/<company>`.
+
+The source carries no comments. What a name, a test or a commit message cannot hold, mostly how other people's sites and APIs behave, is written down in [.brain/](.brain/README.md). [AGENTS.md](AGENTS.md) has the rules for changing the code.
+
 ## Commands
 
 ```sh
 pnpm install
-pnpm sync                        # full sync into apps/web/public/data
-pnpm dev                         # the site at http://localhost:5173
-pnpm check && pnpm test          # typecheck, lint, tests (also the commit hook)
+pnpm sync    # full sync into apps/web/public/data
+pnpm dev     # the site at http://localhost:5173
+pnpm gate    # typecheck, tests, build and lint: the commit hook and CI run this
+pnpm fix     # format and apply safe lint fixes
 ```
 
 The sync takes arguments, and has two commands for working on a connector:
@@ -82,4 +87,4 @@ pnpm --filter @portfolio/web run plan      # preview
 pnpm run deploy                            # build and deploy
 ```
 
-`.github/workflows/sync.yml` runs the sync and deploys every day. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+`.github/workflows/sync.yml` runs the gate, then the sync, and deploys every day. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. `.github/workflows/ci.yml` runs the gate on every push and pull request.
