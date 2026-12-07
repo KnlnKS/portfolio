@@ -42,7 +42,6 @@ const Board = Schema.Struct({
   ),
 });
 
-// A board's public page names its organization in the data it boots from.
 const Organization = Schema.Struct({
   organization: Schema.Struct({
     name: Schema.String,
@@ -66,7 +65,6 @@ const salaryOf = ({ compensation }: Job) => {
   );
 };
 
-// `isRemote` is also true for hybrid roles, so it only breaks a tie.
 const workplaceOf = ({ isRemote, workplaceType }: Job) =>
   classifyWorkplace(workplaceType ?? "") ?? (isRemote ? "remote" : null);
 

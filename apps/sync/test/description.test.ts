@@ -3,7 +3,6 @@ import { describe as suite, expect, it } from "vitest";
 
 import { describe } from "../src/description.ts";
 
-// A compact rendering of the document, enough to assert on its structure.
 const inline = (content: readonly Markdown.Inline[]): string =>
   content
     .map((node) => {

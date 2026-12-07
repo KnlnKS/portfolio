@@ -84,7 +84,6 @@ const rowAt = (directory: Directory, at: number): CompanyRow => ({
   status: uncode(STATUSES, directory.status[at]),
 });
 
-/** Rows are stored by open roles, so results come out most-hiring first. */
 export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
   const hits = tokens(query.q).map((needle) =>
     markHits(directory.nameLower(), directory.name, needle)

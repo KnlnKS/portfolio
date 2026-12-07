@@ -1,7 +1,5 @@
 import type { JobFunction, Level, Workplace } from "./domain.ts";
 
-// Ordered: the first rule that matches wins, so customer-facing "engineer"
-// titles are claimed before the generic engineering rule sees them.
 const FUNCTION_RULES: readonly (readonly [JobFunction, RegExp])[] = [
   ["legal", /\b(?:legal|counsel|attorney|paralegal|compliance|regulatory)\b/u],
   [
@@ -67,8 +65,6 @@ const LEVEL_RULES: readonly (readonly [Level, RegExp])[] = [
 
 const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
 
-// The lead phrase names the role ("Product Manager, Growth" is product, not
-// marketing); the team suffix and the ATS department only break ties.
 export const classifyFunction = (title: string, department = "") => {
   const lower = title.toLowerCase();
   for (const text of [
@@ -84,7 +80,6 @@ export const classifyFunction = (title: string, department = "") => {
   return null;
 };
 
-/** Unmarked titles ("Software Engineer") are overwhelmingly mid-level. */
 export const classifyLevel = (title: string): Level => {
   const text = title.toLowerCase();
   const level = LEVEL_RULES.find(([, pattern]) => pattern.test(text))?.[0];

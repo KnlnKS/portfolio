@@ -22,8 +22,6 @@ const changedPrefs = (event: typeof PrefsEvent.Type) =>
 
 const AppNoDeps = Html.component({
   message: AppMessage,
-  // `live` turns on once the page runs in a browser, which is also when the
-  // visitor's saved and hidden jobs become known.
   model: Schema.Struct({
     live: Schema.Boolean,
     prefs: Prefs,

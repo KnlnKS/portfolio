@@ -45,7 +45,6 @@ type Job = (typeof Board.Type)["jobs"][number];
 const salaryOf = ({ pay_input_ranges }: Job) => {
   const range = pay_input_ranges?.[0];
   const max = (range?.max_cents ?? 0) / 100;
-  // Ranges carry no interval; anything this small can only be an hourly rate.
   const hourly = /hour/iu.test(range?.title ?? "") || (max > 0 && max < 1000);
   return annual(
     (range?.min_cents ?? 0) / 100,
@@ -84,8 +83,6 @@ export const greenhouse: AtsConnector = {
       new RegExp(`boards-api\\.greenhouse\\.io/v1/boards/${BOARD_SLUG}`, "giu")
     ),
   ],
-  // Job links often point at a third-party careers host, so only the
-  // board's company name says whose it is.
   owner: (board) =>
     fetchJson(`${API}/${board}/jobs`, Board).pipe(
       Effect.map(({ jobs: [job] }) =>
@@ -100,7 +97,6 @@ export const greenhouse: AtsConnector = {
       Effect.map(({ jobs }) =>
         jobs.map((job) => ({
           department: job.departments?.[0]?.name ?? "",
-          // The API serves the description HTML entity-escaped.
           description: decodeHTML(job.content ?? ""),
           employment: "",
           id: String(job.id),

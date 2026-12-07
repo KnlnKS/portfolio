@@ -19,7 +19,6 @@ const Detection = Schema.Record(Schema.String, Detected);
 
 const encodeDetail = Schema.encodeSync(JobDetail);
 
-// A firm whose site is down or redesigned keeps its last known portfolio.
 const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
   investor,
   portfolio,

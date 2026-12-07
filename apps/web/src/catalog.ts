@@ -15,17 +15,12 @@ import { Clock, Context, Effect, Equal, Layer } from "effect";
 import { Data } from "./data.ts";
 import type { DataError } from "./data.ts";
 
-/**
- * Until a page is live in the browser its catalog holds only the unfiltered
- * first page, so any other query waits rather than being asked.
- */
 export const answerable = <Query>(
   live: boolean,
   query: Query,
   unfiltered: Query
 ) => (live || Equal.equals(query, unfiltered) ? query : undefined);
 
-/** Search over the snapshot. */
 export class Catalog extends Context.Service<
   Catalog,
   {
@@ -35,7 +30,6 @@ export class Catalog extends Context.Service<
     readonly jobs: (query: JobQuery) => Effect.Effect<Page<JobRow>, DataError>;
   }
 >()("web/Catalog") {
-  /** The browser downloads each index once, then answers every query itself. */
   static readonly layerIndex = Layer.effect(
     Catalog,
     Effect.gen(function* layerIndex() {
@@ -55,11 +49,6 @@ export class Catalog extends Context.Service<
     })
   );
 
-  /**
-   * The server never opens an index: it renders only the unfiltered first
-   * page, which the sync already worked out. Pages ask for anything else
-   * once they are running in the browser.
-   */
   static readonly layerFirstPage = Layer.effect(
     Catalog,
     Effect.map(Data, (data) =>

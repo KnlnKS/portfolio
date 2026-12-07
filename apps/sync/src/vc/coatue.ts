@@ -4,7 +4,6 @@ import { fetchJson, maybe, paged } from "../http.ts";
 import { investor } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
-// Fixed by the server.
 const PAGE = 48;
 
 const List = Schema.Struct({
@@ -30,7 +29,6 @@ export const coatue: VcConnector = {
   ).pipe(
     Effect.map((pages) =>
       pages.flatMap(({ items }) =>
-        // The only other status, "Exit", covers IPOs and acquisitions alike.
         items.map(({ name, status, url }): PortfolioCompany => ({
           name,
           status: status === "Active" ? "active" : undefined,

@@ -6,9 +6,6 @@ import type { VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 
 const PAGE = "https://baincapitalventures.com/portfolio/";
-// The list arrives as serialized React elements. A company with a website
-// links to it under the label "Name - what it does"; every company has a title,
-// and one that exited a tag beside it saying how.
 const LINKED =
   /"href":"([^"]+)","children":\["\$","span",null,\{"className":"sr-only","children":\["([^"]+)"," - ","((?!\$undefined)[^"\\]+)?/gu;
 const TITLE =
@@ -21,8 +18,6 @@ export const bainCapitalVentures: VcConnector = {
     "https://baincapitalventures.com"
   ),
   portfolio: Effect.gen(function* portfolio() {
-    // The page shows nine companies and loads nine more at a time through a
-    // server action, whose id changes with every site deploy.
     const action = yield* capture(
       PAGE,
       yield* fetchText(PAGE),
@@ -41,7 +36,6 @@ export const bainCapitalVentures: VcConnector = {
     const linked = new Map(
       Array.from(flight.matchAll(LINKED), ([, website, name, description]) => [
         name,
-        // Some link to the firm's own write-up instead of the company.
         {
           description,
           website: website?.includes("/insight/") ? undefined : website,

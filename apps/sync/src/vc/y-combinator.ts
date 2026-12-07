@@ -5,8 +5,6 @@ import { investor } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const PAGE = "https://www.ycombinator.com/companies";
-// Algolia answers at most 1,000 hits per query and 50 queries per request,
-// so the directory is read one batch at a time.
 const QUERIES = 50;
 
 const Results = Schema.Struct({
@@ -44,7 +42,6 @@ const search = (key: string, queries: readonly object[]) =>
 export const yCombinator: VcConnector = {
   investor: investor("Y Combinator", "https://www.ycombinator.com"),
   portfolio: Effect.gen(function* portfolio() {
-    // The page's search key expires within two days.
     const key = yield* capture(
       PAGE,
       yield* fetchText(PAGE),

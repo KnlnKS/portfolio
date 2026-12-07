@@ -214,7 +214,6 @@ footer {
   align-items: center;
   height: 32px;
   border-bottom: 1px solid var(--rule);
-  /* Rows far below the fold skip layout until scrolled near. */
   content-visibility: auto;
   contain-intrinsic-size: auto 32px;
 }
@@ -235,7 +234,6 @@ footer {
   text-decoration: none;
 }
 
-/* The title link covers the whole row; the buttons sit above it. */
 .row .title::after {
   position: absolute;
   inset: 0;

@@ -55,7 +55,6 @@ const descriptionOf = (posting: (typeof Postings.Type)[number]) =>
     posting.additional ?? "",
   ].join("");
 
-// EU-hosted sites live on a separate instance; their board id is `eu:<site>`.
 const endpoint = (board: string) => {
   const [site, region] = board.split(":").toReversed();
   return `https://api.${region ? "eu." : ""}lever.co/v0/postings/${site}?mode=json`;

@@ -62,11 +62,9 @@ const send = <A, E>(
     )
   );
 
-/** Fetches a page. A `body` makes it a JSON POST, a `form` a form POST. */
 export const fetchText = (url: string, options: RequestOptions = {}) =>
   send(url, options, (response) => response.text);
 
-/** Like {@link fetchText}, plus where redirects ended and the cookies set. */
 export const fetchPage = (url: string) =>
   send(url, {}, (response) =>
     Effect.map(response.text, (html) => ({
@@ -79,7 +77,6 @@ export const fetchPage = (url: string) =>
 const broken = (url: string, cause: unknown) =>
   new SourceError({ cause, status: null, url });
 
-/** Decodes JSON text, so connectors only see fields they declared. */
 export const parseJson =
   <A>(url: string, schema: Schema.Codec<A, unknown>) =>
   (text: string) =>
@@ -97,7 +94,6 @@ export const fetchJson = <A>(
     headers: { accept: "application/json", ...options.headers },
   }).pipe(Effect.flatMap(parseJson(url, schema)));
 
-/** The first capture of `pattern`, or a failure naming the page that changed. */
 export const capture = (url: string, text: string, pattern: RegExp) => {
   const found = pattern.exec(text)?.[1];
   return found === undefined
@@ -105,7 +101,6 @@ export const capture = (url: string, text: string, pattern: RegExp) => {
     : Effect.succeed(found);
 };
 
-/** Fetches page 0, reads the page count off it, then fetches the rest. */
 export const paged = <A, E, R>(
   fetch: (page: number) => Effect.Effect<A, E, R>,
   pages: (first: A) => number
@@ -120,7 +115,6 @@ export const paged = <A, E, R>(
     return [first, ...rest];
   });
 
-/** Third-party payloads omit or null fields freely. */
 export const maybe = <S extends Schema.Top>(schema: S) =>
   Schema.optional(Schema.NullOr(schema));
 

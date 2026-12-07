@@ -10,7 +10,6 @@ export const bitmask = (codes: Iterable<number>) => {
   return mask;
 };
 
-// Investors are a bitmask per company, in the order the snapshot lists them.
 export const investorMask = (
   investors: readonly Investor[],
   slugs: readonly string[]

@@ -10,7 +10,6 @@ export class DataError extends Schema.TaggedError<DataError>()("DataError", {
   path: Schema.String,
 }) {}
 
-// The snapshot only changes when the site is redeployed.
 export const staleTime = "1 hour";
 
 const decoder = new TextDecoder();
@@ -26,19 +25,16 @@ const parsed = <A>(
     Effect.mapError(failed(path))
   );
 
-/** The snapshot's static files, wherever this code runs. */
 export class Data extends Context.Service<
   Data,
   {
     readonly read: <A>(file: SnapshotFile<A>) => Effect.Effect<A, DataError>;
-    /** One detail record, or `null` when the snapshot no longer has it. */
     readonly record: <A>(
       kind: ShardKind,
       id: number,
       key: string,
       schema: Schema.Codec<A, unknown>
     ) => Effect.Effect<A | null, DataError>;
-    /** The contents of a gzipped file. */
     readonly unzipped: (path: string) => Effect.Effect<ArrayBuffer, DataError>;
   }
 >()("web/Data") {

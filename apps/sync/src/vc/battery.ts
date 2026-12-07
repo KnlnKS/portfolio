@@ -8,8 +8,6 @@ import { getro } from "./getro.ts";
 
 const Cards = Schema.Struct({ htmls: Schema.String });
 
-// A card's last line is free text: "Active", "NASDAQ: AFRM", "Acquired by
-// Intel", "Aquired by Adobe", "Acquired by Meta; Active", "Private", "Exited".
 const status = (line: string) => {
   if (/\bactive$|^private$/iu.test(line)) {
     return "active";

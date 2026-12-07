@@ -3,7 +3,6 @@ import { Effect, Schema } from "effect";
 import { fetchJson, maybe, paged } from "../http.ts";
 import type { PortfolioCompany } from "./connector.ts";
 
-// Fixed by the server, whatever `hitsPerPage` says.
 const PAGE = 12;
 
 const Results = Schema.Struct({
@@ -19,7 +18,6 @@ const Results = Schema.Struct({
   }),
 });
 
-/** Every company on a Getro-hosted job board. */
 export const getro = (collection: number) =>
   paged(
     (page) =>

@@ -9,7 +9,6 @@ const BLOCKS =
 const HIDDEN =
   /^(?:button|form|head|iframe|img|input|noscript|script|style|svg|title)$/u;
 const HEADING = 3;
-// A paragraph that is one short bold run is a heading in all but markup.
 const TITLE = 80;
 
 const none = Option.none();
@@ -79,9 +78,6 @@ const paragraph = (content: Markdown.Inline[]): Markdown.Block[] => {
     : [{ _tag: "Paragraph", content }];
 };
 
-// Postings are third-party HTML of every vintage. Reading them into a small
-// document of headings, paragraphs and lists drops their styling and anything
-// unsafe, and lets every description render in the site's own type.
 const blocks = (nodes: readonly ChildNode[]): Markdown.Block[] => {
   const out: Markdown.Block[] = [];
   let run: ChildNode[] = [];

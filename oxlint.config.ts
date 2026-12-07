@@ -8,29 +8,28 @@ export default defineConfig({
     "**/dist/**",
     "**/public/data/**",
   ],
+  jsPlugins: ["./lint/no-comments.ts", "./lint/effect-tests.ts"],
   options: { typeAware: true },
-  rules: {
-    // A Schema and its decoded type share one name by Effect convention.
-    "no-redeclare": "off",
-    // Both misread Effect: `Schema.TaggedError()` is a class factory and
-    // `Effect.map(effect, f)` is not `Array#map` with a `thisArg`.
-    "unicorn/no-array-method-this-argument": "off",
-    "unicorn/throw-new-error": "off",
-    // Effect services, queries and commands are declared as classes.
-    "max-classes-per-file": "off",
-    // The Effect fence bans async functions; promises only cross at
-    // `Effect.promise`, which this rule would rewrite into one.
-    "typescript/promise-function-async": "off",
-    // Scraped fields are as often empty as absent; `||` treats both alike.
-    "typescript/prefer-nullish-coalescing": "off",
-    "prefer-named-capture-group": "off",
-    "typescript/strict-boolean-expressions": "off",
-  },
   overrides: [
     {
-      // The snapshot format packs enums and investor sets into bitmasks.
       files: ["packages/core/src/**"],
       rules: { "no-bitwise": "off" },
     },
+    {
+      files: ["**/*.test.ts"],
+      rules: { "effect-tests/no-manual-effect-runtime": "error" },
+    },
   ],
+  rules: {
+    "max-classes-per-file": "off",
+    "no-comments/directive-reason": "error",
+    "no-comments/no-comments": "error",
+    "no-redeclare": "off",
+    "prefer-named-capture-group": "off",
+    "typescript/prefer-nullish-coalescing": "off",
+    "typescript/promise-function-async": "off",
+    "typescript/strict-boolean-expressions": "off",
+    "unicorn/no-array-method-this-argument": "off",
+    "unicorn/throw-new-error": "off",
+  },
 });

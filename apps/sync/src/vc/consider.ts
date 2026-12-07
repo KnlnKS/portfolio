@@ -26,15 +26,10 @@ const Jobs = Schema.Struct({
   meta: Schema.Struct({ sequence: maybe(Schema.String) }),
 });
 
-/**
- * Every company on a Consider-hosted job board. Its job listings link straight
- * to each company's ATS, so a few of those links ride along as hints.
- */
 export const consider = Effect.fn("consider")(function* consider(
   origin: string,
   board: string
 ) {
-  // The search API only answers a session that loaded the board first.
   const { cookie, html } = yield* fetchPage(`${origin}/jobs`);
   const token = yield* capture(origin, html, /"csrfToken":"([^"]+)"/u);
   const search = <A>(

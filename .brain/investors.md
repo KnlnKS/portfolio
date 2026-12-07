@@ -1,0 +1,48 @@
+# Investor sites
+
+One connector per firm in `apps/sync/src/vc/`. Each returns `PortfolioCompany` records. Run `pnpm --filter @portfolio/sync start portfolio <slug>` to see what one returns today.
+
+## The record (`connector.ts`)
+
+- `website` is a URL or a bare domain. A company's domain is its identity, so a company without a website cannot be indexed.
+- `status` is what the firm's site says. It is absent when the site does not say, which is different from "active".
+- `hints` are URLs taken from the firm's job board. They usually name the company's board on its applicant tracking system, which saves detecting it.
+- A firm whose site is down or redesigned keeps its last known portfolio; the sync stores each one under `portfolios/<slug>.json`.
+
+## Sites and job boards together
+
+Many firms have both a portfolio page and a hosted job board (Getro or Consider). The board covers more companies and gives websites, but says nothing of exits; the site says who exited but often gives names alone.
+
+- `withBoard` joins the two and gives the board's companies the status the site lists under the same name.
+- `withSiteOnly` is for sites that give names only. A website then costs one request per company, so only companies the board does not already cover are looked up, and each answer is remembered between runs.
+- `EXITS` is how sites word an exit: "Acquired", "IPO", "Public".
+- `listedOn` reads a stock ticker such as "NYSE: DASH" as "public".
+
+## Hosts several firms share
+
+- **Getro** (`getro.ts`): the page size is fixed by the server, whatever `hitsPerPage` asks for.
+- **Consider** (`consider.ts`): its job listings link straight to each company's ATS, so a few of those links ride along as hints. The search API only answers a session that loaded the board page first.
+- **WordPress** (`wordpress.ts`): asking for the page after an exactly full last page is a 400, not an empty list.
+- **Sanity** (`sanity.ts`): a GROQ query against a public dataset.
+
+## Firm by firm
+
+- **a16z**: an exit names its buyer or its ticker, and the company may still be listed "Active".
+- **Bain Capital Ventures**: the list arrives as serialized React elements. A company with a website links to it under the label "Name - what it does"; every company has a title, and one that exited has a tag beside it saying how. The page shows nine companies and loads nine more at a time through a server action whose id changes with every site deploy. Some entries link to the firm's own write-up instead of the company.
+- **Battery**: a card's last line is free text: "Active", "NASDAQ: AFRM", "Acquired by Intel", "Aquired by Adobe" (their spelling), "Acquired by Meta; Active", "Private", "Exited".
+- **Bedrock**: a company is named only by its logo's alt text, as "Vercel logo". Bitcoin is listed too, and is not a company.
+- **Coatue**: the page size is fixed by the server. The only status other than active, "Exit", covers IPOs and acquisitions alike.
+- **Craft**: the portfolio page shows highlights only; the sitemap names every company page. Name, website, description and exit appear only on that page. An exit reads "Acquired by Uber in 2020", "IPO on May 10, 2019", both in turn, or nothing.
+- **8VC**: a card's links are its page, website, Twitter and LinkedIn, in that order; one it lacks is "#".
+- **General Catalyst**: each company carries a true/false field per state; the first one set wins. The page parameter is a generated id, so each page names the next.
+- **Index**: each company page describes itself as schema.org linked data. In the list, a link's first text node is the name and a stock ticker may follow it. The same slot also names acquirers and former names without saying which, so only a ticker is trusted.
+- **Insight**: the page size is fixed by the server. Every route answers with JSON that is itself a JSON-encoded string. A row carries no status, but the list filters by one. The only other status, "Prior Investment", does not say how the firm got out.
+- **Khosla**: a card's corner reads "NYSE: DASH", "M&A: Databricks" or nothing. The site shows a curated third of what the firm's job board covers.
+- **Lux**: read from the site's own search index; the portfolio page shows a curated eighth. A page's text gives the company's own milestones, then its neighbours'.
+- **Menlo**: every company card arrives rendered as one HTML string. A card's last column reads "Acquired by Cisco", "NASDAQ: ROKU", "NASDAQ: POSH; later acquired by Naver" or nothing.
+- **Obvious**: the page size is fixed by the server. The site's own "Load More" returns each page as an HTML fragment inside JSON. Companies that have not exited show no status.
+- **Ribbit**: the companies are an array literal in the page's script, which is republished under a new hashed name on every site deploy.
+- **Salesforce Ventures**: the API leaves the website out; only each company's page shows it, and a company without one still has the link, pointing nowhere. The API says who exited; only the page says how. A page's "Status" is Acquired, Public or Private, and a few name only a buyer.
+- **Sequoia**: read from the site's own search index, one entry per page with its text as loose strings. The index is republished under a new hashed URL on every site deploy. A company's page dates its exits, as "IPO 2012" then "Acquired 2014"; the last one is its status.
+- **South Park Commons**: the data is the JSON a page inlines for the grid it renders in the browser. A job names its company's domain and links to its ATS; companies that are not hiring show their website only on their own page. Every status other than "Acquired" is a funding stage.
+- **Y Combinator**: Algolia answers at most 1,000 hits per query and 50 queries per request, so the directory is read one batch at a time. The page's search key expires within two days, so it is read fresh each run.

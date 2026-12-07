@@ -20,9 +20,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
 
-      # Which job board each company uses, and websites that cost a request
-      # per company to look up, carry over from one day's run to the next.
-      - uses: actions/cache@v4
+      - name: Restore the boards and websites earlier runs found
+        uses: actions/cache@v4
         with:
           path: apps/sync/.cache
           key: sync-${{ github.run_id }}

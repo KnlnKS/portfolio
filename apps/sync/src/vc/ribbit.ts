@@ -10,8 +10,6 @@ const PAGE = `${SITE}/rebels`;
 export const ribbit: VcConnector = {
   investor: investor("Ribbit Capital", SITE),
   portfolio: Effect.gen(function* portfolio() {
-    // The companies are an array literal in the page's script, which is
-    // republished under a new hashed name on every site deploy.
     const script = yield* capture(
       PAGE,
       yield* fetchText(PAGE),

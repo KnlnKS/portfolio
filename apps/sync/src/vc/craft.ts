@@ -9,7 +9,6 @@ import { getro } from "./getro.ts";
 
 const SITEMAP = "https://www.craftventures.com/sitemap.xml";
 
-// "Acquired by Uber in 2020", "IPO on May 10, 2019", both in turn, or nothing.
 const status = (exit: string) => {
   if (exit.includes("Acquired")) {
     return "acquired";
@@ -17,7 +16,6 @@ const status = (exit: string) => {
   return exit.startsWith("IPO") ? "public" : undefined;
 };
 
-// A company's name, website, description and exit appear only on its own page.
 const company = (url: string) =>
   fetchText(url).pipe(
     Effect.map((html): PortfolioCompany => {
@@ -36,7 +34,6 @@ const company = (url: string) =>
 export const craft: VcConnector = {
   investor: investor("Craft Ventures", "https://www.craftventures.com"),
   portfolio: Effect.gen(function* portfolio() {
-    // The portfolio page shows highlights only; the sitemap names every page.
     const urls =
       (yield* fetchText(SITEMAP)).match(
         /(?<=<loc>)[^<]+\/portfolio\/[^<]+/gu

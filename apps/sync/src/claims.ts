@@ -7,20 +7,11 @@ import { squash } from "./url.ts";
 
 interface Indexed<Job> {
   readonly company: Omit<CompanyRow, "jobs">;
-  /** The board was matched by name, not seen on the company's own site. */
   readonly guessed: boolean;
   readonly jobs: readonly Job[];
   readonly ref: BoardRef | undefined;
 }
 
-/**
- * Several companies can resolve to one board: one company listed under two
- * domains, an acquired one whose site points at its buyer, or namesakes. The
- * board goes to the claimant it is named after, preferring one whose own site
- * showed the board, then the one with the most investors. Claimants of the
- * same name whose sites showed it too are that company under another domain
- * and are folded into it; the rest keep their listing, without jobs.
- */
 export const settleClaims = <Job>(
   found: readonly Indexed<Job>[]
 ): Indexed<Job>[] =>

@@ -7,11 +7,8 @@ import { investor, listedOn, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
-// Every company card, rendered as one HTML string.
 const Cards = Schema.Struct({ data: Schema.String });
 
-// A card's last column reads "Acquired by Cisco", "NASDAQ: ROKU", "NASDAQ:
-// POSH; later acquired by Naver" or nothing.
 const status = (exit: string): CompanyStatus | undefined => {
   if (/acquired/iu.test(exit)) {
     return "acquired";

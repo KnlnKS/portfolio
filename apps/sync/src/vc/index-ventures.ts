@@ -8,7 +8,6 @@ import type { VcConnector } from "./connector.ts";
 
 const SITE = "https://www.indexventures.com";
 
-// Each company page describes itself as schema.org linked data.
 const Profile = Schema.Struct({
   "@graph": Schema.Array(
     Schema.Struct({ "@type": Schema.String, url: maybe(Schema.String) })
@@ -40,10 +39,8 @@ export const indexVentures: VcConnector = {
     const listed = $("li.js-company a")
       .toArray()
       .map((link) => ({
-        // The link's first text node; a stock ticker may follow it.
         name: $(link).contents().first().text().trim(),
         path: $(link).attr("href") ?? "",
-        // The same slot names acquirers and former names, without saying which.
         status: listedOn($(link).find(".ticker-symbol").text().trim()),
       }));
     const websites = yield* remembered(

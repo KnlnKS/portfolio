@@ -8,7 +8,6 @@ import { connectors } from "./registry.ts";
 
 interface Prospect {
   readonly domain: string;
-  /** URLs seen on an investor's job board, which usually name the ATS board. */
   readonly hints: readonly string[];
   readonly name: string;
 }
@@ -17,7 +16,6 @@ const NOT_BOARDS = new Set(["api", "embed", "jobs", "v0", "v1"]);
 const CAREERS =
   /career|jobs?\b|join[-_ ]?(?:us|the|our)|work[-_ ]?(?:with|at|for)[-_ ]?us|hiring|open[-_ ]?(?:roles|positions)|positions|vacanc/iu;
 const ANCHOR = /<a\b[^>]*?href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/giu;
-// Careers links followed from the homepage, then job links from those pages.
 const HOPS = [3, 2, 0];
 
 const ESCAPES: Readonly<Record<string, string>> = {
@@ -30,7 +28,6 @@ const ESCAPES: Readonly<Record<string, string>> = {
   "\\u002f": "/",
 };
 
-// Board URLs hide inside JSON blobs and query strings as often as in hrefs.
 const unescape = (text: string) =>
   text.replaceAll(
     /\\\/|\\u002f|%2f|%3a|%3d|%3f|&amp;/giu,
@@ -40,7 +37,6 @@ const unescape = (text: string) =>
 const label = ({ domain }: Pick<Prospect, "domain">) =>
   domain.split(".")[0] ?? "";
 
-/** Whether the board's id carries the company's name or domain label. */
 export const namedAfter = (
   { board }: BoardRef,
   company: Pick<Prospect, "domain" | "name">
@@ -49,7 +45,6 @@ export const namedAfter = (
     (name) => name && squash(board).includes(name)
   );
 
-/** Every board the text references, those named like the company first. */
 export const findBoards = (text: string, prospect?: Prospect): BoardRef[] => {
   const page = unescape(text);
   const boards = Object.values(connectors).flatMap(({ ats, find }) =>
@@ -113,8 +108,6 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
   return [];
 });
 
-// A guessed id resolves to *some* company more often than not, so a guess
-// only counts when the board names this company's website or exact name.
 const owns = (prospect: Prospect, owner: BoardOwner | undefined) => {
   if (!owner) {
     return false;
@@ -125,7 +118,6 @@ const owns = (prospect: Prospect, owner: BoardOwner | undefined) => {
     : squash(owner.name) === squash(prospect.name);
 };
 
-// Guesses from every company in flight land on the same two hosts.
 export class Guessing extends Context.Service<Guessing, Semaphore.Semaphore>()(
   "sync/Guessing"
 ) {
@@ -153,7 +145,6 @@ const guess = Effect.fn("detect.guess")(function* guess(prospect: Prospect) {
         .withPermits(1)(owner(board))
         .pipe(
           Effect.map((found) => owns(prospect, found)),
-          // Only "no such board" is an answer; anything else is still unknown.
           Effect.catchIf(isMissing, () => Effect.succeed(false))
         ),
     { concurrency: 4 }
@@ -161,14 +152,6 @@ const guess = Effect.fn("detect.guess")(function* guess(prospect: Prospect) {
   return confirmed.map(({ ats, board }) => ({ ats, board }));
 });
 
-/**
- * Candidate boards for a company, best first. Several can be live at once
- * (a stale board left behind after a migration), so the caller keeps the
- * first one that actually has postings. `guessed` says the boards were matched
- * by name rather than seen on the company's site or its investor's job board.
- * Fails when a guess went unanswered, so that "none" always means the company
- * was looked for properly.
- */
 export const detect = Effect.fn("detect")(function* detect(prospect: Prospect) {
   const hinted = findBoards(prospect.hints.join("\n"), prospect);
   const seen = hinted.length > 0 ? hinted : yield* scan(prospect);

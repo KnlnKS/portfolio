@@ -1,6 +1,5 @@
 import { Schema } from "effect";
 
-/** An annualised range in whole currency units. */
 export const Salary = Schema.Struct({
   currency: Schema.String,
   max: Schema.Number,
@@ -17,7 +16,6 @@ const SYMBOLS: Readonly<Record<string, string>> = {
   USD: "$",
 };
 
-// Rough conversion to USD, only used to compare salaries across currencies.
 const USD_RATES: Readonly<Record<string, number>> = {
   AED: 0.27,
   AUD: 0.66,
@@ -51,7 +49,6 @@ const compact = (thousands: number) =>
     ? `${Number((thousands / 1000).toFixed(1))}M`
     : `${Math.round(thousands)}k`;
 
-/** Formats an annual range given in thousands, e.g. `$180–240k`. */
 export const formatSalary = (min: number, max: number, currency: string) => {
   const high = max || min;
   if (high <= 0) {

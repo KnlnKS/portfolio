@@ -20,7 +20,6 @@ const Results = Schema.Struct({
   }),
 });
 
-// The site's own search index; its portfolio page shows a curated eighth.
 const search = (page: number) =>
   fetchJson(
     "https://search-api.swiftype.com/api/v1/public/engines/search.json",
@@ -36,7 +35,6 @@ const search = (page: number) =>
     }
   );
 
-// A page's text gives the company's own milestones, then its neighbours'.
 const status = (body: string) => {
   const milestones = /Milestones(.*?)Founders/u.exec(body)?.[1] ?? "";
   if (/Acqui(?:red|sition)/u.test(milestones)) {

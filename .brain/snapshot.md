@@ -1,0 +1,40 @@
+# Snapshot format
+
+Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
+
+## Tables (`table.ts`)
+
+`index.bin` and `companies.bin` are one columnar binary container. Numeric columns are read as zero-copy typed-array views and string columns as one decoded string plus offsets, so opening a 100,000-row table costs microseconds, not a JSON parse.
+
+## Ids and shards (`ids.ts`)
+
+- A posting's id is FNV-1a over its identity: a stable 32-bit number that does not depend on sync order.
+- Detail records live in a fixed number of gzipped shards, one `key<TAB>JSON` record per line, so a page view downloads a few dozen records and parses exactly one.
+- No snapshot file is named `.gz`. Servers that see that extension decompress the file in transit, and the reader would then unzip plain bytes.
+- Every shard file exists, even when empty, and its lines are sorted, so two syncs of the same data produce the same bytes.
+
+## Jobs (`jobs.ts`)
+
+- Rows are stored newest first, and a search filters the whole index in one pass.
+- Only the filters a query actually uses become checks, so the common unfiltered scan does no per-row work at all.
+- A posting is identified across snapshots by (company, id). Packing both into one float keeps the saved and hidden checks to a single Set lookup per row.
+- `minSalary`: 0 is any, 1 is "salary listed", anything else is a floor in thousands of USD.
+- The overview holds counts and filter options, small enough to ship with every page.
+
+## Companies (`companies.ts`, `mask.ts`)
+
+- Rows are stored by open roles, so results come out most-hiring first.
+- A company's investors are a bitmask, in the order the snapshot lists them, which is why there can be at most 32.
+
+## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
+
+- Posting dates are days since the Unix epoch.
+- A company's detail record carries the newest page of its jobs and the count of all of them.
+- A salary is an annualised range in whole currency units. Conversion to USD is rough and only used to compare salaries across currencies. Ranges are shown in thousands, as `$180–240k`.
+- U+0130 (İ) is the one BMP character whose lowercase form is longer than itself. Folding it before storing keeps `text.toLowerCase()` aligned with a string column's offsets.
+
+## Classifying titles (`classify.ts`)
+
+- The rules are ordered and the first match wins, so customer-facing "engineer" titles are claimed before the generic engineering rule sees them.
+- The lead phrase names the role ("Product Manager, Growth" is product, not marketing). The team suffix and the ATS department only break ties.
+- Unmarked titles ("Software Engineer") are overwhelmingly mid-level.

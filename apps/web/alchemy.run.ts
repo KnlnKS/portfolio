@@ -7,11 +7,9 @@ export default Alchemy.Stack(
   { providers: Cloudflare.providers(), state: Cloudflare.state() },
   Effect.gen(function* stack() {
     const site = yield* Cloudflare.Website.StaticSite("Site", {
-      // `/` must reach the Worker rather than be answered with `index.html`.
       assets: { htmlHandling: "none" },
       command: "pnpm build",
       main: "./src/worker.ts",
-      // The snapshot is gitignored, so the default input hash would miss it.
       memo: false,
       outdir: "dist/client",
     });

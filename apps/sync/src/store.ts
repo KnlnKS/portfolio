@@ -10,7 +10,6 @@ import {
 
 import type { SourceError } from "./http.ts";
 
-/** JSON files kept between runs. A missing or unreadable file is just empty. */
 export class Store extends Context.Service<
   Store,
   {
@@ -64,11 +63,6 @@ export class Store extends Context.Service<
 
 const LOOKUPS_AT_ONCE = 6;
 
-/**
- * Answers that cost one request per key and rarely change, such as a
- * company's website on an investor's detail page. Each key is looked up once;
- * a lookup that fails is simply tried again on the next run.
- */
 export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   name: string,
   keys: readonly string[],

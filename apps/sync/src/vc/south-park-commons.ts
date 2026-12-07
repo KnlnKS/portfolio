@@ -25,7 +25,6 @@ const Jobs = Schema.Array(
   })
 );
 
-/** The JSON a page inlines for the grid it renders in the browser. */
 const inlined = <A>(
   url: string,
   id: string,
@@ -57,8 +56,6 @@ export const southParkCommons: VcConnector = {
     );
     const jobs = yield* inlined(`${SITE}/jobs`, "jobs-data", Jobs);
     const hiring = Arr.groupBy(jobs, ({ companySlug }) => companySlug);
-    // A job names its company's domain and links to its ATS; companies that
-    // are not hiring show their website only on their own page.
     const websites = yield* remembered(
       "south-park-commons",
       companies.map(({ slug }) => slug).filter((slug) => !(slug in hiring)),
@@ -69,7 +66,6 @@ export const southParkCommons: VcConnector = {
       description: bio,
       hints: hiring[slug]?.slice(0, HINTS).map(({ url }) => url),
       name,
-      // Every other status is a funding stage.
       status: status === "Acquired" ? ("acquired" as const) : undefined,
       website:
         hiring[slug]?.[0].companyDomain ?? websites.get(slug) ?? undefined,

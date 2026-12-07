@@ -40,7 +40,6 @@ const SearchBox = Html.ref("SearchBox", "input");
 
 const ROW_ACTIONS = ["next", "previous", "save", "hide"] as const;
 
-/** Keyboard actions on the row that holds focus, read straight off the page. */
 class RowAction extends Command.Service<RowAction>()("RowAction", {
   args: { action: Schema.Literals(ROW_ACTIONS) },
   success: Schema.Void,
@@ -63,7 +62,6 @@ class RowAction extends Command.Service<RowAction>()("RowAction", {
         const button = rows[at]?.querySelector<HTMLElement>(
           action === "save" ? ".star" : ".hide"
         );
-        // Hiding removes the row, so focus moves on before it goes.
         if (action === "hide") {
           focus(at + 1 < rows.length ? at + 1 : at - 1);
         }
@@ -110,7 +108,6 @@ const JobsPageNoDeps = Html.component({
 }).make({
   head: ($) => [
     Head.title($.props.route.search.q ?? "Jobs at venture-backed companies"),
-    // Starts the index download before the script that asks for it has run.
     HtmlHead.link({
       as: "fetch",
       crossorigin: "anonymous",

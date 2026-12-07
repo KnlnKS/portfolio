@@ -32,7 +32,6 @@ const Detail = Schema.Struct({
   description: maybe(
     Schema.Struct({ company: maybe(Schema.String), role: maybe(Schema.String) })
   ),
-  // The API's `id` holds the human-readable label ("Salaried, full-time").
   employmentType: maybe(Schema.Struct({ id: maybe(Schema.String) })),
   payRangeDetails: maybe(
     Schema.Array(
@@ -46,7 +45,6 @@ const Detail = Schema.Struct({
   ),
 });
 
-// Without `groupJobsByLocation` the list repeats a job once per location.
 const page = (board: string, number: number) =>
   fetchJson(
     `${API}/${board}/jobs?page=${number}&pageSize=1000&groupJobsByLocation=true`,
@@ -71,7 +69,6 @@ export const rippling: AtsConnector = {
       )
     ),
   ],
-  // The list carries no description, date or pay: one request per new job.
   postings: incremental(
     "rippling",
     (board) =>

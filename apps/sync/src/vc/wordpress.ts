@@ -4,7 +4,6 @@ import { fetchJson } from "../http.ts";
 
 const PAGE = 100;
 
-/** Every post of a custom type from a WordPress site's REST API. */
 export const wordpress = Effect.fn("wordpress")(function* wordpress<A>(
   site: string,
   type: string,
@@ -17,7 +16,6 @@ export const wordpress = Effect.fn("wordpress")(function* wordpress<A>(
       `${site}/wp-json/wp/v2/${type}?per_page=${PAGE}&page=${page}&_fields=${fields}`,
       Schema.Array(post)
     ).pipe(
-      // Asking for the page after an exactly full last page is a 400.
       Effect.catchIf(
         (error) => error.status === 400 && page > 1,
         () => Effect.succeed([])

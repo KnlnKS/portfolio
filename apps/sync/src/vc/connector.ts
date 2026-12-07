@@ -13,12 +13,9 @@ import { squash } from "../url.ts";
 
 export const PortfolioCompany = Schema.Struct({
   description: Schema.optional(Schema.String),
-  /** URLs from the investor's job board that may name the company's ATS. */
   hints: Schema.optional(Schema.Array(Schema.String)),
   name: Schema.String,
-  /** As the investor's site reports it; absent when the site does not say. */
   status: Schema.optional(CompanyStatus),
-  /** A URL or bare domain. Companies without one cannot be indexed. */
   website: Schema.optional(Schema.String),
 });
 export type PortfolioCompany = typeof PortfolioCompany.Type;
@@ -38,22 +35,18 @@ export const investor = (name: string, url: string): Investor => ({
   url,
 });
 
-/** The readable text of an HTML fragment. */
 export const text = (html: string) =>
   oneLine(decodeHTML(html.replaceAll(/<[^>]*>/gu, " ")));
 
-/** How sites word an exit. */
 export const EXITS: Readonly<Record<string, CompanyStatus>> = {
   Acquired: "acquired",
   IPO: "public",
   Public: "public",
 };
 
-/** "NYSE: DASH" and the like mean the company trades publicly. */
 export const listedOn = (ticker: string): CompanyStatus | undefined =>
   /^[A-Z]+:/u.test(ticker) ? "public" : undefined;
 
-/** Gives companies the status the investor's site lists under their name. */
 const withStatus = (
   companies: readonly PortfolioCompany[],
   listed: readonly {
@@ -70,17 +63,11 @@ const withStatus = (
   }));
 };
 
-/** The site's own list plus its job board's, which says nothing of exits. */
 export const withBoard = (
   listed: readonly PortfolioCompany[],
   board: readonly PortfolioCompany[]
 ) => withStatus([...listed, ...board], listed);
 
-/**
- * A job board's companies plus the ones only the investor's site lists. The
- * site gives names alone and a website costs one request per company, so only
- * companies the board does not already cover are looked up.
- */
 export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
   cache: string,
   board: readonly PortfolioCompany[],

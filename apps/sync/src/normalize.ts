@@ -15,13 +15,14 @@ import { describe } from "./description.ts";
 
 const LOCATIONS = 3;
 
-// Each ATS spells these its own way: "FullTime", "Full time", "SALARIED_FT".
 const EMPLOYMENT = [
   [/full|_ft\b/iu, "Full-time"],
   [/part|_pt\b/iu, "Part-time"],
   [/intern/iu, "Internship"],
   [/contract|temp|freelance/iu, "Contract"],
 ] as const;
+
+const LOWEST_ANNUAL_PAY = 1000;
 
 const employmentOf = (raw: string) =>
   EMPLOYMENT.find(([pattern]) => pattern.test(raw))?.[1] ?? "";
@@ -52,9 +53,10 @@ export const normalize = (
       { onNone: () => now, onSome: DateTime.toEpochMillis }
     )
   );
-  // Anything smaller is a rate nobody annualised, not a salary.
   const salary =
-    posting.salary && posting.salary.max >= 1000 ? posting.salary : null;
+    posting.salary && posting.salary.max >= LOWEST_ANNUAL_PAY
+      ? posting.salary
+      : null;
   const classified = {
     fn: classifyFunction(title, posting.department),
     level: classifyLevel(title),

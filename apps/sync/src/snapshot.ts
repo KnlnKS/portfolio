@@ -39,17 +39,12 @@ import { Effect, FileSystem, Path, Schema, Semaphore, Struct } from "effect";
 
 import type { NormalizedJob } from "./normalize.ts";
 
-// Shard lines are buffered and appended in batches, so a sync holds a few
-// megabytes of descriptions in memory instead of all of them. Once every line
-// is in, each shard is sorted, stripped of records nothing links to, and
-// compressed in place.
 const FLUSH_AT = 32 * 1024 * 1024;
 const FILES_AT_ONCE = 32;
 const KINDS = Struct.keys(SHARDS);
 
 const encoder = new TextEncoder();
 
-/** Writes the static files the site serves, under `root`. */
 export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
   root: string
 ) {

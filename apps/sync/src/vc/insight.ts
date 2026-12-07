@@ -7,10 +7,8 @@ import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const API = "https://www.insightpartners.com/wp-json/insight/v1";
-// Fixed by the server.
 const PAGE = 12;
 
-// Every route answers with JSON that is itself a JSON-encoded string.
 const twice = <A>(schema: Schema.Codec<A, unknown>) =>
   Schema.fromJsonString(schema);
 
@@ -41,8 +39,6 @@ const website = (id: string) =>
 export const insight: VcConnector = {
   investor: investor("Insight Partners", "https://www.insightpartners.com"),
   portfolio: Effect.gen(function* portfolio() {
-    // A row carries no status, but the list filters by one. The only other,
-    // "Prior Investment", does not say how the firm got out.
     const held = new Set(
       (yield* companies("&status=Current%20Investment")).map(({ id }) => id)
     );

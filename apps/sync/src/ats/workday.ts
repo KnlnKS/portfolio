@@ -5,7 +5,6 @@ import { fetchJson, maybe, paged } from "../http.ts";
 import { incremental, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
-// Workday rejects anything larger.
 const PAGE = 20;
 
 const List = Schema.Struct({
@@ -27,7 +26,6 @@ const Detail = Schema.Struct({
   }),
 });
 
-// A board id is `<tenant>/<pod>/<site>`, e.g. `nvidia/wd5/NVIDIAExternalCareerSite`.
 const endpoint = (board: string) => {
   const [tenant, pod, site] = board.split("/");
   return `https://${tenant}.${pod}.myworkdayjobs.com/wday/cxs/${tenant}/${site}`;
@@ -47,11 +45,8 @@ export const workday: AtsConnector = {
       ([, tenant = "", pod = "", site = ""]) =>
         `${tenant.toLowerCase()}/${pod.toLowerCase()}/${site}`
     ).filter((board) => !board.endsWith("/wday")),
-  // Descriptions and real dates are detail-only: one request per new job.
   postings: incremental(
     "workday",
-    // Only the first page reports `total`, and an offset past the end wraps
-    // around to page one, so the page count must come from there.
     (board) =>
       paged(
         (number) => page(board, number * PAGE),

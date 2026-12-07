@@ -16,7 +16,6 @@ export interface Company {
   readonly investors: readonly string[];
   readonly name: string;
   readonly slug: string;
-  /** Null when no investor's site says. */
   readonly status: CompanyStatus | null;
 }
 
@@ -35,8 +34,6 @@ const brief = (description = "") => {
 const rank = (status?: CompanyStatus | null) =>
   status ? STATUSES.indexOf(status) : -1;
 
-// Investors often link a company that was bought to its buyer's website
-// (Siri to apple.com), which would mark the buyer itself as acquired.
 const ownSite = (name: string, domain: string) =>
   squash(domain).includes(squash(name)) ||
   squash(name).includes(squash(domain.split(".")[0] ?? ""));
@@ -56,11 +53,6 @@ const combine = (known: Listing | undefined, next: Listing): Listing =>
       }
     : next;
 
-/**
- * One company per domain, carrying every investor that lists it. A name that
- * appears on several hosts of one site (roblox.com, corp.roblox.com) is one
- * company too, kept under the shortest.
- */
 export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
   const byDomain = new Map<string, Listing>();
   for (const { companies, investor } of portfolios) {
@@ -96,7 +88,6 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
     bySite.set(site, combine(bySite.get(site), company));
   }
 
-  // Slugs are handed out in domain order so they survive membership changes.
   const taken = new Set<string>();
   return [...bySite.values()]
     .toSorted((a, b) => a.domain.localeCompare(b.domain))
@@ -109,7 +100,6 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
     });
 };
 
-/** How many companies report each status, for a connector's summary. */
 export const statusCounts = (
   companies: readonly { readonly status?: CompanyStatus | undefined }[]
 ) =>

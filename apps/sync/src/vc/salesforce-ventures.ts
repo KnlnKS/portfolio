@@ -25,11 +25,9 @@ const profile = (slug: string) =>
 
 const website = (slug: string) =>
   profile(slug).pipe(
-    // A company without a website still has the link, pointing nowhere.
     Effect.map(($) => $("a.profile__link").attr("href") || undefined)
   );
 
-// A page's "Status" is Acquired, Public or Private; a few name only a buyer.
 const exit = (slug: string) =>
   profile(slug).pipe(
     Effect.map(($) => {
@@ -48,14 +46,12 @@ export const salesforceVentures: VcConnector = {
       "slug,title,excerpt,class_list",
       Company
     );
-    // The API leaves the website out; only each company's page shows it.
     const websites = yield* remembered(
       "salesforce-ventures",
       companies.map(({ slug }) => slug),
       Schema.String,
       website
     );
-    // The API says who exited; only each company's page says how.
     const exits = yield* remembered(
       "salesforce-ventures-exits",
       companies

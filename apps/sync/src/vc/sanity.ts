@@ -2,7 +2,6 @@ import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
 
-/** Runs a GROQ query against a public Sanity dataset. */
 export const sanity = <A>(
   project: string,
   query: string,

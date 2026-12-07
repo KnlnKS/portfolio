@@ -30,7 +30,6 @@ export const a16z: VcConnector = {
     return companies.map((company): PortfolioCompany => ({
       description: company.website_description ?? undefined,
       name: company.post_title,
-      // An exit names its buyer or its ticker, and may still be listed "Active".
       status:
         (company.acquirer && "acquired") ||
         (company.ticker_symbol && "public") ||

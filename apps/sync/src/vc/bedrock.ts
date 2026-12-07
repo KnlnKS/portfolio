@@ -10,8 +10,6 @@ export const bedrock: VcConnector = {
   portfolio: fetchText("https://bedrockcap.com/investments").pipe(
     Effect.map((html) => {
       const $ = load(html);
-      // A company is named only by its logo's alt text, as "Vercel logo".
-      // Bitcoin is listed too, and is not a company.
       return $('img[src^="/logos/investment-"]:not([src$="bitcoin.svg"])')
         .toArray()
         .map((logo) => ({

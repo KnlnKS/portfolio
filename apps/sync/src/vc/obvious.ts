@@ -5,10 +5,8 @@ import { fetchJson, paged } from "../http.ts";
 import { EXITS, investor } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
-// Fixed by the server.
 const PAGE = 30;
 
-// The site's own "Load More": each page is an HTML fragment inside JSON.
 const Page = Schema.Struct({
   data: Schema.Struct({
     articles: Schema.String,

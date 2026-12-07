@@ -39,7 +39,6 @@ export const JobQuery = Schema.Struct({
   investors: Schema.Array(Schema.String),
   level: Schema.Array(Level),
   location: Schema.String,
-  /** 0 = any, 1 = salary listed, otherwise a floor in thousands of USD. */
   minSalary: Schema.Int,
   only: Schema.NullOr(Schema.Array(Schema.String)),
   page: Schema.Int,
@@ -71,7 +70,6 @@ const IndexMeta = Schema.Struct({
 });
 type IndexMeta = typeof IndexMeta.Type;
 
-/** Counts and filter options, small enough to ship with every page. */
 export const Overview = Schema.Struct({
   companies: Schema.Int,
   investors: Schema.Array(
@@ -263,8 +261,6 @@ const oneOf = <A>(
     : (at) => (mask & (1 << (column[at] ?? 0))) !== 0;
 };
 
-// A posting is identified across snapshots by (company, id); packing both into
-// one float keeps the saved/hidden checks to a single Set lookup per row.
 const pack = (owner: number, id: number) => owner * 2 ** 32 + id;
 
 const packKeys = (index: JobIndex, keys: readonly string[]) =>
@@ -276,8 +272,6 @@ const packKeys = (index: JobIndex, keys: readonly string[]) =>
     })
   );
 
-// Only the filters a query actually uses become checks, so the common
-// unfiltered scan does no per-row work at all.
 const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
   const checks: (Check | undefined)[] = [
     oneOf(index.workplace, WORKPLACES, query.workplace),
@@ -327,7 +321,6 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
   return checks.filter((check) => check !== undefined);
 };
 
-/** Filters the whole index in one pass; rows are stored newest first. */
 export const searchJobs = (index: JobIndex, query: JobQuery, today: number) => {
   const checks = checksFor(index, query);
   const oldest = query.days > 0 ? today - query.days : 0;

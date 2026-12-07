@@ -44,12 +44,10 @@ export const LEVELS = [
 export const Level = Schema.Literals(LEVELS);
 export type Level = typeof Level.Type;
 
-// Ordered so that when investors disagree, the later status wins.
 export const STATUSES = ["active", "public", "inactive", "acquired"] as const;
 export const CompanyStatus = Schema.Literals(STATUSES);
 export type CompanyStatus = typeof CompanyStatus.Type;
 
-/** Acquired and shut-down companies are listed, but without jobs. */
 export const isClosed = (status: CompanyStatus | null | undefined) =>
   status === "acquired" || status === "inactive";
 
@@ -105,7 +103,6 @@ export const CompanyRow = Schema.Struct({
   jobs: Schema.Int,
   name: Schema.String,
   slug: Schema.String,
-  /** Null when no investor's site says. */
   status: Schema.NullOr(CompanyStatus),
 });
 export type CompanyRow = typeof CompanyRow.Type;
@@ -123,10 +120,8 @@ export interface Page<Row> {
 export const CompanyDetail = Schema.Struct({
   company: CompanyRow,
   investors: Schema.Array(Investor),
-  /** The newest page of the company's jobs, with the count of all of them. */
   jobs: paged(JobRow),
 });
 export type CompanyDetail = typeof CompanyDetail.Type;
 
-/** Days since the Unix epoch, the snapshot's unit for posting dates. */
 export const epochDay = (millis: number) => Math.floor(millis / 86_400_000);

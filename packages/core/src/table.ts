@@ -1,9 +1,5 @@
 import { Schema } from "effect";
 
-// Columnar binary container shared by every snapshot file. Numeric columns are
-// read as zero-copy typed-array views and string columns as one decoded string
-// plus offsets, so opening a 100k-row table costs microseconds, not a JSON parse.
-
 const KINDS = { u16: Uint16Array, u32: Uint32Array, u8: Uint8Array } as const;
 
 type NumericKind = keyof typeof KINDS;

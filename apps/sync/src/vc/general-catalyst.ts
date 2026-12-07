@@ -8,7 +8,6 @@ import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const SITE = "https://www.generalcatalyst.com";
-// Each company carries a true/false field per state; the first one set wins.
 const STATES = [
   ["acquired", "acquired"],
   ["ipo", "public"],
@@ -30,7 +29,6 @@ export const generalCatalyst: VcConnector = {
       name: string;
       status: CompanyStatus | undefined;
     }[] = [];
-    // The page parameter is a generated id, so each page names the next.
     let next: string | undefined = "";
     do {
       const $ = load(yield* fetchText(`${SITE}/portfolio${next}`));

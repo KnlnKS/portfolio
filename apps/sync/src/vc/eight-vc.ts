@@ -15,8 +15,6 @@ export const eightVc: VcConnector = {
       .map((card) => ({
         description: $(card).find(".card-description-text").text().trim(),
         name: $(card).find('[fs-cmsfilter-field="name"]').text().trim(),
-        // A card's links are its page, website, Twitter and LinkedIn, in that
-        // order; one it lacks is "#".
         website: $(card)
           .find("a.card-link")
           .eq(1)

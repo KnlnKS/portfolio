@@ -7,7 +7,6 @@ import { investor, listedOn, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
-// A card's corner reads "NYSE: DASH", "M&A: Databricks" or nothing.
 const status = (corner: string): CompanyStatus | undefined => {
   if (corner.startsWith("M&A")) {
     return "acquired";
@@ -29,7 +28,6 @@ export const khosla: VcConnector = {
         status: status($(card).find(".stock-ticker-text").text().trim()),
         website: $(card).attr("href"),
       }));
-    // The site shows a curated third of what the firm's job board covers.
     return withBoard(listed, yield* getro(257));
   }),
 };

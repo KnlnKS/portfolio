@@ -14,7 +14,6 @@ const DETAILS_AT_ONCE = 6;
 
 export const Posting = Schema.Struct({
   department: Schema.String,
-  /** HTML as the ATS serves it; never rendered as is. */
   description: Schema.String,
   employment: Schema.String,
   id: Schema.String,
@@ -34,9 +33,7 @@ export interface BoardOwner {
 
 export interface AtsConnector {
   readonly ats: Ats;
-  /** Board ids referenced by a careers page, in this connector's own encoding. */
   readonly find: (html: string) => readonly string[];
-  /** Who a board belongs to. Present only where a guessed id can be verified. */
   readonly owner?: (
     board: string
   ) => Effect.Effect<
@@ -86,7 +83,6 @@ export const matches = (
 
 const PERIODS = { hour: 2080, month: 12, week: 52, year: 1 } as const;
 
-/** Normalises a pay range to whole units per year. */
 export const annual = (
   min: number | null | undefined,
   max: number | null | undefined,

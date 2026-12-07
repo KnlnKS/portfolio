@@ -9,7 +9,6 @@ export const titled = (value: string) =>
     ? "On-site"
     : `${value.slice(0, 1).toUpperCase()}${value.slice(1)}`;
 
-// A fixed locale keeps server and browser output identical.
 export const count = (value: number) => value.toLocaleString("en-US");
 
 export const toggled = (keys: readonly string[], key: string) =>
@@ -63,17 +62,18 @@ export const JobList = <M>(
             .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
             .children(row.title),
           h.span.class("company").children(row.company.name),
-          h.span.class("where").children(
-            [
-              // "Remote · Remote - US" says it twice.
-              row.workplace &&
-                !row.location.toLowerCase().startsWith(row.workplace) &&
-                titled(row.workplace),
-              row.location,
-            ]
-              .filter(Boolean)
-              .join(" · ")
-          ),
+          h.span
+            .class("where")
+            .children(
+              [
+                row.workplace &&
+                  !row.location.toLowerCase().startsWith(row.workplace) &&
+                  titled(row.workplace),
+                row.location,
+              ]
+                .filter(Boolean)
+                .join(" · ")
+            ),
           h.span.class("pay").children(row.salary),
           h.span.class("age").children(age(row.age)),
           Star(h, options.saved.includes(row.key), options.onSave(row.key)),
@@ -133,7 +133,6 @@ export const Check = <M>(
     title
   );
 
-/** A dropdown of checkboxes; native `<details>` keeps it script-free. */
 export const Menu = <M>(
   h: Html.H<M>,
   title: string,
