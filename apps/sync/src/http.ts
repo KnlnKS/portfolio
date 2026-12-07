@@ -134,7 +134,7 @@ export const HttpLive = Layer.effect(
       HttpClient.filterStatusOk,
       HttpClient.retryTransient({
         schedule: Schedule.exponential("500 millis"),
-        times: 3,
+        times: 5,
       })
     )
   )
