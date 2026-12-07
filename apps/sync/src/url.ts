@@ -3,6 +3,11 @@ export const domainOf = (website: string) =>
     ?.hostname.toLowerCase()
     .replace(/^www\./u, "");
 
+export const isWithin = (website: string, site: string) => {
+  const host = domainOf(website);
+  return host === site || host?.endsWith(`.${site}`) === true;
+};
+
 export const squash = (value: string) =>
   value
     .toLowerCase()

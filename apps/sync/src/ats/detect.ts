@@ -2,7 +2,7 @@ import { slugify } from "@portfolio/core/ids";
 import { Context, Effect, Layer, Semaphore } from "effect";
 
 import { fetchPage, isMissing } from "../http.ts";
-import { domainOf, squash } from "../url.ts";
+import { companyDomain, isWithin, squash } from "../url.ts";
 import type { BoardOwner, BoardRef } from "./connector.ts";
 import { connectors } from "./registry.ts";
 
@@ -12,11 +12,18 @@ interface Prospect {
   readonly name: string;
 }
 
+interface Page {
+  readonly asked: string;
+  readonly html: string;
+  readonly url: string;
+}
+
 const NOT_BOARDS = new Set(["api", "embed", "jobs", "v0", "v1"]);
 const CAREERS =
   /career|jobs?\b|join[-_ ]?(?:us|the|our)|work[-_ ]?(?:with|at|for)[-_ ]?us|hiring|open[-_ ]?(?:roles|positions)|positions|vacanc/iu;
 const ANCHOR = /<a\b[^>]*?href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/giu;
-const HOPS = [3, 2, 0];
+const HOPS = [3, 2];
+const UNNAMED_AT_MOST = 3;
 
 const ESCAPES: Readonly<Record<string, string>> = {
   "%2f": "/",
@@ -45,18 +52,22 @@ export const namedAfter = (
     (name) => name && squash(board.replaceAll("%20", "")).includes(name)
   );
 
-export const findBoards = (text: string, prospect?: Prospect): BoardRef[] => {
+export const findBoards = (text: string): BoardRef[] => {
   const page = unescape(text);
-  const boards = Object.values(connectors).flatMap(({ ats, find }) =>
+  return Object.values(connectors).flatMap(({ ats, find }) =>
     find(page)
       .filter((board) => !NOT_BOARDS.has(board))
       .map((board) => ({ ats, board }))
   );
-  if (!prospect) {
-    return boards;
-  }
-  const own = (ref: BoardRef) => Number(namedAfter(ref, prospect));
-  return boards.toSorted((a, b) => own(b) - own(a));
+};
+
+const candidates = (prospect: Prospect, own: string, all = own) => {
+  const named = (ref: BoardRef) => namedAfter(ref, prospect);
+  const unnamed = findBoards(own).filter((ref) => !named(ref));
+  return [
+    ...findBoards(all).filter(named),
+    ...(unnamed.length > UNNAMED_AT_MOST ? [] : unnamed),
+  ];
 };
 
 const careerLinks = (html: string, base: string) => {
@@ -79,42 +90,54 @@ const careerLinks = (html: string, base: string) => {
   );
 };
 
-const page = (url: string) =>
-  fetchPage(url).pipe(
-    Effect.timeout("20 seconds"),
-    Effect.orElseSucceed(() => null)
-  );
+const load = (urls: readonly string[]) =>
+  Effect.forEach(
+    urls,
+    (asked) =>
+      fetchPage(asked).pipe(
+        Effect.map((page): Page => ({ ...page, asked })),
+        Effect.timeout("20 seconds"),
+        Effect.orElseSucceed(() => null)
+      ),
+    { concurrency: "unbounded" }
+  ).pipe(Effect.map((pages) => pages.filter((page) => page !== null)));
+
+const text = (pages: readonly Page[]) =>
+  pages.map(({ html, url }) => `${url}\n${html}`).join("\n");
 
 const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
+  let pages = yield* load([`https://${prospect.domain}`]);
+  const sites = [
+    prospect.domain,
+    ...pages.flatMap(({ url }) => companyDomain(url) ?? []),
+  ];
+  const own = ({ asked, url }: Page) =>
+    sites.some((site) => isWithin(asked, site) || isWithin(url, site));
+  const boards = () =>
+    candidates(prospect, text(pages.filter(own)), text(pages));
   const seen = new Set<string>();
-  let urls = [`https://${prospect.domain}`];
 
   for (const follow of HOPS) {
-    const pages = (yield* Effect.forEach(urls, page, {
-      concurrency: "unbounded",
-    })).filter((loaded) => loaded !== null);
-    const boards = findBoards(
-      pages.map(({ html, url }) => `${url}\n${html}`).join("\n"),
-      prospect
-    );
-    if (boards.length > 0) {
-      return boards;
+    const found = boards();
+    if (found.length > 0) {
+      return found;
     }
-    urls = pages
-      .flatMap(({ html, url }) => careerLinks(html, url))
-      .filter((url) => !seen.has(url) && seen.add(url))
-      .slice(0, follow);
+    pages = yield* load(
+      pages
+        .flatMap(({ html, url }) => careerLinks(html, url))
+        .filter((url) => !seen.has(url) && seen.add(url))
+        .slice(0, follow)
+    );
   }
-  return [];
+  return boards();
 });
 
 const owns = (prospect: Prospect, owner: BoardOwner | undefined) => {
   if (!owner) {
     return false;
   }
-  const host = owner.website ? domainOf(owner.website) : undefined;
-  return host
-    ? host === prospect.domain || host.endsWith(`.${prospect.domain}`)
+  return owner.website
+    ? isWithin(owner.website, prospect.domain)
     : squash(owner.name) === squash(prospect.name);
 };
 
@@ -153,7 +176,7 @@ const guess = Effect.fn("detect.guess")(function* guess(prospect: Prospect) {
 });
 
 export const detect = Effect.fn("detect")(function* detect(prospect: Prospect) {
-  const hinted = findBoards(prospect.hints.join("\n"), prospect);
+  const hinted = candidates(prospect, prospect.hints.join("\n"));
   const seen = hinted.length > 0 ? hinted : yield* scan(prospect);
   return seen.length > 0
     ? { boards: seen, guessed: false }
