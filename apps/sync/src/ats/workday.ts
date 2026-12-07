@@ -2,7 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { matches } from "./connector.ts";
+import { incremental, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 // Workday rejects anything larger.
@@ -47,42 +47,39 @@ export const workday: AtsConnector = {
       ([, tenant = "", pod = "", site = ""]) =>
         `${tenant.toLowerCase()}/${pod.toLowerCase()}/${site}`
     ).filter((board) => !board.endsWith("/wday")),
-  perJob: true,
-  postings: Effect.fn("workday.postings")(function* postings(board, known) {
+  // Descriptions and real dates are detail-only: one request per new job.
+  postings: incremental(
+    "workday",
     // Only the first page reports `total`, and an offset past the end wraps
     // around to page one, so the page count must come from there.
-    const lists = yield* paged(
-      (number) => page(board, number * PAGE),
-      (first) => Math.ceil(first.total / PAGE)
-    );
-    const listed = lists.flatMap((list) => list.jobPostings);
-
-    // Descriptions and real dates are detail-only: one request per new job.
-    return yield* Effect.forEach(
-      listed,
-      ({ externalPath, title }) => {
-        const seen = known.get(externalPath);
-        return seen
-          ? Effect.succeed(seen)
-          : fetchJson(`${endpoint(board)}${externalPath}`, Detail).pipe(
-              Effect.map(({ jobPostingInfo: info }) => ({
-                department: "",
-                description: info.jobDescription ?? "",
-                employment: info.timeType ?? "",
-                id: externalPath,
-                locations: [
-                  info.location ?? "",
-                  ...(info.additionalLocations ?? []),
-                ],
-                postedAt: info.startDate ?? undefined,
-                salary: null,
-                title,
-                url: info.externalUrl,
-                workplace: classifyWorkplace(info.remoteType ?? ""),
-              }))
-            );
-      },
-      { concurrency: 6 }
-    );
-  }),
+    (board) =>
+      paged(
+        (number) => page(board, number * PAGE),
+        (first) => Math.ceil(first.total / PAGE)
+      ).pipe(
+        Effect.map((lists) =>
+          lists.flatMap(({ jobPostings }) =>
+            jobPostings.map(({ externalPath, title }) => ({
+              id: externalPath,
+              title,
+            }))
+          )
+        )
+      ),
+    (board, { id, title }) =>
+      fetchJson(`${endpoint(board)}${id}`, Detail).pipe(
+        Effect.map(({ jobPostingInfo: info }) => ({
+          department: "",
+          description: info.jobDescription ?? "",
+          employment: info.timeType ?? "",
+          id,
+          locations: [info.location ?? "", ...(info.additionalLocations ?? [])],
+          postedAt: info.startDate ?? undefined,
+          salary: null,
+          title,
+          url: info.externalUrl,
+          workplace: classifyWorkplace(info.remoteType ?? ""),
+        }))
+      )
+  ),
 };

@@ -3,12 +3,11 @@ import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
 import { fetchJson, maybe } from "../http.ts";
-import { annual, matches } from "./connector.ts";
+import { BOARD_SLUG, annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
 const HOSTED = String.raw`(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io`;
-const SLUG = String.raw`([a-z0-9][\w.-]*)`;
 
 const Board = Schema.Struct({
   jobs: Schema.Array(
@@ -69,20 +68,20 @@ export const greenhouse: AtsConnector = {
     ...matches(
       html,
       new RegExp(
-        `${HOSTED}/embed/job_(?:board|app)[^"'\\s<>]*?[?&]for=${SLUG}`,
+        `${HOSTED}/embed/job_(?:board|app)[^"'\\s<>]*?[?&]for=${BOARD_SLUG}`,
         "giu"
       )
     ),
     ...matches(
       html,
       new RegExp(
-        `${HOSTED}/(?!embed\\b|v1\\b)${SLUG}(?=[/?"'\\s<>#\\\\]|$)`,
+        `${HOSTED}/(?!embed\\b|v1\\b)${BOARD_SLUG}(?=[/?"'\\s<>#\\\\]|$)`,
         "giu"
       )
     ),
     ...matches(
       html,
-      new RegExp(`boards-api\\.greenhouse\\.io/v1/boards/${SLUG}`, "giu")
+      new RegExp(`boards-api\\.greenhouse\\.io/v1/boards/${BOARD_SLUG}`, "giu")
     ),
   ],
   // Job links often point at a third-party careers host, so only the

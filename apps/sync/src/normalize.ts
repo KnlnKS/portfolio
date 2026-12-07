@@ -9,8 +9,7 @@ import type { IndexedJob } from "@portfolio/core/jobs";
 import { formatSalary } from "@portfolio/core/salary";
 import { DateTime, Option } from "effect";
 
-import type { Posting } from "./ats/connector.ts";
-import type { BoardRef } from "./ats/detect.ts";
+import type { Posting, BoardRef } from "./ats/connector.ts";
 import { describe } from "./description.ts";
 
 const LOCATIONS = 3;

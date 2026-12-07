@@ -1,8 +1,8 @@
 import type { CompanyRow } from "@portfolio/core/domain";
 import { Array as Arr } from "effect";
 
+import type { BoardRef } from "./ats/connector.ts";
 import { namedAfter } from "./ats/detect.ts";
-import type { BoardRef } from "./ats/detect.ts";
 import { squash } from "./url.ts";
 
 interface Indexed<Job> {

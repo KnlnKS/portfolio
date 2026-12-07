@@ -1,6 +1,6 @@
 import type { CompanyStatus } from "@portfolio/core/domain";
 
-import type { BoardRef } from "./ats/detect.ts";
+import type { BoardRef } from "./ats/connector.ts";
 
 // Corrections to what investors' sites say, each checked by hand. Keyed by
 // the domain a company is listed under.

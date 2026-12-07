@@ -60,7 +60,7 @@ const board = Command.make(
     board: Argument.String("board"),
   },
   Effect.fn(function* board({ ats, board: id }) {
-    const postings = yield* connectors[ats].postings(id, new Map());
+    const postings = yield* connectors[ats].postings(id);
     yield* Console.log(JSON.stringify(postings.slice(0, 2), null, 2));
     yield* Console.log(`${postings.length} postings`);
   })

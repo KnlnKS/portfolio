@@ -3,8 +3,9 @@ import type { CompanyRef } from "@portfolio/core/domain";
 import { shardPath } from "@portfolio/core/ids";
 import { DateTime, Effect, Result, Schema } from "effect";
 
-import { Posting } from "./ats/connector.ts";
-import { BoardRef, detect } from "./ats/detect.ts";
+import { BoardRef } from "./ats/connector.ts";
+import type { Posting } from "./ats/connector.ts";
+import { detect } from "./ats/detect.ts";
 import { connectors } from "./ats/registry.ts";
 import { settleClaims } from "./claims.ts";
 import { mergeCompanies, statusCounts } from "./companies.ts";
@@ -61,25 +62,6 @@ const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
   return { companies, investor };
 });
 
-const postingsOf = Effect.fn("postingsOf")(function* postingsOf({
-  ats,
-  board,
-}: BoardRef) {
-  const connector = connectors[ats];
-  if (!connector.perJob) {
-    return yield* connector.postings(board, new Map());
-  }
-  const store = yield* Store;
-  const file = `postings/${ats}/${encodeURIComponent(board)}.json`;
-  const known = (yield* store.read(file, Schema.Array(Posting))) ?? [];
-  const postings = yield* connector.postings(
-    board,
-    new Map(known.map((posting) => [posting.id, posting]))
-  );
-  yield* store.write(file, postings);
-  return postings;
-});
-
 // Looked for again next run.
 const NO_BOARD: {
   readonly detected: Detected;
@@ -114,7 +96,9 @@ const boardOf = Effect.fn("boardOf")(function* boardOf(
   const gone = new Set<BoardRef>();
 
   for (const ref of candidates) {
-    const result = yield* Effect.result(postingsOf(ref));
+    const result = yield* Effect.result(
+      connectors[ref.ats].postings(ref.board)
+    );
     if (Result.isSuccess(result) && result.success.length > 0) {
       return {
         detected: {

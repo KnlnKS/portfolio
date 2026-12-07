@@ -1,11 +1,16 @@
-import { Workplace } from "@portfolio/core/domain";
-import type { Ats } from "@portfolio/core/domain";
+import { Ats, Workplace } from "@portfolio/core/domain";
 import { Salary } from "@portfolio/core/salary";
-import { Schema } from "effect";
-import type { Effect } from "effect";
+import { Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
 import type { SourceError } from "../http.ts";
+import { Store } from "../store.ts";
+
+export const BoardRef = Schema.Struct({ ats: Ats, board: Schema.String });
+export type BoardRef = typeof BoardRef.Type;
+
+export const BOARD_SLUG = String.raw`([a-z0-9][\w.-]*)`;
+const DETAILS_AT_ONCE = 6;
 
 export const Posting = Schema.Struct({
   department: Schema.String,
@@ -39,14 +44,39 @@ export interface AtsConnector {
     SourceError,
     HttpClient.HttpClient
   >;
-  /** Set where postings cost one request each, so runs reuse the last one's. */
-  readonly perJob?: true;
-  /** Every open posting on a board; `known` is the last run's, by id. */
   readonly postings: (
-    board: string,
-    known: ReadonlyMap<string, Posting>
-  ) => Effect.Effect<readonly Posting[], SourceError, HttpClient.HttpClient>;
+    board: string
+  ) => Effect.Effect<
+    readonly Posting[],
+    SourceError,
+    HttpClient.HttpClient | Store
+  >;
 }
+
+export const incremental = <Item extends { readonly id: string }, R>(
+  ats: Ats,
+  list: (board: string) => Effect.Effect<readonly Item[], SourceError, R>,
+  detail: (board: string, item: Item) => Effect.Effect<Posting, SourceError, R>
+) =>
+  Effect.fn(`${ats}.postings`)(function* postings(board: string) {
+    const store = yield* Store;
+    const file = `postings/${ats}/${encodeURIComponent(board)}.json`;
+    const fetched = new Map(
+      ((yield* store.read(file, Schema.Array(Posting))) ?? []).map(
+        (posting) => [posting.id, posting]
+      )
+    );
+    const open = yield* Effect.forEach(
+      yield* list(board),
+      (item) => {
+        const posting = fetched.get(item.id);
+        return posting ? Effect.succeed(posting) : detail(board, item);
+      },
+      { concurrency: DETAILS_AT_ONCE }
+    );
+    yield* store.write(file, open);
+    return open;
+  });
 
 export const matches = (
   html: string,

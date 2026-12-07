@@ -2,11 +2,10 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { annual, matches } from "./connector.ts";
+import { BOARD_SLUG, annual, incremental, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://api.rippling.com/platform/api/ats/v2/board";
-const SLUG = String.raw`([a-z0-9][\w.-]*)`;
 
 const List = Schema.Struct({
   items: Schema.Array(
@@ -60,61 +59,50 @@ export const rippling: AtsConnector = {
     ...matches(
       html,
       new RegExp(
-        `ats\\.rippling\\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?:embed/|api/v\\d/board/)?(?!api/|embed/)${SLUG}/jobs`,
+        `ats\\.rippling\\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?:embed/|api/v\\d/board/)?(?!api/|embed/)${BOARD_SLUG}/jobs`,
         "giu"
       )
     ),
     ...matches(
       html,
       new RegExp(
-        `boardId\\s*=\\s*['"]${SLUG}['"](?=[\\s\\S]{0,1500}ats\\.rippling\\.com/embed/)`,
+        `boardId\\s*=\\s*['"]${BOARD_SLUG}['"](?=[\\s\\S]{0,1500}ats\\.rippling\\.com/embed/)`,
         "giu"
       )
     ),
   ],
-  perJob: true,
-  postings: Effect.fn("rippling.postings")(function* postings(board, known) {
-    const lists = yield* paged(
-      (number) => page(board, number),
-      (first) => first.totalPages
-    );
-    const items = lists.flatMap((list) => list.items);
-
-    // The list carries no description, date or pay: one request per new job.
-    return yield* Effect.forEach(
-      items,
-      (item) => {
-        const seen = known.get(item.id);
-        return seen
-          ? Effect.succeed(seen)
-          : fetchJson(`${API}/${board}/jobs/${item.id}`, Detail).pipe(
-              Effect.map((detail) => {
-                const [pay] = detail.payRangeDetails ?? [];
-                return {
-                  department: item.department?.name ?? "",
-                  description: `${detail.description?.company ?? ""}${detail.description?.role ?? ""}`,
-                  employment: detail.employmentType?.id ?? "",
-                  id: item.id,
-                  locations: (item.locations ?? []).map(
-                    ({ name }) => name ?? ""
-                  ),
-                  postedAt: detail.createdOn ?? undefined,
-                  salary: annual(
-                    pay?.rangeStart,
-                    pay?.rangeEnd,
-                    pay?.currency,
-                    pay?.frequency === "HOUR" ? "hour" : "year"
-                  ),
-                  title: item.name,
-                  url: item.url,
-                  workplace: classifyWorkplace(
-                    item.locations?.[0]?.workplaceType ?? ""
-                  ),
-                };
-              })
-            );
-      },
-      { concurrency: 6 }
-    );
-  }),
+  // The list carries no description, date or pay: one request per new job.
+  postings: incremental(
+    "rippling",
+    (board) =>
+      paged(
+        (number) => page(board, number),
+        (first) => first.totalPages
+      ).pipe(Effect.map((lists) => lists.flatMap((list) => list.items))),
+    (board, item) =>
+      fetchJson(`${API}/${board}/jobs/${item.id}`, Detail).pipe(
+        Effect.map((detail) => {
+          const [pay] = detail.payRangeDetails ?? [];
+          return {
+            department: item.department?.name ?? "",
+            description: `${detail.description?.company ?? ""}${detail.description?.role ?? ""}`,
+            employment: detail.employmentType?.id ?? "",
+            id: item.id,
+            locations: (item.locations ?? []).map(({ name }) => name ?? ""),
+            postedAt: detail.createdOn ?? undefined,
+            salary: annual(
+              pay?.rangeStart,
+              pay?.rangeEnd,
+              pay?.currency,
+              pay?.frequency === "HOUR" ? "hour" : "year"
+            ),
+            title: item.name,
+            url: item.url,
+            workplace: classifyWorkplace(
+              item.locations?.[0]?.workplaceType ?? ""
+            ),
+          };
+        })
+      )
+  ),
 };
