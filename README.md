@@ -87,4 +87,13 @@ pnpm --filter @portfolio/web run plan      # preview
 pnpm run deploy                            # build and deploy
 ```
 
-`.github/workflows/sync.yml` runs the gate, then the sync, and deploys every day. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. `.github/workflows/ci.yml` runs the gate on every push and pull request.
+`.github/workflows/sync.yml` runs the gate, then the sync, and deploys every day. A push to `main` deploys too, with the snapshot the last sync kept in the Actions cache, and runs the sync only when there is none. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
+
+```sh
+pnpm --filter @portfolio/web exec alchemy profile edit --add Cloudflare   # sign in to Cloudflare
+pnpm --filter @portfolio/web exec alchemy provider cloudflare token       # prints a scoped API token
+gh secret set CLOUDFLARE_API_TOKEN                                         # paste the token
+gh secret set CLOUDFLARE_ACCOUNT_ID                                        # paste the account ID
+```
+
+`.github/workflows/ci.yml` runs the gate on every push and pull request.
