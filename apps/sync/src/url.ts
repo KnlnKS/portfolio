@@ -11,9 +11,10 @@ export const squash = (value: string) =>
     .replace(/[\s,.]+(?:inc|llc|ltd|corp|co)\.?$/u, "")
     .replaceAll(/[^a-z0-9]/gu, "");
 
-// Hosts many companies share: a "website" there is a profile, not a domain.
+// Hosts many companies share: a "website" there is a profile or a
+// placeholder, not a domain.
 const SHARED =
-  /^(?:(?:[a-z]+\.)?(?:linkedin|twitter|x|facebook|instagram|crunchbase|medium|youtube|notion|angel|wellfound)\.(?:com|co|site|so)|apps\.apple\.com|play\.google\.com|t\.me|linktr\.ee)$/u;
+  /^(?:(?:[a-z]+\.)?(?:linkedin|twitter|x|facebook|instagram|crunchbase|medium|youtube|notion|angel|wellfound)\.(?:com|co|site|so)|apps\.apple\.com|play\.google\.com|t\.me|linktr\.ee|domain\.com)$/u;
 
 /** The domain that identifies a company, if its website is really its own. */
 export const companyDomain = (website: string | undefined) => {

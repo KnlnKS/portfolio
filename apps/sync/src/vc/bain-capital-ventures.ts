@@ -46,7 +46,11 @@ export const bainCapitalVentures: VcConnector = {
     const linked = new Map(
       Array.from(flight.matchAll(LINKED), ([, website, name, description]) => [
         name,
-        { description, website },
+        // Some link to the firm's own write-up instead of the company.
+        {
+          description,
+          website: website?.includes("/insight/") ? undefined : website,
+        },
       ])
     );
     const listed = Array.from(
