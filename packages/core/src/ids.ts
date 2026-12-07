@@ -1,4 +1,4 @@
-const SHARDS = 4096;
+const SHARDS = { companies: 1024, jobs: 8192 };
 
 /** FNV-1a: a stable 32-bit id for a posting, independent of sync order. */
 export const hash32 = (value: string) => {
@@ -21,11 +21,13 @@ export const parseJobKey = (key: string) => {
 };
 
 /**
- * Detail records live in fixed shards, one `key<TAB>JSON` record per line, so
- * a page view downloads a few dozen records and parses exactly one.
+ * Detail records live in fixed gzipped shards, one `key<TAB>JSON` record per
+ * line, so a page view downloads a few dozen records and parses exactly one.
+ * No snapshot file is named `.gz`: servers that see one decompress it in
+ * transit, and the reader would then unzip plain bytes.
  */
-export const shardPath = (kind: "companies" | "jobs", id: number) =>
-  `${kind}/${(id % SHARDS).toString(16).padStart(3, "0")}.txt`;
+export const shardPath = (kind: keyof typeof SHARDS, id: number) =>
+  `${kind}/${(id % SHARDS[kind]).toString(16).padStart(4, "0")}.bin`;
 
 export const shardLine = (key: string, record: unknown) =>
   `\n${key}\t${JSON.stringify(record)}`;

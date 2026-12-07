@@ -3,6 +3,7 @@ import {
   classifyLevel,
   classifyWorkplace,
 } from "@portfolio/core/classify";
+import { epochDay } from "@portfolio/core/domain";
 import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
@@ -16,10 +17,19 @@ import { describe } from "./description.ts";
 const DAY = 86_400_000;
 const LOCATIONS = 3;
 
-export const epochDay = (millis: number) => Math.floor(millis / DAY);
-
 const isoDay = (day: number) =>
   DateTime.formatIso(DateTime.makeUnsafe(day * DAY)).slice(0, 10);
+
+// Each ATS spells these its own way: "FullTime", "Full time", "SALARIED_FT".
+const EMPLOYMENT = [
+  [/full|_ft\b/iu, "Full-time"],
+  [/part|_pt\b/iu, "Part-time"],
+  [/intern/iu, "Internship"],
+  [/contract|temp|freelance/iu, "Contract"],
+] as const;
+
+const employmentOf = (raw: string) =>
+  EMPLOYMENT.find(([pattern]) => pattern.test(raw))?.[1] ?? "";
 
 const oneLine = (value: string) => value.replaceAll(/\s+/gu, " ").trim();
 
@@ -68,7 +78,7 @@ export const normalize = (
       company,
       department: oneLine(posting.department),
       description: describe(posting.description),
-      employment: oneLine(posting.employment),
+      employment: employmentOf(posting.employment),
       location,
       posted: isoDay(posted),
       salary: salary

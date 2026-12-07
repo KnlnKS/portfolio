@@ -21,8 +21,10 @@ import { Effect, FileSystem, Path, Semaphore } from "effect";
 import type { NormalizedJob } from "./normalize.ts";
 
 // Shard lines are buffered and appended in batches, so a sync holds a few
-// megabytes of descriptions in memory instead of all of them.
+// megabytes of descriptions in memory instead of all of them. The shards are
+// compressed in place once they are complete.
 const FLUSH_AT = 32 * 1024 * 1024;
+const KINDS = ["companies", "jobs"] as const;
 
 const gzip = (bytes: Uint8Array<ArrayBuffer>) =>
   Effect.promise(() =>
@@ -42,7 +44,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
   let buffered = 0;
 
   yield* fs.remove(root, { force: true, recursive: true });
-  for (const kind of ["companies", "jobs"]) {
+  for (const kind of KINDS) {
     yield* fs.makeDirectory(path.join(root, kind), { recursive: true });
   }
 
@@ -101,6 +103,9 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
     for (const company of companies) {
       const detail: CompanyDetail = {
         company,
+        investors: input.investors.filter(({ slug }) =>
+          company.investors.includes(slug)
+        ),
         jobs:
           company.jobs > 0
             ? searchJobs(
@@ -117,6 +122,18 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       );
     }
     yield* flush;
+    for (const kind of KINDS) {
+      const files = yield* fs.readDirectory(path.join(root, kind));
+      yield* Effect.forEach(
+        files.map((file) => path.join(root, kind, file)),
+        (file) =>
+          fs.readFile(file).pipe(
+            Effect.flatMap((bytes) => gzip(new Uint8Array(bytes))),
+            Effect.flatMap((zipped) => fs.writeFile(file, zipped))
+          ),
+        { concurrency: 32, discard: true }
+      );
+    }
 
     const overview: Overview = {
       companies: hiring.length,
@@ -130,30 +147,29 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
           jobs: backed.reduce((sum, { jobs }) => sum + jobs, 0),
         };
       }),
-      jobs: searchJobs(index, ALL_JOBS, input.today),
       meta: index.meta,
     };
-    const first = searchCompanies(directory, {
-      hiring: false,
-      investors: [],
-      page: 1,
-      q: "",
-    });
+    // The unfiltered first pages, which the server renders without an index.
+    const firstPages = {
+      "companies.json": searchCompanies(directory, {
+        hiring: false,
+        investors: [],
+        page: 1,
+        q: "",
+      }),
+      "jobs.json": searchJobs(index, ALL_JOBS, input.today),
+      "overview.json": overview,
+    };
 
     yield* Effect.all(
       [
-        fs.writeFile(path.join(root, "index.bin.gz"), yield* gzip(indexBytes)),
+        fs.writeFile(path.join(root, "index.bin"), yield* gzip(indexBytes)),
         fs.writeFile(
-          path.join(root, "companies.bin.gz"),
+          path.join(root, "companies.bin"),
           yield* gzip(directoryBytes)
         ),
-        fs.writeFileString(
-          path.join(root, "home.json"),
-          JSON.stringify(overview)
-        ),
-        fs.writeFileString(
-          path.join(root, "companies.json"),
-          JSON.stringify(first)
+        ...Object.entries(firstPages).map(([file, page]) =>
+          fs.writeFileString(path.join(root, file), JSON.stringify(page))
         ),
       ],
       { discard: true }

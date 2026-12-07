@@ -1,4 +1,4 @@
-import { JobDetail } from "@portfolio/core/domain";
+import { JobDetail, epochDay } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
 import { shardPath } from "@portfolio/core/ids";
 import { DateTime, Effect, Result, Schema } from "effect";
@@ -9,7 +9,7 @@ import { connectors } from "./ats/registry.ts";
 import { mergeCompanies } from "./companies.ts";
 import type { Company } from "./companies.ts";
 import { isMissing } from "./http.ts";
-import { epochDay, normalize } from "./normalize.ts";
+import { normalize } from "./normalize.ts";
 import { openSnapshot } from "./snapshot.ts";
 import { Store } from "./store.ts";
 import { PortfolioCompany } from "./vc/connector.ts";

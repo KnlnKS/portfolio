@@ -6,13 +6,11 @@ import {
   JobFunction,
   LEVELS,
   Level,
-  JobRow,
   PAGE_SIZE,
   WORKPLACES,
   Workplace,
-  paged,
 } from "./domain.ts";
-import type { CompanyRef } from "./domain.ts";
+import type { CompanyRef, JobRow } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
 import { bitmask, investorMask, investorSlugs } from "./mask.ts";
 import { formatSalary, usdRate } from "./salary.ts";
@@ -70,7 +68,7 @@ export const IndexMeta = Schema.Struct({
 });
 export type IndexMeta = typeof IndexMeta.Type;
 
-/** What the landing pages render before the index itself has loaded. */
+/** Counts and filter options, small enough to ship with every page. */
 export const Overview = Schema.Struct({
   companies: Schema.Int,
   investors: Schema.Array(
@@ -80,7 +78,6 @@ export const Overview = Schema.Struct({
       jobs: Schema.Int,
     })
   ),
-  jobs: paged(JobRow),
   meta: IndexMeta,
 });
 export type Overview = typeof Overview.Type;
