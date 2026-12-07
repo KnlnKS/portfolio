@@ -3,7 +3,7 @@ import type { JobQuery } from "@portfolio/core/jobs";
 import { Effect, Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
-import { Html, HtmlCommand, HtmlSubscription } from "effect/ui/html";
+import { Html, HtmlCommand, HtmlHead, HtmlSubscription } from "effect/ui/html";
 
 import { NO_PREFS, Prefs, PrefsEvent } from "../prefs.ts";
 import { GetOverview, SearchJobs } from "../queries.ts";
@@ -150,6 +150,8 @@ const JobsPageNoDeps = Html.component({
 }).make({
   head: ($) => [
     Head.title($.props.route.search.q ?? "Jobs at venture-backed companies"),
+    // Fetched while the browser is idle, so the first search does not wait.
+    HtmlHead.link({ href: "/data/index.bin", rel: "prefetch" }),
   ],
   init: () => ({}),
   subscriptions: () => [
@@ -172,7 +174,6 @@ const JobsPageNoDeps = Html.component({
     ChangedFilter: ($, { name, value }) =>
       $.run(
         Router.patchSearch(AppRoute, $.props.route, {
-          ...$.props.route.search,
           [name]: value || undefined,
           page: undefined,
         }).pipe(Command.asNoop)
