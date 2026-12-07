@@ -96,8 +96,7 @@ const boardOf = Effect.fn("boardOf")(function* boardOf(
         gone.add(ref);
       } else {
         yield* Effect.logWarning(
-          `${company.name}: ${ref.ats} board failed`,
-          result.failure
+          `${company.name}: ${ref.ats} board ${ref.board} answered ${result.failure.status ?? "nothing"}`
         );
       }
     }

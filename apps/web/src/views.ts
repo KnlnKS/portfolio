@@ -25,7 +25,7 @@ const age = (days: number) => {
   return days < 60 ? `${days}d` : `${Math.floor(days / 30)}mo`;
 };
 
-export const jobHref = (key: string) => {
+const jobHref = (key: string) => {
   const [company = "", id = ""] = key.split("/");
   return AppRoute.Job.href({ params: { company, id } });
 };

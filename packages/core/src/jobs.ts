@@ -60,13 +60,13 @@ export const ALL_JOBS: JobQuery = {
   workplace: [],
 };
 
-export const IndexMeta = Schema.Struct({
+const IndexMeta = Schema.Struct({
   currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
   syncedAt: Schema.String,
   topLocations: Schema.Array(Schema.String),
 });
-export type IndexMeta = typeof IndexMeta.Type;
+type IndexMeta = typeof IndexMeta.Type;
 
 /** Counts and filter options, small enough to ship with every page. */
 export const Overview = Schema.Struct({
@@ -214,9 +214,9 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
   };
 };
 
-export type JobIndex = ReturnType<typeof decodeJobIndex>;
+type JobIndex = ReturnType<typeof decodeJobIndex>;
 
-export const companyAt = (index: JobIndex, at: number): CompanyRef => ({
+const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   domain: stringAt(index.companyDomain, at),
   investors: investorSlugs(
     index.meta.investors,

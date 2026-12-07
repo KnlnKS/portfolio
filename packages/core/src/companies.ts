@@ -38,17 +38,7 @@ export const encodeDirectory = (
 export const decodeDirectory = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, DirectoryMeta);
   const name = strings(table, "name");
-  const slug = strings(table, "slug");
   return {
-    bySlug: lazy(
-      () =>
-        new Map(
-          Array.from({ length: slug.count }, (_, at) => [
-            stringAt(slug, at),
-            at,
-          ])
-        )
-    ),
     count: name.count,
     description: strings(table, "description"),
     domain: strings(table, "domain"),
@@ -57,11 +47,11 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     meta: table.meta,
     name,
     nameLower: lazy(() => name.text.toLowerCase()),
-    slug,
+    slug: strings(table, "slug"),
   };
 };
 
-export type Directory = ReturnType<typeof decodeDirectory>;
+type Directory = ReturnType<typeof decodeDirectory>;
 
 const rowAt = (directory: Directory, at: number): CompanyRow => ({
   description: stringAt(directory.description, at),
@@ -74,11 +64,6 @@ const rowAt = (directory: Directory, at: number): CompanyRow => ({
   name: stringAt(directory.name, at),
   slug: stringAt(directory.slug, at),
 });
-
-export const findCompany = (directory: Directory, slug: string) => {
-  const at = directory.bySlug().get(slug);
-  return at === undefined ? undefined : rowAt(directory, at);
-};
 
 /** Rows are stored by open roles, so results come out most-hiring first. */
 export const searchCompanies = (directory: Directory, query: CompanyQuery) => {

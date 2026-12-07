@@ -15,7 +15,7 @@ export interface Strings {
   readonly text: string;
 }
 
-export type Column = Numeric | Strings;
+type Column = Numeric | Strings;
 
 const Section = Schema.Struct({
   count: Schema.Int,
@@ -25,7 +25,7 @@ const Section = Schema.Struct({
   size: Schema.Int,
 });
 
-export interface Table<Meta> {
+interface Table<Meta> {
   readonly columns: ReadonlyMap<string, Column>;
   readonly meta: Meta;
 }

@@ -26,7 +26,7 @@ const CompaniesMessage = UiSchema.TaggedEnum({
   ClickedPage: { page: Schema.Int },
 });
 
-export const CompanyList = <M>(h: Html.H<M>, rows: readonly CompanyRow[]) =>
+const CompanyList = <M>(h: Html.H<M>, rows: readonly CompanyRow[]) =>
   h.ol.class("rows").children(
     rows.map((row) =>
       h.li

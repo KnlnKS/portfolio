@@ -10,7 +10,7 @@ import { connectors } from "./registry.ts";
 export const BoardRef = Schema.Struct({ ats: Ats, board: Schema.String });
 export type BoardRef = typeof BoardRef.Type;
 
-export interface Prospect {
+interface Prospect {
   readonly domain: string;
   /** URLs seen on an investor's job board, which usually name the ATS board. */
   readonly hints: readonly string[];
