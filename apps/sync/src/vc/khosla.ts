@@ -3,7 +3,7 @@ import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
-import { investor, withStatus } from "./connector.ts";
+import { investor, listedOn, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -12,7 +12,7 @@ const status = (corner: string): CompanyStatus | undefined => {
   if (corner.startsWith("M&A")) {
     return "acquired";
   }
-  return /^[A-Z]+: /u.test(corner) ? "public" : undefined;
+  return listedOn(corner);
 };
 
 export const khosla: VcConnector = {
@@ -30,6 +30,6 @@ export const khosla: VcConnector = {
         website: $(card).attr("href"),
       }));
     // The site shows a curated third of what the firm's job board covers.
-    return withStatus([...listed, ...(yield* getro(257))], listed);
+    return withBoard(listed, yield* getro(257));
   }),
 };

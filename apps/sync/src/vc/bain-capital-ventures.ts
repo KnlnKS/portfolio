@@ -1,8 +1,7 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
 import { Effect } from "effect";
 
 import { capture, fetchText } from "../http.ts";
-import { investor, withStatus } from "./connector.ts";
+import { EXITS, investor, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 
@@ -14,10 +13,6 @@ const LINKED =
   /"href":"([^"]+)","children":\["\$","span",null,\{"className":"sr-only","children":\["([^"]+)"," - ","((?!\$undefined)[^"\\]+)?/gu;
 const TITLE =
   /_title","children":"([^"]+)"(?:\}\][^\]]*_stageTag","children":"([^"]+)")?/gu;
-const STATUS: Record<string, CompanyStatus> = {
-  Acquired: "acquired",
-  IPO: "public",
-};
 const LAST = /"last":\["(\d+)","([^"]+)"\]/u;
 
 export const bainCapitalVentures: VcConnector = {
@@ -57,19 +52,13 @@ export const bainCapitalVentures: VcConnector = {
       flight.matchAll(TITLE),
       ([, name = "", exit = ""]) => ({
         name,
-        status: STATUS[exit],
+        status: EXITS[exit],
         ...linked.get(name),
       })
     );
-    return withStatus(
-      [
-        ...listed,
-        ...(yield* consider(
-          "https://jobs.baincapitalventures.com",
-          "bain-ventures"
-        )),
-      ],
-      listed
+    return withBoard(
+      listed,
+      yield* consider("https://jobs.baincapitalventures.com", "bain-ventures")
     );
   }),
 };

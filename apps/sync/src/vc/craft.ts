@@ -3,7 +3,7 @@ import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor, PortfolioCompany, withStatus } from "./connector.ts";
+import { investor, PortfolioCompany, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -48,6 +48,6 @@ export const craft: VcConnector = {
       company
     );
     const listed = urls.flatMap((url) => pages.get(url) ?? []);
-    return withStatus([...listed, ...(yield* getro(340))], listed);
+    return withBoard(listed, yield* getro(340));
   }),
 };

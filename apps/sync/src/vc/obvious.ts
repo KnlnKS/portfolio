@@ -1,18 +1,12 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
-import { investor } from "./connector.ts";
+import { EXITS, investor } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 // Fixed by the server.
 const PAGE = 30;
-// Companies that have not exited show no status.
-const STATUSES: Record<string, CompanyStatus> = {
-  Acquired: "acquired",
-  IPO: "public",
-};
 
 // The site's own "Load More": each page is an HTML fragment inside JSON.
 const Page = Schema.Struct({
@@ -39,7 +33,7 @@ export const obvious: VcConnector = {
           description: $(item).find(".list-secondary__text").text().trim(),
           name: $(item).find(".list-secondary__title strong").text().trim(),
           status:
-            STATUSES[
+            EXITS[
               $(item)
                 .find('.list-secondary__meta div:contains("Status:") strong')
                 .text()

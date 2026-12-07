@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, fetchText } from "../http.ts";
-import { investor, withSiteOnly } from "./connector.ts";
+import { investor, listedOn, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -17,7 +17,7 @@ const status = (line: string) => {
   if (/ac?quired|merged/iu.test(line)) {
     return "acquired";
   }
-  return /^[A-Z]+: /u.test(line) ? "public" : undefined;
+  return listedOn(line);
 };
 
 const website = (page: string) =>

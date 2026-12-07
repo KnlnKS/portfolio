@@ -1,8 +1,9 @@
 import { STATUSES, isClosed } from "@portfolio/core/domain";
 import type { CompanyStatus, Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
+import { oneLine } from "@portfolio/core/text";
 
-import { ALIASES, STATUSES as OVERRIDES } from "./overrides.ts";
+import { ALIASES, CORRECTED_STATUSES } from "./overrides.ts";
 import { companyDomain, squash } from "./url.ts";
 import type { PortfolioCompany } from "./vc/connector.ts";
 
@@ -25,7 +26,7 @@ export interface Portfolio {
 }
 
 const brief = (description = "") => {
-  const line = description.replaceAll(/\s+/gu, " ").trim();
+  const line = oneLine(description);
   return line.length > DESCRIPTION
     ? `${line.slice(0, DESCRIPTION).replace(/\s+\S*$/u, "")}…`
     : line;
@@ -100,7 +101,7 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
   return [...bySite.values()]
     .toSorted((a, b) => a.domain.localeCompare(b.domain))
     .map((company) => {
-      const status = OVERRIDES[company.domain] ?? company.status;
+      const status = CORRECTED_STATUSES[company.domain] ?? company.status;
       const named = slugify(company.name);
       const slug = named && !taken.has(named) ? named : slugify(company.domain);
       taken.add(slug);

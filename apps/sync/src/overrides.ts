@@ -26,7 +26,7 @@ export const BOARDS: Readonly<Record<string, BoardRef>> = {
 };
 
 /** Statuses the sites have wrong, with what they recorded instead. */
-export const STATUSES: Readonly<Record<string, CompanyStatus>> = {
+export const CORRECTED_STATUSES: Readonly<Record<string, CompanyStatus>> = {
   // Warner's purchase in 1976; Atari SA is listed in Paris.
   "atari.com": "public",
   // Bought out of bankruptcy by Third Lane Mobility in 2024.

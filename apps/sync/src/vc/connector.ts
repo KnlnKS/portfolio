@@ -1,6 +1,7 @@
 import { CompanyStatus } from "@portfolio/core/domain";
 import type { Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
+import { oneLine } from "@portfolio/core/text";
 import { Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 import { decodeHTML } from "entities";
@@ -39,12 +40,21 @@ export const investor = (name: string, url: string): Investor => ({
 
 /** The readable text of an HTML fragment. */
 export const text = (html: string) =>
-  decodeHTML(html.replaceAll(/<[^>]*>/gu, " "))
-    .replaceAll(/\s+/gu, " ")
-    .trim();
+  oneLine(decodeHTML(html.replaceAll(/<[^>]*>/gu, " ")));
+
+/** How sites word an exit. */
+export const EXITS: Readonly<Record<string, CompanyStatus>> = {
+  Acquired: "acquired",
+  IPO: "public",
+  Public: "public",
+};
+
+/** "NYSE: DASH" and the like mean the company trades publicly. */
+export const listedOn = (ticker: string): CompanyStatus | undefined =>
+  /^[A-Z]+:/u.test(ticker) ? "public" : undefined;
 
 /** Gives companies the status the investor's site lists under their name. */
-export const withStatus = (
+const withStatus = (
   companies: readonly PortfolioCompany[],
   listed: readonly {
     readonly name: string;
@@ -59,6 +69,12 @@ export const withStatus = (
     status: company.status ?? statuses.get(squash(company.name)),
   }));
 };
+
+/** The site's own list plus its job board's, which says nothing of exits. */
+export const withBoard = (
+  listed: readonly PortfolioCompany[],
+  board: readonly PortfolioCompany[]
+) => withStatus([...listed, ...board], listed);
 
 /**
  * A job board's companies plus the ones only the investor's site lists. The

@@ -9,6 +9,8 @@ export const lazy = <A>(make: () => A) => {
 // folding it keeps `text.toLowerCase()` aligned with the column's offsets.
 export const foldable = (value: string) => value.replaceAll("İ", "I");
 
+export const oneLine = (value: string) => value.replaceAll(/\s+/gu, " ").trim();
+
 export const tokens = (query: string) =>
   query.toLowerCase().split(/\s+/u).filter(Boolean);
 

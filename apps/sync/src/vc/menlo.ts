@@ -3,7 +3,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
-import { investor, withStatus } from "./connector.ts";
+import { investor, listedOn, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -16,7 +16,7 @@ const status = (exit: string): CompanyStatus | undefined => {
   if (/acquired/iu.test(exit)) {
     return "acquired";
   }
-  return /^[A-Z]+: /u.test(exit) ? "public" : undefined;
+  return listedOn(exit);
 };
 
 export const menlo: VcConnector = {
@@ -37,6 +37,6 @@ export const menlo: VcConnector = {
         ),
         website: $(card).find("a.portfolio-details-link").attr("href"),
       }));
-    return withStatus([...listed, ...(yield* getro(767))], listed);
+    return withBoard(listed, yield* getro(767));
   }),
 };

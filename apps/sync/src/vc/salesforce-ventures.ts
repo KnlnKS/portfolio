@@ -4,7 +4,7 @@ import { Effect, Schema } from "effect";
 
 import { fetchText } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor, text } from "./connector.ts";
+import { EXITS, investor, text } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { wordpress } from "./wordpress.ts";
 
@@ -17,11 +17,6 @@ const Company = Schema.Struct({
   slug: Schema.String,
   title: Rendered,
 });
-
-const EXITS: Record<string, CompanyStatus> = {
-  Acquired: "acquired",
-  Public: "public",
-};
 
 const profile = (slug: string) =>
   fetchText(`${SITE}/companies/${slug}/`).pipe(

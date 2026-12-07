@@ -7,6 +7,7 @@ import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { formatSalary } from "@portfolio/core/salary";
+import { oneLine } from "@portfolio/core/text";
 import { DateTime, Option } from "effect";
 
 import type { Posting, BoardRef } from "./ats/connector.ts";
@@ -24,8 +25,6 @@ const EMPLOYMENT = [
 
 const employmentOf = (raw: string) =>
   EMPLOYMENT.find(([pattern]) => pattern.test(raw))?.[1] ?? "";
-
-const oneLine = (value: string) => value.replaceAll(/\s+/gu, " ").trim();
 
 export interface NormalizedJob {
   readonly detail: JobDetail;

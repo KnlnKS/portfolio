@@ -3,7 +3,7 @@ import { Effect, Schema } from "effect";
 
 import { capture, fetchText, maybe, parseJson } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor } from "./connector.ts";
+import { investor, listedOn } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const SITE = "https://www.indexventures.com";
@@ -44,9 +44,7 @@ export const indexVentures: VcConnector = {
         name: $(link).contents().first().text().trim(),
         path: $(link).attr("href") ?? "",
         // The same slot names acquirers and former names, without saying which.
-        status: /^[A-Z]+:/u.test($(link).find(".ticker-symbol").text().trim())
-          ? ("public" as const)
-          : undefined,
+        status: listedOn($(link).find(".ticker-symbol").text().trim()),
       }));
     const websites = yield* remembered(
       "index-ventures",

@@ -2,7 +2,7 @@ import { STATUSES } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
 import { maybe } from "../http.ts";
-import { investor, withStatus } from "./connector.ts";
+import { investor, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 import { sanity } from "./sanity.ts";
@@ -29,12 +29,9 @@ export const bessemer: VcConnector = {
       status: STATUSES.find((known) => known === status),
       website: website ?? undefined,
     }));
-    return withStatus(
-      [
-        ...listed,
-        ...(yield* consider("https://jobs.bvp.com", "bessemer-ventures")),
-      ],
-      listed
+    return withBoard(
+      listed,
+      yield* consider("https://jobs.bvp.com", "bessemer-ventures")
     );
   }),
 };
