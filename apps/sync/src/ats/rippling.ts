@@ -1,8 +1,8 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
-import { fetchJson } from "../http.ts";
-import { annual, matches, maybe } from "./connector.ts";
+import { fetchJson, maybe, paged } from "../http.ts";
+import { annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://api.rippling.com/platform/api/ats/v2/board";
@@ -72,16 +72,13 @@ export const rippling: AtsConnector = {
       )
     ),
   ],
+  perJob: true,
   postings: Effect.fn("rippling.postings")(function* postings(board, known) {
-    const first = yield* page(board, 0);
-    const rest = yield* Effect.forEach(
-      Array.from(
-        { length: Math.max(0, first.totalPages - 1) },
-        (_, at) => at + 1
-      ),
-      (number) => page(board, number)
+    const lists = yield* paged(
+      (number) => page(board, number),
+      (first) => first.totalPages
     );
-    const items = [first, ...rest].flatMap((list) => list.items);
+    const items = lists.flatMap((list) => list.items);
 
     // The list carries no description, date or pay: one request per new job.
     return yield* Effect.forEach(

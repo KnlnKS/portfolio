@@ -1,24 +1,26 @@
-import type { Ats, Workplace } from "@portfolio/core/domain";
-import type { Salary } from "@portfolio/core/salary";
+import { Workplace } from "@portfolio/core/domain";
+import type { Ats } from "@portfolio/core/domain";
+import { Salary } from "@portfolio/core/salary";
 import { Schema } from "effect";
 import type { Effect } from "effect";
 import type { HttpClient } from "effect/http";
 
 import type { SourceError } from "../http.ts";
 
-export interface Posting {
-  readonly department: string;
+export const Posting = Schema.Struct({
+  department: Schema.String,
   /** HTML as the ATS serves it; sanitised when the snapshot is written. */
-  readonly description: string;
-  readonly employment: string;
-  readonly id: string;
-  readonly locations: readonly string[];
-  readonly postedAt: string | number | undefined;
-  readonly salary: Salary | null;
-  readonly title: string;
-  readonly url: string;
-  readonly workplace: Workplace | null;
-}
+  description: Schema.String,
+  employment: Schema.String,
+  id: Schema.String,
+  locations: Schema.Array(Schema.String),
+  postedAt: Schema.optional(Schema.Union([Schema.String, Schema.Number])),
+  salary: Schema.NullOr(Salary),
+  title: Schema.String,
+  url: Schema.String,
+  workplace: Schema.NullOr(Workplace),
+});
+export type Posting = typeof Posting.Type;
 
 export interface BoardOwner {
   readonly name: string;
@@ -37,19 +39,14 @@ export interface AtsConnector {
     SourceError,
     HttpClient.HttpClient
   >;
-  /**
-   * Every open posting on a board. `known` holds the previous run's postings
-   * by id, for the ATSs that need one request per job.
-   */
+  /** Set where postings cost one request each, so runs reuse the last one's. */
+  readonly perJob?: true;
+  /** Every open posting on a board; `known` is the last run's, by id. */
   readonly postings: (
     board: string,
     known: ReadonlyMap<string, Posting>
   ) => Effect.Effect<readonly Posting[], SourceError, HttpClient.HttpClient>;
 }
-
-/** Third-party payloads omit or null fields freely. */
-export const maybe = <S extends Schema.Top>(schema: S) =>
-  Schema.optional(Schema.NullOr(schema));
 
 export const matches = (
   html: string,

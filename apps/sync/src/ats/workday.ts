@@ -1,8 +1,8 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
-import { fetchJson } from "../http.ts";
-import { matches, maybe } from "./connector.ts";
+import { fetchJson, maybe, paged } from "../http.ts";
+import { matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 // Workday rejects anything larger.
@@ -47,19 +47,15 @@ export const workday: AtsConnector = {
       ([, tenant = "", pod = "", site = ""]) =>
         `${tenant.toLowerCase()}/${pod.toLowerCase()}/${site}`
     ).filter((board) => !board.endsWith("/wday")),
+  perJob: true,
   postings: Effect.fn("workday.postings")(function* postings(board, known) {
     // Only the first page reports `total`, and an offset past the end wraps
-    // around to page one, so the page count must come from here.
-    const first = yield* page(board, 0);
-    const rest = yield* Effect.forEach(
-      Array.from(
-        { length: Math.max(0, Math.ceil(first.total / PAGE) - 1) },
-        (_, at) => (at + 1) * PAGE
-      ),
-      (offset) => page(board, offset),
-      { concurrency: 4 }
+    // around to page one, so the page count must come from there.
+    const lists = yield* paged(
+      (number) => page(board, number * PAGE),
+      (first) => Math.ceil(first.total / PAGE)
     );
-    const listed = [first, ...rest].flatMap((list) => list.jobPostings);
+    const listed = lists.flatMap((list) => list.jobPostings);
 
     // Descriptions and real dates are detail-only: one request per new job.
     return yield* Effect.forEach(

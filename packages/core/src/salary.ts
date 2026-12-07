@@ -1,9 +1,12 @@
-export interface Salary {
-  readonly currency: string;
-  /** Annualised, in whole currency units. */
-  readonly max: number;
-  readonly min: number;
-}
+import { Schema } from "effect";
+
+/** An annualised range in whole currency units. */
+export const Salary = Schema.Struct({
+  currency: Schema.String,
+  max: Schema.Number,
+  min: Schema.Number,
+});
+export type Salary = typeof Salary.Type;
 
 const SYMBOLS: Readonly<Record<string, string>> = {
   CAD: "CA$",

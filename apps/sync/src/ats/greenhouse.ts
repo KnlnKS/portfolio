@@ -1,8 +1,8 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
-import { fetchJson } from "../http.ts";
-import { annual, matches, maybe } from "./connector.ts";
+import { fetchJson, maybe } from "../http.ts";
+import { annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
