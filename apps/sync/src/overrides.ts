@@ -16,6 +16,7 @@ export const BOARDS: Readonly<Record<string, BoardRef>> = {
   "alloy.com": { ats: "greenhouse", board: "alloy" },
   "clara.cc": { ats: "greenhouse", board: "clara" },
   "coalitioninc.com": { ats: "greenhouse", board: "coalition" },
+  "outbrain.com": { ats: "greenhouse", board: "teads1" },
   "plume.com": { ats: "greenhouse", board: "plume" },
   "reddit.com": { ats: "greenhouse", board: "reddit" },
 };

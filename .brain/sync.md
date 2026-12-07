@@ -18,6 +18,7 @@ Each was checked by hand, and is keyed by the domain a company is listed under.
 
 - `ALIASES`: other domains a company is listed under, folded into its main one.
 - `BOARDS`: boards that several same-named companies claim, given to the one whose jobs they actually list; and boards detection gets wrong.
+  - outbrain.com is pinned to Teads' Greenhouse board. Outbrain took the Teads name after buying it and kept the old site up; its careers links point at teads.com, and detection does not take a board that is not the company's namesake from another site.
 - `CORRECTED_STATUSES`: statuses the sites have wrong.
   - atari.com is public. Sites record Warner's purchase in 1976; Atari SA is listed in Paris.
   - bird.co is acquired: bought out of bankruptcy by Third Lane Mobility in 2024.
