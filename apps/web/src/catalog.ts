@@ -1,0 +1,60 @@
+import { decodeDirectory, searchCompanies } from "@portfolio/core/companies";
+import type { CompanyQuery } from "@portfolio/core/companies";
+import { CompanyRow, JobRow, epochDay, paged } from "@portfolio/core/domain";
+import { decodeJobIndex, searchJobs } from "@portfolio/core/jobs";
+import type { JobQuery } from "@portfolio/core/jobs";
+import { Clock, Context, Effect, Layer } from "effect";
+
+import { Data } from "./data.ts";
+import type { DataError } from "./data.ts";
+
+interface Page<Row> {
+  readonly rows: readonly Row[];
+  readonly total: number;
+}
+
+/** Search over the snapshot. */
+export class Catalog extends Context.Service<
+  Catalog,
+  {
+    readonly companies: (
+      query: CompanyQuery
+    ) => Effect.Effect<Page<CompanyRow>, DataError>;
+    readonly jobs: (query: JobQuery) => Effect.Effect<Page<JobRow>, DataError>;
+  }
+>()("web/Catalog") {
+  /** The browser downloads each index once, then answers every query itself. */
+  static readonly layerIndex = Layer.effect(
+    Catalog,
+    Effect.gen(function* layerIndex() {
+      const data = yield* Data;
+      const open = <A>(file: string, decode: (buffer: ArrayBuffer) => A) =>
+        Effect.cached(Effect.map(data.unzipped(file), decode));
+      const index = yield* open("index.bin", decodeJobIndex);
+      const directory = yield* open("companies.bin", decodeDirectory);
+      return Catalog.of({
+        companies: (query) =>
+          Effect.map(directory, (rows) => searchCompanies(rows, query)),
+        jobs: (query) =>
+          Effect.zipWith(index, Clock.currentTimeMillis, (rows, now) =>
+            searchJobs(rows, query, epochDay(now))
+          ),
+      });
+    })
+  );
+
+  /**
+   * The server never opens an index: it renders only the unfiltered first
+   * page, which the sync already worked out. Pages ask for anything else
+   * once they are running in the browser.
+   */
+  static readonly layerFirstPage = Layer.effect(
+    Catalog,
+    Effect.map(Data, (data) =>
+      Catalog.of({
+        companies: () => data.json("companies.json", paged(CompanyRow)),
+        jobs: () => data.json("jobs.json", paged(JobRow)),
+      })
+    )
+  );
+}

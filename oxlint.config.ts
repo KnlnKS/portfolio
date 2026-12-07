@@ -16,6 +16,8 @@ export default defineConfig({
     // `Effect.map(effect, f)` is not `Array#map` with a `thisArg`.
     "unicorn/no-array-method-this-argument": "off",
     "unicorn/throw-new-error": "off",
+    // Effect services, queries and commands are declared as classes.
+    "max-classes-per-file": "off",
     // The Effect fence bans async functions; promises only cross at
     // `Effect.promise`, which this rule would rewrite into one.
     "typescript/promise-function-async": "off",
