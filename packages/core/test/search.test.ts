@@ -6,7 +6,7 @@ import {
   encodeDirectory,
   searchCompanies,
 } from "../src/companies.ts";
-import { jobKey } from "../src/ids.ts";
+import { jobKey, shardLine, shardRecord } from "../src/ids.ts";
 import { decodeJobIndex, encodeJobIndex, searchJobs } from "../src/jobs.ts";
 import type { IndexedJob, JobQuery } from "../src/jobs.ts";
 
@@ -183,5 +183,17 @@ describe("classifiers", () => {
   it("falls back to the department", () => {
     expect(classifyFunction("Wizard", "Engineering")).toBe("engineering");
     expect(classifyFunction("Wizard")).toBeNull();
+  });
+});
+
+describe("shards", () => {
+  it("finds one record without parsing its neighbours", () => {
+    const shard = [
+      shardLine("acme/1", { title: "a\nb" }),
+      shardLine("acme/12", { title: "c" }),
+    ].join("");
+    expect(shardRecord(shard, "acme/12")).toBe('{"title":"c"}');
+    expect(shardRecord(shard, "acme/1")).toBe(String.raw`{"title":"a\nb"}`);
+    expect(shardRecord(shard, "acme/2")).toBeUndefined();
   });
 });

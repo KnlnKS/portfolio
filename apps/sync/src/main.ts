@@ -1,12 +1,37 @@
 import { NodeRuntime, NodeServices } from "@effect/platform-node";
 import { ATS } from "@portfolio/core/domain";
-import { Console, Effect, Layer } from "effect";
-import { Argument, Command } from "effect/cli";
+import { Console, Effect, Layer, Option } from "effect";
+import { Argument, Command, Flag } from "effect/cli";
 
 import { connectors } from "./ats/registry.ts";
 import { HttpLive } from "./http.ts";
 import { Store } from "./store.ts";
+import { sync } from "./sync.ts";
 import { investors } from "./vc/registry.ts";
+
+const run = Command.make(
+  "sync",
+  {
+    limit: Flag.Int("limit").pipe(
+      Flag.withDescription("Index only the first N companies"),
+      Flag.optional
+    ),
+    only: Flag.String("only").pipe(
+      Flag.withDescription("Comma-separated investor slugs"),
+      Flag.withDefault("")
+    ),
+    out: Flag.String("out").pipe(
+      Flag.withDescription("Where the site's data files are written"),
+      Flag.withDefault("../web/public/data")
+    ),
+  },
+  ({ limit, only, out }) =>
+    sync({
+      limit: Option.getOrUndefined(limit),
+      only: only.split(",").filter(Boolean),
+      out,
+    })
+).pipe(Command.withDescription("Rebuild the snapshot the site serves"));
 
 const portfolio = Command.make(
   "portfolio",
@@ -42,7 +67,7 @@ const board = Command.make(
 
 NodeRuntime.runMain(
   Command.make("portfolio-sync").pipe(
-    Command.withSubcommands([portfolio, board]),
+    Command.withSubcommands([run, portfolio, board]),
     Command.run({ version: "0.1.0" }),
     Effect.provide(
       Layer.mergeAll(HttpLive, Store.layer(".cache")).pipe(

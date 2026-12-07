@@ -20,10 +20,24 @@ export const parseJobKey = (key: string) => {
   };
 };
 
-/** Descriptions live in fixed shards so one page view loads ~25 jobs, not all. */
-export const shardPath = (id: number) =>
-  `jobs/${(id % SHARDS).toString(16).padStart(3, "0")}.json`;
+/**
+ * Detail records live in fixed shards, one `key<TAB>JSON` record per line, so
+ * a page view downloads a few dozen records and parses exactly one.
+ */
+export const shardPath = (kind: "companies" | "jobs", id: number) =>
+  `${kind}/${(id % SHARDS).toString(16).padStart(3, "0")}.txt`;
 
+export const shardLine = (key: string, record: unknown) =>
+  `\n${key}\t${JSON.stringify(record)}`;
+
+export const shardRecord = (shard: string, key: string) => {
+  const at = shard.indexOf(`\n${key}\t`);
+  const start = at + key.length + 2;
+  const end = shard.indexOf("\n", start);
+  return at === -1
+    ? undefined
+    : shard.slice(start, end === -1 ? undefined : end);
+};
 export const slugify = (value: string) =>
   value
     .normalize("NFKD")

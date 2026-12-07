@@ -16,6 +16,11 @@ export default defineConfig({
     // `Effect.map(effect, f)` is not `Array#map` with a `thisArg`.
     "unicorn/no-array-method-this-argument": "off",
     "unicorn/throw-new-error": "off",
+    // The Effect fence bans async functions; promises only cross at
+    // `Effect.promise`, which this rule would rewrite into one.
+    "typescript/promise-function-async": "off",
+    // Scraped fields are as often empty as absent; `||` treats both alike.
+    "typescript/prefer-nullish-coalescing": "off",
     "prefer-named-capture-group": "off",
     "typescript/strict-boolean-expressions": "off",
   },

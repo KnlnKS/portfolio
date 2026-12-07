@@ -1,4 +1,5 @@
 import { Schema } from "effect";
+import { Markdown } from "effect/ui/html";
 
 export const ATS = [
   "greenhouse",
@@ -76,7 +77,7 @@ export const JobDetail = Schema.Struct({
   ats: Ats,
   company: CompanyRef,
   department: Schema.String,
-  descriptionHtml: Schema.String,
+  description: Markdown.Document,
   employment: Schema.String,
   fn: Schema.NullOr(JobFunction),
   level: Schema.NullOr(Level),
@@ -88,8 +89,6 @@ export const JobDetail = Schema.Struct({
 });
 export type JobDetail = typeof JobDetail.Type;
 
-export const JobShard = Schema.Record(Schema.String, JobDetail);
-
 export const CompanyRow = Schema.Struct({
   description: Schema.String,
   domain: Schema.String,
@@ -99,6 +98,13 @@ export const CompanyRow = Schema.Struct({
   slug: Schema.String,
 });
 export type CompanyRow = typeof CompanyRow.Type;
+
+export const CompanyDetail = Schema.Struct({
+  company: CompanyRow,
+  /** The newest page of the company's jobs, with the count of all of them. */
+  jobs: Schema.Struct({ rows: Schema.Array(JobRow), total: Schema.Int }),
+});
+export type CompanyDetail = typeof CompanyDetail.Type;
 
 export const PAGE_SIZE = 50;
 

@@ -9,7 +9,7 @@ import type { SourceError } from "../http.ts";
 
 export const Posting = Schema.Struct({
   department: Schema.String,
-  /** HTML as the ATS serves it; sanitised when the snapshot is written. */
+  /** HTML as the ATS serves it; never rendered as is. */
   description: Schema.String,
   employment: Schema.String,
   id: Schema.String,

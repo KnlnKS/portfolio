@@ -1,5 +1,6 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
+import { decodeHTML } from "entities";
 
 import { fetchJson, maybe } from "../http.ts";
 import { annual, matches } from "./connector.ts";
@@ -84,16 +85,12 @@ export const greenhouse: AtsConnector = {
       new RegExp(`boards-api\\.greenhouse\\.io/v1/boards/${SLUG}`, "giu")
     ),
   ],
+  // Job links often point at a third-party careers host, so only the
+  // board's company name says whose it is.
   owner: (board) =>
     fetchJson(`${API}/${board}/jobs`, Board).pipe(
-      Effect.map(
-        ({ jobs: [job] }) =>
-          job && {
-            name: job.company_name ?? "",
-            website: job.absolute_url.includes("greenhouse.io")
-              ? undefined
-              : job.absolute_url,
-          }
+      Effect.map(({ jobs: [job] }) =>
+        job ? { name: job.company_name ?? "", website: undefined } : undefined
       )
     ),
   postings: (board) =>
@@ -104,7 +101,8 @@ export const greenhouse: AtsConnector = {
       Effect.map(({ jobs }) =>
         jobs.map((job) => ({
           department: job.departments?.[0]?.name ?? "",
-          description: job.content ?? "",
+          // The API serves the description HTML entity-escaped.
+          description: decodeHTML(job.content ?? ""),
           employment: "",
           id: String(job.id),
           locations: (job.location?.name ?? "").split(/\s*[|•;]\s*/u),

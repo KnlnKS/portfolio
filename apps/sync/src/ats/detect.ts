@@ -1,16 +1,14 @@
-import type { Ats } from "@portfolio/core/domain";
+import { Ats } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
-import { Effect } from "effect";
+import { Effect, Schema } from "effect";
 
 import { fetchPage } from "../http.ts";
 import { domainOf, squash } from "../url.ts";
 import type { BoardOwner } from "./connector.ts";
 import { connectors } from "./registry.ts";
 
-export interface BoardRef {
-  readonly ats: Ats;
-  readonly board: string;
-}
+export const BoardRef = Schema.Struct({ ats: Ats, board: Schema.String });
+export type BoardRef = typeof BoardRef.Type;
 
 export interface Prospect {
   readonly domain: string;

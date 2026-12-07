@@ -6,11 +6,13 @@ import {
   JobFunction,
   LEVELS,
   Level,
+  JobRow,
   PAGE_SIZE,
   WORKPLACES,
   Workplace,
+  paged,
 } from "./domain.ts";
-import type { CompanyRef, JobRow } from "./domain.ts";
+import type { CompanyRef } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
 import { bitmask, investorMask, investorSlugs } from "./mask.ts";
 import { formatSalary, usdRate } from "./salary.ts";
@@ -45,6 +47,21 @@ export const JobQuery = Schema.Struct({
 });
 export type JobQuery = typeof JobQuery.Type;
 
+export const ALL_JOBS: JobQuery = {
+  company: "",
+  days: 0,
+  fn: [],
+  hide: [],
+  investors: [],
+  level: [],
+  location: "",
+  minSalary: 0,
+  only: null,
+  page: 1,
+  q: "",
+  workplace: [],
+};
+
 export const IndexMeta = Schema.Struct({
   currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
@@ -52,6 +69,21 @@ export const IndexMeta = Schema.Struct({
   topLocations: Schema.Array(Schema.String),
 });
 export type IndexMeta = typeof IndexMeta.Type;
+
+/** What the landing pages render before the index itself has loaded. */
+export const Overview = Schema.Struct({
+  companies: Schema.Int,
+  investors: Schema.Array(
+    Schema.Struct({
+      ...Investor.fields,
+      companies: Schema.Int,
+      jobs: Schema.Int,
+    })
+  ),
+  jobs: paged(JobRow),
+  meta: IndexMeta,
+});
+export type Overview = typeof Overview.Type;
 
 export interface IndexedJob {
   readonly company: number;

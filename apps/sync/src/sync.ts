@@ -1,0 +1,193 @@
+import { JobDetail } from "@portfolio/core/domain";
+import type { CompanyRef } from "@portfolio/core/domain";
+import { shardPath } from "@portfolio/core/ids";
+import { DateTime, Effect, Result, Schema } from "effect";
+
+import { Posting } from "./ats/connector.ts";
+import { BoardRef, detect } from "./ats/detect.ts";
+import { connectors } from "./ats/registry.ts";
+import { mergeCompanies } from "./companies.ts";
+import type { Company } from "./companies.ts";
+import { isMissing } from "./http.ts";
+import { epochDay, normalize } from "./normalize.ts";
+import { openSnapshot } from "./snapshot.ts";
+import { Store } from "./store.ts";
+import { PortfolioCompany } from "./vc/connector.ts";
+import type { VcConnector } from "./vc/connector.ts";
+import { investors } from "./vc/registry.ts";
+
+const CONCURRENCY = 16;
+const CHECKPOINT = 500;
+// How long a company with no detectable board waits before being re-scanned.
+const RETRY_DAYS = 14;
+
+const Detection = Schema.Record(
+  Schema.String,
+  Schema.Struct({ boards: Schema.Array(BoardRef), day: Schema.Int })
+);
+type Detected = (typeof Detection.Type)[string];
+
+const encodeDetail = Schema.encodeSync(JobDetail);
+
+// A firm whose site is down or redesigned keeps its last known portfolio.
+const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
+  investor,
+  portfolio,
+}: VcConnector) {
+  const store = yield* Store;
+  const file = `portfolios/${investor.slug}.json`;
+  const companies = yield* portfolio.pipe(
+    Effect.tap((fresh) => store.write(file, fresh)),
+    Effect.catch((error) =>
+      Effect.logWarning(
+        `${investor.name} failed, using its last list`,
+        error
+      ).pipe(
+        Effect.andThen(store.read(file, Schema.Array(PortfolioCompany))),
+        Effect.map((last) => last ?? [])
+      )
+    )
+  );
+  yield* Effect.logInfo(`${investor.name}: ${companies.length} companies`);
+  return { companies, investor };
+});
+
+const postingsOf = Effect.fn("postingsOf")(function* postingsOf({
+  ats,
+  board,
+}: BoardRef) {
+  const connector = connectors[ats];
+  if (!connector.perJob) {
+    return yield* connector.postings(board, new Map());
+  }
+  const store = yield* Store;
+  const file = `postings/${ats}/${encodeURIComponent(board)}.json`;
+  const known = (yield* store.read(file, Schema.Array(Posting))) ?? [];
+  const postings = yield* connector.postings(
+    board,
+    new Map(known.map((posting) => [posting.id, posting]))
+  );
+  yield* store.write(file, postings);
+  return postings;
+});
+
+/** The company's live board and postings: the first candidate with any. */
+const boardOf = Effect.fn("boardOf")(function* boardOf(
+  company: Company,
+  cached: Detected | undefined,
+  today: number
+) {
+  const fresh =
+    cached && (cached.boards.length > 0 || today - cached.day < RETRY_DAYS);
+  const candidates = fresh ? cached.boards : yield* detect(company);
+  const gone = new Set<BoardRef>();
+
+  for (const ref of candidates) {
+    const result = yield* Effect.result(postingsOf(ref));
+    if (Result.isSuccess(result) && result.success.length > 0) {
+      return {
+        detected: { boards: candidates, day: fresh ? cached.day : today },
+        postings: result.success,
+        ref,
+      };
+    }
+    if (Result.isFailure(result)) {
+      if (isMissing(result.failure)) {
+        gone.add(ref);
+      } else {
+        yield* Effect.logWarning(
+          `${company.name}: ${ref.ats} board failed`,
+          result.failure
+        );
+      }
+    }
+  }
+  const boards = candidates.filter((ref) => !gone.has(ref));
+  // A board that vanished means the company moved: look again next run.
+  const day = gone.size > 0 && boards.length === 0 ? 0 : today;
+  return {
+    detected: { boards, day: fresh && gone.size === 0 ? cached.day : day },
+    postings: [],
+    ref: undefined,
+  };
+});
+
+export const sync = Effect.fn("sync")(function* sync(options: {
+  readonly limit: number | undefined;
+  readonly only: readonly string[];
+  readonly out: string;
+}) {
+  const store = yield* Store;
+  const now = yield* DateTime.now;
+  const millis = DateTime.toEpochMillis(now);
+  const today = epochDay(millis);
+  const selected = investors.filter(
+    ({ investor }) =>
+      options.only.length === 0 || options.only.includes(investor.slug)
+  );
+
+  const portfolios = yield* Effect.forEach(selected, portfolioOf, {
+    concurrency: "unbounded",
+  });
+  const companies = mergeCompanies(portfolios).slice(0, options.limit);
+  yield* Effect.logInfo(`${companies.length} companies to index`);
+
+  const detection = { ...(yield* store.read("detection.json", Detection)) };
+  const snapshot = yield* openSnapshot(options.out);
+  let done = 0;
+
+  const results = yield* Effect.forEach(
+    companies,
+    Effect.fnUntraced(function* index(company) {
+      const { detected, postings, ref } = yield* boardOf(
+        company,
+        detection[company.domain],
+        today
+      );
+      detection[company.domain] = detected;
+      const owner: CompanyRef = {
+        domain: company.domain,
+        investors: company.investors,
+        name: company.name,
+        slug: company.slug,
+      };
+      const jobs = ref
+        ? postings.map((posting) => normalize(owner, ref, posting, millis))
+        : [];
+      for (const { detail, job, key } of jobs) {
+        yield* snapshot.add(
+          shardPath("jobs", job.id),
+          key,
+          encodeDetail(detail)
+        );
+      }
+      done += 1;
+      if (done % CHECKPOINT === 0) {
+        yield* store.write("detection.json", detection);
+        yield* Effect.logInfo(`${done} / ${companies.length} companies`);
+      }
+      return {
+        ats: ref?.ats,
+        company: { ...owner, description: company.description },
+        jobs: jobs.map(({ job }) => job),
+      };
+    }),
+    { concurrency: CONCURRENCY }
+  );
+  yield* store.write("detection.json", detection);
+
+  const written = yield* snapshot.finish({
+    investors: selected.map(({ investor }) => investor),
+    results,
+    syncedAt: DateTime.formatIso(now),
+    today,
+  });
+  const boards: Record<string, number> = {};
+  for (const { ats = "none" } of results) {
+    boards[ats] = (boards[ats] ?? 0) + 1;
+  }
+  yield* Effect.logInfo(
+    `Snapshot: ${written.jobs} jobs at ${written.companies} companies`,
+    boards
+  );
+});
