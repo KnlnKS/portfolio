@@ -17,7 +17,8 @@
 Each was checked by hand, and is keyed by the domain a company is listed under.
 
 - `ALIASES`: other domains a company is listed under, folded into its main one.
-- `BOARDS`: boards that several same-named companies claim, given to the one whose jobs they actually list.
+- `BOARDS`: boards that several same-named companies claim, given to the one whose jobs they actually list; and boards detection gets wrong.
+  - klue.com is pinned to its own Ashby board. Its site links to competitiveenablementjobs.com, a job board Klue runs for other employers, and detection followed that link to a recruiter's board.
 - `CORRECTED_STATUSES`: statuses the sites have wrong.
   - atari.com is public. Sites record Warner's purchase in 1976; Atari SA is listed in Paris.
   - bird.co is acquired: bought out of bankruptcy by Third Lane Mobility in 2024.

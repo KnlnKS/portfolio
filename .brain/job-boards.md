@@ -27,6 +27,7 @@ One connector per applicant tracking system in `apps/sync/src/ats/`. Run `pnpm -
 - Guesses from every company in flight land on the same two hosts, which is why they share one limit (`Guessing`).
 - Only "no such board" is an answer. Anything else leaves the question open, and detection fails rather than report "none", so that "none" always means the company was looked for properly.
 - Several boards can be live at once, typically a stale one left behind after a migration, so the first candidate that actually has postings wins.
+- Career links are followed even when they leave the company's site. A link to somebody else's job board (a community board the company runs, a careers page hosted on Notion) then yields other employers' boards. When several companies end up claiming one board, `claims.ts` settles it; a lone wrong match is only caught by eye and pinned in `overrides.ts`.
 - A company with no board is looked for again after 14 days. A board that answers 404 or 410 is dropped; when none is left the company is detected afresh on the next run.
 
 ## Normalising a posting (`normalize.ts`)
