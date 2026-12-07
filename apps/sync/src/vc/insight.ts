@@ -24,6 +24,13 @@ const List = twice(
 );
 const Detail = twice(Schema.Struct({ content: Schema.String }));
 
+const companies = (filter = "") =>
+  paged(
+    (page) =>
+      fetchJson(`${API}/get-companies?page=${page + 1}&sort=az${filter}`, List),
+    (first) => Math.ceil(first.max / PAGE)
+  ).pipe(Effect.map((lists) => lists.flatMap(({ rows }) => rows)));
+
 const website = (id: string) =>
   fetchJson(`${API}/get-company-content?id=${id}&detail=true`, Detail).pipe(
     Effect.map(({ content }) =>
@@ -34,17 +41,19 @@ const website = (id: string) =>
 export const insight: VcConnector = {
   investor: investor("Insight Partners", "https://www.insightpartners.com"),
   portfolio: Effect.gen(function* portfolio() {
-    const lists = yield* paged(
-      (page) =>
-        fetchJson(`${API}/get-companies?page=${page + 1}&sort=az`, List),
-      (first) => Math.ceil(first.max / PAGE)
+    // A row carries no status, but the list filters by one. The only other,
+    // "Prior Investment", does not say how the firm got out.
+    const held = new Set(
+      (yield* companies("&status=Current%20Investment")).map(({ id }) => id)
     );
     return yield* withSiteOnly(
       "insight",
       yield* getro(246),
-      lists.flatMap(({ rows }) =>
-        rows.map(({ id, name }) => ({ key: String(id), name }))
-      ),
+      (yield* companies()).map(({ id, name }) => ({
+        key: String(id),
+        name,
+        status: held.has(id) ? ("active" as const) : undefined,
+      })),
       website
     );
   }),

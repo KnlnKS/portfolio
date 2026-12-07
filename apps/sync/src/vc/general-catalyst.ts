@@ -1,3 +1,4 @@
+import type { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect } from "effect";
 
@@ -7,6 +8,12 @@ import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const SITE = "https://www.generalcatalyst.com";
+// Each company carries a true/false field per state; the first one set wins.
+const STATES = [
+  ["acquired", "acquired"],
+  ["ipo", "public"],
+  ["active", "active"],
+] as const;
 
 const website = (path: string) =>
   fetchText(`${SITE}${path}`).pipe(
@@ -18,7 +25,11 @@ const website = (path: string) =>
 export const generalCatalyst: VcConnector = {
   investor: investor("General Catalyst", SITE),
   portfolio: Effect.gen(function* portfolio() {
-    const listed: { key: string; name: string }[] = [];
+    const listed: {
+      key: string;
+      name: string;
+      status: CompanyStatus | undefined;
+    }[] = [];
     // The page parameter is a generated id, so each page names the next.
     let next: string | undefined = "";
     do {
@@ -28,6 +39,10 @@ export const generalCatalyst: VcConnector = {
         listed.push({
           key: $(item).find('a[href^="/companies/"]').attr("href") ?? "",
           name: $(item).find("h2").text().trim(),
+          status: STATES.find(
+            ([field]) =>
+              $(item).find(`[fs-list-field="${field}"]`).text() === "true"
+          )?.[1],
         });
       }
       next = list.parent().find("a.w-pagination-next").attr("href");

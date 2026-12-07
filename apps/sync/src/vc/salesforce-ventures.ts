@@ -1,3 +1,4 @@
+import type { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
@@ -11,17 +12,36 @@ const SITE = "https://salesforceventures.com";
 
 const Rendered = Schema.Struct({ rendered: Schema.String });
 const Company = Schema.Struct({
+  class_list: Schema.Array(Schema.String),
   excerpt: Rendered,
   slug: Schema.String,
   title: Rendered,
 });
 
-const website = (slug: string) =>
+const EXITS: Record<string, CompanyStatus> = {
+  Acquired: "acquired",
+  Public: "public",
+};
+
+const profile = (slug: string) =>
   fetchText(`${SITE}/companies/${slug}/`).pipe(
+    Effect.map((html) => load(html))
+  );
+
+const website = (slug: string) =>
+  profile(slug).pipe(
     // A company without a website still has the link, pointing nowhere.
-    Effect.map(
-      (html) => load(html)("a.profile__link").attr("href") || undefined
-    )
+    Effect.map(($) => $("a.profile__link").attr("href") || undefined)
+  );
+
+// A page's "Status" is Acquired, Public or Private; a few name only a buyer.
+const exit = (slug: string) =>
+  profile(slug).pipe(
+    Effect.map(($) => {
+      const fact = (title: string) =>
+        $(`.profile-more-info-subtitle:contains("${title}")`).next().text();
+      return fact("Acquired By") ? "Acquired" : fact("Status").trim();
+    })
   );
 
 export const salesforceVentures: VcConnector = {
@@ -30,7 +50,7 @@ export const salesforceVentures: VcConnector = {
     const companies = yield* wordpress(
       SITE,
       "companies",
-      "slug,title,excerpt",
+      "slug,title,excerpt,class_list",
       Company
     );
     // The API leaves the website out; only each company's page shows it.
@@ -39,9 +59,22 @@ export const salesforceVentures: VcConnector = {
       companies.map(({ slug }) => slug),
       website
     );
-    return companies.map(({ excerpt, slug, title }) => ({
+    // The API says who exited; only each company's page says how.
+    const exits = yield* remembered(
+      "salesforce-ventures-exits",
+      companies
+        .filter((company) =>
+          company.class_list.includes("company_status-exited")
+        )
+        .map(({ slug }) => slug),
+      exit
+    );
+    return companies.map(({ class_list, excerpt, slug, title }) => ({
       description: text(excerpt.rendered),
       name: text(title.rendered),
+      status: class_list.includes("company_status-active")
+        ? "active"
+        : EXITS[exits[slug] ?? ""],
       website: websites[slug] ?? undefined,
     }));
   }),

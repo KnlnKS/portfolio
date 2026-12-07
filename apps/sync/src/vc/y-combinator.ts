@@ -1,4 +1,4 @@
-import { Array as Arr, Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema, String as Str } from "effect";
 
 import { capture, fetchJson, fetchText, maybe } from "../http.ts";
 import { investor } from "./connector.ts";
@@ -19,6 +19,7 @@ const Results = Schema.Struct({
         Schema.Struct({
           name: Schema.String,
           one_liner: maybe(Schema.String),
+          status: Schema.Literals(["Active", "Public", "Inactive", "Acquired"]),
           website: maybe(Schema.String),
         })
       ),
@@ -62,19 +63,17 @@ export const yCombinator: VcConnector = {
           key,
           chunk.map((batch) => ({
             attributesToHighlight: [],
-            attributesToRetrieve: ["name", "one_liner", "website"],
-            facetFilters: [
-              `batch:${batch}`,
-              ["status:Active", "status:Public"],
-            ],
+            attributesToRetrieve: ["name", "one_liner", "status", "website"],
+            facetFilters: [`batch:${batch}`],
             hitsPerPage: 1000,
           }))
         )
     );
     return results.flat().flatMap(({ hits }) =>
-      hits.map(({ name, one_liner, website }) => ({
+      hits.map(({ name, one_liner, status, website }) => ({
         description: one_liner ?? undefined,
         name,
+        status: Str.toLowerCase(status),
         website: website ?? undefined,
       }))
     );

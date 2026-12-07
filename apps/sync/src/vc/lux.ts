@@ -11,6 +11,7 @@ const Results = Schema.Struct({
   records: Schema.Struct({
     page: Schema.Array(
       Schema.Struct({
+        body: Schema.String,
         description: maybe(Schema.String),
         title: Schema.String,
         url: Schema.String,
@@ -27,13 +28,22 @@ const search = (page: number) =>
     {
       body: {
         engine_key: "qBVXyAq34soKJz5N8n5w",
-        fetch_fields: { page: ["description", "title", "url"] },
+        fetch_fields: { page: ["body", "description", "title", "url"] },
         filters: { page: { collections: ["companies"] } },
         page: page + 1,
         per_page: 100,
       },
     }
   );
+
+// A page's text gives the company's own milestones, then its neighbours'.
+const status = (body: string) => {
+  const milestones = /Milestones(.*?)Founders/u.exec(body)?.[1] ?? "";
+  if (/Acqui(?:red|sition)/u.test(milestones)) {
+    return "acquired";
+  }
+  return /IPO|[Pp]ublic/u.test(milestones) ? "public" : undefined;
+};
 
 const website = (url: string) =>
   fetchText(url).pipe(
@@ -52,10 +62,11 @@ export const lux: VcConnector = {
       "lux",
       yield* getro(103),
       pages.flatMap(({ records }) =>
-        records.page.map(({ description, title, url }) => ({
+        records.page.map(({ body, description, title, url }) => ({
           description: description ?? undefined,
           key: url,
           name: title,
+          status: status(body),
         }))
       ),
       website

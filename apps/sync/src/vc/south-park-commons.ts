@@ -14,6 +14,7 @@ const Companies = Schema.Array(
     bio: Schema.String,
     name: Schema.String,
     slug: Schema.String,
+    status: Schema.String,
   })
 );
 const Jobs = Schema.Array(
@@ -63,10 +64,12 @@ export const southParkCommons: VcConnector = {
       companies.map(({ slug }) => slug).filter((slug) => !(slug in hiring)),
       website
     );
-    return companies.map(({ bio, name, slug }) => ({
+    return companies.map(({ bio, name, slug, status }) => ({
       description: bio,
       hints: hiring[slug]?.slice(0, HINTS).map(({ url }) => url),
       name,
+      // Every other status is a funding stage.
+      status: status === "Acquired" ? ("acquired" as const) : undefined,
       website: hiring[slug]?.[0].companyDomain ?? websites[slug] ?? undefined,
     }));
   }),

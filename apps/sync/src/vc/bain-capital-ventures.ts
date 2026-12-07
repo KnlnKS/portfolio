@@ -1,16 +1,23 @@
+import type { CompanyStatus } from "@portfolio/core/domain";
 import { Effect } from "effect";
 
 import { capture, fetchText } from "../http.ts";
-import { investor } from "./connector.ts";
+import { investor, withStatus } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 
 const PAGE = "https://baincapitalventures.com/portfolio/";
 // The list arrives as serialized React elements. A company with a website
-// links to it under the label "Name - what it does"; every company has a title.
+// links to it under the label "Name - what it does"; every company has a title,
+// and one that exited a tag beside it saying how.
 const LINKED =
   /"href":"([^"]+)","children":\["\$","span",null,\{"className":"sr-only","children":\["([^"]+)"," - ","((?!\$undefined)[^"\\]+)?/gu;
-const TITLE = /_title","children":"([^"]+)"/gu;
+const TITLE =
+  /_title","children":"([^"]+)"(?:\}\][^\]]*_stageTag","children":"([^"]+)")?/gu;
+const STATUS: Record<string, CompanyStatus> = {
+  Acquired: "acquired",
+  IPO: "public",
+};
 const LAST = /"last":\["(\d+)","([^"]+)"\]/u;
 
 export const bainCapitalVentures: VcConnector = {
@@ -42,15 +49,23 @@ export const bainCapitalVentures: VcConnector = {
         { description, website },
       ])
     );
-    return [
-      ...Array.from(flight.matchAll(TITLE), ([, name = ""]) => ({
+    const listed = Array.from(
+      flight.matchAll(TITLE),
+      ([, name = "", exit = ""]) => ({
         name,
+        status: STATUS[exit],
         ...linked.get(name),
-      })),
-      ...(yield* consider(
-        "https://jobs.baincapitalventures.com",
-        "bain-ventures"
-      )),
-    ];
+      })
+    );
+    return withStatus(
+      [
+        ...listed,
+        ...(yield* consider(
+          "https://jobs.baincapitalventures.com",
+          "bain-ventures"
+        )),
+      ],
+      listed
+    );
   }),
 };

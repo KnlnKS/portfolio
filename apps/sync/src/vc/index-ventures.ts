@@ -43,14 +43,19 @@ export const indexVentures: VcConnector = {
         // The link's first text node; a stock ticker may follow it.
         name: $(link).contents().first().text().trim(),
         path: $(link).attr("href") ?? "",
+        // The same slot names acquirers and former names, without saying which.
+        status: /^[A-Z]+:/u.test($(link).find(".ticker-symbol").text().trim())
+          ? ("public" as const)
+          : undefined,
       }));
     const websites = yield* remembered(
       "index-ventures",
       listed.map(({ path }) => path),
       website
     );
-    return listed.map(({ name, path }) => ({
+    return listed.map(({ name, path, status }) => ({
       name,
+      status,
       website: websites[path] ?? undefined,
     }));
   }),
