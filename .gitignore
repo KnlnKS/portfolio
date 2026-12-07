@@ -1,0 +1,11 @@
+node_modules
+dist
+.alchemy
+.wrangler
+.env*
+!.env.schema
+*.tsbuildinfo
+.DS_Store
+# Snapshot written by `pnpm sync`; deployed as static assets, never committed.
+apps/web/public/data
+.cache

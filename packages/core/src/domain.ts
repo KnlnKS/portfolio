@@ -1,0 +1,106 @@
+import { Schema } from "effect";
+
+export const ATS = [
+  "greenhouse",
+  "lever",
+  "ashby",
+  "rippling",
+  "workday",
+] as const;
+export const Ats = Schema.Literals(ATS);
+export type Ats = typeof Ats.Type;
+
+export const WORKPLACES = ["remote", "hybrid", "onsite"] as const;
+export const Workplace = Schema.Literals(WORKPLACES);
+export type Workplace = typeof Workplace.Type;
+
+export const FUNCTIONS = [
+  "engineering",
+  "data",
+  "research",
+  "product",
+  "design",
+  "sales",
+  "marketing",
+  "customer",
+  "operations",
+  "finance",
+  "people",
+  "legal",
+] as const;
+export const JobFunction = Schema.Literals(FUNCTIONS);
+export type JobFunction = typeof JobFunction.Type;
+
+export const LEVELS = [
+  "intern",
+  "junior",
+  "mid",
+  "senior",
+  "staff",
+  "manager",
+  "executive",
+] as const;
+export const Level = Schema.Literals(LEVELS);
+export type Level = typeof Level.Type;
+
+export const Investor = Schema.Struct({
+  name: Schema.String,
+  slug: Schema.String,
+  url: Schema.String,
+});
+export type Investor = typeof Investor.Type;
+
+export const CompanyRef = Schema.Struct({
+  domain: Schema.String,
+  investors: Schema.Array(Schema.String),
+  name: Schema.String,
+  slug: Schema.String,
+});
+export type CompanyRef = typeof CompanyRef.Type;
+
+export const JobRow = Schema.Struct({
+  age: Schema.Int,
+  company: CompanyRef,
+  fn: Schema.NullOr(JobFunction),
+  key: Schema.String,
+  level: Schema.NullOr(Level),
+  location: Schema.String,
+  salary: Schema.String,
+  title: Schema.String,
+  workplace: Schema.NullOr(Workplace),
+});
+export type JobRow = typeof JobRow.Type;
+
+export const JobDetail = Schema.Struct({
+  applyUrl: Schema.String,
+  ats: Ats,
+  company: CompanyRef,
+  department: Schema.String,
+  descriptionHtml: Schema.String,
+  employment: Schema.String,
+  fn: Schema.NullOr(JobFunction),
+  level: Schema.NullOr(Level),
+  location: Schema.String,
+  posted: Schema.String,
+  salary: Schema.String,
+  title: Schema.String,
+  workplace: Schema.NullOr(Workplace),
+});
+export type JobDetail = typeof JobDetail.Type;
+
+export const JobShard = Schema.Record(Schema.String, JobDetail);
+
+export const CompanyRow = Schema.Struct({
+  description: Schema.String,
+  domain: Schema.String,
+  investors: Schema.Array(Schema.String),
+  jobs: Schema.Int,
+  name: Schema.String,
+  slug: Schema.String,
+});
+export type CompanyRow = typeof CompanyRow.Type;
+
+export const PAGE_SIZE = 50;
+
+export const paged = <S extends Schema.Top>(row: S) =>
+  Schema.Struct({ rows: Schema.Array(row), total: Schema.Int });
