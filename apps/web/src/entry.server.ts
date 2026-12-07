@@ -10,3 +10,5 @@ export default pages({
   document,
   origin: `http://localhost:${DEV_PORT}`,
 }).pipe(Layer.provide(FetchHttpClient.layer));
+
+export const prerender: readonly string[] = [];

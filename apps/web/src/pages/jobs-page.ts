@@ -150,8 +150,13 @@ const JobsPageNoDeps = Html.component({
 }).make({
   head: ($) => [
     Head.title($.props.route.search.q ?? "Jobs at venture-backed companies"),
-    // Fetched while the browser is idle, so the first search does not wait.
-    HtmlHead.link({ href: "/data/index.bin", rel: "prefetch" }),
+    // Starts the index download before the script that asks for it has run.
+    HtmlHead.link({
+      as: "fetch",
+      crossorigin: "anonymous",
+      href: "/data/index.bin",
+      rel: "preload",
+    }),
   ],
   init: () => ({}),
   subscriptions: () => [
