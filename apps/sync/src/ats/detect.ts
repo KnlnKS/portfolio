@@ -41,7 +41,17 @@ const unescape = (text: string) =>
     (escape) => ESCAPES[escape.toLowerCase()] ?? escape
   );
 
-const label = ({ domain }: Prospect) => domain.split(".")[0] ?? "";
+const label = ({ domain }: Pick<Prospect, "domain">) =>
+  domain.split(".")[0] ?? "";
+
+/** Whether the board's id carries the company's name or domain label. */
+export const namedAfter = (
+  { board }: BoardRef,
+  company: Pick<Prospect, "domain" | "name">
+) =>
+  [squash(company.name), squash(label(company))].some(
+    (name) => name && squash(board).includes(name)
+  );
 
 /** Every board the text references, those named like the company first. */
 export const findBoards = (text: string, prospect?: Prospect): BoardRef[] => {
@@ -54,9 +64,7 @@ export const findBoards = (text: string, prospect?: Prospect): BoardRef[] => {
   if (!prospect) {
     return boards;
   }
-  const names = [squash(prospect.name), squash(label(prospect))];
-  const own = ({ board }: BoardRef) =>
-    Number(names.some((name) => name && squash(board).includes(name)));
+  const own = (ref: BoardRef) => Number(namedAfter(ref, prospect));
   return boards.toSorted((a, b) => own(b) - own(a));
 };
 
