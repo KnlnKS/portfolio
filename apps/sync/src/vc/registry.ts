@@ -6,6 +6,7 @@ import { bedrock } from "./bedrock.ts";
 import { bessemer } from "./bessemer.ts";
 import { coatue } from "./coatue.ts";
 import type { VcConnector } from "./connector.ts";
+import { conviction } from "./conviction.ts";
 import { craft } from "./craft.ts";
 import { eightVc } from "./eight-vc.ts";
 import { foundersFund } from "./founders-fund.ts";
@@ -49,4 +50,5 @@ export const investors: readonly VcConnector[] = [
   bedrock,
   coatue,
   accel,
+  conviction,
 ];

@@ -33,6 +33,7 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 - **Battery**: a card's last line is free text: "Active", "NASDAQ: AFRM", "Acquired by Intel", "Aquired by Adobe" (their spelling), "Acquired by Meta; Active", "Private", "Exited".
 - **Bedrock**: a company is named only by its logo's alt text, as "Vercel logo". Bitcoin is listed too, and is not a company.
 - **Coatue**: the page size is fixed by the server. The only status other than active, "Exit", covers IPOs and acquisitions alike.
+- **Conviction**: one hand-written page; the portfolio is the list under "Portfolio", each item's first link the company's website. The jobs page lists a few companies by a different name ("Latent Health" for "Latent") with one posting each.
 - **Craft**: the portfolio page shows highlights only; the sitemap names every company page. Name, website, description and exit appear only on that page. An exit reads "Acquired by Uber in 2020", "IPO on May 10, 2019", both in turn, or nothing.
 - **8VC**: a card's links are its page, website, Twitter and LinkedIn, in that order; one it lacks is "#".
 - **General Catalyst**: each company carries a true/false field per state; the first one set wins. The page parameter is a generated id, so each page names the next.
