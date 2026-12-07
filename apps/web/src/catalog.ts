@@ -1,17 +1,19 @@
 import { decodeDirectory, searchCompanies } from "@portfolio/core/companies";
 import type { CompanyQuery } from "@portfolio/core/companies";
-import { CompanyRow, JobRow, epochDay, paged } from "@portfolio/core/domain";
+import { epochDay } from "@portfolio/core/domain";
+import type { CompanyRow, JobRow, Page } from "@portfolio/core/domain";
 import { decodeJobIndex, searchJobs } from "@portfolio/core/jobs";
 import type { JobQuery } from "@portfolio/core/jobs";
+import {
+  COMPANY_DIRECTORY,
+  FIRST_COMPANIES,
+  FIRST_JOBS,
+  JOB_INDEX,
+} from "@portfolio/core/snapshot";
 import { Clock, Context, Effect, Layer } from "effect";
 
 import { Data } from "./data.ts";
 import type { DataError } from "./data.ts";
-
-interface Page<Row> {
-  readonly rows: readonly Row[];
-  readonly total: number;
-}
 
 /** Search over the snapshot. */
 export class Catalog extends Context.Service<
@@ -30,8 +32,8 @@ export class Catalog extends Context.Service<
       const data = yield* Data;
       const open = <A>(file: string, decode: (buffer: ArrayBuffer) => A) =>
         Effect.cached(Effect.map(data.unzipped(file), decode));
-      const index = yield* open("index.bin", decodeJobIndex);
-      const directory = yield* open("companies.bin", decodeDirectory);
+      const index = yield* open(JOB_INDEX, decodeJobIndex);
+      const directory = yield* open(COMPANY_DIRECTORY, decodeDirectory);
       return Catalog.of({
         companies: (query) =>
           Effect.map(directory, (rows) => searchCompanies(rows, query)),
@@ -52,8 +54,8 @@ export class Catalog extends Context.Service<
     Catalog,
     Effect.map(Data, (data) =>
       Catalog.of({
-        companies: () => data.json("companies.json", paged(CompanyRow)),
-        jobs: () => data.json("jobs.json", paged(JobRow)),
+        companies: () => data.read(FIRST_COMPANIES),
+        jobs: () => data.read(FIRST_JOBS),
       })
     )
   );
