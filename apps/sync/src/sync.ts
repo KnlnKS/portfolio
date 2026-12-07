@@ -11,6 +11,7 @@ import { mergeCompanies, statusCounts } from "./companies.ts";
 import type { Company } from "./companies.ts";
 import { isMissing } from "./http.ts";
 import { normalize } from "./normalize.ts";
+import { BOARDS } from "./overrides.ts";
 import { openSnapshot } from "./snapshot.ts";
 import { Store } from "./store.ts";
 import { PortfolioCompany } from "./vc/connector.ts";
@@ -93,9 +94,13 @@ const NO_BOARD: {
 /** The company's live board and postings: the first candidate with any. */
 const boardOf = Effect.fn("boardOf")(function* boardOf(
   company: Company,
-  cached: Detected | undefined,
+  remembered: Detected | undefined,
   today: number
 ) {
+  const pinned = BOARDS[company.domain];
+  const cached = pinned
+    ? { boards: [pinned], day: remembered?.day ?? today, guessed: false }
+    : remembered;
   const fresh =
     cached && (cached.boards.length > 0 || today - cached.day < RETRY_DAYS);
   const found = fresh

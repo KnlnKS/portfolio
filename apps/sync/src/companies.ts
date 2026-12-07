@@ -2,6 +2,7 @@ import { STATUSES, isClosed } from "@portfolio/core/domain";
 import type { CompanyStatus, Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 
+import { ALIASES, STATUSES as OVERRIDES } from "./overrides.ts";
 import { companyDomain, squash } from "./url.ts";
 import type { PortfolioCompany } from "./vc/connector.ts";
 
@@ -63,7 +64,8 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
   const byDomain = new Map<string, Listing>();
   for (const { companies, investor } of portfolios) {
     for (const listed of companies) {
-      const domain = companyDomain(listed.website);
+      const listedAt = companyDomain(listed.website);
+      const domain = listedAt && (ALIASES[listedAt] ?? listedAt);
       const name = listed.name.trim();
       if (
         !domain ||
@@ -98,10 +100,11 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
   return [...bySite.values()]
     .toSorted((a, b) => a.domain.localeCompare(b.domain))
     .map((company) => {
+      const status = OVERRIDES[company.domain] ?? company.status;
       const named = slugify(company.name);
       const slug = named && !taken.has(named) ? named : slugify(company.domain);
       taken.add(slug);
-      return { ...company, slug };
+      return { ...company, slug, status };
     });
 };
 

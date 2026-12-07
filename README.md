@@ -54,6 +54,8 @@ A company appears with jobs only when one of those five boards is found for it. 
 
 Each investor connector reports a company's status as its site gives it: `active`, `public`, `inactive` or `acquired`, or nothing when the site does not say. When investors disagree the later one in that order wins, since sites are slow to record an exit. Acquired and inactive companies stay in the company list with their label, but their jobs are not indexed. A listing that links an acquired company to its buyer's website is ignored.
 
+`apps/sync/src/overrides.ts` holds corrections checked by hand: domains to fold into a company's main one, boards to give to one of several same-named companies, and statuses a site has wrong.
+
 Only Y Combinator reports all four. What the others detail:
 
 | Investor | Active | Public | Acquired | Inactive | Notes |
