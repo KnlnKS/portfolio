@@ -1,6 +1,5 @@
 import { JobDetail, epochDay } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
-import { shardPath } from "@portfolio/core/ids";
 import { DateTime, Effect, Schema } from "effect";
 
 import { Detected, liveBoard } from "./board.ts";
@@ -89,11 +88,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         ? postings.map((posting) => normalize(owner, ref, posting, millis))
         : [];
       for (const { detail, job, key } of jobs) {
-        yield* snapshot.add(
-          shardPath("jobs", job.id),
-          key,
-          encodeDetail(detail)
-        );
+        yield* snapshot.add("jobs", job.id, key, encodeDetail(detail));
       }
       done += 1;
       if (done % CHECKPOINT === 0) {

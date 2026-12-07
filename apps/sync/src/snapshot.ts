@@ -1,4 +1,5 @@
 import {
+  ALL_COMPANIES,
   encodeDirectory,
   decodeDirectory,
   searchCompanies,
@@ -8,7 +9,16 @@ import type {
   CompanyRow,
   Investor,
 } from "@portfolio/core/domain";
-import { hash32, shardLine, shardPath } from "@portfolio/core/ids";
+import {
+  SHARDS,
+  hash32,
+  jobKey,
+  shardLine,
+  shardPath,
+  shardPaths,
+  sortedShard,
+} from "@portfolio/core/ids";
+import type { ShardKind } from "@portfolio/core/ids";
 import {
   ALL_JOBS,
   decodeJobIndex,
@@ -16,22 +26,28 @@ import {
   searchJobs,
 } from "@portfolio/core/jobs";
 import type { Overview } from "@portfolio/core/jobs";
-import { Effect, FileSystem, Path, Semaphore } from "effect";
+import {
+  COMPANY_DIRECTORY,
+  FIRST_COMPANIES,
+  FIRST_JOBS,
+  JOB_INDEX,
+  OVERVIEW,
+  gzip,
+} from "@portfolio/core/snapshot";
+import type { SnapshotFile } from "@portfolio/core/snapshot";
+import { Effect, FileSystem, Path, Schema, Semaphore, Struct } from "effect";
 
 import type { NormalizedJob } from "./normalize.ts";
 
 // Shard lines are buffered and appended in batches, so a sync holds a few
-// megabytes of descriptions in memory instead of all of them. The shards are
-// compressed in place once they are complete.
+// megabytes of descriptions in memory instead of all of them. Once every line
+// is in, each shard is sorted, stripped of records nothing links to, and
+// compressed in place.
 const FLUSH_AT = 32 * 1024 * 1024;
-const KINDS = ["companies", "jobs"] as const;
+const FILES_AT_ONCE = 32;
+const KINDS = Struct.keys(SHARDS);
 
-const gzip = (bytes: Uint8Array<ArrayBuffer>) =>
-  Effect.promise(() =>
-    new Response(
-      new Blob([bytes]).stream().pipeThrough(new CompressionStream("gzip"))
-    ).bytes()
-  );
+const encoder = new TextEncoder();
 
 /** Writes the static files the site serves, under `root`. */
 export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
@@ -40,6 +56,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
   const fs = yield* FileSystem.FileSystem;
   const path = yield* Path.Path;
   const lock = yield* Semaphore.make(1);
+  const appended = new Set<string>();
   let pending = new Map<string, string[]>();
   let buffered = 0;
 
@@ -55,21 +72,54 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       buffered = 0;
       return Effect.forEach(
         batch,
-        ([file, lines]) =>
-          fs.writeFileString(path.join(root, file), lines.join(""), {
+        ([file, lines]) => {
+          appended.add(file);
+          return fs.writeFileString(path.join(root, file), lines.join(""), {
             flag: "a",
-          }),
-        { concurrency: 32, discard: true }
+          });
+        },
+        { concurrency: FILES_AT_ONCE, discard: true }
       );
     })
   );
 
-  const add = (file: string, key: string, record: unknown) => {
-    const line = shardLine(key, record);
-    pending.set(file, [...(pending.get(file) ?? []), line]);
-    buffered += line.length;
-    return buffered > FLUSH_AT ? flush : Effect.void;
-  };
+  const add = (kind: ShardKind, id: number, key: string, record: unknown) =>
+    Effect.suspend(() => {
+      const file = shardPath(kind, id);
+      const line = shardLine(key, record);
+      const lines = pending.get(file);
+      if (lines) {
+        lines.push(line);
+      } else {
+        pending.set(file, [line]);
+      }
+      buffered += line.length;
+      return buffered > FLUSH_AT ? flush : Effect.void;
+    });
+
+  const seal = (kind: ShardKind, keep: (key: string) => boolean) =>
+    Effect.forEach(
+      shardPaths(kind),
+      (file) =>
+        (appended.has(file)
+          ? fs.readFileString(path.join(root, file))
+          : Effect.succeed("")
+        ).pipe(
+          Effect.flatMap((shard) =>
+            gzip(encoder.encode(sortedShard(shard, keep)))
+          ),
+          Effect.flatMap((zipped) =>
+            fs.writeFile(path.join(root, file), zipped)
+          )
+        ),
+      { concurrency: FILES_AT_ONCE, discard: true }
+    );
+
+  const writeJson = <A>({ path: file, schema }: SnapshotFile<A>, value: A) =>
+    Schema.encodeEffect(Schema.fromJsonString(schema))(value).pipe(
+      Effect.orDie,
+      Effect.flatMap((json) => fs.writeFileString(path.join(root, file), json))
+    );
 
   const finish = Effect.fn("snapshot.finish")(function* finish(input: {
     readonly investors: readonly Investor[];
@@ -112,25 +162,16 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
               )
             : { rows: [], total: 0 },
       };
-      yield* add(
-        shardPath("companies", hash32(company.slug)),
-        company.slug,
-        detail
-      );
+      yield* add("companies", hash32(company.slug), company.slug, detail);
     }
     yield* flush;
-    for (const kind of KINDS) {
-      const files = yield* fs.readDirectory(path.join(root, kind));
-      yield* Effect.forEach(
-        files.map((file) => path.join(root, kind, file)),
-        (file) =>
-          fs.readFile(file).pipe(
-            Effect.flatMap((bytes) => gzip(new Uint8Array(bytes))),
-            Effect.flatMap((zipped) => fs.writeFile(file, zipped))
-          ),
-        { concurrency: 32, discard: true }
-      );
-    }
+    const listed = new Set(
+      hiring.flatMap(({ company, jobs }) =>
+        jobs.map(({ id }) => jobKey(company.slug, id))
+      )
+    );
+    yield* seal("companies", () => true);
+    yield* seal("jobs", (key) => listed.has(key));
 
     const overview: Overview = {
       companies: hiring.length,
@@ -146,28 +187,16 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       }),
       meta: index.meta,
     };
-    // The unfiltered first pages, which the server renders without an index.
-    const firstPages = {
-      "companies.json": searchCompanies(directory, {
-        hiring: false,
-        investors: [],
-        page: 1,
-        q: "",
-      }),
-      "jobs.json": searchJobs(index, ALL_JOBS, input.today),
-      "overview.json": overview,
-    };
-
     yield* Effect.all(
       [
-        fs.writeFile(path.join(root, "index.bin"), yield* gzip(indexBytes)),
+        fs.writeFile(path.join(root, JOB_INDEX), yield* gzip(indexBytes)),
         fs.writeFile(
-          path.join(root, "companies.bin"),
+          path.join(root, COMPANY_DIRECTORY),
           yield* gzip(directoryBytes)
         ),
-        ...Object.entries(firstPages).map(([file, page]) =>
-          fs.writeFileString(path.join(root, file), JSON.stringify(page))
-        ),
+        writeJson(FIRST_COMPANIES, searchCompanies(directory, ALL_COMPANIES)),
+        writeJson(FIRST_JOBS, searchJobs(index, ALL_JOBS, input.today)),
+        writeJson(OVERVIEW, overview),
       ],
       { discard: true }
     );
