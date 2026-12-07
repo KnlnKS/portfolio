@@ -11,6 +11,7 @@
 - Investors often link a company that was bought to its buyer's website (Siri to apple.com). Taken at face value that would mark the buyer as acquired, so an exit only counts on a domain that is the company's own.
 - When investors disagree about a status, the later one in `STATUSES` wins. A status is null when no investor's site says.
 - Acquired and shut-down companies are listed, but without jobs.
+- An investor is never a portfolio company. Several firms' job boards list the firm itself (Sequoia, Menlo, 8VC, Bain Capital Ventures), so a listing on any investor's own domain is dropped.
 
 ## Corrections made by hand (`overrides.ts`)
 

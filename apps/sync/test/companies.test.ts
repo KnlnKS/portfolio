@@ -43,4 +43,22 @@ describe("mergeCompanies", () => {
       ["roblox.com", "b+a", "public"],
     ]);
   });
+
+  it("lists no investor as a portfolio company", () => {
+    const merged = mergeCompanies([
+      {
+        companies: [
+          { name: "Menlo Ventures", website: "https://www.menlovc.com" },
+          { name: "8VC", website: "8vc.com" },
+          { name: "Anthropic", website: "anthropic.com" },
+        ],
+        investor: { name: "Menlo", slug: "menlo", url: "https://menlovc.com" },
+      },
+      {
+        companies: [],
+        investor: { name: "8VC", slug: "8vc", url: "https://www.8vc.com" },
+      },
+    ]);
+    expect(merged.map(({ domain }) => domain)).toStrictEqual(["anthropic.com"]);
+  });
 });
