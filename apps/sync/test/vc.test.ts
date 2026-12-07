@@ -243,4 +243,35 @@ describe("consider", () => {
       });
     })
   );
+
+  it.effect(
+    "leaves out companies held by a fund the firm shares its board with",
+    () =>
+      Effect.gen(function* board() {
+        const site = web(({ url }) => {
+          if (url.endsWith("/jobs")) {
+            return new Response('{"csrfToken":"t0k3n"}');
+          }
+          if (url.endsWith("search-companies")) {
+            return Response.json({
+              companies: [
+                { investorSlugs: ["firm"], name: "Acme" },
+                { investorSlugs: ["firm", "firm-pe"], name: "Buyout" },
+                { name: "Untagged" },
+              ],
+            });
+          }
+          return Response.json({ jobs: [], meta: {} });
+        });
+
+        const companies = yield* consider("https://jobs.firm.vc", "firm", [
+          "firm-pe",
+        ]).pipe(Effect.provide(site.layer));
+
+        expect(companies.map(({ name }) => name)).toStrictEqual([
+          "Acme",
+          "Untagged",
+        ]);
+      })
+  );
 });

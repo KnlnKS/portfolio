@@ -21,7 +21,7 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 ## Hosts several firms share
 
 - **Getro** (`getro.ts`): the page size is fixed by the server, whatever `hitsPerPage` asks for.
-- **Consider** (`consider.ts`): its job listings link straight to each company's ATS, so a few of those links ride along as hints. The search API only answers a session that loaded the board page first.
+- **Consider** (`consider.ts`): its job listings link straight to each company's ATS, so a few of those links ride along as hints. The search API only answers a session that loaded the board page first. Each company carries `investorSlugs`, the funds the board's owner tagged it with.
 - **WordPress** (`wordpress.ts`): asking for the page after an exactly full last page is a 400, not an empty list.
 - **Sanity** (`sanity.ts`): a GROQ query against a public dataset.
 
@@ -29,7 +29,7 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 
 - **a16z**: an exit names its buyer or its ticker, and the company may still be listed "Active".
 - **Accel**: a public Sanity dataset. An archived company is hidden on the site and its page redirects. An exit is typed loosely ("Acquired", "Acquired ", "acquired", "IPO", "SPAC"); a second exit, when there is one, is the later. "Current status" is unset for some companies plainly still running, so its absence says nothing.
-- **Bain Capital Ventures**: the list arrives as serialized React elements. A company with a website links to it under the label "Name - what it does"; every company has a title, and one that exited has a tag beside it saying how. The page shows nine companies and loads nine more at a time through a server action whose id changes with every site deploy. Some entries link to the firm's own write-up instead of the company.
+- **Bain Capital Ventures**: the list arrives as serialized React elements. A company with a website links to it under the label "Name - what it does"; every company has a title, and one that exited has a tag beside it saying how. The page shows nine companies and loads nine more at a time through a server action whose id changes with every site deploy. Some entries link to the firm's own write-up instead of the company. Its job board belongs to Bain Capital as a whole: every company is tagged `bain-ventures`, and the private equity arm's holdings (Guidehouse, PowerSchool, BRP) are also tagged `bain-pe`, so those are left out. Asking for the `bain-ventures` board alone, without its parent, returns one company.
 - **Battery**: a card's last line is free text: "Active", "NASDAQ: AFRM", "Acquired by Intel", "Aquired by Adobe" (their spelling), "Acquired by Meta; Active", "Private", "Exited".
 - **Bedrock**: a company is named only by its logo's alt text, as "Vercel logo". Bitcoin is listed too, and is not a company.
 - **Coatue**: the page size is fixed by the server. The only status other than active, "Exit", covers IPOs and acquisitions alike.

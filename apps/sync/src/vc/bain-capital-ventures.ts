@@ -11,6 +11,7 @@ const LINKED =
 const TITLE =
   /_title","children":"([^"]+)"(?:\}\][^\]]*_stageTag","children":"([^"]+)")?/gu;
 const LAST = /"last":\["(\d+)","([^"]+)"\]/u;
+const PRIVATE_EQUITY = "bain-pe";
 
 export const bainCapitalVentures: VcConnector = {
   investor: investor(
@@ -52,7 +53,9 @@ export const bainCapitalVentures: VcConnector = {
     );
     return withBoard(
       listed,
-      yield* consider("https://jobs.baincapitalventures.com", "bain-ventures")
+      yield* consider("https://jobs.baincapitalventures.com", "bain-ventures", [
+        PRIVATE_EQUITY,
+      ])
     );
   }),
 };

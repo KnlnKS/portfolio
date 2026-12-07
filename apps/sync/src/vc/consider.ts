@@ -11,6 +11,7 @@ const Companies = Schema.Struct({
     Schema.Struct({
       description: maybe(Schema.String),
       domain: maybe(Schema.String),
+      investorSlugs: maybe(Schema.Array(Schema.String)),
       name: Schema.String,
     })
   ),
@@ -28,7 +29,8 @@ const Jobs = Schema.Struct({
 
 export const consider = Effect.fn("consider")(function* consider(
   origin: string,
-  board: string
+  board: string,
+  excluding: readonly string[] = []
 ) {
   const { cookie, html } = yield* fetchPage(`${origin}/jobs`);
   const token = yield* capture(origin, html, /"csrfToken":"([^"]+)"/u);
@@ -60,10 +62,15 @@ export const consider = Effect.fn("consider")(function* consider(
   } while (sequence !== undefined);
 
   const { companies } = yield* search("companies", Companies);
-  return companies.map(({ description, domain, name }): PortfolioCompany => ({
-    description: description ?? undefined,
-    hints: hints.get(domain ?? ""),
-    name,
-    website: domain ?? undefined,
-  }));
+  return companies
+    .filter(
+      ({ investorSlugs }) =>
+        !investorSlugs?.some((slug) => excluding.includes(slug))
+    )
+    .map(({ description, domain, name }): PortfolioCompany => ({
+      description: description ?? undefined,
+      hints: hints.get(domain ?? ""),
+      name,
+      website: domain ?? undefined,
+    }));
 });
