@@ -1,3 +1,4 @@
+import { isClosed } from "@portfolio/core/domain";
 import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
@@ -6,7 +7,7 @@ import { Html } from "effect/ui/html";
 import { PrefsEvent } from "../prefs.ts";
 import { GetCompany } from "../queries.ts";
 import { AppRoute } from "../routes.ts";
-import { Favicon, JobList, count } from "../views.ts";
+import { Favicon, JobList, count, titled } from "../views.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
   ClickedSave: { key: Schema.String },
@@ -57,6 +58,8 @@ const CompanyPageNoDeps = Html.component({
             h.h1(Favicon(h, company.domain), company.name),
             h.p.class("lede").children(company.description),
             h.p.class("facts").children(
+              company.status &&
+                h.span.class("status").children(titled(company.status)),
               h.a
                 .attrs({
                   href: `https://${company.domain}`,
@@ -78,9 +81,11 @@ const CompanyPageNoDeps = Html.component({
           h.p
             .class("note")
             .children(
-              jobs.total === 0
-                ? "No open jobs found on a supported job board."
-                : `${count(jobs.total)} open jobs`
+              (isClosed(company.status) &&
+                "Jobs are only indexed for companies still operating on their own.") ||
+                (jobs.total === 0
+                  ? "No open jobs found on a supported job board."
+                  : `${count(jobs.total)} open jobs`)
             ),
           JobList(h, {
             onSave: (key) => CompanyMessage.ClickedSave({ key }),

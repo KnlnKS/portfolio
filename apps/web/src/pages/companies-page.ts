@@ -7,7 +7,15 @@ import { Html } from "effect/ui/html";
 
 import { GetOverview, SearchCompanies } from "../queries.ts";
 import { AppRoute } from "../routes.ts";
-import { Favicon, Menu, Pager, count, list, toggled } from "../views.ts";
+import {
+  Favicon,
+  Menu,
+  Pager,
+  count,
+  list,
+  titled,
+  toggled,
+} from "../views.ts";
 
 const CompaniesRoute = AppRoute.subset(["Companies"]);
 type Search = (typeof CompaniesRoute.Type)["search"];
@@ -39,6 +47,7 @@ const CompanyList = <M>(h: Html.H<M>, rows: readonly CompanyRow[]) =>
             .attr("href", AppRoute.Company.href({ params: { slug: row.slug } }))
             .children(row.name),
           h.span.class("about").children(row.description),
+          h.span.class("status").children(titled(row.status ?? "")),
           h.span
             .class("age")
             .children(row.jobs > 0 && `${count(row.jobs)} jobs`)

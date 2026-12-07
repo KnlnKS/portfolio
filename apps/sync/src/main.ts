@@ -4,6 +4,7 @@ import { Console, Effect, Layer, Option } from "effect";
 import { Argument, Command, Flag } from "effect/cli";
 
 import { connectors } from "./ats/registry.ts";
+import { statusCounts } from "./companies.ts";
 import { HttpLive } from "./http.ts";
 import { Store } from "./store.ts";
 import { sync } from "./sync.ts";
@@ -47,7 +48,7 @@ const portfolio = Command.make(
     const sited = companies.filter(({ website }) => website);
     yield* Console.log(JSON.stringify(companies.slice(0, 5), null, 2));
     yield* Console.log(
-      `${companies.length} companies, ${sited.length} with a website, ${companies.filter(({ hints }) => hints?.length).length} with ATS hints`
+      `${companies.length} companies, ${sited.length} with a website, ${companies.filter(({ hints }) => hints?.length).length} with ATS hints; status ${JSON.stringify(statusCounts(companies))}`
     );
   })
 ).pipe(Command.withDescription("Print what one investor's connector returns"));

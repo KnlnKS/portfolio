@@ -1,9 +1,16 @@
 import { Schema } from "effect";
 
-import { Investor, PAGE_SIZE } from "./domain.ts";
+import { Investor, PAGE_SIZE, STATUSES } from "./domain.ts";
 import type { CompanyRow } from "./domain.ts";
 import { investorMask, investorSlugs } from "./mask.ts";
-import { decodeTable, encodeTable, stringAt, strings, u32 } from "./table.ts";
+import {
+  decodeTable,
+  encodeTable,
+  stringAt,
+  strings,
+  u32,
+  u8,
+} from "./table.ts";
 import { foldable, lazy, markHits, tokens } from "./text.ts";
 
 export const CompanyQuery = Schema.Struct({
@@ -32,6 +39,10 @@ export const encodeDirectory = (
     jobs: Uint32Array.from(rows, (row) => row.jobs),
     name: rows.map((row) => foldable(row.name)),
     slug: rows.map((row) => row.slug),
+    // 0 is "not stated".
+    status: Uint8Array.from(rows, ({ status }) =>
+      status ? STATUSES.indexOf(status) + 1 : 0
+    ),
   });
 };
 
@@ -48,6 +59,7 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     name,
     nameLower: lazy(() => name.text.toLowerCase()),
     slug: strings(table, "slug"),
+    status: u8(table, "status"),
   };
 };
 
@@ -63,6 +75,7 @@ const rowAt = (directory: Directory, at: number): CompanyRow => ({
   jobs: directory.jobs[at] ?? 0,
   name: stringAt(directory.name, at),
   slug: stringAt(directory.slug, at),
+  status: STATUSES[(directory.status[at] ?? 0) - 1] ?? null,
 });
 
 /** Rows are stored by open roles, so results come out most-hiring first. */

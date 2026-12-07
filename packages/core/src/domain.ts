@@ -44,6 +44,15 @@ export const LEVELS = [
 export const Level = Schema.Literals(LEVELS);
 export type Level = typeof Level.Type;
 
+// Ordered so that when investors disagree, the later status wins.
+export const STATUSES = ["active", "public", "inactive", "acquired"] as const;
+export const CompanyStatus = Schema.Literals(STATUSES);
+export type CompanyStatus = typeof CompanyStatus.Type;
+
+/** Acquired and shut-down companies are listed, but without jobs. */
+export const isClosed = (status: CompanyStatus | null | undefined) =>
+  status === "acquired" || status === "inactive";
+
 export const Investor = Schema.Struct({
   name: Schema.String,
   slug: Schema.String,
@@ -96,6 +105,8 @@ export const CompanyRow = Schema.Struct({
   jobs: Schema.Int,
   name: Schema.String,
   slug: Schema.String,
+  /** Null when no investor's site says. */
+  status: Schema.NullOr(CompanyStatus),
 });
 export type CompanyRow = typeof CompanyRow.Type;
 

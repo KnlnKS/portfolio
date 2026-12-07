@@ -1,3 +1,4 @@
+import { CompanyStatus } from "@portfolio/core/domain";
 import type { Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { Effect, Schema } from "effect";
@@ -14,6 +15,8 @@ export const PortfolioCompany = Schema.Struct({
   /** URLs from the investor's job board that may name the company's ATS. */
   hints: Schema.optional(Schema.Array(Schema.String)),
   name: Schema.String,
+  /** As the investor's site reports it; absent when the site does not say. */
+  status: Schema.optional(CompanyStatus),
   /** A URL or bare domain. Companies without one cannot be indexed. */
   website: Schema.optional(Schema.String),
 });
@@ -40,6 +43,23 @@ export const text = (html: string) =>
     .replaceAll(/\s+/gu, " ")
     .trim();
 
+/** Gives companies the status the investor's site lists under their name. */
+export const withStatus = (
+  companies: readonly PortfolioCompany[],
+  listed: readonly {
+    readonly name: string;
+    readonly status?: CompanyStatus | undefined;
+  }[]
+): PortfolioCompany[] => {
+  const statuses = new Map(
+    listed.map(({ name, status }) => [squash(name), status])
+  );
+  return companies.map((company) => ({
+    ...company,
+    status: company.status ?? statuses.get(squash(company.name)),
+  }));
+};
+
 /**
  * A job board's companies plus the ones only the investor's site lists. The
  * site gives names alone and a website costs one request per company, so only
@@ -52,6 +72,7 @@ export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
     readonly description?: string | undefined;
     readonly key: string;
     readonly name: string;
+    readonly status?: CompanyStatus | undefined;
   }[],
   website: (key: string) => Effect.Effect<string | undefined, SourceError, R>
 ) {
@@ -62,12 +83,15 @@ export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
     rest.map(({ key }) => key),
     website
   );
-  return [
-    ...board,
-    ...rest.map(({ description, key, name }): PortfolioCompany => ({
-      description,
-      name,
-      website: websites[key] ?? undefined,
-    })),
-  ];
+  return withStatus(
+    [
+      ...board,
+      ...rest.map(({ description, key, name }): PortfolioCompany => ({
+        description,
+        name,
+        website: websites[key] ?? undefined,
+      })),
+    ],
+    listed
+  );
 });

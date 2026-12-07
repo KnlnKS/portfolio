@@ -1,7 +1,8 @@
-import type { Investor } from "@portfolio/core/domain";
+import { STATUSES, isClosed } from "@portfolio/core/domain";
+import type { CompanyStatus, Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 
-import { companyDomain } from "./url.ts";
+import { companyDomain, squash } from "./url.ts";
 import type { PortfolioCompany } from "./vc/connector.ts";
 
 const DESCRIPTION = 220;
@@ -13,6 +14,8 @@ export interface Company {
   readonly investors: readonly string[];
   readonly name: string;
   readonly slug: string;
+  /** Null when no investor's site says. */
+  readonly status: CompanyStatus | null;
 }
 
 export interface Portfolio {
@@ -27,6 +30,15 @@ const brief = (description = "") => {
     : line;
 };
 
+const rank = (status?: CompanyStatus | null) =>
+  status ? STATUSES.indexOf(status) : -1;
+
+// Investors often link a company that was bought to its buyer's website
+// (Siri to apple.com), which would mark the buyer itself as acquired.
+const ownSite = (name: string, domain: string) =>
+  squash(domain).includes(squash(name)) ||
+  squash(name).includes(squash(domain.split(".")[0] ?? ""));
+
 /** One company per domain, carrying every investor that lists it. */
 export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
   const byDomain = new Map<string, Omit<Company, "slug">>();
@@ -34,7 +46,11 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
     for (const listed of companies) {
       const domain = companyDomain(listed.website);
       const name = listed.name.trim();
-      if (!domain || !name) {
+      if (
+        !domain ||
+        !name ||
+        (isClosed(listed.status) && !ownSite(name, domain))
+      ) {
         continue;
       }
       const known = byDomain.get(domain);
@@ -44,6 +60,10 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
         hints: [...(known?.hints ?? []), ...(listed.hints ?? [])],
         investors: [...new Set([...(known?.investors ?? []), investor.slug])],
         name: known?.name ?? name,
+        status:
+          (rank(listed.status) > rank(known?.status)
+            ? listed.status
+            : known?.status) ?? null,
       });
     }
   }
@@ -59,3 +79,14 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
       return { ...company, slug };
     });
 };
+
+/** How many companies report each status, for a connector's summary. */
+export const statusCounts = (
+  companies: readonly { readonly status?: CompanyStatus | undefined }[]
+) =>
+  Object.fromEntries(
+    STATUSES.map((status) => [
+      status,
+      companies.filter((company) => company.status === status).length,
+    ])
+  );

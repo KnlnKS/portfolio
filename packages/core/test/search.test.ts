@@ -144,16 +144,19 @@ describe("searchJobs", () => {
 describe("searchCompanies", () => {
   const directory = decodeDirectory(
     encodeDirectory(investors, [
-      { ...ramp, description: "Spend management", jobs: 0 },
-      { ...linear, description: "Issue tracking", jobs: 12 },
+      { ...ramp, description: "Spend management", jobs: 0, status: "acquired" },
+      { ...linear, description: "Issue tracking", jobs: 12, status: null },
     ]).buffer
   );
 
   it("lists the most-hiring companies first and filters them", () => {
     const all = { hiring: false, investors: [], page: 1, q: "" };
-    expect(searchCompanies(directory, all).rows.map((row) => row.slug)).toEqual(
-      ["linear", "ramp"]
-    );
+    expect(
+      searchCompanies(directory, all).rows.map((row) => [row.slug, row.status])
+    ).toEqual([
+      ["linear", null],
+      ["ramp", "acquired"],
+    ]);
     expect(searchCompanies(directory, { ...all, hiring: true }).total).toBe(1);
     expect(searchCompanies(directory, { ...all, q: "ram" }).total).toBe(1);
     expect(
