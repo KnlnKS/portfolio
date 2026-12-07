@@ -2,9 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
-import { remembered } from "../store.ts";
-import { squash } from "../url.ts";
-import { investor } from "./connector.ts";
+import { investor, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -36,29 +34,18 @@ const website = (id: string) =>
 export const insight: VcConnector = {
   investor: investor("Insight Partners", "https://www.insightpartners.com"),
   portfolio: Effect.gen(function* portfolio() {
-    const board = yield* getro(246);
-    const onBoard = new Set(board.map(({ name }) => squash(name)));
     const lists = yield* paged(
       (page) =>
         fetchJson(`${API}/get-companies?page=${page + 1}&sort=az`, List),
       (first) => Math.ceil(first.max / PAGE)
     );
-    // The site lists names only; a website costs one request per company,
-    // so only companies the job board does not already cover are looked up.
-    const rest = lists
-      .flatMap(({ rows }) => rows)
-      .filter(({ name }) => !onBoard.has(squash(name)));
-    const websites = yield* remembered(
+    return yield* withSiteOnly(
       "insight",
-      rest.map(({ id }) => String(id)),
+      yield* getro(246),
+      lists.flatMap(({ rows }) =>
+        rows.map(({ id, name }) => ({ key: String(id), name }))
+      ),
       website
     );
-    return [
-      ...board,
-      ...rest.map(({ id, name }) => ({
-        name,
-        website: websites[id] ?? undefined,
-      })),
-    ];
   }),
 };

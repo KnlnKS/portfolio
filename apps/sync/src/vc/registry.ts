@@ -1,10 +1,27 @@
 import { a16z } from "./a16z.ts";
+import { bainCapitalVentures } from "./bain-capital-ventures.ts";
+import { battery } from "./battery.ts";
+import { bedrock } from "./bedrock.ts";
+import { bessemer } from "./bessemer.ts";
+import { coatue } from "./coatue.ts";
 import type { VcConnector } from "./connector.ts";
+import { craft } from "./craft.ts";
+import { eightVc } from "./eight-vc.ts";
 import { foundersFund } from "./founders-fund.ts";
+import { generalCatalyst } from "./general-catalyst.ts";
+import { greylock } from "./greylock.ts";
+import { indexVentures } from "./index-ventures.ts";
 import { insight } from "./insight.ts";
 import { khosla } from "./khosla.ts";
 import { lightspeed } from "./lightspeed.ts";
+import { lux } from "./lux.ts";
+import { menlo } from "./menlo.ts";
+import { obvious } from "./obvious.ts";
+import { ribbit } from "./ribbit.ts";
+import { salesforceVentures } from "./salesforce-ventures.ts";
 import { sequoia } from "./sequoia.ts";
+import { southParkCommons } from "./south-park-commons.ts";
+import { yCombinator } from "./y-combinator.ts";
 
 export const investors: readonly VcConnector[] = [
   sequoia,
@@ -13,4 +30,21 @@ export const investors: readonly VcConnector[] = [
   khosla,
   foundersFund,
   insight,
+  menlo,
+  ribbit,
+  generalCatalyst,
+  indexVentures,
+  bessemer,
+  salesforceVentures,
+  lux,
+  battery,
+  yCombinator,
+  southParkCommons,
+  bainCapitalVentures,
+  greylock,
+  obvious,
+  craft,
+  eightVc,
+  bedrock,
+  coatue,
 ];
