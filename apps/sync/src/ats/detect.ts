@@ -164,14 +164,15 @@ const guess = (prospect: Prospect) => {
 /**
  * Candidate boards for a company, best first. Several can be live at once
  * (a stale board left behind after a migration), so the caller keeps the
- * first one that actually has postings. Fails when a guess went unanswered,
- * so that "none" always means the company was looked for properly.
+ * first one that actually has postings. `guessed` says the boards were matched
+ * by name rather than seen on the company's site or its investor's job board.
+ * Fails when a guess went unanswered, so that "none" always means the company
+ * was looked for properly.
  */
 export const detect = Effect.fn("detect")(function* detect(prospect: Prospect) {
   const hinted = findBoards(prospect.hints.join("\n"), prospect);
-  if (hinted.length > 0) {
-    return hinted;
-  }
-  const scanned = yield* scan(prospect);
-  return scanned.length > 0 ? scanned : yield* guess(prospect);
+  const seen = hinted.length > 0 ? hinted : yield* scan(prospect);
+  return seen.length > 0
+    ? { boards: seen, guessed: false }
+    : { boards: yield* guess(prospect), guessed: true };
 });

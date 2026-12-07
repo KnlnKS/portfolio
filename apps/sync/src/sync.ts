@@ -1,11 +1,12 @@
 import { JobDetail, epochDay, isClosed } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
 import { shardPath } from "@portfolio/core/ids";
-import { Array as Arr, DateTime, Effect, Result, Schema } from "effect";
+import { DateTime, Effect, Result, Schema } from "effect";
 
 import { Posting } from "./ats/connector.ts";
-import { BoardRef, detect, namedAfter } from "./ats/detect.ts";
+import { BoardRef, detect } from "./ats/detect.ts";
 import { connectors } from "./ats/registry.ts";
+import { settleClaims } from "./claims.ts";
 import { mergeCompanies, statusCounts } from "./companies.ts";
 import type { Company } from "./companies.ts";
 import { isMissing } from "./http.ts";
@@ -23,12 +24,15 @@ const RETRY_DAYS = 14;
 
 const Detection = Schema.Record(
   Schema.String,
-  Schema.Struct({ boards: Schema.Array(BoardRef), day: Schema.Int })
+  Schema.Struct({
+    boards: Schema.Array(BoardRef),
+    day: Schema.Int,
+    guessed: Schema.Boolean,
+  })
 );
 type Detected = (typeof Detection.Type)[string];
 
 const encodeDetail = Schema.encodeSync(JobDetail);
-const boardKey = ({ ats, board }: BoardRef) => `${ats}:${board}`;
 
 // A firm whose site is down or redesigned keeps its last known portfolio.
 const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
@@ -80,7 +84,11 @@ const NO_BOARD: {
   readonly detected: Detected;
   readonly postings: readonly Posting[];
   readonly ref: BoardRef | undefined;
-} = { detected: { boards: [], day: 0 }, postings: [], ref: undefined };
+} = {
+  detected: { boards: [], day: 0, guessed: false },
+  postings: [],
+  ref: undefined,
+};
 
 /** The company's live board and postings: the first candidate with any. */
 const boardOf = Effect.fn("boardOf")(function* boardOf(
@@ -90,20 +98,25 @@ const boardOf = Effect.fn("boardOf")(function* boardOf(
 ) {
   const fresh =
     cached && (cached.boards.length > 0 || today - cached.day < RETRY_DAYS);
-  const candidates = fresh
-    ? cached.boards
+  const found = fresh
+    ? cached
     : yield* detect(company).pipe(Effect.orElseSucceed(() => null));
   // Detection that could not finish is not remembered.
-  if (candidates === null) {
+  if (found === null) {
     return NO_BOARD;
   }
+  const { boards: candidates, guessed } = found;
   const gone = new Set<BoardRef>();
 
   for (const ref of candidates) {
     const result = yield* Effect.result(postingsOf(ref));
     if (Result.isSuccess(result) && result.success.length > 0) {
       return {
-        detected: { boards: candidates, day: fresh ? cached.day : today },
+        detected: {
+          boards: candidates,
+          day: fresh ? cached.day : today,
+          guessed,
+        },
         postings: result.success,
         ref,
       };
@@ -122,7 +135,11 @@ const boardOf = Effect.fn("boardOf")(function* boardOf(
   // A board that vanished means the company moved: look again next run.
   const day = gone.size > 0 && boards.length === 0 ? 0 : today;
   return {
-    detected: { boards, day: fresh && gone.size === 0 ? cached.day : day },
+    detected: {
+      boards,
+      day: fresh && gone.size === 0 ? cached.day : day,
+      guessed,
+    },
     postings: [],
     ref: undefined,
   };
@@ -188,6 +205,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
           description: company.description,
           status: company.status,
         },
+        guessed: detected.guessed,
         jobs: jobs.map(({ job }) => job),
         ref,
       };
@@ -196,23 +214,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   );
   yield* store.write("detection.json", detection);
 
-  // Acquired companies and namesakes resolve to someone else's board, which
-  // would list its jobs once per claimant. A shared board goes to the
-  // claimant it is named after, the one with the most investors if several.
-  const claims = Arr.groupBy(found, ({ ref }) => (ref ? boardKey(ref) : ""));
-  const results = found.map((result) => {
-    const { ref } = result;
-    const rivals = ref ? (claims[boardKey(ref)] ?? []) : [];
-    if (!ref || rivals.length === 1) {
-      return result;
-    }
-    const [owner] = rivals
-      .filter(({ company }) => namedAfter(ref, company))
-      .toSorted(
-        (a, b) => b.company.investors.length - a.company.investors.length
-      );
-    return owner === result ? result : { ...result, jobs: [], ref: undefined };
-  });
+  const results = settleClaims(found);
 
   const written = yield* snapshot.finish({
     investors: selected.map(({ investor }) => investor),
