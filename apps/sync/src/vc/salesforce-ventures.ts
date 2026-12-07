@@ -1,4 +1,4 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
+import { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
@@ -40,7 +40,7 @@ const exit = (slug: string) =>
     Effect.map(($) => {
       const fact = (title: string) =>
         $(`.profile-more-info-subtitle:contains("${title}")`).next().text();
-      return fact("Acquired By") ? "Acquired" : fact("Status").trim();
+      return fact("Acquired By") ? "acquired" : EXITS[fact("Status").trim()];
     })
   );
 
@@ -57,6 +57,7 @@ export const salesforceVentures: VcConnector = {
     const websites = yield* remembered(
       "salesforce-ventures",
       companies.map(({ slug }) => slug),
+      Schema.String,
       website
     );
     // The API says who exited; only each company's page says how.
@@ -67,6 +68,7 @@ export const salesforceVentures: VcConnector = {
           company.class_list.includes("company_status-exited")
         )
         .map(({ slug }) => slug),
+      CompanyStatus,
       exit
     );
     return companies.map(({ class_list, excerpt, slug, title }) => ({
@@ -74,8 +76,8 @@ export const salesforceVentures: VcConnector = {
       name: text(title.rendered),
       status: class_list.includes("company_status-active")
         ? "active"
-        : EXITS[exits[slug] ?? ""],
-      website: websites[slug] ?? undefined,
+        : (exits.get(slug) ?? undefined),
+      website: websites.get(slug) ?? undefined,
     }));
   }),
 };

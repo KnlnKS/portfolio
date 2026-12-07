@@ -62,6 +62,7 @@ export const southParkCommons: VcConnector = {
     const websites = yield* remembered(
       "south-park-commons",
       companies.map(({ slug }) => slug).filter((slug) => !(slug in hiring)),
+      Schema.String,
       website
     );
     return companies.map(({ bio, name, slug, status }) => ({
@@ -70,7 +71,8 @@ export const southParkCommons: VcConnector = {
       name,
       // Every other status is a funding stage.
       status: status === "Acquired" ? ("acquired" as const) : undefined,
-      website: hiring[slug]?.[0].companyDomain ?? websites[slug] ?? undefined,
+      website:
+        hiring[slug]?.[0].companyDomain ?? websites.get(slug) ?? undefined,
     }));
   }),
 };

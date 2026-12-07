@@ -81,6 +81,7 @@ export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
   const websites = yield* remembered(
     cache,
     rest.map(({ key }) => key),
+    Schema.String,
     website
   );
   return withStatus(
@@ -89,7 +90,7 @@ export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
       ...rest.map(({ description, key, name }): PortfolioCompany => ({
         description,
         name,
-        website: websites[key] ?? undefined,
+        website: websites.get(key) ?? undefined,
       })),
     ],
     listed

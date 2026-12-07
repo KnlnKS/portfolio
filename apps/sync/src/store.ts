@@ -1,4 +1,12 @@
-import { Context, Effect, FileSystem, Layer, Path, Schema } from "effect";
+import {
+  Context,
+  Effect,
+  FileSystem,
+  Layer,
+  Path,
+  Schema,
+  Semaphore,
+} from "effect";
 
 import type { SourceError } from "./http.ts";
 
@@ -19,60 +27,78 @@ export class Store extends Context.Service<
       Effect.gen(function* layer() {
         const fs = yield* FileSystem.FileSystem;
         const path = yield* Path.Path;
+        const writing = yield* Semaphore.make(1);
         return Store.of({
           read: (file, schema) =>
             fs.readFileString(path.join(root, file)).pipe(
-              Effect.flatMap(
-                Schema.decodeEffect(Schema.fromJsonString(schema))
+              Effect.flatMap((text) =>
+                Schema.decodeEffect(Schema.fromJsonString(schema))(text).pipe(
+                  Effect.tapError((issue) =>
+                    Effect.logWarning(
+                      `${file} is unreadable; starting over`,
+                      issue
+                    )
+                  )
+                )
               ),
               Effect.orElseSucceed(() => null)
             ),
-          write: (file, value) =>
-            fs
-              .makeDirectory(path.dirname(path.join(root, file)), {
-                recursive: true,
-              })
+          write: (file, value) => {
+            const target = path.join(root, file);
+            const draft = `${target}.tmp`;
+            return fs
+              .makeDirectory(path.dirname(target), { recursive: true })
               .pipe(
                 Effect.andThen(
-                  fs.writeFileString(
-                    path.join(root, file),
-                    JSON.stringify(value)
-                  )
+                  fs.writeFileString(draft, JSON.stringify(value))
                 ),
+                Effect.andThen(fs.rename(draft, target)),
+                writing.withPermits(1),
                 Effect.orDie
-              ),
+              );
+          },
         });
       })
     );
 }
 
-const Remembered = Schema.Record(Schema.String, Schema.NullOr(Schema.String));
+const LOOKUPS_AT_ONCE = 6;
 
 /**
  * Answers that cost one request per key and rarely change, such as a
  * company's website on an investor's detail page. Each key is looked up once;
  * a lookup that fails is simply tried again on the next run.
  */
-export const remembered = Effect.fn("remembered")(function* remembered<R>(
+export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   name: string,
   keys: readonly string[],
-  lookup: (key: string) => Effect.Effect<string | undefined, SourceError, R>
+  schema: Schema.Codec<A, unknown>,
+  lookup: (key: string) => Effect.Effect<A | undefined, SourceError, R>
 ) {
   const store = yield* Store;
   const file = `remembered/${name}.json`;
-  const known = (yield* store.read(file, Remembered)) ?? {};
-  const fresh = yield* Effect.forEach(
-    keys.filter((key) => !(key in known)),
+  const known = new Map(
+    Object.entries(
+      (yield* store.read(
+        file,
+        Schema.Record(Schema.String, Schema.NullOr(schema))
+      )) ?? {}
+    )
+  );
+  const looked = yield* Effect.forEach(
+    keys.filter((key) => !known.has(key)),
     (key) =>
       lookup(key).pipe(
         Effect.map((value) => [[key, value ?? null] as const]),
         Effect.orElseSucceed(() => [])
       ),
-    { concurrency: 6 }
+    { concurrency: LOOKUPS_AT_ONCE }
   );
-  const all = { ...known, ...Object.fromEntries(fresh.flat()) };
-  if (fresh.length > 0) {
-    yield* store.write(file, all);
+  const fresh = looked.flat();
+  if (fresh.length === 0) {
+    return known;
   }
+  const all = new Map([...known, ...fresh]);
+  yield* store.write(file, Object.fromEntries(all));
   return all;
 });

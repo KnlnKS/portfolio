@@ -51,12 +51,13 @@ export const indexVentures: VcConnector = {
     const websites = yield* remembered(
       "index-ventures",
       listed.map(({ path }) => path),
+      Schema.String,
       website
     );
     return listed.map(({ name, path, status }) => ({
       name,
       status,
-      website: websites[path] ?? undefined,
+      website: websites.get(path) ?? undefined,
     }));
   }),
 };

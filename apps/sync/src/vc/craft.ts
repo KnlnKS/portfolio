@@ -1,7 +1,7 @@
 import { load } from "cheerio";
 import { Effect } from "effect";
 
-import { fetchText, parseJson } from "../http.ts";
+import { fetchText } from "../http.ts";
 import { remembered } from "../store.ts";
 import { investor, PortfolioCompany, withStatus } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
@@ -17,20 +17,19 @@ const status = (exit: string) => {
   return exit.startsWith("IPO") ? "public" : undefined;
 };
 
-// A company's name, website, description and exit appear only on its own
-// page, so the four are remembered together as JSON.
+// A company's name, website, description and exit appear only on its own page.
 const company = (url: string) =>
   fetchText(url).pipe(
-    Effect.map((html) => {
+    Effect.map((html): PortfolioCompany => {
       const $ = load(html);
-      return JSON.stringify({
+      return {
         description: $(".lockup-internal > p").text().trim(),
         name: $("h1").text().trim(),
         status: status(
           $('.portfolio-details-title:contains("Exit")').next().text()
         ),
         website: $('a.button:contains("Visit Website")').attr("href"),
-      });
+      };
     })
   );
 
@@ -42,11 +41,13 @@ export const craft: VcConnector = {
       (yield* fetchText(SITEMAP)).match(
         /(?<=<loc>)[^<]+\/portfolio\/[^<]+/gu
       ) ?? [];
-    const pages = yield* remembered("craft-companies", urls, company);
-    const listed = yield* Effect.forEach(
-      urls.flatMap((url) => pages[url] ?? []),
-      parseJson(SITEMAP, PortfolioCompany)
+    const pages = yield* remembered(
+      "craft-companies",
+      urls,
+      PortfolioCompany,
+      company
     );
+    const listed = urls.flatMap((url) => pages.get(url) ?? []);
     return withStatus([...listed, ...(yield* getro(340))], listed);
   }),
 };
