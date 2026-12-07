@@ -7,7 +7,7 @@
     "./*": "./src/*.ts"
   },
   "scripts": {
-    "typecheck": "effect-tsgo tsc -p tsconfig.json",
+    "check": "effect-tsgo tsc -p tsconfig.json",
     "test": "vitest run"
   },
   "dependencies": {

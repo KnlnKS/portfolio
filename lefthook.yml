@@ -1,4 +1,4 @@
 pre-commit:
   commands:
-    check:
-      run: pnpm check && pnpm test
+    gate:
+      run: pnpm turbo run check test build

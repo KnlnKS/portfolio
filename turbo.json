@@ -1,0 +1,14 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "globalDependencies": ["tsconfig.base.json"],
+  "tasks": {
+    "//#check": {},
+    "build": {
+      "outputs": ["dist/**", "!dist/client/data/**"]
+    },
+    "check": {
+      "dependsOn": ["build"]
+    },
+    "test": {}
+  }
+}

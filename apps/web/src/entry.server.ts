@@ -22,3 +22,5 @@ export default layerHttp(App, {
   Layer.provide(Data.layer(requestedSite)),
   Layer.provide([FetchHttpClient.layer, HttpRouter.disableLogger])
 );
+
+export const prerender: readonly string[] = [];

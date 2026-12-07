@@ -19,6 +19,7 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm turbo run check test build
 
       - name: Restore the boards and websites earlier runs found
         uses: actions/cache@v4
