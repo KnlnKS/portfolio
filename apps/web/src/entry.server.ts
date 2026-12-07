@@ -1,14 +1,24 @@
-import { Layer } from "effect";
-import { FetchHttpClient } from "effect/http";
+import { Effect, Layer, Option } from "effect";
+import { FetchHttpClient, HttpRouter, HttpServerRequest } from "effect/http";
+import { layerHttp } from "effect/ui/html/HtmlServerHttp";
 import { document } from "virtual:effect/ui/document";
 
-import { DEV_PORT } from "./data.ts";
-import { pages } from "./pages.ts";
+import { App } from "./app.ts";
+import { Catalog } from "./catalog.ts";
+import { Data } from "./data.ts";
+import { AppRoute } from "./routes.ts";
 
-// The entry `vite dev` renders pages with. Production runs `worker.ts`.
-export default pages({
+const requestedSite = Effect.map(
+  Effect.serviceOption(HttpServerRequest.HttpServerRequest),
+  (request) => new URL(Option.getOrThrow(request).originalUrl).origin
+);
+
+export default layerHttp(App, {
+  budget: "3 seconds",
   document,
-  origin: `http://localhost:${DEV_PORT}`,
-}).pipe(Layer.provide(FetchHttpClient.layer));
-
-export const prerender: readonly string[] = [];
+  routes: AppRoute,
+}).pipe(
+  Layer.provide(Catalog.layerFirstPage),
+  Layer.provide(Data.layer(requestedSite)),
+  Layer.provide([FetchHttpClient.layer, HttpRouter.disableLogger])
+);

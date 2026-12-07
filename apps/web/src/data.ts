@@ -1,8 +1,7 @@
+import { SNAPSHOT_DIRECTORY } from "@portfolio/core/snapshot";
 import { Context, Effect, Layer, Schema } from "effect";
 import { HttpClient } from "effect/http";
 import type { HttpClientResponse } from "effect/http";
-
-export const DEV_PORT = 5173;
 
 export class DataError extends Schema.TaggedError<DataError>()("DataError", {
   path: Schema.String,
@@ -29,7 +28,7 @@ export class Data extends Context.Service<
     readonly unzipped: (path: string) => Effect.Effect<ArrayBuffer, DataError>;
   }
 >()("web/Data") {
-  static readonly layer = (origin: string) =>
+  static readonly layer = (site: Effect.Effect<string>) =>
     Layer.effect(
       Data,
       Effect.gen(function* layer() {
@@ -40,7 +39,10 @@ export class Data extends Context.Service<
             response: HttpClientResponse.HttpClientResponse
           ) => Effect.Effect<A, E>
         ) =>
-          client.get(`${origin}/data/${path}`).pipe(
+          site.pipe(
+            Effect.flatMap((origin) =>
+              client.get(`${origin}/${SNAPSHOT_DIRECTORY}/${path}`)
+            ),
             Effect.flatMap(read),
             Effect.mapError(() => new DataError({ path }))
           );

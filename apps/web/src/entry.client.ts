@@ -21,7 +21,7 @@ if (root && state) {
     )(state)
   ).pipe(
     Layer.provide(Catalog.layerIndex),
-    Layer.provide(Data.layer("")),
+    Layer.provide(Data.layer(Effect.succeed(""))),
     Layer.provide([
       BrowserRouter.layer({ routes: AppRoute }),
       FetchHttpClient.layer,
