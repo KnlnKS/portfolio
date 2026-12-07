@@ -46,6 +46,8 @@ node src/main.ts board ashby ramp            # what one job board lists
 - **Investors** live in `apps/sync/src/vc`, one file each, registered in `registry.ts`. A connector returns the investor's companies with a website and, where the investor runs its own job board, links that hint at the company's applicant tracking system.
 - **Job boards** live in `apps/sync/src/ats`: Greenhouse, Lever, Ashby, Rippling and Workday. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it.
 
+Investors' lists are merged into one company per website domain. The same name on several hosts of one site (`roblox.com`, `corp.roblox.com`) is one company, and so are same-named entries whose own sites each show the same job board (`cognition.ai`, `cognition.com`). Same-named entries without that evidence are kept apart, since most are different companies.
+
 A company appears with jobs only when one of those five boards is found for it. Workday sits behind a bot wall that turns away most automated requests, so few Workday boards are indexed.
 
 ## Company status
