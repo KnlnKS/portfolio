@@ -42,7 +42,7 @@ export const namedAfter = (
   company: Pick<Prospect, "domain" | "name">
 ) =>
   [squash(company.name), squash(label(company))].some(
-    (name) => name && squash(board).includes(name)
+    (name) => name && squash(board.replaceAll("%20", "")).includes(name)
   );
 
 export const findBoards = (text: string, prospect?: Prospect): BoardRef[] => {

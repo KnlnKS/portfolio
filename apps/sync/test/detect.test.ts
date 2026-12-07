@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { findBoards } from "../src/ats/detect.ts";
+import { findBoards, namedAfter } from "../src/ats/detect.ts";
 
 const boards = (html: string) =>
   findBoards(html).map(({ ats, board }) => `${ats}:${board}`);
@@ -60,5 +60,16 @@ describe("findBoards", () => {
       { domain: "acme.com", hints: [], name: "Acme" }
     );
     expect(found[0]?.board).toBe("acme-labs");
+  });
+});
+
+describe("namedAfter", () => {
+  it("reads a board id whose spaces are URL-escaped", () => {
+    expect(
+      namedAfter(
+        { ats: "ashby", board: "the%20browser%20company" },
+        { domain: "arc.net", name: "The Browser Company" }
+      )
+    ).toBe(true);
   });
 });
