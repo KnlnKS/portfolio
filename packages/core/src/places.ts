@@ -13,10 +13,6 @@ export const DEPTH = { city: 3, country: 1, region: 0, state: 2 } as const;
 
 export type Place = readonly string[];
 
-export interface Located {
-  readonly places: readonly Place[];
-}
-
 export const PlaceChoice = Schema.Struct({
   name: Schema.String,
   parent: Schema.Int,
@@ -93,7 +89,9 @@ const menuOf = (
   return menu;
 };
 
-export const encodePlaces = (jobs: readonly Located[]) => {
+export const encodePlaces = (
+  jobs: readonly { readonly places: readonly Place[] }[]
+) => {
   const paths = dictionary();
   const label: string[] = [];
   const parent: number[] = [];

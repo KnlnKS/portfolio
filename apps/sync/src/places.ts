@@ -1,4 +1,4 @@
-import type { Located, Place } from "@portfolio/core/places";
+import type { Place } from "@portfolio/core/places";
 import { searchable } from "@portfolio/core/text";
 
 import {
@@ -276,15 +276,13 @@ const resolvePiece = (index: Gazetteer, piece: string, board: Board) => {
 
 const NOWHERE: Board = { countries: new Set(), places: new Set() };
 
-const locatedBy = (named: readonly Named[]): Located => {
+const mostSpecific = (named: readonly Named[]) => {
   const unique = [
     ...new Map(named.map((one) => [one.place.join("\n"), one])).values(),
   ];
-  return {
-    places: unique
-      .filter(({ area }) => !unique.some((other) => within(other.area, area)))
-      .map(({ place }) => place),
-  };
+  return unique
+    .filter(({ area }) => !unique.some((other) => within(other.area, area)))
+    .map(({ place }) => place);
 };
 
 export const locator = (geography: Geography) => {
@@ -317,6 +315,6 @@ export const locator = (geography: Geography) => {
     );
     const read = reader({ countries, places });
     return (locations: readonly string[]) =>
-      locatedBy(locations.flatMap((location) => read(location)));
+      mostSpecific(locations.flatMap((location) => read(location)));
   };
 };

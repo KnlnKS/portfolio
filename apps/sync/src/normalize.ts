@@ -6,7 +6,7 @@ import {
 import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
-import type { Located } from "@portfolio/core/places";
+import type { Place } from "@portfolio/core/places";
 import { formatSalary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
 import { DateTime, Option } from "effect";
@@ -37,11 +37,11 @@ export const normalize = (
   { ats, board }: BoardRef,
   posting: Posting,
   now: number,
-  locate: (locations: readonly string[]) => Located
+  locate: (locations: readonly string[]) => readonly Place[]
 ): NormalizedJob => {
   const id = hash32(`${ats}:${board}:${posting.id}`);
   const title = oneLine(posting.title);
-  const located = locate(posting.locations);
+  const places = locate(posting.locations);
   const postedAtMillis = Math.min(
     now,
     Option.match(
@@ -72,7 +72,7 @@ export const normalize = (
       department: oneLine(posting.department),
       description: describe(posting.description),
       employment: employmentOf(posting.employment),
-      location: located.places.map((place) => place.at(-1)).join(" · "),
+      location: places.map((place) => place.at(-1)).join(" · "),
       posted: DateTime.formatUtc(DateTime.makeUnsafe(postedAtMillis), {
         dateStyle: "medium",
         locale: "en-US",
@@ -82,7 +82,7 @@ export const normalize = (
         : "",
       title,
     },
-    job: { ...classified, ...located, id, postedAtMillis, salary, title },
+    job: { ...classified, id, places, postedAtMillis, salary, title },
     key: jobKey(company.slug, id),
   };
 };

@@ -22,7 +22,7 @@ import {
   locationOf,
   setsIn,
 } from "./places.ts";
-import type { Located } from "./places.ts";
+import type { Place } from "./places.ts";
 import { formatSalary, usdRate } from "./salary.ts";
 import type { Salary } from "./salary.ts";
 import {
@@ -93,11 +93,12 @@ export const Overview = Schema.Struct({
 });
 export type Overview = typeof Overview.Type;
 
-export interface IndexedJob extends Located {
+export interface IndexedJob {
   readonly company: number;
   readonly fn: JobFunction | null;
   readonly id: number;
   readonly level: Level | null;
+  readonly places: readonly Place[];
   readonly postedAtMillis: number;
   readonly salary: Salary | null;
   readonly title: string;

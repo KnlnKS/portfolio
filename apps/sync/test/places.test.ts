@@ -88,7 +88,7 @@ const locate = (locations: readonly string[]) =>
   onBoard([locations])(locations);
 
 const labels = (...locations: readonly string[]) =>
-  locate(locations).places.map((place) => place.at(-1));
+  locate(locations).map((place) => place.at(-1));
 
 const SPELLINGS = {
   "Bengaluru, India": [
@@ -136,13 +136,13 @@ describe("locator", () => {
 
   it("writes each place as its region, country, state and city, leaving out what it lacks", () => {
     expect(
-      locate(["Austin, TX", "Singapore", "Texas", "Morocco"]).places
+      locate(["Austin, TX", "Singapore", "Texas", "Morocco"])
     ).toStrictEqual([
       ["Americas", "United States", "Texas", "Austin, TX"],
       ["Asia-Pacific", "Singapore"],
       ["Middle East & Africa", "Morocco"],
     ]);
-    expect(locate(["Munich"]).places).toStrictEqual([
+    expect(locate(["Munich"])).toStrictEqual([
       ["Europe", "Germany", "Bavaria, Germany", "Munich, Germany"],
     ]);
   });
@@ -217,7 +217,7 @@ describe("locator", () => {
   });
 
   it("reads a state's name as the city it is named after", () => {
-    expect(locate(["Tokyo"]).places).toStrictEqual([
+    expect(locate(["Tokyo"])).toStrictEqual([
       ["Asia-Pacific", "Japan", "Tokyo, Japan", "Tokyo, Japan"],
     ]);
   });
@@ -256,16 +256,14 @@ describe("locator", () => {
 
   it("reads a bare name as the city in a country the company names plainly elsewhere, and only then", () => {
     expect(
-      onBoard([["Austin, TX"], ["San Mateo"]])(["San Mateo"]).places
+      onBoard([["Austin, TX"], ["San Mateo"]])(["San Mateo"])
     ).toStrictEqual([
       ["Americas", "United States", "California", "San Mateo, CA"],
     ]);
-    expect(
-      onBoard([["Austin, TX"], ["Waterloo"]])(["Waterloo"]).places
-    ).toStrictEqual([["Americas", "United States", "Iowa", "Waterloo, IA"]]);
-    expect(
-      onBoard([["San Mateo"], ["Remote"]])(["San Mateo"]).places
-    ).toStrictEqual([
+    expect(onBoard([["Austin, TX"], ["Waterloo"]])(["Waterloo"])).toStrictEqual(
+      [["Americas", "United States", "Iowa", "Waterloo, IA"]]
+    );
+    expect(onBoard([["San Mateo"], ["Remote"]])(["San Mateo"])).toStrictEqual([
       [
         "Asia-Pacific",
         "Philippines",
@@ -277,11 +275,10 @@ describe("locator", () => {
 
   it("reads a bare name as the place of that name the company names plainly elsewhere, however small", () => {
     expect(
-      onBoard([["Portland, ME"], ["Portland"]])(["Portland"]).places
+      onBoard([["Portland, ME"], ["Portland"]])(["Portland"])
     ).toStrictEqual([["Americas", "United States", "Maine", "Portland, ME"]]);
     expect(
       onBoard([["Portland, NY"], ["Portland Office"]])(["Portland Office"])
-        .places
     ).toStrictEqual([
       ["Americas", "United States", "New York", "Portland, NY"],
     ]);
