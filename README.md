@@ -73,7 +73,7 @@ Only Y Combinator reports all four. What the others detail:
 | Salesforce Ventures | ✓ | ✓ | ✓ |  | Exits read from each company's page; some say only "Private" |
 | Insight Partners | ✓ |  |  |  | "Prior investment" does not say how it ended |
 | Coatue | ✓ |  |  |  | "Exit" covers IPOs and acquisitions alike |
-| Sequoia, Bain Capital Ventures, Menlo, Khosla, Lux, Obvious, Craft |  | ✓ | ✓ |  | Exits only |
+| Sequoia, GV, Bain Capital Ventures, Menlo, Khosla, Lux, Obvious, Craft |  | ✓ | ✓ |  | Exits only |
 | Index Ventures |  | ✓ |  |  | Tickers only; acquirers are named without saying so |
 | South Park Commons |  |  | ✓ |  | Other values are funding stages |
 | 8VC |  |  |  |  | "Exited" only, without saying how |

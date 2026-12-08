@@ -12,6 +12,7 @@ import { eightVc } from "./eight-vc.ts";
 import { foundersFund } from "./founders-fund.ts";
 import { generalCatalyst } from "./general-catalyst.ts";
 import { greylock } from "./greylock.ts";
+import { gv } from "./gv.ts";
 import { indexVentures } from "./index-ventures.ts";
 import { insight } from "./insight.ts";
 import { khosla } from "./khosla.ts";
@@ -51,4 +52,5 @@ export const investors: readonly VcConnector[] = [
   coatue,
   accel,
   conviction,
+  gv,
 ];
