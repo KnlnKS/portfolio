@@ -1,6 +1,6 @@
 import { NodeRuntime, NodeServices } from "@effect/platform-node";
 import { ATS } from "@portfolio/core/domain";
-import { Console, Effect, Layer, Option } from "effect";
+import { Console, Effect, Layer, Option, Runtime } from "effect";
 import { Argument, Command, Flag } from "effect/cli";
 
 import { Guessing } from "./ats/detect.ts";
@@ -67,6 +67,13 @@ const board = Command.make(
   })
 ).pipe(Command.withDescription("Print what one ATS board returns"));
 
+const exitWhenDone: Runtime.Teardown = (exit, onExit) => {
+  Runtime.defaultTeardown(exit, (code) => {
+    onExit(code);
+    process.exit(code);
+  });
+};
+
 NodeRuntime.runMain(
   Command.make("portfolio-sync").pipe(
     Command.withSubcommands([run, portfolio, board]),
@@ -76,5 +83,6 @@ NodeRuntime.runMain(
         Layer.provideMerge(NodeServices.layer)
       )
     )
-  )
+  ),
+  { teardown: exitWhenDone }
 );
