@@ -48,7 +48,7 @@ export const insight: VcConnector = {
       (yield* companies()).map(({ id, name }) => ({
         key: String(id),
         name,
-        status: held.has(id) ? ("active" as const) : undefined,
+        status: held.has(id) ? ("active" as const) : ("exited" as const),
       })),
       website
     );

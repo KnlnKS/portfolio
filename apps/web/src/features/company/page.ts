@@ -81,7 +81,7 @@ const CompanyPageNoDeps = Html.component({
                 .class("note")
                 .children(
                   (isClosed(company.status) &&
-                    "Jobs are only indexed for companies still operating on their own.") ||
+                    "Jobs are not indexed for companies that have exited or shut down.") ||
                     (jobs.total === 0
                       ? "No open jobs found on a supported job board."
                       : counted(jobs.total, "open job"))

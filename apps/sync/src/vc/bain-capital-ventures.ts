@@ -1,7 +1,7 @@
 import { Effect } from "effect";
 
 import { capture, fetchText } from "../http.ts";
-import { EXITS, investor, withBoard } from "./connector.ts";
+import { investor, statusOf, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 
@@ -47,7 +47,7 @@ export const bainCapitalVentures: VcConnector = {
       flight.matchAll(TITLE),
       ([, name = "", exit = ""]) => ({
         name,
-        status: EXITS[exit],
+        status: statusOf(exit),
         ...linked.get(name),
       })
     );

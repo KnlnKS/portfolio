@@ -9,6 +9,7 @@ import {
   fetchPage,
   fetchText,
   isMissing,
+  maybe,
   paged,
 } from "../src/http.ts";
 import { memory, refuse, serving, web } from "./support.ts";
@@ -150,6 +151,28 @@ describe("fetchPage", () => {
         html: "<p>hi</p>",
         url: URL,
       });
+    })
+  );
+});
+
+describe("maybe", () => {
+  const Field = Schema.optionalKey(
+    Schema.NullOr(Schema.Literals(["", "Acme"]))
+  );
+  const Row = Schema.Struct({
+    name: maybe(Schema.String),
+    url: maybe(Schema.String),
+  });
+
+  it.effect.prop(
+    "reads a null field as one the source left out",
+    { given: Schema.Struct({ name: Field, url: Field }) },
+    Effect.fnUntraced(function* decodes({ given }) {
+      expect(yield* Schema.decodeEffect(Row)(given)).toStrictEqual(
+        Object.fromEntries(
+          Object.entries(given).filter(([, value]) => value !== null)
+        )
+      );
     })
   );
 });

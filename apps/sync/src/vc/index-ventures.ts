@@ -3,7 +3,7 @@ import { Effect, Schema } from "effect";
 
 import { capture, fetchText, maybe, parseJson } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor, listedOn } from "./connector.ts";
+import { investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const SITE = "https://www.indexventures.com";
@@ -27,7 +27,7 @@ const website = (path: string) => {
     Effect.flatMap(parseJson(url, Profile)),
     Effect.map(
       ({ "@graph": graph }) =>
-        graph.find((node) => node["@type"] === "Organization")?.url ?? undefined
+        graph.find((node) => node["@type"] === "Organization")?.url
     )
   );
 };
@@ -41,7 +41,7 @@ export const indexVentures: VcConnector = {
       .map((link) => ({
         name: $(link).contents().first().text().trim(),
         path: $(link).attr("href") ?? "",
-        status: listedOn($(link).find(".ticker-symbol").text().trim()),
+        status: statusOf($(link).find(".ticker-symbol").text().trim()),
       }));
     const websites = yield* remembered(
       "index-ventures",

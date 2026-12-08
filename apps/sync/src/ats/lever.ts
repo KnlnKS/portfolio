@@ -80,12 +80,12 @@ export const lever: AtsConnector = {
           locations: posting.categories?.allLocations ?? [
             posting.categories?.location ?? "",
           ],
-          postedAt: posting.createdAt ?? undefined,
+          postedAt: posting.createdAt,
           salary: annual(
             posting.salaryRange?.min,
             posting.salaryRange?.max,
             posting.salaryRange?.currency,
-            period(posting.salaryRange?.interval ?? undefined)
+            period(posting.salaryRange?.interval)
           ),
           title: posting.text,
           url: posting.hostedUrl,

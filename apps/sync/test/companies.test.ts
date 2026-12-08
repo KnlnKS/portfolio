@@ -20,14 +20,14 @@ describe("mergeCompanies", () => {
         },
         {
           name: "Siri",
-          status: "acquired",
+          status: "exited",
           website: "https://www.apple.com/siri",
         },
         { name: "Apollo", website: "apollo.io" },
       ]),
       portfolio("b", [
-        { name: "Roblox", status: "public", website: "roblox.com" },
-        { name: "Apple", status: "public", website: "apple.com" },
+        { name: "Roblox", status: "exited", website: "roblox.com" },
+        { name: "Apple", status: "exited", website: "apple.com" },
         { name: "Apollo", website: "apollographql.com" },
       ]),
     ]);
@@ -40,8 +40,8 @@ describe("mergeCompanies", () => {
     ).toStrictEqual([
       ["apollo.io", "a", null],
       ["apollographql.com", "b", null],
-      ["apple.com", "b", "public"],
-      ["roblox.com", "b+a", "public"],
+      ["apple.com", "b", "exited"],
+      ["roblox.com", "b+a", "exited"],
     ]);
   });
 

@@ -3,7 +3,7 @@ import { Array as Arr, Effect, Schema } from "effect";
 
 import { capture, fetchText, parseJson } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor } from "./connector.ts";
+import { investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const SITE = "https://www.southparkcommons.com";
@@ -66,7 +66,7 @@ export const southParkCommons: VcConnector = {
       description: bio,
       hints: hiring[slug]?.slice(0, HINTS).map(({ url }) => url),
       name,
-      status: status === "Acquired" ? ("acquired" as const) : undefined,
+      status: statusOf(status),
       website:
         hiring[slug]?.[0].companyDomain ?? websites.get(slug) ?? undefined,
     }));

@@ -2,7 +2,7 @@ import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
 import { capture, fetchText, maybe, parseJson } from "../http.ts";
-import { investor } from "./connector.ts";
+import { investor, statusOf } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
 const PAGE = "https://a16z.com/portfolio/";
@@ -28,13 +28,13 @@ export const a16z: VcConnector = {
     );
     const companies = yield* parseJson(PAGE, Companies)(decodeHTML(json));
     return companies.map((company): PortfolioCompany => ({
-      description: company.website_description ?? undefined,
+      description: company.website_description,
       name: company.post_title,
       status:
-        (company.acquirer && "acquired") ||
-        (company.ticker_symbol && "public") ||
-        (company.status === "Active" ? "active" : undefined),
-      website: company.company_url ?? undefined,
+        company.acquirer || company.ticker_symbol
+          ? "exited"
+          : statusOf(company.status),
+      website: company.company_url,
     }));
   }),
 };

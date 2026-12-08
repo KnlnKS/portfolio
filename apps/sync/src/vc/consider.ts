@@ -109,8 +109,8 @@ export const consider = Effect.fn("consider")(function* consider(
     )
     .map(({ description, domain, id, name }): PortfolioCompany => ({
       consider: { board, company: id, origin },
-      description: description ?? undefined,
+      description,
       name,
-      website: domain ?? undefined,
+      website: domain,
     }));
 });

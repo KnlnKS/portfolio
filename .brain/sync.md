@@ -7,10 +7,10 @@
 - A company is identified by its domain and carries every investor that lists it. A name that appears on several hosts of one site (roblox.com, corp.roblox.com) is one company, kept under the shortest.
 - Slugs are handed out in domain order so they survive membership changes.
 - Names are compared loosely (`squash`): "Scale AI" matches "scale.ai" and "ScaleAI".
-- Some "websites" are a profile or a placeholder on a host many companies share (LinkedIn, Crunchbase, an app store). Those are not a domain.
-- Investors often link a company that was bought to its buyer's website (Siri to apple.com). Taken at face value that would mark the buyer as acquired, so an exit only counts on a domain that is the company's own.
+- Some "websites" are a profile or a placeholder on a host many companies share (LinkedIn, Crunchbase, an app store), or a site builder's template value (domain.com, company.com). Those are not a domain.
+- Investors often link a company that was bought to its buyer's website (Siri to apple.com). Taken at face value that would mark the buyer as exited, so an exit only counts on a domain that is the company's own.
 - When investors disagree about a status, the later one in `STATUSES` wins. A status is null when no investor's site says.
-- Acquired and shut-down companies are listed, but without jobs.
+- Exited and shut-down companies are listed, but without jobs. Public and acquired are one status, `exited`: most sites word an exit loosely ("Exit", "IPO/Acquired", "Exited", a ticker beside an acquirer), so telling them apart took a rule per site and still left a quarter of exits unread, and neither kind is indexed for jobs.
 - An investor is never a portfolio company. Several firms' job boards list the firm itself (Sequoia, Menlo, 8VC, Bain Capital Ventures), so a listing on any investor's own domain is dropped.
 
 ## Corrections made by hand (`overrides.ts`)
@@ -20,15 +20,9 @@ Each was checked by hand, and is keyed by the domain a company is listed under.
 - `ALIASES`: other domains a company is listed under, folded into its main one.
   - interaction.co is Poke. General Catalyst lists The Interaction Company of California, which makes Poke, as a second company.
 - `BOARDS`: boards that several same-named companies claim, given to the one whose jobs they actually list; and boards detection gets wrong.
-  - outbrain.com is pinned to Teads' Greenhouse board. Outbrain took the Teads name after buying it and kept the old site up; its careers links point at teads.com, and detection does not take a board that is not the company's namesake from another site.
 - `CORRECTED_STATUSES`: statuses the sites have wrong.
-  - atari.com is public. Sites record Warner's purchase in 1976; Atari SA is listed in Paris.
-  - bird.co is acquired: bought out of bankruptcy by Third Lane Mobility in 2024.
   - docker.com is active. Mirantis bought Docker Enterprise in 2019; Docker itself is independent.
-  - paloaltonetworks.com is public. Companies it bought are listed under its domain.
-  - paypal.com is public. Sites record eBay's purchase in 2002, not the 2015 spin-off.
-  - poke.cx is acquired. General Catalyst lists it with no status, and its jobs page points at an Ashby board that no longer exists.
-  - reddit.com is public. Sites record Condé Nast's purchase in 2006; it has been public since 2024.
+  - poke.cx has exited. General Catalyst lists it with no status, and its jobs page points at an Ashby board that no longer exists.
 
 ## Who owns a board (`claims.ts`)
 
@@ -64,7 +58,7 @@ Job descriptions add up to most of a gigabyte. Shard lines are buffered and appe
 
 ## Reading other people's sites (`http.ts`)
 
-- Third-party payloads omit or null fields freely, hence `maybe`.
+- Third-party payloads omit or null fields freely, hence `maybe`, which reads a null field as an absent one so nothing past the boundary sees `null`.
 - JSON is decoded through a schema so a connector only sees fields it declared.
 - `capture` fails with the page's address when a pattern no longer matches, which is how a redesign shows up.
 - `paged` fetches page 0, reads the page count off it, then fetches the rest.

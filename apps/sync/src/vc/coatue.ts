@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { investor } from "./connector.ts";
+import { investor, statusOf } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
 const PAGE = 48;
@@ -31,8 +31,8 @@ export const coatue: VcConnector = {
       pages.flatMap(({ items }) =>
         items.map(({ name, status, url }): PortfolioCompany => ({
           name,
-          status: status === "Active" ? "active" : undefined,
-          website: url ?? undefined,
+          status: statusOf(status),
+          website: url,
         }))
       )
     )

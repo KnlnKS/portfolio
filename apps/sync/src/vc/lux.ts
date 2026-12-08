@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, fetchText, maybe, paged } from "../http.ts";
-import { investor, withSiteOnly } from "./connector.ts";
+import { investor, statusOf, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -35,13 +35,8 @@ const search = (page: number) =>
     }
   );
 
-const status = (body: string) => {
-  const milestones = /Milestones(.*?)Founders/u.exec(body)?.[1] ?? "";
-  if (/Acqui(?:red|sition)/u.test(milestones)) {
-    return "acquired";
-  }
-  return /IPO|[Pp]ublic/u.test(milestones) ? "public" : undefined;
-};
+const status = (body: string) =>
+  statusOf(/Milestones(.*?)Founders/u.exec(body)?.[1]);
 
 const website = (url: string) =>
   fetchText(url).pipe(
@@ -61,7 +56,7 @@ export const lux: VcConnector = {
       yield* getro(103),
       pages.flatMap(({ records }) =>
         records.page.map(({ body, description, title, url }) => ({
-          description: description ?? undefined,
+          description,
           key: url,
           name: title,
           status: status(body),

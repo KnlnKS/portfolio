@@ -3,16 +3,12 @@ import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
-import { investor, withSiteOnly } from "./connector.ts";
+import { investor, statusOf, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const SITE = "https://www.generalcatalyst.com";
-const STATES = [
-  ["acquired", "acquired"],
-  ["ipo", "public"],
-  ["active", "active"],
-] as const;
+const STATES = ["acquired", "ipo", "active"];
 
 const website = (path: string) =>
   fetchText(`${SITE}${path}`).pipe(
@@ -37,10 +33,12 @@ export const generalCatalyst: VcConnector = {
         listed.push({
           key: $(item).find('a[href^="/companies/"]').attr("href") ?? "",
           name: $(item).find("h2").text().trim(),
-          status: STATES.find(
-            ([field]) =>
-              $(item).find(`[fs-list-field="${field}"]`).text() === "true"
-          )?.[1],
+          status: statusOf(
+            STATES.find(
+              (state) =>
+                $(item).find(`[fs-list-field="${state}"]`).text() === "true"
+            )
+          ),
         });
       }
       next = list.parent().find("a.w-pagination-next").attr("href");

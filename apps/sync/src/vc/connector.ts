@@ -47,14 +47,30 @@ export const investor = (name: string, url: string): Investor => ({
 export const text = (html: string) =>
   oneLine(decodeHTML(html.replaceAll(/<[^>]*>/gu, " ")));
 
-export const EXITS: Readonly<Record<string, CompanyStatus>> = {
-  Acquired: "acquired",
-  IPO: "public",
-  Public: "public",
+export const aside = (name: string) => {
+  const [, title = name, note = ""] = /^(.+?)\s*\((.+)\)$/u.exec(name) ?? [];
+  return { name: title, note };
 };
 
-export const listedOn = (ticker: string): CompanyStatus | undefined =>
-  /^[A-Z]+:/u.test(ticker) ? "public" : undefined;
+const NAMED: Readonly<Record<string, CompanyStatus>> = {
+  active: "active",
+  current: "active",
+  inactive: "inactive",
+  private: "active",
+};
+const TICKER = /^[A-Z]+:/u;
+const EXIT =
+  /\b(?:ac?quired|acquisition|exit(?:ed|s)?|ipo|m&a|merged|public(?:ly)?|sold|spac)\b/iu;
+
+export const statusOf = (
+  said: string | null | undefined
+): CompanyStatus | undefined => {
+  const words = said?.trim() ?? "";
+  return (
+    NAMED[words.toLowerCase()] ??
+    (TICKER.test(words) || EXIT.test(words) ? "exited" : undefined)
+  );
+};
 
 const withStatus = (
   companies: readonly PortfolioCompany[],

@@ -1,18 +1,10 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
-import { investor, listedOn, withBoard } from "./connector.ts";
+import { investor, statusOf, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
-
-const status = (corner: string): CompanyStatus | undefined => {
-  if (corner.startsWith("M&A")) {
-    return "acquired";
-  }
-  return listedOn(corner);
-};
 
 export const khosla: VcConnector = {
   investor: investor("Khosla Ventures", "https://www.khoslaventures.com"),
@@ -25,7 +17,7 @@ export const khosla: VcConnector = {
       .map((card) => ({
         description: $(card).find(".company-card-title").text().trim(),
         name: $(card).find(".back-company-title").text().trim(),
-        status: status($(card).find(".stock-ticker-text").text().trim()),
+        status: statusOf($(card).find(".stock-ticker-text").text().trim()),
         website: $(card).attr("href"),
       }));
     return withBoard(listed, yield* getro(257));

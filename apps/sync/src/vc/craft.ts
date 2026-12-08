@@ -3,18 +3,16 @@ import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor, PortfolioCompany, withBoard } from "./connector.ts";
+import {
+  investor,
+  PortfolioCompany,
+  statusOf,
+  withBoard,
+} from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const SITEMAP = "https://www.craftventures.com/sitemap.xml";
-
-const status = (exit: string) => {
-  if (exit.includes("Acquired")) {
-    return "acquired";
-  }
-  return exit.startsWith("IPO") ? "public" : undefined;
-};
 
 const company = (url: string) =>
   fetchText(url).pipe(
@@ -23,7 +21,7 @@ const company = (url: string) =>
       return {
         description: $(".lockup-internal > p").text().trim(),
         name: $("h1").text().trim(),
-        status: status(
+        status: statusOf(
           $('.portfolio-details-title:contains("Exit")').next().text()
         ),
         website: $('a.button:contains("Visit Website")').attr("href"),

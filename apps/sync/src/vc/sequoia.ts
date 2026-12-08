@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { capture, fetchJson, fetchText, maybe } from "../http.ts";
-import { EXITS, investor, withBoard } from "./connector.ts";
+import { investor, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 
@@ -34,10 +34,9 @@ export const sequoia: VcConnector = {
             {
               description: lines.find((line) => !DOMAIN.test(line)),
               name: (title ?? "").replace(/ \| Sequoia Capital$/u, ""),
-              status:
-                EXITS[
-                  lines.findLast((line) => EXIT.test(line))?.split(" ")[0] ?? ""
-                ],
+              status: lines.some((line) => EXIT.test(line))
+                ? ("exited" as const)
+                : undefined,
               website: lines.find((line) => DOMAIN.test(line)),
             },
           ]

@@ -32,9 +32,9 @@ export const getro = (collection: number) =>
       pages.flatMap(({ results }) =>
         results.companies.map(
           ({ description, domain, name }): PortfolioCompany => ({
-            description: description ?? undefined,
+            description,
             name,
-            website: domain ?? undefined,
+            website: domain,
           })
         )
       )

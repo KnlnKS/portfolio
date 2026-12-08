@@ -1,20 +1,12 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
-import { investor, listedOn, withBoard } from "./connector.ts";
+import { investor, statusOf, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const Cards = Schema.Struct({ data: Schema.String });
-
-const status = (exit: string): CompanyStatus | undefined => {
-  if (/acquired/iu.test(exit)) {
-    return "acquired";
-  }
-  return listedOn(exit);
-};
 
 export const menlo: VcConnector = {
   investor: investor("Menlo Ventures", "https://menlovc.com"),
@@ -29,7 +21,7 @@ export const menlo: VcConnector = {
       .map((card) => ({
         description: $(card).find(".body-small").first().text().trim(),
         name: $(card).find("h3.h5").text().trim(),
-        status: status(
+        status: statusOf(
           $(card).find(".js-company-card .wysiwyg-section").text().trim()
         ),
         website: $(card).find("a.portfolio-details-link").attr("href"),

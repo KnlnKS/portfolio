@@ -14,12 +14,12 @@ export const squash = (value: string) =>
     .replace(/[\s,.]+(?:inc|llc|ltd|corp|co)\.?$/u, "")
     .replaceAll(/[^a-z0-9]/gu, "");
 
-const SHARED =
-  /^(?:(?:[a-z]+\.)?(?:linkedin|twitter|x|facebook|instagram|crunchbase|medium|youtube|notion|angel|wellfound)\.(?:com|co|site|so)|apps\.apple\.com|play\.google\.com|t\.me|linktr\.ee|domain\.com)$/u;
+const NOT_A_COMPANY =
+  /^(?:(?:[a-z]+\.)?(?:linkedin|twitter|x|facebook|instagram|crunchbase|medium|youtube|notion|angel|wellfound)\.(?:com|co|site|so)|apps\.apple\.com|play\.google\.com|t\.me|linktr\.ee|(?:domain|company)\.com)$/u;
 
 export const companyDomain = (website: string | undefined) => {
   const domain = website ? domainOf(website) : undefined;
-  return domain && domain.includes(".") && !SHARED.test(domain)
+  return domain && domain.includes(".") && !NOT_A_COMPANY.test(domain)
     ? domain
     : undefined;
 };

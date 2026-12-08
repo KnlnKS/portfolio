@@ -101,7 +101,7 @@ export const greenhouse: AtsConnector = {
           employment: "",
           id: String(job.id),
           locations: (job.location?.name ?? "").split(/\s*[|•;]\s*/u),
-          postedAt: job.first_published ?? job.updated_at ?? undefined,
+          postedAt: job.first_published ?? job.updated_at,
           salary: salaryOf(job),
           title: job.title,
           url: job.absolute_url,

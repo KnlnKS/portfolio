@@ -38,12 +38,12 @@ export const LEVELS = [
 export const Level = Schema.Literals(LEVELS);
 export type Level = typeof Level.Type;
 
-export const STATUSES = ["active", "public", "inactive", "acquired"] as const;
+export const STATUSES = ["active", "exited", "inactive"] as const;
 export const CompanyStatus = Schema.Literals(STATUSES);
 export type CompanyStatus = typeof CompanyStatus.Type;
 
 export const isClosed = (status: CompanyStatus | null | undefined) =>
-  status === "acquired" || status === "inactive";
+  status === "exited" || status === "inactive";
 
 export const Investor = Schema.Struct({
   domain: Schema.String,

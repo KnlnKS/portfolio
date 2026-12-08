@@ -1,6 +1,6 @@
 # Portfolio
 
-A job board for venture-backed companies. It reads the portfolios of 23 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
+A job board for venture-backed companies. It reads the portfolios of 33 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
 
 ## How it works
 
@@ -58,27 +58,21 @@ A company appears with jobs only when one of those four boards is found for it.
 
 ## Company status
 
-Each investor connector reports a company's status as its site gives it: `active`, `public`, `inactive` or `acquired`, or nothing when the site does not say. When investors disagree the later one in that order wins, since sites are slow to record an exit. Acquired and inactive companies stay in the company list with their label, but their jobs are not indexed. A listing that links an acquired company to its buyer's website is ignored.
+A company is `active`, `exited` (public or acquired; many sites do not say which) or `inactive` (shut down), or has no status when no investor's site says. When investors disagree the later one in that order wins, since sites are slow to record an exit. Exited and inactive companies stay in the company list with their label, but their jobs are not indexed. A listing that links an exited company to a website that is not its own, usually its buyer's, is ignored.
 
 `apps/sync/src/overrides.ts` holds corrections checked by hand: domains to fold into a company's main one, boards to give to one of several same-named companies, and statuses a site has wrong.
 
-Only Y Combinator reports all four. What the others detail:
+Only Y Combinator reports all three. What the others detail:
 
-| Investor | Active | Public | Acquired | Inactive | Notes |
-| --- | --- | --- | --- | --- | --- |
-| Y Combinator | ✓ | ✓ | ✓ | ✓ |  |
-| a16z, Greylock, Bessemer, Accel | ✓ | ✓ | ✓ |  |  |
-| Lightspeed | ✓ | ✓ | ✓ |  | No status for about a quarter of its list |
-| General Catalyst, Battery | ✓ | ✓ | ✓ |  | Battery's "Exited" and "Sold to" are left unmapped |
-| Salesforce Ventures | ✓ | ✓ | ✓ |  | Exits read from each company's page; some say only "Private" |
-| Insight Partners | ✓ |  |  |  | "Prior investment" does not say how it ended |
-| Coatue | ✓ |  |  |  | "Exit" covers IPOs and acquisitions alike |
-| Sequoia, GV, Bain Capital Ventures, Menlo, Khosla, Lux, Obvious, Craft |  | ✓ | ✓ |  | Exits only |
-| Index Ventures |  | ✓ |  |  | Tickers only; acquirers are named without saying so |
-| South Park Commons |  |  | ✓ |  | Other values are funding stages |
-| 8VC |  |  |  |  | "Exited" only, without saying how |
-| Founders Fund, Ribbit, Bedrock, Conviction, NVentures |  |  |  |  | No status at all |
-| Thrive Capital, Threshold Ventures |  |  |  |  | Read from their job boards alone; no status at all |
+| Investor | Active | Exited | Inactive | Notes |
+| --- | --- | --- | --- | --- |
+| Y Combinator | ✓ | ✓ | ✓ |  |
+| a16z, Greylock, Bessemer, Accel, General Catalyst, Battery, Salesforce Ventures, Coatue, Insight Partners, Felicis, Zeev Ventures | ✓ | ✓ |  |  |
+| Lightspeed | ✓ | ✓ |  | No status for about a quarter of its list |
+| Sequoia, GV, Bain Capital Ventures, Menlo, Khosla, Lux, Obvious, Craft, South Park Commons, 8VC, ICONIQ, BOND |  | ✓ |  |  |
+| Index Ventures |  | ✓ |  | Tickers only; acquirers are named without saying so |
+| Founders Fund, Ribbit, Bedrock, Conviction, NVentures |  |  |  | No status at all |
+| Thrive Capital, Threshold Ventures |  |  |  | Read from their job boards alone; no status at all |
 
 ## Deploying
 

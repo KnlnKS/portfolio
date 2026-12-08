@@ -1,10 +1,9 @@
-import { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchText } from "../http.ts";
 import { remembered } from "../store.ts";
-import { EXITS, investor, text } from "./connector.ts";
+import { investor, statusOf, text } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { wordpress } from "./wordpress.ts";
 
@@ -18,23 +17,13 @@ const Company = Schema.Struct({
   title: Rendered,
 });
 
-const profile = (slug: string) =>
-  fetchText(`${SITE}/companies/${slug}/`).pipe(
-    Effect.map((html) => load(html))
-  );
+const STATUS = "company_status-";
 
 const website = (slug: string) =>
-  profile(slug).pipe(
-    Effect.map(($) => $("a.profile__link").attr("href") || undefined)
-  );
-
-const exit = (slug: string) =>
-  profile(slug).pipe(
-    Effect.map(($) => {
-      const fact = (title: string) =>
-        $(`.profile-more-info-subtitle:contains("${title}")`).next().text();
-      return fact("Acquired By") ? "acquired" : EXITS[fact("Status").trim()];
-    })
+  fetchText(`${SITE}/companies/${slug}/`).pipe(
+    Effect.map(
+      (html) => load(html)("a.profile__link").attr("href") || undefined
+    )
   );
 
 export const salesforceVentures: VcConnector = {
@@ -52,22 +41,12 @@ export const salesforceVentures: VcConnector = {
       Schema.String,
       website
     );
-    const exits = yield* remembered(
-      "salesforce-ventures-exits",
-      companies
-        .filter((company) =>
-          company.class_list.includes("company_status-exited")
-        )
-        .map(({ slug }) => slug),
-      CompanyStatus,
-      exit
-    );
     return companies.map(({ class_list, excerpt, slug, title }) => ({
       description: text(excerpt.rendered),
       name: text(title.rendered),
-      status: class_list.includes("company_status-active")
-        ? "active"
-        : (exits.get(slug) ?? undefined),
+      status: statusOf(
+        class_list.find((name) => name.startsWith(STATUS))?.slice(STATUS.length)
+      ),
       website: websites.get(slug) ?? undefined,
     }));
   }),

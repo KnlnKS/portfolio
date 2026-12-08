@@ -2,7 +2,8 @@ import { describe, expect, it } from "@effect/vitest";
 import { Effect, Schema } from "effect";
 
 import {
-  listedOn,
+  aside,
+  statusOf,
   text,
   withBoard,
   withSiteOnly,
@@ -25,12 +26,56 @@ describe("text", () => {
   });
 });
 
-describe("listedOn", () => {
-  it("calls a company public only when it shows an exchange ticker", () => {
-    expect(listedOn("NYSE: SNOW")).toBe("public");
-    expect(listedOn("Acquired by Google")).toBeUndefined();
-    expect(listedOn("")).toBeUndefined();
+describe("statusOf", () => {
+  it("reads the words investor sites use for a company's status", () => {
+    expect(
+      ["Active", "current", "Private", "Inactive", "Series A", ""].map((said) =>
+        statusOf(said)
+      )
+    ).toStrictEqual([
+      "active",
+      "active",
+      "active",
+      "inactive",
+      undefined,
+      undefined,
+    ]);
+    expect(
+      new Set(
+        [
+          "NYSE: SNOW",
+          "Acquired by Google",
+          "Aquired by Adobe",
+          "IPO on May 10, 2019",
+          "Publicly listed: 2021",
+          "spac",
+          "Exits",
+          "M&A: Databricks",
+          "Sold to Oracle",
+          "CoreWeave acquired",
+        ].map((said) => statusOf(said))
+      )
+    ).toStrictEqual(new Set(["exited"]));
   });
+});
+
+describe("aside", () => {
+  it.prop(
+    "parts a trailing parenthetical from the name it qualifies",
+    {
+      gap: Schema.Literals(["", " ", "  "]),
+      name: Schema.Literals(["Navan", "Weights & Biases", "A.I. Co", "X"]),
+      note: Schema.Literals([
+        "formerly TripActions",
+        "NYSE: YOU",
+        "aka Marble (now Flare)",
+      ]),
+    },
+    ({ gap, name, note }) => {
+      expect(aside(`${name}${gap}(${note})`)).toStrictEqual({ name, note });
+      expect(aside(name)).toStrictEqual({ name, note: "" });
+    }
+  );
 });
 
 describe("withBoard", () => {
@@ -38,15 +83,15 @@ describe("withBoard", () => {
     expect(
       withBoard(
         [
-          { name: "Acme, Inc.", status: "acquired" },
-          { name: "Solo", status: "public" },
+          { name: "Acme, Inc.", status: "exited" },
+          { name: "Solo", status: "inactive" },
         ],
         [{ name: "acme" }, { name: "Solo", status: "active" }, { name: "New" }]
       ).map(({ name, status }) => [name, status])
     ).toStrictEqual([
-      ["Acme, Inc.", "acquired"],
-      ["Solo", "public"],
-      ["acme", "acquired"],
+      ["Acme, Inc.", "exited"],
+      ["Solo", "inactive"],
+      ["acme", "exited"],
       ["Solo", "active"],
       ["New", undefined],
     ]);
@@ -61,7 +106,7 @@ describe("withSiteOnly", () => {
         "firm",
         [{ name: "Acme", website: "acme.com" }],
         [
-          { key: "/acme", name: "ACME", status: "public" },
+          { key: "/acme", name: "ACME", status: "exited" },
           { description: "Rockets", key: "/orbit", name: "Orbit" },
         ],
         (key) =>
@@ -72,7 +117,7 @@ describe("withSiteOnly", () => {
       ).pipe(Effect.provide(memory().layer));
       expect(asked).toStrictEqual(["/orbit"]);
       expect(companies).toStrictEqual([
-        { name: "Acme", status: "public", website: "acme.com" },
+        { name: "Acme", status: "exited", website: "acme.com" },
         {
           description: "Rockets",
           name: "Orbit",

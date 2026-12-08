@@ -88,7 +88,7 @@ export const ashby: AtsConnector = {
       Effect.flatMap((found) => parseJson(url, Organization)(`{${found}}}`)),
       Effect.map(({ organization }) => ({
         name: organization.name,
-        website: organization.publicWebsite ?? undefined,
+        website: organization.publicWebsite,
       }))
     );
   },
@@ -111,7 +111,7 @@ export const ashby: AtsConnector = {
                 ({ location }) => location ?? ""
               ),
             ],
-            postedAt: job.publishedAt ?? undefined,
+            postedAt: job.publishedAt,
             salary: salaryOf(job),
             title: job.title,
             url: job.jobUrl,

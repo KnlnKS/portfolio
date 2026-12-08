@@ -2,21 +2,14 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, fetchText } from "../http.ts";
-import { investor, listedOn, withSiteOnly } from "./connector.ts";
+import { investor, statusOf, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const Cards = Schema.Struct({ htmls: Schema.String });
 
-const status = (line: string) => {
-  if (/\bactive$|^private$/iu.test(line)) {
-    return "active";
-  }
-  if (/ac?quired|merged/iu.test(line)) {
-    return "acquired";
-  }
-  return listedOn(line);
-};
+const status = (line: string) =>
+  /\bactive$/iu.test(line) ? "active" : statusOf(line);
 
 const website = (page: string) =>
   fetchText(page).pipe(

@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
-import { investor } from "./connector.ts";
+import { investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -15,6 +15,7 @@ export const eightVc: VcConnector = {
       .map((card) => ({
         description: $(card).find(".card-description-text").text().trim(),
         name: $(card).find('[fs-cmsfilter-field="name"]').text().trim(),
+        status: statusOf($(card).find('[fs-cmsfilter-field="stage"]').text()),
         website: $(card)
           .find("a.card-link")
           .eq(1)

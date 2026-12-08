@@ -68,7 +68,7 @@ describe("liveBoard", () => {
       const site = serving({ [lever("acme")]: [ROLE] });
       const board = yield* live(site, found("acme"), {
         ...acme,
-        status: "acquired",
+        status: "exited",
       });
       expect(board.ref).toBeUndefined();
       expect(site.asked).toStrictEqual([]);
@@ -125,9 +125,9 @@ describe("liveBoard", () => {
   it.effect("trusts a pinned board over the one it remembered", () =>
     Effect.gen(function* pinned() {
       const site = serving({});
-      yield* live(site, found("old"), { ...acme, domain: "reddit.com" });
+      yield* live(site, found("old"), { ...acme, domain: "plume.com" });
       expect(site.asked.map(({ url }) => url)).toStrictEqual([
-        expect.stringContaining("greenhouse.io/v1/boards/reddit/"),
+        expect.stringContaining("greenhouse.io/v1/boards/plume/"),
       ]);
     })
   );

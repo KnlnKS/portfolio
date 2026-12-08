@@ -86,7 +86,7 @@ export const rippling: AtsConnector = {
             employment: detail.employmentType?.id ?? "",
             id: item.id,
             locations: (item.locations ?? []).map(({ name }) => name ?? ""),
-            postedAt: detail.createdOn ?? undefined,
+            postedAt: detail.createdOn,
             salary: annual(
               pay?.rangeStart,
               pay?.rangeEnd,

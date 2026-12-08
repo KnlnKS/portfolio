@@ -1,4 +1,11 @@
-import { Context, Effect, Schema } from "effect";
+import {
+  Context,
+  Effect,
+  Option,
+  Predicate,
+  Schema,
+  SchemaTransformation,
+} from "effect";
 import type { Duration } from "effect";
 import {
   HttpClient,
@@ -187,4 +194,12 @@ export const paged = <A, E, R>(
   });
 
 export const maybe = <S extends Schema.Top>(schema: S) =>
-  Schema.optional(Schema.NullOr(schema));
+  Schema.optionalKey(Schema.NullOr(schema)).pipe(
+    Schema.decodeTo(
+      Schema.optionalKey(Schema.toType(schema)),
+      SchemaTransformation.transformOptional({
+        decode: Option.filter(Predicate.isNotNull),
+        encode: (value) => value,
+      })
+    )
+  );

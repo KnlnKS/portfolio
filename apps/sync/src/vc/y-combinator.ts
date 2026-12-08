@@ -1,7 +1,7 @@
-import { Array as Arr, Effect, Schema, String as Str } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 
 import { capture, fetchJson, fetchText, maybe } from "../http.ts";
-import { investor } from "./connector.ts";
+import { investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const PAGE = "https://www.ycombinator.com/companies";
@@ -68,10 +68,10 @@ export const yCombinator: VcConnector = {
     );
     return results.flat().flatMap(({ hits }) =>
       hits.map(({ name, one_liner, status, website }) => ({
-        description: one_liner ?? undefined,
+        description: one_liner,
         name,
-        status: Str.toLowerCase(status),
-        website: website ?? undefined,
+        status: statusOf(status),
+        website,
       }))
     );
   }),

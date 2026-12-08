@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
-import { EXITS, investor } from "./connector.ts";
+import { investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const PAGE = 30;
@@ -30,12 +30,11 @@ export const obvious: VcConnector = {
         .map((item) => ({
           description: $(item).find(".list-secondary__text").text().trim(),
           name: $(item).find(".list-secondary__title strong").text().trim(),
-          status:
-            EXITS[
-              $(item)
-                .find('.list-secondary__meta div:contains("Status:") strong')
-                .text()
-            ],
+          status: statusOf(
+            $(item)
+              .find('.list-secondary__meta div:contains("Status:") strong')
+              .text()
+          ),
           website: $(item).find("a.list-secondary__link").attr("href"),
         }));
     })

@@ -4,15 +4,18 @@ import { bainCapitalVentures } from "./bain-capital-ventures.ts";
 import { battery } from "./battery.ts";
 import { bedrock } from "./bedrock.ts";
 import { bessemer } from "./bessemer.ts";
+import { bond } from "./bond.ts";
 import { coatue } from "./coatue.ts";
 import type { VcConnector } from "./connector.ts";
 import { conviction } from "./conviction.ts";
 import { craft } from "./craft.ts";
 import { eightVc } from "./eight-vc.ts";
+import { felicis } from "./felicis.ts";
 import { foundersFund } from "./founders-fund.ts";
 import { generalCatalyst } from "./general-catalyst.ts";
 import { greylock } from "./greylock.ts";
 import { gv } from "./gv.ts";
+import { iconiq } from "./iconiq.ts";
 import { indexVentures } from "./index-ventures.ts";
 import { insight } from "./insight.ts";
 import { khosla } from "./khosla.ts";
@@ -28,6 +31,7 @@ import { southParkCommons } from "./south-park-commons.ts";
 import { threshold } from "./threshold.ts";
 import { thrive } from "./thrive.ts";
 import { yCombinator } from "./y-combinator.ts";
+import { zeev } from "./zeev.ts";
 
 export const investors: readonly VcConnector[] = [
   sequoia,
@@ -59,4 +63,8 @@ export const investors: readonly VcConnector[] = [
   nventures,
   thrive,
   threshold,
+  felicis,
+  iconiq,
+  zeev,
+  bond,
 ];
