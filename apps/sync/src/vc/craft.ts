@@ -29,20 +29,20 @@ const company = (url: string) =>
     })
   );
 
+const listed = Effect.gen(function* listed() {
+  const urls =
+    (yield* fetchText(SITEMAP)).match(/(?<=<loc>)[^<]+\/portfolio\/[^<]+/gu) ??
+    [];
+  const pages = yield* remembered(
+    "craft-companies",
+    urls,
+    PortfolioCompany,
+    company
+  );
+  return urls.flatMap((url) => pages.get(url) ?? []);
+});
+
 export const craft: VcConnector = {
   investor: investor("Craft Ventures", "https://www.craftventures.com"),
-  portfolio: Effect.gen(function* portfolio() {
-    const urls =
-      (yield* fetchText(SITEMAP)).match(
-        /(?<=<loc>)[^<]+\/portfolio\/[^<]+/gu
-      ) ?? [];
-    const pages = yield* remembered(
-      "craft-companies",
-      urls,
-      PortfolioCompany,
-      company
-    );
-    const listed = urls.flatMap((url) => pages.get(url) ?? []);
-    return withBoard(listed, yield* getro(340));
-  }),
+  portfolio: withBoard(listed, getro(340)),
 };

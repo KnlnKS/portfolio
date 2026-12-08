@@ -24,7 +24,7 @@ Each was checked by hand. All but `WEBSITES` are keyed by the domain a company i
   - docker.com is active. Mirantis bought Docker Enterprise in 2019; Docker itself is independent.
   - poke.cx has exited. General Catalyst lists it with no status, and its jobs page points at an Ashby board that no longer exists.
   - untether.ai is inactive. AMD hired its team in June 2025 without buying the company, which stopped selling and supporting its chips; Radical lists it with no status.
-- `WEBSITES`: websites for companies whose page on a firm's site names none, grouped by the investor's slug and keyed as its connector keys a company (Scale and Radical by the page's URL). `withSiteOnly` takes these instead of asking.
+- `WEBSITES`: websites for companies whose page on a firm's site names none, grouped by the investor's slug and keyed as its connector keys a company (Scale and Radical by the page's URL). `siteOnly` takes these instead of asking.
   - Scale Venture Partners' pages name no website for six current holdings its Getro board lists under another name ("Honeycomb.io" for "Honeycomb", "Regie" for "Regie.ai"). Without one the site's row was dropped and the board's copy lost the site's status; each is given the domain its board copy carries.
   - Untether AI's page on radical.vc names no website.
 

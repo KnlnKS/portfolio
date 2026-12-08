@@ -1,8 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { investor, linkOn, statusOf, withSiteOnly } from "./connector.ts";
-import type { VcConnector } from "./connector.ts";
+import { statusOf, linkOn, siteOnly } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const Results = Schema.Struct({
@@ -34,27 +33,19 @@ const search = (page: number) =>
     }
   );
 
-const status = (body: string) =>
-  statusOf(/Milestones(.*?)Founders/u.exec(body)?.[1]);
-
-const FIRM = investor("Lux Capital", "https://www.luxcapital.com");
-
-export const lux: VcConnector = {
-  investor: FIRM,
-  portfolio: Effect.gen(function* portfolio() {
-    const pages = yield* paged(search, (first) => first.info.page.num_pages);
-    return yield* withSiteOnly(
-      FIRM.slug,
-      yield* getro(103),
+export const lux = siteOnly("Lux Capital", "https://www.luxcapital.com", {
+  board: getro(103),
+  listed: paged(search, (first) => first.info.page.num_pages).pipe(
+    Effect.map((pages) =>
       pages.flatMap(({ records }) =>
         records.page.map(({ body, description, title, url }) => ({
           description,
           key: url,
           name: title,
-          status: status(body),
+          status: statusOf(/Milestones(.*?)Founders/u.exec(body)?.[1]),
         }))
-      ),
-      linkOn("a.is-accent.is-company-detail:not(.w-condition-invisible)")
-    );
-  }),
-};
+      )
+    )
+  ),
+  website: linkOn("a.is-accent.is-company-detail:not(.w-condition-invisible)"),
+});

@@ -2,9 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { capture, fetchText, maybe, parseJson } from "../http.ts";
-import { remembered } from "../store.ts";
-import { investor, statusOf } from "./connector.ts";
-import type { VcConnector } from "./connector.ts";
+import { statusOf, siteOnly } from "./connector.ts";
 
 const SITE = "https://www.indexventures.com";
 
@@ -32,27 +30,18 @@ const website = (path: string) => {
   );
 };
 
-export const indexVentures: VcConnector = {
-  investor: investor("Index Ventures", SITE),
-  portfolio: Effect.gen(function* portfolio() {
-    const $ = load(yield* fetchText(`${SITE}/companies/`));
-    const listed = $("li.js-company a")
-      .toArray()
-      .map((link) => ({
-        name: $(link).contents().first().text().trim(),
-        path: $(link).attr("href") ?? "",
-        status: statusOf($(link).find(".ticker-symbol").text().trim()),
-      }));
-    const websites = yield* remembered(
-      "index-ventures",
-      listed.map(({ path }) => path),
-      Schema.String,
-      website
-    );
-    return listed.map(({ name, path, status }) => ({
-      name,
-      status,
-      website: websites.get(path) ?? undefined,
-    }));
-  }),
-};
+export const indexVentures = siteOnly("Index Ventures", SITE, {
+  listed: fetchText(`${SITE}/companies/`).pipe(
+    Effect.map((html) => {
+      const $ = load(html);
+      return $("li.js-company a")
+        .toArray()
+        .map((link) => ({
+          key: $(link).attr("href") ?? "",
+          name: $(link).contents().first().text().trim(),
+          status: statusOf($(link).find(".ticker-symbol").text()),
+        }));
+    })
+  ),
+  website,
+});

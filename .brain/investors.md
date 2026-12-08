@@ -15,8 +15,8 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 
 A firm whose site lists nothing a script can read is read from its board alone. Its companies then carry no status, and one that leaves the board, often by exiting, drops out of its portfolio without a word.
 
-- `withBoard` joins the two and gives the board's companies the status the site lists under the same name.
-- `withSiteOnly` is for sites that give names only. A website then costs one request per company, so only companies the board does not already cover are looked up, and each answer is remembered between runs.
+- `withBoard` reads the two at once, joins them, and gives the board's companies the status the site lists under the same name.
+- `siteOnly` builds the connector for a site that gives names only, with or without a board. A website then costs one request per company, so only companies the board does not already cover are looked up, and each answer is remembered between runs under the investor's slug.
 - `statusOf` reads a status in whatever words a site uses. "Current" and "Private" mean active. An exit is worded many ways ("Acquired", "Aquired", "IPO", "M&A", "Merged", "Sold", "SPAC", "Acquired by Cisco") or shown as a stock ticker ("NYSE: DASH"), and all of them read as exited.
 
 ## Hosts several firms share

@@ -4,11 +4,12 @@ import { Effect, Schema } from "effect";
 import { WEBSITES } from "../src/overrides.ts";
 import {
   aside,
+  siteOnly,
   statusOf,
   text,
   withBoard,
-  withSiteOnly,
 } from "../src/vc/connector.ts";
+import type { Listed, PortfolioCompany } from "../src/vc/connector.ts";
 import {
   ConsiderSessions,
   consider,
@@ -82,37 +83,46 @@ describe("aside", () => {
 });
 
 describe("withBoard", () => {
-  it("gives the board's companies the status the site lists them with", () => {
-    expect(
-      withBoard(
-        [
-          { name: "Acme, Inc.", status: "exited" },
-          { name: "Solo", status: "inactive" },
-        ],
-        [{ name: "acme" }, { name: "Solo", status: "active" }, { name: "New" }]
-      ).map(({ name, status }) => [name, status])
-    ).toStrictEqual([
-      ["Acme, Inc.", "exited"],
-      ["Solo", "inactive"],
-      ["acme", "exited"],
-      ["Solo", "active"],
-      ["New", undefined],
-    ]);
-  });
+  it.effect(
+    "gives the board's companies the status the site lists them with",
+    () =>
+      Effect.gen(function* joined() {
+        const companies = yield* withBoard(
+          Effect.succeed<PortfolioCompany[]>([
+            { name: "Acme, Inc.", status: "exited" },
+            { name: "Solo", status: "inactive" },
+          ]),
+          Effect.succeed<PortfolioCompany[]>([
+            { name: "acme" },
+            { name: "Solo", status: "active" },
+            { name: "New" },
+          ])
+        );
+        expect(
+          companies.map(({ name, status }) => [name, status])
+        ).toStrictEqual([
+          ["Acme, Inc.", "exited"],
+          ["Solo", "inactive"],
+          ["acme", "exited"],
+          ["Solo", "active"],
+          ["New", undefined],
+        ]);
+      })
+  );
 });
 
-const websitesFor = (slug: string, pages: Readonly<Record<string, string>>) => {
+const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) => {
   const asked: string[] = [];
-  return withSiteOnly(
-    slug,
-    [],
-    Object.keys(pages).map((key) => ({ key, name: key })),
-    (key) =>
+  return siteOnly(firm, "https://firm.vc", {
+    listed: Effect.succeed(
+      Object.keys(pages).map((key) => ({ key, name: key }))
+    ),
+    website: (key) =>
       Effect.sync(() => {
         asked.push(key);
         return key;
-      })
-  ).pipe(
+      }),
+  }).portfolio.pipe(
     Effect.map((companies) => ({
       asked,
       websites: companies.map(({ website }) => website),
@@ -121,32 +131,26 @@ const websitesFor = (slug: string, pages: Readonly<Record<string, string>>) => {
   );
 };
 
-describe("withSiteOnly", () => {
+describe("siteOnly", () => {
   it.effect("looks up a website only for companies the board lacks", () =>
-    Effect.gen(function* siteOnly() {
+    Effect.gen(function* lacking() {
       const asked: string[] = [];
-      const companies = yield* withSiteOnly(
-        "firm",
-        [{ name: "Acme", website: "acme.com" }],
-        [
+      const companies = yield* siteOnly("Firm", "https://firm.vc", {
+        board: Effect.succeed([{ name: "Acme", website: "acme.com" }]),
+        listed: Effect.succeed<Listed[]>([
           { key: "/acme", name: "ACME", status: "exited" },
           { description: "Rockets", key: "/orbit", name: "Orbit" },
-        ],
-        (key) =>
+        ]),
+        website: (key) =>
           Effect.sync(() => {
             asked.push(key);
             return "orbit.dev";
-          })
-      ).pipe(Effect.provide(memory().layer));
+          }),
+      }).portfolio.pipe(Effect.provide(memory().layer));
       expect(asked).toStrictEqual(["/orbit"]);
       expect(companies).toStrictEqual([
         { name: "Acme", status: "exited", website: "acme.com" },
-        {
-          description: "Rockets",
-          name: "Orbit",
-          status: undefined,
-          website: "orbit.dev",
-        },
+        { description: "Rockets", name: "Orbit", website: "orbit.dev" },
       ]);
     })
   );
@@ -155,17 +159,18 @@ describe("withSiteOnly", () => {
     "takes an investor's websites checked by hand instead of asking its pages",
     () =>
       Effect.gen(function* checked() {
-        const slugs = new Set(investors.map(({ investor }) => investor.slug));
+        const firms = new Map(
+          investors.map(({ investor }) => [investor.slug, investor.name])
+        );
         expect(
-          Object.keys(WEBSITES).filter((slug) => !slugs.has(slug))
+          Object.keys(WEBSITES).filter((slug) => !firms.has(slug))
         ).toStrictEqual([]);
         for (const [slug, pages] of Object.entries(WEBSITES)) {
-          expect(yield* websitesFor(slug, pages)).toStrictEqual({
-            asked: [],
-            websites: Object.values(pages),
-          });
           expect(
-            (yield* websitesFor("another-investor", pages)).asked
+            yield* websitesFor(firms.get(slug) ?? "", pages)
+          ).toStrictEqual({ asked: [], websites: Object.values(pages) });
+          expect(
+            (yield* websitesFor("Another Investor", pages)).asked
           ).toStrictEqual(Object.keys(pages));
         }
       })

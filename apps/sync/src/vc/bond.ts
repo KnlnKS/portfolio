@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
-import { aside, investor, statusOf } from "./connector.ts";
+import { aside, statusOf, investor } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
 const Investments = Schema.Struct({

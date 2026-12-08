@@ -75,59 +75,78 @@ export const statusOf = (
   );
 };
 
-const withStatus = (
-  companies: readonly PortfolioCompany[],
-  listed: readonly {
-    readonly name: string;
-    readonly status?: CompanyStatus | undefined;
-  }[]
-): PortfolioCompany[] => {
-  const statuses = new Map(
-    listed.map(({ name, status }) => [squash(name), status])
-  );
-  return companies.map((company) => ({
+type Sourced<A, R> = Effect.Effect<A, SourceError, R>;
+
+export interface Listed {
+  readonly description?: string | undefined;
+  readonly key: string;
+  readonly name: string;
+  readonly status?: CompanyStatus | undefined;
+}
+
+const statusesOf = (listed: readonly Omit<Listed, "key">[]) =>
+  new Map(listed.map(({ name, status }) => [squash(name), status]));
+
+const withStatuses = (
+  board: readonly PortfolioCompany[],
+  statuses: ReadonlyMap<string, CompanyStatus | undefined>
+) =>
+  board.map((company) => ({
     ...company,
     status: company.status ?? statuses.get(squash(company.name)),
   }));
-};
 
-export const withBoard = (
-  listed: readonly PortfolioCompany[],
-  board: readonly PortfolioCompany[]
-) => withStatus([...listed, ...board], listed);
+export const withBoard = <R1, R2>(
+  listed: Sourced<readonly PortfolioCompany[], R1>,
+  board: Sourced<readonly PortfolioCompany[], R2>
+) =>
+  Effect.zipWith(
+    listed,
+    board,
+    (site, jobs) => [...site, ...withStatuses(jobs, statusesOf(site))],
+    { concurrent: true }
+  );
 
 export const linkOn = (selector: string) => (page: string) =>
-  fetchText(page).pipe(Effect.map((html) => load(html)(selector).attr("href")));
+  fetchText(page).pipe(
+    Effect.map((html) => load(html)(selector).attr("href") || undefined)
+  );
 
-export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
-  slug: string,
-  board: readonly PortfolioCompany[],
-  listed: readonly {
-    readonly description?: string | undefined;
-    readonly key: string;
-    readonly name: string;
-    readonly status?: CompanyStatus | undefined;
-  }[],
-  website: (key: string) => Effect.Effect<string | undefined, SourceError, R>
-) {
-  const onBoard = new Set(board.map(({ name }) => squash(name)));
-  const rest = listed.filter(({ name }) => !onBoard.has(squash(name)));
-  const checked = WEBSITES[slug] ?? {};
-  const websites = yield* remembered(
-    slug,
-    rest.map(({ key }) => key).filter((key) => !(key in checked)),
-    Schema.String,
-    website
-  );
-  return withStatus(
-    [
-      ...board,
-      ...rest.map(({ description, key, name }): PortfolioCompany => ({
-        description,
-        name,
-        website: checked[key] ?? websites.get(key) ?? undefined,
-      })),
-    ],
-    listed
-  );
-});
+export const siteOnly = <R1, R2, R3 = never>(
+  name: string,
+  url: string,
+  source: {
+    readonly board?: Sourced<readonly PortfolioCompany[], R3>;
+    readonly listed: Sourced<readonly Listed[], R1>;
+    readonly website: (key: string) => Sourced<string | undefined, R2>;
+  }
+) => {
+  const firm = investor(name, url);
+  const checked = WEBSITES[firm.slug] ?? {};
+  return {
+    investor: firm,
+    portfolio: Effect.gen(function* portfolio() {
+      const [listed, board] = yield* Effect.all(
+        [source.listed, source.board ?? Effect.succeed([])],
+        { concurrency: "unbounded" }
+      );
+      const onBoard = new Set(board.map((company) => squash(company.name)));
+      const rest = listed.filter(
+        (company) => !onBoard.has(squash(company.name))
+      );
+      const websites = yield* remembered(
+        firm.slug,
+        rest.map(({ key }) => key).filter((key) => !(key in checked)),
+        Schema.String,
+        source.website
+      );
+      return [
+        ...withStatuses(board, statusesOf(listed)),
+        ...rest.map(({ key, ...company }): PortfolioCompany => ({
+          ...company,
+          website: checked[key] ?? websites.get(key) ?? undefined,
+        })),
+      ];
+    }),
+  };
+};

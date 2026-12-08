@@ -2,8 +2,8 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
-import { investor, withSiteOnly } from "./connector.ts";
-import type { VcConnector } from "./connector.ts";
+import { siteOnly } from "./connector.ts";
+import type { Listed } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const API = "https://www.insightpartners.com/wp-json/insight/v1";
@@ -36,23 +36,26 @@ const website = (id: string) =>
     )
   );
 
-const FIRM = investor("Insight Partners", "https://www.insightpartners.com");
+const HELD = "&status=Current%20Investment";
 
-export const insight: VcConnector = {
-  investor: FIRM,
-  portfolio: Effect.gen(function* portfolio() {
-    const held = new Set(
-      (yield* companies("&status=Current%20Investment")).map(({ id }) => id)
-    );
-    return yield* withSiteOnly(
-      FIRM.slug,
-      yield* getro(246),
-      (yield* companies()).map(({ id, name }) => ({
-        key: String(id),
-        name,
-        status: held.has(id) ? ("active" as const) : ("exited" as const),
-      })),
-      website
-    );
-  }),
-};
+export const insight = siteOnly(
+  "Insight Partners",
+  "https://www.insightpartners.com",
+  {
+    board: getro(246),
+    listed: Effect.zipWith(
+      companies(),
+      companies(HELD),
+      (all, held) => {
+        const current = new Set(held.map(({ id }) => id));
+        return all.map(({ id, name }): Listed => ({
+          key: String(id),
+          name,
+          status: current.has(id) ? "active" : "exited",
+        }));
+      },
+      { concurrent: true }
+    ),
+    website,
+  }
+);
