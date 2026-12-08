@@ -43,6 +43,7 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 - **Khosla**: a card's corner reads "NYSE: DASH", "M&A: Databricks" or nothing. The site shows a curated third of what the firm's job board covers.
 - **Lux**: read from the site's own search index; the portfolio page shows a curated eighth. A page's text gives the company's own milestones, then its neighbours'.
 - **Menlo**: every company card arrives rendered as one HTML string. A card's last column reads "Acquired by Cisco", "NASDAQ: ROKU", "NASDAQ: POSH; later acquired by Naver" or nothing.
+- **NVentures**: the portfolio page draws a static JSON file (`companies.json` beside its `bundle.js`) with name, website and industry only.
 - **Obvious**: the page size is fixed by the server. The site's own "Load More" returns each page as an HTML fragment inside JSON. Companies that have not exited show no status.
 - **Ribbit**: the companies are an array literal in the page's script, which is republished under a new hashed name on every site deploy.
 - **Salesforce Ventures**: the API leaves the website out; only each company's page shows it, and a company without one still has the link, pointing nowhere. The API says who exited; only the page says how. A page's "Status" is Acquired, Public or Private, and a few name only a buyer.

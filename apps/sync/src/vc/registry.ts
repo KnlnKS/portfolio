@@ -19,6 +19,7 @@ import { khosla } from "./khosla.ts";
 import { lightspeed } from "./lightspeed.ts";
 import { lux } from "./lux.ts";
 import { menlo } from "./menlo.ts";
+import { nventures } from "./nventures.ts";
 import { obvious } from "./obvious.ts";
 import { ribbit } from "./ribbit.ts";
 import { salesforceVentures } from "./salesforce-ventures.ts";
@@ -53,4 +54,5 @@ export const investors: readonly VcConnector[] = [
   accel,
   conviction,
   gv,
+  nventures,
 ];

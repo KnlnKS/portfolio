@@ -77,7 +77,7 @@ Only Y Combinator reports all four. What the others detail:
 | Index Ventures |  | ✓ |  |  | Tickers only; acquirers are named without saying so |
 | South Park Commons |  |  | ✓ |  | Other values are funding stages |
 | 8VC |  |  |  |  | "Exited" only, without saying how |
-| Founders Fund, Ribbit, Bedrock, Conviction |  |  |  |  | No status at all |
+| Founders Fund, Ribbit, Bedrock, Conviction, NVentures |  |  |  |  | No status at all |
 
 ## Deploying
 
