@@ -3,12 +3,18 @@
   "globalDependencies": ["tsconfig.base.json"],
   "tasks": {
     "//#check": {},
+    "transit": {
+      "dependsOn": ["^transit"]
+    },
     "build": {
+      "dependsOn": ["transit"],
       "outputs": ["dist/**", "!dist/client/data/**"]
     },
     "check": {
-      "dependsOn": ["build"]
+      "dependsOn": ["build", "transit"]
     },
-    "test": {}
+    "test": {
+      "dependsOn": ["transit"]
+    }
   }
 }
