@@ -63,9 +63,7 @@
 }
 
 .job-row {
-  grid-template-columns:
-    minmax(0, 2fr) minmax(0, 1fr)
-    7.5rem 7rem 3.25rem 2.5rem;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) 7.5rem 7rem;
 }
 
 .company-row {
@@ -82,10 +80,18 @@
   white-space: nowrap;
 }
 
+.row .name {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+}
+
 .row .title {
+  overflow: hidden;
   font-size: var(--text-l);
   font-weight: 500;
   letter-spacing: var(--snug);
+  text-overflow: ellipsis;
 }
 
 .row .title::after {
@@ -104,7 +110,7 @@
 }
 
 .row .soft,
-.row .text-button {
+.row .icon-button {
   color: var(--ink-soft);
 }
 
@@ -112,20 +118,26 @@
   text-align: right;
 }
 
-.row .text-button,
+.row .icon-button,
 .row .over {
   position: relative;
   z-index: 1;
-  font-size: var(--text-s);
 }
 
-.row .text-button {
-  overflow: visible;
+.row .icon-button .icon {
+  width: 1.125rem;
+  height: 1.125rem;
 }
 
 .row .save.on,
 .more {
   color: var(--blue);
+}
+
+.row .tips [aria-label]::after {
+  top: 50%;
+  left: calc(100% + var(--space-1));
+  translate: 0 -50%;
 }
 
 .more {
@@ -136,7 +148,7 @@
 }
 
 @media (pointer: coarse) {
-  .row .text-button::before {
+  .row .icon-button::before {
     position: absolute;
     inset: calc(-1 * var(--space-2)) calc(var(--space-2) / -2);
     content: "";
@@ -149,13 +161,21 @@
     text-decoration: underline 1px;
   }
 
-  .row .text-button:not(.on) {
+  .row .icon-button:not(.on) {
     opacity: 0;
   }
 
-  .row:hover .text-button,
-  .row:focus-within .text-button {
+  .row:hover .icon-button,
+  .row:focus-within .icon-button {
     opacity: 1;
+  }
+
+  .row .icon-button:hover {
+    color: var(--ink);
+  }
+
+  .row .save.on:hover {
+    color: var(--blue);
   }
 }
 
@@ -164,14 +184,17 @@
     --row: 68px;
 
     grid-template:
-      "title title save hide"
-      "where pay age age" / minmax(0, 1fr) auto auto auto;
+      "name name name"
+      "where pay age" / minmax(0, 1fr) auto auto;
     gap: 0 var(--space-2);
     padding-block: var(--space-2);
   }
 
+  .job-row .name {
+    grid-area: name;
+  }
+
   .job-row .title {
-    grid-area: title;
     font-size: var(--text-m);
     white-space: normal;
   }
@@ -188,14 +211,6 @@
     grid-area: age;
   }
 
-  .job-row .save {
-    grid-area: save;
-  }
-
-  .job-row .hide {
-    grid-area: hide;
-  }
-
   .job-row > span {
     font-size: var(--text-s);
   }
@@ -209,11 +224,6 @@
     column-gap: var(--space-2);
   }
 
-  .job-row {
-    grid-template: "title title save" "where pay age" / minmax(0, 1fr) auto auto;
-  }
-
-  .job-row .hide,
   .company-row .about,
   .company-row .status,
   .investor-row .portfolio {

@@ -60,7 +60,10 @@ const AppNoDeps = Html.component({
         StorePrefs.make(prefs).pipe(Command.asNoop)
       );
     },
-    ChangedRoute: ($, { route }) => $.evolve({ route }),
+    ChangedRoute: ($, { route }) =>
+      AppRoute.printPath(route) === AppRoute.printPath($.model.route)
+        ? $.evolve({ route })
+        : $.evolve({ route }).viewTransition(["page"]),
     LoadedPrefs: ($, prefs) => $.evolve({ live: true, prefs }),
   },
   view: (h, { live, prefs, route }) => {

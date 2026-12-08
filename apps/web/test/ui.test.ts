@@ -1,12 +1,12 @@
 import { describe, expect, it } from "@effect/vitest";
-import { between } from "@portfolio/core/test/support";
+import { between, oneTo, upTo } from "@portfolio/core/test/support";
 import { Effect, Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 import { Locator } from "effect/ui/testing";
 
-import { Pager } from "../src/ui/controls.ts";
+import { Pager, tickedIn, toggledIn, uniqueName } from "../src/ui/controls.ts";
 import { ago, counted } from "../src/ui/format.ts";
 
 const UNIT_DAYS = new Map([
@@ -116,4 +116,74 @@ describe("Pager", () => {
       }
     })
   );
+});
+
+const treeOf = (parents: readonly number[]) =>
+  parents.map((parent, at) => ({
+    name: `${at}`,
+    parent: Math.min(parent, at - 1),
+    value: `${at}`,
+  }));
+
+describe("toggledIn", () => {
+  it.prop(
+    "flips what was clicked and everything under it, leaves every other leaf alone, and keeps the fewest picks that say so",
+    {
+      clicks: upTo(8, between(0, 11)),
+      parents: oneTo(12, between(-1, 11)),
+    },
+    ({ clicks, parents }) => {
+      const tree = treeOf(parents);
+      const under = (at: number, row: number): boolean =>
+        row >= 0 && (row === at || under(at, tree[row]?.parent ?? -1));
+      const children = (at: number) =>
+        tree.flatMap(({ parent }, row) => (parent === at ? [row] : []));
+      const leaves = tree.flatMap((_, at) =>
+        children(at).length === 0 ? [at] : []
+      );
+      const clicked = (picked: readonly string[], at: number) => {
+        const before = tickedIn(tree, picked);
+        const after = toggledIn(tree, picked, at);
+        const now = tickedIn(tree, after);
+        expect(now[at]).toBe(!before[at]);
+        for (const leaf of leaves) {
+          expect(now[leaf]).toBe(under(at, leaf) ? now[at] : before[leaf]);
+        }
+        for (const [node, { parent }] of tree.entries()) {
+          const kids = children(node);
+          expect(after.includes(`${node}`) && now[parent] === true).toBe(false);
+          expect(
+            kids.length > 0 && kids.every((kid) => after.includes(`${kid}`))
+          ).toBe(false);
+        }
+        return after;
+      };
+      let picked: readonly string[] = [];
+      for (const at of clicks.filter((click) => click < tree.length)) {
+        picked = clicked(picked, at);
+      }
+    },
+    { arbitrary: { runs: 500 } }
+  );
+});
+
+describe("uniqueName", () => {
+  it("names a row by its parent only when another row shares its name", () => {
+    const list = [
+      { name: "Americas", parent: -1, value: "americas" },
+      { name: "United States", parent: 0, value: "united-states" },
+      { name: "More cities", parent: 1, value: "united-states.more" },
+      { name: "Canada", parent: 0, value: "canada" },
+      { name: "Toronto", parent: 3, value: "toronto" },
+      { name: "More cities", parent: 3, value: "canada.more" },
+    ];
+    expect(list.map((_, at) => uniqueName(list, at))).toStrictEqual([
+      "Americas",
+      "United States",
+      "More cities (United States)",
+      "Canada",
+      "Toronto",
+      "More cities (Canada)",
+    ]);
+  });
 });

@@ -3,7 +3,7 @@ import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
 
 import { AppRoute } from "../routes.ts";
-import { SaveButton, TextButton } from "./controls.ts";
+import { HideButton, SaveButton } from "./controls.ts";
 import { ago, titled } from "./format.ts";
 
 export const Logo = <M>(
@@ -70,10 +70,22 @@ export const JobRows = <M>(
     options.rows,
     (row) => row.key,
     (row) => [
-      h.a
-        .class("title")
-        .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
-        .children(row.title),
+      h.div.class("name").children(
+        h.a
+          .class("title")
+          .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
+          .children(row.title),
+        h.span
+          .class("tips")
+          .children(
+            SaveButton(
+              h,
+              options.saved.includes(row.key),
+              options.onSave(row.key)
+            ),
+            options.onHide && HideButton(h, options.onHide(row.key))
+          )
+      ),
       h.span
         .class("where", "soft")
         .children(
@@ -83,8 +95,6 @@ export const JobRows = <M>(
         ),
       h.span.class("pay").children(row.salary),
       h.span.class("age", "soft", "end").children(ago(row.age)),
-      SaveButton(h, options.saved.includes(row.key), options.onSave(row.key)),
-      options.onHide && TextButton(h, "Hide", options.onHide(row.key), "hide"),
     ]
   );
 

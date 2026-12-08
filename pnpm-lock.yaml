@@ -80,6 +80,9 @@ importers:
       effect:
         specifier: 4.2.0
         version: 4.2.0
+      lucide:
+        specifier: 1.88.0
+        version: 1.88.0
     devDependencies:
       '@alchemy.run/cloudflare':
         specifier: 2.0.0-beta.88
@@ -1697,6 +1700,9 @@ packages:
     resolution: {integrity: sha512-lddSgOt3bPASrylL54ZSpy8nBHns+vBVSoILlVOx+dei300pnLRN958rj/EdlVLKuWlSESU3qdnDZdAI7FXYGg==}
     engines: {node: '>=22'}
 
+  lucide@1.88.0:
+    resolution: {integrity: sha512-Dxp2j4fuvfYSrjOtQj+xMAN45fhSGbiajM3xrwXy9rO5D09W+e1/8IMgIBNSZnHuS/7RcTWGgeeL4SyfuLCfeA==}
+
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
@@ -3267,6 +3273,8 @@ snapshots:
       string-width: 8.3.0
       strip-ansi: 7.2.0
       wrap-ansi: 10.0.2
+
+  lucide@1.88.0: {}
 
   magic-string@0.30.21:
     dependencies:

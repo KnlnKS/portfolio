@@ -93,6 +93,21 @@ footer {
   padding-inline: var(--edge);
 }
 
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.icon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+
 .top,
 .band {
   background: var(--blue);
@@ -100,6 +115,7 @@ footer {
 }
 
 .top {
+  view-transition-name: top;
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-1) var(--space-5);
@@ -234,5 +250,32 @@ footer {
   .top nav {
     gap: var(--space-2);
     font-size: var(--text-s);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+::view-transition-old(root) {
+  animation: 120ms var(--ease-out) both fade-out;
+}
+
+::view-transition-new(root) {
+  animation: 220ms var(--ease-out) both rise-in;
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    translate: 0 0.5rem;
   }
 }

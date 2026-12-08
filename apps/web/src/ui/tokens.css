@@ -37,5 +37,4 @@
 
   --corner: 20%;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E");
 }

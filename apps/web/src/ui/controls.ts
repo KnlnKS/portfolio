@@ -1,26 +1,77 @@
+import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
+import { ChevronDown, Square, SquareCheck, Star, X } from "lucide";
+import type { IconNode, SVGProps } from "lucide";
 
 import { count } from "./format.ts";
+
+const SHAPES = [
+  "circle",
+  "ellipse",
+  "line",
+  "path",
+  "polygon",
+  "polyline",
+  "rect",
+] as const;
+
+type Shape = (typeof SHAPES)[number];
+
+const isShape = (tag: string): tag is Shape =>
+  SHAPES.some((shape) => shape === tag);
+
+const written = (attrs: SVGProps): Record<string, string> =>
+  Object.fromEntries(
+    Object.entries(attrs).flatMap(([name, value]) =>
+      value === undefined ? [] : [[name, `${value}`]]
+    )
+  );
+
+export const Icon = <M>(h: Html.H<M>, node: IconNode) =>
+  h.svg
+    .class("icon")
+    .attrs({
+      "aria-hidden": "true",
+      fill: "none",
+      stroke: "currentColor",
+      "stroke-linecap": "round",
+      "stroke-linejoin": "round",
+      "stroke-width": "2",
+      viewBox: "0 0 24 24",
+    })
+    .children(
+      node.flatMap(([tag, attrs]) =>
+        isShape(tag) ? [h[tag].attrs(written(attrs))] : []
+      )
+    );
+
+export const IconButton = <M>(
+  h: Html.H<M>,
+  label: string,
+  icon: IconNode,
+  message: M,
+  ...kinds: readonly (string | false)[]
+) =>
+  h.button
+    .class("icon-button", ...kinds)
+    .attrs({ "aria-label": label, type: "button" })
+    .on("click", message)
+    .children(Icon(h, icon));
 
 interface Change {
   readonly value: string;
 }
 
-export type Options = readonly (readonly [value: string, name: string])[];
+export interface Choice {
+  readonly name: string;
+  readonly parent: number;
+  readonly value: string;
+}
 
-const field = <M>(
-  h: Html.H<M>,
-  kind: "search" | "suggest",
-  title: string,
-  hint: string,
-  value: string | undefined,
-  set: (change: Change) => M
-) =>
-  h.input
-    .class(kind)
-    .attrs({ "aria-label": title, placeholder: hint, type: "search" })
-    .value(value ?? "")
-    .on("input", set);
+export const flat = (
+  options: Iterable<readonly [value: string, name: string]>
+): readonly Choice[] =>
+  Array.from(options, ([value, name]) => ({ name, parent: -1, value }));
 
 export const SearchField = <M>(
   h: Html.H<M>,
@@ -28,28 +79,12 @@ export const SearchField = <M>(
   value: string | undefined,
   set: (change: Change) => M,
   hint = title
-) => field(h, "search", title, hint, value, set);
-
-export const SuggestField = <M>(
-  h: Html.H<M>,
-  title: string,
-  hint: string,
-  suggestions: readonly string[],
-  value: string | undefined,
-  set: (change: Change) => M
-) => {
-  const id = `${title.toLowerCase()}-suggestions`;
-  return [
-    field(h, "suggest", title, hint, value, set).attr("list", id),
-    h.datalist
-      .id(id)
-      .children(
-        suggestions.map((suggestion) =>
-          h.option.key(suggestion).attr("value", suggestion)
-        )
-      ),
-  ];
-};
+) =>
+  h.input
+    .class("search")
+    .attrs({ "aria-label": title, placeholder: hint, type: "search" })
+    .value(value ?? "")
+    .on("input", set);
 
 export const TextButton = <M>(
   h: Html.H<M>,
@@ -64,80 +99,167 @@ export const TextButton = <M>(
     .children(text);
 
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  TextButton(h, saved ? "Saved" : "Save", message, "save", saved && "on").attr(
+  IconButton(h, "Save", Star, message, "save", saved && "on").attr(
     "aria-pressed",
     `${saved}`
   );
 
-export const Check = <M>(
-  h: Html.H<M>,
-  title: string,
-  value: string | undefined,
-  set: (change: Change) => M
-) =>
-  h.label.class("check", value && "on").children(
-    h.input
-      .attr("type", "checkbox")
-      .checked(Boolean(value))
-      .on("change", ({ checked }) => set({ value: checked ? "1" : "" })),
-    title
-  );
+export const HideButton = <M>(h: Html.H<M>, message: M) =>
+  IconButton(h, "Hide", X, message, "hide");
 
-export const Select = <M>(
+export const Toggle = <M>(
   h: Html.H<M>,
   title: string,
-  options: Options,
   value: string | undefined,
   set: (change: Change) => M
 ) =>
-  h.select
-    .class("pick", value && "on")
-    .attr("aria-label", title)
-    .value(value ?? "")
-    .on("change", set)
-    .children(
-      options.map(([option, name]) =>
-        h.option.key(option).attr("value", option).children(name)
-      )
-    );
+  h.button
+    .class("toggle")
+    .attrs({ "aria-pressed": `${Boolean(value)}`, type: "button" })
+    .on("click", set({ value: value ? "" : "1" }))
+    .children(title);
+
+export const tickedIn = (
+  list: readonly Choice[],
+  picked: readonly string[]
+) => {
+  const chosen = new Set(picked);
+  const ticked: boolean[] = [];
+  for (const { parent, value } of list) {
+    ticked.push(chosen.has(value) || ticked[parent] === true);
+  }
+  return ticked;
+};
+
+export const toggledIn = (
+  list: readonly Choice[],
+  picked: readonly string[],
+  at: number
+) => {
+  const ticked = tickedIn(list, picked);
+  const on = !ticked[at];
+  const inside = new Set([at]);
+  for (let row = at; row < list.length; row += 1) {
+    if (row === at || inside.has(list[row]?.parent ?? -1)) {
+      inside.add(row);
+      ticked[row] = on;
+    }
+  }
+  if (!on) {
+    for (
+      let up = list[at]?.parent ?? -1;
+      up >= 0;
+      up = list[up]?.parent ?? -1
+    ) {
+      ticked[up] = false;
+    }
+  }
+  const parents = new Set<number>();
+  const short = new Set<number>();
+  for (let row = list.length - 1; row >= 0; row -= 1) {
+    ticked[row] ||= parents.has(row) && !short.has(row);
+    const parent = list[row]?.parent ?? -1;
+    parents.add(parent);
+    if (!ticked[row]) {
+      short.add(parent);
+    }
+  }
+  return list.flatMap(({ parent, value }, row) =>
+    ticked[row] && !ticked[parent] ? [value] : []
+  );
+};
+
+export const uniqueName = (list: readonly Choice[], at: number) => {
+  const { name = "", parent = -1 } = list[at] ?? {};
+  const above = list[parent];
+  return above && list.some((other, row) => row !== at && other.name === name)
+    ? `${name} (${above.name})`
+    : name;
+};
+
+const Popover = <M>(
+  h: Html.H<M>,
+  title: string,
+  summary: string | false,
+  body: View.Children<M, never>
+) => {
+  const id = `${title.toLowerCase().replaceAll(" ", "-")}-menu`;
+  return h.div.class("menu", summary !== false && "on").children(
+    h.button
+      .class("pick")
+      .attrs({ popovertarget: id, type: "button" })
+      .children(summary || title, Icon(h, ChevronDown)),
+    h.div.class("options").attrs({ id, popover: "auto" }).children(body)
+  );
+};
 
 export const Menu = <M>(
   h: Html.H<M>,
   title: string,
-  options: Options,
-  selected: readonly string[],
-  toggle: (option: string) => M
+  list: readonly Choice[],
+  picked: readonly string[],
+  set: (change: Change) => M
 ) => {
-  const names = options.flatMap(([option, name]) =>
-    selected.includes(option) ? [name] : []
+  const ticked = tickedIn(list, picked);
+  const depth: number[] = [];
+  for (const { parent } of list) {
+    depth.push(parent >= 0 ? (depth[parent] ?? 0) + 1 : 0);
+  }
+  const chosen = new Set(picked);
+  const names = list.flatMap(({ value }, at) =>
+    chosen.has(value) ? [uniqueName(list, at)] : []
   );
-  const id = `${title.toLowerCase()}-menu`;
-  return h.div.class("menu", names.length > 0 && "on").children(
-    h.button
-      .class("pick")
-      .attrs({ popovertarget: id, type: "button" })
-      .children(
-        names.length > 2
-          ? `${title}: ${names.length}`
-          : names.join(", ") || title
-      ),
-    h.div
-      .class("options")
-      .attrs({ id, popover: "auto" })
-      .children(
-        options.map(([option, name]) =>
-          h.label
-            .key(option)
-            .children(
-              h.input
-                .attr("type", "checkbox")
-                .checked(selected.includes(option))
-                .on("change", toggle(option)),
-              name
-            )
+  return Popover(
+    h,
+    title,
+    names.length > 0 &&
+      (names.length > 2 ? `${title}: ${names.length}` : names.join(", ")),
+    list.map(({ name, value }, at) =>
+      h.button
+        .key(value)
+        .class(ticked[at] && !chosen.has(value) && "implied")
+        .attrs({
+          "aria-checked": `${ticked[at] === true}`,
+          "data-depth": `${depth[at]}`,
+          role: "checkbox",
+          type: "button",
+        })
+        .on("click", () =>
+          set({ value: toggledIn(list, picked, at).join(",") })
         )
-      )
+        .children(Icon(h, ticked[at] ? SquareCheck : Square), name)
+    )
   );
+};
+
+export const Slider = <M>(
+  h: Html.H<M>,
+  title: string,
+  stops: readonly (readonly [value: string, name: string])[],
+  value: string | undefined,
+  set: (change: Change) => M
+) => {
+  const at = Math.max(
+    0,
+    stops.findIndex(([stop]) => stop === value)
+  );
+  const name = stops[at]?.[1] ?? title;
+  return Popover(h, title, at > 0 && name, [
+    h.label.class("slider").children(
+      name,
+      h.input
+        .attrs({
+          "aria-valuetext": name,
+          max: `${stops.length - 1}`,
+          min: "0",
+          type: "range",
+        })
+        .value(`${at}`)
+        .on("input", ({ value: stop }) =>
+          set({ value: stops[Number(stop)]?.[0] ?? "" })
+        )
+    ),
+  ]);
 };
 
 export const Pager = <M>(

@@ -50,7 +50,7 @@ node src/main.ts board ashby ramp            # what one job board lists
 
 - **Investors** live in `apps/sync/src/vc`, one file each, registered in `registry.ts`. A connector returns the investor's companies with a website and, where the investor runs its own job board, links that hint at the company's applicant tracking system.
 - **Job boards** live in `apps/sync/src/ats`: Greenhouse, Lever, Ashby and Rippling. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it.
-- **Places** come from [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and continent.
+- **Places** come from [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 
 Investors' lists are merged into one company per website domain. The same name on several hosts of one site (`roblox.com`, `corp.roblox.com`) is one company, and so are same-named entries whose own sites each show the same job board (`cognition.ai`, `cognition.com`). Same-named entries without that evidence are kept apart, since most are different companies.
 

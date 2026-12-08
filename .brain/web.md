@@ -25,6 +25,11 @@ They are job keys in `localStorage` and never leave the browser. Storage can be 
 - Every filter is a short string in the URL; multi-selects are comma lists.
 - Numbers are formatted with a fixed locale so server and browser output are identical.
 - The filter menus are native popovers (`popover="auto"` opened by a `popovertarget` button), so the browser closes one on Escape, on a click outside and when another opens, and none of it needs script. The view sets no `popoverOpen`, so the host leaves the open state to the browser.
+- Salary and Date posted are sliders inside their menus, from Any on the left to the narrowest stop on the right. Each stop the thumb passes is a new search, since the search runs in the browser.
+- In the nested location menu, ticking a region or country shows everything under it ticked. Unticking one of those unticks its parents and keeps its siblings; ticking the last unticked child ticks the parent instead. The URL keeps the fewest picks that say the same thing, so a ticked country is one slug, not its cities.
+- The search box's placeholder says how many jobs and companies the current filters leave, and the visible tally is gone; it stays as a status only a screen reader hears, so a change is still announced.
+- The filters sit behind the button at the end of the search box. The row starts open when the URL already holds a filter, so a shared link shows what narrowed it.
+- Saved and Hiring now are toggle chips. Saved shows only once a job is saved, or while its filter is on, so it can still be turned off after the last job is unsaved.
 - A click that dismisses a popover still lands on what is under it, and under the menus is a list of links. While a menu is open the results take no pointer events, so that click only closes the menu.
 - Keyboard actions (j, k, s, x) act on the row that holds focus, read straight off the page. Hiding removes the row, so focus moves on before it goes.
 - How many rows of a company are open lives in the jobs page's model, not the URL: a shared link shows the same companies, each folded to its first three jobs.
@@ -37,12 +42,19 @@ They are job keys in `localStorage` and never leave the browser. Storage can be 
 - The site is light only. The blue band is the design and has no dark counterpart, so `color-scheme` says `light` and form controls follow it.
 - A page renders its own `<main>`: a blue `.band` holding its heading or search, then a `.body`. The two list pages share `Tally`, which says loading, failed or how many, and `Results`, which holds the list while a newer answer is on its way.
 - IBM Plex Serif is served from our own origin (`@fontsource/ibm-plex-serif`, latin subset, about 20 KB a file). The 400 and 500 weights are preloaded because every page uses them above the fold; 600 and italic are fetched only when a job description asks for them.
-- The latin subset has no arrows or stars. A glyph it lacks is drawn from a fallback font and looks foreign, so controls are words: Previous, Next, Save, Hide.
+- The latin subset has no arrows or stars, and a glyph it lacks is drawn from a fallback font and looks foreign. Icons are Lucide's shapes written inline as SVG by `Icon`, which imports each one by name so the bundle carries only those used (about 1 KB gzip).
 - Logos are hotlinked from Google's favicon service (`www.google.com/s2/favicons`), which answers 404 for a domain it has no icon for. The image then shows its white rounded square, so every logo has a paper background.
 - Rows far below the fold skip layout until scrolled near (`content-visibility`).
 - A job row gives its title twice the width of its location. Below 72rem it becomes two lines with the title wrapped whole: on one line a 1024px window left the title 158px and cut 73 of 75, and a 1100px one still cut a third.
-- A row's title link covers the whole row; its buttons sit above it. Save and Hide stay hidden until the row is hovered or holds focus, and only on a device that can hover; a saved job keeps its mark.
+- A row's title link covers the whole row; the Save and Hide icons beside the title sit above it. They stay hidden until the row is hovered or holds focus, and only on a device that can hover; a saved job keeps its mark.
+- An icon button is named by its `aria-label`, and inside a `.tips` group that label is its tooltip, drawn by CSS. A group arms itself after 400ms of hover by a registered `--tip` property whose transition has only a delay, so moving to the next icon in the group shows its tooltip at once. A row clips what it paints (`content-visibility`), so a row's tooltip sits beside its icon, not above it.
 - A menu's panel hangs from its button by CSS anchor positioning and flips to the button's other edge when it would leave the window. On a phone it spans the window between the gutters instead, since a panel 14em wide fits beside neither edge of a button in the middle. A browser without anchor positioning draws the panel where it sits in the document, just under its button.
+
+## Moving between pages (`app.ts`, `ui/base.css`)
+
+- The router catches link clicks, so after hydration no page load happens and a cross-document view transition never fires. A route change whose path differs runs a same-document view transition instead; a change of search string alone (every filter, every keystroke) does not animate.
+- `@view-transition { navigation: auto }` still covers real page loads: a click before the script has run, or a reload. It is set only without reduced motion; Effect UI already skips its own transition then.
+- The header has its own `view-transition-name`, so it stays still while the page under it fades out and rises in.
 
 ## Deployment (`alchemy.run.ts`)
 

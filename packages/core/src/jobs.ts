@@ -16,10 +16,11 @@ import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
 import { bitmask, investorMask, investorSlugs } from "./mask.ts";
 import {
+  PlaceChoice,
   decodePlaces,
   encodePlaces,
   locationOf,
-  setsWithin,
+  setsIn,
 } from "./places.ts";
 import type { Located } from "./places.ts";
 import { formatSalary, usdRate } from "./salary.ts";
@@ -36,7 +37,7 @@ import {
   u8,
   uncode,
 } from "./table.ts";
-import { foldable, lazy, markHits, searchable, tokens } from "./text.ts";
+import { foldable, lazy, markHits, tokens } from "./text.ts";
 
 export const JobQuery = Schema.Struct({
   company: Schema.String,
@@ -45,10 +46,10 @@ export const JobQuery = Schema.Struct({
   hide: Schema.Array(Schema.String),
   investors: Schema.Array(Schema.String),
   level: Schema.Array(Level),
-  location: Schema.String,
   minSalary: Schema.Int,
   only: Schema.NullOr(Schema.Array(Schema.String)),
   page: Schema.Int,
+  places: Schema.Array(Schema.String),
   q: Schema.String,
   shown: Schema.Record(Schema.String, Schema.Int),
   workplace: Schema.Array(Workplace),
@@ -62,10 +63,10 @@ export const ALL_JOBS: JobQuery = {
   hide: [],
   investors: [],
   level: [],
-  location: "",
   minSalary: 0,
   only: null,
   page: 1,
+  places: [],
   q: "",
   shown: {},
   workplace: [],
@@ -75,7 +76,7 @@ const IndexMeta = Schema.Struct({
   currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
   syncedAt: Schema.String,
-  topPlaces: Schema.Array(Schema.String),
+  places: Schema.Array(PlaceChoice),
 });
 type IndexMeta = typeof IndexMeta.Type;
 
@@ -153,7 +154,7 @@ export const encodeJobIndex = (input: {
       currencies: currencies.values(),
       investors: input.investors,
       syncedAt: input.syncedAt,
-      topPlaces: places.topPlaces,
+      places: places.menu,
     } satisfies IndexMeta,
     { ...columns, ...places.columns }
   );
@@ -271,9 +272,7 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
       (_, owner) => (investors & (index.companyInvestors[owner] ?? 0)) !== 0
     );
   }
-  if (query.minSalary === 1) {
-    checks.push((at) => index.salaryMax[at] !== 0);
-  } else if (query.minSalary > 1) {
+  if (query.minSalary > 0) {
     const rates = index.meta.currencies.map(usdRate);
     checks.push(
       (at) =>
@@ -281,9 +280,8 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
         query.minSalary
     );
   }
-  const place = searchable(query.location);
-  if (place) {
-    const hits = setsWithin(index.places, place);
+  if (query.places.length > 0) {
+    const hits = setsIn(index.places, index.meta.places, query.places);
     checks.push((at) => hits[index.location[at] ?? 0] === 1);
   }
   if (query.only) {

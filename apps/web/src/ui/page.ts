@@ -22,12 +22,16 @@ export const Tally = <M, A, E>(
   result: AsyncResult.AsyncResult<A, E>,
   options: {
     readonly order: string;
+    readonly unseen?: boolean;
     readonly things: string;
     readonly total: (found: A) => string;
   }
 ) =>
   h.p
-    .class("tally")
+    .class(
+      "tally",
+      options.unseen && !AsyncResult.isFailure(result) && "unseen"
+    )
     .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
     .children(
       AsyncResult.match(result, {

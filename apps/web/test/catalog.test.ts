@@ -23,7 +23,6 @@ const job = (company: number, id: number, title: string) => ({
   places: [],
   postedAtMillis: 0,
   salary: null,
-  spellings: [],
   title,
   workplace: null,
 });

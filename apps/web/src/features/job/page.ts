@@ -83,7 +83,11 @@ const JobPageNoDeps = Html.component({
                         target: "_blank",
                       })
                       .children(`Apply on ${titled(job.ats)}`),
-                    SaveButton(h, h.props.saved, JobMessage.ClickedSave())
+                    h.span
+                      .class("tips")
+                      .children(
+                        SaveButton(h, h.props.saved, JobMessage.ClickedSave())
+                      )
                   )
                 ),
                 h.article

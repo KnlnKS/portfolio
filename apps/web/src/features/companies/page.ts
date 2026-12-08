@@ -13,9 +13,8 @@ import {
   goToPage,
   list,
   setFilter,
-  toggled,
 } from "../../routes.ts";
-import { Check, Menu, Pager, SearchField } from "../../ui/controls.ts";
+import { Menu, Pager, SearchField, Toggle, flat } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
 import { Logo, Rows } from "../../ui/lists.ts";
 import { Results, Tally } from "../../ui/page.ts";
@@ -58,26 +57,29 @@ const CompaniesPageNoDeps = Html.component({
   view: (h) => {
     const { search } = h.props.route;
     const { companies } = h.queries;
-    const backers = list(search.inv);
     return h.main(
       h.section
         .class("band")
         .attr("role", "search")
         .children(
           SearchField(h, "Search companies", search.q, set("q")),
-          h.div.class("filters").children(
-            Menu(
-              h,
-              "Investor",
-              listedIn(h.queries.overview, (loaded) => loaded.investors).map(
-                ({ name, slug }) => [slug, name]
+          h.div
+            .class("filters")
+            .children(
+              Menu(
+                h,
+                "Investor",
+                flat(
+                  listedIn(
+                    h.queries.overview,
+                    (loaded) => loaded.investors
+                  ).map(({ name, slug }) => [slug, name] as const)
+                ),
+                list(search.inv),
+                set("inv")
               ),
-              backers,
-              (option) =>
-                set("inv")({ value: toggled(backers, option).join(",") })
+              Toggle(h, "Hiring now", search.hiring, set("hiring"))
             ),
-            Check(h, "Hiring now", search.hiring, set("hiring"))
-          ),
           Tally(h, companies, {
             order: "most open jobs first",
             things: "companies",

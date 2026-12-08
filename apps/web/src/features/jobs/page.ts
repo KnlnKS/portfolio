@@ -7,8 +7,10 @@ import {
 } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
 import { Effect, Equal, Layer, Schema } from "effect";
+import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlCommand, HtmlHead, HtmlSubscription } from "effect/ui/html";
+import { ListFilter } from "lucide";
 
 import { answerable } from "../../catalog.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
@@ -20,18 +22,18 @@ import {
   goToPage,
   list,
   setFilter,
-  toggled,
 } from "../../routes.ts";
 import {
-  Check,
+  Icon,
   Menu,
   Pager,
   SearchField,
-  Select,
-  SuggestField,
+  Slider,
   TextButton,
+  Toggle,
+  flat,
 } from "../../ui/controls.ts";
-import type { Options } from "../../ui/controls.ts";
+import type { Choice } from "../../ui/controls.ts";
 import { companyCount, count, counted, titled } from "../../ui/format.ts";
 import { CompanyGroup, JobRows } from "../../ui/lists.ts";
 import { Results, Tally } from "../../ui/page.ts";
@@ -39,7 +41,6 @@ import { SearchJobs, toJobQuery } from "./query.ts";
 
 const PAY = [
   ["", "Any salary"],
-  ["1", "Salary listed"],
   ...[100, 150, 200, 250, 300, 400].map(
     (floor) => [`${floor}`, `$${floor}k+`] as const
   ),
@@ -47,16 +48,30 @@ const PAY = [
 
 const POSTED = [
   ["", "Any time"],
-  ["1", "Past day"],
-  ["3", "Past 3 days"],
-  ["7", "Past week"],
   ["30", "Past month"],
+  ["7", "Past week"],
+  ["3", "Past 3 days"],
+  ["1", "Past day"],
 ] as const;
 
-const named = (values: readonly string[]): Options =>
-  values.map((value) => [value, titled(value)]);
+const named = (values: readonly string[]): readonly Choice[] =>
+  flat(values.map((value) => [value, titled(value)] as const));
 
 const AppNavigation = Router.navigable(AppRoute);
+
+const PANEL = [
+  "days",
+  "fn",
+  "inv",
+  "level",
+  "loc",
+  "pay",
+  "saved",
+  "wp",
+] as const;
+
+const filtersIn = (search: typeof JobsRoute.Type.search) =>
+  PANEL.filter((name) => search[name]).length;
 
 const SearchBox = Html.ref("SearchBox", "input");
 
@@ -96,6 +111,7 @@ class RowAction extends Command.Service<RowAction>()("RowAction", {
 const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
   ClickedClear: {},
+  ClickedFilters: {},
   ClickedHide: { key: Schema.String },
   ClickedMore: { rows: Schema.Int, slug: Schema.String },
   ClickedPage: { page: Schema.Int },
@@ -113,7 +129,10 @@ const set =
 const JobsPageNoDeps = Html.component({
   events: PrefsEvent,
   message: JobsMessage,
-  model: Schema.Struct({ shown: Schema.Record(Schema.String, Schema.Int) }),
+  model: Schema.Struct({
+    filtering: Schema.Boolean,
+    shown: Schema.Record(Schema.String, Schema.Int),
+  }),
   name: "JobsPage",
   props: Schema.Struct({
     live: Schema.Boolean,
@@ -142,7 +161,10 @@ const JobsPageNoDeps = Html.component({
       rel: "preload",
     }),
   ],
-  init: () => ({ shown: {} }),
+  init: ($) => ({
+    filtering: filtersIn($.props.route.search) > 0,
+    shown: {},
+  }),
   subscriptions: () => [
     HtmlSubscription.keySequences([
       { key: "/", message: JobsMessage.PressedSlash() },
@@ -164,6 +186,7 @@ const JobsPageNoDeps = Html.component({
       $.run(setFilter($.props.route, name, value)),
     ClickedClear: ($) =>
       $.run(AppNavigation.Jobs.replace().pipe(Command.asNoop)),
+    ClickedFilters: ($) => $.evolve({ filtering: !$.model.filtering }),
     ClickedHide: ($, { key }) => $.emit(PrefsEvent.ToggledHidden({ key })),
     ClickedMore: ($, { rows, slug }) =>
       $.evolve({ shown: { ...$.model.shown, [slug]: rows } }),
@@ -175,7 +198,7 @@ const JobsPageNoDeps = Html.component({
     PressedSlash: ($) =>
       $.run(HtmlCommand.Focus.make({ ref: SearchBox }).pipe(Command.asNoop)),
   },
-  view: (h) => {
+  view: (h, { filtering }) => {
     const { prefs, route } = h.props;
     const { search } = route;
     const { jobs } = h.queries;
@@ -184,71 +207,100 @@ const JobsPageNoDeps = Html.component({
       (loaded) => loaded.investors
     );
     const menu = (
-      name: "fn" | "inv" | "level" | "wp",
+      name: "fn" | "inv" | "level" | "loc" | "wp",
       title: string,
-      options: Options
-    ) => {
-      const selected = list(search[name]);
-      return Menu(h, title, options, selected, (option) =>
-        set(name)({ value: toggled(selected, option).join(",") })
-      );
-    };
+      options: readonly Choice[]
+    ) => Menu(h, title, options, list(search[name]), set(name));
+    const filters = filtersIn(search);
+    const hint = AsyncResult.isSuccess(jobs)
+      ? `Search ${counted(jobs.value.jobs, "job")} at ${companyCount(jobs.value.companies)}`
+      : "Search jobs";
 
     return h.main(
       h.section
         .class("band")
         .attr("role", "search")
         .children(
-          SearchField(
-            h,
-            "Search titles and companies",
-            search.q,
-            set("q"),
-            "Search jobs"
-          )
-            .ref(SearchBox)
-            .attr("autofocus", ""),
-          h.div.class("filters").children(
-            SuggestField(
+          h.div.class("search-row").children(
+            SearchField(
               h,
-              "Location",
-              "Any location",
-              listedIn(h.queries.overview, (loaded) => loaded.meta.topPlaces),
-              search.loc,
-              set("loc")
-            ),
-            menu(
-              "inv",
-              "Investor",
-              investors.map(({ name, slug }) => [slug, name])
-            ),
-            menu("wp", "Workplace", named(WORKPLACES)),
-            menu("fn", "Function", named(FUNCTIONS)),
-            menu("level", "Level", named(LEVELS)),
-            Select(h, "Salary", PAY, search.pay, set("pay")),
-            Select(h, "Posted", POSTED, search.days, set("days")),
-            Check(
-              h,
-              `Saved (${prefs.saved.length})`,
-              search.saved,
-              set("saved")
+              "Search titles and companies",
+              search.q,
+              set("q"),
+              hint
+            )
+              .ref(SearchBox)
+              .attr("autofocus", ""),
+            h.span.class("tips").children(
+              h.button
+                .class("filter-button", filters > 0 && "on")
+                .attrs({
+                  "aria-controls": "filters",
+                  "aria-expanded": `${filtering}`,
+                  "aria-label": "Filters",
+                  type: "button",
+                })
+                .on("click", JobsMessage.ClickedFilters())
+                .children(
+                  Icon(h, ListFilter),
+                  filters > 0 && h.span.class("count").children(`${filters}`)
+                )
             )
           ),
+          h.div
+            .class("filters")
+            .id("filters")
+            .attr("hidden", filtering ? undefined : "")
+            .children(
+              menu(
+                "loc",
+                "Location",
+                listedIn(
+                  h.queries.overview,
+                  (loaded) => loaded.meta.places
+                ).map(({ name, parent, slug }) => ({
+                  name,
+                  parent,
+                  value: slug,
+                }))
+              ),
+              menu(
+                "inv",
+                "Investor",
+                flat(investors.map(({ name, slug }) => [slug, name] as const))
+              ),
+              menu("wp", "Workplace", named(WORKPLACES)),
+              menu("fn", "Function", named(FUNCTIONS)),
+              menu("level", "Level", named(LEVELS)),
+              Slider(h, "Salary", PAY, search.pay, set("pay")),
+              Slider(h, "Date posted", POSTED, search.days, set("days")),
+              (prefs.saved.length > 0 || search.saved) &&
+                Toggle(
+                  h,
+                  `Saved ${count(prefs.saved.length)}`,
+                  search.saved,
+                  set("saved")
+                ),
+              h.span
+                .class("filter-actions")
+                .children(
+                  prefs.hidden.length > 0 &&
+                    TextButton(
+                      h,
+                      `Show ${prefs.hidden.length} hidden`,
+                      JobsMessage.ClickedUnhide()
+                    ),
+                  !Equal.equals(toJobQuery(search, NO_PREFS), ALL_JOBS) &&
+                    TextButton(h, "Clear", JobsMessage.ClickedClear())
+                )
+            ),
           Tally(h, jobs, {
             order: "newest first",
+            unseen: true,
             things: "jobs",
             total: (found) =>
               `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`,
-          }).children(
-            prefs.hidden.length > 0 &&
-              TextButton(
-                h,
-                `Show ${prefs.hidden.length} hidden`,
-                JobsMessage.ClickedUnhide()
-              ),
-            !Equal.equals(toJobQuery(search, NO_PREFS), ALL_JOBS) &&
-              TextButton(h, "Start over", JobsMessage.ClickedClear())
-          )
+          })
         ),
       Results(h, jobs, (found) => [
         h.div.class("groups").children(

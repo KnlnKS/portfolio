@@ -91,9 +91,10 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         name: company.name,
         slug: company.slug,
       };
+      const onBoard = locate(postings.map(({ locations }) => locations));
       const jobs = ref
         ? postings.map((posting) =>
-            normalize(owner, ref, posting, millis, locate)
+            normalize(owner, ref, posting, millis, onBoard)
           )
         : [];
       for (const { detail, job, key } of jobs) {

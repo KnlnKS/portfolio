@@ -1,7 +1,9 @@
 .search,
-.suggest,
 .pick,
-.text-button {
+.toggle,
+.text-button,
+.icon-button,
+.filter-button {
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -9,37 +11,87 @@
   appearance: none;
 }
 
-.search,
-.suggest {
-  border-bottom: 1px solid var(--on-blue-soft);
-  outline: none;
-}
-
-.search::placeholder,
-.suggest::placeholder {
-  color: var(--on-blue-soft);
-  opacity: 1;
-}
-
-.search:focus-visible,
-.suggest:focus-visible {
-  border-bottom-color: var(--on-blue);
-  box-shadow: 0 1px 0 var(--on-blue);
-}
-
-.search::-webkit-search-cancel-button,
-.suggest::-webkit-search-cancel-button {
-  display: none;
-}
-
 .search {
   width: 100%;
   padding-bottom: var(--space-1);
-  border-bottom-width: 3px;
+  border-bottom: 3px solid var(--on-blue-soft);
+  outline: none;
   font-size: var(--text-hero);
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: var(--tight);
+}
+
+.search::placeholder {
+  color: var(--on-blue-soft);
+  opacity: 1;
+}
+
+.search:focus-visible {
+  border-bottom-color: var(--on-blue);
+  box-shadow: 0 1px 0 var(--on-blue);
+}
+
+.search::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-row {
+  container-type: inline-size;
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  border-bottom: 3px solid var(--on-blue-soft);
+}
+
+.search-row .search {
+  min-width: 0;
+  border-bottom: 0;
+  font-size: max(var(--text-l), min(var(--text-hero), 4.8cqi));
+  text-overflow: ellipsis;
+}
+
+.search-row:has(.search:focus-visible) {
+  border-bottom-color: var(--on-blue);
+  box-shadow: 0 1px 0 var(--on-blue);
+}
+
+.search-row .search:focus-visible {
+  box-shadow: none;
+}
+
+.filter-button {
+  display: inline-flex;
+  flex: none;
+  gap: 0.3em;
+  align-items: center;
+  padding: var(--space-1);
+  color: var(--on-blue-soft);
+  font: inherit;
+  font-size: var(--text-l);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    color 150ms ease,
+    transform 160ms var(--ease-out);
+}
+
+.filter-button .icon {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+.filter-button .count {
+  font-size: var(--text-m);
+}
+
+.filter-button.on,
+.filter-button[aria-expanded="true"] {
+  color: var(--on-blue);
+}
+
+.filter-button:active {
+  transform: scale(0.97);
 }
 
 .filters,
@@ -53,34 +105,72 @@
   gap: var(--space-2) var(--space-5);
   margin-top: var(--space-4);
   font-size: var(--text-l);
+  transition:
+    opacity 200ms var(--ease-out),
+    translate 200ms var(--ease-out),
+    display 200ms allow-discrete;
+
+  @starting-style {
+    opacity: 0;
+    translate: 0 -0.5rem;
+  }
 }
 
-.suggest {
-  width: 11em;
+.filters[hidden] {
+  display: none;
+  opacity: 0;
+  translate: 0 -0.5rem;
+  transition-duration: 120ms;
+}
+
+.filter-actions {
+  display: flex;
+  gap: var(--space-4);
+  margin-left: auto;
+  font-size: var(--text-m);
 }
 
 .pick,
-.check {
+.toggle {
   cursor: pointer;
   user-select: none;
 }
 
 .pick {
-  field-sizing: content;
-  padding-right: 1.1em;
-  background: var(--chevron) right 0.1em center / 0.65em no-repeat;
+  display: inline-flex;
+  gap: 0.2em;
+  align-items: center;
   text-decoration: underline 1px;
   text-underline-offset: 0.25em;
 }
 
-.pick option {
-  background: var(--paper);
-  color: var(--ink);
+.pick .icon {
+  width: 0.8em;
+  height: 0.8em;
 }
 
-.on > .pick,
-.pick.on,
-.check.on {
+.on > .pick {
+  font-weight: 500;
+}
+
+.toggle {
+  padding: 0.1em 0.75em 0.15em;
+  border: 1px solid var(--on-blue-soft);
+  border-radius: 999px;
+  transition:
+    background-color 150ms var(--ease-out),
+    color 150ms var(--ease-out),
+    transform 160ms var(--ease-out);
+}
+
+.toggle:active {
+  transform: scale(0.97);
+}
+
+.toggle[aria-pressed="true"] {
+  border-color: var(--on-blue);
+  background: var(--on-blue);
+  color: var(--blue);
   font-weight: 500;
 }
 
@@ -125,25 +215,66 @@ main:has(.options:popover-open) > .body {
   pointer-events: none;
 }
 
-.options label,
-.check {
+.options button {
   display: flex;
   gap: var(--space-1);
   align-items: baseline;
-}
-
-.options label {
   padding: var(--space-1);
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: start;
   white-space: nowrap;
   cursor: pointer;
 }
 
-.options input {
-  accent-color: var(--blue);
+.options button .icon {
+  align-self: center;
+  width: 0.9em;
+  height: 0.9em;
+  color: var(--ink-soft);
 }
 
-.check input {
-  accent-color: var(--on-blue);
+.options [aria-checked="true"] .icon {
+  color: var(--blue);
+}
+
+.options:has([data-depth="1"]) [data-depth="0"] {
+  font-weight: 500;
+}
+
+.options:has([data-depth="1"]) [data-depth="0"]:not(:first-child) {
+  margin-top: var(--space-1);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--space-2);
+}
+
+.options [data-depth="1"] {
+  padding-inline-start: calc(var(--space-1) + 1.5em);
+}
+
+.options [data-depth="2"] {
+  padding-inline-start: calc(var(--space-1) + 3em);
+}
+
+.slider {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-1);
+  font-weight: 500;
+}
+
+.slider input {
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+
+.options .implied {
+  color: var(--ink-soft);
+}
+
+.options .implied .icon {
+  opacity: 0.6;
 }
 
 .tally {
@@ -153,10 +284,6 @@ main:has(.options:popover-open) > .body {
 
 .tally strong {
   font-weight: 500;
-}
-
-.tally .text-button:first-of-type {
-  margin-left: auto;
 }
 
 .text-button {
@@ -174,14 +301,25 @@ main:has(.options:popover-open) > .body {
   text-decoration: none;
 }
 
+.icon-button {
+  display: inline-flex;
+  color: inherit;
+  cursor: pointer;
+}
+
 .button,
-.text-button {
+.text-button,
+.icon-button {
   transition: transform 160ms var(--ease-out);
 }
 
 .button:active,
 .text-button:active {
   transform: scale(0.97);
+}
+
+.icon-button:active {
+  transform: scale(0.95);
 }
 
 .button:active {
@@ -193,6 +331,68 @@ main:has(.options:popover-open) > .body {
   gap: var(--space-4);
   align-items: center;
   margin-top: var(--space-5);
+}
+
+.actions .icon-button .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.save.on .icon {
+  fill: currentColor;
+}
+
+@property --tip {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+.tips {
+  display: inline-flex;
+  gap: var(--space-1);
+  align-items: center;
+  transition: --tip 0s;
+}
+
+.tips [aria-label] {
+  position: relative;
+}
+
+.tips [aria-label]::after {
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  left: 50%;
+  z-index: 2;
+  padding: 0.2em 0.5em;
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--text-s);
+  font-weight: 400;
+  line-height: 1.3;
+  white-space: nowrap;
+  content: attr(aria-label);
+  pointer-events: none;
+  opacity: 0;
+  translate: -50% 0;
+  scale: 0.97;
+  transition:
+    opacity 125ms var(--ease-out),
+    scale 125ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tips:hover {
+    --tip: 1;
+
+    transition: --tip 0s 400ms;
+  }
+
+  .tips [aria-label]:hover::after {
+    opacity: var(--tip);
+    scale: calc(0.97 + 0.03 * var(--tip));
+  }
 }
 
 .pager {
@@ -213,8 +413,16 @@ main:has(.options:popover-open) > .body {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .options label:hover {
+  .filter-button:hover {
+    color: var(--on-blue);
+  }
+
+  .options button:hover {
     background: var(--rule);
+  }
+
+  .toggle[aria-pressed="false"]:hover {
+    border-color: var(--on-blue);
   }
 
   .button:hover {
@@ -224,22 +432,22 @@ main:has(.options:popover-open) > .body {
 
 @media (prefers-reduced-motion: reduce) {
   .button,
-  .text-button {
+  .toggle,
+  .text-button,
+  .icon-button,
+  .filter-button {
     transition: none;
   }
 
-  .options {
-    transition-property: opacity;
+  .options,
+  .filters {
+    transition-property: opacity, display;
   }
 }
 
 @media (max-width: 760px) {
   .filters {
     column-gap: var(--space-4);
-  }
-
-  .suggest {
-    width: 100%;
   }
 
   .options {

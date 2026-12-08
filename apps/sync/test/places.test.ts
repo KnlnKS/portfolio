@@ -17,6 +17,7 @@ const geography: Geography = {
     ["Bastrop", "Bastrop", "", "US", "LA", 9000],
     ["Austin", "Austin", "Waterloo", "US", "TX", 960_000],
     ["Waterloo", "Waterloo", "", "CA", "08", 105_000],
+    ["Waterloo", "Waterloo", "", "US", "IA", 68_000],
     ["Rome", "Rome", "Roma", "IT", "", 2_300_000],
     ["Roma", "Roma", "", "LS", "", 14_000],
     ["London", "London", "Londres", "GB", "ENG", 8_900_000],
@@ -29,6 +30,16 @@ const geography: Geography = {
     ["Berlin", "Berlin", "", "DE", "16", 3_400_000],
     ["Munich", "Munich", "Muenchen,München", "DE", "02", 1_500_000],
     ["Singapore", "Singapore", "", "SG", "", 5_600_000],
+    ["San Mateo", "San Mateo", "", "US", "CA", 105_000],
+    ["San Mateo", "San Mateo", "", "PH", "40", 270_000],
+    ["Tokyo", "Tokyo", "", "JP", "40", 8_300_000],
+    ["Hachioji", "Hachioji", "", "JP", "40", 580_000],
+    ["Boston", "Boston", "", "US", "MA", 650_000],
+    ["Boston", "Boston", "", "US", "NY", 8000],
+    ["London", "London", "", "CA", "08", 420_000],
+    ["Norwalk", "Norwalk", "", "US", "CA", 105_000],
+    ["Norwalk", "Norwalk", "", "US", "CT", 88_000],
+    ["Los Angeles", "Los Angeles", "L.A.", "US", "CA", 3_800_000],
   ],
   countries: [
     ["US", "USA", "United States", 331_000_000, "NA"],
@@ -38,9 +49,14 @@ const geography: Geography = {
     ["NL", "NLD", "The Netherlands", 17_000_000, "EU"],
     ["IN", "IND", "India", 1_400_000_000, "AS"],
     ["SG", "SGP", "Singapore", 5_600_000, "AS"],
+    ["JP", "JPN", "Japan", 125_000_000, "AS"],
+    ["PH", "PHL", "Philippines", 110_000_000, "AS"],
     ["MA", "MAR", "Morocco", 37_000_000, "AF"],
     ["IT", "ITA", "Italy", 59_000_000, "EU"],
     ["LS", "LSO", "Lesotho", 2_000_000, "AF"],
+    ["EE", "EST", "Estonia", 1_300_000, "EU"],
+    ["PT", "PRT", "Portugal", 10_000_000, "EU"],
+    ["LA", "LAO", "Laos", 7_800_000, "AS"],
   ],
   regions: [
     ["US.CA", "California", "California"],
@@ -52,6 +68,8 @@ const geography: Geography = {
     ["US.NJ", "New Jersey", "New Jersey"],
     ["US.MA", "Massachusetts", "Massachusetts"],
     ["US.DE", "Delaware", "Delaware"],
+    ["US.CT", "Connecticut", "Connecticut"],
+    ["US.IA", "Iowa", "Iowa"],
     ["GB.ENG", "England", "England"],
     ["CA.08", "Ontario", "Ontario"],
     ["CA.01", "Alberta", "Alberta"],
@@ -59,10 +77,15 @@ const geography: Geography = {
     ["IN.19", "Karnataka", "Karnataka"],
     ["DE.16", "State of Berlin", "State of Berlin"],
     ["DE.02", "Bavaria", "Bavaria"],
+    ["JP.40", "Tokyo", "Tokyo"],
+    ["PH.40", "Calabarzon", "Calabarzon"],
   ],
 };
 
-const locate = gazetteer(geography);
+const onBoard = gazetteer(geography);
+
+const locate = (locations: readonly string[]) =>
+  onBoard([locations])(locations);
 
 const labels = (...locations: readonly string[]) =>
   locate(locations).places.map((place) => place.at(-1));
@@ -111,9 +134,16 @@ describe("gazetteer", () => {
     }
   );
 
-  it("places a city under its region, country and continent", () => {
-    expect(locate(["Austin, TX"]).places).toStrictEqual([
-      ["North America", "United States", "Texas", "Austin, TX"],
+  it("writes each place as its region, country, state and city, leaving out what it lacks", () => {
+    expect(
+      locate(["Austin, TX", "Singapore", "Texas", "Morocco"]).places
+    ).toStrictEqual([
+      ["Americas", "United States", "Texas", "Austin, TX"],
+      ["Asia-Pacific", "Singapore"],
+      ["Middle East & Africa", "Morocco"],
+    ]);
+    expect(locate(["Munich"]).places).toStrictEqual([
+      ["Europe", "Germany", "Bavaria, Germany", "Munich, Germany"],
     ]);
   });
 
@@ -163,11 +193,14 @@ describe("gazetteer", () => {
     ]);
   });
 
-  it("knows the regions companies hire across", () => {
-    expect(labels("EMEA", "Remote, AMER", "NAMER")).toStrictEqual([
-      "EMEA",
+  it("reads the regions companies hire across as the four the site groups places in", () => {
+    expect(labels("EMEA", "Remote, AMER", "NAMER", "LATAM")).toStrictEqual([
+      "Europe",
       "Americas",
-      "North America",
+    ]);
+    expect(labels("Asia Pacific", "Middle East")).toStrictEqual([
+      "Asia-Pacific",
+      "Middle East & Africa",
     ]);
   });
 
@@ -183,6 +216,77 @@ describe("gazetteer", () => {
     expect(labels("Portland")).toStrictEqual(["Portland, OR"]);
   });
 
+  it("reads a state's name as the city it is named after", () => {
+    expect(locate(["Tokyo"]).places).toStrictEqual([
+      ["Asia-Pacific", "Japan", "Tokyo, Japan", "Tokyo, Japan"],
+    ]);
+  });
+
+  it("lets a town far smaller than its namesake take only the area written right after it, and not one that is a city too", () => {
+    expect(labels("London, Ontario")).toStrictEqual(["London, Canada"]);
+    expect(labels("London (Remote), Ontario")).toStrictEqual([
+      "London, Canada",
+    ]);
+    expect(labels("Boston, Portland, NY")).toStrictEqual([
+      "Boston, MA",
+      "Portland, NY",
+    ]);
+    expect(labels("Canada, London")).toStrictEqual(["Canada", "London, UK"]);
+    expect(labels("Boston, NY")).toStrictEqual(["Boston, NY"]);
+    expect(labels("California - LA")).toStrictEqual(["Los Angeles, CA"]);
+    expect(labels("San Francisco, Boston, New York")).toStrictEqual([
+      "San Francisco, CA",
+      "Boston, MA",
+      "New York, NY",
+    ]);
+  });
+
+  it("never lets a region say which city a name is", () => {
+    expect(labels("Roma, Africa")).toStrictEqual([
+      "Rome, Italy",
+      "Middle East & Africa",
+    ]);
+  });
+
+  it("reads a time zone's code as a place only when it is the only place named", () => {
+    expect(labels("Remote - CT")).toStrictEqual(["Connecticut"]);
+    expect(labels("Norwalk, CT")).toStrictEqual(["Norwalk, CT"]);
+    expect(labels("US (EST)", "CT/PT Remote")).toStrictEqual(["United States"]);
+  });
+
+  it("reads a bare name as the city in a country the company names plainly elsewhere, and only then", () => {
+    expect(
+      onBoard([["Austin, TX"], ["San Mateo"]])(["San Mateo"]).places
+    ).toStrictEqual([
+      ["Americas", "United States", "California", "San Mateo, CA"],
+    ]);
+    expect(
+      onBoard([["Austin, TX"], ["Waterloo"]])(["Waterloo"]).places
+    ).toStrictEqual([["Americas", "United States", "Iowa", "Waterloo, IA"]]);
+    expect(
+      onBoard([["San Mateo"], ["Remote"]])(["San Mateo"]).places
+    ).toStrictEqual([
+      [
+        "Asia-Pacific",
+        "Philippines",
+        "Calabarzon, Philippines",
+        "San Mateo, Philippines",
+      ],
+    ]);
+  });
+
+  it("reads a bare name as the place of that name the company names plainly elsewhere, however small", () => {
+    expect(
+      onBoard([["Portland, ME"], ["Portland"]])(["Portland"]).places
+    ).toStrictEqual([["Americas", "United States", "Maine", "Portland, ME"]]);
+    expect(
+      onBoard([["Portland, NY"], ["Portland Office"]])(["Portland Office"])
+        .places
+    ).toStrictEqual([
+      ["Americas", "United States", "New York", "Portland, NY"],
+    ]);
+  });
+
   it("reads past a street address", () => {
     expect(
       labels(
@@ -194,20 +298,5 @@ describe("gazetteer", () => {
 
   it("drops what names no place", () => {
     expect(labels("Remote", "Anywhere", "Chariot HQ", "")).toStrictEqual([]);
-  });
-
-  it("says which spelling named each place, the outer ones too", () => {
-    const us = ["North America", "United States"];
-    expect(
-      locate(["Bangalore", "NYC; USA", "Starbase, TX"]).spellings
-    ).toStrictEqual([
-      {
-        name: "Bangalore",
-        place: ["Asia", "India", "Karnataka, India", "Bengaluru, India"],
-      },
-      { name: "NYC", place: [...us, "New York", "New York, NY"] },
-      { name: "USA", place: us },
-      { name: "Starbase", place: [...us, "Texas", "Starbase, TX"] },
-    ]);
   });
 });

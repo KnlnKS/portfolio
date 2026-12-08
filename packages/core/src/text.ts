@@ -1,4 +1,3 @@
-import { stringAt } from "./table.ts";
 import type { Strings } from "./table.ts";
 
 export const lazy = <A>(make: () => A) => {
@@ -15,17 +14,6 @@ export const searchable = (value: string) =>
     .toLowerCase()
     .replaceAll(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
-
-export const searchableColumn = (column: Strings): Strings => {
-  const values = Array.from({ length: column.count }, (_, at) =>
-    searchable(stringAt(column, at))
-  );
-  const offsets = new Uint32Array(column.count + 1);
-  for (const [at, value] of values.entries()) {
-    offsets[at + 1] = (offsets[at] ?? 0) + value.length;
-  }
-  return { count: column.count, offsets, text: values.join("") };
-};
 
 export const oneLine = (value: string) => value.replaceAll(/\s+/gu, " ").trim();
 
