@@ -122,7 +122,7 @@ const treeOf = (parents: readonly number[]) =>
   parents.map((parent, at) => ({
     name: `${at}`,
     parent: Math.min(parent, at - 1),
-    value: `${at}`,
+    slug: `${at}`,
   }));
 
 describe("toggledIn", () => {
@@ -170,12 +170,12 @@ describe("toggledIn", () => {
 describe("uniqueName", () => {
   it("names a row by its parent only when another row shares its name", () => {
     const list = [
-      { name: "Americas", parent: -1, value: "americas" },
-      { name: "United States", parent: 0, value: "united-states" },
-      { name: "More cities", parent: 1, value: "united-states.more" },
-      { name: "Canada", parent: 0, value: "canada" },
-      { name: "Toronto", parent: 3, value: "toronto" },
-      { name: "More cities", parent: 3, value: "canada.more" },
+      { name: "Americas", parent: -1, slug: "americas" },
+      { name: "United States", parent: 0, slug: "united-states" },
+      { name: "More cities", parent: 1, slug: "united-states.more" },
+      { name: "Canada", parent: 0, slug: "canada" },
+      { name: "Toronto", parent: 3, slug: "toronto" },
+      { name: "More cities", parent: 3, slug: "canada.more" },
     ];
     expect(list.map((_, at) => uniqueName(list, at))).toStrictEqual([
       "Americas",

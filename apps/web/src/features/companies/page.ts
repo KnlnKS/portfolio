@@ -70,10 +70,7 @@ const CompaniesPageNoDeps = Html.component({
                 h,
                 "Investor",
                 flat(
-                  listedIn(
-                    h.queries.overview,
-                    (loaded) => loaded.investors
-                  ).map(({ name, slug }) => [slug, name] as const)
+                  listedIn(h.queries.overview, (loaded) => loaded.investors)
                 ),
                 list(search.inv),
                 set("inv")

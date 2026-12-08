@@ -1,6 +1,6 @@
 import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
-import { ChevronDown, Square, SquareCheck, Star, X } from "lucide";
+import { ChevronDown, ListFilter, Square, SquareCheck, Star, X } from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
 import { count } from "./format.ts";
@@ -65,13 +65,13 @@ interface Change {
 export interface Choice {
   readonly name: string;
   readonly parent: number;
-  readonly value: string;
+  readonly slug: string;
 }
 
 export const flat = (
-  options: Iterable<readonly [value: string, name: string]>
+  options: readonly Omit<Choice, "parent">[]
 ): readonly Choice[] =>
-  Array.from(options, ([value, name]) => ({ name, parent: -1, value }));
+  options.map(({ name, slug }) => ({ name, parent: -1, slug }));
 
 export const SearchField = <M>(
   h: Html.H<M>,
@@ -107,6 +107,27 @@ export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
 export const HideButton = <M>(h: Html.H<M>, message: M) =>
   IconButton(h, "Hide", X, message, "hide");
 
+export const FilterButton = <M>(
+  h: Html.H<M>,
+  panel: string,
+  open: boolean,
+  filters: number,
+  message: M
+) =>
+  h.button
+    .class("filter-button", filters > 0 && "on")
+    .attrs({
+      "aria-controls": panel,
+      "aria-expanded": `${open}`,
+      "aria-label": "Filters",
+      type: "button",
+    })
+    .on("click", message)
+    .children(
+      Icon(h, ListFilter),
+      filters > 0 && h.span.class("count").children(`${filters}`)
+    );
+
 export const Toggle = <M>(
   h: Html.H<M>,
   title: string,
@@ -125,8 +146,8 @@ export const tickedIn = (
 ) => {
   const chosen = new Set(picked);
   const ticked: boolean[] = [];
-  for (const { parent, value } of list) {
-    ticked.push(chosen.has(value) || ticked[parent] === true);
+  for (const { parent, slug } of list) {
+    ticked.push(chosen.has(slug) || ticked[parent] === true);
   }
   return ticked;
 };
@@ -164,8 +185,8 @@ export const toggledIn = (
       short.add(parent);
     }
   }
-  return list.flatMap(({ parent, value }, row) =>
-    ticked[row] && !ticked[parent] ? [value] : []
+  return list.flatMap(({ parent, slug }, row) =>
+    ticked[row] && !ticked[parent] ? [slug] : []
   );
 };
 
@@ -206,18 +227,18 @@ export const Menu = <M>(
     depth.push(parent >= 0 ? (depth[parent] ?? 0) + 1 : 0);
   }
   const chosen = new Set(picked);
-  const names = list.flatMap(({ value }, at) =>
-    chosen.has(value) ? [uniqueName(list, at)] : []
+  const names = list.flatMap(({ slug }, at) =>
+    chosen.has(slug) ? [uniqueName(list, at)] : []
   );
   return Popover(
     h,
     title,
     names.length > 0 &&
       (names.length > 2 ? `${title}: ${names.length}` : names.join(", ")),
-    list.map(({ name, value }, at) =>
+    list.map(({ name, slug }, at) =>
       h.button
-        .key(value)
-        .class(ticked[at] && !chosen.has(value) && "implied")
+        .key(slug)
+        .class(ticked[at] && !chosen.has(slug) && "implied")
         .attrs({
           "aria-checked": `${ticked[at] === true}`,
           "data-depth": `${depth[at]}`,

@@ -10,7 +10,6 @@ import { Effect, Equal, Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlCommand, HtmlHead, HtmlSubscription } from "effect/ui/html";
-import { ListFilter } from "lucide";
 
 import { answerable } from "../../catalog.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
@@ -24,7 +23,7 @@ import {
   setFilter,
 } from "../../routes.ts";
 import {
-  Icon,
+  FilterButton,
   Menu,
   Pager,
   SearchField,
@@ -54,24 +53,15 @@ const POSTED = [
   ["1", "Past day"],
 ] as const;
 
-const named = (values: readonly string[]): readonly Choice[] =>
-  flat(values.map((value) => [value, titled(value)] as const));
+const named = (values: readonly string[]) =>
+  flat(values.map((slug) => ({ name: titled(slug), slug })));
 
 const AppNavigation = Router.navigable(AppRoute);
 
-const PANEL = [
-  "days",
-  "fn",
-  "inv",
-  "level",
-  "loc",
-  "pay",
-  "saved",
-  "wp",
-] as const;
-
 const filtersIn = (search: typeof JobsRoute.Type.search) =>
-  PANEL.filter((name) => search[name]).length;
+  JOB_FILTERS.filter(
+    (name) => name !== "q" && name !== "company" && search[name]
+  ).length;
 
 const SearchBox = Html.ref("SearchBox", "input");
 
@@ -211,7 +201,6 @@ const JobsPageNoDeps = Html.component({
       title: string,
       options: readonly Choice[]
     ) => Menu(h, title, options, list(search[name]), set(name));
-    const filters = filtersIn(search);
     const hint = AsyncResult.isSuccess(jobs)
       ? `Search ${counted(jobs.value.jobs, "job")} at ${companyCount(jobs.value.companies)}`
       : "Search jobs";
@@ -221,32 +210,30 @@ const JobsPageNoDeps = Html.component({
         .class("band")
         .attr("role", "search")
         .children(
-          h.div.class("search-row").children(
-            SearchField(
-              h,
-              "Search titles and companies",
-              search.q,
-              set("q"),
-              hint
-            )
-              .ref(SearchBox)
-              .attr("autofocus", ""),
-            h.span.class("tips").children(
-              h.button
-                .class("filter-button", filters > 0 && "on")
-                .attrs({
-                  "aria-controls": "filters",
-                  "aria-expanded": `${filtering}`,
-                  "aria-label": "Filters",
-                  type: "button",
-                })
-                .on("click", JobsMessage.ClickedFilters())
+          h.div
+            .class("search-row")
+            .children(
+              SearchField(
+                h,
+                "Search titles and companies",
+                search.q,
+                set("q"),
+                hint
+              )
+                .ref(SearchBox)
+                .attr("autofocus", ""),
+              h.span
+                .class("tips")
                 .children(
-                  Icon(h, ListFilter),
-                  filters > 0 && h.span.class("count").children(`${filters}`)
+                  FilterButton(
+                    h,
+                    "filters",
+                    filtering,
+                    filtersIn(search),
+                    JobsMessage.ClickedFilters()
+                  )
                 )
-            )
-          ),
+            ),
           h.div
             .class("filters")
             .id("filters")
@@ -255,20 +242,9 @@ const JobsPageNoDeps = Html.component({
               menu(
                 "loc",
                 "Location",
-                listedIn(
-                  h.queries.overview,
-                  (loaded) => loaded.meta.places
-                ).map(({ name, parent, slug }) => ({
-                  name,
-                  parent,
-                  value: slug,
-                }))
+                listedIn(h.queries.overview, (loaded) => loaded.meta.places)
               ),
-              menu(
-                "inv",
-                "Investor",
-                flat(investors.map(({ name, slug }) => [slug, name] as const))
-              ),
+              menu("inv", "Investor", flat(investors)),
               menu("wp", "Workplace", named(WORKPLACES)),
               menu("fn", "Function", named(FUNCTIONS)),
               menu("level", "Level", named(LEVELS)),
