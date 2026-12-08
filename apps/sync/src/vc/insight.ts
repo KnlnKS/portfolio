@@ -36,14 +36,16 @@ const website = (id: string) =>
     )
   );
 
+const FIRM = investor("Insight Partners", "https://www.insightpartners.com");
+
 export const insight: VcConnector = {
-  investor: investor("Insight Partners", "https://www.insightpartners.com"),
+  investor: FIRM,
   portfolio: Effect.gen(function* portfolio() {
     const held = new Set(
       (yield* companies("&status=Current%20Investment")).map(({ id }) => id)
     );
     return yield* withSiteOnly(
-      "insight",
+      FIRM.slug,
       yield* getro(246),
       (yield* companies()).map(({ id, name }) => ({
         key: String(id),

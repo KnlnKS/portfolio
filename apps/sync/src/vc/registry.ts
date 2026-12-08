@@ -24,8 +24,10 @@ import { lux } from "./lux.ts";
 import { menlo } from "./menlo.ts";
 import { nventures } from "./nventures.ts";
 import { obvious } from "./obvious.ts";
+import { radical } from "./radical.ts";
 import { ribbit } from "./ribbit.ts";
 import { salesforceVentures } from "./salesforce-ventures.ts";
+import { scale } from "./scale.ts";
 import { sequoia } from "./sequoia.ts";
 import { southParkCommons } from "./south-park-commons.ts";
 import { threshold } from "./threshold.ts";
@@ -67,4 +69,6 @@ export const investors: readonly VcConnector[] = [
   iconiq,
   zeev,
   bond,
+  radical,
+  scale,
 ];

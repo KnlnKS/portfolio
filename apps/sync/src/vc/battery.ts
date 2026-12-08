@@ -1,8 +1,8 @@
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
-import { fetchJson, fetchText } from "../http.ts";
-import { investor, statusOf, withSiteOnly } from "./connector.ts";
+import { fetchJson } from "../http.ts";
+import { investor, linkOn, statusOf, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -11,13 +11,10 @@ const Cards = Schema.Struct({ htmls: Schema.String });
 const status = (line: string) =>
   /\bactive$/iu.test(line) ? "active" : statusOf(line);
 
-const website = (page: string) =>
-  fetchText(page).pipe(
-    Effect.map((html) => load(html)(".company-detail-logo a").attr("href"))
-  );
+const FIRM = investor("Battery Ventures", "https://www.battery.com");
 
 export const battery: VcConnector = {
-  investor: investor("Battery Ventures", "https://www.battery.com"),
+  investor: FIRM,
   portfolio: Effect.gen(function* portfolio() {
     const { htmls } = yield* fetchJson(
       "https://www.battery.com/wp-admin/admin-ajax.php",
@@ -26,7 +23,7 @@ export const battery: VcConnector = {
     );
     const $ = load(htmls);
     return yield* withSiteOnly(
-      "battery",
+      FIRM.slug,
       yield* getro(59_492),
       $("a.inv-logo-card")
         .toArray()
@@ -37,7 +34,7 @@ export const battery: VcConnector = {
             $(card).find(".logo-meta div").contents().last().text().trim()
           ),
         })),
-      website
+      linkOn(".company-detail-logo a")
     );
   }),
 };

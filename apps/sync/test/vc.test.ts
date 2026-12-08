@@ -1,6 +1,7 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect, Schema } from "effect";
 
+import { WEBSITES } from "../src/overrides.ts";
 import {
   aside,
   statusOf,
@@ -14,7 +15,9 @@ import {
   considerHints,
 } from "../src/vc/consider.ts";
 import { getro } from "../src/vc/getro.ts";
+import { investors } from "../src/vc/registry.ts";
 import { sanity } from "../src/vc/sanity.ts";
+import { webflow } from "../src/vc/webflow.ts";
 import { wordpress } from "../src/vc/wordpress.ts";
 import { CONSIDER, memory, refuse, serving, signedIn, web } from "./support.ts";
 
@@ -98,6 +101,26 @@ describe("withBoard", () => {
   });
 });
 
+const websitesFor = (slug: string, pages: Readonly<Record<string, string>>) => {
+  const asked: string[] = [];
+  return withSiteOnly(
+    slug,
+    [],
+    Object.keys(pages).map((key) => ({ key, name: key })),
+    (key) =>
+      Effect.sync(() => {
+        asked.push(key);
+        return key;
+      })
+  ).pipe(
+    Effect.map((companies) => ({
+      asked,
+      websites: companies.map(({ website }) => website),
+    })),
+    Effect.provide(memory().layer)
+  );
+};
+
 describe("withSiteOnly", () => {
   it.effect("looks up a website only for companies the board lacks", () =>
     Effect.gen(function* siteOnly() {
@@ -126,6 +149,26 @@ describe("withSiteOnly", () => {
         },
       ]);
     })
+  );
+
+  it.effect(
+    "takes an investor's websites checked by hand instead of asking its pages",
+    () =>
+      Effect.gen(function* checked() {
+        const slugs = new Set(investors.map(({ investor }) => investor.slug));
+        expect(
+          Object.keys(WEBSITES).filter((slug) => !slugs.has(slug))
+        ).toStrictEqual([]);
+        for (const [slug, pages] of Object.entries(WEBSITES)) {
+          expect(yield* websitesFor(slug, pages)).toStrictEqual({
+            asked: [],
+            websites: Object.values(pages),
+          });
+          expect(
+            (yield* websitesFor("another-investor", pages)).asked
+          ).toStrictEqual(Object.keys(pages));
+        }
+      })
   );
 });
 
@@ -196,6 +239,41 @@ describe("getro", () => {
         { description: undefined, name: "P2", website: "p2.com" },
       ]);
     })
+  );
+});
+
+const PORTFOLIO = "https://firm.vc/portfolio";
+const FIRST = `
+  <div>
+    <ul class="companies"><li><a href="/a">A</a></li><li>Unlinked</li></ul>
+    <a class="w-pagination-next" href="?companies_page=2">Next</a>
+  </div>
+  <div>
+    <ul class="funds"></ul>
+    <a class="w-pagination-next" href="?funds_page=2">Next</a>
+  </div>`;
+const LAST = `<div><ul class="companies"><li><a href="/c">C</a></li></ul></div>`;
+
+describe("webflow", () => {
+  it.effect(
+    "follows the list's own next link and keys each row by its page",
+    () =>
+      Effect.gen(function* everyPage() {
+        const site = web(
+          ({ url }) => new Response(url === PORTFOLIO ? FIRST : LAST)
+        );
+        const rows = yield* webflow(PORTFOLIO, ".companies", "a", (row) => ({
+          name: row.text(),
+        })).pipe(Effect.provide(site.layer));
+        expect(rows).toStrictEqual([
+          { key: "https://firm.vc/a", name: "A" },
+          { key: "https://firm.vc/c", name: "C" },
+        ]);
+        expect(site.asked.map(({ url }) => url)).toStrictEqual([
+          PORTFOLIO,
+          `${PORTFOLIO}?companies_page=2`,
+        ]);
+      })
   );
 });
 

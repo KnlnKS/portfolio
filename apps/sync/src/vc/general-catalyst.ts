@@ -1,53 +1,36 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
-import { load } from "cheerio";
 import { Effect } from "effect";
 
-import { fetchText } from "../http.ts";
-import { investor, statusOf, withSiteOnly } from "./connector.ts";
+import { investor, linkOn, statusOf, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
+import { webflow } from "./webflow.ts";
 
 const SITE = "https://www.generalcatalyst.com";
 const STATES = ["acquired", "ipo", "active"];
 
-const website = (path: string) =>
-  fetchText(`${SITE}${path}`).pipe(
-    Effect.map((html) =>
-      load(html)('a.portfolio_link-block:contains("Website")').attr("href")
-    )
-  );
+const FIRM = investor("General Catalyst", SITE);
 
 export const generalCatalyst: VcConnector = {
-  investor: investor("General Catalyst", SITE),
+  investor: FIRM,
   portfolio: Effect.gen(function* portfolio() {
-    const listed: {
-      key: string;
-      name: string;
-      status: CompanyStatus | undefined;
-    }[] = [];
-    let next: string | undefined = "";
-    do {
-      const $ = load(yield* fetchText(`${SITE}/portfolio${next}`));
-      const list = $('[fs-list-instance="main"][fs-list-element="list"]');
-      for (const item of list.find(".portfolio_collection-item")) {
-        listed.push({
-          key: $(item).find('a[href^="/companies/"]').attr("href") ?? "",
-          name: $(item).find("h2").text().trim(),
-          status: statusOf(
-            STATES.find(
-              (state) =>
-                $(item).find(`[fs-list-field="${state}"]`).text() === "true"
-            )
-          ),
-        });
-      }
-      next = list.parent().find("a.w-pagination-next").attr("href");
-    } while (next !== undefined);
+    const listed = yield* webflow(
+      `${SITE}/portfolio`,
+      '[fs-list-instance="main"][fs-list-element="list"]',
+      'a[href^="/companies/"]',
+      (item) => ({
+        name: item.find("h2").text().trim(),
+        status: statusOf(
+          STATES.find(
+            (state) => item.find(`[fs-list-field="${state}"]`).text() === "true"
+          )
+        ),
+      })
+    );
     return yield* withSiteOnly(
-      "general-catalyst",
+      FIRM.slug,
       yield* getro(222),
       listed,
-      website
+      linkOn('a.portfolio_link-block:contains("Website")')
     );
   }),
 };

@@ -1,8 +1,7 @@
-import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
-import { fetchJson, fetchText, maybe, paged } from "../http.ts";
-import { investor, statusOf, withSiteOnly } from "./connector.ts";
+import { fetchJson, maybe, paged } from "../http.ts";
+import { investor, linkOn, statusOf, withSiteOnly } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -38,21 +37,14 @@ const search = (page: number) =>
 const status = (body: string) =>
   statusOf(/Milestones(.*?)Founders/u.exec(body)?.[1]);
 
-const website = (url: string) =>
-  fetchText(url).pipe(
-    Effect.map((html) =>
-      load(html)(
-        "a.is-accent.is-company-detail:not(.w-condition-invisible)"
-      ).attr("href")
-    )
-  );
+const FIRM = investor("Lux Capital", "https://www.luxcapital.com");
 
 export const lux: VcConnector = {
-  investor: investor("Lux Capital", "https://www.luxcapital.com"),
+  investor: FIRM,
   portfolio: Effect.gen(function* portfolio() {
     const pages = yield* paged(search, (first) => first.info.page.num_pages);
     return yield* withSiteOnly(
-      "lux",
+      FIRM.slug,
       yield* getro(103),
       pages.flatMap(({ records }) =>
         records.page.map(({ body, description, title, url }) => ({
@@ -62,7 +54,7 @@ export const lux: VcConnector = {
           status: status(body),
         }))
       ),
-      website
+      linkOn("a.is-accent.is-company-detail:not(.w-condition-invisible)")
     );
   }),
 };

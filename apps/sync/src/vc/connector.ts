@@ -2,11 +2,14 @@ import { CompanyStatus } from "@portfolio/core/domain";
 import type { Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
+import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 import { decodeHTML } from "entities";
 
+import { fetchText } from "../http.ts";
 import type { SourceError } from "../http.ts";
+import { WEBSITES } from "../overrides.ts";
 import { remembered } from "../store.ts";
 import type { Store } from "../store.ts";
 import { domainOf, squash } from "../url.ts";
@@ -93,8 +96,11 @@ export const withBoard = (
   board: readonly PortfolioCompany[]
 ) => withStatus([...listed, ...board], listed);
 
+export const linkOn = (selector: string) => (page: string) =>
+  fetchText(page).pipe(Effect.map((html) => load(html)(selector).attr("href")));
+
 export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
-  cache: string,
+  slug: string,
   board: readonly PortfolioCompany[],
   listed: readonly {
     readonly description?: string | undefined;
@@ -106,9 +112,10 @@ export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
 ) {
   const onBoard = new Set(board.map(({ name }) => squash(name)));
   const rest = listed.filter(({ name }) => !onBoard.has(squash(name)));
+  const checked = WEBSITES[slug] ?? {};
   const websites = yield* remembered(
-    cache,
-    rest.map(({ key }) => key),
+    slug,
+    rest.map(({ key }) => key).filter((key) => !(key in checked)),
     Schema.String,
     website
   );
@@ -118,7 +125,7 @@ export const withSiteOnly = Effect.fn("withSiteOnly")(function* withSiteOnly<R>(
       ...rest.map(({ description, key, name }): PortfolioCompany => ({
         description,
         name,
-        website: websites.get(key) ?? undefined,
+        website: checked[key] ?? websites.get(key) ?? undefined,
       })),
     ],
     listed
