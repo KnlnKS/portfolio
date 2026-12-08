@@ -46,14 +46,23 @@ jobs:
 
       - name: Restore the boards and websites earlier runs found
         if: steps.snapshot.outputs.cache-matched-key == ''
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: apps/sync/.cache
           key: sync-${{ github.run_id }}
           restore-keys: sync-
 
-      - if: steps.snapshot.outputs.cache-matched-key == ''
+      - id: sync
+        if: steps.snapshot.outputs.cache-matched-key == ''
+        timeout-minutes: 90
         run: pnpm sync
+
+      - name: Keep what this sync found, even if it failed
+        if: always() && steps.sync.outcome != 'skipped'
+        uses: actions/cache/save@v4
+        with:
+          path: apps/sync/.cache
+          key: sync-${{ github.run_id }}
 
       - name: Keep the snapshot for deploys between syncs
         if: steps.snapshot.outputs.cache-matched-key == ''
