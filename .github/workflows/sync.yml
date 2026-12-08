@@ -41,8 +41,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: apps/web/public/data
-          key: snapshot-${{ github.run_id }}
-          restore-keys: snapshot-
+          key: snapshot-${{ hashFiles('packages/core/src/**') }}-${{ github.run_id }}
+          restore-keys: snapshot-${{ hashFiles('packages/core/src/**') }}-
 
       - name: Restore the boards and websites earlier runs found
         if: steps.snapshot.outputs.cache-matched-key == ''
@@ -69,6 +69,6 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: apps/web/public/data
-          key: snapshot-${{ github.run_id }}
+          key: snapshot-${{ hashFiles('packages/core/src/**') }}-${{ github.run_id }}
 
       - run: pnpm run deploy --yes --no-input
