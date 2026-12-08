@@ -6,6 +6,7 @@ const LONE_CITY_POPULATION = 10_000;
 const EXTRA_PLACE_POPULATION = 100_000;
 const NICKNAMED_CITY_POPULATION = 100_000;
 const LONGEST_NAME = 5;
+const ALTERNATE_NAME_SHARE = 1 / 20;
 
 const CONTINENTS: Readonly<Record<string, string>> = {
   AF: "Africa",
@@ -69,7 +70,7 @@ const RENAMED: Readonly<Record<string, string>> = {
 };
 
 const CITY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
-  "New York, NY": ["New York", "NYC"],
+  "New York, NY": ["Manhattan", "New York", "NYC"],
   "San Francisco, CA": [
     "Bay Area",
     "San Francisco Bay Area",
@@ -84,7 +85,7 @@ const NOISE = new Set(
     "all and any anywhere area avenue ave based bay blvd boulevard campus",
     "central coast commonwealth drive floor level rd road street suite",
     "distributed east eastern field flexible global greater headquarters",
-    "home hq hub hybrid in location locations metro midwest mountain",
+    "home hq hub hybrid in international location locations metro midwest mountain",
     "multiple north northeast northern northwest of office offices on",
     "onsite only open or other pacific position region remote select site",
     "south southeast southern southwest the time to travel various virtual",
@@ -112,12 +113,14 @@ interface Area {
 }
 
 interface Index {
+  readonly alternates: Map<string, Area[]>;
   readonly codes: Map<string, Area[]>;
   readonly favourites: Map<string, Area>;
   readonly names: Map<string, Area[]>;
 }
 
 interface Span {
+  readonly alternates: readonly Area[];
   readonly areas: readonly Area[];
   readonly at: number;
   readonly favourite: Area | undefined;
@@ -130,6 +133,7 @@ interface Choice {
   readonly favoured: boolean;
   readonly span: Span;
   readonly support: number;
+  readonly weight: number;
 }
 
 const fold = (text: string) =>
@@ -258,12 +262,22 @@ const addRegions = (
   return states;
 };
 
-const addNicknames = ({ names }: Index, city: Area, nicknames: string) => {
+const addNicknames = (
+  { alternates, names }: Index,
+  city: Area,
+  nicknames: string
+) => {
   for (const nickname of nicknames.split(",")) {
     const key = fold(nickname);
-    const broad = names.get(key)?.some(({ kind }) => kind !== "city");
-    if (/^[\p{Script=Latin} .'-]{4,}$/u.test(nickname) && !broad) {
+    const known = names.get(key) ?? [];
+    const broad = known.some(({ kind }) => kind !== "city");
+    if (
+      /^[\p{Script=Latin} .'-]{4,}$/u.test(nickname) &&
+      !broad &&
+      !known.includes(city)
+    ) {
       add(names, key, city);
+      add(alternates, key, city);
     }
   }
 };
@@ -305,6 +319,7 @@ const addCities = (
 
 const indexOf = ({ cities, countries, regions }: Geography): Index => {
   const index: Index = {
+    alternates: new Map(),
     codes: new Map(),
     favourites: new Map(),
     names: new Map(),
@@ -315,7 +330,7 @@ const indexOf = ({ cities, countries, regions }: Geography): Index => {
 };
 
 const spanAt = (
-  { codes, favourites, names }: Index,
+  { alternates, codes, favourites, names }: Index,
   words: readonly string[],
   at: number,
   end: number
@@ -327,20 +342,23 @@ const spanAt = (
       (length === 1 && CODE.test(abbreviation)
         ? codes.get(abbreviation)
         : undefined) ?? [];
-    if (length === 1 && NOISE.has(key) && coded.length === 0) {
-      return { areas: [], at, favourite: undefined, length };
-    }
+    const noise = length === 1 && NOISE.has(key) && coded.length === 0;
     const street =
       HOUSE_NUMBER.test(words[at - 1] ?? "") &&
       STREET.test(words[at + length] ?? "");
-    const areas = street ? [] : [...(names.get(key) ?? []), ...coded];
-    if (street) {
-      return { areas, at, favourite: undefined, length };
+    if (noise || street) {
+      return { alternates: [], areas: [], at, favourite: undefined, length };
     }
+    const areas = [...(names.get(key) ?? []), ...coded];
     if (areas.length > 0) {
-      const favourite =
-        favourites.get(key) ?? coded.find(({ kind }) => kind === "region");
-      return { areas, at, favourite, length };
+      return {
+        alternates: alternates.get(key) ?? [],
+        areas,
+        at,
+        favourite:
+          favourites.get(key) ?? coded.find(({ kind }) => kind === "region"),
+        length,
+      };
     }
   }
   return undefined;
@@ -411,7 +429,7 @@ const outranks = (a: Choice, b: Choice) =>
   (a.support - b.support ||
     Number(a.echoed) - Number(b.echoed) ||
     Number(a.favoured) - Number(b.favoured) ||
-    a.area.weight - b.area.weight) > 0;
+    a.weight - b.weight) > 0;
 
 const best = (open: readonly Span[], first: boolean) => {
   let top: Choice | undefined;
@@ -428,6 +446,9 @@ const best = (open: readonly Span[], first: boolean) => {
             areas.filter((outer) => within(area, outer))
           )
         ).size,
+        weight: span.alternates.includes(area)
+          ? area.weight * ALTERNATE_NAME_SHARE
+          : area.weight,
       };
       const smallest = first
         ? Number(area.kind === "city") * LONE_CITY_POPULATION

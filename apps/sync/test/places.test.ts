@@ -10,11 +10,14 @@ const geography: Geography = {
     ["South San Francisco", "South San Francisco", "", "US", "CA", 66_000],
     ["New York City", "New York City", "Big Apple", "US", "NY", 8_800_000],
     ["Rochester", "Rochester", "", "US", "NY", 210_000],
-    ["Portland", "Portland", "", "US", "OR", 650_000],
+    ["Portland", "Portland", "Portland,PDX", "US", "OR", 650_000],
     ["Portland", "Portland", "", "US", "NY", 1100],
     ["Bastrop", "Bastrop", "", "US", "TX", 8000],
     ["Bastrop", "Bastrop", "", "US", "LA", 9000],
-    ["Austin", "Austin", "", "US", "TX", 960_000],
+    ["Austin", "Austin", "Waterloo", "US", "TX", 960_000],
+    ["Waterloo", "Waterloo", "", "CA", "08", 105_000],
+    ["Rome", "Rome", "Roma", "IT", "", 2_300_000],
+    ["Roma", "Roma", "", "LS", "", 14_000],
     ["London", "London", "Londres", "GB", "ENG", 8_900_000],
     ["Evesham", "Evesham", "", "GB", "ENG", 23_000],
     ["Manchester", "Manchester", "", "GB", "ENG", 550_000],
@@ -35,6 +38,8 @@ const geography: Geography = {
     ["IN", "IND", "India", 1_400_000_000, "AS"],
     ["SG", "SGP", "Singapore", 5_600_000, "AS"],
     ["MA", "MAR", "Morocco", 37_000_000, "AF"],
+    ["IT", "ITA", "Italy", 59_000_000, "EU"],
+    ["LS", "LSO", "Lesotho", 2_000_000, "AF"],
   ],
   regions: [
     ["US.CA", "California", "California"],
@@ -168,6 +173,12 @@ describe("gazetteer", () => {
     expect(
       labels("United States", "San Francisco", "SF", "California", "Remote")
     ).toStrictEqual(["San Francisco, CA"]);
+  });
+
+  it("reads a city's own name before another city's other name, unless that city is far bigger", () => {
+    expect(labels("Waterloo")).toStrictEqual(["Waterloo, Canada"]);
+    expect(labels("Roma")).toStrictEqual(["Rome, Italy"]);
+    expect(labels("Portland")).toStrictEqual(["Portland, OR"]);
   });
 
   it("reads past a street address", () => {
