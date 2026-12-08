@@ -2,7 +2,7 @@ import { describe, expect, it } from "@effect/vitest";
 import { Schema } from "effect";
 
 import type { Geography } from "../src/geonames.ts";
-import { gazetteer } from "../src/places.ts";
+import { locator } from "../src/places.ts";
 
 const geography: Geography = {
   cities: [
@@ -82,7 +82,7 @@ const geography: Geography = {
   ],
 };
 
-const onBoard = gazetteer(geography);
+const onBoard = locator(geography);
 
 const locate = (locations: readonly string[]) =>
   onBoard([locations])(locations);
@@ -120,7 +120,7 @@ const Spelled = Schema.Literals(
   )
 );
 
-describe("gazetteer", () => {
+describe("locator", () => {
   it.prop(
     "reads every spelling of a place, however it is dressed, as that one place",
     {

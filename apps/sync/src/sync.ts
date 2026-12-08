@@ -7,7 +7,7 @@ import { settleClaims } from "./claims.ts";
 import { mergeCompanies, statusCounts } from "./companies.ts";
 import { geography } from "./geonames.ts";
 import { normalize } from "./normalize.ts";
-import { gazetteer } from "./places.ts";
+import { locator } from "./places.ts";
 import { openSnapshot } from "./snapshot.ts";
 import { Store } from "./store.ts";
 import { PortfolioCompany } from "./vc/connector.ts";
@@ -62,7 +62,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
 
   const { locate, portfolios } = yield* Effect.all(
     {
-      locate: Effect.map(geography, gazetteer),
+      locate: Effect.map(geography, locator),
       portfolios: Effect.forEach(selected, portfolioOf, {
         concurrency: "unbounded",
       }),

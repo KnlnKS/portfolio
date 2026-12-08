@@ -34,7 +34,9 @@ Several companies can resolve to one board: one company listed under two domains
 
 A board that was matched by name (`guessed`) counts for less than one seen on the company's own site.
 
-## Where a job is (`places.ts`, `geonames.ts`)
+## Where a job is (`places.ts`, `gazetteer.ts`, `geonames.ts`)
+
+`geonames.ts` downloads the files, `gazetteer.ts` indexes every name and code an area goes by, and `places.ts` reads a location against that index. A fact about the world (a nickname, a renamed city, which names are a city's own) goes in the gazetteer; a rule about how boards write goes in the reader.
 
 Boards write a place however they like: the December 2026 snapshot spelled about 2,000 places 6,128 ways ("San Francisco", "SF Bay Area", "US-CA-San Francisco", "San Francisco, California, United States", "San Francisco HQ"). Each spelling is read against GeoNames and stored as the chain of areas it lies in, so a filter on a country or region finds its cities. 99% of the job-locations that name a place resolve; the rest are company names ("Chariot HQ"), street addresses and time zones, and are dropped.
 
