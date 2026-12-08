@@ -5,6 +5,7 @@ import { WEBSITES } from "../src/overrides.ts";
 import {
   aside,
   exitIn,
+  investor,
   siteOnly,
   statusOf,
   text,
@@ -28,6 +29,13 @@ describe("text", () => {
     expect(text("<p>Tom &amp; Jerry</p>\n<p>build&nbsp;rockets</p>")).toBe(
       "Tom & Jerry build rockets"
     );
+  });
+});
+
+describe("investor", () => {
+  it("refuses an address it cannot read a domain from", () => {
+    expect(investor("Acme", "https://www.acme.vc/team").domain).toBe("acme.vc");
+    expect(() => investor("Acme", "acme ventures")).toThrow(/not a URL/u);
   });
 });
 
@@ -187,7 +195,7 @@ describe("siteOnly", () => {
     () =>
       Effect.gen(function* checked() {
         const firms = new Map(
-          investors.map(({ investor }) => [investor.slug, investor.name])
+          investors.map(({ investor: firm }) => [firm.slug, firm.name])
         );
         expect(
           Object.keys(WEBSITES).filter((slug) => !firms.has(slug))

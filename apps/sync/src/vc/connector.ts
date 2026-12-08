@@ -40,12 +40,15 @@ export interface VcConnector {
   >;
 }
 
-export const investor = (name: string, url: string): Investor => ({
-  domain: domainOf(url) ?? "",
-  name,
-  slug: slugify(name),
-  url,
-});
+export const investor = (name: string, url: string): Investor => {
+  const domain = domainOf(url);
+  if (domain === undefined) {
+    throw new TypeError(
+      `${name}'s address "${url}" is not a URL, so its own site could not be told from its companies'. Fix: give investor() an absolute URL.`
+    );
+  }
+  return { domain, name, slug: slugify(name), url };
+};
 
 export const text = (html: string) =>
   oneLine(decodeHTML(html.replaceAll(/<[^>]*>/gu, " ")));
