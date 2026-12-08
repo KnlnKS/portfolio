@@ -1,6 +1,5 @@
 import { describe, expect, it } from "@effect/vitest";
 import { ALL_COMPANIES } from "@portfolio/core/companies";
-import { PAGE_SIZE } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
 
 import { toCompanyQuery } from "../src/features/companies/query.ts";
@@ -42,16 +41,9 @@ describe("toJobQuery", () => {
       page: 3,
       places: ["new-york-ny", "london-uk"],
       q: "staff",
-      shown: { ramp: PAGE_SIZE },
+      shown: {},
       workplace: ["remote"],
     });
-  });
-
-  it("lets the reader ask for more of the one company a search is for", () => {
-    const asked = { linear: 9, ramp: 2 * PAGE_SIZE };
-    expect(
-      toJobQuery({ company: "ramp", page: 1 }, NO_PREFS, asked).shown
-    ).toStrictEqual(asked);
   });
 });
 

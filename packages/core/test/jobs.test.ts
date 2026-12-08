@@ -6,6 +6,7 @@ import {
   GROUP_ROWS,
   JobFunction,
   Level,
+  PAGE_SIZE,
   Workplace,
   epochDay,
 } from "../src/domain.ts";
@@ -241,9 +242,10 @@ const groupedBy = (
     companies: hiring.length,
     groups: hiring.slice(first, first + GROUPS_PER_PAGE).map((company) => {
       const own = expected.filter((job) => companyOf(job) === company);
+      const opened = company.slug === query.company ? PAGE_SIZE : GROUP_ROWS;
       const shown = Object.hasOwn(query.shown, company.slug)
         ? query.shown[company.slug]
-        : GROUP_ROWS;
+        : opened;
       return {
         company,
         rows: own.slice(0, shown).map((job) => rowOf(job, today)),

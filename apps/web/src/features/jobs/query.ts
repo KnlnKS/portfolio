@@ -2,7 +2,6 @@ import {
   FUNCTIONS,
   JobGroups,
   LEVELS,
-  PAGE_SIZE,
   WORKPLACES,
 } from "@portfolio/core/domain";
 import { JobQuery } from "@portfolio/core/jobs";
@@ -45,6 +44,6 @@ export const toJobQuery = (
   page: search.page,
   places: list(search.loc),
   q: search.q ?? "",
-  shown: search.company ? { [search.company]: PAGE_SIZE, ...shown } : shown,
+  shown,
   workplace: among(WORKPLACES, search.wp),
 });

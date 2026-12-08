@@ -4,7 +4,6 @@ import {
   decodeDirectory,
   searchCompanies,
 } from "@portfolio/core/companies";
-import { PAGE_SIZE } from "@portfolio/core/domain";
 import type {
   CompanyDetail,
   CompanyRow,
@@ -148,11 +147,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
         company.jobs > 0
           ? searchJobs(
               index,
-              {
-                ...ALL_JOBS,
-                company: company.slug,
-                shown: { [company.slug]: PAGE_SIZE },
-              },
+              { ...ALL_JOBS, company: company.slug },
               input.today
             ).groups
           : [];

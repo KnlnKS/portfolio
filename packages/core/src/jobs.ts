@@ -9,6 +9,7 @@ import {
   JobFunction,
   LEVELS,
   Level,
+  PAGE_SIZE,
   WORKPLACES,
   Workplace,
 } from "./domain.ts";
@@ -311,6 +312,8 @@ export const searchJobs = (
   const oldest = query.days > 0 ? today - query.days : 0;
   const first = Math.max(0, query.page - 1) * GROUPS_PER_PAGE;
   const shown = new Map(Object.entries(query.shown));
+  const rowsFor = (slug: string) =>
+    shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS);
   const rank = new Map<number, number>();
   const groups: { company: CompanyRef; rows: JobRow[]; total: number }[] = [];
   let jobs = 0;
@@ -333,7 +336,7 @@ export const searchJobs = (
       if (group) {
         const { slug } = group.company;
         group.total += 1;
-        if (group.rows.length < (shown.get(slug) ?? GROUP_ROWS)) {
+        if (group.rows.length < rowsFor(slug)) {
           group.rows.push(rowAt(index, at, slug, today));
         }
       }
