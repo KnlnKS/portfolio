@@ -1,7 +1,7 @@
 export const domainOf = (website: string) =>
-  URL.parse(website.includes("://") ? website : `https://${website}`)
-    ?.hostname.toLowerCase()
-    .replace(/^www\./u, "");
+  URL.parse(
+    website.includes("://") ? website : `https://${website}`
+  )?.hostname.replace(/^www\./u, "");
 
 export const isWithin = (website: string, site: string) => {
   const host = domainOf(website);

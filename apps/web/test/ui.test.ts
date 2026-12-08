@@ -1,4 +1,5 @@
 import { describe, expect, it } from "@effect/vitest";
+import { between } from "@portfolio/core/test/support";
 import { Effect, Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
@@ -6,10 +7,7 @@ import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 import { Locator } from "effect/ui/testing";
 
 import { Pager } from "../src/ui/controls.ts";
-import { ago, companyCount, counted } from "../src/ui/format.ts";
-
-const between = (minimum: number, maximum: number) =>
-  Schema.Int.check(Schema.isBetween({ maximum, minimum }));
+import { ago, counted } from "../src/ui/format.ts";
 
 const UNIT_DAYS = new Map([
   ["day", 1],
@@ -76,8 +74,13 @@ const Walk = Html.component({
   init: () => ({ page: 1 }),
   update: { Went: ($, { page }) => $.evolve({ page }) },
   view: (h, { page }) =>
-    Pager(h, page, h.props.total, h.props.size, (to) =>
-      WalkMessage.Went({ page: to })
+    Pager(
+      h,
+      page,
+      h.props.total,
+      h.props.size,
+      (total) => counted(total, "item"),
+      (to) => WalkMessage.Went({ page: to })
     ),
 });
 
@@ -101,7 +104,7 @@ describe("Pager", () => {
           .toHaveText(
             total === 0
               ? ""
-              : `${page[0]}–${page.at(-1)} of ${companyCount(total)}`
+              : `${page[0]}–${page.at(-1)} of ${counted(total, "item")}`
           )
           .expect(previous)
           .toBeDisabled(at === 0)

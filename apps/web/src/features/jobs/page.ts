@@ -7,19 +7,20 @@ import {
 } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
 import { Effect, Equal, Layer, Schema } from "effect";
-import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlCommand, HtmlHead, HtmlSubscription } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
-import { GetOverview } from "../../overview.ts";
+import { GetOverview, listedIn } from "../../overview.ts";
 import { NO_PREFS, Prefs, PrefsEvent } from "../../prefs.ts";
 import {
   AppRoute,
   JOB_FILTERS,
   JobsRoute,
   goToPage,
+  list,
   setFilter,
+  toggled,
 } from "../../routes.ts";
 import {
   Check,
@@ -27,8 +28,10 @@ import {
   Pager,
   SearchField,
   Select,
+  SuggestField,
   TextButton,
 } from "../../ui/controls.ts";
+import type { Options } from "../../ui/controls.ts";
 import { companyCount, count, counted, titled } from "../../ui/format.ts";
 import { CompanyGroup, JobRows } from "../../ui/lists.ts";
 import { Results, Tally } from "../../ui/page.ts";
@@ -49,6 +52,9 @@ const POSTED = [
   ["7", "Past week"],
   ["30", "Past month"],
 ] as const;
+
+const named = (values: readonly string[]): Options =>
+  values.map((value) => [value, titled(value)]);
 
 const AppNavigation = Router.navigable(AppRoute);
 
@@ -173,24 +179,20 @@ const JobsPageNoDeps = Html.component({
     const { prefs, route } = h.props;
     const { search } = route;
     const { jobs } = h.queries;
-    const investors = AsyncResult.isSuccess(h.queries.overview)
-      ? h.queries.overview.value.investors
-      : [];
-    const places = AsyncResult.isSuccess(h.queries.overview)
-      ? h.queries.overview.value.meta.topPlaces
-      : [];
+    const investors = listedIn(
+      h.queries.overview,
+      (loaded) => loaded.investors
+    );
     const menu = (
-      name: "fn" | "level" | "wp",
+      name: "fn" | "inv" | "level" | "wp",
       title: string,
-      values: readonly string[]
-    ) =>
-      Menu(
-        h,
-        title,
-        values.map((value) => [value, titled(value)]),
-        search[name],
-        set(name)
+      options: Options
+    ) => {
+      const selected = list(search[name]);
+      return Menu(h, title, options, selected, (option) =>
+        set(name)({ value: toggled(selected, option).join(",") })
       );
+    };
 
     return h.main(
       h.section
@@ -207,31 +209,22 @@ const JobsPageNoDeps = Html.component({
             .ref(SearchBox)
             .attr("autofocus", ""),
           h.div.class("filters").children(
-            h.input
-              .class("place")
-              .attrs({
-                "aria-label": "Location",
-                list: "locations",
-                placeholder: "Any location",
-                type: "search",
-              })
-              .value(search.loc ?? "")
-              .on("input", set("loc")),
-            h.datalist
-              .id("locations")
-              .children(
-                places.map((place) => h.option.key(place).attr("value", place))
-              ),
-            Menu(
+            SuggestField(
               h,
-              "Investor",
-              investors.map(({ name, slug }) => [slug, name]),
-              search.inv,
-              set("inv")
+              "Location",
+              "Any location",
+              listedIn(h.queries.overview, (loaded) => loaded.meta.topPlaces),
+              search.loc,
+              set("loc")
             ),
-            menu("wp", "Workplace", WORKPLACES),
-            menu("fn", "Function", FUNCTIONS),
-            menu("level", "Level", LEVELS),
+            menu(
+              "inv",
+              "Investor",
+              investors.map(({ name, slug }) => [slug, name])
+            ),
+            menu("wp", "Workplace", named(WORKPLACES)),
+            menu("fn", "Function", named(FUNCTIONS)),
+            menu("level", "Level", named(LEVELS)),
             Select(h, "Salary", PAY, search.pay, set("pay")),
             Select(h, "Posted", POSTED, search.days, set("days")),
             Check(
@@ -281,8 +274,13 @@ const JobsPageNoDeps = Html.component({
             ]);
           })
         ),
-        Pager(h, search.page, found.companies, GROUPS_PER_PAGE, (page) =>
-          JobsMessage.ClickedPage({ page })
+        Pager(
+          h,
+          search.page,
+          found.companies,
+          GROUPS_PER_PAGE,
+          companyCount,
+          (page) => JobsMessage.ClickedPage({ page })
         ),
       ])
     );

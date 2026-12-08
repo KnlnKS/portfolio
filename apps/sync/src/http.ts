@@ -1,4 +1,5 @@
-import { Effect, Schema } from "effect";
+import { Context, Effect, Schema } from "effect";
+import type { Duration } from "effect";
 import {
   HttpClient,
   HttpClientError,
@@ -10,6 +11,7 @@ import type { HttpClientResponse } from "effect/http";
 import { Store } from "./store.ts";
 
 export const ANSWERS_WITHIN = "60 seconds";
+const REVALIDATION_ANSWERS_WITHIN = "2 seconds";
 const NOT_MODIFIED = 304;
 const TOO_MANY_REQUESTS = 429;
 const SERVER_ERROR = 500;
@@ -22,6 +24,11 @@ export class SourceError extends Schema.TaggedError<SourceError>()(
     url: Schema.String,
   }
 ) {}
+
+export const SentAgainAfter = Context.Reference<Duration.Input | null>(
+  "SentAgainAfter",
+  { defaultValue: () => null }
+);
 
 export const isMissing = (error: SourceError) =>
   error.status === 404 || error.status === 410;
@@ -144,6 +151,7 @@ export const fetchJsonCached = Effect.fn("fetchJsonCached")(function* cached<A>(
     return yield* fresh;
   }
   return yield* fresh.pipe(
+    Effect.provideService(SentAgainAfter, REVALIDATION_ANSWERS_WITHIN),
     Effect.catchIf(
       ({ status }) => status === NOT_MODIFIED,
       () => Effect.succeed(kept.answer)

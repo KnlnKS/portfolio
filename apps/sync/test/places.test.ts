@@ -62,10 +62,10 @@ const geography: Geography = {
   ],
 };
 
-const { locate } = gazetteer(geography);
+const locate = gazetteer(geography);
 
 const labels = (...locations: readonly string[]) =>
-  locate(locations).map((place) => place.at(-1));
+  locate(locations).places.map((place) => place.at(-1));
 
 const SPELLINGS = {
   "Bengaluru, India": [
@@ -112,7 +112,7 @@ describe("gazetteer", () => {
   );
 
   it("places a city under its region, country and continent", () => {
-    expect(locate(["Austin, TX"])).toStrictEqual([
+    expect(locate(["Austin, TX"]).places).toStrictEqual([
       ["North America", "United States", "Texas", "Austin, TX"],
     ]);
   });
@@ -196,28 +196,18 @@ describe("gazetteer", () => {
     expect(labels("Remote", "Anywhere", "Chariot HQ", "")).toStrictEqual([]);
   });
 
-  it("remembers each spelling as the place it most often named", () => {
-    const fresh = gazetteer(geography);
-    for (const location of [
-      "Bangalore",
-      "NYC",
-      "Starbase, TX",
-      "Portland, NY",
-      "Portland, OR",
-      "Portland, OR",
-      "Portland, ME",
-    ]) {
-      fresh.locate([location]);
-    }
+  it("says which spelling named each place, the outer ones too", () => {
     const us = ["North America", "United States"];
-    expect(fresh.aliases()).toStrictEqual([
+    expect(
+      locate(["Bangalore", "NYC; USA", "Starbase, TX"]).spellings
+    ).toStrictEqual([
       {
-        name: "bangalore",
+        name: "Bangalore",
         place: ["Asia", "India", "Karnataka, India", "Bengaluru, India"],
       },
-      { name: "nyc", place: [...us, "New York", "New York, NY"] },
-      { name: "starbase", place: [...us, "Texas", "Starbase, TX"] },
-      { name: "portland", place: [...us, "Oregon", "Portland, OR"] },
+      { name: "NYC", place: [...us, "New York", "New York, NY"] },
+      { name: "USA", place: us },
+      { name: "Starbase", place: [...us, "Texas", "Starbase, TX"] },
     ]);
   });
 });

@@ -60,9 +60,9 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       options.only.length === 0 || options.only.includes(investor.slug)
   );
 
-  const { places, portfolios } = yield* Effect.all(
+  const { locate, portfolios } = yield* Effect.all(
     {
-      places: Effect.map(geography, gazetteer),
+      locate: Effect.map(geography, gazetteer),
       portfolios: Effect.forEach(selected, portfolioOf, {
         concurrency: "unbounded",
       }),
@@ -93,7 +93,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       };
       const jobs = ref
         ? postings.map((posting) =>
-            normalize(owner, ref, posting, millis, places.locate)
+            normalize(owner, ref, posting, millis, locate)
           )
         : [];
       for (const { detail, job, key } of jobs) {
@@ -122,7 +122,6 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   const results = settleClaims(found);
 
   const written = yield* snapshot.finish({
-    aliases: places.aliases(),
     investors: selected.map(({ investor }) => investor),
     results,
     syncedAt: DateTime.formatIso(now),

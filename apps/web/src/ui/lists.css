@@ -27,7 +27,7 @@
 
 .group-head {
   display: flex;
-  gap: clamp(12px, 1.4vw, 20px);
+  gap: var(--space-3);
   align-items: center;
   margin-bottom: var(--space-3);
 }
@@ -166,7 +166,7 @@
     grid-template:
       "title title save hide"
       "where pay age age" / minmax(0, 1fr) auto auto auto;
-    gap: 2px var(--space-2);
+    gap: 0 var(--space-2);
     padding-block: var(--space-2);
   }
 

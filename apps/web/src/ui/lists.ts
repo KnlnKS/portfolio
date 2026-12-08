@@ -40,6 +40,21 @@ export const InvestorMarks = <M>(
       )
   );
 
+export const Rows = <M, A, C extends View.Children<M>>(
+  h: Html.H<M>,
+  kind: "company" | "investor" | "job",
+  rows: readonly A[],
+  key: (row: A) => string,
+  cells: (row: A) => C
+) =>
+  h.ol
+    .class("rows")
+    .children(
+      rows.map((row) =>
+        h.li.key(key(row)).class("row", `${kind}-row`).children(cells(row))
+      )
+    );
+
 export const JobRows = <M>(
   h: Html.H<M>,
   options: {
@@ -49,34 +64,28 @@ export const JobRows = <M>(
     readonly saved: readonly string[];
   }
 ) =>
-  h.ol.class("rows").children(
-    options.rows.map((row) =>
-      h.li
-        .key(row.key)
-        .class("row", "job-row")
+  Rows(
+    h,
+    "job",
+    options.rows,
+    (row) => row.key,
+    (row) => [
+      h.a
+        .class("title")
+        .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
+        .children(row.title),
+      h.span
+        .class("where", "soft")
         .children(
-          h.a
-            .class("title")
-            .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
-            .children(row.title),
-          h.span
-            .class("where", "soft")
-            .children(
-              [row.workplace && titled(row.workplace), row.location]
-                .filter(Boolean)
-                .join(" · ")
-            ),
-          h.span.class("pay").children(row.salary),
-          h.span.class("age", "soft", "end").children(ago(row.age)),
-          SaveButton(
-            h,
-            options.saved.includes(row.key),
-            options.onSave(row.key)
-          ),
-          options.onHide &&
-            TextButton(h, "Hide", options.onHide(row.key), "hide")
-        )
-    )
+          [row.workplace && titled(row.workplace), row.location]
+            .filter(Boolean)
+            .join(" · ")
+        ),
+      h.span.class("pay").children(row.salary),
+      h.span.class("age", "soft", "end").children(ago(row.age)),
+      SaveButton(h, options.saved.includes(row.key), options.onSave(row.key)),
+      options.onHide && TextButton(h, "Hide", options.onHide(row.key), "hide"),
+    ]
   );
 
 export const CompanyGroup = <M, C extends View.Children<M>>(

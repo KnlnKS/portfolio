@@ -1,23 +1,23 @@
 import { describe, expect, it } from "@effect/vitest";
-import { Effect, Fiber, Layer } from "effect";
+import { Effect, Fiber, Layer, Schema } from "effect";
 import { HttpClient, HttpClientResponse } from "effect/http";
 import { TestClock } from "effect/testing";
 
-import { answering, hedgingRevalidations } from "../src/client.ts";
-import { fetchText } from "../src/http.ts";
-import { refuse } from "./support.ts";
+import { answering, sendingAgain } from "../src/client.ts";
+import { fetchJsonCached, fetchText } from "../src/http.ts";
+import { memory, refuse } from "./support.ts";
 
 const URL = "https://source.example/pets";
 
 const scripted = (
-  answer: (times: number) => Effect.Effect<Response>
+  answer: (times: number, url: string) => Effect.Effect<Response>
 ): { client: HttpClient.HttpClient; sent: Map<string, number> } => {
   const sent = new Map<string, number>();
   return {
     client: HttpClient.make((request, url) => {
       const times = (sent.get(url.href) ?? 0) + 1;
       sent.set(url.href, times);
-      return Effect.map(answer(times), (response) =>
+      return Effect.map(answer(times, url.href), (response) =>
         HttpClientResponse.fromWeb(request, response)
       );
     }),
@@ -25,37 +25,51 @@ const scripted = (
   };
 };
 
-describe("hedgingRevalidations", () => {
+const Pet = Schema.Struct({ name: Schema.String });
+
+describe("sendingAgain", () => {
   it.effect(
-    "asks again when a revalidation has not answered in two seconds, and nothing else",
+    "asks again when a kept answer's revalidation has not answered in two seconds, and nothing else",
     () =>
       Effect.gen(function* hedged() {
-        const { client, sent } = scripted((times) =>
-          times === 1 ? Effect.never : Effect.succeed(refuse(304))
+        const { client, sent } = scripted((times, url) => {
+          if (url !== URL || times === 2) {
+            return Effect.never;
+          }
+          return Effect.succeed(
+            times === 1
+              ? Response.json({ name: "Rex" }, { headers: { etag: '"v1"' } })
+              : refuse(304)
+          );
+        });
+        const layers = Layer.mergeAll(
+          Layer.succeed(
+            HttpClient.HttpClient,
+            HttpClient.filterStatusOk(sendingAgain(client))
+          ),
+          memory().layer
         );
-        const layer = Layer.succeed(
-          HttpClient.HttpClient,
-          HttpClient.filterStatusOk(hedgingRevalidations(client))
+        yield* fetchJsonCached(URL, Pet).pipe(Effect.provide(layers));
+        const board = yield* fetchJsonCached(URL, Pet).pipe(
+          Effect.provide(layers),
+          Effect.forkChild
         );
-        const board = yield* Effect.flip(
-          fetchText(URL, { headers: { "if-none-match": '"v1"' } })
-        ).pipe(Effect.provide(layer), Effect.forkChild);
-        yield* fetchText(`${URL}/page`).pipe(
-          Effect.provide(layer),
+        yield* fetchJsonCached(`${URL}/new`, Pet).pipe(
+          Effect.provide(layers),
           Effect.forkChild
         );
 
         yield* TestClock.adjust("1999 millis");
         expect(Object.fromEntries(sent)).toStrictEqual({
-          [URL]: 1,
-          [`${URL}/page`]: 1,
+          [URL]: 2,
+          [`${URL}/new`]: 1,
         });
         yield* TestClock.adjust("1 millis");
-        expect((yield* Fiber.join(board)).status).toBe(304);
+        expect(yield* Fiber.join(board)).toStrictEqual({ name: "Rex" });
         yield* TestClock.adjust("1 minute");
         expect(Object.fromEntries(sent)).toStrictEqual({
-          [URL]: 2,
-          [`${URL}/page`]: 1,
+          [URL]: 3,
+          [`${URL}/new`]: 1,
         });
       })
   );

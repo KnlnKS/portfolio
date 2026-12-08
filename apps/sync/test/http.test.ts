@@ -1,4 +1,5 @@
 import { describe, expect, it } from "@effect/vitest";
+import { between } from "@portfolio/core/test/support";
 import { Effect, Schema } from "effect";
 
 import {
@@ -166,7 +167,7 @@ describe("capture", () => {
 describe("paged", () => {
   it.effect.prop(
     "fetches the first page, then exactly the pages it says there are",
-    { pages: Schema.Int.check(Schema.isBetween({ maximum: 9, minimum: 0 })) },
+    { pages: between(0, 9) },
     Effect.fnUntraced(function* everyPage({ pages }) {
       const fetched = yield* paged(
         (page) => Effect.succeed(page),

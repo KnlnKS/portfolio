@@ -21,7 +21,7 @@ const Section = Schema.Struct({
   size: Schema.Int,
 });
 
-interface Table<Meta> {
+export interface Table<Meta> {
   readonly columns: ReadonlyMap<string, Column>;
   readonly meta: Meta;
 }
@@ -33,6 +33,15 @@ export const code = <A>(values: readonly A[], value: A | null) =>
 
 export const uncode = <A>(values: readonly A[], stored: number | undefined) =>
   values[(stored ?? 0) - 1] ?? null;
+
+export const dictionary = () => {
+  const ids = new Map<string, number>();
+  return {
+    id: (value: string) =>
+      ids.get(value) ?? ids.set(value, ids.size).get(value) ?? 0,
+    values: () => [...ids.keys()],
+  };
+};
 
 const kindOf = (column: Numeric): NumericKind => {
   if (column instanceof Uint8Array) {

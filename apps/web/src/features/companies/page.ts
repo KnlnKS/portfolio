@@ -1,23 +1,23 @@
 import { ALL_COMPANIES } from "@portfolio/core/companies";
 import { PAGE_SIZE } from "@portfolio/core/domain";
-import type { CompanyRow } from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
-import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
-import { GetOverview } from "../../overview.ts";
+import { GetOverview, listedIn } from "../../overview.ts";
 import {
   AppRoute,
   COMPANY_FILTERS,
   CompaniesRoute,
   goToPage,
+  list,
   setFilter,
+  toggled,
 } from "../../routes.ts";
 import { Check, Menu, Pager, SearchField } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
-import { Logo } from "../../ui/lists.ts";
+import { Logo, Rows } from "../../ui/lists.ts";
 import { Results, Tally } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
@@ -33,25 +33,6 @@ const set =
   (name: (typeof COMPANY_FILTERS)[number]) =>
   ({ value }: { readonly value: string }) =>
     CompaniesMessage.ChangedFilter({ name, value });
-
-const CompanyList = <M>(h: Html.H<M>, rows: readonly CompanyRow[]) =>
-  h.ol.class("rows").children(
-    rows.map((row) =>
-      h.li
-        .key(row.slug)
-        .class("row", "company-row")
-        .children(
-          Logo(h, row.domain, 32),
-          h.a
-            .class("title")
-            .attr("href", AppRoute.Company.href({ params: { slug: row.slug } }))
-            .children(row.name),
-          h.span.class("about", "soft").children(row.description),
-          h.span.class("status", "soft").children(titled(row.status ?? "")),
-          h.span.class("end").children(row.jobs > 0 && counted(row.jobs, "job"))
-        )
-    )
-  );
 
 const CompaniesPageNoDeps = Html.component({
   message: CompaniesMessage,
@@ -77,9 +58,7 @@ const CompaniesPageNoDeps = Html.component({
   view: (h) => {
     const { search } = h.props.route;
     const { companies } = h.queries;
-    const investors = AsyncResult.isSuccess(h.queries.overview)
-      ? h.queries.overview.value.investors
-      : [];
+    const backers = list(search.inv);
     return h.main(
       h.section
         .class("band")
@@ -90,9 +69,12 @@ const CompaniesPageNoDeps = Html.component({
             Menu(
               h,
               "Investor",
-              investors.map(({ name, slug }) => [slug, name]),
-              search.inv,
-              set("inv")
+              listedIn(h.queries.overview, (loaded) => loaded.investors).map(
+                ({ name, slug }) => [slug, name]
+              ),
+              backers,
+              (option) =>
+                set("inv")({ value: toggled(backers, option).join(",") })
             ),
             Check(h, "Hiring now", search.hiring, set("hiring"))
           ),
@@ -103,8 +85,28 @@ const CompaniesPageNoDeps = Html.component({
           })
         ),
       Results(h, companies, (found) => [
-        CompanyList(h, found.rows),
-        Pager(h, search.page, found.total, PAGE_SIZE, (page) =>
+        Rows(
+          h,
+          "company",
+          found.rows,
+          (row) => row.slug,
+          (row) => [
+            Logo(h, row.domain, 32),
+            h.a
+              .class("title")
+              .attr(
+                "href",
+                AppRoute.Company.href({ params: { slug: row.slug } })
+              )
+              .children(row.name),
+            h.span.class("about", "soft").children(row.description),
+            h.span.class("status", "soft").children(titled(row.status ?? "")),
+            h.span
+              .class("end")
+              .children(row.jobs > 0 && counted(row.jobs, "job")),
+          ]
+        ),
+        Pager(h, search.page, found.total, PAGE_SIZE, companyCount, (page) =>
           CompaniesMessage.ClickedPage({ page })
         ),
       ])

@@ -1,4 +1,5 @@
-import type { Alias, Place } from "@portfolio/core/jobs";
+import type { Located, Place, Spelling } from "@portfolio/core/places";
+import { searchable } from "@portfolio/core/text";
 
 import type { Geography } from "./geonames.ts";
 
@@ -6,7 +7,6 @@ const LONE_CITY_POPULATION = 10_000;
 const EXTRA_PLACE_POPULATION = 100_000;
 const NICKNAMED_CITY_POPULATION = 100_000;
 const LONGEST_NAME = 5;
-const ALTERNATE_NAME_SHARE = 1 / 20;
 
 const CONTINENTS: Readonly<Record<string, string>> = {
   AF: "Africa",
@@ -112,25 +112,33 @@ interface Area {
   weight: number;
 }
 
+interface Reading {
+  readonly area: Area;
+  readonly favoured: boolean;
+  readonly share: number;
+}
+
+type How = Omit<Reading, "area">;
+
+const OWN_NAME: How = { favoured: false, share: 1 };
+const FAVOURITE: How = { favoured: true, share: 1 };
+const OTHER_NAME: How = { favoured: false, share: 1 / 20 };
+
 interface Index {
-  readonly alternates: Map<string, Area[]>;
-  readonly codes: Map<string, Area[]>;
-  readonly favourites: Map<string, Area>;
-  readonly names: Map<string, Area[]>;
+  readonly codes: Map<string, Reading[]>;
+  readonly names: Map<string, Reading[]>;
 }
 
 interface Span {
-  readonly alternates: readonly Area[];
-  readonly areas: readonly Area[];
   readonly at: number;
-  readonly favourite: Area | undefined;
   readonly length: number;
+  readonly readings: readonly Reading[];
 }
 
-interface Spelled {
+interface Named {
   readonly area: Area;
   readonly at: number;
-  readonly spelling: string;
+  readonly spelling: Spelling;
 }
 
 interface Choice {
@@ -141,15 +149,6 @@ interface Choice {
   readonly support: number;
   readonly weight: number;
 }
-
-const fold = (text: string) =>
-  text
-    .normalize("NFD")
-    .replaceAll(/\p{M}/gu, "")
-    .toLowerCase()
-    .replaceAll(/[.'’]/gu, "")
-    .replaceAll(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
 
 const makeArea = (
   kind: Kind,
@@ -179,10 +178,15 @@ const pathOf = (area: Area): Place => {
   return path;
 };
 
-const add = (index: Map<string, Area[]>, key: string, area: Area) => {
+const add = (
+  index: Map<string, Reading[]>,
+  key: string,
+  area: Area,
+  how = OWN_NAME
+) => {
   const known = index.get(key) ?? [];
-  if (key !== "" && !known.includes(area)) {
-    index.set(key, [...known, area]);
+  if (key !== "" && !known.some((reading) => reading.area === area)) {
+    index.set(key, [...known, { area, ...how }]);
   }
 };
 
@@ -197,13 +201,13 @@ const addBlocs = ({ names }: Index) => {
     );
     continents.set(code, continent);
     for (const nickname of [name, ...(CONTINENT_NICKNAMES[code] ?? [])]) {
-      add(names, fold(nickname), continent);
+      add(names, searchable(nickname), continent);
     }
   }
   for (const [label, nicknames] of Object.entries(BLOCS)) {
     const bloc = makeArea("bloc", label, undefined, Number.MAX_SAFE_INTEGER);
     for (const nickname of nicknames) {
-      add(names, fold(nickname), bloc);
+      add(names, searchable(nickname), bloc);
     }
   }
   return continents;
@@ -230,7 +234,7 @@ const addCountries = (
       country.label,
       ...(COUNTRY_NICKNAMES[code] ?? []),
     ]) {
-      add(names, fold(nickname), country);
+      add(names, searchable(nickname), country);
     }
     add(codes, code, country);
     add(codes, iso3, country);
@@ -257,33 +261,23 @@ const addRegions = (
         american ? short : country.suffix
       );
       states.set(key, region);
-      add(names, fold(name), region);
-      add(names, fold(ascii), region);
+      add(names, searchable(name), region);
+      add(names, searchable(ascii), region);
       const abbreviation = american ? short : CANADIAN_PROVINCES[key];
       if (abbreviation) {
-        add(codes, abbreviation, region);
+        add(codes, abbreviation, region, FAVOURITE);
       }
     }
   }
   return states;
 };
 
-const addNicknames = (
-  { alternates, names }: Index,
-  city: Area,
-  nicknames: string
-) => {
-  for (const nickname of nicknames.split(",")) {
-    const key = fold(nickname);
-    const known = names.get(key) ?? [];
-    const broad = known.some(({ kind }) => kind !== "city");
-    if (
-      /^[\p{Script=Latin} .'-]{4,}$/u.test(nickname) &&
-      !broad &&
-      !known.includes(city)
-    ) {
-      add(names, key, city);
-      add(alternates, key, city);
+const addOtherNames = ({ names }: Index, city: Area, others: string) => {
+  for (const other of others.split(",")) {
+    const key = searchable(other);
+    const broad = names.get(key)?.some(({ area }) => area.kind !== "city");
+    if (/^[\p{Script=Latin} .'-]{4,}$/u.test(other) && !broad) {
+      add(names, key, city, OTHER_NAME);
     }
   }
 };
@@ -294,10 +288,10 @@ const addCities = (
   nations: ReadonlyMap<string, Area>,
   states: ReadonlyMap<string, Area>
 ) => {
-  for (const [given, ascii, nicknames, code, state, population] of cities) {
+  for (const [given, ascii, others, code, state, population] of cities) {
     const country = nations.get(code);
     const name = RENAMED[given] ?? given;
-    if (country && fold(name) !== fold(country.label)) {
+    if (country && searchable(name) !== searchable(country.label)) {
       const region = states.get(`${code}.${state}`);
       const parent = region ?? country;
       const city = makeArea(
@@ -309,40 +303,34 @@ const addCities = (
       if (region) {
         region.weight += population;
       }
-      for (const nickname of [name, given, ascii]) {
-        add(index.names, fold(nickname), city);
+      for (const nickname of CITY_NICKNAMES[city.label] ?? []) {
+        add(index.names, searchable(nickname), city, FAVOURITE);
+      }
+      for (const own of [name, given, ascii]) {
+        add(index.names, searchable(own), city);
       }
       if (population >= NICKNAMED_CITY_POPULATION) {
-        addNicknames(index, city, nicknames);
-      }
-      for (const nickname of CITY_NICKNAMES[city.label] ?? []) {
-        index.favourites.set(fold(nickname), city);
-        add(index.names, fold(nickname), city);
+        addOtherNames(index, city, others);
       }
     }
   }
 };
 
 const indexOf = ({ cities, countries, regions }: Geography): Index => {
-  const index: Index = {
-    alternates: new Map(),
-    codes: new Map(),
-    favourites: new Map(),
-    names: new Map(),
-  };
+  const index: Index = { codes: new Map(), names: new Map() };
   const nations = addCountries(index, countries, addBlocs(index));
   addCities(index, cities, nations, addRegions(index, regions, nations));
   return index;
 };
 
 const spanAt = (
-  { alternates, codes, favourites, names }: Index,
+  { codes, names }: Index,
   words: readonly string[],
   at: number,
   end: number
 ): Span | undefined => {
   for (let length = Math.min(LONGEST_NAME, end - at); length > 0; length -= 1) {
-    const key = fold(words.slice(at, at + length).join(" "));
+    const key = searchable(words.slice(at, at + length).join(" "));
     const abbreviation = (words[at] ?? "").replaceAll(".", "");
     const coded =
       (length === 1 && CODE.test(abbreviation)
@@ -353,18 +341,11 @@ const spanAt = (
       HOUSE_NUMBER.test(words[at - 1] ?? "") &&
       STREET.test(words[at + length] ?? "");
     if (noise || street) {
-      return { alternates: [], areas: [], at, favourite: undefined, length };
+      return { at, length, readings: [] };
     }
-    const areas = [...(names.get(key) ?? []), ...coded];
-    if (areas.length > 0) {
-      return {
-        alternates: alternates.get(key) ?? [],
-        areas,
-        at,
-        favourite:
-          favourites.get(key) ?? coded.find(({ kind }) => kind === "region"),
-        length,
-      };
+    const readings = [...(names.get(key) ?? []), ...coded];
+    if (readings.length > 0) {
+      return { at, length, readings };
     }
   }
   return undefined;
@@ -376,7 +357,7 @@ const spansOf = (index: Index, words: readonly string[]) => {
   for (let at = 0; at < words.length;) {
     const comma = words.indexOf(",", at);
     const span = spanAt(index, words, at, comma === -1 ? words.length : comma);
-    if (span && span.areas.length > 0) {
+    if (span && span.readings.length > 0) {
       spans.push(span);
     } else if (!span && words[at] !== ",") {
       unknown.add(at);
@@ -411,9 +392,9 @@ const townBefore = (
     CAPITALIZED.test(first) &&
     !CODE.test(first) &&
     town.every((_, offset) => covered.has(start + offset)) &&
-    spans.every(({ areas }) =>
-      areas.every(
-        (other) =>
+    spans.every(({ readings }) =>
+      readings.every(
+        ({ area: other }) =>
           other.kind === "city" ||
           (other.kind === "region" && countryOf(other) !== country)
       )
@@ -441,21 +422,17 @@ const outranks = (a: Choice, b: Choice) =>
 const best = (open: readonly Span[], first: boolean) => {
   let top: Choice | undefined;
   for (const span of open) {
-    const others = open.filter((other) => other !== span);
-    for (const area of span.areas) {
+    const others = open.flatMap((other) =>
+      other === span ? [] : other.readings.map(({ area }) => area)
+    );
+    for (const { area, favoured, share } of span.readings) {
       const choice: Choice = {
         area,
-        echoed: others.some(({ areas }) => areas.includes(area)),
-        favoured: span.favourite === area,
+        echoed: others.includes(area),
+        favoured,
         span,
-        support: new Set(
-          others.flatMap(({ areas }) =>
-            areas.filter((outer) => within(area, outer))
-          )
-        ).size,
-        weight: span.alternates.includes(area)
-          ? area.weight * ALTERNATE_NAME_SHARE
-          : area.weight,
+        support: new Set(others.filter((outer) => within(area, outer))).size,
+        weight: area.weight * share,
       };
       const smallest = first
         ? Number(area.kind === "city") * LONE_CITY_POPULATION
@@ -476,44 +453,37 @@ const best = (open: readonly Span[], first: boolean) => {
 const resolvePiece = (index: Index, piece: string) => {
   const words = piece.match(WORDS) ?? [];
   const { spans, unknown } = spansOf(index, words);
-  const found: Spelled[] = [];
+  const found: Named[] = [];
   let open = spans;
   for (let choice = best(open, true); choice; choice = best(open, false)) {
     const { area: chosen, span } = choice;
     const town = townBefore(words, unknown, open, span, chosen);
+    const area = town?.area ?? chosen;
     found.push({
-      area: town?.area ?? chosen,
+      area,
       at: span.at,
-      spelling:
-        town?.spelling ?? words.slice(span.at, span.at + span.length).join(" "),
+      spelling: {
+        name:
+          town?.spelling ??
+          words.slice(span.at, span.at + span.length).join(" "),
+        place: pathOf(area),
+      },
     });
     open = open.filter(
       (other) =>
         other !== span &&
         !town?.spans.includes(other) &&
-        !other.areas.some((outer) => outer === chosen || within(chosen, outer))
+        !other.readings.some(
+          ({ area: outer }) => outer === chosen || within(chosen, outer)
+        )
     );
   }
   return found.toSorted((a, b) => a.at - b.at);
 };
 
-const innermost = (areas: readonly Area[]) =>
-  areas.filter((area) => !areas.some((other) => within(other, area)));
-
-const commonest = (counts: ReadonlyMap<string, number>) => {
-  let top = "";
-  for (const [path, count] of counts) {
-    if (count > (counts.get(top) ?? 0)) {
-      top = path;
-    }
-  }
-  return top.split("\n");
-};
-
 export const gazetteer = (geography: Geography) => {
   const index = indexOf(geography);
-  const resolved = new Map<string, readonly Spelled[]>();
-  const spellings = new Map<string, Map<string, number>>();
+  const resolved = new Map<string, readonly Named[]>();
   const resolve = (location: string) => {
     const known =
       resolved.get(location) ??
@@ -521,22 +491,18 @@ export const gazetteer = (geography: Geography) => {
     resolved.set(location, known);
     return known;
   };
-  const locate = (locations: readonly string[]): readonly Place[] => {
+  return (locations: readonly string[]): Located => {
     const named = locations.flatMap(resolve);
-    const unique = new Map<string, Area>();
-    for (const { area, spelling } of named) {
-      const path = pathOf(area).join("\n");
-      const name = fold(spelling);
-      const counts = spellings.get(name) ?? new Map<string, number>();
-      spellings.set(name, counts.set(path, (counts.get(path) ?? 0) + 1));
-      unique.set(path, area);
-    }
-    return innermost([...unique.values()]).map(pathOf);
+    const unique = [
+      ...new Map(
+        named.map((one) => [one.spelling.place.join("\n"), one])
+      ).values(),
+    ];
+    return {
+      places: unique
+        .filter(({ area }) => !unique.some((other) => within(other.area, area)))
+        .map(({ spelling }) => spelling.place),
+      spellings: named.map(({ spelling }) => spelling),
+    };
   };
-  const aliases = (): readonly Alias[] =>
-    [...spellings].map(([name, counts]) => ({
-      name,
-      place: commonest(counts),
-    }));
-  return { aliases, locate };
 };

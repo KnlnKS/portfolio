@@ -9,7 +9,7 @@ import { decodeHTML } from "entities";
 import type { SourceError } from "../http.ts";
 import { remembered } from "../store.ts";
 import type { Store } from "../store.ts";
-import { squash } from "../url.ts";
+import { domainOf, squash } from "../url.ts";
 
 export const ConsiderListing = Schema.Struct({
   board: Schema.String,
@@ -38,7 +38,7 @@ export interface VcConnector {
 }
 
 export const investor = (name: string, url: string): Investor => ({
-  domain: new URL(url).hostname.replace(/^www\./u, ""),
+  domain: domainOf(url) ?? "",
   name,
   slug: slugify(name),
   url,

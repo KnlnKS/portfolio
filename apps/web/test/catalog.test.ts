@@ -23,6 +23,7 @@ const job = (company: number, id: number, title: string) => ({
   places: [],
   postedAtMillis: 0,
   salary: null,
+  spellings: [],
   title,
   workplace: null,
 });
@@ -39,7 +40,6 @@ const indexes = Effect.all({
   ),
   "index.bin": gzip(
     encodeJobIndex({
-      aliases: [],
       companies: [ramp, linear],
       investors: [],
       jobs: [job(0, 1, "Engineer"), job(0, 2, "Designer")],

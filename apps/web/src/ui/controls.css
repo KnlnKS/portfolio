@@ -1,5 +1,5 @@
 .search,
-.place,
+.suggest,
 .pick,
 .text-button {
   padding: 0;
@@ -10,25 +10,25 @@
 }
 
 .search,
-.place {
+.suggest {
   border-bottom: 1px solid var(--on-blue-soft);
   outline: none;
 }
 
 .search::placeholder,
-.place::placeholder {
+.suggest::placeholder {
   color: var(--on-blue-soft);
   opacity: 1;
 }
 
 .search:focus-visible,
-.place:focus-visible {
+.suggest:focus-visible {
   border-bottom-color: var(--on-blue);
   box-shadow: 0 1px 0 var(--on-blue);
 }
 
 .search::-webkit-search-cancel-button,
-.place::-webkit-search-cancel-button {
+.suggest::-webkit-search-cancel-button {
   display: none;
 }
 
@@ -55,7 +55,7 @@
   font-size: var(--text-l);
 }
 
-.place {
+.suggest {
   width: 11em;
 }
 
@@ -133,7 +133,7 @@ main:has(.options:popover-open) > .body {
 }
 
 .options label {
-  padding: 6px var(--space-1);
+  padding: var(--space-1);
   white-space: nowrap;
   cursor: pointer;
 }
@@ -238,7 +238,7 @@ main:has(.options:popover-open) > .body {
     column-gap: var(--space-4);
   }
 
-  .place {
+  .suggest {
     width: 100%;
   }
 

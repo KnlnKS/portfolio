@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
-    "./*": "./src/*.ts"
+    "./*": "./src/*.ts",
+    "./test/*": "./test/*.ts"
   },
   "scripts": {
     "check": "effect-tsgo tsc -p tsconfig.json",

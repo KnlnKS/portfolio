@@ -105,7 +105,7 @@ footer {
   gap: var(--space-1) var(--space-5);
   align-items: baseline;
   margin-bottom: calc(-1 * var(--seam));
-  padding-block: clamp(20px, 2.3vw, 32px) var(--seam);
+  padding-block: clamp(var(--space-3), 2.3vw, var(--space-5)) var(--seam);
 }
 
 .brand {
@@ -117,7 +117,7 @@ footer {
 
 .top nav {
   display: flex;
-  gap: clamp(16px, 2.5vw, 36px);
+  gap: clamp(var(--space-3), 2.5vw, var(--space-5));
   margin-left: auto;
 }
 
@@ -140,7 +140,7 @@ main {
 }
 
 .band {
-  padding-block: var(--space-7) clamp(24px, 3vw, 44px);
+  padding-block: var(--space-7) clamp(var(--space-4), 3vw, var(--space-6));
 }
 
 .band[aria-busy="true"] {
@@ -232,7 +232,7 @@ footer {
   }
 
   .top nav {
-    gap: 14px;
+    gap: var(--space-2);
     font-size: var(--text-s);
   }
 }

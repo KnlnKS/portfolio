@@ -6,19 +6,19 @@ import {
   GROUP_ROWS,
   JobFunction,
   Level,
-  PAGE_SIZE,
   Workplace,
   epochDay,
 } from "../src/domain.ts";
 import type { JobRow } from "../src/domain.ts";
 import { jobKey } from "../src/ids.ts";
-import type { Alias, JobQuery, Place } from "../src/jobs.ts";
+import type { JobQuery } from "../src/jobs.ts";
 import {
   ALL_JOBS,
   decodeJobIndex,
   encodeJobIndex,
   searchJobs,
 } from "../src/jobs.ts";
+import type { Place, Spelling } from "../src/places.ts";
 import { formatSalary, usdRate } from "../src/salary.ts";
 import { tokens } from "../src/text.ts";
 import { InvestorSlug, between, investors, oneTo, upTo } from "./support.ts";
@@ -72,8 +72,9 @@ const PLACES: readonly Place[] = [
   ["Asia", "Japan", "Tokyo, Japan"],
   ["Europe", "Switzerland", "Zürich, Switzerland"],
   ["North America", "Canada", "Zurich, Canada"],
+  ["North America", "United States", "Missouri", "St. Louis, MO"],
 ];
-const ALIASES: readonly Alias[] = [
+const SPELLINGS: readonly Spelling[] = [
   {
     name: "NYC",
     place: ["North America", "United States", "New York", "New York, NY"],
@@ -85,10 +86,15 @@ const ALIASES: readonly Alias[] = [
     place: ["North America", "United States", "Pennsylvania", "York, PA"],
   },
   { name: "Big Smoke", place: ["Europe", "UK", "London, UK"] },
+  { name: "BIG SMOKE", place: ["Asia", "Japan", "Tokyo, Japan"] },
   { name: "PA", place: ["North America", "United States", "Pennsylvania"] },
   { name: "Zurich", place: ["Europe", "Switzerland", "Zürich, Switzerland"] },
   { name: "Nihon", place: ["Asia", "Japan"] },
   { name: "Zürich", place: ["Europe", "Switzerland", "Zurich, Switzerland"] },
+  {
+    name: "S.T.L.",
+    place: ["North America", "United States", "Missouri", "St. Louis, MO"],
+  },
 ];
 const PAY = [0, 100_000, 180_000, 250_000, 400_000];
 
@@ -99,6 +105,7 @@ const Job = Schema.Struct({
   level: Schema.NullOr(Level),
   places: upTo(5, between(0, PLACES.length - 1)),
   postedAtMillis: between(0, 120 * DAY),
+  spellings: upTo(2, between(0, SPELLINGS.length - 1)),
   salary: Schema.NullOr(
     Schema.Struct({
       currency: Schema.Literals(["USD", "EUR", "JPY"]),
@@ -138,9 +145,13 @@ const Filters = Schema.Struct({
     "america",
     "usa",
     "smoke",
+    "big smoke",
     "nihon",
     "pa",
     "zürich",
+    "st louis",
+    "St. Louis, MO",
+    "s.t.l",
   ]),
   minSalary: Schema.Literals([1, 100, 250]),
   only: upTo(6, Key),
@@ -157,6 +168,7 @@ const titled = ({ company, words, ...job }: typeof Job.Type) => ({
   ...job,
   company: company < SMALL ? company % BUSY : company - SMALL + BUSY,
   places: job.places.map((at) => PLACES[at] ?? []),
+  spellings: job.spellings.flatMap((at) => SPELLINGS[at] ?? []),
   title: words.join(" "),
 });
 type Listed = ReturnType<typeof titled>;
@@ -180,14 +192,20 @@ const pays = ({ salary }: Listed, least: number) => {
 
 interface Named {
   readonly labels: readonly string[];
-  readonly aliases: readonly Alias[];
+  readonly aliases: readonly Spelling[];
 }
 
 const plain = (text: string) =>
-  text.normalize("NFD").replaceAll(/\p{M}/gu, "").toLowerCase();
+  text
+    .normalize("NFD")
+    .toLowerCase()
+    .split(/[^\p{L}\p{N}\p{M}.'’]+/u)
+    .map((word) => word.replaceAll(/[\p{M}.'’]/gu, ""))
+    .filter(Boolean)
+    .join(" ");
 
 const located = (job: Listed, query: JobQuery, { aliases, labels }: Named) => {
-  const needle = plain(query.location.trim());
+  const needle = plain(query.location);
   const exact =
     labels.includes(needle) || aliases.some(({ name }) => name === needle);
   const hit = (name: string) =>
@@ -208,30 +226,37 @@ const located = (job: Listed, query: JobQuery, { aliases, labels }: Named) => {
   );
 };
 
-const namesOf = (
-  listed: readonly Listed[],
-  aliases: readonly Alias[]
-): Named => {
+const namesOf = (listed: readonly Listed[]): Named => {
+  const spelled = listed
+    .flatMap((job) => job.spellings)
+    .map(({ name, place }) => ({ name: plain(name), place }));
+  const votes = ({ name, place }: Spelling) =>
+    spelled.filter(
+      (other) =>
+        other.name === name && other.place.join("\n") === place.join("\n")
+    ).length;
+  const aliases = [...new Set(spelled.map(({ name }) => name))].flatMap(
+    (name) =>
+      spelled
+        .filter((other) => other.name === name)
+        .toSorted((a, b) => votes(b) - votes(a))
+        .slice(0, 1)
+  );
   const paths = [
     ...listed.flatMap((job) => job.places),
-    ...aliases.map(({ place }) => place),
+    ...spelled.map(({ place }) => place),
   ].flatMap((path) => path.map((_, depth) => path.slice(0, depth + 1)));
   const hides = (name: string, place: Place) =>
     paths.some(
       (path) =>
         place.some((label, depth) => path[depth] !== label) &&
-        ` ${plain(path.at(-1) ?? "")} `
-          .replaceAll(/[^\p{L}\p{N}]+/gu, " ")
-          .includes(` ${plain(name)} `)
+        ` ${plain(path.at(-1) ?? "")} `.includes(` ${plain(name)} `)
     );
   return {
-    aliases: aliases
-      .filter(
-        ({ name, place }) =>
-          !plain(place.at(-1) ?? "").includes(plain(name)) &&
-          !hides(name, place)
-      )
-      .map(({ name, place }) => ({ name: plain(name), place })),
+    aliases: aliases.filter(
+      ({ name, place }) =>
+        !plain(place.at(-1) ?? "").includes(name) && !hides(name, place)
+    ),
     labels: paths.map((path) => plain(path.at(-1) ?? "")),
   };
 };
@@ -293,10 +318,9 @@ const groupedBy = (
     companies: hiring.length,
     groups: hiring.slice(first, first + GROUPS_PER_PAGE).map((company) => {
       const own = expected.filter((job) => companyOf(job) === company);
-      const folded = query.company ? PAGE_SIZE : GROUP_ROWS;
       const shown = Object.hasOwn(query.shown, company.slug)
         ? query.shown[company.slug]
-        : folded;
+        : GROUP_ROWS;
       return {
         company,
         rows: own.slice(0, shown).map((job) => rowOf(job, today)),
@@ -315,31 +339,29 @@ const placedJob = (places: readonly Place[]) => ({
   places,
   postedAtMillis: 0,
   salary: null,
+  spellings: [],
   title: "",
   workplace: null,
 });
 
 const expectSearched = (
   jobs: readonly (typeof Job.Type)[],
-  aliases: readonly number[],
   query: JobQuery,
   today: number
 ) => {
-  const listed = jobs.map(titled);
-  const named = [...new Set(aliases)].flatMap((at) => ALIASES[at] ?? []);
   const index = decodeJobIndex(
     encodeJobIndex({
-      aliases: named,
       companies,
       investors,
-      jobs: listed,
+      jobs: jobs.map(titled),
       syncedAt: "",
     }).buffer
   );
-  const names = namesOf(listed, named);
-  const expected = listed
-    .toSorted((a, b) => b.postedAtMillis - a.postedAtMillis)
-    .filter((job) => matches(job, query, today, names));
+  const listed = jobs
+    .map(titled)
+    .toSorted((a, b) => b.postedAtMillis - a.postedAtMillis);
+  const names = namesOf(listed);
+  const expected = listed.filter((job) => matches(job, query, today, names));
   expect(searchJobs(index, query, today)).toStrictEqual(
     groupedBy(expected, query, today)
   );
@@ -357,7 +379,6 @@ describe("searchJobs", () => {
     ({ filters, jobs, today, used }) => {
       expectSearched(
         jobs,
-        [],
         { ...ALL_JOBS, ...Struct.pick(filters, used) },
         today
       );
@@ -366,14 +387,10 @@ describe("searchJobs", () => {
   );
 
   it.prop(
-    "finds a place by its label or by a spelling boards use for it, with every job inside it",
-    {
-      aliases: upTo(4, between(0, ALIASES.length - 1)),
-      jobs: upTo(40, Job),
-      location: Filters.fields.location,
-    },
-    ({ aliases, jobs, location }) => {
-      expectSearched(jobs, aliases, { ...ALL_JOBS, location }, 0);
+    "finds a place by its label or by the spelling that most often named it, with every job inside it",
+    { jobs: upTo(40, Job), location: Filters.fields.location },
+    ({ jobs, location }) => {
+      expectSearched(jobs, { ...ALL_JOBS, location }, 0);
     },
     { arbitrary: { runs: 300, size: 40 } }
   );
@@ -384,7 +401,6 @@ describe("searchJobs", () => {
     const london = ["Europe", "UK", "London, UK"];
     const index = decodeJobIndex(
       encodeJobIndex({
-        aliases: [],
         companies,
         investors,
         jobs: [placedJob([sf, ny]), placedJob([london]), placedJob([london])],
@@ -405,7 +421,6 @@ describe("searchJobs", () => {
   it("refuses more hiring companies than the company column can number", () => {
     expect(() =>
       encodeJobIndex({
-        aliases: [],
         companies: Array.from({ length: 2 ** 16 + 1 }, () => ramp),
         investors,
         jobs: [],

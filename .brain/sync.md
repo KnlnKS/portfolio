@@ -68,6 +68,6 @@ Job descriptions add up to most of a gigabyte. Shard lines are buffered and appe
 - JSON is decoded through a schema so a connector only sees fields it declared.
 - `capture` fails with the page's address when a pattern no longer matches, which is how a redesign shows up.
 - `paged` fetches page 0, reads the page count off it, then fetches the rest.
-- `http.ts` knows no particular site. The client the sync runs on is put together in `client.ts`: a browser's user agent, a minute for each attempt, retries, and the hedge on slow revalidations.
+- `http.ts` knows no particular site. The client the sync runs on is put together in `client.ts`: a browser's user agent, a minute for each attempt, retries, and sending an attempt once more when its caller asked for that. `fetchJsonCached` is the one caller that asks, for its revalidations; the client does not read headers to guess.
 - Retries have one owner, the client. A connector that retries on its own multiplies them: a request that kept answering 429 was once sent 36 times, not 6.
 - An attempt has a minute to start answering, and its body a minute more. An attempt that timed out is not made again: a host that hangs was otherwise asked six times and cost six minutes where it used to cost one.

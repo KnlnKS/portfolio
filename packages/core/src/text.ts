@@ -9,7 +9,12 @@ export const lazy = <A>(make: () => A) => {
 export const foldable = (value: string) => value.replaceAll("İ", "I");
 
 export const searchable = (value: string) =>
-  value.normalize("NFD").replaceAll(/\p{M}/gu, "").toLowerCase();
+  value
+    .normalize("NFD")
+    .replaceAll(/[\p{M}.'’]/gu, "")
+    .toLowerCase()
+    .replaceAll(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
 
 export const searchableColumn = (column: Strings): Strings => {
   const values = Array.from({ length: column.count }, (_, at) =>
