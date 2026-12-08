@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { statusOf, linkOn, siteOnly } from "./connector.ts";
+import { exitIn, linkOn, siteOnly } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const Results = Schema.Struct({
@@ -42,7 +42,7 @@ export const lux = siteOnly("Lux Capital", "https://www.luxcapital.com", {
           description,
           key: url,
           name: title,
-          status: statusOf(/Milestones(.*?)Founders/u.exec(body)?.[1]),
+          status: exitIn(/Milestones(.*?)Founders/u.exec(body)?.[1]),
         }))
       )
     )

@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
-import { statusOf, investor, withBoard } from "./connector.ts";
+import { exitIn, investor, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -19,7 +19,7 @@ export const menlo: VcConnector = {
           .map((card) => ({
             description: $(card).find(".body-small").first().text().trim(),
             name: $(card).find("h3.h5").text().trim(),
-            status: statusOf(
+            status: exitIn(
               $(card).find(".js-company-card .wysiwyg-section").text()
             ),
             website: $(card).find("a.portfolio-details-link").attr("href"),

@@ -2,13 +2,13 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
-import { linkOn, siteOnly, statusOf } from "./connector.ts";
+import { exitIn, linkOn, siteOnly, statusOf } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const Cards = Schema.Struct({ htmls: Schema.String });
 
 const status = (line: string) =>
-  /\bactive$/iu.test(line) ? "active" : statusOf(line);
+  statusOf(line.split(";").at(-1)) ?? exitIn(line);
 
 export const battery = siteOnly("Battery Ventures", "https://www.battery.com", {
   board: getro(59_492),
@@ -23,7 +23,7 @@ export const battery = siteOnly("Battery Ventures", "https://www.battery.com", {
           key: $(card).attr("href") ?? "",
           name: $(card).find("img").attr("alt") ?? "",
           status: status(
-            $(card).find(".logo-meta div").contents().last().text().trim()
+            $(card).find(".logo-meta div").contents().last().text()
           ),
         }));
     })

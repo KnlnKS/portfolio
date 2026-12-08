@@ -4,6 +4,7 @@ import { Effect, Schema } from "effect";
 import { WEBSITES } from "../src/overrides.ts";
 import {
   aside,
+  exitIn,
   siteOnly,
   statusOf,
   text,
@@ -31,10 +32,10 @@ describe("text", () => {
 });
 
 describe("statusOf", () => {
-  it("reads the words investor sites use for a company's status", () => {
+  it("reads the word in a status field, and nothing longer", () => {
     expect(
-      ["Active", "current", "Private", "Inactive", "Series A", ""].map((said) =>
-        statusOf(said)
+      ["Active", "current", " Private ", "Inactive", "Series A", ""].map(
+        (word) => statusOf(word)
       )
     ).toStrictEqual([
       "active",
@@ -47,19 +48,45 @@ describe("statusOf", () => {
     expect(
       new Set(
         [
+          "Acquired",
+          "Exit",
+          "Exited",
+          "Exits",
+          "IPO",
+          "M&A",
+          "Public",
+          "spac",
+        ].map((word) => statusOf(word))
+      )
+    ).toStrictEqual(new Set(["exited"]));
+    expect(statusOf("Acquired by Google")).toBeUndefined();
+  });
+});
+
+describe("exitIn", () => {
+  it("finds an exit worded anywhere in a line, or a ticker at its start", () => {
+    expect(
+      new Set(
+        [
           "NYSE: SNOW",
           "Acquired by Google",
           "Aquired by Adobe",
-          "IPO on May 10, 2019",
+          "Lux investment: 2016 IPO: 2021",
           "Publicly listed: 2021",
-          "spac",
-          "Exits",
           "M&A: Databricks",
-          "Sold to Oracle",
+          "Majority stake sold to EQT",
           "CoreWeave acquired",
-        ].map((said) => statusOf(said))
+          "Merged with Crunchtime",
+          "Acquisition by TaxBit: 2023",
+          "Exited January 2025",
+        ].map((prose) => exitIn(prose))
       )
     ).toStrictEqual(new Set(["exited"]));
+    expect(
+      ["", "Lux investment: 2021", "f.k.a. illicopro"].map((prose) =>
+        exitIn(prose)
+      )
+    ).toStrictEqual([undefined, undefined, undefined]);
   });
 });
 

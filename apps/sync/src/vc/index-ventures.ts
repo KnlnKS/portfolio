@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { capture, fetchText, maybe, parseJson } from "../http.ts";
-import { statusOf, siteOnly } from "./connector.ts";
+import { exitIn, siteOnly } from "./connector.ts";
 
 const SITE = "https://www.indexventures.com";
 
@@ -39,7 +39,7 @@ export const indexVentures = siteOnly("Index Ventures", SITE, {
         .map((link) => ({
           key: $(link).attr("href") ?? "",
           name: $(link).contents().first().text().trim(),
-          status: statusOf($(link).find(".ticker-symbol").text()),
+          status: exitIn($(link).find(".ticker-symbol").text()),
         }));
     })
   ),

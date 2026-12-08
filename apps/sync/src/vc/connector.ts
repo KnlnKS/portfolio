@@ -55,25 +55,29 @@ export const aside = (name: string) => {
   return { name: title, note };
 };
 
-const NAMED: Readonly<Record<string, CompanyStatus>> = {
+const WORDS: Readonly<Record<string, CompanyStatus>> = {
+  acquired: "exited",
   active: "active",
   current: "active",
+  exit: "exited",
+  exited: "exited",
+  exits: "exited",
   inactive: "inactive",
+  ipo: "exited",
+  "m&a": "exited",
   private: "active",
+  public: "exited",
+  spac: "exited",
 };
-const TICKER = /^[A-Z]+:/u;
-const EXIT =
-  /\b(?:ac?quired|acquisition|exit(?:ed|s)?|ipo|m&a|merged|public(?:ly)?|sold|spac)\b/iu;
 
-export const statusOf = (
-  said: string | null | undefined
-): CompanyStatus | undefined => {
-  const words = said?.trim() ?? "";
-  return (
-    NAMED[words.toLowerCase()] ??
-    (TICKER.test(words) || EXIT.test(words) ? "exited" : undefined)
-  );
-};
+export const statusOf = (word = "") => WORDS[word.trim().toLowerCase()];
+
+const TICKER = /^\s*[A-Z]+:/u;
+const EXIT =
+  /\b(?:ac?quired|acquisition|exited|ipo|m&a|merged|public(?:ly)?|sold)\b/iu;
+
+export const exitIn = (prose = ""): CompanyStatus | undefined =>
+  TICKER.test(prose) || EXIT.test(prose) ? "exited" : undefined;
 
 type Sourced<A, R> = Effect.Effect<A, SourceError, R>;
 

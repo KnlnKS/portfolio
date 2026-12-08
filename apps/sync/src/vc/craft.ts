@@ -3,12 +3,7 @@ import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
 import { remembered } from "../store.ts";
-import {
-  investor,
-  PortfolioCompany,
-  statusOf,
-  withBoard,
-} from "./connector.ts";
+import { exitIn, investor, PortfolioCompany, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -21,7 +16,7 @@ const company = (url: string) =>
       return {
         description: $(".lockup-internal > p").text().trim(),
         name: $("h1").text().trim(),
-        status: statusOf(
+        status: exitIn(
           $('.portfolio-details-title:contains("Exit")').next().text()
         ),
         website: $('a.button:contains("Visit Website")').attr("href"),
