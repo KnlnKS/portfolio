@@ -13,6 +13,8 @@ One connector per firm in `apps/sync/src/vc/`. Each returns `PortfolioCompany` r
 
 Many firms have both a portfolio page and a hosted job board (Getro or Consider). The board covers more companies and gives websites, but says nothing of exits; the site says who exited but often gives names alone.
 
+A firm whose site lists nothing a script can read is read from its board alone. Its companies then carry no status, and one that leaves the board, often by exiting, drops out of its portfolio without a word.
+
 - `withBoard` joins the two and gives the board's companies the status the site lists under the same name.
 - `withSiteOnly` is for sites that give names only. A website then costs one request per company, so only companies the board does not already cover are looked up, and each answer is remembered between runs.
 - `EXITS` is how sites word an exit: "Acquired", "IPO", "Public".
@@ -49,5 +51,6 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 - **Salesforce Ventures**: the API leaves the website out; only each company's page shows it, and a company without one still has the link, pointing nowhere. The API says who exited; only the page says how. A page's "Status" is Acquired, Public or Private, and a few name only a buyer.
 - **Sequoia**: read from the site's own search index, one entry per page with its text as loose strings. The index is republished under a new hashed URL on every site deploy. A company's page dates its exits, as "IPO 2012" then "Acquired 2014"; the last one is its status.
 - **South Park Commons**: the data is the JSON a page inlines for the grid it renders in the browser. A job names its company's domain and links to its ATS; companies that are not hiring show their website only on their own page. Every status other than "Acquired" is a funding stage.
+- **Threshold Ventures**: threshold.vc answers every script with a Cloudflare challenge (403), so the portfolio is its Consider board at jobs.threshold.vc (`threshold-ventures`): 55 companies, each with a website.
+- **Thrive Capital**: thrivecap.com names no company and never has, so the portfolio is its Getro board at jobs.thrivecap.com (collection 2105): about a hundred current holdings, each with a website. The board leaves some holdings out (Airtable was on it once). Checked and not read: the firm's internal Ethos site kept a logo list of 221 names, exits included, but went offline and stopped changing in April 2025; Thrive One, the firm's own records, needs a login; its 13F filings list only public holdings.
 - **Y Combinator**: Algolia answers at most 1,000 hits per query and 50 queries per request, so the directory is read one batch at a time. The page's search key expires within two days, so it is read fresh each run.
-- **Threshold Ventures** is not read: threshold.vc answers every script with a Cloudflare challenge (403), and its Consider board (`threshold-ventures`) says nothing of exits, so it was left out.

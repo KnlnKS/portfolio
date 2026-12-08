@@ -78,6 +78,7 @@ Only Y Combinator reports all four. What the others detail:
 | South Park Commons |  |  | ✓ |  | Other values are funding stages |
 | 8VC |  |  |  |  | "Exited" only, without saying how |
 | Founders Fund, Ribbit, Bedrock, Conviction, NVentures |  |  |  |  | No status at all |
+| Thrive Capital, Threshold Ventures |  |  |  |  | Read from their job boards alone; no status at all |
 
 ## Deploying
 

@@ -25,6 +25,8 @@ import { ribbit } from "./ribbit.ts";
 import { salesforceVentures } from "./salesforce-ventures.ts";
 import { sequoia } from "./sequoia.ts";
 import { southParkCommons } from "./south-park-commons.ts";
+import { threshold } from "./threshold.ts";
+import { thrive } from "./thrive.ts";
 import { yCombinator } from "./y-combinator.ts";
 
 export const investors: readonly VcConnector[] = [
@@ -55,4 +57,6 @@ export const investors: readonly VcConnector[] = [
   conviction,
   gv,
   nventures,
+  thrive,
+  threshold,
 ];
