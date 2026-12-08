@@ -11,7 +11,15 @@ import { remembered } from "../store.ts";
 import type { Store } from "../store.ts";
 import { squash } from "../url.ts";
 
+export const ConsiderListing = Schema.Struct({
+  board: Schema.String,
+  company: Schema.String,
+  origin: Schema.String,
+});
+export type ConsiderListing = typeof ConsiderListing.Type;
+
 export const PortfolioCompany = Schema.Struct({
+  consider: Schema.optional(ConsiderListing),
   description: Schema.optional(Schema.String),
   hints: Schema.optional(Schema.Array(Schema.String)),
   name: Schema.String,

@@ -17,7 +17,6 @@ describe("findBoards", () => {
         <a href="https://jobs.eu.lever.co/pigment">Role</a>
         <iframe src="https://jobs.ashbyhq.com/mistral.ai/embed"></iframe>
         <a href="https://ats.rippling.com/en-US/tixr/jobs/1">Role</a>
-        <a href="https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/x">Role</a>
       `)
     ).toStrictEqual([
       "ashby:mistral.ai",
@@ -26,7 +25,6 @@ describe("findBoards", () => {
       "lever:palantir",
       "lever:eu:pigment",
       "rippling:tixr",
-      "workday:nvidia/wd5/NVIDIAExternalCareerSite",
     ]);
   });
 

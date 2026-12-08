@@ -1,13 +1,7 @@
 import { Schema } from "effect";
 import { Markdown } from "effect/ui/html";
 
-export const ATS = [
-  "greenhouse",
-  "lever",
-  "ashby",
-  "rippling",
-  "workday",
-] as const;
+export const ATS = ["greenhouse", "lever", "ashby", "rippling"] as const;
 export const Ats = Schema.Literals(ATS);
 export type Ats = typeof Ats.Type;
 

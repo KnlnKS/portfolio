@@ -5,11 +5,13 @@ import { Guessing } from "../src/ats/detect.ts";
 import { isSettled, liveBoard } from "../src/board.ts";
 import type { Detected } from "../src/board.ts";
 import type { Company } from "../src/companies.ts";
-import { memory, refuse, serving, web } from "./support.ts";
+import { ConsiderSessions } from "../src/vc/consider.ts";
+import { CONSIDER, memory, refuse, serving, signedIn, web } from "./support.ts";
 
 const TODAY = 20_000;
 
 const acme: Company = {
+  consider: [],
   description: "",
   domain: "acme.com",
   hints: [],
@@ -40,7 +42,12 @@ const live = (
   company = acme
 ) =>
   liveBoard(company, remembered, TODAY).pipe(
-    Effect.provide([site.layer, memory().layer, Guessing.layer])
+    Effect.provide([
+      site.layer,
+      memory().layer,
+      Guessing.layer,
+      ConsiderSessions.layer,
+    ])
   );
 
 describe("isSettled", () => {
@@ -139,6 +146,32 @@ describe("liveBoard", () => {
         guessed: false,
       });
     })
+  );
+
+  it.effect(
+    "asks the investor's job board for hints only when it searches",
+    () =>
+      Effect.gen(function* hinted() {
+        const listed = {
+          ...acme,
+          consider: [{ board: "firm", company: "Acme", origin: CONSIDER }],
+        };
+        const site = signedIn((url) => {
+          if (url.endsWith("search-jobs")) {
+            return Response.json({
+              jobs: [{ applyUrl: "https://jobs.lever.co/acme/1" }],
+            });
+          }
+          return url === lever("acme") ? Response.json([ROLE]) : refuse(404);
+        });
+
+        const searched = yield* live(site, undefined, listed);
+        expect(searched.ref).toStrictEqual({ ats: "lever", board: "acme" });
+
+        site.asked.length = 0;
+        yield* live(site, searched.detected, listed);
+        expect(site.asked.map(({ url }) => url)).toStrictEqual([lever("acme")]);
+      })
   );
 
   it.effect("remembers the day it searched and found no board", () =>

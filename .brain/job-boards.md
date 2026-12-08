@@ -9,7 +9,9 @@ One connector per applicant tracking system in `apps/sync/src/ats/`. Run `pnpm -
 - `owner(board)` says who a board belongs to. It exists only where a guessed id can be verified.
 - Pay is normalised to whole currency units per year.
 - `locations` are free text, exactly as the board writes them: Greenhouse joins several into one string with `|`, `•` or `;`, some boards prefix country and state codes (`US-CA-Menlo Park`), and many put the workplace in the place (`Remote - US`, `New York, NY (Hybrid)`). `places.ts` reads them.
-- `incremental` is for systems whose list carries no description, date or pay, so each job costs one more request. It keeps what it fetched under `postings/<ats>/<board>.json` and asks only for ids it has not seen.
+- A run downloads only what changed, in one of two ways.
+  - Greenhouse, Ashby and Lever serve a whole board in one answer with an ETag, and answer `If-None-Match` with an empty 304 when nothing changed (Figma's Greenhouse board is 634 KB compressed otherwise). None of them can list only the jobs changed since a date. Their connectors fetch with `fetchJsonCached` (`http.ts`), which keeps each answer under `answers/<url>.json` and hands it back on a 304. What is kept is the board's answer, cut down to the fields its schema declares, not the postings read from it: a connector reads it afresh every run, so a fix to a connector shows on the next run without clearing anything. The kept answer also stands in when a board answers 429 or a 5xx after the retries, with a warning: Greenhouse refuses a dozen or so boards in a burst when syncs run close together (16 on a cold refill, 14 and 15 on the two runs after it), and each of those companies showed no jobs until the next run. A 404 or 410 is never covered this way, because that is how a board is known to be gone, and neither is an answer that no longer decodes. Node's fetch adds `Cache-Control: no-cache` to any request carrying `If-None-Match`, and Lever (Express) then always answers 200 with the whole board, often after 2-8 s; sending our own `Cache-Control: max-age=0` stops fetch adding it, and Lever answers 304 in about 0.15 s. Even so, about one Lever request in fifteen takes 1-13 s to send its first byte, at random across boards and servers, so a revalidation that has not answered in 2 s is sent once more and the first answer wins (`client.ts`).
+  - `incremental` is for systems whose list carries no description, date or pay, so each job costs one more request. It keeps a board's postings under `postings/<ats>/<board>.json`, asks only for ids it has not seen, and keeps every detail it got even when others failed: a board answers only when it has all of them, but a large board then fills in over a few runs instead of starting over each time.
 
 ## System by system
 
@@ -17,7 +19,6 @@ One connector per applicant tracking system in `apps/sync/src/ats/`. Run `pnpm -
 - **Lever**: EU-hosted sites live on a separate instance; their board id is `eu:<site>`.
 - **Ashby**: a board's public page names its organization in the data it boots from. `isRemote` is also true for hybrid roles, so it only breaks a tie.
 - **Rippling**: the employment type's `id` holds the human-readable label ("Salaried, full-time"). Without `groupJobsByLocation` the list repeats a job once per location. The list carries no description, date or pay.
-- **Workday**: a board id is `<tenant>/<pod>/<site>`, for example `nvidia/wd5/NVIDIAExternalCareerSite`. It rejects a page size above 20. Descriptions and real dates are detail-only. Only the first page reports `total`, and an offset past the end wraps around to page one, so the page count must come from the first page.
 
 ## Finding a company's board (`detect.ts`, `board.ts`)
 

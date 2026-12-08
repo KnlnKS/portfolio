@@ -8,6 +8,7 @@ import { connectors } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
 import { isMissing } from "./http.ts";
 import { BOARDS } from "./overrides.ts";
+import { considerHints } from "./vc/consider.ts";
 
 const RETRY_AFTER_DAYS = 14;
 
@@ -61,7 +62,10 @@ export const liveBoard = Effect.fn("liveBoard")(function* liveBoard(
     : remembered;
   const detected = isSettled(known, today)
     ? known
-    : yield* detect(company).pipe(
+    : yield* considerHints(company.consider).pipe(
+        Effect.flatMap((hints) =>
+          detect({ ...company, hints: [...company.hints, ...hints] })
+        ),
         Effect.map((found) => ({ ...found, day: today })),
         Effect.orElseSucceed(() => null)
       );

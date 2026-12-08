@@ -2,7 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
-import { fetchJson, maybe } from "../http.ts";
+import { fetchJson, fetchJsonCached, maybe } from "../http.ts";
 import { BOARD_SLUG, annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -90,7 +90,7 @@ export const greenhouse: AtsConnector = {
       )
     ),
   postings: (board) =>
-    fetchJson(
+    fetchJsonCached(
       `${API}/${board}/jobs?content=true&pay_transparency=true`,
       Board
     ).pipe(

@@ -1,6 +1,5 @@
-import { Effect, Layer, Schedule, Schema } from "effect";
+import { Effect, Schema } from "effect";
 import {
-  FetchHttpClient,
   HttpClient,
   HttpClientError,
   HttpClientRequest,
@@ -8,8 +7,12 @@ import {
 } from "effect/http";
 import type { HttpClientResponse } from "effect/http";
 
-const USER_AGENT =
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+import { Store } from "./store.ts";
+
+export const ANSWERS_WITHIN = "60 seconds";
+const NOT_MODIFIED = 304;
+const TOO_MANY_REQUESTS = 429;
+const SERVER_ERROR = 500;
 
 export class SourceError extends Schema.TaggedError<SourceError>()(
   "SourceError",
@@ -22,6 +25,9 @@ export class SourceError extends Schema.TaggedError<SourceError>()(
 
 export const isMissing = (error: SourceError) =>
   error.status === 404 || error.status === 410;
+
+const isUnavailable = ({ status }: SourceError) =>
+  status === TOO_MANY_REQUESTS || (status !== null && status >= SERVER_ERROR);
 
 interface RequestOptions {
   readonly body?: unknown;
@@ -48,8 +54,9 @@ const send = <A, E>(
   read: (response: HttpClientResponse.HttpClientResponse) => Effect.Effect<A, E>
 ) =>
   HttpClient.execute(build(url, options)).pipe(
-    Effect.flatMap(read),
-    Effect.timeout("60 seconds"),
+    Effect.flatMap((response) =>
+      read(response).pipe(Effect.timeout(ANSWERS_WITHIN))
+    ),
     Effect.mapError(
       (cause) =>
         new SourceError({
@@ -100,6 +107,56 @@ export const fetchJson = <A>(
     headers: { accept: "application/json", ...options.headers },
   }).pipe(Effect.flatMap(parseJson(url, schema)));
 
+export const fetchJsonCached = Effect.fn("fetchJsonCached")(function* cached<A>(
+  url: string,
+  schema: Schema.Codec<A, unknown>
+) {
+  const store = yield* Store;
+  const file = `answers/${encodeURIComponent(url)}.json`;
+  const kept = yield* store.read(
+    file,
+    Schema.Struct({ answer: schema, etag: Schema.String })
+  );
+  const fresh = send(
+    url,
+    {
+      headers: {
+        accept: "application/json",
+        ...(kept && {
+          "cache-control": "max-age=0",
+          "if-none-match": kept.etag,
+        }),
+      },
+    },
+    (response) =>
+      Effect.map(response.text, (text) => ({
+        etag: response.headers.etag,
+        text,
+      }))
+  ).pipe(
+    Effect.flatMap(({ etag, text }) =>
+      Effect.tap(parseJson(url, schema)(text), (answer) =>
+        etag ? store.write(file, { answer, etag }) : Effect.void
+      )
+    )
+  );
+  if (!kept) {
+    return yield* fresh;
+  }
+  return yield* fresh.pipe(
+    Effect.catchIf(
+      ({ status }) => status === NOT_MODIFIED,
+      () => Effect.succeed(kept.answer)
+    ),
+    Effect.catchIf(isUnavailable, ({ status }) =>
+      Effect.as(
+        Effect.logWarning(`${url} answered ${status}; using its last answer`),
+        kept.answer
+      )
+    )
+  );
+});
+
 export const capture = (url: string, text: string, pattern: RegExp) => {
   const found = pattern.exec(text)?.[1];
   return found === undefined
@@ -123,19 +180,3 @@ export const paged = <A, E, R>(
 
 export const maybe = <S extends Schema.Top>(schema: S) =>
   Schema.optional(Schema.NullOr(schema));
-
-export const HttpLive = Layer.effect(
-  HttpClient.HttpClient,
-  Effect.map(HttpClient.HttpClient, (client) =>
-    client.pipe(
-      HttpClient.mapRequest(
-        HttpClientRequest.setHeader("user-agent", USER_AGENT)
-      ),
-      HttpClient.filterStatusOk,
-      HttpClient.retryTransient({
-        schedule: Schedule.exponential("500 millis"),
-        times: 5,
-      })
-    )
-  )
-).pipe(Layer.provide(FetchHttpClient.layer));

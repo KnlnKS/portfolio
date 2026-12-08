@@ -1,8 +1,8 @@
-import { load } from "cheerio";
 import { isTag, isText } from "domhandler";
 import type { ChildNode } from "domhandler";
 import { Option } from "effect";
 import type { Markdown } from "effect/ui/html";
+import { parseDocument } from "htmlparser2";
 
 const BLOCKS =
   /^(?:address|article|blockquote|body|div|dl|dd|dt|footer|h[1-6]|header|hr|html|li|main|ol|p|section|table|tbody|td|th|thead|tr|ul)$/u;
@@ -123,5 +123,5 @@ const blocks = (nodes: readonly ChildNode[]): Markdown.Block[] => {
 };
 
 export const describe = (html: string): Markdown.Document => ({
-  blocks: blocks(load(html).root().contents().toArray()),
+  blocks: blocks(parseDocument(html).children),
 });

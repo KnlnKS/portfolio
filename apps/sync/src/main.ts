@@ -5,10 +5,11 @@ import { Argument, Command, Flag } from "effect/cli";
 
 import { Guessing } from "./ats/detect.ts";
 import { connectors } from "./ats/registry.ts";
+import { HttpLive } from "./client.ts";
 import { statusCounts } from "./companies.ts";
-import { HttpLive } from "./http.ts";
 import { Store } from "./store.ts";
 import { sync } from "./sync.ts";
+import { ConsiderSessions } from "./vc/consider.ts";
 import { investors } from "./vc/registry.ts";
 
 const run = Command.make(
@@ -47,9 +48,12 @@ const portfolio = Command.make(
     }
     const companies = yield* connector.portfolio;
     const sited = companies.filter(({ website }) => website);
+    const hinted = companies.filter(
+      ({ consider, hints = [] }) => consider !== undefined || hints.length > 0
+    );
     yield* Console.log(JSON.stringify(companies.slice(0, 5), null, 2));
     yield* Console.log(
-      `${companies.length} companies, ${sited.length} with a website, ${companies.filter(({ hints }) => hints?.length).length} with ATS hints; status ${JSON.stringify(statusCounts(companies))}`
+      `${companies.length} companies, ${sited.length} with a website, ${hinted.length} with ATS hints; status ${JSON.stringify(statusCounts(companies))}`
     );
   })
 ).pipe(Command.withDescription("Print what one investor's connector returns"));
@@ -79,9 +83,12 @@ NodeRuntime.runMain(
     Command.withSubcommands([run, portfolio, board]),
     Command.run({ version: "0.1.0" }),
     Effect.provide(
-      Layer.mergeAll(HttpLive, Store.layer(".cache"), Guessing.layer).pipe(
-        Layer.provideMerge(NodeServices.layer)
-      )
+      Layer.mergeAll(
+        HttpLive,
+        Store.layer(".cache"),
+        Guessing.layer,
+        ConsiderSessions.layer
+      ).pipe(Layer.provideMerge(NodeServices.layer))
     )
   ),
   { teardown: exitWhenDone }

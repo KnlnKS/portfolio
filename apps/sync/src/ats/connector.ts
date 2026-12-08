@@ -63,7 +63,7 @@ export const incremental = <Item extends { readonly id: string }, R>(
         (posting) => [posting.id, posting]
       )
     );
-    const open = yield* Effect.forEach(
+    const [open, failed] = yield* Effect.partition(
       yield* list(board),
       (item) => {
         const posting = fetched.get(item.id);
@@ -72,7 +72,8 @@ export const incremental = <Item extends { readonly id: string }, R>(
       { concurrency: DETAILS_AT_ONCE }
     );
     yield* store.write(file, open);
-    return open;
+    const [failure] = failed;
+    return failure ? yield* failure : open;
   });
 
 export const matches = (

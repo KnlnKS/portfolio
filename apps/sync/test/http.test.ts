@@ -4,12 +4,13 @@ import { Effect, Schema } from "effect";
 import {
   capture,
   fetchJson,
+  fetchJsonCached,
   fetchPage,
   fetchText,
   isMissing,
   paged,
 } from "../src/http.ts";
-import { refuse, serving, web } from "./support.ts";
+import { memory, refuse, serving, web } from "./support.ts";
 
 const URL = "https://source.example/pets";
 const Pet = Schema.Struct({ name: Schema.String });
@@ -54,6 +55,63 @@ describe("fetchJson", () => {
       );
       expect(failures.map(({ status }) => status)).toStrictEqual([null, null]);
       expect(failures.map(isMissing)).toStrictEqual([false, false]);
+    })
+  );
+});
+
+const Revision = Schema.Struct({
+  answers: Schema.Literals([200, 200, 404, 429, 503]),
+  pet: Schema.Literals(["rex", "tom"]),
+  version: Schema.Literals(["v1", "v2", "v3"]),
+});
+
+describe("fetchJsonCached", () => {
+  it.effect.prop(
+    "downloads an answer only when its ETag has changed, and keeps the last one while the source is busy or down",
+    { revisions: Schema.Array(Revision) },
+    Effect.fnUntraced(function* runs({ revisions }) {
+      const store = memory();
+      const current = new Map<string, { answers: number; version: string }>();
+      let downloads = 0;
+      const site = web(({ headers, url }) => {
+        const { answers = 404, version } = current.get(url) ?? {};
+        const etag = `"${version}"`;
+        const cacheControlAsFetchSendsIt =
+          headers["cache-control"] ?? "no-cache";
+        if (answers !== 200) {
+          return refuse(answers);
+        }
+        if (
+          headers["if-none-match"] === etag &&
+          cacheControlAsFetchSendsIt !== "no-cache"
+        ) {
+          return refuse(304);
+        }
+        downloads += 1;
+        return Response.json({ name: version }, { headers: { etag } });
+      });
+
+      const kept = new Map<string, string>();
+      for (const { answers, pet, version } of revisions) {
+        const url = `${URL}/${pet}`;
+        current.set(url, { answers, version });
+        const before = downloads;
+        const last = kept.get(pet);
+        const unavailable = answers === 429 || answers === 503;
+
+        const found = yield* Effect.match(fetchJsonCached(url, Pet), {
+          onFailure: ({ status }) => status,
+          onSuccess: ({ name }) => name,
+        }).pipe(Effect.provide([site.layer, store.layer]));
+
+        if (answers === 200) {
+          expect(found).toBe(version);
+          expect(downloads - before).toBe(last === version ? 0 : 1);
+          kept.set(pet, version);
+        } else {
+          expect(found).toBe(unavailable && last ? last : answers);
+        }
+      }
     })
   );
 });

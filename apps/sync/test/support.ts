@@ -31,6 +31,7 @@ export const web = (answer: (asked: Asked) => Response) => {
   );
   return {
     asked,
+    client,
     layer: Layer.succeed(
       HttpClient.HttpClient,
       HttpClient.filterStatusOk(client)
@@ -39,6 +40,17 @@ export const web = (answer: (asked: Asked) => Response) => {
 };
 
 export const refuse = (status: number) => new Response(null, { status });
+
+export const CONSIDER = "https://jobs.firm.vc";
+
+export const signedIn = (answer: (url: string) => Response) =>
+  web(({ url }) =>
+    url === `${CONSIDER}/jobs`
+      ? new Response('{"csrfToken":"t0k3n"}', {
+          headers: { "set-cookie": "session=abc; Path=/" },
+        })
+      : answer(url)
+  );
 
 export const serving = (pages: Readonly<Record<string, unknown>>) =>
   web(({ url }) => (url in pages ? Response.json(pages[url]) : refuse(404)));

@@ -21,7 +21,7 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 ## Hosts several firms share
 
 - **Getro** (`getro.ts`): the page size is fixed by the server, whatever `hitsPerPage` asks for.
-- **Consider** (`consider.ts`): its job listings link straight to each company's ATS, so a few of those links ride along as hints. The search API only answers a session that loaded the board page first. Each company carries `investorSlugs`, the funds the board's owner tagged it with.
+- **Consider** (`consider.ts`): its job listings link straight to each company's ATS, so a few of those links are good hints. Walking every job for them took 43 s for Lightspeed (16,425 jobs at the most it pages, 1,000) and 28 s for Sequoia on every run, though hints only matter to a company being searched for a board. So a company keeps where it is listed, and `considerHints` asks the board for that company's jobs alone (`query.companies`, by Consider's company id) only when it is searched. The search API only answers a session that loaded the board page first (412 otherwise); one session per board is shared for the run. Hints are a head start, not a step: a board that refuses the session is asked once, warned about once, and gives none for the run, and a company whose lookup fails is searched on its own site like any other. Each company carries `investorSlugs`, the funds the board's owner tagged it with.
 - **WordPress** (`wordpress.ts`): asking for the page after an exactly full last page is a 400, not an empty list.
 - **Sanity** (`sanity.ts`): a GROQ query against a public dataset.
 

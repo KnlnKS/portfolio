@@ -5,11 +5,12 @@ import { oneLine } from "@portfolio/core/text";
 
 import { ALIASES, CORRECTED_STATUSES } from "./overrides.ts";
 import { companyDomain, squash } from "./url.ts";
-import type { PortfolioCompany } from "./vc/connector.ts";
+import type { ConsiderListing, PortfolioCompany } from "./vc/connector.ts";
 
 const DESCRIPTION = 220;
 
 export interface Company {
+  readonly consider: readonly ConsiderListing[];
   readonly description: string;
   readonly domain: string;
   readonly hints: readonly string[];
@@ -43,6 +44,7 @@ type Listing = Omit<Company, "slug">;
 const combine = (known: Listing | undefined, next: Listing): Listing =>
   known
     ? {
+        consider: [...known.consider, ...next.consider],
         description: known.description || next.description,
         domain: known.domain,
         hints: [...known.hints, ...next.hints],
@@ -74,6 +76,7 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
       byDomain.set(
         domain,
         combine(byDomain.get(domain), {
+          consider: listed.consider ? [listed.consider] : [],
           description: brief(listed.description),
           domain,
           hints: listed.hints ?? [],

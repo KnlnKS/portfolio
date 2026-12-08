@@ -1,8 +1,9 @@
 import { describe, expect, it } from "@effect/vitest";
-import { Effect, Schema } from "effect";
+import { Effect, Result, Schema } from "effect";
 
 import { annual, incremental, matches } from "../src/ats/connector.ts";
 import type { Posting } from "../src/ats/connector.ts";
+import { broken } from "../src/http.ts";
 import { memory } from "./support.ts";
 
 const posting = (id: string): Posting => ({
@@ -17,41 +18,55 @@ const posting = (id: string): Posting => ({
   workplace: null,
 });
 
+const Id = Schema.Literals(["a", "b", "c", "d", "e"]);
 const Listing = Schema.Struct({
   board: Schema.Literals(["acme", "eu:acme"]),
-  ids: Schema.Array(Schema.Literals(["a", "b", "c", "d", "e"])),
+  failing: Schema.Array(Id),
+  ids: Schema.Array(Id),
 });
 
 describe("incremental", () => {
   it.effect.prop(
-    "fetches a posting once for as long as its board keeps listing it",
+    "fetches a posting until it has it once, for as long as its board lists it",
     { listings: Schema.Array(Listing) },
     Effect.fnUntraced(function* runs({ listings }) {
       const store = memory();
       const listed = new Map<string, readonly string[]>();
+      const saved = new Map<string, ReadonlySet<string>>();
+      const failing = new Set<string>();
       const detailed: string[] = [];
       const postings = incremental(
         "lever",
         (board) =>
           Effect.succeed((listed.get(board) ?? []).map((id) => ({ id }))),
-        (_board, { id }) =>
-          Effect.sync(() => {
-            detailed.push(id);
-            return posting(id);
-          })
+        (_board, { id }) => {
+          detailed.push(id);
+          return failing.has(id)
+            ? Effect.fail(broken(id, "refused"))
+            : Effect.succeed(posting(id));
+        }
       );
 
-      for (const { board, ids } of listings) {
-        const before = listed.get(board) ?? [];
-        const open = [...new Set(ids)];
-        listed.set(board, open);
+      for (const listing of listings) {
+        const had = saved.get(listing.board) ?? new Set();
+        const open = [...new Set(listing.ids)];
+        listed.set(listing.board, open);
+        failing.clear();
+        for (const id of listing.failing) {
+          failing.add(id);
+        }
         detailed.length = 0;
 
-        const found = yield* postings(board).pipe(Effect.provide(store.layer));
+        const found = yield* Effect.result(
+          postings(listing.board).pipe(Effect.provide(store.layer))
+        );
 
-        expect(found).toStrictEqual(open.map(posting));
-        expect(detailed).toStrictEqual(
-          open.filter((id) => !before.includes(id))
+        const asked = open.filter((id) => !had.has(id));
+        expect(detailed).toStrictEqual(asked);
+        const kept = open.filter((id) => had.has(id) || !failing.has(id));
+        saved.set(listing.board, new Set(kept));
+        expect(Result.getOrUndefined(found)).toStrictEqual(
+          asked.some((id) => failing.has(id)) ? undefined : open.map(posting)
         );
       }
     })

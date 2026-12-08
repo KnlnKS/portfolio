@@ -7,11 +7,15 @@ import {
   withBoard,
   withSiteOnly,
 } from "../src/vc/connector.ts";
-import { consider } from "../src/vc/consider.ts";
+import {
+  ConsiderSessions,
+  consider,
+  considerHints,
+} from "../src/vc/consider.ts";
 import { getro } from "../src/vc/getro.ts";
 import { sanity } from "../src/vc/sanity.ts";
 import { wordpress } from "../src/vc/wordpress.ts";
-import { memory, refuse, serving, web } from "./support.ts";
+import { CONSIDER, memory, refuse, serving, signedIn, web } from "./support.ts";
 
 describe("text", () => {
   it("reads markup as one line of plain words", () => {
@@ -123,9 +127,6 @@ describe("wordpress", () => {
 const searched = Schema.decodeSync(
   Schema.fromJsonString(
     Schema.Struct({
-      meta: Schema.optional(
-        Schema.Struct({ sequence: Schema.optional(Schema.String) })
-      ),
       page: Schema.optional(Schema.Int),
     })
   )
@@ -170,108 +171,126 @@ describe("sanity", () => {
   );
 });
 
+const listedAt = (company: string) => ({
+  board: "firm",
+  company,
+  origin: CONSIDER,
+});
+
 describe("consider", () => {
-  it.effect("signs its searches and follows the jobs to their last page", () =>
-    Effect.gen(function* board() {
-      const full = Array.from({ length: 1000 }, (_, at) => ({
-        applyUrl: `https://jobs.lever.co/acme/${at}`,
-        companyDomain: "acme.com",
-      }));
-      const site = web(({ body, url }) => {
-        if (url.endsWith("/jobs")) {
-          return new Response('{"csrfToken":"t0k3n"}', {
-            headers: { "set-cookie": "session=abc; Path=/" },
-          });
-        }
-        if (url.endsWith("search-companies")) {
-          return Response.json({
+  it.effect(
+    "signs its search and notes where each company's jobs are listed",
+    () =>
+      Effect.gen(function* board() {
+        const site = signedIn(() =>
+          Response.json({
             companies: [
-              { domain: "acme.com", name: "Acme" },
-              { domain: "orbit.dev", name: "Orbit" },
-              { name: "Stealth" },
+              { domain: "acme.com", id: "Acme Inc", name: "Acme" },
+              { id: "Stealth", name: "Stealth" },
             ],
-          });
-        }
-        return Response.json(
-          searched(body).meta?.sequence === undefined
-            ? { jobs: full, meta: { sequence: "page-2" } }
-            : {
-                jobs: [
-                  {
-                    applyUrl: "https://jobs.ashbyhq.com/orbit/1",
-                    companyDomain: "orbit.dev",
-                  },
-                ],
-                meta: { sequence: "page-3" },
-              }
+          })
         );
-      });
 
-      const companies = yield* consider("https://jobs.firm.vc", "firm").pipe(
-        Effect.provide(site.layer)
-      );
+        const companies = yield* consider(CONSIDER, "firm").pipe(
+          Effect.provide(site.layer)
+        );
 
-      expect(companies).toStrictEqual([
-        {
-          description: undefined,
-          hints: full.slice(0, 5).map(({ applyUrl }) => applyUrl),
-          name: "Acme",
-          website: "acme.com",
-        },
-        {
-          description: undefined,
-          hints: ["https://jobs.ashbyhq.com/orbit/1"],
-          name: "Orbit",
-          website: "orbit.dev",
-        },
-        {
-          description: undefined,
-          hints: undefined,
-          name: "Stealth",
-          website: undefined,
-        },
-      ]);
-      expect(site.asked.map(({ url }) => url.split("/").at(-1))).toStrictEqual([
-        "jobs",
-        "search-jobs",
-        "search-jobs",
-        "search-companies",
-      ]);
-      expect(site.asked[1]?.headers).toMatchObject({
-        cookie: "session=abc",
-        "x-csrf-token": "t0k3n",
-      });
-    })
+        expect(companies).toStrictEqual([
+          {
+            consider: listedAt("Acme Inc"),
+            description: undefined,
+            name: "Acme",
+            website: "acme.com",
+          },
+          {
+            consider: listedAt("Stealth"),
+            description: undefined,
+            name: "Stealth",
+            website: undefined,
+          },
+        ]);
+        expect(
+          site.asked.map(({ url }) => url.split("/").at(-1))
+        ).toStrictEqual(["jobs", "search-companies"]);
+        expect(site.asked[1]?.headers).toMatchObject({
+          cookie: "session=abc",
+          "x-csrf-token": "t0k3n",
+        });
+      })
   );
 
   it.effect(
     "leaves out companies held by a fund the firm shares its board with",
     () =>
       Effect.gen(function* board() {
-        const site = web(({ url }) => {
-          if (url.endsWith("/jobs")) {
-            return new Response('{"csrfToken":"t0k3n"}');
-          }
-          if (url.endsWith("search-companies")) {
-            return Response.json({
-              companies: [
-                { investorSlugs: ["firm"], name: "Acme" },
-                { investorSlugs: ["firm", "firm-pe"], name: "Buyout" },
-                { name: "Untagged" },
-              ],
-            });
-          }
-          return Response.json({ jobs: [], meta: {} });
-        });
+        const site = signedIn(() =>
+          Response.json({
+            companies: [
+              { id: "Acme", investorSlugs: ["firm"], name: "Acme" },
+              {
+                id: "Buyout",
+                investorSlugs: ["firm", "firm-pe"],
+                name: "Buyout",
+              },
+              { id: "Untagged", name: "Untagged" },
+            ],
+          })
+        );
 
-        const companies = yield* consider("https://jobs.firm.vc", "firm", [
-          "firm-pe",
-        ]).pipe(Effect.provide(site.layer));
+        const companies = yield* consider(CONSIDER, "firm", ["firm-pe"]).pipe(
+          Effect.provide(site.layer)
+        );
 
         expect(companies.map(({ name }) => name)).toStrictEqual([
           "Acme",
           "Untagged",
         ]);
       })
+  );
+});
+
+describe("considerHints", () => {
+  it.effect("signs in once per board and asks for each company's jobs", () =>
+    Effect.gen(function* hints() {
+      const site = signedIn(() =>
+        Response.json({
+          jobs: [{ applyUrl: "https://jobs.lever.co/acme/1" }, {}],
+        })
+      );
+
+      const found = yield* considerHints([
+        listedAt("Acme"),
+        listedAt("Orbit"),
+      ]).pipe(Effect.provide([site.layer, ConsiderSessions.layer]));
+
+      expect(found).toStrictEqual([
+        "https://jobs.lever.co/acme/1",
+        "https://jobs.lever.co/acme/1",
+      ]);
+      expect(site.asked.map(({ body }) => body)).toStrictEqual([
+        "",
+        ...["Acme", "Orbit"].map((company) =>
+          JSON.stringify({
+            board: { id: "firm", isParent: true },
+            meta: { size: 5 },
+            query: { companies: [company] },
+          })
+        ),
+      ]);
+    })
+  );
+
+  it.effect("gives no hints from a board that refuses it, asking it once", () =>
+    Effect.gen(function* refused() {
+      const site = web(() => refuse(403));
+
+      const found = yield* considerHints([
+        listedAt("Acme"),
+        listedAt("Orbit"),
+      ]).pipe(Effect.provide([site.layer, ConsiderSessions.layer]));
+
+      expect(found).toStrictEqual([]);
+      expect(site.asked).toHaveLength(1);
+    })
   );
 });

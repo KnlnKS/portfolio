@@ -1,7 +1,7 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
-import { fetchJson, maybe } from "../http.ts";
+import { fetchJsonCached, maybe } from "../http.ts";
 import { annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -69,7 +69,7 @@ export const lever: AtsConnector = {
       ([, eu, site = ""]) => `${eu ? "eu:" : ""}${site.toLowerCase()}`
     ),
   postings: (board) =>
-    fetchJson(endpoint(board), Postings).pipe(
+    fetchJsonCached(endpoint(board), Postings).pipe(
       Effect.map((postings) =>
         postings.map((posting) => ({
           department:
