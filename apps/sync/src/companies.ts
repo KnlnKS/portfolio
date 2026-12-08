@@ -56,9 +56,7 @@ const combine = (known: Listing | undefined, next: Listing): Listing =>
     : next;
 
 export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
-  const firms = new Set(
-    portfolios.map(({ investor }) => companyDomain(investor.url))
-  );
+  const firms = new Set(portfolios.map(({ investor }) => investor.domain));
   const byDomain = new Map<string, Listing>();
   for (const { companies, investor } of portfolios) {
     for (const listed of companies) {

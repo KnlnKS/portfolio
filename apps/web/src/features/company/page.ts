@@ -6,7 +6,9 @@ import { Html } from "effect/ui/html";
 
 import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
-import { Favicon, JobList, count, titled } from "../../views.ts";
+import { count, counted, titled } from "../../ui/format.ts";
+import { JobRows, Logo } from "../../ui/lists.ts";
+import { Heading } from "../../ui/page.ts";
 import { GetCompany } from "./query.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
@@ -38,72 +40,73 @@ const CompanyPageNoDeps = Html.component({
     ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
   },
   view: (h) =>
-    AsyncResult.match(h.queries.detail, {
-      onFailure: () => h.p.class("note").children("This company did not load."),
-      onInitial: () => h.p.class("note").children("Loading…"),
-      onSuccess: ({ value }) => {
-        if (value === null) {
-          return h.section(
-            h.h1("No such company"),
-            h.p(
-              h.a
-                .attr("href", AppRoute.Companies.href())
-                .children("All companies")
-            )
-          );
-        }
-        const { company, investors, jobs } = value;
-        return h.section(
-          h.header(
-            h.h1(Favicon(h, company.domain), company.name),
-            h.p.class("lede").children(company.description),
-            h.p.class("facts").children(
-              company.status &&
-                h.span.class("status").children(titled(company.status)),
-              h.a
-                .attrs({
-                  href: `https://${company.domain}`,
-                  rel: "noopener",
-                  target: "_blank",
-                })
-                .children(`${company.domain} ↗`),
-              investors.map(({ name, slug }) =>
+    h.main(
+      AsyncResult.match(h.queries.detail, {
+        onFailure: () => Heading(h, "This company did not load"),
+        onInitial: () => h.section.class("band").attr("aria-busy", "true"),
+        onSuccess: ({ value }) => {
+          if (value === null) {
+            return Heading(h, "No such company", {
+              href: AppRoute.Companies.href(),
+              text: "All companies",
+            });
+          }
+          const { company, investors, jobs } = value;
+          return [
+            h.section.class("band").children(
+              h.h1(Logo(h, company.domain, 64), company.name),
+              h.p.class("lede").children(company.description),
+              h.p.class("facts").children(
+                company.status && titled(company.status),
                 h.a
-                  .key(slug)
-                  .attr(
-                    "href",
-                    AppRoute.Companies.href({ search: { inv: slug } })
-                  )
-                  .children(name)
-              )
-            )
-          ),
-          h.p
-            .class("note")
-            .children(
-              (isClosed(company.status) &&
-                "Jobs are only indexed for companies still operating on their own.") ||
-                (jobs.total === 0
-                  ? "No open jobs found on a supported job board."
-                  : `${count(jobs.total)} open jobs`)
-            ),
-          JobList(h, {
-            onSave: (key) => CompanyMessage.ClickedSave({ key }),
-            rows: jobs.rows,
-            saved: h.props.saved,
-          }),
-          jobs.total > jobs.rows.length &&
-            h.p(
-              h.a
-                .attr(
-                  "href",
-                  AppRoute.Jobs.href({ search: { company: company.slug } })
+                  .attrs({
+                    href: `https://${company.domain}`,
+                    rel: "noopener",
+                    target: "_blank",
+                  })
+                  .children(company.domain),
+                investors.map(({ domain, name, slug }) =>
+                  h.a
+                    .key(slug)
+                    .attr(
+                      "href",
+                      AppRoute.Companies.href({ search: { inv: slug } })
+                    )
+                    .children(Logo(h, domain, 24), name)
                 )
-                .children(`All ${count(jobs.total)} jobs →`)
-            )
-        );
-      },
-    }),
+              )
+            ),
+            h.div.class("body").children(
+              h.p
+                .class("note")
+                .children(
+                  (isClosed(company.status) &&
+                    "Jobs are only indexed for companies still operating on their own.") ||
+                    (jobs.total === 0
+                      ? "No open jobs found on a supported job board."
+                      : counted(jobs.total, "open job"))
+                ),
+              JobRows(h, {
+                onSave: (key) => CompanyMessage.ClickedSave({ key }),
+                rows: jobs.rows,
+                saved: h.props.saved,
+              }),
+              jobs.total > jobs.rows.length &&
+                h.p.class("note").children(
+                  h.a
+                    .attr(
+                      "href",
+                      AppRoute.Jobs.href({
+                        search: { company: company.slug },
+                      })
+                    )
+                    .children(`All ${count(jobs.total)} jobs`)
+                )
+            ),
+          ];
+        },
+      })
+    ),
 });
 
 export const CompanyPage = CompanyPageNoDeps.pipe(

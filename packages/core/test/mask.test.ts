@@ -5,6 +5,7 @@ import { between, upTo } from "./support.ts";
 
 const named = (count: number) =>
   Array.from({ length: count }, (_, at) => ({
+    domain: "",
     name: `Firm ${at}`,
     slug: `firm-${at}`,
     url: "",

@@ -38,6 +38,7 @@ export interface VcConnector {
 }
 
 export const investor = (name: string, url: string): Investor => ({
+  domain: new URL(url).hostname.replace(/^www\./u, ""),
   name,
   slug: slugify(name),
   url,

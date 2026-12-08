@@ -1,9 +1,8 @@
 import {
   FUNCTIONS,
-  JobRow,
+  JobGroups,
   LEVELS,
   WORKPLACES,
-  paged,
 } from "@portfolio/core/domain";
 import { JobQuery } from "@portfolio/core/jobs";
 import { Effect } from "effect";
@@ -19,7 +18,7 @@ export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
   args: JobQuery.fields,
   error: DataError,
   staleTime,
-  success: paged(JobRow),
+  success: JobGroups,
 }) {
   static readonly layer = this.toLayer(Effect.map(Catalog, ({ jobs }) => jobs));
 }
@@ -31,7 +30,8 @@ const int = (value?: string) => Math.trunc(Number(value)) || 0;
 
 export const toJobQuery = (
   search: (typeof JobsRoute.Type)["search"],
-  prefs: Prefs
+  prefs: Prefs,
+  shown: JobQuery["shown"] = {}
 ): JobQuery => ({
   company: search.company ?? "",
   days: int(search.days),
@@ -44,5 +44,6 @@ export const toJobQuery = (
   only: search.saved ? prefs.saved : null,
   page: search.page,
   q: search.q ?? "",
+  shown,
   workplace: among(WORKPLACES, search.wp),
 });

@@ -41,6 +41,9 @@ type ListRoute = typeof CompaniesRoute.Type | typeof JobsRoute.Type;
 export const list = (value: string | undefined) =>
   value?.split(",").filter(Boolean) ?? [];
 
+export const toggled = (keys: readonly string[], key: string) =>
+  keys.includes(key) ? keys.filter((kept) => kept !== key) : [...keys, key];
+
 export const setFilter = (route: ListRoute, name: string, value: string) =>
   Router.patchSearch(AppRoute, route, {
     [name]: value || undefined,

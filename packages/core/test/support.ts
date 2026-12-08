@@ -10,6 +10,7 @@ export const oneTo = <S extends Schema.Top>(most: number, item: S) =>
   Schema.Array(item).check(Schema.isBetweenLength(1, most));
 
 export const investors = ["alpha", "beta", "gamma"].map((slug) => ({
+  domain: `${slug}.vc`,
   name: slug.toUpperCase(),
   slug,
   url: `https://${slug}.vc`,

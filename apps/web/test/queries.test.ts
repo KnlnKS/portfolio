@@ -41,6 +41,7 @@ describe("toJobQuery", () => {
       only: ["ramp-2"],
       page: 3,
       q: "staff",
+      shown: {},
       workplace: ["remote"],
     });
   });

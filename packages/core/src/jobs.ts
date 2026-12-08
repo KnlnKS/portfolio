@@ -2,6 +2,8 @@ import { Schema } from "effect";
 
 import {
   FUNCTIONS,
+  GROUPS_PER_PAGE,
+  GROUP_ROWS,
   Investor,
   epochDay,
   JobFunction,
@@ -11,7 +13,7 @@ import {
   WORKPLACES,
   Workplace,
 } from "./domain.ts";
-import type { CompanyRef, JobRow } from "./domain.ts";
+import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
 import { bitmask, investorMask, investorSlugs } from "./mask.ts";
 import { formatSalary, usdRate } from "./salary.ts";
@@ -52,6 +54,7 @@ export const JobQuery = Schema.Struct({
   only: Schema.NullOr(Schema.Array(Schema.String)),
   page: Schema.Int,
   q: Schema.String,
+  shown: Schema.Record(Schema.String, Schema.Int),
   workplace: Schema.Array(Workplace),
 });
 export type JobQuery = typeof JobQuery.Type;
@@ -68,6 +71,7 @@ export const ALL_JOBS: JobQuery = {
   only: null,
   page: 1,
   q: "",
+  shown: {},
   workplace: [],
 };
 
@@ -375,24 +379,25 @@ const setsWithin = (index: JobIndex, needle: string) => {
   );
 };
 
-const rowAt = (index: JobIndex, at: number, today: number): JobRow => {
-  const company = companyAt(index, index.company[at] ?? 0);
-  return {
-    age: Math.max(0, today - (index.posted[at] ?? today)),
-    company,
-    fn: uncode(FUNCTIONS, index.fn[at]),
-    key: jobKey(company.slug, index.id[at] ?? 0),
-    level: uncode(LEVELS, index.level[at]),
-    location: locationOf(index, index.location[at] ?? 0),
-    salary: formatSalary(
-      index.salaryMin[at] ?? 0,
-      index.salaryMax[at] ?? 0,
-      index.meta.currencies[index.currency[at] ?? 0] ?? ""
-    ),
-    title: stringAt(index.title, at),
-    workplace: uncode(WORKPLACES, index.workplace[at]),
-  };
-};
+const rowAt = (
+  index: JobIndex,
+  at: number,
+  companySlug: string,
+  today: number
+): JobRow => ({
+  age: Math.max(0, today - (index.posted[at] ?? today)),
+  fn: uncode(FUNCTIONS, index.fn[at]),
+  key: jobKey(companySlug, index.id[at] ?? 0),
+  level: uncode(LEVELS, index.level[at]),
+  location: locationOf(index, index.location[at] ?? 0),
+  salary: formatSalary(
+    index.salaryMin[at] ?? 0,
+    index.salaryMax[at] ?? 0,
+    index.meta.currencies[index.currency[at] ?? 0] ?? ""
+  ),
+  title: stringAt(index.title, at),
+  workplace: uncode(WORKPLACES, index.workplace[at]),
+});
 
 type Check = (at: number, owner: number) => boolean;
 
@@ -467,12 +472,19 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
   return checks.filter((check) => check !== undefined);
 };
 
-export const searchJobs = (index: JobIndex, query: JobQuery, today: number) => {
+export const searchJobs = (
+  index: JobIndex,
+  query: JobQuery,
+  today: number
+): JobGroups => {
   const checks = checksFor(index, query);
   const oldest = query.days > 0 ? today - query.days : 0;
-  const first = Math.max(0, query.page - 1) * PAGE_SIZE;
-  const rows: JobRow[] = [];
-  let total = 0;
+  const first = Math.max(0, query.page - 1) * GROUPS_PER_PAGE;
+  const shown = new Map(Object.entries(query.shown));
+  const folded = query.company ? PAGE_SIZE : GROUP_ROWS;
+  const rank = new Map<number, number>();
+  const groups: { company: CompanyRef; rows: JobRow[]; total: number }[] = [];
+  let jobs = 0;
 
   for (let at = 0; at < index.count; at += 1) {
     if ((index.posted[at] ?? 0) < oldest) {
@@ -480,12 +492,24 @@ export const searchJobs = (index: JobIndex, query: JobQuery, today: number) => {
     }
     const owner = index.company[at] ?? 0;
     if (checks.every((check) => check(at, owner))) {
-      if (total >= first && rows.length < PAGE_SIZE) {
-        rows.push(rowAt(index, at, today));
+      jobs += 1;
+      const seen = rank.get(owner) ?? rank.size;
+      if (seen === rank.size) {
+        rank.set(owner, seen);
+        if (seen >= first && groups.length < GROUPS_PER_PAGE) {
+          groups.push({ company: companyAt(index, owner), rows: [], total: 0 });
+        }
       }
-      total += 1;
+      const group = groups[seen - first];
+      if (group) {
+        const { slug } = group.company;
+        group.total += 1;
+        if (group.rows.length < (shown.get(slug) ?? folded)) {
+          group.rows.push(rowAt(index, at, slug, today));
+        }
+      }
     }
   }
 
-  return { rows, total };
+  return { companies: rank.size, groups, jobs };
 };

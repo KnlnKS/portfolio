@@ -145,19 +145,20 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
     const directory = decodeDirectory(directoryBytes.buffer);
 
     for (const company of companies) {
+      const [open] =
+        company.jobs > 0
+          ? searchJobs(
+              index,
+              { ...ALL_JOBS, company: company.slug },
+              input.today
+            ).groups
+          : [];
       const detail: CompanyDetail = {
         company,
         investors: input.investors.filter(({ slug }) =>
           company.investors.includes(slug)
         ),
-        jobs:
-          company.jobs > 0
-            ? searchJobs(
-                index,
-                { ...ALL_JOBS, company: company.slug },
-                input.today
-              )
-            : { rows: [], total: 0 },
+        jobs: { rows: open?.rows ?? [], total: open?.total ?? 0 },
       };
       yield* add("companies", hash32(company.slug), company.slug, detail);
     }

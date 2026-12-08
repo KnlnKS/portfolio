@@ -1,0 +1,230 @@
+.logo {
+  flex: none;
+  border-radius: var(--corner);
+  background: var(--paper);
+}
+
+.marks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  justify-content: flex-end;
+  margin-left: auto;
+}
+
+.marks a {
+  display: flex;
+}
+
+.group {
+  padding-block: var(--space-5) var(--space-4);
+  border-bottom: 1px solid var(--ink);
+}
+
+.group:last-child {
+  border-bottom: 0;
+}
+
+.group-head {
+  display: flex;
+  gap: clamp(12px, 1.4vw, 20px);
+  align-items: center;
+  margin-bottom: var(--space-3);
+}
+
+.group-head h2 a,
+.row .title {
+  text-decoration: none;
+}
+
+.rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row,
+.more {
+  min-height: var(--row);
+  border-top: 1px solid var(--rule);
+}
+
+.row {
+  position: relative;
+  display: grid;
+  gap: 0 var(--space-4);
+  align-items: center;
+  content-visibility: auto;
+  contain-intrinsic-size: auto var(--row);
+}
+
+.body > .rows > .row:first-child {
+  border-top: 0;
+}
+
+.job-row {
+  grid-template-columns:
+    minmax(0, 2fr) minmax(0, 1fr)
+    7.5rem 7rem 3.25rem 2.5rem;
+}
+
+.company-row {
+  grid-template-columns: 32px minmax(0, 16rem) minmax(0, 1fr) 5.5rem 5.5rem;
+}
+
+.investor-row {
+  grid-template-columns: 32px minmax(0, 1fr) 9rem 7rem 5.5rem;
+}
+
+.row > * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.row .title {
+  font-size: var(--text-l);
+  font-weight: 500;
+  letter-spacing: var(--snug);
+}
+
+.row .title::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.row .title:focus-visible {
+  outline: none;
+}
+
+.row:has(.title:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+.row .soft,
+.row .text-button {
+  color: var(--ink-soft);
+}
+
+.row .end {
+  text-align: right;
+}
+
+.row .text-button,
+.row .over {
+  position: relative;
+  z-index: 1;
+  font-size: var(--text-s);
+}
+
+.row .text-button {
+  overflow: visible;
+}
+
+.row .save.on,
+.more {
+  color: var(--blue);
+}
+
+.more {
+  display: block;
+  width: 100%;
+  text-align: left;
+  transform-origin: left;
+}
+
+@media (pointer: coarse) {
+  .row .text-button::before {
+    position: absolute;
+    inset: calc(-1 * var(--space-2)) calc(var(--space-2) / -2);
+    content: "";
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .group-head h2 a:hover,
+  .row:hover .title {
+    text-decoration: underline 1px;
+  }
+
+  .row .text-button:not(.on) {
+    opacity: 0;
+  }
+
+  .row:hover .text-button,
+  .row:focus-within .text-button {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 72rem) {
+  .job-row {
+    --row: 68px;
+
+    grid-template:
+      "title title save hide"
+      "where pay age age" / minmax(0, 1fr) auto auto auto;
+    gap: 2px var(--space-2);
+    padding-block: var(--space-2);
+  }
+
+  .job-row .title {
+    grid-area: title;
+    font-size: var(--text-m);
+    white-space: normal;
+  }
+
+  .job-row .where {
+    grid-area: where;
+  }
+
+  .job-row .pay {
+    grid-area: pay;
+  }
+
+  .job-row .age {
+    grid-area: age;
+  }
+
+  .job-row .save {
+    grid-area: save;
+  }
+
+  .job-row .hide {
+    grid-area: hide;
+  }
+
+  .job-row > span {
+    font-size: var(--text-s);
+  }
+}
+
+@media (max-width: 760px) {
+  .row {
+    --row: 68px;
+
+    padding-block: var(--space-2);
+    column-gap: var(--space-2);
+  }
+
+  .job-row {
+    grid-template: "title title save" "where pay age" / minmax(0, 1fr) auto auto;
+  }
+
+  .job-row .hide,
+  .company-row .about,
+  .company-row .status,
+  .investor-row .portfolio {
+    display: none;
+  }
+
+  .company-row {
+    grid-template-columns: 32px minmax(0, 1fr) auto;
+  }
+
+  .investor-row {
+    grid-template-columns: 32px minmax(0, 1fr) auto auto;
+  }
+}

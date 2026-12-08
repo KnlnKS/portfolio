@@ -2,6 +2,8 @@ import { describe, expect, it } from "@effect/vitest";
 import { Schema, Struct } from "effect";
 
 import {
+  GROUPS_PER_PAGE,
+  GROUP_ROWS,
   JobFunction,
   Level,
   PAGE_SIZE,
@@ -43,7 +45,21 @@ const companies = [
     name: "Acme Data Co",
     slug: "acme-co",
   },
+  {
+    domain: "constructor.io",
+    investors: ["beta"],
+    name: "Constructor",
+    slug: "constructor",
+  },
+  ...Array.from({ length: 2 * GROUPS_PER_PAGE }, (_, at) => ({
+    domain: `small${at}.example`,
+    investors: at % 2 === 0 ? ["gamma"] : [],
+    name: `Small ${at}`,
+    slug: `small-${at}`,
+  })),
 ];
+const BUSY = 4;
+const SMALL = companies.length - BUSY;
 
 const IDS = [0, 1, 2, 3, 30];
 const PLACES: readonly Place[] = [
@@ -77,7 +93,7 @@ const ALIASES: readonly Alias[] = [
 const PAY = [0, 100_000, 180_000, 250_000, 400_000];
 
 const Job = Schema.Struct({
-  company: between(0, companies.length - 1),
+  company: between(0, 2 * SMALL - 1),
   fn: Schema.NullOr(JobFunction),
   id: Schema.Literals(IDS),
   level: Schema.NullOr(Level),
@@ -130,11 +146,16 @@ const Filters = Schema.Struct({
   only: upTo(6, Key),
   page: between(1, 3),
   q: Schema.Literals(["engineer", "LINEAR", "acme data", "staff  ramp"]),
+  shown: Schema.Record(
+    Schema.Literals(["ramp", "constructor", "small-1"]),
+    between(0, 12)
+  ),
   workplace: oneTo(2, Workplace),
 });
 
-const titled = ({ words, ...job }: typeof Job.Type) => ({
+const titled = ({ company, words, ...job }: typeof Job.Type) => ({
   ...job,
+  company: company < SMALL ? company % BUSY : company - SMALL + BUSY,
   places: job.places.map((at) => PLACES[at] ?? []),
   title: words.join(" "),
 });
@@ -246,22 +267,43 @@ const locationOf = ({ places }: Listed) =>
     ...(places.length > 3 ? [`+${places.length - 3}`] : []),
   ].join(" · ");
 
-const rowOf = (job: Listed, today: number): JobRow => {
-  const company = companyOf(job);
+const rowOf = (job: Listed, today: number): JobRow => ({
+  age: Math.max(0, today - epochDay(job.postedAtMillis)),
+  fn: job.fn,
+  key: jobKey(companyOf(job).slug, job.id),
+  level: job.level,
+  location: locationOf(job),
+  salary: formatSalary(
+    thousands(job.salary?.min),
+    thousands(job.salary?.max),
+    job.salary?.currency ?? ""
+  ),
+  title: job.title,
+  workplace: job.workplace,
+});
+
+const groupedBy = (
+  expected: readonly Listed[],
+  query: JobQuery,
+  today: number
+) => {
+  const hiring = [...new Set(expected.map(companyOf))];
+  const first = (query.page - 1) * GROUPS_PER_PAGE;
   return {
-    age: Math.max(0, today - epochDay(job.postedAtMillis)),
-    company,
-    fn: job.fn,
-    key: jobKey(company.slug, job.id),
-    level: job.level,
-    location: locationOf(job),
-    salary: formatSalary(
-      thousands(job.salary?.min),
-      thousands(job.salary?.max),
-      job.salary?.currency ?? ""
-    ),
-    title: job.title,
-    workplace: job.workplace,
+    companies: hiring.length,
+    groups: hiring.slice(first, first + GROUPS_PER_PAGE).map((company) => {
+      const own = expected.filter((job) => companyOf(job) === company);
+      const folded = query.company ? PAGE_SIZE : GROUP_ROWS;
+      const shown = Object.hasOwn(query.shown, company.slug)
+        ? query.shown[company.slug]
+        : folded;
+      return {
+        company,
+        rows: own.slice(0, shown).map((job) => rowOf(job, today)),
+        total: own.length,
+      };
+    }),
+    jobs: expected.length,
   };
 };
 
@@ -298,18 +340,14 @@ const expectSearched = (
   const expected = listed
     .toSorted((a, b) => b.postedAtMillis - a.postedAtMillis)
     .filter((job) => matches(job, query, today, names));
-  const first = (query.page - 1) * PAGE_SIZE;
-  expect(searchJobs(index, query, today)).toStrictEqual({
-    rows: expected
-      .slice(first, first + PAGE_SIZE)
-      .map((job) => rowOf(job, today)),
-    total: expected.length,
-  });
+  expect(searchJobs(index, query, today)).toStrictEqual(
+    groupedBy(expected, query, today)
+  );
 };
 
 describe("searchJobs", () => {
   it.prop(
-    "answers any query as a plain filter over the jobs would, newest first",
+    "answers any query as a plain filter over the jobs would, grouped by company with the newest job first",
     {
       filters: Filters,
       jobs: upTo(130, Job),

@@ -72,10 +72,10 @@ export const normalize = (
       description: describe(posting.description),
       employment: employmentOf(posting.employment),
       location: places.map((place) => place.at(-1)).join(" · "),
-      posted: DateTime.formatIso(DateTime.makeUnsafe(postedAtMillis)).slice(
-        0,
-        10
-      ),
+      posted: DateTime.formatUtc(DateTime.makeUnsafe(postedAtMillis), {
+        dateStyle: "medium",
+        locale: "en-US",
+      }),
       salary: salary
         ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
         : "",

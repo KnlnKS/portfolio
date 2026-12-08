@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
 
 import { mergeCompanies } from "../src/companies.ts";
+import { investor } from "../src/vc/connector.ts";
 import type { PortfolioCompany } from "../src/vc/connector.ts";
 
 const portfolio = (slug: string, companies: PortfolioCompany[]) => ({
   companies,
-  investor: { name: slug, slug, url: "" },
+  investor: { domain: "", name: slug, slug, url: "" },
 });
 
 describe("mergeCompanies", () => {
@@ -52,11 +53,11 @@ describe("mergeCompanies", () => {
           { name: "8VC", website: "8vc.com" },
           { name: "Anthropic", website: "anthropic.com" },
         ],
-        investor: { name: "Menlo", slug: "menlo", url: "https://menlovc.com" },
+        investor: investor("Menlo", "https://menlovc.com"),
       },
       {
         companies: [],
-        investor: { name: "8VC", slug: "8vc", url: "https://www.8vc.com" },
+        investor: investor("8VC", "https://www.8vc.com"),
       },
     ]);
     expect(merged.map(({ domain }) => domain)).toStrictEqual(["anthropic.com"]);

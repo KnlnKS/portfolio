@@ -67,8 +67,11 @@ describe("Catalog.layerIndex", () => {
 
       const jobs = yield* catalog.jobs(ALL_JOBS);
       const designers = yield* catalog.jobs({ ...ALL_JOBS, q: "designer" });
-      expect([jobs.total, designers.total]).toStrictEqual([2, 1]);
-      expect(designers.rows[0]).toMatchObject({ company: ramp, key: "ramp-2" });
+      expect([jobs.jobs, designers.jobs]).toStrictEqual([2, 1]);
+      expect(designers.groups[0]).toMatchObject({
+        company: ramp,
+        rows: [{ key: "ramp-2" }],
+      });
       expect(asked).toStrictEqual(["index.bin"]);
 
       const companies = yield* catalog.companies(ALL_COMPANIES);
@@ -93,7 +96,7 @@ describe("Catalog.layerIndex", () => {
       expect(failure.path).toBe("index.bin");
 
       Object.assign(files, yield* indexes);
-      expect((yield* catalog.jobs(ALL_JOBS)).total).toBe(2);
+      expect((yield* catalog.jobs(ALL_JOBS)).jobs).toBe(2);
     })
   );
 });
@@ -103,15 +106,16 @@ describe("Catalog.layerFirstPage", () => {
     Effect.gen(function* firstPage() {
       const served = site({
         "companies.json": '{"rows":[],"total":7}',
-        "jobs.json": '{"rows":[],"total":9}',
+        "jobs.json": '{"companies":2,"groups":[],"jobs":9}',
       });
       const catalog = yield* Effect.provide(
         Catalog,
         Catalog.layerFirstPage.pipe(Layer.provide(served.layer))
       );
       expect(yield* catalog.jobs(ALL_JOBS)).toStrictEqual({
-        rows: [],
-        total: 9,
+        companies: 2,
+        groups: [],
+        jobs: 9,
       });
       expect(yield* catalog.companies(ALL_COMPANIES)).toStrictEqual({
         rows: [],

@@ -16,6 +16,7 @@ Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
 ## Jobs (`jobs.ts`)
 
 - Rows are stored newest first, and a search filters the whole index in one pass.
+- A search answers by company: companies in the order of their newest matching job, 25 to a page, each with its three newest matching jobs and the count of all of them. The largest company has 3,376 open jobs, so a company's rows are only ever asked for a page at a time (`shown`). A search for one company starts it open to a full page, since that company is then the whole answer; the company pages the sync writes are that search.
 - Only the filters a query actually uses become checks, so the common unfiltered scan does no per-row work at all.
 - A posting is identified across snapshots by (company, id). Packing both into one float keeps the saved and hidden checks to a single Set lookup per row.
 - Places are one dictionary of labels with a parent link each, every area stored before the areas inside it, so one forward pass spreads a match to everything within it. A job points at a set of places; a location filter marks the sets it touches, so the per-row check is still one lookup.
@@ -30,10 +31,12 @@ Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
 
 - Rows are stored by open roles, so results come out most-hiring first.
 - A company's investors are a bitmask, in the order the snapshot lists them, which is why there can be at most 32.
+- An investor carries its domain beside its URL, bare of `www` like a company's. Every logo is asked for by domain, and a page of jobs draws one per backer per group, so the browser was parsing the same 25 URLs again on every render. The sync also drops any listing on an investor's own domain, and reads the same field.
 
 ## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
 
 - Posting dates are days since the Unix epoch.
+- A job's detail record carries its date already written for a reader ("Dec 8, 2026", the UTC day the index counts from), as it does its salary, so neither the Worker nor the browser formats one.
 - A company's detail record carries the newest page of its jobs and the count of all of them.
 - A salary is an annualised range in whole currency units. Conversion to USD is rough and only used to compare salaries across currencies. Ranges are shown in thousands, as `$180–240k`.
 - U+0130 (İ) is the one BMP character whose lowercase form is longer than itself. Folding it before storing keeps `text.toLowerCase()` aligned with a string column's offsets.

@@ -1,7 +1,7 @@
 import { decodeDirectory, searchCompanies } from "@portfolio/core/companies";
 import type { CompanyQuery } from "@portfolio/core/companies";
 import { epochDay } from "@portfolio/core/domain";
-import type { CompanyRow, JobRow, Page } from "@portfolio/core/domain";
+import type { CompanyRow, JobGroups, Page } from "@portfolio/core/domain";
 import { decodeJobIndex, searchJobs } from "@portfolio/core/jobs";
 import type { JobQuery } from "@portfolio/core/jobs";
 import {
@@ -27,7 +27,7 @@ export class Catalog extends Context.Service<
     readonly companies: (
       query: CompanyQuery
     ) => Effect.Effect<Page<CompanyRow>, DataError>;
-    readonly jobs: (query: JobQuery) => Effect.Effect<Page<JobRow>, DataError>;
+    readonly jobs: (query: JobQuery) => Effect.Effect<JobGroups, DataError>;
   }
 >()("web/Catalog") {
   static readonly layerIndex = Layer.effect(

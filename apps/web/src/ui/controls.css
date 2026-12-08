@@ -1,0 +1,250 @@
+.search,
+.place,
+.pick,
+.text-button {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  appearance: none;
+}
+
+.search,
+.place {
+  border-bottom: 1px solid var(--on-blue-soft);
+  outline: none;
+}
+
+.search::placeholder,
+.place::placeholder {
+  color: var(--on-blue-soft);
+  opacity: 1;
+}
+
+.search:focus-visible,
+.place:focus-visible {
+  border-bottom-color: var(--on-blue);
+  box-shadow: 0 1px 0 var(--on-blue);
+}
+
+.search::-webkit-search-cancel-button,
+.place::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search {
+  width: 100%;
+  padding-bottom: var(--space-1);
+  border-bottom-width: 3px;
+  font-size: var(--text-hero);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: var(--tight);
+}
+
+.filters,
+.tally {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.filters {
+  gap: var(--space-2) var(--space-5);
+  margin-top: var(--space-4);
+  font-size: var(--text-l);
+}
+
+.place {
+  width: 11em;
+}
+
+.pick,
+.check {
+  cursor: pointer;
+  user-select: none;
+}
+
+.pick {
+  field-sizing: content;
+  padding-right: 1.1em;
+  background: var(--chevron) right 0.1em center / 0.65em no-repeat;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.25em;
+}
+
+.pick option {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.on > .pick,
+.pick.on,
+.check.on {
+  font-weight: 500;
+}
+
+.menu {
+  anchor-scope: --menu;
+}
+
+.menu > .pick {
+  anchor-name: --menu;
+}
+
+.options {
+  inset: auto;
+  min-width: 14em;
+  max-height: 60vh;
+  margin: var(--space-1) 0 0;
+  padding: var(--space-1);
+  overflow: auto;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--text-m);
+  position-anchor: --menu;
+  position-area: block-end span-inline-end;
+  position-try-fallbacks: flip-inline;
+  transform-origin: top left;
+  transition:
+    opacity 150ms var(--ease-out),
+    transform 150ms var(--ease-out);
+}
+
+.options:popover-open {
+  display: grid;
+
+  @starting-style {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+main:has(.options:popover-open) > .body {
+  pointer-events: none;
+}
+
+.options label,
+.check {
+  display: flex;
+  gap: var(--space-1);
+  align-items: baseline;
+}
+
+.options label {
+  padding: 6px var(--space-1);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.options input {
+  accent-color: var(--blue);
+}
+
+.check input {
+  accent-color: var(--on-blue);
+}
+
+.tally {
+  gap: var(--space-1) var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.tally strong {
+  font-weight: 500;
+}
+
+.tally .text-button:first-of-type {
+  margin-left: auto;
+}
+
+.text-button {
+  cursor: pointer;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.25em;
+}
+
+.button {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  background: var(--on-blue);
+  color: var(--blue);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.button,
+.text-button {
+  transition: transform 160ms var(--ease-out);
+}
+
+.button:active,
+.text-button:active {
+  transform: scale(0.97);
+}
+
+.button:active {
+  background: var(--on-blue-pressed);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+  margin-top: var(--space-5);
+}
+
+.pager {
+  display: flex;
+  gap: var(--space-4);
+  align-items: baseline;
+  justify-content: space-between;
+  padding-top: var(--space-4);
+  color: var(--ink-soft);
+}
+
+.pager .text-button {
+  color: var(--blue);
+}
+
+.pager .text-button:disabled {
+  visibility: hidden;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .options label:hover {
+    background: var(--rule);
+  }
+
+  .button:hover {
+    background: var(--on-blue-pressed);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .text-button {
+    transition: none;
+  }
+
+  .options {
+    transition-property: opacity;
+  }
+}
+
+@media (max-width: 760px) {
+  .filters {
+    column-gap: var(--space-4);
+  }
+
+  .place {
+    width: 100%;
+  }
+
+  .options {
+    inset: anchor(bottom) var(--gutter) auto;
+    width: auto;
+    position-area: none;
+  }
+}

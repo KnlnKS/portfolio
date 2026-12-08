@@ -25,7 +25,9 @@ The commit hook and CI run `pnpm gate`. Nothing merges or deploys without it. A 
 | Adding | Goes in |
 | --- | --- |
 | A page | `apps/web/src/features/<page>/page.ts`, its data in `query.ts` beside it |
-| Something two pages share | `apps/web/src/` (`views.ts`, `routes.ts`, `catalog.ts`, `data.ts`) |
+| Something two pages share | `apps/web/src/` (`routes.ts`, `catalog.ts`, `data.ts`) |
+| A colour, a type size or a spacing step | `apps/web/src/ui/tokens.css` |
+| A control, list or page part two pages draw | `apps/web/src/ui/` (`controls.ts`, `lists.ts`, `page.ts`, styled by the `.css` files beside them) |
 | An investor | one file in `apps/sync/src/vc`, registered in `registry.ts` |
 | A job board | one file in `apps/sync/src/ats`, registered in `registry.ts` |
 | A correction checked by hand | `apps/sync/src/overrides.ts` |

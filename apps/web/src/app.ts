@@ -8,8 +8,8 @@ import { InvestorsPage } from "./features/investors/page.ts";
 import { JobPage } from "./features/job/page.ts";
 import { JobsPage } from "./features/jobs/page.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
-import { AppRoute } from "./routes.ts";
-import { toggled } from "./views.ts";
+import { AppRoute, toggled } from "./routes.ts";
+import { Heading } from "./ui/page.ts";
 
 const AppMessage = UiSchema.TaggedEnum({
   ChangedPrefs: { event: PrefsEvent },
@@ -70,7 +70,7 @@ const AppNoDeps = Html.component({
         .children(text);
     const key = AppRoute.printPath(route);
 
-    return h.div.class("app").children(
+    return h.div(
       h.header
         .class("top")
         .children(
@@ -98,39 +98,39 @@ const AppNoDeps = Html.component({
               )
             )
         ),
-      h.main(
-        AppRoute.match(route, {
-          Companies: (companies) =>
-            CompaniesPage(h, { key, props: { live, route: companies } }),
-          Company: ({ params }) =>
-            CompanyPage(h, {
-              key,
-              onEmit: changedPrefs,
-              props: { saved: prefs.saved, slug: params.slug },
-            }),
-          Investors: () => InvestorsPage(h, { key }),
-          Job: ({ params }) =>
-            JobPage(h, {
-              key,
-              onEmit: changedPrefs,
-              props: {
-                job: params.key,
-                saved: prefs.saved.includes(params.key),
-              },
-            }),
-          Jobs: (jobs) =>
-            JobsPage(h, {
-              key,
-              onEmit: changedPrefs,
-              props: { live, prefs, route: jobs },
-            }),
-          NotFound: () =>
-            h.section(
-              h.h1("Page not found"),
-              h.p(h.a.attr("href", AppRoute.Jobs.href()).children("All jobs"))
-            ),
-        })
-      ),
+      AppRoute.match(route, {
+        Companies: (companies) =>
+          CompaniesPage(h, { key, props: { live, route: companies } }),
+        Company: ({ params }) =>
+          CompanyPage(h, {
+            key,
+            onEmit: changedPrefs,
+            props: { saved: prefs.saved, slug: params.slug },
+          }),
+        Investors: () => InvestorsPage(h, { key }),
+        Job: ({ params }) =>
+          JobPage(h, {
+            key,
+            onEmit: changedPrefs,
+            props: {
+              job: params.key,
+              saved: prefs.saved.includes(params.key),
+            },
+          }),
+        Jobs: (jobs) =>
+          JobsPage(h, {
+            key,
+            onEmit: changedPrefs,
+            props: { live, prefs, route: jobs },
+          }),
+        NotFound: () =>
+          h.main(
+            Heading(h, "Page not found", {
+              href: AppRoute.Jobs.href(),
+              text: "All jobs",
+            })
+          ),
+      }),
       h.footer(
         "Jobs are read daily from each company's own job board. ",
         h.a.attr("href", AppRoute.Investors.href()).children("Sources")

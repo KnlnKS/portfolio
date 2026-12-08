@@ -1,4 +1,10 @@
-import { FUNCTIONS, LEVELS, WORKPLACES } from "@portfolio/core/domain";
+import {
+  FUNCTIONS,
+  GROUPS_PER_PAGE,
+  LEVELS,
+  PAGE_SIZE,
+  WORKPLACES,
+} from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
 import { Effect, Equal, Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
@@ -15,7 +21,17 @@ import {
   goToPage,
   setFilter,
 } from "../../routes.ts";
-import { Check, JobList, Menu, Pager, count, titled } from "../../views.ts";
+import {
+  Check,
+  Menu,
+  Pager,
+  SearchField,
+  Select,
+  TextButton,
+} from "../../ui/controls.ts";
+import { companyCount, count, counted, titled } from "../../ui/format.ts";
+import { CompanyGroup, JobRows } from "../../ui/lists.ts";
+import { Results, Tally } from "../../ui/page.ts";
 import { SearchJobs, toJobQuery } from "./query.ts";
 
 const PAY = [
@@ -60,7 +76,7 @@ class RowAction extends Command.Service<RowAction>()("RowAction", {
           return;
         }
         const button = rows[at]?.querySelector<HTMLElement>(
-          action === "save" ? ".star" : ".hide"
+          action === "save" ? ".save" : ".hide"
         );
         if (action === "hide") {
           focus(at + 1 < rows.length ? at + 1 : at - 1);
@@ -75,6 +91,7 @@ const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
   ClickedClear: {},
   ClickedHide: { key: Schema.String },
+  ClickedMore: { rows: Schema.Int, slug: Schema.String },
   ClickedPage: { page: Schema.Int },
   ClickedSave: { key: Schema.String },
   ClickedUnhide: {},
@@ -90,7 +107,7 @@ const set =
 const JobsPageNoDeps = Html.component({
   events: PrefsEvent,
   message: JobsMessage,
-  model: Schema.Struct({}),
+  model: Schema.Struct({ shown: Schema.Record(Schema.String, Schema.Int) }),
   name: "JobsPage",
   props: Schema.Struct({
     live: Schema.Boolean,
@@ -99,8 +116,12 @@ const JobsPageNoDeps = Html.component({
   }),
   queries: {
     jobs: {
-      args: ({ props: { live, prefs, route } }) =>
-        answerable(live, toJobQuery(route.search, prefs), ALL_JOBS),
+      args: ({ model, props: { live, prefs, route } }) =>
+        answerable(
+          live,
+          toJobQuery(route.search, prefs, model.shown),
+          ALL_JOBS
+        ),
       query: SearchJobs,
     },
     overview: { args: () => ({}), query: GetOverview },
@@ -115,7 +136,7 @@ const JobsPageNoDeps = Html.component({
       rel: "preload",
     }),
   ],
-  init: () => ({}),
+  init: () => ({ shown: {} }),
   subscriptions: () => [
     HtmlSubscription.keySequences([
       { key: "/", message: JobsMessage.PressedSlash() },
@@ -138,6 +159,8 @@ const JobsPageNoDeps = Html.component({
     ClickedClear: ($) =>
       $.run(AppNavigation.Jobs.replace().pipe(Command.asNoop)),
     ClickedHide: ($, { key }) => $.emit(PrefsEvent.ToggledHidden({ key })),
+    ClickedMore: ($, { rows, slug }) =>
+      $.evolve({ shown: { ...$.model.shown, [slug]: rows } }),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
     ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
     ClickedUnhide: ($) => $.emit(PrefsEvent.ClearedHidden()),
@@ -149,6 +172,13 @@ const JobsPageNoDeps = Html.component({
   view: (h) => {
     const { prefs, route } = h.props;
     const { search } = route;
+    const { jobs } = h.queries;
+    const investors = AsyncResult.isSuccess(h.queries.overview)
+      ? h.queries.overview.value.investors
+      : [];
+    const places = AsyncResult.isSuccess(h.queries.overview)
+      ? h.queries.overview.value.meta.topPlaces
+      : [];
     const menu = (
       name: "fn" | "level" | "wp",
       title: string,
@@ -161,110 +191,100 @@ const JobsPageNoDeps = Html.component({
         search[name],
         set(name)
       );
-    const overview = AsyncResult.isSuccess(h.queries.overview)
-      ? h.queries.overview.value
-      : undefined;
-    const select = (
-      name: "days" | "pay",
-      title: string,
-      options: readonly (readonly [string, string])[]
-    ) =>
-      h.select
-        .attr("aria-label", title)
-        .class(search[name] && "on")
-        .value(search[name] ?? "")
-        .on("change", set(name))
-        .children(
-          options.map(([value, text]) =>
-            h.option.key(value).attr("value", value).children(text)
-          )
-        );
 
-    return h.section.class("jobs").children(
-      h.div
-        .class("filters")
+    return h.main(
+      h.section
+        .class("band")
         .attr("role", "search")
         .children(
-          h.input
-            .ref(SearchBox)
-            .class("q")
-            .attrs({
-              "aria-label": "Search titles and companies",
-              autofocus: "",
-              placeholder: "Search titles and companies   /",
-              type: "search",
-            })
-            .value(search.q ?? "")
-            .on("input", set("q")),
-          h.input
-            .class("loc")
-            .attrs({
-              "aria-label": "Location",
-              list: "locations",
-              placeholder: "Location",
-              type: "search",
-            })
-            .value(search.loc ?? "")
-            .on("input", set("loc")),
-          h.datalist
-            .id("locations")
-            .children(
-              (overview?.meta.topPlaces ?? []).map((place) =>
-                h.option.key(place).attr("value", place)
-              )
-            ),
-          menu("wp", "Workplace", WORKPLACES),
-          menu("fn", "Function", FUNCTIONS),
-          menu("level", "Level", LEVELS),
-          Menu(
+          SearchField(
             h,
-            "Investor",
-            (overview?.investors ?? []).map(({ name, slug }) => [slug, name]),
-            search.inv,
-            set("inv")
-          ),
-          select("pay", "Salary", PAY),
-          select("days", "Posted", POSTED),
-          Check(h, `Saved · ${prefs.saved.length}`, search.saved, set("saved")),
-          !Equal.equals(toJobQuery(search, NO_PREFS), ALL_JOBS) &&
-            h.button
-              .class("clear")
-              .attr("type", "button")
-              .on("click", JobsMessage.ClickedClear())
-              .children("Clear")
-        ),
-      AsyncResult.match(h.queries.jobs, {
-        onFailure: () =>
-          h.p
-            .class("note")
-            .attr("role", "alert")
-            .children("The job index did not load. Reload to try again."),
-        onInitial: () => h.p.class("note").children("Loading jobs…"),
-        onSuccess: ({ value, waiting }) =>
-          h.div.attr("aria-busy", `${waiting}`).children(
-            h.p
-              .class("note")
+            "Search titles and companies",
+            search.q,
+            set("q"),
+            "Search jobs"
+          )
+            .ref(SearchBox)
+            .attr("autofocus", ""),
+          h.div.class("filters").children(
+            h.input
+              .class("place")
+              .attrs({
+                "aria-label": "Location",
+                list: "locations",
+                placeholder: "Any location",
+                type: "search",
+              })
+              .value(search.loc ?? "")
+              .on("input", set("loc")),
+            h.datalist
+              .id("locations")
               .children(
-                `${count(value.total)} ${value.total === 1 ? "job" : "jobs"}`,
-                search.company && ` at ${search.company}`,
-                prefs.hidden.length > 0 &&
-                  h.button
-                    .class("link")
-                    .attr("type", "button")
-                    .on("click", JobsMessage.ClickedUnhide())
-                    .children(`Show ${prefs.hidden.length} hidden`)
+                places.map((place) => h.option.key(place).attr("value", place))
               ),
-            JobList(h, {
-              onHide: (key) => JobsMessage.ClickedHide({ key }),
-              onSave: (key) => JobsMessage.ClickedSave({ key }),
-              rows: value.rows,
-              saved: prefs.saved,
-            }),
-            Pager(h, search.page, value.total, (page) =>
-              JobsMessage.ClickedPage({ page })
+            Menu(
+              h,
+              "Investor",
+              investors.map(({ name, slug }) => [slug, name]),
+              search.inv,
+              set("inv")
+            ),
+            menu("wp", "Workplace", WORKPLACES),
+            menu("fn", "Function", FUNCTIONS),
+            menu("level", "Level", LEVELS),
+            Select(h, "Salary", PAY, search.pay, set("pay")),
+            Select(h, "Posted", POSTED, search.days, set("days")),
+            Check(
+              h,
+              `Saved (${prefs.saved.length})`,
+              search.saved,
+              set("saved")
             )
           ),
-      })
+          Tally(h, jobs, {
+            order: "newest first",
+            things: "jobs",
+            total: (found) =>
+              `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`,
+          }).children(
+            prefs.hidden.length > 0 &&
+              TextButton(
+                h,
+                `Show ${prefs.hidden.length} hidden`,
+                JobsMessage.ClickedUnhide()
+              ),
+            !Equal.equals(toJobQuery(search, NO_PREFS), ALL_JOBS) &&
+              TextButton(h, "Start over", JobsMessage.ClickedClear())
+          )
+        ),
+      Results(h, jobs, (found) => [
+        h.div.class("groups").children(
+          found.groups.map(({ company, rows, total }) => {
+            const more = Math.min(PAGE_SIZE, total - rows.length);
+            return CompanyGroup(h, company, investors, [
+              JobRows(h, {
+                onHide: (key) => JobsMessage.ClickedHide({ key }),
+                onSave: (key) => JobsMessage.ClickedSave({ key }),
+                rows,
+                saved: prefs.saved,
+              }),
+              more > 0 &&
+                TextButton(
+                  h,
+                  `Show ${count(more)} more at ${company.name}`,
+                  JobsMessage.ClickedMore({
+                    rows: rows.length + more,
+                    slug: company.slug,
+                  }),
+                  "more"
+                ),
+            ]);
+          })
+        ),
+        Pager(h, search.page, found.companies, GROUPS_PER_PAGE, (page) =>
+          JobsMessage.ClickedPage({ page })
+        ),
+      ])
     );
   },
 });

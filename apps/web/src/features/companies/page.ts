@@ -1,4 +1,5 @@
 import { ALL_COMPANIES } from "@portfolio/core/companies";
+import { PAGE_SIZE } from "@portfolio/core/domain";
 import type { CompanyRow } from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
@@ -14,7 +15,10 @@ import {
   goToPage,
   setFilter,
 } from "../../routes.ts";
-import { Check, Favicon, Menu, Pager, count, titled } from "../../views.ts";
+import { Check, Menu, Pager, SearchField } from "../../ui/controls.ts";
+import { companyCount, counted, titled } from "../../ui/format.ts";
+import { Logo } from "../../ui/lists.ts";
+import { Results, Tally } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
 const CompaniesMessage = UiSchema.TaggedEnum({
@@ -37,16 +41,14 @@ const CompanyList = <M>(h: Html.H<M>, rows: readonly CompanyRow[]) =>
         .key(row.slug)
         .class("row", "company-row")
         .children(
-          Favicon(h, row.domain),
+          Logo(h, row.domain, 32),
           h.a
             .class("title")
             .attr("href", AppRoute.Company.href({ params: { slug: row.slug } }))
             .children(row.name),
-          h.span.class("about").children(row.description),
-          h.span.class("status").children(titled(row.status ?? "")),
-          h.span
-            .class("age")
-            .children(row.jobs > 0 && `${count(row.jobs)} jobs`)
+          h.span.class("about", "soft").children(row.description),
+          h.span.class("status", "soft").children(titled(row.status ?? "")),
+          h.span.class("end").children(row.jobs > 0 && counted(row.jobs, "job"))
         )
     )
   );
@@ -74,48 +76,38 @@ const CompaniesPageNoDeps = Html.component({
   },
   view: (h) => {
     const { search } = h.props.route;
+    const { companies } = h.queries;
     const investors = AsyncResult.isSuccess(h.queries.overview)
       ? h.queries.overview.value.investors
       : [];
-    return h.section(
-      h.div
-        .class("filters")
+    return h.main(
+      h.section
+        .class("band")
         .attr("role", "search")
         .children(
-          h.input
-            .class("q")
-            .attrs({
-              "aria-label": "Search companies",
-              placeholder: "Search companies",
-              type: "search",
-            })
-            .value(search.q ?? "")
-            .on("input", set("q")),
-          Menu(
-            h,
-            "Investor",
-            investors.map(({ name, slug }) => [slug, name]),
-            search.inv,
-            set("inv")
+          SearchField(h, "Search companies", search.q, set("q")),
+          h.div.class("filters").children(
+            Menu(
+              h,
+              "Investor",
+              investors.map(({ name, slug }) => [slug, name]),
+              search.inv,
+              set("inv")
+            ),
+            Check(h, "Hiring now", search.hiring, set("hiring"))
           ),
-          Check(h, "Hiring now", search.hiring, set("hiring"))
+          Tally(h, companies, {
+            order: "most open jobs first",
+            things: "companies",
+            total: (found) => companyCount(found.total),
+          })
         ),
-      AsyncResult.match(h.queries.companies, {
-        onFailure: () =>
-          h.p
-            .class("note")
-            .attr("role", "alert")
-            .children("The company list did not load. Reload to try again."),
-        onInitial: () => h.p.class("note").children("Loading companies…"),
-        onSuccess: ({ value }) =>
-          h.div(
-            h.p.class("note").children(`${count(value.total)} companies`),
-            CompanyList(h, value.rows),
-            Pager(h, search.page, value.total, (page) =>
-              CompaniesMessage.ClickedPage({ page })
-            )
-          ),
-      })
+      Results(h, companies, (found) => [
+        CompanyList(h, found.rows),
+        Pager(h, search.page, found.total, PAGE_SIZE, (page) =>
+          CompaniesMessage.ClickedPage({ page })
+        ),
+      ])
     );
   },
 });
