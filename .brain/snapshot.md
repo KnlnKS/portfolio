@@ -18,6 +18,9 @@ Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
 - Rows are stored newest first, and a search filters the whole index in one pass.
 - Only the filters a query actually uses become checks, so the common unfiltered scan does no per-row work at all.
 - A posting is identified across snapshots by (company, id). Packing both into one float keeps the saved and hidden checks to a single Set lookup per row.
+- Places are one dictionary of labels with a parent link each, every area stored before the areas inside it, so one forward pass spreads a match to everything within it. A job points at a set of places; a location filter marks the sets it touches, so the per-row check is still one lookup.
+- A location filter that equals a label picks that place alone; otherwise it picks every label containing it. Choosing "San Francisco, CA" from the list does not also pick "South San Francisco, CA".
+- A row shows a job's first three places and how many more it has.
 - `minSalary`: 0 is any, 1 is "salary listed", anything else is a floor in thousands of USD.
 - The overview holds counts and filter options, small enough to ship with every page.
 

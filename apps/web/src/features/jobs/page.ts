@@ -209,7 +209,7 @@ const JobsPageNoDeps = Html.component({
           h.datalist
             .id("locations")
             .children(
-              (overview?.meta.topLocations ?? []).map((place) =>
+              (overview?.meta.topPlaces ?? []).map((place) =>
                 h.option.key(place).attr("value", place)
               )
             ),

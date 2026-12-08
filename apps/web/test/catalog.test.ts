@@ -20,7 +20,7 @@ const job = (company: number, id: number, title: string) => ({
   fn: null,
   id,
   level: null,
-  location: "",
+  places: [],
   postedAtMillis: 0,
   salary: null,
   title,

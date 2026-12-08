@@ -24,7 +24,6 @@ They are job keys in `localStorage` and never leave the browser. Storage can be 
 
 - Every filter is a short string in the URL; multi-selects are comma lists.
 - Numbers are formatted with a fixed locale so server and browser output are identical.
-- A row shows the workplace only when the location does not already start with it; "Remote · Remote - US" says it twice.
 - The filter menus are native `<details>`, which keeps them script-free.
 - Keyboard actions (j, k, s, x) act on the row that holds focus, read straight off the page. Hiding removes the row, so focus moves on before it goes.
 

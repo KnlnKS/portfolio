@@ -5,15 +5,13 @@ import {
 } from "@portfolio/core/classify";
 import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
-import type { IndexedJob } from "@portfolio/core/jobs";
+import type { IndexedJob, Place } from "@portfolio/core/jobs";
 import { formatSalary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
 import { DateTime, Option } from "effect";
 
 import type { Posting, BoardRef } from "./ats/connector.ts";
 import { describe } from "./description.ts";
-
-const LOCATIONS = 3;
 
 const EMPLOYMENT = [
   [/full|_ft\b/iu, "Full-time"],
@@ -37,13 +35,12 @@ export const normalize = (
   company: CompanyRef,
   { ats, board }: BoardRef,
   posting: Posting,
-  now: number
+  now: number,
+  locate: (locations: readonly string[]) => readonly Place[]
 ): NormalizedJob => {
   const id = hash32(`${ats}:${board}:${posting.id}`);
   const title = oneLine(posting.title);
-  const location = [...new Set(posting.locations.map(oneLine).filter(Boolean))]
-    .slice(0, LOCATIONS)
-    .join(" · ");
+  const places = locate(posting.locations);
   const postedAtMillis = Math.min(
     now,
     Option.match(
@@ -60,7 +57,9 @@ export const normalize = (
   const classified = {
     fn: classifyFunction(title, posting.department),
     level: classifyLevel(title),
-    workplace: posting.workplace ?? classifyWorkplace(`${title} ${location}`),
+    workplace:
+      posting.workplace ??
+      classifyWorkplace([title, ...posting.locations].join(" ")),
   };
 
   return {
@@ -72,7 +71,7 @@ export const normalize = (
       department: oneLine(posting.department),
       description: describe(posting.description),
       employment: employmentOf(posting.employment),
-      location,
+      location: places.map((place) => place.at(-1)).join(" · "),
       posted: DateTime.formatIso(DateTime.makeUnsafe(postedAtMillis)).slice(
         0,
         10
@@ -82,7 +81,7 @@ export const normalize = (
         : "",
       title,
     },
-    job: { ...classified, id, location, postedAtMillis, salary, title },
+    job: { ...classified, id, places, postedAtMillis, salary, title },
     key: jobKey(company.slug, id),
   };
 };

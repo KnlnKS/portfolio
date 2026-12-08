@@ -29,7 +29,8 @@ import {
 } from "./table.ts";
 import { foldable, lazy, markHits, tokens } from "./text.ts";
 
-const TOP_LOCATIONS = 60;
+const TOP_PLACES = 100;
+const SHOWN_PLACES = 3;
 
 export const JobQuery = Schema.Struct({
   company: Schema.String,
@@ -66,7 +67,7 @@ const IndexMeta = Schema.Struct({
   currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
   syncedAt: Schema.String,
-  topLocations: Schema.Array(Schema.String),
+  topPlaces: Schema.Array(Schema.String),
 });
 type IndexMeta = typeof IndexMeta.Type;
 
@@ -90,7 +91,7 @@ export interface IndexedJob {
   readonly fn: JobFunction | null;
   readonly id: number;
   readonly level: Level | null;
-  readonly location: string;
+  readonly places: readonly Place[];
   readonly postedAtMillis: number;
   readonly salary: Salary | null;
   readonly title: string;
@@ -108,15 +109,63 @@ const dictionary = () => {
   };
 };
 
-const mostCommon = (values: readonly string[], limit: number) => {
-  const counts = new Map<string, number>();
-  for (const value of values) {
-    counts.set(value, (counts.get(value) ?? 0) + 1);
+const placeDictionary = () => {
+  const paths = dictionary();
+  const label: string[] = [];
+  const parent: number[] = [];
+  const id = (path: Place): number => {
+    const above = path.length > 1 ? id(path.slice(0, -1)) + 1 : 0;
+    const at = paths.id(path.join("\n"));
+    if (at === label.length) {
+      label.push(foldable(path.at(-1) ?? ""));
+      parent.push(above);
+    }
+    return at;
+  };
+  return { id, label, parent };
+};
+
+const setDictionary = () => {
+  const sets = dictionary();
+  const start = [0];
+  const members: number[] = [];
+  const id = (set: readonly number[]) => {
+    const at = sets.id(set.join(","));
+    if (at === start.length - 1) {
+      members.push(...set);
+      start.push(members.length);
+    }
+    return at;
+  };
+  return { id, members, start };
+};
+
+const withAncestors = (parent: readonly number[], set: readonly number[]) => {
+  const reached = new Set<number>();
+  for (const place of set) {
+    for (let at = place + 1; at > 0 && !reached.has(at - 1);) {
+      reached.add(at - 1);
+      at = parent[at - 1] ?? 0;
+    }
   }
-  return [...counts]
-    .toSorted((a, b) => b[1] - a[1])
-    .slice(0, limit)
-    .map(([value]) => value);
+  return reached;
+};
+
+const busiest = (
+  places: ReturnType<typeof placeDictionary>,
+  sets: readonly (readonly number[])[]
+) => {
+  const jobs = new Uint32Array(places.label.length);
+  for (const set of sets) {
+    for (const place of withAncestors(places.parent, set)) {
+      jobs[place] = (jobs[place] ?? 0) + 1;
+    }
+  }
+  return places.label
+    .map((label, at) => ({ jobs: jobs[at] ?? 0, label }))
+    .toSorted((a, b) => b.jobs - a.jobs)
+    .slice(0, TOP_PLACES)
+    .map(({ label }) => label);
 };
 
 export const encodeJobIndex = (input: {
@@ -133,8 +182,10 @@ export const encodeJobIndex = (input: {
   const jobs = input.jobs.toSorted(
     (a, b) => b.postedAtMillis - a.postedAtMillis
   );
-  const locations = dictionary();
+  const places = placeDictionary();
+  const sets = setDictionary();
   const currencies = dictionary();
+  const placesOf = jobs.map((job) => job.places.map(places.id));
 
   const columns = {
     company: Uint16Array.from(jobs, (job) => job.company),
@@ -150,9 +201,7 @@ export const encodeJobIndex = (input: {
     fn: Uint8Array.from(jobs, (job) => code(FUNCTIONS, job.fn)),
     id: Uint32Array.from(jobs, (job) => job.id),
     level: Uint8Array.from(jobs, (job) => code(LEVELS, job.level)),
-    location: Uint32Array.from(jobs, (job) =>
-      locations.id(foldable(job.location))
-    ),
+    location: Uint32Array.from(placesOf, sets.id),
     posted: Uint16Array.from(jobs, (job) => epochDay(job.postedAtMillis)),
     salaryMax: Uint32Array.from(jobs, (job) =>
       Math.round((job.salary?.max ?? 0) / 1000)
@@ -169,19 +218,22 @@ export const encodeJobIndex = (input: {
       currencies: currencies.values(),
       investors: input.investors,
       syncedAt: input.syncedAt,
-      topLocations: mostCommon(
-        jobs.map((job) => job.location).filter(Boolean),
-        TOP_LOCATIONS
-      ),
+      topPlaces: busiest(places, placesOf),
     } satisfies IndexMeta,
-    { ...columns, locations: locations.values() }
+    {
+      ...columns,
+      place: places.label,
+      placeParent: Uint32Array.from(places.parent),
+      setMembers: Uint32Array.from(sets.members),
+      setStart: Uint32Array.from(sets.start),
+    }
   );
 };
 
 export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, IndexMeta);
   const title = strings(table, "title");
-  const locations = strings(table, "locations");
+  const place = strings(table, "place");
   const companyName = strings(table, "companyName");
   const companySlug = strings(table, "companySlug");
 
@@ -207,12 +259,15 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     id: u32(table, "id"),
     level: u8(table, "level"),
     location: u32(table, "location"),
-    locations,
-    locationsLower: lazy(() => locations.text.toLowerCase()),
     meta: table.meta,
+    place,
+    placeLower: lazy(() => place.text.toLowerCase()),
+    placeParent: u32(table, "placeParent"),
     posted: u16(table, "posted"),
     salaryMax: u32(table, "salaryMax"),
     salaryMin: u32(table, "salaryMin"),
+    setMembers: u32(table, "setMembers"),
+    setStart: u32(table, "setStart"),
     title,
     titleLower: lazy(() => title.text.toLowerCase()),
     workplace: u8(table, "workplace"),
@@ -231,6 +286,38 @@ const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   slug: stringAt(index.companySlug, at),
 });
 
+const membersOf = (index: JobIndex, set: number) =>
+  index.setMembers.subarray(index.setStart[set], index.setStart[set + 1]);
+
+const locationOf = (index: JobIndex, set: number) => {
+  const labels = [...membersOf(index, set)].map((place) =>
+    stringAt(index.place, place)
+  );
+  const more = labels.length - SHOWN_PLACES;
+  return [
+    ...labels.slice(0, SHOWN_PLACES),
+    ...(more > 0 ? [`+${more}`] : []),
+  ].join(" · ");
+};
+
+const setsWithin = (index: JobIndex, needle: string) => {
+  const exact = Uint8Array.from({ length: index.place.count }, (_, at) =>
+    stringAt(index.place, at).toLowerCase() === needle ? 1 : 0
+  );
+  const picked = exact.includes(1)
+    ? exact
+    : markHits(index.placeLower(), index.place, needle);
+  for (let at = 0; at < picked.length; at += 1) {
+    const parent = index.placeParent[at] ?? 0;
+    if (parent > 0 && picked[parent - 1] === 1) {
+      picked[at] = 1;
+    }
+  }
+  return Uint8Array.from({ length: index.setStart.length - 1 }, (_, set) =>
+    membersOf(index, set).some((place) => picked[place] === 1) ? 1 : 0
+  );
+};
+
 const rowAt = (index: JobIndex, at: number, today: number): JobRow => {
   const company = companyAt(index, index.company[at] ?? 0);
   return {
@@ -239,7 +326,7 @@ const rowAt = (index: JobIndex, at: number, today: number): JobRow => {
     fn: uncode(FUNCTIONS, index.fn[at]),
     key: jobKey(company.slug, index.id[at] ?? 0),
     level: uncode(LEVELS, index.level[at]),
-    location: stringAt(index.locations, index.location[at] ?? 0),
+    location: locationOf(index, index.location[at] ?? 0),
     salary: formatSalary(
       index.salaryMin[at] ?? 0,
       index.salaryMax[at] ?? 0,
@@ -303,7 +390,7 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
   }
   const place = query.location.trim().toLowerCase();
   if (place) {
-    const hits = markHits(index.locationsLower(), index.locations, place);
+    const hits = setsWithin(index, place);
     checks.push((at) => hits[index.location[at] ?? 0] === 1);
   }
   if (query.only) {

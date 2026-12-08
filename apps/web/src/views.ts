@@ -65,12 +65,7 @@ export const JobList = <M>(
           h.span
             .class("where")
             .children(
-              [
-                row.workplace &&
-                  !row.location.toLowerCase().startsWith(row.workplace) &&
-                  titled(row.workplace),
-                row.location,
-              ]
+              [row.workplace && titled(row.workplace), row.location]
                 .filter(Boolean)
                 .join(" · ")
             ),
