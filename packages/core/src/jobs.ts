@@ -83,6 +83,8 @@ export const Overview = Schema.Struct({
 });
 export type Overview = typeof Overview.Type;
 
+export type Place = readonly string[];
+
 export interface IndexedJob {
   readonly company: number;
   readonly fn: JobFunction | null;

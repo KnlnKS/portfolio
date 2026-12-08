@@ -65,6 +65,9 @@ const send = <A, E>(
 export const fetchText = (url: string, options: RequestOptions = {}) =>
   send(url, options, (response) => response.text);
 
+export const fetchBytes = (url: string) =>
+  send(url, {}, (response) => response.arrayBuffer);
+
 export const fetchPage = (url: string) =>
   send(url, {}, (response) =>
     Effect.map(response.text, (html) => ({
@@ -74,15 +77,18 @@ export const fetchPage = (url: string) =>
     }))
   );
 
-const broken = (url: string, cause: unknown) =>
+export const broken = (url: string, cause: unknown) =>
   new SourceError({ cause, status: null, url });
 
-export const parseJson =
+export const decodeFrom =
   <A>(url: string, schema: Schema.Codec<A, unknown>) =>
-  (text: string) =>
-    Schema.decodeEffect(Schema.fromJsonString(schema))(text).pipe(
+  (value: unknown) =>
+    Schema.decodeUnknownEffect(schema)(value).pipe(
       Effect.mapError((cause) => broken(url, cause))
     );
+
+export const parseJson = <A>(url: string, schema: Schema.Codec<A, unknown>) =>
+  decodeFrom(url, Schema.fromJsonString(schema));
 
 export const fetchJson = <A>(
   url: string,

@@ -23,7 +23,7 @@ export const FIRST_JOBS = file("jobs.json", paged(JobRow));
 export const FIRST_COMPANIES = file("companies.json", paged(CompanyRow));
 export const OVERVIEW = file("overview.json", Overview);
 
-const piped = (
+export const piped = (
   bytes: ArrayBuffer | Uint8Array<ArrayBuffer>,
   through: CompressionStream | DecompressionStream
 ) => new Response(new Blob([bytes]).stream().pipeThrough(through));

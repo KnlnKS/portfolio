@@ -36,6 +36,21 @@ Several companies can resolve to one board: one company listed under two domains
 
 A board that was matched by name (`guessed`) counts for less than one seen on the company's own site.
 
+## Where a job is (`places.ts`, `geonames.ts`)
+
+Boards write a place however they like: the December 2026 snapshot spelled about 2,000 places 6,128 ways ("San Francisco", "SF Bay Area", "US-CA-San Francisco", "San Francisco, California, United States", "San Francisco HQ"). Each spelling is read against GeoNames and stored as the chain of areas it lies in, so the site can match a city by its state or country. 99% of the job-locations that name a place resolve; the rest are company names ("Chariot HQ"), street addresses and time zones, and are dropped.
+
+- GeoNames' `cities1000` (every town over 1,000 people) is downloaded on every sync. `cities5000` misses towns employers list (Devens, MA; Brisbane, CA); `cities500` resolved nothing more.
+- The zip writes each file's size after its data, so the size is read from the central directory. `DecompressionStream` rejects any byte past the deflate stream.
+- Region codes are postal abbreviations only in the US. Canada's are numbers, hence the province table; no other country's abbreviations showed up often enough to need one.
+- A country is labelled by its full name, so typing "United Kingdom" finds it; "UK" is kept only as the suffix after its cities ("London, UK"). With "UK" as the label, the full name found nothing.
+- GeoNames has no metro areas. "Bay Area" and "Silicon Valley" are read as San Francisco.
+- Some boards put the office's street address in the location ("UK: Manchester (1 Oxford St)", "181 Fremont Street"). A place name between a house number and a street word is a street, not a place.
+- Some towns are not in GeoNames at all (Starbase, TX). A name before ", <state>" that is not a town there becomes one.
+- How a reading is chosen, in order: how many distinct enclosing areas the phrase also names, whether the same area is named twice ("DE-Germany"), the favoured reading (a hand-picked nickname, or the state over the country for a two-letter code), then size. Distinct areas, not mentions: counting mentions put Portland in New York for "New York, NY, Portland, OR".
+- A city named alone needs 10,000 people. A second unqualified place in one phrase needs 100,000: at 10,000 street addresses and time zones came through as "Street, UK" and "Time, Norway"; at 500,000 "Cardiff, London" lost Cardiff.
+- Alternate names count only for cities over 100,000 and only in Latin script, which brings in Bangalore, Gurgaon and München without letting small towns' translations collide.
+
 ## What is kept between runs (`store.ts`)
 
 JSON files under `apps/sync/.cache`. A missing file reads as empty. A file that exists but does not decode is reported and then read as empty, which makes the run start that piece over.

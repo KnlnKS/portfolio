@@ -8,6 +8,7 @@ One connector per applicant tracking system in `apps/sync/src/ats/`. Run `pnpm -
 - `boards(text)` finds board ids referenced by a careers page, in that connector's own encoding.
 - `owner(board)` says who a board belongs to. It exists only where a guessed id can be verified.
 - Pay is normalised to whole currency units per year.
+- `locations` are free text, exactly as the board writes them: Greenhouse joins several into one string with `|`, `•` or `;`, some boards prefix country and state codes (`US-CA-Menlo Park`), and many put the workplace in the place (`Remote - US`, `New York, NY (Hybrid)`). `places.ts` reads them.
 - `incremental` is for systems whose list carries no description, date or pay, so each job costs one more request. It keeps what it fetched under `postings/<ats>/<board>.json` and asks only for ids it has not seen.
 
 ## System by system
