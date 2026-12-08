@@ -12,6 +12,7 @@ const geography: Geography = {
     ["Rochester", "Rochester", "", "US", "NY", 210_000],
     ["Portland", "Portland", "Portland,PDX", "US", "OR", 650_000],
     ["Portland", "Portland", "", "US", "NY", 1100],
+    ["Portland", "Portland", "", "US", "ME", 68_000],
     ["Bastrop", "Bastrop", "", "US", "TX", 8000],
     ["Bastrop", "Bastrop", "", "US", "LA", 9000],
     ["Austin", "Austin", "Waterloo", "US", "TX", 960_000],
@@ -47,6 +48,7 @@ const geography: Geography = {
     ["US.TX", "Texas", "Texas"],
     ["US.LA", "Louisiana", "Louisiana"],
     ["US.OR", "Oregon", "Oregon"],
+    ["US.ME", "Maine", "Maine"],
     ["US.NJ", "New Jersey", "New Jersey"],
     ["US.MA", "Massachusetts", "Massachusetts"],
     ["US.DE", "Delaware", "Delaware"],
@@ -60,7 +62,7 @@ const geography: Geography = {
   ],
 };
 
-const locate = gazetteer(geography);
+const { locate } = gazetteer(geography);
 
 const labels = (...locations: readonly string[]) =>
   locate(locations).map((place) => place.at(-1));
@@ -192,5 +194,30 @@ describe("gazetteer", () => {
 
   it("drops what names no place", () => {
     expect(labels("Remote", "Anywhere", "Chariot HQ", "")).toStrictEqual([]);
+  });
+
+  it("remembers each spelling as the place it most often named", () => {
+    const fresh = gazetteer(geography);
+    for (const location of [
+      "Bangalore",
+      "NYC",
+      "Starbase, TX",
+      "Portland, NY",
+      "Portland, OR",
+      "Portland, OR",
+      "Portland, ME",
+    ]) {
+      fresh.locate([location]);
+    }
+    const us = ["North America", "United States"];
+    expect(fresh.aliases()).toStrictEqual([
+      {
+        name: "bangalore",
+        place: ["Asia", "India", "Karnataka, India", "Bengaluru, India"],
+      },
+      { name: "nyc", place: [...us, "New York", "New York, NY"] },
+      { name: "starbase", place: [...us, "Texas", "Starbase, TX"] },
+      { name: "portland", place: [...us, "Oregon", "Portland, OR"] },
+    ]);
   });
 });

@@ -27,7 +27,15 @@ import {
   u8,
   uncode,
 } from "./table.ts";
-import { foldable, lazy, markHits, tokens } from "./text.ts";
+import type { Strings } from "./table.ts";
+import {
+  foldable,
+  lazy,
+  markHits,
+  searchable,
+  searchableColumn,
+  tokens,
+} from "./text.ts";
 
 const TOP_PLACES = 100;
 const SHOWN_PLACES = 3;
@@ -86,6 +94,11 @@ export type Overview = typeof Overview.Type;
 
 export type Place = readonly string[];
 
+export interface Alias {
+  readonly name: string;
+  readonly place: Place;
+}
+
 export interface IndexedJob {
   readonly company: number;
   readonly fn: JobFunction | null;
@@ -117,7 +130,7 @@ const placeDictionary = () => {
     const above = path.length > 1 ? id(path.slice(0, -1)) + 1 : 0;
     const at = paths.id(path.join("\n"));
     if (at === label.length) {
-      label.push(foldable(path.at(-1) ?? ""));
+      label.push(path.at(-1) ?? "");
       parent.push(above);
     }
     return at;
@@ -151,6 +164,32 @@ const withAncestors = (parent: readonly number[], set: readonly number[]) => {
   return reached;
 };
 
+const wordsOf = (text: string) =>
+  ` ${searchable(text)
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean)
+    .join(" ")} `;
+
+const usefulAliases = (
+  places: ReturnType<typeof placeDictionary>,
+  aliases: readonly Alias[]
+) => {
+  const named = aliases.map(({ name, place }) => ({
+    at: places.id(place),
+    key: searchable(name),
+  }));
+  const words = places.label.map(wordsOf);
+  return named.filter(
+    ({ at, key }) =>
+      !searchable(places.label[at] ?? "").includes(key) &&
+      !words.some(
+        (label, other) =>
+          label.includes(` ${key} `) &&
+          !withAncestors(places.parent, [other]).has(at)
+      )
+  );
+};
+
 const busiest = (
   places: ReturnType<typeof placeDictionary>,
   sets: readonly (readonly number[])[]
@@ -169,6 +208,7 @@ const busiest = (
 };
 
 export const encodeJobIndex = (input: {
+  readonly aliases: readonly Alias[];
   readonly companies: readonly CompanyRef[];
   readonly investors: readonly Investor[];
   readonly jobs: readonly IndexedJob[];
@@ -186,6 +226,7 @@ export const encodeJobIndex = (input: {
   const sets = setDictionary();
   const currencies = dictionary();
   const placesOf = jobs.map((job) => job.places.map(places.id));
+  const aliases = usefulAliases(places, input.aliases);
 
   const columns = {
     company: Uint16Array.from(jobs, (job) => job.company),
@@ -222,6 +263,8 @@ export const encodeJobIndex = (input: {
     } satisfies IndexMeta,
     {
       ...columns,
+      alias: aliases.map(({ key }) => key),
+      aliasPlace: Uint32Array.from(aliases, ({ at }) => at),
       place: places.label,
       placeParent: Uint32Array.from(places.parent),
       setMembers: Uint32Array.from(sets.members),
@@ -238,6 +281,8 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const companySlug = strings(table, "companySlug");
 
   return {
+    alias: strings(table, "alias"),
+    aliasPlace: u32(table, "aliasPlace"),
     company: u16(table, "company"),
     companyDomain: strings(table, "companyDomain"),
     companyIndex: lazy(
@@ -261,7 +306,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     location: u32(table, "location"),
     meta: table.meta,
     place,
-    placeLower: lazy(() => place.text.toLowerCase()),
+    placeSearch: lazy(() => searchableColumn(place)),
     placeParent: u32(table, "placeParent"),
     posted: u16(table, "posted"),
     salaryMax: u32(table, "salaryMax"),
@@ -300,13 +345,25 @@ const locationOf = (index: JobIndex, set: number) => {
   ].join(" · ");
 };
 
-const setsWithin = (index: JobIndex, needle: string) => {
-  const exact = Uint8Array.from({ length: index.place.count }, (_, at) =>
-    stringAt(index.place, at).toLowerCase() === needle ? 1 : 0
+const equalTo = (column: Strings, needle: string) =>
+  Uint8Array.from({ length: column.count }, (_, at) =>
+    stringAt(column, at) === needle ? 1 : 0
   );
-  const picked = exact.includes(1)
-    ? exact
-    : markHits(index.placeLower(), index.place, needle);
+
+const setsWithin = (index: JobIndex, needle: string) => {
+  const places = index.placeSearch();
+  const exact = equalTo(places, needle);
+  const exactAlias = equalTo(index.alias, needle);
+  const named = exact.includes(1) || exactAlias.includes(1);
+  const picked = named ? exact : markHits(places.text, places, needle);
+  const aliased = named
+    ? exactAlias
+    : markHits(index.alias.text, index.alias, needle);
+  for (let at = 0; at < aliased.length; at += 1) {
+    if (aliased[at] === 1) {
+      picked[index.aliasPlace[at] ?? 0] = 1;
+    }
+  }
   for (let at = 0; at < picked.length; at += 1) {
     const parent = index.placeParent[at] ?? 0;
     if (parent > 0 && picked[parent - 1] === 1) {
@@ -388,7 +445,7 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
         query.minSalary
     );
   }
-  const place = query.location.trim().toLowerCase();
+  const place = searchable(query.location.trim());
   if (place) {
     const hits = setsWithin(index, place);
     checks.push((at) => hits[index.location[at] ?? 0] === 1);

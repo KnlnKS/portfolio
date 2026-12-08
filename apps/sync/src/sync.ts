@@ -93,7 +93,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       };
       const jobs = ref
         ? postings.map((posting) =>
-            normalize(owner, ref, posting, millis, places)
+            normalize(owner, ref, posting, millis, places.locate)
           )
         : [];
       for (const { detail, job, key } of jobs) {
@@ -122,6 +122,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   const results = settleClaims(found);
 
   const written = yield* snapshot.finish({
+    aliases: places.aliases(),
     investors: selected.map(({ investor }) => investor),
     results,
     syncedAt: DateTime.formatIso(now),

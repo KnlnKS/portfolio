@@ -1,4 +1,4 @@
-import type { Place } from "@portfolio/core/jobs";
+import type { Alias, Place } from "@portfolio/core/jobs";
 
 import type { Geography } from "./geonames.ts";
 
@@ -125,6 +125,12 @@ interface Span {
   readonly at: number;
   readonly favourite: Area | undefined;
   readonly length: number;
+}
+
+interface Spelled {
+  readonly area: Area;
+  readonly at: number;
+  readonly spelling: string;
 }
 
 interface Choice {
@@ -421,6 +427,7 @@ const townBefore = (
           0
         ),
         spans,
+        spelling: town.join(" "),
       }
     : undefined;
 };
@@ -469,12 +476,17 @@ const best = (open: readonly Span[], first: boolean) => {
 const resolvePiece = (index: Index, piece: string) => {
   const words = piece.match(WORDS) ?? [];
   const { spans, unknown } = spansOf(index, words);
-  const found: { readonly area: Area; readonly at: number }[] = [];
+  const found: Spelled[] = [];
   let open = spans;
   for (let choice = best(open, true); choice; choice = best(open, false)) {
     const { area: chosen, span } = choice;
     const town = townBefore(words, unknown, open, span, chosen);
-    found.push({ area: town?.area ?? chosen, at: span.at });
+    found.push({
+      area: town?.area ?? chosen,
+      at: span.at,
+      spelling:
+        town?.spelling ?? words.slice(span.at, span.at + span.length).join(" "),
+    });
     open = open.filter(
       (other) =>
         other !== span &&
@@ -482,15 +494,26 @@ const resolvePiece = (index: Index, piece: string) => {
         !other.areas.some((outer) => outer === chosen || within(chosen, outer))
     );
   }
-  return found.toSorted((a, b) => a.at - b.at).map(({ area }) => area);
+  return found.toSorted((a, b) => a.at - b.at);
 };
 
 const innermost = (areas: readonly Area[]) =>
   areas.filter((area) => !areas.some((other) => within(other, area)));
 
+const commonest = (counts: ReadonlyMap<string, number>) => {
+  let top = "";
+  for (const [path, count] of counts) {
+    if (count > (counts.get(top) ?? 0)) {
+      top = path;
+    }
+  }
+  return top.split("\n");
+};
+
 export const gazetteer = (geography: Geography) => {
   const index = indexOf(geography);
-  const resolved = new Map<string, readonly Area[]>();
+  const resolved = new Map<string, readonly Spelled[]>();
+  const spellings = new Map<string, Map<string, number>>();
   const resolve = (location: string) => {
     const known =
       resolved.get(location) ??
@@ -498,10 +521,22 @@ export const gazetteer = (geography: Geography) => {
     resolved.set(location, known);
     return known;
   };
-  return (locations: readonly string[]): readonly Place[] => {
-    const unique = new Map(
-      locations.flatMap(resolve).map((area) => [pathOf(area).join("\n"), area])
-    );
+  const locate = (locations: readonly string[]): readonly Place[] => {
+    const named = locations.flatMap(resolve);
+    const unique = new Map<string, Area>();
+    for (const { area, spelling } of named) {
+      const path = pathOf(area).join("\n");
+      const name = fold(spelling);
+      const counts = spellings.get(name) ?? new Map<string, number>();
+      spellings.set(name, counts.set(path, (counts.get(path) ?? 0) + 1));
+      unique.set(path, area);
+    }
     return innermost([...unique.values()]).map(pathOf);
   };
+  const aliases = (): readonly Alias[] =>
+    [...spellings].map(([name, counts]) => ({
+      name,
+      place: commonest(counts),
+    }));
+  return { aliases, locate };
 };

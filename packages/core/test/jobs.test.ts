@@ -10,7 +10,7 @@ import {
 } from "../src/domain.ts";
 import type { JobRow } from "../src/domain.ts";
 import { jobKey } from "../src/ids.ts";
-import type { JobQuery, Place } from "../src/jobs.ts";
+import type { Alias, JobQuery, Place } from "../src/jobs.ts";
 import {
   ALL_JOBS,
   decodeJobIndex,
@@ -54,6 +54,25 @@ const PLACES: readonly Place[] = [
   ["Europe", "UK", "London, UK"],
   ["Europe", "UK"],
   ["Asia", "Japan", "Tokyo, Japan"],
+  ["Europe", "Switzerland", "Zürich, Switzerland"],
+  ["North America", "Canada", "Zurich, Canada"],
+];
+const ALIASES: readonly Alias[] = [
+  {
+    name: "NYC",
+    place: ["North America", "United States", "New York", "New York, NY"],
+  },
+  { name: "USA", place: ["North America", "United States"] },
+  { name: "America", place: ["North America", "United States"] },
+  {
+    name: "York",
+    place: ["North America", "United States", "Pennsylvania", "York, PA"],
+  },
+  { name: "Big Smoke", place: ["Europe", "UK", "London, UK"] },
+  { name: "PA", place: ["North America", "United States", "Pennsylvania"] },
+  { name: "Zurich", place: ["Europe", "Switzerland", "Zürich, Switzerland"] },
+  { name: "Nihon", place: ["Asia", "Japan"] },
+  { name: "Zürich", place: ["Europe", "Switzerland", "Zurich, Switzerland"] },
 ];
 const PAY = [0, 100_000, 180_000, 250_000, 400_000];
 
@@ -99,6 +118,13 @@ const Filters = Schema.Struct({
     "tokyo, japan",
     "europe",
     "zurich",
+    "nyc",
+    "america",
+    "usa",
+    "smoke",
+    "nihon",
+    "pa",
+    "zürich",
   ]),
   minSalary: Schema.Literals([1, 100, 250]),
   only: upTo(6, Key),
@@ -131,27 +157,65 @@ const pays = ({ salary }: Listed, least: number) => {
     : pay * usdRate(salary?.currency ?? "") >= least;
 };
 
-const located = (job: Listed, query: JobQuery, labels: readonly string[]) => {
-  const needle = query.location.trim().toLowerCase();
-  const exact = labels.includes(needle);
+interface Named {
+  readonly labels: readonly string[];
+  readonly aliases: readonly Alias[];
+}
+
+const plain = (text: string) =>
+  text.normalize("NFD").replaceAll(/\p{M}/gu, "").toLowerCase();
+
+const located = (job: Listed, query: JobQuery, { aliases, labels }: Named) => {
+  const needle = plain(query.location.trim());
+  const exact =
+    labels.includes(needle) || aliases.some(({ name }) => name === needle);
+  const hit = (name: string) =>
+    exact ? name === needle : name.includes(needle);
   return (
     needle === "" ||
     job.places.some((path) =>
-      path.some((label) =>
-        exact
-          ? label.toLowerCase() === needle
-          : label.toLowerCase().includes(needle)
+      path.some(
+        (label, depth) =>
+          hit(plain(label)) ||
+          aliases.some(
+            ({ name, place }) =>
+              hit(name) &&
+              place.join("\n") === path.slice(0, depth + 1).join("\n")
+          )
       )
     )
   );
 };
 
-const matches = (
-  job: Listed,
-  query: JobQuery,
-  today: number,
-  labels: readonly string[]
-) => {
+const namesOf = (
+  listed: readonly Listed[],
+  aliases: readonly Alias[]
+): Named => {
+  const paths = [
+    ...listed.flatMap((job) => job.places),
+    ...aliases.map(({ place }) => place),
+  ].flatMap((path) => path.map((_, depth) => path.slice(0, depth + 1)));
+  const hides = (name: string, place: Place) =>
+    paths.some(
+      (path) =>
+        place.some((label, depth) => path[depth] !== label) &&
+        ` ${plain(path.at(-1) ?? "")} `
+          .replaceAll(/[^\p{L}\p{N}]+/gu, " ")
+          .includes(` ${plain(name)} `)
+    );
+  return {
+    aliases: aliases
+      .filter(
+        ({ name, place }) =>
+          !plain(place.at(-1) ?? "").includes(plain(name)) &&
+          !hides(name, place)
+      )
+      .map(({ name, place }) => ({ name: plain(name), place })),
+    labels: paths.map((path) => plain(path.at(-1) ?? "")),
+  };
+};
+
+const matches = (job: Listed, query: JobQuery, today: number, names: Named) => {
   const company = companyOf(job);
   const key = jobKey(company.slug, job.id);
   const known = query.investors.filter((slug) =>
@@ -167,7 +231,7 @@ const matches = (
     known.length === 0 ||
       known.some((slug) => company.investors.includes(slug)),
     pays(job, query.minSalary),
-    located(job, query, labels),
+    located(job, query, names),
     query.only === null || query.only.includes(key),
     !query.hide.includes(key),
     tokens(query.q).every((token) =>
@@ -213,6 +277,36 @@ const placedJob = (places: readonly Place[]) => ({
   workplace: null,
 });
 
+const expectSearched = (
+  jobs: readonly (typeof Job.Type)[],
+  aliases: readonly number[],
+  query: JobQuery,
+  today: number
+) => {
+  const listed = jobs.map(titled);
+  const named = [...new Set(aliases)].flatMap((at) => ALIASES[at] ?? []);
+  const index = decodeJobIndex(
+    encodeJobIndex({
+      aliases: named,
+      companies,
+      investors,
+      jobs: listed,
+      syncedAt: "",
+    }).buffer
+  );
+  const names = namesOf(listed, named);
+  const expected = listed
+    .toSorted((a, b) => b.postedAtMillis - a.postedAtMillis)
+    .filter((job) => matches(job, query, today, names));
+  const first = (query.page - 1) * PAGE_SIZE;
+  expect(searchJobs(index, query, today)).toStrictEqual({
+    rows: expected
+      .slice(first, first + PAGE_SIZE)
+      .map((job) => rowOf(job, today)),
+    total: expected.length,
+  });
+};
+
 describe("searchJobs", () => {
   it.prop(
     "answers any query as a plain filter over the jobs would, newest first",
@@ -223,27 +317,27 @@ describe("searchJobs", () => {
       used: oneTo(3, Schema.Literals(Struct.keys(Filters.fields))),
     },
     ({ filters, jobs, today, used }) => {
-      const query = { ...ALL_JOBS, ...Struct.pick(filters, used) };
-      const listed = jobs.map(titled);
-      const index = decodeJobIndex(
-        encodeJobIndex({ companies, investors, jobs: listed, syncedAt: "" })
-          .buffer
+      expectSearched(
+        jobs,
+        [],
+        { ...ALL_JOBS, ...Struct.pick(filters, used) },
+        today
       );
-      const labels = listed.flatMap((job) =>
-        job.places.flat().map((label) => label.toLowerCase())
-      );
-      const expected = listed
-        .toSorted((a, b) => b.postedAtMillis - a.postedAtMillis)
-        .filter((job) => matches(job, query, today, labels));
-      const first = (query.page - 1) * PAGE_SIZE;
-      expect(searchJobs(index, query, today)).toStrictEqual({
-        rows: expected
-          .slice(first, first + PAGE_SIZE)
-          .map((job) => rowOf(job, today)),
-        total: expected.length,
-      });
     },
     { arbitrary: { runs: 300, size: 130 } }
+  );
+
+  it.prop(
+    "finds a place by its label or by a spelling boards use for it, with every job inside it",
+    {
+      aliases: upTo(4, between(0, ALIASES.length - 1)),
+      jobs: upTo(40, Job),
+      location: Filters.fields.location,
+    },
+    ({ aliases, jobs, location }) => {
+      expectSearched(jobs, aliases, { ...ALL_JOBS, location }, 0);
+    },
+    { arbitrary: { runs: 300, size: 40 } }
   );
 
   it("suggests the places with the most jobs inside them, counting each job once", () => {
@@ -252,6 +346,7 @@ describe("searchJobs", () => {
     const london = ["Europe", "UK", "London, UK"];
     const index = decodeJobIndex(
       encodeJobIndex({
+        aliases: [],
         companies,
         investors,
         jobs: [placedJob([sf, ny]), placedJob([london]), placedJob([london])],
@@ -272,6 +367,7 @@ describe("searchJobs", () => {
   it("refuses more hiring companies than the company column can number", () => {
     expect(() =>
       encodeJobIndex({
+        aliases: [],
         companies: Array.from({ length: 2 ** 16 + 1 }, () => ramp),
         investors,
         jobs: [],

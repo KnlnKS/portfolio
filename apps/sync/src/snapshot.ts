@@ -25,7 +25,7 @@ import {
   encodeJobIndex,
   searchJobs,
 } from "@portfolio/core/jobs";
-import type { Overview } from "@portfolio/core/jobs";
+import type { Alias, Overview } from "@portfolio/core/jobs";
 import {
   COMPANY_DIRECTORY,
   FIRST_COMPANIES,
@@ -117,6 +117,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
     );
 
   const finish = Effect.fn("snapshot.finish")(function* finish(input: {
+    readonly aliases: readonly Alias[];
     readonly investors: readonly Investor[];
     readonly results: readonly {
       readonly company: Omit<CompanyRow, "jobs">;
@@ -131,6 +132,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
     }));
     const hiring = input.results.filter(({ jobs }) => jobs.length > 0);
     const indexBytes = encodeJobIndex({
+      aliases: input.aliases,
       companies: hiring.map(({ company }) => company),
       investors: input.investors,
       jobs: hiring.flatMap(({ jobs }, company) =>

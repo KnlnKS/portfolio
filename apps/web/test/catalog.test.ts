@@ -39,6 +39,7 @@ const indexes = Effect.all({
   ),
   "index.bin": gzip(
     encodeJobIndex({
+      aliases: [],
       companies: [ramp, linear],
       investors: [],
       jobs: [job(0, 1, "Engineer"), job(0, 2, "Designer")],

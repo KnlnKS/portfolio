@@ -20,6 +20,8 @@ Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
 - A posting is identified across snapshots by (company, id). Packing both into one float keeps the saved and hidden checks to a single Set lookup per row.
 - Places are one dictionary of labels with a parent link each, every area stored before the areas inside it, so one forward pass spreads a match to everything within it. A job points at a set of places; a location filter marks the sets it touches, so the per-row check is still one lookup.
 - A location filter that equals a label picks that place alone; otherwise it picks every label containing it. Choosing "San Francisco, CA" from the list does not also pick "South San Francisco, CA".
+- Places are matched without accents or case, so "Sao Paulo" finds "São Paulo, Brazil". The browser folds the labels once, on the first location search.
+- Each spelling a board used for a place ("Bangalore", "NYC", "SF Bay Area") is stored as an alias of the place it most often named, and is matched like a label. A filter equal to an alias picks that place alone, so an alias must never hide a namesake: one its own label already contains ("Portland" for "Portland, OR") is left out, and so is one that is a word of a label outside its place ("LA" for Louisiana, beside "La Jolla, CA"; "Salisbury" for Harare, its old name). The December snapshot keeps 155 aliases, 2 kB of the index. The rule costs "München": "Kirchheim bei München, Germany" has it as a word, so only "Munich" finds Munich.
 - A row shows a job's first three places and how many more it has.
 - `minSalary`: 0 is any, 1 is "salary listed", anything else is a floor in thousands of USD.
 - The overview holds counts and filter options, small enough to ship with every page.
