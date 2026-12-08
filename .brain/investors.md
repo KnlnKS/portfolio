@@ -17,8 +17,7 @@ A firm whose site lists nothing a script can read is read from its board alone. 
 
 - `withBoard` joins the two and gives the board's companies the status the site lists under the same name.
 - `withSiteOnly` is for sites that give names only. A website then costs one request per company, so only companies the board does not already cover are looked up, and each answer is remembered between runs.
-- `EXITS` is how sites word an exit: "Acquired", "IPO", "Public".
-- `listedOn` reads a stock ticker such as "NYSE: DASH" as "public".
+- `statusOf` reads a status in whatever words a site uses. "Current" and "Private" mean active. An exit is worded many ways ("Acquired", "Aquired", "IPO", "M&A", "Merged", "Sold", "SPAC", "Acquired by Cisco") or shown as a stock ticker ("NYSE: DASH"), and all of them read as exited.
 
 ## Hosts several firms share
 
