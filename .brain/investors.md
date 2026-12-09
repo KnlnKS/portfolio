@@ -1,6 +1,6 @@
 # Investor sites
 
-One connector per firm in `apps/sync/src/vc/`. Each returns `PortfolioCompany` records. Run `pnpm --filter @portfolio/sync start portfolio <slug>` to see what one returns today.
+One connector per firm in `apps/sync/src/vc/`. Each returns `PortfolioCompany` records.
 
 ## The record (`connector.ts`)
 

@@ -21,7 +21,7 @@ export const Logo = <M>(
     width: `${size}`,
   });
 
-export const InvestorMarks = <M>(
+const InvestorMarks = <M>(
   h: Html.H<M>,
   backers: readonly string[],
   investors: readonly Investor[]

@@ -1,7 +1,7 @@
 import type { Schema } from "effect";
 import { Effect } from "effect";
 
-import { CompanyRow, JobGroups, paged } from "./domain.ts";
+import { CompanyList, JobGroups } from "./domain.ts";
 import { Overview } from "./jobs.ts";
 
 export const SNAPSHOT_DIRECTORY = "data";
@@ -14,14 +14,9 @@ export interface SnapshotFile<A> {
   readonly schema: Schema.Codec<A, unknown>;
 }
 
-const file = <A>(
-  path: string,
-  schema: Schema.Codec<A, unknown>
-): SnapshotFile<A> => ({ path, schema });
-
-export const FIRST_JOBS = file("jobs.json", JobGroups);
-export const FIRST_COMPANIES = file("companies.json", paged(CompanyRow));
-export const OVERVIEW = file("overview.json", Overview);
+export const FIRST_JOBS = { path: "jobs.json", schema: JobGroups };
+export const FIRST_COMPANIES = { path: "companies.json", schema: CompanyList };
+export const OVERVIEW = { path: "overview.json", schema: Overview };
 
 export const piped = (
   bytes: ArrayBuffer | Uint8Array<ArrayBuffer>,

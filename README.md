@@ -35,13 +35,11 @@ pnpm gate    # typecheck, tests, build and lint: the commit hook and CI run this
 pnpm fix     # format and apply safe lint fixes
 ```
 
-The sync takes arguments, and has two commands for working on a connector:
+The sync takes arguments:
 
 ```sh
 cd apps/sync
-node src/main.ts sync --only sequoia,a16z --limit 200
-node src/main.ts portfolio greylock          # what one investor lists
-node src/main.ts board ashby ramp            # what one job board lists
+node src/main.ts --only sequoia,a16z --limit 200
 ```
 
 `apps/sync/.cache` remembers which job board each company uses, so only the first run has to look for them.

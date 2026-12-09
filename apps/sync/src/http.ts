@@ -186,7 +186,7 @@ export const paged = <A, E, R>(
   Effect.gen(function* fetchAll() {
     const first = yield* fetch(0);
     const rest = yield* Effect.forEach(
-      Array.from({ length: Math.max(0, pages(first) - 1) }, (_, at) => at + 1),
+      Array.from({ length: Math.ceil(pages(first)) - 1 }, (_, at) => at + 1),
       fetch,
       { concurrency: 4 }
     );

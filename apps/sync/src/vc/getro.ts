@@ -26,7 +26,7 @@ export const getro = (collection: number) =>
         Results,
         { body: { filters: { page }, hitsPerPage: PAGE, page, query: "" } }
       ),
-    (first) => Math.ceil(first.results.count / PAGE)
+    (first) => first.results.count / PAGE
   ).pipe(
     Effect.map((pages) =>
       pages.flatMap(({ results }) =>

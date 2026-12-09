@@ -189,16 +189,18 @@ describe("capture", () => {
 
 describe("paged", () => {
   it.effect.prop(
-    "fetches the first page, then exactly the pages it says there are",
-    { pages: between(0, 9) },
-    Effect.fnUntraced(function* everyPage({ pages }) {
+    "fetches the first page, then as many as hold the rows it counts",
+    { rows: between(0, 40), size: between(1, 12) },
+    Effect.fnUntraced(function* everyPage({ rows, size }) {
       const fetched = yield* paged(
         (page) => Effect.succeed(page),
-        () => pages
+        () => rows / size
       );
-      expect(fetched).toStrictEqual(
-        Array.from({ length: Math.max(1, pages) }, (_, page) => page)
-      );
+      const pages = [0];
+      for (let seen = size; seen < rows; seen += size) {
+        pages.push(pages.length);
+      }
+      expect(fetched).toStrictEqual(pages);
     })
   );
 });

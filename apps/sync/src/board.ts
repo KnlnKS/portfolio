@@ -80,12 +80,11 @@ export const liveBoard = Effect.fn("liveBoard")(function* liveBoard(
     );
     if (Result.isSuccess(result)) {
       if (result.success.length > 0) {
-        const live: LiveBoard = {
+        return {
           detected: withoutGone(detected, gone),
           postings: result.success,
           ref,
         };
-        return live;
       }
     } else if (isMissing(result.failure)) {
       gone.push(ref);

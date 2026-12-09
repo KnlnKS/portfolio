@@ -5,7 +5,6 @@ import { WEBSITES } from "../src/overrides.ts";
 import {
   aside,
   exitIn,
-  investor,
   siteOnly,
   statusOf,
   text,
@@ -17,7 +16,6 @@ import {
   consider,
   considerHints,
 } from "../src/vc/consider.ts";
-import { getro } from "../src/vc/getro.ts";
 import { investors } from "../src/vc/registry.ts";
 import { sanity } from "../src/vc/sanity.ts";
 import { webflow } from "../src/vc/webflow.ts";
@@ -29,13 +27,6 @@ describe("text", () => {
     expect(text("<p>Tom &amp; Jerry</p>\n<p>build&nbsp;rockets</p>")).toBe(
       "Tom & Jerry build rockets"
     );
-  });
-});
-
-describe("investor", () => {
-  it("refuses an address it cannot read a domain from", () => {
-    expect(investor("Acme", "https://www.acme.vc/team").domain).toBe("acme.vc");
-    expect(() => investor("Acme", "acme ventures")).toThrow(/not a URL/u);
   });
 });
 
@@ -248,36 +239,6 @@ describe("wordpress", () => {
     Effect.gen(function* refused() {
       const failure = yield* Effect.flip(everyPost(() => refuse(400)));
       expect(failure.status).toBe(400);
-    })
-  );
-});
-
-const searched = Schema.decodeSync(
-  Schema.fromJsonString(
-    Schema.Struct({
-      page: Schema.optional(Schema.Int),
-    })
-  )
-);
-
-describe("getro", () => {
-  it.effect("reads every page of twelve the first page counts", () =>
-    Effect.gen(function* everyPage() {
-      const site = web(({ body }) => {
-        const { page } = searched(body);
-        return Response.json({
-          results: {
-            companies: [{ domain: `p${page}.com`, name: `P${page}` }],
-            count: 25,
-          },
-        });
-      });
-      const companies = yield* getro(7).pipe(Effect.provide(site.layer));
-      expect(companies).toStrictEqual([
-        { description: undefined, name: "P0", website: "p0.com" },
-        { description: undefined, name: "P1", website: "p1.com" },
-        { description: undefined, name: "P2", website: "p2.com" },
-      ]);
     })
   );
 });

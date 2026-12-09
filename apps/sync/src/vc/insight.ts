@@ -26,7 +26,7 @@ const companies = (filter = "") =>
   paged(
     (page) =>
       fetchJson(`${API}/get-companies?page=${page + 1}&sort=az${filter}`, List),
-    (first) => Math.ceil(first.max / PAGE)
+    (first) => first.max / PAGE
   ).pipe(Effect.map((lists) => lists.flatMap(({ rows }) => rows)));
 
 const website = (id: string) =>

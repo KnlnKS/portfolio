@@ -1,5 +1,5 @@
 import { CompanyQuery } from "@portfolio/core/companies";
-import { CompanyRow, paged } from "@portfolio/core/domain";
+import { CompanyList } from "@portfolio/core/domain";
 import { Effect } from "effect";
 import { Query } from "effect/ui";
 
@@ -14,7 +14,7 @@ export class SearchCompanies extends Query.Service<SearchCompanies>()(
     args: CompanyQuery.fields,
     error: DataError,
     staleTime,
-    success: paged(CompanyRow),
+    success: CompanyList,
   }
 ) {
   static readonly layer = this.toLayer(

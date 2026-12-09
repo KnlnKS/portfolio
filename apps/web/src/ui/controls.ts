@@ -27,7 +27,7 @@ const written = (attrs: SVGProps): Record<string, string> =>
     )
   );
 
-export const Icon = <M>(h: Html.H<M>, node: IconNode) =>
+const Icon = <M>(h: Html.H<M>, node: IconNode) =>
   h.svg
     .class("icon")
     .attrs({
@@ -45,7 +45,7 @@ export const Icon = <M>(h: Html.H<M>, node: IconNode) =>
       )
     );
 
-export const IconButton = <M>(
+const IconButton = <M>(
   h: Html.H<M>,
   label: string,
   icon: IconNode,
@@ -105,7 +105,7 @@ export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
   );
 
 export const HideButton = <M>(h: Html.H<M>, message: M) =>
-  IconButton(h, "Hide", X, message, "hide");
+  IconButton(h, "Hide", X, message);
 
 export const FilterButton = <M>(
   h: Html.H<M>,

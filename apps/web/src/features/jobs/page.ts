@@ -6,10 +6,10 @@ import {
   WORKPLACES,
 } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
-import { Effect, Equal, Layer, Schema } from "effect";
+import { Equal, Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
-import { Html, HtmlCommand, HtmlHead, HtmlSubscription } from "effect/ui/html";
+import { Html, HtmlHead } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
@@ -63,41 +63,6 @@ const filtersIn = (search: typeof JobsRoute.Type.search) =>
     (name) => name !== "q" && name !== "company" && search[name]
   ).length;
 
-const SearchBox = Html.ref("SearchBox", "input");
-
-const ROW_ACTIONS = ["next", "previous", "save", "hide"] as const;
-
-class RowAction extends Command.Service<RowAction>()("RowAction", {
-  args: { action: Schema.Literals(ROW_ACTIONS) },
-  success: Schema.Void,
-}) {
-  static readonly layer = this.toLayer(
-    Effect.succeed(({ action }) =>
-      Effect.sync(() => {
-        const rows = [...document.querySelectorAll<HTMLElement>(".row")];
-        const at = rows.findIndex((row) =>
-          row.contains(document.activeElement)
-        );
-        const focus = (to: number) =>
-          rows[Math.max(0, Math.min(rows.length - 1, to))]
-            ?.querySelector("a")
-            ?.focus();
-        if (action === "next" || action === "previous") {
-          focus(action === "next" ? at + 1 : at - 1);
-          return;
-        }
-        const button = rows[at]?.querySelector<HTMLElement>(
-          action === "save" ? ".save" : ".hide"
-        );
-        if (action === "hide") {
-          focus(at + 1 < rows.length ? at + 1 : at - 1);
-        }
-        button?.click();
-      })
-    )
-  );
-}
-
 const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
   ClickedClear: {},
@@ -107,8 +72,6 @@ const JobsMessage = UiSchema.TaggedEnum({
   ClickedPage: { page: Schema.Int },
   ClickedSave: { key: Schema.String },
   ClickedUnhide: {},
-  PressedRowKey: { action: Schema.Literals(ROW_ACTIONS) },
-  PressedSlash: {},
 });
 
 const set =
@@ -155,22 +118,6 @@ const JobsPageNoDeps = Html.component({
     filtering: filtersIn($.props.route.search) > 0,
     shown: {},
   }),
-  subscriptions: () => [
-    HtmlSubscription.keySequences([
-      { key: "/", message: JobsMessage.PressedSlash() },
-      ...(
-        [
-          ["j", "next"],
-          ["k", "previous"],
-          ["s", "save"],
-          ["x", "hide"],
-        ] as const
-      ).map(([key, action]) => ({
-        key,
-        message: JobsMessage.PressedRowKey({ action }),
-      })),
-    ]),
-  ],
   update: {
     ChangedFilter: ($, { name, value }) =>
       $.run(setFilter($.props.route, name, value)),
@@ -183,10 +130,6 @@ const JobsPageNoDeps = Html.component({
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
     ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
     ClickedUnhide: ($) => $.emit(PrefsEvent.ClearedHidden()),
-    PressedRowKey: ($, { action }) =>
-      $.run(RowAction.make({ action }).pipe(Command.asNoop)),
-    PressedSlash: ($) =>
-      $.run(HtmlCommand.Focus.make({ ref: SearchBox }).pipe(Command.asNoop)),
   },
   view: (h, { filtering }) => {
     const { prefs, route } = h.props;
@@ -219,9 +162,7 @@ const JobsPageNoDeps = Html.component({
                 search.q,
                 set("q"),
                 hint
-              )
-                .ref(SearchBox)
-                .attr("autofocus", ""),
+              ).attr("autofocus", ""),
               h.span
                 .class("tips")
                 .children(
@@ -316,7 +257,5 @@ const JobsPageNoDeps = Html.component({
 });
 
 export const JobsPage = JobsPageNoDeps.pipe(
-  Component.provide(
-    Layer.mergeAll(SearchJobs.layer, GetOverview.layer, RowAction.layer)
-  )
+  Component.provide(Layer.mergeAll(SearchJobs.layer, GetOverview.layer))
 );

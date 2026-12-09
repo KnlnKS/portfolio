@@ -25,7 +25,7 @@ export const coatue: VcConnector = {
         `https://www.coatue.com/api/portfolio-grid-item-list?skip=${page * PAGE}`,
         List
       ),
-    (first) => Math.ceil(first.total / PAGE)
+    (first) => first.total / PAGE
   ).pipe(
     Effect.map((pages) =>
       pages.flatMap(({ items }) =>

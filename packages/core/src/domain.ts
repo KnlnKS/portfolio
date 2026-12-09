@@ -1,8 +1,12 @@
 import { Schema } from "effect";
 import { Markdown } from "effect/ui/html";
 
-export const ATS = ["greenhouse", "lever", "ashby", "rippling"] as const;
-export const Ats = Schema.Literals(ATS);
+export const Ats = Schema.Literals([
+  "greenhouse",
+  "lever",
+  "ashby",
+  "rippling",
+]);
 export type Ats = typeof Ats.Type;
 
 export const WORKPLACES = ["remote", "hybrid", "onsite"] as const;
@@ -105,26 +109,20 @@ export const PAGE_SIZE = 50;
 export const GROUPS_PER_PAGE = 25;
 export const GROUP_ROWS = 3;
 
-export const paged = <S extends Schema.Top>(row: S) =>
+const paged = <S extends Schema.Top>(row: S) =>
   Schema.Struct({ rows: Schema.Array(row), total: Schema.Int });
 
-export const JobGroup = Schema.Struct({
-  company: CompanyRef,
-  ...paged(JobRow).fields,
-});
-export type JobGroup = typeof JobGroup.Type;
+export const CompanyList = paged(CompanyRow);
+export type CompanyList = typeof CompanyList.Type;
 
 export const JobGroups = Schema.Struct({
   companies: Schema.Int,
-  groups: Schema.Array(JobGroup),
+  groups: Schema.Array(
+    Schema.Struct({ company: CompanyRef, ...paged(JobRow).fields })
+  ),
   jobs: Schema.Int,
 });
 export type JobGroups = typeof JobGroups.Type;
-
-export interface Page<Row> {
-  readonly rows: readonly Row[];
-  readonly total: number;
-}
 
 export const CompanyDetail = Schema.Struct({
   company: CompanyRow,

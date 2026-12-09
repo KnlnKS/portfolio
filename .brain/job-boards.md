@@ -1,6 +1,6 @@
 # Job boards
 
-One connector per applicant tracking system in `apps/sync/src/ats/`. Run `pnpm --filter @portfolio/sync start board <ats> <board>` to see what one returns today.
+One connector per applicant tracking system in `apps/sync/src/ats/`.
 
 ## The contract (`connector.ts`)
 

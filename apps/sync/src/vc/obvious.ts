@@ -21,7 +21,7 @@ export const obvious: VcConnector = {
       fetchJson("https://obvious.com/wp-admin/admin-ajax.php", Page, {
         form: { action: "portfolio_load_more", paged: String(page + 1) },
       }),
-    (first) => Math.ceil(first.data.total_posts / PAGE)
+    (first) => first.data.total_posts / PAGE
   ).pipe(
     Effect.map((pages) => {
       const $ = load(pages.map(({ data }) => data.articles).join(""));

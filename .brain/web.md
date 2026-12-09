@@ -31,7 +31,6 @@ They are job keys in `localStorage` and never leave the browser. Storage can be 
 - The filters sit behind the button at the end of the search box. The row starts open when the URL already holds a filter, so a shared link shows what narrowed it.
 - Saved and Hiring now are toggle chips. Saved shows only once a job is saved, or while its filter is on, so it can still be turned off after the last job is unsaved.
 - A click that dismisses a popover still lands on what is under it, and under the menus is a list of links. While a menu is open the results take no pointer events, so that click only closes the menu.
-- Keyboard actions (j, k, s, x) act on the row that holds focus, read straight off the page. Hiding removes the row, so focus moves on before it goes.
 - How many rows of a company are open lives in the jobs page's model, not the URL: a shared link shows the same companies, each folded to its first three jobs.
 - A keystroke in the search box reaches the page in 5 to 11 ms with the index loaded (dev build, 73,866 jobs), so the list is rendered whole on every change with no memoising.
 
@@ -41,7 +40,7 @@ They are job keys in `localStorage` and never leave the browser. Storage can be 
 - The header and a page's band are two elements painted the same blue. The header's height is fractional (55.48px in a 1024px window), so both edges are antialiased against the white page behind them; the header overlaps the band by `--seam` so no light line can show between them.
 - The site is light only. The blue band is the design and has no dark counterpart, so `color-scheme` says `light` and form controls follow it.
 - A page renders its own `<main>`: a blue `.band` holding its heading or search, then a `.body`. The two list pages share `Tally`, which says loading, failed or how many, and `Results`, which holds the list while a newer answer is on its way.
-- IBM Plex Serif is served from our own origin (`@fontsource/ibm-plex-serif`, latin subset, about 20 KB a file). The 400 and 500 weights are preloaded because every page uses them above the fold; 600 and italic are fetched only when a job description asks for them.
+- IBM Plex Serif is served from our own origin (`@fontsource/ibm-plex-serif`, latin subset, about 20 KB a file). The 400 and 500 weights are preloaded because every page uses them above the fold; 600 and italic are fetched only when a job description asks for them. Bold stays at 600 and not the preloaded 500: the only italic face is 400, and a browser thickens a face only when 600 or more is asked for, so at 500 bold italic draws exactly as plain italic.
 - The latin subset has no arrows or stars, and a glyph it lacks is drawn from a fallback font and looks foreign. Icons are Lucide's shapes written inline as SVG by `Icon`, which imports each one by name so the bundle carries only those used (about 1 KB gzip).
 - Logos are hotlinked from Google's favicon service (`www.google.com/s2/favicons`), which answers 404 for a domain it has no icon for. The image then shows its white rounded square, so every logo has a paper background.
 - Rows far below the fold skip layout until scrolled near (`content-visibility`).
