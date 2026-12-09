@@ -1,0 +1,13 @@
+{
+  "name": "Fruitful",
+  "description": "Fruitful is the financial membership helping Americans understand, organize, and optimize their finances. Fruitful provides one-on-one financial guidance tailored to members’ unique lifestyles, goals, and stressors,…",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fruitful"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

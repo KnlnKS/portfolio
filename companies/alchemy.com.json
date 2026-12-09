@@ -1,0 +1,15 @@
+{
+  "name": "Alchemy",
+  "status": "active",
+  "description": "Alchemy is building a web3 operating system and developer platform that helps developers build on modern blockchains.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alchemy"
+  },
+  "searched": "2026-12-08"
+}

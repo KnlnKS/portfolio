@@ -1,0 +1,13 @@
+{
+  "name": "Mobot",
+  "status": "active",
+  "description": "Mobot is a QA-as-a-service platform using actual mechanical robots",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "teammobot"
+  },
+  "searched": "2026-12-08"
+}

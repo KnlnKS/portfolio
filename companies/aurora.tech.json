@@ -1,0 +1,16 @@
+{
+  "name": "Aurora",
+  "status": "exited",
+  "description": "Aurora delivers the benefits of self-driving technology safely and efficiently. Aurora is solving today’s most complex AI, automation and engineering challenges to catalyze the self-driving revolution.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "index-ventures",
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aurora-operations-inc"
+  },
+  "searched": "2026-12-08"
+}

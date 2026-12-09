@@ -1,0 +1,14 @@
+{
+  "name": "Vals AI",
+  "status": "active",
+  "description": "Vals.ai improves model benchmarks by focusing on industry tasks, addressing compromised leaderboards, and ensuring transparent evaluations.",
+  "investors": [
+    "a16z",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vals-ai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "OnDeck",
+  "status": "exited",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "enova"
+  },
+  "searched": "2026-12-08"
+}

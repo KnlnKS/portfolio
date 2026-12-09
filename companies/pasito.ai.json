@@ -1,0 +1,15 @@
+{
+  "name": "Pasito",
+  "status": "active",
+  "description": "Pasito builds AI agents for insurance and benefits—transforming how benefits are built, delivered, and experienced. Our Core AI ingests and understands plan documents and employee census data to build structured benefit…",
+  "investors": [
+    "insight-partners",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pasito"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

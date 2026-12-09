@@ -1,0 +1,14 @@
+{
+  "name": "Brainbase Labs",
+  "status": "active",
+  "description": "Internal agent infrastructure for enterprise",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "brainbaselabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

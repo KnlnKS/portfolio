@@ -1,0 +1,15 @@
+{
+  "name": "Apiiro",
+  "status": "active",
+  "description": "Apiiro enables security and development teams to proactively remediate risk before releasing to the cloud. Apiiro develops the industry's first Code Risk Platform™ to aid application and infrastructure stakeholders to…",
+  "investors": [
+    "general-catalyst",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "apiiro"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

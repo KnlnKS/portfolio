@@ -1,0 +1,17 @@
+{
+  "name": "Mistral",
+  "status": "active",
+  "description": "Mistral is on a mission to push AI forward, to serve the open community and their enterprise customers. They are committed to driving the AI revolution by developing open-weight models that are on par with proprietary…",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "general-catalyst",
+    "index-ventures",
+    "conviction"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mistral.ai"
+  },
+  "searched": "2026-12-08"
+}

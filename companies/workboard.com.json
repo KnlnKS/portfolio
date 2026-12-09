@@ -1,0 +1,15 @@
+{
+  "name": "WorkBoard",
+  "status": "active",
+  "description": "WorkBoard powers the digital operating rhythm for companies around the globe, providing organization-wide clarity, alignment, and insights for growth.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "workboard"
+  },
+  "searched": "2026-12-08"
+}

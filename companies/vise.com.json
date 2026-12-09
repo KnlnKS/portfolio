@@ -1,0 +1,12 @@
+{
+  "name": "Vise",
+  "description": "Vise automates investment management with AI. Its full-stack platform spans the entire lifecycle of the advisor-client relationship, from customizing and managing client portfolios to providing ongoing intelligence.…",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vise"
+  },
+  "searched": "2026-12-08"
+}

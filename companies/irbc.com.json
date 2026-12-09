@@ -1,0 +1,13 @@
+{
+  "name": "IRBC",
+  "status": "active",
+  "description": "AI-native financial institution for global businesses + agents.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "irbc"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "AutogenAI",
+  "status": "active",
+  "description": "Provides a Generative AI solution that assists customers in generating high-quality draft RFPs, tenders and bid proposals.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "autogenai"
+  },
+  "searched": "2026-12-08"
+}

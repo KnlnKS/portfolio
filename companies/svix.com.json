@@ -1,0 +1,14 @@
+{
+  "name": "Svix",
+  "status": "active",
+  "description": "Svix is the enterprise ready webhook service. Their simple API lets you build a state-of-the-art webhooks sending solution in minutes so you can focus on your business.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "svix"
+  },
+  "searched": "2026-12-08"
+}

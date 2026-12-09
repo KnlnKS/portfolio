@@ -1,0 +1,13 @@
+{
+  "name": "Rovi Health",
+  "status": "active",
+  "description": "AI healthcare concierge for employees",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "rovihealth"
+  },
+  "searched": "2026-12-09"
+}

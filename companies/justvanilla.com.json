@@ -1,0 +1,14 @@
+{
+  "name": "Vanilla",
+  "status": "active",
+  "description": "Vanilla is the world’s first Estate Advisory Platform, purpose-built by advisors and estate professionals to help wealth management firms deliver a holistic, modern estate planning experience to their clients. With…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vanilla"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

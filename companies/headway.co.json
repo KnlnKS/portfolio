@@ -1,0 +1,15 @@
+{
+  "name": "Headway",
+  "status": "active",
+  "description": "The largest national network of mental health providers who accept insurance",
+  "investors": [
+    "a16z",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "headway"
+  },
+  "searched": "2026-12-08"
+}

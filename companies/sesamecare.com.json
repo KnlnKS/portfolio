@@ -1,0 +1,14 @@
+{
+  "name": "Sesame",
+  "status": "active",
+  "description": "Sesame is an award-winning company that offers Americans quality, convenient health care at half the typical price. The company's AI-enabled marketplace eliminates insurance, allowing healthcare providers to compete on…",
+  "investors": [
+    "general-catalyst",
+    "gv"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "sesame"
+  },
+  "searched": "2026-12-08"
+}

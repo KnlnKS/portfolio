@@ -1,0 +1,16 @@
+{
+  "name": "Runway",
+  "status": "active",
+  "description": "Runway is an applied AI research company shaping the next era of art, entertainment and human creativity.",
+  "investors": [
+    "salesforce-ventures",
+    "lux-capital",
+    "coatue",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "runway-ml"
+  },
+  "searched": "2026-12-08"
+}

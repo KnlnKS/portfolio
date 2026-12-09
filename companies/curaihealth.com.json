@@ -1,0 +1,14 @@
+{
+  "name": "Curai Health",
+  "status": "active",
+  "description": "Curai is a virtual care company that uses Artificial Intelligence to provide chat-based primary care at a lower cost. It aims to make affordable, high-quality primary care accessible to everyone on the planet, whenever…",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "curai"
+  },
+  "searched": "2026-12-08"
+}

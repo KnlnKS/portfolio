@@ -1,0 +1,14 @@
+{
+  "name": "Netography",
+  "status": "active",
+  "description": "Turn any device in your network into a security asset. Netography, through remote monitoring and analysis, allows your network secures itself with or without your direction.",
+  "investors": [
+    "a16z",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "vectranetworks"
+  },
+  "searched": "2026-12-08"
+}

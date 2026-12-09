@@ -1,0 +1,18 @@
+{
+  "name": "Dropbox",
+  "status": "exited",
+  "description": "Dropbox is a collaboration and storage platform transforming the way people and teams work together.",
+  "investors": [
+    "sequoia",
+    "salesforce-ventures",
+    "y-combinator",
+    "greylock",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dropbox"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

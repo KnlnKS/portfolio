@@ -1,0 +1,14 @@
+{
+  "name": "dili",
+  "status": "active",
+  "description": "Automating Compliance for Construction",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dili"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

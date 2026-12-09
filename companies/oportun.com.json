@@ -1,0 +1,14 @@
+{
+  "name": "Oportun",
+  "status": "exited",
+  "description": "Consumer lending to the Hispanic community.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "oportun"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

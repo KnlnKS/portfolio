@@ -1,0 +1,15 @@
+{
+  "name": "SnapLogic",
+  "status": "active",
+  "description": "SnapLogic provides a platform for enterprise cloud and big data integration. The company's Intelligent Integration Platform accelerates data and process flow across applications, databases, data warehouses, big data…",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "snaplogic"
+    },
+    "why": "The Lever board snaplogic is SnapLogic, checked by hand: its postings describe SnapLogic's integration platform and list San Mateo and Lehi. snaplogic.com links no board that discovery could find or confirm."
+  }
+}

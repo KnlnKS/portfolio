@@ -1,0 +1,13 @@
+{
+  "name": "Alpaca",
+  "status": "active",
+  "description": "API-first stock and crypto brokerage platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "alpaca"
+  },
+  "searched": "2026-12-08"
+}

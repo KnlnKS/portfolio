@@ -1,0 +1,13 @@
+{
+  "name": "Loombotic",
+  "status": "active",
+  "description": "Automating Wire Harness Manufacturing",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "loombotic"
+  },
+  "searched": "2026-12-09"
+}

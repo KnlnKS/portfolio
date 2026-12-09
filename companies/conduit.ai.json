@@ -1,0 +1,13 @@
+{
+  "name": "Conduit",
+  "status": "active",
+  "description": "AI Agents for Hospitality",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "conduitai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Plaid",
+  "status": "active",
+  "description": "Plaid is focused on democratizing financial services through technology. They build beautiful consumer experiences, developer-friendly infrastructure, and intelligent tools that give everyone the ability to create…",
+  "investors": [
+    "a16z",
+    "ribbit-capital",
+    "index-ventures",
+    "coatue",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "plaid"
+  },
+  "searched": "2026-12-08"
+}

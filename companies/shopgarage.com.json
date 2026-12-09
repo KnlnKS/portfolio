@@ -1,0 +1,13 @@
+{
+  "name": "Garage",
+  "status": "active",
+  "description": "America's marketplace for mission-critical assets.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "garage"
+  },
+  "searched": "2026-12-08"
+}

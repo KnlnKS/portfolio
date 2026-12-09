@@ -1,0 +1,13 @@
+{
+  "name": "Cloudanix",
+  "status": "active",
+  "description": "Cloud and Container Security Platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "cloudanix-com"
+  },
+  "searched": "2026-12-09"
+}

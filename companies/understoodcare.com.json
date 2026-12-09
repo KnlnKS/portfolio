@@ -1,0 +1,13 @@
+{
+  "name": "Understood Care",
+  "status": "active",
+  "description": "Healthcare personal assistants for Medicare patients.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "understoodcare"
+  },
+  "searched": "2026-12-08"
+}

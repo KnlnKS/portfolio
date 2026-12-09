@@ -1,0 +1,14 @@
+{
+  "name": "Niteshift",
+  "status": "active",
+  "description": "The full-stack cloud for coding agents.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "niteshift"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

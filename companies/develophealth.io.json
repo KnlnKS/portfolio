@@ -1,0 +1,13 @@
+{
+  "name": "Develop Health",
+  "description": "Prior authorization, automated",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "develop-health"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

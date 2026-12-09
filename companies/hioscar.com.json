@@ -1,0 +1,19 @@
+{
+  "name": "Oscar",
+  "status": "exited",
+  "description": "Health insurance built on a full-stack tech platform",
+  "investors": [
+    "khosla-ventures",
+    "founders-fund",
+    "general-catalyst",
+    "8vc",
+    "coatue",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "oscar"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

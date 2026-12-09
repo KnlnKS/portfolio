@@ -1,0 +1,14 @@
+{
+  "name": "Oklo",
+  "status": "exited",
+  "description": "Emission free, always on power from advanced fission power plants.",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "oklo"
+  },
+  "searched": "2026-12-08"
+}

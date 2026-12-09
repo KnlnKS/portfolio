@@ -1,0 +1,15 @@
+{
+  "name": "Wheel",
+  "status": "active",
+  "description": "Wheel is a health tech company providing companies and clinicians with everything they need to start delivering care to patients virtually. Wheel makes it simple for companies to build virtual care services under their…",
+  "investors": [
+    "lightspeed",
+    "salesforce-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wheel"
+  },
+  "searched": "2026-12-08"
+}

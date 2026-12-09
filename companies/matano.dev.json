@@ -1,0 +1,9 @@
+{
+  "name": "Matano",
+  "status": "active",
+  "description": "Cloud Native SIEM (alternative to Splunk/Elastic)",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

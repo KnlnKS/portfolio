@@ -1,0 +1,13 @@
+{
+  "name": "UnitQ",
+  "status": "active",
+  "description": "AI-enabled quality monitoring platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "unitq"
+  },
+  "searched": "2026-12-08"
+}

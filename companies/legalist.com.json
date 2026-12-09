@@ -1,0 +1,13 @@
+{
+  "name": "Legalist",
+  "status": "active",
+  "description": "Legal investment firm",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "legalist"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "2U",
+  "status": "exited",
+  "description": "2U is a SaaS platform that provides schools with the comprehensive operating infrastructure. In March 2014, 2U went public (NASDAQ: TWOU).",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "2u"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

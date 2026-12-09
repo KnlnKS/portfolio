@@ -1,0 +1,17 @@
+{
+  "name": "Sword Health",
+  "status": "active",
+  "description": "Freeing the world from pain",
+  "investors": [
+    "khosla-ventures",
+    "founders-fund",
+    "general-catalyst"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "swordhealth"
+    },
+    "why": "The Greenhouse board swordhealth is Sword Health, checked by hand: postings describe Sword's AI care for pain and health. swordhealth.com links no board that discovery could find or confirm."
+  }
+}

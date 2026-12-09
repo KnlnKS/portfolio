@@ -1,0 +1,12 @@
+{
+  "name": "CarOnSale",
+  "status": "active",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "caronsale"
+  },
+  "searched": "2026-12-08"
+}

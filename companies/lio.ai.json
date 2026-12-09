@@ -1,0 +1,15 @@
+{
+  "name": "Lio",
+  "status": "active",
+  "description": "The World's First Multi-Agent System for Procurement",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lio"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

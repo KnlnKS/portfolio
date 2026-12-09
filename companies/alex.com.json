@@ -1,0 +1,13 @@
+{
+  "name": "Alex",
+  "status": "active",
+  "description": "Alex is the AI recruiter for hiring great people.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alexai"
+  },
+  "searched": "2026-12-08"
+}

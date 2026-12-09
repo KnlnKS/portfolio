@@ -1,0 +1,16 @@
+{
+  "name": "Bedrock Robotics",
+  "status": "active",
+  "description": "Bedrock is automating heavy machinery for construction jobsites.",
+  "investors": [
+    "bessemer",
+    "8vc",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bedrock-robotics"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Signal AI",
+  "status": "active",
+  "description": "Signal AI offers an external intelligence platform that ingests data from media, social, regulatory, and broadcast sources and converts it into structured insights. It supports functions in enterprise risk, reputation,…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "signal-ai"
+  },
+  "searched": "2026-12-08"
+}

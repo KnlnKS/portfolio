@@ -1,0 +1,13 @@
+{
+  "name": "CarbonChain",
+  "status": "active",
+  "description": "We help companies automate the accounting of their carbon emissions",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "carbonchain"
+  },
+  "searched": "2026-12-08"
+}

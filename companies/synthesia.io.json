@@ -1,0 +1,15 @@
+{
+  "name": "Synthesia",
+  "status": "active",
+  "description": "AI synthetic video platform",
+  "investors": [
+    "accel",
+    "gv",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "synthesia"
+  },
+  "searched": "2026-12-08"
+}

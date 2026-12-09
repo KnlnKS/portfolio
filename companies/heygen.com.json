@@ -1,0 +1,12 @@
+{
+  "name": "HeyGen",
+  "investors": [
+    "conviction"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "heygen"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Deepnote",
+  "status": "active",
+  "description": "A better data science notebook.",
+  "investors": [
+    "index-ventures",
+    "y-combinator",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "deepnote"
+  },
+  "searched": "2026-12-08"
+}

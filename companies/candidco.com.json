@@ -1,0 +1,13 @@
+{
+  "name": "Candid Co.",
+  "status": "active",
+  "description": "Candid Co. provides consumers with straighter teeth using a clear aligner system for at-home treatment that is hassle-free and affordable.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "candid"
+  },
+  "searched": "2026-12-08"
+}

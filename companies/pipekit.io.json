@@ -1,0 +1,14 @@
+{
+  "name": "Pipekit",
+  "status": "active",
+  "description": "Pipekit scales data & AI pipelines for enterprises",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pipekit"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

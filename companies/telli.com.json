@@ -1,0 +1,13 @@
+{
+  "name": "telli",
+  "status": "active",
+  "description": "intelligent interactions",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "telli"
+  },
+  "searched": "2026-12-08"
+}

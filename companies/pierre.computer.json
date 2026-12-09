@@ -1,0 +1,8 @@
+{
+  "name": "Pierre",
+  "status": "exited",
+  "description": "Pierre Computer Company is a software company that produces low level, composable product infrastructure for machine work.",
+  "investors": [
+    "sequoia"
+  ]
+}

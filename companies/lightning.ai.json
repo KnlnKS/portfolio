@@ -1,0 +1,15 @@
+{
+  "name": "Lightning AI",
+  "status": "active",
+  "description": "Making it possible to build ML in days, not months.",
+  "investors": [
+    "index-ventures",
+    "bain-capital-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lightningai"
+  },
+  "searched": "2026-12-08"
+}

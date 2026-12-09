@@ -1,0 +1,12 @@
+{
+  "name": "Macroscope",
+  "description": "Macroscope helps companies understand the status of everything happening within their software development process. It gives you a birds eye view of how the codebase is changing, how the product is evolving, and what…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "macroscope"
+  },
+  "searched": "2026-12-08"
+}

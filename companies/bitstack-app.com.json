@@ -1,0 +1,13 @@
+{
+  "name": "Bitstack",
+  "status": "active",
+  "description": "All things money, with better money",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bitstack"
+  },
+  "searched": "2026-12-08"
+}

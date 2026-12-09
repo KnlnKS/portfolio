@@ -1,0 +1,16 @@
+{
+  "name": "Eikon Therapeutics",
+  "status": "exited",
+  "description": "Operator of a drug discovery and development platform intended to offer a novel treatment for life-threatening diseases.",
+  "investors": [
+    "general-catalyst",
+    "lux-capital"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "eikontherapeutics"
+    },
+    "why": "The Greenhouse board eikontherapeutics is Eikon Therapeutics, hiring in Millbrae and Jersey City, checked by hand. It never names eikontx.com, so a guess at it cannot be confirmed."
+  }
+}

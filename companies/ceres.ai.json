@@ -1,0 +1,13 @@
+{
+  "name": "CeresAI",
+  "status": "active",
+  "description": "Ceres AI is a SaaS-based aerial spectral imagery and analytics company that serves farmers and agribusinesses. Using proprietary sensors, analytics, machine learning models, and plant science, Ceres delivers…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "ceresai"
+  },
+  "searched": "2026-12-09"
+}

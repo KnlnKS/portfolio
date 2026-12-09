@@ -1,0 +1,14 @@
+{
+  "name": "ICON",
+  "description": "ICON is the global leader in construction technology, developing robotics, intelligent software systems, and advanced materials that are changing the way the world builds on Earth and beyond.",
+  "investors": [
+    "8vc"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "iconcareers"
+    },
+    "why": "The Greenhouse board iconcareers is ICON, checked by hand: iconbuild.com/careers loads its openings from it, and its postings are ICON's Austin construction roles. iconbuild.com links no board that discovery could find or confirm."
+  }
+}

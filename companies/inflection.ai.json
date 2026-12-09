@@ -1,0 +1,13 @@
+{
+  "name": "Inflection",
+  "status": "active",
+  "description": "An AI studio driven to create a personal intelligence for everyone.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "inflectionai"
+  },
+  "searched": "2026-12-08"
+}

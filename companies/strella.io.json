@@ -1,0 +1,13 @@
+{
+  "name": "Strella",
+  "status": "active",
+  "description": "Strella is a SaaS solution that allows innovative product teams to run fast, continuous user research using AI.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "strella"
+  },
+  "searched": "2026-12-08"
+}

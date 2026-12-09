@@ -1,0 +1,13 @@
+{
+  "name": "Allen Control Systems",
+  "description": "Autonomous precision weapon systems designed to counter drones.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "allen-control-systems"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

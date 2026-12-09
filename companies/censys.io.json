@@ -1,0 +1,14 @@
+{
+  "name": "Censys",
+  "status": "active",
+  "description": "Censys is the trusted provider of Internet security data.",
+  "investors": [
+    "greylock",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "censys"
+  },
+  "searched": "2026-12-08"
+}

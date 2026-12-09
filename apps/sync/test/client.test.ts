@@ -1,6 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
-import { Effect, Fiber, Layer, Schema } from "effect";
-import { HttpClient, HttpClientResponse } from "effect/http";
+import { Clock, Data, Effect, Fiber, Layer, Schema } from "effect";
+import { HttpClient, HttpClientError, HttpClientResponse } from "effect/http";
 import { TestClock } from "effect/testing";
 
 import { answering, sendingAgain } from "../src/client.ts";
@@ -9,16 +9,31 @@ import { memory, refuse } from "./support.ts";
 
 const URL = "https://source.example/pets";
 
+class Unreachable extends Data.TaggedError("Unreachable")<{
+  readonly code: string;
+}> {}
+
 const scripted = (
-  answer: (times: number, url: string) => Effect.Effect<Response>
+  answer: (times: number, url: string) => Effect.Effect<Response, Unreachable>
 ): { client: HttpClient.HttpClient; sent: Map<string, number> } => {
   const sent = new Map<string, number>();
   return {
     client: HttpClient.make((request, url) => {
       const times = (sent.get(url.href) ?? 0) + 1;
       sent.set(url.href, times);
-      return Effect.map(answer(times, url.href), (response) =>
-        HttpClientResponse.fromWeb(request, response)
+      return answer(times, url.href).pipe(
+        Effect.map((response) => HttpClientResponse.fromWeb(request, response)),
+        Effect.mapError(
+          ({ code }) =>
+            new HttpClientError.HttpClientError({
+              reason: new HttpClientError.TransportError({
+                cause: new TypeError("fetch failed", {
+                  cause: Object.assign(new Error(code), { code }),
+                }),
+                request,
+              }),
+            })
+        )
       );
     }),
     sent,
@@ -77,7 +92,7 @@ describe("sendingAgain", () => {
 
 const asking = (
   url: string,
-  answer: (times: number) => Effect.Effect<Response>
+  answer: (times: number) => Effect.Effect<Response, Unreachable>
 ) =>
   Effect.gen(function* asked() {
     const { client, sent } = scripted(answer);
@@ -94,6 +109,9 @@ const asking = (
 
 const busy = () => Effect.succeed(refuse(429));
 
+const failingWith = (code: string) => () =>
+  Effect.fail(new Unreachable({ code }));
+
 describe("answering", () => {
   it.effect("asks a source that never answers once, for a minute", () =>
     Effect.gen(function* hung() {
@@ -108,5 +126,87 @@ describe("answering", () => {
     Effect.gen(function* refused() {
       expect(yield* asking(URL, busy)).toStrictEqual({ status: 429, times: 6 });
     })
+  );
+
+  it.effect(
+    "asks a host with no address or a bad certificate once, and one that hung up six times",
+    () =>
+      Effect.gen(function* unreachable() {
+        const once = { status: null, times: 1 };
+        expect(yield* asking(URL, failingWith("ENOTFOUND"))).toStrictEqual(
+          once
+        );
+        expect(
+          yield* asking(URL, failingWith("CERT_HAS_EXPIRED"))
+        ).toStrictEqual(once);
+        expect(yield* asking(URL, failingWith("ECONNRESET"))).toStrictEqual({
+          status: null,
+          times: 6,
+        });
+      })
+  );
+
+  it.effect(
+    "asks Greenhouse once every 66 ms and other hosts at once, and lets a request wait longer than it may take",
+    () =>
+      Effect.gen(function* paced() {
+        const board = "https://boards-api.greenhouse.io/v1/boards/acme/jobs";
+        const { client, sent } = scripted(() =>
+          Effect.succeed(new Response("ok"))
+        );
+        const ask = (url: string) =>
+          Effect.forEach(Array.from({ length: 2000 }), () => fetchText(url), {
+            concurrency: "unbounded",
+          }).pipe(
+            Effect.provide(
+              Layer.succeed(HttpClient.HttpClient, answering(client))
+            ),
+            Effect.forkChild
+          );
+        const boards = yield* ask(board);
+        yield* ask(URL);
+        yield* TestClock.adjust("66 seconds");
+        expect(Object.fromEntries(sent)).toStrictEqual({
+          [URL]: 2000,
+          [board]: 1000,
+        });
+        yield* TestClock.adjust("3 minutes");
+        expect(yield* Fiber.join(boards)).toHaveLength(2000);
+      })
+  );
+
+  it.effect(
+    "asks Greenhouse nothing for a minute after it refuses, and loses no request to the refusal",
+    () =>
+      Effect.gen(function* refusedOnce() {
+        const board = "https://boards-api.greenhouse.io/v1/boards/acme/jobs";
+        let refusing = 0;
+        const { client, sent } = scripted((times) =>
+          Effect.map(Clock.currentTimeMillis, (now) => {
+            if (times === 3) {
+              refusing = now + 60_000;
+            }
+            return now < refusing ? refuse(429) : new Response("ok");
+          })
+        );
+        const answers = yield* Effect.forEach(
+          Array.from({ length: 10 }),
+          () => fetchText(board),
+          { concurrency: "unbounded" }
+        ).pipe(
+          Effect.provide(
+            Layer.succeed(HttpClient.HttpClient, answering(client))
+          ),
+          Effect.forkChild
+        );
+        yield* TestClock.adjust("5 seconds");
+        const before = sent.get(board);
+        yield* TestClock.adjust("50 seconds");
+        expect(sent.get(board)).toBe(before);
+        yield* TestClock.adjust("1 minute");
+        expect(yield* Fiber.join(answers)).toStrictEqual(
+          Array.from({ length: 10 }, () => "ok")
+        );
+      })
   );
 });

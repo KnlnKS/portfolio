@@ -1,0 +1,20 @@
+{
+  "name": "Affirm",
+  "status": "exited",
+  "description": "Affirm is a next-generation consumer finance company providing shoppers with instant point-of-sale financing for online purchases. Started by PayPal co-founder Max Levchin, Affirm?s data-driven approach looks beyond a…",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "khosla-ventures",
+    "founders-fund",
+    "ribbit-capital",
+    "battery-ventures",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "affirm"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

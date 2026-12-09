@@ -1,0 +1,13 @@
+{
+  "name": "Short Story",
+  "status": "active",
+  "description": "Modern ecommerce for petite women",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "shortstory"
+  },
+  "searched": "2026-12-08"
+}

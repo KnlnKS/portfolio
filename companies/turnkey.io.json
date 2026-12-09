@@ -1,0 +1,12 @@
+{
+  "name": "Turnkey",
+  "description": "Turnkey allows developers to generate and manage private keys across blockchains. With a simple API, builders can spin-up thousands of wallets, sign millions of transactions, and set permissions to ensure only allowed…",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "turnkeycareers"
+  },
+  "searched": "2026-12-08"
+}

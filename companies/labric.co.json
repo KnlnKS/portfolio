@@ -1,0 +1,13 @@
+{
+  "name": "Labric",
+  "status": "active",
+  "description": "The data layer for scientific research",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "labric"
+  },
+  "searched": "2026-12-08"
+}

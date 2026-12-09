@@ -1,0 +1,13 @@
+{
+  "name": "Paragon",
+  "status": "active",
+  "description": "The embedded integration platform for SaaS apps.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "paragon"
+  },
+  "searched": "2026-12-08"
+}

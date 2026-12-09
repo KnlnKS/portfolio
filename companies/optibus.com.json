@@ -1,0 +1,14 @@
+{
+  "name": "Optibus",
+  "status": "active",
+  "description": "Founded in 2014, Optibus is a unified software platform that brings much-needed innovation to the public transportation industry. The platform leverages Artificial Intelligence (AI), advanced optimization algorithms,…",
+  "investors": [
+    "insight-partners",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "optibus/d1.00c"
+  },
+  "searched": "2026-12-09"
+}

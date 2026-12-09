@@ -1,0 +1,13 @@
+{
+  "name": "Away",
+  "status": "active",
+  "description": "Travel and lifestyle brand offering high-quality luggage",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "away"
+  },
+  "searched": "2026-12-08"
+}

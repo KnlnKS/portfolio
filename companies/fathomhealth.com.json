@@ -1,0 +1,14 @@
+{
+  "name": "Fathom",
+  "description": "Fathom is a notable medical coding automation platform, an AI solution that fuses the best of deep learning and Natural Language Processing (NLP) to automate medical coding with unprecedented accuracy and efficiency.",
+  "investors": [
+    "lightspeed",
+    "8vc",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fathom"
+  },
+  "searched": "2026-12-08"
+}

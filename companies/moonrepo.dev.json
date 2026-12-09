@@ -1,0 +1,8 @@
+{
+  "name": "moonrepo",
+  "status": "inactive",
+  "description": "Open source build tool for monorepos and large codebases",
+  "investors": [
+    "y-combinator"
+  ]
+}

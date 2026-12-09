@@ -1,0 +1,13 @@
+{
+  "name": "Aptos",
+  "status": "active",
+  "description": "Aptos is a Web3 startup that builds a scalable layer 1 blockchain.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aptoslabs"
+  },
+  "searched": "2026-12-08"
+}

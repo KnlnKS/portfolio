@@ -1,0 +1,15 @@
+{
+  "name": "Town",
+  "status": "active",
+  "description": "Town is an AI assistant for getting work done. It connects to the tools its users already work in — Gmail, Google Calendar, Slack, Notion, Drive, Linear, HubSpot, Salesforce, and 30+ others — and executes work…",
+  "investors": [
+    "a16z",
+    "menlo-ventures",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "town"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Doppel",
+  "status": "active",
+  "description": "Doppel is an AI-powered cybersecurity defense platform that combats social engineering attacks against brands and individuals.",
+  "investors": [
+    "a16z",
+    "bessemer",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "doppel"
+  },
+  "searched": "2026-12-08"
+}

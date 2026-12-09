@@ -1,0 +1,13 @@
+{
+  "name": "Recursive Superintelligence",
+  "description": "AI that improves AI",
+  "investors": [
+    "south-park-commons",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "recursive-superintelligence"
+  },
+  "searched": "2026-12-08"
+}

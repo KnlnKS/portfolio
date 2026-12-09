@@ -1,0 +1,13 @@
+{
+  "name": "Scribd",
+  "status": "active",
+  "description": "World's largest online library.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "scribdinc"
+  },
+  "searched": "2026-12-08"
+}

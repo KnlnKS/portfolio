@@ -1,0 +1,13 @@
+{
+  "name": "Intro",
+  "status": "active",
+  "description": "With Intro, consumers can book the world's most in-demand experts and get advice over a video call.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "intro"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Tenable",
+  "status": "exited",
+  "description": "Cybersecurity risk monitoring",
+  "investors": [
+    "insight-partners",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tenableinc"
+  },
+  "searched": "2026-12-08"
+}

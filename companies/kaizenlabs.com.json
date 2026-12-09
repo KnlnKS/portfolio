@@ -1,0 +1,13 @@
+{
+  "name": "Kaizen",
+  "status": "active",
+  "description": "Application layer for America's mission-critical services",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kaizenlabs"
+  },
+  "searched": "2026-12-08"
+}

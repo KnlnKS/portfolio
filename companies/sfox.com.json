@@ -1,0 +1,14 @@
+{
+  "name": "SFOX",
+  "status": "active",
+  "description": "SFOX is a cryptocurrency prime dealer that provides professional traders and institutional investors higher returns when trading large volumes, through smart routing and a global integrated order book.",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sfox"
+  },
+  "searched": "2026-12-08"
+}

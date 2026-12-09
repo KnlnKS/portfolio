@@ -1,0 +1,14 @@
+{
+  "name": "Modernbanc",
+  "status": "active",
+  "description": "Accounting software that works for you",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "modernbanc"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

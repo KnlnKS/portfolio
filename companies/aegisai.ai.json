@@ -1,0 +1,14 @@
+{
+  "name": "AegisAI",
+  "status": "active",
+  "description": "Aegis AI develops an AI-native email security platform that helps organizations detect and respond to email-based cyber threats. The platform uses coordinated AI agents to analyze email content, sender behavior, and…",
+  "investors": [
+    "battery-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aegis-ai"
+  },
+  "searched": "2026-12-08"
+}

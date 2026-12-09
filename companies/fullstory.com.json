@@ -1,0 +1,14 @@
+{
+  "name": "FullStory",
+  "status": "active",
+  "description": "FullStory is a customer experience data app that captures customer experience data in one powerful and easy-to-use platform. Its tiny script unlocks pixel-perfect session playback, automatic insights, funnel analytics,…",
+  "investors": [
+    "salesforce-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fullstory"
+  },
+  "searched": "2026-12-08"
+}

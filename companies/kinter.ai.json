@@ -1,0 +1,16 @@
+{
+  "name": "Kinter",
+  "status": "active",
+  "description": "A new kind of power for finance teams",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "kinter"
+    },
+    "why": "The Lever board kinter is Kinter, checked by hand: the Lever board page is titled Kinter and links to kinter.ai and its careers page. kinter.ai links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "AstroForge",
+  "status": "active",
+  "description": "We Mine Asteroids",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "astroforge-io"
+  },
+  "searched": "2026-12-09"
+}

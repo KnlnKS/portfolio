@@ -1,0 +1,12 @@
+{
+  "name": "Eyebot",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "eyebot"
+  },
+  "searched": "2026-12-08"
+}

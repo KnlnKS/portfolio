@@ -1,0 +1,13 @@
+{
+  "name": "The Coterie",
+  "status": "active",
+  "description": "Our mission is to use technology to build innovative financial products and revolutionize access for a new generation of builders and investors. Our first set of products include unlocking illiquid equity through…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "allocate"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "TRM Labs",
+  "status": "active",
+  "description": "TRM Labs is a regulatory technology platform that addresses digital asset compliance and risk management in the cryptocurrency industry.",
+  "investors": [
+    "bessemer",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "trm-labs"
+  },
+  "searched": "2026-12-08"
+}

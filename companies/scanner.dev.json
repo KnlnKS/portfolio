@@ -1,0 +1,12 @@
+{
+  "name": "Scanner",
+  "description": "AI agents are reshaping how security teams investigate threats, and they need a radically different kind of data layer to do it. Scanner indexes security logs directly in S3, making petabytes of data searchable in…",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "scanner"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Public",
+  "description": "Public is a venture capital firm that supports technology startups aiming to work more deeply with the UK’s public services.",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "public-io"
+  },
+  "searched": "2026-12-08"
+}

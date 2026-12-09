@@ -1,0 +1,16 @@
+{
+  "name": "Upwind",
+  "status": "active",
+  "description": "Upwind Security provides cybersecurity solutions to protect organizations from digital threats and vulnerabilities.",
+  "investors": [
+    "bessemer",
+    "salesforce-ventures",
+    "greylock",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "upwind/49.004"
+  },
+  "searched": "2026-12-09"
+}

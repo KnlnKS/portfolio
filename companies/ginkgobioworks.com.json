@@ -1,0 +1,13 @@
+{
+  "name": "Ginkgo Bioworks",
+  "status": "exited",
+  "description": "Our mission is to make biology easier to engineer.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ginkgobioworks"
+  },
+  "searched": "2026-12-08"
+}

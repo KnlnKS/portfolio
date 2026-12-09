@@ -1,0 +1,15 @@
+{
+  "name": "Kindred",
+  "status": "active",
+  "description": "Kindred is a members-only home swapping network that harnesses the power of community to unlock radical access to travel.",
+  "investors": [
+    "a16z",
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kindred"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Acceldata",
+  "status": "active",
+  "description": "Acceldata is a Silicon Valley-based provider of a comprehensive data observability platform which allows large enterprises to streamline their data operations.",
+  "investors": [
+    "lightspeed",
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "acceldata"
+  },
+  "searched": "2026-12-08"
+}

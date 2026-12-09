@@ -1,0 +1,13 @@
+{
+  "name": "Super Payments",
+  "status": "active",
+  "description": "Closed loop payments system",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "superpayments"
+  },
+  "searched": "2026-12-08"
+}

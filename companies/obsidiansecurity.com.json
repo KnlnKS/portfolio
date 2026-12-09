@@ -1,0 +1,15 @@
+{
+  "name": "Obsidian Security",
+  "status": "active",
+  "description": "Obsidian aggregates, normalizes, and enriches user activity, access, and privilege data across SaaS applications to help organizations identify potential account compromise, data leakage, or insider threats.",
+  "investors": [
+    "menlo-ventures",
+    "greylock",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "obsidiansecurity"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Productiv",
+  "status": "active",
+  "description": "Enterprise-class SaaS management platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "productiv"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

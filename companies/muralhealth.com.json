@@ -1,0 +1,13 @@
+{
+  "name": "Mural Health",
+  "status": "active",
+  "description": "Mural Health is a firm that develops technology for clinical trials and is committed to making it simple for people to take part in studies.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "muralhealth"
+  },
+  "searched": "2026-12-08"
+}

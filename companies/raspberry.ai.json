@@ -1,0 +1,13 @@
+{
+  "name": "Raspberry AI",
+  "status": "active",
+  "description": "Raspberry AI is an end-to-end design platform built specifically for retail product design.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "raspberry"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "H Company",
+  "status": "active",
+  "description": "Outrageous AI capabilities for task automation & decision-making",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hcompany"
+  },
+  "searched": "2026-12-08"
+}

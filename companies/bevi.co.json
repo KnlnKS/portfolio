@@ -1,0 +1,13 @@
+{
+  "name": "Bevi",
+  "status": "active",
+  "description": "Bevi is an all-in-one beverage service perfect for any commercial space.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "bevicareers"
+  },
+  "searched": "2026-12-08"
+}

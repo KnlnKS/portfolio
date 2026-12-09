@@ -1,0 +1,14 @@
+{
+  "name": "Meter",
+  "status": "active",
+  "description": "Meter’s full-stack approach to internet infrastructure combines hardware, software, and operations so that any company can easily set up and run a modern network. The goal is to make secure enterprise-grade networks…",
+  "investors": [
+    "sequoia",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "meter"
+  },
+  "searched": "2026-12-08"
+}

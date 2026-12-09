@@ -1,0 +1,14 @@
+{
+  "name": "Stark Bank",
+  "status": "active",
+  "description": "Challenger bank for enterprises",
+  "investors": [
+    "ribbit-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "starkbank"
+  },
+  "searched": "2026-12-08"
+}

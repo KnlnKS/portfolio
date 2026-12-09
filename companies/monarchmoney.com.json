@@ -1,0 +1,14 @@
+{
+  "name": "Monarch",
+  "status": "active",
+  "description": "Monarch is a money management platform that helps users create a financial plan, budget, and track their goals.",
+  "investors": [
+    "menlo-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "monarchmoney"
+  },
+  "searched": "2026-12-08"
+}

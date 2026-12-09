@@ -1,0 +1,13 @@
+{
+  "name": "Atira",
+  "status": "active",
+  "description": "AI sales engineering platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atira"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Rickshaw",
+  "status": "exited",
+  "description": "Same day local delivery, via API. Currently operating in SF.",
+  "investors": [
+    "y-combinator"
+  ]
+}

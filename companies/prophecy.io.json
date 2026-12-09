@@ -1,0 +1,13 @@
+{
+  "name": "Prophecy.io",
+  "status": "active",
+  "description": "Prophecy is a self-service data transformation platform that enables data users to build pipelines with a visual or low-code interface. It integrates with Spark and SQL data warehouses, allowing teams to standardize…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "prophecysimpledatalabs"
+  },
+  "searched": "2026-12-08"
+}

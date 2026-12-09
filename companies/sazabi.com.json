@@ -1,0 +1,14 @@
+{
+  "name": "Sazabi",
+  "status": "active",
+  "description": "AI-native observability and security platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sazabi"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

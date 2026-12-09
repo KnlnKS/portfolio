@@ -1,0 +1,23 @@
+{
+  "name": "Docker",
+  "status": "exited",
+  "description": "Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications. Consisting of Docker Engine, a portable, lightweight runtime and packaging tool, and Docker Hub, a cloud service…",
+  "investors": [
+    "lightspeed",
+    "insight-partners",
+    "salesforce-ventures",
+    "y-combinator",
+    "bain-capital-ventures",
+    "greylock",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "docker"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "Mirantis bought Docker Enterprise in 2019; Docker itself is independent."
+  }
+}

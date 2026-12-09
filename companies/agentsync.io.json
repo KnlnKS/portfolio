@@ -1,0 +1,12 @@
+{
+  "name": "Agentsync",
+  "description": "Compliance and licensing infrastructure for insurance carriers, brokers, and agencies.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "agentsync-careers"
+  },
+  "searched": "2026-12-08"
+}

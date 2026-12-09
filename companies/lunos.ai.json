@@ -1,0 +1,12 @@
+{
+  "name": "Lunos",
+  "description": "Lunos is the AI partner for Accounts Receivable.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "lunos-ai"
+  },
+  "searched": "2026-12-09"
+}

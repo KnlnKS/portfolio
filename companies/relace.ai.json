@@ -1,0 +1,15 @@
+{
+  "name": "Relace",
+  "status": "active",
+  "description": "Highly specialized auxiliary coding models designed to make AI codegen products faster and more reliable.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "relace"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

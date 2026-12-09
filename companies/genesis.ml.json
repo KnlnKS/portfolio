@@ -1,0 +1,14 @@
+{
+  "name": "Genesis Molecular AI",
+  "status": "active",
+  "description": "Foundation models and AI operating system for small molecule drug discovery",
+  "investors": [
+    "a16z",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "genesis-molecular-ai"
+  },
+  "searched": "2026-12-08"
+}

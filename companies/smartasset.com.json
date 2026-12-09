@@ -1,0 +1,13 @@
+{
+  "name": "SmartAsset",
+  "status": "active",
+  "description": "Marketplace connecting consumers to financial advisors",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "smartasset"
+  },
+  "searched": "2026-12-08"
+}

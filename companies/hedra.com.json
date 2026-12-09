@@ -1,0 +1,14 @@
+{
+  "name": "Hedra",
+  "status": "active",
+  "description": "Hedra is a research and infrastructure company bringing frontier inference to multimodal and physical AI",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hedra"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

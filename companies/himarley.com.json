@@ -1,0 +1,13 @@
+{
+  "name": "Hi Marley",
+  "description": "AI enabled texting solution that provides seamless communication between insurance providers and carriers",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "himarley"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

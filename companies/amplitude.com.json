@@ -1,0 +1,15 @@
+{
+  "name": "Amplitude",
+  "status": "exited",
+  "description": "Amplitude helps companies optimize the business value of digital product innovation. Its Behavioral Graph is the largest database of customer behavior and the industry’s first Digital Optimization System.",
+  "investors": [
+    "sequoia",
+    "battery-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "amplitude"
+  },
+  "searched": "2026-12-08"
+}

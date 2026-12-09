@@ -1,0 +1,13 @@
+{
+  "name": "Finto",
+  "status": "active",
+  "description": "AI accounting for enterprise finance teams",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "finto"
+  },
+  "searched": "2026-12-08"
+}

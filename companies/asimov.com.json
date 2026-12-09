@@ -1,0 +1,13 @@
+{
+  "name": "Asimov",
+  "status": "active",
+  "description": "An integrated suite of cells, genes, and software to power advanced genetic design and biomanufacturing",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "asimov"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Arch",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arch"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

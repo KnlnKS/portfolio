@@ -1,0 +1,14 @@
+{
+  "name": "Telepatia AI",
+  "status": "active",
+  "description": "The new standard of medical intelligence in Latin America",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "telepatia"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

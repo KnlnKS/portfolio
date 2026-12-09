@@ -1,0 +1,13 @@
+{
+  "name": "Vox Media",
+  "status": "active",
+  "description": "Digital media company",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "voxmedia"
+  },
+  "searched": "2026-12-08"
+}

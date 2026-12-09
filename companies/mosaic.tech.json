@@ -1,0 +1,12 @@
+{
+  "name": "Mosaic.tech",
+  "status": "active",
+  "description": "Mosaic.tech combines big data and machine learning that provides predictive reporting capabilities, leveling the playing field, and giving startups tools and insights for large enterprises. Its one-click integrations…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "HiBob acquired Mosaic, and every mosaic.tech page now forwards to HiBob."
+  }
+}

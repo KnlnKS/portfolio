@@ -1,0 +1,13 @@
+{
+  "name": "Formic",
+  "description": "At Formic, we want to increase the collective output of humanity by making automation deployments trivial and easy. Every factory should have access to unlimited 'labor' through robotics and automation rentals. We are…",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "formic"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

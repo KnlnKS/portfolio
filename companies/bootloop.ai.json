@@ -1,0 +1,13 @@
+{
+  "name": "BootLoop",
+  "status": "active",
+  "description": "Firmware in minutes, not months - rigorously tested on real hardware",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bootloop"
+  },
+  "searched": "2026-12-08"
+}

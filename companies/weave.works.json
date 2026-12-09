@@ -1,0 +1,13 @@
+{
+  "name": "Weaveworks",
+  "status": "active",
+  "description": "Tool for the connecting and management of containers and microservices",
+  "investors": [
+    "accel",
+    "gv"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Weaveworks shut down in February 2024, and its domain now forwards to an unrelated site."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Homebase",
+  "description": "Homebase is a software application that provides tools for employee scheduling, time tracking, communication, and task management. The app facilitates communication between managers and employees through messaging…",
+  "investors": [
+    "khosla-ventures",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "homebase"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Metriport",
+  "status": "active",
+  "description": "Healthcare data infrastructure for next generation care delivery.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "metriport"
+  },
+  "searched": "2026-12-08"
+}

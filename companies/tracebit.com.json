@@ -1,0 +1,14 @@
+{
+  "name": "Tracebit",
+  "status": "active",
+  "description": "Cloud-native cyber deception",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tracebit"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

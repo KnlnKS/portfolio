@@ -1,0 +1,13 @@
+{
+  "name": "Pine",
+  "status": "active",
+  "description": "A Canadian home financing disruptor.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pine"
+  },
+  "searched": "2026-12-08"
+}

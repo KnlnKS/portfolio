@@ -1,0 +1,13 @@
+{
+  "name": "Simular",
+  "description": "AI agents that use your computer",
+  "investors": [
+    "south-park-commons",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "simular"
+  },
+  "searched": "2026-12-08"
+}

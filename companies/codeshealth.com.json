@@ -1,0 +1,14 @@
+{
+  "name": "Codes Health",
+  "status": "active",
+  "description": "AI-native medical record retrieval",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "codes-health"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

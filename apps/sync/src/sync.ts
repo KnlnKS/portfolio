@@ -1,90 +1,77 @@
-import { JobDetail, epochDay } from "@portfolio/core/domain";
+import { JobDetail, epochDay, isClosed } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
 import { DateTime, Effect, Schema } from "effect";
 
-import { Detected, liveBoard } from "./board.ts";
+import type { Posting } from "./ats/connector.ts";
+import { countByAts, readBoard, warnUnread } from "./board.ts";
 import { settleClaims } from "./claims.ts";
-import { mergeCompanies, statusCounts } from "./companies.ts";
+import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
 import { normalize } from "./normalize.ts";
 import { locator } from "./places.ts";
+import { Records } from "./records.ts";
+import type { CompanyRecord } from "./records.ts";
 import { openSnapshot } from "./snapshot.ts";
-import { Store } from "./store.ts";
-import { PortfolioCompany } from "./vc/connector.ts";
-import type { VcConnector } from "./vc/connector.ts";
 import { investors } from "./vc/registry.ts";
 
-const CONCURRENCY = 16;
-const CHECKPOINT = 500;
-
-const Detection = Schema.Record(Schema.String, Detected);
+const COMPANIES_AT_ONCE = 256;
 
 const encodeDetail = Schema.encodeSync(JobDetail);
 
-const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
-  investor,
-  portfolio,
-}: VcConnector) {
-  const store = yield* Store;
-  const file = `portfolios/${investor.slug}.json`;
-  const companies = yield* portfolio.pipe(
-    Effect.tap((fresh) => store.write(file, fresh)),
-    Effect.catch((error) =>
-      Effect.logWarning(
-        `${investor.name} failed, using its last list`,
-        error
-      ).pipe(
-        Effect.andThen(store.read(file, Schema.Array(PortfolioCompany))),
-        Effect.map((last) => last ?? [])
-      )
-    )
+const listed = (records: ReadonlyMap<string, CompanyRecord>) =>
+  withSlugs(
+    [...records]
+      .filter(([, { investors: listedBy }]) => listedBy.length > 0)
+      .toSorted(([a], [b]) => a.localeCompare(b))
+      .map(([domain, { override, ...record }]) => ({
+        board:
+          override?.board === undefined
+            ? record.board
+            : (override.board ?? undefined),
+        description: record.description ?? "",
+        domain,
+        guessed: record.guessed === true,
+        investors: record.investors,
+        name: override?.name ?? record.name,
+        status: override?.status ?? record.status ?? null,
+      }))
   );
-  yield* Effect.logInfo(
-    `${investor.name}: ${companies.length} companies`,
-    statusCounts(companies)
-  );
-  return { companies, investor };
-});
 
 export const sync = Effect.fn("sync")(function* sync(options: {
   readonly limit: number | undefined;
   readonly only: readonly string[];
   readonly out: string;
 }) {
-  const store = yield* Store;
   const now = yield* DateTime.now;
   const millis = DateTime.toEpochMillis(now);
-  const today = epochDay(millis);
-  const selected = investors.filter(
-    ({ investor }) =>
-      options.only.length === 0 || options.only.includes(investor.slug)
-  );
-
-  const { locate, portfolios } = yield* Effect.all(
-    {
-      locate: Effect.map(geography, locator),
-      portfolios: Effect.forEach(selected, portfolioOf, {
-        concurrency: "unbounded",
-      }),
-    },
+  const records = yield* Records;
+  const { known, locate } = yield* Effect.all(
+    { known: records.read, locate: Effect.map(geography, locator) },
     { concurrency: "unbounded" }
   );
-  const companies = mergeCompanies(portfolios).slice(0, options.limit);
+  const selected = investors
+    .map(({ investor }) => investor)
+    .filter(
+      ({ slug }) => options.only.length === 0 || options.only.includes(slug)
+    );
+  const slugs = new Set(selected.map(({ slug }) => slug));
+  const companies = listed(known)
+    .filter((company) => company.investors.some((slug) => slugs.has(slug)))
+    .slice(0, options.limit);
   yield* Effect.logInfo(`${companies.length} companies to index`);
-
-  const detection = { ...(yield* store.read("detection.json", Detection)) };
   const snapshot = yield* openSnapshot(options.out);
-  let done = 0;
 
   const found = yield* Effect.forEach(
     companies,
-    Effect.fnUntraced(function* index(company) {
-      const { detected, postings, ref } = yield* liveBoard(
-        company,
-        detection[company.domain],
-        today
-      );
-      detection[company.domain] = detected;
+    Effect.fnUntraced(function* index({ board, guessed, ...company }) {
+      const ref = isClosed(company.status) ? undefined : board;
+      const postings: readonly Posting[] = ref
+        ? yield* readBoard(ref).pipe(
+            Effect.catch((error) =>
+              warnUnread(company.name, ref, error).pipe(Effect.as([]))
+            )
+          )
+        : [];
       const owner: CompanyRef = {
         domain: company.domain,
         investors: company.investors,
@@ -100,41 +87,25 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       for (const { detail, job, key } of jobs) {
         yield* snapshot.add("jobs", job.id, key, encodeDetail(detail));
       }
-      done += 1;
-      if (done % CHECKPOINT === 0) {
-        yield* store.write("detection.json", detection);
-        yield* Effect.logInfo(`${done} / ${companies.length} companies`);
-      }
       return {
-        company: {
-          ...owner,
-          description: company.description,
-          status: company.status,
-        },
-        guessed: detected.guessed,
+        company,
+        guessed,
         jobs: jobs.map(({ job }) => job),
-        ref,
+        ref: jobs.length > 0 ? ref : undefined,
       };
     }),
-    { concurrency: CONCURRENCY }
+    { concurrency: COMPANIES_AT_ONCE }
   );
-  yield* store.write("detection.json", detection);
 
   const results = settleClaims(found);
-
   const written = yield* snapshot.finish({
-    investors: selected.map(({ investor }) => investor),
+    investors: selected,
     results,
     syncedAt: DateTime.formatIso(now),
-    today,
+    today: epochDay(millis),
   });
-  const boards: Record<string, number> = {};
-  for (const { ref } of results) {
-    const ats = ref?.ats ?? "none";
-    boards[ats] = (boards[ats] ?? 0) + 1;
-  }
   yield* Effect.logInfo(
     `Snapshot: ${written.jobs} jobs at ${written.companies} companies`,
-    boards
+    countByAts(results.map(({ ref }) => ref))
   );
 });

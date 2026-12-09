@@ -1,0 +1,13 @@
+{
+  "name": "Midstream Health",
+  "status": "active",
+  "description": "AI-powered, real-time financial action platform for health systems",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "midstream"
+  },
+  "searched": "2026-12-08"
+}

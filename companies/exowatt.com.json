@@ -1,0 +1,14 @@
+{
+  "name": "Exowatt",
+  "status": "active",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "exowatt"
+    },
+    "why": "The Lever board exowatt is Exowatt, checked by hand: its postings describe Exowatt's P3 solar heat storage system and list Austin and Miami. exowatt.com links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Hopper",
+  "status": "active",
+  "description": "The Inference cloud for voice",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hopper-inference"
+  },
+  "searched": "2026-12-08"
+}

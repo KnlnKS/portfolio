@@ -1,0 +1,15 @@
+{
+  "name": "Zapier",
+  "status": "active",
+  "description": "Zapier is an online automation tool that connects apps and services. It makes it easy to move and synch data between apps without relying on developers to code the integration.",
+  "investors": [
+    "sequoia",
+    "bessemer",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zapier"
+  },
+  "searched": "2026-12-08"
+}

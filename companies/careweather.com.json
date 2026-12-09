@@ -1,0 +1,13 @@
+{
+  "name": "Care Weather",
+  "status": "active",
+  "description": "The highest-accuracy global weather data from low-cost flat satellites",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "careweather"
+  },
+  "searched": "2026-12-08"
+}

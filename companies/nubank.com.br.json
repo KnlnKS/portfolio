@@ -1,0 +1,15 @@
+{
+  "name": "Nubank",
+  "description": "Nubank is the leading financial technology company in Latin America and the largest independent neobank worldwide, with more than 20 million clients. Initially a no-fee credit card managed by a mobile app, Nubank has…",
+  "investors": [
+    "sequoia",
+    "founders-fund",
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nubank"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

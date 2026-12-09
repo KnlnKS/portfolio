@@ -1,0 +1,15 @@
+{
+  "name": "Pelago",
+  "status": "active",
+  "description": "The world's first digital clinic for substance use management",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "pelago"
+    },
+    "why": "The Greenhouse board pelago is Pelago, the substance use clinic, hiring in New York, checked by hand. It never names pelagohealth.com, so a guess at it cannot be confirmed."
+  }
+}

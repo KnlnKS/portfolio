@@ -1,0 +1,13 @@
+{
+  "name": "Limbic",
+  "description": "AI therapist",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "limbic"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

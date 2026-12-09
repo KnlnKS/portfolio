@@ -1,0 +1,14 @@
+{
+  "name": "Parloa",
+  "status": "active",
+  "description": "Parloa is an AI Agent Management Platform that supports contact centers in automating and enhancing customer interactions. The platform enables organizations to deploy autonomous AI agents capable of handling a wide…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "parloa"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

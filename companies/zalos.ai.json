@@ -1,0 +1,13 @@
+{
+  "name": "Zalos",
+  "status": "active",
+  "description": "Hire Zalos AI workers to run your finance department",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "zalos-ai"
+  },
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rad AI",
+  "description": "AI radiology workflow automation tool",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "radai"
+  },
+  "searched": "2026-12-08"
+}

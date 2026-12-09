@@ -1,0 +1,16 @@
+{
+  "name": "Jasper",
+  "status": "active",
+  "description": "Jasper is an AI copilot for marketing teams, providing generative AI tools for creating content 10X faster. Trusted by 100,000+ innovative companies, Jasper ensures brand consistency and relevance in content creation.",
+  "investors": [
+    "insight-partners",
+    "bessemer",
+    "y-combinator",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "jasper%20ai"
+  },
+  "searched": "2026-12-08"
+}

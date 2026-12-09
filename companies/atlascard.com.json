@@ -1,0 +1,13 @@
+{
+  "name": "Atlas",
+  "status": "active",
+  "description": "Modern spend management & concierge.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atlas"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Shadeform",
+  "status": "active",
+  "description": "The GPU Cloud Marketplace",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "shadeform"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

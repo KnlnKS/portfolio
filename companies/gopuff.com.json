@@ -1,0 +1,15 @@
+{
+  "name": "Gopuff",
+  "status": "active",
+  "description": "Instant needs delivery platform providing daily essentials",
+  "investors": [
+    "accel"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "gopuff"
+    },
+    "why": "The Lever board gopuff is Gopuff, checked by hand: postings cover Gopuff delivery and its liquor-store subsidiary, with Gopuff locations. gopuff.com links no board that discovery could find or confirm."
+  }
+}

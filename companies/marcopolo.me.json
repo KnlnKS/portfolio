@@ -1,0 +1,13 @@
+{
+  "name": "Marco Polo",
+  "status": "active",
+  "description": "Marco Polo is a video communication application designed to help foster closeness between friends and family. It offers quality video with the convenience of text messages for both one-to-one and group conversations,…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "marcopolo"
+  },
+  "searched": "2026-12-08"
+}

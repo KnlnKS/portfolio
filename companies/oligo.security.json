@@ -1,0 +1,13 @@
+{
+  "name": "Oligo",
+  "status": "active",
+  "description": "Oligo aims to streamline the usage of open source by making it secure and easy to protect. Through focusing developers on the relevant vulnerabilities we make the fixing process significantly shorter. Our ability to…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "oligosecurity/5a.00b"
+  },
+  "searched": "2026-12-09"
+}

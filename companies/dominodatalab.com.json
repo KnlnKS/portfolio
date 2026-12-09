@@ -1,0 +1,15 @@
+{
+  "name": "Domino Data Lab",
+  "status": "active",
+  "description": "Domino Data Lab’s platforms help data scientists build and deploy AI applications. Its tool not only trains models, but monitors performance once they’ve gone live.",
+  "investors": [
+    "sequoia",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dominodatalab"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

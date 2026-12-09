@@ -1,0 +1,14 @@
+{
+  "name": "Guide Labs",
+  "status": "active",
+  "description": "Frontier models and agents you can learn from, audit, and steer.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "guidelabs.ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

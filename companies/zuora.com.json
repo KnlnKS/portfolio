@@ -1,0 +1,14 @@
+{
+  "name": "Zuora",
+  "status": "exited",
+  "description": "On-demand subscription commerce and billing solutions.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zuora"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

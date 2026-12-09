@@ -1,0 +1,13 @@
+{
+  "name": "Albert",
+  "status": "active",
+  "investors": [
+    "index-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "albert-invent-corp"
+  },
+  "searched": "2026-12-08"
+}

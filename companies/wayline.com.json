@@ -1,0 +1,14 @@
+{
+  "name": "Wayline",
+  "status": "active",
+  "description": "AI operating system for multifamily leasing, maintenance, and…",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wayline"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

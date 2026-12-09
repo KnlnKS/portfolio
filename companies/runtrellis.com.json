@@ -1,0 +1,14 @@
+{
+  "name": "Trellis AI",
+  "status": "active",
+  "description": "Accelerate Medication Access with AI",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "runtrellis"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

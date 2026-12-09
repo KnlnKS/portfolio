@@ -1,0 +1,14 @@
+{
+  "name": "True Link Financial",
+  "status": "active",
+  "description": "True Link is a diversified financial services firm dedicated to protecting and increasing our customers' independence and quality of life. True Link provides greater independence and autonomy to people who are at…",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "truelinkfinancial"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Inceptive",
+  "status": "active",
+  "description": "Foundation models for molecule design, customized for partners to enable novel, broadly accessible medicines",
+  "investors": [
+    "a16z",
+    "obvious-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "inceptive"
+  },
+  "searched": "2026-12-08"
+}

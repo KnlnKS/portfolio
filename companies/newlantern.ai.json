@@ -1,0 +1,14 @@
+{
+  "name": "New Lantern",
+  "status": "active",
+  "description": "New Lantern accelerates radiology with cloud- and AI-powered medical image analysis.",
+  "investors": [
+    "menlo-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "newlantern"
+  },
+  "searched": "2026-12-08"
+}

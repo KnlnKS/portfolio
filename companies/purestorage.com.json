@@ -1,0 +1,13 @@
+{
+  "name": "Everpure",
+  "status": "exited",
+  "description": "Enterprise flash storage and data management.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "purestorage"
+  },
+  "searched": "2026-12-08"
+}

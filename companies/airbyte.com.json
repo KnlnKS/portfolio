@@ -1,0 +1,17 @@
+{
+  "name": "Airbyte",
+  "status": "active",
+  "description": "Airbyte is the modern open-source ELT standard that replicates data from the long tail of APIs, databases & files to data warehouses, lakes and other destinations. Airbyte Cloud disrupts the ELT market with its…",
+  "investors": [
+    "salesforce-ventures",
+    "y-combinator",
+    "8vc",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "airbyte"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

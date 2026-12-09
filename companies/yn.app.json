@@ -1,0 +1,13 @@
+{
+  "name": "Y/n",
+  "status": "active",
+  "description": "Play your story",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "y-n"
+  },
+  "searched": "2026-12-08"
+}

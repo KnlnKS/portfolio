@@ -1,0 +1,9 @@
+{
+  "name": "ParaQuery",
+  "status": "active",
+  "description": "Managed GPU-accelerated Spark + SQL at 2x speed and half the cost",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

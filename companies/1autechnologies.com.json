@@ -1,0 +1,13 @@
+{
+  "name": "1AU Technologies",
+  "description": "Photonics at scale.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "1autechnologies"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Substack",
+  "status": "active",
+  "description": "Substack is a subscription network based on writing, podcasting, community, and other forms of culture-making. Writers and creators can publish their work and make money from paid subscriptions while readers and…",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "substack"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

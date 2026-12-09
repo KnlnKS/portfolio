@@ -1,0 +1,13 @@
+{
+  "name": "Stuut",
+  "status": "active",
+  "investors": [
+    "a16z",
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stuut-ai"
+  },
+  "searched": "2026-12-08"
+}

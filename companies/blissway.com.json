@@ -1,0 +1,13 @@
+{
+  "name": "Blissway",
+  "status": "active",
+  "description": "The tolling industry’s prime tech infrastructure",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "blissway"
+  },
+  "searched": "2026-12-08"
+}

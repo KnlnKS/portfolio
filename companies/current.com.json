@@ -1,0 +1,15 @@
+{
+  "name": "Current",
+  "status": "active",
+  "description": "Current is a US fintech platform dedicated to empowering Americans in their pursuit of a brighter financial future. They strive to transform lives by offering innovative and motivational solutions tailored to members'…",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "current81"
+    },
+    "why": "The Greenhouse board current81 is Current, checked by hand: current.com/careers loads its openings from it, and its postings describe Current's consumer fintech. current.com links no board that discovery could find or confirm."
+  }
+}

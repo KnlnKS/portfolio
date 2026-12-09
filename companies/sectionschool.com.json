@@ -1,0 +1,12 @@
+{
+  "name": "Section",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "section"
+  },
+  "searched": "2026-12-09"
+}

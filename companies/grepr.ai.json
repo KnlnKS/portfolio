@@ -1,0 +1,13 @@
+{
+  "name": "Grepr",
+  "status": "active",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "grepr"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

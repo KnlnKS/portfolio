@@ -1,0 +1,13 @@
+{
+  "name": "Upvest",
+  "status": "active",
+  "description": "Upvest is an investment API that empowers financial institutions to offer investment products in their app with a modular, scalable, and accessible alternative.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "upvest"
+  },
+  "searched": "2026-12-08"
+}

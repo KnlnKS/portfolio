@@ -1,0 +1,14 @@
+{
+  "name": "New Relic",
+  "status": "active",
+  "description": "All-in-one observability platform for engineers",
+  "investors": [
+    "insight-partners",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "newrelic"
+  },
+  "searched": "2026-12-08"
+}

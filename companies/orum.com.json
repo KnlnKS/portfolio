@@ -1,0 +1,13 @@
+{
+  "name": "Josh Orum",
+  "description": "Orum leverages AI to detect voicemails, filter out bad numbers, and navigate phone directories to get reps into live conversations quickly. Orum allows for calling multiple numbers in parallel, automatically marking…",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "orum"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

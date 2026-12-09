@@ -1,0 +1,14 @@
+{
+  "name": "Sendbird",
+  "status": "active",
+  "description": "The AI agent that doesn’t just support, it delights.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sendbird"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

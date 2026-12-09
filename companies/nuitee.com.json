@@ -1,0 +1,13 @@
+{
+  "name": "Nuitee",
+  "description": "Infrastructure APIs tailored for the travel sector",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nuitee"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

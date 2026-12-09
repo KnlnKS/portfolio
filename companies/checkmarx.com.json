@@ -1,0 +1,14 @@
+{
+  "name": "Checkmarx",
+  "status": "active",
+  "description": "Checkmarx is trusted by enterprises worldwide to secure their application development from code to cloud. Our consolidated platform and services balance the dynamic needs of enterprises by improving security and…",
+  "investors": [
+    "insight-partners",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "checkmarx/c0.008"
+  },
+  "searched": "2026-12-09"
+}

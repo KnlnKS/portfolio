@@ -1,0 +1,8 @@
+{
+  "name": "Tusk",
+  "status": "inactive",
+  "description": "AI agent that generates unit and integration tests",
+  "investors": [
+    "y-combinator"
+  ]
+}

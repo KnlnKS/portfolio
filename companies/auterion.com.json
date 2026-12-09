@@ -1,0 +1,13 @@
+{
+  "name": "Auterion",
+  "status": "active",
+  "description": "The ecosystem of software-defined drones, payloads, and apps within a single easy to use platform.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "auterion"
+  },
+  "searched": "2026-12-08"
+}

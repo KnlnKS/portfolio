@@ -1,0 +1,14 @@
+{
+  "name": "NMI",
+  "status": "active",
+  "description": "NMI provides payments enablement technology that enables ISOs, VARs, ISVs, and payment facilitators to offer their own branded payment gateway services, allowing them to benefit from being a payment gateway without…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nmi"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

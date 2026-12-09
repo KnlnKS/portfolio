@@ -1,0 +1,12 @@
+{
+  "name": "Gadget",
+  "description": "Gadget is a serverless stack for ecommerce app developers. It connects to any ecommerce platform instantly, and enables developers to build apps in a fraction of the time by skipping the busywork.",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gadget"
+  },
+  "searched": "2026-12-08"
+}

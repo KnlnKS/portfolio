@@ -1,0 +1,14 @@
+{
+  "name": "Bitmovin",
+  "status": "active",
+  "description": "Powers OTT online video providers with video developer tools.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "bitmovin"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

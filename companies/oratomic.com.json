@@ -1,0 +1,16 @@
+{
+  "name": "Oratomic",
+  "status": "active",
+  "description": "Fault-tolerant quantum computers",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst",
+    "index-ventures",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "oratomic"
+  },
+  "searched": "2026-12-08"
+}

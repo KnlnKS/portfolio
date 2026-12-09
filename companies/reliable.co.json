@@ -1,0 +1,14 @@
+{
+  "name": "Reliable Robotics",
+  "status": "active",
+  "description": "We believe aircraft should fly themselves. Advanced automation will make aircraft safer, more available, more affordable and fundamentally transformative to the way goods and people move around the planet.",
+  "investors": [
+    "lightspeed",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "reliable-robotics"
+  },
+  "searched": "2026-12-08"
+}

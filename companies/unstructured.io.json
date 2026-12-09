@@ -1,0 +1,14 @@
+{
+  "name": "Unstructured",
+  "description": "Unstructured transforms organizations’ complex, unstructured data like PDFs, PPTX, HTML files, and more into formats compatible with LLMs so employees can chat with their internal data.",
+  "investors": [
+    "menlo-ventures",
+    "bain-capital-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "unstructured"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Aragorn AI",
+  "status": "active",
+  "description": "Operating system for HR in the AI era",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aragorn"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

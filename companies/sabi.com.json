@@ -1,0 +1,13 @@
+{
+  "name": "Sabi",
+  "description": "Non-invasive brain computer interface",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sabi"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

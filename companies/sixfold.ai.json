@@ -1,0 +1,14 @@
+{
+  "name": "Sixfold AI",
+  "status": "active",
+  "description": "Sixfold is the underwriting AI for insurers - built to handle submissions at scale so underwriters can focus on building more profitable portfolios. Trusted by global carriers, MGAs, and reinsurers, Sixfold has…",
+  "investors": [
+    "bessemer",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sixfold"
+  },
+  "searched": "2026-12-08"
+}

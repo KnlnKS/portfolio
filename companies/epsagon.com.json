@@ -1,0 +1,8 @@
+{
+  "name": "Epsagon",
+  "status": "exited",
+  "description": "Epsagon provides complete monitoring for serverless applications. It automatically analyses the serverless application, identifies potential issues, and allows fast troubleshooting.",
+  "investors": [
+    "lightspeed"
+  ]
+}

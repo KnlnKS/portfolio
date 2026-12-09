@@ -1,0 +1,14 @@
+{
+  "name": "Moon Active",
+  "status": "active",
+  "description": "Moon Active is a game development company focused on iOS, Android, and Facebook games.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "moonactive"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Cluely",
+  "status": "active",
+  "description": "Cluely is an undetectable AI that sees your screen, hears your calls, and feeds you answers — in real time.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cluely"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

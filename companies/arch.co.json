@@ -1,0 +1,13 @@
+{
+  "name": "Arch",
+  "description": "Arch manages private investment operations for leading investors and investment advisors, reinventing private portfolio management through a digital solution that replaces traditionally paper-based processes.",
+  "investors": [
+    "menlo-ventures",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arch.com"
+  },
+  "searched": "2026-12-08"
+}

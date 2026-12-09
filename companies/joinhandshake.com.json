@@ -1,0 +1,14 @@
+{
+  "name": "Handshake",
+  "status": "active",
+  "description": "Handshake is the ultimate recruiting platform and professional network for college students. With over 60 U.S. universities, 200,000 students, and 50,000 recruiters posting over 250,000 job opportunities to-date,…",
+  "investors": [
+    "lightspeed",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "handshake"
+  },
+  "searched": "2026-12-08"
+}

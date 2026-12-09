@@ -1,0 +1,15 @@
+{
+  "name": "Cobot",
+  "status": "active",
+  "description": "Cobot is redefining the future of human-robot interaction by building practical cobots that have human-like capabilities.",
+  "investors": [
+    "sequoia",
+    "khosla-ventures",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cobot"
+  },
+  "searched": "2026-12-08"
+}

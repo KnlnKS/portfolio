@@ -1,0 +1,14 @@
+{
+  "name": "Andela",
+  "status": "active",
+  "description": "Andela is a global talent network that connects companies with vetted, remote engineers in emerging markets. Hundreds of leading companies leverage Andela to scale their engineering teams quickly and cost-effectively.",
+  "investors": [
+    "salesforce-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "andela"
+  },
+  "searched": "2026-12-08"
+}

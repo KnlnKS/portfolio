@@ -1,0 +1,15 @@
+{
+  "name": "Ultima Genomics",
+  "status": "active",
+  "description": "Novel DNA sequencing architecture to scale the ultra low cost whole genome",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ultimagenomics"
+  },
+  "searched": "2026-12-08"
+}

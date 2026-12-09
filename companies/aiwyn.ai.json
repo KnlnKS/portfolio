@@ -1,0 +1,13 @@
+{
+  "name": "Aiwyn",
+  "status": "active",
+  "description": "Aiwyn provides automation software to help accounting firms to enhance billing, speeds up cash flow, and improves client satisfaction.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aiwyn"
+  },
+  "searched": "2026-12-08"
+}

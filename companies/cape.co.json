@@ -1,0 +1,14 @@
+{
+  "name": "Cape",
+  "status": "active",
+  "description": "Cape is the privacy-first mobile network.",
+  "investors": [
+    "a16z",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cape"
+  },
+  "searched": "2026-12-08"
+}

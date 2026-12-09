@@ -1,0 +1,15 @@
+{
+  "name": "Magic Eden",
+  "status": "active",
+  "description": "Magic Eden is the leading destination for NFT discovery, expression, and ownership across digital cultures. Led by former crypto, tech, and hospitality leaders, Magic Eden is driving the next billion users to Web3 by…",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "magiceden"
+  },
+  "searched": "2026-12-08"
+}

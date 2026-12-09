@@ -1,0 +1,14 @@
+{
+  "name": "Ferry Health",
+  "status": "active",
+  "description": "An AI-powered navigator for every patient.",
+  "investors": [
+    "a16z",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ferryhealth"
+  },
+  "searched": "2026-12-08"
+}

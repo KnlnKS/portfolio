@@ -1,0 +1,14 @@
+{
+  "name": "Mural",
+  "status": "active",
+  "description": "Mural is a collaborative intelligence company. The company connects teams to unlock their potential, increasing the innovation capacity of the enterprise. Mural creates a culture of effective collaboration, where…",
+  "investors": [
+    "insight-partners",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mural"
+  },
+  "searched": "2026-12-08"
+}

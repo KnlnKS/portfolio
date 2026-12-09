@@ -1,0 +1,12 @@
+{
+  "name": "Leap",
+  "status": "active",
+  "description": "Web3 wallet",
+  "investors": [
+    "accel"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Leap Wallet shut down on May 28, 2026, as it announced in April."
+  }
+}

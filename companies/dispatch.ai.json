@@ -1,0 +1,12 @@
+{
+  "name": "Dispatch",
+  "status": "active",
+  "description": "Dispatch is creating a platform for local delivery powered by a fleet of autonomous vehicles designed for sidewalks and pedestrian spaces.",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Amazon acquired Dispatch, maker of the Carry delivery robot, in 2017, and the domain no longer resolves."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Superserve",
+  "status": "active",
+  "description": "Virtual machines for long-horizon agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "superserve"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Notte",
+  "status": "active",
+  "description": "Browser infra for AI agents: sessions, auth, proxies, payments",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

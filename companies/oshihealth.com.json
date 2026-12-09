@@ -1,0 +1,13 @@
+{
+  "name": "Oshi Health",
+  "status": "active",
+  "description": "Oshi Health is a gastrointestinal care management application designed to diagnose and treat gastrointestinal or digestive conditions.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "oshihealth"
+  },
+  "searched": "2026-12-08"
+}

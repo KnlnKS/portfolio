@@ -1,0 +1,15 @@
+{
+  "name": "Quo",
+  "status": "active",
+  "description": "Quo (formerly OpenPhone) is the collaborative phone system trusted by teams at over 90k businesses. It brings your customer calls, texts, and contacts into an intuitive, Al-powered app that works across all your devices.",
+  "investors": [
+    "general-catalyst",
+    "y-combinator",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quo"
+  },
+  "searched": "2026-12-08"
+}

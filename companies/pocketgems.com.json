@@ -1,0 +1,13 @@
+{
+  "name": "Pocket Gems",
+  "description": "Pocket Gems makes graphically rich mobile games and fun new genres of mobile entertainment.",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pocketgems"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

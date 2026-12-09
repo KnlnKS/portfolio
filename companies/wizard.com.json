@@ -1,0 +1,13 @@
+{
+  "name": "Wizard",
+  "status": "active",
+  "description": "AI-driven mobile shopping",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "wizardcommerce"
+  },
+  "searched": "2026-12-08"
+}

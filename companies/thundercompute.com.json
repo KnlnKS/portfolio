@@ -1,0 +1,14 @@
+{
+  "name": "Thunder Compute",
+  "status": "active",
+  "description": "The GPU cloud for agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "thundercompute"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

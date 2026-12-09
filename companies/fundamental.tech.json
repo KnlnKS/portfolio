@@ -1,0 +1,15 @@
+{
+  "name": "Fundamental",
+  "status": "active",
+  "description": "Fundamental has built a Large Tabular Model (LTM), doing for structured data what Claude does for natural language. Their foundational model delivers accurate predictions with a single line of code, requiring no…",
+  "investors": [
+    "salesforce-ventures",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fundamental"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "One Medical",
+  "status": "exited",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "onemedical"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

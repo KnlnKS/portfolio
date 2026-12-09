@@ -1,0 +1,14 @@
+{
+  "name": "Prophet Security",
+  "status": "active",
+  "description": "Agentic AI SOC analyst",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "prophet-security"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

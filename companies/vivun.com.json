@@ -1,0 +1,15 @@
+{
+  "name": "Vivun",
+  "status": "active",
+  "description": "Hero by Vivun is the world’s first AI-powered platform for presales leadership, unleashing their strategic potential and creating a seamless interlock between sales and product.",
+  "investors": [
+    "menlo-ventures",
+    "salesforce-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vivun"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Robinhood",
+  "status": "exited",
+  "description": "Robinhood is democratizing finance for all by allowing anyone to invest in stocks, ETFs, options and cryptocurrencies commission-free.",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "ribbit-capital",
+    "index-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "robinhood"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

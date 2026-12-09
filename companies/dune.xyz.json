@@ -1,0 +1,14 @@
+{
+  "name": "Dune",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "dune"
+    },
+    "why": "The Ashby board dune is Dune, checked by hand: board's website is dune.com and postings describe Dune's onchain data platform, the former dune.xyz. dune.xyz links no board that discovery could find or confirm."
+  }
+}

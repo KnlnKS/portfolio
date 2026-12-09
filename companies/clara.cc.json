@@ -1,0 +1,19 @@
+{
+  "name": "Clara",
+  "status": "active",
+  "description": "Clara is the leading payment platform for companies in Latin America. Our end-to-end solution includes our locally issued corporate cards, bill pay, cross-border payments, and our highly rated software platform used by…",
+  "investors": [
+    "general-catalyst",
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "clara"
+    },
+    "aliases": [
+      "clara.com.mx"
+    ],
+    "why": "Investors list it under clara.com.mx as well. Its Greenhouse board was checked by hand."
+  }
+}

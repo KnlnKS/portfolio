@@ -1,0 +1,12 @@
+{
+  "name": "MyOme",
+  "description": "MyOme is a clinical whole genome analysis platform company helping families understand their risk for inherited diseases.",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "myome"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sunday Robotics",
+  "status": "active",
+  "description": "Shaping the future of helpful robotics.",
+  "investors": [
+    "bain-capital-ventures",
+    "coatue",
+    "conviction"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sunday"
+  },
+  "searched": "2026-12-08"
+}

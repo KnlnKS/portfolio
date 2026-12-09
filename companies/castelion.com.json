@@ -1,0 +1,15 @@
+{
+  "name": "Castelion",
+  "status": "active",
+  "description": "Castelion exists to build the systems America and its partners need to keep a global technical edge. We design, test, and manufacture next-generation military systems rapidly and at massive scale to deter future wars.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "castelioncorporation"
+  },
+  "searched": "2026-12-08"
+}

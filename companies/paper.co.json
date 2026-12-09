@@ -1,0 +1,13 @@
+{
+  "name": "Paper",
+  "status": "active",
+  "description": "Paper is an Educational Support System (ESS) that provides personalized tutoring accessible to every student. It improves student achievement and teacher effectiveness with the leading Educational Support System. The…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "paper-careers"
+  },
+  "searched": "2026-12-08"
+}

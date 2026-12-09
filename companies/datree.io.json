@@ -1,0 +1,8 @@
+{
+  "name": "Datree",
+  "status": "inactive",
+  "description": "Datree prevents Kubernetes misconfigurations from reaching production",
+  "investors": [
+    "y-combinator"
+  ]
+}

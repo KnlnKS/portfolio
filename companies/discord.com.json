@@ -1,0 +1,24 @@
+{
+  "name": "Discord",
+  "status": "active",
+  "description": "Discord operates as a voice, video, and text communication service to talk and hang out with friends and communities. It was originally created for people who loved to play games, but these passionate people realized it…",
+  "investors": [
+    "general-catalyst",
+    "index-ventures",
+    "bessemer",
+    "greylock",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "discord"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "discordapp.com"
+    ],
+    "why": "Investors list it under discordapp.com, its old domain, as well."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Cognition",
+  "description": "Cognition is an applied AI lab focused on reasoning, and code is just the beginning.",
+  "investors": [
+    "founders-fund",
+    "conviction"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cognition"
+  },
+  "searched": "2026-12-08"
+}

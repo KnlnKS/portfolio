@@ -1,0 +1,12 @@
+{
+  "name": "Camp",
+  "status": "active",
+  "description": "A Nouns DAO governance client",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Its site says Nouns Camp has not been active since September 30, 2026."
+  }
+}

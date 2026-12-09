@@ -1,0 +1,13 @@
+{
+  "name": "Quindar",
+  "status": "active",
+  "description": "Infrastructure for Space",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quindar"
+  },
+  "searched": "2026-12-08"
+}

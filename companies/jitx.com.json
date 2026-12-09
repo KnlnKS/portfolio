@@ -1,0 +1,14 @@
+{
+  "name": "JITX",
+  "status": "active",
+  "description": "Circuit boards are in every piece of electronics you have ever owned from your smartphone to your car, and are designed today by the determined efforts of expert electrical engineers. JITX lets these engineers write…",
+  "investors": [
+    "sequoia",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "jitxinc"
+  },
+  "searched": "2026-12-08"
+}

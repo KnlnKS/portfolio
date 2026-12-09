@@ -1,0 +1,14 @@
+{
+  "name": "Sofar Ocean",
+  "description": "Sofar Ocean is a build-accessible ocean sensing and exploration tool for ocean enthusiasts, industry, and conservation. The company builds accessible tools for ocean enthusiasts, industry, and conservation, operating a…",
+  "investors": [
+    "craft-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "sofarocean"
+    },
+    "why": "The Ashby board sofarocean is Sofar Ocean, checked by hand: postings name Sofar Ocean and its Spotter ocean sensors. sofarocean.com links no board that discovery could find or confirm."
+  }
+}

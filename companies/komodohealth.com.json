@@ -1,0 +1,14 @@
+{
+  "name": "Komodo Health",
+  "status": "active",
+  "description": "AI-powered insights grounded in real-world evidence to help life sciences teams accelerate decisions, reduce risk, and drive better outcomes",
+  "investors": [
+    "a16z",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "komodohealth"
+  },
+  "searched": "2026-12-08"
+}

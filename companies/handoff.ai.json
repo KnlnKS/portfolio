@@ -1,0 +1,13 @@
+{
+  "name": "Handoff",
+  "status": "active",
+  "description": "AI estimator & agent for remodelers.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "handoff"
+  },
+  "searched": "2026-12-08"
+}

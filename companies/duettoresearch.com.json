@@ -1,0 +1,13 @@
+{
+  "name": "Duetto",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "duettoresearch"
+    },
+    "why": "The Greenhouse board duettoresearch is Duetto, checked by hand: postings describe hotel data and the HotStats product of Duetto's hospitality business. duettoresearch.com links no board that discovery could find or confirm."
+  }
+}

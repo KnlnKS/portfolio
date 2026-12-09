@@ -1,0 +1,13 @@
+{
+  "name": "DiligenceSquared",
+  "status": "active",
+  "description": "AI-powered market due diligence for investment decisions",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "diligencesquared"
+  },
+  "searched": "2026-12-08"
+}

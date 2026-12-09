@@ -1,0 +1,14 @@
+{
+  "name": "Conduktor",
+  "status": "active",
+  "description": "Developer platform for Apache Kafka",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "conduktor.io"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

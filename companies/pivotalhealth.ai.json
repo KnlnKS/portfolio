@@ -1,0 +1,13 @@
+{
+  "name": "Pivotal Health",
+  "status": "active",
+  "description": "Pivotal Health is a healthcare technology company helping providers achieve fair reimbursement through integrated software, data, and AI.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pivotal-health"
+  },
+  "searched": "2026-12-08"
+}

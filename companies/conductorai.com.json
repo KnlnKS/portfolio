@@ -1,0 +1,13 @@
+{
+  "name": "ConductorAI",
+  "status": "active",
+  "description": "ConductorAI builds AI software that helps government agencies and enterprises review documents, apply complex policies, and accelerate compliance and approval workflows.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "conductorai"
+  },
+  "searched": "2026-12-08"
+}

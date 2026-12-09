@@ -1,0 +1,9 @@
+{
+  "name": "CoreOS",
+  "status": "exited",
+  "description": "Open source tools of modern distributed systems.",
+  "investors": [
+    "y-combinator",
+    "gv"
+  ]
+}

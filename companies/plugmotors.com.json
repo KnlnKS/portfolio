@@ -1,0 +1,12 @@
+{
+  "name": "Plug",
+  "description": "Plug an online auction platform tailored for the wholesale market of used electric vehicles, incorporating detailed evaluations of battery health, software features, and charging capabilities to ensure transparent…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "plugmotors"
+  },
+  "searched": "2026-12-08"
+}

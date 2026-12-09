@@ -1,0 +1,13 @@
+{
+  "name": "Surf AI",
+  "status": "active",
+  "description": "AI security posture automation platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "surfai"
+  },
+  "searched": "2026-12-08"
+}

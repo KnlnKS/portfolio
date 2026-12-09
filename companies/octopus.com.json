@@ -1,0 +1,14 @@
+{
+  "name": "Octopus Deploy",
+  "status": "active",
+  "description": "Octopus Deploy sets the standard for Continuous Delivery (CD), empowering software teams to deliver value in an agile way. Globally, more than 4,000 organizations rely on our Continuous Delivery, GitOps, and release…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "octopusdeploy"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

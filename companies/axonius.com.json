@@ -1,0 +1,16 @@
+{
+  "name": "Axonius",
+  "status": "active",
+  "description": "Axonius is the cybersecurity asset management platform that gives organizations a comprehensive asset inventory, uncovers security solution coverage gaps, and automatically validates and enforces security policies. By…",
+  "investors": [
+    "lightspeed",
+    "bessemer",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "axonius"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Thinking Machines Lab",
+  "status": "active",
+  "description": "Thinking Machines is an AI research and product company, building foundation models and chatbots that are highly personalized, multimodal, and can collaborate effectively with humans.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "thinkingmachines"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Aaru",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aaru"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "OpenDNS",
+  "status": "exited",
+  "description": "OpenDNS is a suite of consumer products aimed at making the internet faster, safer and more reliable. Providing a layer of protection on and off a company’s network, it prevents malicious attacks over any port or…",
+  "investors": [
+    "sequoia",
+    "greylock"
+  ]
+}

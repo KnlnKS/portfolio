@@ -1,0 +1,15 @@
+{
+  "name": "Sanas",
+  "status": "active",
+  "description": "Sanas is a real-time speech-understanding platform that modulates accents while preserving voices and emotions for natural interactions. The platform assists multilingual speakers with accent correction, allowing them…",
+  "investors": [
+    "insight-partners",
+    "general-catalyst",
+    "gv"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "sanas"
+  },
+  "searched": "2026-12-08"
+}

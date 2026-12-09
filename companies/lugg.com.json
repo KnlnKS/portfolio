@@ -1,0 +1,10 @@
+{
+  "name": "Lugg",
+  "status": "active",
+  "description": "Lugg is an on-demand moving and storage company.",
+  "investors": [
+    "sequoia",
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

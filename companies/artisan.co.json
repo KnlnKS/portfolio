@@ -1,0 +1,14 @@
+{
+  "name": "Artisan",
+  "status": "active",
+  "description": "AI employees that take on real work, starting with sales",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artisan"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

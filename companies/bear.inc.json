@@ -1,0 +1,9 @@
+{
+  "name": "Bear",
+  "status": "active",
+  "description": "AI-native accounting firm.",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

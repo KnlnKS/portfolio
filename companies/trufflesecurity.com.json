@@ -1,0 +1,13 @@
+{
+  "name": "Truffle Security",
+  "status": "active",
+  "description": "Truffle Security is a cybersecurity company that offers network management software solutions for private keys and credentials. The company's software scans the system environment for secrets like private keys and…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "trufflesecurity"
+  },
+  "searched": "2026-12-08"
+}

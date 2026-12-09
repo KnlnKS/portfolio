@@ -1,0 +1,15 @@
+{
+  "name": "Webflow",
+  "status": "active",
+  "description": "Professional website design and publishing platform.",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "webflow"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

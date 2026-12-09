@@ -1,0 +1,13 @@
+{
+  "name": "The Forecasting Company",
+  "status": "active",
+  "description": "Foundation models for time series",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tfc"
+  },
+  "searched": "2026-12-08"
+}

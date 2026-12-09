@@ -1,0 +1,16 @@
+{
+  "name": "Sprinter Health",
+  "status": "active",
+  "description": "National home-based care provider and operating system",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sprinter-health"
+  },
+  "searched": "2026-12-08"
+}

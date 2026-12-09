@@ -1,0 +1,13 @@
+{
+  "name": "Kandou",
+  "status": "active",
+  "description": "Kandou is the innovative leader in high-speed, energy efficient chip-to-chip link solutions fundamental to the electronics industry.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "kandou"
+  },
+  "searched": "2026-12-09"
+}

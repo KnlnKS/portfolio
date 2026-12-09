@@ -1,0 +1,12 @@
+{
+  "name": "Autoscience Institute",
+  "description": "Autoscience merges science and tech to automate vehicles, improving safety, efficiency, and performance. It integrates AI, robotics, and materials science to transform transportation.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "autoscience"
+  },
+  "searched": "2026-12-08"
+}

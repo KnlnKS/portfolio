@@ -1,0 +1,8 @@
+{
+  "name": "Coasts",
+  "status": "inactive",
+  "description": "Localhost service isolation and orchestration for git worktrees",
+  "investors": [
+    "y-combinator"
+  ]
+}

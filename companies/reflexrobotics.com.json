@@ -1,0 +1,12 @@
+{
+  "name": "Reflex Robotics",
+  "description": "General-purpose wheeled humanoids",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "reflexrobotics"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Matik",
+  "status": "active",
+  "description": "Matik provides an online platform that generates personalized customer presentations in minutes. The platform automatically generates native Google Slide or PowerPoint presentations with customized data inputs.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "matik"
+  },
+  "searched": "2026-12-08"
+}

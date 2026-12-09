@@ -1,0 +1,14 @@
+{
+  "name": "Andromeda Surgical",
+  "status": "active",
+  "description": "Autonomous surgical robots",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "andromedasurgical"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

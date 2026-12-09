@@ -1,0 +1,18 @@
+{
+  "name": "Waymo",
+  "status": "active",
+  "description": "Waymo is on a mission to be the world’s most trusted driver. Making it safer, more accessible, and more sustainable to get around — without the need for anyone in the driver’s seat.",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "bessemer",
+    "gv"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "waymo"
+    },
+    "why": "The Greenhouse board waymo is Waymo, with over three hundred roles, checked by hand. It never names waymo.com, so a guess at it cannot be confirmed."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Process Street",
+  "status": "active",
+  "description": "Business process workflow optimization platform for teams",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "processstreet"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

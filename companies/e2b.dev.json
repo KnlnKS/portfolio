@@ -1,0 +1,13 @@
+{
+  "name": "E2B",
+  "status": "active",
+  "description": "E2B runs the isolated machine your agent works on. You ship the agent. We run the infrastructure. Our cloud or yours.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "e2b"
+  },
+  "searched": "2026-12-08"
+}

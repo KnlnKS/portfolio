@@ -1,0 +1,9 @@
+{
+  "name": "Rex",
+  "status": "active",
+  "description": "Consumer app that enables users to find and share recommendations",
+  "investors": [
+    "accel"
+  ],
+  "searched": "2026-12-08"
+}

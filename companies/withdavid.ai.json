@@ -1,0 +1,15 @@
+{
+  "name": "David AI",
+  "status": "active",
+  "description": "Data for audio AI",
+  "investors": [
+    "y-combinator",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "david-ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

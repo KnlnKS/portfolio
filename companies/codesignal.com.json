@@ -1,0 +1,13 @@
+{
+  "name": "CodeSignal",
+  "description": "CodeSignal’s AI-native skills platform helps organizations hire, train, and grow talent at scale while empowering individuals to advance their careers.",
+  "investors": [
+    "menlo-ventures",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "codesignal"
+  },
+  "searched": "2026-12-09"
+}

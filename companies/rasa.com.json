@@ -1,0 +1,14 @@
+{
+  "name": "Rasa",
+  "status": "active",
+  "description": "Rasa is the leading Conversational AI Platform for building, improving, and scaling enterprise-grade text and voice-based AI Assistants. With over 25 million downloads since its launch, Rasa is used by the world’s…",
+  "investors": [
+    "a16z",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rasa"
+  },
+  "searched": "2026-12-08"
+}

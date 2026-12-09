@@ -1,0 +1,14 @@
+{
+  "name": "UserGems",
+  "status": "active",
+  "description": "The AI Command Center for outbound and ABM",
+  "investors": [
+    "y-combinator",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "usergems"
+  },
+  "searched": "2026-12-08"
+}

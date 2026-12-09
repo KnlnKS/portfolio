@@ -1,0 +1,12 @@
+{
+  "name": "Hut 8",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hut8"
+  },
+  "searched": "2026-12-08"
+}

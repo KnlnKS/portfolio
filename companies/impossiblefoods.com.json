@@ -1,0 +1,15 @@
+{
+  "name": "Impossible Foods",
+  "status": "active",
+  "description": "Burgers, chicken nuggets and pork all from plants",
+  "investors": [
+    "khosla-ventures",
+    "coatue",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "impossible-foods"
+  },
+  "searched": "2026-12-08"
+}

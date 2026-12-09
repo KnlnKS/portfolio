@@ -1,0 +1,12 @@
+{
+  "name": "ZeroTier, Inc.",
+  "description": "ZeroTier provides a software-defined networking solution that enables users to create private networks connecting any number of devices worldwide. The platform supports direct, peer-to-peer connections and ensures data…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "zerotier"
+  },
+  "searched": "2026-12-08"
+}

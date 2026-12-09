@@ -1,0 +1,15 @@
+{
+  "name": "Narvar",
+  "status": "active",
+  "description": "Narvar is an intelligent post-purchase platform that builds loyalty through personalized experiences and smart actions, empowering brands to create lifelong customer relationships.",
+  "investors": [
+    "battery-ventures",
+    "accel",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "narvar"
+  },
+  "searched": "2026-12-08"
+}

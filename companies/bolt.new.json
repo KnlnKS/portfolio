@@ -1,0 +1,11 @@
+{
+  "name": "Bolt",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "stackblitz"
+  },
+  "searched": "2026-12-08"
+}

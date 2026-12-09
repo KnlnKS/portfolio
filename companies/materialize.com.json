@@ -1,0 +1,14 @@
+{
+  "name": "Materialize",
+  "status": "active",
+  "description": "Materialize aims to simplify how businesses work with streaming data. Materialize offers the first standard SQL interface for streaming data, enabling complex queries and real-time multiway joins without the need for…",
+  "investors": [
+    "lightspeed",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "materialize"
+  },
+  "searched": "2026-12-08"
+}

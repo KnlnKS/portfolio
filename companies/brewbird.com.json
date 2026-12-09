@@ -1,0 +1,12 @@
+{
+  "name": "Brewbird",
+  "description": "Brewbird provides coffee machines and sustainable whole-bean pods for the workplace.",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "brewbird"
+  },
+  "searched": "2026-12-09"
+}

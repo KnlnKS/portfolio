@@ -1,0 +1,13 @@
+{
+  "name": "Reebee",
+  "status": "active",
+  "description": "Flyer app.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "flipp"
+  },
+  "searched": "2026-12-08"
+}

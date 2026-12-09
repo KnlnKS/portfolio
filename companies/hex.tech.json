@@ -1,0 +1,14 @@
+{
+  "name": "Hex",
+  "status": "active",
+  "description": "Hex is an all in one collaborative, AI-powered workspace for data science and analytics. Its notebook interface allows data teams to go from quick queries to deep-dive analyses to interactive data apps.",
+  "investors": [
+    "sequoia",
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hex"
+  },
+  "searched": "2026-12-08"
+}

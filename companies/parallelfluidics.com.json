@@ -1,0 +1,12 @@
+{
+  "name": "Parallel Fluidics",
+  "description": "Autonomous science isn't possible while scientists are stuck operating manual instruments. Parallel Fluidics FPUs (Flow Processing Units) automate biopharma workflows on the commodity hardware already installed in every…",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "parallel-fluidics"
+  },
+  "searched": "2026-12-08"
+}

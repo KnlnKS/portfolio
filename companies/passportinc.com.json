@@ -1,0 +1,11 @@
+{
+  "name": "Passport",
+  "description": "Passport is the trusted technology partner for over 800 cities and private operators across North America, unifying paid parking, enforcement operations, and payment infrastructure into one platform. By simplifying how…",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Arrive completed its acquisition of Passport in October 2026, as Passport's site says."
+  }
+}

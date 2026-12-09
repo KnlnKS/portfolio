@@ -1,0 +1,15 @@
+{
+  "name": "Render",
+  "status": "active",
+  "description": "Render helps software teams like Base44 and OpenAI ship products fast and at any scale. We host everything from hundred-line prototypes to AI agents and applications with hundreds of services, all with a relentless…",
+  "investors": [
+    "general-catalyst",
+    "bessemer",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "render"
+  },
+  "searched": "2026-12-08"
+}

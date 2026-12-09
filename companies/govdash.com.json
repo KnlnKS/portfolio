@@ -1,0 +1,13 @@
+{
+  "name": "GovDash",
+  "status": "active",
+  "description": "AI platform to win and run government contracts",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "govdash"
+  },
+  "searched": "2026-12-08"
+}

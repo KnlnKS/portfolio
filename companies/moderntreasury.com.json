@@ -1,0 +1,14 @@
+{
+  "name": "Modern Treasury",
+  "status": "active",
+  "description": "Modern Treasury provides payment operations software for companies, enabling teams to move and track money with confidence, and automate the full cycle of money movement—from payment initiation, through approvals, to…",
+  "investors": [
+    "salesforce-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "moderntreasury"
+  },
+  "searched": "2026-12-08"
+}

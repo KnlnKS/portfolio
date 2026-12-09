@@ -1,0 +1,14 @@
+{
+  "name": "Bubble",
+  "status": "active",
+  "description": "Bubble is a no-code development platform that enables users to create web and mobile applications. It provides tools for building applications without the need for traditional coding. Users can modify their applications…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bubble"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

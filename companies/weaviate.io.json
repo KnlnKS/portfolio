@@ -1,0 +1,15 @@
+{
+  "name": "Weaviate",
+  "status": "active",
+  "description": "Weaviate is an open-source, AI-native vector database and agentic platform built for semantic search, retrieval-augmented generation (RAG), and next-generation AI applications. It enables developers to store, index, and…",
+  "investors": [
+    "index-ventures",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "weaviate"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

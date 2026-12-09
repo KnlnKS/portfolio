@@ -1,0 +1,12 @@
+{
+  "name": "Rain",
+  "description": "Rain provides infrastructure for stablecoin-powered payments and financial products for businesses. The company builds APIs and tools that let partners create and manage digital wallets, embed stablecoin accounts, and…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rain"
+  },
+  "searched": "2026-12-08"
+}

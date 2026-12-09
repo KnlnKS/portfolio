@@ -1,0 +1,13 @@
+{
+  "name": "Lower",
+  "status": "active",
+  "description": "Direct-to-consumer mortgage lender",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "lower-llc"
+  },
+  "searched": "2026-12-09"
+}

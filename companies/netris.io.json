@@ -1,0 +1,14 @@
+{
+  "name": "Netris",
+  "status": "active",
+  "description": "Netris is a network automation platform that enables operators to maximize GPU utilization through IaaS, PaaS, and GPU aggregator solutions.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "netris"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

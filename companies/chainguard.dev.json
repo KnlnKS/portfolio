@@ -1,0 +1,15 @@
+{
+  "name": "Chainguard",
+  "status": "active",
+  "description": "Chainguard is the safe source for open source. The company’s mission is to make the software supply chain secure by default. Chainguard develops enterprise solutions to mitigate attacks along every stage of the software…",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "chainguard"
+  },
+  "searched": "2026-12-08"
+}

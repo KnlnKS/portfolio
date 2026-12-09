@@ -1,0 +1,16 @@
+{
+  "name": "Nextdoor",
+  "status": "exited",
+  "description": "Private social network for your neighborhood.",
+  "investors": [
+    "insight-partners",
+    "greylock",
+    "coatue",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nextdoor"
+  },
+  "searched": "2026-12-08"
+}

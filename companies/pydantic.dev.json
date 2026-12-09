@@ -1,0 +1,13 @@
+{
+  "name": "Pydantic",
+  "description": "Pydantic is an AI agent framework and LLM observability solution.",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pydantic"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

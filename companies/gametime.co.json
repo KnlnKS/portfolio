@@ -1,0 +1,14 @@
+{
+  "name": "Gametime",
+  "status": "active",
+  "description": "Last-minute ticket purchasing for entertainment events",
+  "investors": [
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gametimeunited"
+  },
+  "searched": "2026-12-08"
+}

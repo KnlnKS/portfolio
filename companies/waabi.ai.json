@@ -1,0 +1,14 @@
+{
+  "name": "Waabi",
+  "description": "Self-driving trucks",
+  "investors": [
+    "khosla-ventures",
+    "8vc",
+    "nventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "waabi"
+  },
+  "searched": "2026-12-08"
+}

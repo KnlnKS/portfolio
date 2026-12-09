@@ -1,0 +1,17 @@
+{
+  "name": "Function Health",
+  "status": "active",
+  "description": "Whole body lab and imaging platform for longitudinal biomarker tracking and early detection",
+  "investors": [
+    "a16z",
+    "menlo-ventures",
+    "general-catalyst",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "function-health"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

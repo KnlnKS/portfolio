@@ -1,0 +1,13 @@
+{
+  "name": "Quilter",
+  "status": "active",
+  "investors": [
+    "index-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quilter"
+  },
+  "searched": "2026-12-08"
+}

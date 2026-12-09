@@ -1,0 +1,16 @@
+{
+  "name": "Rox",
+  "status": "active",
+  "description": "Rox helps businesses secure and grow revenue. The best enterprise teams get better with Rox agent swarms aggregating and analyzing data, and delivering actionable next steps for each account.",
+  "investors": [
+    "sequoia",
+    "general-catalyst",
+    "south-park-commons",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rox-data-corp"
+  },
+  "searched": "2026-12-08"
+}

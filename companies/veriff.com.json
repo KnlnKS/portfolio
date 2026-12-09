@@ -1,0 +1,15 @@
+{
+  "name": "Veriff",
+  "status": "active",
+  "description": "Veriff is a global AI-native identity platform building trust online",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "veriff"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

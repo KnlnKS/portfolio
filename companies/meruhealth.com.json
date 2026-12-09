@@ -1,0 +1,13 @@
+{
+  "name": "Meru Health",
+  "status": "active",
+  "description": "An online provider for greater mental health",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "meruhealth"
+  },
+  "searched": "2026-12-08"
+}

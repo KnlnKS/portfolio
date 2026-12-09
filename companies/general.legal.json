@@ -1,0 +1,13 @@
+{
+  "name": "General Legal",
+  "status": "active",
+  "description": "Elite AI law firm for high growth companies",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "generallegalllp"
+  },
+  "searched": "2026-12-08"
+}

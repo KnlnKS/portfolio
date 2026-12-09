@@ -1,0 +1,13 @@
+{
+  "name": "Zinier",
+  "status": "active",
+  "description": "Cloud-based platform for telecom field operations",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zinier"
+  },
+  "searched": "2026-12-08"
+}

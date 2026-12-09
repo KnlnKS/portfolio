@@ -1,0 +1,13 @@
+{
+  "name": "Litmus",
+  "status": "active",
+  "description": "Evals for humans",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "litmushiring"
+  },
+  "searched": "2026-12-08"
+}

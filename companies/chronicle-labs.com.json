@@ -1,0 +1,14 @@
+{
+  "name": "Chronicle Labs",
+  "status": "active",
+  "description": "Staging Environments for Enterprise AI Agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "chronicle-labs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Vera Health",
+  "status": "active",
+  "description": "Medical search engine built to reason like a clinician.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "verahealth"
+  },
+  "searched": "2026-12-08"
+}

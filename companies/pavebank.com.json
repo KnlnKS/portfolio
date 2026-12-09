@@ -1,0 +1,13 @@
+{
+  "name": "Pave Bank",
+  "status": "active",
+  "description": "Regulated banking platform supporting programmable services",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pavebank"
+  },
+  "searched": "2026-12-08"
+}

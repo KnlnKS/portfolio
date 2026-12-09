@@ -1,0 +1,13 @@
+{
+  "name": "Chestnut",
+  "status": "active",
+  "description": "Chestnut is a modern distribution management platform for insurers. The company replaces legacy systems with streamlined tools for producer onboarding, management, and compensation. By combining automation and real-time…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "chestnut"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fulcrum",
+  "description": "AI for insurance brokerages",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "with-fulcrum"
+  },
+  "searched": "2026-12-08"
+}

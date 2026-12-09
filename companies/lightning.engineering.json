@@ -1,0 +1,12 @@
+{
+  "name": "Lightning Labs",
+  "description": "Infrastructure for Bitcoin's Lightning Network, enabling fast, low-cost payments.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lightning"
+  },
+  "searched": "2026-12-08"
+}

@@ -2,14 +2,16 @@ import { NodeRuntime, NodeServices } from "@effect/platform-node";
 import { Effect, Layer, Option, Runtime } from "effect";
 import { Command, Flag } from "effect/cli";
 
-import { Guessing } from "./ats/detect.ts";
+import { Reading } from "./board.ts";
 import { HttpLive } from "./client.ts";
+import { discover } from "./discover.ts";
+import { Records } from "./records.ts";
 import { Store } from "./store.ts";
 import { sync } from "./sync.ts";
 import { ConsiderSessions } from "./vc/consider.ts";
 
 const run = Command.make(
-  "portfolio-sync",
+  "sync",
   {
     limit: Flag.Int("limit").pipe(
       Flag.withDescription("Index only the first N companies"),
@@ -30,7 +32,17 @@ const run = Command.make(
       only: only.split(",").filter(Boolean),
       out,
     })
-).pipe(Command.withDescription("Rebuild the snapshot the site serves"));
+).pipe(
+  Command.withDescription(
+    "Read every recorded board and rebuild the snapshot the site serves"
+  )
+);
+
+const find = Command.make("discover", {}, () => discover()).pipe(
+  Command.withDescription(
+    "Read every investor's portfolio and record each company and its board"
+  )
+);
 
 const exitWhenDone: Runtime.Teardown = (exit, onExit) => {
   Runtime.defaultTeardown(exit, (code) => {
@@ -40,13 +52,15 @@ const exitWhenDone: Runtime.Teardown = (exit, onExit) => {
 };
 
 NodeRuntime.runMain(
-  run.pipe(
+  Command.make("portfolio-sync").pipe(
+    Command.withSubcommands([run, find]),
     Command.run({ version: "0.1.0" }),
     Effect.provide(
       Layer.mergeAll(
         HttpLive,
         Store.layer(".cache"),
-        Guessing.layer,
+        Records.layer("../../companies"),
+        Reading.layer,
         ConsiderSessions.layer
       ).pipe(Layer.provideMerge(NodeServices.layer))
     )

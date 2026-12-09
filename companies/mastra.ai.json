@@ -1,0 +1,13 @@
+{
+  "name": "Mastra",
+  "status": "active",
+  "description": "The Javascript framework for building AI agents, from the Gatsby devs",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mastra"
+  },
+  "searched": "2026-12-08"
+}

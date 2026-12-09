@@ -1,0 +1,13 @@
+{
+  "name": "HyLight",
+  "status": "active",
+  "description": "Unmanned airships for inspecting our critical assets",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "hylight"
+  },
+  "searched": "2026-12-09"
+}

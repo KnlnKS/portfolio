@@ -1,0 +1,13 @@
+{
+  "name": "Coder",
+  "status": "active",
+  "description": "Coder provides open-source tools and an enterprise platform that makes it easier to configure, secure, and scale development environments.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "coder"
+  },
+  "searched": "2026-12-08"
+}

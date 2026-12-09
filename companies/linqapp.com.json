@@ -1,0 +1,14 @@
+{
+  "name": "Linq",
+  "status": "active",
+  "description": "Linq provides messaging and voice APIs that let developers connect AI agents with users across Apple Messages for Business, WhatsApp, RCS, SMS, and phone calls.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "linqapp"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

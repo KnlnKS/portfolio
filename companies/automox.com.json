@@ -1,0 +1,13 @@
+{
+  "name": "Automox",
+  "status": "active",
+  "description": "Automox automates patching, configuration, and security operations across Windows, macOS, and Linux devices. It enables IT teams to manage desktops, servers, and cloud endpoints through a lightweight agent without…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "automox"
+  },
+  "searched": "2026-12-08"
+}

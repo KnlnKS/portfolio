@@ -1,0 +1,11 @@
+{
+  "name": "Ghost",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Ghost Autonomy shut down in April 2024, and driveghost.com now carries unrelated content."
+  }
+}

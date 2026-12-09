@@ -1,0 +1,14 @@
+{
+  "name": "Tessera Labs",
+  "status": "active",
+  "description": "Tessera builds an AI-native system integrator platform for enterprise ERP transformations, starting with SAP ECC to S/4HANA migrations.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tessera-labs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mach9",
+  "status": "active",
+  "description": "AI CAD Software for Civil Engineering",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mach9"
+  },
+  "searched": "2026-12-08"
+}

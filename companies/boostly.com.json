@@ -1,0 +1,14 @@
+{
+  "name": "Boostly",
+  "status": "active",
+  "description": "Premier growth platform for restaurants",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "boostly"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

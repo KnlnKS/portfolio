@@ -1,0 +1,12 @@
+{
+  "name": "Dash0",
+  "description": "The first OpenTelemetry-native observability tool",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dash0"
+  },
+  "searched": "2026-12-08"
+}

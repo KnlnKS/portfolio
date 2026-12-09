@@ -1,0 +1,13 @@
+{
+  "name": "Pirros",
+  "status": "active",
+  "description": "AI Platform for Architects and Engineers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pirros"
+  },
+  "searched": "2026-12-08"
+}

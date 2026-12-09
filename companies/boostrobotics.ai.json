@@ -1,0 +1,13 @@
+{
+  "name": "Boost Robotics",
+  "status": "active",
+  "description": "Robots for the inspection and maintenance of data centers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "boost-robotics"
+  },
+  "searched": "2026-12-09"
+}

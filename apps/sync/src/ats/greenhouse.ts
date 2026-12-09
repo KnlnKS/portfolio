@@ -2,18 +2,21 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
-import { fetchJson, fetchJsonCached, maybe } from "../http.ts";
+import { fetchJson, fetchJsonCached, fetchText, maybe } from "../http.ts";
+import type { SourceError } from "../http.ts";
 import { BOARD_SLUG, annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
+const PAGE_WITHHELD = 403;
+
+const isWithheld = ({ status }: SourceError) => status === PAGE_WITHHELD;
 const HOSTED = String.raw`(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io`;
 
 const Board = Schema.Struct({
   jobs: Schema.Array(
     Schema.Struct({
       absolute_url: Schema.String,
-      company_name: maybe(Schema.String),
       content: maybe(Schema.String),
       departments: maybe(Schema.Array(Schema.Struct({ name: Schema.String }))),
       first_published: maybe(Schema.String),
@@ -83,12 +86,27 @@ export const greenhouse: AtsConnector = {
       new RegExp(`boards-api\\.greenhouse\\.io/v1/boards/${BOARD_SLUG}`, "giu")
     ),
   ],
-  owner: (board) =>
-    fetchJson(`${API}/${board}/jobs`, Board).pipe(
-      Effect.map(({ jobs: [job] }) =>
-        job ? { name: job.company_name ?? "", website: undefined } : undefined
-      )
-    ),
+  vouching: (board) =>
+    board.includes(".")
+      ? Effect.succeed("")
+      : Effect.all([
+          fetchJson(`${API}/${board}/jobs?content=true`, Board),
+          fetchText(
+            `https://job-boards.greenhouse.io/embed/job_board?for=${board}`
+          ).pipe(
+            Effect.catchIf(isWithheld, () => Effect.succeed(""), Effect.fail)
+          ),
+        ]).pipe(
+          Effect.map(([{ jobs }, page]) =>
+            [
+              page,
+              ...jobs.flatMap((job) => [
+                job.absolute_url,
+                decodeHTML(job.content ?? ""),
+              ]),
+            ].join("\n")
+          )
+        ),
   postings: (board) =>
     fetchJsonCached(
       `${API}/${board}/jobs?content=true&pay_transparency=true`,

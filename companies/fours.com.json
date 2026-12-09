@@ -1,0 +1,13 @@
+{
+  "name": "Fours",
+  "status": "active",
+  "description": "Infrastructure for indirect revenue channels",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fours"
+  },
+  "searched": "2026-12-08"
+}

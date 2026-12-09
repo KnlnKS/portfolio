@@ -1,0 +1,16 @@
+{
+  "name": "Periodic Labs",
+  "status": "active",
+  "description": "Periodic Labs develops artificial intelligence systems that simulate and predict the properties of materials using machine learning.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "bain-capital-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "periodic-labs"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SnapMagic",
+  "status": "active",
+  "description": "AI-assisted electronics design",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "snapmagic"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Claroty",
+  "status": "active",
+  "description": "Claroty is a cybersecurity software company focused on protecting industrial control networks.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "claroty/f2.004"
+  },
+  "searched": "2026-12-09"
+}

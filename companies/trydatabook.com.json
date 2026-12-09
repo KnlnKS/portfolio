@@ -1,0 +1,14 @@
+{
+  "name": "Databook",
+  "status": "active",
+  "description": "Databook is a customer intelligence platform that to drives enterprise sales performance at scale.",
+  "investors": [
+    "bessemer",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "databook"
+  },
+  "searched": "2026-12-08"
+}

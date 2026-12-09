@@ -1,0 +1,15 @@
+{
+  "name": "Tolmo",
+  "status": "active",
+  "description": "Tolmo is the AI security platform that secures every layer of cloud…",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tolmo"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

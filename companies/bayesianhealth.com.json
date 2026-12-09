@@ -1,0 +1,13 @@
+{
+  "name": "Bayesian Health",
+  "status": "active",
+  "description": "Intelligent Clinical Augmentation (ICA) platform for delivering proactive care",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bayesianhealth"
+  },
+  "searched": "2026-12-08"
+}

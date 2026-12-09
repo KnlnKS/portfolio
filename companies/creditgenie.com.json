@@ -1,0 +1,12 @@
+{
+  "name": "Credit Genie",
+  "description": "Financial wellness platform",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "creditgenie"
+  },
+  "searched": "2026-12-08"
+}

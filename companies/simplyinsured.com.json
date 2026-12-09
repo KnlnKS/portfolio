@@ -1,0 +1,13 @@
+{
+  "name": "SimplyInsured",
+  "status": "active",
+  "description": "We sell health insurance to small businesses 100% online.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "si"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Rilla",
+  "status": "active",
+  "description": "Rilla is an AI coaching platform for in-person sales.",
+  "investors": [
+    "bessemer",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rilla"
+  },
+  "searched": "2026-12-08"
+}

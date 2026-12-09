@@ -1,0 +1,17 @@
+{
+  "name": "Eight",
+  "status": "active",
+  "description": "Fueling human potential through optimal sleep",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst",
+    "y-combinator",
+    "craft-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "eightsleep"
+  },
+  "searched": "2026-12-08"
+}

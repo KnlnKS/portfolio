@@ -1,0 +1,13 @@
+{
+  "name": "Ello",
+  "status": "active",
+  "description": "Building the world's first 1:1 AI teacher.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ello"
+  },
+  "searched": "2026-12-08"
+}

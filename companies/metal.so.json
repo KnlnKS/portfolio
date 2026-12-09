@@ -1,0 +1,13 @@
+{
+  "name": "Metal",
+  "status": "active",
+  "description": "Metal is an AI-driven operating system for fundraising",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "metal.so"
+  },
+  "searched": "2026-12-08"
+}

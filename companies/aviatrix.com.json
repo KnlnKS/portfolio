@@ -1,0 +1,16 @@
+{
+  "name": "Aviatrix",
+  "status": "active",
+  "description": "For enterprises struggling to secure cloud workloads, Aviatrix® offers a single solution for pervasive cloud security. Where current cybersecurity approaches focus on securing entry points to a trusted space, Aviatrix…",
+  "investors": [
+    "insight-partners",
+    "general-catalyst",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aviatrix"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

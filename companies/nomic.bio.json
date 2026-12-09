@@ -1,0 +1,14 @@
+{
+  "name": "Nomic",
+  "status": "active",
+  "description": "Nomic is a bioengineering company working to make the human proteome as broadly and easily accessible as the human genome. They are building the nELISA, a next-generation protein profiling platform for measuring…",
+  "investors": [
+    "lux-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nomic"
+  },
+  "searched": "2026-12-08"
+}

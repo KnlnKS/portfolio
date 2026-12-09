@@ -1,0 +1,14 @@
+{
+  "name": "Zego",
+  "status": "active",
+  "description": "Zego is a motor insurance provider serving consumers and the self-employed, with a mission to make good drivers better drivers.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zego"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

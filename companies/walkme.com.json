@@ -1,0 +1,13 @@
+{
+  "name": "WalkMe",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "walkme"
+    },
+    "why": "The Lever board walkme is WalkMe, checked by hand: postings describe WalkMe, an SAP company, and its digital adoption platform. walkme.com links no board that discovery could find or confirm."
+  }
+}

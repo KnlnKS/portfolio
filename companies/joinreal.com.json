@@ -1,0 +1,12 @@
+{
+  "name": "Real",
+  "status": "active",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "realremaxgroup"
+  },
+  "searched": "2026-12-08"
+}

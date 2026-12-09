@@ -1,0 +1,15 @@
+{
+  "name": "Adaptive Security",
+  "status": "active",
+  "description": "Adaptive is the human security platform for the AI era. AI has fundamentally changed the threat landscape. Deepfakes make social engineering more convincing, AI-generated phishing makes sophisticated attacks easier to…",
+  "investors": [
+    "a16z",
+    "bain-capital-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "adaptivesecurity"
+  },
+  "searched": "2026-12-08"
+}

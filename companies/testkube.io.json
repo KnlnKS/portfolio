@@ -1,0 +1,9 @@
+{
+  "name": "Testkube",
+  "status": "active",
+  "description": "Testkube is a Kubernetes-native testing framework for testers and developers. It automates the execution of existing testing tools within Kubernetes environments, providing a platform to define, run, and analyze tests.…",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-08"
+}

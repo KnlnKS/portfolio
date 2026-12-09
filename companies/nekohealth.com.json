@@ -1,0 +1,14 @@
+{
+  "name": "Neko Health",
+  "status": "active",
+  "description": "Our vision is to create a healthcare system that can help people stay healthy through preventive measures and early detection. We want to help the healthcare system shift its focus: from reacting to symptoms to…",
+  "investors": [
+    "lightspeed",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "neko-health"
+  },
+  "searched": "2026-12-08"
+}

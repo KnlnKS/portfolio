@@ -1,0 +1,15 @@
+{
+  "name": "Atomic",
+  "status": "active",
+  "description": "Payroll connectivity and infrastructure.",
+  "investors": [
+    "greylock"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "atomic-financial"
+    },
+    "why": "The Ashby board atomic-financial is Atomic, checked by hand: the role pages on atomic.financial/careers apply through it. atomic.financial links no board that discovery could find or confirm."
+  }
+}

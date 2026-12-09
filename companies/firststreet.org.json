@@ -1,0 +1,13 @@
+{
+  "name": "First Street Foundation",
+  "status": "active",
+  "description": "First Street Foundation is the gold standard in Climate Risk Financial Modeling.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "firststreet"
+  },
+  "searched": "2026-12-08"
+}

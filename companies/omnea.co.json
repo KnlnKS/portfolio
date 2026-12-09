@@ -1,0 +1,15 @@
+{
+  "name": "Omnea",
+  "status": "active",
+  "description": "Omnea offers a procurement orchestration platform that streamlines source-to-pay workflows. It enables organizations to centralize supplier data, renewals, approvals, and purchase order automation, while embedding risk…",
+  "investors": [
+    "khosla-ventures",
+    "insight-partners",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "omnea"
+  },
+  "searched": "2026-12-08"
+}

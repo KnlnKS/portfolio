@@ -1,0 +1,15 @@
+{
+  "name": "Terminal",
+  "status": "active",
+  "description": "Terminal provides telematics data infrastructure for the commercial fleet industry. The platform connects software companies, insurers, fleet operators, and other businesses with vehicle data from multiple telematics…",
+  "investors": [
+    "battery-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "terminal"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

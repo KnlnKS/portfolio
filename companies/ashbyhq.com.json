@@ -1,0 +1,15 @@
+{
+  "name": "Ashby",
+  "status": "active",
+  "description": "All-in-one recruiting platform that empowers hiring excellence in…",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ashby"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

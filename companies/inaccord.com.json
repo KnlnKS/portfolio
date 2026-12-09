@@ -1,0 +1,14 @@
+{
+  "name": "Accord",
+  "status": "active",
+  "description": "The Revenue Excellence Platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "accord"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

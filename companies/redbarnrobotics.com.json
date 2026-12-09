@@ -1,0 +1,13 @@
+{
+  "name": "Red Barn Robotics",
+  "status": "active",
+  "description": "A Roomba for weeds on a farm.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "redbarnrobotics"
+  },
+  "searched": "2026-12-09"
+}

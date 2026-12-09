@@ -1,0 +1,14 @@
+{
+  "name": "Castle",
+  "status": "active",
+  "description": "Block bots & bad behavior",
+  "investors": [
+    "index-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "castle"
+  },
+  "searched": "2026-12-09"
+}

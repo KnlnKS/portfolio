@@ -1,0 +1,14 @@
+{
+  "name": "Fever",
+  "status": "active",
+  "description": "Event discovery and ticket purchasing platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "feverup"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Blue Onion",
+  "status": "active",
+  "description": "Financial data layer for AI-powered finance and accounting",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "blueonion-ai"
+  },
+  "searched": "2026-12-09"
+}

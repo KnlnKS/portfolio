@@ -1,0 +1,14 @@
+{
+  "name": "DriveWealth",
+  "status": "active",
+  "description": "DriveWealth is a global fintech leader that enables over 100 partners to offer fractional equity trading, providing users worldwide with easy access to the markets. The future is seen as mobile, fractional, and…",
+  "investors": [
+    "insight-partners",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "drivewealth"
+  },
+  "searched": "2026-12-08"
+}

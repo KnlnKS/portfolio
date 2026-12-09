@@ -1,0 +1,9 @@
+{
+  "name": "FightCamp",
+  "status": "active",
+  "description": "Home boxing gym with motion trackers that compute punches and reps.",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

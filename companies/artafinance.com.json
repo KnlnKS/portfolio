@@ -1,0 +1,14 @@
+{
+  "name": "Arta",
+  "status": "active",
+  "investors": [
+    "ribbit-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artafinance"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

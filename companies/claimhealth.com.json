@@ -1,0 +1,13 @@
+{
+  "name": "Claim Health",
+  "status": "active",
+  "description": "AI Revenue Platform for Post-Acute Care",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "claim-health"
+  },
+  "searched": "2026-12-08"
+}

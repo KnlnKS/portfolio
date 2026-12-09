@@ -1,0 +1,12 @@
+{
+  "name": "Comun",
+  "description": "Comun makes a mobile money app for Latinos in the US, with a US checking account, a debit card and money transfers to Latin America.",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "comun"
+  },
+  "searched": "2026-12-08"
+}

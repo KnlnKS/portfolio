@@ -1,0 +1,13 @@
+{
+  "name": "Double",
+  "status": "active",
+  "description": "We make software for bookkeepers.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "double"
+  },
+  "searched": "2026-12-08"
+}

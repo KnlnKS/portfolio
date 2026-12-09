@@ -1,0 +1,14 @@
+{
+  "name": "Prelim",
+  "status": "active",
+  "description": "Build better banking",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "prelim"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

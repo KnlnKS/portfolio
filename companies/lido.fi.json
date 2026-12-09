@@ -1,0 +1,14 @@
+{
+  "name": "Lido Finance",
+  "status": "active",
+  "description": "Lido is a provider of liquid staking solutions for staked assets and Ethereum. The platform lets users stake their assets for daily staking rewards. Users can stake any amount of tokens - no minimum. It issues synthetic…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lido.fi"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

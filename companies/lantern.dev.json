@@ -1,0 +1,8 @@
+{
+  "name": "Lantern",
+  "status": "inactive",
+  "description": "Postgres vector database extension to build AI applications",
+  "investors": [
+    "y-combinator"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Nominal",
+  "status": "active",
+  "description": "Nominal builds the essential software stack that enables hardware teams to test and iterate as rapidly as software teams. With deep roots in aerospace and defense, Nominal empowers engineers to continuously monitor,…",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "founders-fund",
+    "general-catalyst",
+    "salesforce-ventures",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "nominal"
+  },
+  "searched": "2026-12-09"
+}

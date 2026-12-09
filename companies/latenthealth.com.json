@@ -1,0 +1,15 @@
+{
+  "name": "Latent Health",
+  "status": "active",
+  "description": "Clinical AI that gets life-changing medicine to the people who need it",
+  "investors": [
+    "general-catalyst",
+    "y-combinator",
+    "conviction"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "latent"
+  },
+  "searched": "2026-12-08"
+}

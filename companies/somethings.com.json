@@ -1,0 +1,13 @@
+{
+  "name": "Somethings",
+  "status": "active",
+  "description": "Somethings is a platform for wellness tailored to young people that links youngsters with qualified mentors.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "somethings"
+  },
+  "searched": "2026-12-08"
+}

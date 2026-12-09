@@ -1,0 +1,14 @@
+{
+  "name": "Ekho",
+  "status": "active",
+  "description": "Shopify for vehicles",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ekho"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

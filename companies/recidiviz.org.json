@@ -1,0 +1,13 @@
+{
+  "name": "Recidiviz",
+  "status": "active",
+  "description": "Helping create a smaller, fairer, safer justice system",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "recidiviz"
+  },
+  "searched": "2026-12-08"
+}

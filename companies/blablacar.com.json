@@ -1,0 +1,17 @@
+{
+  "name": "BlaBlaCar",
+  "status": "active",
+  "description": "BlaBlaCar is the world’s leading long-distance carpooling community, connecting people looking to travel long distances with drivers going the same way. They travel together and share the costs of the journey. The…",
+  "investors": [
+    "insight-partners",
+    "index-ventures",
+    "accel"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "blablacar"
+    },
+    "why": "The Lever board blablacar is BlaBlaCar, checked by hand: postings describe BlaBlaCar's carpooling travel app with Paris and Warsaw roles. blablacar.com links no board that discovery could find or confirm."
+  }
+}

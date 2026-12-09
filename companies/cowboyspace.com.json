@@ -1,0 +1,14 @@
+{
+  "name": "Cowboy Space Corporation",
+  "status": "active",
+  "investors": [
+    "a16z",
+    "ribbit-capital",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cowboyspace"
+  },
+  "searched": "2026-12-08"
+}

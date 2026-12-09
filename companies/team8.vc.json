@@ -1,0 +1,13 @@
+{
+  "name": "Team8",
+  "status": "active",
+  "description": "Team8 is a cybersecurity think tank and venture creation foundry.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "team8/61.003"
+  },
+  "searched": "2026-12-09"
+}

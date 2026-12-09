@@ -1,0 +1,13 @@
+{
+  "name": "Scuba",
+  "status": "active",
+  "description": "AI-powered cross-platform document research tool",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "scuba"
+  },
+  "searched": "2026-12-09"
+}

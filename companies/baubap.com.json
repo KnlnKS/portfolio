@@ -1,0 +1,15 @@
+{
+  "name": "Baubap",
+  "status": "active",
+  "description": "Smart micro financing for everyone",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "baubap"
+    },
+    "why": "The Greenhouse board baubap is Baubap, checked by hand: posting describes Baubap's lending to customers in Mexico. baubap.com links no board that discovery could find or confirm."
+  }
+}

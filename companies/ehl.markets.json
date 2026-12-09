@@ -1,0 +1,14 @@
+{
+  "name": "Event Horizon Labs",
+  "status": "active",
+  "description": "AI research lab automating all of investing",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "event-horizon-labs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

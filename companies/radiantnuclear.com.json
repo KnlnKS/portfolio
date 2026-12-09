@@ -1,0 +1,15 @@
+{
+  "name": "Radiant",
+  "status": "active",
+  "description": "Radiant develops a portable and zero-emissions power source that works anywhere. Its patented portable nuclear microreactor is the brainchild of former SpaceX engineers who have experience quickly bringing real products…",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "radiant-industries"
+    },
+    "why": "The Ashby board radiant-industries is Radiant, checked by hand: its postings describe Radiant's nuclear microreactors in El Segundo and match the job ids on radiantnuclear.com/careers. radiantnuclear.com links no board that discovery could find or confirm."
+  }
+}

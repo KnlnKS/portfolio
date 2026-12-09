@@ -1,0 +1,12 @@
+{
+  "name": "Sonder",
+  "status": "exited",
+  "description": "Beautiful spaces built for travel and life.",
+  "investors": [
+    "greylock"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Sonder wound down and entered Chapter 7 liquidation in November 2025, after Marriott ended its licensing deal."
+  }
+}

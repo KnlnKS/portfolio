@@ -1,0 +1,14 @@
+{
+  "name": "Aqua Voice",
+  "status": "active",
+  "description": "Frontier Voice Input - write 4x faster than typing.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aqua-voice"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

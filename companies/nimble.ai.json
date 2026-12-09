@@ -1,0 +1,13 @@
+{
+  "name": "Nimble Robotics",
+  "status": "active",
+  "description": "Autonomous 3PL fulfillment service for eCommerce",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nimblerobotics"
+  },
+  "searched": "2026-12-08"
+}

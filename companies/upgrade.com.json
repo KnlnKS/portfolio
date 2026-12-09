@@ -1,0 +1,13 @@
+{
+  "name": "Upgrade",
+  "status": "active",
+  "investors": [
+    "ribbit-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "upgrade"
+  },
+  "searched": "2026-12-08"
+}

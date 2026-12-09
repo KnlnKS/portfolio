@@ -1,0 +1,15 @@
+{
+  "name": "Langdock",
+  "status": "active",
+  "description": "The Platform for AI Adoption",
+  "investors": [
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "langdock"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

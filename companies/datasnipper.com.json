@@ -1,0 +1,14 @@
+{
+  "name": "DataSnipper",
+  "status": "active",
+  "description": "DataSnipper is a financial audit company that provides an AI-powered intelligent automation platform in Excel.",
+  "investors": [
+    "insight-partners",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "datasnipper"
+  },
+  "searched": "2026-12-08"
+}

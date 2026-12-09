@@ -1,0 +1,15 @@
+{
+  "name": "TruckSmarter",
+  "status": "active",
+  "description": "Helping truck drivers and owner-operators manage their businesses through a full-service platform.",
+  "investors": [
+    "a16z",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "trucksmarter"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

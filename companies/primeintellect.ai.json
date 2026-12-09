@@ -1,0 +1,13 @@
+{
+  "name": "Prime Intellect",
+  "description": "Prime Intellect democratizes AI development at scale, making it easy to find global compute resources and train state-of-the-art models through distributed training across clusters.",
+  "investors": [
+    "menlo-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "primeintellect"
+  },
+  "searched": "2026-12-08"
+}

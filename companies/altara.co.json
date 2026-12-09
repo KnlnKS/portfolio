@@ -1,0 +1,13 @@
+{
+  "name": "Altara",
+  "status": "active",
+  "description": "Scientific intelligence platform for the physical sciences.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "altara"
+  },
+  "searched": "2026-12-09"
+}

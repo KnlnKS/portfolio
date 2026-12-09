@@ -1,0 +1,13 @@
+{
+  "name": "Aurelius Systems",
+  "status": "active",
+  "description": "Developer of defense technology systems intended to improve security. The company offers edge-deployed laser systems to shoot down drones with laser guns, enabling defense institutes to improve airspace security.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aureliussystems"
+  },
+  "searched": "2026-12-08"
+}

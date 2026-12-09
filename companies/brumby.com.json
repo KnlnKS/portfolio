@@ -1,0 +1,14 @@
+{
+  "name": "Brumby",
+  "status": "active",
+  "description": "Robot Cowboys that Herd Cattle with AI Drones",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "brumby"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

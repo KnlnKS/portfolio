@@ -1,0 +1,15 @@
+{
+  "name": "Broccoli Ai",
+  "status": "active",
+  "description": "Martian Mobility (doing business as Broccoli AI) is a company that provides a platform for home service businesses. It offers AI agents for customer calls, job bookings, etc. The platform caters to plumbing, electrical,…",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "broccoli"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

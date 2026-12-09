@@ -1,0 +1,13 @@
+{
+  "name": "Glide",
+  "status": "active",
+  "description": "Glide turns spreadsheets into beautiful, intelligent apps.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "glide"
+  },
+  "searched": "2026-12-08"
+}

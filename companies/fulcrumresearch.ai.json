@@ -1,0 +1,13 @@
+{
+  "name": "Fulcrum",
+  "status": "active",
+  "description": "The agentic debugger for AI systems",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fulcrum-inc"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mandolin",
+  "status": "active",
+  "description": "The leading AI automation platform for specialty drug access.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mandolin"
+  },
+  "searched": "2026-12-08"
+}

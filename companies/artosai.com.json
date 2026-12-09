@@ -1,0 +1,14 @@
+{
+  "name": "Artos",
+  "status": "active",
+  "description": "Authoring documents for life sciences in minutes, not months.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artosai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "DevRev",
+  "description": "DevRev is a business software startup focused on bringing developers closer to customers and revenue. The company aims to empower developers by integrating development and Customer Relationship Management (CRM) in a…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "devrev"
+    },
+    "why": "The Greenhouse board devrev is DevRev, hiring in India, checked by hand. It never names devrev.ai, so a guess at it cannot be confirmed."
+  }
+}

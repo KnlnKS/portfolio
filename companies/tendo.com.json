@@ -1,0 +1,14 @@
+{
+  "name": "Tendo",
+  "status": "active",
+  "description": "Tendo's mission is to become the trusted connection between patients, clinicians, and caregivers by creating software that provides seamless, intuitive, and user-friendly experiences throughout the care journey.",
+  "investors": [
+    "general-catalyst",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "tendo"
+  },
+  "searched": "2026-12-08"
+}

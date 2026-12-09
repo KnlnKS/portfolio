@@ -1,0 +1,14 @@
+{
+  "name": "TypeSafe AI",
+  "status": "active",
+  "description": "TypeSafe makes System One Models for software developers and enterprise teams, returning typed classifications, probabilities and confidence scores for routing, agent control, evaluation, screening and extraction.",
+  "investors": [
+    "sequoia",
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "typesafe-ai"
+  },
+  "searched": "2026-12-08"
+}

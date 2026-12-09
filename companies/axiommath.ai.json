@@ -1,0 +1,12 @@
+{
+  "name": "Axiom",
+  "description": "Axiom is building a self-improving, superintelligent reasoner, starting with an AI mathematician.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "axiommath"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Sentry",
+  "status": "active",
+  "description": "Application monitoring and error tracking software",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sentry"
+  },
+  "searched": "2026-12-08"
+}

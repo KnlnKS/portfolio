@@ -1,0 +1,12 @@
+{
+  "name": "Vmax",
+  "description": "Automating reinforcement learning",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vmax"
+  },
+  "searched": "2026-12-08"
+}

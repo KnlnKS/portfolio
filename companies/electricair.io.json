@@ -1,0 +1,13 @@
+{
+  "name": "Electric Air",
+  "status": "active",
+  "description": "Tech-enabled heat pump contractor that cuts costs by 60%",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "electricair"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "CoinTracker",
+  "status": "active",
+  "description": "The gold standard in cryptocurrency portfolio tracking and taxes",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cointracker"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Sauna",
+  "status": "active",
+  "description": "AI agents you can rely on",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sauna.ai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Attentive",
+  "description": "Attentive is a personalized text messaging platform for innovative brands. Using real-time behavioral data, Attentive automatically sends engaging text messages to each subscriber at every step of their customer journey.",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "attentive"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

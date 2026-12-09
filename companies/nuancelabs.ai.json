@@ -1,0 +1,16 @@
+{
+  "name": "Nuance Labs",
+  "status": "active",
+  "description": "Nuance Labs is building a real-time human foundation model that brings social and emotional intelligence to voice, face, and body — what makes interaction human.",
+  "investors": [
+    "lightspeed",
+    "south-park-commons",
+    "accel",
+    "nventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nuancelabs"
+  },
+  "searched": "2026-12-08"
+}

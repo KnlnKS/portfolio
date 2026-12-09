@@ -1,0 +1,16 @@
+{
+  "name": "LangChain",
+  "status": "active",
+  "description": "LangChain is an LLM programming framework for AI applications. Its open-source toolkit allows the growing community of developers to build sophisticated, data-aware applications on top of LLMs.",
+  "investors": [
+    "sequoia",
+    "insight-partners",
+    "salesforce-ventures",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "langchain"
+  },
+  "searched": "2026-12-08"
+}

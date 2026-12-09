@@ -1,0 +1,13 @@
+{
+  "name": "Catalyst",
+  "description": "Catalyst is the intent layer for all of finance. Catalyst turns ideas, theses or commands into a live strategy across any asset or instrument—from prediction markets and yield to tokens, stocks, commodities and private…",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "catalyst"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

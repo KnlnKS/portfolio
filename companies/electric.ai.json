@@ -1,0 +1,14 @@
+{
+  "name": "Electric",
+  "status": "active",
+  "description": "Electric provides all-in-one, real-time tech support for small and mid-size businesses.",
+  "investors": [
+    "bessemer",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "electric"
+  },
+  "searched": "2026-12-08"
+}

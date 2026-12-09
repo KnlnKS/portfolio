@@ -1,0 +1,13 @@
+{
+  "name": "SE3",
+  "status": "active",
+  "description": "Spatial intelligence for autonomous systems",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "se3"
+  },
+  "searched": "2026-12-08"
+}

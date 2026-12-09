@@ -1,0 +1,12 @@
+{
+  "name": "Matician",
+  "description": "We are building robots that can learn from the environment by moving around and interacting with it. We believe in owning the full stack from the lowest levels of software to the actual hardware. We design and produce…",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "maticrobots"
+  },
+  "searched": "2026-12-08"
+}

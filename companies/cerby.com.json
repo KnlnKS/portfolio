@@ -1,0 +1,13 @@
+{
+  "name": "Cerby",
+  "status": "active",
+  "description": "Cerby is a cybersecurity company focused on helping enterprises harness Shadow IT. Cerby delivers a seamless end-user experience and addresses the shadow IT problem by enabling end-users to onboard and securely use…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "cerby"
+  },
+  "searched": "2026-12-08"
+}

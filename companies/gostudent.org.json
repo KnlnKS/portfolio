@@ -1,0 +1,13 @@
+{
+  "name": "GoStudent",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gostudent"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "FloQast",
+  "status": "active",
+  "description": "FloQast provides a cloud-based accounting transformation platform that automates workflow and close management processes, enabling accounting departments to efficiently centralize tasks and documentation for a faster…",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "floqast"
+    },
+    "why": "The Lever board floqast is FloQast, checked by hand: postings describe FloQast's accounting customer success team. floqast.com links no board that discovery could find or confirm."
+  }
+}

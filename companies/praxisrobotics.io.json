@@ -1,0 +1,14 @@
+{
+  "name": "Praxis Robotics",
+  "status": "active",
+  "description": "Turns real businesses into robotics data vendors",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "praxisrobotics"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

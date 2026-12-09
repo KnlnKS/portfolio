@@ -1,0 +1,12 @@
+{
+  "name": "Syllable",
+  "description": "Syllable is a platform for building AI agents, managing AI operations, tools integrations, and third-party providers of LLMs and AI services.",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "syllable-corporation"
+  },
+  "searched": "2026-12-08"
+}

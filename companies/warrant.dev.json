@@ -1,0 +1,8 @@
+{
+  "name": "Warrant",
+  "status": "exited",
+  "description": "Authorization and access control as a service.",
+  "investors": [
+    "y-combinator"
+  ]
+}

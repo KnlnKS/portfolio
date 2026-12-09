@@ -1,0 +1,15 @@
+{
+  "name": "Ankorstore",
+  "status": "active",
+  "description": "Connecting brands and creators with shops all over Europe.",
+  "investors": [
+    "index-ventures",
+    "bain-capital-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ankorstore"
+  },
+  "searched": "2026-12-08"
+}

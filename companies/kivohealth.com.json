@@ -1,0 +1,13 @@
+{
+  "name": "Kivo Health",
+  "status": "active",
+  "description": "AI-powered care for seniors with chronic disease",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kivo-health"
+  },
+  "searched": "2026-12-08"
+}

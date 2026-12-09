@@ -1,0 +1,13 @@
+{
+  "name": "Fold",
+  "status": "exited",
+  "description": "Fold builds apps for spending bitcoin in the real world.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "fold-inc"
+  },
+  "searched": "2026-12-08"
+}

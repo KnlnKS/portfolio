@@ -1,0 +1,18 @@
+{
+  "name": "Sourcegraph",
+  "status": "active",
+  "description": "Sourcegraph is the leading code intelligence platform revolutionizing how developers understand, fix, and automate their code. At Sourcegraph, we use the power of AI with Cody, our AI coding assistant, to help…",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "insight-partners",
+    "lux-capital",
+    "craft-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sourcegraph91"
+  },
+  "searched": "2026-12-08"
+}

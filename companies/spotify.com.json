@@ -1,0 +1,17 @@
+{
+  "name": "Spotify",
+  "status": "exited",
+  "description": "Spotify provides users with a free, legal music library of more than 20 million tracks.",
+  "investors": [
+    "founders-fund",
+    "coatue",
+    "accel"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "spotify"
+    },
+    "why": "The Lever board spotify is Spotify, checked by hand: postings are Spotify internships and roles in London, New York and Stockholm. spotify.com links no board that discovery could find or confirm."
+  }
+}

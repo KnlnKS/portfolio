@@ -1,0 +1,14 @@
+{
+  "name": "Faros.ai",
+  "status": "active",
+  "description": "Faros AI is an operational data platform that brings all engineering data in one place to give engineering leaders a single-pane view of their entire software development lifecycle.Faros integrates all your engineering…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "faros-ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

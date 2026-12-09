@@ -1,0 +1,14 @@
+{
+  "name": "Luminal",
+  "status": "active",
+  "description": "Making AI run fast on any hardware.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "luminal"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

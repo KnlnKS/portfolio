@@ -1,0 +1,13 @@
+{
+  "name": "Longeye",
+  "status": "active",
+  "description": "Longeye develops AI software for law enforcement that analyzes digital evidence, identifies investigative leads, and generates case timelines and reports linked to original sources.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "longeye"
+  },
+  "searched": "2026-12-08"
+}

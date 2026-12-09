@@ -1,0 +1,13 @@
+{
+  "name": "Warp",
+  "description": "Warp is the first Agentic Development Environment, built for coding with multiple agents.",
+  "investors": [
+    "sequoia",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "warp"
+  },
+  "searched": "2026-12-08"
+}

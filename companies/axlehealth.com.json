@@ -1,0 +1,13 @@
+{
+  "name": "Axle Health",
+  "status": "active",
+  "description": "Scheduling and workforce management SaaS for home healthcare providers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "axle-health"
+  },
+  "searched": "2026-12-08"
+}

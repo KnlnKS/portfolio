@@ -1,0 +1,13 @@
+{
+  "name": "Kodem",
+  "status": "active",
+  "description": "Software composition analysis platform.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "kodem"
+  },
+  "searched": "2026-12-09"
+}

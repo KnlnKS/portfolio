@@ -1,0 +1,16 @@
+{
+  "name": "Exa",
+  "status": "active",
+  "description": "Exa is an AI-native search infrastructure company that provides developers with APIs for web search, crawling, content extraction, answer generation, and deep research.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "y-combinator",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "exa"
+  },
+  "searched": "2026-12-08"
+}

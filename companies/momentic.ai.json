@@ -1,0 +1,13 @@
+{
+  "name": "Momentic",
+  "status": "active",
+  "description": "Mo, the AI QA engineer that bug-bashes your app before every release",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "momentic"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Nory",
+  "status": "active",
+  "description": "AI-driven restaurant operating system",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nory"
+  },
+  "searched": "2026-12-08"
+}

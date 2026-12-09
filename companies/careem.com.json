@@ -1,0 +1,13 @@
+{
+  "name": "Careem",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "careem"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Dome",
+  "status": "inactive",
+  "description": "A unified API for prediction markets, like Kalshi and Polymarket",
+  "investors": [
+    "y-combinator"
+  ]
+}

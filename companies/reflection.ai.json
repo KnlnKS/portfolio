@@ -1,0 +1,16 @@
+{
+  "name": "Reflection AI",
+  "status": "active",
+  "description": "Reflection is a research lab making intelligence open and accessible for developers, enterprises, governments, and sovereign entities to use, customize, and build on.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "battery-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "reflectionai"
+  },
+  "searched": "2026-12-08"
+}

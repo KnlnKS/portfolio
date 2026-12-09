@@ -1,0 +1,14 @@
+{
+  "name": "Inkitt",
+  "description": "Hyper-personalized stories powered by AI",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "inkitt"
+    },
+    "why": "The Lever board inkitt is Inkitt, checked by hand: postings describe Inkitt's AI storytelling and ebook business. inkitt.com links no board that discovery could find or confirm."
+  }
+}

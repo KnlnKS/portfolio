@@ -1,0 +1,13 @@
+{
+  "name": "gaiia",
+  "status": "active",
+  "description": "all-in-one operating system (OS) for telcos",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "gaiias-open-positions"
+  },
+  "searched": "2026-12-08"
+}

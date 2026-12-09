@@ -1,0 +1,13 @@
+{
+  "name": "F2",
+  "status": "active",
+  "description": "The AI platform for private markets investors",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "f2-ai"
+  },
+  "searched": "2026-12-08"
+}

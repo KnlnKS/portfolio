@@ -29,25 +29,26 @@ The source carries no comments. What a name, a test or a commit message cannot h
 
 ```sh
 pnpm install
-pnpm sync    # full sync into apps/web/public/data
-pnpm dev     # the site at http://localhost:5173
-pnpm gate    # typecheck, tests, build and lint: the commit hook and CI run this
-pnpm fix     # format and apply safe lint fixes
+pnpm discover  # record every company and its board in companies/
+pnpm sync      # read every board into apps/web/public/data
+pnpm dev       # the site at http://localhost:5173
+pnpm gate      # typecheck, tests, build and lint: the commit hook and CI run this
+pnpm fix       # format and apply safe lint fixes
 ```
 
 The sync takes arguments:
 
 ```sh
 cd apps/sync
-node src/main.ts --only sequoia,a16z --limit 200
+node src/main.ts sync --only sequoia,a16z --limit 200
 ```
 
-`apps/sync/.cache` remembers which job board each company uses, so only the first run has to look for them.
+`companies/` holds one record per company: its name, status, investors and job board. CI runs `discover` daily and commits what changed, and runs `sync` hourly and deploys.
 
 ## Sources
 
 - **Investors** live in `apps/sync/src/vc`, one file each, registered in `registry.ts`. A connector returns the investor's companies with a website and, where the investor runs its own job board, links that hint at the company's applicant tracking system.
-- **Job boards** live in `apps/sync/src/ats`: Greenhouse, Lever, Ashby and Rippling. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it.
+- **Job boards** live in `apps/sync/src/ats`: Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover and Comeet. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it.
 - **Places** come from [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 
 Investors' lists are merged into one company per website domain. The same name on several hosts of one site (`roblox.com`, `corp.roblox.com`) is one company, and so are same-named entries whose own sites each show the same job board (`cognition.ai`, `cognition.com`). Same-named entries without that evidence are kept apart, since most are different companies.
@@ -58,7 +59,7 @@ A company appears with jobs only when one of those four boards is found for it.
 
 A company is `active`, `exited` (public or acquired; many sites do not say which) or `inactive` (shut down), or has no status when no investor's site says. When investors disagree the later one in that order wins, since sites are slow to record an exit. Exited and inactive companies stay in the company list with their label, but their jobs are not indexed. A listing that links an exited company to a website that is not its own, usually its buyer's, is ignored.
 
-`apps/sync/src/overrides.ts` holds corrections checked by hand: domains to fold into a company's main one, boards to give to one of several same-named companies, and statuses a site has wrong.
+A correction checked by hand goes in a company's record under `override`: domains to fold into its main one, the board that is really its own, a name or status a site has wrong, and `why`. Discovery never changes it.
 
 Only Y Combinator reports all three. What the others detail:
 
@@ -81,7 +82,7 @@ pnpm --filter @portfolio/web run plan      # preview
 pnpm run deploy                            # build and deploy
 ```
 
-`.github/workflows/sync.yml` runs the gate, then the sync, and deploys every day. A push to `main` deploys too, with the snapshot the last sync kept in the Actions cache, and runs the sync only when there is none. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
+`.github/workflows/sync.yml` runs the sync and deploys what it wrote, every day and on every push to `main`. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
 
 ```sh
 pnpm --filter @portfolio/web exec alchemy profile edit --add Cloudflare   # sign in to Cloudflare

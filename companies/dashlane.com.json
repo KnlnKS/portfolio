@@ -1,0 +1,14 @@
+{
+  "name": "Dashlane",
+  "status": "active",
+  "description": "Dashlane secures users’ digital identity across a wide range of platforms and devices. The Dashlane app automatically fills and stores passwords, personal data and payment details, and includes a suite of tools to help…",
+  "investors": [
+    "sequoia",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dashlane"
+  },
+  "searched": "2026-12-08"
+}

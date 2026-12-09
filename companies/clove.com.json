@@ -1,0 +1,13 @@
+{
+  "name": "Clove",
+  "status": "active",
+  "description": "Wealth management for the next generation",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "clove"
+  },
+  "searched": "2026-12-09"
+}

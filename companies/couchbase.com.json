@@ -1,0 +1,13 @@
+{
+  "name": "Couchbase",
+  "status": "exited",
+  "description": "No-SQL database for business-critical applications",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "couchbaseinc"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Picogrid",
+  "status": "active",
+  "description": "Picogrid builds hardware-enabled data infrastructure that enables different military assets to stream data among each other.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "picogrid"
+  },
+  "searched": "2026-12-08"
+}

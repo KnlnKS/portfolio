@@ -1,0 +1,16 @@
+{
+  "name": "Productboard",
+  "status": "active",
+  "description": "Productboard is a product management system helping organizations build the right products. It helps product managers learn what customers need, prioritize what to build next, and rally everyone around the roadmap.",
+  "investors": [
+    "sequoia",
+    "index-ventures",
+    "bessemer",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "productboard"
+  },
+  "searched": "2026-12-09"
+}

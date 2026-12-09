@@ -1,0 +1,14 @@
+{
+  "name": "Complete",
+  "status": "active",
+  "description": "The complete way to do compensation",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "complete"
+  },
+  "searched": "2026-12-08"
+}

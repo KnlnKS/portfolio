@@ -1,0 +1,10 @@
+{
+  "name": "Graphite",
+  "status": "exited",
+  "description": "Graphite is an open-source CLI and a code review dashboard built for engineers who want to write and review smaller pull requests, stay unblocked, and ship faster.",
+  "investors": [
+    "a16z",
+    "menlo-ventures",
+    "accel"
+  ]
+}

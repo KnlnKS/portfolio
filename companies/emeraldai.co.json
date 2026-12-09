@@ -1,0 +1,13 @@
+{
+  "name": "Emerald AI",
+  "status": "active",
+  "description": "Emerald AI makes AI’s power demand flexible, transforming data centers into valuable grid partners and unlocking massive capacity on existing grid infrastructure to power the AI revolution today.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "emerald-ai"
+  },
+  "searched": "2026-12-08"
+}

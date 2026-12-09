@@ -1,0 +1,13 @@
+{
+  "name": "Squire Technologies",
+  "status": "active",
+  "description": "Platform to grow your barbershop and maximize profitability.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "getsquire"
+  },
+  "searched": "2026-12-08"
+}

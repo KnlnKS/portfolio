@@ -1,0 +1,13 @@
+{
+  "name": "Charge Robotics",
+  "status": "active",
+  "description": "Robots that build solar farms",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "charge-robotics"
+  },
+  "searched": "2026-12-08"
+}

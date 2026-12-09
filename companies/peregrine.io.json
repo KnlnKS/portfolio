@@ -1,0 +1,14 @@
+{
+  "name": "Peregrine",
+  "description": "Peregrine creates software that helps organizations integrate and analyze large and complex data stores to create intelligence and inform enterprise decision making. Their technology is used by government and commercial…",
+  "investors": [
+    "sequoia",
+    "menlo-ventures",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "peregrinetechnologies"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Slide",
+  "status": "active",
+  "description": "Slide provides a Business Continuity and Disaster Recovery platform for Managed Service Providers.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "slide"
+  },
+  "searched": "2026-12-08"
+}

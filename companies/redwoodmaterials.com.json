@@ -1,0 +1,14 @@
+{
+  "name": "Redwood Materials",
+  "status": "active",
+  "investors": [
+    "coatue",
+    "nventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "redwoodmaterials"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

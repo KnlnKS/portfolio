@@ -1,0 +1,13 @@
+{
+  "name": "Nilus",
+  "status": "active",
+  "description": "Nilus is a treasury platform powered by dozens of proactive AI agents that forecast, reconcile, optimize liquidity, and execute.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "nilus"
+  },
+  "searched": "2026-12-09"
+}

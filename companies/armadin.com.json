@@ -1,0 +1,18 @@
+{
+  "name": "Armadin",
+  "status": "active",
+  "description": "Armadin is an AI cybersecurity platform that uses autonomous agents to continuously test enterprise defenses, uncover exploitable attack paths, and help security teams prioritize remediation.",
+  "investors": [
+    "a16z",
+    "menlo-ventures",
+    "bain-capital-ventures",
+    "8vc",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "armadin"
+  },
+  "searched": "2026-12-08"
+}

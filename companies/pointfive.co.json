@@ -1,0 +1,14 @@
+{
+  "name": "PointFive",
+  "status": "active",
+  "description": "Cloud and AI infrastructure management platform",
+  "investors": [
+    "index-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pointfive"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Voxel51",
+  "status": "active",
+  "description": "Voxel51 is an AI software company that enables computer vision data scientists to rapidly curate and experiment with their datasets in order to build higher performing machine learning systems.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "voxel51"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

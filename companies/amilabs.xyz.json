@@ -1,0 +1,12 @@
+{
+  "name": "AMI Labs",
+  "description": "Advanced Machine Intelligence (AMI) is building a new breed of AI systems that understand the world, have persistent memory, can reason and plan, and are controllable and safe.",
+  "investors": [
+    "obvious-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ami"
+  },
+  "searched": "2026-12-08"
+}

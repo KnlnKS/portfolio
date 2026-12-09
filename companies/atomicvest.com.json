@@ -1,0 +1,15 @@
+{
+  "name": "Atomic",
+  "status": "active",
+  "description": "API that lets companies embed investment accounts into their services",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "atomic-invest"
+    },
+    "why": "The Ashby board atomic-invest is Atomic, checked by hand: atomicvest.com/careers embeds it, and its postings describe Atomic Vest's investing platform. atomicvest.com links no board that discovery could find or confirm."
+  }
+}

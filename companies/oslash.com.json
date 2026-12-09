@@ -1,0 +1,14 @@
+{
+  "name": "OSlash",
+  "status": "active",
+  "description": "An enterprise URL manager",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "oslash"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

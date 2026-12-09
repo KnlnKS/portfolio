@@ -1,0 +1,13 @@
+{
+  "name": "Casca",
+  "status": "active",
+  "description": "Make Banking Magical",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "casca"
+  },
+  "searched": "2026-12-08"
+}

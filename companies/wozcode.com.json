@@ -1,0 +1,8 @@
+{
+  "name": "Woz",
+  "status": "exited",
+  "description": "Claude Code plugin that reduces token consumption and cost by 50%",
+  "investors": [
+    "y-combinator"
+  ]
+}

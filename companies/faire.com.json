@@ -1,0 +1,17 @@
+{
+  "name": "Faire",
+  "status": "active",
+  "description": "Faire uses data and machine learning to connect entrepreneurs worldwide. Its online wholesale marketplaces level the playing field so small businesses can compete with the retail giants.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "khosla-ventures",
+    "founders-fund",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "faire"
+  },
+  "searched": "2026-12-08"
+}

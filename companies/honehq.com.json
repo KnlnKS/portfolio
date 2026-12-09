@@ -1,0 +1,13 @@
+{
+  "name": "Hone",
+  "status": "active",
+  "description": "Hone develops and operates a platform for live online leadership and management training.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hone"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "FalconX",
+  "status": "active",
+  "description": "FalconX is a notable all-in-one platform facilitating trading, credit, and clearing for institutions.",
+  "investors": [
+    "lightspeed",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "falconx"
+  },
+  "searched": "2026-12-08"
+}

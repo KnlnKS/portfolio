@@ -1,0 +1,13 @@
+{
+  "name": "Wealthsimple",
+  "status": "active",
+  "description": "Powerful financial tools to help you grow and manage your money.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wealthsimple"
+  },
+  "searched": "2026-12-08"
+}

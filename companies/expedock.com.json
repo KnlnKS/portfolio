@@ -1,0 +1,14 @@
+{
+  "name": "Expedock",
+  "status": "active",
+  "description": "Expedock is an AI-based outsourcing services provider for logistics and freight providers.",
+  "investors": [
+    "insight-partners",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "expedock"
+  },
+  "searched": "2026-12-09"
+}

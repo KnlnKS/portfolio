@@ -1,0 +1,14 @@
+{
+  "name": "HappyRobot",
+  "status": "active",
+  "description": "Happyrobot is reinventing communication for freight, starting with AI-powered phone calls.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "happyrobot.ai"
+  },
+  "searched": "2026-12-08"
+}

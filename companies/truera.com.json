@@ -1,0 +1,9 @@
+{
+  "name": "TruEra",
+  "status": "exited",
+  "description": "TruEra provides AI quality management software solutions that address performance, explainability, and fairness across the full ML model lifecycle, from development to live use.",
+  "investors": [
+    "menlo-ventures",
+    "greylock"
+  ]
+}

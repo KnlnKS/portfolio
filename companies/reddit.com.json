@@ -1,0 +1,18 @@
+{
+  "name": "reddit",
+  "status": "exited",
+  "description": "Reddit is the internet’s leading source of interest-based content. Subreddits devoted to every imaginable topic form a network of highly-specific, community curated information.",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "y-combinator",
+    "craft-ventures",
+    "coatue"
+  ],
+  "override": {
+    "aliases": [
+      "redditinc.com"
+    ],
+    "why": "Investors list it under redditinc.com as well."
+  }
+}

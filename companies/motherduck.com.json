@@ -1,0 +1,14 @@
+{
+  "name": "Motherduck",
+  "status": "active",
+  "description": "Data Infrastructure and Analytics for data big and small. Serverless Data Analytics with DuckDB.",
+  "investors": [
+    "a16z",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "motherduck"
+  },
+  "searched": "2026-12-08"
+}

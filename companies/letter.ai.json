@@ -1,0 +1,15 @@
+{
+  "name": "Letter AI",
+  "status": "active",
+  "description": "Letter AI offers a generative AI-powered revenue enablement platform that helps sales and enablement teams create, organize, and deliver content, training, coaching, and buyer engagement tools. Its platform uses company…",
+  "investors": [
+    "battery-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "letterai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

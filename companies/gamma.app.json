@@ -1,0 +1,15 @@
+{
+  "name": "Gamma.app",
+  "status": "active",
+  "description": "AI design partner for presenting ideas beautifully",
+  "investors": [
+    "a16z",
+    "south-park-commons",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gamma"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "K2 Space",
+  "status": "active",
+  "description": "K2 Space develops innovative satellite buses, supporting space missions with efficient design and performance across various orbits.",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "k2spacecorporation"
+  },
+  "searched": "2026-12-08"
+}

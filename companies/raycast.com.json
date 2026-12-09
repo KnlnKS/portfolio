@@ -1,0 +1,16 @@
+{
+  "name": "Raycast",
+  "status": "active",
+  "description": "Speed up non-coding tasks for engineering teams",
+  "investors": [
+    "y-combinator",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "raycast"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

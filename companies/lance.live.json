@@ -1,0 +1,13 @@
+{
+  "name": "Lance",
+  "status": "active",
+  "description": "AI Agents That Run Hotel Operations.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lance"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "LiteLLM",
+  "status": "active",
+  "description": "Call every LLM API like it's OpenAI [100+ LLMs]",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "litellm"
+  },
+  "searched": "2026-12-08"
+}

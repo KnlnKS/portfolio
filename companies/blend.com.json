@@ -1,0 +1,19 @@
+{
+  "name": "Blend",
+  "status": "exited",
+  "description": "Blend is a Silicon Valley technology company transforming the multi-trillion dollar home mortgage industry. Blend empowers lenders to originate efficient, data-driven mortgages to drive down costs and keep airtight…",
+  "investors": [
+    "lightspeed",
+    "salesforce-ventures",
+    "greylock",
+    "8vc",
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "blend"
+    },
+    "why": "The Greenhouse board blend is Blend, the lending software company, hiring in the United States, checked by hand. It never names blend.com, so a guess at it cannot be confirmed."
+  }
+}

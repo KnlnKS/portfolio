@@ -1,0 +1,13 @@
+{
+  "name": "VeriSign",
+  "status": "exited",
+  "description": "VeriSign is a leader in domain names and internet security. The company went public in 1998 (NASDAQ:VRSN).",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "verisign"
+  },
+  "searched": "2026-12-08"
+}

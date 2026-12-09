@@ -1,0 +1,13 @@
+{
+  "name": "OpenSpace",
+  "description": "OpenSpace provides next-generation, 360º photo documentation for jobsites, powerful integrations, and the smartest analytics tools in the industry.",
+  "investors": [
+    "menlo-ventures",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "openspace"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Treasury Prime",
+  "status": "active",
+  "description": "Embedded banking software platform and marketplace",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "treasuryprime"
+  },
+  "searched": "2026-12-08"
+}

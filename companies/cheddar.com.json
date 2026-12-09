@@ -1,0 +1,13 @@
+{
+  "name": "Cheddar",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "cheddar"
+    },
+    "why": "The Greenhouse board cheddar is Cheddar News, hiring reporters in New York and Washington, checked by hand. It never names cheddar.com, so a guess at it cannot be confirmed."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Q Bio, Inc.",
+  "status": "active",
+  "description": "High-resolution imaging enabling the physical exam of the future",
+  "investors": [
+    "a16z",
+    "khosla-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "qbio"
+    },
+    "why": "The Lever board qbio is Q Bio, Inc., checked by hand: its page is titled Q Bio and links back to q.bio, though it has no open roles today. q.bio links no board that discovery could find or confirm."
+  }
+}

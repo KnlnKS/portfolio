@@ -1,0 +1,9 @@
+{
+  "name": "Tlon",
+  "status": "active",
+  "description": "Urbit is a clean-slate reimplementation of the whole system software stack. On the bottom it's a replacement of the lambda calculus, in the middle it's a new functional programming language, on top it's a purely…",
+  "investors": [
+    "a16z"
+  ],
+  "searched": "2026-12-08"
+}

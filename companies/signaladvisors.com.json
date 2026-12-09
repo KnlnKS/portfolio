@@ -1,0 +1,13 @@
+{
+  "name": "Signal Advisors",
+  "status": "active",
+  "description": "Signal Advisors is a new tech-enabled distributor of annuities and life insurance. Their end-to-end platform for financial advisors and insurance producers simplifies licensing and contracting, new business submission,…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "signaladvisors"
+  },
+  "searched": "2026-12-08"
+}

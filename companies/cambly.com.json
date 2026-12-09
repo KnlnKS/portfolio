@@ -1,0 +1,15 @@
+{
+  "name": "Cambly",
+  "status": "active",
+  "description": "Cambly is an online educational platform that offers English language training services.",
+  "investors": [
+    "bessemer",
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cambly"
+  },
+  "searched": "2026-12-08"
+}

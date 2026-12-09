@@ -1,0 +1,12 @@
+{
+  "name": "Healthleap",
+  "description": "Healthleap shows hospital clinicians which patients need them first. Its software reads the EHR of every inpatient each night. It screens each patient for conditions that often go undiagnosed. Clinicians see the results…",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "healthleap"
+  },
+  "searched": "2026-12-08"
+}

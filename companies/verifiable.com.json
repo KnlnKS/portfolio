@@ -1,0 +1,14 @@
+{
+  "name": "Verifiable",
+  "status": "active",
+  "description": "API for healthcare compliance",
+  "investors": [
+    "y-combinator",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "verifiable"
+  },
+  "searched": "2026-12-08"
+}

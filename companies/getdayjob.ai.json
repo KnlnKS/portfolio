@@ -1,0 +1,13 @@
+{
+  "name": "Dayjob",
+  "status": "active",
+  "description": "AI Scheduling for Short Haul Trucks",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dayjob-ai"
+  },
+  "searched": "2026-12-08"
+}

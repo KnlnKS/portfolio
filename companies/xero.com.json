@@ -1,0 +1,14 @@
+{
+  "name": "Xero",
+  "status": "exited",
+  "description": "Cloud accounting software",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "xero"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

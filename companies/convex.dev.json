@@ -1,0 +1,13 @@
+{
+  "name": "Convex",
+  "status": "active",
+  "description": "Convex is a serverless infrastructure company that has built the global state management platform for web developers. Convex makes it dead-simple to store your app's shared state and sync it everywhere. As a developer,…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "convex-dev"
+  },
+  "searched": "2026-12-08"
+}

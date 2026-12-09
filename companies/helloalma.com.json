@@ -1,0 +1,12 @@
+{
+  "name": "Alma",
+  "status": "active",
+  "description": "Alma is a membership-based network for mental health care providers that aims to improve access to high-quality, affordable mental health care. Its platform enables providers to accept insurance and also provides a…",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Alma is now part of Spring Health: its site says so, and its careers page points to Spring Health's roles."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cloudera",
+  "status": "exited",
+  "description": "The enterprise data cloud company.",
+  "investors": [
+    "greylock",
+    "accel",
+    "gv"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Ema",
+  "status": "active",
+  "description": "GenAI workflow engine",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ema"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

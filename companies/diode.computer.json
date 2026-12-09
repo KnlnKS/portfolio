@@ -1,0 +1,14 @@
+{
+  "name": "Diode",
+  "status": "active",
+  "description": "Automate circuit board design using AI",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "diode"
+  },
+  "searched": "2026-12-08"
+}

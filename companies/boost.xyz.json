@@ -1,0 +1,13 @@
+{
+  "name": "Boost",
+  "status": "active",
+  "description": "The distributed incentives network.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "boost"
+  },
+  "searched": "2026-12-08"
+}

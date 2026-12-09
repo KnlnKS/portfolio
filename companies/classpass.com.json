@@ -1,0 +1,15 @@
+{
+  "name": "ClassPass",
+  "status": "active",
+  "description": "ClassPass is a membership program for fitness classes across multiple gyms and studios, making working out more accessible. With over 25,000 studio, gym, and wellness partners across the globe, ClassPass connects…",
+  "investors": [
+    "general-catalyst",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "classpass"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Trellis",
+  "description": "Legal research platform for searching state trial court records.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "trellis"
+    },
+    "why": "The Lever board trellis is Trellis, checked by hand: postings describe Trellis's AI analysis of state trial court records, matching the legal research platform. trellis.law links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Artie",
+  "status": "active",
+  "description": "Software that streams data from databases to warehouses in real-time",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artie"
+  },
+  "searched": "2026-12-08"
+}

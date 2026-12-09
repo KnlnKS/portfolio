@@ -1,0 +1,14 @@
+{
+  "name": "Juul Labs",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "juullabs"
+    },
+    "why": "The Greenhouse board juullabs is Juul Labs, hiring in Mountain View and San Francisco, checked by hand. It never names juullabs.com, so a guess at it cannot be confirmed."
+  }
+}

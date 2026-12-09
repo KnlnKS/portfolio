@@ -1,0 +1,14 @@
+{
+  "name": "Reality Defender",
+  "status": "active",
+  "description": "Enterprise Deepfake Detection",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "realitydefender"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Route",
+  "description": "Package tracking and shipping protection app for online shoppers, integrated with ecommerce stores.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "route"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Dominion Dynamics",
+  "status": "active",
+  "description": "Dominion Dynamics builds platforms that integrate sensor data and autonomous assets for real-time command and control.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dominion%20dynamics"
+  },
+  "searched": "2026-12-08"
+}

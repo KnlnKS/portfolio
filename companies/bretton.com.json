@@ -1,0 +1,14 @@
+{
+  "name": "Bretton AI",
+  "status": "active",
+  "description": "AI-native operations for the banks",
+  "investors": [
+    "y-combinator",
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "brettonai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Flutterwave",
+  "status": "active",
+  "description": "Flutterwave is a financial technology company that provides payment infrastructure for businesses, financial institutions, and developers, enabling them to accept and send payments across multiple markets and payment…",
+  "investors": [
+    "insight-partners",
+    "salesforce-ventures",
+    "lux-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "flutterwavego"
+  },
+  "searched": "2026-12-09"
+}

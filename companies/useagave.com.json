@@ -1,0 +1,13 @@
+{
+  "name": "Agave",
+  "status": "active",
+  "description": "Applied AI for Construction",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "agave"
+  },
+  "searched": "2026-12-08"
+}

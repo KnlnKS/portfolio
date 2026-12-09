@@ -1,0 +1,10 @@
+{
+  "name": "ParadeDB",
+  "status": "active",
+  "description": "You should just use Postgres.",
+  "investors": [
+    "y-combinator",
+    "craft-ventures"
+  ],
+  "searched": "2026-12-08"
+}

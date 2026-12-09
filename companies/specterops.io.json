@@ -1,0 +1,14 @@
+{
+  "name": "SpecterOps",
+  "status": "active",
+  "description": "SpecterOps is a cybersecurity company that provides products, services, and training solutions to help enterprises defend against advanced attacks. They assist companies in shutting down attack vectors, evaluating and…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "specterops"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

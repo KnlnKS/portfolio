@@ -1,0 +1,14 @@
+{
+  "name": "Context.dev",
+  "status": "active",
+  "description": "Web data API for agents",
+  "investors": [
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "contextdev"
+  },
+  "searched": "2026-12-09"
+}

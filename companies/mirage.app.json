@@ -1,0 +1,15 @@
+{
+  "name": "Mirage",
+  "status": "active",
+  "description": "Mirage is redefining short-form video with frontier AI research.",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mirage"
+  },
+  "searched": "2026-12-08"
+}

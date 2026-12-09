@@ -1,0 +1,14 @@
+{
+  "name": "Front",
+  "status": "active",
+  "description": "Front is a customer communication hub that keeps teams focused on what technology can’t replace: ensuring every conversation strengthens the customer relationship.",
+  "investors": [
+    "sequoia",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "frontcareers"
+  },
+  "searched": "2026-12-08"
+}

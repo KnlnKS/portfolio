@@ -1,0 +1,13 @@
+{
+  "name": "Shorebird",
+  "status": "active",
+  "description": "Full-stack, managed Flutter company",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "shorebird-dev"
+  },
+  "searched": "2026-12-09"
+}

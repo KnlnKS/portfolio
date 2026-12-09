@@ -1,0 +1,21 @@
+{
+  "name": "Found",
+  "status": "active",
+  "description": "Found gives self-employed people the support and confidence to work for themselves. It offers an all-in-one business banking, bookkeeping and tax solution for self-employed businesses.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "founders-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "found"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "found.app"
+    ],
+    "why": "Investors list it under found.app as well."
+  }
+}

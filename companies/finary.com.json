@@ -1,0 +1,13 @@
+{
+  "name": "Finary.com",
+  "status": "active",
+  "description": "The new wealth manager for Europe",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "finary"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Swarm Aero",
+  "status": "active",
+  "description": "Swarm Aero is an aerospace and defense company that develops large-scale unmanned aerial vehicle (UAV) swarms to operate in coordinated drone swarms for defense, logistics, and sensing missions. The company builds large…",
+  "investors": [
+    "khosla-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "swarmaero"
+  },
+  "searched": "2026-12-08"
+}

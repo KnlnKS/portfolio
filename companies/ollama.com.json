@@ -1,0 +1,13 @@
+{
+  "name": "Ollama",
+  "status": "active",
+  "description": "Get up and running with large language models.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ollama"
+  },
+  "searched": "2026-12-08"
+}

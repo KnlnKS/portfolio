@@ -1,0 +1,14 @@
+{
+  "name": "Licorbio",
+  "status": "active",
+  "description": "LI-COR Biosciences is an innovator in developing high-quality instrument systems used for plant research, gas analysis, drug discovery, protein research, and small animal imaging. The company’s instruments, analysis…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "licor"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

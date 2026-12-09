@@ -1,0 +1,14 @@
+{
+  "name": "Novidea",
+  "status": "active",
+  "description": "Novidea is a leading global provider of the data-driven platform that enables brokers, agents, and MGAs to drive operational efficiencies and growth across the entire distribution lifecycle.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "novidea"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

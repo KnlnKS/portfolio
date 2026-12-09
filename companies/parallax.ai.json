@@ -1,0 +1,14 @@
+{
+  "name": "Parallax",
+  "status": "active",
+  "description": "The AI energy company.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "parallax"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

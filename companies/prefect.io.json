@@ -1,0 +1,13 @@
+{
+  "name": "Prefect",
+  "status": "active",
+  "description": "Prefect is a data workflow management system, designed for modern infrastructure.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "prefect"
+  },
+  "searched": "2026-12-08"
+}

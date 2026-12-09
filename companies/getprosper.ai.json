@@ -1,0 +1,14 @@
+{
+  "name": "Prosper AI",
+  "status": "active",
+  "description": "AI-native patient access layer for healthcare, replacing the phone-heavy front-office with autonomous agents that schedule, verify, and financially clear every appointment before care is delivered",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "prosper-ai"
+  },
+  "searched": "2026-12-08"
+}

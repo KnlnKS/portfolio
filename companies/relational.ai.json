@@ -1,0 +1,12 @@
+{
+  "name": "RelationalAI",
+  "description": "RelationalAI is a next-generation database system for intelligent data applications based on relational knowledge graphs.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "relationalai"
+  },
+  "searched": "2026-12-08"
+}

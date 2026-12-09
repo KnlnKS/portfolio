@@ -1,0 +1,14 @@
+{
+  "name": "Viggle",
+  "status": "active",
+  "description": "Controllable Video Generation — powered by JST-1, the first video-3d foundation model with actual physics understanding, starting from making any character move as you want.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "viggle"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

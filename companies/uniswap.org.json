@@ -1,0 +1,15 @@
+{
+  "name": "Uniswap",
+  "status": "active",
+  "description": "The Uniswap Protocol is a decentralized trading and automated market-making protocol on Ethereum.",
+  "investors": [
+    "a16z",
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "uniswap"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

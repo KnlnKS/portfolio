@@ -1,0 +1,15 @@
+{
+  "name": "Funding Circle",
+  "status": "exited",
+  "description": "Small business financing",
+  "investors": [
+    "ribbit-capital",
+    "index-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fundingcircle"
+  },
+  "searched": "2026-12-08"
+}

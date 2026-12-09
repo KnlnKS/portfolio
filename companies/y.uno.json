@@ -1,0 +1,15 @@
+{
+  "name": "Yuno",
+  "status": "active",
+  "description": "Yuno is a global payment orchestration platform that streamlines payments, financial services, and fraud management through a single integration. Trusted by McDonald’s, Carrefour, and Indrive, it consolidates payment…",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "yuno"
+    },
+    "why": "The Lever board yuno is Yuno, checked by hand: posting describes Yuno's global payment infrastructure. y.uno links no board that discovery could find or confirm."
+  }
+}

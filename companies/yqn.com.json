@@ -1,0 +1,14 @@
+{
+  "name": "YQN",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "yqn"
+    },
+    "why": "The Greenhouse board yqn is YQN, the logistics company, hiring in New Jersey and California, checked by hand. It never names yqn.com, so a guess at it cannot be confirmed."
+  }
+}

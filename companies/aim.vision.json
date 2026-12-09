@@ -1,0 +1,16 @@
+{
+  "name": "AIM",
+  "status": "active",
+  "description": "Planetary-scale earthmoving",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "aim"
+    },
+    "why": "The Ashby board aim is AIM, checked by hand: postings describe AIM's autonomous earthmoving machinery, Seattle. aim.vision links no board that discovery could find or confirm."
+  }
+}

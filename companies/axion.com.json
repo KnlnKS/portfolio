@@ -1,0 +1,14 @@
+{
+  "name": "Axion",
+  "status": "active",
+  "description": "Axion is an integrity intelligence platform that automates engineering and quality analytics for manufacturing teams.",
+  "investors": [
+    "bessemer",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "axion"
+  },
+  "searched": "2026-12-08"
+}

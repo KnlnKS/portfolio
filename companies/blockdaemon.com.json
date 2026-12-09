@@ -1,0 +1,13 @@
+{
+  "name": "Blockdaemon",
+  "status": "active",
+  "description": "Blockdaemon is the leading independent blockchain node infrastructure to stake, scale, and deploy nodes with institutional-grade security and monitoring. Supporting 40+ cutting edge blockchain networks in the cloud and…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "blockdaemon"
+  },
+  "searched": "2026-12-08"
+}

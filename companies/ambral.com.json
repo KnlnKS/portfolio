@@ -1,0 +1,13 @@
+{
+  "name": "Ambral",
+  "status": "active",
+  "description": "Evaluate, fine-tune, and serve AI models on your workloads.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ambral"
+  },
+  "searched": "2026-12-08"
+}

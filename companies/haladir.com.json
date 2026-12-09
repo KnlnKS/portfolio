@@ -1,0 +1,14 @@
+{
+  "name": "Haladir",
+  "status": "active",
+  "description": "Operational Intelligence for Global Logistics",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "haladir"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

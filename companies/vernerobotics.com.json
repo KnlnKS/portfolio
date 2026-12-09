@@ -1,0 +1,13 @@
+{
+  "name": "Verne Robotics",
+  "status": "active",
+  "description": "AI models that teach robots new skills in hours",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "verne"
+  },
+  "searched": "2026-12-08"
+}

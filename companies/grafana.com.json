@@ -1,0 +1,15 @@
+{
+  "name": "Grafana",
+  "status": "active",
+  "description": "Grafana is open-source technology for dashboards and visualization. It provides an open and composable observability platform.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "grafanalabs"
+  },
+  "searched": "2026-12-08"
+}

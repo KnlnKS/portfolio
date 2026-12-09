@@ -1,0 +1,16 @@
+{
+  "name": "Form Energy",
+  "status": "active",
+  "description": "Form Energy is an American company driving innovation in energy manufacturing and technology to ensure a clean, secure and reliable electric grid.",
+  "investors": [
+    "sequoia",
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "formenergy"
+    },
+    "why": "The Ashby board formenergy is Form Energy, checked by hand: postings describe Form Energy's multi-day energy storage, Weirton WV and Berkeley. formenergy.com links no board that discovery could find or confirm."
+  }
+}

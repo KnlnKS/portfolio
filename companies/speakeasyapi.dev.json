@@ -1,0 +1,12 @@
+{
+  "name": "Speakeasy",
+  "description": "The modern tool chain for your API. Start with an API spec and create and manage polished SDKs, Docs and Agentic Tools.",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "speakeasy"
+  },
+  "searched": "2026-12-08"
+}

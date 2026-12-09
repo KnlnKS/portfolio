@@ -1,0 +1,13 @@
+{
+  "name": "Public",
+  "status": "active",
+  "description": "Investing platform for stocks, funds, and crypto",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "public"
+  },
+  "searched": "2026-12-08"
+}

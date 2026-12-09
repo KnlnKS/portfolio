@@ -1,0 +1,13 @@
+{
+  "name": "Thndr",
+  "status": "active",
+  "description": "Investment platform for MENA individuals",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "thndr"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Airbyte",
+  "status": "active",
+  "description": "Open-source data integration engine",
+  "investors": [
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "airbyte"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

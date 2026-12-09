@@ -1,0 +1,13 @@
+{
+  "name": "Delightree",
+  "status": "active",
+  "description": "Workflow app for franchise businesses",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "delightree"
+  },
+  "searched": "2026-12-08"
+}

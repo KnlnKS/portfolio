@@ -1,0 +1,14 @@
+{
+  "name": "Accordance AI",
+  "status": "active",
+  "description": "Accordance is an AI platform built for leading tax, audit, and CPA teams.",
+  "investors": [
+    "menlo-ventures",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "accordance"
+  },
+  "searched": "2026-12-09"
+}

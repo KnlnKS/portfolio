@@ -1,0 +1,14 @@
+{
+  "name": "Maven",
+  "status": "active",
+  "description": "Maven is a developer of an online cohort-based leadership program designed to create a community where anyone can start their own course.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "maven"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

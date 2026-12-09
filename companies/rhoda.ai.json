@@ -1,0 +1,13 @@
+{
+  "name": "Rhoda",
+  "description": "Redefining robotic intelligence",
+  "investors": [
+    "khosla-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rhoda-ai"
+  },
+  "searched": "2026-12-08"
+}

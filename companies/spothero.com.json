@@ -1,0 +1,14 @@
+{
+  "name": "SpotHero",
+  "status": "active",
+  "description": "SpotHero is the leading and only independent consumer marketplace for parking in North America.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "spothero"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

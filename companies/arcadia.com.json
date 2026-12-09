@@ -1,0 +1,15 @@
+{
+  "name": "Arcadia",
+  "status": "active",
+  "description": "Arcadia is a climate crisis-fighting technology company founded in 2014 and born out of a simple idea—everyone deserves access to clean energy. Arcadia breaks the fossil fuel monopoly by creating unprecedented access to…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "rippling",
+      "board": "arcadiacareers"
+    },
+    "why": "The Rippling board arcadiacareers is Arcadia, checked by hand: arcadia.com/careers lists its openings from it. arcadia.com links no board that discovery could find or confirm."
+  }
+}

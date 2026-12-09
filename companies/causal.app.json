@@ -1,0 +1,14 @@
+{
+  "name": "Causal",
+  "status": "active",
+  "description": "Modern financial planning tool",
+  "investors": [
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lucanetgroup"
+  },
+  "searched": "2026-12-08"
+}

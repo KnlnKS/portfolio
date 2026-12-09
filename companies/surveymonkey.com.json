@@ -1,0 +1,15 @@
+{
+  "name": "SurveyMonkey",
+  "status": "exited",
+  "description": "The world’s leading survey software.",
+  "investors": [
+    "salesforce-ventures",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "surveymonkey"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

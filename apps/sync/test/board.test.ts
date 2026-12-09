@@ -1,10 +1,12 @@
 import { describe, expect, it } from "@effect/vitest";
-import { Effect } from "effect";
+import { between } from "@portfolio/core/test/support";
+import { Effect, Fiber, Layer, Schema } from "effect";
+import { HttpClient, HttpClientResponse } from "effect/http";
+import { TestClock } from "effect/testing";
 
-import { Guessing } from "../src/ats/detect.ts";
-import { isSettled, liveBoard } from "../src/board.ts";
-import type { Detected } from "../src/board.ts";
+import { Reading, findBoard, isDue, readBoard } from "../src/board.ts";
 import type { Company } from "../src/companies.ts";
+import type { CompanyRecord } from "../src/records.ts";
 import { ConsiderSessions } from "../src/vc/consider.ts";
 import { CONSIDER, memory, refuse, serving, signedIn, web } from "./support.ts";
 
@@ -17,7 +19,6 @@ const acme: Company = {
   hints: [],
   investors: [],
   name: "Acme",
-  slug: "acme",
   status: null,
 };
 
@@ -30,128 +31,222 @@ const ROLE = {
   text: "Engineer",
 };
 
-const found = (...boards: string[]): Detected => ({
-  boards: boards.map((board) => ({ ats: "lever", board })),
-  day: TODAY - 30,
-  guessed: false,
+const recorded = (fields: Partial<CompanyRecord> = {}): CompanyRecord => ({
+  investors: ["firm"],
+  name: "Acme",
+  ...fields,
 });
 
-const live = (
+const onLever = (board: string) => ({ ats: "lever" as const, board });
+
+const hinted = (...boards: string[]) => ({
+  ...acme,
+  hints: boards.map((board) => `https://jobs.lever.co/${board}/1`),
+});
+
+const find = (
   site: ReturnType<typeof web>,
-  remembered: Detected | undefined,
+  known: CompanyRecord | undefined,
   company = acme
 ) =>
-  liveBoard(company, remembered, TODAY).pipe(
+  findBoard(company, known, TODAY).pipe(
     Effect.provide([
       site.layer,
       memory().layer,
-      Guessing.layer,
+      Reading.layer,
       ConsiderSessions.layer,
     ])
   );
 
-describe("isSettled", () => {
-  it("never looks again while it knows a board", () => {
-    expect(isSettled(found("acme"), TODAY + 1000)).toBe(true);
+const looksAgain = (domain: string, searched: number) => {
+  let day = searched;
+  while (!isDue(searched, day, domain)) {
+    day += 1;
+  }
+  return day;
+};
+
+describe("isDue", () => {
+  it("searches a company it never searched", () => {
+    expect(isDue(undefined, TODAY, "acme.com")).toBe(true);
   });
 
-  it("looks again two weeks after finding nothing", () => {
-    expect(isSettled(undefined, TODAY)).toBe(false);
-    expect(isSettled(found(), TODAY - 30 + 13)).toBe(true);
-    expect(isSettled(found(), TODAY - 30 + 14)).toBe(false);
+  it.prop(
+    "looks again within two weeks of finding nothing, then every two weeks",
+    { domain: Schema.String, searched: between(1, 30_000) },
+    ({ domain, searched }) => {
+      const again = looksAgain(domain, searched);
+      expect(again - searched).toBeGreaterThanOrEqual(1);
+      expect(again - searched).toBeLessThanOrEqual(14);
+      expect(looksAgain(domain, again) - again).toBe(14);
+    }
+  );
+
+  it("spreads the companies it searched for in one day over the two weeks after", () => {
+    const waits = Array.from(
+      { length: 200 },
+      (_, at) => looksAgain(`company-${at}.com`, TODAY) - TODAY
+    );
+    expect(new Set(waits).size).toBe(14);
   });
 });
 
-describe("liveBoard", () => {
-  it.effect("asks nobody about a company that has closed", () =>
-    Effect.gen(function* closed() {
-      const site = serving({ [lever("acme")]: [ROLE] });
-      const board = yield* live(site, found("acme"), {
-        ...acme,
-        status: "exited",
-      });
-      expect(board.ref).toBeUndefined();
+describe("readBoard", () => {
+  it.effect(
+    "reads sixteen boards at once, however many companies are in flight",
+    () =>
+      Effect.gen(function* bounded() {
+        let reading = 0;
+        let most = 0;
+        const slow = HttpClient.make((request) =>
+          Effect.gen(function* answer() {
+            reading += 1;
+            most = Math.max(most, reading);
+            yield* Effect.sleep("1 second");
+            reading -= 1;
+            return HttpClientResponse.fromWeb(request, Response.json([ROLE]));
+          })
+        );
+        const boards = yield* Effect.forEach(
+          Array.from({ length: 40 }, (_, at) => onLever(`acme-${at}`)),
+          readBoard,
+          { concurrency: "unbounded" }
+        ).pipe(
+          Effect.provide([
+            Layer.succeed(HttpClient.HttpClient, slow),
+            memory().layer,
+            Reading.layer,
+          ]),
+          Effect.forkChild
+        );
+        yield* TestClock.adjust("1 minute");
+        expect(yield* Fiber.join(boards)).toHaveLength(40);
+        expect(most).toBe(16);
+      })
+  );
+});
+
+describe("findBoard", () => {
+  it.effect(
+    "asks nobody about a company that has closed, or that a person says has",
+    () =>
+      Effect.gen(function* closed() {
+        const site = serving({ [lever("acme")]: [ROLE] });
+        const board = onLever("acme");
+        const listed = yield* find(site, recorded({ board }), {
+          ...acme,
+          status: "exited",
+        });
+        const corrected = yield* find(
+          site,
+          recorded({ board, override: { status: "exited", why: "checked" } })
+        );
+        expect([listed, corrected]).toStrictEqual([{}, {}]);
+        expect(site.asked).toStrictEqual([]);
+      })
+  );
+
+  it.effect("asks nobody about a company whose board is set by hand", () =>
+    Effect.gen(function* pinned() {
+      const site = serving({});
+      for (const board of [onLever("acme"), null]) {
+        const found = yield* find(
+          site,
+          recorded({ override: { board, why: "checked" } })
+        );
+        expect(found).toStrictEqual({});
+      }
       expect(site.asked).toStrictEqual([]);
     })
   );
 
-  it.effect("reads the board it remembered", () =>
-    Effect.gen(function* remembered() {
-      const site = serving({ [lever("acme")]: [ROLE] });
-      const board = yield* live(site, found("acme"));
-      expect(board.ref).toStrictEqual({ ats: "lever", board: "acme" });
-      expect(board.postings.map(({ title }) => title)).toStrictEqual([
-        "Engineer",
-      ]);
-      expect(board.detected).toStrictEqual(found("acme"));
-      expect(site.asked.map(({ url }) => url)).toStrictEqual([lever("acme")]);
-    })
-  );
-
-  it.effect("forgets a board that is gone and reads the next", () =>
-    Effect.gen(function* moved() {
-      const site = serving({ [lever("acme")]: [ROLE] });
-      const board = yield* live(site, found("old", "acme"));
-      expect(board.ref?.board).toBe("acme");
-      expect(board.detected).toStrictEqual(found("acme"));
-    })
-  );
-
-  it.effect("looks for a new board next run once every board is gone", () =>
-    Effect.gen(function* gone() {
-      const board = yield* live(serving({}), found("old", "older"));
-      expect(board).toStrictEqual({
-        detected: { boards: [], day: 0, guessed: false },
-        postings: [],
-        ref: undefined,
-      });
-    })
-  );
-
-  it.effect("keeps a board that is failing or has nothing open", () =>
+  it.effect("keeps the board it recorded while that board answers", () =>
     Effect.gen(function* kept() {
       const site = web(({ url }) =>
         url === lever("down") ? refuse(500) : Response.json([])
       );
-      const board = yield* live(site, found("down", "quiet"));
-      expect(board).toStrictEqual({
-        detected: found("down", "quiet"),
-        postings: [],
-        ref: undefined,
-      });
-    })
-  );
-
-  it.effect("trusts a pinned board over the one it remembered", () =>
-    Effect.gen(function* pinned() {
-      const site = serving({});
-      yield* live(site, found("old"), { ...acme, domain: "plume.com" });
+      for (const board of ["acme", "down"]) {
+        const known = recorded({ board: onLever(board), searched: 1 });
+        expect(yield* find(site, known)).toEqual({
+          board: onLever(board),
+          searched: 1,
+        });
+      }
       expect(site.asked.map(({ url }) => url)).toStrictEqual([
-        expect.stringContaining("greenhouse.io/v1/boards/plume/"),
+        lever("acme"),
+        lever("down"),
       ]);
     })
   );
 
-  it.effect("finds a board in the investor's hints when it knows none", () =>
-    Effect.gen(function* hinted() {
+  it.effect("searches again at once when the board it recorded is gone", () =>
+    Effect.gen(function* moved() {
       const site = serving({ [lever("acme")]: [ROLE] });
-      const board = yield* live(site, undefined, {
-        ...acme,
-        hints: ["https://jobs.lever.co/acme/1"],
-      });
-      expect(board.ref?.board).toBe("acme");
-      expect(board.detected).toStrictEqual({
-        boards: [{ ats: "lever", board: "acme" }],
-        day: TODAY,
-        guessed: false,
-      });
+      const found = yield* find(
+        site,
+        recorded({ board: onLever("old") }),
+        hinted("acme")
+      );
+      expect(found).toEqual({ board: onLever("acme"), searched: TODAY });
     })
+  );
+
+  it.effect("asks nobody before its day of the fortnight", () =>
+    Effect.gen(function* waiting() {
+      const site = serving({});
+      const known = recorded({ searched: TODAY });
+      expect(yield* find(site, known)).toEqual({ searched: TODAY });
+      expect(site.asked).toStrictEqual([]);
+    })
+  );
+
+  it.effect(
+    "takes the first board found that has jobs, else the first that answers",
+    () =>
+      Effect.gen(function* chosen() {
+        const site = web(({ url }) => {
+          if (url === lever("acme")) {
+            return Response.json([ROLE]);
+          }
+          return url === lever("acme-quiet") ? Response.json([]) : refuse(404);
+        });
+        expect(
+          yield* find(site, undefined, hinted("acme-old", "acme-quiet", "acme"))
+        ).toEqual({ board: onLever("acme"), searched: TODAY });
+        expect(
+          yield* find(site, undefined, hinted("acme-old", "acme-quiet"))
+        ).toEqual({ board: onLever("acme-quiet"), searched: TODAY });
+      })
+  );
+
+  it.effect(
+    "reads the company's own site when every board its investors name is gone",
+    () =>
+      Effect.gen(function* past() {
+        const site = web(({ url }) => {
+          if (url === "https://acme.com/") {
+            return new Response("https://jobs.lever.co/acme/1");
+          }
+          return url === lever("acme") ? Response.json([ROLE]) : refuse(404);
+        });
+        const found = yield* find(site, undefined, hinted("acme-old"));
+        expect(found).toEqual({ board: onLever("acme"), searched: TODAY });
+      })
+  );
+
+  it.effect(
+    "waits for its day of the fortnight when the board it has just found is not served",
+    () =>
+      Effect.gen(function* unserved() {
+        const found = yield* find(serving({}), undefined, hinted("acme"));
+        expect(found).toEqual({ searched: TODAY });
+      })
   );
 
   it.effect(
     "asks the investor's job board for hints only when it searches",
     () =>
-      Effect.gen(function* hinted() {
+      Effect.gen(function* fromInvestor() {
         const listed = {
           ...acme,
           consider: [{ board: "firm", company: "Acme", origin: CONSIDER }],
@@ -165,37 +260,29 @@ describe("liveBoard", () => {
           return url === lever("acme") ? Response.json([ROLE]) : refuse(404);
         });
 
-        const searched = yield* live(site, undefined, listed);
-        expect(searched.ref).toStrictEqual({ ats: "lever", board: "acme" });
+        const searched = yield* find(site, undefined, listed);
+        expect(searched?.board).toStrictEqual(onLever("acme"));
 
         site.asked.length = 0;
-        yield* live(site, searched.detected, listed);
+        yield* find(site, recorded(searched ?? {}), listed);
         expect(site.asked.map(({ url }) => url)).toStrictEqual([lever("acme")]);
       })
   );
 
-  it.effect("remembers the day it searched and found no board", () =>
+  it.effect("records the day it searched and found no board", () =>
     Effect.gen(function* nothing() {
-      const board = yield* live(serving({}), found());
-      expect(board.detected).toStrictEqual({
-        boards: [],
-        day: TODAY,
-        guessed: true,
-      });
+      const found = yield* find(serving({}), recorded({ searched: 1 }));
+      expect(found).toEqual({ searched: TODAY });
     })
   );
 
   it.effect("searches again next run when the search itself failed", () =>
     Effect.gen(function* failed() {
-      const board = yield* live(
+      const found = yield* find(
         web(() => refuse(500)),
-        found()
+        recorded({ searched: 1 })
       );
-      expect(board.detected).toStrictEqual({
-        boards: [],
-        day: 0,
-        guessed: false,
-      });
+      expect(found).toBeNull();
     })
   );
 });

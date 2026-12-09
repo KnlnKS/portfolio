@@ -3,7 +3,6 @@ import type { CompanyStatus, Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 
-import { ALIASES, CORRECTED_STATUSES } from "./overrides.ts";
 import { companyDomain, squash } from "./url.ts";
 import type { ConsiderListing, PortfolioCompany } from "./vc/connector.ts";
 
@@ -16,7 +15,6 @@ export interface Company {
   readonly hints: readonly string[];
   readonly investors: readonly string[];
   readonly name: string;
-  readonly slug: string;
   readonly status: CompanyStatus | null;
 }
 
@@ -39,9 +37,7 @@ const ownSite = (name: string, domain: string) =>
   squash(domain).includes(squash(name)) ||
   squash(name).includes(squash(domain.split(".")[0] ?? ""));
 
-type Listing = Omit<Company, "slug">;
-
-const combine = (known: Listing | undefined, next: Listing): Listing =>
+const combine = (known: Company | undefined, next: Company): Company =>
   known
     ? {
         consider: [...known.consider, ...next.consider],
@@ -55,13 +51,16 @@ const combine = (known: Listing | undefined, next: Listing): Listing =>
       }
     : next;
 
-export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
+export const mergeCompanies = (
+  portfolios: readonly Portfolio[],
+  aliases: ReadonlyMap<string, string>
+): Company[] => {
   const firms = new Set(portfolios.map(({ investor }) => investor.domain));
-  const byDomain = new Map<string, Listing>();
+  const byDomain = new Map<string, Company>();
   for (const { companies, investor } of portfolios) {
     for (const listed of companies) {
       const listedAt = companyDomain(listed.website);
-      const domain = listedAt && (ALIASES[listedAt] ?? listedAt);
+      const domain = listedAt && (aliases.get(listedAt) ?? listedAt);
       const name = listed.name.trim();
       if (
         !domain ||
@@ -85,7 +84,7 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
       );
     }
   }
-  const bySite = new Map<string, Listing>();
+  const bySite = new Map<string, Company>();
   for (const company of [...byDomain.values()].toSorted(
     (a, b) => a.domain.length - b.domain.length
   )) {
@@ -93,16 +92,21 @@ export const mergeCompanies = (portfolios: readonly Portfolio[]): Company[] => {
     bySite.set(site, combine(bySite.get(site), company));
   }
 
+  return [...bySite.values()];
+};
+
+export const withSlugs = <
+  Named extends { readonly domain: string; readonly name: string },
+>(
+  companies: readonly Named[]
+) => {
   const taken = new Set<string>();
-  return [...bySite.values()]
-    .toSorted((a, b) => a.domain.localeCompare(b.domain))
-    .map((company) => {
-      const status = CORRECTED_STATUSES[company.domain] ?? company.status;
-      const named = slugify(company.name);
-      const slug = named && !taken.has(named) ? named : slugify(company.domain);
-      taken.add(slug);
-      return { ...company, slug, status };
-    });
+  return companies.map((company) => {
+    const named = slugify(company.name);
+    const slug = named && !taken.has(named) ? named : slugify(company.domain);
+    taken.add(slug);
+    return { ...company, slug };
+  });
 };
 
 export const statusCounts = (

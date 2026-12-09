@@ -1,0 +1,13 @@
+{
+  "name": "Inversion Space",
+  "status": "active",
+  "description": "Turning space into a transportation layer for Earth",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "inversionspace"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Hudl",
+  "status": "active",
+  "description": "Video analysis and coaching tools for sports teams",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hudl"
+  },
+  "searched": "2026-12-08"
+}

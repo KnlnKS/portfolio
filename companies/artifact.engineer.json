@@ -1,0 +1,13 @@
+{
+  "name": "Artifact",
+  "status": "active",
+  "description": "Electrical System and Wire Harness Design Software",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "antares"
+  },
+  "searched": "2026-12-08"
+}

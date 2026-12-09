@@ -1,0 +1,13 @@
+{
+  "name": "Twelve Labs",
+  "investors": [
+    "index-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "twelve-labs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

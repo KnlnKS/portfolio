@@ -1,0 +1,14 @@
+{
+  "name": "DriveNets",
+  "status": "active",
+  "description": "DriveNets is a software-based networking solution for AI data centers.",
+  "investors": [
+    "bessemer",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "drivenets/72.006"
+  },
+  "searched": "2026-12-09"
+}

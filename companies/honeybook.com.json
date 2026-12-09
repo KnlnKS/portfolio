@@ -1,0 +1,15 @@
+{
+  "name": "HoneyBook",
+  "status": "active",
+  "description": "HoneyBook is the leading AI-powered business management platform for service-based entrepreneurs. Designed to enhance—not replace—independent professionals, HoneyBook’s AI-driven tools help businesses attract leads,…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "honeybook"
+    },
+    "why": "The Ashby board honeybook is HoneyBook, checked by hand: postings describe HoneyBook's business management platform and its site honeybook.com. honeybook.com links no board that discovery could find or confirm."
+  }
+}

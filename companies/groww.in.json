@@ -1,0 +1,14 @@
+{
+  "name": "Groww",
+  "status": "exited",
+  "description": "Making financial services simple, transparent and delightful.",
+  "investors": [
+    "ribbit-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "groww"
+  },
+  "searched": "2026-12-08"
+}

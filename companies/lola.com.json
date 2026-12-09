@@ -1,0 +1,9 @@
+{
+  "name": "Lola",
+  "status": "exited",
+  "description": "Corporate travel management app",
+  "investors": [
+    "accel",
+    "gv"
+  ]
+}

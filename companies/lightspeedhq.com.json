@@ -1,0 +1,14 @@
+{
+  "name": "Lightspeed",
+  "status": "exited",
+  "description": "Point-of-sale management software for restaurant and retail",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lightspeedhq"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

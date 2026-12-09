@@ -1,0 +1,12 @@
+{
+  "name": "Sparrow",
+  "description": "Employee leave, fully managed",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sparrow"
+  },
+  "searched": "2026-12-08"
+}

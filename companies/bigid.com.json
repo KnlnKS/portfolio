@@ -1,0 +1,15 @@
+{
+  "name": "BigID",
+  "status": "active",
+  "description": "BigID aims to transform how enterprise protect and manage the privacy of personal data.",
+  "investors": [
+    "bessemer",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "bigid"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

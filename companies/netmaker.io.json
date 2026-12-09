@@ -1,0 +1,9 @@
+{
+  "name": "Netmaker",
+  "status": "active",
+  "description": "Automated WireGuard networks for distributed systems and Kubernetes",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

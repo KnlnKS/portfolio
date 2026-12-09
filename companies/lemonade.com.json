@@ -1,0 +1,16 @@
+{
+  "name": "Lemonade",
+  "status": "exited",
+  "description": "Lemonade operates as a full-stack insurance company powered by AI and behavioral economics and driven by social good. It is a licensed insurance carrier, offering homeowners and renters insurance. Lemonade replaces…",
+  "investors": [
+    "general-catalyst",
+    "gv"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "lemonade"
+    },
+    "why": "The Ashby board lemonade is Lemonade, checked by hand: postings are Lemonade engineering and pet insurance roles in Tel Aviv and New York. lemonade.com links no board that discovery could find or confirm."
+  }
+}

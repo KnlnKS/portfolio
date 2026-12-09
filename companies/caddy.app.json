@@ -1,0 +1,13 @@
+{
+  "name": "Caddy",
+  "status": "active",
+  "description": "Your Personal AI for everyday work. Lives in your texts.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "caddy"
+  },
+  "searched": "2026-12-08"
+}

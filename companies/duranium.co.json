@@ -1,0 +1,13 @@
+{
+  "name": "Duranium",
+  "status": "active",
+  "description": "Building the next great American light-metals company (Mg + Al)",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "duranium"
+  },
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Humio",
+  "status": "exited",
+  "description": "Time-series logging and aggregation platform for event analysis",
+  "investors": [
+    "accel"
+  ]
+}

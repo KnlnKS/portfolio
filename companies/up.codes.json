@@ -1,0 +1,14 @@
+{
+  "name": "UpCodes",
+  "status": "active",
+  "description": "AI platform for unifying codes, assemblies, products, and specs",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "upcodes"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

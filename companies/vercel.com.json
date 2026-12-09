@@ -1,0 +1,20 @@
+{
+  "name": "Vercel",
+  "status": "active",
+  "description": "Agentic infrastructure",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst",
+    "salesforce-ventures",
+    "8vc",
+    "bedrock",
+    "coatue",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "vercel"
+  },
+  "searched": "2026-12-08"
+}

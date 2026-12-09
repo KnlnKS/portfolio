@@ -1,0 +1,14 @@
+{
+  "name": "Hera",
+  "status": "active",
+  "description": "Managing senior care beyond the doctor's office",
+  "investors": [
+    "bain-capital-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hellohera"
+  },
+  "searched": "2026-12-08"
+}

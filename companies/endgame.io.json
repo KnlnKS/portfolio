@@ -1,0 +1,13 @@
+{
+  "name": "Endgame",
+  "description": "Endgame is the world's first solution for product-led sales, designed to transform how modern software companies go to market.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "endgame"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

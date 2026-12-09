@@ -1,0 +1,14 @@
+{
+  "name": "Believer",
+  "status": "active",
+  "description": "The Believer Company is a game development studio dedicated to putting the player at the center of their games.",
+  "investors": [
+    "a16z",
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "believer"
+  },
+  "searched": "2026-12-08"
+}

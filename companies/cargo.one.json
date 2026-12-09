@@ -1,0 +1,14 @@
+{
+  "name": "cargo.one",
+  "status": "active",
+  "description": "cargo.one is the digital platform for freight forwarders to search, compare and book air freight capacities across airlines.",
+  "investors": [
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cargo-one"
+  },
+  "searched": "2026-12-08"
+}

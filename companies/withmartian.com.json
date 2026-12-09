@@ -1,0 +1,9 @@
+{
+  "name": "Martian",
+  "status": "active",
+  "description": "Martian automatically routes every prompt to the best LLM.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "searched": "2026-12-08"
+}

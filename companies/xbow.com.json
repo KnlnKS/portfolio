@@ -1,0 +1,13 @@
+{
+  "name": "XBOW",
+  "description": "XBOW is an AI-powered offensive security company that automates pentesting and accelerates the discovery of vulnerabilities and exploits in all types of software.",
+  "investors": [
+    "sequoia",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "xbowcareers"
+  },
+  "searched": "2026-12-08"
+}

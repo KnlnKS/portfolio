@@ -1,0 +1,16 @@
+{
+  "name": "Mintlify",
+  "status": "active",
+  "description": "Mintlify is the intelligent knowledge platform that helps companies build, maintain, and serve technical documentation at scale. Its AI-native platform converts codebases and markdown files into polished, searchable…",
+  "investors": [
+    "a16z",
+    "salesforce-ventures",
+    "y-combinator",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mintlify"
+  },
+  "searched": "2026-12-08"
+}

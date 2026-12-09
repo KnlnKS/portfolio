@@ -1,0 +1,14 @@
+{
+  "name": "EliseAI",
+  "status": "active",
+  "description": "EliseAI provides artificial intelligence–powered automation and conversational services designed for housing and healthcare organizations.",
+  "investors": [
+    "a16z",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "eliseai"
+  },
+  "searched": "2026-12-08"
+}

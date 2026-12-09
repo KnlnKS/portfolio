@@ -1,0 +1,12 @@
+{
+  "name": "Noeri",
+  "description": "Noeri is building AI that improves itself at every layer, from data and tools to the models themselves, with every experiment run in production.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "noeri"
+  },
+  "searched": "2026-12-08"
+}

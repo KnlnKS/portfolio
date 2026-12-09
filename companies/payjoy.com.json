@@ -1,0 +1,15 @@
+{
+  "name": "PayJoy",
+  "status": "active",
+  "description": "Consumer finance for the next billion.",
+  "investors": [
+    "greylock"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "payjoy"
+    },
+    "why": "The Lever board payjoy is PayJoy, checked by hand: its postings describe PayJoy's secured credit for emerging markets and list Mexico City, Jakarta and Manila. payjoy.com links no board that discovery could find or confirm."
+  }
+}

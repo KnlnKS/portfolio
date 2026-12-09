@@ -1,0 +1,13 @@
+{
+  "name": "Dyna Robotics",
+  "status": "active",
+  "description": "DYNA brings embodied AGI to the real world by building high-performance, intelligent robots that scale. We develop a foundation model for robotics that adapts across environments and learns new skills within hours. Our…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dyna-robotics"
+  },
+  "searched": "2026-12-08"
+}

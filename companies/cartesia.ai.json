@@ -1,0 +1,16 @@
+{
+  "name": "Cartesia",
+  "status": "active",
+  "description": "Cartesia is on a mission to build the next generation of AI: ubiquitous, interactive intelligence that runs wherever you are. Their pioneering state space models (SSMs) and platform enable developers to build real-time,…",
+  "investors": [
+    "lightspeed",
+    "general-catalyst",
+    "index-ventures",
+    "conviction"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cartesia"
+  },
+  "searched": "2026-12-08"
+}

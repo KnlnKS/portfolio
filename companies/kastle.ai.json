@@ -1,0 +1,14 @@
+{
+  "name": "Kastle",
+  "status": "active",
+  "description": "AI FTE for regulated finance",
+  "investors": [
+    "insight-partners",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kastle"
+  },
+  "searched": "2026-12-08"
+}

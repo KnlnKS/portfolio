@@ -1,0 +1,13 @@
+{
+  "name": "Teya",
+  "status": "active",
+  "description": "Fast and secure payment solutions",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "teya"
+  },
+  "searched": "2026-12-08"
+}

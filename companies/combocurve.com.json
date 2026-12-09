@@ -1,0 +1,13 @@
+{
+  "name": "ComboCurve",
+  "status": "active",
+  "description": "ComboCurve is a cloud-based energy analytics and operating platform.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "combocurve"
+  },
+  "searched": "2026-12-08"
+}

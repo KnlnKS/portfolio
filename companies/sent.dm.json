@@ -1,0 +1,13 @@
+{
+  "name": "Sent",
+  "status": "active",
+  "description": "Sent is the unified API for sending messages across SMS, WhatsApp, and RCS.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sent"
+  },
+  "searched": "2026-12-08"
+}

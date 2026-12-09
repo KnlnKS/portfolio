@@ -1,0 +1,14 @@
+{
+  "name": "Quantstamp",
+  "status": "active",
+  "description": "Security auditing for Web3",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quantstamp"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Braintrust",
+  "status": "active",
+  "description": "Ship quality AI at scale.",
+  "investors": [
+    "a16z",
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "braintrust"
+  },
+  "searched": "2026-12-08"
+}

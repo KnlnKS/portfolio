@@ -1,0 +1,15 @@
+{
+  "name": "PostEra",
+  "status": "active",
+  "description": "PostEra is building an AI-first biotech. We use Proton, our AI…",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "postera"
+    },
+    "why": "The Lever board postera is PostEra, checked by hand: its postings describe PostEra's Proton AI platform for medicinal chemistry. postera.ai links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Instawork",
+  "status": "active",
+  "description": "A flexible work app that connects businesses with hourly workers.",
+  "investors": [
+    "y-combinator",
+    "greylock",
+    "craft-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "instawork"
+  },
+  "searched": "2026-12-08"
+}

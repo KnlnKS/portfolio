@@ -1,0 +1,13 @@
+{
+  "name": "Tamarind Bio",
+  "status": "active",
+  "description": "AI Inference Platform for Drug Discovery",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tamarindbio"
+  },
+  "searched": "2026-12-08"
+}

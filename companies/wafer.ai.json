@@ -1,0 +1,13 @@
+{
+  "name": "Wafer",
+  "status": "active",
+  "description": "AI that makes AI fast",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wafer"
+  },
+  "searched": "2026-12-08"
+}

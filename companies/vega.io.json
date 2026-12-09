@@ -1,0 +1,13 @@
+{
+  "name": "Vega Security",
+  "status": "active",
+  "description": "Cybersecurity services for cyberattack detection",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "vega/c9.009"
+  },
+  "searched": "2026-12-09"
+}

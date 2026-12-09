@@ -1,0 +1,15 @@
+{
+  "name": "PointOne",
+  "status": "active",
+  "description": "AI Time Platform for Law Firms",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pointone"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

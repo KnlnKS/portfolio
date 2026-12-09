@@ -1,0 +1,12 @@
+{
+  "name": "StackOne",
+  "description": "StackOne is the Agentic Integration Gateway – a toolkit for building and managing production-grade AI Agent integrations that are reliable, observable, and secure. We handle multi-tenant auth & permissions, multi-step…",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stackone"
+  },
+  "searched": "2026-12-08"
+}

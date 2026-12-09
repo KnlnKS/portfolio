@@ -1,0 +1,14 @@
+{
+  "name": "OpenGamma",
+  "status": "active",
+  "description": "Analytics for derivatives trading",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "opengamma"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

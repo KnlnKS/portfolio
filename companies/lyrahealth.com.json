@@ -1,0 +1,16 @@
+{
+  "name": "Lyra Health",
+  "status": "active",
+  "description": "Lyra Health is a leading provider of innovative mental health benefits for more than 2.5 million global employees and dependents and is transforming mental health care by creating a frictionless experience for members,…",
+  "investors": [
+    "salesforce-ventures",
+    "greylock",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lyrahealth.com"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

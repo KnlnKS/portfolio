@@ -1,0 +1,13 @@
+{
+  "name": "Dynamic Labs, Inc.",
+  "status": "active",
+  "description": "Dynamic is multi-chain wallet-based authentication and authorization platform.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fireblocks"
+  },
+  "searched": "2026-12-08"
+}

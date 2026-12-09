@@ -1,0 +1,12 @@
+{
+  "name": "REZI",
+  "status": "active",
+  "description": "Rent Better",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "REZI shut down in April 2024, and its domain no longer resolves."
+  }
+}

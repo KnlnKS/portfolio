@@ -1,0 +1,14 @@
+{
+  "name": "Smallstep",
+  "status": "active",
+  "description": "Turning security best practices into a toolkit that empowers any developer or operator to properly secure their infrastructure.",
+  "investors": [
+    "bain-capital-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "smallstep"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Shippo",
+  "status": "active",
+  "description": "Shippo helps businesses navigate the complexities of shipping.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "shippo"
+  },
+  "searched": "2026-12-08"
+}

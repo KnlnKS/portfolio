@@ -1,0 +1,14 @@
+{
+  "name": "Xepelin",
+  "description": "Xepelin is transforming business finance in Latin America with a suite of products that automate financial management and facilitate access to liquidity through a smart account. Aiming to become the digital CFO, Xepelin…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "xepelin"
+    },
+    "why": "The Lever board xepelin is Xepelin, checked by hand: postings describe Xepelin's business finance in Santiago and Mexico City. xepelin.com links no board that discovery could find or confirm."
+  }
+}

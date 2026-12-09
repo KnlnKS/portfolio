@@ -1,0 +1,14 @@
+{
+  "name": "Wiz",
+  "status": "exited",
+  "description": "Wiz is a cloud infrastructure security platform that lets organizations quickly identify and remove the most pressing risks in AWS, Azure, GCP and Kubernetes. It uses one API connector per cloud and the Kubernetes…",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "lightspeed",
+    "insight-partners",
+    "index-ventures",
+    "salesforce-ventures",
+    "greylock"
+  ]
+}

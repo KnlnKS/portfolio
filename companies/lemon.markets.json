@@ -1,0 +1,13 @@
+{
+  "name": "Lemon Markets",
+  "status": "active",
+  "description": "Lemon Markets is a stock trading API for developers. It offers frictionless trading, reliable market data and a vivid developer community - with no hidden costs. Today, it powers personalized savings plans and automated…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lemon-markets"
+  },
+  "searched": "2026-12-08"
+}

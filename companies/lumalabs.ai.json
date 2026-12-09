@@ -1,0 +1,16 @@
+{
+  "name": "Luma AI",
+  "status": "active",
+  "description": "Luma AI is building multimodal intelligence that can generate, understand, and operate in the physical world.",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "south-park-commons",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lumaai"
+  },
+  "searched": "2026-12-08"
+}

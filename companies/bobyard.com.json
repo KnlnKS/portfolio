@@ -1,0 +1,12 @@
+{
+  "name": "Bobyard",
+  "description": "Bobyard automates the construction takeoff process with CV and NLP models to make cost estimates 10x faster while eliminating mistakes.",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bobyard"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Bankjoy",
+  "status": "active",
+  "description": "Bankjoy is a Y Combinator-backed FinTech startup. We are changing the way Credit Unions and Community Banks do business, enabling them to become tech-driven and digital-first. Bankjoy delivers modern banking technology,…",
+  "investors": [
+    "bessemer",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bankjoy"
+  },
+  "searched": "2026-12-08"
+}

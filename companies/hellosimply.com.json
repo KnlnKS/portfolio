@@ -1,0 +1,16 @@
+{
+  "name": "Simply",
+  "status": "active",
+  "description": "Simply is an AI-powered creative hobbies platform loved by millions. With market-leading apps including Simply Piano, Simply Guitar, Simply Draw, and Simply Sing, Simply is fast becoming a fixture in homes across the…",
+  "investors": [
+    "insight-partners",
+    "gv"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "simply"
+    },
+    "why": "The Ashby board simply is Simply, checked by hand: its postings describe Simply Piano and Simply Guitar and list Tel Aviv. hellosimply.com links no board that discovery could find or confirm."
+  }
+}

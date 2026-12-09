@@ -1,0 +1,13 @@
+{
+  "name": "Rainforest",
+  "status": "active",
+  "description": "Payments-as-a-service provider",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rainforest-pay"
+  },
+  "searched": "2026-12-08"
+}

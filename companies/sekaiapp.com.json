@@ -1,0 +1,12 @@
+{
+  "name": "Sekai",
+  "description": "Sekai is an AI-powered interactive content platform that enables users to create, play, remix, and share mini-apps without coding. The platform converts text prompts into interactive experiences such as games, quizzes,…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sekai"
+  },
+  "searched": "2026-12-08"
+}

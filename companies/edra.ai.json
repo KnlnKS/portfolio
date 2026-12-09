@@ -1,0 +1,13 @@
+{
+  "name": "Edra",
+  "description": "Edra creates, deploys and updates executable knowledge for AI agents in the enterprise. It connects to existing source systems like ServiceNow, Zendesk and Outlook, reverse-engineers how a business actually operates and…",
+  "investors": [
+    "sequoia",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "edra"
+  },
+  "searched": "2026-12-08"
+}

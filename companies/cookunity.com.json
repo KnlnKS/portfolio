@@ -1,0 +1,15 @@
+{
+  "name": "CookUnity",
+  "status": "active",
+  "description": "CookUnity is a chef-to-consumer meal delivery service offering diverse, chef-prepared meals through a subscription model, connecting consumers with chefs for an elevated at-home dining experience. They provide over 300…",
+  "investors": [
+    "insight-partners",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cookunity"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

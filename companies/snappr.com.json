@@ -1,0 +1,13 @@
+{
+  "name": "Snappr",
+  "status": "active",
+  "description": "Snappr is the one-stop-shop for visual content creation",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "snappr"
+  },
+  "searched": "2026-12-08"
+}

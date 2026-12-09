@@ -1,0 +1,15 @@
+{
+  "name": "MongoDB",
+  "status": "exited",
+  "description": "MongoDB is the leading general-purpose database platform designed to unleash the power of software and data for developers and their applications.",
+  "investors": [
+    "sequoia",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "mongodb"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

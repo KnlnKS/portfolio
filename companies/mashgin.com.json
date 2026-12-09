@@ -1,0 +1,13 @@
+{
+  "name": "Mashgin",
+  "status": "active",
+  "description": "Self-Checkout using Computer Vision.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "mashgin"
+  },
+  "searched": "2026-12-08"
+}

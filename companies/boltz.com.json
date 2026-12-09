@@ -1,0 +1,13 @@
+{
+  "name": "Boltz",
+  "status": "active",
+  "description": "Software and infrastructure to make frontier biomolecular AI accessible to more scientists",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "boltz"
+  },
+  "searched": "2026-12-08"
+}

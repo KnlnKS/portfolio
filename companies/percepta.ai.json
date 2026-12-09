@@ -1,0 +1,12 @@
+{
+  "name": "Percepta",
+  "description": "Percepta uses proprietary AI technology to analyze existing security camera feeds and alerts employees of shoplifting incidents. It leverages cutting-edge pose estimation tech to anonymize demographic features of…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "percepta"
+  },
+  "searched": "2026-12-08"
+}

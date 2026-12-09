@@ -1,0 +1,14 @@
+{
+  "name": "Papa",
+  "status": "active",
+  "description": "One-stop-shop for flexible family care",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "papa"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

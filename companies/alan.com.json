@@ -1,0 +1,13 @@
+{
+  "name": "Alan",
+  "status": "active",
+  "investors": [
+    "ribbit-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alan"
+  },
+  "searched": "2026-12-08"
+}

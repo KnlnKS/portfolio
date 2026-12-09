@@ -1,0 +1,14 @@
+{
+  "name": "Sphere",
+  "status": "active",
+  "description": "Sphere uses AI to help businesses manage their global compliance obligations.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sphere"
+  },
+  "searched": "2026-12-08"
+}

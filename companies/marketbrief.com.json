@@ -1,0 +1,8 @@
+{
+  "name": "MarketBrief",
+  "status": "inactive",
+  "description": "Generate stories from SEC filings.",
+  "investors": [
+    "y-combinator"
+  ]
+}

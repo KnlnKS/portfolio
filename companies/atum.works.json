@@ -1,0 +1,14 @@
+{
+  "name": "Atum Works",
+  "status": "active",
+  "description": "Gigascale Nanomanufacturing",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atumworks"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

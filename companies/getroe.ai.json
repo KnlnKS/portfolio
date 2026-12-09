@@ -1,0 +1,13 @@
+{
+  "name": "ROE",
+  "status": "active",
+  "description": "AI for risk and compliance",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "roe-ai"
+  },
+  "searched": "2026-12-09"
+}

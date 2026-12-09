@@ -1,0 +1,12 @@
+{
+  "name": "ID.me",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "idme"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Safe Superintelligence",
+  "status": "active",
+  "description": "The world’s first straight-shot SSI lab, with one goal and one product: a safe superintelligence.",
+  "investors": [
+    "sequoia",
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ssi"
+  },
+  "searched": "2026-12-08"
+}

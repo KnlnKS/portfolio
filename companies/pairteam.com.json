@@ -1,0 +1,15 @@
+{
+  "name": "Pair Team",
+  "status": "active",
+  "description": "Building the safety net of the future",
+  "investors": [
+    "y-combinator",
+    "craft-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pairteam"
+  },
+  "searched": "2026-12-08"
+}

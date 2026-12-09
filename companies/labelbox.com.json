@@ -1,0 +1,14 @@
+{
+  "name": "Labelbox",
+  "status": "active",
+  "description": "Build computer vision products for the real world. Labelbox offers a complete solution for your training data problem with fast labeling tools, human workforce, data management, a powerful API and automation features.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "labelbox"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

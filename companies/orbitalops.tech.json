@@ -1,0 +1,13 @@
+{
+  "name": "Orbital Operations",
+  "status": "active",
+  "description": "High Thrust Space Vehicles for Satellite Defense",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "orbitaloperations"
+  },
+  "searched": "2026-12-08"
+}

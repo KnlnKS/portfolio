@@ -1,0 +1,13 @@
+{
+  "name": "Oxus",
+  "status": "active",
+  "description": "AI-powered automation for internal audit workflows",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "oxus"
+  },
+  "searched": "2026-12-09"
+}

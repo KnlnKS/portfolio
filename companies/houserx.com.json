@@ -1,0 +1,14 @@
+{
+  "name": "House Rx",
+  "status": "active",
+  "description": "House Rx is a health technology platform focused on improving affordability and patient access to specialty medications.",
+  "investors": [
+    "khosla-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "houserx"
+  },
+  "searched": "2026-12-08"
+}

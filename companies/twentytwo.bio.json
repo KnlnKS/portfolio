@@ -1,0 +1,13 @@
+{
+  "name": "TwentyTwo",
+  "status": "active",
+  "description": "AI infrastructure for biosecurity",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "latchbio"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kernel",
+  "description": "AI infrastructure agent",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "usekernel"
+  },
+  "searched": "2026-12-08"
+}

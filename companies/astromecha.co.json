@@ -1,0 +1,14 @@
+{
+  "name": "Astro Mechanica",
+  "status": "active",
+  "description": "Astro Mechanica has invented a new kind of jet engine.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "astro-mechanica"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Blacksmith",
+  "status": "active",
+  "description": "Blacksmith is building the CI cloud.",
+  "investors": [
+    "sequoia",
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "blacksmith"
+  },
+  "searched": "2026-12-08"
+}

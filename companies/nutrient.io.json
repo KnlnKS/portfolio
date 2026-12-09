@@ -1,0 +1,13 @@
+{
+  "name": "Nutrient",
+  "status": "active",
+  "description": "A Document Processing and Workflow Automation Platform",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "nutrient"
+  },
+  "searched": "2026-12-08"
+}

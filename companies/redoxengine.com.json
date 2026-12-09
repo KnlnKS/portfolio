@@ -1,0 +1,15 @@
+{
+  "name": "Redox",
+  "status": "active",
+  "description": "Redox accelerates the development and distribution of healthcare software solutions with a full-service integration platform to securely and efficiently exchange data. Healthcare delivery organizations and technology…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "redoxengine"
+    },
+    "why": "The Lever board redoxengine is Redox, checked by hand: its postings describe Redox Engine's healthcare interoperability platform. redoxengine.com links no board that discovery could find or confirm."
+  }
+}

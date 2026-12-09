@@ -1,0 +1,13 @@
+{
+  "name": "Axion",
+  "status": "active",
+  "description": "Axion is the AI platform solving customers’ product quality issues. From airplanes to appliances, our AI helps enterprises detect customer issues earlier, fix them faster, and build products the world loves.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "axion"
+  },
+  "searched": "2026-12-08"
+}

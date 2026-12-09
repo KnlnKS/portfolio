@@ -1,0 +1,13 @@
+{
+  "name": "Belisar",
+  "status": "active",
+  "description": "Belisar builds an AI-powered CRM and market intelligence platform that helps government contractors identify opportunities, manage relationships, and develop proposals to win government business.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "belisar"
+  },
+  "searched": "2026-12-08"
+}

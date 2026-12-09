@@ -1,0 +1,14 @@
+{
+  "name": "Onyx Security",
+  "status": "active",
+  "description": "Onyx is a cybersecurity company building an enterprise control plane for AI agents.",
+  "investors": [
+    "bessemer",
+    "conviction"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "onyxsecurity/ba.005"
+  },
+  "searched": "2026-12-09"
+}

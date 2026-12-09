@@ -1,0 +1,15 @@
+{
+  "name": "Klue",
+  "status": "active",
+  "description": "Klue is an AI-powered Competitive Enablement platform designed to help product marketers collect, curate, and deliver actionable competitor insights to empower revenue teams to win more business. Klue enables enterprise…",
+  "investors": [
+    "salesforce-ventures",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "klue"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

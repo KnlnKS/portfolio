@@ -1,0 +1,14 @@
+{
+  "name": "Pax Historia",
+  "status": "active",
+  "description": "The first AI-powered worldbuilding and gameplay platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pax-historia"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

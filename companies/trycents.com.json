@@ -1,0 +1,13 @@
+{
+  "name": "Cents",
+  "status": "active",
+  "description": "Cents provides modernized payments, employee management, machine tracking, and plant/hub operations.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "cents"
+  },
+  "searched": "2026-12-08"
+}

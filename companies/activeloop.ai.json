@@ -1,0 +1,13 @@
+{
+  "name": "Activeloop",
+  "status": "active",
+  "description": "Database for AI",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "activeloop"
+  },
+  "searched": "2026-12-09"
+}

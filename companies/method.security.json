@@ -1,0 +1,14 @@
+{
+  "name": "Method Security",
+  "status": "active",
+  "description": "Method Security is a developer of an AI security platform designed to protect enterprise AI applications, models, and agentic workflows. The company provides AI risk assessments, red teaming, continuous security…",
+  "investors": [
+    "a16z",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "method.security"
+  },
+  "searched": "2026-12-08"
+}

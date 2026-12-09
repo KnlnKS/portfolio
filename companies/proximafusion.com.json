@@ -1,0 +1,12 @@
+{
+  "name": "Proxima Fusion",
+  "description": "We are Europe's fastest-growing fusion startup, building the first generation of fusion power plants using quasi-isodynamic (QI) stellarators—the clearest, most robust path to putting fusion on the grid.",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "proxima-fusion"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Gimlet Labs",
+  "status": "active",
+  "description": "Builds a multisilicon inference cloud that routes AI workloads across heterogeneous hardware, helping frontier labs and other large-scale inference users improve speed, throughput, and power efficiency.",
+  "investors": [
+    "a16z",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gimlet"
+  },
+  "searched": "2026-12-08"
+}

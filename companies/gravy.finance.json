@@ -1,0 +1,9 @@
+{
+  "name": "Gravy",
+  "status": "active",
+  "description": "Agents that move money, trade stocks, and file taxes.",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

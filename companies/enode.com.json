@@ -1,0 +1,13 @@
+{
+  "name": "Enode",
+  "status": "active",
+  "description": "Energy Orchestration Platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "enode"
+  },
+  "searched": "2026-12-08"
+}

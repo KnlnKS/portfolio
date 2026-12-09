@@ -1,0 +1,15 @@
+{
+  "name": "Snowflake",
+  "status": "exited",
+  "description": "Snowflake delivers the Data Cloud — a global network where thousands of organizations mobilize data with near-unlimited scale, concurrency, and performance. Inside the Data Cloud, organizations unite their siloed data,…",
+  "investors": [
+    "salesforce-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "snowflake"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

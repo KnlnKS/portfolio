@@ -1,0 +1,14 @@
+{
+  "name": "Moonfare",
+  "status": "active",
+  "description": "Moonfare is a technology-enabled platform allowing individuals to invest in top-tier private market investment opportunities at low minimums and fees. The technology aggregates demand and creates a hassle-free…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "moonfare"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

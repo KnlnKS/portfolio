@@ -1,0 +1,9 @@
+{
+  "name": "compliant-llm",
+  "status": "active",
+  "description": "Detect every data leak into third-party GenAI tools",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

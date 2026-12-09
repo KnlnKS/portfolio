@@ -1,0 +1,13 @@
+{
+  "name": "A-Alpha Bio",
+  "description": "A-Alpha Bio is a provider of cell-based tools for quantitative and high-throughput measurements of protein interactions, accelerating target discovery, library screening, and preclinical drug characterization. A-Alpha…",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aalphabio"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

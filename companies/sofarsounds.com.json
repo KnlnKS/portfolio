@@ -1,0 +1,15 @@
+{
+  "name": "Sofar Sounds",
+  "status": "active",
+  "description": "Sofar Sounds is a global community creating space where music matters. Founded in London in 2009, Sofar brings guests and artists together in unique locations, without the distractions that plague other live events.…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "sofarsounds"
+    },
+    "why": "The Lever board sofarsounds is Sofar Sounds, checked by hand: postings describe Sofar Sounds' intimate live music shows. sofarsounds.com links no board that discovery could find or confirm."
+  }
+}

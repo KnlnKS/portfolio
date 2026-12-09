@@ -1,0 +1,15 @@
+{
+  "name": "Bild AI",
+  "status": "active",
+  "description": "Bild AI utilizes artificial intelligence to interpret construction blueprints and extract essential material and cost information for builders. Traditionally, obtaining material and cost estimates from blueprints is a…",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bild-ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

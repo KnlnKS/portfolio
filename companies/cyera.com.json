@@ -1,0 +1,13 @@
+{
+  "name": "Cyera",
+  "status": "active",
+  "description": "Cyera is a data security company that gives businesses deep context on their data, applying proper, continuous controls to assure cyber-resilience and compliance. Cyera takes a data-centric approach to security across…",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "cyera/17.008"
+  },
+  "searched": "2026-12-09"
+}

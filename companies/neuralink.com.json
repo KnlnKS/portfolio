@@ -1,0 +1,16 @@
+{
+  "name": "Neuralink",
+  "description": "Neuralink is building a brain-computer interface to restore autonomy to those with unmet medical needs today and unlock human potential tomorrow.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "founders-fund",
+    "craft-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "neuralink"
+  },
+  "searched": "2026-12-08"
+}

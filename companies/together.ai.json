@@ -1,0 +1,16 @@
+{
+  "name": "Together AI",
+  "status": "active",
+  "description": "Together AI provides a cloud platform for developing, training, fine-tuning, and deploying generative artificial intelligence models using open-source technologies. Its services include serverless and dedicated model…",
+  "investors": [
+    "general-catalyst",
+    "salesforce-ventures",
+    "lux-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "togetherai"
+  },
+  "searched": "2026-12-08"
+}

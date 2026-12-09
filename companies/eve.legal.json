@@ -1,0 +1,15 @@
+{
+  "name": "Eve",
+  "status": "active",
+  "description": "Eve is the Legal AI for Plaintiff Law Firms. Eve handles the heavy lifting of legal cases—from intake to resolution.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "eve"
+  },
+  "searched": "2026-12-08"
+}

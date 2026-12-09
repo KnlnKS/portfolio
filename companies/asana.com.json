@@ -1,0 +1,15 @@
+{
+  "name": "Asana",
+  "status": "exited",
+  "description": "Asana builds enterprise-level collaboration software. It's the shared task list for your team. The place to plan, organize and stay in sync on your efforts. It helps teams orchestrate their work, from small projects to…",
+  "investors": [
+    "a16z",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "asana"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

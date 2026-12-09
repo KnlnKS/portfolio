@@ -1,0 +1,15 @@
+{
+  "name": "Upstart",
+  "status": "exited",
+  "description": "Improving access to affordable credit with AI",
+  "investors": [
+    "khosla-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "upstart"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

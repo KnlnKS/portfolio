@@ -1,0 +1,13 @@
+{
+  "name": "Fifth Door",
+  "status": "active",
+  "description": "Create and play games with AI",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "fifthdoor-com"
+  },
+  "searched": "2026-12-09"
+}

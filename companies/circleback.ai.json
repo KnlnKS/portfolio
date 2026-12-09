@@ -1,0 +1,14 @@
+{
+  "name": "Circleback",
+  "status": "active",
+  "description": "AI-powered meeting notes and automations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "circleback"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

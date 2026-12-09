@@ -1,0 +1,13 @@
+{
+  "name": "d_model",
+  "status": "active",
+  "description": "Look inside the model",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dmodel"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tango",
+  "status": "active",
+  "description": "Tango is a developer of a workflow intelligence and training platform designed to help teams elevate their performance.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tango"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Sardine",
+  "status": "active",
+  "description": "Sardine provides risk-free, instant settlement for ACH and cards. Their comprehensive KYC, fraud, and compliance platform provides a holistic view of the user, from onboarding through to transaction monitoring.",
+  "investors": [
+    "a16z",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sardine"
+  },
+  "searched": "2026-12-08"
+}

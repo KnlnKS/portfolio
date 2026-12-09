@@ -1,0 +1,13 @@
+{
+  "name": "Fernstone",
+  "status": "active",
+  "description": "AI-native insurance brokerage.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fernstone"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "AON3D",
+  "status": "active",
+  "description": "Additive Manufacturing with advanced materials",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aon3d"
+  },
+  "searched": "2026-12-08"
+}

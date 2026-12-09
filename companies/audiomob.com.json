@@ -1,0 +1,13 @@
+{
+  "name": "Audiomob",
+  "status": "active",
+  "description": "AudioMob allows advertisers to reach their consumers and game developers to monetise their games without interrupting gameplay using in-game audio ads.",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "audiomob"
+  },
+  "searched": "2026-12-08"
+}

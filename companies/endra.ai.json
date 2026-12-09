@@ -1,0 +1,13 @@
+{
+  "name": "Endra",
+  "status": "active",
+  "description": "Endra is building an AI-native automation platform for mechanical, electrical, and plumbing (MEP) engineering.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "endra"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Cambio",
+  "status": "active",
+  "description": "AI-native commercial real estate operations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cambio"
+  },
+  "searched": "2026-12-08"
+}

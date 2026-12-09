@@ -1,0 +1,12 @@
+{
+  "name": "Harmonic",
+  "description": "Startup database and discovery engine to find, analyze, and track private companies.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "harmonic-ai"
+  },
+  "searched": "2026-12-08"
+}

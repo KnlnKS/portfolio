@@ -1,0 +1,13 @@
+{
+  "name": "GovEagle",
+  "status": "active",
+  "description": "AI for Government Contractors",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "goveagle"
+  },
+  "searched": "2026-12-08"
+}

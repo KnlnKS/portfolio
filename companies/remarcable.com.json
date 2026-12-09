@@ -1,0 +1,13 @@
+{
+  "name": "Remarcable",
+  "status": "active",
+  "description": "Remarcable is a cloud-based firm that provides automated shipping status, special pricing, digital order acknowledgment, and invoice services.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "remarcable-inc"
+  },
+  "searched": "2026-12-08"
+}

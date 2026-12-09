@@ -1,0 +1,13 @@
+{
+  "name": "Axle",
+  "status": "active",
+  "description": "AI-native clearinghouse for insurance",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "axleinsure"
+  },
+  "searched": "2026-12-08"
+}

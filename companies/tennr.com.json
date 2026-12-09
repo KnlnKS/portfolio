@@ -1,0 +1,16 @@
+{
+  "name": "Tennr",
+  "status": "active",
+  "description": "Tennr reads documents from incoming faxes passing through healthcare practices and automates essential tasks like scheduling and qualifying patient visits. By automating that paperwork with Tennr, practices receive more…",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tennr"
+  },
+  "searched": "2026-12-08"
+}

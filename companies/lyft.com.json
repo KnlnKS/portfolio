@@ -1,0 +1,17 @@
+{
+  "name": "Lyft",
+  "status": "exited",
+  "description": "Lyft designs, markets, and operates a mobile application that matches drivers with passengers who request rides, and also allows payment through the app. It also allows riders to schedule rides up to seven days in…",
+  "investors": [
+    "a16z",
+    "founders-fund",
+    "craft-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lyft"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Deepgram",
+  "status": "active",
+  "description": "Making voice AI conversations actually conversational",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "deepgram"
+  },
+  "searched": "2026-12-08"
+}

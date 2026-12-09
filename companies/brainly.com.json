@@ -1,0 +1,14 @@
+{
+  "name": "Brainly",
+  "status": "active",
+  "description": "Brainly is an AI-powered learning platform used by hundreds of millions of students, parents, and educators worldwide. Built with educators, it combines homework help, studying, and test preparation in a single product…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "brainly"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

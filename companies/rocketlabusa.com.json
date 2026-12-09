@@ -1,0 +1,15 @@
+{
+  "name": "Rocket Lab",
+  "status": "exited",
+  "description": "Frequent, reliable access to space",
+  "investors": [
+    "khosla-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "rocketlab"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

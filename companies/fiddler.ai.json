@@ -1,0 +1,15 @@
+{
+  "name": "Fiddler",
+  "status": "active",
+  "description": "Fiddler is a pioneering company to help enterprises build and operationalize Trustable AI by unlocking the AI black box with the Fiddler Explainable AI Engine.",
+  "investors": [
+    "lightspeed",
+    "insight-partners",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fiddler-ai"
+  },
+  "searched": "2026-12-08"
+}

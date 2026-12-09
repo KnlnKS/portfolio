@@ -1,0 +1,14 @@
+{
+  "name": "MangoDesk",
+  "status": "active",
+  "description": "Long-horizon RL environments",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mangodesk"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

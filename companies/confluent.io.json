@@ -1,0 +1,17 @@
+{
+  "name": "Confluent",
+  "status": "exited",
+  "description": "Founded by the Apache Kafka team at LinkedIn, Confluent is a streaming data platform that helps companies access enterprise data in real time.",
+  "investors": [
+    "sequoia",
+    "index-ventures",
+    "battery-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "confluent"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

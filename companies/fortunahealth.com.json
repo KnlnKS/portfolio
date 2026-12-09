@@ -1,0 +1,15 @@
+{
+  "name": "Fortuna Health",
+  "status": "active",
+  "description": "Co-pilot for Medicaid eligibility and enrollment",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fortuna-health"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

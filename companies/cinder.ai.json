@@ -1,0 +1,13 @@
+{
+  "name": "Cinder",
+  "status": "active",
+  "description": "Infrastructure to protect companies from AI abuse",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cinder"
+  },
+  "searched": "2026-12-08"
+}

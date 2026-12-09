@@ -1,0 +1,14 @@
+{
+  "name": "Finom",
+  "status": "active",
+  "description": "Finom is a financial platform that provides business accounts, international payments, currency exchange, corporate cards, and expense management for businesses. It supports multi-currency transactions, global…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "finom"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Vertice",
+  "status": "active",
+  "description": "Vertice is a SaaS purchasing platform that helps companies save on annual software expenditure.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vertice"
+  },
+  "searched": "2026-12-08"
+}

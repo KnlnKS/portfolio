@@ -1,0 +1,16 @@
+{
+  "name": "Plume",
+  "status": "active",
+  "description": "Plume is a health tech company for the transgender community. The company focuses on radically increasing access to care, medication, and products for the trans community, supporting a bold, authentic, and healthy…",
+  "investors": [
+    "general-catalyst",
+    "craft-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "plume"
+    },
+    "why": "The Lever board plume is Plume, checked by hand: posting describes Plume's trans-founded gender-affirming care service. getplume.co links no board that discovery could find or confirm."
+  }
+}

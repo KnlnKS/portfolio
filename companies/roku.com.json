@@ -1,0 +1,14 @@
+{
+  "name": "Roku",
+  "status": "exited",
+  "description": "Roku pioneered streaming TV, connecting users to content they love, enabling content publishers to build and monetize large audiences, and providing advertisers with unique capabilities to engage consumers.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "roku"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

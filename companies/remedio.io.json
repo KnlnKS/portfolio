@@ -1,0 +1,13 @@
+{
+  "name": "Remedio",
+  "status": "active",
+  "description": "Remedio is an endpoint security company that helps organizations with endpoint hardening by detecting misconfigurations and remediating them safely and automatically at scale",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "remedio/ca.000"
+  },
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ASI",
+  "description": "Building AI-powered decision intelligence for critical infrastructure",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "airspace-intelligence.com"
+  },
+  "guessed": true,
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "asi.com"
+    ],
+    "why": "ASI, once Air Space Intelligence, is listed under asi.com as well, its new domain."
+  }
+}

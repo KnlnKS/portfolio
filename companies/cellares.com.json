@@ -1,0 +1,14 @@
+{
+  "name": "Cellares",
+  "description": "Cellares is revolutionizing cell therapy manufacturing. They are developing a one-of-a-kind solution, The Cell Shuttle, to overcome the challenges associated with manufacturing so these life-saving therapies are…",
+  "investors": [
+    "8vc"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "cellares"
+    },
+    "why": "The Lever board cellares is Cellares, checked by hand: posting names the Cell Q system at the South San Francisco site, Cellares' cell therapy manufacturing. cellares.com links no board that discovery could find or confirm."
+  }
+}

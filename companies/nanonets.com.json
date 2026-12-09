@@ -1,0 +1,14 @@
+{
+  "name": "NanoNets",
+  "status": "active",
+  "description": "Automatic Data Extraction",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nanonets"
+  },
+  "searched": "2026-12-08"
+}

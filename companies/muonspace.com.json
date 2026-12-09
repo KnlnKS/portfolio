@@ -1,0 +1,14 @@
+{
+  "name": "Muon Space",
+  "status": "active",
+  "description": "Muon Space is an end-to-end space systems company that designs, builds, and operates mission-optimized satellite constellations to deliver critical data and enable real-time compute and decision-making in space.",
+  "investors": [
+    "salesforce-ventures",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "muonspace"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Phonely",
+  "status": "active",
+  "description": "AI call centers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "phonely"
+  },
+  "searched": "2026-12-08"
+}

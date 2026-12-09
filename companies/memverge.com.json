@@ -1,0 +1,13 @@
+{
+  "name": "MemVerge",
+  "status": "active",
+  "description": "MemVerge is building a pioneering Memory-Converged Infrastructure optimized for Storage Class Memory (SCM). Its flagship product, Distributed Memory Objects (DMO) software, delivers larger memory and faster storage to…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "memverge"
+  },
+  "searched": "2026-12-09"
+}

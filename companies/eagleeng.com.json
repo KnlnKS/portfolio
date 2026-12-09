@@ -1,0 +1,12 @@
+{
+  "name": "Eagle",
+  "description": "Eagle exists to reenergize the engineering profession. We build software that helps civil, structural, and MEP engineers design critical infrastructure at 10x speed.",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "eagle"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mimic",
+  "description": "Mimic is the first enterprise defense system specifically designed to combat ransomware and cyber extortion.",
+  "investors": [
+    "menlo-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "mimic"
+  },
+  "searched": "2026-12-08"
+}

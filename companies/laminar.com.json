@@ -1,0 +1,14 @@
+{
+  "name": "Laminar",
+  "status": "active",
+  "description": "Laminar is building AI agents that work alongside development teams to handle complex DevOps workflows through natural conversation. Developers can describe what they need, and Laminar’s agents handle the underlying…",
+  "investors": [
+    "salesforce-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "laminar-jobs"
+  },
+  "searched": "2026-12-08"
+}

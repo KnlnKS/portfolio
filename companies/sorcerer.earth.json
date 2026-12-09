@@ -1,0 +1,13 @@
+{
+  "name": "Sorcerer",
+  "status": "active",
+  "description": "Building a nervous system for the atmosphere",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sorcerer"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Brisk Teaching",
+  "status": "active",
+  "description": "Brisk Teaching provides AI-powered tools for educators to enhance teaching with digital resources.",
+  "investors": [
+    "bessemer",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "brisk-teaching"
+  },
+  "searched": "2026-12-08"
+}

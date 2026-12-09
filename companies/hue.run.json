@@ -1,0 +1,14 @@
+{
+  "name": "Hue",
+  "status": "active",
+  "description": "Simulated environments for agent evaluation",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hue.run"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

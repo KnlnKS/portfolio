@@ -1,0 +1,13 @@
+{
+  "name": "Cloudinary",
+  "status": "active",
+  "description": "Cloudinary is a cloud-based image and video management service for web and mobile developers.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "cloudinary"
+  },
+  "searched": "2026-12-08"
+}

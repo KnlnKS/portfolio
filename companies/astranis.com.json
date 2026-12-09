@@ -1,0 +1,15 @@
+{
+  "name": "Astranis",
+  "status": "active",
+  "description": "Astranis builds advanced satellites for high orbits.",
+  "investors": [
+    "a16z",
+    "lux-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "astranis"
+  },
+  "searched": "2026-12-08"
+}

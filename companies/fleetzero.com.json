@@ -1,0 +1,16 @@
+{
+  "name": "Fleetzero",
+  "status": "active",
+  "description": "Making all ships robots.",
+  "investors": [
+    "y-combinator",
+    "obvious-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "fleetzero"
+    },
+    "why": "The Lever board fleetzero is Fleetzero, checked by hand: board page is titled Fleetzero and hires naval architects and ship structural engineers, matching its cargo ship building. fleetzero.com links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LevelUp",
+  "description": "Delivering best-in-class ordering, payments and loyalty experiences for restaurants and their customers.",
+  "investors": [
+    "gv"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Grubhub acquired LevelUp in 2018, and thelevelup.com forwards to grubhub.com."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Atrato",
+  "status": "active",
+  "description": "Enabling consumers split the cost of purchases without a credit card",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atrato"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Earli",
+  "status": "active",
+  "description": "Programmable genetic constructs expressed only in cancer cells for targeted tumor killing",
+  "investors": [
+    "a16z",
+    "khosla-ventures",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "earli"
+  },
+  "searched": "2026-12-08"
+}

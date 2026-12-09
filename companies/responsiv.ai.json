@@ -1,0 +1,13 @@
+{
+  "name": "Responsiv",
+  "status": "active",
+  "description": "AI Assistant for in-house legal teams.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "responsiv"
+  },
+  "searched": "2026-12-09"
+}

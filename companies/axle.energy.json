@@ -1,0 +1,13 @@
+{
+  "name": "Axle Energy",
+  "status": "active",
+  "description": "API for trading home energy flexibly",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "axle-careers"
+  },
+  "searched": "2026-12-08"
+}

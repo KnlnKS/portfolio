@@ -1,0 +1,12 @@
+{
+  "name": "SamaCare",
+  "description": "Prior authorization, simplified",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "samacare"
+  },
+  "searched": "2026-12-08"
+}

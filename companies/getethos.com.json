@@ -1,0 +1,13 @@
+{
+  "name": "Ethos",
+  "status": "exited",
+  "description": "Flexible, hassle-free life insurance",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ethoslife"
+  },
+  "searched": "2026-12-08"
+}

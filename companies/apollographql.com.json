@@ -1,0 +1,15 @@
+{
+  "name": "Apollo",
+  "status": "active",
+  "description": "Apollo GraphOS is the all-purpose hub for your GraphQL API, empowering developers across the stack to ship early, ship often, and ship safely.",
+  "investors": [
+    "a16z",
+    "insight-partners",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "apollo-graphql"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tact.ai",
+  "status": "active",
+  "description": "Tact.ai is on a mission to help life science organizations nurture meaningful customer engagement through our human-friendly software.",
+  "investors": [
+    "salesforce-ventures",
+    "accel"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Aktana acquired Tact.ai's technology in November 2023, and tact.ai is now a parked domain."
+  }
+}

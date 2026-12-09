@@ -1,0 +1,13 @@
+{
+  "name": "GRIDSIGHT",
+  "status": "active",
+  "description": "Gridsight provides grid capacity management software for electricity utilities. Its platform combines grid data, physics-based models, and AI to support network visibility, distributed energy resource management, and…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "gridsight"
+  },
+  "searched": "2026-12-08"
+}

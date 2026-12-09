@@ -1,0 +1,13 @@
+{
+  "name": "Ampersand",
+  "status": "active",
+  "description": "Integration infrastructure for enterprise agents. Built for CRMs, ERPs, and other critical systems your customers run on.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ampersand"
+  },
+  "searched": "2026-12-08"
+}

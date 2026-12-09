@@ -1,0 +1,14 @@
+{
+  "name": "Ambition",
+  "status": "active",
+  "description": "Coaching and gamification software for sales teams.",
+  "investors": [
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "ambition"
+  },
+  "searched": "2026-12-08"
+}

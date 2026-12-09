@@ -1,0 +1,14 @@
+{
+  "name": "Goodfire",
+  "description": "The science of understanding AI",
+  "investors": [
+    "south-park-commons"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "goodfire"
+    },
+    "why": "The Greenhouse board goodfire is Goodfire, the AI interpretability lab, hiring in San Francisco, checked by hand. It never names goodfire.com, so a guess at it cannot be confirmed."
+  }
+}

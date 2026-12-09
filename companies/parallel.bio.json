@@ -1,0 +1,14 @@
+{
+  "name": "Parallel Bio",
+  "status": "active",
+  "description": "Using the immune system to cure disease",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "parallel-bio"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

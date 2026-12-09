@@ -1,0 +1,13 @@
+{
+  "name": "Optimism",
+  "status": "active",
+  "description": "Optimism is an Ethereum-based decentralized infrastructure platform that allows for instant transactions and scalable smart contracts.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "oplabs"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Lightfield",
+  "status": "active",
+  "description": "An AI-native CRM that builds a self-updating view of the business from customer interactions, giving sales teams shared context while its agents manage research, follow-ups, pipeline, and forecasting.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lightfield"
+  },
+  "searched": "2026-12-08"
+}

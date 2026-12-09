@@ -1,0 +1,13 @@
+{
+  "name": "Vega Health",
+  "status": "active",
+  "description": "Vega Health connects health systems with curated AI tools, offering evaluation, governance, deployment, and monitoring support.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "vegahealth"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Petual",
+  "status": "active",
+  "description": "Petual's AI agents deliver audit testing results from any dataset in minutes, with better than human precision.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "petual"
+  },
+  "searched": "2026-12-08"
+}

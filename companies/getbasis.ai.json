@@ -1,0 +1,15 @@
+{
+  "name": "Basis",
+  "status": "active",
+  "description": "AI accountant",
+  "investors": [
+    "khosla-ventures",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "basis-ai"
+  },
+  "searched": "2026-12-08"
+}

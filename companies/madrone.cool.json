@@ -1,0 +1,14 @@
+{
+  "name": "Madrone",
+  "status": "active",
+  "description": "Hyper-efficient coolers for data centers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "madrone"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

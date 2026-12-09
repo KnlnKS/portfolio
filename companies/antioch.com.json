@@ -1,0 +1,13 @@
+{
+  "name": "Antioch",
+  "status": "active",
+  "description": "The simulation platform for physical AI.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "antioch"
+  },
+  "searched": "2026-12-08"
+}

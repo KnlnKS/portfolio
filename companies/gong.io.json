@@ -1,0 +1,17 @@
+{
+  "name": "Gong",
+  "status": "active",
+  "description": "Gong helps revenue teams realize their full potential by sharing customer insights. Gong’s platform captures customer interactions and delivers insights at scale so revenue teams feel empowered to make decisions with…",
+  "investors": [
+    "sequoia",
+    "index-ventures",
+    "salesforce-ventures",
+    "battery-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gongio"
+  },
+  "searched": "2026-12-09"
+}

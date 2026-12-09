@@ -1,0 +1,14 @@
+{
+  "name": "Valar Atomics",
+  "description": "Valar Atomics is scaling nuclear fission reactors to make energy in the universe cheaper and more abundant than ever before. Where traditional nuclear suffers from long timelines and cost overruns, Valar shifts nuclear…",
+  "investors": [
+    "sequoia"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "valaratomics"
+    },
+    "why": "The Greenhouse board valaratomics is Valar Atomics, hiring in Torrance, checked by hand. It never names valaratomics.com, so a guess at it cannot be confirmed."
+  }
+}

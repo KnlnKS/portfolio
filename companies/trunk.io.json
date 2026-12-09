@@ -1,0 +1,14 @@
+{
+  "name": "Trunk",
+  "status": "active",
+  "description": "Trunk is a DevEx toolkit that enables you to ship code quickly while maintaining the guardrails necessary for a large team. Founded in 2021 and is based in San Francisco, California, United States.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "trunk"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

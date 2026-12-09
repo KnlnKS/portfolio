@@ -1,0 +1,14 @@
+{
+  "name": "XBuild",
+  "status": "active",
+  "description": "XBuild is an AI-powered construction platform that handles estimation, supplementation, closeout, and instant financing, all automatically for you.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "xbuild"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

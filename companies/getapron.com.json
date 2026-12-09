@@ -1,0 +1,15 @@
+{
+  "name": "Apron",
+  "status": "active",
+  "description": "AI-powered financial operating system for small businesses.",
+  "investors": [
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "apron"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

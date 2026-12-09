@@ -1,0 +1,13 @@
+{
+  "name": "Efference",
+  "status": "active",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "efference"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

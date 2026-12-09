@@ -1,0 +1,18 @@
+{
+  "name": "Saronic",
+  "status": "active",
+  "description": "Saronic provides naval and maritime forces with intelligent Autonomous Surface Vessels at scale, revolutionizing the future of naval warfare.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "general-catalyst",
+    "bessemer",
+    "craft-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "saronic"
+  },
+  "searched": "2026-12-08"
+}

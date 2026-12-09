@@ -1,0 +1,13 @@
+{
+  "name": "Watershed",
+  "status": "active",
+  "description": "Watershed is a verticalized Bio-IT cloud data lab technology that finds bioinformatics tools for biologists, helping biologists and bioinformaticians with assistance for more efficient and effective experimentation.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "watershed"
+  },
+  "searched": "2026-12-08"
+}

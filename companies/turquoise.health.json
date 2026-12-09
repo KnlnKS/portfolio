@@ -1,0 +1,14 @@
+{
+  "name": "Turquoise Health",
+  "status": "active",
+  "description": "Healthcare price transparency and contract negotiation platform",
+  "investors": [
+    "a16z",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "turquoise-health"
+  },
+  "searched": "2026-12-08"
+}

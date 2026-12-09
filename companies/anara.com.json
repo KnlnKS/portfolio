@@ -1,0 +1,13 @@
+{
+  "name": "Anara",
+  "status": "active",
+  "description": "AI for researchers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "anara"
+  },
+  "searched": "2026-12-08"
+}

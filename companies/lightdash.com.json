@@ -1,0 +1,14 @@
+{
+  "name": "Lightdash",
+  "status": "active",
+  "description": "The open source Looker alternative",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lightdash"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Allia Health",
+  "status": "active",
+  "description": "AI-Native Medical Group for Mental Health",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "allia-health"
+  },
+  "searched": "2026-12-09"
+}

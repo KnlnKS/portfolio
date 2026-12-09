@@ -1,0 +1,12 @@
+{
+  "name": "Judgment Labs",
+  "description": "Judgment Labs is building the continuous-improvement stack for AI agents. While traditional observability focuses on logging exceptions and latency, our Agent Behavior Monitoring (ABM) surfaces behavioral anomalies such…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "judgmentlabs"
+  },
+  "searched": "2026-12-08"
+}

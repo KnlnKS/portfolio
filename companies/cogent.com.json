@@ -1,0 +1,14 @@
+{
+  "name": "Cogent",
+  "status": "active",
+  "description": "Building autonomous agents that close the execution gap in cybersecurity",
+  "investors": [
+    "bain-capital-ventures",
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cogent-security"
+  },
+  "searched": "2026-12-08"
+}

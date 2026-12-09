@@ -1,0 +1,14 @@
+{
+  "name": "ReadMe",
+  "status": "active",
+  "description": "Beautiful, personalized, interactive developer hubs",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "readme"
+  },
+  "searched": "2026-12-08"
+}

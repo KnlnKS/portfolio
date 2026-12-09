@@ -1,0 +1,15 @@
+{
+  "name": "Vouch",
+  "status": "active",
+  "description": "Insurance and risk management tools for startups and growth-stage…",
+  "investors": [
+    "ribbit-capital",
+    "index-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "vouch-inc"
+  },
+  "searched": "2026-12-08"
+}

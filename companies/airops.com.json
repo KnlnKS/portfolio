@@ -1,0 +1,13 @@
+{
+  "name": "AirOps",
+  "status": "active",
+  "description": "A content engineering platform for AI search.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "airops"
+  },
+  "searched": "2026-12-08"
+}

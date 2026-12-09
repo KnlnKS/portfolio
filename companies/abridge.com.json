@@ -1,0 +1,17 @@
+{
+  "name": "Abridge",
+  "status": "active",
+  "description": "Enterprise-grade AI for clinical conversations",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "khosla-ventures",
+    "bessemer",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "abridge"
+  },
+  "searched": "2026-12-08"
+}

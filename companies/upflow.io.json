@@ -1,0 +1,14 @@
+{
+  "name": "Upflow",
+  "status": "active",
+  "description": "Cash collection technology for B2B businesses",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "upflow"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

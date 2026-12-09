@@ -1,0 +1,14 @@
+{
+  "name": "Payrails",
+  "status": "active",
+  "description": "Headquartered in Berlin, Payrails is a payment OS for global platforms and marketplaces to accept, store, and payout funds anywhere in the world. By abstracting the technical complexity of the payment world, Payrails…",
+  "investors": [
+    "a16z",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "payrails"
+  },
+  "searched": "2026-12-08"
+}

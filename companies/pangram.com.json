@@ -1,0 +1,14 @@
+{
+  "name": "Pangram",
+  "status": "active",
+  "description": "Pangram builds AI detection software for educators, publishers, and businesses, helping them identify AI-generated text and images and check written content for plagiarism.",
+  "investors": [
+    "a16z",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pangramlabs"
+  },
+  "searched": "2026-12-08"
+}

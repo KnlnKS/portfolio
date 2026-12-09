@@ -1,0 +1,13 @@
+{
+  "name": "Spaceium Inc",
+  "status": "active",
+  "description": "In-Space Refueling",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "spaceium"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "DeepL",
+  "status": "active",
+  "description": "DeepL is a translation platform that offers artificial intelligence systems for different languages and communication.",
+  "investors": [
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "deepl"
+  },
+  "searched": "2026-12-08"
+}

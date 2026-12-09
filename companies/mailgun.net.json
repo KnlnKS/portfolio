@@ -1,0 +1,8 @@
+{
+  "name": "Mailgun",
+  "status": "exited",
+  "description": "Email API service.",
+  "investors": [
+    "y-combinator"
+  ]
+}

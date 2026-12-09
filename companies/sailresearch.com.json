@@ -1,0 +1,12 @@
+{
+  "name": "Sail Research",
+  "description": "Sail builds the most efficient inference service in the world, designed for AI agents that run autonomously over hours and days. This efficiency comes from full-stack engineering, from silicon to APIs. Sail inference…",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sail"
+  },
+  "searched": "2026-12-08"
+}

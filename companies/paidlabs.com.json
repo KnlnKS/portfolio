@@ -1,0 +1,8 @@
+{
+  "name": "Paid",
+  "status": "inactive",
+  "description": "Autopilot for Accounts Receivable",
+  "investors": [
+    "y-combinator"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Retool",
+  "status": "active",
+  "description": "Retool is the fastest way to build internal applications. Instead of coding from scratch, Retool equips developers with the building blocks they need to make the basics and code the rest.",
+  "investors": [
+    "sequoia",
+    "y-combinator",
+    "coatue"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "retool"
+  },
+  "searched": "2026-12-09"
+}

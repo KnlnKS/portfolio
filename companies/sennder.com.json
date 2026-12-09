@@ -1,0 +1,13 @@
+{
+  "name": "Sennder",
+  "status": "active",
+  "description": "Digital freight-forwarding company",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "senndertechnologies-gmbh"
+  },
+  "searched": "2026-12-09"
+}

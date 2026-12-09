@@ -1,0 +1,13 @@
+{
+  "name": "Bedrock Data",
+  "status": "active",
+  "description": "Frictionless data security.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "bedrock-data"
+  },
+  "searched": "2026-12-08"
+}

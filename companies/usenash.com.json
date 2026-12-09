@@ -1,0 +1,13 @@
+{
+  "name": "Nash",
+  "status": "active",
+  "description": "Nash is the digital logistics infrastructure for commerce",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nash"
+  },
+  "searched": "2026-12-08"
+}

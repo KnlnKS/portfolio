@@ -1,0 +1,13 @@
+{
+  "name": "ANYbotics",
+  "status": "active",
+  "description": "ANYbotics is an end-to-end robotic solution automating industrial inspections for more reliable data.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "anybotics"
+  },
+  "searched": "2026-12-08"
+}

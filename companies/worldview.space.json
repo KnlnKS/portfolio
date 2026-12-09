@@ -1,0 +1,13 @@
+{
+  "name": "World View",
+  "status": "active",
+  "description": "Flight systems and operations for nearspace earth observation applications",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "world-view-enterprises-inc."
+  },
+  "searched": "2026-12-08"
+}

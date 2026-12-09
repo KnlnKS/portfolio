@@ -1,0 +1,13 @@
+{
+  "name": "Setpoint.io",
+  "status": "active",
+  "description": "Setpoint.io develops a platform purpose-built for modern real estate transactions. Its platform automates the funding lifecycle, so operators and lenders easily manage capital requirements.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "setpoint"
+  },
+  "searched": "2026-12-08"
+}

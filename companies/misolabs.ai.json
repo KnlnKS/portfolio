@@ -1,0 +1,15 @@
+{
+  "name": "Miso Labs",
+  "status": "active",
+  "description": "Emotive foundation voice models",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "misolabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

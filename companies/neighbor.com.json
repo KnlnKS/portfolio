@@ -1,0 +1,15 @@
+{
+  "name": "Neighbor",
+  "status": "active",
+  "description": "Neighbor is a peer-to-peer storage company that connects hosts with unused space to renters in need of affordable storage.",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "neighbor"
+    },
+    "why": "The Lever board neighbor is Neighbor, checked by hand: postings describe Neighbor's storage marketplace in Lehi, UT. neighbor.com links no board that discovery could find or confirm."
+  }
+}

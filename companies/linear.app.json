@@ -1,0 +1,16 @@
+{
+  "name": "Linear",
+  "status": "active",
+  "description": "Linear helps developers streamline software projects, sprints, tasks and bug tracking without hampering progress.",
+  "investors": [
+    "sequoia",
+    "index-ventures",
+    "salesforce-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "linear"
+  },
+  "searched": "2026-12-08"
+}

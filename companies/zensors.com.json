@@ -1,0 +1,14 @@
+{
+  "name": "Zensors",
+  "status": "active",
+  "description": "AI to understand and automates the physical world",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zensors"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

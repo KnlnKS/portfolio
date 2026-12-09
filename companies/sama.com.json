@@ -1,0 +1,13 @@
+{
+  "name": "Sama",
+  "status": "active",
+  "description": "Sama provides high-quality training data that powers AI technology. Sama specializes in image, video, language, and sensor data annotation and validation for machine learning algorithms and has experience in a variety…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "samainc"
+  },
+  "searched": "2026-12-08"
+}

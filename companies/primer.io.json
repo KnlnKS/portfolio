@@ -1,0 +1,13 @@
+{
+  "name": "Primer",
+  "status": "active",
+  "description": "Open payments infrastructure",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "primer.io"
+  },
+  "searched": "2026-12-08"
+}

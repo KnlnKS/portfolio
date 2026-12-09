@@ -1,0 +1,14 @@
+{
+  "name": "SuperApp",
+  "status": "active",
+  "description": "The AI collaboration super app.",
+  "investors": [
+    "a16z",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "superapp"
+  },
+  "searched": "2026-12-08"
+}

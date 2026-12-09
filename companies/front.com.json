@@ -1,0 +1,16 @@
+{
+  "name": "Front",
+  "status": "active",
+  "description": "Front is the AI-powered customer service platform built for collaboration. It brings all support channels into a modern, intuitive workspace where teams can collaborate on requests, automate manual processes and delight…",
+  "investors": [
+    "sequoia",
+    "salesforce-ventures",
+    "y-combinator",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "frontcareers"
+  },
+  "searched": "2026-12-08"
+}

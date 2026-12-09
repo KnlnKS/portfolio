@@ -1,0 +1,14 @@
+{
+  "name": "Planet",
+  "status": "exited",
+  "description": "Planet is a startup based in San Francisco and founded by former NASA employees that collects information about its changing planet via a fleet of compact, highly capable Earth-imaging satellites. The broad coverage and…",
+  "investors": [
+    "lux-capital",
+    "obvious-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "planetlabs"
+  },
+  "searched": "2026-12-08"
+}

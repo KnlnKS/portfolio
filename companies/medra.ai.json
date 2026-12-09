@@ -1,0 +1,13 @@
+{
+  "name": "Medra",
+  "description": "Medra is building the Physical AI Scientist, a closed-loop system pairing AI experimental reasoning with robotic wet-lab execution.",
+  "investors": [
+    "menlo-ventures",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "medraai"
+  },
+  "searched": "2026-12-08"
+}

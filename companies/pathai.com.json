@@ -1,0 +1,15 @@
+{
+  "name": "PathAI",
+  "status": "active",
+  "description": "PathAI develops artificial intelligence software and digital pathology systems used in diagnostic workflows, clinical research, and drug development. The company provides AI-powered tools that analyze tissue samples and…",
+  "investors": [
+    "general-catalyst",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pathai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

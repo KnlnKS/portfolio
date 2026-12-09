@@ -1,0 +1,13 @@
+{
+  "name": "NetBeez",
+  "status": "active",
+  "description": "Network monitoring from the end-user perspective",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "netbeez"
+  },
+  "searched": "2026-12-09"
+}

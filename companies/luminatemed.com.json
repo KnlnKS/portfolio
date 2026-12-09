@@ -1,0 +1,14 @@
+{
+  "name": "Luminate",
+  "status": "active",
+  "description": "We make cancer care at home possible.",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "luminatemedical"
+  },
+  "searched": "2026-12-09"
+}

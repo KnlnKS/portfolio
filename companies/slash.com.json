@@ -1,0 +1,16 @@
+{
+  "name": "Slash",
+  "status": "active",
+  "description": "Business banking for specialized verticals",
+  "investors": [
+    "khosla-ventures",
+    "menlo-ventures",
+    "ribbit-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "slash-financial"
+  },
+  "searched": "2026-12-08"
+}

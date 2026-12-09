@@ -1,0 +1,14 @@
+{
+  "name": "Thyme Care",
+  "status": "active",
+  "description": "Value-based care navigation and management for cancer patients",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "thyme-care"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

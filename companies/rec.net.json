@@ -1,0 +1,10 @@
+{
+  "name": "Rec Room",
+  "investors": [
+    "index-ventures"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Rec Room shut down on June 1, 2026, as it announced in March."
+  }
+}

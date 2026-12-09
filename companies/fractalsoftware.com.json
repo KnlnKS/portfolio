@@ -1,0 +1,14 @@
+{
+  "name": "Fractal",
+  "description": "Fractal Software is launching the next generation of vertical SaaS startups. They’re a collective of former founders and operators who believe that all industries deserve best in class, modern software to enhance their…",
+  "investors": [
+    "8vc"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "fractalsoftware"
+    },
+    "why": "The Greenhouse board fractalsoftware is Fractal, checked by hand: posting describes Fractal launching vertical SaaS startups. fractalsoftware.com links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Flux",
+  "description": "Helping hardware teams build better products through collaboration, live simulation, and a community library of parts.",
+  "investors": [
+    "bain-capital-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flux"
+  },
+  "searched": "2026-12-08"
+}

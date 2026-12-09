@@ -1,0 +1,15 @@
+{
+  "name": "ShipBob",
+  "status": "active",
+  "description": "ShipBob is a tech-enabled 3PL that offers simple, fast, and affordable e-commerce fulfillment for direct-to-consumer brands.",
+  "investors": [
+    "menlo-ventures",
+    "y-combinator",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "shipbobinc"
+  },
+  "searched": "2026-12-08"
+}

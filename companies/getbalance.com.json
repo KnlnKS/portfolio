@@ -1,0 +1,16 @@
+{
+  "name": "Balance",
+  "status": "active",
+  "description": "Balance is the financial infrastructure for B2B trade, combining financial services and AI to scale revenue without increasing operational overhead or risk.",
+  "investors": [
+    "lightspeed",
+    "ribbit-capital",
+    "salesforce-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "balance/67.008"
+  },
+  "searched": "2026-12-09"
+}

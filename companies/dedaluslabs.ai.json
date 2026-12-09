@@ -1,0 +1,13 @@
+{
+  "name": "Dedalus Labs",
+  "status": "active",
+  "description": "Persistent computers for AI agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dedalus-labs"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "AMP Robotics",
+  "description": "AMP Robotics is changing the face of recycling with high-speed guided robotics. Powered by advanced computer vision and machine learning, the company’s robotics system automates the identification, sorting and…",
+  "investors": [
+    "sequoia",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ampsortation"
+  },
+  "searched": "2026-12-08"
+}

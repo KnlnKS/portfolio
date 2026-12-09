@@ -1,0 +1,20 @@
+{
+  "name": "Airbnb",
+  "status": "exited",
+  "description": "Airbnb brought consumers into the sharing economy with its revolutionary peer-to-peer travel marketplace. Today the company connects people around the world with its unique homes and unforgettable experiences.",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "founders-fund",
+    "general-catalyst",
+    "y-combinator",
+    "greylock",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "airbnb"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

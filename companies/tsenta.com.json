@@ -1,0 +1,14 @@
+{
+  "name": "Tsenta",
+  "status": "active",
+  "description": "AI career agent that finds matching jobs & applies on your behalf",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tsenta"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

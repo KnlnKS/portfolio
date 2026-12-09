@@ -1,0 +1,16 @@
+{
+  "name": "Aven",
+  "status": "active",
+  "description": "Credit card using your home equity for lower rates",
+  "investors": [
+    "khosla-ventures",
+    "founders-fund",
+    "general-catalyst",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aven"
+  },
+  "searched": "2026-12-08"
+}

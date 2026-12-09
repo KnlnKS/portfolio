@@ -1,0 +1,15 @@
+{
+  "name": "Smartcuts",
+  "status": "active",
+  "description": "Chrome extension to turn clicks & keystrokes into no-code automations",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "smartcuts"
+    },
+    "why": "The Lever board smartcuts is Smartcuts, checked by hand: postings describe Smartcuts' no-code browser automation extension. trysmartcuts.com links no board that discovery could find or confirm."
+  }
+}

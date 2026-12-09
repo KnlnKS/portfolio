@@ -1,0 +1,13 @@
+{
+  "name": "Depot",
+  "status": "active",
+  "description": "Software delivery built for machine scale.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "depot"
+  },
+  "searched": "2026-12-08"
+}

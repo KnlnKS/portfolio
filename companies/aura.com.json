@@ -1,0 +1,14 @@
+{
+  "name": "Aura",
+  "status": "active",
+  "description": "Aura is an information technology company dedicated to creating a safer internet for everyone. People are doing more online than ever, but as our lives get more connected, it's hard to know what’s safe. Aura believes…",
+  "investors": [
+    "general-catalyst",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aura798"
+  },
+  "searched": "2026-12-08"
+}

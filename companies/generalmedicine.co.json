@@ -1,0 +1,13 @@
+{
+  "name": "General Medicine",
+  "status": "active",
+  "description": "General Medicine is an online healthcare marketplace that connects patients with virtual care, in-person specialists, prescriptions, and lab testing, with upfront pricing and options for people with or without insurance.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "general-medicine"
+  },
+  "searched": "2026-12-08"
+}

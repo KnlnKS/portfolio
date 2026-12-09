@@ -1,0 +1,13 @@
+{
+  "name": "ProhostAI",
+  "status": "active",
+  "description": "AI Property Manager for Airbnb & Short-Term Rental Hosts",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "prohost"
+  },
+  "searched": "2026-12-09"
+}

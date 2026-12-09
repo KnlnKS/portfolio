@@ -1,0 +1,14 @@
+{
+  "name": "Dataleap",
+  "status": "active",
+  "description": "Build agentic systems that run your business",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dataleap"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

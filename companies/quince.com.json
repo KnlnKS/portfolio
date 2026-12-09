@@ -1,0 +1,14 @@
+{
+  "name": "Quince",
+  "status": "active",
+  "description": "Quince is an e-commerce retailer that sells apparel, accessories, jewelry, home goods, and personal care products through an online platform. The company offers clothing categories for women, men, and children,…",
+  "investors": [
+    "insight-partners",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "quince"
+  },
+  "searched": "2026-12-08"
+}

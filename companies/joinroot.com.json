@@ -1,0 +1,12 @@
+{
+  "name": "ROOT",
+  "investors": [
+    "ribbit-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "joinroot"
+  },
+  "searched": "2026-12-08"
+}

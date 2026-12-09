@@ -1,0 +1,17 @@
+{
+  "name": "Trajectory",
+  "status": "active",
+  "description": "Trajectory is the easiest and most intuitive tool to post-train models of your own.",
+  "investors": [
+    "sequoia",
+    "bessemer",
+    "bain-capital-ventures",
+    "conviction",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "trajectory"
+  },
+  "searched": "2026-12-08"
+}

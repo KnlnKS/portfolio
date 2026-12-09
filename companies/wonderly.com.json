@@ -1,0 +1,14 @@
+{
+  "name": "Wonderly",
+  "status": "active",
+  "description": "Closed-loop end-to-end AI System that recursively improves on…",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wonderly"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Casco",
+  "status": "active",
+  "description": "Autonomous security testing for web apps, APIs, cloud, and AI systems",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "casco"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

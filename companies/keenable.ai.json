@@ -1,0 +1,14 @@
+{
+  "name": "Keenable.ai",
+  "status": "active",
+  "description": "Large search index for AI model providers and agents",
+  "investors": [
+    "accel",
+    "conviction"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "keenable"
+  },
+  "searched": "2026-12-08"
+}

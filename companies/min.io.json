@@ -1,0 +1,13 @@
+{
+  "name": "MinIO",
+  "status": "active",
+  "description": "MinIO is a provider of High Performance Enterprise Object Storage solution released under a proprietary license. It is API compatible with Amazon S3 cloud storage service and designed for production enterprise…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "minio"
+  },
+  "searched": "2026-12-08"
+}

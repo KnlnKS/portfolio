@@ -1,0 +1,14 @@
+{
+  "name": "Ideogram",
+  "status": "active",
+  "description": "Ideogram is an artificial intelligence startup that provides generative text-to-image technology.",
+  "investors": [
+    "a16z",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ideogram"
+  },
+  "searched": "2026-12-08"
+}

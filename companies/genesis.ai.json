@@ -1,0 +1,13 @@
+{
+  "name": "Genesis",
+  "description": "Building robots that work like people",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "genesis"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

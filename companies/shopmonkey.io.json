@@ -1,0 +1,14 @@
+{
+  "name": "Shopmonkey",
+  "status": "active",
+  "description": "Shopmonkey provides modern shop management software for auto shops to run, understand, and grow their business.",
+  "investors": [
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "shopmonkey"
+  },
+  "searched": "2026-12-08"
+}

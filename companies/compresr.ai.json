@@ -1,0 +1,13 @@
+{
+  "name": "Compresr",
+  "status": "active",
+  "description": "LLM context compression for better accuracy",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "compresr"
+  },
+  "searched": "2026-12-08"
+}

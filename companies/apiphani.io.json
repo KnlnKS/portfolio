@@ -1,0 +1,15 @@
+{
+  "name": "Apiphani",
+  "status": "active",
+  "description": "Apiphani provides API management and integration solutions that help organizations design, manage, and monitor APIs. Its platform supports API lifecycle management, connectivity, and digital integration workflows for…",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "apiphani"
+    },
+    "why": "The Greenhouse board apiphani is Apiphani, checked by hand: board titled apiphani lists SAP managed-services roles, matching apiphani's mission-critical enterprise workload support. apiphani.io links no board that discovery could find or confirm."
+  }
+}

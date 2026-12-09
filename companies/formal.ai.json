@@ -1,0 +1,13 @@
+{
+  "name": "Formal",
+  "status": "active",
+  "description": "Least privilege for agents and humans",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "formal"
+  },
+  "searched": "2026-12-08"
+}

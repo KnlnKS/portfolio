@@ -1,0 +1,14 @@
+{
+  "name": "AnyDesk",
+  "status": "active",
+  "description": "AnyDesk was founded in Germany in 2014, and its unique remote desktop access software has been downloaded by more than 100 million users worldwide, adding another 5 million every month. The software is based on their…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "anydesk"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

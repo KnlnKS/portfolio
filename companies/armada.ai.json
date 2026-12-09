@@ -1,0 +1,13 @@
+{
+  "name": "Armada",
+  "description": "Armada is an infrastructure and artificial intelligence company developing an edge computing and satellite-enabled platform that supports distributed data processing and connectivity in remote and industrial…",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "armada"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

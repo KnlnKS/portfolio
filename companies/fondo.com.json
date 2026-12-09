@@ -1,0 +1,13 @@
+{
+  "name": "Fondo",
+  "status": "active",
+  "description": "Bookkeeping, tax, & tax credits on autopilot for 2,000+ startups",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "fondo"
+  },
+  "searched": "2026-12-09"
+}

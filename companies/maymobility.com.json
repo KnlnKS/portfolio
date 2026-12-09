@@ -1,0 +1,13 @@
+{
+  "name": "May Mobility",
+  "status": "active",
+  "description": "Transforming cities and rural areas through AV transit and technology",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "maymobility"
+  },
+  "searched": "2026-12-08"
+}

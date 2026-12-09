@@ -1,0 +1,12 @@
+{
+  "name": "Heron Power",
+  "status": "active",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "heron-power"
+  },
+  "searched": "2026-12-08"
+}

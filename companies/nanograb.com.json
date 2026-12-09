@@ -1,0 +1,14 @@
+{
+  "name": "Nanograb",
+  "status": "active",
+  "description": "Deliver genes to any cell with AI",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nanograb"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

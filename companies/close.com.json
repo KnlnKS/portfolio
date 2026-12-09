@@ -1,0 +1,13 @@
+{
+  "name": "Close",
+  "status": "active",
+  "description": "CRM and sales automation suite",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "close"
+  },
+  "searched": "2026-12-08"
+}

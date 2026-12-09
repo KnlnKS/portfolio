@@ -1,0 +1,13 @@
+{
+  "name": "Just Appraised",
+  "status": "active",
+  "description": "Just Appraised makes software for local governments.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "just-appraised-jobs"
+  },
+  "searched": "2026-12-08"
+}

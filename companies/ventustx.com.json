@@ -1,0 +1,14 @@
+{
+  "name": "Ventus Therapeutics",
+  "status": "active",
+  "description": "Structural bio platform to discover small molecules against hard-to-drug, highly validated innate immunity targets",
+  "investors": [
+    "a16z",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ventustherapeutics"
+  },
+  "searched": "2026-12-08"
+}

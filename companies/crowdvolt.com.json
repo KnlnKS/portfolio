@@ -1,0 +1,14 @@
+{
+  "name": "CrowdVolt",
+  "status": "active",
+  "description": "The integration layer for live events infrastructure",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "crowdvolt"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

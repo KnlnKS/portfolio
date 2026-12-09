@@ -1,0 +1,15 @@
+{
+  "name": "Infinitus",
+  "status": "active",
+  "description": "Voice AI to handle administrative and clinical calls to patients, providers, and payors",
+  "investors": [
+    "a16z",
+    "coatue",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "infinitus"
+  },
+  "searched": "2026-12-08"
+}

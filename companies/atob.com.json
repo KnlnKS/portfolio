@@ -1,0 +1,14 @@
+{
+  "name": "AtoB",
+  "status": "active",
+  "description": "AtoB is a technology company building payments infrastructure for the transportation industry. AtoB was founded by Harshita Arora, Vignan Velivela, and Tushar Misra and is based in San Francisco, California.",
+  "investors": [
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atob"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mind Robotics",
+  "status": "active",
+  "description": "Mind Robotics is building the generalized physical intelligence required to solve the world’s most demanding industrial challenges.",
+  "investors": [
+    "a16z",
+    "bessemer",
+    "salesforce-ventures",
+    "bain-capital-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mindrobotics"
+  },
+  "searched": "2026-12-08"
+}

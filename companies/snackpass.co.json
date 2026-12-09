@@ -1,0 +1,17 @@
+{
+  "name": "Snackpass",
+  "status": "active",
+  "description": "The Snackpass mission is to make restaurant operators successful and guests happy. Their vision is to build the best all-in-one platform for quick-serve restaurants. Snackpass is mobile order meets social. We focus on…",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "y-combinator",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "snackpass"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

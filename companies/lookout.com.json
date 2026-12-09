@@ -1,0 +1,16 @@
+{
+  "name": "Lookout",
+  "status": "active",
+  "description": "Lookout, Inc. is the endpoint to cloud security company purpose-built for the intersection of enterprise and personal data. We safeguard data across devices, apps, networks, and clouds through our unified, cloud-native…",
+  "investors": [
+    "a16z",
+    "khosla-ventures",
+    "index-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lookout"
+  },
+  "searched": "2026-12-08"
+}

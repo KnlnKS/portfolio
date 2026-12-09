@@ -1,0 +1,13 @@
+{
+  "name": "Palmstreet",
+  "description": "Live-shopping app selling rare plants, ceramics, and other collectibles.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "palmstreet"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

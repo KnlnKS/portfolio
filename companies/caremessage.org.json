@@ -1,0 +1,13 @@
+{
+  "name": "CareMessage",
+  "status": "active",
+  "description": "Patient engagement for low-income populations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "caremessage"
+  },
+  "searched": "2026-12-08"
+}

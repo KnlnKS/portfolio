@@ -1,0 +1,16 @@
+{
+  "name": "Unconventional AI",
+  "status": "active",
+  "description": "Unconventional AI is rethinking the foundations of a computer to optimize energy efficiency for AI.",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "lightspeed",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "unconventionalinc"
+  },
+  "searched": "2026-12-08"
+}

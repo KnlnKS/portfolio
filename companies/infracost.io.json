@@ -1,0 +1,15 @@
+{
+  "name": "Infracost",
+  "status": "active",
+  "description": "Infracost helps engineering teams see how code changes affect their cloud costs. It scans a Terraform code and checks over 3 million prices to create a simple, understandable cost estimate before launch. Users can view…",
+  "investors": [
+    "sequoia",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "infracost"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

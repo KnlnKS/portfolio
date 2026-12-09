@@ -1,0 +1,14 @@
+{
+  "name": "Tailor",
+  "status": "active",
+  "description": "Headless ERP for retail operations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tailor"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

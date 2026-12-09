@@ -1,0 +1,13 @@
+{
+  "name": "Stable",
+  "status": "active",
+  "description": "A virtual address + mailbox for business",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stable"
+  },
+  "searched": "2026-12-08"
+}

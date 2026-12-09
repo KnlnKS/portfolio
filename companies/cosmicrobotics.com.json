@@ -1,0 +1,13 @@
+{
+  "name": "Cosmic Robotics",
+  "status": "active",
+  "description": "Autonomous construction on Earth and beyond",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cosmic-robotics"
+  },
+  "searched": "2026-12-08"
+}

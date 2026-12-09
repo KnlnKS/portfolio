@@ -1,0 +1,14 @@
+{
+  "name": "BrightEdge",
+  "investors": [
+    "insight-partners",
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "brightedge"
+    },
+    "why": "The Lever board brightedge is BrightEdge, checked by hand: postings describe BrightEdge's enterprise SEO platform. brightedge.com links no board that discovery could find or confirm."
+  }
+}

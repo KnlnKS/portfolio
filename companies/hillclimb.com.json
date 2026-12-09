@@ -1,0 +1,13 @@
+{
+  "name": "hillclimb",
+  "status": "active",
+  "description": "Training Data for Recursive Self-Improvement",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hillclimb"
+  },
+  "searched": "2026-12-08"
+}

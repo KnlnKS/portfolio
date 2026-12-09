@@ -1,0 +1,16 @@
+{
+  "name": "H1",
+  "status": "active",
+  "description": "H1's health data platform supports the end-to-end therapeutic development process of medical companies and healthcare systems.",
+  "investors": [
+    "menlo-ventures",
+    "general-catalyst",
+    "lux-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "h1"
+  },
+  "searched": "2026-12-08"
+}

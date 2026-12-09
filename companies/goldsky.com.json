@@ -1,0 +1,12 @@
+{
+  "name": "Goldsky",
+  "description": "Goldsky empowers developers to quickly spin up real-time APIs using data stored on Ethereum and other networks.",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "goldsky"
+  },
+  "searched": "2026-12-08"
+}

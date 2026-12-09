@@ -1,0 +1,16 @@
+{
+  "name": "Lead Bank",
+  "status": "active",
+  "description": "Unbundled programmable banking",
+  "investors": [
+    "khosla-ventures",
+    "ribbit-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "leadbank"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

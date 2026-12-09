@@ -1,0 +1,12 @@
+{
+  "name": "Opto",
+  "description": "Opto's investment platform provides financial advisors with expert insights and tools to help them discover, execute, and service private investment strategies that help their clients build long term wealth.",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "optoinvest"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "PingCap",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "pingcap"
+    },
+    "why": "The Greenhouse board pingcap is PingCap, checked by hand: postings describe TiDB, PingCAP's database. pingcap.com links no board that discovery could find or confirm."
+  }
+}

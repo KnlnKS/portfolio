@@ -1,0 +1,15 @@
+{
+  "name": "Nym Health",
+  "status": "active",
+  "description": "Nym transforms revenue cycle management with direct-to-billing autonomous coding that reduces denials and operational expenses, accelerates payment-cycles, and maximizes audit-readiness.",
+  "investors": [
+    "lightspeed",
+    "bessemer",
+    "gv"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "nymhealth/46.005"
+  },
+  "searched": "2026-12-09"
+}

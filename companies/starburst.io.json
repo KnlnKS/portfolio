@@ -1,0 +1,14 @@
+{
+  "name": "Starburst",
+  "status": "active",
+  "description": "Starburst offers a full-featured data lake analytics platform, built on open source Trino. The platform includes all the capabilities needed to discover, organize, and consume data without the need for time-consuming…",
+  "investors": [
+    "a16z",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "starbursttalentcommunity"
+  },
+  "searched": "2026-12-08"
+}

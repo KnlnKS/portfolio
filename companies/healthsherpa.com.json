@@ -1,0 +1,14 @@
+{
+  "name": "HealthSherpa",
+  "status": "active",
+  "description": "Private sector Healthcare.gov.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "healthsherpa"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Norm Ai",
+  "status": "active",
+  "description": "Agentic law",
+  "investors": [
+    "khosla-ventures",
+    "bain-capital-ventures",
+    "craft-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "norm"
+  },
+  "searched": "2026-12-08"
+}

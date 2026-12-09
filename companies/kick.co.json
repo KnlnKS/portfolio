@@ -1,0 +1,13 @@
+{
+  "name": "Kick",
+  "status": "active",
+  "description": "Accounting software that does the work for you.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "kick"
+  },
+  "searched": "2026-12-08"
+}

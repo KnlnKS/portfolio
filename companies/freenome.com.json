@@ -1,0 +1,14 @@
+{
+  "name": "Freenome",
+  "status": "exited",
+  "description": "AI-powered multiomic liquid biopsies for early cancer detection",
+  "investors": [
+    "a16z",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "freenome"
+  },
+  "searched": "2026-12-08"
+}

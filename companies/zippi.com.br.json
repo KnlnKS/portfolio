@@ -1,0 +1,15 @@
+{
+  "name": "Zippi",
+  "status": "active",
+  "description": "Payment Platform for LatAm Micro and Small Businesses",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "zippi"
+    },
+    "why": "The Lever board zippi is Zippi, checked by hand: postings describe Zippi's credit for Brazilian micro and small businesses. zippi.com.br links no board that discovery could find or confirm."
+  }
+}

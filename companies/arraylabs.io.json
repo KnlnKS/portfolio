@@ -1,0 +1,13 @@
+{
+  "name": "Array Labs",
+  "status": "active",
+  "description": "We're building satellites to create a real-time 3D map of the world.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "arraylabs.io"
+  },
+  "searched": "2026-12-08"
+}

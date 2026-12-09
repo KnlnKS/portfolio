@@ -1,0 +1,14 @@
+{
+  "name": "NetBox Labs",
+  "status": "active",
+  "description": "NetBox Labs helps companies build and manage complex networks.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "netboxlabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

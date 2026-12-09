@@ -1,0 +1,14 @@
+{
+  "name": "Fermat",
+  "status": "active",
+  "description": "Creating highly-personalized shopping experiences optimized for conversion without a dev team.",
+  "investors": [
+    "bain-capital-ventures",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fermat"
+  },
+  "searched": "2026-12-08"
+}

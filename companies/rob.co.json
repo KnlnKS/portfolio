@@ -1,0 +1,13 @@
+{
+  "name": "RobCo",
+  "description": "RobCo's mission is to automate the ordinary, so humans can do the extraodinary. Founded in 2020 out of the Technical University of Munich, RobCo is on a mission to make industrial automation more accessible, affordable,…",
+  "investors": [
+    "sequoia",
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "robco"
+  },
+  "searched": "2026-12-08"
+}

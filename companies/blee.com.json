@@ -1,0 +1,13 @@
+{
+  "name": "Blee",
+  "status": "active",
+  "description": "Smart, fast, and collaborative compliance reviews",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "blee"
+  },
+  "searched": "2026-12-08"
+}

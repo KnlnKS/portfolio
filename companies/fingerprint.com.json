@@ -1,0 +1,13 @@
+{
+  "name": "Fingerprint",
+  "description": "Fingerprint empowers developers to solve online fraud.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fingerprint"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

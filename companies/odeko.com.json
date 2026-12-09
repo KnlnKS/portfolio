@@ -1,0 +1,14 @@
+{
+  "name": "Odeko",
+  "status": "active",
+  "description": "Our operations software makes it easier to run--and grow--your cafe",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "odeko"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Nolla Health",
+  "status": "active",
+  "description": "Nolla Health is a technology-driven healthcare company that focuses on developing AI-powered digital doctors, starting with skin health and dermatology.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nollahealth"
+  },
+  "searched": "2026-12-08"
+}

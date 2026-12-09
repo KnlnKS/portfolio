@@ -1,0 +1,15 @@
+{
+  "name": "Clerk",
+  "status": "active",
+  "description": "Clerk develops a software application to provide a sign-up and sign-in page for any website and profile management. After signing in, users take control of their account security with multi-factor authentication and…",
+  "investors": [
+    "a16z",
+    "menlo-ventures",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "clerk"
+  },
+  "searched": "2026-12-08"
+}

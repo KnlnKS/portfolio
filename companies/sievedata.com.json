@@ -1,0 +1,13 @@
+{
+  "name": "Sieve",
+  "status": "active",
+  "description": "The multimodal data lab",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sieve"
+  },
+  "searched": "2026-12-08"
+}

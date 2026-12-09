@@ -1,0 +1,14 @@
+{
+  "name": "Life360",
+  "status": "active",
+  "description": "Life360 is the world's largest mobile app for families. In May of 2019, Life360 went public on the Australian Securities Exchange.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "life360"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Perk",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "perk"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

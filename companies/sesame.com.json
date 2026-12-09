@@ -1,0 +1,14 @@
+{
+  "name": "Sesame AI",
+  "status": "active",
+  "description": "Sesame is an interdisciplinary product and research team focused on creating lifelike voice agents that bring computers to life through natural human speech and interaction. The company develops systems designed to…",
+  "investors": [
+    "sequoia",
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sesame"
+  },
+  "searched": "2026-12-08"
+}

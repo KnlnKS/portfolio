@@ -1,0 +1,13 @@
+{
+  "name": "Mem0",
+  "status": "active",
+  "description": "The Memory layer for AI Agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mem0"
+  },
+  "searched": "2026-12-08"
+}

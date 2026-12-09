@@ -1,0 +1,14 @@
+{
+  "name": "Sainapse",
+  "status": "active",
+  "description": "AI/ML platform for workflow automation",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sainapse"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

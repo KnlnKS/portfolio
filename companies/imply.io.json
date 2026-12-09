@@ -1,0 +1,15 @@
+{
+  "name": "Imply",
+  "status": "active",
+  "description": "Built from Apache Druid, Imply helps developers become the new heroes of analytics by delivering interactive data experiences on real-time and historical data, with limitless scale and at the best economics.",
+  "investors": [
+    "a16z",
+    "khosla-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "imply"
+  },
+  "searched": "2026-12-08"
+}

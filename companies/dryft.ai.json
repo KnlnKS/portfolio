@@ -1,0 +1,13 @@
+{
+  "name": "Dryft",
+  "status": "active",
+  "description": "Dryft is a software company that specializes in Artificial Intelligence in optimizing manufacturing operations.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dryft"
+  },
+  "searched": "2026-12-08"
+}

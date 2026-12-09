@@ -1,0 +1,14 @@
+{
+  "name": "Mariana Minerals",
+  "status": "active",
+  "description": "Software-first, vertically integrated minerals company",
+  "investors": [
+    "a16z",
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "marianaminerals"
+  },
+  "searched": "2026-12-08"
+}

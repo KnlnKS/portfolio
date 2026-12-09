@@ -1,0 +1,13 @@
+{
+  "name": "SimScale",
+  "status": "active",
+  "description": "SimScale is a web platform that allows engineers to simulate and analyze the physical behavior of their products with a standard web browser, helping engineers to develop their products faster, easier, and better. It is…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "simscale"
+  },
+  "searched": "2026-12-08"
+}

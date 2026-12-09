@@ -1,0 +1,14 @@
+{
+  "name": "Eco",
+  "status": "active",
+  "description": "Eco enables any onchain action to be a simple, one-click stablesend. With Eco, apps can easily accept anyone’s preferred stablecoin, regardless of the network — unlocking stablecoin liquidity from any connected chain…",
+  "investors": [
+    "a16z",
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ecoinc"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Addi",
+  "status": "active",
+  "description": "Addi is revolutionizing digital commerce by building the best digital shopping experience in Latin America.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "addi"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

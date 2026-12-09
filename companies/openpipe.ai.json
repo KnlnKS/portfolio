@@ -1,0 +1,8 @@
+{
+  "name": "OpenPipe",
+  "status": "exited",
+  "description": "Turn expensive prompts into cheap fine-tuned models",
+  "investors": [
+    "y-combinator"
+  ]
+}

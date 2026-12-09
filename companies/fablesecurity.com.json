@@ -1,0 +1,13 @@
+{
+  "name": "Fable",
+  "status": "active",
+  "description": "Modern human risk management platform.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fable"
+  },
+  "searched": "2026-12-08"
+}

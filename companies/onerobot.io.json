@@ -1,0 +1,15 @@
+{
+  "name": "One Robot",
+  "status": "active",
+  "description": "World models for robot evals and training.",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "onerobot"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

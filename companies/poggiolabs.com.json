@@ -1,0 +1,14 @@
+{
+  "name": "Poggio Labs",
+  "status": "active",
+  "description": "AI for Enterprise Sales",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "poggiolabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

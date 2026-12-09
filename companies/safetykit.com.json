@@ -1,0 +1,14 @@
+{
+  "name": "SafetyKit",
+  "status": "active",
+  "description": "AI agents for risk, compliance, and safety",
+  "investors": [
+    "ribbit-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "safetykit"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Windfall Bio",
+  "status": "active",
+  "description": "Windfall Bio is an agriculture technology and climate startup focused on transforming dilute methane emissions into value-add products.",
+  "investors": [
+    "bessemer"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Windfall Bio ceased operations and auctioned its lab in May 2026."
+  }
+}

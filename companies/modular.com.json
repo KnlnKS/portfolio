@@ -1,0 +1,10 @@
+{
+  "name": "Modular",
+  "status": "exited",
+  "description": "Modular provides an AI infrastructure platform designed for GPU portability and unparalleled performance in AI workloads. The platform features serverless inference endpoints, fine-tuning services, and training clusters…",
+  "investors": [
+    "general-catalyst",
+    "greylock",
+    "gv"
+  ]
+}

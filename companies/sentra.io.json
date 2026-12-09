@@ -1,0 +1,13 @@
+{
+  "name": "Sentra",
+  "status": "active",
+  "description": "Sentra is a cybersecurity platform that enables cloud-driven organizations to regain control and secure their data.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "sentra/87.00b"
+  },
+  "searched": "2026-12-09"
+}

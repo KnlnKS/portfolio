@@ -1,0 +1,15 @@
+{
+  "name": "Freehand",
+  "status": "active",
+  "description": "Invoices don’t need more software. They need to get done. Freehand runs invoice operations with autonomous ai teams that read, decide, and pay—across supply chain, procurement, and finance. No copilots. No workflows.…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "freehand"
+    },
+    "why": "The Ashby board freehand is Freehand, checked by hand: its postings describe Freehand's AI agents for accounts payable and spend operations, matching the site. freehand.ai links no board that discovery could find or confirm."
+  }
+}

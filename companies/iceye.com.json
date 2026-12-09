@@ -1,0 +1,14 @@
+{
+  "name": "ICEYE",
+  "status": "active",
+  "description": "ICEYE is a space technology company that develops and operates a constellation of synthetic aperture radar (SAR) satellites used for Earth observation and persistent monitoring. The company provides satellite imagery…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "iceye"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Alasco",
+  "status": "active",
+  "description": "Developer of a digital financial management platform designed to facilitate the construction of better and cheaper properties. The company's platform digitizes the financial management of construction projects by…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alasco"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

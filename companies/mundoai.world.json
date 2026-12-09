@@ -1,0 +1,14 @@
+{
+  "name": "Mundo AI",
+  "status": "active",
+  "description": "The data layer for perceptual intelligence",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mundo-ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

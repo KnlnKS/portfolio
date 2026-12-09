@@ -1,0 +1,14 @@
+{
+  "name": "Supabase",
+  "status": "active",
+  "description": "Build in a weekend. Scale to millions. Supabase is the Postgres development platform. Start your project with a Postgres Database, Authentication, instant APIs, and realtime subscriptions.",
+  "investors": [
+    "lightspeed",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "supabase"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Flowspace",
+  "status": "active",
+  "description": "The operating system powering ecommerce fulfillment",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "flowspace"
+  },
+  "searched": "2026-12-08"
+}

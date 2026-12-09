@@ -1,0 +1,13 @@
+{
+  "name": "Ciridae",
+  "status": "active",
+  "description": "AI-native transformation firm",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ciridae"
+  },
+  "searched": "2026-12-08"
+}

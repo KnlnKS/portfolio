@@ -1,0 +1,13 @@
+{
+  "name": "Constellation Space",
+  "status": "active",
+  "description": "Physics-grounded autonomy for satellite link forecasts and fleet ops.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "constellationspace"
+  },
+  "searched": "2026-12-08"
+}

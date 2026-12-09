@@ -1,0 +1,16 @@
+{
+  "name": "Applied Intuition",
+  "status": "active",
+  "description": "Applied Intuition is powering the future of physical AI, building tools and infrastructure, operating systems, and autonomy for the automotive, defense, trucking, construction, mining, and agriculture industries.",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "lux-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "applied"
+  },
+  "searched": "2026-12-08"
+}

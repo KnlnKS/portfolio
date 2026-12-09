@@ -1,0 +1,14 @@
+{
+  "name": "Celonis",
+  "status": "active",
+  "description": "Process mining software",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "celonis"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

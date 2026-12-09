@@ -1,0 +1,13 @@
+{
+  "name": "Alluxio",
+  "status": "active",
+  "description": "Proven at global web scale in production for modern data services, Alluxio is the developer of open source data orchestration software for the cloud. Alluxio moves data closer to AI and machine learning compute…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "alluxio"
+  },
+  "searched": "2026-12-08"
+}

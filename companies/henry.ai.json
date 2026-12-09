@@ -1,0 +1,13 @@
+{
+  "name": "Henry",
+  "status": "active",
+  "description": "Automating Deal Decks for Commercial Real Estate Brokers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "henry.ai"
+  },
+  "searched": "2026-12-08"
+}

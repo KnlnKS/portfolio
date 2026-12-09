@@ -1,0 +1,13 @@
+{
+  "name": "HomeLight",
+  "description": "HomeLight is a marketplace for connecting home sellers with the best real estate agents.",
+  "investors": [
+    "menlo-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "homelight"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "LlamaIndex",
+  "status": "active",
+  "description": "The data framework for LLMs.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "llamaindex"
+  },
+  "searched": "2026-12-08"
+}

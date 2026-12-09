@@ -1,0 +1,14 @@
+{
+  "name": "Toku",
+  "status": "active",
+  "description": "Account Receivables Platform for Latin American Enterprises",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "toku"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

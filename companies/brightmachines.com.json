@@ -1,0 +1,14 @@
+{
+  "name": "Bright Machines",
+  "description": "Bright Machines is a manufacturing startup aiming to eliminate manual labor from electronic devices by combining robots and new software. Its software-defined manufacturing platform helps customers innovate faster to…",
+  "investors": [
+    "lux-capital"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "brightmachines"
+    },
+    "why": "The Lever board brightmachines is Bright Machines, checked by hand: postings describe Bright Machines manufacturing AI and data center infrastructure, with assembly roles. brightmachines.com links no board that discovery could find or confirm."
+  }
+}

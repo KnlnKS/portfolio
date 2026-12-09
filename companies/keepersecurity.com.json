@@ -1,0 +1,13 @@
+{
+  "name": "Keeper Security",
+  "status": "active",
+  "description": "Keeper Security, Inc. (Keeper) is a cybersecurity platform for preventing password-related data breaches and cyber threats. Keeper’s zero-knowledge security and encryption software is trusted by millions of people and…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "keepersecurity"
+  },
+  "searched": "2026-12-08"
+}

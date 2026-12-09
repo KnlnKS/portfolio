@@ -1,0 +1,13 @@
+{
+  "name": "ScyllaDB",
+  "status": "active",
+  "description": "ScyllaDB is a high performance NoSQL database compatible with Apache Cassandra.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "scylladb/e4.006"
+  },
+  "searched": "2026-12-09"
+}

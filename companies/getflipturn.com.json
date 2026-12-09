@@ -1,0 +1,13 @@
+{
+  "name": "Flipturn",
+  "status": "active",
+  "description": "Electric vehicle charging management platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flipturn"
+  },
+  "searched": "2026-12-08"
+}

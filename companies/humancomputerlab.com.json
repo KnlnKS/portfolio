@@ -1,0 +1,13 @@
+{
+  "name": "Human Computer Lab",
+  "description": "Robot characters for homes",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "human-computer-lab"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Mindy",
+  "description": "Mindy is an AI-powered creator/brand platform built to fix the broken engine of influencer marketing. It gives everyday creators simple tools to make world-class content (and get rewarded) and helps brands scale…",
+  "investors": [
+    "sequoia"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Its site says Mindy's team joined WorkWhile in 2026."
+  }
+}

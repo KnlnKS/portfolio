@@ -1,0 +1,16 @@
+{
+  "name": "Inductive Bio",
+  "status": "active",
+  "description": "Virtual chemistry labs and AI med chem agents to help drug hunters design higher quality small molecules with better ADMET prediction",
+  "investors": [
+    "a16z",
+    "lux-capital",
+    "obvious-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "inductive-bio"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

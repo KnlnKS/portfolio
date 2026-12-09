@@ -1,0 +1,14 @@
+{
+  "name": "Socure",
+  "status": "active",
+  "description": "Delivering the most accurate fraud detection and identity verification in real time using graph-defined identity verification.",
+  "investors": [
+    "bain-capital-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "socure"
+  },
+  "searched": "2026-12-08"
+}

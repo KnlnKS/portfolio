@@ -1,0 +1,14 @@
+{
+  "name": "Specter",
+  "status": "active",
+  "description": "Specter combines wireless sensor networks and AI to help critical infrastructure operators detect security threats, safety hazards, and equipment issues in real time.",
+  "investors": [
+    "a16z",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "specter"
+  },
+  "searched": "2026-12-08"
+}

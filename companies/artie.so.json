@@ -1,0 +1,13 @@
+{
+  "name": "Artie",
+  "status": "active",
+  "description": "Developer of a data integration platform designed to eliminate latency and reduce computational overhead. The company's open-source data platform provides real-time data replication from transactional databases to data…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artie"
+  },
+  "searched": "2026-12-08"
+}

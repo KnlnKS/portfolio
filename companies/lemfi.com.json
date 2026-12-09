@@ -1,0 +1,13 @@
+{
+  "name": "LemFi",
+  "status": "active",
+  "description": "Fair, simple and accessible financial services",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lemfi"
+  },
+  "searched": "2026-12-08"
+}

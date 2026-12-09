@@ -1,0 +1,8 @@
+{
+  "name": "Cruise",
+  "status": "exited",
+  "description": "Self-driving cars.",
+  "investors": [
+    "y-combinator"
+  ]
+}

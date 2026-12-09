@@ -1,0 +1,14 @@
+{
+  "name": "Thera",
+  "status": "active",
+  "description": "AI-Native Finance OS",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "thera"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

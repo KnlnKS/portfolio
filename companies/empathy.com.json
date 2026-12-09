@@ -1,0 +1,15 @@
+{
+  "name": "Empathy",
+  "status": "active",
+  "description": "Empathy is a leading technology company transforming the way people plan for and navigate life’s toughest moments. By combining cutting-edge innovation with compassion, Empathy provides unparalleled support for…",
+  "investors": [
+    "general-catalyst",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "empathy"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

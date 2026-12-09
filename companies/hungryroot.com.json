@@ -1,0 +1,13 @@
+{
+  "name": "Hungryroot",
+  "status": "active",
+  "description": "Hungryroot is your personal grocer, powered by AI and the belief that food deeply impacts your daily life. You tell us a little about yourself, and we use proprietary predictive technology to deliver groceries and…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hungryroot"
+  },
+  "searched": "2026-12-08"
+}

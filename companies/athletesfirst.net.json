@@ -1,0 +1,13 @@
+{
+  "name": "Athletes First LLC",
+  "status": "active",
+  "description": "Athletes First is a full-service agency that represents National Football League (NFL) players, NFL and college coaches, professional baseball players, individual athletes in other sports, and other sports-related…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "athletesfirst"
+  },
+  "searched": "2026-12-09"
+}

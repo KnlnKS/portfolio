@@ -1,0 +1,9 @@
+{
+  "name": "Okteto",
+  "status": "active",
+  "description": "Ephemeral environments on Kubernetes",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

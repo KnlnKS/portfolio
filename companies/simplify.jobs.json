@@ -1,0 +1,15 @@
+{
+  "name": "Simplify",
+  "status": "active",
+  "description": "Helping a billion people build their dream career",
+  "investors": [
+    "y-combinator",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "simplify"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

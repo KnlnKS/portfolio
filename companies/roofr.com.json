@@ -1,0 +1,13 @@
+{
+  "name": "Roofr",
+  "status": "active",
+  "description": "Sales software for roofers. Aerial measurements + proposals in seconds",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "roofr"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SonarSource",
+  "status": "active",
+  "description": "Sonar, the industry standard for code verification and automated code review, helps reduce outages, improve security, and lower risks associated with AI and agentic coding. As an independent verification platform, Sonar…",
+  "investors": [
+    "insight-partners",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "sonarsource"
+  },
+  "searched": "2026-12-08"
+}

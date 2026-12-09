@@ -1,0 +1,17 @@
+{
+  "name": "GitLab",
+  "status": "exited",
+  "description": "GitLab Inc. is the open core company that provides GitLab, The DevOps Platform, that empowers organizations to maximize the overall return on software development by delivering software faster and efficiently while…",
+  "investors": [
+    "general-catalyst",
+    "y-combinator",
+    "coatue",
+    "khosla-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gitlabcrm"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Hometap",
+  "status": "active",
+  "description": "Hometap is a fintech company that offers home equity investments, providing homeowners with immediate access to funds without the need for loans or selling their home. Homeowners can use the funds for whatever they'd…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hometap"
+  },
+  "searched": "2026-12-08"
+}

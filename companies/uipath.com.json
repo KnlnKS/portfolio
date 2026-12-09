@@ -1,0 +1,15 @@
+{
+  "name": "UiPath",
+  "status": "exited",
+  "description": "UiPath offers an end-to-end platform for automation, combining the leading Robotic Process Automation (RPA) solution with a full suite of capabilities like AI, process mining and the cloud, so every organization can…",
+  "investors": [
+    "sequoia",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "uipath"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Current",
+  "status": "active",
+  "description": "Current empowers entrepreneurial accounting firms to navigate change and build what’s next.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "current-advisors"
+  },
+  "searched": "2026-12-08"
+}

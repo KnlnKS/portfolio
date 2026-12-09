@@ -1,0 +1,15 @@
+{
+  "name": "Atlan",
+  "status": "active",
+  "description": "Atlan is the active metadata platform for modern data teams, offering unified data discovery, cataloging, lineage, and governance for seamless collaboration and empowerment.",
+  "investors": [
+    "insight-partners",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atlan"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

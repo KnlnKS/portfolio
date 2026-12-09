@@ -1,0 +1,8 @@
+{
+  "name": "GazeHawk",
+  "status": "exited",
+  "description": "Eyetracking using webcams.",
+  "investors": [
+    "y-combinator"
+  ]
+}

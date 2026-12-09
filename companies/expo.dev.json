@@ -1,0 +1,14 @@
+{
+  "name": "Expo",
+  "status": "active",
+  "description": "The fastest way to build and run apps",
+  "investors": [
+    "y-combinator",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "expo"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Capitolis",
+  "status": "active",
+  "description": "Capitolis reimagines how capital markets operate by making banks and their balance sheets more efficient—yielding higher return of equity (ROE), unlocking capital constraints, and enabling greater access to diversified…",
+  "investors": [
+    "a16z",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "capitolis"
+  },
+  "searched": "2026-12-08"
+}

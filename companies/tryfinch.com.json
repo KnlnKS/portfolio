@@ -1,0 +1,15 @@
+{
+  "name": "Finch",
+  "status": "active",
+  "description": "Finch allows applications to access data and make changes across payroll and HR systems through a single API.",
+  "investors": [
+    "menlo-ventures",
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "finch"
+  },
+  "searched": "2026-12-08"
+}

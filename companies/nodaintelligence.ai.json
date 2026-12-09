@@ -1,0 +1,13 @@
+{
+  "name": "NODA AI",
+  "status": "active",
+  "description": "NODA AI is a defense tech software company building an AI-powered vendor-agnostic orchestration platform to enable collaborative autonomy across heterogeneous unmanned systems.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "noda-ai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Podium",
+  "status": "active",
+  "description": "Get more leads. Make more money.",
+  "investors": [
+    "y-combinator",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "podium81"
+  },
+  "searched": "2026-12-08"
+}

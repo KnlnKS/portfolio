@@ -1,0 +1,14 @@
+{
+  "name": "Lithic",
+  "status": "active",
+  "description": "Designed for developers, Lithic makes it simple to create payment cards to enable and control spending.",
+  "investors": [
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lithic"
+  },
+  "searched": "2026-12-08"
+}

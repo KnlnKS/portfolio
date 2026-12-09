@@ -1,0 +1,13 @@
+{
+  "name": "Medely",
+  "status": "active",
+  "description": "Medely is an on-demand platform for healthcare professionals, like Registered Nurses and Techs, to find Per Diem work. The company was born out of a mission to create a world where work empowers a better life.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "medely"
+  },
+  "searched": "2026-12-08"
+}

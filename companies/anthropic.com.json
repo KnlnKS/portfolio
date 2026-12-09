@@ -1,0 +1,23 @@
+{
+  "name": "Anthropic",
+  "status": "exited",
+  "description": "Anthropic is an AI safety and research company that builds reliable, interpretable and steerable AI systems. Anthropic’s flagship product is Claude, a large language model trusted by millions of users and thousands of…",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "insight-partners",
+    "menlo-ventures",
+    "general-catalyst",
+    "index-ventures",
+    "bessemer",
+    "salesforce-ventures",
+    "greylock",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "anthropic"
+  },
+  "searched": "2026-12-08"
+}

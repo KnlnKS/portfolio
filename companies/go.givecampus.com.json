@@ -1,0 +1,13 @@
+{
+  "name": "GiveCampus",
+  "status": "active",
+  "description": "The fundraising platform for schools.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "givecampus"
+  },
+  "searched": "2026-12-08"
+}

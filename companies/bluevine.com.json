@@ -1,0 +1,14 @@
+{
+  "name": "BlueVine",
+  "status": "active",
+  "description": "BlueVine provides small and medium-sized businesses with access to fast and simple financial products. Its advanced, online platform offers multiple products designed to meet the diverse needs of today’s business owners.",
+  "investors": [
+    "lightspeed",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "bluevineus"
+  },
+  "searched": "2026-12-08"
+}

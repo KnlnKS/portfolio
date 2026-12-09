@@ -1,0 +1,12 @@
+{
+  "name": "Quinto Andar",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "quintoandar"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

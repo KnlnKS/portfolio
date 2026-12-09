@@ -1,0 +1,14 @@
+{
+  "name": "Gigs",
+  "status": "active",
+  "description": "The OS for Embedded Telecom",
+  "investors": [
+    "ribbit-capital",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gigs"
+  },
+  "searched": "2026-12-08"
+}

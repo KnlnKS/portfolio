@@ -1,0 +1,13 @@
+{
+  "name": "Human Interest",
+  "status": "active",
+  "description": "The 401(k) for small and medium-sized businesses.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "humaninterest"
+  },
+  "searched": "2026-12-08"
+}

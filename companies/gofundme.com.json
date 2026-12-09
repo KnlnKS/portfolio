@@ -1,0 +1,14 @@
+{
+  "name": "GoFundMe",
+  "status": "active",
+  "description": "The world's #1 fundraising site for personal causes and life events.",
+  "investors": [
+    "greylock",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gofundme"
+  },
+  "searched": "2026-12-08"
+}

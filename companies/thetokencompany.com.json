@@ -1,0 +1,14 @@
+{
+  "name": "The Token Company",
+  "status": "active",
+  "description": "Continual Learning",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "the-token-company"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

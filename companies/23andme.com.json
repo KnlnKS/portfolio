@@ -1,0 +1,14 @@
+{
+  "name": "23andMe",
+  "status": "exited",
+  "description": "23andMe is a leading consumer genetics and research company. Founded in 2006, the company’s mission is to help people access, understand, and benefit from the human genome. 23andMe has pioneered direct access to genetic…",
+  "investors": [
+    "sequoia",
+    "gv"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "23andme"
+  },
+  "searched": "2026-12-08"
+}

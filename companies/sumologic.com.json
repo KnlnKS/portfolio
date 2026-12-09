@@ -1,0 +1,11 @@
+{
+  "name": "Sumo Logic",
+  "status": "exited",
+  "description": "Sumo Logic brings together data to put the power of machine data and analytics in everyone’s hands. It enables universal access and leverages cloud economics from a single cloud-native continuous intelligence platform.",
+  "investors": [
+    "sequoia",
+    "battery-ventures",
+    "greylock",
+    "accel"
+  ]
+}

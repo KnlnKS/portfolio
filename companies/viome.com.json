@@ -1,0 +1,14 @@
+{
+  "name": "Viome",
+  "description": "Viome is a provider of comprehensive health insights designed to help people track their microbiome health, mitochondrial health, cellular health, and biological age. The company's insights help users to make suitable…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "viome"
+    },
+    "why": "The Lever board viome is Viome, checked by hand: posting describes Viome's health insights platform in Bellevue, WA. viome.com links no board that discovery could find or confirm."
+  }
+}

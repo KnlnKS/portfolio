@@ -1,0 +1,13 @@
+{
+  "name": "Cohere",
+  "status": "active",
+  "description": "Cohere provides unprecedented access to affordable, easy-to-deploy large language models. The cohere platform gives computers the ability to read and write – whether you want to better understand what your customers are…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cohere"
+  },
+  "searched": "2026-12-08"
+}

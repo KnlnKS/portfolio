@@ -1,0 +1,13 @@
+{
+  "name": "Apolink",
+  "status": "active",
+  "description": "24/7 satellite connectivity in low Earth orbit",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "apolink"
+  },
+  "searched": "2026-12-08"
+}

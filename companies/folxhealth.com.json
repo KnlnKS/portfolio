@@ -1,0 +1,13 @@
+{
+  "name": "Folx Health",
+  "status": "active",
+  "description": "Folx Health is a digital health provider designed with the medical needs and goals of the LGBTQIA+ community in mind.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "folxhealth"
+  },
+  "searched": "2026-12-08"
+}

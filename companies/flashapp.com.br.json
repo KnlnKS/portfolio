@@ -1,0 +1,15 @@
+{
+  "name": "Flash",
+  "status": "active",
+  "description": "Flash provides an integrated platform for managing employee benefits, human resources, time and attendance, corporate expenses, reimbursements, and corporate cards. Its services include flexible benefits, people…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "flashapp"
+    },
+    "why": "The Lever board flashapp is Flash, checked by hand: postings describe Flash's HR and benefits platform in Sao Paulo. flashapp.com.br links no board that discovery could find or confirm."
+  }
+}

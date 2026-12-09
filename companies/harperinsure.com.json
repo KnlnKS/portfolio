@@ -1,0 +1,13 @@
+{
+  "name": "Harper",
+  "status": "active",
+  "description": "AI-native commercial insurance brokerage",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "harperinsure"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Polymarket",
+  "status": "active",
+  "description": "Polymarket is the world’s largest prediction market. On Polymarket, traders predict the outcome of future events and earn when they are right.",
+  "investors": [
+    "founders-fund",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "polymarket"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

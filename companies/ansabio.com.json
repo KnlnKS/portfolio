@@ -1,0 +1,14 @@
+{
+  "name": "Ansa Biotechnologies",
+  "status": "active",
+  "description": "Next-generation DNA synthesis using enzymes",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ansabiotechnologies"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

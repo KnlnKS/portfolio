@@ -1,0 +1,13 @@
+{
+  "name": "Hive",
+  "status": "active",
+  "description": "Marketing automation for event promoters (email, sms, ads, CRM)",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hive.co"
+  },
+  "searched": "2026-12-08"
+}

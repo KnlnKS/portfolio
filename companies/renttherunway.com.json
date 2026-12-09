@@ -1,0 +1,13 @@
+{
+  "name": "Rent the Runway",
+  "status": "exited",
+  "description": "Transforming the way modern women get dressed.",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "renttherunway"
+  },
+  "searched": "2026-12-08"
+}

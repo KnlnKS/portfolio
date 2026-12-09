@@ -1,0 +1,14 @@
+{
+  "name": "Scandit",
+  "status": "active",
+  "description": "Scandit helps enterprises around the world by moving scanning-enabled routine processes onto smart devices, all powered by our computer vision solutions.",
+  "investors": [
+    "salesforce-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "scandit"
+  },
+  "searched": "2026-12-08"
+}

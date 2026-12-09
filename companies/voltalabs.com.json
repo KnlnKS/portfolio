@@ -1,0 +1,14 @@
+{
+  "name": "Volta Labs",
+  "status": "active",
+  "description": "Volta Labs is a biotechnology company that develops scalable automation for genetic engineering.",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "voltalabs"
+  },
+  "searched": "2026-12-08"
+}

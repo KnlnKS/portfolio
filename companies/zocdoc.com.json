@@ -1,0 +1,15 @@
+{
+  "name": "Zocdoc",
+  "description": "Instantly book a doctor right for you",
+  "investors": [
+    "khosla-ventures",
+    "founders-fund",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zocdoc"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

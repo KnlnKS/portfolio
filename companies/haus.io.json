@@ -1,0 +1,13 @@
+{
+  "name": "Haus",
+  "status": "active",
+  "description": "Haus is a marketing experimentation platform that maximizes growth through incrementality testing and efficient budget allocation, using decision science and econometrics.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "haus"
+  },
+  "searched": "2026-12-08"
+}

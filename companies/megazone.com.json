@@ -1,0 +1,14 @@
+{
+  "name": "Megazone Cloud",
+  "status": "active",
+  "description": "Megazone Cloud delivers advanced, integrated cloud environment with global cloud solution partners.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "megazone"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

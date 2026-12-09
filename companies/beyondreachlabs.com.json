@@ -1,0 +1,14 @@
+{
+  "name": "Beyond Reach Labs",
+  "status": "active",
+  "description": "Space solar arrays that grow to the size of a football field in orbit",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "beyondreachlabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

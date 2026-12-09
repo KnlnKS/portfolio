@@ -1,0 +1,18 @@
+{
+  "name": "Lovable",
+  "status": "active",
+  "description": "AI app builder for everyone",
+  "investors": [
+    "khosla-ventures",
+    "menlo-ventures",
+    "salesforce-ventures",
+    "accel",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lovable"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

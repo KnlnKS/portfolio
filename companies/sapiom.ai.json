@@ -1,0 +1,13 @@
+{
+  "name": "Sapiom",
+  "status": "active",
+  "description": "Enterprise financial automation platform for autonomous AI agents",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sapiom"
+  },
+  "searched": "2026-12-08"
+}

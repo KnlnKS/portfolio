@@ -1,0 +1,13 @@
+{
+  "name": "Giga",
+  "status": "active",
+  "description": "AI Support Agent for Enterprises.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gigaml"
+  },
+  "searched": "2026-12-08"
+}

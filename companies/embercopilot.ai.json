@@ -1,0 +1,13 @@
+{
+  "name": "Ember",
+  "status": "active",
+  "description": "AI RCM. Increase net revenue by 16%.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "emberai"
+  },
+  "searched": "2026-12-08"
+}

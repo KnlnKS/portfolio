@@ -1,0 +1,14 @@
+{
+  "name": "Jeevy Fabrication",
+  "status": "active",
+  "description": "AI Driven EPC - Weld Fabrication Contractor",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "jeevyfabrication"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

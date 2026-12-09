@@ -1,0 +1,12 @@
+{
+  "name": "Noble Machines",
+  "description": "General-purpose robots for industry",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "undercontrolroboticsinc"
+  },
+  "searched": "2026-12-08"
+}

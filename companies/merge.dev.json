@@ -1,0 +1,14 @@
+{
+  "name": "Merge",
+  "status": "active",
+  "description": "Unified API for integrations",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "merge"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

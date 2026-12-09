@@ -1,0 +1,15 @@
+{
+  "name": "GOAT Group",
+  "status": "active",
+  "description": "Platform for the greatest products from the past, present and future.",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "goatgroup"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

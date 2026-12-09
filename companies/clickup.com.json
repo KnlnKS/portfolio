@@ -1,0 +1,15 @@
+{
+  "name": "ClickUp",
+  "status": "active",
+  "description": "ClickUp is one app to replace them all: the modern bundle of productivity and collaboration applications, all delivered in a single, unified platform.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "clickup"
+  },
+  "searched": "2026-12-08"
+}

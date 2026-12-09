@@ -1,0 +1,14 @@
+{
+  "name": "BetterUp",
+  "status": "active",
+  "description": "At BetterUp, we’re bringing the power of human transformation to individuals and workforces everywhere. Our mission? To help people everywhere pursue their lives with greater clarity, purpose, and passion. The BetterUp…",
+  "investors": [
+    "lightspeed",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "betterup"
+  },
+  "searched": "2026-12-08"
+}

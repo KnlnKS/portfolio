@@ -1,0 +1,14 @@
+{
+  "name": "Delfi Diagnostics",
+  "description": "Delfi is developing a revolutionary test for early detection of cancer using machine learning on DNA in the blood.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "delfidiagnostics"
+    },
+    "why": "The Lever board delfidiagnostics is Delfi Diagnostics, checked by hand: postings describe DELFI Diagnostics' blood-based cancer detection tests. delfidiagnostics.com links no board that discovery could find or confirm."
+  }
+}

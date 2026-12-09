@@ -1,0 +1,13 @@
+{
+  "name": "0x Labs",
+  "status": "active",
+  "description": "Building trusted Web3 exchange infrastructure.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "0x"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Leona Health",
+  "status": "active",
+  "description": "AI-native operating system for healthcare in Latin America",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "leona"
+  },
+  "searched": "2026-12-08"
+}

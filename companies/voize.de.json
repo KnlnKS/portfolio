@@ -1,0 +1,14 @@
+{
+  "name": "voize",
+  "status": "active",
+  "description": "We build the AI companion for nurses, to create time for care.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "voize"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

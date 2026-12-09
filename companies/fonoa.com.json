@@ -1,0 +1,13 @@
+{
+  "name": "Fonoa",
+  "status": "active",
+  "investors": [
+    "index-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fonoa"
+  },
+  "searched": "2026-12-08"
+}

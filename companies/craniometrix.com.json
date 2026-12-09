@@ -1,0 +1,14 @@
+{
+  "name": "Craniometrix",
+  "status": "active",
+  "description": "Using AI to help dementia patients age at home",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "craniometrix"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

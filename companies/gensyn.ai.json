@@ -1,0 +1,13 @@
+{
+  "name": "Gensyn",
+  "status": "active",
+  "description": "Gensyn, the Network for Machine Intelligence, is an open infrastructure layer for AI. It provides the foundational infrastructure AI needs to operate at scale, including compute, data, and information exchange, by…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gensyn"
+  },
+  "searched": "2026-12-08"
+}

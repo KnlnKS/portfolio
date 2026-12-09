@@ -1,0 +1,13 @@
+{
+  "name": "Substrate",
+  "status": "active",
+  "description": "Substrate builds a semiconductor foundry to revitalize semiconductor production capabilities. The company utilizes advanced X-ray lithography, which uses light billions of times brighter than the Sun to improve chip…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "substrate"
+  },
+  "searched": "2026-12-08"
+}

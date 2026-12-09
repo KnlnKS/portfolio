@@ -1,0 +1,13 @@
+{
+  "name": "SalesPatriot",
+  "status": "active",
+  "description": "Supply chain superintelligence for distribution and procurement",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "salespatriot"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Conga",
+  "status": "active",
+  "description": "Conga helps businesses simplify and automate their approach to the essential quotes, contracts, and documents that drive global commerce.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "conga"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

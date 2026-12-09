@@ -1,0 +1,13 @@
+{
+  "name": "Tovala",
+  "status": "active",
+  "description": "A smart-oven-paired subscription meal service.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "tovala"
+  },
+  "searched": "2026-12-08"
+}

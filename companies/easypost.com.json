@@ -1,0 +1,14 @@
+{
+  "name": "EasyPost",
+  "status": "active",
+  "description": "The shipping infrastructure of the internet.",
+  "investors": [
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "easypost-2"
+  },
+  "searched": "2026-12-08"
+}

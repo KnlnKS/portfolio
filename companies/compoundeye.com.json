@@ -1,0 +1,12 @@
+{
+  "name": "Compound Eye",
+  "description": "Compound Eye Inc develops 3D vision systems for autonomous machines.",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "compound-eye"
+  },
+  "searched": "2026-12-08"
+}

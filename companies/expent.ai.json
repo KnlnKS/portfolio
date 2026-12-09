@@ -1,0 +1,13 @@
+{
+  "name": "Expent Inc",
+  "status": "active",
+  "description": "Procure the right software 5x faster",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hyperproof"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sila Nanotechnologies",
+  "status": "active",
+  "description": "Sila Nanotechnologies manufactures advanced battery materials to accelerate the electric car revolution.",
+  "investors": [
+    "bessemer",
+    "8vc",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "silananotechnologies"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Bugcrowd",
+  "status": "active",
+  "description": "Bugcrowd is a crowdsourced security company that safeguards organizations' assets from sophisticated threat actors before they can strike by uniting our customers with trusted hackers via our AI-powered platform to take…",
+  "investors": [
+    "general-catalyst",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "bugcrowd"
+  },
+  "searched": "2026-12-08"
+}

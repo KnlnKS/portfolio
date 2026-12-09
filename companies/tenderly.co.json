@@ -1,0 +1,14 @@
+{
+  "name": "Tenderly",
+  "status": "active",
+  "description": "Development platform for Ethereum smart contracts",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tenderly"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

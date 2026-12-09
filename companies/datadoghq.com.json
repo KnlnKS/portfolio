@@ -1,0 +1,13 @@
+{
+  "name": "Datadog",
+  "status": "exited",
+  "investors": [
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "datadog"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

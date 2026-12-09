@@ -1,0 +1,14 @@
+{
+  "name": "Submittable",
+  "status": "active",
+  "description": "The best way to launch, manage and measure social impact programs",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "submittable"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

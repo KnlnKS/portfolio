@@ -1,0 +1,14 @@
+{
+  "name": "Chariot",
+  "status": "active",
+  "description": "A payment network connecting nonprofits to the $326B in DAFs",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "chariot"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

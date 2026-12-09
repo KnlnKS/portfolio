@@ -1,0 +1,14 @@
+{
+  "name": "Patreon",
+  "status": "active",
+  "investors": [
+    "index-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "patreon"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

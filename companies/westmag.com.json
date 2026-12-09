@@ -1,0 +1,13 @@
+{
+  "name": "Westmag",
+  "status": "active",
+  "description": "Western Magnetics (Westmag) is building a US manufacturer of drone motor and robot actuators.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "westmag"
+  },
+  "searched": "2026-12-08"
+}

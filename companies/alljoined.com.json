@@ -1,0 +1,12 @@
+{
+  "name": "Alljoined",
+  "description": "Alljoined interprets neural signals from consumer-grade EEG devices to translate thoughts, emotions, and intended actions into digital commands. Its technology focuses on enhancing interaction between humans and…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alljoined"
+  },
+  "searched": "2026-12-08"
+}

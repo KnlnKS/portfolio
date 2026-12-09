@@ -1,0 +1,14 @@
+{
+  "name": "EthonAI",
+  "status": "active",
+  "investors": [
+    "general-catalyst",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ethon"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

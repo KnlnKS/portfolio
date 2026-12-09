@@ -1,0 +1,13 @@
+{
+  "name": "Tuesday Labs",
+  "status": "active",
+  "description": "Delightful robots",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tuesday-labs"
+  },
+  "searched": "2026-12-08"
+}

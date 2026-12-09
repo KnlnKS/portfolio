@@ -1,0 +1,12 @@
+{
+  "name": "Qualitate",
+  "status": "active",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "qualitate"
+  },
+  "searched": "2026-12-08"
+}

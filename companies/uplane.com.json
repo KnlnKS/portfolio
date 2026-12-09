@@ -1,0 +1,13 @@
+{
+  "name": "Uplane",
+  "status": "active",
+  "description": "Replace marketing agencies with AI",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "uplane"
+  },
+  "searched": "2026-12-08"
+}

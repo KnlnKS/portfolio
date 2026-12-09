@@ -1,0 +1,8 @@
+{
+  "name": "RethinkDB",
+  "status": "exited",
+  "description": "The open source database for the realtime web.",
+  "investors": [
+    "y-combinator"
+  ]
+}

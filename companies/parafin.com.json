@@ -1,0 +1,12 @@
+{
+  "name": "Parafin",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "parafin"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

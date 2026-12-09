@@ -1,0 +1,14 @@
+{
+  "name": "Superluminal Medicines",
+  "status": "active",
+  "description": "Superluminal Medicines develops small-molecule therapeutics using generative biology, chemistry, machine learning, and proprietary data infrastructure. Its Hyperloop platform integrates structure-based drug discovery,…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "superluminalrx"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

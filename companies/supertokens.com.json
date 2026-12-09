@@ -1,0 +1,9 @@
+{
+  "name": "SuperTokens",
+  "status": "active",
+  "description": "Open source alternative to Auth0 / AWS Cognito / Firebase Auth",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

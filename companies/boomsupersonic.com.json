@@ -1,0 +1,16 @@
+{
+  "name": "Boom Supersonic",
+  "status": "active",
+  "description": "Boom Supersonic is redefining commercial flight by bringing supersonic flight to the skies with the world’s fastest airliner.",
+  "investors": [
+    "bessemer",
+    "y-combinator",
+    "south-park-commons",
+    "8vc"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "boom-supersonic"
+  },
+  "searched": "2026-12-08"
+}

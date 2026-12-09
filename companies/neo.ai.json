@@ -1,0 +1,15 @@
+{
+  "name": "Neo",
+  "status": "active",
+  "description": "Neo helps SecOps teams regain control across modern AI-driven enterprises by revealing, understanding, and enforcing policies across every device, browser, identity, and traditional application, covering both human and…",
+  "investors": [
+    "a16z",
+    "bessemer",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "neo"
+  },
+  "searched": "2026-12-08"
+}

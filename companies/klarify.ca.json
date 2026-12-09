@@ -1,0 +1,13 @@
+{
+  "name": "Klarify",
+  "status": "active",
+  "description": "AI Agent for Therapists",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "klarify"
+  },
+  "searched": "2026-12-08"
+}

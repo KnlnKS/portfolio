@@ -1,0 +1,15 @@
+{
+  "name": "Twenty",
+  "status": "active",
+  "description": "Industrializing cyber warfare",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "twenty"
+  },
+  "searched": "2026-12-08"
+}

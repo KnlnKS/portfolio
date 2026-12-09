@@ -1,0 +1,13 @@
+{
+  "name": "Strada",
+  "status": "active",
+  "description": "AI agents that run insurance operations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stradahq"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "PostHog",
+  "status": "active",
+  "description": "The single platform to analyze, test, observe, and deploy new features",
+  "investors": [
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "posthog"
+  },
+  "searched": "2026-12-08"
+}

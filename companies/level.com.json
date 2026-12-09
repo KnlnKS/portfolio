@@ -1,0 +1,12 @@
+{
+  "name": "Level",
+  "status": "active",
+  "description": "Level builds financial products for people-first businesses, starting with insurance. Level makes it easy for people to pay with their benefits dollars, while helping businesses and their teams save money. With Level,…",
+  "investors": [
+    "lightspeed"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Level shut down around January 2025 after a sale fell through, and its domain no longer resolves."
+  }
+}

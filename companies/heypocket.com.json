@@ -1,0 +1,15 @@
+{
+  "name": "Pocket",
+  "status": "active",
+  "description": "Take Notes in the Real World",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pocket"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

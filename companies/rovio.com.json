@@ -1,0 +1,13 @@
+{
+  "name": "Rovio",
+  "status": "exited",
+  "description": "Video game developer and publisher",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "rovio-2"
+  },
+  "searched": "2026-12-08"
+}

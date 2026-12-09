@@ -1,0 +1,13 @@
+{
+  "name": "Paxos",
+  "description": "Paxos is regulated blockchain infrastructure provider building enterprise solutions for an open, digital economy.",
+  "investors": [
+    "founders-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "paxos"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

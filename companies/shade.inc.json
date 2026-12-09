@@ -1,0 +1,12 @@
+{
+  "name": "Shade Inc.",
+  "description": "Shade develops a private AI-driven file explorer that visually searches and previews terabytes of files. The platform provides an AI that tags and describes assets, offers instant AI indexing, and integrates with Finder.",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "shade-inc"
+  },
+  "searched": "2026-12-08"
+}

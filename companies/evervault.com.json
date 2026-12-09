@@ -1,0 +1,14 @@
+{
+  "name": "Evervault",
+  "description": "Evervault is building the internet infrastructure for data privacy. Its simple, secure cloud infrastructure can be set up in minutes.",
+  "investors": [
+    "sequoia",
+    "ribbit-capital",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "evervault"
+  },
+  "searched": "2026-12-08"
+}

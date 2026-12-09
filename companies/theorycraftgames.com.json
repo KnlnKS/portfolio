@@ -1,0 +1,14 @@
+{
+  "name": "Theorycraft Games",
+  "status": "active",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "theorycraftgames"
+    },
+    "why": "The Lever board theorycraftgames is Theorycraft Games, checked by hand: posting names SUPERVIVE, Theorycraft Games' title. theorycraftgames.com links no board that discovery could find or confirm."
+  }
+}

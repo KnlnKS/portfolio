@@ -1,0 +1,13 @@
+{
+  "name": "Bolt",
+  "description": "Bolt is a European mobility platform that makes urban travel more affordable and sustainable. Services include ridesharing, scooter rentals and food delivery.",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bolt.eu"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

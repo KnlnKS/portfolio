@@ -1,6 +1,6 @@
 # Working in this repository
 
-Portfolio is a job board for venture-backed companies. `apps/sync` reads investors' portfolios and companies' job boards and writes a static snapshot; `apps/web` serves it from a Cloudflare Worker; `packages/core` is the snapshot format and the search both sides share. [README.md](README.md) explains the product. [.brain/](.brain/README.md) holds what the code cannot say: how other people's sites behave, and decisions whose reason is a measurement.
+Portfolio is a job board for venture-backed companies. `apps/sync` records investors' companies and their job boards in `companies/` daily, and reads those boards into a static snapshot hourly; `apps/web` serves it from a Cloudflare Worker; `packages/core` is the snapshot format and the search both sides share. [README.md](README.md) explains the product. [.brain/](.brain/README.md) holds what the code cannot say: how other people's sites behave, and decisions whose reason is a measurement.
 
 ## The gate
 
@@ -30,7 +30,7 @@ The commit hook and CI run `pnpm gate`. Nothing merges or deploys without it. A 
 | A control, list or page part two pages draw | `apps/web/src/ui/` (`controls.ts`, `lists.ts`, `page.ts`, styled by the `.css` files beside them) |
 | An investor | one file in `apps/sync/src/vc`, registered in `registry.ts` |
 | A job board | one file in `apps/sync/src/ats`, registered in `registry.ts` |
-| A correction checked by hand | `apps/sync/src/overrides.ts` |
+| A correction checked by hand | `companies/<domain>.json`, under `override`; a website a firm's page lacks, `apps/sync/src/overrides.ts` |
 | Anything the sync writes and the site reads | `packages/core` |
 
 Before writing a helper, look for it in `vc/connector.ts`, `ats/connector.ts`, `http.ts` and `packages/core/src/text.ts`.

@@ -1,0 +1,16 @@
+{
+  "name": "Superside",
+  "status": "active",
+  "description": "Superside is a tech-enabled design company that delivers beautiful design at scale to enterprise teams — from everyday production work to large-scale strategic design solutions.",
+  "investors": [
+    "salesforce-ventures",
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "superside"
+    },
+    "why": "The Lever board superside is Superside, checked by hand: postings describe Superside's design services for enterprise customers. superside.com links no board that discovery could find or confirm."
+  }
+}

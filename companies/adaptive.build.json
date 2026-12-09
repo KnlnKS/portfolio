@@ -1,0 +1,14 @@
+{
+  "name": "Adaptive",
+  "status": "active",
+  "description": "Adaptive is an automated financial management platform for the construction industry. It combines artificial intelligence with simple software to help construction companies automate their job costing and control their…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "adaptive"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

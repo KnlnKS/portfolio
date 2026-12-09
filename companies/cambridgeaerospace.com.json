@@ -1,0 +1,14 @@
+{
+  "name": "Cambridge Aerospace",
+  "status": "active",
+  "description": "Missile defense system for Europe",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cambridge-aerospace"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "First Person Labs",
+  "status": "active",
+  "description": "First Person Labs is an applied AI research lab building portable, user-owned models that help AI understand individuals while keeping people in control of their personal information.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fpl"
+  },
+  "searched": "2026-12-08"
+}

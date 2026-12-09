@@ -1,0 +1,15 @@
+{
+  "name": "Cresta",
+  "status": "active",
+  "description": "Cresta helps businesses save money, increase revenue and build customer loyalty with the only unified platform for human and AI agents built for enterprise scale.",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cresta"
+  },
+  "searched": "2026-12-08"
+}

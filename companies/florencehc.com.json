@@ -1,0 +1,13 @@
+{
+  "name": "Florence Healthcare",
+  "status": "active",
+  "description": "Florence advances clinical research through software. The Florence Platform replaces paper Investigator Site Files, Trial Master Files, and Source Binders with a shared platform.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "florencehealthcare"
+  },
+  "searched": "2026-12-08"
+}

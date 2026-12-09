@@ -1,0 +1,13 @@
+{
+  "name": "Horizon3.ai",
+  "description": "Autonomous penetration testing platform that continuously finds and verifies security vulnerabilities.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "horizon3ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

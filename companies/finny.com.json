@@ -1,0 +1,13 @@
+{
+  "name": "FINNY AI",
+  "status": "active",
+  "description": "The organic growth engine for financial advisors",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "finny"
+  },
+  "searched": "2026-12-08"
+}

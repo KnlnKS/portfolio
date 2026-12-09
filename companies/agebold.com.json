@@ -1,0 +1,15 @@
+{
+  "name": "Bold",
+  "status": "active",
+  "description": "AI preventative health clinic for seniors",
+  "investors": [
+    "a16z",
+    "khosla-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "agebold"
+  },
+  "searched": "2026-12-08"
+}

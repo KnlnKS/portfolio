@@ -1,0 +1,15 @@
+{
+  "name": "Sisense",
+  "status": "active",
+  "description": "Sisense is a software company that enables non-technical users to join and analyze large data sets. They empower the builders of analytic apps with tools to simplify complex data and deliver insights to everyone inside…",
+  "investors": [
+    "insight-partners",
+    "bessemer",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sisense"
+  },
+  "searched": "2026-12-08"
+}

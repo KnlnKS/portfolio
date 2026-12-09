@@ -1,0 +1,13 @@
+{
+  "name": "Rinsed",
+  "status": "active",
+  "description": "Software to run car washes moving to a monthly subscription model",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "rinsed"
+  },
+  "searched": "2026-12-09"
+}

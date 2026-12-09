@@ -1,0 +1,14 @@
+{
+  "name": "Synapticure",
+  "status": "active",
+  "description": "We deliver personalized medicine for neurodegenerative patients",
+  "investors": [
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "synapticure"
+  },
+  "searched": "2026-12-08"
+}

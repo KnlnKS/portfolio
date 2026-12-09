@@ -1,0 +1,15 @@
+{
+  "name": "Prodigal",
+  "status": "active",
+  "description": "Prodigal gives lenders and collections agencies insights from customer interactions using advanced conversational AI.",
+  "investors": [
+    "menlo-ventures",
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "prodigal"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nuro",
+  "status": "active",
+  "description": "Nuro is a self-driving technology company on a mission to improve everyday life with autonomy. Founded in 2016, Nuro is the universal autonomy platform for the mobility ecosystem, combining cutting-edge AI with…",
+  "investors": [
+    "bain-capital-ventures",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nuro"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

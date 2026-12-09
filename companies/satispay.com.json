@@ -1,0 +1,13 @@
+{
+  "name": "Satispay",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "satispay"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

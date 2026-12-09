@@ -1,0 +1,15 @@
+{
+  "name": "Block",
+  "status": "exited",
+  "description": "Block is Square, Cash App, Spiral, TIDAL, TBD, and other foundational teams. It is one company built from many blocks, all united by the same purpose of economic empowerment.",
+  "investors": [
+    "sequoia",
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "block"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

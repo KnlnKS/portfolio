@@ -1,0 +1,15 @@
+{
+  "name": "Ophelia",
+  "status": "active",
+  "description": "Ophelia is reinventing drug rehab by making evidence-based treatment private, affordable, and accessible via telemedicine.",
+  "investors": [
+    "menlo-ventures",
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ophelia"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Speak",
+  "status": "active",
+  "description": "AI-powered tutor",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "speak"
+  },
+  "searched": "2026-12-08"
+}

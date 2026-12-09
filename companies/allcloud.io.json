@@ -1,0 +1,13 @@
+{
+  "name": "AllCloud",
+  "status": "active",
+  "description": "AllCloud is a global professional services company providing tools for cloud enablement and transformation.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "allcloud/71.008"
+  },
+  "searched": "2026-12-09"
+}

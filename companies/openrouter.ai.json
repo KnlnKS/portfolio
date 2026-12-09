@@ -1,0 +1,9 @@
+{
+  "name": "OpenRouter",
+  "status": "exited",
+  "description": "OpenRouter is a unified API gateway that provides access to hundreds of AI models from leading providers like Anthropic, Google, Meta, Mistral, and more.",
+  "investors": [
+    "a16z",
+    "menlo-ventures"
+  ]
+}

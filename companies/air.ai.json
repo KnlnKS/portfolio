@@ -1,0 +1,13 @@
+{
+  "name": "Air AI",
+  "status": "active",
+  "description": "Air Enterprise Readiness is an AI-native platform designed to close the Readiness Gap—the operational delay between what frontline military and national security teams need and what the defense enterprise delivers",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "air"
+  },
+  "searched": "2026-12-08"
+}

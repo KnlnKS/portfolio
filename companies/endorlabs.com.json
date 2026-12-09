@@ -1,0 +1,12 @@
+{
+  "name": "Endor Labs",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "endorlabs"
+  },
+  "searched": "2026-12-08"
+}

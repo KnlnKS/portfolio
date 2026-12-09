@@ -1,0 +1,13 @@
+{
+  "name": "Culture Biosciences",
+  "status": "active",
+  "description": "We grow cells for biotech companies.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "culturebiosciences"
+  },
+  "searched": "2026-12-08"
+}

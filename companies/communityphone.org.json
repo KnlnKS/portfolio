@@ -1,0 +1,13 @@
+{
+  "name": "Community Phone Company",
+  "status": "active",
+  "description": "The phone that gives families peace of mind about aging parents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "community-phone-careers"
+  },
+  "searched": "2026-12-08"
+}

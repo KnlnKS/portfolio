@@ -1,0 +1,13 @@
+{
+  "name": "Nebius",
+  "description": "Critical Infrastructure for AI Explorers",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nebius"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

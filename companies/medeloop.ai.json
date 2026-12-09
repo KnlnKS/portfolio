@@ -1,0 +1,15 @@
+{
+  "name": "Medeloop",
+  "status": "active",
+  "description": "Medeloop accelerates breakthrough discoveries through novel deep AI model explainability techniques built on top of a comprehensive data linkage infrastructure. Medeloop is a one-of-a-kind platform that seamlessly…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "medeloop"
+    },
+    "why": "The Greenhouse board medeloop is Medeloop, hiring in New York and San Francisco, checked by hand. It never names medeloop.ai, so a guess at it cannot be confirmed."
+  }
+}

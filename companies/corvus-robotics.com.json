@@ -1,0 +1,13 @@
+{
+  "name": "Corvus Robotics",
+  "status": "active",
+  "description": "Autonomous drones to help warehouses scan inventory.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "corvusrobotics"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Quanta",
+  "status": "active",
+  "description": "Next-gen enterprise resource planning software",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quanta"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

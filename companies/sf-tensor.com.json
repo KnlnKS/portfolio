@@ -1,0 +1,13 @@
+{
+  "name": "SF Tensor",
+  "status": "active",
+  "description": "Infrastructure for AI labs to focus on research.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sf-tensor"
+  },
+  "searched": "2026-12-08"
+}

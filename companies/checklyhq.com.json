@@ -1,0 +1,14 @@
+{
+  "name": "Checkly",
+  "status": "active",
+  "description": "Active monitoring platform for developers",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "checkly"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Rubrik",
+  "status": "exited",
+  "description": "Rubrik is a cybersecurity company, with a mission to secure the world’s data. Rubrik pioneered Zero Trust Data Security™ to help organizations achieve business resilience against cyberattacks, malicious insiders, and…",
+  "investors": [
+    "lightspeed",
+    "khosla-ventures",
+    "bain-capital-ventures",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "rubrik"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

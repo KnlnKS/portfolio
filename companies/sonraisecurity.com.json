@@ -1,0 +1,12 @@
+{
+  "name": "Sonrai Security",
+  "description": "Sonrai Security delivers an enterprise identity and data governance platform for AWS, Azure, Google Cloud, and Kubernetes.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "sonrai-security"
+  },
+  "searched": "2026-12-08"
+}

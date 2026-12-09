@@ -1,0 +1,15 @@
+{
+  "name": "Jito",
+  "status": "active",
+  "description": "Jito offers liquid staking on Solana, letting users earn staking and MEV rewards through the JitoSOL token.",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "jito"
+    },
+    "why": "The Lever board jito is Jito, checked by hand: board is the Jito Foundation, which promotes JitoSOL, matching the Solana liquid staking network. jito.network links no board that discovery could find or confirm."
+  }
+}

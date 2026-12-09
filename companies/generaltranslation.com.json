@@ -1,0 +1,13 @@
+{
+  "name": "General Translation",
+  "status": "active",
+  "description": "General Translation provides AI-powered localization software that helps developers translate apps, websites, and documentation, using shared product context and glossaries to keep translations consistent.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "generaltranslation"
+  },
+  "searched": "2026-12-08"
+}

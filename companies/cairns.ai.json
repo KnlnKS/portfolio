@@ -1,0 +1,14 @@
+{
+  "name": "Cairns Health",
+  "status": "active",
+  "description": "Your voice. Your health. We care.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cairns-health"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

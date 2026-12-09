@@ -1,0 +1,13 @@
+{
+  "name": "Syndio",
+  "status": "active",
+  "description": "Syndio is an HR Analytics company focused on promoting fairness in the workplace.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "syndio"
+  },
+  "searched": "2026-12-08"
+}

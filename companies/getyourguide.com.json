@@ -1,0 +1,14 @@
+{
+  "name": "GetYourGuide",
+  "status": "active",
+  "description": "GetYourGuide operates an online platform for booking tours, attractions, and activities worldwide. It offers tourist services online via the Internet and mobile applications. The platform sells tours and excursions,…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "getyourguide"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

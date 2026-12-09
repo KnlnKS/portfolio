@@ -1,0 +1,14 @@
+{
+  "name": "Improbable",
+  "status": "active",
+  "description": "Improbable is building a platform that enables a developer to easily create real-time, persistent simulations consisting of potentially billions of complex entities. These simulations are automatically distributed…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "improbable"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

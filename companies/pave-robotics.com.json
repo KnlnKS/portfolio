@@ -1,0 +1,14 @@
+{
+  "name": "Pave Robotics",
+  "status": "active",
+  "description": "Robots that repair roads",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pave-robotics"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

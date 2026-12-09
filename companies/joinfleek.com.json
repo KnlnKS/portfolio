@@ -1,0 +1,14 @@
+{
+  "name": "Fleek",
+  "status": "active",
+  "description": "Fleek is building a marketplace that makes it as easy as possible to buy, sell, and discover vintage wholesale.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fleek"
+  },
+  "searched": "2026-12-08"
+}

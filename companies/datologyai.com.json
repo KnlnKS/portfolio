@@ -1,0 +1,14 @@
+{
+  "name": "datologyai",
+  "status": "active",
+  "description": "DatologyAI is an AI-data curation startup that develops deep learning tools for automatic selection in data training. The company provides tools that help automate much of the creation of datasets. It identifies which…",
+  "investors": [
+    "battery-ventures",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "datologyai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Carwow",
+  "status": "active",
+  "description": "Carwow helps to connect car buyers to car dealers to make the process as efficient and cost-effective as possible while enabling consumers to interact with an official dealer throughout the transaction process.",
+  "investors": [
+    "bessemer",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "carwow"
+  },
+  "searched": "2026-12-08"
+}

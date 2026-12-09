@@ -1,0 +1,14 @@
+{
+  "name": "Sage Care",
+  "status": "active",
+  "description": "Sage Care uses AI to automate patient triage, optimize doctor-patient matching, and improve appointment efficiency.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sagecare"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

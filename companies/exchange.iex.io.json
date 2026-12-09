@@ -1,0 +1,12 @@
+{
+  "name": "IEX",
+  "description": "Moving finance forward as a stock exchange designed to deliver high-performance results for all investors.",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "iex"
+  },
+  "searched": "2026-12-08"
+}

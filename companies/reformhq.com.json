@@ -1,0 +1,14 @@
+{
+  "name": "Reform",
+  "status": "active",
+  "description": "AI Agents for high-stakes work.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "reform"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

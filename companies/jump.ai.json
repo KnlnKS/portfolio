@@ -1,0 +1,18 @@
+{
+  "name": "Jump - Advisor Ai",
+  "status": "active",
+  "description": "Trusted by enterprise and loved by advisors, Jump is the leading AI operating system for wealth managers and financial advisors. Advisors who use Jump are saving double-digit hours every week, uncovering revenue they…",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "jump-app"
+    },
+    "aliases": [
+      "jumpapp.com"
+    ],
+    "why": "The Ashby board jump-app is Jump - Advisor Ai, checked by hand: jump.ai/careers embeds it, and its postings describe Jump's AI for financial advisors. jump.ai links no board that discovery could find or confirm. Investors list it under jumpapp.com as well, which forwards to jump.ai."
+  }
+}

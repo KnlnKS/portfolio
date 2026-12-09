@@ -1,0 +1,13 @@
+{
+  "name": "Adyen",
+  "status": "exited",
+  "investors": [
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "adyen"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

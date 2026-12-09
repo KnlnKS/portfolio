@@ -1,0 +1,17 @@
+{
+  "name": "ElevenLabs",
+  "status": "active",
+  "description": "ElevenLabs is a Voice AI research and deployment company making content universally accessible in any language and voice. They use natural speech synthesis to enable users to create and design AI voices across a vast…",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "lightspeed",
+    "craft-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "elevenlabs"
+  },
+  "searched": "2026-12-08"
+}

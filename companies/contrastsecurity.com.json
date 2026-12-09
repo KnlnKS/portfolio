@@ -1,0 +1,14 @@
+{
+  "name": "Contrast Security",
+  "status": "active",
+  "description": "Contrast Security is a code security tool developer that embeds code analysis and attacks prevention directly into the software. Its patented deep security instrumentation completely disrupts traditional application…",
+  "investors": [
+    "general-catalyst",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "contrast-security"
+  },
+  "searched": "2026-12-08"
+}

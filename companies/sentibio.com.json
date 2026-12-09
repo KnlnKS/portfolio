@@ -1,0 +1,15 @@
+{
+  "name": "Senti Biosciences",
+  "status": "exited",
+  "description": "Led by pioneers in synthetic biology and computation, Senti is pioneering new technology platforms to design synthetic gene circuits for adaptive cell and gene therapies.",
+  "investors": [
+    "menlo-ventures",
+    "lux-capital",
+    "8vc"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "sentibio"
+  },
+  "searched": "2026-12-08"
+}

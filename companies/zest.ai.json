@@ -1,0 +1,15 @@
+{
+  "name": "Zest AI",
+  "status": "active",
+  "description": "Zest AI develops big data underwriting technologies to give lenders a better understanding of risk, and by extension, offer their products and services to more people at lower prices.",
+  "investors": [
+    "lightspeed",
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zestai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

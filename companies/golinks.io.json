@@ -1,0 +1,13 @@
+{
+  "name": "GoLinks",
+  "status": "active",
+  "description": "Intuitive, easy-to-remember short links - powered by AI.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "golinks"
+  },
+  "searched": "2026-12-08"
+}

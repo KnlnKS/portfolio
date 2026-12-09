@@ -1,0 +1,13 @@
+{
+  "name": "Saturn",
+  "status": "active",
+  "description": "Compliance and back office workflows for Wealth Managers.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "saturn"
+  },
+  "searched": "2026-12-08"
+}

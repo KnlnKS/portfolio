@@ -1,0 +1,12 @@
+{
+  "name": "Cortex",
+  "description": "Cortex helps engineering teams understand and improve their services. By aggregating data from tools like Datadog and Okta, we help teams understand their architecture at a glance – everything from ownership to…",
+  "investors": [
+    "sequoia"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cortex"
+  },
+  "searched": "2026-12-08"
+}

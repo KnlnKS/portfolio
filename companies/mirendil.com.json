@@ -1,0 +1,15 @@
+{
+  "name": "Mirendil",
+  "status": "active",
+  "description": "Mirendil is an artificial intelligence research company that develops systems designed to automate and improve the process of AI research and development.",
+  "investors": [
+    "a16z",
+    "battery-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mirendil"
+  },
+  "searched": "2026-12-08"
+}

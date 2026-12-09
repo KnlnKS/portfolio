@@ -1,0 +1,13 @@
+{
+  "name": "Nira Energy",
+  "status": "active",
+  "description": "Software to find the best sites for renewables on the electrical grid",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "niraenergy"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Zus Health",
+  "status": "active",
+  "description": "Shared medical record platform providing full patient context at the point of care",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zus-health"
+  },
+  "searched": "2026-12-08"
+}

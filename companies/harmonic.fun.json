@@ -1,0 +1,15 @@
+{
+  "name": "Harmonic",
+  "description": "Harmonic is building a state-of-the-art mathematical reasoning engine in pursuit of mathematical superintelligence. It aims to change the way math is taught, build truthful AI and verify software for safety-critical…",
+  "investors": [
+    "sequoia",
+    "ribbit-capital",
+    "index-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "harmonic"
+  },
+  "searched": "2026-12-08"
+}

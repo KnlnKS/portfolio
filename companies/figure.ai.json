@@ -1,0 +1,13 @@
+{
+  "name": "Figure AI",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "figureai"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

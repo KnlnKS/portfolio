@@ -1,0 +1,15 @@
+{
+  "name": "InfluxData",
+  "status": "active",
+  "description": "InfluxData is the creator of InfluxDB, an open-source time series database and platform. The technology is purpose-built to handle the massive volumes of time-stamped data produced by IoT devices, applications,…",
+  "investors": [
+    "battery-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "influxdata"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

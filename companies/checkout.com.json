@@ -1,0 +1,15 @@
+{
+  "name": "Checkout.com",
+  "status": "active",
+  "description": "Checkout.com provides the fastest, most reliable payments in more than 150 currencies, with in-country acquiring, world-class fraud filters, and reporting through one API. Checkout.com can accept all major international…",
+  "investors": [
+    "insight-partners",
+    "ribbit-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "checkout.com"
+  },
+  "searched": "2026-12-08"
+}

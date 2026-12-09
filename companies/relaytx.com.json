@@ -1,0 +1,14 @@
+{
+  "name": "Relay Therapeutics",
+  "status": "exited",
+  "investors": [
+    "gv"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "relaytherapeutics"
+    },
+    "why": "The Greenhouse board relaytherapeutics is Relay Therapeutics, hiring in Cambridge, MA, checked by hand. It never names relaytx.com, so a guess at it cannot be confirmed."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "PicnicAI",
+  "status": "active",
+  "description": "Intelligence to accelerate human health.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "picnicai"
+  },
+  "searched": "2026-12-08"
+}

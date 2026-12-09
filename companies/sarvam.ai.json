@@ -1,0 +1,16 @@
+{
+  "name": "Sarvam",
+  "status": "active",
+  "description": "Sarvam is an innovative Indian startup focused on crafting a comprehensive \"full-stack\" for Generative AI model tailored to meet the needs of the Indian market.",
+  "investors": [
+    "lightspeed",
+    "khosla-ventures",
+    "bessemer",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sarvam"
+  },
+  "searched": "2026-12-08"
+}

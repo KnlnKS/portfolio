@@ -1,0 +1,14 @@
+{
+  "name": "Intercom",
+  "description": "Customer messaging and support platform combining chat, help center, and AI agents.",
+  "investors": [
+    "index-ventures",
+    "craft-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "intercom"
+  },
+  "searched": "2026-12-08"
+}

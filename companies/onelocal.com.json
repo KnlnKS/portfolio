@@ -1,0 +1,13 @@
+{
+  "name": "OneLocal",
+  "status": "active",
+  "description": "OneLocal is a CRM for local businesses.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "onelocal"
+  },
+  "searched": "2026-12-09"
+}

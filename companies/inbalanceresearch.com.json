@@ -1,0 +1,8 @@
+{
+  "name": "inBalance",
+  "status": "exited",
+  "description": "Electricity price forecasts for energy storage, ev charging, etc.",
+  "investors": [
+    "y-combinator"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Middesk",
+  "status": "active",
+  "description": "Middesk delivers business verifications, legal and regulatory checks, and industry classification products to businesses that work with businesses. With its modern compliance and risk tools, Middesk offers end-to-end…",
+  "investors": [
+    "sequoia",
+    "insight-partners",
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "middesk"
+  },
+  "searched": "2026-12-08"
+}

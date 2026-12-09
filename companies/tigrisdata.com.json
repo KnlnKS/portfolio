@@ -1,0 +1,10 @@
+{
+  "name": "Tigris Data",
+  "status": "exited",
+  "description": "Like the Unix philosophy, we do one thing and do it right: storage, built for AI. Tigris is an S3-compatible, globally distributed object storage service that unlocks true choice for builders. Use all the familiar tools…",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "8vc"
+  ]
+}

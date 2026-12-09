@@ -1,0 +1,13 @@
+{
+  "name": "RadixArk",
+  "status": "active",
+  "description": "AI infrastructure for large-scale inference and training",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "radixark"
+  },
+  "searched": "2026-12-08"
+}

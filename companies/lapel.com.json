@@ -1,0 +1,14 @@
+{
+  "name": "Lapel",
+  "status": "active",
+  "description": "Infrastructure to power every customer interaction.",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lapel"
+  },
+  "searched": "2026-12-08"
+}

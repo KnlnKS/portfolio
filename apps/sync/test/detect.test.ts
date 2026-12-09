@@ -1,7 +1,13 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
-import { Guessing, detect, findBoards, namedAfter } from "../src/ats/detect.ts";
+import {
+  detect,
+  findBoards,
+  hinted,
+  namedAfter,
+  names,
+} from "../src/ats/detect.ts";
 import { refuse, web } from "./support.ts";
 
 const boards = (html: string) =>
@@ -17,9 +23,23 @@ describe("findBoards", () => {
         <a href="https://jobs.eu.lever.co/pigment">Role</a>
         <iframe src="https://jobs.ashbyhq.com/mistral.ai/embed"></iframe>
         <a href="https://ats.rippling.com/en-US/tixr/jobs/1">Role</a>
+        <a href="https://jobs.gem.com/ultra/am9icG9z">Role</a>
+        fetch("https://api.gem.com/job_board/v0/nabla-bio/job_posts/")
+        <a href="https://inco.bamboohr.com/careers/34">Role</a>
+        <a href="https://www.bamboohr.com/careers">BambooHR is hiring</a>
+        <a href="https://app.dover.com/jobs/castle">Careers</a>
+        <a href="https://jobs.dover.com/Backbone/09dd01dd">Role</a>
+        fetch("https://jobs.dover.com/api/v1/careers-page-slug/castle")
+        <a href="https://www.comeet.com/jobs/oligosecurity/5A.00B">Careers</a>
       `)
     ).toStrictEqual([
       "ashby:mistral.ai",
+      "bamboohr:inco",
+      "comeet:oligosecurity/5a.00b",
+      "dover:castle",
+      "dover:backbone",
+      "gem:ultra",
+      "gem:nabla-bio",
       "greenhouse:vercel",
       "greenhouse:figma",
       "lever:palantir",
@@ -44,6 +64,27 @@ describe("findBoards", () => {
     ).toStrictEqual(["rippling:forterra"]);
   });
 
+  it("reads the company Comeet's script is set up for", () => {
+    expect(
+      boards(`
+        COMEET.init({
+          "token": "A5B487D296C487D0",
+          "company-uid": "5A.00B",
+          "company-name": "oligosecurity",
+        });
+      `)
+    ).toStrictEqual(["comeet:oligosecurity/5a.00b"]);
+  });
+
+  it("reads the board Gem's embed names, not the script that embeds it", () => {
+    expect(
+      boards(`
+        <script>window.__gemJobBoardUrl = "https://jobs.gem.com/bigeye"</script>
+        <script src="https://jobs.gem.com/gem/embed"></script>
+      `)
+    ).toStrictEqual(["gem:bigeye"]);
+  });
+
   it("ignores ATS paths that are not boards", () => {
     expect(
       boards(`
@@ -57,7 +98,6 @@ describe("findBoards", () => {
 
 const acme: Parameters<typeof detect>[0] = {
   domain: "acme.com",
-  hints: [],
   name: "Acme",
 };
 const HOME = "https://acme.com/";
@@ -67,16 +107,18 @@ const lever = (...ids: readonly string[]) =>
 const link = (href: string) => `<a href="${href}">Careers</a>`;
 
 const site = (
-  pages: Readonly<Record<string, string>>,
+  pages: Readonly<Record<string, string | Response>>,
   lands: Readonly<Record<string, string>> = {}
 ) =>
-  web(({ url }) =>
-    url in pages
-      ? Object.defineProperty(new Response(pages[url]), "url", {
-          value: lands[url] ?? url,
-        })
-      : refuse(404)
-  );
+  web(({ url }) => {
+    const page = pages[url];
+    if (page === undefined || page instanceof Response) {
+      return page ?? refuse(404);
+    }
+    return Object.defineProperty(new Response(page), "url", {
+      value: lands[url] ?? url,
+    });
+  });
 
 const detected = (served: ReturnType<typeof web>, prospect = acme) =>
   detect(prospect).pipe(
@@ -84,7 +126,7 @@ const detected = (served: ReturnType<typeof web>, prospect = acme) =>
       boards: found.boards.map(({ ats, board }) => `${ats}:${board}`),
       guessed: found.guessed,
     })),
-    Effect.provide([served.layer, Guessing.layer])
+    Effect.provide(served.layer)
   );
 
 const naming = (...ids: readonly string[]) =>
@@ -96,13 +138,22 @@ const ashby = (website: string) =>
       "https://jobs.ashbyhq.com/acme": `"organization":{"organizationId":"1","name":"Acme","publicWebsite":"${website}"}`,
     })
   );
-const greenhouse = (name: string) =>
+const greenhouse = (
+  { content = "", page = "<h1>Acme</h1>" as string | Response, url = "" },
+  lands?: string
+) =>
   detected(
-    site({
-      "https://boards-api.greenhouse.io/v1/boards/acme/jobs": JSON.stringify({
-        jobs: [{ absolute_url: "", company_name: name, id: 1, title: "" }],
-      }),
-    })
+    site(
+      {
+        "https://boards-api.greenhouse.io/v1/boards/acme/jobs?content=true":
+          JSON.stringify({
+            jobs: [{ absolute_url: url, content, id: 1, title: "" }],
+          }),
+        "https://job-boards.greenhouse.io/embed/job_board?for=acme": page,
+        ...(lands ? { [HOME]: "" } : {}),
+      },
+      lands ? { [HOME]: lands } : {}
+    )
   );
 
 describe("namedAfter", () => {
@@ -116,22 +167,37 @@ describe("namedAfter", () => {
   });
 });
 
-describe("detect", () => {
-  it.effect("ranks the hinted board named after the company first", () =>
-    Effect.gen(function* hinted() {
-      const served = site({});
-      const found = yield* detected(served, {
-        ...acme,
-        hints: [lever("partnerco", "acme-labs")],
-      });
-      expect(found).toStrictEqual({
-        boards: ["lever:acme-labs", "lever:partnerco"],
-        guessed: false,
-      });
-      expect(served.asked).toStrictEqual([]);
-    })
-  );
+describe("names", () => {
+  it("finds a site only as a whole host or a parent of one", () => {
+    expect(
+      [
+        "acme.com",
+        "jobs@acme.com",
+        "https://careers.acme.com/x",
+        "ACME.COM.",
+      ].map((text) => names(text, "acme.com"))
+    ).toStrictEqual([true, true, true, true]);
+    expect(
+      [
+        "notacme.com",
+        "acme.company",
+        "acme.com.example.org",
+        "acme-co.com",
+      ].map((text) => names(text, "acme.com"))
+    ).toStrictEqual([false, false, false, false]);
+  });
+});
 
+describe("hinted", () => {
+  it("ranks the hinted board named after the company first", () => {
+    expect(hinted(acme, [lever("partnerco", "acme-labs")])).toStrictEqual([
+      { ats: "lever", board: "acme-labs" },
+      { ats: "lever", board: "partnerco" },
+    ]);
+  });
+});
+
+describe("detect", () => {
   it.effect("takes whatever board the company's own careers page names", () =>
     Effect.gen(function* ownPage() {
       const found = yield* detected(
@@ -236,11 +302,65 @@ describe("detect", () => {
       expect(yield* ashby("https://acme.com.example.org/")).toStrictEqual(
         nothing
       );
-      expect(yield* greenhouse("Acme, Inc.")).toStrictEqual({
-        boards: ["greenhouse:acme"],
-        guessed: true,
-      });
-      expect(yield* greenhouse("Acme Labs")).toStrictEqual(nothing);
     })
+  );
+
+  it.effect(
+    "guesses a Greenhouse board only when it names the company's site",
+    () =>
+      Effect.gen(function* named() {
+        const found = { boards: ["greenhouse:acme"], guessed: true };
+        const nothing = { boards: [], guessed: true };
+        expect(yield* greenhouse({})).toStrictEqual(nothing);
+        expect(
+          yield* greenhouse({
+            page: refuse(403),
+            url: "https://careers.acme.com/",
+          })
+        ).toStrictEqual(found);
+        expect(
+          yield* greenhouse({ url: "https://careers.acme.com/?gh_jid=1" })
+        ).toStrictEqual(found);
+        expect(
+          yield* greenhouse({
+            content: "&lt;a href=&quot;https://www.acme.com&quot;&gt;",
+          })
+        ).toStrictEqual(found);
+        expect(
+          yield* greenhouse({ page: `<a href="https://acme.com">Acme</a>` })
+        ).toStrictEqual(found);
+        expect(
+          yield* greenhouse({ url: "https://careers.acme.io/" })
+        ).toStrictEqual(nothing);
+        expect(
+          yield* greenhouse(
+            { url: "https://careers.acme.io/" },
+            "https://acme.io/"
+          )
+        ).toStrictEqual(found);
+      })
+  );
+
+  it.effect(
+    "guesses no Greenhouse board with a dot in its id, but one with a dash",
+    () =>
+      Effect.gen(function* dotted() {
+        const served = site({});
+        yield* detected(served, { ...acme, name: "Acme Labs" });
+        expect(
+          served.asked
+            .map(({ url }) => url)
+            .filter((url) => !url.startsWith(HOME))
+            .toSorted()
+        ).toStrictEqual([
+          "https://boards-api.greenhouse.io/v1/boards/acme-labs/jobs?content=true",
+          "https://boards-api.greenhouse.io/v1/boards/acme/jobs?content=true",
+          "https://boards-api.greenhouse.io/v1/boards/acmelabs/jobs?content=true",
+          "https://jobs.ashbyhq.com/acme",
+          "https://jobs.ashbyhq.com/acme-labs",
+          "https://jobs.ashbyhq.com/acme.com",
+          "https://jobs.ashbyhq.com/acmelabs",
+        ]);
+      })
   );
 });

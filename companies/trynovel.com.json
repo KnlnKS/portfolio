@@ -1,0 +1,12 @@
+{
+  "name": "Novel",
+  "status": "active",
+  "description": "Novel is your international business bank account",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Novel told customers in July 2024 that it was ending its services, and its site has been down since."
+  }
+}

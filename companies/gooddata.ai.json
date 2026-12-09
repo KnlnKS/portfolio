@@ -1,0 +1,14 @@
+{
+  "name": "gooddata.ai",
+  "status": "active",
+  "description": "Good Data uses cloud computing to deliver a business intelligence solution as an on-demand service. A central component of Good Data is collaborative analytics, making it easy for users to collectively reach and share…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gooddata"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

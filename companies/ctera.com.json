@@ -1,0 +1,13 @@
+{
+  "name": "CTERA",
+  "status": "active",
+  "description": "CTERA is a storage service platform for enterprises and cloud providers.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "ctera/a0.003"
+  },
+  "searched": "2026-12-09"
+}

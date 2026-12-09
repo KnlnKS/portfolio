@@ -1,0 +1,16 @@
+{
+  "name": "Greptile",
+  "status": "active",
+  "description": "Greptile is an AI code reviewer that combines static analysis, SCA, and AI agents to efficiently catch security flaws before merge.",
+  "investors": [
+    "menlo-ventures",
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "greptile"
+    },
+    "why": "The Ashby board greptile is Greptile, checked by hand: postings describe Greptile's AI code reviewer. greptile.com links no board that discovery could find or confirm."
+  }
+}

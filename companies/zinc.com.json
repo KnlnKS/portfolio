@@ -1,0 +1,13 @@
+{
+  "name": "Zinc",
+  "status": "active",
+  "description": "The secret backbone of e-commerce.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "zinc"
+  },
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Quora",
+  "status": "active",
+  "description": "Question-and-answer platform where users ask, answer, and follow topics they care about.",
+  "investors": [
+    "a16z",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quora"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Inertia",
+  "status": "active",
+  "description": "Inertia is a commercial fusion energy company.",
+  "investors": [
+    "bessemer",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "inertia"
+  },
+  "searched": "2026-12-08"
+}

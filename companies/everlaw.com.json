@@ -1,0 +1,15 @@
+{
+  "name": "Everlaw",
+  "status": "active",
+  "description": "Everlaw is a legal technology company serving 8 of the top 10 class action law firms and over 65% of state Attorneys General. The company is applying modern design principles and computer science advances to challenges…",
+  "investors": [
+    "a16z",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "everlaw"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

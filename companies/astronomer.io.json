@@ -1,0 +1,15 @@
+{
+  "name": "Astronomer",
+  "status": "active",
+  "description": "Astronomer provides a data orchestration platform that focuses on Apache Airflow, enabling users to deploy and manage complex data workflows efficiently. The platform allows sales teams to streamline their data…",
+  "investors": [
+    "insight-partners",
+    "salesforce-ventures",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "astronomer"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "IncidentFox",
+  "status": "active",
+  "description": "AI SRE agent that triages, coordinates, and fixes production incidents",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

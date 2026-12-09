@@ -1,0 +1,14 @@
+{
+  "name": "Comena",
+  "status": "active",
+  "description": "AI agents for distributors and manufacturers to automate order entry.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "comena"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

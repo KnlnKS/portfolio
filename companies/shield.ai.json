@@ -1,0 +1,13 @@
+{
+  "name": "Shield AI",
+  "status": "active",
+  "description": "Shield AI's mission is to protect service members and innocent civilians with artificially intelligent systems. Our initial focus is on the last several miles of the battlefield where we lack capability to collect…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "shield"
+  },
+  "searched": "2026-12-08"
+}

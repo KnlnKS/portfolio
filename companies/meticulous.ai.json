@@ -1,0 +1,14 @@
+{
+  "name": "Meticulous",
+  "status": "active",
+  "description": "Automated e2e screenshot testing without writing or maintaining tests",
+  "investors": [
+    "y-combinator",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "meticulous"
+  },
+  "searched": "2026-12-08"
+}

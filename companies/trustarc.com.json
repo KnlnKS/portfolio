@@ -1,0 +1,13 @@
+{
+  "name": "TrustArc",
+  "status": "active",
+  "description": "Privacy management software",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "trustarc"
+  },
+  "searched": "2026-12-08"
+}

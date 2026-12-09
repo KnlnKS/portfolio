@@ -1,0 +1,13 @@
+{
+  "name": "Infisical",
+  "status": "active",
+  "description": "Security infrastructure for developers and agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "infisical"
+  },
+  "searched": "2026-12-08"
+}

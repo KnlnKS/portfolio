@@ -1,0 +1,13 @@
+{
+  "name": "Avantos",
+  "status": "active",
+  "description": "Avantos is an AI-native onboarding and servicing platform for producer-led financial services verticals.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "avantos"
+  },
+  "searched": "2026-12-08"
+}

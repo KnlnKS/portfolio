@@ -1,0 +1,14 @@
+{
+  "name": "Wallbit",
+  "status": "active",
+  "description": "Neobank for global remote workers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wallbit"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

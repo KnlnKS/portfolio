@@ -1,0 +1,13 @@
+{
+  "name": "Swile",
+  "investors": [
+    "index-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "swile"
+    },
+    "why": "The Lever board swile is Swile, checked by hand: its postings describe Swile, the French WorkTech benefits company, in Paris and Sao Paulo. swile.co links no board that discovery could find or confirm."
+  }
+}

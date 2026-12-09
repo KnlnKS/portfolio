@@ -1,0 +1,14 @@
+{
+  "name": "Duffel",
+  "status": "active",
+  "description": "The complete toolkit to sell travel.",
+  "investors": [
+    "index-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "duffel"
+  },
+  "searched": "2026-12-08"
+}

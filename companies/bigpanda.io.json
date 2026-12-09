@@ -1,0 +1,15 @@
+{
+  "name": "BigPanda",
+  "status": "active",
+  "description": "BigPanda improves how IT teams manage data. It analyzes IT alerts from fragmented clouds, applications and systems, and turns them into actionable insights.",
+  "investors": [
+    "sequoia",
+    "insight-partners",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "bigpanda"
+  },
+  "searched": "2026-12-09"
+}

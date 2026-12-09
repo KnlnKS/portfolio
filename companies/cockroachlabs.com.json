@@ -1,0 +1,17 @@
+{
+  "name": "Cockroach Labs",
+  "status": "active",
+  "description": "Cockroach Labs provides a cloud-native, distributed SQL database for critical enterprise applications.",
+  "investors": [
+    "sequoia",
+    "index-ventures",
+    "coatue",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cockroachlabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

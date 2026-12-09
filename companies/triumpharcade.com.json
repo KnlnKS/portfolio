@@ -1,0 +1,13 @@
+{
+  "name": "Triumph",
+  "status": "active",
+  "description": "Triumph is a gaming monetization platform provider. They provide iPhone games with a one-line code drop-in SDK and handle the entire tournament stack through player matching, payment, arbitration, and compliance. They…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "triumph-arcade"
+  },
+  "searched": "2026-12-08"
+}

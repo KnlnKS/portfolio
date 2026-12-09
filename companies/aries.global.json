@@ -1,0 +1,12 @@
+{
+  "name": "Aries",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ariesglobal"
+  },
+  "searched": "2026-12-08"
+}

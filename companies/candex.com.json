@@ -1,0 +1,12 @@
+{
+  "name": "Candex",
+  "description": "Vendor management and payment platform for enterprise procurement teams.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "candex"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Corvera",
+  "status": "active",
+  "description": "The AI sales agent for CPG brands",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "corvera"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

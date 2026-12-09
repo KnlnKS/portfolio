@@ -1,0 +1,12 @@
+{
+  "name": "A Security",
+  "description": "A Security is the autonomous offensive security and remediation platform built for organizations where failure is not an option. A runs the full offensive lifecycle, continuously finding and chaining vulnerabilities to…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "a_security/ea.007"
+  },
+  "searched": "2026-12-09"
+}

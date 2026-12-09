@@ -1,0 +1,12 @@
+{
+  "name": "Different",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "differentai"
+  },
+  "searched": "2026-12-08"
+}

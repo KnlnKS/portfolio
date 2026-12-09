@@ -1,0 +1,8 @@
+{
+  "name": "Mine",
+  "status": "inactive",
+  "description": "The AI personal finance company.",
+  "investors": [
+    "y-combinator"
+  ]
+}

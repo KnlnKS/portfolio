@@ -1,0 +1,15 @@
+{
+  "name": "Super",
+  "description": "Super is an insurtech company that offers a subscription service for home care and repair.",
+  "investors": [
+    "lux-capital",
+    "8vc"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "super"
+    },
+    "why": "The Lever board super is Super, checked by hand: Super's Lever postings describe its subscription home care and repair company, matching hellosuper.com home warranty. hellosuper.com links no board that discovery could find or confirm."
+  }
+}

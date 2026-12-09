@@ -1,0 +1,13 @@
+{
+  "name": "Orderful",
+  "status": "active",
+  "description": "Orderful is a network connecting the world's supply chain. Our SaaS platform enables buyers and sellers to immediately trade supply chain data. Enterprises connect once to our API and immediately trade EDI data with any…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "orderful"
+  },
+  "searched": "2026-12-08"
+}

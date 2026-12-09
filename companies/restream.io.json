@@ -1,0 +1,14 @@
+{
+  "name": "Restream",
+  "status": "active",
+  "description": "Restream is a multi-streaming solution that allows producers to analyze and interact with their viewers across platforms. Using the platform, users can stream live video to any live stream service. The platform includes…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "restream"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

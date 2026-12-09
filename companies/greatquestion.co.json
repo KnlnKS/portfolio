@@ -1,0 +1,13 @@
+{
+  "name": "Great Question",
+  "status": "active",
+  "description": "User research on autopilot.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "greatquestion"
+  },
+  "searched": "2026-12-08"
+}

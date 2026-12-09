@@ -1,0 +1,15 @@
+{
+  "name": "Sorare",
+  "status": "active",
+  "description": "Sorare is a blockchain-based fantasy football platform designed to let managers trade official digital collectibles.",
+  "investors": [
+    "bessemer",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sorare"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

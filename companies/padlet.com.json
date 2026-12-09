@@ -1,0 +1,15 @@
+{
+  "name": "Padlet",
+  "status": "active",
+  "description": "Papyrus → Parchment → Paper → Padlet",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "padlet"
+    },
+    "why": "The Ashby board padlet is Padlet, checked by hand: postings describe Padlet's education collaboration software. padlet.com links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Vori",
+  "status": "active",
+  "description": "Vori is a modern operating system for supermarkets",
+  "investors": [
+    "y-combinator",
+    "south-park-commons",
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vori"
+  },
+  "searched": "2026-12-08"
+}

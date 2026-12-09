@@ -1,0 +1,14 @@
+{
+  "name": "Bree",
+  "status": "active",
+  "description": "Chime for Canada, starting with cash advances",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bree"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

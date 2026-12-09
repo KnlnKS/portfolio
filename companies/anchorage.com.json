@@ -1,0 +1,15 @@
+{
+  "name": "Anchorage",
+  "status": "active",
+  "description": "Anchorage Digital is a regulated crypto platform that provides institutions with integrated financial services and infrastructure solutions. With the only federally chartered crypto bank in the US, as well as Anchorage…",
+  "investors": [
+    "a16z",
+    "khosla-ventures",
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "anchorage"
+  },
+  "searched": "2026-12-08"
+}

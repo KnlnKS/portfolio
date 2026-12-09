@@ -1,0 +1,14 @@
+{
+  "name": "Pyka",
+  "status": "active",
+  "description": "Autonomous electric airplanes",
+  "investors": [
+    "y-combinator",
+    "obvious-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "pyka"
+  },
+  "searched": "2026-12-08"
+}

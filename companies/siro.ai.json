@@ -1,0 +1,12 @@
+{
+  "name": "Siro",
+  "investors": [
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "siro"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

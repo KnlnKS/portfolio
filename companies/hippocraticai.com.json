@@ -1,0 +1,15 @@
+{
+  "name": "Hippocratic AI",
+  "status": "active",
+  "description": "Safety-focused LLM for healthcare “super staffing”",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hippocratic%20ai"
+  },
+  "searched": "2026-12-08"
+}

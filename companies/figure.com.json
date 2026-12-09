@@ -1,0 +1,12 @@
+{
+  "name": "Figure",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "figure"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

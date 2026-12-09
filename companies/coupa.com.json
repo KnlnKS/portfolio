@@ -1,0 +1,14 @@
+{
+  "name": "Coupa",
+  "status": "exited",
+  "investors": [
+    "battery-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "coupa"
+    },
+    "why": "The Lever board coupa is Coupa, checked by hand: postings describe Coupa's total spend management platform. coupa.com links no board that discovery could find or confirm."
+  }
+}

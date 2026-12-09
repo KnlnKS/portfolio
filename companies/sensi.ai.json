@@ -1,0 +1,13 @@
+{
+  "name": "Sensi.AI",
+  "status": "active",
+  "description": "Clanz Technologies offers an audio-based system designed to support security in human interactions. The system works by connecting to devices that record audio. It analyzes audio data to find unusual sounds or patterns…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sensi-ai"
+  },
+  "searched": "2026-12-08"
+}

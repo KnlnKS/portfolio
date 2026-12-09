@@ -1,0 +1,14 @@
+{
+  "name": "All Turtles",
+  "status": "active",
+  "description": "All Turtles makes products first, companies later. We partner with founding teams to solve everyday problems with practical AI. Our products include Butter.ai, Disco, DoNotPay, Edwin, Leade.rs, Octane AI, Replika, Spot,…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "allturtles"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

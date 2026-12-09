@@ -1,0 +1,14 @@
+{
+  "name": "Atomic Industries",
+  "status": "active",
+  "description": "Software orchestrated mass production of plastics",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atomicindustries"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

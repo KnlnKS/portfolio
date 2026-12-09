@@ -1,0 +1,13 @@
+{
+  "name": "Mytos",
+  "status": "active",
+  "description": "Robotic human cell manufacturing",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "mytos"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Proof Holdings",
+  "status": "active",
+  "description": "At PROOF, we’re focused on creating unique experiences for collectors to connect with artists and to own and champion their art. Art is more than a floor price—it’s humanity’s handprint on the world.",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Yuga Labs acquired PROOF in February 2024, and the board its careers link names no longer exists."
+  }
+}

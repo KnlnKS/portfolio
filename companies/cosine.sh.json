@@ -1,0 +1,13 @@
+{
+  "name": "Cosine",
+  "status": "active",
+  "description": "Fully Agentic SWE",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cosine"
+  },
+  "searched": "2026-12-08"
+}

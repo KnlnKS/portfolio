@@ -1,0 +1,12 @@
+{
+  "name": "Pillar Space Systems",
+  "description": "Building reusable satellites",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pillarspace"
+  },
+  "searched": "2026-12-08"
+}

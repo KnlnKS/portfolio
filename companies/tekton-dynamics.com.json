@@ -1,0 +1,13 @@
+{
+  "name": "Tekton Dynamics",
+  "status": "active",
+  "description": "AI control layer for welding robots",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tekton-dynamics"
+  },
+  "searched": "2026-12-08"
+}

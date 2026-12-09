@@ -1,0 +1,14 @@
+{
+  "name": "LayerZero",
+  "status": "active",
+  "description": "LayerZero is an omnichain interoperability protocol that allows dApps to build across multiple blockchains in a trustless, efficient manner. LayerZero connects dApps across chains using on-chain Ultra Light Nodes, which…",
+  "investors": [
+    "sequoia",
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "layerzerolabs"
+  },
+  "searched": "2026-12-08"
+}

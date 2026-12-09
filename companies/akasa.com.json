@@ -1,0 +1,14 @@
+{
+  "name": "AKASA",
+  "status": "active",
+  "description": "AI automation platform for end-to-end revenue cycle management",
+  "investors": [
+    "a16z",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "akasa"
+  },
+  "searched": "2026-12-08"
+}

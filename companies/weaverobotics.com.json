@@ -1,0 +1,13 @@
+{
+  "name": "Weave Robotics",
+  "status": "active",
+  "description": "Practical and delightful home robots",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "weaverobotics"
+  },
+  "searched": "2026-12-09"
+}

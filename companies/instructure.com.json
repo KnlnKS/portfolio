@@ -1,0 +1,15 @@
+{
+  "name": "Instructure, Inc. (NYSE:INST)",
+  "status": "exited",
+  "description": "Instructure is an educational technology company. Instructure went public in November 2015 (NYSE: INST).",
+  "investors": [
+    "insight-partners",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "instructure"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

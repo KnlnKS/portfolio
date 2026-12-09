@@ -1,0 +1,11 @@
+{
+  "name": "Ribbon",
+  "description": "Residential home discovery and purchasing application",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "EasyKnock acquired Ribbon in May 2023, and its domain no longer answers."
+  }
+}

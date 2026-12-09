@@ -1,0 +1,14 @@
+{
+  "name": "Serval",
+  "status": "active",
+  "description": "Serval deploys AI agents for IT. Companies such as Perplexity, Mercor, Vercel, Verkada and Clay use Serval to automate help desk tickets, just-in-time access requests, onboarding and offboarding flows, and more. With…",
+  "investors": [
+    "sequoia",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "serval"
+  },
+  "searched": "2026-12-08"
+}

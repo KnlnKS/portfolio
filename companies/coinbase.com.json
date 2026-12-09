@@ -1,0 +1,18 @@
+{
+  "name": "Coinbase",
+  "status": "exited",
+  "description": "Coinbase is a digital currency wallet and platform where merchants and consumers can transact with digital currencies like bitcoin, ethereum, and litecoin.",
+  "investors": [
+    "a16z",
+    "ribbit-capital",
+    "battery-ventures",
+    "y-combinator",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "coinbase"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

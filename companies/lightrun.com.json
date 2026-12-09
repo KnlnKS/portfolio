@@ -1,0 +1,16 @@
+{
+  "name": "Lightrun",
+  "status": "active",
+  "description": "Lightrun offers tools that enable developers to gain insights from live applications without interrupting their operations. The platform supports dynamic instrumentation, allowing users to add logs, metrics, and traces…",
+  "investors": [
+    "insight-partners",
+    "accel"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "lightrun"
+    },
+    "why": "The Greenhouse board lightrun is Lightrun, hiring in Tel Aviv, checked by hand. It never names lightrun.com, so a guess at it cannot be confirmed."
+  }
+}

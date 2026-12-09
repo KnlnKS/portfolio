@@ -1,0 +1,15 @@
+{
+  "name": "Chime",
+  "status": "exited",
+  "description": "Chime helps members avoid bank fees, save money automatically, and lead healthier financial lives.",
+  "investors": [
+    "menlo-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "chime"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

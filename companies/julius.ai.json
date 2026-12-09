@@ -1,0 +1,15 @@
+{
+  "name": "Julius",
+  "status": "active",
+  "description": "Build and analyze things with AI",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "julius"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

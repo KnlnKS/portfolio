@@ -1,0 +1,15 @@
+{
+  "name": "Very Good Security",
+  "status": "active",
+  "description": "Very Good Security provides a secure payment environment, tracks PCI, and optimizes payment services. They decouple and insulate customer systems and applications from sensitive data. Their security protects data in…",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "verygoodsecurity"
+    },
+    "why": "The Lever board verygoodsecurity is Very Good Security, checked by hand: postings describe VGS payments trust infrastructure. verygoodsecurity.com links no board that discovery could find or confirm."
+  }
+}

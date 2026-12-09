@@ -1,0 +1,13 @@
+{
+  "name": "Hasura",
+  "status": "active",
+  "description": "Hasura is helping to build the modern world of globally relevant, data-driven applications and APIs. Hasura’s range of data access solutions helps organizations accelerate product delivery by instantly connecting data…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "promptql"
+  },
+  "searched": "2026-12-09"
+}

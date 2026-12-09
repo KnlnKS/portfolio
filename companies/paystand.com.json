@@ -1,0 +1,13 @@
+{
+  "name": "PayStand",
+  "description": "Paystand is on a mission to create a more open financial system, starting with B2B payments. Using blockchain and cloud technology, they pioneered Payments-as-a-Service to digitize and automate the entire cash…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "paystand"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

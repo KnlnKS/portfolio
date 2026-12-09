@@ -1,0 +1,13 @@
+{
+  "name": "Navattic",
+  "status": "active",
+  "description": "Interactive product demos",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "navattic"
+  },
+  "searched": "2026-12-08"
+}

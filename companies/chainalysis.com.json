@@ -1,0 +1,15 @@
+{
+  "name": "Chainalysis",
+  "status": "active",
+  "description": "Blockchain data and analysis",
+  "investors": [
+    "ribbit-capital",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "chainalysis-careers"
+  },
+  "searched": "2026-12-08"
+}

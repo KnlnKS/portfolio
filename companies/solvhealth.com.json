@@ -1,0 +1,13 @@
+{
+  "name": "Solv",
+  "status": "active",
+  "description": "Convenient health care booking and cost transparency app.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "solv-health"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Santé",
+  "status": "active",
+  "description": "All-in-one POS for liquor stores",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "santehq-com"
+  },
+  "searched": "2026-12-09"
+}

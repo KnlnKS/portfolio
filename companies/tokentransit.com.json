@@ -1,0 +1,13 @@
+{
+  "name": "Token Transit",
+  "status": "active",
+  "description": "Complete fare payment platform for public transportation",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "token-transit"
+  },
+  "searched": "2026-12-09"
+}

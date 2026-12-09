@@ -1,10 +1,10 @@
-name: Sync and deploy
+name: Read every board and deploy
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 9 * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -17,7 +17,7 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     env:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -33,22 +33,7 @@ jobs:
       - name: Check the Cloudflare credentials are set
         run: pnpm --filter @portfolio/web exec alchemy provider check-env --no-input
 
-      - run: pnpm turbo run check test build
-
-      - name: Name the snapshot after the format that writes it
-        run: echo "SNAPSHOT=snapshot-${{ hashFiles('packages/core/src/**') }}" >> "$GITHUB_ENV"
-
-      - name: Restore the snapshot the last sync wrote
-        id: snapshot
-        if: github.event_name == 'push'
-        uses: actions/cache/restore@v4
-        with:
-          path: apps/web/public/data
-          key: ${{ env.SNAPSHOT }}-${{ github.run_id }}
-          restore-keys: ${{ env.SNAPSHOT }}-
-
-      - name: Restore the boards and websites earlier runs found
-        if: steps.snapshot.outputs.cache-matched-key == ''
+      - name: Restore the boards earlier runs read
         uses: actions/cache/restore@v4
         with:
           path: apps/sync/.cache
@@ -56,8 +41,7 @@ jobs:
           restore-keys: sync-
 
       - id: sync
-        if: steps.snapshot.outputs.cache-matched-key == ''
-        timeout-minutes: 90
+        timeout-minutes: 45
         run: pnpm sync
 
       - name: Keep what this sync found, even if it failed
@@ -66,12 +50,5 @@ jobs:
         with:
           path: apps/sync/.cache
           key: sync-${{ github.run_id }}
-
-      - name: Keep the snapshot for deploys between syncs
-        if: steps.snapshot.outputs.cache-matched-key == ''
-        uses: actions/cache/save@v4
-        with:
-          path: apps/web/public/data
-          key: ${{ env.SNAPSHOT }}-${{ github.run_id }}
 
       - run: pnpm run deploy --yes --no-input

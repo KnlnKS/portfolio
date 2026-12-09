@@ -1,0 +1,14 @@
+{
+  "name": "Albedo",
+  "status": "active",
+  "description": "Full-stack VLEO satellite missions",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "albedo"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

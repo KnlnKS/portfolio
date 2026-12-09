@@ -1,0 +1,9 @@
+{
+  "name": "Trainy",
+  "status": "active",
+  "description": "Infrastructure for managing GPU clusters for training/serving.",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

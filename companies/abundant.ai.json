@@ -1,0 +1,13 @@
+{
+  "name": "Abundant",
+  "status": "active",
+  "description": "Agent simulation and RL for researchers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "abundant"
+  },
+  "searched": "2026-12-08"
+}

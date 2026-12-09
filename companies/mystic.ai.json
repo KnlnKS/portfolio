@@ -1,0 +1,8 @@
+{
+  "name": "Mystic",
+  "status": "inactive",
+  "description": "Low latency API to run and deploy ML models",
+  "investors": [
+    "y-combinator"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "People Data Labs",
+  "description": "API that provides developers with structured data on people and companies.",
+  "investors": [
+    "craft-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "people-data-labs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

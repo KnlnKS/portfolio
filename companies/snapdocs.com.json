@@ -1,0 +1,14 @@
+{
+  "name": "Snapdocs",
+  "status": "active",
+  "description": "Snapdocs is a real estate technology company modernizing the mortgage process for lenders, title and escrow companies as well as consumers.",
+  "investors": [
+    "sequoia",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "snapdocs"
+  },
+  "searched": "2026-12-08"
+}

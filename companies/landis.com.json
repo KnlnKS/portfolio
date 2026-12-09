@@ -1,0 +1,14 @@
+{
+  "name": "Landis",
+  "description": "Landis help renters become homeowners. Its algorithms can tell anyone what they need to buy a home. It helps clients find their dream home, rent it and purchase it when they’re ready to take on a mortgage.",
+  "investors": [
+    "sequoia",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "landis"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

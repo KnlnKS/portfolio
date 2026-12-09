@@ -1,0 +1,14 @@
+{
+  "name": "Arlo",
+  "description": "Arlo offers small and medium-sized businesses affordable health benefits.",
+  "investors": [
+    "general-catalyst",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arlo"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

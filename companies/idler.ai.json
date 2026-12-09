@@ -1,0 +1,13 @@
+{
+  "name": "idler",
+  "status": "active",
+  "description": "Hill-climb any benchmark, for any model, in any domain.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "idler"
+  },
+  "searched": "2026-12-08"
+}

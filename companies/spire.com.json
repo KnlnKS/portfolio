@@ -1,0 +1,14 @@
+{
+  "name": "Spire",
+  "status": "exited",
+  "description": "Spire is a space to cloud data analytics company utilizing satellites to provide maritime, aviation, and weather tracking. Spire Global went public in August 2021 (NYSE: SPIR).",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "spire"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

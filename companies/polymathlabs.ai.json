@@ -1,0 +1,13 @@
+{
+  "name": "Polymath",
+  "status": "active",
+  "description": "Simulation environments for training & evaluating autonomous agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "polymath"
+  },
+  "searched": "2026-12-08"
+}

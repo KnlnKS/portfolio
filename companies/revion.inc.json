@@ -1,0 +1,14 @@
+{
+  "name": "Revion",
+  "status": "active",
+  "description": "Intelligence for Automotive Operations",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "revion"
+  },
+  "searched": "2026-12-08"
+}

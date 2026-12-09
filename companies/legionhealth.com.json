@@ -1,0 +1,13 @@
+{
+  "name": "Legion Health",
+  "status": "active",
+  "description": "Autonomous medical care",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "legionhealth"
+  },
+  "searched": "2026-12-08"
+}

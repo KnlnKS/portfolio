@@ -1,0 +1,13 @@
+{
+  "name": "Rezo Therapeutics",
+  "status": "active",
+  "description": "Mapping PPI networks and PPI interfaces at high resolution to develop precision small molecule therapeutics",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "rezotx"
+  },
+  "searched": "2026-12-08"
+}

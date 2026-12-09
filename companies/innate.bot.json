@@ -1,0 +1,14 @@
+{
+  "name": "Innate",
+  "status": "active",
+  "description": "Personal AI Robots",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "innate"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

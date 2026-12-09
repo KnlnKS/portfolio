@@ -1,0 +1,14 @@
+{
+  "name": "Knoetic",
+  "status": "active",
+  "description": "Knoetic is no-code people analytics platform that provides a unified view of organizational performance metrics (employee retention, recruiting pipelines, pay equity, DEI, engagement, etc).",
+  "investors": [
+    "menlo-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "knoetic"
+  },
+  "searched": "2026-12-08"
+}

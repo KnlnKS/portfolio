@@ -1,0 +1,19 @@
+{
+  "name": "ClickHouse",
+  "status": "active",
+  "description": "ClickHouse is an open-source, column-oriented OLAP database management system that allows users to generate analytical reports using SQL queries in real-time.",
+  "investors": [
+    "lightspeed",
+    "khosla-ventures",
+    "insight-partners",
+    "bessemer",
+    "battery-ventures",
+    "craft-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "clickhouse"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Neuron Industries",
+  "status": "active",
+  "description": "Industrial Controllers built for AI",
+  "investors": [
+    "y-combinator",
+    "obvious-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "neuron"
+  },
+  "searched": "2026-12-09"
+}

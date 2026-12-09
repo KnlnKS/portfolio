@@ -1,0 +1,12 @@
+{
+  "name": "Credit Benchmark",
+  "investors": [
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "creditbenchmark"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

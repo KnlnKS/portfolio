@@ -1,0 +1,14 @@
+{
+  "name": "Mysten Labs",
+  "status": "active",
+  "description": "Mysten Labs develops tools that make web3 secure, reliable, and ready for mass adoption. They create foundational infrastructure to accelerate the adoption of web3.",
+  "investors": [
+    "a16z",
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mystenlabs"
+  },
+  "searched": "2026-12-08"
+}

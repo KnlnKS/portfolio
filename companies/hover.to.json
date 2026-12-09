@@ -1,0 +1,14 @@
+{
+  "name": "Hover",
+  "description": "Hover transforms smartphone photos of any property into an accurate, interactive 3D model, giving homeowners the power to unlock the true potential of their largest economic asset.",
+  "investors": [
+    "menlo-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hover"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

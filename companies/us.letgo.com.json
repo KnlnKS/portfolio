@@ -1,0 +1,10 @@
+{
+  "name": "LetGo",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "OfferUp acquired letgo's US business in 2020, and us.letgo.com no longer resolves."
+  }
+}

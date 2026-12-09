@@ -1,0 +1,12 @@
+{
+  "name": "Odyssey",
+  "description": "Odyssey is an AI lab pioneering world models: causal, multimodal systems that learn to simulate and interact with the world. This foundational technology promises to revolutionize robotics, autonomous driving, agent…",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "odysseyml"
+  },
+  "searched": "2026-12-08"
+}

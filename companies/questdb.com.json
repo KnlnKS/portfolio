@@ -1,0 +1,13 @@
+{
+  "name": "QuestDB",
+  "status": "active",
+  "description": "Data platform for mission-critical real-time workloads",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "questdb-com"
+  },
+  "searched": "2026-12-09"
+}

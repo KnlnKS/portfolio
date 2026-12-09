@@ -1,0 +1,14 @@
+{
+  "name": "LaunchDarkly",
+  "status": "active",
+  "description": "LaunchDarkly is the first scalable feature management platform, enabling development teams to innovate faster by transforming software delivery. It allows gradual, safe feature releases to user segments across any…",
+  "investors": [
+    "insight-partners",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "launchdarkly"
+  },
+  "searched": "2026-12-08"
+}

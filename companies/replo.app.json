@@ -1,0 +1,13 @@
+{
+  "name": "Replo",
+  "status": "active",
+  "description": "Sell anything",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "replo"
+  },
+  "searched": "2026-12-08"
+}

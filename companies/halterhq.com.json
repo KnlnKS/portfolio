@@ -1,0 +1,13 @@
+{
+  "name": "Halter",
+  "status": "active",
+  "description": "Halter is a herd management software that optimizes and modernizes dairy farming.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "halter"
+  },
+  "searched": "2026-12-08"
+}

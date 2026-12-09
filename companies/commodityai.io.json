@@ -1,0 +1,13 @@
+{
+  "name": "CommodityAI",
+  "status": "active",
+  "description": "The AI operating system for commodity operations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "commodityai"
+  },
+  "searched": "2026-12-08"
+}

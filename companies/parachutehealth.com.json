@@ -1,0 +1,13 @@
+{
+  "name": "Parachute Health",
+  "status": "active",
+  "description": "Parachute Health is a provider of medical equipment ordering software. Their mission is to improve patient care through transparent and seamless coordination of medical equipment and supplies.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "parachutehealth"
+  },
+  "searched": "2026-12-08"
+}

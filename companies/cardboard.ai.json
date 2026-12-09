@@ -1,0 +1,13 @@
+{
+  "name": "Cardboard",
+  "status": "active",
+  "description": "AI video editor (raw footage into finished videos)",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cardboard"
+  },
+  "searched": "2026-12-08"
+}

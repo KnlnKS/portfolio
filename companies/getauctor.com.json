@@ -1,0 +1,14 @@
+{
+  "name": "Auctor",
+  "status": "active",
+  "description": "Auctor is the AI-native system of action for the entire software implementation lifecycle. It enables professional services teams and system integrators to deliver faster, more consistently and smarter with every…",
+  "investors": [
+    "sequoia",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "auctor"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ambience Healthcare",
+  "status": "active",
+  "description": "Autonomous, real-time AI medical scribe and clinical workflow platform",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ambiencehealthcare"
+  },
+  "searched": "2026-12-08"
+}

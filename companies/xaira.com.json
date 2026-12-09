@@ -1,0 +1,15 @@
+{
+  "name": "Xaira",
+  "status": "active",
+  "description": "Xaira is reinventing drug R&D using artificial intelligence to rapidly prototype and test antibody and small molecule treatments for diseases with well-understood biological validation.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "xairatherapeutics"
+  },
+  "searched": "2026-12-08"
+}

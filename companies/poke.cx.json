@@ -1,0 +1,15 @@
+{
+  "name": "Poke",
+  "status": "active",
+  "description": "Hi! We're The Interaction Company of California.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "override": {
+    "status": "exited",
+    "aliases": [
+      "interaction.co"
+    ],
+    "why": "General Catalyst lists Poke with no status, and The Interaction Company of California, which makes it, as a second company at interaction.co. They are one company, acquired; its jobs page names an Ashby board that answers 404."
+  }
+}

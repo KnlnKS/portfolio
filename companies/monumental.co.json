@@ -1,0 +1,13 @@
+{
+  "name": "Monumental",
+  "description": "Making construction autonomous",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "monumental"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Styra",
+  "status": "exited",
+  "description": "Declarative authorization service for cloud-native security",
+  "investors": [
+    "battery-ventures",
+    "accel"
+  ]
+}

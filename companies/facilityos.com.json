@@ -1,0 +1,14 @@
+{
+  "name": "FacilityOS",
+  "status": "active",
+  "description": "FacilityOS specializes in facility management and provides visitor management software solutions.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "facilityos"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

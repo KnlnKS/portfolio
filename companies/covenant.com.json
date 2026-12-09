@@ -1,0 +1,12 @@
+{
+  "name": "Covenant",
+  "description": "Covenant is a global defense company headquartered in Washington, D.C., building long-range precision strike weapons for the United States and its allies. Its flagship weapon system, Anthem, combines heavy payload and…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "covenantindustries/3b.00f"
+  },
+  "searched": "2026-12-09"
+}

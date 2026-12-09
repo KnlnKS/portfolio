@@ -1,0 +1,13 @@
+{
+  "name": "Shepherd",
+  "status": "active",
+  "description": "Modernizing commercial insurance",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "shepherd"
+  },
+  "searched": "2026-12-08"
+}

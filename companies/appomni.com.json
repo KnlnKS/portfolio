@@ -1,0 +1,13 @@
+{
+  "name": "AppOmni",
+  "status": "active",
+  "description": "AppOmni is a leading provider of SaaS Security Management software. Its patented technology scans APIs, security controls, and configuration settings to compare the current state of enterprise SaaS deployments against…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "appomni"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "AgentMail (YC S25)",
+  "status": "active",
+  "description": "AgentMail provides an API-first email platform that enables AI agents to send, receive, and manage emails with automation and analytics.",
+  "investors": [
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "agentmail"
+  },
+  "searched": "2026-12-08"
+}

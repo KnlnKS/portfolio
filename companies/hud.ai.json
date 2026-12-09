@@ -1,0 +1,15 @@
+{
+  "name": "HUD",
+  "status": "active",
+  "description": "Platform and marketplace for RL environments and AI data",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "hud"
+    },
+    "why": "The Ashby board hud is HUD, checked by hand: postings describe HUD's infrastructure for AI data and RL simulation research. hud.ai links no board that discovery could find or confirm."
+  }
+}

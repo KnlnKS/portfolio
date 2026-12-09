@@ -1,0 +1,13 @@
+{
+  "name": "Proof of Human",
+  "status": "active",
+  "description": "continuous human verification without CAPTCHAs or user friction",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "proofofhuman"
+  },
+  "searched": "2026-12-08"
+}

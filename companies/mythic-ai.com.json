@@ -1,0 +1,14 @@
+{
+  "name": "Mythic",
+  "description": "Pioneering Analog Compute for AI",
+  "investors": [
+    "lux-capital"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "mythic-ai.com"
+    },
+    "why": "The Lever board mythic-ai.com is Mythic, checked by hand: postings describe Mythic's analog AI compute in Palo Alto and Austin. mythic-ai.com links no board that discovery could find or confirm."
+  }
+}

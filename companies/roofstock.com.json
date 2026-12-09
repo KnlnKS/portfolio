@@ -1,0 +1,15 @@
+{
+  "name": "RoofStock",
+  "status": "active",
+  "description": "Roofstock is a pioneering online marketplace created exclusively for investing in leased Single-Family Rental homes that generate cash flow day one. Created by investors for investors, Roofstock provides research,…",
+  "investors": [
+    "lightspeed",
+    "khosla-ventures",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "roofstock"
+  },
+  "searched": "2026-12-08"
+}

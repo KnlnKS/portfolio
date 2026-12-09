@@ -1,0 +1,13 @@
+{
+  "name": "Dodo",
+  "status": "active",
+  "description": "AI agents that handle communications for clinics",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dodo"
+  },
+  "searched": "2026-12-08"
+}

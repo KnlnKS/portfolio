@@ -1,0 +1,14 @@
+{
+  "name": "Perplexity",
+  "status": "active",
+  "description": "Perplexity AI is an AI-chat-based conversational search engine that delivers answers to questions using language models.",
+  "investors": [
+    "bessemer",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "perplexity"
+  },
+  "searched": "2026-12-08"
+}

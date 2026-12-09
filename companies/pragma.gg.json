@@ -1,0 +1,14 @@
+{
+  "name": "Pragma",
+  "status": "active",
+  "description": "Pragma is a “backend game engine” that enables multiplayer and social games. Pragma provides developers full extensibility, visibility, and scalability. Our platform is made up of 5 interconnected applications: Accounts…",
+  "investors": [
+    "insight-partners",
+    "greylock"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "pragma"
+  },
+  "searched": "2026-12-08"
+}

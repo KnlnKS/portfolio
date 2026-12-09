@@ -1,0 +1,14 @@
+{
+  "name": "Spruce Systems",
+  "status": "active",
+  "description": "Spruce is building a future where users control their identity and data across all digital interactions.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "spruceid"
+  },
+  "searched": "2026-12-08"
+}

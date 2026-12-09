@@ -1,0 +1,13 @@
+{
+  "name": "Angle Health",
+  "status": "active",
+  "description": "Health Insurance for Startups",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "anglehealth"
+  },
+  "searched": "2026-12-08"
+}

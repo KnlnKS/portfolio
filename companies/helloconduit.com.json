@@ -1,0 +1,13 @@
+{
+  "name": "Conduit",
+  "status": "active",
+  "description": "The operating system for shipping and receiving.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "conduit"
+  },
+  "searched": "2026-12-09"
+}

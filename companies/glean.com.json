@@ -1,0 +1,17 @@
+{
+  "name": "Glean",
+  "status": "active",
+  "description": "Glean is the work assistant with intuition. It brings all your company’s knowledge together, so you can search for exactly what you need and discover the things you should know. Glean searches across all your company’s…",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "general-catalyst",
+    "craft-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gleanwork"
+  },
+  "searched": "2026-12-08"
+}

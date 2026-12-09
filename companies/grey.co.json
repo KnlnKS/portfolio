@@ -1,0 +1,13 @@
+{
+  "name": "Grey",
+  "status": "active",
+  "description": "Banking services for remote workers and digital nomads",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "grey"
+  },
+  "searched": "2026-12-09"
+}

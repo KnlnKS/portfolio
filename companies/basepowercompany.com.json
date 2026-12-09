@@ -1,0 +1,16 @@
+{
+  "name": "Base Power",
+  "status": "active",
+  "description": "Base is the modern power company built for the electric era. We are building a reliable and affordable home energy service — powered by distributed batteries. Our technology supports the grid during times of peak need…",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "ribbit-capital",
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "base-power"
+  },
+  "searched": "2026-12-08"
+}

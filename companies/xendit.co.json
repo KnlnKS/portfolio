@@ -1,0 +1,17 @@
+{
+  "name": "Xendit",
+  "status": "active",
+  "description": "Xendit is a Southeast Asian fintech company that provides payment infrastructure across Indonesia and the Philippines. Xendit processes payments, runs marketplaces, disburses payroll and loans, detects fraud, and helps…",
+  "investors": [
+    "insight-partners",
+    "y-combinator",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "xendit"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

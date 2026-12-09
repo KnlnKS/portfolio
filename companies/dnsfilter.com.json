@@ -1,0 +1,13 @@
+{
+  "name": "DNSFilter",
+  "status": "active",
+  "description": "DNSFilter is a developer of a cloud-based filtering DNS platform intended to facilitate intelligent web content filtering. The company's DNS service utilizes artificial intelligence to filter content and also provides…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dnsfilter"
+  },
+  "searched": "2026-12-08"
+}

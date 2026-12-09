@@ -1,0 +1,14 @@
+{
+  "name": "Vorticity",
+  "status": "active",
+  "description": "The Fastest Scientific Computing Platform on the Planet",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vorticity"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

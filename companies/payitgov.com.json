@@ -1,0 +1,13 @@
+{
+  "name": "PayIt",
+  "status": "active",
+  "description": "PayIt is a digital government services provider that simplifies business through its mobile transaction and payment platform.",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "payit"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Schrödinger",
+  "status": "exited",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "schrdinger"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Oak",
+  "status": "active",
+  "description": "identity operating system",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "oak"
+  },
+  "searched": "2026-12-08"
+}

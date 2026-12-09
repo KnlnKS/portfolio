@@ -1,0 +1,13 @@
+{
+  "name": "Quicknode",
+  "status": "active",
+  "description": "Infrastructure and tools to build and scale blockchain applications.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quicknode"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Hypercore",
+  "status": "active",
+  "description": "Hypercore provides a cloud-based loan management platform that supports lenders in handling loan portfolios from origination through repayment. The company’s software centralizes loan data, automates routine workflows,…",
+  "investors": [
+    "insight-partners",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hypercore"
+  },
+  "searched": "2026-12-08"
+}

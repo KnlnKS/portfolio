@@ -1,0 +1,13 @@
+{
+  "name": "Wardstone",
+  "status": "active",
+  "description": "The Modular Interceptor Platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "wardstone-space"
+  },
+  "searched": "2026-12-09"
+}

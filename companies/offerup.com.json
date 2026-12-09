@@ -1,0 +1,15 @@
+{
+  "name": "OfferUp",
+  "status": "active",
+  "description": "OfferUp provides an online and mobile C2C marketplace app for people to buy and sell electronics, furniture, and cars.",
+  "investors": [
+    "a16z",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "offerup"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

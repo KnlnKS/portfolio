@@ -1,0 +1,13 @@
+{
+  "name": "Raft",
+  "status": "active",
+  "description": "Raft is an intelligent freight platform that works with TMSs to orchestrate, automate and streamline data processing, transactions, approvals, and workflows across the shipment lifecycle, improving communications and…",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "raft"
+  },
+  "searched": "2026-12-08"
+}

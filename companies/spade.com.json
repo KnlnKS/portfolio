@@ -1,0 +1,15 @@
+{
+  "name": "Spade",
+  "status": "active",
+  "description": "Spade is building the next generation of card transaction infrastructure. Their API provides granular merchant, category, and location details for card transactions in real-time. Their customers, including leading card…",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "spade"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

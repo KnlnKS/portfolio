@@ -1,0 +1,14 @@
+{
+  "name": "Eon",
+  "status": "active",
+  "description": "Eon transforms your cloud backups into an accessible, useful asset. Use Eon to back up your entire cloud environment with automatic mapping and classification, so you only store what you need. Nothing more, nothing less.",
+  "investors": [
+    "sequoia",
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "eonio"
+  },
+  "searched": "2026-12-08"
+}

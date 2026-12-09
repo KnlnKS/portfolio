@@ -1,0 +1,13 @@
+{
+  "name": "Flow",
+  "status": "active",
+  "description": "The US residential real estate needs to be updated. Enter Flow, a solution to these changing residential real estate dynamics.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "flowlife"
+  },
+  "searched": "2026-12-08"
+}

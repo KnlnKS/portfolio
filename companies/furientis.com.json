@@ -1,0 +1,13 @@
+{
+  "name": "Furientis",
+  "status": "active",
+  "description": "Furientis is building low-cost, high-manufacturability defensive interceptors.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "furientis"
+  },
+  "searched": "2026-12-08"
+}

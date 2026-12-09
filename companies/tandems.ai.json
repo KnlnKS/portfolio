@@ -1,0 +1,12 @@
+{
+  "name": "Tandems",
+  "description": "Investment account aggregation platform for retail investors",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "tandems"
+  },
+  "searched": "2026-12-08"
+}

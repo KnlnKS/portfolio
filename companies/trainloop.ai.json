@@ -1,0 +1,9 @@
+{
+  "name": "TrainLoop",
+  "status": "active",
+  "description": "Training infrastructure for long horizon agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

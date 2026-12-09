@@ -1,0 +1,14 @@
+{
+  "name": "Revise Robotics",
+  "status": "active",
+  "description": "Automating refurbishment of $1T in consumer electronics",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "reviserobotics"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

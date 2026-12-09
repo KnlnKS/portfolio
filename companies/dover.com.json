@@ -1,0 +1,14 @@
+{
+  "name": "Dover",
+  "status": "active",
+  "description": "Your startup's all-in-one recruiting solution",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "dover"
+  },
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Conway",
+  "status": "active",
+  "description": "Conway is an AI research lab developing models, inference engines, and personal AI products that run directly on users’ devices.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "conway"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Miter",
+  "status": "active",
+  "description": "Miter is a workforce platform for the construction industry – handling HR & Benefits, payroll & compliance, expense management, timesheets, and scheduling.",
+  "investors": [
+    "bessemer",
+    "battery-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "miter"
+  },
+  "searched": "2026-12-08"
+}

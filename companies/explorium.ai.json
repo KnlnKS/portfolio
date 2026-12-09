@@ -1,0 +1,13 @@
+{
+  "name": "Explorium",
+  "status": "active",
+  "description": "Explorium offers a new breed of data science platform, fueled by Automated Data and Feature Discovery. By dynamically integrating a company’s internal data with thousands of external sources, the Explorium platform is…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "explorium/b4.00e"
+  },
+  "searched": "2026-12-09"
+}

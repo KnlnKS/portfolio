@@ -1,0 +1,12 @@
+{
+  "name": "Edge Delta",
+  "description": "Edge Delta is an automated observability platform that gives enterprises distributed stream processing, federated machine learning, and intelligent data pipeline capabilities.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "edgedelta"
+  },
+  "searched": "2026-12-08"
+}

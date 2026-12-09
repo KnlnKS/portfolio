@@ -1,0 +1,13 @@
+{
+  "name": "Ultra",
+  "status": "active",
+  "description": "Practical, general-purpose robots for repetitive industrial tasks",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "ultra"
+  },
+  "searched": "2026-12-09"
+}

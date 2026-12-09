@@ -1,0 +1,15 @@
+{
+  "name": "Formation Bio",
+  "status": "active",
+  "description": "Formation Bio is a tech and AI-native pharma company differentiated by radically more efficient drug development.",
+  "investors": [
+    "sequoia",
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "formationbio"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

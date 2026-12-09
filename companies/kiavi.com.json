@@ -1,0 +1,12 @@
+{
+  "name": "Kiavi",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "kiavi"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Knock",
+  "description": "Developer infrastructure for sending in-app, email, push, and SMS notifications.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "knock"
+  },
+  "searched": "2026-12-08"
+}

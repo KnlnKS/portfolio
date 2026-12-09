@@ -1,0 +1,14 @@
+{
+  "name": "Stability AI",
+  "status": "active",
+  "description": "Headquartered in London with developers distributed across the globe, Stability AI was founded by Emad Mostaque as the first open-source, artificial intelligence (AI) company developing breakthrough technologies for the…",
+  "investors": [
+    "lightspeed",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "stabilityai"
+  },
+  "searched": "2026-12-08"
+}

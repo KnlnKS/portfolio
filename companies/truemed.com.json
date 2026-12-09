@@ -1,0 +1,14 @@
+{
+  "name": "Truemed",
+  "status": "active",
+  "description": "Payment rails to spend tax-advantaged healthcare dollars on prevention, including exercise, supplements, and healthy food",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "truemed"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

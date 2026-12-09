@@ -1,0 +1,9 @@
+{
+  "name": "Spacelift",
+  "status": "active",
+  "description": "Spacelift is an infrastructure orchestration platform that manages provisioning, configuration, and governance workflows across tools like Terraform, Ansible, OpenTofu, Kubernetes, Pulumi, and CloudFormation. It…",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Evernote",
+  "status": "exited",
+  "description": "Evernote brings your life’s work together in one digital workspace. It makes it easy to capture and organize notes and collaborate in a single workspace.",
+  "investors": [
+    "sequoia",
+    "salesforce-ventures",
+    "coatue"
+  ]
+}

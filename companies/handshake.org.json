@@ -1,0 +1,10 @@
+{
+  "name": "Handshake",
+  "status": "active",
+  "description": "Handshake is a decentralized permissionless naming protocol where every peer is in charge of the root DNS zone. It aims to create an alternative to certificate authorities and naming systems.",
+  "investors": [
+    "sequoia",
+    "greylock"
+  ],
+  "searched": "2026-12-08"
+}

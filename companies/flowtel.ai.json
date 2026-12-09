@@ -1,0 +1,14 @@
+{
+  "name": "Flowtel",
+  "status": "active",
+  "description": "The AI Voice agents for hotels",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flowtel"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

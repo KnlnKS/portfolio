@@ -1,0 +1,15 @@
+{
+  "name": "Automat",
+  "status": "active",
+  "description": "Automat is building the infrastructure for agentic work. AI agents that don't just follow scripts but reason about goals, adapt to changing conditions, and operate any computer application autonomously — the same way a…",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "automat"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

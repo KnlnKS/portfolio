@@ -1,0 +1,13 @@
+{
+  "name": "Amperos",
+  "status": "active",
+  "description": "Amperos is a multi-agent platform for processing medical claims.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "amperos"
+  },
+  "searched": "2026-12-08"
+}

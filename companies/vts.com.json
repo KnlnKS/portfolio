@@ -1,0 +1,14 @@
+{
+  "name": "VTS",
+  "status": "active",
+  "description": "VTS is a commercial real estate technology company that provides software for leasing, asset management, property management, and tenant engagement. Its platform helps real estate owners and operators manage property…",
+  "investors": [
+    "insight-partners",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "vts"
+  },
+  "searched": "2026-12-08"
+}

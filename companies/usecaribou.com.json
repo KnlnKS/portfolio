@@ -1,0 +1,14 @@
+{
+  "name": "Caribou",
+  "status": "active",
+  "description": "Transfer pricing software with the experts built in",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "caribou"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

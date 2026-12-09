@@ -1,0 +1,14 @@
+{
+  "name": "Engram",
+  "status": "active",
+  "description": "Engram trains AI on your unique context so it can match or beat frontier models while using between 1% and 10% as many tokens. The company’s models study your world and anticipate your questions in advance, forming…",
+  "investors": [
+    "sequoia",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "engram"
+  },
+  "searched": "2026-12-08"
+}

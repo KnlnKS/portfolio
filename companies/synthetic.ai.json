@@ -1,0 +1,12 @@
+{
+  "name": "Synthetic",
+  "description": "Synthetic provides an autonomous accounting agent that processes financial data and produces completed monthly books with minimal manual input. Its system handles tasks such as transaction categorization,…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "synthetic"
+  },
+  "searched": "2026-12-08"
+}

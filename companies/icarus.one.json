@@ -1,0 +1,14 @@
+{
+  "name": "Icarus",
+  "status": "active",
+  "description": "Stratospheric birds for defense",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "icarus"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

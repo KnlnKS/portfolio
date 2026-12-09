@@ -1,0 +1,15 @@
+{
+  "name": "SpotOn",
+  "status": "active",
+  "description": "SpotOn offers an end-to-end cloud-based tech stack for small business owners, including software to help process payments, market the business, pull reports, manage customer loyalty programs, manage customer reviews,…",
+  "investors": [
+    "a16z",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "spoton"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

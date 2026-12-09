@@ -1,0 +1,14 @@
+{
+  "name": "Hotplate",
+  "status": "active",
+  "description": "Online ordering platform for independent chefs and bakers.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hotplate"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

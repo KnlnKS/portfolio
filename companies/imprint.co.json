@@ -1,0 +1,13 @@
+{
+  "name": "Imprint",
+  "description": "Co-branded financial products",
+  "investors": [
+    "khosla-ventures",
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "imprint"
+  },
+  "searched": "2026-12-08"
+}

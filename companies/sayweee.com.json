@@ -1,0 +1,13 @@
+{
+  "name": "Weee!",
+  "status": "active",
+  "description": "Weee! is a notable e-grocer and delivery platform for Asian and ethnic communities in North America.",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "weee"
+  },
+  "searched": "2026-12-08"
+}

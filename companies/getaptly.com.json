@@ -1,0 +1,13 @@
+{
+  "name": "Aptly",
+  "status": "active",
+  "description": "CRM and Workflow Management for Property Teams",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "aptly"
+  },
+  "searched": "2026-12-09"
+}

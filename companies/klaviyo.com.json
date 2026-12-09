@@ -1,0 +1,14 @@
+{
+  "name": "Klaviyo",
+  "status": "exited",
+  "description": "Intelligent marketing automation powered by customer data",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "klaviyo"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

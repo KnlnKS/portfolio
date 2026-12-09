@@ -1,0 +1,13 @@
+{
+  "name": "Tavily",
+  "status": "active",
+  "description": "Tavily is a search engine for LLMs and RAG that connects AI agents to the real-time web. The company provides a platform that enables AI agents to navigate live web data through a single, developer-friendly search…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tavily"
+  },
+  "searched": "2026-12-08"
+}

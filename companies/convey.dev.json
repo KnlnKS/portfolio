@@ -1,0 +1,14 @@
+{
+  "name": "Convey",
+  "description": "Convey helps leading enterprises deploy digital teammates that run autonomously in the background. Since Q3 2025, Convey teammates have completed over 900,000 hours of work for companies like NBCUniversal, Samsara,…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "conveydev"
+    },
+    "why": "The Ashby board conveydev is Convey, checked by hand: every posting opens with About Convey and describes its AI teammates for operations. convey.dev links no board that discovery could find or confirm."
+  }
+}

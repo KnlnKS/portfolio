@@ -1,0 +1,12 @@
+{
+  "name": "Longshot",
+  "description": "Longshot builds ground-based gas guns that accelerate payloads to hypersonic speeds, first to offer test capacity to defense and aerospace teams and later to launch cargo to space.",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "longshot"
+  },
+  "searched": "2026-12-08"
+}

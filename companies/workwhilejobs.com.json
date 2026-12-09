@@ -1,0 +1,13 @@
+{
+  "name": "WorkWhile",
+  "description": "WorkWhile is an hourly labor marketplace that connects businesses with flexible professionals for various job opportunities. The platform allows companies to find workers for events and warehouse tasks, ensuring that…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "workwhilejobs"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

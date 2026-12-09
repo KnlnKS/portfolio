@@ -1,0 +1,13 @@
+{
+  "name": "Breaker",
+  "status": "active",
+  "description": "Breaker builds software that puts an AI brain on teams of robots, enabling defense mission operators to command them via voice in plain English.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "breaker"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NewLimit",
+  "description": "NewLimit is a biotechnology company working to extend human healthspan by developing epigenetic reprogramming therapies.",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "newlimit"
+  },
+  "searched": "2026-12-08"
+}

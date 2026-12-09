@@ -1,0 +1,13 @@
+{
+  "name": "DEFCON AI",
+  "status": "active",
+  "description": "DEFCON AI is a modeling, simulation, and analysis (MS&A) company that provides cutting-edge technology solutions for the next generation of logistics and mobility decision making.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "defcon"
+  },
+  "searched": "2026-12-08"
+}

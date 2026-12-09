@@ -1,0 +1,14 @@
+{
+  "name": "Citizen",
+  "description": "Citizen is a personal safety app and mobile protection service.",
+  "investors": [
+    "sequoia",
+    "lux-capital",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "citizen"
+  },
+  "searched": "2026-12-08"
+}

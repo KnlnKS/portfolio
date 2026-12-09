@@ -1,0 +1,13 @@
+{
+  "name": "Relling",
+  "status": "active",
+  "description": "deploying the first billion robots for manufacturing",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "relling"
+  },
+  "searched": "2026-12-08"
+}

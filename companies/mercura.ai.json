@@ -1,0 +1,13 @@
+{
+  "name": "Mercura",
+  "status": "active",
+  "description": "AI quote & order processing for technical distributors & manufacturers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mercura"
+  },
+  "searched": "2026-12-08"
+}

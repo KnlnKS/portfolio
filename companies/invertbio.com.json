@@ -1,0 +1,13 @@
+{
+  "name": "Invert",
+  "status": "active",
+  "description": "Data analytics software for biomanufacturing.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "invert"
+  },
+  "searched": "2026-12-08"
+}

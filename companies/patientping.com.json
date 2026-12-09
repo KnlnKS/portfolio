@@ -1,0 +1,9 @@
+{
+  "name": "PatientPing",
+  "status": "exited",
+  "description": "Care coordination platform that generates real-time notifications when patients transition across sites of care",
+  "investors": [
+    "a16z",
+    "gv"
+  ]
+}

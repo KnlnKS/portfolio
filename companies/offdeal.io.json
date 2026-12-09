@@ -1,0 +1,13 @@
+{
+  "name": "OffDeal",
+  "status": "active",
+  "description": "AI-native investment bank for small businesses",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "offdeal"
+  },
+  "searched": "2026-12-08"
+}

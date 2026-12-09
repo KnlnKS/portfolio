@@ -1,0 +1,18 @@
+{
+  "name": "Kavak",
+  "status": "active",
+  "description": "KAVAK is an online platform that offers insight into buying and selling used cars.",
+  "investors": [
+    "a16z",
+    "founders-fund",
+    "ribbit-capital",
+    "general-catalyst"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "kavak"
+    },
+    "why": "The Lever board kavak is Kavak, checked by hand: postings describe Kavak, the Mexican used-car unicorn. kavak.com links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Torch Dental",
+  "status": "active",
+  "description": "Torch Dental is the all-in-one solution for dental practices' supply ordering and inventory management needs.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "torchdental"
+  },
+  "searched": "2026-12-08"
+}

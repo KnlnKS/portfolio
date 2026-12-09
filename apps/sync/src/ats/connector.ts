@@ -26,21 +26,12 @@ export const Posting = Schema.Struct({
 });
 export type Posting = typeof Posting.Type;
 
-export interface BoardOwner {
-  readonly name: string;
-  readonly website: string | undefined;
-}
-
 export interface AtsConnector {
   readonly ats: Ats;
   readonly find: (html: string) => readonly string[];
-  readonly owner?: (
+  readonly vouching?: (
     board: string
-  ) => Effect.Effect<
-    BoardOwner | undefined,
-    SourceError,
-    HttpClient.HttpClient
-  >;
+  ) => Effect.Effect<string, SourceError, HttpClient.HttpClient>;
   readonly postings: (
     board: string
   ) => Effect.Effect<

@@ -1,0 +1,13 @@
+{
+  "name": "Hive Health",
+  "status": "active",
+  "description": "Simplified digital health insurance for Filipino SMBs",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hivehealth"
+  },
+  "searched": "2026-12-08"
+}

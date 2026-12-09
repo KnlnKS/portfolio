@@ -1,0 +1,13 @@
+{
+  "name": "Cosmos",
+  "description": "Your space for inspiration.",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cosmos.so"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

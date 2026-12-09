@@ -1,0 +1,14 @@
+{
+  "name": "SeatGeek",
+  "status": "active",
+  "description": "Mobile-focused ticketing platform for events",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "seatgeek"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

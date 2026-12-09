@@ -1,0 +1,13 @@
+{
+  "name": "Runta",
+  "status": "active",
+  "description": "Runta is a systems software company rebuilding compute for AI agents with secure, efficient, fully stateful computer environments that can run locally or in the cloud.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "runta"
+  },
+  "searched": "2026-12-08"
+}

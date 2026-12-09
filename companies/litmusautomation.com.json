@@ -1,0 +1,13 @@
+{
+  "name": "Litmus Automation",
+  "status": "active",
+  "description": "Litmus is an IIoT company that enables data collection, analytics, and management with an Intelligent Edge Computing Platform for Industrial IoT. It provides the solution to transform critical edge data into actionable…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "litmus"
+  },
+  "searched": "2026-12-08"
+}

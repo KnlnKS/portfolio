@@ -1,0 +1,12 @@
+{
+  "name": "Stedi",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stedi"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

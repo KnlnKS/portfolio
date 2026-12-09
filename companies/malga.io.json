@@ -1,0 +1,15 @@
+{
+  "name": "Malga",
+  "status": "active",
+  "description": "Malga is an API to accept payments with multiple payment providers",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "malga"
+    },
+    "why": "The Ashby board malga is Malga, checked by hand: Ashby board named Malga links to plugpagamentos.com (Malga's former name) with a Portuguese talent pool. malga.io links no board that discovery could find or confirm."
+  }
+}

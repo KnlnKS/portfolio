@@ -1,0 +1,13 @@
+{
+  "name": "Trail",
+  "status": "active",
+  "description": "AI-powered document processing",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "trailhq"
+  },
+  "searched": "2026-12-08"
+}

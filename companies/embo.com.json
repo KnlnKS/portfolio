@@ -1,0 +1,13 @@
+{
+  "name": "Embo",
+  "status": "active",
+  "description": "Embo is developing AI models that help humanoid robots understand the physical world, learn motor skills, and perform tasks in new environments.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "embo"
+  },
+  "searched": "2026-12-08"
+}

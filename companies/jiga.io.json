@@ -1,0 +1,14 @@
+{
+  "name": "Jiga",
+  "status": "active",
+  "description": "Source better parts by partnering directly with vetted manufacturers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "jiga"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

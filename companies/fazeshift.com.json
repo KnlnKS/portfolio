@@ -1,0 +1,13 @@
+{
+  "name": "Fazeshift",
+  "status": "active",
+  "description": "AI agent for Accounts Receivable",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fazeshift"
+  },
+  "searched": "2026-12-08"
+}

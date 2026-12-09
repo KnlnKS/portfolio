@@ -1,0 +1,14 @@
+{
+  "name": "Frec",
+  "status": "active",
+  "description": "Better and smarter ways to manage your money.",
+  "investors": [
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "frec"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

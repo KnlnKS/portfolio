@@ -1,0 +1,14 @@
+{
+  "name": "Zerocater",
+  "status": "active",
+  "description": "Zerocater is revolutionizing how companies feed their employees",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zerocater"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

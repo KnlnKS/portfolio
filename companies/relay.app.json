@@ -1,0 +1,12 @@
+{
+  "name": "Relay",
+  "status": "active",
+  "description": "Relay.app lets you automate workflows across apps that need a Human in the Loop through features like manual approvals and decisions.",
+  "investors": [
+    "a16z"
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Its site says Relay.app shut down in September 2026."
+  }
+}

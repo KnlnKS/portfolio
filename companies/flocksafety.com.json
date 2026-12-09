@@ -1,0 +1,17 @@
+{
+  "name": "Flock",
+  "status": "active",
+  "description": "Flock is a public safety operating system that helps cities, businesses, schools, and law enforcement in thousands of communities work together to stop crime, protect privacy, and mitigate bias.",
+  "investors": [
+    "a16z",
+    "founders-fund",
+    "y-combinator",
+    "bedrock",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flock%20safety"
+  },
+  "searched": "2026-12-08"
+}

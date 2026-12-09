@@ -1,0 +1,13 @@
+{
+  "name": "Scout",
+  "status": "active",
+  "description": "AI-powered student information system for K-12 schools",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "scout"
+  },
+  "searched": "2026-12-09"
+}

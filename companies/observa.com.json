@@ -1,0 +1,8 @@
+{
+  "name": "Observa",
+  "status": "inactive",
+  "description": "Catch accidental database exposures before the bad guys",
+  "investors": [
+    "y-combinator"
+  ]
+}

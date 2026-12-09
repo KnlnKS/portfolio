@@ -1,0 +1,14 @@
+{
+  "name": "Knak",
+  "status": "active",
+  "description": "Knak is an email and landing page creation platform used by some of the world's largest companies. Knak empowers individuals and teams to create and collaborate on beautiful, responsive, on-brand emails without having…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "knak"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

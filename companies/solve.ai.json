@@ -1,0 +1,14 @@
+{
+  "name": "SolveAI",
+  "status": "active",
+  "description": "Enterprise software platform for building applications through natural language",
+  "investors": [
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "solve.ai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Carrot Fertility",
+  "status": "active",
+  "description": "Customized fertility benefits for modern companies.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "carrotfertility"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

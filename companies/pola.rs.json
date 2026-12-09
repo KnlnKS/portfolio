@@ -1,0 +1,10 @@
+{
+  "name": "Polars",
+  "status": "active",
+  "description": "Building a lightning-fast DataFrame library for Rust and Python.",
+  "investors": [
+    "bain-capital-ventures",
+    "accel"
+  ],
+  "searched": "2026-12-08"
+}

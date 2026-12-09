@@ -1,0 +1,13 @@
+{
+  "name": "SigNoz",
+  "status": "active",
+  "description": "Open source alternative to DataDog",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "signoz"
+  },
+  "searched": "2026-12-08"
+}

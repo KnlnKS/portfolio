@@ -1,0 +1,13 @@
+{
+  "name": "Foxglove",
+  "status": "active",
+  "description": "Foxglove is an observability, visualization and data management software platform for robotics.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "foxglove"
+  },
+  "searched": "2026-12-08"
+}

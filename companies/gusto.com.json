@@ -1,0 +1,18 @@
+{
+  "name": "Gusto",
+  "status": "active",
+  "description": "Gusto, Inc. is a company that provides a cloud-based payroll, benefits, and human resource management software for businesses based in the United States.",
+  "investors": [
+    "ribbit-capital",
+    "general-catalyst",
+    "y-combinator",
+    "obvious-ventures",
+    "8vc",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gusto"
+  },
+  "searched": "2026-12-08"
+}

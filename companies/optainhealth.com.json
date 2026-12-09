@@ -1,0 +1,14 @@
+{
+  "name": "Optain",
+  "status": "active",
+  "description": "Optain is a manufacturer of medical equipment and software. Optain is to make healthcare available to all people so that all can live healthy lives. Optain uses AI to create affordable clinical assistance solutions that…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "optainhealth"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

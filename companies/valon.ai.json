@@ -1,0 +1,14 @@
+{
+  "name": "Valon",
+  "status": "active",
+  "description": "Valon Mortgage is a Fannie Mae and Freddie Mac approved, tech-enabled residential mortgage servicer. The company’s mission is to champion homeowners on their financial journey as the partner they trust with their home…",
+  "investors": [
+    "a16z",
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "valon"
+  },
+  "searched": "2026-12-08"
+}

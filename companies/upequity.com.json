@@ -1,0 +1,13 @@
+{
+  "name": "UpEquity",
+  "status": "active",
+  "description": "UpEquity gives homebuyers more certainty and power.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "upequity"
+  },
+  "searched": "2026-12-09"
+}

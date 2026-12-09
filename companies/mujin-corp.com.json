@@ -1,0 +1,13 @@
+{
+  "name": "Mujin",
+  "status": "active",
+  "description": "Mujin develops intelligent robotics systems that enable industrial robots to perform complex tasks with speed, reliability, and flexibility. Its core platform, MujinOS, eliminates the need for teaching or coding by…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "mujininc"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Hyperscience",
+  "status": "active",
+  "description": "Hyperscience is the world’s first Software-Defined, Input-to-Outcome Automation Platform.",
+  "investors": [
+    "bessemer",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hyperscience"
+  },
+  "searched": "2026-12-08"
+}

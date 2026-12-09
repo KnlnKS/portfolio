@@ -1,0 +1,9 @@
+{
+  "name": "Coffee",
+  "status": "active",
+  "description": "AI-first CRM.",
+  "investors": [
+    "greylock"
+  ],
+  "searched": "2026-12-08"
+}

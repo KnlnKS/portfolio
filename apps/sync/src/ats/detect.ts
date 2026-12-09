@@ -1,14 +1,13 @@
 import { slugify } from "@portfolio/core/ids";
-import { Context, Effect, Layer, Semaphore } from "effect";
+import { Effect } from "effect";
 
 import { fetchPage, isMissing } from "../http.ts";
 import { companyDomain, isWithin, squash } from "../url.ts";
-import type { BoardOwner, BoardRef } from "./connector.ts";
+import type { BoardRef } from "./connector.ts";
 import { connectors } from "./registry.ts";
 
 interface Prospect {
   readonly domain: string;
-  readonly hints: readonly string[];
   readonly name: string;
 }
 
@@ -120,7 +119,7 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
   for (const follow of HOPS) {
     const found = boards();
     if (found.length > 0) {
-      return found;
+      return { found, sites };
     }
     pages = yield* load(
       pages
@@ -129,26 +128,19 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
         .slice(0, follow)
     );
   }
-  return boards();
+  return { found: boards(), sites };
 });
 
-const owns = (prospect: Prospect, owner: BoardOwner | undefined) => {
-  if (!owner) {
-    return false;
-  }
-  return owner.website
-    ? isWithin(owner.website, prospect.domain)
-    : squash(owner.name) === squash(prospect.name);
-};
+export const names = (said: string, site: string) =>
+  new RegExp(
+    String.raw`(?<![\w-])${site.replaceAll(".", String.raw`\.`)}(?![\w-]|\.\w)`,
+    "iu"
+  ).test(said);
 
-export class Guessing extends Context.Service<Guessing, Semaphore.Semaphore>()(
-  "sync/Guessing"
+const guess = Effect.fn("detect.guess")(function* guess(
+  prospect: Prospect,
+  sites: readonly string[]
 ) {
-  static readonly layer = Layer.effect(Guessing, Semaphore.make(8));
-}
-
-const guess = Effect.fn("detect.guess")(function* guess(prospect: Prospect) {
-  const guessing = yield* Guessing;
   const slugs = new Set(
     [
       label(prospect),
@@ -158,27 +150,27 @@ const guess = Effect.fn("detect.guess")(function* guess(prospect: Prospect) {
       prospect.domain,
     ].filter(Boolean)
   );
-  const guesses = Object.values(connectors).flatMap(({ ats, owner }) =>
-    owner ? [...slugs].map((board) => ({ ats, board, owner })) : []
+  const guesses = Object.values(connectors).flatMap(({ ats, vouching }) =>
+    vouching ? [...slugs].map((board) => ({ ats, board, vouching })) : []
   );
   const confirmed = yield* Effect.filter(
     guesses,
-    ({ board, owner }) =>
-      guessing
-        .withPermits(1)(owner(board))
-        .pipe(
-          Effect.map((found) => owns(prospect, found)),
-          Effect.catchIf(isMissing, () => Effect.succeed(false))
-        ),
+    ({ board, vouching }) =>
+      vouching(board).pipe(
+        Effect.map((said) => sites.some((site) => names(said, site))),
+        Effect.catchIf(isMissing, () => Effect.succeed(false))
+      ),
     { concurrency: 4 }
   );
   return confirmed.map(({ ats, board }) => ({ ats, board }));
 });
 
+export const hinted = (prospect: Prospect, hints: readonly string[]) =>
+  candidates(prospect, hints.join("\n"));
+
 export const detect = Effect.fn("detect")(function* detect(prospect: Prospect) {
-  const hinted = candidates(prospect, prospect.hints.join("\n"));
-  const seen = hinted.length > 0 ? hinted : yield* scan(prospect);
-  return seen.length > 0
-    ? { boards: seen, guessed: false }
-    : { boards: yield* guess(prospect), guessed: true };
+  const { found, sites } = yield* scan(prospect);
+  return found.length > 0
+    ? { boards: found, guessed: false }
+    : { boards: yield* guess(prospect, sites), guessed: true };
 });

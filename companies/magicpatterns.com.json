@@ -1,0 +1,14 @@
+{
+  "name": "Magic Patterns",
+  "status": "active",
+  "description": "The design layer of your software facotry.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "magicpatterns"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

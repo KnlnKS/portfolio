@@ -1,0 +1,13 @@
+{
+  "name": "Zed",
+  "status": "active",
+  "description": "Neobank offering credit cards in Southeast Asia",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zedfinancial"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "sieve",
+  "status": "active",
+  "description": "AI + human review to solve data cleaning - accessible via API or Excel",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

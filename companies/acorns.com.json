@@ -1,0 +1,12 @@
+{
+  "name": "Acorns",
+  "description": "Specializing in micro-investing and robo-investing.",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "acorns"
+  },
+  "searched": "2026-12-08"
+}

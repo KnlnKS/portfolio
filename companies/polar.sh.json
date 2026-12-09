@@ -1,0 +1,13 @@
+{
+  "name": "Polar",
+  "status": "active",
+  "description": "Payment infrastructure for developers",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "polar"
+  },
+  "searched": "2026-12-08"
+}

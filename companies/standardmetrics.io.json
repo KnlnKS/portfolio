@@ -1,0 +1,14 @@
+{
+  "name": "Standard Metrics",
+  "status": "active",
+  "description": "Standard Metrics provides an automated data platform designed to offer portfolio management services and insights to founders and investors.",
+  "investors": [
+    "salesforce-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "standardmetrics"
+  },
+  "searched": "2026-12-08"
+}

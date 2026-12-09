@@ -1,0 +1,13 @@
+{
+  "name": "Vilya",
+  "description": "Vilya is creating a novel class of medicines to treat disease targets inside cells, leveraging its proprietary AI engine to design for drug-like properties and ultimately generate new drug candidates.",
+  "investors": [
+    "menlo-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "vilya"
+  },
+  "searched": "2026-12-08"
+}

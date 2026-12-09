@@ -1,0 +1,14 @@
+{
+  "name": "Manifest",
+  "description": "Manifest OS enables law firms to provide legal services faster and focus on what matters by empowering them with a unified brand standard, centralized back office, and powerful AI-native software suite.",
+  "investors": [
+    "menlo-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "manifest-law"
+    },
+    "why": "The Ashby board manifest-law is Manifest, checked by hand: the role pages on manifestlaw.com/careers apply through it, and its postings describe Manifest Law. manifestlaw.com links no board that discovery could find or confirm."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Artsy",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artsy"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

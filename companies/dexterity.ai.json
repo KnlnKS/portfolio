@@ -1,0 +1,13 @@
+{
+  "name": "Dexterity",
+  "status": "active",
+  "description": "Dexterity, Inc. creates intelligent robots with human-like dexterity that enable customers to unlock the maximum value of their workforce.",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "dexterity"
+  },
+  "searched": "2026-12-08"
+}

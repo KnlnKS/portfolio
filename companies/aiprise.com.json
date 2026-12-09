@@ -1,0 +1,13 @@
+{
+  "name": "AiPrise",
+  "status": "active",
+  "description": "AI-powered Global Compliance Platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aiprise"
+  },
+  "searched": "2026-12-08"
+}

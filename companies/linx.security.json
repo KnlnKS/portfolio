@@ -1,0 +1,14 @@
+{
+  "name": "Linx Security",
+  "status": "active",
+  "description": "Linx Security provides an AI-powered platform for identity security, governance, and administration. The system manages human, non-human, and agentic identities, offering automated access provisioning, onboarding,…",
+  "investors": [
+    "insight-partners",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "linxsecurity/99.00c"
+  },
+  "searched": "2026-12-09"
+}

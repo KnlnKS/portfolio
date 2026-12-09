@@ -1,0 +1,15 @@
+{
+  "name": "Glimpse",
+  "status": "active",
+  "description": "Glimpse consolidates retail data into a source of truth and deploys AI agents to recover revenue, automate cash application, and drive trade clarity.",
+  "investors": [
+    "a16z",
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "glimpse"
+  },
+  "searched": "2026-12-08"
+}

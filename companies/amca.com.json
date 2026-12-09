@@ -1,0 +1,19 @@
+{
+  "name": "Amca",
+  "status": "active",
+  "description": "Amca develops and manufactures critical aerospace and defense components, combining design, testing, and a network of U.S. factories to shorten lead times and reduce dependence on single suppliers.",
+  "investors": [
+    "a16z",
+    "lightspeed"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "amca"
+    },
+    "aliases": [
+      "amca.co"
+    ],
+    "why": "The Ashby board amca is Amca, checked by hand: board's listed website is amca.com and postings describe its aerospace and defense component build-out in El Segundo. amca.com links no board that discovery could find or confirm. Investors list it under amca.co as well, which forwards to amca.com."
+  }
+}

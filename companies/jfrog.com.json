@@ -1,0 +1,14 @@
+{
+  "name": "JFrog",
+  "status": "exited",
+  "investors": [
+    "insight-partners",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "jfrog"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

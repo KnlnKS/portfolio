@@ -1,0 +1,14 @@
+{
+  "name": "Moonpay",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "moonpay"
+    },
+    "why": "The Lever board moonpay is Moonpay, checked by hand: postings describe MoonPay's crypto payments business. moonpay.io links no board that discovery could find or confirm."
+  }
+}

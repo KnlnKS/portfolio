@@ -1,0 +1,15 @@
+{
+  "name": "Iambic Therapeutics",
+  "status": "active",
+  "description": "Iambic Therapeutics tackles challenging design problems in drug discovery with its physics-based AI platform. Its automated data pipelines help refine target profiles for drug candidates and enable high-throughput…",
+  "investors": [
+    "sequoia",
+    "coatue",
+    "nventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "iambic-therapeutics"
+  },
+  "searched": "2026-12-08"
+}

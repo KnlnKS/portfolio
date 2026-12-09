@@ -1,0 +1,14 @@
+{
+  "name": "7AI",
+  "status": "active",
+  "description": "Reinventing security operations through AI.",
+  "investors": [
+    "index-ventures",
+    "greylock"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sevenai"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Eka Robotics",
+  "status": "active",
+  "description": "Eka Robotics develops general-purpose robots and AI models that combine vision and force feedback to automate dexterous tasks such as picking, packing, and assembly.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ekarobotics"
+  },
+  "searched": "2026-12-08"
+}

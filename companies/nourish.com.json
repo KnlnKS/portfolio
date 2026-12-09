@@ -1,0 +1,15 @@
+{
+  "name": "Nourish",
+  "status": "active",
+  "description": "Nourish is the country’s largest dietitian-led metabolic health clinic, building the first AI-native virtual care model to tackle America’s healthcare crisis and reverse chronic disease.",
+  "investors": [
+    "menlo-ventures",
+    "index-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "usenourish"
+  },
+  "searched": "2026-12-08"
+}

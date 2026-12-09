@@ -1,0 +1,14 @@
+{
+  "name": "Artificial Societies",
+  "status": "active",
+  "description": "Foundational model of human societies for consequential decisions",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artificial-societies"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

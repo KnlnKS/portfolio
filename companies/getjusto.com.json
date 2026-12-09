@@ -1,0 +1,13 @@
+{
+  "name": "Justo",
+  "status": "active",
+  "description": "Helps restaurants take online orders directly from customers",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "getjusto"
+  },
+  "searched": "2026-12-09"
+}

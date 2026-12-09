@@ -1,0 +1,13 @@
+{
+  "name": "Kombo",
+  "status": "active",
+  "description": "Unified API for HR, payroll and recruiting software",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kombo"
+  },
+  "searched": "2026-12-08"
+}

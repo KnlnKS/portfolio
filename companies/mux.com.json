@@ -1,0 +1,16 @@
+{
+  "name": "Mux",
+  "status": "active",
+  "description": "Mux is video infrastructure that makes it easy for development teams to build video into their products quickly, reliably, and at global scale.",
+  "investors": [
+    "a16z",
+    "y-combinator",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mux"
+  },
+  "searched": "2026-12-08"
+}

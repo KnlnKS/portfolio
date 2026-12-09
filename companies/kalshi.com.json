@@ -1,0 +1,16 @@
+{
+  "name": "Kalshi",
+  "status": "active",
+  "description": "Kalshi is the first federally regulated exchange dedicated to trading on future events. Its exchange allows investors to buy yes or no positions on possible events through a novel asset class called event contracts.",
+  "investors": [
+    "sequoia",
+    "a16z",
+    "y-combinator",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kalshi"
+  },
+  "searched": "2026-12-08"
+}

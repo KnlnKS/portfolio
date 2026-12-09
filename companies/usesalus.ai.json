@@ -1,0 +1,9 @@
+{
+  "name": "Salus",
+  "status": "active",
+  "description": "Guardrails to validate your agent's actions before they execute",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

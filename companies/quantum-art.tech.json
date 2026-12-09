@@ -1,0 +1,13 @@
+{
+  "name": "Quantum Art",
+  "status": "active",
+  "description": "Quantum Art is a developer of full-stack quantum computing system technology. Its technology aims to develop the first ion trap quantum computer based on cutting-edge research from the Weizmann Institute of Science and…",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "quantum_art/1b.005"
+  },
+  "searched": "2026-12-09"
+}

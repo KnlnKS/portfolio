@@ -1,0 +1,13 @@
+{
+  "name": "Avallon AI",
+  "status": "active",
+  "description": "AI agents for insurance claims operations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "avallon"
+  },
+  "searched": "2026-12-08"
+}

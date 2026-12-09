@@ -1,0 +1,14 @@
+{
+  "name": "Tremendous",
+  "status": "active",
+  "description": "How businesses send money to people at scale. Fast, free, global.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tremendous"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

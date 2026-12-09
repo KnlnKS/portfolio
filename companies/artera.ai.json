@@ -1,0 +1,12 @@
+{
+  "name": "Artera",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "artera"
+  },
+  "searched": "2026-12-08"
+}

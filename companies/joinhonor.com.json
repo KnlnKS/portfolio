@@ -1,0 +1,15 @@
+{
+  "name": "Honor",
+  "status": "active",
+  "description": "Home care network that is transforming the way society cares for older adults",
+  "investors": [
+    "a16z",
+    "8vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "honor"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

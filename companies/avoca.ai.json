@@ -1,0 +1,15 @@
+{
+  "name": "Avoca Ai",
+  "status": "active",
+  "description": "Avoca creates a client communication platform that enables business owners to concentrate on their core skills.",
+  "investors": [
+    "general-catalyst",
+    "y-combinator",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "avoca"
+  },
+  "searched": "2026-12-08"
+}

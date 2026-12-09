@@ -1,0 +1,13 @@
+{
+  "name": "Valkryn",
+  "status": "active",
+  "description": "Valkryn builds test and evaluation infrastructure that helps defense organizations measure and compare the performance of robotic and autonomous systems under realistic combat conditions.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "valkryn"
+  },
+  "searched": "2026-12-08"
+}

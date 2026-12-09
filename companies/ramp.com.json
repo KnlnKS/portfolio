@@ -1,0 +1,23 @@
+{
+  "name": "Ramp",
+  "status": "active",
+  "description": "Ramp provides spend management, corporate cards and accounts payable solutions to help businesses optimize finance operations in a single platform.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "khosla-ventures",
+    "founders-fund",
+    "general-catalyst",
+    "bessemer",
+    "lux-capital",
+    "greylock",
+    "8vc",
+    "coatue",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ramp"
+  },
+  "searched": "2026-12-08"
+}

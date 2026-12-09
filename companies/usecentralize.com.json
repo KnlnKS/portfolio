@@ -1,0 +1,14 @@
+{
+  "name": "Centralize",
+  "status": "active",
+  "description": "The relationship intelligence platform for enterprise revenue",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "centralize"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

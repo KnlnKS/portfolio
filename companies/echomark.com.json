@@ -1,0 +1,12 @@
+{
+  "name": "EchoMark",
+  "description": "Invisible document watermarking that tracks and identifies the source of internal leaks.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "echomark"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Azalea Robotics Corporation",
+  "status": "active",
+  "description": "Automating airport baggage handling with robots.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "azalearobotics"
+  },
+  "searched": "2026-12-09"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Xona",
+  "description": "Building a low-earth-orbit satellite network to provide a more accurate, secure alternative to GPS.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "xona-space"
+  },
+  "searched": "2026-12-08"
+}

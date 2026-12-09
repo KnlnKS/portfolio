@@ -1,0 +1,14 @@
+{
+  "name": "SIRUM",
+  "status": "active",
+  "description": "SIRUM is a “match.com” for unused medicine. We connect institutional…",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sirum"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

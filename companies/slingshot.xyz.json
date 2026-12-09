@@ -1,0 +1,14 @@
+{
+  "name": "Slingshot AI",
+  "status": "active",
+  "description": "The first AI designed for therapy, built on the first foundation model for psychology",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "slingshotai"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

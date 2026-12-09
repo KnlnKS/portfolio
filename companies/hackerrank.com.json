@@ -1,0 +1,15 @@
+{
+  "name": "HackerRank",
+  "status": "active",
+  "description": "HackerRank provides a platform that helps companies to evaluate technical skills and create opportunities. The company helps in hiring skilled developers by allowing tech recruiters and hiring managers to evaluate…",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hackerrank"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

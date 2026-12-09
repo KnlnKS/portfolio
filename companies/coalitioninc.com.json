@@ -1,0 +1,17 @@
+{
+  "name": "Coalition",
+  "investors": [
+    "ribbit-capital",
+    "index-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "coalition"
+    },
+    "aliases": [
+      "thecoalition.com"
+    ],
+    "why": "Investors list it under thecoalition.com as well. Its Greenhouse board was checked by hand."
+  }
+}

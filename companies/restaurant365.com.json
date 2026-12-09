@@ -1,0 +1,13 @@
+{
+  "name": "Restaurant365",
+  "status": "active",
+  "description": "Restaurant365 is a restaurant software development company focused exclusively on the restaurant and hospitality industry.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "restaurant365"
+  },
+  "searched": "2026-12-08"
+}

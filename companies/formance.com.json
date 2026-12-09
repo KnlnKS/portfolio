@@ -1,0 +1,13 @@
+{
+  "name": "Formance",
+  "status": "active",
+  "description": "Open Source Infrastructure for the Financial Internet",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "formance"
+  },
+  "searched": "2026-12-08"
+}

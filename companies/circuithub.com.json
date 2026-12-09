@@ -1,0 +1,14 @@
+{
+  "name": "CircuitHub",
+  "status": "active",
+  "description": "On-Demand Electronics Manufacturing",
+  "investors": [
+    "y-combinator",
+    "gv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "circuithub"
+  },
+  "searched": "2026-12-08"
+}

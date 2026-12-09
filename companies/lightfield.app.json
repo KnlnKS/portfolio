@@ -1,0 +1,15 @@
+{
+  "name": "Lightfield",
+  "status": "active",
+  "description": "Lightfield is an AI-native CRM that assembles itself from your email, calendar, and meetings. It captures every interaction and turns it into organized context: accounts, tasks, follow-ups, and insights, so nothing…",
+  "investors": [
+    "lightspeed",
+    "greylock",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lightfield"
+  },
+  "searched": "2026-12-08"
+}

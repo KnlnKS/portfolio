@@ -7,6 +7,7 @@ import {
   fetchJson,
   fetchJsonCached,
   fetchPage,
+  fetchStaying,
   fetchText,
   isMissing,
   maybe,
@@ -151,6 +152,30 @@ describe("fetchPage", () => {
         html: "<p>hi</p>",
         url: URL,
       });
+    })
+  );
+});
+
+const landing = (url: string) =>
+  web(() => Object.defineProperty(new Response("<p>"), "url", { value: url }))
+    .layer;
+
+describe("fetchStaying", () => {
+  it.effect("takes a page that forwards somewhere else as missing", () =>
+    Effect.gen(function* forwarded() {
+      const home = "https://jobs.example/acme/";
+
+      const stayed = yield* fetchStaying(`${home}list`, home).pipe(
+        Effect.provide(landing(`${home}list`))
+      );
+      expect(stayed).toBe("<p>");
+
+      const gone = yield* Effect.flip(
+        fetchStaying(`${home}list`, home).pipe(
+          Effect.provide(landing("https://jobs.example/"))
+        )
+      );
+      expect(isMissing(gone)).toBe(true);
     })
   );
 });

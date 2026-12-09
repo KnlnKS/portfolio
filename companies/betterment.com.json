@@ -1,0 +1,15 @@
+{
+  "name": "Betterment",
+  "status": "active",
+  "description": "Betterment is a financial robo-advisor dedicated to helping people reach their investment goals.",
+  "investors": [
+    "menlo-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "betterment"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

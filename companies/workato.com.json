@@ -1,0 +1,16 @@
+{
+  "name": "Workato",
+  "status": "active",
+  "description": "Workato presents a cloud-based automation and orchestration platform designed to connect applications, data sources, and workflows across an organization. It provides a low-code/no-code environment with pre-built…",
+  "investors": [
+    "insight-partners",
+    "salesforce-ventures",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "workato"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

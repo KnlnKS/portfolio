@@ -1,4 +1,12 @@
-import { Cause, Effect, Layer, Schedule } from "effect";
+import {
+  Cause,
+  Clock,
+  Effect,
+  Layer,
+  Schedule,
+  Schema,
+  Semaphore,
+} from "effect";
 import {
   FetchHttpClient,
   HttpClient,
@@ -6,7 +14,7 @@ import {
   HttpClientRequest,
 } from "effect/http";
 
-import { ANSWERS_WITHIN, SentAgainAfter } from "./http.ts";
+import { ANSWERS_WITHIN, SentAgainAfter, TOO_MANY_REQUESTS } from "./http.ts";
 
 const RETRIES = 5;
 
@@ -15,20 +23,79 @@ const USER_AGENT =
 
 export const sendingAgain = (client: HttpClient.HttpClient) =>
   HttpClient.transform(client, (response, request) =>
-    Effect.flatMap(SentAgainAfter, (after) =>
-      after === null
-        ? response
-        : Effect.raceFirst(
-            response,
-            Effect.delay(client.execute(request), after)
-          )
-    )
+    Effect.flatMap(SentAgainAfter, (after) => {
+      if (after === null) {
+        return response;
+      }
+      // @effect-diagnostics-next-line raceFirstWithSleepToTimeout:off -- a hedge, not a timeout: the first attempt keeps running beside the second, and timeoutOrElse would cancel it
+      return Effect.raceFirst(
+        response,
+        Effect.delay(client.execute(request), after)
+      );
+    })
   );
 
-const timedOut = (error: unknown) =>
-  HttpClientError.isHttpClientError(error) &&
-  error.reason._tag === "TransportError" &&
-  Cause.isTimeoutError(error.reason.cause);
+const A_MINUTE = 60_000;
+const MILLIS_APART: Readonly<Record<string, number>> = {
+  "boards-api.greenhouse.io": 66,
+  "jobs.ashbyhq.com": 20,
+  "www.battery.com": 1650,
+};
+
+const turnsEvery = (apart: number) => {
+  const gate = Semaphore.makeUnsafe(1);
+  let refusedUntil = 0;
+  return {
+    refused: Effect.map(Clock.currentTimeMillis, (now) => {
+      refusedUntil = now + A_MINUTE;
+    }),
+    turn: gate.withPermits(1)(
+      Effect.flatMap(Clock.currentTimeMillis, (now) =>
+        Effect.sleep(Math.max(apart, refusedUntil - now))
+      )
+    ),
+  };
+};
+
+const takingTurns = (client: HttpClient.HttpClient) => {
+  const hosts = new Map(
+    Object.entries(MILLIS_APART).map(([host, apart]) => [
+      host,
+      turnsEvery(apart),
+    ])
+  );
+  return HttpClient.transform(client, (response, request) => {
+    const host = hosts.get(URL.parse(request.url)?.host ?? "");
+    return host
+      ? host.turn.pipe(
+          Effect.andThen(response),
+          Effect.tap(({ status }) =>
+            status === TOO_MANY_REQUESTS ? host.refused : Effect.void
+          )
+        )
+      : response;
+  });
+};
+
+const NO_ADDRESS_OR_BAD_CERTIFICATE = /^ENOTFOUND$|CERT/u;
+
+const isCoded = Schema.is(
+  Schema.Struct({ cause: Schema.Struct({ code: Schema.String }) })
+);
+
+const answersNoDifferently = (error: unknown) => {
+  if (
+    !HttpClientError.isHttpClientError(error) ||
+    error.reason._tag !== "TransportError"
+  ) {
+    return false;
+  }
+  const { cause } = error.reason;
+  return (
+    Cause.isTimeoutError(cause) ||
+    (isCoded(cause) && NO_ADDRESS_OR_BAD_CERTIFICATE.test(cause.cause.code))
+  );
+};
 
 export const answering = (client: HttpClient.HttpClient) =>
   client.pipe(
@@ -37,10 +104,11 @@ export const answering = (client: HttpClient.HttpClient) =>
       HttpClientRequest.setHeader("user-agent", USER_AGENT)
     ),
     sendingAgain,
+    takingTurns,
     HttpClient.filterStatusOk,
     HttpClient.retryTransient({
       schedule: Schedule.exponential("500 millis").pipe(
-        Schedule.while(({ input }) => !timedOut(input))
+        Schedule.while(({ input }) => !answersNoDifferently(input))
       ),
       times: RETRIES,
     })

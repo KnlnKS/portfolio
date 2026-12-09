@@ -1,0 +1,13 @@
+{
+  "name": "IOMETE",
+  "status": "active",
+  "description": "Self-hosted data lakehouse platform",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "iomete"
+  },
+  "searched": "2026-12-09"
+}

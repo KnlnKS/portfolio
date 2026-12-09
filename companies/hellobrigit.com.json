@@ -1,0 +1,13 @@
+{
+  "name": "Brigit",
+  "status": "active",
+  "description": "We help everyday Americans build a brighter financial future. With a business model that is aligned with our customers, we create transparent, fair, and simple financial products that put money back in the hands of our…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "brigit"
+  },
+  "searched": "2026-12-08"
+}

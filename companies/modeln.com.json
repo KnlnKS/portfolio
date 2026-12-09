@@ -1,0 +1,15 @@
+{
+  "name": "Model N",
+  "status": "exited",
+  "description": "cloud-based revenue management solutions for high tech and life sciences industries",
+  "investors": [
+    "accel"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "modeln"
+    },
+    "why": "The Lever board modeln is Model N, checked by hand: postings describe Model N's revenue management for life sciences. modeln.com links no board that discovery could find or confirm."
+  }
+}

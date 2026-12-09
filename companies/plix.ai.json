@@ -1,0 +1,13 @@
+{
+  "name": "Plix",
+  "status": "active",
+  "description": "Plix builds AI body cameras and software for frontline teams, helping employers detect incidents, review video evidence, automate reporting, and improve worker safety.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "plixai"
+  },
+  "searched": "2026-12-09"
+}

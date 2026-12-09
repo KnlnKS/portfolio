@@ -1,0 +1,14 @@
+{
+  "name": "BaubleBar",
+  "status": "active",
+  "description": "Retailer for on-trend women's jewelry",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "baublebar"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

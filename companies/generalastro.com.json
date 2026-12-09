@@ -1,0 +1,14 @@
+{
+  "name": "General Astronautics",
+  "status": "active",
+  "description": "Superintelligent space Robots",
+  "investors": [
+    "y-combinator",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "generalastronautics"
+  },
+  "searched": "2026-12-08"
+}

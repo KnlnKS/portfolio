@@ -1,0 +1,16 @@
+{
+  "name": "Snorkel AI",
+  "status": "active",
+  "description": "Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets,…",
+  "investors": [
+    "lightspeed",
+    "insight-partners",
+    "greylock",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "snorkelai"
+  },
+  "searched": "2026-12-08"
+}

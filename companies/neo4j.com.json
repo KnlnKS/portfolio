@@ -1,0 +1,12 @@
+{
+  "name": "Neo4j",
+  "description": "Neo4j Graph Intelligence Platform transforms data into knowledge, powering dynamic, personalized, and autonomous AI systems and intelligent applications so organizations can act faster with confidence.",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "neo4j"
+  },
+  "searched": "2026-12-08"
+}

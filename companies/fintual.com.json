@@ -1,0 +1,13 @@
+{
+  "name": "Fintual",
+  "status": "active",
+  "description": "Wealth manager",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "fintual"
+  },
+  "searched": "2026-12-08"
+}

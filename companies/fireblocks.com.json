@@ -1,0 +1,16 @@
+{
+  "name": "Fireblocks",
+  "status": "active",
+  "description": "Fireblocks is an enterprise-grade platform with a secure infrastructure for moving, storing and issuing digital assets. It lets exchanges, custodians, banks, trading desks and hedge funds securely scale digital asset…",
+  "investors": [
+    "sequoia",
+    "ribbit-capital",
+    "index-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fireblocks"
+  },
+  "searched": "2026-12-08"
+}

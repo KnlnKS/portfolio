@@ -1,0 +1,14 @@
+{
+  "name": "Sunsama",
+  "status": "active",
+  "description": "Daily planner for busy professionals",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sunsama"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

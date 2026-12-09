@@ -1,0 +1,12 @@
+{
+  "name": "Checkr",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "checkr"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

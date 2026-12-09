@@ -1,0 +1,16 @@
+{
+  "name": "Cyera",
+  "status": "active",
+  "description": "Cyera gives organizations instant Data Reality, taking the guesswork out of cloud data security. It enables security teams to have a complete, current, and correct picture of their data reality across all clouds and…",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "coatue",
+    "accel"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "cyera/17.008"
+  },
+  "searched": "2026-12-09"
+}

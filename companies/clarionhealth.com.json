@@ -1,0 +1,14 @@
+{
+  "name": "Clarion",
+  "status": "active",
+  "description": "The AI communication layer for healthcare",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "clarion"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

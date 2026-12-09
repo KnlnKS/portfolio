@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "pnpm --filter @portfolio/web dev",
-    "sync": "pnpm --filter @portfolio/sync start",
+    "discover": "pnpm --filter @portfolio/sync start discover",
+    "sync": "pnpm --filter @portfolio/sync start sync",
     "deploy": "pnpm --filter @portfolio/web run deploy",
     "gate": "turbo run check test build",
     "check": "ultracite check",

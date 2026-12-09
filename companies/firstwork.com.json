@@ -1,0 +1,13 @@
+{
+  "name": "FirstWork",
+  "status": "active",
+  "description": "Applied AI for workforce operations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "firstwork"
+  },
+  "searched": "2026-12-08"
+}

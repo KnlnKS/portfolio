@@ -1,0 +1,13 @@
+{
+  "name": "Blueberry Pediatrics",
+  "status": "active",
+  "description": "24/7 pediatric clinic in every family's living room",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "blueberrypediatrics"
+  },
+  "searched": "2026-12-08"
+}

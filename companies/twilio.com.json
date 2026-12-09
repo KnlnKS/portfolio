@@ -1,0 +1,17 @@
+{
+  "name": "Twilio",
+  "status": "exited",
+  "description": "Twilio enables phones, VoIP and messaging to be embedded into web, desktop and mobile software.",
+  "investors": [
+    "founders-fund",
+    "bessemer",
+    "salesforce-ventures",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "twilio"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

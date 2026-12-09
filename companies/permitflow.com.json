@@ -1,0 +1,14 @@
+{
+  "name": "PermitFlow",
+  "status": "active",
+  "description": "Construction's AI Platform",
+  "investors": [
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "permitflow"
+  },
+  "searched": "2026-12-08"
+}

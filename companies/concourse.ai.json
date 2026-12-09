@@ -1,0 +1,14 @@
+{
+  "name": "Concourse",
+  "status": "active",
+  "description": "Concourse is building AI agents for corporate finance teams. Concourse works alongside finance teams to assist in day-to-day operations by taking on the most manual and time consuming work. Core to the platform is an AI…",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "concourse"
+  },
+  "searched": "2026-12-08"
+}

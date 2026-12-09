@@ -1,0 +1,9 @@
+{
+  "name": "Acyclic Labs",
+  "status": "active",
+  "description": "Benchmarks, RL envs and infra for scaling agent swarms",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bird",
+  "status": "exited",
+  "description": "Bird is an electric vehicle maker and bike-sharing network focused on sustainability. Its products make cities more livable by reducing car usage, traffic and carbon emissions.",
+  "investors": [
+    "sequoia",
+    "index-ventures",
+    "craft-ventures",
+    "accel"
+  ]
+}

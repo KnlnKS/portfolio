@@ -1,0 +1,13 @@
+{
+  "name": "Rabbet",
+  "status": "active",
+  "description": "The financial foundation for every real estate development decision",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "rabbet"
+  },
+  "searched": "2026-12-09"
+}

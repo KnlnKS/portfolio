@@ -1,0 +1,13 @@
+{
+  "name": "Hedge",
+  "status": "active",
+  "description": "AI-Native insurance company",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hedge"
+  },
+  "searched": "2026-12-08"
+}

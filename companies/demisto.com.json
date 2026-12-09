@@ -1,0 +1,9 @@
+{
+  "name": "Demisto",
+  "status": "exited",
+  "description": "Security orchestration, automation, and response (SOAR) platform.",
+  "investors": [
+    "greylock",
+    "accel"
+  ]
+}

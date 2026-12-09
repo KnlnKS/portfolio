@@ -1,0 +1,13 @@
+{
+  "name": "Upstream",
+  "status": "active",
+  "description": "Upstream Security provides a cloud-based data management platform purpose-built for connected vehicles, delivering unparalleled automotive cybersecurity detection and response (V-XDR) and data-driven applications. The…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "upstream/e4.003"
+  },
+  "searched": "2026-12-09"
+}

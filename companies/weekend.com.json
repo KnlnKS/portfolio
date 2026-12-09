@@ -1,0 +1,13 @@
+{
+  "name": "Weekend (fmr. Volley)",
+  "status": "active",
+  "description": "AI games and entertainment on TV",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "weekend"
+  },
+  "searched": "2026-12-08"
+}

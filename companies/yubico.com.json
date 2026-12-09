@@ -1,0 +1,13 @@
+{
+  "name": "Yubico",
+  "status": "active",
+  "description": "Yubico sets new global standards for simple and secure access to computers, mobile devices, servers, and internet accounts. The company's core invention, the YubiKey, delivers strong hardware protection, with a simple…",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "yubico"
+  },
+  "searched": "2026-12-08"
+}

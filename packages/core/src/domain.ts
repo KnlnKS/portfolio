@@ -6,6 +6,10 @@ export const Ats = Schema.Literals([
   "lever",
   "ashby",
   "rippling",
+  "gem",
+  "bamboohr",
+  "dover",
+  "comeet",
 ]);
 export type Ats = typeof Ats.Type;
 
@@ -131,4 +135,6 @@ export const CompanyDetail = Schema.Struct({
 });
 export type CompanyDetail = typeof CompanyDetail.Type;
 
-export const epochDay = (millis: number) => Math.floor(millis / 86_400_000);
+export const DAY_MILLIS = 86_400_000;
+
+export const epochDay = (millis: number) => Math.floor(millis / DAY_MILLIS);

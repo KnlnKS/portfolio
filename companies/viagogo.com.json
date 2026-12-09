@@ -1,0 +1,14 @@
+{
+  "name": "Viagogo",
+  "description": "Viagogo is an online event ticket marketplace for secondary buyers and sellers. If you have extra football or concert tickets that you want to unload, then Viagogo is the place to go. Users can list tickets, browse…",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "viagogo"
+    },
+    "why": "The Greenhouse board viagogo is viagogo, the ticket marketplace, checked by hand. It never names viagogo.com, so a guess at it cannot be confirmed."
+  }
+}

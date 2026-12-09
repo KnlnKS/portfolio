@@ -1,0 +1,13 @@
+{
+  "name": "Proxima",
+  "investors": [
+    "nventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "proxima"
+    },
+    "why": "The Ashby board proxima is Proxima, checked by hand: the careers page at proximabio.com links it, and its postings describe Proxima, formerly VantAI, and name NVentures. proxima.bio links no board that discovery could find or confirm."
+  }
+}

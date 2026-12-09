@@ -1,0 +1,14 @@
+{
+  "name": "DraftWise",
+  "status": "active",
+  "description": "Contract and negotiation AI built for lawyers",
+  "investors": [
+    "index-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "draftwise"
+  },
+  "searched": "2026-12-09"
+}

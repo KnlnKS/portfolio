@@ -1,0 +1,13 @@
+{
+  "name": "Axel Travel",
+  "status": "active",
+  "description": "AI agent that saves you money on travel",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "axel"
+  },
+  "searched": "2026-12-08"
+}

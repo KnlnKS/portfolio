@@ -1,0 +1,16 @@
+{
+  "name": "Dyno Therapeutics",
+  "status": "active",
+  "description": "AI + high throughput experimental platform to design field-leading AAV capsids",
+  "investors": [
+    "a16z",
+    "lux-capital",
+    "obvious-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dynotherapeutics"
+  },
+  "searched": "2026-12-08"
+}

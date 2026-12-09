@@ -1,0 +1,15 @@
+{
+  "name": "Algolia",
+  "status": "active",
+  "description": "Algolia helps businesses build and optimize the search and discovery experience resulting in significantly enhanced online engagement, increased conversion rates, and enriched lifetime value that generates profitable…",
+  "investors": [
+    "salesforce-ventures",
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "algolia"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Jeeves",
+  "status": "active",
+  "description": "Jeeves is a fintech that brings financial solutions to empower businesses globally. Jeeves is building international fintech infrastructure from scratch; this includes a global switching layer across countries and the…",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "tryjeeves"
+  },
+  "searched": "2026-12-08"
+}

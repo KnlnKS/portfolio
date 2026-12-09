@@ -1,0 +1,14 @@
+{
+  "name": "Runsybil",
+  "description": "RunSybil is an AI-driven offensive security platform that continuously evaluates applications and infrastructure for vulnerabilities. Leveraging cutting-edge AI techniques, it autonomously identifies and exploits…",
+  "investors": [
+    "khosla-ventures",
+    "menlo-ventures",
+    "conviction"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "runsybil-jobs"
+  },
+  "searched": "2026-12-08"
+}

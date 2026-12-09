@@ -1,0 +1,13 @@
+{
+  "name": "Notabene",
+  "status": "active",
+  "description": "The Notabene platform is the trust layer for global money movement.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "notabene"
+  },
+  "searched": "2026-12-08"
+}

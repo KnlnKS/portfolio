@@ -1,0 +1,16 @@
+{
+  "name": "FurtherAI",
+  "status": "active",
+  "description": "AI Workforce for the Insurance Industry",
+  "investors": [
+    "a16z",
+    "y-combinator",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "furtherai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

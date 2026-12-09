@@ -1,0 +1,13 @@
+{
+  "name": "Sim",
+  "status": "active",
+  "description": "Build autonomous AI agents for enterprise systems",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sim"
+  },
+  "searched": "2026-12-08"
+}

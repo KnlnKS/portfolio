@@ -1,0 +1,14 @@
+{
+  "name": "Enveritas",
+  "status": "active",
+  "description": "We verify global supply chains for issues like child slavery and…",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "enveritas"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

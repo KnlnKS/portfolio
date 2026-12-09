@@ -1,0 +1,13 @@
+{
+  "name": "TaxGPT",
+  "status": "active",
+  "description": "AI tax assistant for professionals and businesses",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "taxgpt-inc-"
+  },
+  "searched": "2026-12-09"
+}

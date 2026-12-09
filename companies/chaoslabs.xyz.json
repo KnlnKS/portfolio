@@ -1,0 +1,13 @@
+{
+  "name": "Chaos Labs",
+  "status": "active",
+  "description": "Chaos Labs is an innovative automated, on-chain economic security system enabling crypto protocols to optimize risk management and capital efficiency while protecting user funds. We use world-class custom EVM…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "chaoslabs/e8.007"
+  },
+  "searched": "2026-12-09"
+}

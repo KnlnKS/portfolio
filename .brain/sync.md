@@ -1,6 +1,6 @@
 # Sync
 
-`apps/sync` reads every firm's portfolio, finds each company's job board, and writes the snapshot the site serves.
+`apps/sync` runs as two jobs. `discover` reads every firm's portfolio, finds each company's job board and writes what it found to `companies/`; CI runs it daily and commits the result. `sync` reads the board in every record and writes the snapshot the site serves; CI runs it hourly and deploys.
 
 ## One company per domain (`companies.ts`, `url.ts`)
 
@@ -13,20 +13,23 @@
 - Exited and shut-down companies are listed, but without jobs. Public and acquired are one status, `exited`: most sites word an exit loosely ("Exit", "IPO/Acquired", "Exited", a ticker beside an acquirer), so telling them apart took a rule per site and still left a quarter of exits unread, and neither kind is indexed for jobs.
 - An investor is never a portfolio company. Several firms' job boards list the firm itself (Sequoia, Menlo, 8VC, Bain Capital Ventures), so a listing on any investor's own domain is dropped.
 
-## Corrections made by hand (`overrides.ts`)
+## One record per company (`records.ts`, `companies/`)
 
-Each was checked by hand. All but `WEBSITES` are keyed by the domain a company is listed under.
+Every company an investor lists has a record at `companies/<domain>.json`: its name, status, description, investors, board, whether that board was guessed, and the day it was last searched for one. Discovery rewrites all of it each day except `override`, which only a person writes and which wins over anything a site says:
 
-- `ALIASES`: other domains a company is listed under, folded into its main one.
-  - interaction.co is Poke. General Catalyst lists The Interaction Company of California, which makes Poke, as a second company.
-- `BOARDS`: boards that several same-named companies claim, given to the one whose jobs they actually list; and boards detection gets wrong.
-- `CORRECTED_STATUSES`: statuses the sites have wrong.
-  - docker.com is active. Mirantis bought Docker Enterprise in 2019; Docker itself is independent.
-  - poke.cx has exited. General Catalyst lists it with no status, and its jobs page points at an Ashby board that no longer exists.
-  - untether.ai is inactive. AMD hired its team in June 2025 without buying the company, which stopped selling and supporting its chips; Radical lists it with no status.
-- `WEBSITES`: websites for companies whose page on a firm's site names none, grouped by the investor's slug and keyed as its connector keys a company (Scale and Radical by the page's URL). `siteOnly` takes these instead of asking.
-  - Scale Venture Partners' pages name no website for six current holdings its Getro board lists under another name ("Honeycomb.io" for "Honeycomb", "Regie" for "Regie.ai"). Without one the site's row was dropped and the board's copy lost the site's status; each is given the domain its board copy carries.
-  - Untether AI's page on radical.vc names no website.
+- `name` and `status`: what the sites have wrong.
+- `board`: a board checked by hand, or `null` for a company that has none. Either way the company is never searched.
+- `aliases`: other domains the company is listed under, folded into this one.
+- `why`: how it was checked. Required, so the reason stays beside the correction.
+
+A record that does not decode stops the run instead of being dropped, because it may hold a person's work. A company no investor lists any more loses its record unless it has an override; that record stays, with no investors, and is left off the site. Records are written as `JSON.stringify` lays them out and are kept out of the formatter: there are 12,000 of them and the sync rewrites them anyway.
+
+## Websites checked by hand (`overrides.ts`)
+
+`WEBSITES` gives websites for companies whose page on a firm's site names none, grouped by the investor's slug and keyed as its connector keys a company (Scale and Radical by the page's URL). `siteOnly` takes these instead of asking. A website is what a firm's page lacks, not a fact about the company, so it is not kept in a record.
+
+- Scale Venture Partners' pages name no website for six current holdings its Getro board lists under another name ("Honeycomb.io" for "Honeycomb", "Regie" for "Regie.ai"). Without one the site's row was dropped and the board's copy lost the site's status; each is given the domain its board copy carries.
+- Untether AI's page on radical.vc names no website.
 
 ## Who owns a board (`claims.ts`)
 
@@ -60,9 +63,11 @@ Boards write a place however they like: the December 2026 snapshot spelled about
 
 ## What is kept between runs (`store.ts`)
 
-JSON files under `apps/sync/.cache`. A missing file reads as empty. A file that exists but does not decode is reported and then read as empty, which makes the run start that piece over.
+JSON files under `apps/sync/.cache`, kept between CI runs in the Actions cache. A missing file reads as empty. A file that exists but does not decode is reported and then read as empty, which makes the run start that piece over.
 
-`remembered` holds answers that cost one request per key and rarely change, such as a company's website on an investor's detail page. Each key is looked up once; a lookup that fails is simply tried again on the next run.
+What a search found lives in the records, not the cache, so losing the cache never sets off a search from nothing: 27 minutes for 12,271 companies, against under two for a run that remembers them.
+
+`remembered` holds answers that cost one request per key and rarely change, such as a company's website on an investor's detail page. Each key is looked up once; a lookup that fails is tried again on the next run, and the run says how many did. A company whose search for a board failed is likewise searched again next run, and counted in a warning at the end.
 
 ## Writing the snapshot (`snapshot.ts`)
 
@@ -74,6 +79,7 @@ Job descriptions add up to most of a gigabyte. Shard lines are buffered and appe
 - JSON is decoded through a schema so a connector only sees fields it declared.
 - `capture` fails with the page's address when a pattern no longer matches, which is how a redesign shows up.
 - `paged` fetches page 0, reads the page count off it, then fetches the rest. It rounds the count up, so a source that says how many rows it has is divided by its page size and nothing more.
-- `http.ts` knows no particular site. The client the sync runs on is put together in `client.ts`: a browser's user agent, a minute for each attempt, retries, and sending an attempt once more when its caller asked for that. `fetchJsonCached` is the one caller that asks, for its revalidations; the client does not read headers to guess.
+- `http.ts` knows no particular site. The client the sync runs on is put together in `client.ts`: a browser's user agent, a minute for each attempt, retries, a turn to wait for on the few hosts that count requests, and sending an attempt once more when its caller asked for that. Waiting for a turn is not part of the minute an attempt may take: a search from nothing queues thousands of requests for Greenhouse. `fetchJsonCached` is the one caller that asks, for its revalidations; the client does not read headers to guess.
 - Retries have one owner, the client. A connector that retries on its own multiplies them: a request that kept answering 429 was once sent 36 times, not 6.
+- A host with no address (`ENOTFOUND`) or a certificate that fails is asked once. Neither changes within the 15 s the retries span, and each such company held a place in the search for those 15 s: 26 of the 2,950 pages a search of 720 companies asked for, a fifth of the time the search spent on company sites. A connection that was reset or refused is still asked six times, and so is a 429 or a 5xx: retrying got 22 of those pages on a later attempt.
 - An attempt has a minute to start answering, and its body a minute more. An attempt that timed out is not made again: a host that hangs was otherwise asked six times and cost six minutes where it used to cost one.

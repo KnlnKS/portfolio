@@ -1,0 +1,13 @@
+{
+  "name": "Novig",
+  "status": "active",
+  "description": "America's #1 Sports Trading App",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "novig"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Jellyfish",
+  "status": "active",
+  "description": "Jellyfish is an engineering management platform that helps leaders align engineering work with business strategy by connecting delivery metrics to business outcomes. It provides visibility into engineering effort,…",
+  "investors": [
+    "insight-partners",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "jellyfish"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

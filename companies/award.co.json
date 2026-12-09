@@ -1,0 +1,14 @@
+{
+  "name": "Awardco",
+  "status": "active",
+  "description": "Awardco is a human resources technology company that specializes in employee recognition and rewards solutions. Its platform enables organizations to build culture, incentivize performance, and drive modern engagement…",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "awardco"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

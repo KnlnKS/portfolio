@@ -1,0 +1,16 @@
+{
+  "name": "Lightspark",
+  "status": "active",
+  "description": "Lightspark is created to explore, build and extend the capabilities and utility of Bitcoin.",
+  "investors": [
+    "a16z",
+    "ribbit-capital",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lightspark"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Regie",
+  "description": "Regie.ai develops an AI-powered sales engagement platform that automates outbound prospecting and enhances workflow efficiency. The company's platform, RegieOne, integrates sales engagement, parallel dialing,…",
+  "investors": [
+    "khosla-ventures",
+    "south-park-commons"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "regie"
+    },
+    "why": "The Greenhouse board regie is Regie.ai, hiring in Bellevue, checked by hand. It never names regie.ai, so a guess at it cannot be confirmed."
+  }
+}

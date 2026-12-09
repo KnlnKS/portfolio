@@ -1,0 +1,12 @@
+{
+  "name": "Pinwheel",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pinwheelapi"
+  },
+  "searched": "2026-12-08"
+}

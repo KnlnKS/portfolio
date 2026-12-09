@@ -1,0 +1,13 @@
+{
+  "name": "Abalone Bio",
+  "status": "active",
+  "description": "We create activating antibodies to treat diseases others can’t.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "abalonebio"
+  },
+  "searched": "2026-12-09"
+}

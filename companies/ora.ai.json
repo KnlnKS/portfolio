@@ -1,0 +1,16 @@
+{
+  "name": "Ora",
+  "status": "active",
+  "description": "Ora is an AI research lab building the agentic web.",
+  "investors": [
+    "sequoia",
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ora"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

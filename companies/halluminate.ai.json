@@ -1,0 +1,13 @@
+{
+  "name": "Halluminate",
+  "status": "active",
+  "description": "Data and RL environments to automate knowledge work",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "halluminate"
+  },
+  "searched": "2026-12-08"
+}

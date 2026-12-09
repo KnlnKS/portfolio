@@ -1,0 +1,8 @@
+{
+  "name": "Dataform",
+  "status": "exited",
+  "description": "Manage data in Snowflake, BigQuery, and Redshift",
+  "investors": [
+    "y-combinator"
+  ]
+}

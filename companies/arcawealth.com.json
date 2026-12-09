@@ -1,0 +1,14 @@
+{
+  "name": "Arca Wealth",
+  "status": "active",
+  "description": "Arca is an AI-native wealth management company redefining how personalized financial services are delivered. We empower expert advisors with an integrated agentic platform to provide proactive planning, personalized…",
+  "investors": [
+    "general-catalyst",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arca"
+  },
+  "searched": "2026-12-08"
+}

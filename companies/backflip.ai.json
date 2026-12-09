@@ -1,0 +1,13 @@
+{
+  "name": "Backflip AI",
+  "status": "active",
+  "description": "3D asset generation",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "backflip.ai"
+  },
+  "searched": "2026-12-08"
+}

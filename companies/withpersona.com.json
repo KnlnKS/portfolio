@@ -1,0 +1,18 @@
+{
+  "name": "Persona",
+  "status": "active",
+  "description": "Persona offers trusted identity infrastructure that allows businesses to craft personalized and automated identity experiences so they can better understand and protect users.",
+  "investors": [
+    "founders-fund",
+    "insight-partners",
+    "ribbit-capital",
+    "index-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "persona"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

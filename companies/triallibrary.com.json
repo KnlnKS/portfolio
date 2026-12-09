@@ -1,0 +1,12 @@
+{
+  "name": "Trial Library",
+  "description": "Trial Library is an oncology clinical trials company.",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "triallibrary"
+  },
+  "searched": "2026-12-08"
+}

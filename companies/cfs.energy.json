@@ -1,0 +1,15 @@
+{
+  "name": "Commonwealth Fusion Systems (CFS)",
+  "status": "active",
+  "description": "Limitless clean fusion energy",
+  "investors": [
+    "khosla-ventures",
+    "coatue",
+    "nventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "cfsenergy"
+  },
+  "searched": "2026-12-08"
+}

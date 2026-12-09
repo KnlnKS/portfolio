@@ -1,0 +1,14 @@
+{
+  "name": "CTGT",
+  "status": "active",
+  "description": "CTGT builds efficient, trustworthy AI, preventing errors and maximizing ROI with secure, reliable enterprise-grade solutions.",
+  "investors": [
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ctgt"
+  },
+  "searched": "2026-12-08"
+}

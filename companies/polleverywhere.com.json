@@ -1,0 +1,13 @@
+{
+  "name": "Poll Everywhere",
+  "status": "active",
+  "description": "Interactive meetings and presentations",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "polleverywhere"
+  },
+  "searched": "2026-12-08"
+}

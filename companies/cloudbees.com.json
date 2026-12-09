@@ -1,0 +1,14 @@
+{
+  "name": "CloudBees",
+  "status": "active",
+  "description": "CloudBees is a notable DevOps technology platform delivering the world's ﬁrst end-to-end continuous software delivery management systems. CloudBees enables developers to focus on what they do best: Build stuff that…",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cloudbees"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

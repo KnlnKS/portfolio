@@ -1,0 +1,15 @@
+{
+  "name": "Included Health",
+  "status": "active",
+  "description": "Healthcare outcomes management platform.",
+  "investors": [
+    "greylock"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "includedhealth"
+    },
+    "why": "The Lever board includedhealth is Included Health, checked by hand: its postings describe Included Health's virtual care, client analytics and medical director roles. includedhealth.com links no board that discovery could find or confirm."
+  }
+}

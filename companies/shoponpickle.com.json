@@ -1,0 +1,13 @@
+{
+  "name": "Pickle",
+  "description": "A peer-to-peer fashion rental app for users to rent clothing, shoes, and accessories directly from other people's closets.",
+  "investors": [
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "shoponpickle"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

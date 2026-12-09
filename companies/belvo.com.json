@@ -1,0 +1,13 @@
+{
+  "name": "Belvo",
+  "status": "active",
+  "description": "Open Finance API platform for Latam.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "belvo"
+  },
+  "searched": "2026-12-08"
+}

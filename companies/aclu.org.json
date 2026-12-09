@@ -1,0 +1,14 @@
+{
+  "name": "ACLU",
+  "status": "active",
+  "description": "Defender of rights and liberties",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aclu"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

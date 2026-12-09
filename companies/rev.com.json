@@ -1,0 +1,13 @@
+{
+  "name": "Rev",
+  "status": "active",
+  "description": "Rev is a voice platform for precise transcription, secure recording, and tailored summaries.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rev"
+  },
+  "searched": "2026-12-08"
+}

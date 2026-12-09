@@ -1,0 +1,13 @@
+{
+  "name": "Ease Health",
+  "status": "active",
+  "description": "Vertical operating system for behavioral health, including EHR, RCM, and AI solutions",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ease-health"
+  },
+  "searched": "2026-12-08"
+}

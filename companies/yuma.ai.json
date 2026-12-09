@@ -1,0 +1,14 @@
+{
+  "name": "Yuma AI",
+  "status": "active",
+  "description": "The AI Support Agent for Ecommerce",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "yumaai"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

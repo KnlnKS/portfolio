@@ -1,0 +1,14 @@
+{
+  "name": "Vay",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "vay"
+    },
+    "why": "The Greenhouse board vay is Vay, checked by hand: postings describe Vay's remote-driven cars in Las Vegas. vay.io links no board that discovery could find or confirm."
+  }
+}

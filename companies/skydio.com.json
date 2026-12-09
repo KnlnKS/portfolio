@@ -1,0 +1,15 @@
+{
+  "name": "Skydio",
+  "status": "active",
+  "description": "By leveraging breakthrough AI, Skydio creates the world's most intelligent flying machines for user by consumers, enterprises, and government customers.",
+  "investors": [
+    "a16z",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "skydio"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

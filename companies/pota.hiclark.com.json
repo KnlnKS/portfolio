@@ -1,0 +1,12 @@
+{
+  "name": "Clark",
+  "status": "active",
+  "description": "Clark is the first data-driven tutoring platform that acts as a virtual assistant for tutors. Launching on September 6, 2017 with an iOS app and web portal, Clark’s goal is to democratize learning and make it easier for…",
+  "investors": [
+    "lightspeed"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Noodle acquired Clark in 2019, and hiclark.com forwards to Noto."
+  }
+}

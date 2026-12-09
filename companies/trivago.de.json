@@ -1,0 +1,13 @@
+{
+  "name": "Trivago",
+  "investors": [
+    "insight-partners"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "trivago"
+    },
+    "why": "The Greenhouse board trivago is trivago, hiring in Düsseldorf, checked by hand. It never names trivago.de, so a guess at it cannot be confirmed."
+  }
+}

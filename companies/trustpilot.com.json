@@ -1,0 +1,13 @@
+{
+  "name": "Trustpilot",
+  "status": "exited",
+  "investors": [
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "trustpilot"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

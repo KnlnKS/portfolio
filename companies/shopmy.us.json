@@ -1,0 +1,15 @@
+{
+  "name": "ShopMy",
+  "status": "active",
+  "description": "ShopMy unites brands, creators, and consumers through an intuitive, all-in-one platform that transforms trusted recommendations into powerful performance marketing, redefining how influence drives commerce.",
+  "investors": [
+    "menlo-ventures",
+    "bessemer",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "shopmy"
+  },
+  "searched": "2026-12-08"
+}

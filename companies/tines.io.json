@@ -1,0 +1,14 @@
+{
+  "name": "Tines",
+  "status": "active",
+  "description": "Security orchestration, automation and response platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tines"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

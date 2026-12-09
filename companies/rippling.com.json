@@ -1,0 +1,18 @@
+{
+  "name": "Rippling",
+  "status": "active",
+  "description": "Rippling is a human resource management company that manages employees’ payroll, benefits, devices, and apps. It automates manual work, like onboarding new hires.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "founders-fund",
+    "y-combinator",
+    "bedrock",
+    "coatue"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "rippling"
+  },
+  "searched": "2026-12-08"
+}

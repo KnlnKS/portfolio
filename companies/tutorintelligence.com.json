@@ -1,0 +1,13 @@
+{
+  "name": "Tutor Intelligence",
+  "status": "active",
+  "description": "Tutor Intelligence develops AI-powered robots for factories and warehouses, automating palletizing, case picking, and order fulfillment within existing facilities.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tutor-intelligence"
+  },
+  "searched": "2026-12-08"
+}

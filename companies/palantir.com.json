@@ -1,0 +1,15 @@
+{
+  "name": "Palantir",
+  "status": "exited",
+  "description": "Palantir’s ground-breaking software allows analysts to understand vast quantities of information.",
+  "investors": [
+    "founders-fund",
+    "craft-ventures",
+    "8vc"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "palantir"
+  },
+  "searched": "2026-12-08"
+}

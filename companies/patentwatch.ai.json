@@ -1,0 +1,9 @@
+{
+  "name": "Patent Watch",
+  "status": "active",
+  "description": "AI for detecting patent infringements",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

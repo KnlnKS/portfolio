@@ -1,0 +1,13 @@
+{
+  "name": "Avent",
+  "status": "active",
+  "description": "AI agents for industrial commerce",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "avent-industrial-inc"
+  },
+  "searched": "2026-12-08"
+}

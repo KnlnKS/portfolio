@@ -1,0 +1,12 @@
+{
+  "name": "Arceus",
+  "description": "Arceus is an AI-powered law firm",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arceus"
+  },
+  "searched": "2026-12-08"
+}

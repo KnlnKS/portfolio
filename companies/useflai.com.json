@@ -1,0 +1,13 @@
+{
+  "name": "Flai",
+  "status": "active",
+  "description": "We Bring Customers to Your Dealership",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flai"
+  },
+  "searched": "2026-12-08"
+}

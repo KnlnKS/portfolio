@@ -1,0 +1,13 @@
+{
+  "name": "BillionToOne",
+  "status": "exited",
+  "description": "The genetic testing platform detecting and measuring disease.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "billiontoone"
+  },
+  "searched": "2026-12-08"
+}

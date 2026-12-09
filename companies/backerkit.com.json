@@ -1,0 +1,15 @@
+{
+  "name": "BackerKit",
+  "status": "active",
+  "description": "The only end-to-end crowdfunding platform built for today’s creators",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "backerkit"
+    },
+    "why": "The Lever board backerkit is BackerKit, checked by hand: posting describes BackerKit's crowdfunding platform. backerkit.com links no board that discovery could find or confirm."
+  }
+}

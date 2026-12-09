@@ -1,0 +1,14 @@
+{
+  "name": "Human Archive",
+  "status": "active",
+  "description": "Infrastructure for Training, Evaluating, and Deploying Physical AI",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "humanarchive"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

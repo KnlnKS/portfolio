@@ -1,0 +1,15 @@
+{
+  "name": "Campfire",
+  "status": "active",
+  "description": "The AI Native ERP for the fastest growing companies.",
+  "investors": [
+    "ribbit-capital",
+    "y-combinator",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "campfire"
+  },
+  "searched": "2026-12-08"
+}

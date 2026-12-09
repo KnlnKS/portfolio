@@ -1,0 +1,14 @@
+{
+  "name": "Phoenix",
+  "status": "active",
+  "description": "Canada's digital health clinic for men",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "phoenix"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

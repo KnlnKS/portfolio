@@ -1,0 +1,13 @@
+{
+  "name": "Goodstack",
+  "status": "active",
+  "description": "Goodstack is a SaaS and FinTech platform for managing charitable donations.",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "goodstack"
+  },
+  "searched": "2026-12-08"
+}

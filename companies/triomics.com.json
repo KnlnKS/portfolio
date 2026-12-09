@@ -1,0 +1,15 @@
+{
+  "name": "Triomics",
+  "status": "active",
+  "description": "Triomics is a Generative AI-powered platform that assists cancer centers in leveraging their health record data to minimize manual labor in oncology research and care.",
+  "investors": [
+    "lightspeed",
+    "battery-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "triomics"
+  },
+  "searched": "2026-12-08"
+}

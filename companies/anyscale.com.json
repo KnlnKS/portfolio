@@ -1,0 +1,13 @@
+{
+  "name": "Anyscale",
+  "status": "active",
+  "description": "Anyscale and their developer platform, Ray, help developers scale machine learning workloads in the cloud—without the cost or expertise required to manage complex infrastructure.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "anyscale"
+  },
+  "searched": "2026-12-08"
+}

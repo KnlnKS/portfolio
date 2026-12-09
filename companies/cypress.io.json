@@ -1,0 +1,14 @@
+{
+  "name": "Cypress.io",
+  "status": "active",
+  "description": "Cypress.io enables front-end testing for anything that runs in the browser.",
+  "investors": [
+    "bessemer",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cypressio"
+  },
+  "searched": "2026-12-08"
+}

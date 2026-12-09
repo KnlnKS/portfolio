@@ -1,0 +1,14 @@
+{
+  "name": "Revyl",
+  "status": "active",
+  "description": "Verification infrastructure for cloud agents",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "revyl"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

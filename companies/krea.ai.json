@@ -1,0 +1,14 @@
+{
+  "name": "Krea",
+  "status": "active",
+  "description": "AI-powered platform for creatives for image, video and 3D content generation",
+  "investors": [
+    "a16z",
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "krea"
+  },
+  "searched": "2026-12-08"
+}

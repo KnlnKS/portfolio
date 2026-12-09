@@ -1,0 +1,14 @@
+{
+  "name": "Tank Payments",
+  "status": "active",
+  "description": "Modern financial infrastructure for the trucking industry.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tank-payments"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

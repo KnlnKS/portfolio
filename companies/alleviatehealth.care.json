@@ -1,0 +1,13 @@
+{
+  "name": "Alleviate Health",
+  "status": "active",
+  "description": "Conversational AI for clinical trial recruitment",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alleviatehealth"
+  },
+  "searched": "2026-12-08"
+}

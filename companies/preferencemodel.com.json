@@ -1,0 +1,14 @@
+{
+  "name": "Preference Model",
+  "status": "active",
+  "description": "Preference Model builds reinforcement learning environments that help frontier AI labs train models to perform machine learning research and engineering.",
+  "investors": [
+    "a16z",
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "preference-model"
+  },
+  "searched": "2026-12-08"
+}

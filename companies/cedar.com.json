@@ -1,0 +1,15 @@
+{
+  "name": "Cedar",
+  "status": "active",
+  "description": "Patient engagement and payments platform to connect patients, providers, payers, and financial assistance into one simple experience",
+  "investors": [
+    "a16z",
+    "founders-fund",
+    "craft-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "careportalinc"
+  },
+  "searched": "2026-12-08"
+}

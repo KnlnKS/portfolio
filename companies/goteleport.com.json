@@ -1,0 +1,15 @@
+{
+  "name": "Teleport",
+  "status": "active",
+  "description": "The Teleport Infrastructure Identity Platform modernizes identity, access, and policy for infrastructure, for both human and non-human identities, improving engineering velocity and resiliency of critical infrastructure…",
+  "investors": [
+    "insight-partners",
+    "bessemer",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "goteleport"
+  },
+  "searched": "2026-12-08"
+}

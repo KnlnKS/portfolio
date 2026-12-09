@@ -1,0 +1,14 @@
+{
+  "name": "Crustdata",
+  "status": "active",
+  "description": "Real-time B2B data via simple APIs",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "crustdata"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

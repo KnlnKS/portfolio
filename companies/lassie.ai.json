@@ -1,0 +1,13 @@
+{
+  "name": "Lassie",
+  "status": "active",
+  "description": "Lassie helps small businesses run themselves. Starting with doctors' offices, building AI agents that handle busywork and complete the workflows that keep practices moving every day.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lassie"
+  },
+  "searched": "2026-12-08"
+}

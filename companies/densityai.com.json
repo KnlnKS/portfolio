@@ -1,0 +1,12 @@
+{
+  "name": "Density AI",
+  "description": "The fastest inference for frontier models",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "densityai"
+  },
+  "searched": "2026-12-08"
+}

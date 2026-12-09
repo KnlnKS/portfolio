@@ -1,0 +1,14 @@
+{
+  "name": "Mainspring Energy",
+  "status": "active",
+  "description": "Local power generation for a zero-carbon future",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "mainspringenergy"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Verse Medical",
+  "status": "active",
+  "description": "AI-enabled ordering for medical equipment & supplies",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "versemedical"
+  },
+  "searched": "2026-12-08"
+}

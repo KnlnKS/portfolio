@@ -49,10 +49,7 @@ const Board = Schema.Struct({
 });
 
 const Organization = Schema.Struct({
-  organization: Schema.Struct({
-    name: Schema.String,
-    publicWebsite: maybe(Schema.String),
-  }),
+  organization: Schema.Struct({ publicWebsite: maybe(Schema.String) }),
 });
 const ORGANIZATION =
   /("organization":\{"organizationId":.*?"publicWebsite":(?:null|"[^"]*"))/u;
@@ -81,15 +78,12 @@ export const ashby: AtsConnector = {
       html,
       /(?:jobs\.ashbyhq\.com|api\.ashbyhq\.com\/posting-api\/job-board)\/(?!api\/)((?:[\w.-]|%20)+)/giu
     ),
-  owner: (board) => {
+  vouching: (board) => {
     const url = `https://jobs.ashbyhq.com/${board}`;
     return fetchText(url).pipe(
       Effect.flatMap((html) => capture(url, html, ORGANIZATION)),
       Effect.flatMap((found) => parseJson(url, Organization)(`{${found}}}`)),
-      Effect.map(({ organization }) => ({
-        name: organization.name,
-        website: organization.publicWebsite,
-      }))
+      Effect.map(({ organization }) => organization.publicWebsite ?? "")
     );
   },
   postings: (board) =>

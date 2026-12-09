@@ -79,8 +79,9 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
       )) ?? {}
     )
   );
+  const unknown = keys.filter((key) => !known.has(key));
   const looked = yield* Effect.forEach(
-    keys.filter((key) => !known.has(key)),
+    unknown,
     (key) =>
       lookup(key).pipe(
         Effect.map((value) => [[key, value ?? null] as const]),
@@ -89,6 +90,11 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
     { concurrency: LOOKUPS_AT_ONCE }
   );
   const fresh = looked.flat();
+  if (fresh.length < unknown.length) {
+    yield* Effect.logWarning(
+      `${unknown.length - fresh.length} of ${unknown.length} ${name} lookups got no answer; looking them up again next run`
+    );
+  }
   if (fresh.length === 0) {
     return known;
   }

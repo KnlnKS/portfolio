@@ -1,0 +1,13 @@
+{
+  "name": "Vendora",
+  "status": "active",
+  "description": "All-in-One Software for the $1T Grocery Industry",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "vendora"
+  },
+  "searched": "2026-12-09"
+}

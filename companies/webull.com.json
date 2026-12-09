@@ -1,0 +1,14 @@
+{
+  "name": "Webull",
+  "status": "active",
+  "description": "Webull is a financial company committed to synergizing technology with finance by providing reliable, professional, intelligent and efficient products and services.",
+  "investors": [
+    "lightspeed",
+    "coatue"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "webull"
+  },
+  "searched": "2026-12-08"
+}

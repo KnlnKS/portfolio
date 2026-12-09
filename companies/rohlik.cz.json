@@ -1,0 +1,13 @@
+{
+  "name": "Rohlik",
+  "investors": [
+    "index-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "rohlik"
+    },
+    "why": "The Ashby board rohlik is Rohlik, checked by hand: postings name Knuspr as part of the Rohlik group. rohlik.cz links no board that discovery could find or confirm."
+  }
+}

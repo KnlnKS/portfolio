@@ -1,0 +1,13 @@
+{
+  "name": "Converge Bio",
+  "status": "active",
+  "description": "Converge Bio integrates Generative AI with biological data. Converge Bio's mission is to empower biotech and pharmaceutical companies to discover and develop more effective drugs faster, utilizing the power of LLMs…",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "convergebio/ca.00d"
+  },
+  "searched": "2026-12-09"
+}

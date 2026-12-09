@@ -1,0 +1,12 @@
+{
+  "name": "Immunai",
+  "description": "Immunai is a biotech company that combines single-cell genomics with ML algorithms to enable high-resolution profiling of the immune system. Immunai's mission is to map the entire immune system and its functions using…",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "immunai/37.009"
+  },
+  "searched": "2026-12-09"
+}

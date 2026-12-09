@@ -1,0 +1,12 @@
+{
+  "name": "Apex",
+  "description": "Apex is a Security Platform for generative AI and LLMs that helps companies remediate AI risks from any source. Apex provides a robust foundation for companies to safely boost their business with AI.",
+  "investors": [
+    "sequoia",
+    "index-ventures"
+  ],
+  "override": {
+    "status": "exited",
+    "why": "Tenable acquired Apex Security in 2025."
+  }
+}

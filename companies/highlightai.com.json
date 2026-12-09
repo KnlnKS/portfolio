@@ -1,0 +1,14 @@
+{
+  "name": "Highlight",
+  "status": "active",
+  "description": "Highlight captures meeting content, screen context, and communication data to generate summaries, action items, and searchable insights. The platform supports meeting preparation, transcription, and contextual…",
+  "investors": [
+    "khosla-ventures",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "highlightai"
+  },
+  "searched": "2026-12-08"
+}

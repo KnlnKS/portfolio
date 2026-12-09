@@ -1,0 +1,14 @@
+{
+  "name": "Cleerly",
+  "status": "active",
+  "description": "Cleerly is a healthcare company whose mission is to create digital care pathways to prevent heart attacks. The company develops a new standard for coronary artery disease by integrating quality clinical science with the…",
+  "investors": [
+    "insight-partners",
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cleerlyhealth"
+  },
+  "searched": "2026-12-08"
+}

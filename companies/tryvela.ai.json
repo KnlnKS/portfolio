@@ -1,0 +1,14 @@
+{
+  "name": "Vela",
+  "status": "active",
+  "description": "AI Recruiting Coordinator for Executive Search",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vela"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Fireworks AI",
+  "status": "active",
+  "description": "Fireworks AI is a high-performance inference platform for developers and enterprises to run open-source LLMs and image models or to fine-tune and deploy their own.",
+  "investors": [
+    "sequoia",
+    "lightspeed",
+    "insight-partners",
+    "menlo-ventures",
+    "index-ventures",
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fireworks"
+  },
+  "searched": "2026-12-08"
+}

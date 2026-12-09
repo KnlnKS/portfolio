@@ -1,0 +1,16 @@
+{
+  "name": "Fivetran",
+  "status": "active",
+  "description": "Fivetran is a SaaS service that connects critical data sources in an organization, pulls and processes all the data, and then stores it in a warehouse for SQL access and further transformations.",
+  "investors": [
+    "a16z",
+    "general-catalyst",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fivetran"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

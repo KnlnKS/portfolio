@@ -1,0 +1,13 @@
+{
+  "name": "Slite",
+  "status": "active",
+  "description": "The self-maintaining knowledge base",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "slite"
+  },
+  "searched": "2026-12-09"
+}

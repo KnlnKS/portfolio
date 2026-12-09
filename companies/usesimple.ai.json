@@ -1,0 +1,13 @@
+{
+  "name": "Simple AI",
+  "status": "active",
+  "description": "AI voice that sells",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "simple-ai"
+  },
+  "searched": "2026-12-08"
+}

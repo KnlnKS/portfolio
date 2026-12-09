@@ -1,0 +1,12 @@
+{
+  "name": "Redis Labs",
+  "description": "Open-source in-memory NoSQL database",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "redis"
+  },
+  "searched": "2026-12-08"
+}

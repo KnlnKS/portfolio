@@ -1,0 +1,16 @@
+{
+  "name": "SingleStore",
+  "status": "active",
+  "description": "SingleStore is a provider of a database for operational analytics and cloud-native applications. It provides global enterprises with an intelligent database that works on any cloud, on-premises, or as a service. It runs…",
+  "investors": [
+    "insight-partners",
+    "y-combinator",
+    "accel",
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "singlestore"
+  },
+  "searched": "2026-12-08"
+}

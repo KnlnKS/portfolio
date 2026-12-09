@@ -1,0 +1,14 @@
+{
+  "name": "Tavus",
+  "status": "active",
+  "description": "Tavus is a research lab pioneering human computing. Their real-time human simulation models let machines see, hear, respond, and even look real, enabling meaningful face-to-face conversations with people. Imagine a…",
+  "investors": [
+    "sequoia",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tavus"
+  },
+  "searched": "2026-12-08"
+}

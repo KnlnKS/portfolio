@@ -1,0 +1,13 @@
+{
+  "name": "Skyways",
+  "status": "active",
+  "description": "Creating a new form of air transportation to advance our civilization",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "skyways"
+  },
+  "searched": "2026-12-08"
+}

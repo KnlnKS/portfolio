@@ -1,0 +1,14 @@
+{
+  "name": "Fora",
+  "status": "active",
+  "description": "Fora is a travel agency platform that connects travelers with independent travel advisors for trip planning and booking services. The platform provides advisors with technology, training resources, operational support,…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "foratravel"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "depthfirst",
+  "status": "active",
+  "description": "AI security platform",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "depthfirst"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

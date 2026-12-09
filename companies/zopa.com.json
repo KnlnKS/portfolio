@@ -1,0 +1,13 @@
+{
+  "name": "Zopa",
+  "status": "active",
+  "description": "Zopa offers peer-to-peer loans with low rates, flexible terms, and no early repayment fees.",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "zopa"
+  },
+  "searched": "2026-12-08"
+}

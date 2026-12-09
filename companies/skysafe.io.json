@@ -1,0 +1,13 @@
+{
+  "name": "SkySafe",
+  "status": "active",
+  "description": "SkySafe's technology allows governments, law enforcement, airports, corporations, cities, and more to manage their airspace with real-time drone data and analytics.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "skysafe"
+  },
+  "searched": "2026-12-08"
+}

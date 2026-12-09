@@ -1,0 +1,13 @@
+{
+  "name": "Moreta",
+  "status": "active",
+  "description": "Payments made easy for international travelers.",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "moreta"
+  },
+  "searched": "2026-12-08"
+}

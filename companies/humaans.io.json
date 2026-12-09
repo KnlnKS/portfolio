@@ -1,0 +1,13 @@
+{
+  "name": "Humaans",
+  "status": "active",
+  "description": "AI-Powered HRIS for high performing teams",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "humaans"
+  },
+  "searched": "2026-12-08"
+}

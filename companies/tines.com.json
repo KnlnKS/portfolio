@@ -1,0 +1,15 @@
+{
+  "name": "Tines",
+  "status": "active",
+  "description": "Tines is a no-code workflow automation platform tailored for security teams, allowing them to easily build, run, and monitor workflows. The platform offers a free Community Edition, enabling users to explore its…",
+  "investors": [
+    "lux-capital",
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tines"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

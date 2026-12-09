@@ -1,0 +1,13 @@
+{
+  "name": "StratumAI",
+  "status": "active",
+  "description": "AI that tells mining companies where to mine to maximize profits",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stratum-ai"
+  },
+  "searched": "2026-12-08"
+}

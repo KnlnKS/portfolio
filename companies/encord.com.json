@@ -1,0 +1,14 @@
+{
+  "name": "Encord",
+  "status": "active",
+  "description": "The data layer for physical AI",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "encord"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

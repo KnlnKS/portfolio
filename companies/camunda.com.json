@@ -1,0 +1,13 @@
+{
+  "name": "Camunda",
+  "status": "active",
+  "description": "Camunda is an enterprise process orchestration and automation software company. Its platform helps organizations design, automate, monitor, and improve end-to-end business processes across people, systems, APIs,…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "camunda"
+  },
+  "searched": "2026-12-08"
+}

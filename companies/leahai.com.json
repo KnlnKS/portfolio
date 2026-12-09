@@ -1,0 +1,12 @@
+{
+  "name": "Leah",
+  "status": "active",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "leah"
+  },
+  "searched": "2026-12-09"
+}

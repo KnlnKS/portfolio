@@ -1,0 +1,17 @@
+{
+  "name": "Supabase",
+  "status": "active",
+  "description": "Supabase is an open source Firebase alternative, built by developers for developers. Supabase adds auth, realtime, storage, restful APIs, and edge functions to Postgres without a single line of code.",
+  "investors": [
+    "lightspeed",
+    "salesforce-ventures",
+    "y-combinator",
+    "craft-ventures",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "supabase"
+  },
+  "searched": "2026-12-08"
+}

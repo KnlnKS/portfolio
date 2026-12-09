@@ -1,0 +1,14 @@
+{
+  "name": "Tomorrow Health",
+  "status": "active",
+  "description": "Tech-enabled home health services marketplace, starting with medical equipment",
+  "investors": [
+    "a16z",
+    "obvious-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tomorrowhealth"
+  },
+  "searched": "2026-12-08"
+}

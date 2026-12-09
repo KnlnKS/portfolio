@@ -1,0 +1,13 @@
+{
+  "name": "Archil",
+  "status": "active",
+  "description": "The high-performance file system that connects AI to data",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "archil"
+  },
+  "searched": "2026-12-08"
+}

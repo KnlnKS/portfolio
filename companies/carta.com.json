@@ -1,0 +1,15 @@
+{
+  "name": "Carta",
+  "status": "active",
+  "description": "Carta is the leading provider of equity management and company-building solutions that underpin the multi trillion-dollar private market ecosystem.",
+  "investors": [
+    "a16z",
+    "lightspeed",
+    "menlo-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "carta"
+  },
+  "searched": "2026-12-08"
+}

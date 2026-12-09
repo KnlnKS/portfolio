@@ -1,0 +1,13 @@
+{
+  "name": "RevOps",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "revops"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

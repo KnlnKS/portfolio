@@ -1,0 +1,13 @@
+{
+  "name": "Qonto",
+  "status": "active",
+  "description": "Qonto is an online bank that provides financial tools for small and medium-sized businesses and freelancers. It makes business banking easy, efficient, and transparent and also offers digital bank accounts for sending…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "qonto"
+  },
+  "searched": "2026-12-08"
+}

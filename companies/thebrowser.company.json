@@ -1,0 +1,13 @@
+{
+  "name": "The Browser Company",
+  "status": "active",
+  "description": "The Browser Company aims to improve upon browsing software that has remained largely unchanged. Their goal is to update the browser to enable users to access the internet in a better way.",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "the%20browser%20company"
+  },
+  "searched": "2026-12-08"
+}

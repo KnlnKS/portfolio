@@ -1,0 +1,13 @@
+{
+  "name": "AviaryAI",
+  "status": "active",
+  "description": "Outbound AI voice agents for the financial services industry",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "aviary"
+  },
+  "searched": "2026-12-09"
+}

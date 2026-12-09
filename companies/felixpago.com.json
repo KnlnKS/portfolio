@@ -1,0 +1,14 @@
+{
+  "name": "Felix Pago",
+  "status": "active",
+  "description": "Félix helps people in the United States send money to Latin America through WhatsApp, with delivery to bank accounts, digital wallets, and cash pickup locations.",
+  "investors": [
+    "a16z",
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "felix"
+  },
+  "searched": "2026-12-09"
+}

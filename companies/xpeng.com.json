@@ -1,0 +1,12 @@
+{
+  "name": "Xpeng",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "xpengmotors"
+  },
+  "searched": "2026-12-08"
+}

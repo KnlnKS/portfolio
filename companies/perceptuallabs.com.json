@@ -1,0 +1,14 @@
+{
+  "name": "Perceptual Labs",
+  "status": "active",
+  "description": "Weight-space programming neolab",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "perceptuallabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

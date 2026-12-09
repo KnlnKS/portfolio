@@ -1,0 +1,14 @@
+{
+  "name": "Bigeye",
+  "status": "active",
+  "description": "Bigeye is the leading data quality engineering platform. It combines automatic instrumentation, robust anomaly detection, and extensive customization to give insight on each piece of data.",
+  "investors": [
+    "sequoia",
+    "coatue"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "bigeye"
+  },
+  "searched": "2026-12-09"
+}

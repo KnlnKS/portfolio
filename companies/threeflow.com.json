@@ -1,0 +1,13 @@
+{
+  "name": "ThreeFlow",
+  "status": "active",
+  "description": "Enterprise software for employee benefits brokers and carriers",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "threeflow"
+  },
+  "searched": "2026-12-08"
+}

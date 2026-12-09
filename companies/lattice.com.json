@@ -1,0 +1,15 @@
+{
+  "name": "Lattice",
+  "status": "active",
+  "description": "Lattice is a company that develops performance management software. Its platform enables users to launch 360 performance review cycles and engagement surveys, keep track of OKRs, gather real-time feedback, and encourage…",
+  "investors": [
+    "khosla-ventures",
+    "salesforce-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lattice"
+  },
+  "searched": "2026-12-08"
+}

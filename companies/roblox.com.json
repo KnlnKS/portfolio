@@ -1,0 +1,16 @@
+{
+  "name": "Roblox",
+  "status": "exited",
+  "description": "Roblox is a global platform where people come together in real time to connect, create, and express themselves through immersive, interactive shared experiences.",
+  "investors": [
+    "index-ventures",
+    "a16z",
+    "greylock"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "roblox"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

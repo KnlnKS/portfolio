@@ -1,0 +1,14 @@
+{
+  "name": "Complif",
+  "status": "active",
+  "description": "Compliance tools & AI agents for financial entities",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "complif"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

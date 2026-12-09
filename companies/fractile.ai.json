@@ -1,0 +1,16 @@
+{
+  "name": "Fractile",
+  "status": "active",
+  "description": "Fractile is building chips, systems and software to radically improve the speed and cost of running frontier AI inference. Existing hardware is good for training frontier AI models, but very poorly suited to subsequent…",
+  "investors": [
+    "lightspeed",
+    "bain-capital-ventures",
+    "8vc",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fractile"
+  },
+  "searched": "2026-12-08"
+}

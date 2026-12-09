@@ -1,0 +1,13 @@
+{
+  "name": "dv01",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "dv01"
+    },
+    "why": "The Greenhouse board dv01 is dv01, the loan data company, hiring in New York, checked by hand. It never names dv01.com, so a guess at it cannot be confirmed."
+  }
+}

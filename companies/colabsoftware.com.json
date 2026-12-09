@@ -1,0 +1,15 @@
+{
+  "name": "CoLab Software",
+  "status": "active",
+  "description": "CoLab is a Design Engagement System that helps engineering teams make better technical decisions, faster. By combining AI-powered design checks with real-time collaboration, CoLab turns every review into a structured,…",
+  "investors": [
+    "insight-partners",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "colabsoftware"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

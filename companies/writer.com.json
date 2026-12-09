@@ -1,0 +1,13 @@
+{
+  "name": "Writer",
+  "status": "active",
+  "description": "Writer is a full-stack generative AI platform that helps businesses use large language models to generate writing and content that can be used across different departments, including Operations, Products, Sales, Human…",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "writer"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Scope3",
+  "description": "Scope3 is the source of truth for supply chain emissions data.",
+  "investors": [
+    "craft-ventures",
+    "gv"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "scope3pbc"
+  },
+  "searched": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Pure",
+  "status": "active",
+  "description": "Pure is a marketplace for buying and selling precious metals and rare coins, with live bids and offers, item authentication, and insured shipping.",
+  "investors": [
+    "a16z",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pure"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

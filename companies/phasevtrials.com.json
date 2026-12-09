@@ -1,0 +1,16 @@
+{
+  "name": "PhaseV",
+  "status": "active",
+  "description": "PhaseV offers AI-driven solutions that enhance clinical development for biopharma sponsors and Contract Research Organizations (CROs). The company focuses on utilizing machine learning to streamline clinical operations,…",
+  "investors": [
+    "insight-partners",
+    "accel"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "phasev"
+    },
+    "why": "The Greenhouse board phasev is PhaseV, checked by hand: postings describe PhaseV's AI clinical development platform, Tel Aviv and Cambridge. phasevtrials.com links no board that discovery could find or confirm."
+  }
+}

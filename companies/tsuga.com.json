@@ -1,0 +1,12 @@
+{
+  "name": "Tsuga",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "tsuga"
+  },
+  "searched": "2026-12-09"
+}

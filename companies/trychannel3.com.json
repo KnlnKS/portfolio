@@ -1,0 +1,9 @@
+{
+  "name": "Channel3",
+  "status": "active",
+  "description": "Database of every product on the internet",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

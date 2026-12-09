@@ -1,0 +1,15 @@
+{
+  "name": "Aeva",
+  "status": "exited",
+  "description": "Aeva’s mission is to bring the next wave of perception to a broad range of applications from automated driving, manufacturing automation and smart infrastructure, to robotics and consumer devices. Aeva is accelerating…",
+  "investors": [
+    "lux-capital"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "aeva"
+    },
+    "why": "The Lever board aeva is Aeva, checked by hand: postings describe Aeva's perception and sensing technology in Mountain View. aeva.com links no board that discovery could find or confirm."
+  }
+}

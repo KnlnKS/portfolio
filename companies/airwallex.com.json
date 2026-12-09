@@ -1,0 +1,14 @@
+{
+  "name": "Airwallex",
+  "status": "active",
+  "description": "Airwallex is a global payments platform with a mission to empower businesses of all sizes to grow without borders, and by doing so, contribute to the global economy. With technology at its core, Airwallex has built a…",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "airwallex"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

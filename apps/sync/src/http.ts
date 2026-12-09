@@ -20,7 +20,9 @@ import { Store } from "./store.ts";
 export const ANSWERS_WITHIN = "60 seconds";
 const REVALIDATION_ANSWERS_WITHIN = "2 seconds";
 const NOT_MODIFIED = 304;
-const TOO_MANY_REQUESTS = 429;
+const NOT_FOUND = 404;
+const GONE = 410;
+export const TOO_MANY_REQUESTS = 429;
 const SERVER_ERROR = 500;
 
 export class SourceError extends Schema.TaggedError<SourceError>()(
@@ -38,7 +40,7 @@ export const SentAgainAfter = Context.Reference<Duration.Input | null>(
 );
 
 export const isMissing = (error: SourceError) =>
-  error.status === 404 || error.status === 410;
+  error.status === NOT_FOUND || error.status === GONE;
 
 const isUnavailable = ({ status }: SourceError) =>
   status === TOO_MANY_REQUESTS || (status !== null && status >= SERVER_ERROR);
@@ -96,6 +98,21 @@ export const fetchPage = (url: string) =>
       html,
       url: response.url || url,
     }))
+  );
+
+export const fetchStaying = (url: string, within: string) =>
+  fetchPage(url).pipe(
+    Effect.flatMap((page) =>
+      page.url.startsWith(within)
+        ? Effect.succeed(page.html)
+        : Effect.fail(
+            new SourceError({
+              cause: `Nothing here: it forwards to ${page.url}`,
+              status: NOT_FOUND,
+              url,
+            })
+          )
+    )
   );
 
 export const broken = (url: string, cause: unknown) =>

@@ -1,0 +1,14 @@
+{
+  "name": "Candid Health",
+  "status": "active",
+  "description": "The autonomous revenue cycle management platform.",
+  "investors": [
+    "y-combinator",
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "candidhealth"
+  },
+  "searched": "2026-12-08"
+}

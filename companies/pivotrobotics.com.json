@@ -1,0 +1,13 @@
+{
+  "name": "Pivot Robotics",
+  "status": "active",
+  "description": "AI for Robot Arms in Factories",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pivotrobotics"
+  },
+  "searched": "2026-12-08"
+}

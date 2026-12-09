@@ -1,0 +1,12 @@
+{
+  "name": "Point One Navigation",
+  "description": "Point One Navigation provides a centimeter-accurate positioning platform that combines a professionally managed Real-Time Kinematic (RTK) corrections network, a developer-friendly API, and a sensor-fusion positioning…",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "point-one-navigation"
+  },
+  "searched": "2026-12-08"
+}

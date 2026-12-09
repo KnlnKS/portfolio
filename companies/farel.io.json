@@ -1,0 +1,14 @@
+{
+  "name": "Farel",
+  "status": "active",
+  "description": "Next-gen airline OS",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "farel"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}

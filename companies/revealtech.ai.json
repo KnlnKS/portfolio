@@ -1,0 +1,14 @@
+{
+  "name": "Reveal Technology",
+  "description": "Reveal Technology is a visual analytics and edge artificial intelligence company that offers a defense tech platform and AI products that generate critical intelligence for military and public safety users. The company…",
+  "investors": [
+    "8vc"
+  ],
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "revealtech"
+    },
+    "why": "The Lever board revealtech is Reveal Technology, checked by hand: postings describe Reveal Technology's field operations defense software. revealtech.ai links no board that discovery could find or confirm."
+  }
+}

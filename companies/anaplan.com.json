@@ -1,0 +1,15 @@
+{
+  "name": "Anaplan",
+  "status": "exited",
+  "description": "Anaplan is the leading planning and performance management platform for smart businesses. Anaplan delivers an unrivaled planning and modeling engine, predictive analytics, collaboration in the cloud, and a simple…",
+  "investors": [
+    "salesforce-ventures",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "anaplan"
+  },
+  "guessed": true,
+  "searched": "2026-12-08"
+}
