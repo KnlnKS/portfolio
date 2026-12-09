@@ -2,7 +2,12 @@ import { JobDetail, epochDay } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
 import { DateTime, Effect, Schema } from "effect";
 
-import { countByAts, readBoard, warnUnread } from "./board.ts";
+import {
+  COMPANIES_AT_ONCE,
+  countByAts,
+  readBoard,
+  warnUnread,
+} from "./board.ts";
 import { settleClaims } from "./claims.ts";
 import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
@@ -12,8 +17,6 @@ import { Records, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { openSnapshot } from "./snapshot.ts";
 import { investors } from "./vc/registry.ts";
-
-const COMPANIES_AT_ONCE = 256;
 
 const encodeDetail = Schema.encodeSync(JobDetail);
 

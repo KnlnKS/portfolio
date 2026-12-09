@@ -77,7 +77,7 @@ export const comeet: AtsConnector = {
           employment: position.employment_type ?? "",
           id: position.uid,
           locations: [position.location?.name ?? ""],
-          postedAt: position.time_updated ?? undefined,
+          postedAt: position.time_updated,
           salary: null,
           title: position.name,
           url:

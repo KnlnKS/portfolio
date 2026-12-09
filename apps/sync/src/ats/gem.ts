@@ -55,7 +55,7 @@ export const gem: AtsConnector = {
           employment: post.employment_type ?? "",
           id: post.id,
           locations: placesOf(post),
-          postedAt: post.first_published_at ?? undefined,
+          postedAt: post.first_published_at,
           salary: null,
           title: post.title,
           url: post.absolute_url,

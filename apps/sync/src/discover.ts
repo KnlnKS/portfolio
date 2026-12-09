@@ -1,7 +1,7 @@
 import { epochDay } from "@portfolio/core/domain";
 import { DateTime, Effect, Schema } from "effect";
 
-import { countByAts, findBoard } from "./board.ts";
+import { COMPANIES_AT_ONCE, countByAts, findBoard } from "./board.ts";
 import { mergeCompanies, statusCounts } from "./companies.ts";
 import {
   Records,
@@ -16,7 +16,6 @@ import { PortfolioCompany } from "./vc/connector.ts";
 import type { VcConnector } from "./vc/connector.ts";
 import { investors } from "./vc/registry.ts";
 
-const COMPANIES_AT_ONCE = 256;
 const PROGRESS_EVERY = 500;
 
 const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({

@@ -11,6 +11,7 @@ import type { Finding } from "./records.ts";
 import { considerHints } from "./vc/consider.ts";
 
 const LOOKS_AGAIN_EVERY_DAYS = 14;
+export const COMPANIES_AT_ONCE = 256;
 
 export class Reading extends Context.Service<Reading, Semaphore.Semaphore>()(
   "sync/Reading"

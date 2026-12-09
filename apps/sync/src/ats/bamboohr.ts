@@ -85,7 +85,7 @@ export const bamboohr: AtsConnector = {
           employment: opening.employmentStatusLabel ?? "",
           id: opening.id,
           locations: [placeOf(opening)],
-          postedAt: jobOpening.datePosted ?? undefined,
+          postedAt: jobOpening.datePosted,
           salary: null,
           title: opening.jobOpeningName,
           url: `${site(board)}/${opening.id}`,

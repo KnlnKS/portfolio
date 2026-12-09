@@ -81,7 +81,7 @@ export const dover: AtsConnector = {
           employment: pay?.employment_type ?? "",
           id: listing.id,
           locations: (job.locations ?? []).map(({ name }) => name ?? ""),
-          postedAt: job.created ?? undefined,
+          postedAt: job.created,
           salary: pay?.open_to_sharing_comp
             ? annual(
                 pay.lower_bound,

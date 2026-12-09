@@ -34,11 +34,17 @@ const ESCAPES: Readonly<Record<string, string>> = {
   "\\u002f": "/",
 };
 
+const ESCAPED = new RegExp(
+  Object.keys(ESCAPES)
+    .map((escape) =>
+      escape.replaceAll(/[$()*+./?[\\\]^{|}]/gu, String.raw`\$&`)
+    )
+    .join("|"),
+  "giu"
+);
+
 const unescape = (text: string) =>
-  text.replaceAll(
-    /\\\/|\\u002f|%2f|%3a|%3d|%3f|&amp;/giu,
-    (escape) => ESCAPES[escape.toLowerCase()] ?? escape
-  );
+  text.replaceAll(ESCAPED, (escape) => ESCAPES[escape.toLowerCase()] ?? escape);
 
 const label = ({ domain }: Pick<Prospect, "domain">) =>
   domain.split(".")[0] ?? "";
