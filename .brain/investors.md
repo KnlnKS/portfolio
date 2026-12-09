@@ -16,7 +16,7 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 A firm whose site lists nothing a script can read is read from its board alone. Its companies then carry no status, and one that leaves the board, often by exiting, drops out of its portfolio without a word.
 
 - `withBoard` reads the two at once, joins them, and gives the board's companies the status the site lists under the same name.
-- `siteOnly` builds the connector for a site that gives names only, with or without a board. A website then costs one request per company, so only companies the board does not already cover are looked up, and each answer is remembered between runs under the investor's slug.
+- `lookedUp` reads a site that gives names only, and finds each company's website on its own page. That costs one request per company, once: each answer is remembered between runs under the investor's slug. A firm with a board as well passes the result to `withBoard` like any other, so its board's copies are merged by domain with the rest.
 - `statusOf` reads the one word in a status field: "Current" and "Private" mean active; "Acquired", "Exit", "Exited", "Exits", "IPO", "M&A", "Public" and "SPAC" mean exited. Any other word, a funding stage say, is no status.
 - `exitIn` reads a line of prose, for sites with no such field (Battery, BOND, Craft, Index, Khosla, Lux, Menlo). An exit worded anywhere in it ("Aquired by Adobe", "Majority stake sold to EQT", "Merged with Crunchtime", "Publicly listed: 2021", "Exited January 2025") or a stock ticker at its start ("NYSE: DASH") reads as exited. It is kept away from status fields because an exited company is never asked for jobs, so a stray word there would drop them without a sign.
 

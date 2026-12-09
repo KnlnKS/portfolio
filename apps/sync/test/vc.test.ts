@@ -5,12 +5,13 @@ import { WEBSITES } from "../src/overrides.ts";
 import {
   aside,
   exitIn,
-  siteOnly,
+  investor,
+  lookedUp,
   statusOf,
   text,
   withBoard,
 } from "../src/vc/connector.ts";
-import type { Listed, PortfolioCompany } from "../src/vc/connector.ts";
+import type { PortfolioCompany } from "../src/vc/connector.ts";
 import {
   ConsiderSessions,
   consider,
@@ -139,7 +140,7 @@ describe("withBoard", () => {
 
 const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) => {
   const asked: string[] = [];
-  return siteOnly(firm, "https://firm.vc", {
+  return lookedUp(investor(firm, "https://firm.vc"), {
     listed: Effect.succeed(
       Object.keys(pages).map((key) => ({ key, name: key }))
     ),
@@ -148,7 +149,7 @@ const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) => {
         asked.push(key);
         return key;
       }),
-  }).portfolio.pipe(
+  }).pipe(
     Effect.map((companies) => ({
       asked,
       websites: companies.map(({ website }) => website),
@@ -157,30 +158,7 @@ const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) => {
   );
 };
 
-describe("siteOnly", () => {
-  it.effect("looks up a website only for companies the board lacks", () =>
-    Effect.gen(function* lacking() {
-      const asked: string[] = [];
-      const companies = yield* siteOnly("Firm", "https://firm.vc", {
-        board: Effect.succeed([{ name: "Acme", website: "acme.com" }]),
-        listed: Effect.succeed<Listed[]>([
-          { key: "/acme", name: "ACME", status: "exited" },
-          { description: "Rockets", key: "/orbit", name: "Orbit" },
-        ]),
-        website: (key) =>
-          Effect.sync(() => {
-            asked.push(key);
-            return "orbit.dev";
-          }),
-      }).portfolio.pipe(Effect.provide(memory().layer));
-      expect(asked).toStrictEqual(["/orbit"]);
-      expect(companies).toStrictEqual([
-        { name: "Acme", status: "exited", website: "acme.com" },
-        { description: "Rockets", name: "Orbit", website: "orbit.dev" },
-      ]);
-    })
-  );
-
+describe("lookedUp", () => {
   it.effect(
     "takes an investor's websites checked by hand instead of asking its pages",
     () =>

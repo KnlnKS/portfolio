@@ -2,8 +2,8 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
-import { siteOnly } from "./connector.ts";
-import type { Listed } from "./connector.ts";
+import { investor, lookedUp, withBoard } from "./connector.ts";
+import type { Listed, VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const API = "https://www.insightpartners.com/wp-json/insight/v1";
@@ -38,24 +38,27 @@ const website = (id: string) =>
 
 const HELD = "&status=Current%20Investment";
 
-export const insight = siteOnly(
-  "Insight Partners",
-  "https://www.insightpartners.com",
-  {
-    board: getro(246),
-    listed: Effect.zipWith(
-      companies(),
-      companies(HELD),
-      (all, held) => {
-        const current = new Set(held.map(({ id }) => id));
-        return all.map(({ id, name }): Listed => ({
-          key: String(id),
-          name,
-          status: current.has(id) ? "active" : "exited",
-        }));
-      },
-      { concurrent: true }
-    ),
-    website,
-  }
-);
+const firm = investor("Insight Partners", "https://www.insightpartners.com");
+
+export const insight: VcConnector = {
+  investor: firm,
+  portfolio: withBoard(
+    lookedUp(firm, {
+      listed: Effect.zipWith(
+        companies(),
+        companies(HELD),
+        (all, held) => {
+          const current = new Set(held.map(({ id }) => id));
+          return all.map(({ id, name }): Listed => ({
+            key: String(id),
+            name,
+            status: current.has(id) ? "active" : "exited",
+          }));
+        },
+        { concurrent: true }
+      ),
+      website,
+    }),
+    getro(246)
+  ),
+};

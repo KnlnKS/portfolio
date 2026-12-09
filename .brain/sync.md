@@ -26,7 +26,7 @@ A record that does not decode stops the run instead of being dropped, because it
 
 ## Websites checked by hand (`overrides.ts`)
 
-`WEBSITES` gives websites for companies whose page on a firm's site names none, grouped by the investor's slug and keyed as its connector keys a company (Scale and Radical by the page's URL). `siteOnly` takes these instead of asking. A website is what a firm's page lacks, not a fact about the company, so it is not kept in a record.
+`WEBSITES` gives websites for companies whose page on a firm's site names none, grouped by the investor's slug and keyed as its connector keys a company (Scale and Radical by the page's URL). `lookedUp` takes these instead of asking. A website is what a firm's page lacks, not a fact about the company, so it is not kept in a record.
 
 - Scale Venture Partners' pages name no website for six current holdings its Getro board lists under another name ("Honeycomb.io" for "Honeycomb", "Regie" for "Regie.ai"). Without one the site's row was dropped and the board's copy lost the site's status; each is given the domain its board copy carries.
 - Untether AI's page on radical.vc names no website.
