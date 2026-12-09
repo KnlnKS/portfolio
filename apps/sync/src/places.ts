@@ -42,10 +42,16 @@ const HOUSE_NUMBER = /^\d+$/u;
 const STREET = /^(?:ave|avenue|blvd|dr|drive|lane|rd|road|st|street|way)\.?$/iu;
 
 interface Span {
+  readonly kind: "place";
   readonly at: number;
   readonly length: number;
   readonly readings: readonly Reading[];
   readonly zone: boolean;
+}
+
+interface Noise {
+  readonly kind: "noise";
+  readonly length: number;
 }
 
 interface Named {
@@ -75,7 +81,7 @@ const spanAt = (
   words: readonly string[],
   at: number,
   end: number
-): Span | undefined => {
+): Span | Noise | undefined => {
   for (let length = Math.min(LONGEST_NAME, end - at); length > 0; length -= 1) {
     const key = searchable(words.slice(at, at + length).join(" "));
     const abbreviation = (words[at] ?? "").replaceAll(".", "");
@@ -88,11 +94,17 @@ const spanAt = (
       HOUSE_NUMBER.test(words[at - 1] ?? "") &&
       STREET.test(words[at + length] ?? "");
     if (noise || street) {
-      return { at, length, readings: [], zone: false };
+      return { kind: "noise", length };
     }
     const readings = [...(names.get(key) ?? []), ...coded];
     if (readings.length > 0) {
-      return { at, length, readings, zone: TIME_ZONES.has(abbreviation) };
+      return {
+        at,
+        kind: "place",
+        length,
+        readings,
+        zone: TIME_ZONES.has(abbreviation),
+      };
     }
   }
   return undefined;
@@ -103,13 +115,13 @@ const spansOf = (index: Gazetteer, words: readonly string[]) => {
   const unknown = new Set<number>();
   for (let at = 0; at < words.length;) {
     const comma = words.indexOf(",", at);
-    const span = spanAt(index, words, at, comma === -1 ? words.length : comma);
-    if (span && span.readings.length > 0) {
-      spans.push(span);
-    } else if (!span && words[at] !== ",") {
+    const read = spanAt(index, words, at, comma === -1 ? words.length : comma);
+    if (read?.kind === "place") {
+      spans.push(read);
+    } else if (read === undefined && words[at] !== ",") {
       unknown.add(at);
     }
-    at += span?.length ?? 1;
+    at += read?.length ?? 1;
   }
   return { spans, unknown };
 };
