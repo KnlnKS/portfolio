@@ -29,8 +29,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: apps/sync/.cache
-          key: sync-${{ github.run_id }}
-          restore-keys: sync-
+          key: discover-${{ github.run_id }}
+          restore-keys: discover-
 
       - id: discover
         timeout-minutes: 100
@@ -41,7 +41,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: apps/sync/.cache
-          key: sync-${{ github.run_id }}
+          key: discover-${{ github.run_id }}
 
       - name: Commit the records, even those of a run that stopped partway
         if: always() && steps.discover.outcome != 'skipped'

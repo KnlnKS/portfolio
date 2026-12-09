@@ -63,7 +63,7 @@ Boards write a place however they like: the December 2026 snapshot spelled about
 
 ## What is kept between runs (`store.ts`)
 
-JSON files under `apps/sync/.cache`, kept between CI runs in the Actions cache. A missing file reads as empty. A file that exists but does not decode is reported and then read as empty, which makes the run start that piece over.
+JSON files under `apps/sync/.cache`, kept between CI runs in the Actions cache. Discovery and the sync keep separate copies (`discover-*` and `sync-*`): they run at the same time every day, and with one copy whichever saved last threw away what the other had learnt. A missing file reads as empty. A file that exists but does not decode is reported and then read as empty, which makes the run start that piece over.
 
 What a search found lives in the records, not the cache, so losing the cache never sets off a search from nothing: 27 minutes for 12,271 companies, against under two for a run that remembers them.
 
