@@ -16,13 +16,7 @@ import {
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
 import { bitmask, investorMasks, investorSlugs, markBacked } from "./mask.ts";
-import {
-  PlaceChoice,
-  decodePlaces,
-  encodePlaces,
-  locationOf,
-  setsIn,
-} from "./places.ts";
+import { decodePlaces, encodePlaces, locationOf, setsIn } from "./places.ts";
 import type { Place } from "./places.ts";
 import { formatSalary, usdRate } from "./salary.ts";
 import type { Salary } from "./salary.ts";
@@ -39,6 +33,7 @@ import {
   uncode,
 } from "./table.ts";
 import { foldable, lazy, markHits, tokens } from "./text.ts";
+import { Choice } from "./tree.ts";
 
 export const JobQuery = Schema.Struct({
   company: Schema.String,
@@ -77,7 +72,7 @@ const IndexMeta = Schema.Struct({
   currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
   syncedAt: Schema.String,
-  places: Schema.Array(PlaceChoice),
+  places: Schema.Array(Choice),
 });
 type IndexMeta = typeof IndexMeta.Type;
 

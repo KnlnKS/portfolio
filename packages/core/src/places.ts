@@ -1,8 +1,8 @@
-import { Schema } from "effect";
-
-import { dictionary, stringAt, strings, u32 } from "./table.ts";
+import { dictionary, i32, stringAt, strings, u32 } from "./table.ts";
 import type { Table } from "./table.ts";
 import { lazy, searchable } from "./text.ts";
+import { ROOT, ancestorAt, depthsOf, markDescendants } from "./tree.ts";
+import type { Choice } from "./tree.ts";
 
 const COUNTRY_JOBS = 25;
 const CITY_JOBS = 250;
@@ -13,30 +13,17 @@ export const DEPTH = { city: 3, country: 1, region: 0, state: 2 } as const;
 
 export type Place = readonly string[];
 
-export const PlaceChoice = Schema.Struct({
-  name: Schema.String,
-  parent: Schema.Int,
-  slug: Schema.String,
-});
-type PlaceChoice = typeof PlaceChoice.Type;
-
 const slugOf = (label: string) => searchable(label).replaceAll(" ", "-");
-
-const depthsOf = (parent: ArrayLike<number>) => {
-  const depth = new Uint8Array(parent.length);
-  for (let at = 0; at < depth.length; at += 1) {
-    const above = parent[at] ?? 0;
-    depth[at] = above > 0 ? (depth[above - 1] ?? 0) + 1 : 0;
-  }
-  return depth;
-};
 
 const withAncestors = (parent: readonly number[], set: readonly number[]) => {
   const reached = new Set<number>();
   for (const place of set) {
-    for (let at = place + 1; at > 0 && !reached.has(at - 1);) {
-      reached.add(at - 1);
-      at = parent[at - 1] ?? 0;
+    for (
+      let at = place;
+      at !== ROOT && !reached.has(at);
+      at = parent[at] ?? ROOT
+    ) {
+      reached.add(at);
     }
   }
   return reached;
@@ -54,27 +41,28 @@ const menuOf = (
     }
   }
   const depth = depthsOf(parent);
-  const above = (at: number) => (parent[at] ?? 0) - 1;
+  const countryOf = (at: number) =>
+    ancestorAt(parent, depth, at, DEPTH.country);
   const busiest = (pick: (at: number) => boolean) =>
     label
       .flatMap((name, at) => (name !== "" && pick(at) ? [at] : []))
       .toSorted((a, b) => (jobs[b] ?? 0) - (jobs[a] ?? 0));
-  const menu: PlaceChoice[] = [];
+  const menu: Choice[] = [];
   const add = (name: string, slug: string, under: number) =>
     menu.push({ name, parent: under, slug }) - 1;
   const place = (at: number, under: number, name = label[at] ?? "") =>
     add(name, slugOf(label[at] ?? ""), under);
   for (const region of busiest((at) => depth[at] === DEPTH.region)) {
-    const regionRow = place(region, -1);
+    const regionRow = place(region, ROOT);
     for (const country of busiest(
       (at) =>
         depth[at] === DEPTH.country &&
-        above(at) === region &&
+        parent[at] === region &&
         (jobs[at] ?? 0) >= COUNTRY_JOBS
     )) {
       const countryRow = place(country, regionRow);
       const cities = busiest(
-        (at) => depth[at] === DEPTH.city && above(above(at)) === country
+        (at) => depth[at] === DEPTH.city && countryOf(at) === country
       );
       const listed = cities.filter((at) => (jobs[at] ?? 0) >= CITY_JOBS);
       for (const city of listed) {
@@ -96,7 +84,7 @@ export const encodePlaces = (
   const label: string[] = [];
   const parent: number[] = [];
   const placeOf = (path: Place): number => {
-    const above = path.length > 1 ? placeOf(path.slice(0, -1)) + 1 : 0;
+    const above = path.length > 1 ? placeOf(path.slice(0, -1)) : ROOT;
     const at = paths.id(path.join("\n"));
     if (at === label.length) {
       label.push(path.at(-1) ?? "");
@@ -121,7 +109,7 @@ export const encodePlaces = (
   return {
     columns: {
       place: label,
-      placeParent: Uint32Array.from(parent),
+      placeParent: Int32Array.from(parent),
       setMembers: Uint32Array.from(members),
       setStart: Uint32Array.from(start),
     },
@@ -138,7 +126,7 @@ const ADDRESSABLE: ReadonlySet<number> = new Set([
 
 export const decodePlaces = (table: Table<unknown>) => {
   const label = strings(table, "place");
-  const parent = u32(table, "placeParent");
+  const parent = i32(table, "placeParent");
   const depth = lazy(() => depthsOf(parent));
   return {
     bySlug: lazy(
@@ -175,17 +163,16 @@ export const locationOf = (places: Places, set: number) => {
 
 const unlistedCities = (
   places: Places,
-  menu: readonly PlaceChoice[],
+  menu: readonly Choice[],
   countries: ReadonlySet<number>,
   picked: Uint8Array
 ) => {
   const listed = new Set(menu.map(({ slug }) => places.bySlug().get(slug)));
   const depth = places.depth();
-  const above = (at: number) => (places.parent[at] ?? 0) - 1;
   for (let at = 0; at < picked.length; at += 1) {
     if (
       depth[at] === DEPTH.city &&
-      countries.has(above(above(at))) &&
+      countries.has(ancestorAt(places.parent, depth, at, DEPTH.country)) &&
       !listed.has(at)
     ) {
       picked[at] = 1;
@@ -195,7 +182,7 @@ const unlistedCities = (
 
 export const setsIn = (
   places: Places,
-  menu: readonly PlaceChoice[],
+  menu: readonly Choice[],
   slugs: readonly string[]
 ) => {
   const picked = new Uint8Array(places.parent.length);
@@ -214,12 +201,7 @@ export const setsIn = (
   if (more.size > 0) {
     unlistedCities(places, menu, more, picked);
   }
-  for (let at = 0; at < picked.length; at += 1) {
-    const above = places.parent[at] ?? 0;
-    if (above > 0 && picked[above - 1] === 1) {
-      picked[at] = 1;
-    }
-  }
+  markDescendants(places.parent, picked);
   return Uint8Array.from({ length: places.start.length - 1 }, (_, set) =>
     membersOf(places, set).some((place) => picked[place] === 1) ? 1 : 0
   );

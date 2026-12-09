@@ -145,13 +145,13 @@ describe("toggledIn", () => {
         const before = tickedIn(tree, picked);
         const after = toggledIn(tree, picked, at);
         const now = tickedIn(tree, after);
-        expect(now[at]).toBe(!before[at]);
+        expect(now[at]).toBe(before[at] === 1 ? 0 : 1);
         for (const leaf of leaves) {
           expect(now[leaf]).toBe(under(at, leaf) ? now[at] : before[leaf]);
         }
         for (const [node, { parent }] of tree.entries()) {
           const kids = children(node);
-          expect(after.includes(`${node}`) && now[parent] === true).toBe(false);
+          expect(after.includes(`${node}`) && now[parent] === 1).toBe(false);
           expect(
             kids.length > 0 && kids.every((kid) => after.includes(`${kid}`))
           ).toBe(false);

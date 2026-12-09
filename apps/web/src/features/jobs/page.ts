@@ -6,6 +6,7 @@ import {
   WORKPLACES,
 } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
+import type { Choice } from "@portfolio/core/tree";
 import { Equal, Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
@@ -32,7 +33,6 @@ import {
   Toggle,
   flat,
 } from "../../ui/controls.ts";
-import type { Choice } from "../../ui/controls.ts";
 import { companyCount, count, counted, titled } from "../../ui/format.ts";
 import { CompanyGroup, JobRows } from "../../ui/lists.ts";
 import { Results, Tally } from "../../ui/page.ts";

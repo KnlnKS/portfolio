@@ -1,3 +1,5 @@
+import { ROOT, depthsOf, markDescendants } from "@portfolio/core/tree";
+import type { Choice } from "@portfolio/core/tree";
 import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
 import { ChevronDown, ListFilter, Square, SquareCheck, Star, X } from "lucide";
@@ -62,16 +64,10 @@ interface Change {
   readonly value: string;
 }
 
-export interface Choice {
-  readonly name: string;
-  readonly parent: number;
-  readonly slug: string;
-}
-
 export const flat = (
   options: readonly Omit<Choice, "parent">[]
 ): readonly Choice[] =>
-  options.map(({ name, slug }) => ({ name, parent: -1, slug }));
+  options.map(({ name, slug }) => ({ name, parent: ROOT, slug }));
 
 export const SearchField = <M>(
   h: Html.H<M>,
@@ -140,16 +136,17 @@ export const Toggle = <M>(
     .on("click", set({ value: value ? "" : "1" }))
     .children(title);
 
+const parentsOf = (list: readonly Choice[]) => list.map(({ parent }) => parent);
+
 export const tickedIn = (
   list: readonly Choice[],
   picked: readonly string[]
 ) => {
   const chosen = new Set(picked);
-  const ticked: boolean[] = [];
-  for (const { parent, slug } of list) {
-    ticked.push(chosen.has(slug) || ticked[parent] === true);
-  }
-  return ticked;
+  return markDescendants(
+    parentsOf(list),
+    Uint8Array.from(list, ({ slug }) => (chosen.has(slug) ? 1 : 0))
+  );
 };
 
 export const toggledIn = (
@@ -158,40 +155,42 @@ export const toggledIn = (
   at: number
 ) => {
   const ticked = tickedIn(list, picked);
-  const on = !ticked[at];
+  const on = ticked[at] === 1 ? 0 : 1;
   const inside = new Set([at]);
   for (let row = at; row < list.length; row += 1) {
-    if (row === at || inside.has(list[row]?.parent ?? -1)) {
+    if (row === at || inside.has(list[row]?.parent ?? ROOT)) {
       inside.add(row);
       ticked[row] = on;
     }
   }
-  if (!on) {
+  if (on === 0) {
     for (
-      let up = list[at]?.parent ?? -1;
-      up >= 0;
-      up = list[up]?.parent ?? -1
+      let up = list[at]?.parent ?? ROOT;
+      up !== ROOT;
+      up = list[up]?.parent ?? ROOT
     ) {
-      ticked[up] = false;
+      ticked[up] = 0;
     }
   }
   const parents = new Set<number>();
   const short = new Set<number>();
   for (let row = list.length - 1; row >= 0; row -= 1) {
-    ticked[row] ||= parents.has(row) && !short.has(row);
-    const parent = list[row]?.parent ?? -1;
+    if (parents.has(row) && !short.has(row)) {
+      ticked[row] = 1;
+    }
+    const parent = list[row]?.parent ?? ROOT;
     parents.add(parent);
-    if (!ticked[row]) {
+    if (ticked[row] === 0) {
       short.add(parent);
     }
   }
   return list.flatMap(({ parent, slug }, row) =>
-    ticked[row] && !ticked[parent] ? [slug] : []
+    ticked[row] === 1 && ticked[parent] !== 1 ? [slug] : []
   );
 };
 
 export const uniqueName = (list: readonly Choice[], at: number) => {
-  const { name = "", parent = -1 } = list[at] ?? {};
+  const { name = "", parent = ROOT } = list[at] ?? {};
   const above = list[parent];
   return above && list.some((other, row) => row !== at && other.name === name)
     ? `${name} (${above.name})`
@@ -222,10 +221,7 @@ export const Menu = <M>(
   set: (change: Change) => M
 ) => {
   const ticked = tickedIn(list, picked);
-  const depth: number[] = [];
-  for (const { parent } of list) {
-    depth.push(parent >= 0 ? (depth[parent] ?? 0) + 1 : 0);
-  }
+  const depth = depthsOf(parentsOf(list));
   const chosen = new Set(picked);
   const names = list.flatMap(({ slug }, at) =>
     chosen.has(slug) ? [uniqueName(list, at)] : []
@@ -238,9 +234,9 @@ export const Menu = <M>(
     list.map(({ name, slug }, at) =>
       h.button
         .key(slug)
-        .class(ticked[at] && !chosen.has(slug) && "implied")
+        .class(ticked[at] === 1 && !chosen.has(slug) && "implied")
         .attrs({
-          "aria-checked": `${ticked[at] === true}`,
+          "aria-checked": `${ticked[at] === 1}`,
           "data-depth": `${depth[at]}`,
           role: "checkbox",
           type: "button",
@@ -248,7 +244,7 @@ export const Menu = <M>(
         .on("click", () =>
           set({ value: toggledIn(list, picked, at).join(",") })
         )
-        .children(Icon(h, ticked[at] ? SquareCheck : Square), name)
+        .children(Icon(h, ticked[at] === 1 ? SquareCheck : Square), name)
     )
   );
 };

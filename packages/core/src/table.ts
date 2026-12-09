@@ -1,9 +1,14 @@
 import { Schema } from "effect";
 
-const KINDS = { u16: Uint16Array, u32: Uint32Array, u8: Uint8Array } as const;
+const KINDS = {
+  i32: Int32Array,
+  u16: Uint16Array,
+  u32: Uint32Array,
+  u8: Uint8Array,
+} as const;
 
 type NumericKind = keyof typeof KINDS;
-type Numeric = Uint8Array | Uint16Array | Uint32Array;
+type Numeric = Int32Array | Uint8Array | Uint16Array | Uint32Array;
 
 export interface Strings {
   readonly count: number;
@@ -15,7 +20,7 @@ type Column = Numeric | Strings;
 
 const Section = Schema.Struct({
   count: Schema.Int,
-  kind: Schema.Literals(["u8", "u16", "u32", "str"]),
+  kind: Schema.Literals(["i32", "u8", "u16", "u32", "str"]),
   name: Schema.String,
   offset: Schema.Int,
   size: Schema.Int,
@@ -44,6 +49,9 @@ export const dictionary = () => {
 };
 
 const kindOf = (column: Numeric): NumericKind => {
+  if (column instanceof Int32Array) {
+    return "i32";
+  }
   if (column instanceof Uint8Array) {
     return "u8";
   }
@@ -157,6 +165,7 @@ const column =
     return value;
   };
 
+export const i32 = column((v) => v instanceof Int32Array, "i32");
 export const u8 = column((v) => v instanceof Uint8Array, "u8");
 export const u16 = column((v) => v instanceof Uint16Array, "u16");
 export const u32 = column((v) => v instanceof Uint32Array, "u32");
