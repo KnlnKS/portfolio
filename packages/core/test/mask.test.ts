@@ -1,6 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
 
-import { investorMask, investorSlugs } from "../src/mask.ts";
+import { investorMasks, investorSlugs, markBacked } from "../src/mask.ts";
 import { between, upTo } from "./support.ts";
 
 const named = (count: number) =>
@@ -11,22 +11,47 @@ const named = (count: number) =>
     url: "",
   }));
 
+const picks = upTo(8, between(0, 80));
+const slugsOf = (picked: readonly number[]) => picked.map((at) => `firm-${at}`);
+
 describe("investor masks", () => {
   it.prop(
-    "give back the known investors they were made from, in listing order",
-    { count: between(0, 32), picked: upTo(8, between(0, 40)) },
-    ({ count, picked }) => {
+    "give back each row's known investors, in listing order, however many are listed",
+    { count: between(0, 70), rows: upTo(6, picks) },
+    ({ count, rows }) => {
       const investors = named(count);
-      const slugs = picked.map((at) => `firm-${at}`);
+      const masks = investorMasks(investors, rows.map(slugsOf));
       expect(
-        investorSlugs(investors, investorMask(investors, slugs))
+        rows.map((_, row) => investorSlugs(investors, masks, row))
       ).toStrictEqual(
-        investors.map(({ slug }) => slug).filter((slug) => slugs.includes(slug))
+        rows.map((picked) =>
+          investors
+            .map(({ slug }) => slug)
+            .filter((slug) => slugsOf(picked).includes(slug))
+        )
       );
     }
   );
 
-  it("refuse more investors than a mask has bits", () => {
-    expect(() => investorMask(named(33), [])).toThrow(RangeError);
-  });
+  it.prop(
+    "mark the rows that share a known investor with the ones asked for, and nothing when none is known",
+    { asked: picks, count: between(0, 70), rows: upTo(6, picks) },
+    ({ asked, count, rows }) => {
+      const investors = named(count);
+      const known = asked.filter((at) => at < count);
+      expect(
+        markBacked(
+          investors,
+          investorMasks(investors, rows.map(slugsOf)),
+          slugsOf(asked)
+        )
+      ).toStrictEqual(
+        known.length === 0
+          ? undefined
+          : Uint8Array.from(rows, (picked) =>
+              Number(picked.some((at) => known.includes(at)))
+            )
+      );
+    }
+  );
 });

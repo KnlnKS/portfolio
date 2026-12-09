@@ -15,7 +15,7 @@ import {
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
-import { bitmask, investorMask, investorSlugs } from "./mask.ts";
+import { bitmask, investorMasks, investorSlugs, markBacked } from "./mask.ts";
 import {
   PlaceChoice,
   decodePlaces,
@@ -128,8 +128,9 @@ export const encodeJobIndex = (input: {
   const columns = {
     company: Uint16Array.from(jobs, (job) => job.company),
     companyDomain: input.companies.map((company) => company.domain),
-    companyInvestors: Uint32Array.from(input.companies, (company) =>
-      investorMask(input.investors, company.investors)
+    companyInvestors: investorMasks(
+      input.investors,
+      input.companies.map((company) => company.investors)
     ),
     companyName: input.companies.map((company) => foldable(company.name)),
     companySlug: input.companies.map((company) => company.slug),
@@ -205,10 +206,7 @@ type JobIndex = ReturnType<typeof decodeJobIndex>;
 
 const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   domain: stringAt(index.companyDomain, at),
-  investors: investorSlugs(
-    index.meta.investors,
-    index.companyInvestors[at] ?? 0
-  ),
+  investors: investorSlugs(index.meta.investors, index.companyInvestors, at),
   name: stringAt(index.companyName, at),
   slug: stringAt(index.companySlug, at),
 });
@@ -268,11 +266,13 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
     const company = index.companyIndex().get(query.company);
     checks.push((_, owner) => owner === company);
   }
-  const investors = investorMask(index.meta.investors, query.investors);
-  if (investors !== 0) {
-    checks.push(
-      (_, owner) => (investors & (index.companyInvestors[owner] ?? 0)) !== 0
-    );
+  const backed = markBacked(
+    index.meta.investors,
+    index.companyInvestors,
+    query.investors
+  );
+  if (backed) {
+    checks.push((_, owner) => backed[owner] === 1);
   }
   if (query.minSalary > 0) {
     const rates = index.meta.currencies.map(usdRate);

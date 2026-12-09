@@ -1,6 +1,6 @@
 import type { Investor } from "./domain.ts";
 
-const MASK_BITS = 32;
+const WORD_BITS = 32;
 
 export const bitmask = (codes: Iterable<number>) => {
   let mask = 0;
@@ -10,19 +10,60 @@ export const bitmask = (codes: Iterable<number>) => {
   return mask;
 };
 
-export const investorMask = (
+const wordsFor = (investors: readonly Investor[]) =>
+  Math.ceil(investors.length / WORD_BITS);
+
+const wordOf = (bit: number) => Math.floor(bit / WORD_BITS);
+const bitOf = (bit: number) => 1 << (bit % WORD_BITS);
+
+export const investorMasks = (
   investors: readonly Investor[],
-  slugs: readonly string[]
+  rows: readonly (readonly string[])[]
 ) => {
-  if (investors.length > MASK_BITS) {
-    throw new RangeError(
-      `${investors.length} investors do not fit a ${MASK_BITS}-bit mask. Bits past ${MASK_BITS} wrap onto the first investors. Fix: widen the investor columns before adding more.`
-    );
+  const words = wordsFor(investors);
+  const bits = new Map(investors.map(({ slug }, bit) => [slug, bit]));
+  const masks = new Uint32Array(rows.length * words);
+  for (const [row, slugs] of rows.entries()) {
+    for (const slug of slugs) {
+      const bit = bits.get(slug);
+      if (bit !== undefined) {
+        const at = row * words + wordOf(bit);
+        masks[at] = (masks[at] ?? 0) | bitOf(bit);
+      }
+    }
   }
-  return bitmask(
-    investors.flatMap(({ slug }, bit) => (slugs.includes(slug) ? [bit] : []))
+  return masks;
+};
+
+export const investorSlugs = (
+  investors: readonly Investor[],
+  masks: Uint32Array,
+  row: number
+) => {
+  const first = row * wordsFor(investors);
+  return investors.flatMap(({ slug }, bit) =>
+    (masks[first + wordOf(bit)] ?? 0) & bitOf(bit) ? [slug] : []
   );
 };
 
-export const investorSlugs = (investors: readonly Investor[], mask: number) =>
-  investors.flatMap(({ slug }, bit) => (mask & (1 << bit) ? [slug] : []));
+const overlapping = (masks: Uint32Array, wanted: Uint32Array) => {
+  const words = wanted.length;
+  const backed = new Uint8Array(masks.length / words);
+  for (let at = 0; at < masks.length; at += 1) {
+    if ((masks[at] ?? 0) & (wanted[at % words] ?? 0)) {
+      backed[Math.floor(at / words)] = 1;
+    }
+  }
+  return backed;
+};
+
+export const markBacked = (
+  investors: readonly Investor[],
+  masks: Uint32Array,
+  slugs: readonly string[]
+) => {
+  const wanted = investorMasks(investors, [slugs]);
+  return wanted.some((word) => word !== 0)
+    ? overlapping(masks, wanted)
+    : undefined;
+};

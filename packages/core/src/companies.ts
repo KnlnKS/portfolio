@@ -2,7 +2,7 @@ import { Schema } from "effect";
 
 import { Investor, PAGE_SIZE, STATUSES } from "./domain.ts";
 import type { CompanyRow } from "./domain.ts";
-import { investorMask, investorSlugs } from "./mask.ts";
+import { investorMasks, investorSlugs, markBacked } from "./mask.ts";
 import {
   code,
   decodeTable,
@@ -42,8 +42,9 @@ export const encodeDirectory = (
   return encodeTable({ investors } satisfies typeof DirectoryMeta.Type, {
     description: rows.map((row) => row.description),
     domain: rows.map((row) => row.domain),
-    investors: Uint32Array.from(rows, (row) =>
-      investorMask(investors, row.investors)
+    investors: investorMasks(
+      investors,
+      rows.map((row) => row.investors)
     ),
     jobs: Uint32Array.from(rows, (row) => row.jobs),
     name: rows.map((row) => foldable(row.name)),
@@ -74,10 +75,7 @@ type Directory = ReturnType<typeof decodeDirectory>;
 const rowAt = (directory: Directory, at: number): CompanyRow => ({
   description: stringAt(directory.description, at),
   domain: stringAt(directory.domain, at),
-  investors: investorSlugs(
-    directory.meta.investors,
-    directory.investors[at] ?? 0
-  ),
+  investors: investorSlugs(directory.meta.investors, directory.investors, at),
   jobs: directory.jobs[at] ?? 0,
   name: stringAt(directory.name, at),
   slug: stringAt(directory.slug, at),
@@ -88,7 +86,11 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
   const hits = tokens(query.q).map((needle) =>
     markHits(directory.nameLower(), directory.name, needle)
   );
-  const investors = investorMask(directory.meta.investors, query.investors);
+  const backed = markBacked(
+    directory.meta.investors,
+    directory.investors,
+    query.investors
+  );
   const first = Math.max(0, query.page - 1) * PAGE_SIZE;
   const rows: CompanyRow[] = [];
   let total = 0;
@@ -97,10 +99,7 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
     if (query.hiring && directory.jobs[at] === 0) {
       break;
     }
-    if (
-      (investors !== 0 && (investors & (directory.investors[at] ?? 0)) === 0) ||
-      hits.some((hit) => hit[at] !== 1)
-    ) {
+    if ((backed && backed[at] !== 1) || hits.some((hit) => hit[at] !== 1)) {
       continue;
     }
     if (total >= first && rows.length < PAGE_SIZE) {

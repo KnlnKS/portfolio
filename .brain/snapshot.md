@@ -30,7 +30,7 @@ Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
 ## Companies (`companies.ts`, `mask.ts`)
 
 - Rows are stored by open roles, so results come out most-hiring first.
-- A company's investors are a bitmask, in the order the snapshot lists them, which is why there can be at most 32.
+- A company's investors are a bitmask in the order the snapshot lists them, one 32-bit word for every 32 investors, so the column holds that many words a company. A search marks the companies that share an investor with the ones asked for once, before it walks the rows. One word a company was the format until the 33rd investor, when every sync failed at its last step.
 - An investor carries its domain beside its URL, bare of `www` like a company's. Every logo is asked for by domain, and a page of jobs draws one per backer per group, so the browser was parsing the same 25 URLs again on every render. The sync also drops any listing on an investor's own domain, and reads the same field.
 
 ## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
