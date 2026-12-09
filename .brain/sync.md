@@ -17,7 +17,7 @@
 
 Every company an investor lists has a record at `companies/<domain>.json`: its name, status, description, investors, board, whether that board was guessed, and the day it was last searched for one. Discovery rewrites all of it each day except `override`, which only a person writes and which wins over anything a site says:
 
-- `name` and `status`: what the sites have wrong.
+- `name` and `status`: what the sites have wrong. The board search matches against the corrected name.
 - `board`: a board checked by hand, or `null` for a company that has none. Either way the company is never searched.
 - `aliases`: other domains the company is listed under, folded into this one.
 - `why`: how it was checked. Required, so the reason stays beside the correction.

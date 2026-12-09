@@ -19,7 +19,7 @@ const claim = (
   },
   guessed,
   jobs: board ? ["job"] : [],
-  ref: board ? { ats: "ashby" as const, board } : undefined,
+  ref: board ? { ats: "ashby" as const, board } : null,
 });
 
 const settled = (...claims: ReturnType<typeof claim>[]) =>

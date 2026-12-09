@@ -1,12 +1,13 @@
 import { describe, expect, it } from "@effect/vitest";
 import { between } from "@portfolio/core/test/support";
-import { Effect, Fiber, Layer, Schema } from "effect";
+import { Effect, Exit, Fiber, Layer, Schema } from "effect";
 import { HttpClient, HttpClientResponse } from "effect/http";
 import { TestClock } from "effect/testing";
 
 import { Reading, findBoard, isDue, readBoard } from "../src/board.ts";
 import type { Company } from "../src/companies.ts";
-import type { CompanyRecord } from "../src/records.ts";
+import { UNSEARCHED } from "../src/records.ts";
+import type { Finding } from "../src/records.ts";
 import { ConsiderSessions } from "../src/vc/consider.ts";
 import { CONSIDER, memory, refuse, serving, signedIn, web } from "./support.ts";
 
@@ -31,9 +32,8 @@ const ROLE = {
   text: "Engineer",
 };
 
-const recorded = (fields: Partial<CompanyRecord> = {}): CompanyRecord => ({
-  investors: ["firm"],
-  name: "Acme",
+const recorded = (fields: Partial<Finding> = {}): Finding => ({
+  ...UNSEARCHED,
   ...fields,
 });
 
@@ -46,10 +46,10 @@ const hinted = (...boards: string[]) => ({
 
 const find = (
   site: ReturnType<typeof web>,
-  known: CompanyRecord | undefined,
+  previous: Finding = UNSEARCHED,
   company = acme
 ) =>
-  findBoard(company, known, TODAY).pipe(
+  findBoard(company, previous, TODAY).pipe(
     Effect.provide([
       site.layer,
       memory().layer,
@@ -68,7 +68,7 @@ const looksAgain = (domain: string, searched: number) => {
 
 describe("isDue", () => {
   it("searches a company it never searched", () => {
-    expect(isDue(undefined, TODAY, "acme.com")).toBe(true);
+    expect(isDue(null, TODAY, "acme.com")).toBe(true);
   });
 
   it.prop(
@@ -127,39 +127,6 @@ describe("readBoard", () => {
 });
 
 describe("findBoard", () => {
-  it.effect(
-    "asks nobody about a company that has closed, or that a person says has",
-    () =>
-      Effect.gen(function* closed() {
-        const site = serving({ [lever("acme")]: [ROLE] });
-        const board = onLever("acme");
-        const listed = yield* find(site, recorded({ board }), {
-          ...acme,
-          status: "exited",
-        });
-        const corrected = yield* find(
-          site,
-          recorded({ board, override: { status: "exited", why: "checked" } })
-        );
-        expect([listed, corrected]).toStrictEqual([{}, {}]);
-        expect(site.asked).toStrictEqual([]);
-      })
-  );
-
-  it.effect("asks nobody about a company whose board is set by hand", () =>
-    Effect.gen(function* pinned() {
-      const site = serving({});
-      for (const board of [onLever("acme"), null]) {
-        const found = yield* find(
-          site,
-          recorded({ override: { board, why: "checked" } })
-        );
-        expect(found).toStrictEqual({});
-      }
-      expect(site.asked).toStrictEqual([]);
-    })
-  );
-
   it.effect("keeps the board it recorded while that board answers", () =>
     Effect.gen(function* kept() {
       const site = web(({ url }) =>
@@ -167,10 +134,7 @@ describe("findBoard", () => {
       );
       for (const board of ["acme", "down"]) {
         const known = recorded({ board: onLever(board), searched: 1 });
-        expect(yield* find(site, known)).toEqual({
-          board: onLever(board),
-          searched: 1,
-        });
+        expect(yield* find(site, known)).toStrictEqual(known);
       }
       expect(site.asked.map(({ url }) => url)).toStrictEqual([
         lever("acme"),
@@ -187,7 +151,10 @@ describe("findBoard", () => {
         recorded({ board: onLever("old") }),
         hinted("acme")
       );
-      expect(found).toEqual({ board: onLever("acme"), searched: TODAY });
+      expect(found).toStrictEqual({
+        ...recorded({ board: onLever("acme") }),
+        searched: TODAY,
+      });
     })
   );
 
@@ -195,7 +162,9 @@ describe("findBoard", () => {
     Effect.gen(function* waiting() {
       const site = serving({});
       const known = recorded({ searched: TODAY });
-      expect(yield* find(site, known)).toEqual({ searched: TODAY });
+      expect(yield* find(site, known)).toStrictEqual(
+        recorded({ searched: TODAY })
+      );
       expect(site.asked).toStrictEqual([]);
     })
   );
@@ -212,10 +181,16 @@ describe("findBoard", () => {
         });
         expect(
           yield* find(site, undefined, hinted("acme-old", "acme-quiet", "acme"))
-        ).toEqual({ board: onLever("acme"), searched: TODAY });
+        ).toStrictEqual({
+          ...recorded({ board: onLever("acme") }),
+          searched: TODAY,
+        });
         expect(
           yield* find(site, undefined, hinted("acme-old", "acme-quiet"))
-        ).toEqual({ board: onLever("acme-quiet"), searched: TODAY });
+        ).toStrictEqual({
+          ...recorded({ board: onLever("acme-quiet") }),
+          searched: TODAY,
+        });
       })
   );
 
@@ -230,7 +205,10 @@ describe("findBoard", () => {
           return url === lever("acme") ? Response.json([ROLE]) : refuse(404);
         });
         const found = yield* find(site, undefined, hinted("acme-old"));
-        expect(found).toEqual({ board: onLever("acme"), searched: TODAY });
+        expect(found).toStrictEqual({
+          ...recorded({ board: onLever("acme") }),
+          searched: TODAY,
+        });
       })
   );
 
@@ -239,7 +217,7 @@ describe("findBoard", () => {
     () =>
       Effect.gen(function* unserved() {
         const found = yield* find(serving({}), undefined, hinted("acme"));
-        expect(found).toEqual({ searched: TODAY });
+        expect(found).toStrictEqual(recorded({ searched: TODAY }));
       })
   );
 
@@ -261,10 +239,10 @@ describe("findBoard", () => {
         });
 
         const searched = yield* find(site, undefined, listed);
-        expect(searched?.board).toStrictEqual(onLever("acme"));
+        expect(searched.board).toStrictEqual(onLever("acme"));
 
         site.asked.length = 0;
-        yield* find(site, recorded(searched ?? {}), listed);
+        yield* find(site, searched, listed);
         expect(site.asked.map(({ url }) => url)).toStrictEqual([lever("acme")]);
       })
   );
@@ -272,17 +250,21 @@ describe("findBoard", () => {
   it.effect("records the day it searched and found no board", () =>
     Effect.gen(function* nothing() {
       const found = yield* find(serving({}), recorded({ searched: 1 }));
-      expect(found).toEqual({ searched: TODAY });
+      expect(found).toStrictEqual(recorded({ searched: TODAY }));
     })
   );
 
-  it.effect("searches again next run when the search itself failed", () =>
-    Effect.gen(function* failed() {
-      const found = yield* find(
-        web(() => refuse(500)),
-        recorded({ searched: 1 })
-      );
-      expect(found).toBeNull();
-    })
+  it.effect(
+    "fails when the search itself failed, so discovery searches again next run",
+    () =>
+      Effect.gen(function* failed() {
+        const exit = yield* Effect.exit(
+          find(
+            web(() => refuse(500)),
+            recorded({ searched: 1 })
+          )
+        );
+        expect(Exit.isFailure(exit)).toBe(true);
+      })
   );
 });

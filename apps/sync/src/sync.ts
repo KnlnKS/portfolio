@@ -1,15 +1,14 @@
-import { JobDetail, epochDay, isClosed } from "@portfolio/core/domain";
+import { JobDetail, epochDay } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
 import { DateTime, Effect, Schema } from "effect";
 
-import type { Posting } from "./ats/connector.ts";
 import { countByAts, readBoard, warnUnread } from "./board.ts";
 import { settleClaims } from "./claims.ts";
 import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
 import { normalize } from "./normalize.ts";
 import { locator } from "./places.ts";
-import { Records } from "./records.ts";
+import { Records, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { openSnapshot } from "./snapshot.ts";
 import { investors } from "./vc/registry.ts";
@@ -21,20 +20,9 @@ const encodeDetail = Schema.encodeSync(JobDetail);
 const listed = (records: ReadonlyMap<string, CompanyRecord>) =>
   withSlugs(
     [...records]
-      .filter(([, { investors: listedBy }]) => listedBy.length > 0)
+      .filter(([, record]) => record.investors.length > 0)
       .toSorted(([a], [b]) => a.localeCompare(b))
-      .map(([domain, { override, ...record }]) => ({
-        board:
-          override?.board === undefined
-            ? record.board
-            : (override.board ?? undefined),
-        description: record.description ?? "",
-        domain,
-        guessed: record.guessed === true,
-        investors: record.investors,
-        name: override?.name ?? record.name,
-        status: override?.status ?? record.status ?? null,
-      }))
+      .map(([domain, record]) => ({ ...effective(record), domain }))
   );
 
 export const sync = Effect.fn("sync")(function* sync(options: {
@@ -63,15 +51,20 @@ export const sync = Effect.fn("sync")(function* sync(options: {
 
   const found = yield* Effect.forEach(
     companies,
-    Effect.fnUntraced(function* index({ board, guessed, ...company }) {
-      const ref = isClosed(company.status) ? undefined : board;
-      const postings: readonly Posting[] = ref
-        ? yield* readBoard(ref).pipe(
-            Effect.catch((error) =>
-              warnUnread(company.name, ref, error).pipe(Effect.as([]))
-            )
-          )
-        : [];
+    Effect.fnUntraced(function* index({
+      board,
+      guessed,
+      searched,
+      ...company
+    }) {
+      if (board === null) {
+        return { company, guessed, jobs: [], ref: null };
+      }
+      const postings = yield* readBoard(board).pipe(
+        Effect.catch((error) =>
+          warnUnread(company.name, board, error).pipe(Effect.as([]))
+        )
+      );
       const owner: CompanyRef = {
         domain: company.domain,
         investors: company.investors,
@@ -79,11 +72,9 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         slug: company.slug,
       };
       const onBoard = locate(postings.map(({ locations }) => locations));
-      const jobs = ref
-        ? postings.map((posting) =>
-            normalize(owner, ref, posting, millis, onBoard)
-          )
-        : [];
+      const jobs = postings.map((posting) =>
+        normalize(owner, board, posting, millis, onBoard)
+      );
       for (const { detail, job, key } of jobs) {
         yield* snapshot.add("jobs", job.id, key, encodeDetail(detail));
       }
@@ -91,7 +82,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         company,
         guessed,
         jobs: jobs.map(({ job }) => job),
-        ref: jobs.length > 0 ? ref : undefined,
+        ref: jobs.length > 0 ? board : null,
       };
     }),
     { concurrency: COMPANIES_AT_ONCE }

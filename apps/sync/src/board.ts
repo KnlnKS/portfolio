@@ -1,4 +1,3 @@
-import { isClosed } from "@portfolio/core/domain";
 import { hash32 } from "@portfolio/core/ids";
 import { Context, Effect, Layer, Result, Semaphore } from "effect";
 
@@ -8,14 +7,10 @@ import { connectors } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
 import { isMissing } from "./http.ts";
 import type { SourceError } from "./http.ts";
-import type { CompanyRecord } from "./records.ts";
+import type { Finding } from "./records.ts";
 import { considerHints } from "./vc/consider.ts";
 
 const LOOKS_AGAIN_EVERY_DAYS = 14;
-
-export type Finding = Pick<CompanyRecord, "board" | "guessed" | "searched">;
-
-const NOTHING_FOUND: Finding = {};
 
 export class Reading extends Context.Service<Reading, Semaphore.Semaphore>()(
   "sync/Reading"
@@ -44,7 +39,7 @@ export const warnUnread = (
     }`
   );
 
-export const countByAts = (boards: readonly (BoardRef | undefined)[]) => {
+export const countByAts = (boards: readonly (BoardRef | null)[]) => {
   const counts: Record<string, number> = {};
   for (const board of boards) {
     const ats = board?.ats ?? "none";
@@ -56,12 +51,8 @@ export const countByAts = (boards: readonly (BoardRef | undefined)[]) => {
 const daysSinceItsTurn = (domain: string, today: number) =>
   (today + hash32(domain)) % LOOKS_AGAIN_EVERY_DAYS;
 
-export const isDue = (
-  searched: number | undefined,
-  today: number,
-  domain: string
-) =>
-  searched === undefined || today - searched > daysSinceItsTurn(domain, today);
+export const isDue = (searched: number | null, today: number, domain: string) =>
+  searched === null || today - searched > daysSinceItsTurn(domain, today);
 
 const firstLive = Effect.fn("firstLive")(function* firstLive(
   company: Company,
@@ -98,35 +89,19 @@ const search = Effect.fn("search")(function* search(company: Company) {
 
 export const findBoard = Effect.fn("findBoard")(function* findBoard(
   company: Company,
-  known: CompanyRecord | undefined,
+  previous: Finding,
   today: number
 ) {
-  const kept: Finding = {
-    board: known?.board,
-    guessed: known?.guessed,
-    searched: known?.searched,
-  };
-  if (
-    isClosed(known?.override?.status ?? company.status) ||
-    known?.override?.board !== undefined
-  ) {
-    return NOTHING_FOUND;
+  const stays = previous.board
+    ? (yield* firstLive(company, [previous.board])) !== undefined
+    : !isDue(previous.searched, today, company.domain);
+  if (stays) {
+    return previous;
   }
-  if (kept.board) {
-    if (yield* firstLive(company, [kept.board])) {
-      return kept;
-    }
-  } else if (!isDue(kept.searched, today, company.domain)) {
-    return kept;
-  }
-  const found = yield* search(company).pipe(Effect.orElseSucceed(() => null));
-  if (found === null) {
-    return null;
-  }
-  const finding: Finding = {
-    board: found.board,
-    guessed: found.board && found.guessed ? true : undefined,
+  const { board, guessed } = yield* search(company);
+  return {
+    board: board ?? null,
+    guessed: board !== undefined && guessed,
     searched: today,
-  };
-  return finding;
+  } satisfies Finding;
 });

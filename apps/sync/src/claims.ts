@@ -9,7 +9,7 @@ interface Indexed<Job> {
   readonly company: Omit<CompanyRow, "jobs">;
   readonly guessed: boolean;
   readonly jobs: readonly Job[];
-  readonly ref: BoardRef | undefined;
+  readonly ref: BoardRef | null;
 }
 
 export const settleClaims = <Job>(
@@ -46,6 +46,6 @@ export const settleClaims = <Job>(
       if (rival === owner) {
         return [{ ...rival, company: { ...rival.company, investors } }];
       }
-      return same(rival) ? [] : [{ ...rival, jobs: [], ref: undefined }];
+      return same(rival) ? [] : [{ ...rival, jobs: [], ref: null }];
     });
   });

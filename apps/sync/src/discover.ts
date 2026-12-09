@@ -3,7 +3,13 @@ import { DateTime, Effect, Schema } from "effect";
 
 import { countByAts, findBoard } from "./board.ts";
 import { mergeCompanies, statusCounts } from "./companies.ts";
-import { Records } from "./records.ts";
+import {
+  Records,
+  UNSEARCHED,
+  aliasesIn,
+  corrected,
+  isSearchable,
+} from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { Store } from "./store.ts";
 import { PortfolioCompany } from "./vc/connector.ts";
@@ -38,13 +44,6 @@ const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
   return { companies, investor };
 });
 
-const aliasesOf = (records: ReadonlyMap<string, CompanyRecord>) =>
-  new Map(
-    [...records].flatMap(([domain, { override }]) =>
-      (override?.aliases ?? []).map((alias) => [alias, domain] as const)
-    )
-  );
-
 export const discover = Effect.fn("discover")(function* discover() {
   const records = yield* Records;
   const today = epochDay(DateTime.toEpochMillis(yield* DateTime.now));
@@ -52,28 +51,34 @@ export const discover = Effect.fn("discover")(function* discover() {
   const portfolios = yield* Effect.forEach(investors, portfolioOf, {
     concurrency: "unbounded",
   });
-  const companies = mergeCompanies(portfolios, aliasesOf(known));
+  const companies = mergeCompanies(portfolios, aliasesIn(known));
   yield* Effect.logInfo(`${companies.length} companies to look over`);
 
   let done = 0;
   let unanswered = 0;
   const found = yield* Effect.forEach(
     companies,
-    Effect.fnUntraced(function* record(company) {
-      const previous = known.get(company.domain);
-      const finding = yield* findBoard(company, previous, today);
-      if (finding === null) {
-        unanswered += 1;
-      }
+    Effect.fnUntraced(function* record(listed) {
+      const previous = known.get(listed.domain);
+      const override = previous?.override;
+      const company = corrected(listed, override);
+      const finding = isSearchable(company, override)
+        ? yield* findBoard(company, previous ?? UNSEARCHED, today).pipe(
+            Effect.catch(() => {
+              unanswered += 1;
+              return Effect.succeed(UNSEARCHED);
+            })
+          )
+        : UNSEARCHED;
       const next: CompanyRecord = {
         ...finding,
-        description: company.description || undefined,
-        investors: company.investors,
-        name: company.name,
-        override: previous?.override,
-        status: company.status ?? undefined,
+        description: listed.description,
+        investors: listed.investors,
+        name: listed.name,
+        override,
+        status: listed.status,
       };
-      yield* records.write(company.domain, next);
+      yield* records.write(listed.domain, next);
       done += 1;
       if (done % PROGRESS_EVERY === 0) {
         yield* Effect.logInfo(`${done} / ${companies.length} companies`);
@@ -83,8 +88,8 @@ export const discover = Effect.fn("discover")(function* discover() {
     { concurrency: COMPANIES_AT_ONCE }
   );
 
-  const listed = new Set(companies.map(({ domain }) => domain));
-  const unlisted = [...known].filter(([domain]) => !listed.has(domain));
+  const current = new Set(companies.map(({ domain }) => domain));
+  const unlisted = [...known].filter(([domain]) => !current.has(domain));
   yield* Effect.forEach(
     unlisted,
     ([domain, record]) =>

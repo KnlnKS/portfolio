@@ -3,9 +3,24 @@ import { describe, expect, it } from "@effect/vitest";
 import { between } from "@portfolio/core/test/support";
 import { Effect, Exit, FileSystem, Path, Schema } from "effect";
 
-import { CompanyRecord, Records, recordText } from "../src/records.ts";
+import {
+  CompanyRecord,
+  Records,
+  UNSEARCHED,
+  effective,
+  recordText,
+} from "../src/records.ts";
+
+const ACME: CompanyRecord = {
+  ...UNSEARCHED,
+  description: "",
+  investors: [],
+  name: "Acme",
+  status: null,
+};
 
 const REDDIT: CompanyRecord = {
+  ...ACME,
   board: { ats: "greenhouse", board: "reddit" },
   investors: ["a16z"],
   name: "Reddit",
@@ -61,7 +76,7 @@ describe("Records", () => {
     "reads back every record it wrote, each field and search day in it",
     {
       record: CompanyRecord,
-      searched: Schema.UndefinedOr(between(0, 100_000)),
+      searched: Schema.NullOr(between(0, 100_000)),
     },
     ({ record, searched }) =>
       inFolder(
@@ -101,10 +116,48 @@ describe("Records", () => {
     inFolder(
       Effect.fnUntraced(function* removed(records) {
         yield* records.write("reddit.com", REDDIT);
-        yield* records.write("acme.com", { investors: [], name: "Acme" });
+        yield* records.write("acme.com", ACME);
         yield* records.remove("acme.com");
         expect([...(yield* records.read).keys()]).toStrictEqual(["reddit.com"]);
       })
     )
   );
+});
+
+describe("effective", () => {
+  const ON_LEVER = { ats: "lever" as const, board: "acme" };
+  const BY_HAND = { ats: "ashby" as const, board: "acme" };
+  const found = { ...ACME, board: ON_LEVER, guessed: true };
+
+  it("takes a person's board, name and status over what the sites said", () => {
+    expect(
+      [
+        found,
+        { ...found, override: { board: null, why: "checked" } },
+        { ...found, override: { board: BY_HAND, why: "checked" } },
+        { ...found, override: { name: "ACME", why: "checked" } },
+        { ...found, override: { status: "exited" as const, why: "checked" } },
+        { ...found, status: "inactive" as const },
+        {
+          ...found,
+          override: {
+            board: ON_LEVER,
+            status: "exited" as const,
+            why: "checked",
+          },
+        },
+      ].map((record) => {
+        const { board, guessed, name, status } = effective(record);
+        return { board, guessed, name, status };
+      })
+    ).toStrictEqual([
+      { board: ON_LEVER, guessed: true, name: "Acme", status: null },
+      { board: null, guessed: false, name: "Acme", status: null },
+      { board: BY_HAND, guessed: false, name: "Acme", status: null },
+      { board: ON_LEVER, guessed: true, name: "ACME", status: null },
+      { board: null, guessed: false, name: "Acme", status: "exited" },
+      { board: null, guessed: false, name: "Acme", status: "inactive" },
+      { board: null, guessed: false, name: "Acme", status: "exited" },
+    ]);
+  });
 });
