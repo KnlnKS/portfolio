@@ -140,16 +140,15 @@ describe("withBoard", () => {
 
 const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) => {
   const asked: string[] = [];
-  return lookedUp(investor(firm, "https://firm.vc"), {
-    listed: Effect.succeed(
-      Object.keys(pages).map((key) => ({ key, name: key }))
-    ),
-    website: (key) =>
+  return lookedUp(
+    investor(firm, "https://firm.vc"),
+    Effect.succeed(Object.keys(pages).map((key) => ({ key, name: key }))),
+    (key) =>
       Effect.sync(() => {
         asked.push(key);
         return key;
-      }),
-  }).pipe(
+      })
+  ).pipe(
     Effect.map((companies) => ({
       asked,
       websites: companies.map(({ website }) => website),

@@ -34,28 +34,29 @@ const search = (page: number) =>
     }
   );
 
+const listed = paged(search, (first) => first.info.page.num_pages).pipe(
+  Effect.map((pages) =>
+    pages.flatMap(({ records }) =>
+      records.page.map(({ body, description, title, url }) => ({
+        description,
+        key: url,
+        name: title,
+        status: exitIn(/Milestones(.*?)Founders/u.exec(body)?.[1]),
+      }))
+    )
+  )
+);
+
 const firm = investor("Lux Capital", "https://www.luxcapital.com");
 
 export const lux: VcConnector = {
   investor: firm,
   portfolio: withBoard(
-    lookedUp(firm, {
-      listed: paged(search, (first) => first.info.page.num_pages).pipe(
-        Effect.map((pages) =>
-          pages.flatMap(({ records }) =>
-            records.page.map(({ body, description, title, url }) => ({
-              description,
-              key: url,
-              name: title,
-              status: exitIn(/Milestones(.*?)Founders/u.exec(body)?.[1]),
-            }))
-          )
-        )
-      ),
-      website: linkOn(
-        "a.is-accent.is-company-detail:not(.w-condition-invisible)"
-      ),
-    }),
+    lookedUp(
+      firm,
+      listed,
+      linkOn("a.is-accent.is-company-detail:not(.w-condition-invisible)")
+    ),
     getro(103)
   ),
 };

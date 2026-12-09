@@ -38,27 +38,23 @@ const website = (id: string) =>
 
 const HELD = "&status=Current%20Investment";
 
+const listed = Effect.zipWith(
+  companies(),
+  companies(HELD),
+  (all, held) => {
+    const current = new Set(held.map(({ id }) => id));
+    return all.map(({ id, name }): Listed => ({
+      key: String(id),
+      name,
+      status: current.has(id) ? "active" : "exited",
+    }));
+  },
+  { concurrent: true }
+);
+
 const firm = investor("Insight Partners", "https://www.insightpartners.com");
 
 export const insight: VcConnector = {
   investor: firm,
-  portfolio: withBoard(
-    lookedUp(firm, {
-      listed: Effect.zipWith(
-        companies(),
-        companies(HELD),
-        (all, held) => {
-          const current = new Set(held.map(({ id }) => id));
-          return all.map(({ id, name }): Listed => ({
-            key: String(id),
-            name,
-            status: current.has(id) ? "active" : "exited",
-          }));
-        },
-        { concurrent: true }
-      ),
-      website,
-    }),
-    getro(246)
-  ),
+  portfolio: withBoard(lookedUp(firm, listed, website), getro(246)),
 };

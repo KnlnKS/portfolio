@@ -120,18 +120,16 @@ export const linkOn = (selector: string) => (page: string) =>
 
 export const lookedUp = Effect.fn("lookedUp")(function* lookedUp<R1, R2>(
   firm: Investor,
-  source: {
-    readonly listed: Sourced<readonly Listed[], R1>;
-    readonly website: (key: string) => Sourced<string | undefined, R2>;
-  }
+  site: Sourced<readonly Listed[], R1>,
+  website: (key: string) => Sourced<string | undefined, R2>
 ) {
   const checked = WEBSITES[firm.slug] ?? {};
-  const listed = yield* source.listed;
+  const listed = yield* site;
   const websites = yield* remembered(
     firm.slug,
     listed.map(({ key }) => key).filter((key) => !(key in checked)),
     Schema.String,
-    source.website
+    website
   );
   return listed.map(({ key, ...company }): PortfolioCompany => ({
     ...company,

@@ -11,23 +11,26 @@ import { webflow } from "./webflow.ts";
 
 const SITE = "https://www.scalevp.com";
 
+const listed = webflow(
+  `${SITE}/portfolio`,
+  ".portfolio_list",
+  'a[href^="/portfolio/"]',
+  (row) => ({
+    name: row.find('[fs-list-field="name"]').text().trim(),
+    status: statusOf(row.find('[fs-list-field="Status"]').text()),
+  })
+);
+
 const firm = investor("Scale Venture Partners", SITE);
 
 export const scale: VcConnector = {
   investor: firm,
   portfolio: withBoard(
-    lookedUp(firm, {
-      listed: webflow(
-        `${SITE}/portfolio`,
-        ".portfolio_list",
-        'a[href^="/portfolio/"]',
-        (row) => ({
-          name: row.find('[fs-list-field="name"]').text().trim(),
-          status: statusOf(row.find('[fs-list-field="Status"]').text()),
-        })
-      ),
-      website: linkOn('.portfolio-col .button:contains("Website") a'),
-    }),
+    lookedUp(
+      firm,
+      listed,
+      linkOn('.portfolio-col .button:contains("Website") a')
+    ),
     getro(776)
   ),
 };

@@ -31,23 +31,22 @@ const website = (path: string) => {
   );
 };
 
+const listed = fetchText(`${SITE}/companies/`).pipe(
+  Effect.map((html) => {
+    const $ = load(html);
+    return $("li.js-company a")
+      .toArray()
+      .map((link) => ({
+        key: $(link).attr("href") ?? "",
+        name: $(link).contents().first().text().trim(),
+        status: exitIn($(link).find(".ticker-symbol").text()),
+      }));
+  })
+);
+
 const firm = investor("Index Ventures", SITE);
 
 export const indexVentures: VcConnector = {
   investor: firm,
-  portfolio: lookedUp(firm, {
-    listed: fetchText(`${SITE}/companies/`).pipe(
-      Effect.map((html) => {
-        const $ = load(html);
-        return $("li.js-company a")
-          .toArray()
-          .map((link) => ({
-            key: $(link).attr("href") ?? "",
-            name: $(link).contents().first().text().trim(),
-            status: exitIn($(link).find(".ticker-symbol").text()),
-          }));
-      })
-    ),
-    website,
-  }),
+  portfolio: lookedUp(firm, listed, website),
 };
