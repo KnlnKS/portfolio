@@ -4,7 +4,8 @@
   "description": "Amca develops and manufactures critical aerospace and defense components, combining design, testing, and a network of U.S. factories to shorten lead times and reduce dependence on single suppliers.",
   "investors": [
     "a16z",
-    "lightspeed"
+    "lightspeed",
+    "lux-capital"
   ],
   "override": {
     "board": {

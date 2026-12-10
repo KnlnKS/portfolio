@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "The DaWanda marketplace closed in 2018, and its domain now forwards to Etsy."
+  }
 }

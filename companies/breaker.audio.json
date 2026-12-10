@@ -1,6 +1,6 @@
 {
   "name": "Breaker",
-  "status": "exited",
+  "status": "acquired",
   "description": "A podcast company.",
   "investors": [
     "y-combinator"

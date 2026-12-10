@@ -1,6 +1,6 @@
 {
   "name": "Consul",
-  "status": "exited",
+  "status": "acquired",
   "description": "The Stablecoin Payouts Platform",
   "investors": [
     "y-combinator"

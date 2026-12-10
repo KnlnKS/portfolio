@@ -4,5 +4,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "vitejs.dev forwards to vite.dev, the live site of the Vite project and its company, with no sale reported."
+  }
 }

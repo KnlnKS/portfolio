@@ -7,5 +7,9 @@
     "ats": "greenhouse",
     "board": "generatebiomedicines"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Generate Biomedicines went public on NASDAQ in early 2026 and has not been bought since."
+  }
 }

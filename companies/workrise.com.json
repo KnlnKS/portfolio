@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "rigup"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to rigup.com, a live energy source-to-pay site, so Workrise appears to have rebranded back to RigUp."
+  }
 }

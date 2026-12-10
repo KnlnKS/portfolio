@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "bluenote"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "It now operates as Bluenote at bluenote.ai, and a March 2026 CMIC partnership was reported with no sale."
+  }
 }

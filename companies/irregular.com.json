@@ -2,11 +2,16 @@
   "name": "Irregular",
   "description": "Irregular is a frontier security lab protecting increasingly capable and sophisticated AI systems. It builds next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI…",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "irregular"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as an AI security lab, and no sale or shutdown is reported."
+  }
 }

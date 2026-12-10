@@ -4,5 +4,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "National Australia Bank acquired Banked in May 2026."
+  }
 }

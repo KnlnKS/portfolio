@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "BeyondTrust acquired eEye Digital Security in 2012, and eeye.com now forwards to www.eeye.com."
+  }
 }

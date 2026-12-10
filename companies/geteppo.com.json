@@ -1,6 +1,6 @@
 {
   "name": "Eppo",
-  "status": "exited",
+  "status": "acquired",
   "description": "Eppo helps companies run useful, reliable experiments by automating analysis, diagnostics, and investigations, all on top of their data warehouse.",
   "investors": [
     "menlo-ventures"

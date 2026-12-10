@@ -1,9 +1,10 @@
 {
   "name": "Dovetail",
   "status": "active",
-  "description": "Dovetail started in 2017 with the mission to improve the quality of every thing. Headquartered in Sydney, Australia, the company was bootstrapped for several years before raising approximately $65M USD in total venture…",
+  "description": "Cloud-based user research and customer feedback software",
   "investors": [
-    "accel"
+    "accel",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

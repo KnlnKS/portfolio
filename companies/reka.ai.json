@@ -1,0 +1,16 @@
+{
+  "name": "Reka",
+  "description": "Reka AI is an AI research and product company that develops multimodal AI solutions to advance science and build generative AI models. Its platform helps to read text, images, and tabular data, with more modalities to…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "reka"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright and current multimodal models."
+  }
+}

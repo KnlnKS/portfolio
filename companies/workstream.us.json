@@ -2,7 +2,8 @@
   "name": "Workstream",
   "status": "active",
   "investors": [
-    "coatue"
+    "coatue",
+    "bond"
   ],
   "board": {
     "ats": "greenhouse",

@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "PitchBook lists Daisie as out of business, and its site is only an empty landing page."
+  }
 }

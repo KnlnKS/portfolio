@@ -1,0 +1,13 @@
+{
+  "name": "DataGrail",
+  "status": "active",
+  "description": "Privacy compliance and regulation platform",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "datagrail"
+  },
+  "searched": "2026-12-10"
+}

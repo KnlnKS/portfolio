@@ -4,5 +4,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "holidayme.com no longer resolves, and no successor or announcement was found."
+  }
 }

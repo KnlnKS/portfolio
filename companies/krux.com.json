@@ -4,5 +4,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Salesforce acquired Krux in 2016, and krux.com no longer serves a working site."
+  }
 }

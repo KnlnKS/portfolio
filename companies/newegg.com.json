@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as NEGG, and its site is live."
+  }
 }

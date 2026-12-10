@@ -1,6 +1,6 @@
 {
   "name": "Procoto",
-  "status": "exited",
+  "status": "acquired",
   "description": "Self-service RFP management",
   "investors": [
     "y-combinator"

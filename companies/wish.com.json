@@ -1,11 +1,12 @@
 {
   "name": "Wish",
-  "status": "active",
+  "status": "public",
   "description": "Wish is a platform for discovering, collecting, and sharing products with friends.",
   "investors": [
     "founders-fund",
     "8vc",
-    "coatue"
+    "coatue",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10"
 }

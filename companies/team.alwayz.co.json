@@ -1,0 +1,11 @@
+{
+  "name": "Levit",
+  "investors": [
+    "bond"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "The domain is a Korean careers page for Alwayz (Levit) that is live and shows no sale or shutdown."
+  }
+}

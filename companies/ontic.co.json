@@ -1,0 +1,13 @@
+{
+  "name": "Ontic",
+  "status": "active",
+  "description": "Protective intelligence software",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ontic"
+  },
+  "searched": "2026-12-10"
+}

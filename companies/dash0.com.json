@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "dash0"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current OpenTelemetry observability products, and no sale or shutdown is reported."
+  }
 }

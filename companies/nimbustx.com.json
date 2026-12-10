@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "nimbustherapeutics"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live; Takeda bought one drug program in 2022, but the company itself continues independently."
+  }
 }

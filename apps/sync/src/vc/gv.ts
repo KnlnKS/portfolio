@@ -1,10 +1,15 @@
 import { Effect, Schema } from "effect";
 
 import { maybe } from "../http.ts";
-import { investor, withBoard } from "./connector.ts";
+import { exitIn, investor, withBoard } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 import { sanity } from "./sanity.ts";
+
+const OWN_PURCHASE = /,?\s*Acquired (?!by\b|in\b)[^,<]*/giu;
+
+export const gvStatus = (exit?: string) =>
+  exitIn(exit?.replaceAll(OWN_PURCHASE, ""));
 
 const Companies = Schema.Array(
   Schema.Struct({
@@ -25,7 +30,7 @@ export const gv: VcConnector = {
       Effect.map((companies) =>
         companies.map(({ exit, name, website }): PortfolioCompany => ({
           name: name.replace(/\s*\*\s*$/u, ""),
-          status: exit ? "exited" : undefined,
+          status: gvStatus(exit),
           website,
         }))
       )

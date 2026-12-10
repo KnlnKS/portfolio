@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "togetherai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "together.xyz forwards to together.ai, which is live with current AI cloud products, and no sale or shutdown is reported."
+  }
 }

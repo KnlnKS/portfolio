@@ -5,10 +5,11 @@
     "8vc"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "cellares"
     },
-    "why": "The Lever board cellares is Cellares, checked by hand: posting names the Cell Q system at the South San Francisco site, Cellares' cell therapy manufacturing. cellares.com links no board that discovery could find or confirm."
+    "why": "The Lever board cellares is Cellares, checked by hand: posting names the Cell Q system at the South San Francisco site, Cellares' cell therapy manufacturing. cellares.com links no board that discovery could find or confirm. Its site is live and the private cell therapy manufacturer has no reported sale or shutdown."
   }
 }

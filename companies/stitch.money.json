@@ -3,5 +3,9 @@
   "investors": [
     "ribbit-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current payments products in South Africa, and no sale is announced there."
+  }
 }

@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Salesforce acquired RelateIQ in 2014 and rebranded it SalesforceIQ; the domain is now part of Salesforce."
+  }
 }

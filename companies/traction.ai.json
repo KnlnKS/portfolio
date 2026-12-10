@@ -3,5 +3,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "traction.ai now redirects to a domain marketplace listing, with no sign the company lives on elsewhere."
+  }
 }

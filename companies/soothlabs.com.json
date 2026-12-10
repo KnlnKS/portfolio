@@ -1,7 +1,10 @@
 {
   "name": "Sooth Labs",
+  "status": "active",
+  "description": "Building a world model for global foresight that integrates events and signals to deliver calibrated, auditable forecasts",
   "investors": [
-    "nventures"
+    "nventures",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

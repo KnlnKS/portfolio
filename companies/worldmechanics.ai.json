@@ -1,0 +1,13 @@
+{
+  "name": "World Mechanics",
+  "status": "active",
+  "description": "World Mechanics develops interpretability methods for physical AI, helping teams understand how models perceive the world, diagnose failures, and improve systems before deployment.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "worldmechanics"
+  },
+  "searched": "2026-12-10"
+}

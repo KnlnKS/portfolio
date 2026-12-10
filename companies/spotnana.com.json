@@ -2,7 +2,12 @@
   "name": "Spotnana",
   "description": "Spotnana powers unparalleled global travel experiences. They are rebuilding the infrastructure of the travel industry in order to bring freedom, simplicity, and trust to travelers everywhere.",
   "investors": [
-    "8vc"
+    "8vc",
+    "iconiq"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current travel platform products, and no sale or shutdown is reported."
+  }
 }

@@ -1,8 +1,9 @@
 {
   "name": "Novidea",
   "status": "active",
-  "description": "Novidea is the creator of a born-in-the-cloud, data-driven insurance platform that enables brokers, agents, and MGAs to modernize and manage the customer insurance journey end-to-end and drive growth across the entire…",
+  "description": "Novidea is a leading global provider of the data-driven platform that enables brokers, agents, and MGAs to drive operational efficiencies and growth across the entire distribution lifecycle.",
   "investors": [
+    "salesforce-ventures",
     "battery-ventures"
   ],
   "board": {

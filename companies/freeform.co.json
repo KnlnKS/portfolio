@@ -2,13 +2,16 @@
   "name": "Freeform",
   "description": "Freeform is a 3D printing company offering metal 3D printing solutions for manufacturing companies. Freeform deploys software-defined, self-sufficient metal 3D printing factories around the world, bringing software…",
   "investors": [
-    "8vc"
+    "8vc",
+    "nventures",
+    "threshold-ventures"
   ],
   "searched": "2026-12-08",
   "override": {
+    "fallback": "active",
     "aliases": [
       "freeformfuture.com"
     ],
-    "why": "freeformfuture.com forwards to freeform.co, the same company's site, checked on 2026-12-09."
+    "why": "freeformfuture.com forwards to freeform.co, the same company's site, checked on 2026-12-09. Its site responds and no sale or shutdown is reported."
   }
 }

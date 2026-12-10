@@ -1,8 +1,12 @@
 {
-  "name": "Looking Glass Factory",
-  "description": "Looking Glass Factory is building the holographic future, starting with the Looking Glass, the world’s first desktop holographic display for 3D creators—no VR or AR headset required. The company was founded in 2015 and…",
+  "name": "Looking Glass",
+  "description": "The Looking Glass is the first desktop holographic display designed for 3D developers. Create, view, and share in true 3D. No VR or AR headsets required.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

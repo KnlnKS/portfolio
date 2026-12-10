@@ -1,8 +1,10 @@
 {
   "name": "Adaptive",
+  "status": "active",
   "description": "Innovating home health with AI-native operations for clinicians",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

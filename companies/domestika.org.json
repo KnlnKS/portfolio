@@ -1,0 +1,13 @@
+{
+  "name": "Domestika",
+  "status": "active",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "domestika.org"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

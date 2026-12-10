@@ -6,7 +6,7 @@
     "a16z"
   ],
   "override": {
-    "status": "exited",
+    "status": "acquired",
     "why": "Amazon acquired Dispatch, maker of the Carry delivery robot, in 2017, and the domain no longer resolves."
   }
 }

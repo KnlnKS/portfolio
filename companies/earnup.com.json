@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Array completed its acquisition of EarnUp in early 2026, after EarnUp sold its AI Advisor platform to BECU in July 2025."
+  }
 }

@@ -4,10 +4,11 @@
     "insight-partners"
   ],
   "override": {
+    "fallback": "acquired",
     "board": {
       "ats": "lever",
       "board": "walkme"
     },
-    "why": "The Lever board walkme is WalkMe, checked by hand: postings describe WalkMe, an SAP company, and its digital adoption platform. walkme.com links no board that discovery could find or confirm."
+    "why": "The Lever board walkme is WalkMe, checked by hand: postings describe WalkMe, an SAP company, and its digital adoption platform. walkme.com links no board that discovery could find or confirm. SAP acquired WalkMe in 2024 and took it private."
   }
 }

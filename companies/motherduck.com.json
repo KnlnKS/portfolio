@@ -4,7 +4,8 @@
   "description": "Data Infrastructure and Analytics for data big and small. Serverless Data Analytics with DuckDB.",
   "investors": [
     "a16z",
-    "battery-ventures"
+    "battery-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

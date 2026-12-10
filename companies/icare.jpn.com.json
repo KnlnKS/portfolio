@@ -1,8 +1,9 @@
 {
   "name": "Carely",
+  "status": "active",
   "description": "iCARE provides an employee healthcare management service.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10"
 }

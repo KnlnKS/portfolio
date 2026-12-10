@@ -1,6 +1,6 @@
 {
   "name": "Langfuse",
-  "status": "exited",
+  "status": "acquired",
   "description": "Langfuse is building open-source observability and product analytics for LLM applications. We help engineers and companies understand how customers use their LLM applications and how they can improve on them.",
   "investors": [
     "lightspeed",

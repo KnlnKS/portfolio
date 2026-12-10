@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "plugmotors"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a current EV selling service, and no sale or shutdown is reported."
+  }
 }

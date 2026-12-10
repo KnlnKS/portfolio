@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Stillfront Group bought 6waves in January 2022 for about $201 million; the publisher still operated under Stillfront in late 2025."
+  }
 }

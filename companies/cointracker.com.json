@@ -1,9 +1,11 @@
 {
   "name": "CoinTracker",
   "status": "active",
-  "description": "The gold standard in cryptocurrency portfolio tracking and taxes",
+  "description": "The leading crypto portfolio & tax optimization tool. Enabling everyone in the world to use crypto with peace of mind.",
   "investors": [
-    "y-combinator"
+    "general-catalyst",
+    "y-combinator",
+    "accel"
   ],
   "board": {
     "ats": "ashby",

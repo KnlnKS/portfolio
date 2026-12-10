@@ -1,6 +1,6 @@
 {
   "name": "Woz",
-  "status": "exited",
+  "status": "acquired",
   "description": "Claude Code plugin that reduces token consumption and cost by 50%",
   "investors": [
     "y-combinator"

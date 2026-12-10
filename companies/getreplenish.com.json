@@ -1,6 +1,6 @@
 {
   "name": "Replenish",
-  "status": "exited",
+  "status": "acquired",
   "description": "Keurig machine for smoothies.",
   "investors": [
     "y-combinator"

@@ -9,5 +9,9 @@
     "board": "develop-health"
   },
   "guessed": true,
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, now at develophealth.ai, with current products."
+  }
 }

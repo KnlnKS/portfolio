@@ -1,6 +1,6 @@
 {
   "name": "Outbound",
-  "status": "exited",
+  "status": "acquired",
   "description": "Create automated messages -- email, iOS/Android push, SMS and web…",
   "investors": [
     "y-combinator"

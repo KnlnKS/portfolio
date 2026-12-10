@@ -4,5 +4,9 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "raydiant.com no longer resolves, but www.raydiant.com redirects to displai.ai, which appears to be a rebrand."
+  }
 }

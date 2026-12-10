@@ -1,8 +1,12 @@
 {
   "name": "Pivotal Commware",
-  "description": "Pivotal Commware develops software-defined antennas and radios that use holographic beamforming to increase network speed and capacity. It also offers wireless communication that utilizes holographic beamforming…",
+  "description": "Pivotal Commware uses metamaterials technology to improve communications from moving targets such as cars, planes and drones, among other applications.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

@@ -1,8 +1,11 @@
 {
   "name": "Adyen",
-  "status": "exited",
+  "status": "public",
+  "description": "Financial technology platform",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "felicis",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

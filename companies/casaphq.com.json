@@ -8,5 +8,9 @@
     "ats": "gem",
     "board": "casap"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to casap.ai, which is live with current AI finance products."
+  }
 }

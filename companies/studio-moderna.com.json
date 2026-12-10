@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Studio Moderna is an established private retailer; its site timed out but no sale or shutdown is known."
+  }
 }

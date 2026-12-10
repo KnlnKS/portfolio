@@ -1,8 +1,11 @@
 {
   "name": "humans&",
+  "status": "active",
   "description": "No one changes the world alone. AI models are rapidly learning to reason better, code faster, and take actions in the world with increasing autonomy. But for humans, progress happens when we understand one another,…",
   "investors": [
-    "gv"
+    "gv",
+    "felicis",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "ashby",

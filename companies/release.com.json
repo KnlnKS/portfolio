@@ -1,8 +1,9 @@
 {
   "name": "Release",
   "status": "active",
-  "description": "Environments as a service",
+  "description": "Release provides ephemeral environments as a service. Its platform enables the creation of a precise replica of the production environment that can be used for verifying new features, quality assurance, load testing and…",
   "investors": [
+    "sequoia",
     "y-combinator"
   ],
   "searched": "2026-12-08",

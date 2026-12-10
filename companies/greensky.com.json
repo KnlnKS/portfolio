@@ -1,0 +1,11 @@
+{
+  "name": "GreenSky",
+  "description": "Digital lending platform that partners with home contractors, specialty retailers, and healthcare professionals to offer consumers point-of-sale financing",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Goldman Sachs acquired GreenSky in 2022."
+  }
+}

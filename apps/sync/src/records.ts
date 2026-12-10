@@ -22,6 +22,7 @@ const FILES_AT_ONCE = 64;
 const KEY_ORDER = [
   "name",
   "status",
+  "fallback",
   "description",
   "investors",
   "ats",
@@ -62,6 +63,7 @@ const unlessEmpty = <S extends Schema.Top>(schema: S, empty: S["Type"]) =>
 export const Override = Schema.Struct({
   aliases: Schema.optional(Schema.Array(Schema.String)),
   board: Schema.optional(Schema.NullOr(BoardRef)),
+  fallback: Schema.optional(CompanyStatus),
   name: Schema.optional(Schema.String),
   status: Schema.optional(CompanyStatus),
   why: Schema.String,
@@ -100,7 +102,7 @@ export const corrected = <
 ): Listed => ({
   ...listed,
   name: override?.name ?? listed.name,
-  status: override?.status ?? listed.status,
+  status: override?.status ?? listed.status ?? override?.fallback ?? null,
 });
 
 export const isSearchable = (

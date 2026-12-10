@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "Delivery Hero is listed on the Frankfurt Stock Exchange since its 2017 IPO."
+  }
 }

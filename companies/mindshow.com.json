@@ -1,0 +1,12 @@
+{
+  "name": "Mindshow",
+  "description": "Mindshow is revolutionizing animation production by turning complex, multi-step pipelines into an intuitive real-time process. Our enterprise platform enables global entertainment brands and studios to create premium…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

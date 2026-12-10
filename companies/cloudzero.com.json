@@ -1,0 +1,16 @@
+{
+  "name": "CloudZero",
+  "description": "CloudZero is the financial control plane for AI economics. We turn AI spend into the unit economics leaders need to make defensible investment decisions: cost per customer, per feature, per outcome.",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cloudzero"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current AI cost products and no sale or shutdown is reported."
+  }
+}

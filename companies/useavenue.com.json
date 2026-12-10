@@ -1,9 +1,12 @@
 {
-  "name": "Avenue",
-  "status": "active",
-  "description": "Observability and incident response for ops teams",
+  "name": "useavenue.com",
+  "description": "Avenue is a software company that provides an operations observability and workflow automation platform, helping businesses monitor data, automate alerts, manage incident-resolution playbooks, and improve operational…",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to avenue.app, which is live, and no sale or shutdown was found."
+  }
 }

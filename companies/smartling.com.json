@@ -1,7 +1,9 @@
 {
   "name": "Smartling",
-  "status": "exited",
+  "status": "acquired",
+  "description": "Language translation and content localization software to enable companies to connect with their customers around the world",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "iconiq"
   ]
 }

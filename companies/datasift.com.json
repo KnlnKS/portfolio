@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Meltwater acquired DataSift in March 2018 and folded it into its platform."
+  }
 }

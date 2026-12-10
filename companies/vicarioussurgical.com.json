@@ -4,5 +4,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on the NYSE as RBOT since its 2021 SPAC merger, and its site is live."
+  }
 }

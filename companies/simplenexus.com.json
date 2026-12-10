@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "nCino acquired SimpleNexus in 2022, and simplenexus.com now forwards to nCino."
+  }
 }

@@ -4,5 +4,9 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site has current product pages and events for June 2026, and no sale or shutdown is reported."
+  }
 }

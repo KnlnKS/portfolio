@@ -4,5 +4,8 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "AirMap acquired Hangar Technology on September 23, 2019, and kept it as a subsidiary in Austin."
+  }
 }

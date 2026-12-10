@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Advance acquired Turnitin (iParadigms) from private-equity owners in 2019, and it is no longer independent."
+  }
 }

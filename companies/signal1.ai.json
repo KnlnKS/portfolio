@@ -1,0 +1,12 @@
+{
+  "name": "Signal 1",
+  "description": "Signal 1’s AI platform helps hospitals tackle these by integrating AI-driven insights directly into existing workflows, delivering improved patient outcomes, enhanced hospital efficiency, and reduced stress for…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

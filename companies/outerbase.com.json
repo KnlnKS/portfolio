@@ -1,6 +1,6 @@
 {
   "name": "Outerbase",
-  "status": "exited",
+  "status": "acquired",
   "description": "The interface for your database",
   "investors": [
     "y-combinator"

@@ -4,7 +4,8 @@
   "description": "NinjaOne is a unified IT operations platform that delivers endpoint management, autonomous patching, backup and remote access in a single console to improve efficiency, increase resilience and reduce spend.",
   "investors": [
     "sequoia",
-    "coatue"
+    "coatue",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

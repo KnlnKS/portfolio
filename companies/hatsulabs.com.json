@@ -8,5 +8,9 @@
     "ats": "dover",
     "board": "hatsulabs"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live under the Hatsu name, and no sale or shutdown is reported."
+  }
 }

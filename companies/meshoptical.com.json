@@ -1,0 +1,16 @@
+{
+  "name": "Mesh Optical Technologies",
+  "description": "Mesh Optical Technologies designs and manufactures the world's most advanced optical hardware.",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "meshopticaltechnologies"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown was found."
+  }
+}

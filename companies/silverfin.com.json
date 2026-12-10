@@ -3,9 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "board": {
-    "ats": "lever",
-    "board": "eu:silverfin"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Visma agreed to acquire Silverfin in 2025, and its site still runs as a Visma-owned product."
+  }
 }

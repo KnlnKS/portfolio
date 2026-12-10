@@ -1,6 +1,6 @@
 {
   "name": "Atmo",
-  "status": "exited",
+  "status": "acquired",
   "description": "Ultra-precise AI weather forecasting.",
   "investors": [
     "y-combinator"

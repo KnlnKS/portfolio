@@ -1,6 +1,6 @@
 {
   "name": "SignalFx",
-  "status": "exited",
+  "status": "acquired",
   "description": "SignalFx is a cloud monitoring platform for infrastructure, microservices, and applications. The platform discovers and collects metrics across every component in your cloud environment, replacing traditional point…",
   "investors": [
     "a16z"

@@ -1,6 +1,6 @@
 {
   "name": "Vesta",
-  "description": "Provides core origination software for mortgage lenders that streamlines the financial process",
+  "description": "Powering mortgage lending with AI",
   "investors": [
     "bain-capital-ventures"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "vesta"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "It forwards to vesta.com, a live AI-native mortgage loan origination system, with no sale reported."
+  }
 }

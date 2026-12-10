@@ -3,9 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "board": {
-    "ats": "lever",
-    "board": "dreamgames"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "CVC Capital Partners bought into Dream Games in May 2025 at about a $5 billion valuation, becoming its sole equity partner."
+  }
 }

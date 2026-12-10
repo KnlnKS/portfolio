@@ -1,0 +1,16 @@
+{
+  "name": "Red Ventures",
+  "description": "Digital media company that owns and operates a number of brands across a range of sectors such as financial services, health, travel, and more",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "redventures"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and Red Ventures remains a private company."
+  }
+}

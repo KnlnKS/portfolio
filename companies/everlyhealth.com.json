@@ -1,6 +1,6 @@
 {
   "name": "Everly Health",
-  "description": "Everly Health is a health care company that aims to provide modern diagnostics-driven care. The company provides an at-home full testing experience with the assistance of a national clinician network comprised of…",
+  "description": "Everly Health believes Americans deserve access to affordable, at-home lab tests.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "lever",
     "board": "everlywell"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to everlywell.com, a live at-home testing site, and no sale or shutdown is reported."
+  }
 }

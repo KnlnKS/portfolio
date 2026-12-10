@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "thumbtack"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current services and no sale, listing or shutdown is reported."
+  }
 }

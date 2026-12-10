@@ -1,0 +1,15 @@
+{
+  "name": "Slingshot",
+  "status": "active",
+  "description": "Mental health AI",
+  "investors": [
+    "felicis",
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "slingshotai"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

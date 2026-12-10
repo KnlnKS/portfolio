@@ -1,10 +1,11 @@
 {
-  "name": "MoonPay",
+  "name": "Moonpay",
+  "status": "active",
   "description": "MoonPay is a financial technology company that develops payment infrastructure for buying, selling, and transferring cryptocurrency and stablecoins. It provides software tools that enable users to purchase digital…",
   "investors": [
+    "coatue",
     "thrive-capital"
   ],
-  "searched": "2026-12-10",
   "override": {
     "name": "MoonPay",
     "board": {

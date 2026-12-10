@@ -1,0 +1,16 @@
+{
+  "name": "Klarity",
+  "description": "Within builds the company brain that AI transformation runs on. The platform discovers how work actually happens across an organization, structures it into a living map of workflows and handoffs, then uses that map to…",
+  "investors": [
+    "scale-venture-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "within.ai"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "klarity.ai forwards to within.ai, the same company under a new name, with current products."
+  }
+}

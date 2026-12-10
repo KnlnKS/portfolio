@@ -4,5 +4,8 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "noonhome.com redirects to a Savant support page, as Savant took over the Noon smart lighting business."
+  }
 }

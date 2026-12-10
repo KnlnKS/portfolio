@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "lyellimmunopharma"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as LYEL since its 2021 IPO, with no acquisition found."
+  }
 }

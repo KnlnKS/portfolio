@@ -1,6 +1,6 @@
 {
   "name": "Applied Compute",
-  "description": "Applied Compute is an AI infrastructure company that develops “Specific Intelligence” systems for enterprises. It helps organizations turn internal knowledge, workflows, and historical data into custom-trained AI agents…",
+  "description": "Applied Compute builds Specific Intelligence for enterprises, unlocking the knowledge inside a company to train custom models and deploy an in-house agent workforce.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "applied%20compute"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current content, and no sale or shutdown is reported."
+  }
 }

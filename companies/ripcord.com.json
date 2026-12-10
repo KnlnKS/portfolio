@@ -1,9 +1,13 @@
 {
   "name": "Ripcord",
-  "description": "Ripcord turns documents into powerful data. As a disruptor in the document intelligence market, Ripcord’s AI-driven platform harnesses proprietary robotics, generative AI, and cloud software to digitize and accurately…",
+  "description": "Ripcord is on a mission to take the world paperless, turning paper records trapped in warehouses into meaningful data using advanced robotics and computer vision.",
   "investors": [
     "lux-capital",
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current AI document-data products, and no sale or shutdown was found."
+  }
 }

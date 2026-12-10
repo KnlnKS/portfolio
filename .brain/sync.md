@@ -8,16 +8,18 @@
 - Slugs are handed out in domain order so they survive membership changes.
 - Names are compared loosely (`squash`): "Scale AI" matches "scale.ai" and "ScaleAI".
 - Some "websites" are a profile or a placeholder on a host many companies share (LinkedIn, Crunchbase, an app store), or a site builder's template value (domain.com, company.com). Those are not a domain.
-- Investors often link a company that was bought to its buyer's website (Siri to apple.com). Taken at face value that would mark the buyer as exited, so an exit only counts on a domain that is the company's own.
+- Investors often link a company that was bought to its buyer's website (Siri to apple.com). Taken at face value that would mark the buyer as acquired, so an acquisition or shutdown only counts on a domain that is the company's own.
 - When investors disagree about a status, the later one in `STATUSES` wins. A status is null when no investor's site says.
-- Exited and shut-down companies are listed, but without jobs. Public and acquired are one status, `exited`: most sites word an exit loosely ("Exit", "IPO/Acquired", "Exited", a ticker beside an acquirer), so telling them apart took a rule per site and still left a quarter of exits unread, and neither kind is indexed for jobs.
+- Acquired and shut-down companies are listed, but without jobs; public ones keep theirs. An acquisition outranks a shutdown because YC marks some acqui-hired startups inactive.
+- Many sites say a company exited without saying how ("Exit", "IPO/Acquired", "Exited"). That reads as no status, and a person settles it as the record's `fallback`. In December 2026 each of the 2,495 companies left without one was checked against its site and the news, and 2,486 were given a status that way; nine found nothing to go on.
 - An investor is never a portfolio company. Several firms' job boards list the firm itself (Sequoia, Menlo, 8VC, Bain Capital Ventures), so a listing on any investor's own domain is dropped.
 
 ## One record per company (`records.ts`, `companies/`)
 
-Every company an investor lists has a record at `companies/<domain>.json`: its name, status, description, investors, board, whether that board was guessed, and the day it was last searched for one. Discovery rewrites all of it each day except `override`, which only a person writes and which wins over anything a site says:
+Every company an investor lists has a record at `companies/<domain>.json`: its name, status, description, investors, board, whether that board was guessed, and the day it was last searched for one. Discovery rewrites all of it each day except `override`, which only a person writes and which wins over anything a site says, `fallback` aside:
 
 - `name` and `status`: what the sites have wrong. The board search matches against the corrected name.
+- `fallback`: a status checked by hand for a company no site settles. It gives way as soon as a site says one, since a hand check goes stale: the 2,486 written in December 2026 sat in `status` at first, where a firm reporting a sale later would have been ignored and the company's jobs kept.
 - `board`: a board checked by hand, or `null` for a company that has none. Either way the company is never searched.
 - `aliases`: other domains the company is listed under, folded into this one. Two domains under one name are one company only when one forwards to the other: in December 2026, 57 of 450 names on the site under several domains were, and the rest were namesakes (Cohere and YC's Cohere, two Warps, two Zeds), so a name alone never merges records. The kept domain is the one they land on, or the company's own when they land on a buyer's site (Segment, Intacct).
 - `why`: how it was checked. Required, so the reason stays beside the correction.

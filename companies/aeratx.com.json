@@ -1,9 +1,13 @@
 {
   "name": "Aera Therapeutics",
-  "description": "Aera Therapeutics is a biotechnology company that uses its proprietary protein nanoparticle (PNP) delivery platform to help genetic medicines reach their full potential. Aera's platform, which is based on endogenous…",
+  "description": "Aera was started by a distinguished set of industry leaders and company builders to expand the reach and impact of genetic medicines.",
   "investors": [
     "lux-capital",
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

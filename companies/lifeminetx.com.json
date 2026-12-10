@@ -9,5 +9,9 @@
     "board": "lifeminetx"
   },
   "guessed": true,
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds and no sale or shutdown is reported for this clinical-stage biotech."
+  }
 }

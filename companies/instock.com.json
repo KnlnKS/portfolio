@@ -1,8 +1,12 @@
 {
-  "name": "Instock.com",
-  "description": "Instock offers a gravity-defying eCommerce fulfillment.",
+  "name": "Instock",
+  "description": "Instock is delivering the first fully as-a-Service goods-to-person (G2P) system for eCommerce operations. Instock's breakthrough technology addresses market demands with their software-defined automation,…",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product pages, and no sale or shutdown was found."
+  }
 }

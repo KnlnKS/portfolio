@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "strava"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no completed listing or sale was confirmed."
+  }
 }

@@ -1,12 +1,13 @@
 {
   "name": "Nextdoor",
-  "status": "exited",
+  "status": "public",
   "description": "Private social network for your neighborhood.",
   "investors": [
     "insight-partners",
     "greylock",
     "coatue",
-    "gv"
+    "gv",
+    "bond"
   ],
   "board": {
     "ats": "greenhouse",

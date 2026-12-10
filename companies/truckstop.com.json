@@ -1,0 +1,16 @@
+{
+  "name": "Truckstop.com",
+  "description": "Freight matching digital marketplace and solutions platform serving all constituents in the trucking logistics market, including shippers, carriers, and brokers",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "truckstop"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds, though it blocks automated access, and no sale or shutdown was found."
+  }
+}

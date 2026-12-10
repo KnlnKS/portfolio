@@ -1,0 +1,13 @@
+{
+  "name": "KiwiCo",
+  "status": "active",
+  "description": "A subscription box for projects with imaginative play and hands-on learning",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "kiwicoinc"
+  },
+  "searched": "2026-12-10"
+}

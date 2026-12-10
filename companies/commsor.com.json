@@ -1,8 +1,9 @@
 {
   "name": "Commsor",
-  "status": "exited",
+  "status": "acquired",
   "description": "Commsor has developed an online platform designed to better grow, engage and monitor company communities across all platforms of engagement.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "felicis"
   ]
 }

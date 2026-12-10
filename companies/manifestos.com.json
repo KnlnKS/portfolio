@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "manifest-os"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as Manifest OS and no sale or shutdown is reported."
+  }
 }

@@ -6,7 +6,7 @@
     "index-ventures"
   ],
   "override": {
-    "status": "exited",
+    "fallback": "acquired",
     "why": "Tenable acquired Apex Security in 2025."
   }
 }

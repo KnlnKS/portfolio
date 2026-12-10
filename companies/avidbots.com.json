@@ -1,0 +1,16 @@
+{
+  "name": "Avidbots",
+  "description": "Our vision is to expand humanity’s potential through robotics and automation. We design and build autonomous cleaning technology that empowers organizations and their workers to become more productive and efficient…",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "avidbots"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and a search found no acquisition or shutdown."
+  }
+}

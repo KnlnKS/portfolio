@@ -1,8 +1,9 @@
 {
-  "name": "Despegar.com",
-  "status": "exited",
-  "description": "Online travel agency",
+  "name": "Despegar",
+  "status": "public",
+  "description": "Despegar is the leading travel technology company in Latin America.",
   "investors": [
+    "sequoia",
     "insight-partners",
     "accel"
   ],

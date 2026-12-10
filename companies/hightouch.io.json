@@ -1,12 +1,17 @@
 {
   "name": "Hightouch",
-  "description": "Hightouch is an Agentic Marketing Platform powered by the industry-leading Composable CDP. With complete brand context, customer data, and performance history in one place, Hightouch gives every marketer the power to…",
+  "description": "Enabling companies to activate their data warehouse to power personalized marketing and business operations.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "hightouch-inc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "hightouch.io forwards to the live hightouch.com site with current products, and no sale was found."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Ansible",
-  "status": "exited",
+  "status": "acquired",
   "description": "Ansible is an open-source suite of software tools that enables infrastructure as code, including software provisioning, configuration management, and application deployment functionality.",
   "investors": [
     "menlo-ventures"

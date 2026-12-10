@@ -1,9 +1,8 @@
 {
-  "name": "Monarch",
+  "name": "Monarch Money",
   "status": "active",
-  "description": "Monarch is a money management platform that helps users create a financial plan, budget, and track their goals.",
+  "description": "Subscription-based personal finance program",
   "investors": [
-    "menlo-ventures",
     "accel"
   ],
   "board": {

@@ -1,11 +1,12 @@
 {
   "name": "BioAge Labs",
-  "status": "exited",
+  "status": "public",
   "description": "Extending healthy human lifespan by developing treatments that target the molecular causes of human aging",
   "investors": [
     "a16z",
     "khosla-ventures",
-    "lux-capital"
+    "lux-capital",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

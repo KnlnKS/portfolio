@@ -1,6 +1,6 @@
 {
   "name": "Second Measure",
-  "status": "exited",
+  "status": "acquired",
   "description": "Second Measure analyzes billions of credit card transactions to answer real-time questions about consumer behavior.",
   "investors": [
     "bessemer",

@@ -1,0 +1,13 @@
+{
+  "name": "Wherobots",
+  "status": "active",
+  "description": "Geospatial data platform",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "wherobots"
+  },
+  "searched": "2026-12-10"
+}

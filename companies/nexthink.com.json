@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Vista Equity Partners took a majority stake in Nexthink in 2021, and the site is live as a Vista-backed company."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "DataFleets",
-  "status": "exited",
+  "status": "acquired",
   "description": "DataFleets is a notable solution for enterprise Federated Learning across data silos. Our data virtualization layer lets data scientists access and analyze data - wherever it is and however it's stored - without…",
   "investors": [
     "lightspeed"

@@ -1,0 +1,11 @@
+{
+  "name": "VAST Data",
+  "investors": [
+    "bond"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no IPO or sale was found."
+  }
+}

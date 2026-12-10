@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as DNLI since its 2017 IPO."
+  }
 }

@@ -1,8 +1,10 @@
 {
   "name": "Wayfair",
-  "status": "exited",
+  "status": "public",
+  "description": "Online retailer of home products for bedroom, living room, kitchen and dining, home entertainment, bathroom, and more",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "iconiq"
   ],
   "searched": "2026-12-08"
 }

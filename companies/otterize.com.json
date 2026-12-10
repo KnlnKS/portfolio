@@ -3,9 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "board": {
-    "ats": "comeet",
-    "board": "cyera/17.008"
-  },
-  "searched": "2026-12-09"
+  "override": {
+    "fallback": "acquired",
+    "why": "otterize.com now redirects to Cyera, which acquired Otterize."
+  }
 }

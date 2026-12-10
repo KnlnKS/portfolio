@@ -4,10 +4,11 @@
     "index-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "greenhouse",
       "board": "typeform"
     },
-    "why": "The Greenhouse board typeform is Typeform, hiring remotely across Europe, checked by hand. It never names typeform.com, so a guess at it cannot be confirmed."
+    "why": "The Greenhouse board typeform is Typeform, hiring remotely across Europe, checked by hand. It never names typeform.com, so a guess at it cannot be confirmed. Its site is live with current products and customer stories, and no sale or shutdown is reported."
   }
 }

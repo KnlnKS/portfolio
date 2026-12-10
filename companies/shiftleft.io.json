@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "shiftleft.io now forwards to qwiet.ai, and Harness acquired Qwiet AI (formerly ShiftLeft) in 2025."
+  }
 }

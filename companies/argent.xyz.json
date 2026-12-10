@@ -3,5 +3,9 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "argent.xyz forwards to its rebranded wallet site at ready.co, and no sale or shutdown is reported."
+  }
 }

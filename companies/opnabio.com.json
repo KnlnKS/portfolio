@@ -4,5 +4,9 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site describes a Phase 1 trial of lead program OPN-6602, and no sale or shutdown is reported."
+  }
 }

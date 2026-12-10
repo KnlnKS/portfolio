@@ -1,0 +1,11 @@
+{
+  "name": "Wolt",
+  "description": "On-demand global food delivery platform that makes it easy to discover and get the best local restaurants, grocery stores, and other local shops delivered",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "DoorDash acquired Wolt in 2022, and it now operates as a DoorDash subsidiary."
+  }
+}

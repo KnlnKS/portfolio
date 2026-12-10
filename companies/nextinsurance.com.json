@@ -1,9 +1,11 @@
 {
-  "name": "Next Insurance",
-  "status": "exited",
-  "description": "ERGO NEXT Insurance provides digital insurance solutions tailored for small businesses and self-employed professionals. It offers coverage options, including general liability, professional liability, workers'…",
+  "name": "NEXT Insurance",
+  "status": "acquired",
+  "description": "Ergo NEXT Insurance provides digital insurance solutions tailored for small businesses and self-employed professionals. It offers coverage options, including general liability, professional liability, workers'…",
   "investors": [
-    "battery-ventures"
+    "ribbit-capital",
+    "battery-ventures",
+    "zeev-ventures"
   ],
   "override": {
     "aliases": [

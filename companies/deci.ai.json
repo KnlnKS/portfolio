@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Nvidia acquired Deci in 2024, and deci.ai now forwards to Nvidia's site."
+  }
 }

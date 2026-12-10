@@ -3,11 +3,16 @@
   "description": "Co-branded financial products",
   "investors": [
     "khosla-ventures",
-    "ribbit-capital"
+    "ribbit-capital",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "imprint"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current co-branded card products, and no sale or shutdown is reported."
+  }
 }

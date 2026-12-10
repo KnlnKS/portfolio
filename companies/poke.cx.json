@@ -1,12 +1,12 @@
 {
-  "name": "Poke",
+  "name": "The Interaction Company of California",
   "status": "active",
   "description": "Hi! We're The Interaction Company of California.",
   "investors": [
     "general-catalyst"
   ],
   "override": {
-    "status": "exited",
+    "status": "acquired",
     "aliases": [
       "interaction.co"
     ],

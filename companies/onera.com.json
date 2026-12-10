@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "onera.com now shows a domain-for-sale page, and no successor inventory optimization company was found."
+  }
 }

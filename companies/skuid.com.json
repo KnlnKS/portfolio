@@ -1,0 +1,11 @@
+{
+  "name": "Skuid",
+  "description": "No-code cloud platform for front-end rapid application development",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Nintex acquired Skuid in 2021, and skuid.com now forwards to Nintex."
+  }
+}

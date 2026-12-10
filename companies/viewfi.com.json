@@ -1,8 +1,12 @@
 {
   "name": "ViewFi",
-  "description": "ViewFi allows maximizing efficiency by incorporating musculoskeletal telehealth visits into the workflow.",
+  "description": "ViewFi allows maximizing efficiency by incorporating Musculoskeletal Telehealth visits into workflow.",
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind bot protection, and no sale or shutdown was found."
+  }
 }

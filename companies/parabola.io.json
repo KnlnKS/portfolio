@@ -1,0 +1,12 @@
+{
+  "name": "Parabola",
+  "description": "Parabola is the spreadsheet alternative where you combine the data running throughout your company and create automated processes. Pull in data from any source you can imagine—from scattered spreadsheets and tools, to…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to prowork.ai, whose site says Parabola is now Prowork, a rename and not a sale."
+  }
+}

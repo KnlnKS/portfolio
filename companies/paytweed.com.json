@@ -1,8 +1,11 @@
 {
   "name": "Tweed",
-  "description": "Turn siloed compliance and risk data into intelligent, automated operations that unlock scale for your business.",
+  "description": "Corsa is a fintech company that develops an AI-powered operating system for compliance and risk management in regulated financial institutions and fintech businesses. Its platform integrates customer identity,…",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "paytweed.com no longer resolves, and no successor or announcement was found."
+  }
 }

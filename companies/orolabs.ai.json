@@ -1,0 +1,14 @@
+{
+  "name": "Oro Labs",
+  "status": "active",
+  "description": "Smart procurement workflows",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "oro-labs"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

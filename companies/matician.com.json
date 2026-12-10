@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "maticrobots"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to maticrobots.com, the same robot company under the name Matic, which sells its floor-cleaning robot this holiday season."
+  }
 }

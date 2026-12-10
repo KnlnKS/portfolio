@@ -4,9 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "flexport"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Shopify acquired Deliverr in 2022 and sold it to Flexport in 2023; deliverr.com now redirects to flexport.com."
+  }
 }

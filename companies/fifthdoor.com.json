@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Create and play games with AI",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "gem",

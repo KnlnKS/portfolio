@@ -8,5 +8,9 @@
     "board": "figure"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Figure Technology Solutions, which owns figure.com, listed on NASDAQ as FIGR after its 2025 IPO."
+  }
 }

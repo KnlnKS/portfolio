@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Engie bought Ecova in 2017 and it now operates as ENGIE Insight Services; ecova.com no longer connects."
+  }
 }

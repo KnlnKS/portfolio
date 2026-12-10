@@ -4,5 +4,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "CoreWeave announced it was acquiring Monolith AI in October 2025, though the site remains live under the Monolith name."
+  }
 }

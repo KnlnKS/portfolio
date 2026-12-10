@@ -1,11 +1,17 @@
 {
   "name": "Orbital Industries",
+  "description": "Orbital’s hardware solutions solve the biggest challenges in data centers. Each of our products contains an advanced material discovered with our AI, giving it breakthrough real-world performance.",
   "investors": [
-    "nventures"
+    "nventures",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "orbitalindustries"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current data center hardware products, and no sale or shutdown is reported."
+  }
 }

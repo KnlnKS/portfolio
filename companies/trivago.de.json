@@ -4,10 +4,11 @@
     "insight-partners"
   ],
   "override": {
+    "fallback": "public",
     "board": {
       "ats": "greenhouse",
       "board": "trivago"
     },
-    "why": "The Greenhouse board trivago is trivago, hiring in Düsseldorf, checked by hand. It never names trivago.de, so a guess at it cannot be confirmed."
+    "why": "The Greenhouse board trivago is trivago, hiring in Düsseldorf, checked by hand. It never names trivago.de, so a guess at it cannot be confirmed. Trivago's shares trade on NASDAQ as TRVG since its 2016 IPO."
   }
 }

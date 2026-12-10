@@ -1,0 +1,15 @@
+{
+  "name": "AlphaSense",
+  "investors": [
+    "bond"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "alphasense"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current market intelligence products, and no sale is reported."
+  }
+}

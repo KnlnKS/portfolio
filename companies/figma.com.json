@@ -1,6 +1,6 @@
 {
   "name": "Figma",
-  "status": "exited",
+  "status": "public",
   "description": "Figma is the first web-based collaborative design tool. Multiple people can jump in a file at the same time, so they can design, prototype, copy code and gather feedback in one place. Figma has simplified the design…",
   "investors": [
     "sequoia",
@@ -9,7 +9,9 @@
     "general-catalyst",
     "index-ventures",
     "greylock",
-    "coatue"
+    "coatue",
+    "thrive-capital",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,8 +1,9 @@
 {
   "name": "TechSee",
   "status": "active",
-  "description": "TechSee is a software development company that provides digital transformation and AI solutions.",
+  "description": "We founded TechSee to simplify the way that people deal with technology and make any product easy to use and free from friction. Our goal is to provide people with the knowledge and confidence to resolve all kinds of…",
   "investors": [
+    "salesforce-ventures",
     "scale-venture-partners"
   ],
   "searched": "2026-12-10",

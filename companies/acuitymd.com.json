@@ -1,0 +1,16 @@
+{
+  "name": "AcuityMD",
+  "description": "AcuityMD is a commercial platform built for the medical technology industry. Thousands of sales and marketing professionals use AcuityMD to identify target markets, surface top opportunities, and grow their business.",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "acuitymd"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a current medtech sales platform, and no sale is reported."
+  }
+}

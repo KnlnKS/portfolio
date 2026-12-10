@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and the company withdrew its IPO filing in 2024, so it remains private."
+  }
 }

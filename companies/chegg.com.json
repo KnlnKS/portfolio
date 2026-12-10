@@ -1,7 +1,12 @@
 {
   "name": "Chegg.com",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "zeev-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on the NYSE as CHGG since its 2013 IPO, and no acquisition is known."
+  }
 }

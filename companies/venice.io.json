@@ -3,5 +3,9 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, describing a privileged access management platform for humans, machines and AI agents."
+  }
 }

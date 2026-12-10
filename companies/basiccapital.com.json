@@ -1,6 +1,6 @@
 {
   "name": "Basic Capital",
-  "description": "Basic Capital offers a retirement benefit solution designed to enhance employee retention and wealth. It provides a platform that allows individuals to make significant long-term investments towards their retirement,…",
+  "description": "Basic Capital is an end-to-end retirement benefits platform; handling all aspects of 401(k) setup, administration, and employee experience.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "basiccapital"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current retirement benefits products, and no sale or shutdown is reported."
+  }
 }

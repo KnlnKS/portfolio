@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "braneframe.com shows a Squarespace 'Domain Not Claimed' page, and no successor was found."
+  }
 }

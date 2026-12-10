@@ -11,5 +11,9 @@
     "board": "nubank"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NYSE as NU since its December 2021 IPO; its site is live."
+  }
 }

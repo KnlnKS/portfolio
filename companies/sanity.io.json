@@ -1,0 +1,17 @@
+{
+  "name": "Sanity.io",
+  "description": "Sanity is the intelligent content backend for companies building AI content operations at scale. Structured content that feeds models, powers agents, and runs workflows, not just websites. Used by Puma, Figma, Braze,…",
+  "investors": [
+    "threshold-ventures",
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sanity"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

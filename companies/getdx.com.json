@@ -1,0 +1,11 @@
+{
+  "name": "Dx",
+  "description": "DX helps organizations measure and improve developer productivity, with the engineering intelligence platform designed by leading software researchers.",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Atlassian agreed to acquire DX in September 2025."
+  }
+}

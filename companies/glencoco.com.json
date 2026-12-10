@@ -1,0 +1,12 @@
+{
+  "name": "Glencoco",
+  "description": "A marketplace connecting outbound salespeople with innovative companies looking to generated Sales Qualified Meetings",
+  "investors": [
+    "felicis"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a current AI SDR offering, and no sale or shutdown was found."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "DocuSign",
-  "status": "exited",
+  "status": "public",
   "description": "DocuSign makes it easy and fast to get documents signed with the world's largest electronic signature platform. Docusign went public in April 2018 (NASDAQ: DOCU).",
   "investors": [
     "insight-partners",
@@ -8,7 +8,9 @@
     "salesforce-ventures",
     "bain-capital-ventures",
     "accel",
-    "gv"
+    "gv",
+    "iconiq",
+    "zeev-ventures"
   ],
   "searched": "2026-12-08"
 }

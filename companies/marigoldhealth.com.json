@@ -1,0 +1,16 @@
+{
+  "name": "Marigold Health",
+  "description": "We engage underserved behavioral health and substance use patients with chat-based peer support groups and use AI to scale the efforts of existing clinicians. Our platform is currently live at select sites. We're…",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "marigoldhealth"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current peer-support products and a careers page, and no sale or shutdown is reported."
+  }
+}

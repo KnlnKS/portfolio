@@ -1,8 +1,11 @@
 {
   "name": "Stainless",
-  "status": "exited",
+  "status": "acquired",
+  "description": "Stainless helps API providers easily create high-quality SDKs to drive faster integration, broader feature adoption, quicker upgrades and build trust in engineering quality.",
   "investors": [
-    "a16z"
+    "sequoia",
+    "a16z",
+    "felicis"
   ],
   "override": {
     "aliases": [

@@ -1,0 +1,16 @@
+{
+  "name": "Motion",
+  "description": "Motion is the creative strategy command center. With Motion, creative strategists get help at every step of their workflow, including visual analysis of top-performing ads, AI agents to help you blaze through creative…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "motion"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product pages, and no sale or shutdown was found."
+  }
+}

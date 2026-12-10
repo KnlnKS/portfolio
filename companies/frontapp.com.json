@@ -1,10 +1,11 @@
 {
   "name": "Front",
   "status": "active",
-  "description": "Front is a customer communication hub that keeps teams focused on what technology can’t replace: ensuring every conversation strengthens the customer relationship.",
+  "description": "Front is the AI-powered customer service platform built for collaboration. It brings all support channels into a modern, intuitive workspace where teams can collaborate on requests, automate manual processes and delight…",
   "investors": [
     "sequoia",
-    "battery-ventures"
+    "battery-ventures",
+    "threshold-ventures"
   ],
   "board": {
     "ats": "ashby",

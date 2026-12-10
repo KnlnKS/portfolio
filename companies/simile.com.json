@@ -1,6 +1,6 @@
 {
   "name": "Simile",
-  "description": "Simile is the simulation company, built for leading enterprises. We support world class customers like Gallup, CVS, Wealthfront and Suntory to accelerate growth, shorten innovation cycles, and derisk decisions. Backed…",
+  "description": "AI-driven simulations that show how and why customers, employees, or populations respond to change.",
   "investors": [
     "bain-capital-ventures"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "simile"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

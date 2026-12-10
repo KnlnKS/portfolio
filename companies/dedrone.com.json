@@ -1,8 +1,9 @@
 {
   "name": "Dedrone",
-  "status": "exited",
+  "status": "acquired",
   "description": "Dedrone is the international market and technology leader in the field of drone detection.",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "felicis"
   ]
 }

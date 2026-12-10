@@ -1,0 +1,16 @@
+{
+  "name": "Parasail",
+  "description": "Parasail is the first AI Deployment Network built for the new era of open and scalable AI. We connect teams to the world’s largest pool of on-demand GPU compute—giving AI builders fast, flexible, and cost-efficient…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "parasail"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

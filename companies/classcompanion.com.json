@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Panorama Education acquired Class Companion in April 2025."
+  }
 }

@@ -1,0 +1,14 @@
+{
+  "name": "Prenuvo",
+  "status": "active",
+  "description": "Hardware and AI to provide whole-body MRI scans and give people more insights about their health",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "prenuvo"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

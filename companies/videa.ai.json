@@ -1,0 +1,16 @@
+{
+  "name": "VideaHealth",
+  "description": "Videa is transforming dentistry with AI-powered solutions that reduce complexity across the dental workflow and help practices elevate care standards, improve productivity, and drive real business value. Videa, a…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "videa.ai"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current dental AI products, and no sale or shutdown is reported."
+  }
+}

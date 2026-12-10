@@ -2,12 +2,17 @@
   "name": "Rightway Healthcare",
   "description": "Simplifying the healthcare experience for clients and members",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "thrive-capital"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "rightwayhealthcare"
   },
   "guessed": true,
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown was found."
+  }
 }

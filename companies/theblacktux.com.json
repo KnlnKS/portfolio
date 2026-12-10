@@ -4,9 +4,8 @@
   "investors": [
     "menlo-ventures"
   ],
-  "board": {
-    "ats": "lever",
-    "board": "theblacktux"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Generation Tux acquired The Black Tux in 2021, and the brand still operates under it."
+  }
 }

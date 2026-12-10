@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Nordstrom acquired HauteLook in 2011, and the domain now redirects to Nordstrom Rack."
+  }
 }

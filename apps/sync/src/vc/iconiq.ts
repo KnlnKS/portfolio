@@ -6,7 +6,6 @@ import { investor } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
 const PAGE = "https://www.iconiq.com/growth/companies?03ce0375_page=";
-const EXITED = '[fs-list-field="category"]:contains("IPO/Acquired")';
 
 const page = (at: number) => {
   const url = `${PAGE}${at + 1}`;
@@ -32,7 +31,6 @@ export const iconiq: VcConnector = {
             return {
               description: title.next().text().trim(),
               name: title.text().trim(),
-              status: $(card).find(EXITED).length > 0 ? "exited" : undefined,
               website: $(card).find("a.button-new").attr("href"),
             };
           })

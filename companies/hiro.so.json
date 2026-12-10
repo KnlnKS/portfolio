@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "hiro"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, offering developer tools for Bitcoin layers."
+  }
 }

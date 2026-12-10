@@ -1,0 +1,16 @@
+{
+  "name": "Modern Life",
+  "description": "Modern Life is an AI-powered life insurance brokerage helping everyone protect what matters most. Our platform empowers today’s advisors with advanced technology to help them serve their clients faster, more easily, and…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "modernlife"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+  }
+}

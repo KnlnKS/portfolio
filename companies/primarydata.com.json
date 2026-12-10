@@ -3,5 +3,8 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "Primary Data wound down in 2018 with its team moving to Hammerspace, and its site is now blank."
+  }
 }

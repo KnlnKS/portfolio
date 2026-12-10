@@ -4,5 +4,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "GRAVITY raised $1M in a pre-Series A round led by Kettleborough VC in 2024, and Inc42 reported its cap table as of December 2024."
+  }
 }

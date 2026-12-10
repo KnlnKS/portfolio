@@ -4,5 +4,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Pace's CEO posted in March 2024 that its small groups continue as live talk clubs; no sale or shutdown was found."
+  }
 }

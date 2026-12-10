@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain now serves an unrelated casino page, with no sign the video company lives on."
+  }
 }

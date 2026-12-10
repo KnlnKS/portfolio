@@ -7,5 +7,9 @@
     "ats": "rippling",
     "board": "agora"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as API since its 2020 IPO, and its site is live with a 2026 copyright."
+  }
 }

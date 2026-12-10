@@ -1,9 +1,9 @@
 {
   "name": "Observo AI",
-  "status": "active",
+  "status": "acquired",
   "description": "Observo AI builds AI-native data pipelines to solve the most pressing observability and security challenges for enterprises in the AI era. Using Machine Learning, LLMs, and Agentic AI, Observo automates data…",
   "investors": [
-    "lightspeed"
-  ],
-  "searched": "2026-12-08"
+    "lightspeed",
+    "felicis"
+  ]
 }

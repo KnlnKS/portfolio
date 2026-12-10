@@ -1,0 +1,12 @@
+{
+  "name": "balena",
+  "description": "Balena is a complete set of tools for building, deploying, and managing fleets of connected Linux devices. We provide infrastructure and tools for fleet owners so they can focus on developing their applications and…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and in January 2026 it took a minority growth investment from LoneTree Capital."
+  }
+}

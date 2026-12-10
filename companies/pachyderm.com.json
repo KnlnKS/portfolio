@@ -1,6 +1,6 @@
 {
   "name": "Pachyderm",
-  "status": "exited",
+  "status": "acquired",
   "description": "Data Versioning, Data Pipelines, and Data Lineage",
   "investors": [
     "y-combinator"

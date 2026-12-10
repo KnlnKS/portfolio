@@ -1,6 +1,6 @@
 {
   "name": "GazeHawk",
-  "status": "exited",
+  "status": "acquired",
   "description": "Eyetracking using webcams.",
   "investors": [
     "y-combinator"

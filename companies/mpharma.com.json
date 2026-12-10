@@ -1,8 +1,12 @@
 {
   "name": "mPharma",
-  "description": "mPharma offers solutions to health insurance and pharmaceutical companies to make it easier for patients to afford their medications. It aims to increase patient access to high-quality medications. mPharma partners with…",
+  "description": "To address Africa’s chronic disease burden, mPharma wants to solve the cost of medications.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current content, and no sale or shutdown was found."
+  }
 }

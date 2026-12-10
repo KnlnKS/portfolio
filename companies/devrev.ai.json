@@ -5,10 +5,11 @@
     "khosla-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "greenhouse",
       "board": "devrev"
     },
-    "why": "The Greenhouse board devrev is DevRev, hiring in India, checked by hand. It never names devrev.ai, so a guess at it cannot be confirmed."
+    "why": "The Greenhouse board devrev is DevRev, hiring in India, checked by hand. It never names devrev.ai, so a guess at it cannot be confirmed. Its site is live and no sale or shutdown is reported."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "TierZero",
-  "status": "exited",
+  "status": "acquired",
   "description": "AI-driven site reliability engineering automating on-call DevOps",
   "investors": [
     "accel"

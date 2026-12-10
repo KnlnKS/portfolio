@@ -1,0 +1,12 @@
+{
+  "name": "ODAIA",
+  "description": "ODAIA is the leading AI company helping life sciences companies innovate their commercial engagement strategies using Customer Science. The company’s cloud solution, MAPTUAL, integrates data science, behavioral science,…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown was found."
+  }
+}

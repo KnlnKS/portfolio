@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Fiverr acquired CreativeLive in October 2021, though the site still operates."
+  }
 }

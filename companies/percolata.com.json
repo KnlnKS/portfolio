@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "percolata.com now only forwards to a free Wix subdomain, and no successor or announcement was found."
+  }
 }

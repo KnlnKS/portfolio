@@ -1,9 +1,11 @@
 {
   "name": "Cellino",
+  "status": "active",
   "description": "Autonomizing stem cell therapy manufacturing",
   "investors": [
     "khosla-ventures",
-    "8vc"
+    "8vc",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

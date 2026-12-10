@@ -5,7 +5,7 @@
     "gv"
   ],
   "override": {
-    "status": "exited",
+    "fallback": "acquired",
     "why": "Grubhub acquired LevelUp in 2018, and thelevelup.com forwards to grubhub.com."
   }
 }

@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Google bought DailyDeal in 2011; the founders bought it back in 2013, and MenschDanke later took over the business."
+  }
 }

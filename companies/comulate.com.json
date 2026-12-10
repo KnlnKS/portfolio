@@ -1,0 +1,11 @@
+{
+  "name": "Comulate",
+  "investors": [
+    "bond"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current accounting automation products, and no sale or shutdown is reported."
+  }
+}

@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "bestow"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and it only sold its insurance subsidiary to Sammons in 2024, with no sale of the company reported."
+  }
 }

@@ -4,5 +4,8 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "emancro.ai no longer resolves, and only a small github.io page was found with no recent news."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "A-Alpha Bio",
-  "description": "A-Alpha Bio is a provider of cell-based tools for quantitative and high-throughput measurements of protein interactions, accelerating target discovery, library screening, and preclinical drug characterization. A-Alpha…",
+  "description": "A-Alpha Bio is building a high-resolution model of biology by measuring protein interactions.",
   "investors": [
     "lux-capital"
   ],
@@ -9,5 +9,9 @@
     "board": "aalphabio"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

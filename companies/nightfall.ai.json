@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "nightfall-ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown was found."
+  }
 }

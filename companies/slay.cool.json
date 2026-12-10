@@ -4,5 +4,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and hiring, and redirects to born.com, the company's current brand; no sale or shutdown is reported."
+  }
 }

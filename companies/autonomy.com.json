@@ -4,5 +4,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain belongs to a car subscription firm, not the software company named; Autonomy, the software company, was bought by HP in 2011."
+  }
 }

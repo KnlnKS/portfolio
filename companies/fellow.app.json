@@ -2,11 +2,16 @@
   "name": "Fellow",
   "description": "Meeting productivity app for agendas, notes, and action items.",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",
     "board": "fellowai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site now runs at fellow.ai with current products, and no sale or shutdown is reported."
+  }
 }

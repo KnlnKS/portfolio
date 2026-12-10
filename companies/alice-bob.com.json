@@ -4,10 +4,11 @@
     "nventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "alice-bob"
     },
-    "why": "The Lever board alice-bob is Alice & Bob, checked by hand: postings describe Alice & Bob's cat-qubit quantum computer in Paris. alice-bob.com links no board that discovery could find or confirm."
+    "why": "The Lever board alice-bob is Alice & Bob, checked by hand: postings describe Alice & Bob's cat-qubit quantum computer in Paris. alice-bob.com links no board that discovery could find or confirm. Its site is live and describes ongoing work toward a universal quantum computer."
   }
 }

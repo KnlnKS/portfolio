@@ -3,7 +3,8 @@
   "status": "active",
   "description": "API for parsing multimodal unstructured data",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

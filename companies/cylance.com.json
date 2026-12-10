@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "BlackBerry bought Cylance in 2019, and Arctic Wolf acquired it in 2024; cylance.com now forwards to Arctic Wolf."
+  }
 }

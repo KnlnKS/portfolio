@@ -1,0 +1,12 @@
+{
+  "name": "Vital",
+  "description": "Vital guides patients during & after an ER or hospital stay. Advanced AI predicts wait times, explains test results, and increases follow-up & medication adherence. The result is happier patients, better outcomes, and…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

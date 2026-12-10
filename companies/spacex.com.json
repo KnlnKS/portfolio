@@ -1,12 +1,14 @@
 {
   "name": "SpaceX",
-  "status": "exited",
+  "status": "public",
   "description": "SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft. The company is revolutionizing space transportation and developing a low latency, broadband internet system to meet the needs…",
   "investors": [
     "sequoia",
     "founders-fund",
     "craft-ventures",
-    "coatue"
+    "coatue",
+    "thrive-capital",
+    "bond"
   ],
   "board": {
     "ats": "greenhouse",

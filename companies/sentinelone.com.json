@@ -1,9 +1,13 @@
 {
-  "name": "SentinelOne",
+  "name": "sentinelone",
   "description": "SentinelOne is a cybersecurity company that delivers autonomous, AI-powered solutions for preventing, detecting, and responding to cyber threats across endpoints, cloud workloads, identities, and data. Its flagship…",
   "investors": [
     "insight-partners",
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on the NYSE as S since its 2021 IPO."
+  }
 }

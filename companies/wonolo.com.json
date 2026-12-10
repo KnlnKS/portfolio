@@ -9,5 +9,9 @@
     "ats": "gem",
     "board": "wonolo"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current pages, and no sale or shutdown was found."
+  }
 }

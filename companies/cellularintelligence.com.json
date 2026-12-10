@@ -1,6 +1,6 @@
 {
   "name": "Cellular Intelligence",
-  "description": "Cellular Intelligence is an AI-native TechBio company building the first universal virtual cell- signaling model to decode and control the complex language of cells. Using our proprietary capsule technology, we generate…",
+  "description": "Foundational models for the human cell",
   "investors": [
     "khosla-ventures"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "cellular-intelligence"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

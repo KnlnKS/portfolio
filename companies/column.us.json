@@ -1,6 +1,6 @@
 {
   "name": "Column",
-  "description": "Column is a public benefit company that develops technology to improve the value of public information systems. It provides publishers with a user-friendly public notice software platform to streamline operations and…",
+  "description": "Column is on a mission to make public information systems more valuable, beginning with public notice.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "rippling",
     "board": "column"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products and no sale or shutdown is reported."
+  }
 }

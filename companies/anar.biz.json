@@ -4,5 +4,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "Anar shut down in November 2023 and returned capital to investors; its site only thanks visitors."
+  }
 }

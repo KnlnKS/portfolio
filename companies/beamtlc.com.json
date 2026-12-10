@@ -4,5 +4,9 @@
   "investors": [
     "obvious-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its store is live with a December 2026 holiday delivery offer, and no sale or shutdown is reported."
+  }
 }

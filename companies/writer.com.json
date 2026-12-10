@@ -3,7 +3,9 @@
   "status": "active",
   "description": "Writer is a full-stack generative AI platform that helps businesses use large language models to generate writing and content that can be used across different departments, including Operations, Products, Sales, Human…",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "iconiq",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",

@@ -1,7 +1,11 @@
 {
   "name": "Pluralsight",
+  "status": "public",
+  "description": "Online education courses for developers, IT admins, and creative professionals",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "felicis",
+    "iconiq"
   ],
   "searched": "2026-12-08"
 }

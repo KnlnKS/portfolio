@@ -1,7 +1,13 @@
 {
   "name": "Core Automation",
+  "description": "We're building the world's most automated AI lab. Our objective is to build systems that optimize and automate work, starting with research itself. We don't think the next step change in AI will come from scaling the…",
   "investors": [
-    "nventures"
+    "nventures",
+    "threshold-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with its AI lab mission, and no sale or shutdown is reported."
+  }
 }

@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "It laid off staff in June 2025 and PitchBook lists it as out of business as of November 2025; no buyer was reported."
+  }
 }

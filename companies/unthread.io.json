@@ -1,6 +1,6 @@
 {
   "name": "Unthread",
-  "status": "exited",
+  "status": "acquired",
   "description": "AI helpdesk built for Slack & Teams",
   "investors": [
     "y-combinator"

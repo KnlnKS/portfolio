@@ -5,5 +5,9 @@
     "south-park-commons",
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "sentience.company forwards to sentience.com, a live site for the same digital-memory company under a new domain."
+  }
 }

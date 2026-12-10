@@ -1,5 +1,6 @@
 {
   "name": "Avalor",
+  "status": "active",
   "description": "Avalor’s data fabric helps security teams make faster, more accurate decisions.",
   "investors": [
     "salesforce-ventures"

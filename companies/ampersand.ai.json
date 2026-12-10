@@ -1,7 +1,7 @@
 {
   "name": "Ampersand",
   "status": "active",
-  "description": "Integration infrastructure for enterprise agents. Built for CRMs, ERPs, and other critical systems your customers run on.",
+  "description": "Ampersand is a declarative integration runtime that enables AI agents to read from, write to, and subscribe to events in their customers' systems of record.",
   "investors": [
     "bessemer"
   ],

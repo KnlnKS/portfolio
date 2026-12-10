@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "mysalegroup.com no longer resolves, and the MySale Group plc retailer was not found operating."
+  }
 }

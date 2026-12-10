@@ -1,6 +1,6 @@
 {
   "name": "Lumafield",
-  "description": "Lumafield develops industrial computed tomography (CT) solutions for non-destructive testing and inspection for engineers. Its Neptune X-ray CT scanner provides detailed imaging for engineers to analyze internal…",
+  "description": "Lumafield’s X-ray computed tomography platform gives you a deep view inside objects to see features that have never been visible until now.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "lever",
     "board": "lumafield"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

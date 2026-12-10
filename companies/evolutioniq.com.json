@@ -1,0 +1,11 @@
+{
+  "name": "EvolutionIQ",
+  "description": "EvolutionIQ created a fully AI-driven claims guidance platform for the most sophisticated insurance carriers in the world. The platform makes insurance more fair, transparent, and affordable.",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "CCC Intelligent Solutions acquired EvolutionIQ in January 2025."
+  }
+}

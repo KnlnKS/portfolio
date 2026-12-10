@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Open payments infrastructure",
   "investors": [
-    "accel"
+    "accel",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",

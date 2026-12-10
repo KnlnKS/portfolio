@@ -1,0 +1,16 @@
+{
+  "name": "January AI",
+  "description": "January AI is a precision health technology company building the intelligence infrastructure behind the next generation of health and wellness products. Our Developer Platform gives digital health companies access to…",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "januaryinc"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with its developer platform, and no sale or shutdown is reported."
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "name": "Farmer's Business Network",
+  "name": "Farmers Business Network",
   "description": "Farmer's Business Network, Inc. is an independent agricultural tech and commerce platform and farmer-to-farmer network that helps its members make confident decisions to ensure the economic viability of their farms and…",
   "investors": [
     "gv"
@@ -8,5 +8,9 @@
     "ats": "gem",
     "board": "farmers-business-network"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

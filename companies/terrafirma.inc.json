@@ -1,8 +1,10 @@
 {
   "name": "TerraFirma",
+  "status": "active",
   "description": "Scaling semi-autonomous heavy machinery robotics",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

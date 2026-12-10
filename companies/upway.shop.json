@@ -1,8 +1,12 @@
 {
   "name": "Upway",
-  "description": "At Upway, we envision a world where cars are the exception and e-bikes are the norm. Our mission is to accelerate e-bike adoption and reduce waste. This is why we are building the largest marketplace for reconditioned…",
+  "description": "Upway is the first marketplace devoted to the second-hand purchase, reconditioning and resale of electric bikes under warranty. Upway’s team of professional repair staff ensure the quality of each bike, and it prices…",
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to upway.fr, which is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
 }

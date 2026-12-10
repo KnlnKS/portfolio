@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "4moms.com now forwards to UPPAbaby, which owns the 4moms brand."
+  }
 }

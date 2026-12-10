@@ -1,6 +1,6 @@
 {
   "name": "Zaraz",
-  "status": "exited",
+  "status": "acquired",
   "description": "A third-party manager, built for speed.",
   "investors": [
     "y-combinator"

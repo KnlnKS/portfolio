@@ -2,11 +2,16 @@
   "name": "Imbue",
   "description": "An open ecosystem of agents that reason",
   "investors": [
-    "south-park-commons"
+    "south-park-commons",
+    "threshold-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "imbue"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current agent work, and no sale or shutdown is reported."
+  }
 }

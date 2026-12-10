@@ -4,5 +4,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its startup acquisition marketplace is live, and no sale of the company is reported."
+  }
 }

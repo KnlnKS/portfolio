@@ -1,11 +1,12 @@
 {
   "name": "Skycatch",
+  "status": "acquired",
   "description": "Skycatch is the leading industrial data collection and analytics company, focused on indexing and extracting critical information from the physical world. We use a combination of hardware, software, and artificial…",
   "investors": [
     "gv"
   ],
   "override": {
-    "status": "exited",
+    "fallback": "acquired",
     "why": "Caterpillar acquired Skycatch: skycatch.com now forwards to RPMGlobal's announcement of it, so the board found there is RPMGlobal's."
   }
 }

@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Intel acquired Granulate in 2022, and its site now redirects through Intel."
+  }
 }

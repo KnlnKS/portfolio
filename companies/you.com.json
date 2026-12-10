@@ -1,0 +1,16 @@
+{
+  "name": "You.com",
+  "description": "You.com is an AI-powered search and productivity platform that combines conversational search, large language models, and integrated apps to deliver contextual, personalized answers. By blending traditional search…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "youcom"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its AI search site is live with current products, and no sale or shutdown was found."
+  }
+}

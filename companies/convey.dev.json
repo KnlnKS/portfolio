@@ -5,10 +5,11 @@
     "khosla-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "ashby",
       "board": "conveydev"
     },
-    "why": "The Ashby board conveydev is Convey, checked by hand: every posting opens with About Convey and describes its AI teammates for operations. convey.dev links no board that discovery could find or confirm."
+    "why": "The Ashby board conveydev is Convey, checked by hand: every posting opens with About Convey and describes its AI teammates for operations. convey.dev links no board that discovery could find or confirm. Its domain responds behind a security checkpoint, its description cites work done since Q3 2025, and no sale or shutdown is reported."
   }
 }

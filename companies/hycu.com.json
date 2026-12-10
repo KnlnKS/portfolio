@@ -8,5 +8,9 @@
     "ats": "bamboohr",
     "board": "hycu"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no acquisition was found in 2026 searches."
+  }
 }

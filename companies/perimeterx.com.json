@@ -1,5 +1,6 @@
 {
   "name": "PerimeterX",
+  "status": "active",
   "description": "PerimeterX is a provider of scalable, behavior-based threat protection technology for the web, cloud, and mobile. By analyzing the behavior of humans, applications, and networks, PerimeterX catches in real-time…",
   "investors": [
     "salesforce-ventures"

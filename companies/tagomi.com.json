@@ -4,5 +4,8 @@
   "investors": [
     "founders-fund"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Coinbase acquired Tagomi in 2023, and tagomi.com now redirects to Coinbase Prime."
+  }
 }

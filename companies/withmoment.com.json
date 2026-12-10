@@ -1,6 +1,6 @@
 {
   "name": "Moment",
-  "description": "Moment is the AI operating system for investment management, built for the world's largest wealth firms and fintechs. Moment works with firms managing more than $10 trillion in client assets, including Edward Jones, LPL…",
+  "description": "Moment is building the first operating system for fixed income. Moment’s platform unifies trading, research, portfolio optimization, reporting, and risk and compliance in a single system, with a layer of automation that…",
   "investors": [
     "lightspeed"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "moment"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Forwards to moment.com, which is live with a current fixed income platform, and no sale or shutdown is reported."
+  }
 }

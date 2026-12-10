@@ -1,0 +1,12 @@
+{
+  "name": "A24",
+  "description": "A24 is an American independent entertainment company founded on August 20, 2012, by Daniel Katz, David Fenkel, and John Hodges and based in New York City. It specializes in film distribution, and film and television…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current film releases, and it remains an independent private studio."
+  }
+}

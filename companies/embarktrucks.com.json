@@ -1,9 +1,9 @@
 {
   "name": "Embark Trucks",
-  "status": "exited",
+  "status": "public",
   "description": "Self-driving semi trucks.",
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10"
 }

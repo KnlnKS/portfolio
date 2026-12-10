@@ -8,5 +8,9 @@
     "ats": "bamboohr",
     "board": "beehiiv"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a current newsletter platform, and no sale or shutdown is reported."
+  }
 }

@@ -6,7 +6,7 @@
     "lightspeed"
   ],
   "override": {
-    "status": "exited",
+    "status": "acquired",
     "why": "Noodle acquired Clark in 2019, and hiclark.com forwards to Noto."
   }
 }

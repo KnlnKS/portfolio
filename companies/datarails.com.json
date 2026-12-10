@@ -1,0 +1,13 @@
+{
+  "name": "Datarails",
+  "status": "active",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "datarails"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

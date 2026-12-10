@@ -1,6 +1,6 @@
 {
   "name": "OpenPipe",
-  "status": "exited",
+  "status": "acquired",
   "description": "Turn expensive prompts into cheap fine-tuned models",
   "investors": [
     "y-combinator"

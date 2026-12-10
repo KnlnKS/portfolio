@@ -1,9 +1,12 @@
 {
   "name": "Ethos",
-  "status": "exited",
-  "description": "Flexible, hassle-free life insurance",
+  "status": "public",
+  "description": "Ethos makes it easier, faster and better for everyone to get life insurance. Ethos leverages deep technology and data science to make the process more convenient. It has issued billions in coverage each month while…",
   "investors": [
-    "accel"
+    "sequoia",
+    "general-catalyst",
+    "accel",
+    "gv"
   ],
   "board": {
     "ats": "greenhouse",

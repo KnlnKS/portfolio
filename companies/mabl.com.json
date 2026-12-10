@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "mabl"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current agentic testing products, and no sale or shutdown is reported."
+  }
 }

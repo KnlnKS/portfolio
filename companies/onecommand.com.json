@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Affinitiv acquired OneCommand in September 2016, according to CB Insights and Mergr."
+  }
 }

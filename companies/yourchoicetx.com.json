@@ -1,7 +1,9 @@
 {
   "name": "YourChoice Therapeutics",
-  "description": "YourChoice Therapeutics develops a non-hormonal contraceptive product. Its technology is based on the “molecular condom” concept: the active compound inhibits vigorous sperm motility and prevents sperm from fertilizing…",
+  "status": "active",
+  "description": "YourChoice therapeutics is revolutionizing the contraceptive market…",
   "investors": [
+    "y-combinator",
     "8vc"
   ],
   "searched": "2026-12-08",

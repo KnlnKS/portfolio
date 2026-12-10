@@ -1,0 +1,16 @@
+{
+  "name": "Veeda",
+  "description": "Veeda AI builds multimodal foundation world models that simulate physical reality, creating infinitely scalable environments where embodied agents can learn through interaction. Our mission is to unlock the scaling…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "veeda-ai"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown was found."
+  }
+}

@@ -4,7 +4,9 @@
   "description": "Hyperscience is the world’s first Software-Defined, Input-to-Outcome Automation Platform.",
   "investors": [
     "bessemer",
-    "battery-ventures"
+    "battery-ventures",
+    "felicis",
+    "bond"
   ],
   "board": {
     "ats": "ashby",

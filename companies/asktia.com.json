@@ -1,0 +1,16 @@
+{
+  "name": "Tia",
+  "description": "Founded in 2017 by Carolyn Witte and Felicity Yost, Tia is bringing the new standard of care for women for women in NY, LA, SF and PHX. Blending in-person and virtual care services, Tia’s “Whole Woman, Whole Life” care…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tia"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and Tia still ran clinics and launched services in late 2025 and early 2026 with no sale reported."
+  }
+}

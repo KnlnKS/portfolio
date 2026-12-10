@@ -4,5 +4,8 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "OpenAI hired the Convogo team in January 2026 and wound down the product; encore.ai now belongs to an unrelated AI sales company."
+  }
 }

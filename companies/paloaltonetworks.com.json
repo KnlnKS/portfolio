@@ -1,11 +1,11 @@
 {
   "name": "Palo Alto Networks",
-  "status": "exited",
+  "status": "acquired",
   "description": "Palo Alto Networks is a global cybersecurity leader. It’s shaping the cloud-centric future with technology that transforms the way people and organizations operate. Its software helps address the world’s greatest…",
   "investors": [
     "sequoia",
     "bain-capital-ventures",
-    "greylock"
-  ],
-  "searched": "2026-12-08"
+    "greylock",
+    "iconiq"
+  ]
 }

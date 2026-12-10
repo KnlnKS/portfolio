@@ -1,11 +1,12 @@
 {
   "name": "GitLab",
-  "status": "exited",
+  "status": "public",
   "description": "GitLab Inc. is the open core company that provides GitLab, The DevOps Platform, that empowers organizations to maximize the overall return on software development by delivering software faster and efficiently while…",
   "investors": [
     "general-catalyst",
     "y-combinator",
     "coatue",
+    "iconiq",
     "khosla-ventures",
     "gv"
   ],

@@ -1,6 +1,6 @@
 {
   "name": "TensorPool",
-  "status": "exited",
+  "status": "acquired",
   "description": "Vercel For GPUs",
   "investors": [
     "y-combinator"

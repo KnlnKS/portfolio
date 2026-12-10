@@ -1,10 +1,11 @@
 {
   "name": "Groww",
-  "status": "exited",
+  "status": "public",
   "description": "Making financial services simple, transparent and delightful.",
   "investors": [
     "ribbit-capital",
-    "y-combinator"
+    "y-combinator",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

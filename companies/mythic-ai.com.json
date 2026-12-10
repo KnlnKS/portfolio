@@ -1,14 +1,15 @@
 {
   "name": "Mythic",
-  "description": "Pioneering Analog Compute for AI",
+  "description": "Mythic makes it easy to push local AI to any device.",
   "investors": [
     "lux-capital"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "mythic-ai.com"
     },
-    "why": "The Lever board mythic-ai.com is Mythic, checked by hand: postings describe Mythic's analog AI compute in Palo Alto and Austin. mythic-ai.com links no board that discovery could find or confirm."
+    "why": "The Lever board mythic-ai.com is Mythic, checked by hand: postings describe Mythic's analog AI compute in Palo Alto and Austin. mythic-ai.com links no board that discovery could find or confirm. Its site is live and markets current analog AI chips for automotive, defense and robotics."
   }
 }

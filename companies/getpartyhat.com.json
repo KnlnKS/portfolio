@@ -4,5 +4,8 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "getpartyhat.com returns a 404 page not found, and no successor or announcement was found."
+  }
 }

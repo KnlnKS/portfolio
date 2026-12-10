@@ -1,7 +1,10 @@
 {
   "name": "Thread AI",
+  "status": "active",
+  "description": "Thread AI makes infrastructure simple for enterprises and can drive adoption and innovation in AI.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "ashby",

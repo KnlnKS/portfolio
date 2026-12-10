@@ -4,5 +4,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown could be found."
+  }
 }

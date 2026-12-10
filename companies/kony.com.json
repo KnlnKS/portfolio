@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Temenos acquired Kony in 2019, and kony.com now announces that Kony is now Temenos."
+  }
 }

@@ -4,5 +4,8 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Synaptics acquired Conexant in June 2017, and conexant.com no longer resolves."
+  }
 }

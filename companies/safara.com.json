@@ -4,5 +4,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to godrift.com, a live hotel booking app that appears to be Safara under a new name."
+  }
 }

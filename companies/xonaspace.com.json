@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "xona-space"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and it is still building its satellite network, with no sale or shutdown reported."
+  }
 }

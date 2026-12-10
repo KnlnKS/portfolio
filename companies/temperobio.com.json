@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "aditumbio"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to the live Aditum Bio site, which presents Tempero Bio as a portfolio company; no sale was found."
+  }
 }

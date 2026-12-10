@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "designstripe.com redirects to visual.app, its rebranded site, which is live."
+  }
 }

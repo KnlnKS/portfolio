@@ -1,0 +1,16 @@
+{
+  "name": "Mammoth Brands",
+  "description": "Mammoth Brands manages brands like Harry's, Flamingo, Lume, and Mando, offering personal care and hygiene products.",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "mammothbrands"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

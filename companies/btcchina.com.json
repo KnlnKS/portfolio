@@ -4,5 +4,8 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "btcchina.com no longer resolves; the exchange stopped trading in 2017 and no successor was found."
+  }
 }

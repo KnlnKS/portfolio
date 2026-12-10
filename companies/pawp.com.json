@@ -1,6 +1,6 @@
 {
   "name": "Pawp",
-  "description": "Pawp is a digital health clinic and telehealth platform for pet owners and their pets that connects them with veterinary professionals. Pawp gives unlimited 24/7 access to licensed vets and a $3,000/year pet emergency…",
+  "description": "Pawp is making high quality pet care affordable.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "pawp"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

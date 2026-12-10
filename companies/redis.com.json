@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "redis"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to the live redis.io, and Redis remains an independent private company."
+  }
 }

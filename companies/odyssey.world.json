@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "odysseyml"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Odyssey, the world-model AI lab, now serves its site from odyssey.systems, which is live."
+  }
 }

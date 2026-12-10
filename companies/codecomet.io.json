@@ -4,5 +4,8 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "codecomet.io serves a 'Site Not Found' page from its host, and no successor or announcement was found."
+  }
 }

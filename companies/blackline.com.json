@@ -1,0 +1,12 @@
+{
+  "name": "Blackline Systems",
+  "description": "Cloud-based financial operations management platform that automates the financial close and other accounting processes",
+  "investors": [
+    "iconiq"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as BL; SAP's 2025 takeover approach was reportedly rejected and no completed sale was found."
+  }
+}

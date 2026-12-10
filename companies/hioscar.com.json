@@ -1,6 +1,6 @@
 {
   "name": "Oscar",
-  "status": "exited",
+  "status": "public",
   "description": "Health insurance built on a full-stack tech platform",
   "investors": [
     "khosla-ventures",
@@ -8,7 +8,8 @@
     "general-catalyst",
     "8vc",
     "coatue",
-    "gv"
+    "gv",
+    "thrive-capital"
   ],
   "board": {
     "ats": "greenhouse",

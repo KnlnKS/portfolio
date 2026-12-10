@@ -1,7 +1,7 @@
 {
   "name": "Caper",
-  "status": "exited",
-  "description": "Caper (caper.ai) focuses on compacting Amazon Go's technology (image recognition, sensor fusion, and artificial intelligence) into a smart shopping cart, allowing each shopper to throw her groceries into the cart and…",
+  "status": "acquired",
+  "description": "Caper uses AI and computer vision to enable a seamless grab-and-go retail experience. The company was acquired by Instacart in 2021.",
   "investors": [
     "lux-capital",
     "y-combinator"

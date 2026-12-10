@@ -1,0 +1,11 @@
+{
+  "name": "CRMBonus",
+  "investors": [
+    "bond"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with its current loyalty and CRM products, and no sale or shutdown is reported."
+  }
+}

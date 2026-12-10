@@ -2,11 +2,16 @@
   "name": "Twingate",
   "description": "Twingate provides a simple, modern approach to securing online work. Twingate enables organizations to rapidly implement a modern zero trust network that is more secure and maintainable than VPNs. Delivered as a…",
   "investors": [
-    "8vc"
+    "8vc",
+    "bond"
   ],
   "board": {
     "ats": "lever",
     "board": "twingate"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

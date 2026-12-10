@@ -1,12 +1,11 @@
 {
   "name": "Nozomi Networks",
-  "description": "Nozomi Networks offers a cybersecurity platform that protects Operational Technology (OT), Internet of Things (IoT), and cyber-physical systems through unified visibility, threat detection, and automated remediation.…",
+  "description": "Nozomi Networks provides operational visibility and industrial cyber security to major industrial clients worldwide.",
   "investors": [
     "lux-capital"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "nozominetworks"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Mitsubishi Electric agreed to buy Nozomi Networks in 2025."
+  }
 }

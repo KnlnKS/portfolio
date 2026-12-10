@@ -2,7 +2,12 @@
   "name": "Paravision",
   "description": "Paravision is a core Identity AI technology provider delivering top-tier accuracy, fairness, and performance. Its AI products, including face recognition, liveness detection, deepfake detection, and age estimation,…",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

@@ -1,5 +1,6 @@
 {
   "name": "Autoro",
+  "status": "active",
   "description": "Autoro is a cloud-native RPA software that can be started only with a browser.",
   "investors": [
     "salesforce-ventures"

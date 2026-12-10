@@ -5,5 +5,9 @@
     "founders-fund",
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current space transport missions, and no sale or shutdown is reported."
+  }
 }

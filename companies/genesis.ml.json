@@ -4,7 +4,9 @@
   "description": "Foundation models and AI operating system for small molecule drug discovery",
   "investors": [
     "a16z",
-    "menlo-ventures"
+    "menlo-ventures",
+    "felicis",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",

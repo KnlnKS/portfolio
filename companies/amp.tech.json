@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Ford acquired AMP (Auto Motive Power) in November 2023, taking its technology, team and Santa Fe Springs facility; AMP ceased as a separate company."
+  }
 }

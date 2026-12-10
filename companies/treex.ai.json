@@ -1,7 +1,12 @@
 {
   "name": "TreeX Robotics",
+  "description": "TreeX is bringing physical AI to the field at scale. TreeX replaces human field crews with fleets of physical AI-powered autonomous workers that perform high-skill field operations as an on-demand labor service,…",
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current physical AI field-work products, and no sale or shutdown is reported."
+  }
 }

@@ -4,5 +4,8 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "rooted.ag refuses connections, and no successor or announcement was found."
+  }
 }

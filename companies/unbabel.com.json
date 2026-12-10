@@ -1,9 +1,10 @@
 {
   "name": "Unbabel",
-  "status": "exited",
+  "status": "acquired",
   "description": "AI-powered Language Operations platform",
   "investors": [
     "y-combinator",
-    "gv"
+    "gv",
+    "scale-venture-partners"
   ]
 }

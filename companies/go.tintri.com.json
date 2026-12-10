@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Tintri filed for bankruptcy in 2018 and DDN bought its assets; the go.tintri.com host no longer resolves."
+  }
 }

@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "candex"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and it expanded its Series C with HSBC in March 2026."
+  }
 }

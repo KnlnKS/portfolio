@@ -3,5 +3,9 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Flagship shut its creator ecommerce marketplace but pivoted to Radar, an AI creator search engine, and Sequoia and Index still back it."
+  }
 }

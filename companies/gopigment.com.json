@@ -1,0 +1,16 @@
+{
+  "name": "Pigment",
+  "description": "A business planning platform that helps business leaders drive growth, adapt to change and future-proof their business",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "pigment"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "gopigment.com forwards to pigment.com, which is live with current products, and no sale is reported."
+  }
+}

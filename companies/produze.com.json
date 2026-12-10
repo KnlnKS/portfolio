@@ -4,5 +4,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "produze.com now shows an unrelated company, Superfuel by Unimango, with no sign the farm marketplace continues."
+  }
 }

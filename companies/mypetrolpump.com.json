@@ -1,6 +1,6 @@
 {
   "name": "MyPetrolPump",
-  "status": "exited",
+  "status": "acquired",
   "description": "On demand fuel delivery service in India",
   "investors": [
     "y-combinator"

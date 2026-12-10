@@ -3,5 +3,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as IQ since its 2018 IPO, and its site is live."
+  }
 }

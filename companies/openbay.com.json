@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "The Openbay car service marketplace stopped operating years ago, and its domain now only returns a bot-check page."
+  }
 }

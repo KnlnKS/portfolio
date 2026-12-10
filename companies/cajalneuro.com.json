@@ -1,8 +1,12 @@
 {
   "name": "Cajal Neuroscience",
-  "description": "Cajal Neuroscience is a biotechnology company integrating human genetics, functional genomics, and advanced microscopy to discover novel targets and therapeutics for neurodegeneration. The company combines a suite of…",
+  "description": "Cajal Therapeutics is a drug discovery company focused on serious diseases.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to cajal-tx.com, a live site, and no sale or shutdown is reported."
+  }
 }

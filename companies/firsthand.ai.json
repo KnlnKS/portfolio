@@ -1,0 +1,16 @@
+{
+  "name": "Firsthand",
+  "description": "Firsthand operates as an AI agent platform built for brands and publishers.",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "firsthand"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+  }
+}

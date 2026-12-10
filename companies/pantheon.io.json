@@ -1,0 +1,14 @@
+{
+  "name": "Pantheon",
+  "status": "active",
+  "description": "Pantheon is a web-based platform for open-source Drupal and WordPress websites. Their platform features a cloud-based web development tool to offer web hosting and management services across Drupal and WordPress,…",
+  "investors": [
+    "scale-venture-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pantheon"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

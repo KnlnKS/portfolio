@@ -1,9 +1,10 @@
 {
   "name": "CrowdStrike",
-  "status": "exited",
+  "status": "public",
   "description": "Comprehensive, cloud-native enterprise security solutions‍",
   "investors": [
-    "accel"
+    "accel",
+    "iconiq"
   ],
   "searched": "2026-12-08"
 }

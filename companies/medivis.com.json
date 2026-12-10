@@ -1,0 +1,12 @@
+{
+  "name": "MEDIVIS",
+  "description": "Medivis manufactures Software as a Medical Device (SaMD) for augmented reality surgical navigation. The company was founded in 2016 and is headquartered in the Flatiron District of New York City.",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current surgical navigation products, and no sale or shutdown was found."
+  }
+}

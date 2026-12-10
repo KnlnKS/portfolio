@@ -3,7 +3,8 @@
   "status": "active",
   "description": "KoBold Metals is a full-stack battery metals exploration company. They deploy their proprietary AI/ML scientific computing platform to improve the efficiency and efficacy of mineral exploration.",
   "investors": [
-    "a16z"
+    "a16z",
+    "bond"
   ],
   "board": {
     "ats": "greenhouse",

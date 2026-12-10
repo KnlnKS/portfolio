@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "Skynet Labs wound down its Skynet portal around 2022, and no successor operation was found."
+  }
 }

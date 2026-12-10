@@ -1,10 +1,12 @@
 {
   "name": "Command Zero",
   "status": "active",
+  "description": "Command Zero is an autonomous and AI-assisted cyber investigation platform that transforms security operations in complex enterprise environments. The company's platform combines encoded expert knowledge, advanced Large…",
   "investors": [
-    "a16z"
+    "a16z",
+    "insight-partners"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-10",
   "override": {
     "aliases": [
       "cmdzero.io"

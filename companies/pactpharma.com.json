@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "Its site now returns a not-found error, and the company is understood to have wound down operations in 2025."
+  }
 }

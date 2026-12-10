@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Rightsline acquired FilmTrack in May 2024, after City National Bank bought it in 2019."
+  }
 }

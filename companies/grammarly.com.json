@@ -4,5 +4,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live; the company now operates under the Superhuman name and remains independent and private."
+  }
 }

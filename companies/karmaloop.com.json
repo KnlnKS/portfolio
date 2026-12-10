@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Karmaloop went bankrupt in 2017 and its assets were bought by Comvest, and its site now returns an empty page."
+  }
 }

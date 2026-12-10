@@ -4,10 +4,11 @@
     "ribbit-capital"
   ],
   "override": {
+    "fallback": "acquired",
     "board": {
       "ats": "greenhouse",
       "board": "dv01"
     },
-    "why": "The Greenhouse board dv01 is dv01, the loan data company, hiring in New York, checked by hand. It never names dv01.com, so a guess at it cannot be confirmed."
+    "why": "The Greenhouse board dv01 is dv01, the loan data company, hiring in New York, checked by hand. It never names dv01.com, so a guess at it cannot be confirmed. Fitch Group acquired a majority stake in dv01 in September 2022."
   }
 }

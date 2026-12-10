@@ -5,10 +5,11 @@
     "8vc"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "revealtech"
     },
-    "why": "The Lever board revealtech is Reveal Technology, checked by hand: postings describe Reveal Technology's field operations defense software. revealtech.ai links no board that discovery could find or confirm."
+    "why": "The Lever board revealtech is Reveal Technology, checked by hand: postings describe Reveal Technology's field operations defense software. revealtech.ai links no board that discovery could find or confirm. Its site is live, and no sale or shutdown is reported."
   }
 }

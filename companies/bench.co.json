@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Bench shut down abruptly in December 2024 and Employer.com acquired it; its site now runs as Bench by Mainstreet."
+  }
 }

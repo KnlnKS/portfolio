@@ -1,6 +1,6 @@
 {
   "name": "Valthos",
-  "description": "Valthos is an applied biological intelligence company focusing on biodefense by developing AI systems to identify biological threats and create medical countermeasures in real time. The company deploys advanced software…",
+  "description": "Valthos develops frontier AI systems that identify biological threats and design medical countermeasures in real time",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "valthos"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown was found."
+  }
 }

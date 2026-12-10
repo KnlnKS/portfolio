@@ -1,6 +1,6 @@
 {
   "name": "Monarch",
-  "description": "Monarch is the most comprehensive platform for managing your personal finances.",
+  "description": "Monarch is a money management platform that helps users create a financial plan, budget, and track their goals.",
   "investors": [
     "menlo-ventures"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "monarchmoney"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+  }
 }

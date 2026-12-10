@@ -1,0 +1,16 @@
+{
+  "name": "Delphina",
+  "description": "Delphina helps Data Science teams drive business impact faster by automating routine work.",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "delphina"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
+}

@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "dotproduct.xyz refuses connections, and no successor or announcement was found."
+  }
 }

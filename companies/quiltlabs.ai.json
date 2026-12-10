@@ -1,5 +1,6 @@
 {
   "name": "Quilt Labs",
+  "status": "active",
   "description": "Quilt Labs is a developer of a financial modeling application designed to provide next-generation financial solutions for investment professionals, powered by AI/ML.",
   "investors": [
     "salesforce-ventures"

@@ -1,9 +1,10 @@
 {
-  "name": "Vannevar Labs",
+  "name": "Vannevar",
   "status": "active",
   "description": "Vannevar Labs is a group of technologists and former defense and intelligence officers building computer vision and natural language processing products for some of the country’s most important national security…",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",

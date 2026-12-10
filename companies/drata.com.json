@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Drata is a security and compliance automation platform that continuously monitors and collects evidence of a company’s security controls, while streamlining compliance workflows end-to-end to ensure audit readiness.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",

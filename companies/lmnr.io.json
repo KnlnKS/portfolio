@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Laminar's TLS handshake failed, but the open-source observability product is still maintained and no shutdown was found."
+  }
 }

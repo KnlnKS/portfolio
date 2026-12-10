@@ -1,14 +1,16 @@
 {
   "name": "Fractile",
-  "status": "active",
-  "description": "Fractile is building the chips that let frontier AI run at the speed it’s used. Founded in 2022, the company started from a simple observation: the most capable models weren’t limited by what they could do, but by how…",
+  "description": "Advancing the frontier of AI takes two kinds of companies: those that build the models, and those that build the hardware they run on and have been working full-stack to build chips and systems that tackle this problem:…",
   "investors": [
-    "lightspeed",
-    "bain-capital-ventures"
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "fractile"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current content and no sale or shutdown is reported."
+  }
 }

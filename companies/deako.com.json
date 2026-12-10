@@ -1,9 +1,8 @@
 {
   "name": "Deako",
-  "status": "active",
+  "status": "acquired",
   "description": "We make beautiful connected light switches that allow you to control…",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

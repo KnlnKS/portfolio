@@ -1,0 +1,13 @@
+{
+  "name": "GreenPlaces",
+  "status": "active",
+  "description": "Software platform providing full visibility into carbon emissions",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "greenplaces"
+  },
+  "searched": "2026-12-10"
+}

@@ -4,5 +4,9 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to nervahealth.com, a live site for the same company under a new name."
+  }
 }

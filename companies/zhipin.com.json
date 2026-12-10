@@ -3,5 +3,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "Operator Kanzhun is listed on NASDAQ as BZ since its 2021 IPO and on the Hong Kong exchange."
+  }
 }

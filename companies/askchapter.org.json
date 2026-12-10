@@ -1,6 +1,6 @@
 {
   "name": "Chapter",
-  "description": "Chapter provides a technology-enabled advisory platform that helps individuals navigate Medicare and retirement-related healthcare decisions. The company offers access to licensed advisors who guide users through plan…",
+  "description": "Chapter builds the trust layer between seniors and technology. Chapter has emerged as the dominant MEDICARE navigation platform and financial intelligence platform for seniors. Chapter aims to redefine retirement by…",
   "investors": [
     "8vc"
   ],
@@ -9,5 +9,9 @@
     "board": "chapter"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live offering Medicare advisor help, and no sale or shutdown is reported."
+  }
 }

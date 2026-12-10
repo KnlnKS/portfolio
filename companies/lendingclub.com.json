@@ -3,5 +3,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "LendingClub, listed on the NYSE since its 2014 IPO, now operates as Happen Bank and its site redirects to happen.com."
+  }
 }

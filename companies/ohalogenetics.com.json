@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "ohalogenetics"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "ohalogenetics.com redirects to the live ohalo.com site, and no sale or shutdown was found."
+  }
 }

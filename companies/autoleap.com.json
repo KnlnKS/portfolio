@@ -4,5 +4,9 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind a bot check as shop software, and no sale or shutdown is reported."
+  }
 }

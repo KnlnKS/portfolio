@@ -1,6 +1,6 @@
 {
   "name": "Cortex",
-  "description": "Cortex helps engineering teams understand and improve their services. By aggregating data from tools like Datadog and Okta, we help teams understand their architecture at a glance – everything from ownership to…",
+  "description": "Cortex helps engineering teams improve their service-oriented architecture. It catalogs their services and reveals their performance in terms of quality initiatives, security audits and other tasks.",
   "investors": [
     "sequoia"
   ],
@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "cortex"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to cortex.io, a live site for the same company, and no sale is reported."
+  }
 }

@@ -3,7 +3,12 @@
   "description": "At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all. That's why millions of people choose…",
   "investors": [
     "insight-partners",
-    "lux-capital"
+    "lux-capital",
+    "thrive-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its search engine is live and independent, with no sale or listing reported."
+  }
 }

@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Making AI run fast on any hardware.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

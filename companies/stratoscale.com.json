@@ -3,5 +3,8 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "stratoscale.com fails to connect with a TLS error, and the company is known to have ceased operations around 2020."
+  }
 }

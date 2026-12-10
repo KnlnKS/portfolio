@@ -2,11 +2,16 @@
   "name": "ReCharge",
   "description": "Helping merchants launch and scale their subscription business.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "recharge"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds, and no sale or shutdown of ReCharge is reported."
+  }
 }

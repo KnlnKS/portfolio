@@ -1,6 +1,6 @@
 {
   "name": "Arroyo",
-  "status": "exited",
+  "status": "acquired",
   "description": "Cloud-native stream processing",
   "investors": [
     "y-combinator"

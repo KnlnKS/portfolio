@@ -1,6 +1,6 @@
 {
   "name": "Peer5",
-  "status": "exited",
+  "status": "acquired",
   "description": "P2P delivery network that enables high quality video streaming",
   "investors": [
     "y-combinator"

@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Renaissance Learning acquired Nearpod in 2021, and the site is still live as part of Renaissance."
+  }
 }

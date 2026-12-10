@@ -4,5 +4,8 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "ICON acquired HumanFirst (formerly Elektra Labs) in February 2024, and its site says it is now part of ICON."
+  }
 }

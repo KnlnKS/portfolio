@@ -1,0 +1,17 @@
+{
+  "name": "GoodRx",
+  "description": "Consumer-focused digital healthcare platform to provide all Americans with access to affordable prescription drug prices and quality care",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "goodrx"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as GDRX since its 2020 IPO, and not bought since."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "Demisto",
-  "status": "exited",
+  "status": "acquired",
   "description": "Security orchestration, automation, and response (SOAR) platform.",
   "investors": [
     "greylock",

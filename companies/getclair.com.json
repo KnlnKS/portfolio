@@ -1,0 +1,17 @@
+{
+  "name": "Clair",
+  "description": "Clair is a mission-driven fintech company offering embedded earned wage access products to break the traditional two-week pay cycle by giving people access to their money as soon as they’ve earned it, at no cost to…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "clair"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind a bot check, and no sale or shutdown was found."
+  }
+}

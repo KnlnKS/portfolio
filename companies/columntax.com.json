@@ -1,9 +1,10 @@
 {
   "name": "Column Tax",
-  "status": "exited",
+  "status": "acquired",
   "description": "Tax filing, embedded in your app",
   "investors": [
     "south-park-commons",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "felicis"
   ]
 }

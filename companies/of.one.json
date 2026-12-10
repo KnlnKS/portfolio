@@ -1,6 +1,6 @@
 {
   "name": "OfOne",
-  "status": "exited",
+  "status": "acquired",
   "description": "AI-powered order taker for restaurant drive-thrus",
   "investors": [
     "y-combinator"

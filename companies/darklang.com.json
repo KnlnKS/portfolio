@@ -4,5 +4,9 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Dark Inc. ran out of money and sold its assets to Darklang Inc., which still runs the open-source language and site."
+  }
 }

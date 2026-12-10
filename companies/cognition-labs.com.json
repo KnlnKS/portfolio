@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "cognition"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its domain forwards to cognition.com, which is live, and no sale is reported."
+  }
 }

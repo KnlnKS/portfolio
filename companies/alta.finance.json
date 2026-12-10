@@ -1,11 +1,16 @@
 {
   "name": "Alta",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "gv"
   ],
   "board": {
     "ats": "ashby",
     "board": "alta"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a current tokenized infrastructure pitch, and no sale or shutdown is reported."
+  }
 }

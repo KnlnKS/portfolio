@@ -1,8 +1,12 @@
 {
-  "name": "Babylon Biosciences",
-  "description": "Babylon Biosciences is focused on discovering and developing small-molecule therapeutics to treat Alzheimer's Disease.",
+  "name": "Babylon Bio",
+  "description": "A world without Alzheimer's.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

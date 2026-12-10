@@ -3,9 +3,10 @@
   "status": "active",
   "description": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "accel"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-10",
   "override": {
     "aliases": [
       "materialdepot.in"

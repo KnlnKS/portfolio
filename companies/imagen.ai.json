@@ -2,11 +2,16 @@
   "name": "Imagen",
   "description": "Making High-Quality Healthcare Accessible To Everyone We are creating a new standard in primary care, using front line diagnostic testing and first-of-its-kind AI to bring world-class diagnostic care into every doctor’s…",
   "investors": [
-    "gv"
+    "gv",
+    "threshold-ventures"
   ],
   "board": {
     "ats": "gem",
     "board": "imagen-technologies"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and presents an AI imaging platform, and no sale or shutdown was found."
+  }
 }

@@ -9,5 +9,9 @@
     "board": "horizon3ai"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Horizon3.ai raised a $250 million Series E at a valuation above $2 billion in August 2026 and remains independent."
+  }
 }

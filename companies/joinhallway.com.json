@@ -4,5 +4,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to hallway.ai, which is live as a browser agent product, and no sale or shutdown is reported."
+  }
 }

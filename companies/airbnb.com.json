@@ -1,6 +1,6 @@
 {
   "name": "Airbnb",
-  "status": "exited",
+  "status": "public",
   "description": "Airbnb brought consumers into the sharing economy with its revolutionary peer-to-peer travel marketplace. Today the company connects people around the world with its unique homes and unforgettable experiences.",
   "investors": [
     "sequoia",
@@ -9,7 +9,8 @@
     "general-catalyst",
     "y-combinator",
     "greylock",
-    "craft-ventures"
+    "craft-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

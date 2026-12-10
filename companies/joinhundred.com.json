@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "joinhundred.com times out and does not respond, and no successor or announcement was found."
+  }
 }

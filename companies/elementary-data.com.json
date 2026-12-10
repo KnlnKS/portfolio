@@ -1,9 +1,8 @@
 {
   "name": "Elementary",
-  "status": "active",
+  "status": "acquired",
   "description": "Open-source data observability for data teams",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

@@ -4,5 +4,9 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Womp now runs at womp.com and shipped a new feature, Flow, in May 2026."
+  }
 }

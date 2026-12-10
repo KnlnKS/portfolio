@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Nexon Co., Ltd. is listed on the Tokyo Stock Exchange; nexon.net timed out when checked."
+  }
 }

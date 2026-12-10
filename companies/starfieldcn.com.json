@@ -4,5 +4,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Starfield raised a $100M Series B and in March 2025 was expanding from plant-based meat into snacks and other foods."
+  }
 }

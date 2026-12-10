@@ -1,6 +1,6 @@
 {
   "name": "Barkbus",
-  "description": "Founded by local dog-loving entrepreneurs and creatives, Barkbus began as a means to connect a community of world-class pet stylists with reliable service, through seamless technology. Our goal is to end traumatic trips…",
+  "description": "Founded by local dog-loving entrepreneurs and creatives, Barkbus began as a means to connect a community of world-class pet stylists with reliable service through seamless technology. Our goal is to end traumatic trips…",
   "investors": [
     "8vc"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "barkbus"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and taking bookings, and it merged with Groombuggy in 2025 while staying in operation."
+  }
 }

@@ -1,5 +1,5 @@
 import { epochDay } from "@portfolio/core/domain";
-import { DateTime, Effect, Schema } from "effect";
+import { DateTime, Effect } from "effect";
 
 import { COMPANIES_AT_ONCE, countByAts, findBoard } from "./board.ts";
 import { mergeCompanies, statusCounts } from "./companies.ts";
@@ -11,28 +11,36 @@ import {
   isSearchable,
 } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
-import { Store } from "./store.ts";
-import { PortfolioCompany } from "./vc/connector.ts";
-import type { VcConnector } from "./vc/connector.ts";
+import type { PortfolioCompany, VcConnector } from "./vc/connector.ts";
 import { investors } from "./vc/registry.ts";
 
 const PROGRESS_EVERY = 500;
 
-const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf({
-  investor,
-  portfolio,
-}: VcConnector) {
-  const store = yield* Store;
-  const file = `portfolios/${investor.slug}.json`;
+const recordedFor = (
+  slug: string,
+  known: ReadonlyMap<string, CompanyRecord>
+): PortfolioCompany[] =>
+  [...known]
+    .filter(([, { investors: listing }]) => listing.includes(slug))
+    .map(([domain, { description, name, status }]) => ({
+      description,
+      name,
+      status: status ?? undefined,
+      website: domain,
+    }));
+
+const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf(
+  { investor, portfolio }: VcConnector,
+  known: ReadonlyMap<string, CompanyRecord>
+) {
   const companies = yield* portfolio.pipe(
-    Effect.tap((fresh) => store.write(file, fresh)),
     Effect.catch((error) =>
-      Effect.logWarning(
-        `${investor.name} failed, using its last list`,
-        error
-      ).pipe(
-        Effect.andThen(store.read(file, Schema.Array(PortfolioCompany))),
-        Effect.map((last) => last ?? [])
+      Effect.as(
+        Effect.logWarning(
+          `${investor.name} failed, keeping the companies recorded for it`,
+          error
+        ),
+        recordedFor(investor.slug, known)
       )
     )
   );
@@ -47,9 +55,11 @@ export const discover = Effect.fn("discover")(function* discover() {
   const records = yield* Records;
   const today = epochDay(DateTime.toEpochMillis(yield* DateTime.now));
   const known = yield* records.read;
-  const portfolios = yield* Effect.forEach(investors, portfolioOf, {
-    concurrency: "unbounded",
-  });
+  const portfolios = yield* Effect.forEach(
+    investors,
+    (connector) => portfolioOf(connector, known),
+    { concurrency: "unbounded" }
+  );
   const companies = mergeCompanies(portfolios, aliasesIn(known));
   yield* Effect.logInfo(`${companies.length} companies to look over`);
 

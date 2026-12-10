@@ -4,5 +4,9 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "BiomX, listed on NYSE American, became Tessera Defense and Homeland Security (HLSQ) in September 2026, and the domain now shows Tessera."
+  }
 }

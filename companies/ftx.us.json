@@ -1,7 +1,12 @@
 {
   "name": "FTX Exchange",
+  "description": "Global cryptocurrency exchange offering access to cryptocurrency derivatives, futures, spot markets, NFTs, and more",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "iconiq"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "FTX US went down with the FTX bankruptcy in 2022 and the domain no longer serves a working exchange."
+  }
 }

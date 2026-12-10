@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Phoebe was renamed Coral and publicly launched its open-source data retrieval layer in April 2026."
+  }
 }

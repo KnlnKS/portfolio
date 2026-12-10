@@ -1,6 +1,6 @@
 {
   "name": "Trieve",
-  "status": "exited",
+  "status": "acquired",
   "description": "All-in-one API for search, RAG, & recommendations",
   "investors": [
     "y-combinator"

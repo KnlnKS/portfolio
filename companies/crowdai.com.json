@@ -1,8 +1,9 @@
 {
   "name": "CrowdAI",
-  "status": "exited",
+  "status": "acquired",
   "description": "CrowdAI is the world's leading no-code platform for vision AI",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "threshold-ventures"
   ]
 }

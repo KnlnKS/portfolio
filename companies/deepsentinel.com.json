@@ -1,8 +1,12 @@
 {
   "name": "Deep Sentinel",
-  "description": "Founded by serial entrepreneur David Selinger, Deep Sentinel is betting that its emphasis on user experience can provide needed differentiation in the crowded space. The company is producing a series of cameras powered…",
+  "description": "Deep Sentinel has built a residential security system that leverages visual image analysis and artificial intelligence to protect your home.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
 }

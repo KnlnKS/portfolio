@@ -1,8 +1,8 @@
 {
-  "name": "KGEN",
-  "description": "Kratos is the intellectual property owner of the gaming DAO IndiGG. Kratos is also an active investor in the global Web3 gaming.",
+  "name": "KGeN",
+  "status": "acquired",
+  "description": "AI training data for Robotics and Physical AI",
   "investors": [
     "accel"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

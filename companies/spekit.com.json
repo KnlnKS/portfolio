@@ -1,8 +1,10 @@
 {
   "name": "Spekit",
+  "status": "active",
   "description": "AI-powered sales enablement platform that delivers training and answers in the flow of work.",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

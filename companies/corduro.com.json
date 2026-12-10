@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "corduro.com fails its secure connection and shows no live site, and no successor or announcement was found."
+  }
 }

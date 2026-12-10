@@ -1,8 +1,10 @@
 {
   "name": "Armada",
-  "description": "Armada is an infrastructure and artificial intelligence company developing an edge computing and satellite-enabled platform that supports distributed data processing and connectivity in remote and industrial…",
+  "status": "active",
+  "description": "Armada is on a mission to redefine boundaries with the world's first full stack edge computing platform. With infrastructure like no other, conceived and built by the proven leaders in our industry, Armada enables…",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,8 +1,12 @@
 {
   "name": "Carbon Health",
-  "description": "Carbon Health is an American chain of primary healthcare and urgent care clinics that also provides telemedicine.",
+  "description": "Carbon Health is on a mission to become the largest primary care provider in the U.S., making high-quality healthcare accessible to everyone.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "It filed Chapter 11 in February 2026 and a May 2026 plan handed control to its lenders, and its site and clinics remain live."
+  }
 }

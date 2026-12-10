@@ -4,5 +4,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on the ASX as OFX since its 2013 IPO as OzForex, and its site is live."
+  }
 }

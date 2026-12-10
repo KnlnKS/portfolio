@@ -5,7 +5,8 @@
   "investors": [
     "khosla-ventures",
     "founders-fund",
-    "general-catalyst"
+    "general-catalyst",
+    "bond"
   ],
   "override": {
     "board": {

@@ -1,6 +1,6 @@
 {
-  "name": "Neo.Tax",
-  "description": "Neo.Tax is building the easiest and most accurate tax filing and automation software. Their first product simplifies the complex process of applying for the R&D tax credit, putting up to millions back into each…",
+  "name": "Neo",
+  "description": "Neo applies cutting-edge machine learning to streamline SMB accounting and unlock scientific innovation.",
   "investors": [
     "lux-capital",
     "gv"
@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "neo-tax"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current content, and no sale or shutdown was found."
+  }
 }

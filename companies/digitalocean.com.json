@@ -1,6 +1,6 @@
 {
   "name": "DigitalOcean",
-  "status": "exited",
+  "status": "public",
   "description": "Digital Ocean provides wi-fi, web, and backup services.",
   "investors": [
     "a16z"

@@ -1,0 +1,16 @@
+{
+  "name": "P-1 AI",
+  "description": "P-1 AI is a technology company focused on developing an Artificial General Engineering Intelligence (AGEI) designed to help humanity design physical systems with far greater efficiency and complexity than currently…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "p-1%20ai"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+  }
+}

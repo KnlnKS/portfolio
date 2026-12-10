@@ -1,0 +1,12 @@
+{
+  "name": "Justt",
+  "status": "active",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "justt/36.001"
+  },
+  "searched": "2026-12-10"
+}

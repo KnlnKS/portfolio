@@ -1,10 +1,13 @@
 {
   "name": "Zipline",
   "status": "active",
-  "description": "Zipline is a Silicon Valley-based logistics company that designs, manufactures, and operates small robotic aircraft to provide fast, reliable, and affordable access to lifesaving medical products.",
+  "description": "As the world’s leading on-demand drone delivery service, Zipline helps pioneering organizations transform how life moves. Zipline facilitates new models of care, extends reach and leverages data to continuously improve…",
   "investors": [
+    "sequoia",
     "a16z",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "gv",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",

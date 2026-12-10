@@ -1,6 +1,6 @@
 {
   "name": "Speechly",
-  "status": "exited",
+  "status": "acquired",
   "description": "Natural Language Understanding API for Speech that runs on device",
   "investors": [
     "y-combinator"

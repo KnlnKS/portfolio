@@ -4,5 +4,9 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain belongs to BIOMx Inc., a small AI consulting firm with a live site, not the listed BiomX phage company."
+  }
 }

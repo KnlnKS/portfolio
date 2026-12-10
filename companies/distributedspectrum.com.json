@@ -1,7 +1,10 @@
 {
   "name": "Distributed Spectrum",
+  "status": "active",
+  "description": "Real-time spectrum monitoring",
   "investors": [
-    "conviction"
+    "conviction",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

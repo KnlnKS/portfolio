@@ -1,7 +1,9 @@
 {
   "name": "Fin",
-  "status": "exited",
+  "status": "acquired",
+  "description": "All-in-one customer communications platform that is purpose-built for sales, marketing, and support to use together",
   "investors": [
-    "gv"
+    "gv",
+    "iconiq"
   ]
 }

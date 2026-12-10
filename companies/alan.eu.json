@@ -7,5 +7,9 @@
     "ats": "ashby",
     "board": "alan"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain redirects to alan.com, which is live, and no sale or shutdown is reported."
+  }
 }

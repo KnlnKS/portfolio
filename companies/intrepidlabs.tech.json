@@ -1,0 +1,12 @@
+{
+  "name": "Intrepid Labs",
+  "description": "Intrepid Labs was spun out of the University of Toronto to pioneer the use of Artificial Intelligence and Robotics to redefine drug formulation and accelerate therapeutic development.",
+  "investors": [
+    "radical-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current research content, and no sale or shutdown was found."
+  }
+}

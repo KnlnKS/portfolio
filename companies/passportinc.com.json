@@ -5,7 +5,7 @@
     "bain-capital-ventures"
   ],
   "override": {
-    "status": "exited",
+    "fallback": "acquired",
     "why": "Arrive completed its acquisition of Passport in October 2026, as Passport's site says."
   }
 }

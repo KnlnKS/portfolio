@@ -1,0 +1,10 @@
+{
+  "name": "Audible",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Amazon acquired Audible in 2008, and it still operates as an Amazon company."
+  }
+}

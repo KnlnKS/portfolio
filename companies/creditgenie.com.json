@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "creditgenie"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and the US Credit Genie app still operates, with no sale or shutdown reported."
+  }
 }

@@ -7,5 +7,9 @@
     "ats": "ashby",
     "board": "oneapp"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "onefinance.com redirects to the live onepay.com, a Walmart-backed fintech."
+  }
 }

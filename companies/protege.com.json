@@ -4,5 +4,8 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "protege.com forwards to a Hilco Digital page for Protégé, which suggests it was bought by Hilco."
+  }
 }

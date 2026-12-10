@@ -4,5 +4,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and now describes AI-native chemical R&D and manufacturing, and no sale or shutdown was found."
+  }
 }

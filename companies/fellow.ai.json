@@ -1,0 +1,13 @@
+{
+  "name": "Fellow",
+  "status": "active",
+  "description": "The best tool for meetings",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fellowai"
+  },
+  "searched": "2026-12-10"
+}

@@ -1,5 +1,6 @@
 {
   "name": "Caulis",
+  "status": "active",
   "description": "Caulis is a cybersecurity startup that is building an open security platform for every single device.",
   "investors": [
     "salesforce-ventures"

@@ -1,6 +1,6 @@
 {
   "name": "Nestybox",
-  "status": "exited",
+  "status": "acquired",
   "description": "Enables Linux containers to act as super fast & efficient VMs",
   "investors": [
     "y-combinator"

@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "ExpressSteuer filed for insolvency in December 2023 and was liquidated in March 2024; its domain now hosts an unrelated online casino page."
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "Studs",
+  "description": "Studs is a piercing studio meant to appeal to a conscious millennial and Gen-Z customer. The company offers safe and healthy ear piercings. Founded in 2019 by Anna Harman and Lisa Bubbers, Studs is headquartered in New…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "studsinc"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current locations and products, and no sale or shutdown is reported."
+  }
+}

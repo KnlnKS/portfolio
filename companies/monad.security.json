@@ -1,8 +1,12 @@
 {
   "name": "Monad",
-  "description": "Monad eliminates the data tax on security operations. We give you the tools to clean, normalize, and route security data exactly how you need it, reducing costs by up to 70% while freeing up your team to actually focus…",
+  "description": "Founded by security industry veterans and backed by world-class investors, Monad provides data infrastructure for the modern enterprise security data lake. It connects to the most important security tools, organizes…",
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "No sale or shutdown was found, though its site returned a TLS error when checked."
+  }
 }

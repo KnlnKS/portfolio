@@ -1,0 +1,17 @@
+{
+  "name": "Fastly",
+  "description": "Content delivery network platform that provides developers with the tools they need to build the most groundbreaking apps",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fastly"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on the NYSE as FSLY since its 2019 IPO, and still independent."
+  }
+}

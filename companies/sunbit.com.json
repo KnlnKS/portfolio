@@ -1,0 +1,12 @@
+{
+  "name": "Sunbit",
+  "status": "active",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "sunbit/37.001"
+  },
+  "searched": "2026-12-10"
+}

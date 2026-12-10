@@ -1,11 +1,17 @@
 {
   "name": "Causaly",
+  "description": "Causaly is a production-grade generative AI platform for research insights and knowledge automation adopted by thousands of scientists.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "causaly"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current AI research products, and no sale or shutdown is reported."
+  }
 }

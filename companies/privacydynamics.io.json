@@ -1,5 +1,6 @@
 {
   "name": "Privacy Dynamics",
+  "status": "active",
   "description": "Privacy Dynamics is the developer of de-identification tools intended to measure, monitor and manage data privacy.",
   "investors": [
     "salesforce-ventures"

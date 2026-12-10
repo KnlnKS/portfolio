@@ -1,8 +1,10 @@
 {
   "name": "PicnicHealth",
-  "description": "PicnicAI deploys AI into the real-world complexity of care delivery and clinical research. PicnicHealth helps patients navigate fragmented care with AI-powered tools backed by a clinical team, giving them a unified view…",
+  "status": "active",
+  "description": "See your entire health history—at a glance. Contribute to medical research—anonymously and securely.",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",

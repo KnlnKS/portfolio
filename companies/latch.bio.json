@@ -1,7 +1,7 @@
 {
-  "name": "LatchBio",
+  "name": "Latch Bio",
   "status": "active",
-  "description": "LatchBio develops a data infrastructure intended to build and disseminate the open-source infrastructure of the biocomputing revolution. Founded in 2021 by Alfredo Andere, Kyle Giffin, and Kenny Workman, the company…",
+  "description": "Latch Bio is a first-of-a-kind web-based platform that enables any biologist to analyze CRISPR data without any code or cloud infrastructure setup.",
   "investors": [
     "lux-capital",
     "coatue"

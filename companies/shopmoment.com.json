@@ -1,8 +1,12 @@
 {
   "name": "Moment",
-  "description": "Moment operates as a global marketplace for creatives. The company exists to inspire the creative in everyone. To get the right gear, learn new skills, take epic trips, and make new friends along the way.",
+  "description": "Moment is building the dominant brand in the rapidly-growing market of mobile photography, and is focused on photo capture and retrieval.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

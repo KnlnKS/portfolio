@@ -1,8 +1,14 @@
 {
   "name": "Ent",
+  "status": "active",
   "description": "Ent is the intent-aware workspace security platform for securing human and AI-driven work. Built to protect productivity, the new attack surface, Ent understands not just what users and agents do but why, and intervenes…",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "ashby",
+    "board": "ent-security"
+  },
+  "searched": "2026-12-10"
 }

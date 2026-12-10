@@ -1,9 +1,10 @@
 {
   "name": "Rovio",
-  "status": "exited",
+  "status": "public",
   "description": "Video game developer and publisher",
   "investors": [
-    "accel"
+    "accel",
+    "felicis"
   ],
   "board": {
     "ats": "lever",

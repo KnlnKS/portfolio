@@ -1,6 +1,6 @@
 {
   "name": "Semmle",
-  "status": "exited",
+  "status": "acquired",
   "description": "Code analysis platform",
   "investors": [
     "accel"

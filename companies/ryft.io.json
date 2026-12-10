@@ -1,6 +1,6 @@
 {
   "name": "Ryft",
-  "status": "exited",
+  "status": "acquired",
   "description": "Ryft is developing a cross-platform data layer for ‘lakehouses’, an emerging architecture that combines the key benefits of data lakes (scalability and flexibility) and data warehouses (simplicity and accessibility).…",
   "investors": [
     "index-ventures",

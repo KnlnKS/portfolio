@@ -1,9 +1,10 @@
 {
   "name": "Xanadu",
-  "status": "exited",
+  "status": "public",
   "description": "Xanadu is a photonic quantum computing platform that leverages advanced artificial intelligence to integrate quantum silicon photonic chips into existing hardware to create a full-stack quantum computer. Xanadu went…",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "radical-ventures"
   ],
   "searched": "2026-12-08"
 }

@@ -1,0 +1,12 @@
+{
+  "name": "Collectors",
+  "description": "Collectors provides a solution for collectible authentication and management. Collectors brands include PSA (trading cards and memorabilia), PCGS (coins and currency), and WATA (video games and pop culture), as well as…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current PSA, PCGS and WATA services and no sale is reported."
+  }
+}

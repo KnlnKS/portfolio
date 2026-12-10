@@ -1,0 +1,17 @@
+{
+  "name": "Autopoiesis Sciences",
+  "description": "If you want to do your life’s work with us, please reach out. contact@autopoiesis.science",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "autopoiesis"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and invites contact, and no sale or shutdown is reported."
+  }
+}

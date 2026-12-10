@@ -1,0 +1,16 @@
+{
+  "name": "Nourish",
+  "description": "Nourish is a healthcare technology company that connects patients with registered dietitians through virtual nutrition counseling services covered by insurance plans. The platform allows users to find dietitians based…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "usenourish"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site now lives at nourish.com and is live with current services."
+  }
+}

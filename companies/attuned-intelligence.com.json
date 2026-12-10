@@ -1,0 +1,17 @@
+{
+  "name": "Attuned Intelligence",
+  "description": "Attuned Intelligence ensures no patient call goes unanswered. Our AI Voice Agent delivers warm, multilingual conversations, safely triaging needs with real-time oversight. Providers start in days with no IT lift, then…",
+  "investors": [
+    "threshold-ventures",
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "attuned-intelligence"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
+}

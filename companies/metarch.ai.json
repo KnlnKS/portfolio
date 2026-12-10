@@ -4,5 +4,9 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to fig.inc, a live site with no sale or shutdown reported, though it may not be the same company."
+  }
 }

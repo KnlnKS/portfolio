@@ -1,0 +1,16 @@
+{
+  "name": "Eventual",
+  "description": "Eventual builds data curation for Physical AI. We turn millions of hours of video and sensor data into the signals that decide what the next generation of models trains on. We've raised $30M from investors including…",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "eventualcomputing"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site forwards to eventual.ai, which is live with current products, and no sale or shutdown is reported."
+  }
+}

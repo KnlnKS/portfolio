@@ -1,9 +1,10 @@
 {
   "name": "Braze",
-  "status": "exited",
+  "status": "public",
   "description": "Braze is a comprehensive customer engagement platform that powers relevant and memorable experiences between consumers and the brands they love. Context underpins every Braze interaction, helping brands foster human…",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

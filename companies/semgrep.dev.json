@@ -1,10 +1,12 @@
 {
   "name": "Semgrep",
+  "status": "active",
   "description": "Semgrep, formerly known as r2c, is a code scanning platform for finding first and third-party security vulnerabilities in your code base.",
   "investors": [
     "sequoia",
     "lightspeed",
-    "menlo-ventures"
+    "menlo-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

@@ -1,8 +1,10 @@
 {
   "name": "Datadog",
-  "status": "exited",
+  "status": "public",
+  "description": "Essential monitoring and security platform for cloud applications",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

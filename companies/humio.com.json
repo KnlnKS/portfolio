@@ -1,6 +1,6 @@
 {
   "name": "Humio",
-  "status": "exited",
+  "status": "acquired",
   "description": "Time-series logging and aggregation platform for event analysis",
   "investors": [
     "accel"

@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "guidelighthealth"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Guidelight Health runs clinics in several states, and Becker's reported a leadership hire in March 2026."
+  }
 }

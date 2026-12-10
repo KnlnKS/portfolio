@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Announced FDA IND acceptance for AFTX-201 in February 2026, with an orphan drug release in July 2026 and no sale reported."
+  }
 }

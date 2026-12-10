@@ -1,6 +1,6 @@
 {
   "name": "ServiceChannel",
-  "status": "exited",
+  "status": "acquired",
   "description": "Facilities management platform",
   "investors": [
     "accel"

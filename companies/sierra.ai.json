@@ -5,11 +5,17 @@
     "sequoia",
     "lightspeed",
     "conviction",
-    "gv"
+    "gv",
+    "thrive-capital",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "sierra"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

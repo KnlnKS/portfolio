@@ -1,10 +1,11 @@
 {
   "name": "BeReal",
-  "status": "exited",
+  "status": "acquired",
   "description": "BeReal is building the first social network where people spontaneously share their real life. No filters. No followers. Just friends, sharing with each other. On BeReal, you discover your friends' real lives and get…",
   "investors": [
     "a16z",
     "insight-partners",
+    "coatue",
     "accel"
   ],
   "override": {

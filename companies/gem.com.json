@@ -1,10 +1,11 @@
 {
   "name": "Gem",
-  "status": "exited",
+  "status": "acquired",
   "description": "Talent engagement platform",
   "investors": [
     "y-combinator",
     "greylock",
-    "accel"
+    "accel",
+    "iconiq"
   ]
 }

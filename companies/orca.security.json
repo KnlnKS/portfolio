@@ -1,0 +1,16 @@
+{
+  "name": "Orca Security",
+  "description": "Cloud workload security software platform that delivers deeper security visibility into Amazon Web Services, Microsoft Azure, and Google Cloud Platform",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "orcasecurity"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current cloud security products, and no sale or shutdown is reported."
+  }
+}

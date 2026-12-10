@@ -1,8 +1,12 @@
 {
   "name": "Paceline",
-  "description": "Paceline is bringing together the worlds of health and wellness and financial services to change the nature of preventive health in society. We’re building a best-in-class fitness rewards platform and innovative…",
+  "description": "Paceline is a health and wellness platform.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

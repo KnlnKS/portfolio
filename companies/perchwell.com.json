@@ -1,6 +1,6 @@
 {
   "name": "Perchwell",
-  "description": "Perchwell is a data and workflow platform for the residential real estate industry.",
+  "description": "Perchwell is modernizing residential real estate with a comprehensive software platform for agents, brokers, and MLSs.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "perchwell"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

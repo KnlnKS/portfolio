@@ -1,0 +1,10 @@
+{
+  "name": "GT Nexus",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Infor acquired GT Nexus in 2015, and the domain no longer connects."
+  }
+}

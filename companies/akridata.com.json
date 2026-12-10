@@ -1,9 +1,11 @@
 {
-  "name": "Akridata",
-  "status": "active",
-  "description": "AI information solutions for Autonomous Vehicles",
+  "name": "akridata.com",
+  "description": "Akridata was started by a team of serial entrepreneurs with the vision to solve a unique set of problems around visual data in the life cycle of AI training. We are the first company to focus exclusively on the problem…",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "DIMAAG acquired Akridata in May 2026 to build out physical AI capabilities."
+  }
 }

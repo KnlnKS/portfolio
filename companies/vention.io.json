@@ -5,5 +5,9 @@
     "bain-capital-ventures",
     "nventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to vention.com, which is live with current automation products."
+  }
 }

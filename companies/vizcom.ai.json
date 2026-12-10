@@ -1,11 +1,17 @@
 {
   "name": "Vizcom",
+  "description": "Vizcom is an AI-powered creative tool designed for industrial designers and artists.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "vizcom"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "vizcom.ai forwards to the live vizcom.com site, and no sale or shutdown was found."
+  }
 }

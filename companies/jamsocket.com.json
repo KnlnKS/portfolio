@@ -1,6 +1,6 @@
 {
   "name": "Jamsocket",
-  "status": "exited",
+  "status": "acquired",
   "description": "Run compute-intensive apps in a browser",
   "investors": [
     "y-combinator"

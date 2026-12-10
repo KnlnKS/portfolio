@@ -4,5 +4,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain now serves Tailshift Inc. with a 2026 copyright, so the company appears to have been renamed and is still operating."
+  }
 }

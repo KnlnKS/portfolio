@@ -1,0 +1,16 @@
+{
+  "name": "Elementary",
+  "description": "Elementary helps Fortune 500 manufacturers automate inspection, increase production yield, and achieve measurable ROI in less than 6 months. Our industrial-grade inspection stations and QA platform deliver high-speed…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "elementary"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

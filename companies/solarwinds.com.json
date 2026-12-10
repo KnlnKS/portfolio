@@ -3,10 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "solarwinds"
-  },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Turn/River Capital took SolarWinds private in a deal completed in April 2025."
+  }
 }

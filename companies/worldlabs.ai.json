@@ -1,8 +1,9 @@
 {
   "name": "World Labs",
-  "status": "exited",
+  "status": "acquired",
   "investors": [
     "a16z",
-    "nventures"
+    "nventures",
+    "radical-ventures"
   ]
 }

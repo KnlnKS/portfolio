@@ -1,8 +1,12 @@
 {
   "name": "Pinscreen",
-  "description": "Pinscreen is an American technology company and VFX studio that develops the most advanced generative AI technologies for film production and interactive experiences, with its headquarters in Los Angeles and a branch in…",
+  "description": "Pinscreen is a computational imaging startup.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

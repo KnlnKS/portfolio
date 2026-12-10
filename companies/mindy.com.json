@@ -5,7 +5,7 @@
     "sequoia"
   ],
   "override": {
-    "status": "exited",
+    "fallback": "acquired",
     "why": "Its site says Mindy's team joined WorkWhile in 2026."
   }
 }

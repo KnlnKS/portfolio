@@ -12,9 +12,10 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
+    "fallback": "active",
     "aliases": [
       "trypallet.com"
     ],
-    "why": "trypallet.com forwards to pallet.com, the same company's site, checked on 2026-12-09."
+    "why": "trypallet.com forwards to pallet.com, the same company's site, checked on 2026-12-09. Its site is live with current products, and no sale or shutdown is reported."
   }
 }

@@ -1,8 +1,9 @@
 {
   "name": "Statsig",
-  "status": "exited",
+  "status": "acquired",
   "description": "Statsig powers A/B tests and experiments for web and mobile applications, automatically optimize app experiences with zero effort, and give a comprehensive view of what’s driving impact.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "iconiq"
   ]
 }

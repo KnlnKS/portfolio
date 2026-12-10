@@ -5,10 +5,11 @@
     "menlo-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "ashby",
       "board": "manifest-law"
     },
-    "why": "The Ashby board manifest-law is Manifest, checked by hand: the role pages on manifestlaw.com/careers apply through it, and its postings describe Manifest Law. manifestlaw.com links no board that discovery could find or confirm."
+    "why": "The Ashby board manifest-law is Manifest, checked by hand: the role pages on manifestlaw.com/careers apply through it, and its postings describe Manifest Law. manifestlaw.com links no board that discovery could find or confirm. Its site responds (bot-blocked) and no sale or shutdown is reported."
   }
 }

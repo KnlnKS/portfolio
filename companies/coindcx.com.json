@@ -4,5 +4,9 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and it still operates as an Indian crypto exchange, with no sale reported."
+  }
 }

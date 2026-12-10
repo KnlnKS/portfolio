@@ -1,8 +1,11 @@
 {
-  "name": "Fermyon",
+  "name": "fermyon",
   "description": "Fermyon Technologies is a software development company building the next wave of cloud compute, powered by WebAssembly.",
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Akamai acquired Fermyon on December 1, 2025, and its site now forwards to Akamai."
+  }
 }

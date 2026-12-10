@@ -1,8 +1,12 @@
 {
-  "name": "PrimerAI",
-  "description": "Primer is an Internet company that helps companies understand massive stores of text data using AI. It uses machine learning techniques to help parse and collate a large number of documents across several languages in…",
+  "name": "Primer",
+  "description": "Primer builds machines that read and write.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown was found."
+  }
 }

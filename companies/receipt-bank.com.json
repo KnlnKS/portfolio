@@ -7,5 +7,9 @@
     "ats": "ashby",
     "board": "dext-careers"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to Dext, the renamed Receipt Bank, whose site is live."
+  }
 }

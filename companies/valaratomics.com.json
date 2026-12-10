@@ -5,10 +5,11 @@
     "sequoia"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "greenhouse",
       "board": "valaratomics"
     },
-    "why": "The Greenhouse board valaratomics is Valar Atomics, hiring in Torrance, checked by hand. It never names valaratomics.com, so a guess at it cannot be confirmed."
+    "why": "The Greenhouse board valaratomics is Valar Atomics, hiring in Torrance, checked by hand. It never names valaratomics.com, so a guess at it cannot be confirmed. Its site is live, and no sale or shutdown was found for the reactor developer."
   }
 }

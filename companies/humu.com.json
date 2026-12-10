@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Perceptyx acquired Humu in August 2023, and the domain is now listed for sale."
+  }
 }

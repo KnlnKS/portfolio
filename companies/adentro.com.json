@@ -2,7 +2,12 @@
   "name": "Adentro",
   "description": "Adentro empowers businesses to bridge the gap between online marketing and in-store sales. Our platform seamlessly integrates with in-store guest WiFi to capture valuable customer data, providing insights that drive…",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

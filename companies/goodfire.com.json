@@ -5,10 +5,11 @@
     "south-park-commons"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "greenhouse",
       "board": "goodfire"
     },
-    "why": "The Greenhouse board goodfire is Goodfire, the AI interpretability lab, hiring in San Francisco, checked by hand. It never names goodfire.com, so a guess at it cannot be confirmed."
+    "why": "The Greenhouse board goodfire is Goodfire, the AI interpretability lab, hiring in San Francisco, checked by hand. It never names goodfire.com, so a guess at it cannot be confirmed. Its site is live with current research and products, and no sale or shutdown is reported."
   }
 }

@@ -31,9 +31,9 @@ export const a16z: VcConnector = {
       description: company.website_description,
       name: company.post_title,
       status:
-        company.acquirer || company.ticker_symbol
-          ? "exited"
-          : statusOf(company.status),
+        (company.acquirer && "acquired") ||
+        (company.ticker_symbol && "public") ||
+        statusOf(company.status),
       website: company.company_url,
     }));
   }),

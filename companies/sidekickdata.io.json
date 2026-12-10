@@ -1,0 +1,12 @@
+{
+  "name": "Sidekick",
+  "description": "Sidekick is an AI teammate for real estate agents and brokerages that understands the signals behind every deal and turns them into action.",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds, and no sale or shutdown was found."
+  }
+}

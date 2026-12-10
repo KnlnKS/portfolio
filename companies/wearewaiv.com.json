@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "owkin"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "wearewaiv.com forwards to the live waiv.com site, and no sale or shutdown is reported."
+  }
 }

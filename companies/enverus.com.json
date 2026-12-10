@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Blackstone agreed in August 2025 to buy Enverus from Hellman & Friedman for about $6.5 billion."
+  }
 }

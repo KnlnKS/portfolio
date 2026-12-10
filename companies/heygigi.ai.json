@@ -4,5 +4,8 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "The site returns a Vercel deployment-not-found error, and no sign of the product living on elsewhere was found."
+  }
 }

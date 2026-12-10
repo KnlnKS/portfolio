@@ -4,5 +4,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The site is live as anyGoal, a Salesforce goal-tracking product, though the name inCloud differs from the domain's brand."
+  }
 }

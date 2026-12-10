@@ -4,5 +4,9 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "zenreach.com now redirects to Adentro, a walk-in marketing product in the same space, which looks like a rebrand; no sale was found."
+  }
 }

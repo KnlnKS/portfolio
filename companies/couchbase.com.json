@@ -1,6 +1,6 @@
 {
   "name": "Couchbase",
-  "status": "exited",
+  "status": "public",
   "description": "No-SQL database for business-critical applications",
   "investors": [
     "accel"

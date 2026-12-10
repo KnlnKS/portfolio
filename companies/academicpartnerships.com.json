@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Academic Partnerships renamed itself Risepoint, and its domain redirects to risepoint.com, which is live."
+  }
 }

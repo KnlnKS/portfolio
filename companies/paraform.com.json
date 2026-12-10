@@ -1,0 +1,14 @@
+{
+  "name": "Paraform",
+  "status": "active",
+  "description": "AI-powered recruiting marketplace",
+  "investors": [
+    "felicis",
+    "scale-venture-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "paraform"
+  },
+  "searched": "2026-12-10"
+}

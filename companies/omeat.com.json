@@ -3,5 +3,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "omeat.com redirects to evergreen.food, a live site for the same beef company under a new name."
+  }
 }

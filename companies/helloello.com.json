@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "ello"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to ello.com, which is live, and no sale is reported."
+  }
 }

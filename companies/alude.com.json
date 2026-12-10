@@ -3,5 +3,8 @@
   "investors": [
     "ribbit-capital"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "alude.com shows only an 'Ready for Development' placeholder page, and no active company at this domain was found."
+  }
 }

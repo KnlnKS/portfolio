@@ -1,9 +1,11 @@
 {
   "name": "Twitch",
-  "status": "exited",
+  "status": "acquired",
   "description": "Twitch is a social video platform for gamers where more than 100 million gather every month to broadcast, watch and talk about video games. In 2014, Twitch was acquired by Amazon for ~$1 billion.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "y-combinator",
+    "felicis"
   ],
   "override": {
     "aliases": [

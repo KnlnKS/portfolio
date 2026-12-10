@@ -1,0 +1,16 @@
+{
+  "name": "KUDO",
+  "description": "“Wouldn’t life be easier if video conferencing platforms had a button that let every participant speak and listen in whatever language they want?” Enter KUDO, the team bringing effortless multilingual communication to…",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "kudo"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

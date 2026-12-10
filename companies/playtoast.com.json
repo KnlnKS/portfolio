@@ -4,5 +4,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to topdog.games, a live site for the same skill-gaming company, now apparently rebranded."
+  }
 }

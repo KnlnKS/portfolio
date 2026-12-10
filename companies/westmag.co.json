@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "westmag"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Forwards to westmag.com, which is live with current drone motor and actuator products."
+  }
 }

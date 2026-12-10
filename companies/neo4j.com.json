@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "neo4j"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and Neo4j remains an independent private company with no sale reported."
+  }
 }

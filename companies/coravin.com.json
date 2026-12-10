@@ -4,5 +4,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Still private, with a two-millionth system sold in March 2026 and no sale reported."
+  }
 }

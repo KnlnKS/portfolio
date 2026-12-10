@@ -2,11 +2,16 @@
   "name": "HeadSpin",
   "description": "HeadSpin's data science-driven platform assists businesses in identifying and resolving issues that affect user experience, enhancing app performance, and boosting user engagement. With HeadSpin's data science…",
   "investors": [
-    "gv"
+    "gv",
+    "iconiq"
   ],
   "board": {
     "ats": "bamboohr",
     "board": "headspin"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright notice, and no sale or shutdown is reported."
+  }
 }

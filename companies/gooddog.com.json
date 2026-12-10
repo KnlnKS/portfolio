@@ -1,0 +1,9 @@
+{
+  "name": "Good Dog",
+  "status": "active",
+  "description": "Marketplace that helps users find dogs from reputable breeders, shelters and rescues",
+  "investors": [
+    "felicis"
+  ],
+  "searched": "2026-12-10"
+}

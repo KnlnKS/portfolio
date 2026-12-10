@@ -1,0 +1,10 @@
+{
+  "name": "Eucalyptus",
+  "investors": [
+    "bond"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Hims & Hers agreed in February 2026 to acquire Eucalyptus, the telehealth parent of Juniper and Pilot; the domain now forwards to eucalyptus.health."
+  }
+}

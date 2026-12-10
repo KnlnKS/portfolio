@@ -1,7 +1,9 @@
 {
   "name": "Corridor",
+  "status": "acquired",
+  "description": "Secure AI coding at the source",
   "investors": [
-    "conviction"
-  ],
-  "searched": "2026-12-08"
+    "conviction",
+    "felicis"
+  ]
 }

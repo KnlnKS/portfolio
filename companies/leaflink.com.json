@@ -1,0 +1,17 @@
+{
+  "name": "LeafLink",
+  "description": "LeafLink is a wholesale management platform that connects cannabis brands and retailers. It helps brands and retailers who want to streamline the ordering process, simplify communication, and spend less time on…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "leaflink"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

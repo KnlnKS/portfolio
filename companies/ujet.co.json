@@ -7,5 +7,9 @@
     "ats": "greenhouse",
     "board": "ujet"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to ujet.cx, UJET's live site with current product pages, and no sale or shutdown is reported."
+  }
 }

@@ -7,5 +7,9 @@
     "ats": "greenhouse",
     "board": "sambanovasystems"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to sambanova.ai, which is live with current inference products, and no completed sale was found."
+  }
 }

@@ -5,5 +5,9 @@
     "8vc",
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "tome.app returns 404 after the company pivoted away from its slide product, but no sale or shutdown was found."
+  }
 }

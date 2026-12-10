@@ -1,13 +1,19 @@
 {
   "name": "Twelve Labs",
+  "description": "TwelveLabs develops artificial intelligence models and infrastructure for understanding, searching, and analyzing video content. Its platform enables applications to interpret visual, audio, and spoken information…",
   "investors": [
     "index-ventures",
-    "nventures"
+    "nventures",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "twelve-labs"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

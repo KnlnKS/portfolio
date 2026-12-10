@@ -1,6 +1,6 @@
 {
   "name": "Cardiogram",
-  "status": "exited",
+  "status": "acquired",
   "description": "AI for preventative monitoring based on consumer wearables",
   "investors": [
     "a16z"

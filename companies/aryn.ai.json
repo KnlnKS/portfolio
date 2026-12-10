@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Glean acquired Aryn in March 2026, and its site says it was acquired by Glean."
+  }
 }

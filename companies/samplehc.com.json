@@ -1,6 +1,6 @@
 {
   "name": "Sample",
-  "status": "exited",
+  "status": "acquired",
   "description": "Flexible systems for clinical reasoning.",
   "investors": [
     "y-combinator"

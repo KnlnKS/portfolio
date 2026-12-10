@@ -1,8 +1,11 @@
 {
   "name": "Tempo Automation",
-  "description": "Tempo Automation is transforming the way companies innovate and bring new electronic products to market. Tempo’s breakthrough, software-automated PCBA manufacturing platform delivers unprecedented speed, quality, and…",
+  "description": "Tempo Automation provides the fastest and most seamless development tools for electrical engineers.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "tempoautomation.com no longer resolves; the company went public by SPAC in 2022 and ceased operations in 2023 amid bankruptcy."
+  }
 }

@@ -2,11 +2,16 @@
   "name": "ProteinQure",
   "description": "ProteinQure is a biotech company focused on the design of novel exotic peptides with broad therapeutic applications. Powered by atomic-level simulations and artificial intelligence, it designs dynamic peptides to…",
   "investors": [
-    "8vc"
+    "8vc",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "proteinqureinc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown was found."
+  }
 }

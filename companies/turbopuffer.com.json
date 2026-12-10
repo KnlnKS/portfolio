@@ -1,0 +1,17 @@
+{
+  "name": "Turbopuffer",
+  "description": "Turbopuffer offers a serverless vector database built on top of object storage, providing significant cost savings and scalability. The platform is designed to be 10x-100x cheaper with usage-based pricing, making it an…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "turbopuffer"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

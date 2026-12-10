@@ -1,0 +1,16 @@
+{
+  "name": "Swift Navigation",
+  "description": "Swift Navigation is a global technology company pioneering reliable, affordable high-accuracy satellite positioning to unlock autonomy and automation at scale. Its SkylarkTM Precise Positioning Service improves the…",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "swiftnav"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current positioning products and no sale or shutdown is reported."
+  }
+}

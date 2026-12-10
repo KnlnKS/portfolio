@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "ticketmonster.co.kr no longer resolves, and the Korean marketplace entered insolvency proceedings in 2024."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Dataform",
-  "status": "exited",
+  "status": "acquired",
   "description": "Manage data in Snowflake, BigQuery, and Redshift",
   "investors": [
     "y-combinator"

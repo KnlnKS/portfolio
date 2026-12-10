@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "myfreightweb.com now serves unrelated casino spam instead of a freight business, and no successor was found."
+  }
 }

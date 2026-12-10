@@ -1,9 +1,13 @@
 {
   "name": "Gandeeva Therapeutics",
-  "description": "Gandeeva Therapeutics is a precision biotechnology company integrating the power of cryogenic electron microscopy (CRYO-EM) and machine learning to develop differentiated therapeutics by targeting and modulating key…",
+  "description": "Gandeeva is on a mission to design better drugs.",
   "investors": [
     "lux-capital",
     "obvious-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

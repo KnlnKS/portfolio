@@ -2,7 +2,12 @@
   "name": "Sunday",
   "description": "Sunday is a subscription service that provides nutrient and soil health plans for gardens and lawns. It uses climate, soil and satellite data to deliver gardening and lawn maintenance-related products and services.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "bond"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as Sunday Lawn Care, and no sale or shutdown was found."
+  }
 }

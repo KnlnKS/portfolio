@@ -1,11 +1,17 @@
 {
   "name": "Conduct",
+  "description": "Conduct helps the world's largest companies manage their ERP systems and operate at record speed.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "conduct"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a current AI product for enterprise software, and no sale or shutdown is reported."
+  }
 }

@@ -10,5 +10,9 @@
     "board": "hover"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Hover launched a reimagined platform in January 2026 and is still described as privately held."
+  }
 }

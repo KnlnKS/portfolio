@@ -1,0 +1,16 @@
+{
+  "name": "Whirl AI",
+  "description": "Whirl is the agentic AI platform helping enterprise IT teams turn complex system knowledge into living intelligence.",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "whirlai"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+  }
+}

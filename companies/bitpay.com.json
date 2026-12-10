@@ -3,7 +3,12 @@
   "description": "BitPay provides enterprise-grade Bitcoin payment solutions for businesses and organizations.",
   "investors": [
     "menlo-ventures",
-    "index-ventures"
+    "index-ventures",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current payment products, and no sale or shutdown is reported."
+  }
 }

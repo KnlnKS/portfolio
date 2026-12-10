@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Renaissance acquired Illuminate Education in 2022, and the site now runs as part of Renaissance."
+  }
 }

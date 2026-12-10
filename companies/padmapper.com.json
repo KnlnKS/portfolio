@@ -1,6 +1,6 @@
 {
   "name": "PadMapper",
-  "status": "exited",
+  "status": "acquired",
   "description": "Map-based apartment search.",
   "investors": [
     "y-combinator"

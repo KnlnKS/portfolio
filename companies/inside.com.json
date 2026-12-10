@@ -4,5 +4,8 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "inside.com is now a premium domain for sale, with no sign the newsletter company lives on elsewhere."
+  }
 }

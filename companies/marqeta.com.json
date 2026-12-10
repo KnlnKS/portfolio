@@ -1,11 +1,17 @@
 {
   "name": "Marqeta",
+  "description": "Modern card issuing platform that allows users to instantly issue various types of cards and process card payments with an open API platform",
   "investors": [
-    "coatue"
+    "coatue",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "marqeta-inc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as MQ since its 2021 IPO."
+  }
 }

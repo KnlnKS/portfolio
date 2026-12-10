@@ -1,8 +1,12 @@
 {
   "name": "Yaysay",
-  "description": "Astrid is a state-of-the-art AI shopping agent that acts like a personal stylist—translating your vibe into shoppable looks without the endless scrolling. Instead of filters and affiliate spam, Astrid delivers smart,…",
+  "description": "Yaysay is a discovery-based shopping app that uses AI-powered personalization and gamification to bring the thrill of off-price treasure hunting to your fingertips.",
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as the Astrid shopping app, and no sale or shutdown is reported."
+  }
 }

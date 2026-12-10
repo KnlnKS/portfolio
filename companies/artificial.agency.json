@@ -1,0 +1,17 @@
+{
+  "name": "Artificial Agency",
+  "description": "Artificial Agency is an AI firm that is pioneering generative behavior in gaming. Artificial Agency's pioneering AI-powered behavior engine, designed for game creators and studios of all sizes, incorporates runtime…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "artificial.agency"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current game-AI products, and no sale or shutdown is reported."
+  }
+}

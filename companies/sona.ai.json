@@ -1,0 +1,13 @@
+{
+  "name": "Sona",
+  "status": "active",
+  "description": "Workforce management platform",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sona"
+  },
+  "searched": "2026-12-10"
+}

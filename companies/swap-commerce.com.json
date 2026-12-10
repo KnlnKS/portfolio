@@ -1,0 +1,16 @@
+{
+  "name": "Swap",
+  "description": "The all-in-one operating system for eCommerce merchants.",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "swap"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

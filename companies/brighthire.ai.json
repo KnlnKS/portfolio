@@ -3,10 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "brighthire"
-  },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Zoom acquired BrightHire, announced in November 2025 and closed in December 2025."
+  }
 }

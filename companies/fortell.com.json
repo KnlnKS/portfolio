@@ -2,11 +2,16 @@
   "name": "Fortell",
   "description": "Fortell is a hearing technology company combining AI-powered hearing aids that separate speech from noise in real time with expert care delivered through its own audiology clinics.",
   "investors": [
-    "founders-fund"
+    "founders-fund",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "fortell"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products and clinics, and no sale or shutdown is reported."
+  }
 }

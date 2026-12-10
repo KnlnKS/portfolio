@@ -3,5 +3,9 @@
   "investors": [
     "ribbit-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with renter financial services and a 2026 copyright, and no sale is reported."
+  }
 }

@@ -1,8 +1,12 @@
 {
   "name": "Auransa",
-  "description": "Auransa is a clinical stage drug development company that aims to invent high value, novel drugs for hard-to-treat diseases like cancer, auto-immune, and neurological disorders using its proprietary AI platform and drug…",
+  "description": "Auransa is a computational pharmaceutical company.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
 }

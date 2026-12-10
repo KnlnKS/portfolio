@@ -1,0 +1,13 @@
+{
+  "name": "Teal Health",
+  "status": "active",
+  "description": "At-home cervical cancer screening for all women",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "teal-health"
+  },
+  "searched": "2026-12-10"
+}

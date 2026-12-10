@@ -1,0 +1,12 @@
+{
+  "name": "DAERO",
+  "description": "DAERO is an AI suite for construction managers and builders, enabling data capture and coordination directly from the field.",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
+}

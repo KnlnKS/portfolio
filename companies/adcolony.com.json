@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Digital Turbine bought AdColony from Otello for about $400 million in April 2021."
+  }
 }

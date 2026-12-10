@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "LogicNow was acquired by Avast in 2017, and logicnow.com no longer resolves."
+  }
 }

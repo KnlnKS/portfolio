@@ -1,0 +1,12 @@
+{
+  "name": "Capsule",
+  "description": "Capsule is rebuilding the $425 billion pharmacy industry from the inside out with an emotionally resonant experience and technology that enables customized outcomes for doctors, hospitals, insurers, and manufacturers.…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its pharmacy site is live, and no sale or shutdown is reported."
+  }
+}

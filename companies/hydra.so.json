@@ -1,6 +1,6 @@
 {
   "name": "Hydra",
-  "status": "exited",
+  "status": "acquired",
   "description": "Serverless Analytics on Postgres",
   "investors": [
     "y-combinator"

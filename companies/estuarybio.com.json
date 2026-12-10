@@ -1,0 +1,11 @@
+{
+  "name": "Estuary Biotherapeutics",
+  "investors": [
+    "gv"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current pipeline information, and no sale or shutdown is reported."
+  }
+}

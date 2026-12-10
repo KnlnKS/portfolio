@@ -3,11 +3,16 @@
   "description": "General Matter is fueling American power. America’s future is nuclear. We make its fuel.",
   "investors": [
     "founders-fund",
-    "8vc"
+    "8vc",
+    "thrive-capital"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "generalmatter"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

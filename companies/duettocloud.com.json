@@ -1,8 +1,9 @@
 {
   "name": "Duetto",
-  "status": "exited",
+  "status": "acquired",
   "description": "Cloud, SAAS, and revenue management systems for hospitality",
   "investors": [
+    "battery-ventures",
     "accel"
   ],
   "override": {

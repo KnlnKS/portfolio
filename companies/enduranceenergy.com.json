@@ -1,0 +1,13 @@
+{
+  "name": "Endurance Energy",
+  "status": "active",
+  "description": "Subsea geothermal power",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "endurance-energy"
+  },
+  "searched": "2026-12-10"
+}

@@ -4,5 +4,8 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Akamai acquired Instart in 2019, and instart.com now redirects to Akamai's site."
+  }
 }

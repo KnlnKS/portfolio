@@ -1,11 +1,17 @@
 {
   "name": "Cohere",
+  "description": "Cohere's offerings include generative models for text and reasoning, speech recognition systems, and tools for embedding and reranking data to improve search and discovery. The company enables deployment across private…",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "cohere"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current models and products, and it remains private with no sale reported."
+  }
 }

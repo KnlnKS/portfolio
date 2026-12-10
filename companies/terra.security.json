@@ -1,0 +1,13 @@
+{
+  "name": "Terra Security",
+  "status": "active",
+  "description": "AI augmented penetration testing",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "terrasecurity/1b.006"
+  },
+  "searched": "2026-12-10"
+}

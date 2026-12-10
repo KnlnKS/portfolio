@@ -1,6 +1,6 @@
 {
   "name": "Tarsal",
-  "status": "exited",
+  "status": "acquired",
   "description": "Data pipeline for your security data lake.",
   "investors": [
     "y-combinator"

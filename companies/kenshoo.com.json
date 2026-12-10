@@ -4,5 +4,9 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "kenshoo.com forwards to skai.io, the company's new name after it rebranded from Kenshoo to Skai."
+  }
 }

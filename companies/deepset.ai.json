@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "deepsetai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and in early 2026 it renamed its platform Haystack Enterprise Platform; no acquisition was found."
+  }
 }

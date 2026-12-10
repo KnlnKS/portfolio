@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "HotelUrbano was renamed Hurb in 2019, so this old domain no longer resolves though the company continues under the new name."
+  }
 }

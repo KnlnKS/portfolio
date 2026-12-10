@@ -4,10 +4,11 @@
     "nventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "ashby",
       "board": "proxima"
     },
-    "why": "The Ashby board proxima is Proxima, checked by hand: the careers page at proximabio.com links it, and its postings describe Proxima, formerly VantAI, and name NVentures. proxima.bio links no board that discovery could find or confirm."
+    "why": "The Ashby board proxima is Proxima, checked by hand: the careers page at proximabio.com links it, and its postings describe Proxima, formerly VantAI, and name NVentures. proxima.bio links no board that discovery could find or confirm. Proxima, formerly VantAI, raised an $80M seed round led by DCVC in January 2026 with NVentures participating."
   }
 }

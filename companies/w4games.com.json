@@ -1,8 +1,12 @@
 {
   "name": "W4 Games",
-  "description": "W4 Games helps to support the open-source Godot ecosystem by giving businesses the goods and services they require on a commercial level.",
+  "description": "W4 Games is building the next-generation of open-source gaming software based on the popular Godot Engine",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current Godot-based products, and no sale or shutdown is reported."
+  }
 }

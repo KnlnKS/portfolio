@@ -1,0 +1,16 @@
+{
+  "name": "Vic.ai",
+  "description": "AI-based autonomous invoice processing and workflow automation platform",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vic.ai"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown was found."
+  }
+}

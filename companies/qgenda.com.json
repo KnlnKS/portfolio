@@ -1,0 +1,12 @@
+{
+  "name": "QGenda",
+  "description": "Healthcare workforce management and provider operations platform that helps healthcare organizations optimize capacity",
+  "investors": [
+    "iconiq"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind a Cloudflare check, and no sale or shutdown was found."
+  }
+}

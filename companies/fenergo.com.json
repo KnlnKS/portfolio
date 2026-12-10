@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Astorg and Bridgepoint acquired Fenergo in 2021; it still operates under its own brand and reported results for fiscal 2026."
+  }
 }

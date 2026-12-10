@@ -1,10 +1,11 @@
 {
   "name": "Chime",
-  "status": "exited",
+  "status": "public",
   "description": "Chime helps members avoid bank fees, save money automatically, and lead healthier financial lives.",
   "investors": [
     "menlo-ventures",
-    "coatue"
+    "coatue",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

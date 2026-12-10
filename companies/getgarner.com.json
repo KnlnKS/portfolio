@@ -2,11 +2,16 @@
   "name": "Garner Health",
   "description": "Garner Health helps employers enrich employee benefits and reduce costs without changing plans or networks. Its proprietary claims database identifies the doctors with the most accurate diagnoses and the best patient…",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "thrive-capital"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "garnerhealth"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to garnerhealth.com, a live site for the same company, and no sale is reported."
+  }
 }

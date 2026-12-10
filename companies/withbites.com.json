@@ -1,0 +1,11 @@
+{
+  "name": "Bites",
+  "investors": [
+    "gv"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a current delivery offering, and no sale or shutdown is reported."
+  }
+}

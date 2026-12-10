@@ -1,0 +1,16 @@
+{
+  "name": "Top Hat",
+  "description": "We’re revolutionizing higher education. Intuitive teaching tools. Interactive textbooks. Actionable insights. Top Hat is purpose-built to make learning engaging, accessible, and connected, wherever learning takes place.",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "top-hat"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current higher-education teaching products, and no sale or shutdown is reported."
+  }
+}

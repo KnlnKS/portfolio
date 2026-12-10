@@ -1,6 +1,6 @@
 {
   "name": "Echodyne",
-  "description": "Echodyne develops and manufactures meta-materials-based radar technologies. The company combines the patented technology of metamaterials with powerful software to create a radar sensor with unprecedented performance at…",
+  "description": "Echodyne aims to reinvent the way the world uses radar by creating the world’s lightest, smallest, and lowest-cost high-performance, electronically-scanning radar.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "echodynecorp"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current radar products, and no sale or shutdown is reported."
+  }
 }

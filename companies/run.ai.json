@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Nvidia acquired Run:ai, the GPU orchestration company, in a deal that closed in December 2024."
+  }
 }

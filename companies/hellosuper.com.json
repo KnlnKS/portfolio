@@ -6,10 +6,11 @@
     "8vc"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "super"
     },
-    "why": "The Lever board super is Super, checked by hand: Super's Lever postings describe its subscription home care and repair company, matching hellosuper.com home warranty. hellosuper.com links no board that discovery could find or confirm."
+    "why": "The Lever board super is Super, checked by hand: Super's Lever postings describe its subscription home care and repair company, matching hellosuper.com home warranty. hellosuper.com links no board that discovery could find or confirm. Its site is live and offers home warranty plans, and no sale or shutdown is reported."
   }
 }

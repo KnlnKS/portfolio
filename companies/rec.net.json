@@ -4,7 +4,7 @@
     "index-ventures"
   ],
   "override": {
-    "status": "inactive",
+    "fallback": "inactive",
     "why": "Rec Room shut down on June 1, 2026, as it announced in March."
   }
 }

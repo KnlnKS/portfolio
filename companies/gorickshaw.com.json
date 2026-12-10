@@ -1,6 +1,6 @@
 {
   "name": "Rickshaw",
-  "status": "exited",
+  "status": "acquired",
   "description": "Same day local delivery, via API. Currently operating in SF.",
   "investors": [
     "y-combinator"

@@ -1,6 +1,6 @@
 {
   "name": "ConductorAI",
-  "description": "ConductorAI helps the Government identify people, policies, and approvals needed within their own agencies to get things done.",
+  "description": "ConductorAI accelerates document-based approvals for DOD, USG, and highly regulated entities. Its software breaks apart policy documents into specific checks and validations, and helps users cut through red tape within…",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "conductorai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "conductorai.co redirects to its live site, conductorai.com, and no sale or shutdown is reported."
+  }
 }

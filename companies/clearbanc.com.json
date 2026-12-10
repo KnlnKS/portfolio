@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "clearco"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Clearco rebranded and its domain forwards to clear.co, which is live; no sale is reported."
+  }
 }

@@ -1,15 +1,12 @@
 {
   "name": "Clara",
-  "description": "Latin America’s end-to-end business spend management platform",
+  "status": "active",
+  "description": "Clara is the leading payment platform for companies in Latin America. Our end-to-end solution includes our locally issued corporate cards, bill pay, cross-border payments, and our highly rated software platform used by…",
   "investors": [
+    "general-catalyst",
+    "coatue",
     "iconiq"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "clara"
-  },
-  "guessed": true,
-  "searched": "2026-12-10",
   "override": {
     "board": {
       "ats": "greenhouse",

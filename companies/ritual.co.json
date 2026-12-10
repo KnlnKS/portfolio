@@ -4,7 +4,7 @@
     "insight-partners"
   ],
   "override": {
-    "status": "exited",
+    "fallback": "acquired",
     "why": "VerticalScope acquired Ritual in April 2025, and Ritual's careers page now links VerticalScope's."
   }
 }

@@ -1,8 +1,10 @@
 {
   "name": "ClearVector",
+  "status": "active",
   "description": "ClearVector’s identity-focused, real-time platform allows organizations to proactively fight cyberattacks in their AWS environment.",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "ashby",

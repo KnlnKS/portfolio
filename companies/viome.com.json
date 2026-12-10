@@ -5,10 +5,11 @@
     "khosla-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "viome"
     },
-    "why": "The Lever board viome is Viome, checked by hand: posting describes Viome's health insights platform in Bellevue, WA. viome.com links no board that discovery could find or confirm."
+    "why": "The Lever board viome is Viome, checked by hand: posting describes Viome's health insights platform in Bellevue, WA. viome.com links no board that discovery could find or confirm. Its site is live with current products, and no sale or shutdown is reported."
   }
 }

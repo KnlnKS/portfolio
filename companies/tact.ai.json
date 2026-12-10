@@ -7,7 +7,7 @@
     "accel"
   ],
   "override": {
-    "status": "exited",
+    "status": "acquired",
     "why": "Aktana acquired Tact.ai's technology in November 2023, and tact.ai is now a parked domain."
   }
 }

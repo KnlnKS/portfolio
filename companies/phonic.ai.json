@@ -1,8 +1,9 @@
 {
   "name": "Phonic",
   "status": "active",
-  "description": "Speech-to-speech AI for natural, humanlike conversations",
+  "description": "Phonic is the next-generation voice AI platform to build reliable voice agents.",
   "investors": [
+    "lux-capital",
     "felicis"
   ],
   "board": {

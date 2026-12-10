@@ -7,5 +7,9 @@
     "ats": "greenhouse",
     "board": "guardsquare"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Battery Ventures bought a majority in 2019 and Verdane invested in July 2025; it still runs on its own and buys others (Bugfender, November 2026). Checked 2026-12-10."
+  }
 }

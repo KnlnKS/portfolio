@@ -1,10 +1,12 @@
 {
   "name": "BetterUp",
   "status": "active",
-  "description": "At BetterUp, we’re bringing the power of human transformation to individuals and workforces everywhere. Our mission? To help people everywhere pursue their lives with greater clarity, purpose, and passion. The BetterUp…",
+  "description": "BetterUp is a mobile-based coaching platform that brings personalized professional coaching to employees at all levels. We help managers lead better, teams perform better, and employees thrive personally and inspire…",
   "investors": [
     "lightspeed",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "threshold-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",

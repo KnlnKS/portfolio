@@ -8,5 +8,9 @@
     "ats": "dover",
     "board": "section"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "section4.com forwards to sectionai.com, the same education company under its new name Section, which is live."
+  }
 }

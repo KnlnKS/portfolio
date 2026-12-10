@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "infrahq.com now only redirects to its GitHub repository, with no company site or sign of an active business."
+  }
 }

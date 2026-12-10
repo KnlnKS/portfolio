@@ -1,0 +1,16 @@
+{
+  "name": "Grotto",
+  "description": "Supercharging property management teams with AI to eliminate vacancy loss.",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "grotto"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "It forwards to grotto.ai, which is live with current products, and no sale is reported."
+  }
+}

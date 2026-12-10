@@ -7,5 +7,9 @@
     "ats": "greenhouse",
     "board": "expel"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Expel's site forwards to expel.com, which is live with 2025 announcements, and no sale is reported."
+  }
 }

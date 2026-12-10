@@ -3,9 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "sophos"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Sophos acquired Astaro in 2007, and astaro.com now redirects to sophos.com."
+  }
 }

@@ -3,5 +3,9 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Monad, the security data pipeline company, was reported to have acquired Tarsal in July 2025, and no sale of Monad was found."
+  }
 }

@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "cogent-security"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Raised a $42 million Series A in February 2026, and its site is live."
+  }
 }

@@ -1,0 +1,15 @@
+{
+  "name": "QA Wolf",
+  "status": "active",
+  "description": "QA Wolf gets engineering teams to 80% automated E2E test coverage, fast - and keeps it there.",
+  "investors": [
+    "threshold-ventures",
+    "scale-venture-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "qawolf"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

@@ -4,5 +4,9 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live describing non-invasive brain-computer interfaces, and no sale or shutdown is reported."
+  }
 }

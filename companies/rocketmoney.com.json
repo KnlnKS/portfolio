@@ -4,9 +4,8 @@
   "investors": [
     "accel"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "truebill"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Rocket Companies acquired Truebill, now Rocket Money, in 2021."
+  }
 }

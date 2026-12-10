@@ -1,0 +1,12 @@
+{
+  "name": "Walnut",
+  "description": "Walnut helps SaaS companies simplify the sales process for their buyers by showcasing the value of their products in engaging, personalized, and interactive product demos. The demo phase is one of the most crucial steps…",
+  "investors": [
+    "felicis"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind bot protection, and no sale or shutdown was found."
+  }
+}

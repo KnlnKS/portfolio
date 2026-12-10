@@ -1,10 +1,11 @@
 {
   "name": "Recursion",
-  "status": "exited",
+  "status": "public",
   "description": "Recursion is discovering transformative new treatments by combining automation, machine learning, and the world’s largest biological image datasets.",
   "investors": [
     "menlo-ventures",
-    "lux-capital"
+    "lux-capital",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",

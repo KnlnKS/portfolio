@@ -1,10 +1,13 @@
 {
   "name": "Crusoe",
+  "status": "active",
   "description": "Crusoe is empowering the AI revolution as the industry’s first vertically integrated AI infrastructure provider.",
   "investors": [
     "founders-fund",
     "ribbit-capital",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "felicis",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",

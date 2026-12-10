@@ -1,5 +1,5 @@
 {
-  "name": "Autoscience Institute",
+  "name": "Autoscience",
   "description": "Autoscience merges science and tech to automate vehicles, improving safety, efficiency, and performance. It integrates AI, robotics, and materials science to transform transportation.",
   "investors": [
     "general-catalyst"
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "autoscience"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
 }

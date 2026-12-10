@@ -1,0 +1,13 @@
+{
+  "name": "Letta",
+  "status": "active",
+  "description": "Build AI with memory",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "letta"
+  },
+  "searched": "2026-12-10"
+}

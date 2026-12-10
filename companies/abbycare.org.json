@@ -3,13 +3,15 @@
   "description": "Abby Care trains family members to become paid caregivers for loved ones with disabilities or special needs. It provides training and community support to deliver better care at lower cost.",
   "investors": [
     "sequoia",
-    "khosla-ventures"
+    "khosla-ventures",
+    "thrive-capital"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "ashby",
       "board": "abby-care"
     },
-    "why": "The Ashby board abby-care is Abby Care, checked by hand: postings describe Abby Care's platform for family caregivers. abbycare.org links no board that discovery could find or confirm."
+    "why": "The Ashby board abby-care is Abby Care, checked by hand: postings describe Abby Care's platform for family caregivers. abbycare.org links no board that discovery could find or confirm. Its site is live with current AI-powered family caregiving offerings, and no sale is reported."
   }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "OpsLevel",
+  "description": "The OpsLevel developer portal removes engineering team friction by opening up self-serve access to the tools and knowledge your developers need to move faster.",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "opslevel"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current developer portal products, and no sale or shutdown is reported."
+  }
+}

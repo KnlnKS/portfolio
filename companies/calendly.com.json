@@ -1,8 +1,10 @@
 {
   "name": "Calendly",
   "status": "active",
+  "description": "Automated scheduling software designed to remove friction and make the process of finding time easy",
   "investors": [
-    "coatue"
+    "coatue",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

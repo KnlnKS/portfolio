@@ -1,6 +1,6 @@
 {
   "name": "Conductor",
-  "status": "exited",
+  "status": "acquired",
   "description": "Run a team of coding agents on your Mac",
   "investors": [
     "y-combinator"

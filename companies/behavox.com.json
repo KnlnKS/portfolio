@@ -7,5 +7,9 @@
     "ats": "greenhouse",
     "board": "behavox"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "It raised $175M from HPS in June 2026 and bought Apiax in October 2026, with no sale of the company reported."
+  }
 }

@@ -4,10 +4,8 @@
   "investors": [
     "gv"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "digit"
-  },
-  "guessed": true,
-  "searched": "2026-12-09"
+  "override": {
+    "fallback": "acquired",
+    "why": "Oportun acquired Digit in 2021, and digit.co now redirects to Oportun's savings page."
+  }
 }

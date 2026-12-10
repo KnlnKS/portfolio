@@ -1,8 +1,12 @@
 {
   "name": "Kymeta",
-  "description": "Kymeta is the leader in unlocking the potential of broadband satellite connectivity, combined with cellular networks, to satisfy the overwhelming demand for comms on the move and making mobile global. Kymeta’s satellite…",
+  "description": "Kymeta is commercializing a metamaterials-based satellite antenna. Kymeta simplifies the connection between mobile users and high-capacity communications satellites.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "kymeta.com no longer resolves, but Kymeta Corp operates a live site at kymetacorp.com with no sale reported."
+  }
 }

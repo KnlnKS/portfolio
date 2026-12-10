@@ -1,0 +1,16 @@
+{
+  "name": "Freewill",
+  "description": "Provider of technology to make the largest and most impactful charitable donations easier for donors to give and simpler for nonprofit organizations to receive",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "freewill"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products and no sale or shutdown is reported."
+  }
+}

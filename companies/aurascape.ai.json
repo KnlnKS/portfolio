@@ -4,5 +4,9 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "It announced a new AI security gateway in March 2026, and no sale or shutdown is reported."
+  }
 }

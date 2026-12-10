@@ -1,7 +1,12 @@
 {
   "name": "Hippo",
+  "status": "public",
+  "description": "Property insurance company",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "felicis",
+    "iconiq",
+    "bond"
   ],
   "board": {
     "ats": "greenhouse",

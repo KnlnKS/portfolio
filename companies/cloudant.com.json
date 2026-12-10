@@ -1,6 +1,6 @@
 {
   "name": "Cloudant",
-  "status": "exited",
+  "status": "acquired",
   "description": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
   "investors": [
     "y-combinator"

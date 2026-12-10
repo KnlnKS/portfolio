@@ -9,5 +9,9 @@
     "ats": "lever",
     "board": "mimic"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Mimic raised a $50M Series A led by GV and Menlo Ventures, announced February 27, 2025, and no acquisition was reported."
+  }
 }

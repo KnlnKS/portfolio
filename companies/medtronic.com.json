@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Medtronic acquired Digital Surgery (Touch Surgery) in 2020; the domain is the buyer's."
+  }
 }

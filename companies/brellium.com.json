@@ -1,6 +1,6 @@
 {
   "name": "Brellium",
-  "description": "Brellium operates as an AI-powered clinical compliance platform that automates chart review across every patient visit, ensuring documentation aligns with payor, clinical quality, and billing standards. It proactively…",
+  "description": "Brellium automates chart review with AI so clinical teams can ensure every patient visit meets their payor and clinical quality standards.",
   "investors": [
     "menlo-ventures"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "brellium"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

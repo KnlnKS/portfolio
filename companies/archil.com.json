@@ -3,7 +3,8 @@
   "status": "active",
   "description": "The high-performance file system that connects AI to data",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

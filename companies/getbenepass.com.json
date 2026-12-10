@@ -1,0 +1,16 @@
+{
+  "name": "Benepass",
+  "description": "Benepass is a platform to flexibly distribute benefits and non-salary compensation globally. Our card-first technology gives employees a physical and virtual VISA card with all their benefits from their employer…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "benepass"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Benepass.com is live with a 2026 copyright and current product pages, and no sale was found."
+  }
+}

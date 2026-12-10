@@ -1,6 +1,6 @@
 {
   "name": "PeerDB",
-  "status": "exited",
+  "status": "acquired",
   "description": "Fast, native ETL for Postgres 🐘 🚀",
   "investors": [
     "y-combinator"

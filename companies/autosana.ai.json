@@ -1,7 +1,7 @@
 {
   "name": "Autosana",
   "status": "active",
-  "description": "AI agents for E2E testing across mobile & web",
+  "description": "AI infra to ship mobile apps at scale",
   "investors": [
     "y-combinator"
   ],

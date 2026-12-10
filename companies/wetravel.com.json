@@ -8,5 +8,9 @@
     "board": "wetravel"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds and no sale or shutdown was found, though automated access is blocked."
+  }
 }

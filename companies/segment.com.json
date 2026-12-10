@@ -1,10 +1,11 @@
 {
   "name": "Segment",
-  "status": "exited",
+  "status": "acquired",
   "description": "Software and APIs to collect, clean, and control customer data.",
   "investors": [
     "y-combinator",
-    "accel"
+    "accel",
+    "gv"
   ],
   "override": {
     "aliases": [

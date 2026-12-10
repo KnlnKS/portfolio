@@ -4,11 +4,16 @@
   "investors": [
     "khosla-ventures",
     "8vc",
-    "nventures"
+    "nventures",
+    "radical-ventures"
   ],
   "board": {
     "ats": "lever",
     "board": "waabi"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products and roles, and no sale or shutdown is reported."
+  }
 }

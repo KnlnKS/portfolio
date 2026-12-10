@@ -3,11 +3,16 @@
   "description": "Building a one-stop shop for HR tools, payroll and compliance to remove the busyness from growing a business.",
   "investors": [
     "index-ventures",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "thrive-capital"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "justworks"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live (behind a bot check) and no sale or shutdown could be confirmed."
+  }
 }

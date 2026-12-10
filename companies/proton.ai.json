@@ -1,0 +1,13 @@
+{
+  "name": "Proton",
+  "status": "active",
+  "description": "AI-powered sales platform for distributors",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "protonai"
+  },
+  "searched": "2026-12-10"
+}

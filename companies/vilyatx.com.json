@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "vilya"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "vilyatx.com forwards to vilya.ai, a live site for the same company, and no sale is reported."
+  }
 }

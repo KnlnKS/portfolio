@@ -3,9 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "via"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Via acquired Citymapper in 2023."
+  }
 }

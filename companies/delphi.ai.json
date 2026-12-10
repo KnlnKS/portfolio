@@ -1,6 +1,6 @@
 {
   "name": "Delphi",
-  "description": "Your Mind. Now on Demand. Delphi creates a digital you - Scale your expertise, grow your impact, and unlock new income streams—24/7. We're hiring. Come join us: https://delphi.ai/careers",
+  "description": "Delphi is the home for human knowledge: a network where people share what they know and get perspectives from people with relevant experience. Each person's Delphi is built from their own content, so anyone can ask…",
   "investors": [
     "sequoia",
     "menlo-ventures"
@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "delphi"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live (now at delphi.co) with current products, and no sale or shutdown is reported."
+  }
 }

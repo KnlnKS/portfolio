@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Dexterity, Inc. creates intelligent robots with human-like dexterity that enable customers to unlock the maximum value of their workforce.",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "obvious-ventures"
   ],
   "board": {
     "ats": "lever",

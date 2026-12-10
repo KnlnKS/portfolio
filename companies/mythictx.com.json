@@ -4,5 +4,9 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Mythic Therapeutics presented Phase 1 KisMET-01 data for its cMET ADC MYTX-011 at ASCO 2025, and the trial protocol was updated in August 2025."
+  }
 }

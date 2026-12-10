@@ -1,0 +1,16 @@
+{
+  "name": "Discovery Loop",
+  "description": "Developer of artificial intelligence systems designed to automate experimental loops in science and engineering. The company's technology automates experimental loops by utilizing artificial intelligence models and…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "discovery-loop"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
+}

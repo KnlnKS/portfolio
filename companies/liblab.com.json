@@ -1,8 +1,12 @@
 {
-  "name": "LIBLAB",
+  "name": "Liblab",
   "description": "LibLab provides SDK-as-a-service for companies who want to have SDKs for their APIs. It generates and maintains client libraries like SDKs in multiple languages using best practices. Its core service is open source, and…",
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "vicinitastx.com now shows a generic under-construction page and returns an error, with no sign the company lives on."
+  }
 }

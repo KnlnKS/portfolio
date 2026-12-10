@@ -1,6 +1,6 @@
 {
   "name": "Border0",
-  "status": "exited",
+  "status": "acquired",
   "description": "Border0's product helps engineers get easy & secure access to cloud resources (e.g., databases, SSH, and HTTP servers) without needing a VPN and using your existing SSO credentials.",
   "investors": [
     "a16z"

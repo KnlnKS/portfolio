@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "Sense Finance announced in October 2023 that it was shutting down the Sense protocol, with funds to be withdrawn by December 1, 2023."
+  }
 }

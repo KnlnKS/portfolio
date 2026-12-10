@@ -4,9 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "lightlabs"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain now belongs to an unrelated food-testing company, and the camera maker Light Labs is no longer operating."
+  }
 }

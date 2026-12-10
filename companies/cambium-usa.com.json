@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "cambiumbiomaterialsinc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to cambiumglobal.com, a live site for Cambium, and no sale or shutdown is reported."
+  }
 }

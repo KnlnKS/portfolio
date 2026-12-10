@@ -4,5 +4,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Partners Group bought it from Battery Ventures in March 2022 for EUR 1 billion; it still runs as its own ERP group and buys others (Proffix). Checked 2026-12-10."
+  }
 }

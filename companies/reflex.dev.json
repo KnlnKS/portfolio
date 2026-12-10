@@ -1,7 +1,7 @@
 {
   "name": "Reflex",
   "status": "active",
-  "description": "Reflex is an open-source, full-stack Python framework that allows you to quickly design and deploy web projects.",
+  "description": "Reflex allows developers to build their entire web apps in a single language.",
   "investors": [
     "lux-capital",
     "y-combinator"

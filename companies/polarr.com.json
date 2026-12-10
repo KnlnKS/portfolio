@@ -1,0 +1,12 @@
+{
+  "name": "Polarr",
+  "description": "Polarr develops AI technology for photography, video and other creative use cases to provide developers tools and resources to create world-class applications that enable and inspire everyone to make beautiful…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and lists current photo and video editing apps, with no sale reported."
+  }
+}

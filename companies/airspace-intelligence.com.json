@@ -1,7 +1,9 @@
 {
   "name": "ASI",
-  "description": "Building AI-powered decision intelligence for critical infrastructure",
+  "status": "active",
+  "description": "ASI is the frontier AI company orchestrating critical infrastructure and national security. ASI’s world models and reasoning systems simulate physical operations hours, days, and weeks ahead, so the people running air…",
   "investors": [
+    "a16z",
     "craft-ventures"
   ],
   "board": {

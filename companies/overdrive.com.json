@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "KKR took OverDrive private in 2020 after Rakuten had bought it in 2015."
+  }
 }

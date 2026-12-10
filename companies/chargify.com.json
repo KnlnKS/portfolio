@@ -4,5 +4,8 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Chargify merged with SaaSOptics in 2022 to form Maxio, and its domain now forwards to maxio.com."
+  }
 }

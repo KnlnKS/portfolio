@@ -1,0 +1,12 @@
+{
+  "name": "Teserac",
+  "description": "Teserac is an AI-native observability and agentic platform purpose-built for mission-critical power systems. We enable infrastructure owners and operators to monitor, analyze, automate, and proactively manage power…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product content, and no sale or shutdown is reported."
+  }
+}

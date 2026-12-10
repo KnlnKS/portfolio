@@ -2,11 +2,16 @@
   "name": "Elevate",
   "description": "Elevate is a new type of cognitive-training tool designed to build communication and analytical skills. Users receive a personalized gamified program that evolves with their performance, encouraging them to keep…",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "felicis"
   ],
   "board": {
     "ats": "rippling",
     "board": "the-mind-company"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Elevate's maker Elevate Labs rebranded as The Mind Company in 2025, and the domain forwards to its Elevate app page."
+  }
 }

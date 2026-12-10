@@ -1,9 +1,9 @@
 {
   "name": "Etsy",
-  "status": "exited",
+  "status": "public",
   "description": "E-commerce platform for buying and selling vintage and handmade goods",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10"
 }

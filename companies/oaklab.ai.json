@@ -1,0 +1,12 @@
+{
+  "name": "Oak Lab",
+  "description": "Oak Lab is a Canadian artificial intelligence startup founded in July 2026 in Toronto, focused on building autonomous agents that learn continuously from real-world experience rather than relying solely on large…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and the company was founded in 2026."
+  }
+}

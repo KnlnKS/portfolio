@@ -4,5 +4,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "It redirects to blues.com, which shows 2026 product news for Notecard, and no sale is reported."
+  }
 }

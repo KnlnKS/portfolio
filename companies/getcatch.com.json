@@ -5,5 +5,9 @@
     "sequoia",
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds normally, and no sale or shutdown was found, though little page content could be read."
+  }
 }

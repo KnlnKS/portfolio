@@ -1,0 +1,16 @@
+{
+  "name": "HighRadius",
+  "description": "Cloud-based autonomous software for the Office of the CFO, transforming the order to cash, treasury, and record to report processes",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "highradius"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and 2026 sources describe it as still private with no completed IPO."
+  }
+}

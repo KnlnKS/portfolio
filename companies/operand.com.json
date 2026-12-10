@@ -1,8 +1,10 @@
 {
   "name": "Operand",
   "status": "active",
+  "description": "AI consultant for retailers",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

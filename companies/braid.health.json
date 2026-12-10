@@ -1,8 +1,12 @@
 {
   "name": "Braid Health",
-  "description": "Braid Health is a digital health innovation company that develops an AI-powered diagnostic collaboration platform that improves the speed, quality, and workflow of radiologists and healthcare providers. Braid Health…",
+  "description": "Braid Health is a software platform introducing AI and data interoperability to the medical industry.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current agentic imaging products, and no sale or shutdown is reported."
+  }
 }

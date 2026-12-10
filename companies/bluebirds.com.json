@@ -4,5 +4,8 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain now redirects to Salesforce's sales prospecting agent page, indicating Salesforce bought Bluebirds."
+  }
 }

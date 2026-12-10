@@ -4,5 +4,8 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Symbotic bought Veo Robotics' assets and team in 2024."
+  }
 }

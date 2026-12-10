@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "ByHeart pulled all its infant formula after the 2025 botulism outbreak and discontinued it, with its founders moving to a new company."
+  }
 }

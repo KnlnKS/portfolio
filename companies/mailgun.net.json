@@ -1,6 +1,6 @@
 {
   "name": "Mailgun",
-  "status": "exited",
+  "status": "acquired",
   "description": "Email API service.",
   "investors": [
     "y-combinator"

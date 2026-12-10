@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Permira took Mimecast private in a deal completed in 2022 after it had been listed on NASDAQ."
+  }
 }

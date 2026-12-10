@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "Its site returns a server error, and Ravn Alaska stopped awarding FLY and ended redemptions by end of 2025."
+  }
 }

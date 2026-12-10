@@ -4,5 +4,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "genedit.com now redirects to breezebio.com, which appears to be GenEdit's new name, and no sale was found."
+  }
 }

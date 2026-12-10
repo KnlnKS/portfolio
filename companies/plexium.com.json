@@ -1,6 +1,6 @@
 {
   "name": "Plexium",
-  "description": "Plexium develops a targeted protein degradation platform to find new therapies for cancer and other diseases. Plexium's platform focuses on the discovery of next-generation TPD drugs that extend beyond the limited…",
+  "description": "Plexium focuses on targeted protein degraders to reinvent the way medicines are discovered.",
   "investors": [
     "lux-capital"
   ],
@@ -9,5 +9,9 @@
     "board": "plexium"
   },
   "guessed": true,
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

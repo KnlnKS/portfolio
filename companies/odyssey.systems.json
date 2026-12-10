@@ -1,12 +1,15 @@
 {
   "name": "Odyssey",
   "investors": [
-    "gv",
     "nventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "odysseyml"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and is where odyssey.world now redirects; no sale or shutdown was found."
+  }
 }

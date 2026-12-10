@@ -1,0 +1,15 @@
+{
+  "name": "Uber Freight",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "uberfreight"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and it operates as an Uber-controlled freight business with no sale or shutdown reported."
+  }
+}

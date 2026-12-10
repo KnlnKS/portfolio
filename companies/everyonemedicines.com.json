@@ -2,8 +2,11 @@
   "name": "EveryONE Medicines",
   "description": "Individualized precision therapeutics",
   "investors": [
-    "khosla-ventures",
-    "gv"
+    "khosla-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to eomeds.com, which is live, and no sale or shutdown is reported."
+  }
 }

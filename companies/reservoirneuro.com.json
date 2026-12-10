@@ -1,0 +1,12 @@
+{
+  "name": "Reservoir Neuroscience",
+  "description": "Venture-backed biotech company developing novel therapeutics to treat brain disease.",
+  "investors": [
+    "felicis"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
+}

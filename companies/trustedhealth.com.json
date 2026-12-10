@@ -2,11 +2,16 @@
   "name": "Trusted Health",
   "description": "Staffing platform that connects travel nurses and clinicians with healthcare jobs.",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",
     "board": "trustedhealth"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current healthcare staffing products, and no sale or shutdown is reported."
+  }
 }

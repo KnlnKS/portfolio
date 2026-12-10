@@ -46,7 +46,7 @@ const listed = Effect.zipWith(
     return all.map(({ id, name }): Listed => ({
       key: String(id),
       name,
-      status: current.has(id) ? "active" : "exited",
+      status: current.has(id) ? "active" : undefined,
     }));
   },
   { concurrent: true }

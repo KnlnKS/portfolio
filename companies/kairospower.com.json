@@ -1,0 +1,15 @@
+{
+  "name": "Kairos Power",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "kairospower"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current reactor projects, and no sale or shutdown is reported."
+  }
+}

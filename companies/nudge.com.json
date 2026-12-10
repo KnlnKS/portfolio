@@ -1,0 +1,16 @@
+{
+  "name": "Nudge",
+  "description": "Nudge develops brain interface technology that helps to treat neurological problems.",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nudge"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and describes whole-brain interfaces; no sale or shutdown was found."
+  }
+}

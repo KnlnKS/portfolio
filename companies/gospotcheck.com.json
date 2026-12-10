@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "FORM.com acquired GoSpotCheck in a carveout in December 2020, and it is now sold as GoSpotCheck by FORM."
+  }
 }

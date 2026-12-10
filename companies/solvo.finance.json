@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "solvo.finance now shows an expired-domains listing page, with no sign the company lives on."
+  }
 }

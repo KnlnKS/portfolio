@@ -3,7 +3,8 @@
   "status": "active",
   "description": "FloQast provides a cloud-based accounting transformation platform that automates workflow and close management processes, enabling accounting departments to efficiently centralize tasks and documentation for a faster…",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "iconiq"
   ],
   "override": {
     "board": {

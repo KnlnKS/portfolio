@@ -1,0 +1,16 @@
+{
+  "name": "Spara",
+  "description": "Spara provides a GTM AI Agent Platform that automates engagement, qualification, and conversion of leads through chat, email, and voice channels. It offers tools to identify buying signals, ask prequalification…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "spara"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live (now spara.com) with a current AI agent platform, and no sale or shutdown is reported."
+  }
+}

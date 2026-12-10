@@ -3,5 +3,9 @@
   "investors": [
     "ribbit-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "warrenbrasil.com forwards to the live warren.com.br site, and no sale or shutdown is reported."
+  }
 }

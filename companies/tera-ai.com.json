@@ -1,0 +1,13 @@
+{
+  "name": "Tera AI",
+  "status": "active",
+  "description": "Spatial reasoning for robots",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tera-ai"
+  },
+  "searched": "2026-12-10"
+}

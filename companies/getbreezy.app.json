@@ -4,5 +4,8 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "A competing Breezy site says Socratic Systems' Breezy at getbreezy.app announced a wind-down of its product, and no later activity was found."
+  }
 }

@@ -4,11 +4,16 @@
   "investors": [
     "sequoia",
     "ribbit-capital",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "etched"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current product and open roles, and no sale or shutdown is reported."
+  }
 }

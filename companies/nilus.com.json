@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Nilus is a treasury platform powered by dozens of proactive AI agents that forecast, reconcile, optimize liquidity, and execute.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "felicis"
   ],
   "board": {
     "ats": "bamboohr",

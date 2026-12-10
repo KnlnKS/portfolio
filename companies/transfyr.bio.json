@@ -9,5 +9,9 @@
     "ats": "dover",
     "board": "transfyr"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "transfyr.bio forwards to transfyr.ai, which is live, and no sale or shutdown is reported."
+  }
 }

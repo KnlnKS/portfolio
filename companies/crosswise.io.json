@@ -4,5 +4,9 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "A self-building compliance platform backed by Menlo Ventures since 2024; no sale or shutdown is reported, though its site would not load securely."
+  }
 }

@@ -1,9 +1,8 @@
 {
   "name": "Banner",
-  "status": "active",
+  "status": "acquired",
   "description": "Banner makes software for CRE owners to manage capital spend",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

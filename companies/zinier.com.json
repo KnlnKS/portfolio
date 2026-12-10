@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Cloud-based platform for telecom field operations",
   "investors": [
-    "accel"
+    "accel",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

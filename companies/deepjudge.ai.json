@@ -1,8 +1,10 @@
 {
   "name": "DeepJudge",
   "status": "active",
+  "description": "Precision AI Search for legal teams",
   "investors": [
-    "coatue"
+    "coatue",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

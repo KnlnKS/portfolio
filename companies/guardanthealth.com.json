@@ -1,12 +1,13 @@
 {
   "name": "Guardant Health",
-  "status": "exited",
+  "status": "public",
   "description": "Guardant Health is a leading oncology company focused on conquering cancer worldwide. Its proprietary blood tests, vast data sets and advanced analytics help drive commercial adoption, improve patient outcomes and lower…",
   "investors": [
     "sequoia",
     "lightspeed",
     "khosla-ventures",
-    "8vc"
+    "8vc",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

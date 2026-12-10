@@ -1,6 +1,6 @@
 {
   "name": "PullRequest",
-  "status": "exited",
+  "status": "acquired",
   "description": "Code review as a service - combining automation with a network of…",
   "investors": [
     "y-combinator"

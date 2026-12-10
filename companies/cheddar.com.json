@@ -4,10 +4,11 @@
     "ribbit-capital"
   ],
   "override": {
+    "fallback": "acquired",
     "board": {
       "ats": "greenhouse",
       "board": "cheddar"
     },
-    "why": "The Greenhouse board cheddar is Cheddar News, hiring reporters in New York and Washington, checked by hand. It never names cheddar.com, so a guess at it cannot be confirmed."
+    "why": "The Greenhouse board cheddar is Cheddar News, hiring reporters in New York and Washington, checked by hand. It never names cheddar.com, so a guess at it cannot be confirmed. Altice USA bought Cheddar in 2019 for about $200 million."
   }
 }

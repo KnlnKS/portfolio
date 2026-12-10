@@ -1,0 +1,16 @@
+{
+  "name": "General Magic",
+  "description": "We’re the fastest way for insurers to deploy AI-native interfaces across their product stack. With our agent Cell, insurance companies can launch AI agents that customers and employees can talk to directly over SMS, or…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "generalmagic"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live selling AI agents to insurers, and no sale or shutdown is reported."
+  }
+}

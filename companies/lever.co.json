@@ -1,9 +1,10 @@
 {
   "name": "Lever",
-  "status": "exited",
+  "status": "acquired",
   "description": "Talent Acquisition Suite that combines ATS + Talent CRM",
   "investors": [
     "index-ventures",
-    "y-combinator"
+    "y-combinator",
+    "scale-venture-partners"
   ]
 }

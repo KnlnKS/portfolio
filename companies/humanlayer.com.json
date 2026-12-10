@@ -1,6 +1,6 @@
 {
   "name": "HumanLayer",
-  "status": "exited",
+  "status": "acquired",
   "description": "The multiplayer control plane for your software factory",
   "investors": [
     "y-combinator"

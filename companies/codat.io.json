@@ -7,5 +7,9 @@
     "ats": "ashby",
     "board": "codat"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and it launched a new product in May 2026, with no sale reported."
+  }
 }

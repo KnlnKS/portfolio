@@ -7,5 +7,9 @@
     "ats": "greenhouse",
     "board": "lilasciences"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and redirects to lila.ai, its current brand, with no sale or shutdown reported."
+  }
 }

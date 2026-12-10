@@ -1,0 +1,16 @@
+{
+  "name": "Outtake",
+  "description": "Outtake agentic AI secures modern attack surfaces with advanced search, real-time threat classification, and automated response.",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "outtake"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current security products, and no sale or shutdown is reported."
+  }
+}

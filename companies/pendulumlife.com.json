@@ -1,8 +1,11 @@
 {
   "name": "Pendulum",
-  "description": "Pendulum Therapeutics believes therapies developed using evidence-based microbiome science and DNA sequencing can help heal the body from within. Armed with 13 patents and 42 pending, the company introduced its flagship…",
+  "status": "active",
+  "description": "Pendulum develops novel interventions that target the human microbiome to improve the lives of patients suffering from a variety of diseases. Its targeted formulations, made with natural bacterial strains, help…",
   "investors": [
-    "khosla-ventures"
+    "sequoia",
+    "khosla-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "lever",

@@ -1,6 +1,6 @@
 {
   "name": "RethinkDB",
-  "status": "exited",
+  "status": "acquired",
   "description": "The open source database for the realtime web.",
   "investors": [
     "y-combinator"

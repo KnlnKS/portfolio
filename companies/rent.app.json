@@ -1,0 +1,12 @@
+{
+  "name": "Rent App",
+  "description": "Split Pay is now Rent App. Rent App provides a digital platform designed to streamline rental payments and tenant management processes. The company enables tenants to make bank transfers directly to landlords without…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to splitpay.com, the live site of the same product under its Split Pay name."
+  }
+}

@@ -1,12 +1,19 @@
 {
   "name": "HeyGen",
+  "description": "HeyGen creates AI-generated videos from text, images, or audio, featuring avatars, voiceovers, and translations. It offers hyper-realistic avatars, text-based video editing, and automated multilingual dubbing. Users can…",
   "investors": [
-    "conviction"
+    "conviction",
+    "thrive-capital",
+    "bond"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "heygen"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

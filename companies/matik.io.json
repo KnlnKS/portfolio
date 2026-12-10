@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "matik"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live under matik.ai with current product pages, and no sale or shutdown was found."
+  }
 }

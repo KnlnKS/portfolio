@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "BlockFi filed for bankruptcy in November 2022 and wound down its business; the site is now only a wind-down notice."
+  }
 }

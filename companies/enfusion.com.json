@@ -1,0 +1,11 @@
+{
+  "name": "Enfusion",
+  "description": "Cloud-native, end-to-end software platform for institutional asset managers to streamline core investment operations",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Clearwater Analytics completed its roughly $1.5 billion acquisition of Enfusion on April 21, 2025."
+  }
+}

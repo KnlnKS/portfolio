@@ -1,6 +1,6 @@
 {
   "name": "Alooma",
-  "status": "exited",
+  "status": "acquired",
   "description": "Alooma is a real-time data pipeline as a service. We let you integrate any data source like databases, applications, and any API – with your own Amazon Redshift.",
   "investors": [
     "lightspeed"

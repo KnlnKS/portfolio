@@ -3,10 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "smartbear"
-  },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Private equity firms including Francisco Partners bought SmartBear from earlier owners, and it remains PE-owned."
+  }
 }

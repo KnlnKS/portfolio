@@ -1,5 +1,6 @@
 {
   "name": "Basiq",
+  "status": "active",
   "description": "Basiq is an aggregation platform for acquiring financial data. It provides access to financial institutions through APIs. Its platform utilizes financial solutions that inculdes personal financial management software,…",
   "investors": [
     "salesforce-ventures"

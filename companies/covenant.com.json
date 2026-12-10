@@ -8,5 +8,9 @@
     "ats": "comeet",
     "board": "covenantindustries/3b.00f"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind bot protection and it is described as a current defense company, with no sale or shutdown reported."
+  }
 }

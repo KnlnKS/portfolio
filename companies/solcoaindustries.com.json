@@ -1,8 +1,10 @@
 {
   "name": "Solcoa",
+  "status": "active",
   "description": "Making rare earth metals in America",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

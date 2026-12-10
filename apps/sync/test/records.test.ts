@@ -24,9 +24,9 @@ const REDDIT: CompanyRecord = {
   board: { ats: "greenhouse", board: "reddit" },
   investors: ["a16z"],
   name: "Reddit",
-  override: { aliases: ["redditinc.com"], status: "exited", why: "checked" },
+  override: { aliases: ["redditinc.com"], status: "public", why: "checked" },
   searched: 20_430,
-  status: "exited",
+  status: "public",
 };
 
 const inFolder = <A, E>(
@@ -52,7 +52,7 @@ describe("Records", () => {
   it("writes a record with its name first and its search as a date", () => {
     expect(recordText(REDDIT)).toBe(`{
   "name": "Reddit",
-  "status": "exited",
+  "status": "public",
   "investors": [
     "a16z"
   ],
@@ -62,7 +62,7 @@ describe("Records", () => {
   },
   "searched": "2025-12-08",
   "override": {
-    "status": "exited",
+    "status": "public",
     "aliases": [
       "redditinc.com"
     ],
@@ -129,20 +129,27 @@ describe("effective", () => {
   const BY_HAND = { ats: "ashby" as const, board: "acme" };
   const found = { ...ACME, board: ON_LEVER, guessed: true };
 
-  it("takes a person's board, name and status over what the sites said", () => {
+  it("takes a person's board, name and status over what the sites said, and a fallback status only where they say none", () => {
     expect(
       [
         found,
         { ...found, override: { board: null, why: "checked" } },
         { ...found, override: { board: BY_HAND, why: "checked" } },
         { ...found, override: { name: "ACME", why: "checked" } },
-        { ...found, override: { status: "exited" as const, why: "checked" } },
+        { ...found, override: { status: "acquired" as const, why: "checked" } },
         { ...found, status: "inactive" as const },
+        { ...found, status: "public" as const },
+        { ...found, override: { fallback: "active" as const, why: "checked" } },
+        {
+          ...found,
+          override: { fallback: "active" as const, why: "checked" },
+          status: "acquired" as const,
+        },
         {
           ...found,
           override: {
             board: ON_LEVER,
-            status: "exited" as const,
+            status: "acquired" as const,
             why: "checked",
           },
         },
@@ -155,9 +162,12 @@ describe("effective", () => {
       { board: null, guessed: false, name: "Acme", status: null },
       { board: BY_HAND, guessed: false, name: "Acme", status: null },
       { board: ON_LEVER, guessed: true, name: "ACME", status: null },
-      { board: null, guessed: false, name: "Acme", status: "exited" },
+      { board: null, guessed: false, name: "Acme", status: "acquired" },
       { board: null, guessed: false, name: "Acme", status: "inactive" },
-      { board: null, guessed: false, name: "Acme", status: "exited" },
+      { board: ON_LEVER, guessed: true, name: "Acme", status: "public" },
+      { board: ON_LEVER, guessed: true, name: "Acme", status: "active" },
+      { board: null, guessed: false, name: "Acme", status: "acquired" },
+      { board: null, guessed: false, name: "Acme", status: "acquired" },
     ]);
   });
 });

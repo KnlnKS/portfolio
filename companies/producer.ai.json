@@ -1,6 +1,6 @@
 {
   "name": "Producer",
-  "status": "exited",
+  "status": "acquired",
   "description": "Your personal AI music agent",
   "investors": [
     "south-park-commons"

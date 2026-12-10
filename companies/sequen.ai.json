@@ -1,0 +1,16 @@
+{
+  "name": "Sequen",
+  "description": "The world's largest consumer companies use Sequen to develop ranking models they own, to generate revenue.",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sequen-ai"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "coolplanet.com shows only a blank placeholder titled 'Your Site Title', and no sign of the biocarbon company's operations was found."
+  }
 }

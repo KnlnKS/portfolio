@@ -1,11 +1,16 @@
 {
   "name": "Seso",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "bond"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "sesolabor"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

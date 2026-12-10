@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Powerful financial tools to help you grow and manage your money.",
   "investors": [
-    "greylock"
+    "greylock",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",

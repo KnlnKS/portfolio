@@ -4,5 +4,9 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "HireVue announced its own acquisition of Hireguide's technology in March 2026, and no sale of HireVue was found."
+  }
 }

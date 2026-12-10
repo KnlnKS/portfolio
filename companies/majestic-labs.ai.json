@@ -1,6 +1,6 @@
 {
-  "name": "Majestic Labs ai",
-  "description": "Majestic Labs AI builds power-efficient AI servers for the largest and most advanced AI workloads.",
+  "name": "Majestic Labs",
+  "description": "Majestic Labs is reimagining AI infrastructure for the world’s most demanding workloads. Today, organizations are forced to overprovision expensive compute just to access the required memory their models need. Majestic…",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "comeet",
     "board": "majesticlabs/aa.004"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

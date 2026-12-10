@@ -3,11 +3,16 @@
   "description": "Nevis is an AI platform built for wealth management that automates the core operational work of advisory firms. It removes manual processes across meetings, tasks, account opening and day-to-day operations, allowing…",
   "investors": [
     "sequoia",
-    "ribbit-capital"
+    "ribbit-capital",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "nevis"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live describing a current AI platform for wealth managers, and no sale is reported."
+  }
 }

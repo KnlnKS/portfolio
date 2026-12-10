@@ -1,0 +1,13 @@
+{
+  "name": "Knox",
+  "status": "active",
+  "description": "FedRAMP as a service",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "knox-systems"
+  },
+  "searched": "2026-12-10"
+}

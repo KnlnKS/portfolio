@@ -4,5 +4,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "siphox.com forwards to the live siphoxhealth.com, and no sale or shutdown is reported."
+  }
 }

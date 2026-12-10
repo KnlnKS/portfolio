@@ -9,5 +9,9 @@
     "ats": "rippling",
     "board": "scope3pbc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "scope3.com forwards to apostra.com, which presents 'Scope3 by Apostra' as a live ad-tech business, so the company continues under a new name."
+  }
 }

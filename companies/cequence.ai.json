@@ -4,5 +4,9 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site shows a 2026 copyright and June 2026 coverage reports a record quarter, with no acquisition found."
+  }
 }

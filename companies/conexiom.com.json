@@ -1,0 +1,17 @@
+{
+  "name": "Conexiom",
+  "description": "Supply chain document automation software for distributors and manufacturers’ order-to-cash and procure-to-pay processes",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "conexiom"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

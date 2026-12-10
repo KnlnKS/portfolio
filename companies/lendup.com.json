@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "The original LendUp stopped operating around 2021, and the domain now hosts an unrelated loan-matching service founded in 2022."
+  }
 }

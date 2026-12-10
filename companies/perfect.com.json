@@ -1,7 +1,13 @@
 {
   "name": "Perfect",
+  "description": "Personalized live shopping experiences through AI-generated video",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current content, and no sale or shutdown is reported."
+  }
 }

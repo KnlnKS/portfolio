@@ -1,0 +1,11 @@
+{
+  "name": "Heptagon Advanced Micro-Optics",
+  "description": "Intelligent micro optics systems for smart devices",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "ams acquired Heptagon in 2016, and the domain now serves ams-osram."
+  }
+}

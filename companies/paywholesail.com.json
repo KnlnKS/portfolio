@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "wholesail-inc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to wholesail.ai, a live site with current products, and no sale or shutdown is reported."
+  }
 }

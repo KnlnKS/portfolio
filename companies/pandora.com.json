@@ -1,6 +1,6 @@
 {
   "name": "Pandora",
-  "status": "exited",
+  "status": "acquired",
   "description": "Internet music and radio discovery service.",
   "investors": [
     "greylock"

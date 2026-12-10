@@ -4,9 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "cosmoslabs"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "The Interchain Foundation acquired Skip on December 10, 2024, and the team later became Cosmos Labs."
+  }
 }

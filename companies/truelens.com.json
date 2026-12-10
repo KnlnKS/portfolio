@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "truelens.com now redirects to an unrelated eyewear shop, with no sign TrueLens lives on elsewhere."
+  }
 }

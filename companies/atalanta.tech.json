@@ -1,0 +1,13 @@
+{
+  "name": "Atalanta",
+  "status": "active",
+  "description": "Mathematical AI company whose vision is to bring provably correct decision-making to the world's most important missions",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atalanta"
+  },
+  "searched": "2026-12-10"
+}

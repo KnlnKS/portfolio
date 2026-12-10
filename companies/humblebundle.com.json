@@ -1,10 +1,11 @@
 {
   "name": "Humble Bundle",
+  "status": "acquired",
   "description": "Humble Bundle is a digital content distribution service, now a part of Ziff Davis.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "y-combinator"
   ],
-  "searched": "2026-12-08",
   "override": {
     "aliases": [
       "humble.com"

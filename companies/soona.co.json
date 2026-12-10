@@ -1,8 +1,12 @@
 {
   "name": "soona",
-  "description": "Creative at scale for brands with standards. Loved by over 20K+ brands from small business to 10-figure enterprise. How it works: • Book in minutes - not weeks • Join your shoot & approve in real-time • Order assets &…",
+  "description": "Producing high-quality content virtually for e-commerce merchants.",
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

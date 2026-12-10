@@ -5,10 +5,11 @@
     "craft-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "trellis"
     },
-    "why": "The Lever board trellis is Trellis, checked by hand: postings describe Trellis's AI analysis of state trial court records, matching the legal research platform. trellis.law links no board that discovery could find or confirm."
+    "why": "The Lever board trellis is Trellis, checked by hand: postings describe Trellis's AI analysis of state trial court records, matching the legal research platform. trellis.law links no board that discovery could find or confirm. Its site responds, though it blocks automated access, and no sale or shutdown was found."
   }
 }

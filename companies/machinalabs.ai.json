@@ -4,10 +4,11 @@
     "nventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "ashby",
       "board": "machina-labs"
     },
-    "why": "The Ashby board machina-labs is Machina Labs, checked by hand: its postings describe Machina Labs' robotic metal forming factories in Chatsworth CA. machinalabs.ai links no board that discovery could find or confirm."
+    "why": "The Ashby board machina-labs is Machina Labs, checked by hand: its postings describe Machina Labs' robotic metal forming factories in Chatsworth CA. machinalabs.ai links no board that discovery could find or confirm. Its site is live and no sale or shutdown is reported."
   }
 }

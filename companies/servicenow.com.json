@@ -1,6 +1,6 @@
 {
   "name": "ServiceNow",
-  "status": "exited",
+  "status": "public",
   "description": "ServiceNow is a digital workflow engine that increases productivity by simplifying work. Its suite of products make it easy to predict, prioritize and proactively manage work.",
   "investors": [
     "sequoia",

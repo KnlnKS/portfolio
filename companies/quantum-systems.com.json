@@ -1,0 +1,11 @@
+{
+  "name": "Quantum Systems",
+  "investors": [
+    "bond"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind a Cloudflare check, and no sale or shutdown was found."
+  }
+}

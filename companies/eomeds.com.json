@@ -4,5 +4,8 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "eomeds.com no longer resolves, and a CB Insights profile reports EveryONE Medicines ceased operations in March 2026."
+  }
 }

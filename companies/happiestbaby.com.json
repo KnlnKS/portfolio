@@ -1,10 +1,15 @@
 {
   "name": "Happiest Baby",
-  "description": "Happiest Baby (www.happiestbaby.com) is a mission-driven technology company dedicated to helping parents succeed at their most important job—raising healthy, happy children. Happiest Baby created SNOO, the world's first…",
+  "description": "Founded by renowned pediatrician and best-selling author Dr. Harvey Karp, Happiest Baby is commercializing a technology breakthrough to revolutionize infant sleep gear and seeks to become the dominant brand for child…",
   "investors": [
     "lux-capital",
     "obvious-ventures",
-    "gv"
+    "gv",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current SNOO products, and no sale or shutdown is reported."
+  }
 }

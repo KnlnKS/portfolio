@@ -1,0 +1,13 @@
+{
+  "name": "Concept",
+  "status": "active",
+  "description": "Concept builds Operator, an AI agent that learns a company’s goals and workflows, identifies work that needs attention, and completes it across connected business tools.",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "concept"
+  },
+  "searched": "2026-12-10"
+}

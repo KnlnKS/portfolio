@@ -1,8 +1,12 @@
 {
   "name": "Vosbor",
-  "description": "Vosbor is a global digital marketplace for bulk agricultural commodities trade. It connects, communicates, and trades corn, wheat, soybeans, palm oil, and 14 other agricultural commodities in a transparent and secure…",
+  "description": "Vosbor is the first digital marketplace for global trade in bulk agricultural commodities.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "vosbor.com forwards to the live vosbor.ai site, and no sale or shutdown is reported."
+  }
 }

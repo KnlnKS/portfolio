@@ -59,28 +59,27 @@ export const aside = (name: string) => {
 };
 
 const WORDS: Readonly<Record<string, CompanyStatus>> = {
-  acquired: "exited",
+  acquired: "acquired",
   active: "active",
   current: "active",
-  exit: "exited",
-  exited: "exited",
-  exits: "exited",
   inactive: "inactive",
-  ipo: "exited",
-  "m&a": "exited",
+  ipo: "public",
+  "m&a": "acquired",
   private: "active",
-  public: "exited",
-  spac: "exited",
+  public: "public",
+  spac: "public",
 };
 
 export const statusOf = (word = "") => WORDS[word.trim().toLowerCase()];
 
+const ACQUIRED = /\b(?:ac?quired|acquisition|m&a|merged)\b/iu;
+const PUBLIC = /\b(?:ipo|public(?:ly)?)\b/iu;
 const TICKER = /^\s*[A-Z]+:/u;
-const EXIT =
-  /\b(?:ac?quired|acquisition|exited|ipo|m&a|merged|public(?:ly)?|sold)\b/iu;
 
 export const exitIn = (prose = ""): CompanyStatus | undefined =>
-  TICKER.test(prose) || EXIT.test(prose) ? "exited" : undefined;
+  (ACQUIRED.test(prose) && "acquired") ||
+  ((TICKER.test(prose) || PUBLIC.test(prose)) && "public") ||
+  undefined;
 
 type Sourced<A, R> = Effect.Effect<A, SourceError, R>;
 

@@ -4,5 +4,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Skyscanner bought Trip.com, formerly Gogobot, in 2016; this domain is the buyer's."
+  }
 }

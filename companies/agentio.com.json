@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "agentio"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and describes a current AI-native creator advertising platform."
+  }
 }

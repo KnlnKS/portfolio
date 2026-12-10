@@ -4,5 +4,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The EVE Online maker, now branded Fenris Creations, operates independently as a private company; its domain forwards to fenris.com."
+  }
 }

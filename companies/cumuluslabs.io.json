@@ -1,7 +1,7 @@
 {
   "name": "Cumulus Labs",
   "status": "active",
-  "description": "The Fastest Multimodal Inference OS",
+  "description": "GPU cloud with custom inference SLAs",
   "investors": [
     "y-combinator"
   ],

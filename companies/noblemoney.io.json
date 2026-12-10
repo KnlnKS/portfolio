@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Qenta acquired Noble Money, an Austin digital currency company, on August 17, 2022."
+  }
 }

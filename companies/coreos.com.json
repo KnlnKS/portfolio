@@ -1,6 +1,6 @@
 {
   "name": "CoreOS",
-  "status": "exited",
+  "status": "acquired",
   "description": "Open source tools of modern distributed systems.",
   "investors": [
     "y-combinator",

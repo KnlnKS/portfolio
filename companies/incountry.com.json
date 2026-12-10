@@ -1,0 +1,12 @@
+{
+  "name": "InCountry",
+  "description": "InCountry AgentCloak powers data protection at the nexus of AI, identity, and sovereignty. Our products deliver AI data minimization and cross-border AI sovereignty for AI agents, profile data residency for Identity and…",
+  "investors": [
+    "felicis"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and promotes its current AgentCloak product, and no sale or shutdown was found."
+  }
+}

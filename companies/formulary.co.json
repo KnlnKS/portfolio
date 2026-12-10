@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "formulary"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to formulary.ai, which is live with a 2026 copyright and shows no sale or shutdown."
+  }
 }

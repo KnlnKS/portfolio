@@ -1,6 +1,7 @@
 {
   "name": "PageUp",
-  "status": "exited",
+  "status": "acquired",
+  "description": "Cloud-based Unified Talent Management Software",
   "investors": [
     "battery-ventures"
   ]

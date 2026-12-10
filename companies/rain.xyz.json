@@ -2,11 +2,16 @@
   "name": "Rain",
   "description": "Rain develops and operates cutting edge digital asset authorization and settlement infrastructure in concert with its innovative payment card solutions. By connecting blockchain settlement with traditional financial…",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "rain"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current stablecoin card products, and no sale or shutdown is reported."
+  }
 }

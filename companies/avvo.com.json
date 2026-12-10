@@ -3,5 +3,8 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Internet Brands acquired Avvo in 2018, and the site continues as part of it."
+  }
 }

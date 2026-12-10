@@ -4,5 +4,8 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Ctrip (Trip.com Group) acquired Skyscanner in 2016 for about 1.4 billion pounds."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Copia",
-  "description": "Copia Automation delivers modern developer tools for industrial automation. Built for automation and control engineers, Copia’s flagship offering provides Git-based source control for PLC programming. Copia’s robust…",
+  "description": "Copia builds developer tools for industrial automation.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "lever",
     "board": "copia"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind bot protection, and no sale or shutdown is reported."
+  }
 }

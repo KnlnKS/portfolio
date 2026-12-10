@@ -8,5 +8,9 @@
     "board": "yext"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Yext still trades on the NYSE as YEXT, and its site is live and says it acquired Flamel."
+  }
 }

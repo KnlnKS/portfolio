@@ -5,9 +5,8 @@
     "menlo-ventures",
     "8vc"
   ],
-  "board": {
-    "ats": "lever",
-    "board": "synthego"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Synthego went through a 2025 bankruptcy sale of its assets, and its site now presents a CRISPR and molecular diagnostics guide under new ownership."
+  }
 }

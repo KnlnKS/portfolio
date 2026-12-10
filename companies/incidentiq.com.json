@@ -1,0 +1,12 @@
+{
+  "name": "Incident IQ",
+  "description": "Incident IQ is a K-12 tech support & asset management platform that manages the hardware, software & systems today's classrooms rely on.",
+  "investors": [
+    "iconiq"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current K-12 products, and no sale or shutdown is reported."
+  }
+}

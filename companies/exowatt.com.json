@@ -1,8 +1,10 @@
 {
   "name": "Exowatt",
   "status": "active",
+  "description": "Next-generation renewable energy",
   "investors": [
-    "a16z"
+    "a16z",
+    "felicis"
   ],
   "override": {
     "board": {

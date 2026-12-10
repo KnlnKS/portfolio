@@ -1,12 +1,17 @@
 {
-  "name": "Mendaera, Inc.",
-  "description": "Mendaera is a medtech startup that focuses on developing advanced healthcare technologies, particularly in robotics and diagnostic tools. Mendaera envisions digitizing clinical judgment and technical expertise to ensure…",
+  "name": "Mendaera",
+  "description": "Mendaera is a stealth company working at the intersection of health care and technology.",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "threshold-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "mendaerainc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with its Focalist handheld robotic product, and no sale or shutdown was found."
+  }
 }

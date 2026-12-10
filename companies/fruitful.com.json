@@ -1,8 +1,9 @@
 {
   "name": "Fruitful",
-  "description": "Fruitful is the financial membership helping Americans understand, organize, and optimize their finances. Fruitful provides one-on-one financial guidance tailored to members’ unique lifestyles, goals, and stressors,…",
+  "description": "Fruitful is an app that offers personalized financial advice to users.",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "8vc"
   ],
   "board": {
     "ats": "greenhouse",
@@ -11,9 +12,10 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
+    "fallback": "active",
     "aliases": [
       "fruitful.co"
     ],
-    "why": "fruitful.co forwards to fruitful.com, the same company's site, checked on 2026-12-09."
+    "why": "fruitful.co forwards to fruitful.com, the same company's site, checked on 2026-12-09. Its site is live with a current financial guidance offering and no sale is reported."
   }
 }

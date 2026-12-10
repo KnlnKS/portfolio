@@ -1,10 +1,12 @@
 {
   "name": "Snowflake",
-  "status": "exited",
-  "description": "Snowflake delivers the Data Cloud — a global network where thousands of organizations mobilize data with near-unlimited scale, concurrency, and performance. Inside the Data Cloud, organizations unite their siloed data,…",
+  "status": "public",
+  "description": "Snowflake powers the data cloud. It is a solution for all things data: warehousing, lakes, engineering, science, application development and sharing. It allows organizations to unite their siloed data, easily discover…",
   "investors": [
+    "sequoia",
     "salesforce-ventures",
-    "coatue"
+    "coatue",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",

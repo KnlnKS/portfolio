@@ -1,8 +1,10 @@
 {
   "name": "Aaru",
   "status": "active",
+  "description": "Rethinking the science of prediction",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

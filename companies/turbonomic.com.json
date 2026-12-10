@@ -1,0 +1,11 @@
+{
+  "name": "Turbonomic",
+  "description": "Application resource management platform that ensures applications always get the compute, storage, and network they need to perform",
+  "investors": [
+    "iconiq"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "IBM acquired Turbonomic in 2021, and the domain now redirects to IBM's Turbonomic product page."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "Bouncer",
-  "status": "exited",
+  "status": "acquired",
   "description": "SDK for scanning and verifying credit cards and photo IDs in mobile…",
   "investors": [
     "y-combinator"

@@ -1,0 +1,12 @@
+{
+  "name": "Flatfile",
+  "description": "Obvious develops an AI-powered workspace platform for creating and managing business content, workflows, and applications. The platform enables users to generate documents, spreadsheets, presentations, dashboards,…",
+  "investors": [
+    "scale-venture-partners"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no acquisition or shutdown is reported; the description given belongs to another company."
+  }
+}

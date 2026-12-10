@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The site still resolves and Insight's portfolio lists it as Russia's procurement marketplace, with no sale or shutdown found."
+  }
 }

@@ -4,5 +4,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "51WORLD listed on the Hong Kong Stock Exchange (code 6651) on December 30, 2025."
+  }
 }

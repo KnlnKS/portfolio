@@ -1,0 +1,14 @@
+{
+  "name": "Nayya",
+  "status": "active",
+  "description": "Insurance benefits experience and management platform.",
+  "investors": [
+    "felicis",
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nayya"
+  },
+  "searched": "2026-12-10"
+}

@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Software delivery built for machine scale.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

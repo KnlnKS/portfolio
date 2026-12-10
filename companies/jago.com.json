@@ -3,5 +3,9 @@
   "investors": [
     "ribbit-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Bank Jago is listed on the Indonesia Stock Exchange as ARTO."
+  }
 }

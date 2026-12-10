@@ -1,0 +1,12 @@
+{
+  "name": "Sunshine",
+  "description": "Sunshine creates advanced technology to make mundane tasks effortless, free up time, and make it easier to be thoughtful. With its suite of consumer services, Sunshine aims to put people first and use technology to help…",
+  "investors": [
+    "felicis"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Sunshine, founded by Marissa Mayer, now runs as Dazzle, and sunshine.com serves the Dazzle site."
+  }
+}

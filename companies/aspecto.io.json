@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "SmartBear acquired Aspecto in March 2023 and folded it into BugSnag."
+  }
 }

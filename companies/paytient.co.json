@@ -1,0 +1,13 @@
+{
+  "name": "Paytient",
+  "status": "active",
+  "description": "Employer-sponsored payment platform for employees' medical expenses",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "paytient"
+  },
+  "searched": "2026-12-10"
+}

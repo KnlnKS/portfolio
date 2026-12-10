@@ -1,9 +1,11 @@
 {
-  "name": "inDrive",
+  "name": "InDrive",
   "status": "active",
-  "description": "inDrive is a global mobility and urban services platform. The inDrive app has been downloaded over 240 million times and was the second most downloaded mobility app in 2022 and 2023. In addition to ride-hailing, inDrive…",
+  "description": "InDrive is a global mobility and urban services platform. In addition to ride-hailing, InDrive provides an expanding list of urban services, including intercity transportation, freight delivery, task assistance, courier…",
   "investors": [
-    "general-catalyst"
+    "insight-partners",
+    "general-catalyst",
+    "bond"
   ],
   "searched": "2026-12-08",
   "override": {

@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "sfxii.com does not respond, and SFX Entertainment went bankrupt in 2016 with no successor found."
+  }
 }

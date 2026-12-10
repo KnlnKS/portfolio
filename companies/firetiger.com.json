@@ -1,6 +1,6 @@
 {
   "name": "Firetiger",
-  "status": "exited",
+  "status": "acquired",
   "description": "Firetiger is the operations layer for the agentic coding era. Its AI agents combine production observability data, codebase understanding and business context to identify reliability and performance issues, then steer…",
   "investors": [
     "sequoia"

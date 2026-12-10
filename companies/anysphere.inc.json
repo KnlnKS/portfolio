@@ -1,0 +1,12 @@
+{
+  "name": "Anysphere",
+  "description": "Anysphere is an artificial intelligence software company that develops Cursor, an AI-powered code editor and software development platform. The company focuses on helping developers write, edit, debug, and manage code…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "It makes the Cursor code editor, and its site is live with no sale reported."
+  }
+}

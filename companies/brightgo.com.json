@@ -7,5 +7,9 @@
     "ats": "dover",
     "board": "brightgo"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright and current product pages, and no sale or shutdown is reported."
+  }
 }

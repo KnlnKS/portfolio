@@ -1,0 +1,12 @@
+{
+  "name": "Fetch Rewards",
+  "description": "Mobile shopping platform that rewards shoppers with savings on everyday purchases by simply scanning a receipt",
+  "investors": [
+    "iconiq"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site now runs at fetch.com with current products, and no sale or shutdown is reported."
+  }
+}

@@ -5,7 +5,7 @@
     "insight-partners"
   ],
   "override": {
-    "status": "exited",
+    "status": "acquired",
     "why": "BigPanda acquired Velocity in November 2025, and velocity.tech forwards to bigpanda.io."
   }
 }

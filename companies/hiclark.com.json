@@ -7,5 +7,9 @@
     "ats": "ashby",
     "board": "noto"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "hiclark.com now forwards to Noto (withnoto.com), a live lesson-business software site, which looks like the same company renamed."
+  }
 }

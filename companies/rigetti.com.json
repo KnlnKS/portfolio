@@ -1,12 +1,13 @@
 {
   "name": "Rigetti Quantum Computing",
-  "status": "exited",
+  "status": "public",
   "description": "Building cloud-deployed quantum computers to solve humanity's most pressing and valuable problems",
   "investors": [
     "a16z",
     "bessemer",
     "lux-capital",
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "lever",

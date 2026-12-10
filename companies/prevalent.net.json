@@ -3,9 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "mitratech"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Mitratech acquired Prevalent in 2024."
+  }
 }

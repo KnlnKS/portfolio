@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "upollo.ai now serves an unrelated online-casino affiliate page, with no sign the company lives on elsewhere."
+  }
 }

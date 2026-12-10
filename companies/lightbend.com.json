@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Haveli Investments took Lightbend private in 2022, and the company now trades as Akka at akka.io."
+  }
 }

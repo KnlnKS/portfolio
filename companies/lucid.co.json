@@ -1,0 +1,16 @@
+{
+  "name": "Lucid",
+  "description": "Visual collaboration suite that enables teams to see and build the future with virtual whiteboarding, intelligent diagramming, and cloud visualization",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lucidsoftware"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds (bot-blocked) and Lucid is still operating independently, with no sale reported."
+  }
+}

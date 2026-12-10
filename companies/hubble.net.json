@@ -1,6 +1,6 @@
 {
   "name": "Hubble",
-  "status": "exited",
+  "status": "acquired",
   "description": "Asset intelligence platform",
   "investors": [
     "accel"

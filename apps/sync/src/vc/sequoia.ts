@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { capture, fetchJson, fetchText, maybe } from "../http.ts";
-import { investor, withBoard } from "./connector.ts";
+import { exitIn, investor, withBoard } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
 
@@ -33,9 +33,7 @@ const listed = Effect.gen(function* listed() {
             {
               description: lines.find((line) => !DOMAIN.test(line)),
               name: (title ?? "").replace(/ \| Sequoia Capital$/u, ""),
-              status: lines.some((line) => EXIT.test(line))
-                ? "exited"
-                : undefined,
+              status: exitIn(lines.findLast((line) => EXIT.test(line))),
               website: lines.find((line) => DOMAIN.test(line)),
             },
           ]

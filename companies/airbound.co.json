@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "airbound"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Reported a $37 million Series A in August 2026 and a drone delivery deal with Andhra Pradesh."
+  }
 }

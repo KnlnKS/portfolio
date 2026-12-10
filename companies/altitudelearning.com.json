@@ -4,5 +4,8 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Higher Ground Education acquired Altitude Learning's platform and team in January 2021, and the domain now shows Guidepost Montessori."
+  }
 }

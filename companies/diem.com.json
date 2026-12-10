@@ -3,5 +3,8 @@
   "investors": [
     "ribbit-capital"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "Diem Association wound down in January 2022 and sold its assets to Silvergate; its site is frozen at 2022."
+  }
 }

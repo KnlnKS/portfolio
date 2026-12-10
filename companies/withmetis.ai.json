@@ -1,6 +1,6 @@
 {
   "name": "Metis",
-  "status": "exited",
+  "status": "acquired",
   "description": "Infrastructure to build reliable agents",
   "investors": [
     "y-combinator"

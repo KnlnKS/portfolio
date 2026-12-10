@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "spellbook.com"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to spellbook.com, which is live with current products, and no sale or shutdown is reported."
+  }
 }

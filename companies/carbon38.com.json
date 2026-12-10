@@ -4,5 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "BC Brands acquired Carbon38 in January 2024, per CB Insights, and the site is still live."
+  }
 }

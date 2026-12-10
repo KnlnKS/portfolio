@@ -1,0 +1,12 @@
+{
+  "name": "Relativity",
+  "description": "E-Discovery software solution that helps corporations, governments, and law firms manage litigation, investigation, and FOIA requests",
+  "investors": [
+    "iconiq"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and Relativity remains a private company."
+  }
+}

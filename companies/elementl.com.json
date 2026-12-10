@@ -3,5 +3,9 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to dagster.io, the product of Elementl (now Dagster Labs), which is still operating."
+  }
 }

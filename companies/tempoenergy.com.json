@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "tempo"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds (blocked to automated requests) and the company, formerly Redoxblox, has no reported sale or shutdown."
+  }
 }

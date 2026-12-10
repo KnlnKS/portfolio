@@ -1,7 +1,9 @@
 {
   "name": "CodeRabbit",
+  "status": "active",
   "investors": [
-    "nventures"
+    "nventures",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "ashby",

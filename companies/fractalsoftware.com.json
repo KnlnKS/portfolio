@@ -5,10 +5,11 @@
     "8vc"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "greenhouse",
       "board": "fractalsoftware"
     },
-    "why": "The Greenhouse board fractalsoftware is Fractal, checked by hand: posting describes Fractal launching vertical SaaS startups. fractalsoftware.com links no board that discovery could find or confirm."
+    "why": "The Greenhouse board fractalsoftware is Fractal, checked by hand: posting describes Fractal launching vertical SaaS startups. fractalsoftware.com links no board that discovery could find or confirm. Its site is live and no sale or shutdown is reported."
   }
 }

@@ -1,11 +1,17 @@
 {
   "name": "Savvy",
+  "description": "Savvy Wealth is a technology-enabled wealth management firm that provides a digital-first platform for financial advisors centered around optimizing human financial advice. With this platform, financial advisors utilize…",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "savvy"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

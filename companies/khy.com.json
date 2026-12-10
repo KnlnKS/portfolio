@@ -1,0 +1,12 @@
+{
+  "name": "Khy",
+  "description": "Operator of a clothing brand intended to offer modern clothing collections. The company aims to redefine clothing through edited collections by collaborating with other famous brands and global designers with a blend of…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current collections, and no sale or shutdown is reported."
+  }
+}

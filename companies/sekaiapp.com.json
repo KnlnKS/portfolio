@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "sekai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "sekaiapp.com forwards to sekai.ai, the same company's live site."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Runwise",
-  "description": "Runwise is a wireless control, sensor network, and software platform to better operate heating systems. Its mission is to enable buildings to run more efficiently using intelligent and easy-to-install wireless hardware…",
+  "description": "Runwise is the first end-to-end boiler and heating system management platform—saving owners money, increasing tenant comfort, and radically lowering carbon output.",
   "investors": [
     "menlo-ventures"
   ],
@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "runwise"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown was found."
+  }
 }

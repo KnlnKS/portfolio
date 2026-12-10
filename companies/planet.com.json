@@ -1,10 +1,11 @@
 {
   "name": "Planet",
-  "status": "exited",
-  "description": "Planet is a startup based in San Francisco and founded by former NASA employees that collects information about its changing planet via a fleet of compact, highly capable Earth-imaging satellites. The broad coverage and…",
+  "status": "public",
+  "description": "Planet operates the largest-ever fleet of Earth-imaging satellites to frequently image the entire planet and provide open access to that information. The company listed publicly [NYSE: PL] in 2021.",
   "investors": [
     "lux-capital",
-    "obvious-ventures"
+    "obvious-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",

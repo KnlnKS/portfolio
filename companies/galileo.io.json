@@ -1,6 +1,6 @@
 {
   "name": "Galileo",
-  "description": "Galileo provides high-touch, data-driven, multi-specialty, longitudinal care to a diverse and complex patient population—over the phone, at home, and everywhere in between. Regional and national health plans, employers,…",
+  "description": "Galileo pairs technology with thoughtful clinical design to make the highest quality healthcare affordable to everyone.",
   "investors": [
     "lux-capital",
     "8vc"
@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "galileo"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live offering virtual care and no sale or shutdown is reported."
+  }
 }

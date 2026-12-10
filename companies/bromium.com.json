@@ -1,6 +1,6 @@
 {
   "name": "Bromium",
-  "status": "exited",
+  "status": "acquired",
   "description": "A new desktop virtualization solution that runs on existing devices by creating micro-VMs; every time the user initiates a new transaction, they create a thin in-memory clone of a VM state; everything is isolated in its…",
   "investors": [
     "a16z",

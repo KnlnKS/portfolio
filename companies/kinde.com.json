@@ -1,0 +1,12 @@
+{
+  "name": "Kinde",
+  "description": "Kinde is a fully-integrated developer platform, providing SaaS and AI app infrastructure to thousands of businesses globally. Get started for free in minutes using one of over 20 SDKs. - Comprehensive authentication:…",
+  "investors": [
+    "felicis"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
+}

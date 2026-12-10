@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "noteable.io returns no content, and the Noteable notebook product was wound down in 2023 to 2024."
+  }
 }

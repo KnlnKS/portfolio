@@ -8,5 +8,9 @@
     "ats": "lever",
     "board": "wealthfront"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Wealthfront listed on NASDAQ as WLTH in its December 2025 IPO."
+  }
 }

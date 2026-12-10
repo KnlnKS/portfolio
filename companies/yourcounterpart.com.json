@@ -1,0 +1,13 @@
+{
+  "name": "Counterpart",
+  "status": "active",
+  "description": "Insurance experts with AI driven underwriting and claims technology",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "counterpart"
+  },
+  "searched": "2026-12-10"
+}

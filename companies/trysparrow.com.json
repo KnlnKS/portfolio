@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "sparrow"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to sparrow.com, which is live with a 2026 copyright and no sale or shutdown is reported."
+  }
 }

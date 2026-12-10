@@ -1,6 +1,6 @@
 {
   "name": "Benchmark",
-  "status": "exited",
+  "status": "acquired",
   "description": "Decision infrastructure for investment firms",
   "investors": [
     "y-combinator"

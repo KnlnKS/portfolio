@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "comun"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with its current mobile money product, and no sale or shutdown is reported."
+  }
 }

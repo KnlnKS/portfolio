@@ -1,0 +1,16 @@
+{
+  "name": "ŌURA",
+  "description": "Oura helps gives you unlimited access to data and information about your body, so that you can make more informed decisions, and lead a better, healthier life.",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "oura"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live selling the Oura ring, and no sale or shutdown is reported."
+  }
+}

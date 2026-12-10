@@ -1,0 +1,12 @@
+{
+  "name": "Maisonette",
+  "description": "Maisonette provides an online shopping platform that offers baby and children's fashion and lifestyle products. The platform curates and aggregates a diverse and differentiated assortment of quality apparel,…",
+  "investors": [
+    "thrive-capital"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its shop site is live and no sale or shutdown was found."
+  }
+}

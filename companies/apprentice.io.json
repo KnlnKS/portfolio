@@ -1,9 +1,10 @@
 {
-  "name": "Apprentice",
+  "name": "apprentice.io",
   "status": "active",
   "description": "Apprentice is The Manufacturing AI Company. Since 2014, we've built intelligent, mission-critical systems that empower teams to automate workflows they never thought possible. Our proprietary AI model, Apprentice 4.1,…",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

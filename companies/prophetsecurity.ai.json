@@ -1,8 +1,9 @@
 {
   "name": "Prophet Security",
   "status": "active",
-  "description": "Agentic AI SOC analyst",
+  "description": "Empowering cybersecurity analysts with generative AI, cutting mean time to threat response by 10x.",
   "investors": [
+    "bain-capital-ventures",
     "accel"
   ],
   "board": {

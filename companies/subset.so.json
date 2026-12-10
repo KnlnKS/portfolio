@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "subset.so returns a Vercel deployment-disabled error, and no successor or announcement was found."
+  }
 }

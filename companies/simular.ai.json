@@ -1,9 +1,11 @@
 {
   "name": "Simular",
+  "status": "active",
   "description": "AI agents that use your computer",
   "investors": [
     "south-park-commons",
-    "nventures"
+    "nventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

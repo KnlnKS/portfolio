@@ -1,10 +1,16 @@
 {
   "name": "Ginkgo Bioworks",
-  "status": "exited",
-  "description": "Developer of biological engineering products and custom microbes",
+  "status": "public",
+  "description": "Our mission is to make biology easier to engineer.",
   "investors": [
+    "y-combinator",
     "felicis"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ginkgobioworks"
+  },
+  "searched": "2026-12-10",
   "override": {
     "aliases": [
       "ginkgobioworks.com"

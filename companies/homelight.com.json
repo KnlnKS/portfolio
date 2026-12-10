@@ -1,9 +1,11 @@
 {
   "name": "HomeLight",
+  "status": "active",
   "description": "HomeLight is a marketplace for connecting home sellers with the best real estate agents.",
   "investors": [
     "menlo-ventures",
-    "gv"
+    "gv",
+    "zeev-ventures"
   ],
   "board": {
     "ats": "greenhouse",

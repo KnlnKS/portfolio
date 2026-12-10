@@ -5,10 +5,11 @@
     "menlo-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "lever",
       "board": "delfidiagnostics"
     },
-    "why": "The Lever board delfidiagnostics is Delfi Diagnostics, checked by hand: postings describe DELFI Diagnostics' blood-based cancer detection tests. delfidiagnostics.com links no board that discovery could find or confirm."
+    "why": "The Lever board delfidiagnostics is Delfi Diagnostics, checked by hand: postings describe DELFI Diagnostics' blood-based cancer detection tests. delfidiagnostics.com links no board that discovery could find or confirm. Its site is live with current content, and no sale or shutdown is reported."
   }
 }

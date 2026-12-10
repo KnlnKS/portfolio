@@ -1,10 +1,10 @@
 {
   "name": "Indian Energy Exchange (IEX)",
-  "status": "exited",
+  "status": "public",
   "description": "The Indian Energy Exchange provides an automated trading platform for the physical delivery of electricity, renewable energy, and certificates, utilizing advanced trading technology. It supports multiple market…",
   "investors": [
     "lightspeed",
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10"
 }

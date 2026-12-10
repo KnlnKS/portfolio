@@ -8,5 +8,9 @@
     "ats": "bamboohr",
     "board": "myeloidtherapeutics"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "myeloidtx.com redirects to createmedicines.com, the company's new name, which is live."
+  }
 }

@@ -1,10 +1,11 @@
 {
   "name": "Supabase",
   "status": "active",
-  "description": "Build in a weekend. Scale to millions. Supabase is the Postgres development platform. Start your project with a Postgres Database, Authentication, instant APIs, and realtime subscriptions.",
+  "description": "Supabase is an open source Firebase alternative, built by developers for developers. Supabase adds auth, realtime, storage, restful APIs, and edge functions to Postgres without a single line of code.",
   "investors": [
     "lightspeed",
-    "coatue"
+    "coatue",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

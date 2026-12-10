@@ -1,8 +1,12 @@
 {
-  "name": "Adimab, LLC",
-  "description": "Adimab's integrated antibody discovery and optimization platform provides unprecedented speed from antigen to purified, full-length human IgGs. Adimab offers fundamental advantages by delivering diverse panels of…",
+  "name": "Adimab",
+  "description": "Adimab is the industry leader in the discovery and optimization of antibody drugs.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

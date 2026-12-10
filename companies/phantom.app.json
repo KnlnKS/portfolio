@@ -1,6 +1,6 @@
 {
   "name": "Phantom",
-  "description": "Phantom makes it safe and easy for you to store, send, receive, stake, and swap tokens on the Solana blockchain. Phantom unlocks a simple and secure way to interact with blockchain-based applications directly from your…",
+  "description": "Phantom is a user-friendly crypto wallet designed to simplify the management of digital assets across multiple blockchains, offering seamless access to NFT marketplaces and comprehensive transaction tracking. Phantom…",
   "investors": [
     "lightspeed"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "phantom"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to phantom.com, the live Phantom wallet site, and no sale or shutdown is reported."
+  }
 }

@@ -1,5 +1,6 @@
 {
   "name": "Onfido",
+  "status": "active",
   "description": "Onfido digitally proves a user’s real identity using AI technology, by verifying their photo ID and comparing it to their facial biometrics. It means users and businesses can verify their online identities anywhere and…",
   "investors": [
     "salesforce-ventures"

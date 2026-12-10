@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Ornn builds market infrastructure for GPU compute, combining pricing benchmarks with a marketplace that lets AI companies secure capacity and resell unused reservations.",
   "investors": [
-    "a16z"
+    "a16z",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",

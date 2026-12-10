@@ -1,6 +1,6 @@
 {
   "name": "Osmo",
-  "description": "Osmo gives computers a sense of smell that improves the health and well-being of human life. Osmo brings together frontier AI and olfactory science to tackle a historic challenge. While they are initially focused on the…",
+  "description": "Osmo is using an odor map and Generative AI to create a new generation of better, safer, environmentally-friendly aroma molecules.",
   "investors": [
     "lux-capital",
     "gv"
@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "osmo"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current olfaction AI products, and no sale or shutdown is reported."
+  }
 }

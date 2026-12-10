@@ -4,5 +4,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Highway 9 Networks left stealth in February 2024, won a Frost & Sullivan award in July 2024, and joined Google Cloud's startup program in April 2025."
+  }
 }

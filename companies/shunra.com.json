@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "HP acquired Shunra in 2012, and shunra.com no longer responds."
+  }
 }

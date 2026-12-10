@@ -4,5 +4,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site, now flightkeys.aero, is live; Insight Partners invested in 2024 and no sale is reported."
+  }
 }

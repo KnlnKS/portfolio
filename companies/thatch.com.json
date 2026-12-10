@@ -1,0 +1,13 @@
+{
+  "name": "Thatch",
+  "status": "active",
+  "investors": [
+    "scale-venture-partners"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "thatch"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

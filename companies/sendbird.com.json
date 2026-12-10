@@ -3,7 +3,8 @@
   "status": "active",
   "description": "The AI agent that doesn’t just support, it delights.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

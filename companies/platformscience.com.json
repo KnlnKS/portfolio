@@ -4,9 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "platformscience"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Trimble agreed to acquire Platform Science; its site is still live with a 2026 copyright."
+  }
 }

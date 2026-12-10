@@ -1,6 +1,6 @@
 {
   "name": "EdgeBit",
-  "status": "exited",
+  "status": "acquired",
   "description": "Autofix your software dependencies",
   "investors": [
     "y-combinator"

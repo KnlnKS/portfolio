@@ -3,5 +3,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Accel-backed Nova Intelligence (Nova AI Software), an SAP-focused AI platform, raised a $31.5M Series A led by Chemistry, reported May 2026."
+  }
 }

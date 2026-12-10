@@ -1,8 +1,12 @@
 {
   "name": "Momento",
-  "description": "Provider of serverless caching system software for cloud developers",
+  "description": "Making databases fast and indestructible with serverless cache.",
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds behind a Cloudflare check, and no sale or shutdown is reported."
+  }
 }

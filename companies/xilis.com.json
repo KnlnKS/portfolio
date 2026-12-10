@@ -3,7 +3,12 @@
   "description": "Xilis is a biotechnology company that develops technologies to guide precision therapy for cancer patients and accelerate drug discovery. The company's platform enables diagnostics, drug screening, and scalable…",
   "investors": [
     "8vc",
-    "gv"
+    "gv",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current content, and no sale or shutdown was found."
+  }
 }

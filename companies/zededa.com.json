@@ -1,8 +1,12 @@
 {
-  "name": "ZEDEDA",
-  "description": "ZEDEDA is a provider of distributed edge orchestration and virtualization software. It focused on edge virtualization to deliver visibility, control, and protection for distributed edge gateways, applications, and…",
+  "name": "Zededa",
+  "description": "Zededa makes edge computing possible at scale.",
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current edge computing products, and no sale or shutdown was found."
+  }
 }

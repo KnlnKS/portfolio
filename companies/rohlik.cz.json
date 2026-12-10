@@ -4,10 +4,11 @@
     "index-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "ashby",
       "board": "rohlik"
     },
-    "why": "The Ashby board rohlik is Rohlik, checked by hand: postings name Knuspr as part of the Rohlik group. rohlik.cz links no board that discovery could find or confirm."
+    "why": "The Ashby board rohlik is Rohlik, checked by hand: postings name Knuspr as part of the Rohlik group. rohlik.cz links no board that discovery could find or confirm. Its site redirects to the live www.rohlik.cz grocery service, and no sale or shutdown was found."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Maven AGI",
-  "description": "Maven AGI is a technology company that focuses on the development of modern Artificial Intelligence (AI) solutions. Their primary aim is to reimagine the customer support experience by leveraging AI to lower costs,…",
+  "description": "Maven AGI is transforming enterprise customer support through the power of Generative AI.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "maven-agi"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown was found."
+  }
 }

@@ -1,8 +1,9 @@
 {
   "name": "Flipkart",
-  "status": "exited",
+  "status": "acquired",
   "description": "E-commerce marketplace",
   "investors": [
-    "accel"
+    "accel",
+    "iconiq"
   ]
 }

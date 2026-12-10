@@ -1,6 +1,6 @@
 {
   "name": "Heroku",
-  "status": "exited",
+  "status": "acquired",
   "description": "Enabling developers to build and run applications in the cloud.",
   "investors": [
     "y-combinator"

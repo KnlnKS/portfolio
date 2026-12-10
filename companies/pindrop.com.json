@@ -4,7 +4,8 @@
   "description": "We have created a breakthrough phone verification solution that detects and reports phone fraud. It is based on our research that shows that every phone call has a fingerprint hidden within the audio. This is based on…",
   "investors": [
     "a16z",
-    "gv"
+    "gv",
+    "felicis"
   ],
   "board": {
     "ats": "greenhouse",

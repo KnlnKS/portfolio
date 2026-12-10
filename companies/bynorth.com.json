@@ -1,6 +1,6 @@
 {
   "name": "North",
-  "status": "exited",
+  "status": "acquired",
   "description": "Wearable computing hardware: biosignal gesture recognition",
   "investors": [
     "y-combinator"

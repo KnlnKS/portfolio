@@ -1,10 +1,11 @@
 {
   "name": "Aurora Solar",
   "status": "active",
-  "description": "Aurora Solar develops solar industry software. It develops cloud-based software that enables solar PV engineering design, provides workflow management functionality, and facilitates sales and customer acquisition for…",
+  "description": "Aurora Solar is a software platform that empowers solar PV panel installers to easily design and propose projects with an all-inclusive approach.",
   "investors": [
     "lux-capital",
-    "coatue"
+    "coatue",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",

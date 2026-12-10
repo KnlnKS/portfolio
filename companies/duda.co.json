@@ -1,0 +1,12 @@
+{
+  "name": "Duda",
+  "status": "active",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "duda"
+  },
+  "searched": "2026-12-10"
+}

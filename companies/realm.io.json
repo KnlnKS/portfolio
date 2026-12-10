@@ -1,6 +1,6 @@
 {
   "name": "Realm",
-  "status": "exited",
+  "status": "acquired",
   "description": "Better data structures = no DB.",
   "investors": [
     "y-combinator"

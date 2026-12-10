@@ -1,8 +1,11 @@
 {
   "name": "ROOT",
+  "status": "public",
+  "description": "Root Insurance is a property-casualty insurtech that offers personalized, affordable coverage in an app. Using technology in smartphones to measure driving behavior such as braking, speed of turns, driving times, and…",
   "investors": [
     "ribbit-capital",
-    "coatue"
+    "coatue",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "rippling",

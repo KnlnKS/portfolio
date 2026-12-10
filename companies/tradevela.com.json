@@ -3,9 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "exegy"
-  },
-  "searched": "2026-12-09"
+  "override": {
+    "fallback": "acquired",
+    "why": "Vela (trading technology) was acquired by SS&C, and tradevela.com no longer loads over a secure connection; this is from memory and not verified live."
+  }
 }

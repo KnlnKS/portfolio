@@ -4,5 +4,9 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Hims & Hers Health is listed on the NYSE as HIMS; the domain forwards to hims.com."
+  }
 }

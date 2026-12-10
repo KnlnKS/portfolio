@@ -32,7 +32,7 @@ export const zeev: VcConnector = {
     Effect.map(({ companies }) =>
       companies.map(({ exited, name, website }): PortfolioCompany => ({
         name: aside(name).name,
-        status: exited ? "exited" : "active",
+        status: exited ? undefined : "active",
         website,
       }))
     )

@@ -1,6 +1,6 @@
 {
   "name": "Cala Health",
-  "description": "Cala Health is a bioelectronic medicine company focused on developing wearable neuromodulation therapies for chronic diseases. The company integrates neuroscience and technology to provide individualized peripheral…",
+  "description": "Cala Health is developing novel therapies based on recent neuroscience discoveries from Stanford University.",
   "investors": [
     "lux-capital",
     "gv"
@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "calahealth"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown is reported."
+  }
 }

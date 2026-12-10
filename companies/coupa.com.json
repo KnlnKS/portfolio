@@ -1,8 +1,10 @@
 {
   "name": "Coupa",
-  "status": "exited",
+  "status": "public",
+  "description": "Cloud-based platform for business spend management that offers a fully unified suite of financial applications",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "iconiq"
   ],
   "override": {
     "board": {

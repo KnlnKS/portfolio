@@ -4,5 +4,8 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Veeam agreed to acquire Securiti AI in late 2025 for about $1.7 billion."
+  }
 }

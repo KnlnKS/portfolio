@@ -14,7 +14,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "CertiK",
-    "status": "active",
+    "fallback": "active",
     "aliases": [
       "certik.org"
     ],

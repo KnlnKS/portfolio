@@ -1,9 +1,13 @@
 {
   "name": "Even Healthcare",
-  "description": "Even is a health tech company and healthcare provider that partners directly with the top hospitals in the country to offer you unlimited diagnostics, consultations, and 50 lakh worth of hospitalizations, all with one…",
+  "description": "Even Healthcare provides integrated healthcare services that combine online medical consultations, preventive care, wellness support, and health insurance options. Its services include 24/7 access to doctors, specialist…",
   "investors": [
     "khosla-ventures",
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current services, and no sale or shutdown is reported."
+  }
 }

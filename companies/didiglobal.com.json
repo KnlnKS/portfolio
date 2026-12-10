@@ -3,5 +3,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Didi's ADRs were delisted from the NYSE in 2022 and trade over the counter as DIDIY; it remains independent, with Hong Kong relisting talk in October 2026."
+  }
 }

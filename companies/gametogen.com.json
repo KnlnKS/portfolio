@@ -1,9 +1,13 @@
 {
   "name": "Gameto",
-  "description": "Gameto is a biotechnology company whose mission is to redefine female reproductive health by developing therapies that improve lives. Women’s health is a vastly underserved therapeutic area. Most conditions have few…",
+  "description": "Gameto is a biotechnology company developing cell-based therapies and reproductive health technologies for women. The company uses proprietary cell engineering to create reproductive cell lines that mimic the biological…",
   "investors": [
     "insight-partners",
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
 }

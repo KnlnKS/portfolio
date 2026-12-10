@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "dealpath"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Dealpath announced record 2025 growth and the Dealpath AI Studio in January 2026, with no sale reported."
+  }
 }

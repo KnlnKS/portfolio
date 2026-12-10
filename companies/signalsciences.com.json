@@ -3,5 +3,8 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Fastly acquired Signal Sciences in 2020, and its domain now redirects."
+  }
 }

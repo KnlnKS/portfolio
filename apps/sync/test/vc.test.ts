@@ -17,6 +17,7 @@ import {
   consider,
   considerHints,
 } from "../src/vc/consider.ts";
+import { gvStatus } from "../src/vc/gv.ts";
 import { investors } from "../src/vc/registry.ts";
 import { sanity } from "../src/vc/sanity.ts";
 import { webflow } from "../src/vc/webflow.ts";
@@ -32,61 +33,88 @@ describe("text", () => {
 });
 
 describe("statusOf", () => {
-  it("reads the word in a status field, and nothing longer", () => {
+  it("reads the word in a status field, and nothing longer or vaguer", () => {
     expect(
-      ["Active", "current", " Private ", "Inactive", "Series A", ""].map(
-        (word) => statusOf(word)
-      )
-    ).toStrictEqual([
-      "active",
-      "active",
-      "active",
-      "inactive",
-      undefined,
-      undefined,
-    ]);
-    expect(
-      new Set(
+      Object.fromEntries(
         [
-          "Acquired",
-          "Exit",
-          "Exited",
-          "Exits",
+          "Active",
+          "current",
+          " Private ",
+          "Inactive",
           "IPO",
-          "M&A",
           "Public",
           "spac",
-        ].map((word) => statusOf(word))
+          "Acquired",
+          "M&A",
+          "Exit",
+          "Exited",
+          "IPO/Acquired",
+          "Series A",
+          "Acquired by Google",
+        ].map((word) => [word, statusOf(word)])
       )
-    ).toStrictEqual(new Set(["exited"]));
-    expect(statusOf("Acquired by Google")).toBeUndefined();
+    ).toStrictEqual({
+      " Private ": "active",
+      Acquired: "acquired",
+      "Acquired by Google": undefined,
+      Active: "active",
+      Exit: undefined,
+      Exited: undefined,
+      IPO: "public",
+      "IPO/Acquired": undefined,
+      Inactive: "inactive",
+      "M&A": "acquired",
+      Public: "public",
+      "Series A": undefined,
+      current: "active",
+      spac: "public",
+    });
   });
 });
 
+const readEach = (
+  read: (prose: string) => string | undefined,
+  answers: Readonly<Record<string, string | undefined>>
+) => {
+  expect(
+    Object.fromEntries(
+      Object.keys(answers).map((prose) => [prose, read(prose)])
+    )
+  ).toStrictEqual(answers);
+};
+
 describe("exitIn", () => {
-  it("finds an exit worded anywhere in a line, or a ticker at its start", () => {
-    expect(
-      new Set(
-        [
-          "NYSE: SNOW",
-          "Acquired by Google",
-          "Aquired by Adobe",
-          "Lux investment: 2016 IPO: 2021",
-          "Publicly listed: 2021",
-          "M&A: Databricks",
-          "Majority stake sold to EQT",
-          "CoreWeave acquired",
-          "Merged with Crunchtime",
-          "Acquisition by TaxBit: 2023",
-          "Exited January 2025",
-        ].map((prose) => exitIn(prose))
-      )
-    ).toStrictEqual(new Set(["exited"]));
-    expect(
-      ["", "Lux investment: 2021", "f.k.a. illicopro"].map((prose) =>
-        exitIn(prose)
-      )
-    ).toStrictEqual([undefined, undefined, undefined]);
+  it("finds how a company was absorbed or listed, worded anywhere in a line, or a ticker at its start", () => {
+    readEach(exitIn, {
+      "": undefined,
+      "Acquired by Google": "acquired",
+      "Acquisition by TaxBit: 2023": "acquired",
+      "Aquired by Adobe": "acquired",
+      "CoreWeave acquired": "acquired",
+      "Exited January 2025": undefined,
+      "Lux investment: 2016 IPO: 2021": "public",
+      "Lux investment: 2021": undefined,
+      "M&A: Databricks": "acquired",
+      "Majority stake sold to EQT": undefined,
+      "Merged with Crunchtime": "acquired",
+      "NASDAQ: POSH; later acquired by Naver": "acquired",
+      "NYSE: SNOW": "public",
+      "Note: f.k.a. illicopro": undefined,
+      "Publicly listed: 2021": "public",
+    });
+  });
+});
+
+describe("gvStatus", () => {
+  it("reads GV's buyer field, setting aside the company's own purchases", () => {
+    readEach(gvStatus, {
+      "Acquired by Elastic, 2021": "acquired",
+      "Acquired in 2019": "acquired",
+      "GI Partners and TA Associates, 2025": undefined,
+      "NASDAQ: ARMO<br>Acquired by Eli Lilly, 2018": "acquired",
+      "NASDAQ: HOOD": "public",
+      "NASDAQ: RVMD, Acquired EQRx 2023": "public",
+    });
   });
 });
 
@@ -116,7 +144,7 @@ describe("withBoard", () => {
       Effect.gen(function* joined() {
         const companies = yield* withBoard(
           Effect.succeed<PortfolioCompany[]>([
-            { name: "Acme, Inc.", status: "exited", website: "acme.de" },
+            { name: "Acme, Inc.", status: "acquired", website: "acme.de" },
             { description: "Rockets", name: "Orbit" },
             { name: "Solo", status: "inactive", website: "solo.dev" },
           ]),
@@ -135,7 +163,7 @@ describe("withBoard", () => {
           {
             description: "Anvils",
             name: "Acme, Inc.",
-            status: "exited",
+            status: "acquired",
             website: "acme.com",
           },
           {

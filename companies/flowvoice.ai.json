@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "wispr-flow"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain now forwards to Wispr Flow's own live site at wisprflow.ai, and no sale or shutdown is reported."
+  }
 }

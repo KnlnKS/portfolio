@@ -6,9 +6,10 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "fallback": "active",
     "aliases": [
       "hdvinsurance.com"
     ],
-    "why": "hdvinsurance.com forwards to hdvi.com, the same company's site, checked on 2026-12-09."
+    "why": "hdvinsurance.com forwards to hdvi.com, the same company's site, checked on 2026-12-09. Its site is live behind bot protection, and no sale or shutdown is reported."
   }
 }

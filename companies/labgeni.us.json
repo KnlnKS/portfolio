@@ -1,9 +1,14 @@
 {
   "name": "LabGenius",
-  "description": "LabGenius is a biopharmaceutical company developing protein therapeutics using a machine learning-driven evolution engine. Its protein engineering platform integrates several bleeding-edge technologies from the fields…",
+  "description": "LabGenius combines artificial intelligence, robotic automation and synthetic biology to evolve next-generation protein therapeutics.",
   "investors": [
     "lux-capital",
-    "obvious-ventures"
+    "obvious-ventures",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "labgeni.us forwards to labgeniustx.com, LabGenius's live site, with no sale or shutdown reported."
+  }
 }

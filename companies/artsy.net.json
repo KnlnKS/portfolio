@@ -1,8 +1,10 @@
 {
   "name": "Artsy",
   "status": "active",
+  "description": "Artsy is the world’s largest online art marketplace. Browse over 1 million artworks by iconic and emerging artists from 4,000+ galleries and top auction houses.",
   "investors": [
-    "coatue"
+    "coatue",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",

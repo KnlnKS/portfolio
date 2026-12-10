@@ -3,8 +3,7 @@
   "status": "active",
   "description": "Datafy.io is a developer of a cloud storage optimization platform designed to automate AWS EBS volume management. The company provides autonomous storage scaling, utilization monitoring, Kubernetes persistent volume…",
   "investors": [
-    "insight-partners",
-    "bessemer"
+    "insight-partners"
   ],
   "searched": "2026-12-08"
 }

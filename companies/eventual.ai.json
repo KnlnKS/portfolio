@@ -1,0 +1,13 @@
+{
+  "name": "Eventual Computing",
+  "status": "active",
+  "description": "Multimodal data processing",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "eventualcomputing"
+  },
+  "searched": "2026-12-10"
+}

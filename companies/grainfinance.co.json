@@ -8,5 +8,9 @@
     "ats": "comeet",
     "board": "grain/4a.000"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live (now at grainfinance.com), and no sale or shutdown is reported."
+  }
 }

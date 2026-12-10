@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "percepta"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain now serves Percepta, a General Catalyst transformation company launched in October 2025, and it is operating."
+  }
 }

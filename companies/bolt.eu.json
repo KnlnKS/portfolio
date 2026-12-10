@@ -9,5 +9,9 @@
     "board": "bolt.eu"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current ride and delivery services, and no sale or shutdown is reported."
+  }
 }

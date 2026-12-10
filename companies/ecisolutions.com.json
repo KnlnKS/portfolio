@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Leonard Green & Partners acquired ECI Software Solutions in 2021, and the company remains a private-equity-owned firm."
+  }
 }

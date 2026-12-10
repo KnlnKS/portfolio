@@ -1,6 +1,6 @@
 {
   "name": "Warrant",
-  "status": "exited",
+  "status": "acquired",
   "description": "Authorization and access control as a service.",
   "investors": [
     "y-combinator"

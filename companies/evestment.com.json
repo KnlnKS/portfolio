@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Nasdaq acquired eVestment in 2018; the domain now forwards to a Nasdaq product page."
+  }
 }

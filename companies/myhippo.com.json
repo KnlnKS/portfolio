@@ -1,0 +1,15 @@
+{
+  "name": "Hippo Insurance",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hippo70"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "public",
+    "why": "Hippo is listed on the NYSE as HIPO, and myhippo.com redirects to its live site hippo.com."
+  }
+}

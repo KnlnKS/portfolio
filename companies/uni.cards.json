@@ -1,8 +1,9 @@
 {
-  "name": "Uni Cards",
+  "name": "Uni",
   "status": "active",
-  "description": "A smart way to get a Visa card within minutes. With Uni, pay flexibly in 3 parts over 3 months for no extra costs. Apply now and get the digital card on the Uni app. We’re currently lifetime free for early users. Uni…",
+  "description": "Uni is an innovative financial technology company that delivers clutter-breaking credit products to consumers in India.",
   "investors": [
+    "lightspeed",
     "general-catalyst",
     "accel"
   ],

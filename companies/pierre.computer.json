@@ -1,9 +1,10 @@
 {
   "name": "Pierre",
-  "status": "exited",
+  "status": "acquired",
   "description": "Pierre Computer Company is a software company that produces low level, composable product infrastructure for machine work.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "y-combinator"
   ],
   "override": {
     "aliases": [

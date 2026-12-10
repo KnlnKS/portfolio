@@ -1,9 +1,10 @@
 {
   "name": "Warmly,",
-  "status": "exited",
+  "status": "acquired",
   "description": "[Acquired by HubSpot in 2026] Autonomous sales platform to auto-email…",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "override": {
     "name": "Warmly",

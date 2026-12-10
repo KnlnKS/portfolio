@@ -5,5 +5,8 @@
     "sequoia",
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Clari merged with Salesloft, completed December 2025, and clari.com now redirects to salesloft.com."
+  }
 }

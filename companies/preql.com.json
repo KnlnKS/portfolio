@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Preql is a no code tool for business users to define and manage metrics.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

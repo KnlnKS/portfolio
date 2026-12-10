@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Conga helps businesses simplify and automate their approach to the essential quotes, contracts, and documents that drive global commerce.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "greenhouse",

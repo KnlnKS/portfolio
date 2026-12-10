@@ -1,0 +1,13 @@
+{
+  "name": "DeepInfra",
+  "status": "active",
+  "description": "Run the top AI models using a simple API, pay per use",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "deep-infra"
+  },
+  "searched": "2026-12-10"
+}

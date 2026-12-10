@@ -2,11 +2,16 @@
   "name": "Partiful",
   "description": "We're a small team of people helping the world socialize more. Want to join the party? Follow our LinkedIn page to view our newest roles, or visit https://partiful.com/careers.",
   "investors": [
-    "gv"
+    "gv",
+    "bond"
   ],
   "board": {
     "ats": "ashby",
     "board": "partiful"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products and open careers, and no sale or shutdown is reported."
+  }
 }

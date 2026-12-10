@@ -1,0 +1,16 @@
+{
+  "name": "Doji",
+  "description": "Doji operates as an app designed to make apparel try-ons both fun and social.",
+  "investors": [
+    "thrive-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "doji"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current AI try-on products, and no sale or shutdown is reported."
+  }
+}

@@ -5,10 +5,11 @@
     "craft-ventures"
   ],
   "override": {
+    "fallback": "active",
     "board": {
       "ats": "ashby",
       "board": "sofarocean"
     },
-    "why": "The Ashby board sofarocean is Sofar Ocean, checked by hand: postings name Sofar Ocean and its Spotter ocean sensors. sofarocean.com links no board that discovery could find or confirm."
+    "why": "The Ashby board sofarocean is Sofar Ocean, checked by hand: postings name Sofar Ocean and its Spotter ocean sensors. sofarocean.com links no board that discovery could find or confirm. Its site is live with current ocean sensing products, and no sale or shutdown is reported."
   }
 }

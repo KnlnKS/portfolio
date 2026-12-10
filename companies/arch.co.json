@@ -1,6 +1,6 @@
 {
   "name": "Arch",
-  "description": "Arch manages private investment operations for leading investors and investment advisors, reinventing private portfolio management through a digital solution that replaces traditionally paper-based processes.",
+  "description": "Arch is the digital admin for private investments, delivering the missing infrastructure for managing and understanding private market investments.",
   "investors": [
     "menlo-ventures",
     "craft-ventures"
@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "arch.com"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "arch.co forwards to its live Arch site at arch.com, and no sale or shutdown is reported."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Pylon",
-  "description": "The $13T mortgage industry at the heart of the American economy still runs on phone calls, browser tabs, and 20th-century workflows. While payments and banking moved into the API era, mortgage origination costs have…",
+  "description": "Providing AI-native customer support for B2B companies.",
   "investors": [
     "bain-capital-ventures"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "pylon"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current mortgage infrastructure products, and no sale or shutdown is reported."
+  }
 }

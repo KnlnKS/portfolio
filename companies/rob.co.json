@@ -1,6 +1,6 @@
 {
-  "name": "RobCo",
-  "description": "RobCo's mission is to automate the ordinary, so humans can do the extraodinary. Founded in 2020 out of the Technical University of Munich, RobCo is on a mission to make industrial automation more accessible, affordable,…",
+  "name": "Robco",
+  "description": "Robco radically rethinks how products are made, using modular robot systems. From the phones in our pockets, to the rockets launching us to space, physical products are mainly made in a manual, strenuous, repetitive way…",
   "investors": [
     "sequoia",
     "lightspeed"
@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "robco"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown was found."
+  }
 }

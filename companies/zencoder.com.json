@@ -1,6 +1,6 @@
 {
   "name": "Zencoder",
-  "status": "exited",
+  "status": "acquired",
   "description": "Video Encoding API, Open source video player (video.js)",
   "investors": [
     "y-combinator",

@@ -1,10 +1,10 @@
 {
   "name": "EquipmentShare",
-  "status": "exited",
+  "status": "public",
   "description": "EquipmentShare is a construction solutions provider that combines equipment rental, retail, and service operations with its cloud-based T3 platform. Its OEM-agnostic technology uses telematics and hardware to deliver…",
   "investors": [
     "insight-partners",
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10"
 }

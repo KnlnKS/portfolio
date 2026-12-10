@@ -8,5 +8,9 @@
     "board": "peloton"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Listed on NASDAQ as PTON since its 2019 IPO, and its site is live."
+  }
 }

@@ -1,12 +1,14 @@
 {
   "name": "Agency",
+  "status": "acquired",
   "description": "Agency is an AI agent for customer success teams.",
   "investors": [
     "sequoia",
-    "menlo-ventures"
+    "menlo-ventures",
+    "felicis"
   ],
   "override": {
-    "status": "exited",
+    "fallback": "acquired",
     "why": "Its homepage says Klaviyo acquired Agency on August 5, 2026, and Agency wound down that month."
   }
 }

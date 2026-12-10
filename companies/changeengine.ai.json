@@ -1,0 +1,12 @@
+{
+  "name": "ChangeEngine",
+  "description": "The challenge people leaders face is that the employee experience design process resides across distributed teams, disparate HR systems, and in many cases, spreadsheets & powerpoints. Once people programs are launched,…",
+  "investors": [
+    "threshold-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to changeengine.com, which is live with a current product."
+  }
+}

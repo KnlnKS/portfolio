@@ -4,5 +4,9 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "negotiateai.co redirects to aron.ai, the company's new name, which is live."
+  }
 }

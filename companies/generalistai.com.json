@@ -1,9 +1,12 @@
 {
   "name": "Generalist",
+  "status": "active",
   "description": "Generalist is a frontier lab for robot intelligence that trains robot foundation models, which generalize across thousands of form factors, environments, and tasks.",
   "investors": [
     "8vc",
-    "nventures"
+    "nventures",
+    "radical-ventures",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "ashby",

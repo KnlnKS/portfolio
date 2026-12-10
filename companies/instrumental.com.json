@@ -7,5 +7,9 @@
     "ats": "gem",
     "board": "instrumental-inc-"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "why": "Its site responds behind a bot check, and no sale or shutdown was found."
+  }
 }

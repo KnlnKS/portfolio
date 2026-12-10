@@ -1,0 +1,16 @@
+{
+  "name": "Age of Learning",
+  "description": "Education technology provider that helps children build a strong foundation for academic success",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ageoflearninginc"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
+}

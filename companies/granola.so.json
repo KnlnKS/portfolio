@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "granola"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "granola.so forwards to granola.ai, which is live with current products, and no sale is reported."
+  }
 }

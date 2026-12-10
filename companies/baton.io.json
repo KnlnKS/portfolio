@@ -4,9 +4,8 @@
   "investors": [
     "8vc"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "baton"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Ryder acquired Baton, the truck drop-yard startup, in 2022."
+  }
 }

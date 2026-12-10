@@ -1,0 +1,16 @@
+{
+  "name": "DexCare",
+  "description": "DexCare routes patients to care across fragmented systems, helping you fill capacity, reduce waits, and grow without adding resources.",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "dexcarehealth"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "DexCare acquired Mila Health in September 2026 and is still operating independently."
+  }
+}

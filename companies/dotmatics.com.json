@@ -4,10 +4,8 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "dotmatics"
-  },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Siemens agreed to acquire Dotmatics in 2025, and the company now operates as part of Siemens."
+  }
 }

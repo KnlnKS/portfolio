@@ -1,0 +1,12 @@
+{
+  "name": "Pocket Health",
+  "description": "PocketHealth is a cloud-sharing platform that enables medical imaging providers to share imaging records electronically with patients. PocketHealth is a better way to instantly receive and share sensitive medical…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products, and no sale or shutdown was found."
+  }
+}

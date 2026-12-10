@@ -4,5 +4,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "DianaHR raised a $3.7M seed in September 2025 and launched an onboarding HR agent in January 2026."
+  }
 }

@@ -4,5 +4,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and it marked its 25th anniversary and expanded to Cairo and Cape Town in 2025; no acquisition is confirmed."
+  }
 }

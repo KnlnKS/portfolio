@@ -1,11 +1,11 @@
 {
   "name": "Covariant.ai",
-  "status": "active",
-  "description": "Covariant is a developer of artificial intelligence for robotics. Covariant is building the Covariant Brain, a universal AI to give robots the ability to see, reason, and act on the world around them.",
+  "status": "acquired",
+  "description": "Covariant is building a universal AI that allows robots to see, reason and act on the world around them.",
   "investors": [
     "index-ventures",
     "lux-capital",
-    "coatue"
-  ],
-  "searched": "2026-12-08"
+    "coatue",
+    "radical-ventures"
+  ]
 }

@@ -1,12 +1,13 @@
 {
   "name": "Opendoor",
-  "status": "exited",
+  "status": "public",
   "description": "Opendoor is an operator of an online real estate marketplace used to streamline the sales process of home buying and selling. It helps sellers to receive an offer without listing or showing their home and buyers to…",
   "investors": [
     "a16z",
     "craft-ventures",
     "coatue",
-    "gv"
+    "gv",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

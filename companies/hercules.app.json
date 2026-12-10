@@ -1,0 +1,13 @@
+{
+  "name": "Hercules",
+  "status": "active",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hercules"
+  },
+  "guessed": true,
+  "searched": "2026-12-10"
+}

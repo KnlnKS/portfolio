@@ -1,6 +1,6 @@
 {
   "name": "Exec",
-  "status": "exited",
+  "status": "acquired",
   "description": "Exec is a house cleaning service that users can book from their…",
   "investors": [
     "y-combinator"

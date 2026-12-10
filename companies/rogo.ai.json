@@ -1,13 +1,17 @@
 {
   "name": "Rogo",
-  "description": "Rogo is the AI operating system for finance. With a suite of agents purpose-built for Wall Street, it’s trained to understand how bankers and investors actually work: from sourcing, diligence and modeling, to turning…",
+  "description": "Rogo is the purpose-built AI platform for finance.",
   "investors": [
-    "sequoia",
-    "khosla-ventures"
+    "khosla-ventures",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "rogo"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to rogo.com, where the finance AI company's site is live."
+  }
 }

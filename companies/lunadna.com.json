@@ -4,5 +4,8 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "lunadna.com now forwards to an unrelated congratulation.io page, with no sign LunaDNA continues."
+  }
 }

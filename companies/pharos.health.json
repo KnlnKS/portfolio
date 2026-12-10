@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Helping hospitals identify and prevent avoidable harm using AI",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

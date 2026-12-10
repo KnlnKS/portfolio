@@ -1,0 +1,12 @@
+{
+  "name": "Tipalti",
+  "status": "active",
+  "investors": [
+    "zeev-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tipaltisolutions"
+  },
+  "searched": "2026-12-10"
+}

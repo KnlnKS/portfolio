@@ -4,5 +4,9 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Unlimited Labs renamed itself B12, whose b12.io site still describes an operating AI website platform."
+  }
 }

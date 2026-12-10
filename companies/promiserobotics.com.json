@@ -1,0 +1,16 @@
+{
+  "name": "Promise Robotics",
+  "description": "Promise Robotics is a Physical AI company building vertical AI systems for building component manufacturing — deploying intelligent, adaptive robotic production into one of the world's largest and least automated…",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "promiserobotics"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown was found."
+  }
+}

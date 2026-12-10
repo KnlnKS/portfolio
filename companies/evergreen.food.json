@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Omeat rebranded as Evergreen Select and raised $6M in February 2026; its site is live."
+  }
 }

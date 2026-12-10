@@ -1,11 +1,12 @@
 {
   "name": "Invoice2go",
+  "description": "AI-enabled financial software platform that simplifies, digitizes, and automates complex back office financial operations and cash flow management for small and medium-sized businesses",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "iconiq"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "billcom"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Bill.com bought Invoice2go in 2021; this domain is the buyer's site, and Invoice2go no longer operates independently."
+  }
 }

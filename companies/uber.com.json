@@ -1,13 +1,14 @@
 {
   "name": "Uber",
-  "status": "exited",
+  "status": "public",
   "description": "Uber is an on-demand ride-hailing and delivery service. Its three-sided marketplace connects consumers, drivers and merchants.",
   "investors": [
     "sequoia",
     "menlo-ventures",
     "craft-ventures",
     "coatue",
-    "gv"
+    "gv",
+    "iconiq"
   ],
   "searched": "2026-12-08"
 }

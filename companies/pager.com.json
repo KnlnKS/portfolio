@@ -1,6 +1,6 @@
 {
   "name": "Pager",
-  "description": "Pager Health's mission is to help people make better healthcare decisions by increasing access, decreasing costs, and making care easier to understand. Pager provides a flexible, embeddable platform for health plans and…",
+  "description": "Pager simplifies the medical experience and brings care to patients when and where they need it.",
   "investors": [
     "lux-capital"
   ],
@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "pagerhealth"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to pagerhealth.com, a live site showing a 2026 copyright for Pager, Inc."
+  }
 }

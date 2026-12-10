@@ -1,6 +1,6 @@
 {
   "name": "Rogo",
-  "description": "Rogo is the AI operating system for finance. With a suite of agents purpose-built for Wall Street, it's trained to understand how bankers and investors actually work: from sourcing, diligence and modeling, to turning…",
+  "description": "Rogo is the AI operating system for finance. With a suite of agents purpose-built for Wall Street, it’s trained to understand how bankers and investors actually work: from sourcing, diligence and modeling, to turning…",
   "investors": [
     "sequoia"
   ],
@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "rogo"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products for finance teams, and no sale or shutdown was found."
+  }
 }

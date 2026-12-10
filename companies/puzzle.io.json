@@ -1,9 +1,10 @@
 {
-  "name": "Puzzle Financial",
+  "name": "Puzzle",
   "status": "active",
   "description": "Puzzle Financial is a modern data platform for startups.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "felicis"
   ],
   "searched": "2026-12-08"
 }

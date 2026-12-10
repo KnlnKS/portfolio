@@ -1,11 +1,17 @@
 {
   "name": "Motorway",
+  "description": "Used car marketplace that enables consumers to quickly list and sell their used cars from the comfort of their home",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "iconiq"
   ],
   "board": {
     "ats": "ashby",
     "board": "motorway"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its used-car selling site is live, and no sale or shutdown was found."
+  }
 }

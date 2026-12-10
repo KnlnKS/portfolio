@@ -1,8 +1,10 @@
 {
   "name": "Goldsky",
-  "description": "Goldsky empowers developers to quickly spin up real-time APIs using data stored on Ethereum and other networks.",
+  "status": "active",
+  "description": "Goldsky provides real-time access to data stored on blockchains and lets developers transform, enhance, and integrate that data with real-time streams to meet their custom needs.",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

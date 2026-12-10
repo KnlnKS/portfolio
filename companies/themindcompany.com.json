@@ -1,0 +1,13 @@
+{
+  "name": "Elevate",
+  "status": "active",
+  "description": "Brain training app designed to boost skills",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "the-mind-company"
+  },
+  "searched": "2026-12-10"
+}

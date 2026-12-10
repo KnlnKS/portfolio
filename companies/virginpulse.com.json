@@ -3,5 +3,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "virginpulse.com no longer resolves because the company was renamed Personify Health, so it continues under that name."
+  }
 }

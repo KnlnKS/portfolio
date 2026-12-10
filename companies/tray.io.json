@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "tray-ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "tray.io forwards to tray.ai, which is live with current products, and no sale was confirmed."
+  }
 }

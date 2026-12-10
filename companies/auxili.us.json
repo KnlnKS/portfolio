@@ -1,8 +1,12 @@
 {
   "name": "Auxilius",
-  "description": "Auxilius is an integrated R&D finance and accounting platform trusted by over 65 biopharmas and their auditors to manage their R&D budgets, forecasts, and accruals. Purpose built to manage the complexities of clinical…",
+  "description": "Helping biotechs bring therapeutics to market faster by managing clinical trial R&D spend",
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site, now at auxilius.co, is live with current biopharma products, and no sale or shutdown is reported."
+  }
 }

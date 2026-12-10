@@ -1,0 +1,12 @@
+{
+  "name": "Ceres",
+  "description": "Ceres builds AI inference chips that compute with light instead of electricity, avoiding the resistive losses that limit electronic processors. Founded by researchers from MIT and UC Berkeley, the company builds on…",
+  "investors": [
+    "sequoia"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live describing its photonic AI inference chips, and no sale or shutdown is reported."
+  }
+}

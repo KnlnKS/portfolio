@@ -1,8 +1,11 @@
 {
   "name": "Coalition",
+  "status": "active",
+  "description": "Comprehensive cyber insurance and security",
   "investors": [
     "ribbit-capital",
-    "index-ventures"
+    "index-ventures",
+    "felicis"
   ],
   "override": {
     "board": {

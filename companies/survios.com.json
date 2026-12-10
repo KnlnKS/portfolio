@@ -1,8 +1,13 @@
 {
   "name": "Survios",
-  "description": "Survios is a virtual reality company that creates groundbreaking interactive content powered by cutting-edge immersive technology. It is composed of a team of dreamers, makers, artists, thinkers, and gamers. Its focus…",
+  "description": "Survios is creating mind-blowing virtual reality (VR) technology that creates a visceral, full-body, shared experience where anything is possible.",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as a VR games studio and no sale or shutdown is reported."
+  }
 }

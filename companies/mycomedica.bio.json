@@ -4,5 +4,8 @@
   "investors": [
     "obvious-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "inactive",
+    "why": "mycomedica.bio now returns a 'Site Not Configured' 404 page, and no successor was found."
+  }
 }
