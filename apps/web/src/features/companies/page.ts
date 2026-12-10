@@ -15,9 +15,16 @@ import {
   list,
   setFilter,
 } from "../../routes.ts";
-import { Menu, Pager, SearchField, Toggle, flat } from "../../ui/controls.ts";
+import {
+  Logo,
+  Menu,
+  Pager,
+  SearchField,
+  Toggle,
+  flat,
+} from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
-import { Logo, Rows } from "../../ui/lists.ts";
+import { Rows } from "../../ui/lists.ts";
 import { Band, Results, Tally } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 

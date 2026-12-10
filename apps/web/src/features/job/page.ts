@@ -5,9 +5,8 @@ import { Html, Markdown } from "effect/ui/html";
 
 import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
-import { SaveButton } from "../../ui/controls.ts";
+import { Logo, SaveButton } from "../../ui/controls.ts";
 import { titled } from "../../ui/format.ts";
-import { Logo } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
 import { GetJob } from "./query.ts";
 

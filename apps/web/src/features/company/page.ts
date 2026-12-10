@@ -6,8 +6,9 @@ import { Html } from "effect/ui/html";
 
 import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
+import { Logo } from "../../ui/controls.ts";
 import { count, counted, titled } from "../../ui/format.ts";
-import { JobRows, Logo } from "../../ui/lists.ts";
+import { JobRows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
 import { GetCompany } from "./query.ts";
 

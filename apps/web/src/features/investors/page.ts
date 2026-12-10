@@ -5,8 +5,9 @@ import { Html } from "effect/ui/html";
 
 import { GetOverview, listedIn } from "../../overview.ts";
 import { AppRoute } from "../../routes.ts";
+import { Logo } from "../../ui/controls.ts";
 import { companyCount, counted } from "../../ui/format.ts";
-import { Logo, Rows } from "../../ui/lists.ts";
+import { Rows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
 
 const InvestorsPageNoDeps = Html.component({

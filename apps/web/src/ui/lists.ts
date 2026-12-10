@@ -3,23 +3,8 @@ import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
 
 import { AppRoute } from "../routes.ts";
-import { HideButton, SaveButton } from "./controls.ts";
+import { HideButton, Logo, SaveButton } from "./controls.ts";
 import { ago, titled } from "./format.ts";
-
-export const Logo = <M>(
-  h: Html.H<M>,
-  domain: string,
-  size: 24 | 32 | 48 | 64,
-  alt = ""
-) =>
-  h.img.class("logo").attrs({
-    alt,
-    decoding: "async",
-    height: `${size}`,
-    loading: "lazy",
-    src: `https://www.google.com/s2/favicons?sz=${size > 32 ? 128 : 64}&domain=${domain}`,
-    width: `${size}`,
-  });
 
 const InvestorMarks = <M>(
   h: Html.H<M>,

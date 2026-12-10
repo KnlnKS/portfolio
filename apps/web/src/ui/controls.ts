@@ -69,14 +69,32 @@ const IconButton = <M>(
     .on("click", message)
     .children(Icon(h, icon));
 
+export const Logo = <M>(
+  h: Html.H<M>,
+  domain: string,
+  size: 24 | 32 | 48 | 64,
+  alt = ""
+) =>
+  h.img.class("logo").attrs({
+    alt,
+    decoding: "async",
+    height: `${size}`,
+    loading: "lazy",
+    src: `https://www.google.com/s2/favicons?sz=${size > 32 ? 128 : 64}&domain=${domain}`,
+    width: `${size}`,
+  });
+
 interface Change {
   readonly value: string;
 }
 
+interface Option extends Choice {
+  readonly domain?: string;
+}
+
 export const flat = (
-  options: readonly Omit<Choice, "parent">[]
-): readonly Choice[] =>
-  options.map(({ name, slug }) => ({ name, parent: ROOT, slug }));
+  options: readonly Omit<Option, "parent">[]
+): readonly Option[] => options.map((option) => ({ ...option, parent: ROOT }));
 
 export const SearchField = <M>(
   h: Html.H<M>,
@@ -262,7 +280,7 @@ export interface Fold<M> {
 export const Menu = <M>(
   h: Html.H<M>,
   title: string,
-  list: readonly Choice[],
+  list: readonly Option[],
   picked: readonly string[],
   set: (change: Change) => M,
   fold?: Fold<M>
@@ -290,7 +308,7 @@ export const Menu = <M>(
     title,
     names.length > 0 &&
       (names.length > 2 ? `${title}: ${names.length}` : names.join(", ")),
-    list.flatMap(({ name, slug }, at) => {
+    list.flatMap(({ domain, name, slug }, at) => {
       const checked = checkedAt(ticked, mixed, at);
       return shown[at] === 1
         ? [
@@ -311,7 +329,11 @@ export const Menu = <M>(
                   .on("click", () =>
                     set({ value: toggledIn(list, picked, at).join(",") })
                   )
-                  .children(Icon(h, CHECKS[checked]), name),
+                  .children(
+                    Icon(h, CHECKS[checked]),
+                    domain !== undefined && Logo(h, domain, 24),
+                    name
+                  ),
                 fold !== undefined &&
                   nested.has(at) &&
                   h.button
