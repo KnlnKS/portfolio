@@ -111,28 +111,40 @@ describe("aside", () => {
 
 describe("withBoard", () => {
   it.effect(
-    "gives the board's companies the status the site lists them with",
+    "lists a company on both once, with the board's website and the site's words for it",
     () =>
       Effect.gen(function* joined() {
         const companies = yield* withBoard(
           Effect.succeed<PortfolioCompany[]>([
-            { name: "Acme, Inc.", status: "exited" },
-            { name: "Solo", status: "inactive" },
+            { name: "Acme, Inc.", status: "exited", website: "acme.de" },
+            { description: "Rockets", name: "Orbit" },
+            { name: "Solo", status: "inactive", website: "solo.dev" },
           ]),
           Effect.succeed<PortfolioCompany[]>([
-            { name: "acme" },
-            { name: "Solo", status: "active" },
-            { name: "New" },
+            { description: "Anvils", name: "acme", website: "acme.com" },
+            {
+              description: "Satellites",
+              name: "ORBIT",
+              website: "orbit.space",
+            },
+            { name: "New", website: "new.io" },
           ])
         );
-        expect(
-          companies.map(({ name, status }) => [name, status])
-        ).toStrictEqual([
-          ["Acme, Inc.", "exited"],
-          ["Solo", "inactive"],
-          ["acme", "exited"],
-          ["Solo", "active"],
-          ["New", undefined],
+        expect(companies).toStrictEqual([
+          { name: "Solo", status: "inactive", website: "solo.dev" },
+          {
+            description: "Anvils",
+            name: "Acme, Inc.",
+            status: "exited",
+            website: "acme.com",
+          },
+          {
+            description: "Rockets",
+            name: "Orbit",
+            status: undefined,
+            website: "orbit.space",
+          },
+          { name: "New", website: "new.io" },
         ]);
       })
   );

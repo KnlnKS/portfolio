@@ -99,16 +99,23 @@ export const withBoard = <R1, R2>(
     listed,
     board,
     (site, jobs) => {
-      const statuses = new Map(
-        site.map(({ name, status }) => [squash(name), status])
-      );
-      return [
-        ...site,
-        ...jobs.map((company) => ({
+      const byName = new Map(site.map((own) => [squash(own.name), own]));
+      const paired = new Set<PortfolioCompany>();
+      const joined = jobs.map((company): PortfolioCompany => {
+        const own = byName.get(squash(company.name));
+        if (own === undefined) {
+          return company;
+        }
+        paired.add(own);
+        return {
           ...company,
-          status: company.status ?? statuses.get(squash(company.name)),
-        })),
-      ];
+          description: own.description ?? company.description,
+          name: own.name,
+          status: own.status ?? company.status,
+          website: company.website ?? own.website,
+        };
+      });
+      return [...site.filter((own) => !paired.has(own)), ...joined];
     },
     { concurrent: true }
   );
