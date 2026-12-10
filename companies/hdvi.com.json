@@ -4,5 +4,11 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "hdvinsurance.com"
+    ],
+    "why": "hdvinsurance.com forwards to hdvi.com, the same company's site, checked on 2026-12-09."
+  }
 }

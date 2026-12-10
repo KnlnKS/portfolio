@@ -5,5 +5,11 @@
   "investors": [
     "y-combinator",
     "accel"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "segment.io"
+    ],
+    "why": "segment.io and segment.com both forward to twilio.com, checked on 2026-12-09; twilio.com is its buyer's site, so the company keeps its own domain."
+  }
 }

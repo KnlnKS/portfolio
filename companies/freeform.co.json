@@ -4,5 +4,11 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "freeformfuture.com"
+    ],
+    "why": "freeformfuture.com forwards to freeform.co, the same company's site, checked on 2026-12-09."
+  }
 }

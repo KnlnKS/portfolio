@@ -4,5 +4,15 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "board": {
+      "ats": "lever",
+      "board": "sideinc"
+    },
+    "aliases": [
+      "sideinc.com"
+    ],
+    "why": "sideinc.com forwards to side.com, the same company's site, checked on 2026-12-09. The Lever board sideinc is Side, checked by hand: postings describe Side's real estate brokerage platform in San Francisco. sideinc.com links no board that discovery could find or confirm."
+  }
 }

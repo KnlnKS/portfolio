@@ -11,5 +11,13 @@
     "ats": "lever",
     "board": "certik"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "CertiK",
+    "status": "active",
+    "aliases": [
+      "certik.org"
+    ],
+    "why": "certik.org forwards to certik.com, the same company's site, checked on 2026-12-09. The company writes its name CertiK; firms disagree on the case. It is still private and hiring: Insight's \"Prior Investment\" and Coatue's \"Exit\" mean those firms sold their stakes, not that CertiK was bought or listed."
+  }
 }

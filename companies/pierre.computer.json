@@ -4,5 +4,11 @@
   "description": "Pierre Computer Company is a software company that produces low level, composable product infrastructure for machine work.",
   "investors": [
     "sequoia"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "pierre.co"
+    ],
+    "why": "pierre.co forwards to pierre.computer, the same company's site, checked on 2026-12-09."
+  }
 }

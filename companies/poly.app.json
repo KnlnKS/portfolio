@@ -5,5 +5,11 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "withpoly.com"
+    ],
+    "why": "withpoly.com forwards to poly.app, the same company's site, checked on 2026-12-09."
+  }
 }

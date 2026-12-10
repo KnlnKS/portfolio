@@ -4,5 +4,11 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "runpanther.io"
+    ],
+    "why": "runpanther.io forwards to panther.com, the same company's site, checked on 2026-12-09."
+  }
 }

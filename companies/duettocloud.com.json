@@ -4,5 +4,15 @@
   "description": "Cloud, SAAS, and revenue management systems for hospitality",
   "investors": [
     "accel"
-  ]
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "duettoresearch"
+    },
+    "aliases": [
+      "duettoresearch.com"
+    ],
+    "why": "duettoresearch.com forwards to duettocloud.com, the same company's site, checked on 2026-12-09. The Greenhouse board duettoresearch is Duetto, checked by hand: postings describe hotel data and the HotStats product of Duetto's hospitality business. duettoresearch.com links no board that discovery could find or confirm."
+  }
 }

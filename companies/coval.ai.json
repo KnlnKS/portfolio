@@ -5,5 +5,11 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "coval.dev"
+    ],
+    "why": "coval.dev forwards to coval.ai, the same company's site, checked on 2026-12-09."
+  }
 }

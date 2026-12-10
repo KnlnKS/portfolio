@@ -6,5 +6,11 @@
     "a16z",
     "insight-partners",
     "accel"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "bere.al"
+    ],
+    "why": "bere.al forwards to bereal.com, the same company's site, checked on 2026-12-09."
+  }
 }

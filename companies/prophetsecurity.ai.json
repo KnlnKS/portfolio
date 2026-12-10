@@ -10,5 +10,11 @@
     "board": "prophet-security"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "prophet.security"
+    ],
+    "why": "prophet.security forwards to prophetsecurity.ai, the same company's site, checked on 2026-12-09."
+  }
 }

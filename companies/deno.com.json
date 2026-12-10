@@ -4,5 +4,11 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "deno.land"
+    ],
+    "why": "deno.land forwards to deno.com, the same company's site, checked on 2026-12-09."
+  }
 }

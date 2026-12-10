@@ -5,5 +5,11 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "materialdepot.in"
+    ],
+    "why": "materialdepot.in forwards to materialdepot.com, the same company's site, checked on 2026-12-09."
+  }
 }

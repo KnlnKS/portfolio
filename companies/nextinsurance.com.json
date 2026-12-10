@@ -4,5 +4,11 @@
   "description": "ERGO NEXT Insurance provides digital insurance solutions tailored for small businesses and self-employed professionals. It offers coverage options, including general liability, professional liability, workers'…",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "next-insurance.com"
+    ],
+    "why": "next-insurance.com forwards to nextinsurance.com, the same company's site, checked on 2026-12-09."
+  }
 }

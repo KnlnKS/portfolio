@@ -4,5 +4,11 @@
   "description": "Hatch is an SMS Texting Platform that helps small and medium-size businesses harness the power of two-way SMS messaging. Hatch was acquired by Yelp in January 2026.",
   "investors": [
     "bessemer"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "usehatch.ai"
+    ],
+    "why": "usehatch.ai forwards to usehatchapp.com, the same company's site, checked on 2026-12-09."
+  }
 }

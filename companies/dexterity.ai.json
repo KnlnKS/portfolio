@@ -9,5 +9,11 @@
     "ats": "lever",
     "board": "dexterity"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "dexterity.com"
+    ],
+    "why": "dexterity.com forwards to dexterity.ai, the same company's site, checked on 2026-12-09."
+  }
 }

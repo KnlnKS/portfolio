@@ -8,5 +8,16 @@
     "bessemer",
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "ashby",
+    "board": "instinct"
+  },
+  "guessed": true,
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "instinct.co"
+    ],
+    "why": "instinct.co forwards to instinct.com, the same company's site, checked on 2026-12-09."
+  }
 }

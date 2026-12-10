@@ -1,0 +1,15 @@
+{
+  "name": "TechSee",
+  "status": "active",
+  "description": "TechSee is a software development company that provides digital transformation and AI solutions.",
+  "investors": [
+    "scale-venture-partners"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "techsee.me"
+    ],
+    "why": "techsee.me forwards to techsee.com, the same company's site, checked on 2026-12-09."
+  }
+}

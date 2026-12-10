@@ -5,5 +5,11 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "indriver.com"
+    ],
+    "why": "indriver.com forwards to indrive.com, the same company's site, checked on 2026-12-09."
+  }
 }

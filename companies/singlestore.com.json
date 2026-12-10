@@ -12,5 +12,11 @@
     "ats": "greenhouse",
     "board": "singlestore"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "memsql.com"
+    ],
+    "why": "memsql.com forwards to singlestore.com, the same company's site, checked on 2026-12-09."
+  }
 }

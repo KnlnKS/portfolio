@@ -10,5 +10,11 @@
     "board": "pallet"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "trypallet.com"
+    ],
+    "why": "trypallet.com forwards to pallet.com, the same company's site, checked on 2026-12-09."
+  }
 }

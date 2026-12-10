@@ -9,5 +9,11 @@
     "board": "nebius"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "nebius.ai"
+    ],
+    "why": "nebius.ai forwards to nebius.com, the same company's site, checked on 2026-12-09."
+  }
 }

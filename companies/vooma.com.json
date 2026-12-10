@@ -4,5 +4,16 @@
   "investors": [
     "craft-ventures"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "ashby",
+    "board": "vooma"
+  },
+  "guessed": true,
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "vooma.ai"
+    ],
+    "why": "vooma.ai forwards to vooma.com, the same company's site, checked on 2026-12-09."
+  }
 }

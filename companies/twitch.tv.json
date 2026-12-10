@@ -4,5 +4,11 @@
   "description": "Twitch is a social video platform for gamers where more than 100 million gather every month to broadcast, watch and talk about video games. In 2014, Twitch was acquired by Amazon for ~$1 billion.",
   "investors": [
     "bessemer"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "twitch.com"
+    ],
+    "why": "twitch.com forwards to twitch.tv, the same company's site, checked on 2026-12-09."
+  }
 }

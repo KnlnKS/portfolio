@@ -4,5 +4,11 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "humble.com"
+    ],
+    "why": "humble.com forwards to humblebundle.com, the same company's site, checked on 2026-12-09."
+  }
 }

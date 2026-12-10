@@ -9,5 +9,11 @@
     "board": "fruitful"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "fruitful.co"
+    ],
+    "why": "fruitful.co forwards to fruitful.com, the same company's site, checked on 2026-12-09."
+  }
 }

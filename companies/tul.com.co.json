@@ -4,5 +4,12 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "soytul.com",
+      "tul.io"
+    ],
+    "why": "soytul.com, tul.io forward to tul.com.co, the same company's site, checked on 2026-12-09."
+  }
 }

@@ -10,6 +10,9 @@
       "ats": "lever",
       "board": "greenlight"
     },
-    "why": "The Lever board greenlight is Greenlight, checked by hand: postings describe Greenlight's family finance app based in Atlanta. greenlight.com links no board that discovery could find or confirm."
+    "aliases": [
+      "greenlightcard.com"
+    ],
+    "why": "greenlightcard.com forwards to greenlight.com, the same company's site, checked on 2026-12-09. The Lever board greenlight is Greenlight, checked by hand: postings describe Greenlight's family finance app based in Atlanta. greenlight.com links no board that discovery could find or confirm."
   }
 }

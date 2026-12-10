@@ -4,5 +4,12 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "KeyCare",
+    "aliases": [
+      "keycaremedical.com"
+    ],
+    "why": "keycaremedical.com forwards to keycare.org, the same company's site, checked on 2026-12-09. The company writes its name KeyCare; firms disagree on the case."
+  }
 }

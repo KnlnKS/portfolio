@@ -5,5 +5,11 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "toma.so"
+    ],
+    "why": "toma.so forwards to toma.com, the same company's site, checked on 2026-12-09."
+  }
 }

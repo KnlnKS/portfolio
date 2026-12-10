@@ -1,0 +1,24 @@
+{
+  "name": "Clara",
+  "description": "Latin America’s end-to-end business spend management platform",
+  "investors": [
+    "iconiq"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "clara"
+  },
+  "guessed": true,
+  "searched": "2026-12-10",
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "clara"
+    },
+    "aliases": [
+      "clara.com.mx",
+      "clara.cc"
+    ],
+    "why": "clara.cc forwards to clara.com, the same company's site, checked on 2026-12-09. Investors list it under clara.com.mx as well. Its Greenhouse board was checked by hand."
+  }
+}

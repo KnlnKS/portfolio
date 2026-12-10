@@ -1,0 +1,20 @@
+{
+  "name": "Ethos",
+  "status": "exited",
+  "description": "Flexible, hassle-free life insurance",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ethoslife"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "ethoslife.com",
+      "getethos.com"
+    ],
+    "why": "ethoslife.com, getethos.com forward to ethos.com, the same company's site, checked on 2026-12-09."
+  }
+}

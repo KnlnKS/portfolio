@@ -1,0 +1,14 @@
+{
+  "name": "Ginkgo Bioworks",
+  "status": "exited",
+  "description": "Developer of biological engineering products and custom microbes",
+  "investors": [
+    "felicis"
+  ],
+  "override": {
+    "aliases": [
+      "ginkgobioworks.com"
+    ],
+    "why": "ginkgobioworks.com forwards to ginkgo.bio, the same company's site, checked on 2026-12-09."
+  }
+}

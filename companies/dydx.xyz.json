@@ -1,0 +1,14 @@
+{
+  "name": "dYdX",
+  "description": "Decentralized derivatives protocol that allows for the creation of entirely new asset classes",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "dydx.exchange"
+    ],
+    "why": "dydx.exchange forwards to dydx.xyz, the same company's site, checked on 2026-12-09."
+  }
+}

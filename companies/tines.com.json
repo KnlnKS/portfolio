@@ -11,5 +11,11 @@
     "board": "tines"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "tines.io"
+    ],
+    "why": "tines.io forwards to tines.com, the same company's site, checked on 2026-12-09."
+  }
 }

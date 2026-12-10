@@ -4,5 +4,11 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "ychoicetx.com"
+    ],
+    "why": "ychoicetx.com forwards to yourchoicetx.com, the same company's site, checked on 2026-12-09."
+  }
 }

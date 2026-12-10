@@ -6,5 +6,16 @@
     "a16z",
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "tripactions"
+  },
+  "guessed": true,
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "tripactions.com"
+    ],
+    "why": "tripactions.com forwards to navan.com, the same company's site, checked on 2026-12-09."
+  }
 }

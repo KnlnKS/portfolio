@@ -4,5 +4,15 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "lever",
+    "board": "pendulum"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "pendulum.co"
+    ],
+    "why": "pendulum.co forwards to pendulumlife.com, the same company's site, checked on 2026-12-09."
+  }
 }

@@ -11,5 +11,11 @@
     "board": "snowflake"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "snowflake.net"
+    ],
+    "why": "snowflake.net forwards to snowflake.com, the same company's site, checked on 2026-12-09."
+  }
 }

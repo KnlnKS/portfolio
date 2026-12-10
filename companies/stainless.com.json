@@ -3,5 +3,11 @@
   "status": "exited",
   "investors": [
     "a16z"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "stainlessapi.com"
+    ],
+    "why": "stainlessapi.com forwards to stainless.com, the same company's site, checked on 2026-12-09."
+  }
 }

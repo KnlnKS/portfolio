@@ -13,5 +13,11 @@
     "board": "airbyte"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "airbyte.io"
+    ],
+    "why": "airbyte.io forwards to airbyte.com, the same company's site, checked on 2026-12-09."
+  }
 }

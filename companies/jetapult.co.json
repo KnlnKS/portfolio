@@ -4,5 +4,11 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "jetapult.me"
+    ],
+    "why": "jetapult.me forwards to jetapult.co, the same company's site, checked on 2026-12-09."
+  }
 }

@@ -1,0 +1,19 @@
+{
+  "name": "Phonic",
+  "status": "active",
+  "description": "Speech-to-speech AI for natural, humanlike conversations",
+  "investors": [
+    "felicis"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "phonic"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "phonic.co"
+    ],
+    "why": "phonic.co forwards to phonic.ai, the same company's site, checked on 2026-12-09."
+  }
+}

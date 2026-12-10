@@ -19,7 +19,7 @@ Every company an investor lists has a record at `companies/<domain>.json`: its n
 
 - `name` and `status`: what the sites have wrong. The board search matches against the corrected name.
 - `board`: a board checked by hand, or `null` for a company that has none. Either way the company is never searched.
-- `aliases`: other domains the company is listed under, folded into this one.
+- `aliases`: other domains the company is listed under, folded into this one. Two domains under one name are one company only when one forwards to the other: in December 2026, 57 of 450 names on the site under several domains were, and the rest were namesakes (Cohere and YC's Cohere, two Warps, two Zeds), so a name alone never merges records. The kept domain is the one they land on, or the company's own when they land on a buyer's site (Segment, Intacct).
 - `why`: how it was checked. Required, so the reason stays beside the correction.
 
 A record that does not decode stops the run instead of being dropped, because it may hold a person's work. A company no investor lists any more loses its record unless it has an override; that record stays, with no investors, and is left off the site. Records are written as `JSON.stringify` lays them out and are kept out of the formatter: there are 12,000 of them and the sync rewrites them anyway.

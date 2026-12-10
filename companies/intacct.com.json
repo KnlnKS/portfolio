@@ -3,5 +3,11 @@
   "status": "exited",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "sageintacct.com"
+    ],
+    "why": "sageintacct.com and intacct.com both forward to sage.com, checked on 2026-12-09; sage.com is its buyer's site, so the company keeps its own domain."
+  }
 }

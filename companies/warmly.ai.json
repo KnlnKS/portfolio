@@ -4,5 +4,12 @@
   "description": "[Acquired by HubSpot in 2026] Autonomous sales platform to auto-email…",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "override": {
+    "name": "Warmly",
+    "aliases": [
+      "getwarmly.com"
+    ],
+    "why": "getwarmly.com forwards to warmly.ai, the same company's site, checked on 2026-12-09. Its firm's page writes the name with a stray comma (\"Warmly,\")."
+  }
 }
