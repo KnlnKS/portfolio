@@ -1,6 +1,7 @@
 import { ALL_COMPANIES } from "@portfolio/core/companies";
 import { PAGE_SIZE } from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
+import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
@@ -17,7 +18,7 @@ import {
 import { Menu, Pager, SearchField, Toggle, flat } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
 import { Logo, Rows } from "../../ui/lists.ts";
-import { Results, Tally } from "../../ui/page.ts";
+import { Band, Results, Tally } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
 const CompaniesMessage = UiSchema.TaggedEnum({
@@ -58,31 +59,37 @@ const CompaniesPageNoDeps = Html.component({
     const { search } = h.props.route;
     const { companies } = h.queries;
     return h.main(
-      h.section
-        .class("band")
-        .attr("role", "search")
-        .children(
-          SearchField(h, "Search companies", search.q, set("q")),
-          h.div
-            .class("filters")
-            .children(
-              Menu(
-                h,
-                "Investor",
-                flat(
-                  listedIn(h.queries.overview, (loaded) => loaded.investors)
-                ),
-                list(search.inv),
-                set("inv")
-              ),
-              Toggle(h, "Hiring now", search.hiring, set("hiring"))
+      Band(
+        h,
+        [
+          SearchField(
+            h,
+            "Search companies",
+            search.q,
+            set("q"),
+            AsyncResult.isSuccess(companies)
+              ? `Search ${companyCount(companies.value.total)}`
+              : "Search companies"
+          ),
+        ],
+        h.div
+          .class("line")
+          .children(
+            Menu(
+              h,
+              "Investor",
+              flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
+              list(search.inv),
+              set("inv")
             ),
-          Tally(h, companies, {
-            order: "most open jobs first",
-            things: "companies",
-            total: (found) => companyCount(found.total),
-          })
-        ),
+            Toggle(h, "Hiring now", search.hiring, set("hiring"))
+          ),
+        Tally(h, companies, {
+          order: "most open jobs first",
+          things: "companies",
+          total: (found) => companyCount(found.total),
+        })
+      ).attr("role", "search"),
       Results(h, companies, (found) => [
         Rows(
           h,

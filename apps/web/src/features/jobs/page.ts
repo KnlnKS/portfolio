@@ -35,7 +35,7 @@ import {
 } from "../../ui/controls.ts";
 import { companyCount, count, counted, titled } from "../../ui/format.ts";
 import { CompanyGroup, JobRows } from "../../ui/lists.ts";
-import { Results, Tally } from "../../ui/page.ts";
+import { Band, Results, Tally } from "../../ui/page.ts";
 import { SearchJobs, toJobQuery } from "./query.ts";
 
 const PAY = [
@@ -149,76 +149,71 @@ const JobsPageNoDeps = Html.component({
       : "Search jobs";
 
     return h.main(
-      h.section
-        .class("band")
-        .attr("role", "search")
-        .children(
-          h.div
-            .class("search-row")
+      Band(
+        h,
+        [
+          SearchField(
+            h,
+            "Search titles and companies",
+            search.q,
+            set("q"),
+            hint
+          ).attr("autofocus", ""),
+          h.span
+            .class("tips")
             .children(
-              SearchField(
+              FilterButton(
                 h,
-                "Search titles and companies",
-                search.q,
-                set("q"),
-                hint
-              ).attr("autofocus", ""),
-              h.span
-                .class("tips")
-                .children(
-                  FilterButton(
-                    h,
-                    "filters",
-                    filtering,
-                    filtersIn(search),
-                    JobsMessage.ClickedFilters()
-                  )
-                )
+                "filters",
+                filtering,
+                filtersIn(search),
+                JobsMessage.ClickedFilters()
+              )
             ),
-          h.div
-            .class("filters")
-            .id("filters")
-            .attr("hidden", filtering ? undefined : "")
-            .children(
-              menu(
-                "loc",
-                "Location",
-                listedIn(h.queries.overview, (loaded) => loaded.meta.places)
+        ],
+        h.div
+          .class("line", "filters")
+          .id("filters")
+          .attr("hidden", filtering ? undefined : "")
+          .children(
+            menu(
+              "loc",
+              "Location",
+              listedIn(h.queries.overview, (loaded) => loaded.meta.places)
+            ),
+            menu("inv", "Investor", flat(investors)),
+            menu("wp", "Workplace", named(WORKPLACES)),
+            menu("fn", "Function", named(FUNCTIONS)),
+            menu("level", "Level", named(LEVELS)),
+            Slider(h, "Salary", PAY, search.pay, set("pay")),
+            Slider(h, "Date posted", POSTED, search.days, set("days")),
+            (prefs.saved.length > 0 || search.saved) &&
+              Toggle(
+                h,
+                `Saved ${count(prefs.saved.length)}`,
+                search.saved,
+                set("saved")
               ),
-              menu("inv", "Investor", flat(investors)),
-              menu("wp", "Workplace", named(WORKPLACES)),
-              menu("fn", "Function", named(FUNCTIONS)),
-              menu("level", "Level", named(LEVELS)),
-              Slider(h, "Salary", PAY, search.pay, set("pay")),
-              Slider(h, "Date posted", POSTED, search.days, set("days")),
-              (prefs.saved.length > 0 || search.saved) &&
-                Toggle(
-                  h,
-                  `Saved ${count(prefs.saved.length)}`,
-                  search.saved,
-                  set("saved")
-                ),
-              h.span
-                .class("filter-actions")
-                .children(
-                  prefs.hidden.length > 0 &&
-                    TextButton(
-                      h,
-                      `Show ${prefs.hidden.length} hidden`,
-                      JobsMessage.ClickedUnhide()
-                    ),
-                  !Equal.equals(toJobQuery(search, NO_PREFS), ALL_JOBS) &&
-                    TextButton(h, "Clear", JobsMessage.ClickedClear())
-                )
-            ),
-          Tally(h, jobs, {
-            order: "newest first",
-            unseen: true,
-            things: "jobs",
-            total: (found) =>
-              `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`,
-          })
-        ),
+            h.span
+              .class("filter-actions")
+              .children(
+                prefs.hidden.length > 0 &&
+                  TextButton(
+                    h,
+                    `Show ${prefs.hidden.length} hidden`,
+                    JobsMessage.ClickedUnhide()
+                  ),
+                !Equal.equals(toJobQuery(search, NO_PREFS), ALL_JOBS) &&
+                  TextButton(h, "Clear", JobsMessage.ClickedClear())
+              )
+          ),
+        Tally(h, jobs, {
+          order: "newest first",
+          things: "jobs",
+          total: (found) =>
+            `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`,
+        })
+      ).attr("role", "search"),
       Results(h, jobs, (found) => [
         h.div.class("groups").children(
           found.groups.map(({ company, rows, total }) => {

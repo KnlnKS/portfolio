@@ -46,10 +46,13 @@ const CompanyPageNoDeps = Html.component({
         onInitial: () => h.section.class("band").attr("aria-busy", "true"),
         onSuccess: ({ value }) => {
           if (value === null) {
-            return Heading(h, "No such company", {
-              href: AppRoute.Companies.href(),
-              text: "All companies",
-            });
+            return Heading(
+              h,
+              "No such company",
+              h.a
+                .attr("href", AppRoute.Companies.href())
+                .children("All companies")
+            );
           }
           const { company, investors, jobs } = value;
           return [

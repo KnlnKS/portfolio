@@ -40,10 +40,11 @@ const JobPageNoDeps = Html.component({
         onInitial: () => h.section.class("band").attr("aria-busy", "true"),
         onSuccess: ({ value: job }) =>
           job === null
-            ? Heading(h, "This job is no longer listed", {
-                href: AppRoute.Jobs.href(),
-                text: "All jobs",
-              })
+            ? Heading(
+                h,
+                "This job is no longer listed",
+                h.a.attr("href", AppRoute.Jobs.href()).children("All jobs")
+              )
             : [
                 h.section.class("band").children(
                   h.p.class("employer").children(

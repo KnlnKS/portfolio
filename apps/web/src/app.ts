@@ -128,10 +128,11 @@ const AppNoDeps = Html.component({
           }),
         NotFound: () =>
           h.main(
-            Heading(h, "Page not found", {
-              href: AppRoute.Jobs.href(),
-              text: "All jobs",
-            })
+            Heading(
+              h,
+              "Page not found",
+              h.a.attr("href", AppRoute.Jobs.href()).children("All jobs")
+            )
           ),
       }),
       h.footer(

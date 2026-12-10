@@ -24,7 +24,9 @@ const InvestorsPageNoDeps = Html.component({
         h,
         AsyncResult.isFailure(h.queries.overview)
           ? "Investors did not load"
-          : "Investors"
+          : "Investors",
+        AsyncResult.isSuccess(h.queries.overview) &&
+          `${counted(h.queries.overview.value.investors.length, "firm")} whose portfolios are read daily`
       ),
       h.div.class("body").children(
         Rows(

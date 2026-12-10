@@ -2,46 +2,39 @@ import { AsyncResult } from "effect/reactivity";
 import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
 
-export const Heading = <M>(
+export const Band = <M>(
   h: Html.H<M>,
-  title: string,
-  link?: { readonly href: string; readonly text: string }
+  headline: View.Children<M, never>,
+  ...rest: View.Children<M, never>
 ) =>
   h.section
     .class("band")
-    .children(
-      h.h1(title),
-      link &&
-        h.p
-          .class("lede")
-          .children(h.a.attr("href", link.href).children(link.text))
-    );
+    .children(h.div.class("headline").children(headline), ...rest);
+
+export const Heading = <M>(
+  h: Html.H<M>,
+  title: string,
+  ...line: View.Children<M, never>
+) => Band(h, [h.h1(title)], h.p.class("line").children(line));
 
 export const Tally = <M, A, E>(
   h: Html.H<M>,
   result: AsyncResult.AsyncResult<A, E>,
   options: {
     readonly order: string;
-    readonly unseen?: boolean;
     readonly things: string;
     readonly total: (found: A) => string;
   }
 ) =>
   h.p
-    .class(
-      "tally",
-      options.unseen && !AsyncResult.isFailure(result) && "unseen"
-    )
+    .class("unseen")
     .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
     .children(
       AsyncResult.match(result, {
         onFailure: () =>
           `The ${options.things} did not load. Reload to try again.`,
         onInitial: () => `Loading ${options.things}`,
-        onSuccess: ({ value }) => [
-          h.strong(options.total(value)),
-          options.order,
-        ],
+        onSuccess: ({ value }) => `${options.total(value)}, ${options.order}`,
       })
     );
 
