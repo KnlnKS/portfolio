@@ -54,6 +54,7 @@ They are job keys in `localStorage` and never leave the browser. Storage can be 
 - The router catches link clicks, so after hydration no page load happens and a cross-document view transition never fires. A route change whose path differs runs a same-document view transition instead; a change of search string alone (every filter, every keystroke) does not animate.
 - `@view-transition { navigation: auto }` still covers real page loads: a click before the script has run, or a reload. It is set only without reduced motion; Effect UI already skips its own transition then.
 - The header has its own `view-transition-name`, so it stays still while the page under it fades out and rises in.
+- The band has one too, and its group is painted blue. Faded with the root, the old band was near 10% and the new one near 70% opaque 70ms in, so the white page showed through as a pale flash; now only the band's words fade, over solid blue.
 
 ## Deployment (`alchemy.run.ts`)
 

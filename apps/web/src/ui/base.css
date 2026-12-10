@@ -156,6 +156,7 @@ main {
 }
 
 .band {
+  view-transition-name: band;
   padding-block: var(--space-7) clamp(var(--space-4), 3vw, var(--space-6));
 }
 
@@ -267,8 +268,28 @@ footer {
   animation: 220ms var(--ease-out) both rise-in;
 }
 
+::view-transition-group(band) {
+  background: var(--blue);
+  animation-duration: 220ms;
+  animation-timing-function: var(--ease-out);
+}
+
+::view-transition-old(band) {
+  animation: 120ms var(--ease-out) both fade-out;
+}
+
+::view-transition-new(band) {
+  animation: 220ms var(--ease-out) both fade-in;
+}
+
 @keyframes fade-out {
   to {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
     opacity: 0;
   }
 }
