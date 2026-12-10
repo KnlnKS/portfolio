@@ -6,7 +6,13 @@ import { Html } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 import { Locator } from "effect/ui/testing";
 
-import { Pager, tickedIn, toggledIn, uniqueName } from "../src/ui/controls.ts";
+import {
+  Pager,
+  mixedIn,
+  tickedIn,
+  toggledIn,
+  uniqueName,
+} from "../src/ui/controls.ts";
 import { ago, counted } from "../src/ui/format.ts";
 
 const UNIT_DAYS = new Map([
@@ -161,6 +167,35 @@ describe("toggledIn", () => {
       let picked: readonly string[] = [];
       for (const at of clicks.filter((click) => click < tree.length)) {
         picked = clicked(picked, at);
+      }
+    },
+    { arbitrary: { runs: 500 } }
+  );
+});
+
+describe("mixedIn", () => {
+  it.prop(
+    "marks exactly the unticked rows with something ticked somewhere under them",
+    {
+      parents: oneTo(12, between(-1, 11)),
+      picks: upTo(4, between(0, 11)),
+    },
+    ({ parents, picks }) => {
+      const tree = treeOf(parents);
+      const ticked = tickedIn(
+        tree,
+        picks.map((pick) => `${pick}`)
+      );
+      const under = (at: number, row: number): boolean =>
+        row >= 0 && (row === at || under(at, tree[row]?.parent ?? -1));
+      const mixed = mixedIn(tree, ticked);
+      for (const at of tree.keys()) {
+        expect(mixed[at] === 1).toBe(
+          ticked[at] !== 1 &&
+            tree.some(
+              (_, row) => row !== at && under(at, row) && ticked[row] === 1
+            )
+        );
       }
     },
     { arbitrary: { runs: 500 } }

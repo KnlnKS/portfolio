@@ -65,6 +65,7 @@ const filtersIn = (search: typeof JobsRoute.Type.search) =>
 
 const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
+  ChangedOpen: { open: Schema.Array(Schema.String) },
   ClickedClear: {},
   ClickedFilters: {},
   ClickedHide: { key: Schema.String },
@@ -84,6 +85,7 @@ const JobsPageNoDeps = Html.component({
   message: JobsMessage,
   model: Schema.Struct({
     filtering: Schema.Boolean,
+    open: Schema.Array(Schema.String),
     shown: Schema.Record(Schema.String, Schema.Int),
   }),
   name: "JobsPage",
@@ -116,11 +118,13 @@ const JobsPageNoDeps = Html.component({
   ],
   init: ($) => ({
     filtering: filtersIn($.props.route.search) > 0,
+    open: [],
     shown: {},
   }),
   update: {
     ChangedFilter: ($, { name, value }) =>
       $.run(setFilter($.props.route, name, value)),
+    ChangedOpen: ($, { open }) => $.evolve({ open }),
     ClickedClear: ($) =>
       $.run(AppNavigation.Jobs.replace().pipe(Command.asNoop)),
     ClickedFilters: ($) => $.evolve({ filtering: !$.model.filtering }),
@@ -131,7 +135,7 @@ const JobsPageNoDeps = Html.component({
     ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
     ClickedUnhide: ($) => $.emit(PrefsEvent.ClearedHidden()),
   },
-  view: (h, { filtering }) => {
+  view: (h, { filtering, open }) => {
     const { prefs, route } = h.props;
     const { search } = route;
     const { jobs } = h.queries;
@@ -140,7 +144,7 @@ const JobsPageNoDeps = Html.component({
       (loaded) => loaded.investors
     );
     const menu = (
-      name: "fn" | "inv" | "level" | "loc" | "wp",
+      name: "fn" | "inv" | "level" | "wp",
       title: string,
       options: readonly Choice[]
     ) => Menu(h, title, options, list(search[name]), set(name));
@@ -176,10 +180,16 @@ const JobsPageNoDeps = Html.component({
           .id("filters")
           .attr("hidden", filtering ? undefined : "")
           .children(
-            menu(
-              "loc",
+            Menu(
+              h,
               "Location",
-              listedIn(h.queries.overview, (loaded) => loaded.meta.places)
+              listedIn(h.queries.overview, (loaded) => loaded.meta.places),
+              list(search.loc),
+              set("loc"),
+              {
+                open,
+                set: (opened) => JobsMessage.ChangedOpen({ open: opened }),
+              }
             ),
             menu("inv", "Investor", flat(investors)),
             menu("wp", "Workplace", named(WORKPLACES)),

@@ -217,6 +217,10 @@ main:has(.options:popover-open) > .body {
   pointer-events: none;
 }
 
+.choice {
+  display: flex;
+}
+
 .options button {
   display: flex;
   gap: var(--space-1);
@@ -230,6 +234,10 @@ main:has(.options:popover-open) > .body {
   cursor: pointer;
 }
 
+.choice > [role="checkbox"] {
+  flex: 1;
+}
+
 .options button .icon {
   align-self: center;
   width: 0.9em;
@@ -237,8 +245,17 @@ main:has(.options:popover-open) > .body {
   color: var(--ink-soft);
 }
 
-.options [aria-checked="true"] .icon {
+.options [aria-checked="true"] .icon,
+.options [aria-checked="mixed"] .icon {
   color: var(--blue);
+}
+
+.fold .icon {
+  transition: rotate 150ms var(--ease-out);
+}
+
+.fold[aria-expanded="false"] .icon {
+  rotate: -90deg;
 }
 
 .options:has([data-depth="1"]) [data-depth="0"] {
@@ -248,15 +265,15 @@ main:has(.options:popover-open) > .body {
 .options:has([data-depth="1"]) [data-depth="0"]:not(:first-child) {
   margin-top: var(--space-1);
   border-top: 1px solid var(--rule);
-  padding-top: var(--space-2);
+  padding-top: var(--space-1);
 }
 
 .options [data-depth="1"] {
-  padding-inline-start: calc(var(--space-1) + 1.5em);
+  padding-inline-start: 1.5em;
 }
 
 .options [data-depth="2"] {
-  padding-inline-start: calc(var(--space-1) + 3em);
+  padding-inline-start: 3em;
 }
 
 .slider {
@@ -435,6 +452,10 @@ main:has(.options:popover-open) > .body {
   .options,
   .filters {
     transition-property: opacity, visibility;
+  }
+
+  .fold .icon {
+    transition: none;
   }
 }
 

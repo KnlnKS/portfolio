@@ -2,9 +2,18 @@ import { ROOT, depthsOf, markDescendants } from "@portfolio/core/tree";
 import type { Choice } from "@portfolio/core/tree";
 import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
-import { ChevronDown, ListFilter, Square, SquareCheck, Star, X } from "lucide";
+import {
+  ChevronDown,
+  ListFilter,
+  Square,
+  SquareCheck,
+  SquareMinus,
+  Star,
+  X,
+} from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
+import { toggled } from "../routes.ts";
 import { count } from "./format.ts";
 
 const SHAPES = [
@@ -149,6 +158,21 @@ export const tickedIn = (
   );
 };
 
+export const mixedIn = (list: readonly Choice[], ticked: Uint8Array) => {
+  const mixed = new Uint8Array(list.length);
+  for (let row = list.length - 1; row >= 0; row -= 1) {
+    const parent = list[row]?.parent ?? ROOT;
+    if (
+      parent !== ROOT &&
+      ticked[parent] !== 1 &&
+      (ticked[row] === 1 || mixed[row] === 1)
+    ) {
+      mixed[parent] = 1;
+    }
+  }
+  return mixed;
+};
+
 export const toggledIn = (
   list: readonly Choice[],
   picked: readonly string[],
@@ -201,27 +225,62 @@ const Popover = <M>(
   h: Html.H<M>,
   title: string,
   summary: string | false,
-  body: View.Children<M, never>
+  body: View.Children<M, never>,
+  opened?: M
 ) => {
   const id = `${title.toLowerCase().replaceAll(" ", "-")}-menu`;
-  return h.div.class("menu", summary !== false && "on").children(
-    h.button
-      .class("pick")
-      .attrs({ popovertarget: id, type: "button" })
-      .children(summary || title, Icon(h, ChevronDown)),
-    h.div.class("options").attrs({ id, popover: "auto" }).children(body)
-  );
+  const pick = h.button
+    .class("pick")
+    .attrs({ popovertarget: id, type: "button" })
+    .children(summary || title, Icon(h, ChevronDown));
+  return h.div
+    .class("menu", summary !== false && "on")
+    .children(
+      opened === undefined ? pick : pick.on("click", opened),
+      h.div.class("options").attrs({ id, popover: "auto" }).children(body)
+    );
 };
+
+const CHECKS = {
+  false: Square,
+  mixed: SquareMinus,
+  true: SquareCheck,
+} as const;
+
+const checkedAt = (ticked: Uint8Array, mixed: Uint8Array, at: number) => {
+  if (ticked[at] === 1) {
+    return "true";
+  }
+  return mixed[at] === 1 ? "mixed" : "false";
+};
+
+export interface Fold<M> {
+  readonly open: readonly string[];
+  readonly set: (open: readonly string[]) => M;
+}
 
 export const Menu = <M>(
   h: Html.H<M>,
   title: string,
   list: readonly Choice[],
   picked: readonly string[],
-  set: (change: Change) => M
+  set: (change: Change) => M,
+  fold?: Fold<M>
 ) => {
   const ticked = tickedIn(list, picked);
-  const depth = depthsOf(parentsOf(list));
+  const mixed = mixedIn(list, ticked);
+  const parents = parentsOf(list);
+  const depth = depthsOf(parents);
+  const nested = new Set(parents);
+  const open = new Set(fold?.open);
+  const shown = Uint8Array.from(list, ({ parent }) =>
+    parent === ROOT || fold === undefined ? 1 : 0
+  );
+  for (const [at, { parent }] of list.entries()) {
+    if (shown[parent] === 1 && open.has(list[parent]?.slug ?? "")) {
+      shown[at] = 1;
+    }
+  }
   const chosen = new Set(picked);
   const names = list.flatMap(({ slug }, at) =>
     chosen.has(slug) ? [uniqueName(list, at)] : []
@@ -231,21 +290,44 @@ export const Menu = <M>(
     title,
     names.length > 0 &&
       (names.length > 2 ? `${title}: ${names.length}` : names.join(", ")),
-    list.map(({ name, slug }, at) =>
-      h.button
-        .key(slug)
-        .class(ticked[at] === 1 && !chosen.has(slug) && "implied")
-        .attrs({
-          "aria-checked": `${ticked[at] === 1}`,
-          "data-depth": `${depth[at]}`,
-          role: "checkbox",
-          type: "button",
-        })
-        .on("click", () =>
-          set({ value: toggledIn(list, picked, at).join(",") })
-        )
-        .children(Icon(h, ticked[at] === 1 ? SquareCheck : Square), name)
-    )
+    list.flatMap(({ name, slug }, at) => {
+      const checked = checkedAt(ticked, mixed, at);
+      return shown[at] === 1
+        ? [
+            h.div
+              .key(slug)
+              .class(
+                "choice",
+                ticked[at] === 1 && !chosen.has(slug) && "implied"
+              )
+              .attr("data-depth", `${depth[at]}`)
+              .children(
+                h.button
+                  .attrs({
+                    "aria-checked": checked,
+                    role: "checkbox",
+                    type: "button",
+                  })
+                  .on("click", () =>
+                    set({ value: toggledIn(list, picked, at).join(",") })
+                  )
+                  .children(Icon(h, CHECKS[checked]), name),
+                fold !== undefined &&
+                  nested.has(at) &&
+                  h.button
+                    .class("fold")
+                    .attrs({
+                      "aria-expanded": `${open.has(slug)}`,
+                      "aria-label": `Inside ${name}`,
+                      type: "button",
+                    })
+                    .on("click", fold.set(toggled(fold.open, slug)))
+                    .children(Icon(h, ChevronDown))
+              ),
+          ]
+        : [];
+    }),
+    fold?.set(list.flatMap(({ slug }, at) => (mixed[at] === 1 ? [slug] : [])))
   );
 };
 
