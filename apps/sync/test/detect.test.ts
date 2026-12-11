@@ -64,6 +64,19 @@ describe("findBoards", () => {
     ).toStrictEqual(["rippling:forterra"]);
   });
 
+  it("reads the board Rippling's job board element is set up for, attributes in any order", () => {
+    expect(
+      boards(`
+        <div data-job-board-id="join-the-hipcamp-team" id="rr-job-board"></div>
+        <div id="rr-job-board" class="mt-12" data-job-board-id="guru-careers"></div>
+        <div id="rr-other" data-job-board-id="not-a-board"></div>
+      `)
+    ).toStrictEqual([
+      "rippling:join-the-hipcamp-team",
+      "rippling:guru-careers",
+    ]);
+  });
+
   it("reads the company Comeet's script is set up for", () => {
     expect(
       boards(`

@@ -74,6 +74,13 @@ export const rippling: AtsConnector = {
         "giu"
       )
     ),
+    ...matches(
+      html,
+      new RegExp(
+        String.raw`<\w+(?=[^>]*\bid=["']rr-job-board["'])[^>]*\bdata-job-board-id=["']${BOARD_SLUG}["']`,
+        "giu"
+      )
+    ),
   ],
   postings: incremental(
     "rippling",
