@@ -2,7 +2,9 @@
   "$schema": "https://turborepo.dev/schema.json",
   "globalDependencies": ["tsconfig.base.json"],
   "tasks": {
-    "//#check": {},
+    "//#check": {
+      "dependsOn": ["@portfolio/web#build"]
+    },
     "transit": {
       "dependsOn": ["^transit"]
     },
