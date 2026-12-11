@@ -4,7 +4,11 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "breezy",
+    "board": "ridepanda"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with a 2026 copyright and a current e-bike subscription product."

@@ -6,5 +6,9 @@
     "salesforce-ventures",
     "gv"
   ],
+  "board": {
+    "ats": "deel",
+    "board": "c13fd56a-3062-4177-ab2c-58b8207c9956"
+  },
   "searched": "2026-12-11"
 }

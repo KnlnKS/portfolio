@@ -5,7 +5,11 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "ottimate"
+  },
+  "searched": "2026-12-11",
   "override": {
     "name": "Ottimate",
     "why": "Renamed Plate IQ to Ottimate; plateiq.com forwards to ottimate.com."

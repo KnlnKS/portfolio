@@ -5,5 +5,9 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "vuoriinc"
+  },
   "searched": "2026-12-11"
 }

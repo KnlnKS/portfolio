@@ -5,7 +5,11 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "breezy",
+    "board": "heo"
+  },
+  "searched": "2026-12-11",
   "override": {
     "name": "HEO",
     "why": "Renamed HEO Robotics to HEO; heo-robotics.com forwards to heospace.com."

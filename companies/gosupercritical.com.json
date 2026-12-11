@@ -4,7 +4,11 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "484363"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current carbon removal offerings, and no sale or shutdown is reported."

@@ -4,7 +4,11 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "breezy",
+    "board": "zero-hash"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current infrastructure products, and no completed sale was confirmed."

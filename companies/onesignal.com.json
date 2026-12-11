@@ -5,5 +5,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "gem",
+    "board": "onesignal"
+  },
+  "searched": "2026-12-11"
 }

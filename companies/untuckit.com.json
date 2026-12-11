@@ -3,6 +3,10 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "untuckit"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",

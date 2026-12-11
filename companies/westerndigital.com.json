@@ -5,5 +5,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "westerndigital"
+  },
+  "searched": "2026-12-11"
 }

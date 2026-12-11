@@ -6,5 +6,9 @@
     "a16z",
     "ribbit-capital"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pointdigitalfinance"
+  },
   "searched": "2026-12-11"
 }

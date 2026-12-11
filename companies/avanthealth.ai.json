@@ -4,7 +4,11 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-10",
+  "board": {
+    "ats": "breezy",
+    "board": "nara-health"
+  },
+  "searched": "2026-12-11",
   "override": {
     "name": "Nara",
     "fallback": "active",

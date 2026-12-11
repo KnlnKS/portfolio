@@ -4,5 +4,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "breezy",
+    "board": "bitdeer"
+  },
+  "searched": "2026-12-11"
 }

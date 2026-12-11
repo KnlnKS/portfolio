@@ -5,5 +5,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "dover",
+    "board": "7a4455a6-facc-433b-a7c1-ddaa9437cc0d"
+  },
+  "searched": "2026-12-11"
 }

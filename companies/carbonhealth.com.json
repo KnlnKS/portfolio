@@ -4,7 +4,11 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "rippling",
+    "board": "carbon-health"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "It filed Chapter 11 in February 2026 and a May 2026 plan handed control to its lenders, and its site and clinics remain live."

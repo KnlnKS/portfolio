@@ -3,7 +3,11 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "pitch-software"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with a 2026 copyright and current product, and no sale or shutdown is reported."

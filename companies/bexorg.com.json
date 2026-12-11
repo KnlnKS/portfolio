@@ -5,5 +5,9 @@
   "investors": [
     "amplify-partners"
   ],
+  "board": {
+    "ats": "breezy",
+    "board": "bexorg"
+  },
   "searched": "2026-12-11"
 }

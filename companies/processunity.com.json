@@ -5,5 +5,9 @@
   "investors": [
     "scale-venture-partners"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "rippling",
+    "board": "processunity"
+  },
+  "searched": "2026-12-11"
 }

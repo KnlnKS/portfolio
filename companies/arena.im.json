@@ -4,7 +4,11 @@
   "investors": [
     "craft-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "greenhouse",
+    "board": "arenaim"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current AI community products, and no sale or shutdown is reported."
