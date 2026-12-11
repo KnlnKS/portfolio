@@ -12,7 +12,7 @@ import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
-import { Eye, Star } from "lucide";
+import { Eye, EyeOff, Star } from "lucide";
 import type { IconNode } from "lucide";
 
 import { answerable } from "../../catalog.ts";
@@ -176,15 +176,16 @@ const JobsPageNoDeps = Html.component({
     const counts = AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined;
     const menu = menusFor(h, search, set);
     const { fallback, orders, sort } = sorting(search);
-    const only = (pick: keyof Prefs, icon: IconNode) => {
+    const only = (pick: keyof Prefs, icon: IconNode, ...kinds: string[]) => {
       const on = search.only === pick;
       const none = prefs[pick].length === 0 && !on;
       return IconToggle(
         h,
-        none ? `No ${pick} jobs yet` : `Only ${pick} jobs`,
-        icon,
+        none ? `No ${pick} jobs yet` : `Toggle ${pick} jobs`,
+        on && pick === "hidden" ? EyeOff : icon,
         on,
-        JobsMessage.ChangedFilter({ name: "only", value: on ? "" : pick })
+        JobsMessage.ChangedFilter({ name: "only", value: on ? "" : pick }),
+        ...kinds
       ).disabled(none);
     };
 
@@ -232,7 +233,7 @@ const JobsPageNoDeps = Html.component({
             ),
           ],
           settings: [
-            only("saved", Star),
+            only("saved", Star, "save"),
             only("hidden", Eye),
             SortMenu(h, SORT_NAMES, orders, sort, fallback, set("sort")),
           ],

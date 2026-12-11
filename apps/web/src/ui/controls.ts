@@ -185,7 +185,7 @@ export const TextButton = <M>(
     .children(text);
 
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  IconToggle(h, "Save", Star, saved, message, "save");
+  IconToggle(h, saved ? "Unsave" : "Save", Star, saved, message, "save");
 
 export const Toggle = <M>(
   h: Html.H<M>,
