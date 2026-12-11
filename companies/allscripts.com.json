@@ -5,5 +5,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Veradigm",
+    "why": "Renamed Allscripts to Veradigm; allscripts.com forwards to veradigm.com."
+  }
 }

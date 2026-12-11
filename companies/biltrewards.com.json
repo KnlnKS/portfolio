@@ -9,5 +9,9 @@
     "ats": "gem",
     "board": "bilt"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "name": "Bilt",
+    "why": "Renamed Bilt Rewards to Bilt; biltrewards.com forwards to bilt.com."
+  }
 }

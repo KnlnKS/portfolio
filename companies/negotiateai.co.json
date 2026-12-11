@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Aron",
     "fallback": "active",
-    "why": "negotiateai.co redirects to aron.ai, the company's new name, which is live."
+    "why": "negotiateai.co redirects to aron.ai, the company's new name, which is live. Renamed Negotiateai Inc. to Aron; negotiateai.co forwards to aron.ai."
   }
 }

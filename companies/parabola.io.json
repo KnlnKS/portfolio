@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-10",
   "override": {
+    "name": "Prowork",
     "fallback": "active",
-    "why": "The domain forwards to prowork.ai, whose site says Parabola is now Prowork, a rename and not a sale."
+    "why": "The domain forwards to prowork.ai, whose site says Parabola is now Prowork, a rename and not a sale. Renamed Parabola to Prowork; parabola.io forwards to prowork.ai."
   }
 }

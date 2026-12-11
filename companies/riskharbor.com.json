@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Subsea",
     "fallback": "active",
-    "why": "The domain forwards to subseaprotocol.com, which is the same risk-marketplace business under the name Subsea."
+    "why": "The domain forwards to subseaprotocol.com, which is the same risk-marketplace business under the name Subsea. Renamed Risk Harbor to Subsea; riskharbor.com forwards to subseaprotocol.com."
   }
 }

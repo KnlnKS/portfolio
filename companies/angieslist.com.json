@@ -4,5 +4,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "name": "Angi",
+    "why": "Renamed Angie’s List to Angi; angieslist.com forwards to angi.com."
+  }
 }

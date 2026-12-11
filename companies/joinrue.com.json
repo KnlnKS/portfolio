@@ -10,7 +10,8 @@
   },
   "searched": "2026-12-11",
   "override": {
+    "name": "Rue",
     "fallback": "active",
-    "why": "The domain serves the live Rue Four site for medical practice procurement, with no acquisition mentioned."
+    "why": "The domain serves the live Rue Four site for medical practice procurement, with no acquisition mentioned. Renamed Rue Four to Rue; joinrue.com forwards to joinrue.ai."
   }
 }

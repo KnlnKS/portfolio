@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Haven",
     "fallback": "active",
-    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported. Renamed MirrorTab to Haven; mirrortab.com forwards to starthaven.com."
   }
 }

@@ -10,7 +10,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Happen Bank",
     "fallback": "public",
-    "why": "LendingClub, listed on the NYSE since its 2014 IPO, now operates as Happen Bank and its site redirects to happen.com."
+    "why": "LendingClub, listed on the NYSE since its 2014 IPO, now operates as Happen Bank and its site redirects to happen.com. Renamed LendingClub to Happen Bank; lendingclub.com forwards to happen.com."
   }
 }

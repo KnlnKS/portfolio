@@ -5,7 +5,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Risepoint",
     "fallback": "active",
-    "why": "Academic Partnerships renamed itself Risepoint, and its domain redirects to risepoint.com, which is live."
+    "why": "Academic Partnerships renamed itself Risepoint, and its domain redirects to risepoint.com, which is live. Renamed Academic Partnerships to Risepoint; academicpartnerships.com forwards to risepoint.com."
   }
 }

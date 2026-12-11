@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "eigen-labs"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "EigenCloud",
+    "why": "Renamed EigenLayer to EigenCloud; eigenlayer.xyz forwards to eigencloud.xyz."
+  }
 }

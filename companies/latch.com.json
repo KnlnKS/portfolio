@@ -5,5 +5,9 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "name": "DOOR",
+    "why": "Renamed Latch to DOOR; latch.com forwards to door.com."
+  }
 }

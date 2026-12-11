@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Graylark",
     "fallback": "active",
-    "why": "Forwards to graylark.com/raven, a live page for the Raven product, and no sale or shutdown is reported."
+    "why": "Forwards to graylark.com/raven, a live page for the Raven product, and no sale or shutdown is reported. Renamed Ravan to Graylark; withraven.ai forwards to graylark.com."
   }
 }

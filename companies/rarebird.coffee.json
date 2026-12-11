@@ -6,5 +6,9 @@
     "y-combinator",
     "first-round"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "NEUCAFF",
+    "why": "Renamed Rarebird to NEUCAFF; rarebird.coffee forwards to drinkneucaff.com."
+  }
 }

@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "litmus"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Litmus",
+    "why": "Renamed Litmus Automation to Litmus; litmusautomation.com forwards to litmus.io."
+  }
 }

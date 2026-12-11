@@ -8,5 +8,9 @@
     "ats": "ashby",
     "board": "cerebras"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Cerebras",
+    "why": "Renamed Cerebras Systems to Cerebras; cerebras.net forwards to cerebras.ai."
+  }
 }

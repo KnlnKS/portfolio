@@ -4,5 +4,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "name": "Sentz",
+    "why": "Renamed MobileCoin to Sentz; mobilecoin.com forwards to sentz.com."
+  }
 }

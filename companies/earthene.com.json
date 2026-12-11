@@ -5,5 +5,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Asuene",
+    "why": "Renamed Asuene Inc. to Asuene; earthene.com forwards to asuene.com."
+  }
 }

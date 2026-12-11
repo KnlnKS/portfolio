@@ -5,5 +5,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Ottimate",
+    "why": "Renamed Plate IQ to Ottimate; plateiq.com forwards to ottimate.com."
+  }
 }

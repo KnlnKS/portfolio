@@ -10,5 +10,9 @@
     "board": "elementum"
   },
   "guessed": true,
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "name": "Elementum",
+    "why": "Renamed Elementum AI to Elementum; elementum.com forwards to elementum.ai."
+  }
 }

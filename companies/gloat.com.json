@@ -9,5 +9,9 @@
     "ats": "comeet",
     "board": "gloat/e5.000"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "name": "Synq",
+    "why": "Renamed Gloat to Synq; gloat.com forwards to synq.ai."
+  }
 }

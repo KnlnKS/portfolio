@@ -10,7 +10,8 @@
   },
   "searched": "2026-12-11",
   "override": {
+    "name": "impact.com",
     "fallback": "active",
-    "why": "The domain forwards to impact.com, a 2026 site of Impact Tech, Inc., which is Impact Radius under its new name, and no sale or IPO is reported."
+    "why": "The domain forwards to impact.com, a 2026 site of Impact Tech, Inc., which is Impact Radius under its new name, and no sale or IPO is reported. Renamed Impact Radius to impact.com; impactradius.com forwards to impact.com."
   }
 }

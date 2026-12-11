@@ -10,7 +10,8 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "Formulary",
     "fallback": "active",
-    "why": "The domain forwards to formulary.ai, which is live with a 2026 copyright and shows no sale or shutdown."
+    "why": "The domain forwards to formulary.ai, which is live with a 2026 copyright and shows no sale or shutdown. Renamed Formulary Financial to Formulary; formulary.co forwards to formulary.ai."
   }
 }

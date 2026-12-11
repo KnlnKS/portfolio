@@ -11,7 +11,8 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "Beacon",
     "fallback": "active",
-    "why": "The domain forwards to Beacon Holdings, a live software acquirer, and no sale or shutdown is reported."
+    "why": "The domain forwards to Beacon Holdings, a live software acquirer, and no sale or shutdown is reported. Renamed Beacon Software to Beacon; beaconsoftware.com forwards to beaconholdings.com."
   }
 }

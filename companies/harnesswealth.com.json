@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-10",
   "override": {
+    "name": "Harness",
     "fallback": "active",
-    "why": "The domain forwards to harness.co, a live site for the renamed company."
+    "why": "The domain forwards to harness.co, a live site for the renamed company. Renamed Harness Wealth to Harness; harnesswealth.com forwards to harness.co."
   }
 }

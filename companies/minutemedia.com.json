@@ -9,5 +9,9 @@
     "ats": "comeet",
     "board": "minute/45.00a"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "name": "Minute",
+    "why": "Renamed Minute Media to Minute; minutemedia.com forwards to minutegroup.com."
+  }
 }

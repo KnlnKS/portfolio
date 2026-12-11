@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-11",
   "override": {
+    "name": "Tiger Data",
     "fallback": "active",
-    "why": "The domain forwards to tigerdata.com, which presents itself as from the creators of TimescaleDB, with no acquisition mentioned."
+    "why": "The domain forwards to tigerdata.com, which presents itself as from the creators of TimescaleDB, with no acquisition mentioned. Renamed Timescale to Tiger Data; timescale.com forwards to tigerdata.com."
   }
 }

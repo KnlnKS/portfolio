@@ -10,7 +10,8 @@
   },
   "searched": "2026-12-11",
   "override": {
+    "name": "Flora",
     "fallback": "active",
-    "why": "The domain forwards to flora.ai, the live site of FLORA, with no acquisition mentioned."
+    "why": "The domain forwards to flora.ai, the live site of FLORA, with no acquisition mentioned. Renamed Flora Fauna to Flora; florafauna.ai forwards to flora.ai."
   }
 }

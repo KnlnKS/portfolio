@@ -5,5 +5,9 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Kits AI",
+    "why": "Renamed Arpeggi Labs to Kits AI; arpeggi.io forwards to kits.ai."
+  }
 }

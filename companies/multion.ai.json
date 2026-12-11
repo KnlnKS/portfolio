@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "AGI, Inc.",
     "fallback": "active",
-    "why": "multion.ai now redirects to theagi.company, the company's new name, which is live."
+    "why": "multion.ai now redirects to theagi.company, the company's new name, which is live. Renamed MULTI·ON to AGI, Inc.; multion.ai forwards to theagi.company."
   }
 }

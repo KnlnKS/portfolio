@@ -5,5 +5,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "IRulya Therapeutics",
+    "why": "Renamed Quince Therapeutics to IRulya Therapeutics; quincetx.com forwards to irulya.com."
+  }
 }

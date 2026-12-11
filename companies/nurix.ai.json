@@ -6,5 +6,9 @@
     "general-catalyst",
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "NuPlay AI",
+    "why": "Renamed Nurix to NuPlay AI; nurix.ai forwards to nuplay.ai."
+  }
 }

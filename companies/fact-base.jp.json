@@ -5,5 +5,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Fact Base",
+    "why": "Renamed Fact Base Inc. to Fact Base; fact-base.jp forwards to fact-base.com."
+  }
 }

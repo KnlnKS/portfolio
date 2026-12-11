@@ -5,7 +5,8 @@
   ],
   "searched": "2026-12-10",
   "override": {
+    "name": "Ready",
     "fallback": "active",
-    "why": "argent.xyz forwards to its rebranded wallet site at ready.co, and no sale or shutdown is reported."
+    "why": "argent.xyz forwards to its rebranded wallet site at ready.co, and no sale or shutdown is reported. Renamed Argent to Ready; argent.xyz forwards to ready.co."
   }
 }

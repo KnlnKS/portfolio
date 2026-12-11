@@ -5,7 +5,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Visual",
     "fallback": "active",
-    "why": "designstripe.com redirects to visual.app, its rebranded site, which is live."
+    "why": "designstripe.com redirects to visual.app, its rebranded site, which is live. Renamed designstripe to Visual; designstripe.com forwards to visual.app."
   }
 }

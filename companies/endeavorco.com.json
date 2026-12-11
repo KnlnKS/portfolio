@@ -4,5 +4,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "WME Group",
+    "why": "Renamed Endeavor Group Holdings to WME Group; endeavorco.com forwards to wmegrp.com."
+  }
 }

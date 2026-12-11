@@ -6,7 +6,8 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Cajal Therapeutics",
     "fallback": "active",
-    "why": "The domain forwards to cajal-tx.com, a live site, and no sale or shutdown is reported."
+    "why": "The domain forwards to cajal-tx.com, a live site, and no sale or shutdown is reported. Renamed Cajal Neuroscience to Cajal Therapeutics; cajalneuro.com forwards to cajal-tx.com."
   }
 }

@@ -4,5 +4,9 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Xsens",
+    "why": "Renamed Movella to Xsens; movella.com forwards to xsens.com."
+  }
 }

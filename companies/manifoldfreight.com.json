@@ -5,5 +5,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Manifold",
+    "why": "Renamed Manifold Freight to Manifold; manifoldfreight.com forwards to getmanifold.ai."
+  }
 }

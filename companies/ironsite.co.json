@@ -11,7 +11,8 @@
   "guessed": true,
   "searched": "2026-12-09",
   "override": {
+    "name": "Ironsite",
     "fallback": "active",
-    "why": "The domain forwards to ironsite.ai, which is live with current products, and no sale or shutdown is reported."
+    "why": "The domain forwards to ironsite.ai, which is live with current products, and no sale or shutdown is reported. Renamed Ironsite AI to Ironsite; ironsite.co forwards to ironsite.ai."
   }
 }

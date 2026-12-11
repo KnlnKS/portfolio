@@ -6,10 +6,11 @@
     "y-combinator"
   ],
   "override": {
+    "name": "FamApp",
     "board": {
       "ats": "lever",
       "board": "fampay"
     },
-    "why": "The Lever board fampay is FamPay, checked by hand: postings describe Fam (formerly FamPay) payments app in Bengaluru. fampay.in links no board that discovery could find or confirm."
+    "why": "The Lever board fampay is FamPay, checked by hand: postings describe Fam (formerly FamPay) payments app in Bengaluru. fampay.in links no board that discovery could find or confirm. Renamed FamPay to FamApp; fampay.in forwards to famapp.in."
   }
 }

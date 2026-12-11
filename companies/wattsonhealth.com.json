@@ -5,5 +5,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Tremi",
+    "why": "Renamed Wattson Health to Tremi; wattsonhealth.com forwards to tremi.ai."
+  }
 }

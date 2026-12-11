@@ -5,5 +5,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "name": "EBV",
+    "why": "Renamed Elite Business Ventures to EBV; elitebusinessventures.com forwards to ebvinc.com."
+  }
 }

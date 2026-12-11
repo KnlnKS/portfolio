@@ -5,5 +5,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "name": "SoundThinking",
+    "why": "Renamed ShotSpotter to SoundThinking; shotspotter.com forwards to soundthinking.com."
+  }
 }

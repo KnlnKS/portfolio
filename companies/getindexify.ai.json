@@ -10,7 +10,8 @@
   },
   "searched": "2026-12-11",
   "override": {
+    "name": "Tensorlake",
     "fallback": "active",
-    "why": "The domain forwards to tensorlake.ai, the live site of Indexify's maker TensorLake, and no sale or shutdown is reported."
+    "why": "The domain forwards to tensorlake.ai, the live site of Indexify's maker TensorLake, and no sale or shutdown is reported. Renamed Indexify to Tensorlake; getindexify.ai forwards to tensorlake.ai."
   }
 }

@@ -10,5 +10,9 @@
     "ats": "ashby",
     "board": "knoetic"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "CPOHQ",
+    "why": "Renamed Knoetic to CPOHQ; knoetic.com forwards to cpohq.com."
+  }
 }

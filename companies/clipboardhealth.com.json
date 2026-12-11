@@ -12,7 +12,8 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "Clipboard",
     "fallback": "active",
-    "why": "Its domain forwards to its rebranded live site, clipboard.com, and no sale is reported."
+    "why": "Its domain forwards to its rebranded live site, clipboard.com, and no sale is reported. Renamed Clipboard Health to Clipboard; clipboardhealth.com forwards to clipboard.com."
   }
 }
