@@ -6,7 +6,8 @@ import {
   GROUPS_PER_PAGE,
   GROUP_ROWS,
   Investor,
-  epochDay,
+  HOURS_PER_DAY,
+  epochHour,
   JobFunction,
   LEVELS,
   Level,
@@ -150,7 +151,7 @@ export const encodeJobIndex = (input: {
     id: Uint32Array.from(jobs, (job) => job.id),
     level: Uint8Array.from(jobs, (job) => code(LEVELS, job.level)),
     location: places.location,
-    posted: Uint16Array.from(jobs, (job) => epochDay(job.postedAtMillis)),
+    posted: Uint32Array.from(jobs, (job) => epochHour(job.postedAtMillis)),
     salaryMax: Uint32Array.from(jobs, (job) =>
       Math.round((job.salary?.max ?? 0) / 1000)
     ),
@@ -203,7 +204,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     location: u32(table, "location"),
     meta: table.meta,
     places: decodePlaces(table),
-    posted: u16(table, "posted"),
+    posted: u32(table, "posted"),
     salaryMax: u32(table, "salaryMax"),
     salaryMin: u32(table, "salaryMin"),
     title,
@@ -225,9 +226,9 @@ const rowAt = (
   index: JobIndex,
   at: number,
   companySlug: string,
-  today: number
+  hour: number
 ): JobRow => ({
-  age: Math.max(0, today - (index.posted[at] ?? today)),
+  age: Math.max(0, hour - (index.posted[at] ?? hour)),
   fn: uncode(FUNCTIONS, index.fn[at]),
   key: jobKey(companySlug, index.id[at] ?? 0),
   level: uncode(LEVELS, index.level[at]),
@@ -481,13 +482,13 @@ const ranked = (index: JobIndex, hits: Uint32Array, score: Score) => {
 export const searchJobs = (
   index: JobIndex,
   query: JobQuery,
-  today: number
+  hour: number
 ): JobGroups => {
   const words = wordsIn(index, query);
   const facets = facetsOf(index, query);
   const { hiring, hits, totals } = matched(
     index,
-    query.days > 0 ? today - query.days : 0,
+    query.days > 0 ? hour - query.days * HOURS_PER_DAY : 0,
     checksFor(index, query, words),
     facets
   );
@@ -539,7 +540,7 @@ export const searchJobs = (
             0,
             shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS)
           )
-          .map((at) => rowAt(index, at, slug, today)),
+          .map((at) => rowAt(index, at, slug, hour)),
         total: totals[owner] ?? 0,
       };
     }),

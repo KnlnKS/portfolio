@@ -1,4 +1,4 @@
-import { JobDetail, epochDay } from "@portfolio/core/domain";
+import { JobDetail, epochHour } from "@portfolio/core/domain";
 import { parseJobKey } from "@portfolio/core/ids";
 import { Clock, Effect, Schema } from "effect";
 import { Query } from "effect/ui";
@@ -24,7 +24,7 @@ export class GetJob extends Query.Service<GetJob>()("GetJob", {
             (job, now) =>
               job && {
                 ...job,
-                age: Math.max(0, epochDay(now) - job.postedDay),
+                age: Math.max(0, epochHour(now) - job.postedHour),
               }
           )
     )

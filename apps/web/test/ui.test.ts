@@ -18,44 +18,49 @@ import {
   uniqueName,
 } from "../src/ui/menu.ts";
 
-const UNIT_DAYS = new Map([
-  ["day", 1],
-  ["week", 7],
-  ["month", 30],
+const UNIT_HOURS = new Map([
+  ["hour", 1],
+  ["day", 24],
+  ["week", 168],
+  ["month", 720],
 ]);
 
 const spanOf = (label: string) => {
-  if (label === "Today" || label === "Yesterday") {
-    return { amount: label === "Today" ? 0 : 1, unit: 1, worded: true };
+  if (label === "Just now" || label === "Yesterday") {
+    return {
+      amount: label === "Just now" ? 0 : 1,
+      unit: label === "Just now" ? 1 : 24,
+      worded: true,
+    };
   }
   const [, amount, unit = ""] =
-    /^(\d+) (day|week|month)s ago$/u.exec(label) ?? [];
+    /^(\d+) (hour|day|week|month)s? ago$/u.exec(label) ?? [];
   return {
     amount: Number(amount),
-    unit: UNIT_DAYS.get(unit) ?? Number.NaN,
-    worded: false,
+    unit: UNIT_HOURS.get(unit) ?? Number.NaN,
+    worded: amount === "1" && unit === "hour",
   };
 };
 
-const daysSaid = (days: number) => {
-  const { amount, unit } = spanOf(ago(days));
+const hoursSaid = (hours: number) => {
+  const { amount, unit } = spanOf(ago(hours));
   return amount * unit;
 };
 
 describe("ago", () => {
   it.prop(
     "counts whole units, at least two of any it numbers, and never overstates",
-    { days: between(0, 4000) },
-    ({ days }) => {
-      const { amount, unit, worded } = spanOf(ago(days));
-      expect(amount * unit).toBeLessThanOrEqual(days);
-      expect(days).toBeLessThan((amount + 1) * unit);
+    { hours: between(0, 96_000) },
+    ({ hours }) => {
+      const { amount, unit, worded } = spanOf(ago(hours));
+      expect(amount * unit).toBeLessThanOrEqual(hours);
+      expect(hours).toBeLessThan((amount + 1) * unit);
       expect(worded || amount >= 2).toBe(true);
     }
   );
 
   it("never makes an older job read as newer", () => {
-    const said = Array.from({ length: 4000 }, (_, days) => daysSaid(days));
+    const said = Array.from({ length: 96_000 }, (_, hours) => hoursSaid(hours));
     expect(said).toStrictEqual(said.toSorted((one, other) => one - other));
   });
 });

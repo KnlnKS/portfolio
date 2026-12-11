@@ -123,7 +123,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       readonly jobs: readonly NormalizedJob["job"][];
     }[];
     readonly syncedAt: string;
-    readonly today: number;
+    readonly hour: number;
   }) {
     const companies = input.results.map(({ company, jobs }) => ({
       ...company,
@@ -148,7 +148,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
           ? searchJobs(
               index,
               { ...ALL_JOBS, company: company.slug },
-              input.today
+              input.hour
             ).groups
           : [];
       const detail: CompanyDetail = {
@@ -191,7 +191,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
           yield* gzip(directoryBytes)
         ),
         writeJson(FIRST_COMPANIES, searchCompanies(directory, ALL_COMPANIES)),
-        writeJson(FIRST_JOBS, searchJobs(index, ALL_JOBS, input.today)),
+        writeJson(FIRST_JOBS, searchJobs(index, ALL_JOBS, input.hour)),
         writeJson(OVERVIEW, overview),
       ],
       { discard: true }

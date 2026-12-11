@@ -40,7 +40,7 @@ Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
 ## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
 
 - Posting dates are days since the Unix epoch.
-- A job's detail record carries the day it was posted, and its page words the age as the list does. A written UTC date read as tomorrow's to anyone west of Greenwich in the evening. Its salary is still written for a reader, so neither the Worker nor the browser formats one.
+- A job's detail record carries the hour it was posted, and its page words the age as the list does, in hours for the first day. A written UTC date read as tomorrow's to anyone west of Greenwich in the evening. Its salary is still written for a reader, so neither the Worker nor the browser formats one.
 - A company's detail record carries the newest page of its jobs and the count of all of them.
 - A salary is an annualised range in whole currency units. Conversion to USD is rough and only used to compare salaries across currencies: a salary filter, the order by salary, and the sync's tests of whether a figure can be a year's pay. A currency without a rate is worth nothing to all three, so its jobs sort last and pass any ceiling; the table holds every currency a posting was paid in as of December 2026. Ranges are shown in thousands, as `$180–240k`.
 - U+0130 (İ) is the one BMP character whose lowercase form is longer than itself. Folding it before storing keeps `text.toLowerCase()` aligned with a string column's offsets.

@@ -3,7 +3,7 @@ import {
   classifyLevel,
   classifyWorkplace,
 } from "@portfolio/core/classify";
-import { epochDay } from "@portfolio/core/domain";
+import { epochHour } from "@portfolio/core/domain";
 import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
@@ -97,7 +97,7 @@ export const normalize = (
       description: describe(posting.description),
       employment: employmentOf(posting.employment),
       location: places.map((place) => place.at(-1)).join(" · "),
-      postedDay: epochDay(postedAtMillis),
+      postedHour: epochHour(postedAtMillis),
       salary: salary
         ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
         : "",

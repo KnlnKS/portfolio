@@ -1,6 +1,6 @@
 import { decodeDirectory, searchCompanies } from "@portfolio/core/companies";
 import type { CompanyQuery } from "@portfolio/core/companies";
-import { epochDay } from "@portfolio/core/domain";
+import { epochHour } from "@portfolio/core/domain";
 import type { CompanyList, JobGroups } from "@portfolio/core/domain";
 import { decodeJobIndex, searchJobs } from "@portfolio/core/jobs";
 import type { JobQuery } from "@portfolio/core/jobs";
@@ -45,7 +45,7 @@ export class Catalog extends Context.Service<
           Effect.map(directory, (rows) => searchCompanies(rows, query)),
         jobs: (query) =>
           Effect.zipWith(index, Clock.currentTimeMillis, (rows, now) =>
-            searchJobs(rows, query, epochDay(now))
+            searchJobs(rows, query, epochHour(now))
           ),
       });
     })

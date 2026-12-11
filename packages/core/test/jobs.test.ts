@@ -13,7 +13,8 @@ import {
   STATUSES,
   WORKPLACES,
   Workplace,
-  epochDay,
+  HOURS_PER_DAY,
+  epochHour,
 } from "../src/domain.ts";
 import type { JobRow } from "../src/domain.ts";
 import { jobKey } from "../src/ids.ts";
@@ -205,7 +206,8 @@ const matches = (
   );
   const words = [job.title, company.name].map((text) => text.toLowerCase());
   return [
-    query.days === 0 || epochDay(job.postedAtMillis) >= today - query.days,
+    query.days === 0 ||
+      epochHour(job.postedAtMillis) >= today - query.days * HOURS_PER_DAY,
     among(query.workplace, job.workplace),
     among(query.fn, job.fn),
     among(query.level, job.level),
@@ -230,7 +232,7 @@ const locationOf = ({ places }: Listed) =>
   ].join(" · ");
 
 const rowOf = (job: Listed, today: number): JobRow => ({
-  age: Math.max(0, today - epochDay(job.postedAtMillis)),
+  age: Math.max(0, today - epochHour(job.postedAtMillis)),
   fn: job.fn,
   key: jobKey(companyOf(job).slug, job.id),
   level: job.level,
@@ -371,7 +373,7 @@ describe("searchJobs", () => {
     {
       filters: Filters,
       jobs: upTo(130, Job),
-      today: between(0, 140),
+      today: between(0, 140 * HOURS_PER_DAY),
       used: oneTo(3, Schema.Literals(Struct.keys(Filters.fields))),
     },
     ({ filters, jobs, today, used }) => {

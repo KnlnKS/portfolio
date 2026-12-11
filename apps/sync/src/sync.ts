@@ -1,4 +1,4 @@
-import { JobDetail, epochDay } from "@portfolio/core/domain";
+import { JobDetail, epochHour } from "@portfolio/core/domain";
 import type { CompanyRef } from "@portfolio/core/domain";
 import { DateTime, Effect, Schema } from "effect";
 
@@ -96,7 +96,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     investors: selected,
     results,
     syncedAt: DateTime.formatIso(now),
-    today: epochDay(millis),
+    hour: epochHour(millis),
   });
   yield* Effect.logInfo(
     `Snapshot: ${written.jobs} jobs at ${written.companies} companies`,
