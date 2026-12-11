@@ -24,7 +24,7 @@ describe("toJobQuery", () => {
           page: 3,
           pay: "150000.9",
           q: "staff",
-          saved: "1",
+          only: "saved",
           sort: "salary",
           status: "public,thriving",
           wp: "remote",
@@ -48,6 +48,15 @@ describe("toJobQuery", () => {
       status: ["public"],
       workplace: ["remote"],
     });
+  });
+
+  it("lists only the hidden jobs, none hidden from it, when asked for them", () => {
+    expect(
+      toJobQuery(
+        { only: "hidden", page: 1 },
+        { hidden: ["ramp-1"], saved: ["ramp-2"] }
+      )
+    ).toMatchObject({ hide: [], only: ["ramp-1"] });
   });
 
   it("puts the closest titles first once there are words to be close to", () => {

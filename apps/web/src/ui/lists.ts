@@ -1,9 +1,10 @@
 import type { CompanyRef, Investor, JobRow } from "@portfolio/core/domain";
 import type { View } from "effect/ui";
 import { Html } from "effect/ui/html";
+import { EyeOff } from "lucide";
 
 import { AppRoute } from "../routes.ts";
-import { HideButton, Logo, SaveButton, TextButton } from "./controls.ts";
+import { IconToggle, Logo, SaveButton, TextButton } from "./controls.ts";
 import { ago, titled } from "./format.ts";
 
 const InvestorMarks = <M>(
@@ -11,7 +12,7 @@ const InvestorMarks = <M>(
   backers: readonly string[],
   investors: readonly Investor[]
 ) =>
-  h.div.class("marks", "tips").children(
+  h.div.class("marks", "tips", "flush").children(
     investors
       .filter(({ slug }) => backers.includes(slug))
       .map(({ domain, name, slug }) =>
@@ -66,6 +67,7 @@ export const JobRows = <M>(
     readonly hiding?: {
       readonly hidden: readonly string[];
       readonly onToggle: (key: string) => M;
+      readonly undo: readonly string[];
     };
     readonly onSave: (key: string) => M;
     readonly rows: readonly JobRow[];
@@ -78,7 +80,7 @@ export const JobRows = <M>(
     rows,
     (row) => row.key,
     (row) =>
-      hiding?.hidden.includes(row.key)
+      hiding?.undo.includes(row.key)
         ? [
             h.p
               .class("undo", "soft")
@@ -100,7 +102,14 @@ export const JobRows = <M>(
                 .class("tips")
                 .children(
                   SaveButton(h, saved.includes(row.key), onSave(row.key)),
-                  hiding && HideButton(h, hiding.onToggle(row.key))
+                  hiding &&
+                    IconToggle(
+                      h,
+                      "Hide",
+                      EyeOff,
+                      hiding.hidden.includes(row.key),
+                      hiding.onToggle(row.key)
+                    )
                 )
             ),
             h.span

@@ -2,6 +2,8 @@ import { AsyncResult } from "effect/reactivity";
 import type { View } from "effect/ui";
 import type { Html } from "effect/ui/html";
 
+import { FilterButton } from "./controls.ts";
+
 export const Band = <M>(
   h: Html.H<M>,
   headline: View.Children<M, never>,
@@ -17,11 +19,38 @@ export const Heading = <M>(
   ...line: View.Children<M, never>
 ) => Band(h, [h.h1(title)], h.p.class("line").children(line));
 
+export const FilterBand = <M>(
+  h: Html.H<M>,
+  search: View.Content<M>,
+  filters: {
+    readonly menus: View.Children<M, never>;
+    readonly open: boolean;
+    readonly settings: View.Children<M, never>;
+    readonly toggle: M;
+  }
+) =>
+  Band(
+    h,
+    [
+      search,
+      h.span
+        .class("tips")
+        .children(FilterButton(h, "filters", filters.open, filters.toggle)),
+    ],
+    h.div
+      .class("filters")
+      .id("filters")
+      .attr("hidden", filters.open ? undefined : "")
+      .children(
+        h.div.class("line").children(filters.menus),
+        h.span.class("tips", "flush", "settings").children(filters.settings)
+      )
+  ).attr("role", "search");
+
 export const Results = <M, A, E, C extends View.Children<M>>(
   h: Html.H<M>,
   result: AsyncResult.AsyncResult<A, E>,
   options: {
-    readonly actions?: View.Children<M, never>;
     readonly list: (found: A) => C;
     readonly tally: (found: A) => string;
     readonly things: string;
@@ -36,22 +65,20 @@ export const Results = <M, A, E, C extends View.Children<M>>(
     .class("body")
     .attr("aria-busy", `${result.waiting}`)
     .children(
-      h.div.class("summary").children(
-        h.p
-          .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
-          .children(
-            AsyncResult.match(result, {
-              onFailure: () =>
-                `The ${options.things} did not load. Reload to try again.`,
-              onInitial: () => `Loading ${options.things}`,
-              onSuccess: () =>
-                found
-                  ? options.tally(found)
-                  : `No ${options.things} match. Try fewer words or fewer filters.`,
-            })
-          ),
-        options.actions
-      ),
+      h.p
+        .class("summary", found !== undefined && "sr-only")
+        .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
+        .children(
+          AsyncResult.match(result, {
+            onFailure: () =>
+              `The ${options.things} did not load. Reload to try again.`,
+            onInitial: () => `Loading ${options.things}`,
+            onSuccess: () =>
+              found
+                ? options.tally(found)
+                : `No ${options.things} match. Try fewer words or fewer filters.`,
+          })
+        ),
       found && options.list(found)
     );
 };

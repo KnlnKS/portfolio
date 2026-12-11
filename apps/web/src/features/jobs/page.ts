@@ -9,38 +9,41 @@ import {
 } from "@portfolio/core/domain";
 import type { JobGroups } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
-import { Equal, Layer, Schema } from "effect";
+import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
-import { Command, Component, Head, Router, UiSchema } from "effect/ui";
+import { Component, Head, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
+import { Eye, Star } from "lucide";
+import type { IconNode } from "lucide";
 
 import { answerable } from "../../catalog.ts";
 import { GetCompany } from "../../company.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
 import { NO_PREFS, Prefs, PrefsEvent } from "../../prefs.ts";
 import {
-  AppRoute,
   JOB_FILTERS,
   JOB_FILTER_ROW,
   JobsRoute,
+  clearFilters,
+  filtered,
   goToPage,
   list,
   setFilter,
 } from "../../routes.ts";
 import {
-  FilterButton,
+  IconToggle,
   Pager,
   SearchField,
-  Select,
   Slider,
+  SortMenu,
   TextButton,
   Toggle,
   focus,
 } from "../../ui/controls.ts";
-import { companyCount, count, counted, titled } from "../../ui/format.ts";
+import { companyCount, count, counted } from "../../ui/format.ts";
 import { CompanyGroup, JobRows, JobTitle, JobUndo } from "../../ui/lists.ts";
-import { Menu, flat } from "../../ui/menu.ts";
-import { Band, Results } from "../../ui/page.ts";
+import { flat, menusFor, named } from "../../ui/menu.ts";
+import { FilterBand, Results } from "../../ui/page.ts";
 import { SearchJobs, toJobQuery } from "./query.ts";
 
 const PAY = [
@@ -64,19 +67,8 @@ const SORT_NAMES = {
   salary: "Highest salary first",
 } as const;
 
-const named = (values: readonly string[], counts?: readonly number[]) =>
-  flat(
-    values.map((slug) => ({ name: titled(slug), slug })),
-    counts
-  );
-
 const tally = (found: JobGroups) =>
   `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`;
-
-const AppNavigation = Router.navigable(AppRoute);
-
-const filtersIn = (search: typeof JobsRoute.Type.search) =>
-  JOB_FILTER_ROW.filter((name) => search[name]).length;
 
 const Undo = Schema.Struct({
   keys: Schema.Array(Schema.String),
@@ -88,12 +80,10 @@ const undoable = ({ keys, visit }: typeof Undo.Type, now: number) =>
 
 const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
-  ClickedClear: {},
   ClickedFilters: {},
   ClickedMore: { rows: Schema.Int, slug: Schema.String },
   ClickedPage: { page: Schema.Int },
   ClickedSave: { key: Schema.String },
-  ClickedUnhide: {},
   ToggledHidden: { key: Schema.String },
 });
 
@@ -154,21 +144,23 @@ const JobsPageNoDeps = Html.component({
     }),
   ],
   init: ($) => ({
-    filtering: filtersIn($.props.route.search) > 0,
+    filtering: filtered($.props.route.search, JOB_FILTER_ROW),
     shown: {},
     undo: { keys: [], visit: $.props.visit },
   }),
   update: {
     ChangedFilter: ($, { name, value }) =>
       $.run(setFilter($.props.route, name, value)),
-    ClickedClear: ($) =>
-      $.run(AppNavigation.Jobs.replace().pipe(Command.asNoop)),
-    ClickedFilters: ($) => $.evolve({ filtering: !$.model.filtering }),
+    ClickedFilters: ($) =>
+      $.model.filtering
+        ? $.evolve({ filtering: false }).run(
+            clearFilters($.props.route, JOB_FILTER_ROW)
+          )
+        : $.evolve({ filtering: true }),
     ClickedMore: ($, { rows, slug }) =>
       $.evolve({ shown: { ...$.model.shown, [slug]: rows } }),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
     ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
-    ClickedUnhide: ($) => $.emit(PrefsEvent.ClearedHidden()),
     ToggledHidden: ($, { key }) => {
       const { prefs, visit } = $.props;
       const kept = undoable($.model.undo, visit).filter(
@@ -182,8 +174,8 @@ const JobsPageNoDeps = Html.component({
         .run(hiding ? focus(JobUndo.at(key)) : focus(JobTitle.at(key)));
     },
   },
-  view: (h, { filtering }) => {
-    const { prefs, route } = h.props;
+  view: (h, { filtering, undo }) => {
+    const { prefs, route, visit } = h.props;
     const { search } = route;
     const { jobs } = h.queries;
     const employer =
@@ -195,57 +187,37 @@ const JobsPageNoDeps = Html.component({
       (loaded) => loaded.investors
     );
     const counts = AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined;
-    const menu = (
-      name: "fn" | "inv" | "level" | "loc" | "status" | "wp",
-      title: string,
-      options: ReturnType<typeof flat>,
-      filtered = false
-    ) =>
-      Menu(h, {
-        key: name,
-        onEmit: set(name),
-        props: {
-          list: options,
-          picked: list(search[name]),
-          search: filtered,
-          title,
-        },
-      });
-    const asked = toJobQuery(search, NO_PREFS);
+    const menu = menusFor(h, search, set);
+    const fallback = toJobQuery({ ...search, sort: undefined }, NO_PREFS).sort;
+    const only = (pick: "hidden" | "saved", icon: IconNode) => {
+      const on = search.only === pick;
+      const none = prefs[pick].length === 0 && !on;
+      return IconToggle(
+        h,
+        none ? `No ${pick} jobs yet` : `Only ${pick} jobs`,
+        icon,
+        on,
+        JobsMessage.ChangedFilter({ name: "only", value: on ? "" : pick })
+      ).disabled(none);
+    };
 
     return h.main(
-      Band(
+      FilterBand(
         h,
-        [
-          SearchField(h, {
-            onEmit: set("q"),
-            props: {
-              autofocus: true,
-              hint:
-                AsyncResult.isSuccess(jobs) && jobs.value.jobs > 0
-                  ? `Search ${tally(jobs.value)}`
-                  : "Search jobs",
-              title: "Search titles and companies",
-              value: search.q ?? "",
-            },
-          }),
-          h.span
-            .class("tips")
-            .children(
-              FilterButton(
-                h,
-                "filters",
-                filtering,
-                filtersIn(search),
-                JobsMessage.ClickedFilters()
-              )
-            ),
-        ],
-        h.div
-          .class("line", "filters")
-          .id("filters")
-          .attr("hidden", filtering ? undefined : "")
-          .children(
+        SearchField(h, {
+          onEmit: set("q"),
+          props: {
+            autofocus: true,
+            hint:
+              AsyncResult.isSuccess(jobs) && jobs.value.jobs > 0
+                ? `Search ${tally(jobs.value)}`
+                : "Search jobs",
+            title: "Search titles and companies",
+            value: search.q ?? "",
+          },
+        }),
+        {
+          menus: [
             search.company &&
               Toggle(h, `At ${employer}`, search.company, set("company")),
             menu(
@@ -267,41 +239,27 @@ const JobsPageNoDeps = Html.component({
                 ({ count: left, slug }) =>
                   left !== 0 || list(search.status).includes(slug)
               )
-            )
-          )
-      ).attr("role", "search"),
-      Results(h, jobs, {
-        actions: [
-          Select(
-            h,
-            "Sort",
-            SORTS.filter(
-              (order) =>
-                order !== "relevance" || search.q || order === asked.sort
-            ).map((order) => [order, SORT_NAMES[order]] as const),
-            asked.sort,
-            set("sort")
-          ),
-          h.span
-            .class("summary-actions")
-            .children(
-              (prefs.saved.length > 0 || search.saved) &&
-                Toggle(
-                  h,
-                  `Saved ${count(prefs.saved.length)}`,
-                  search.saved,
-                  set("saved")
-                ),
-              prefs.hidden.length > 0 &&
-                TextButton(
-                  h,
-                  `Show ${prefs.hidden.length} hidden`,
-                  JobsMessage.ClickedUnhide()
-                ),
-              !Equal.equals(asked, ALL_JOBS) &&
-                TextButton(h, "Clear", JobsMessage.ClickedClear())
             ),
-        ],
+          ],
+          open: filtering,
+          settings: [
+            only("saved", Star),
+            only("hidden", Eye),
+            SortMenu(
+              h,
+              SORTS.filter((order) => order !== "relevance" || search.q)
+                .toSorted(
+                  (a, b) => Number(b === fallback) - Number(a === fallback)
+                )
+                .map((order) => [order, SORT_NAMES[order]] as const),
+              toJobQuery(search, NO_PREFS).sort,
+              set("sort")
+            ),
+          ],
+          toggle: JobsMessage.ClickedFilters(),
+        }
+      ),
+      Results(h, jobs, {
         list: (found) => [
           h.div.class("groups").children(
             found.groups.map(({ company, rows, total }) => {
@@ -311,6 +269,7 @@ const JobsPageNoDeps = Html.component({
                   hiding: {
                     hidden: prefs.hidden,
                     onToggle: (key) => JobsMessage.ToggledHidden({ key }),
+                    undo: undoable(undo, visit),
                   },
                   onSave: (key) => JobsMessage.ClickedSave({ key }),
                   rows,

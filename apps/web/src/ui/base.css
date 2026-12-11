@@ -217,19 +217,13 @@ main {
   color: var(--ink-soft);
 }
 
-.summary {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-1) var(--space-4);
-  align-items: baseline;
-  padding-bottom: 0;
-}
-
-.summary-actions {
-  display: flex;
-  gap: var(--space-4);
-  align-items: baseline;
-  margin-left: auto;
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 [aria-busy="true"] > .groups,

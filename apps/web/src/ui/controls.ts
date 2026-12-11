@@ -8,11 +8,14 @@ import {
   HtmlSubscription,
 } from "effect/ui/html";
 import {
+  ArrowDownUp,
   ChevronDown,
+  Circle,
+  CircleDot,
   ExternalLink as ExternalIcon,
-  EyeOff,
   ListFilter,
   Star,
+  X,
 } from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
@@ -58,16 +61,21 @@ export const Icon = <M>(h: Html.H<M>, node: IconNode) =>
       )
     );
 
-const IconButton = <M>(
+export const IconToggle = <M>(
   h: Html.H<M>,
   label: string,
   icon: IconNode,
+  pressed: boolean,
   message: M,
-  ...kinds: readonly (string | false)[]
+  ...kinds: readonly string[]
 ) =>
   h.button
     .class("icon-button", ...kinds)
-    .attrs({ "aria-label": label, type: "button" })
+    .attrs({
+      "aria-label": label,
+      "aria-pressed": `${pressed}`,
+      type: "button",
+    })
     .on("click", message)
     .children(Icon(h, icon));
 
@@ -179,38 +187,24 @@ export const TextButton = <M>(
     .children(text);
 
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  IconButton(
-    h,
-    saved ? "Unsave" : "Save",
-    Star,
-    message,
-    "save",
-    saved && "on"
-  );
-
-export const HideButton = <M>(h: Html.H<M>, message: M) =>
-  IconButton(h, "Hide", EyeOff, message);
+  IconToggle(h, "Save", Star, saved, message, "save");
 
 export const FilterButton = <M>(
   h: Html.H<M>,
   panel: string,
   open: boolean,
-  filters: number,
   message: M
 ) =>
   h.button
-    .class("filter-button", filters > 0 && "on")
+    .class("filter-button")
     .attrs({
       "aria-controls": panel,
       "aria-expanded": `${open}`,
-      "aria-label": "Filters",
+      "aria-label": open ? "Clear filters" : "Filters",
       type: "button",
     })
     .on("click", message)
-    .children(
-      Icon(h, ListFilter),
-      filters > 0 && h.span.class("count").children(`${filters}`)
-    );
+    .children(Icon(h, open ? X : ListFilter));
 
 export const Toggle = <M>(
   h: Html.H<M>,
@@ -224,25 +218,8 @@ export const Toggle = <M>(
     .on("click", set({ value: value ? "" : "1" }))
     .children(title);
 
-export const Select = <M>(
-  h: Html.H<M>,
-  title: string,
-  options: readonly (readonly [value: string, name: string])[],
-  value: string,
-  set: (change: Change) => M
-) =>
-  h.label.class("select").children(
-    h.select
-      .attr("aria-label", title)
-      .value(value)
-      .on("change", set)
-      .children(
-        options.map(([stop, name]) =>
-          h.option.key(stop).attr("value", stop).children(name)
-        )
-      ),
-    Icon(h, ChevronDown)
-  );
+const menuId = (title: string) =>
+  `${title.toLowerCase().replaceAll(" ", "-")}-menu`;
 
 export const Popover = <M>(
   h: Html.H<M>,
@@ -251,7 +228,7 @@ export const Popover = <M>(
   body: View.Children<M, never>,
   on?: { readonly entered: M; readonly opened: M }
 ) => {
-  const id = `${title.toLowerCase().replaceAll(" ", "-")}-menu`;
+  const id = menuId(title);
   const pick = h.button
     .class("pick")
     .attrs({ popovertarget: id, type: "button" })
@@ -272,6 +249,44 @@ export const Popover = <M>(
             ),
       h.div.class("options").attrs({ id, popover: "auto" }).children(body)
     );
+};
+
+export const SortMenu = <M>(
+  h: Html.H<M>,
+  orders: readonly (readonly [value: string, name: string])[],
+  value: string,
+  set: (change: Change) => M
+) => {
+  const id = menuId("Sort");
+  const name = orders.find(([order]) => order === value)?.[1];
+  return h.div.class("menu").children(
+    h.button
+      .class("icon-button", value !== orders[0]?.[0] && "on")
+      .attrs({
+        "aria-label": name ? `Sort: ${name}` : "Sort",
+        popovertarget: id,
+        type: "button",
+      })
+      .children(Icon(h, ArrowDownUp)),
+    h.div
+      .class("options")
+      .attrs({ "aria-label": "Sort", id, popover: "auto", role: "radiogroup" })
+      .children(
+        orders.map(([order, label], at) =>
+          h.button
+            .key(order)
+            .attrs({
+              "aria-checked": `${order === value}`,
+              popovertarget: id,
+              popovertargetaction: "hide",
+              role: "radio",
+              type: "button",
+            })
+            .on("click", set({ value: at === 0 ? "" : order }))
+            .children(Icon(h, order === value ? CircleDot : Circle), label)
+        )
+      )
+  );
 };
 
 export const Slider = <M>(

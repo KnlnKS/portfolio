@@ -35,11 +35,14 @@ export const toJobQuery = (
   company: search.company ?? "",
   days: int(search.days),
   fn: among(FUNCTIONS, search.fn),
-  hide: prefs.hidden,
+  hide: search.only === "hidden" ? [] : prefs.hidden,
   investors: list(search.inv),
   level: among(LEVELS, search.level),
   minSalary: int(search.pay),
-  only: search.saved ? prefs.saved : null,
+  only:
+    search.only === "hidden" || search.only === "saved"
+      ? prefs[search.only]
+      : null,
   page: search.page,
   places: list(search.loc),
   q: search.q ?? "",

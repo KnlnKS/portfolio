@@ -77,11 +77,6 @@
   height: 1.6em;
 }
 
-.filter-button .count {
-  font-size: var(--text-m);
-}
-
-.filter-button.on,
 .filter-button[aria-expanded="true"] {
   color: var(--on-blue);
 }
@@ -151,10 +146,46 @@
 }
 
 .filters {
+  --outline-room: 6px;
+
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+  margin-top: calc(var(--space-4) - var(--outline-room));
   transition:
     opacity 200ms var(--ease-out),
     translate 200ms var(--ease-out),
     visibility 200ms;
+}
+
+.filters > .line {
+  flex: 1;
+  margin-top: 0;
+}
+
+.settings {
+  font-size: var(--text-l);
+}
+
+.settings .icon-button {
+  padding: 0.3em;
+  border-radius: 999px;
+  transition:
+    background-color 150ms var(--ease-out),
+    color 150ms var(--ease-out),
+    opacity 150ms var(--ease-out),
+    transform 160ms var(--ease-out);
+}
+
+.settings [aria-pressed="true"],
+.settings .on {
+  background: var(--on-surface);
+  color: var(--surface);
+}
+
+.settings .icon-button:disabled {
+  opacity: 0.4;
+  cursor: default;
 }
 
 .filters[hidden] {
@@ -214,34 +245,11 @@
   font-weight: 500;
 }
 
-.select {
-  display: inline-flex;
-  align-items: center;
-}
-
-.select select {
-  padding: 0 1.1em 0 0;
-  border: 0;
-  background: none;
-  text-decoration: underline 1px;
-  text-underline-offset: 0.25em;
-  cursor: pointer;
-  appearance: none;
-  field-sizing: content;
-}
-
-.select .icon {
-  width: 0.8em;
-  height: 0.8em;
-  margin-left: -0.9em;
-  pointer-events: none;
-}
-
 .menu {
   anchor-scope: --menu;
 }
 
-.menu > .pick {
+.menu > [popovertarget] {
   anchor-name: --menu;
 }
 
@@ -446,7 +454,7 @@ main:has(.options:popover-open) > .body {
   height: 1.5rem;
 }
 
-.save.on .icon {
+.save[aria-pressed="true"] .icon {
   fill: currentColor;
 }
 
@@ -463,11 +471,11 @@ main:has(.options:popover-open) > .body {
   transition: --tip 0s;
 }
 
-.tips [aria-label] {
+.tips :is(a, button)[aria-label] {
   position: relative;
 }
 
-.tips [aria-label]::after {
+.tips :is(a, button)[aria-label]::after {
   position: absolute;
   top: calc(100% + var(--space-1));
   left: 50%;
@@ -490,12 +498,14 @@ main:has(.options:popover-open) > .body {
     scale 125ms var(--ease-out);
 }
 
-.tips [aria-label]:hover {
+.tips :is(a, button)[aria-label]:hover {
   z-index: 2;
 }
 
-.tips [aria-expanded="true"]::after {
-  display: none;
+.tips.flush :is(a, button)[aria-label]::after {
+  right: 0;
+  left: auto;
+  translate: none;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -505,7 +515,7 @@ main:has(.options:popover-open) > .body {
     transition: --tip 0s 400ms;
   }
 
-  .tips [aria-label]:hover::after {
+  .tips :is(a, button)[aria-label]:hover::after {
     opacity: var(--tip);
     scale: calc(0.97 + 0.03 * var(--tip));
   }
@@ -538,7 +548,6 @@ main:has(.options:popover-open) > .body {
   }
 
   .pick:hover,
-  .select:hover select,
   .text-button:hover {
     text-decoration-thickness: 2px;
   }

@@ -147,18 +147,12 @@
   height: 1.125rem;
 }
 
-.row .save.on,
+.row [aria-pressed="true"],
 .more {
   color: var(--blue);
 }
 
-.marks [aria-label]::after {
-  right: 0;
-  left: auto;
-  translate: none;
-}
-
-.row .tips [aria-label]::after {
+.row .tips :is(a, button)[aria-label]::after {
   top: 50%;
   left: calc(100% + var(--space-1));
   translate: 0 -50%;
@@ -190,7 +184,7 @@
     text-decoration: underline 1px;
   }
 
-  .row .icon-button:not(.on) {
+  .row .icon-button:not([aria-pressed="true"]) {
     opacity: 0;
   }
 
@@ -203,7 +197,7 @@
     color: var(--ink);
   }
 
-  .row .save.on:hover {
+  .row [aria-pressed="true"]:hover {
     color: var(--blue);
   }
 }

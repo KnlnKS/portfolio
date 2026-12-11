@@ -12,7 +12,6 @@ export type Prefs = typeof Prefs.Type;
 export const NO_PREFS: Prefs = { hidden: [], saved: [] };
 
 export const PrefsEvent = UiSchema.TaggedEnum({
-  ClearedHidden: {},
   ToggledHidden: { key: Schema.String },
   ToggledSaved: { key: Schema.String },
 });

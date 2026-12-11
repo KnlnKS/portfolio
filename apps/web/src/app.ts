@@ -56,7 +56,6 @@ const AppNoDeps = Html.component({
     ChangedPrefs: ($, { event }) => {
       const { hidden, saved } = $.model.prefs;
       const prefs = PrefsEvent.match(event, {
-        ClearedHidden: () => ({ hidden: [], saved }),
         ToggledHidden: ({ key }) => ({ hidden: toggled(hidden, key), saved }),
         ToggledSaved: ({ key }) => ({ hidden, saved: toggled(saved, key) }),
       });

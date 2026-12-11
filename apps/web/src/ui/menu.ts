@@ -6,9 +6,9 @@ import { Html, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 import { ListNavigation } from "effect/ui/kit";
 import { ChevronDown, Square, SquareCheck, SquareMinus } from "lucide";
 
-import { toggled } from "../routes.ts";
+import { list as listed, toggled } from "../routes.ts";
 import { Icon, Logo, Popover, focus } from "./controls.ts";
-import { count } from "./format.ts";
+import { count, titled } from "./format.ts";
 
 const Option = Schema.Struct({
   ...Choice.fields,
@@ -26,6 +26,12 @@ export const flat = (
     ...(counts && { count: counts[at] ?? 0 }),
     parent: ROOT,
   }));
+
+export const named = (values: readonly string[], counts?: readonly number[]) =>
+  flat(
+    values.map((slug) => ({ name: titled(slug), slug })),
+    counts
+  );
 
 const parentsOf = (list: readonly Choice[]) => list.map(({ parent }) => parent);
 
@@ -305,3 +311,21 @@ export const Menu = Html.component({
     );
   },
 });
+
+export const menusFor =
+  <M, N extends string>(
+    h: Html.H<M>,
+    search: Readonly<Partial<Record<N, string | undefined>>>,
+    set: (name: N) => (change: { readonly value: string }) => M
+  ) =>
+  (name: N, title: string, options: readonly Option[], filter = false) =>
+    Menu(h, {
+      key: name,
+      onEmit: set(name),
+      props: {
+        list: options,
+        picked: listed(search[name]),
+        search: filter,
+        title,
+      },
+    });
