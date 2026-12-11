@@ -5,5 +5,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "bamboohr",
+    "board": "zageno"
+  },
+  "searched": "2026-12-11"
 }

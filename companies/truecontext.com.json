@@ -5,5 +5,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "bamboohr",
+    "board": "truecontext"
+  },
+  "searched": "2026-12-11"
 }
