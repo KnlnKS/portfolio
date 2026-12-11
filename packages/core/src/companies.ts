@@ -1,6 +1,12 @@
 import { Schema } from "effect";
 
-import { Investor, PAGE_SIZE, STATUSES } from "./domain.ts";
+import {
+  COMPANY_SORTS,
+  CompanyStatus,
+  Investor,
+  PAGE_SIZE,
+  STATUSES,
+} from "./domain.ts";
 import type { CompanyRow } from "./domain.ts";
 import { investorMasks, investorSlugs, markBacked } from "./mask.ts";
 import {
@@ -20,6 +26,8 @@ export const CompanyQuery = Schema.Struct({
   investors: Schema.Array(Schema.String),
   page: Schema.Int,
   q: Schema.String,
+  sort: Schema.Literals(COMPANY_SORTS),
+  statuses: Schema.Array(CompanyStatus),
 });
 export type CompanyQuery = typeof CompanyQuery.Type;
 
@@ -28,7 +36,14 @@ export const ALL_COMPANIES: CompanyQuery = {
   investors: [],
   page: 1,
   q: "",
+  sort: "jobs",
+  statuses: [],
 };
+
+export const { compare: byName } = new Intl.Collator(undefined, {
+  ignorePunctuation: true,
+  numeric: true,
+});
 
 const DirectoryMeta = Schema.Struct({ investors: Schema.Array(Investor) });
 
@@ -57,6 +72,14 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, DirectoryMeta);
   const name = strings(table, "name");
   return {
+    alphabetical: lazy(() => {
+      const names = Array.from({ length: name.count }, (_, at) =>
+        stringAt(name, at)
+      );
+      return Uint32Array.from(names.keys()).toSorted((a, b) =>
+        byName(names[a] ?? "", names[b] ?? "")
+      );
+    }),
     count: name.count,
     description: strings(table, "description"),
     domain: strings(table, "domain"),
@@ -91,15 +114,20 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
     directory.investors,
     query.investors
   );
+  const statuses = query.statuses.map((status) => code(STATUSES, status));
+  const order = query.sort === "name" ? directory.alphabetical() : undefined;
   const first = Math.max(0, query.page - 1) * PAGE_SIZE;
   const rows: CompanyRow[] = [];
   let total = 0;
 
-  for (let at = 0; at < directory.count; at += 1) {
-    if (query.hiring && directory.jobs[at] === 0) {
-      break;
-    }
-    if ((backed && backed[at] !== 1) || hits.some((hit) => hit[at] !== 1)) {
+  for (let step = 0; step < directory.count; step += 1) {
+    const at = order ? (order[step] ?? 0) : step;
+    if (
+      (query.hiring && directory.jobs[at] === 0) ||
+      (statuses.length > 0 && !statuses.includes(directory.status[at] ?? 0)) ||
+      (backed && backed[at] !== 1) ||
+      hits.some((hit) => hit[at] !== 1)
+    ) {
       continue;
     }
     if (total >= first && rows.length < PAGE_SIZE) {

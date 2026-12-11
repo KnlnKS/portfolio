@@ -13,7 +13,7 @@ import { Query } from "effect/ui";
 import { Catalog } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
 import type { Prefs } from "../../prefs.ts";
-import { list } from "../../routes.ts";
+import { among, list } from "../../routes.ts";
 import type { JobsRoute } from "../../routes.ts";
 
 export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
@@ -24,9 +24,6 @@ export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
 }) {
   static readonly layer = this.toLayer(Effect.map(Catalog, ({ jobs }) => jobs));
 }
-
-const among = <A extends string>(values: readonly A[], value?: string) =>
-  values.filter((known) => list(value).includes(known));
 
 const int = (value?: string) => Math.trunc(Number(value)) || 0;
 

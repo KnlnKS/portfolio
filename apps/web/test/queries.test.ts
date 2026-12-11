@@ -65,9 +65,23 @@ describe("toCompanyQuery", () => {
     expect(toCompanyQuery({ page: 1 })).toStrictEqual(ALL_COMPANIES);
   });
 
-  it("reads the hiring switch and the investors picked", () => {
+  it("reads the hiring switch, the investors, statuses and order picked", () => {
     expect(
-      toCompanyQuery({ hiring: "1", inv: "a16z", page: 2, q: "ai" })
-    ).toStrictEqual({ hiring: true, investors: ["a16z"], page: 2, q: "ai" });
+      toCompanyQuery({
+        hiring: "1",
+        inv: "a16z",
+        page: 2,
+        q: "ai",
+        sort: "name",
+        status: "acquired,thriving,public",
+      })
+    ).toStrictEqual({
+      hiring: true,
+      investors: ["a16z"],
+      page: 2,
+      q: "ai",
+      sort: "name",
+      statuses: ["public", "acquired"],
+    });
   });
 });

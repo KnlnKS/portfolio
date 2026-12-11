@@ -6,7 +6,7 @@ const page = Schema.Int.check(Schema.isGreaterThanOrEqualTo(1)).pipe(
   Schema.withDecodingDefaultKey(Effect.succeed(1))
 );
 
-const companyFilters = { hiring: text, inv: text, q: text };
+const companyFilterRow = { hiring: text, inv: text, sort: text, status: text };
 const jobFilterRow = {
   company: text,
   days: text,
@@ -18,9 +18,11 @@ const jobFilterRow = {
   status: text,
   wp: text,
 };
+const companyFilters = { ...companyFilterRow, q: text };
 const jobFilters = { ...jobFilterRow, q: text, saved: text, sort: text };
 
 export const COMPANY_FILTERS = Struct.keys(companyFilters);
+export const COMPANY_FILTER_ROW = Struct.keys(companyFilterRow);
 export const JOB_FILTERS = Struct.keys(jobFilters);
 export const JOB_FILTER_ROW = Struct.keys(jobFilterRow);
 
@@ -41,6 +43,9 @@ type ListRoute = typeof CompaniesRoute.Type | typeof JobsRoute.Type;
 
 export const list = (value: string | undefined) =>
   value?.split(",").filter(Boolean) ?? [];
+
+export const among = <A extends string>(values: readonly A[], value?: string) =>
+  values.filter((known) => list(value).includes(known));
 
 export const toggled = (keys: readonly string[], key: string) =>
   keys.includes(key) ? keys.filter((kept) => kept !== key) : [...keys, key];

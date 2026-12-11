@@ -54,6 +54,8 @@ export const SORTS = ["newest", "relevance", "salary"] as const;
 export const Sort = Schema.Literals(SORTS);
 export type Sort = typeof Sort.Type;
 
+export const COMPANY_SORTS = ["jobs", "name"] as const;
+
 export const isClosed = (status: CompanyStatus | null | undefined) =>
   status === "acquired" || status === "inactive";
 

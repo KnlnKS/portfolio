@@ -1,11 +1,11 @@
 import { CompanyQuery } from "@portfolio/core/companies";
-import { CompanyList } from "@portfolio/core/domain";
+import { COMPANY_SORTS, CompanyList, STATUSES } from "@portfolio/core/domain";
 import { Effect } from "effect";
 import { Query } from "effect/ui";
 
 import { Catalog } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
-import { list } from "../../routes.ts";
+import { among, list } from "../../routes.ts";
 import type { CompaniesRoute } from "../../routes.ts";
 
 export class SearchCompanies extends Query.Service<SearchCompanies>()(
@@ -29,4 +29,6 @@ export const toCompanyQuery = (
   investors: list(search.inv),
   page: search.page,
   q: search.q ?? "",
+  sort: among(COMPANY_SORTS, search.sort)[0] ?? "jobs",
+  statuses: among(STATUSES, search.status),
 });
