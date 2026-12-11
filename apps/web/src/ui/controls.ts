@@ -10,9 +10,9 @@ import {
 import {
   ChevronDown,
   ExternalLink as ExternalIcon,
+  EyeOff,
   ListFilter,
   Star,
-  X,
 } from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
@@ -74,11 +74,10 @@ const IconButton = <M>(
 export const Logo = <M>(
   h: Html.H<M>,
   domain: string,
-  size: 24 | 32 | 48 | 64,
-  alt = ""
+  size: 24 | 32 | 48 | 64
 ) =>
   h.img.class("logo").attrs({
-    alt,
+    alt: "",
     decoding: "async",
     height: `${size}`,
     loading: "lazy",
@@ -190,7 +189,7 @@ export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
   );
 
 export const HideButton = <M>(h: Html.H<M>, message: M) =>
-  IconButton(h, "Hide", X, message);
+  IconButton(h, "Hide", EyeOff, message);
 
 export const FilterButton = <M>(
   h: Html.H<M>,

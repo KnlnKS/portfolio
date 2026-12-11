@@ -490,6 +490,10 @@ main:has(.options:popover-open) > .body {
     scale 125ms var(--ease-out);
 }
 
+.tips [aria-label]:hover {
+  z-index: 2;
+}
+
 .tips [aria-expanded="true"]::after {
   display: none;
 }

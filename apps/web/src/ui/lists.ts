@@ -11,17 +11,17 @@ const InvestorMarks = <M>(
   backers: readonly string[],
   investors: readonly Investor[]
 ) =>
-  h.div.class("marks").children(
+  h.div.class("marks", "tips").children(
     investors
       .filter(({ slug }) => backers.includes(slug))
       .map(({ domain, name, slug }) =>
         h.a
           .key(slug)
           .attrs({
+            "aria-label": name,
             href: AppRoute.Jobs.href({ search: { inv: slug } }),
-            title: name,
           })
-          .children(Logo(h, domain, 32, name))
+          .children(Logo(h, domain, 32))
       )
   );
 

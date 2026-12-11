@@ -152,6 +152,12 @@
   color: var(--blue);
 }
 
+.marks [aria-label]::after {
+  right: 0;
+  left: auto;
+  translate: none;
+}
+
 .row .tips [aria-label]::after {
   top: 50%;
   left: calc(100% + var(--space-1));
