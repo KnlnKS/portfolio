@@ -5,5 +5,9 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "KALA BIO",
+    "why": "Kala Pharmaceuticals renamed itself KALA BIO."
+  }
 }

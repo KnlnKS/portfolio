@@ -7,5 +7,9 @@
     "accel",
     "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Arda",
+    "why": "Its site is Arda Industries, AI for manufacturing; Performance Lab is another company."
+  }
 }

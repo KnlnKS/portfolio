@@ -6,5 +6,9 @@
     "insight-partners",
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Appsmith",
+    "why": "The firm's page gives its legal entity name, misspelt."
+  }
 }
