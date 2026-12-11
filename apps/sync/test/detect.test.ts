@@ -77,6 +77,21 @@ describe("findBoards", () => {
     ]);
   });
 
+  it("reads a Workable account from its page, its widget and its old host, never a job's link", () => {
+    expect(
+      boards(`
+        <a href="https://apply.workable.com/airhelp/">Careers</a>
+        <script src="https://apply.workable.com/api/v1/widget/accounts/activtrak"></script>
+        <a href="https://adentro.workable.com/jobs/1">Role</a>
+        <a href="https://apply.workable.com/j/42280F3F66">Role</a>
+      `)
+    ).toStrictEqual([
+      "workable:airhelp",
+      "workable:activtrak",
+      "workable:adentro",
+    ]);
+  });
+
   it("reads the company Comeet's script is set up for", () => {
     expect(
       boards(`

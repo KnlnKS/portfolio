@@ -1,3 +1,4 @@
+import { ATS_NAMES } from "@portfolio/core/domain";
 import { parseJobKey } from "@portfolio/core/ids";
 import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
@@ -109,7 +110,7 @@ const JobPageNoDeps = Html.component({
                         rel: "noopener",
                         target: "_blank",
                       })
-                      .children(`Apply on ${titled(job.ats)}`),
+                      .children(`Apply on ${ATS_NAMES[job.ats]}`),
                     h.span
                       .class("tips")
                       .children(

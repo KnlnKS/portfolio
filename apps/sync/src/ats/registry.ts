@@ -9,6 +9,7 @@ import { gem } from "./gem.ts";
 import { greenhouse } from "./greenhouse.ts";
 import { lever } from "./lever.ts";
 import { rippling } from "./rippling.ts";
+import { workable } from "./workable.ts";
 
 export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   ashby,
@@ -19,4 +20,5 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   greenhouse,
   lever,
   rippling,
+  workable,
 };
