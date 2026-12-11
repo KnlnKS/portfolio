@@ -2,7 +2,7 @@ import type { Workplace } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
 import { fetchStaying, maybe, parseJson } from "../http.ts";
-import { incremental, matches, unaddressed } from "./connector.ts";
+import { incremental, matches, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const Place = Schema.Struct({
@@ -54,11 +54,7 @@ const fetchOwn = <A>(
 
 const placeOf = ({ atsLocation, location }: Opening) =>
   [location, atsLocation]
-    .map((place) =>
-      [
-        ...new Set([place?.city, place?.state, place?.country].filter(Boolean)),
-      ].join(", ")
-    )
+    .map((place) => placeName(place?.city, place?.state, place?.country))
     .find(Boolean) ?? "";
 
 const workplaceOf = ({ isRemote, locationType }: Opening) =>

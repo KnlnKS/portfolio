@@ -8,7 +8,7 @@ import {
   maybe,
   parseJson,
 } from "../http.ts";
-import { annual, matches } from "./connector.ts";
+import { annual, matches, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const Components = Schema.Array(
@@ -93,13 +93,11 @@ const payOf = ({ compensation }: Job) =>
 const locationOf = ({ address, location }: typeof Spot.Type) => {
   const postal = address?.postalAddress;
   return {
-    address: Arr.dedupe(
-      [
-        postal?.addressLocality,
-        postal?.addressRegion,
-        postal?.addressCountry,
-      ].flatMap((part) => part ?? [])
-    ).join(", "),
+    address: placeName(
+      postal?.addressLocality,
+      postal?.addressRegion,
+      postal?.addressCountry
+    ),
     name: location ?? "",
   };
 };

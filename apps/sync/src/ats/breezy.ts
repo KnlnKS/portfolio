@@ -1,20 +1,19 @@
 import type { Workplace } from "@portfolio/core/domain";
+import { CURRENCY_SYMBOLS } from "@portfolio/core/salary";
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
-import { annual, matches, unaddressed } from "./connector.ts";
+import { annual, matches, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const NOT_COMPANIES = new Set(["api", "app", "assets", "attachments", "www"]);
 
 const CURRENCIES: Readonly<Record<string, string>> = {
-  $: "USD",
-  "£": "GBP",
-  "€": "EUR",
-  "₹": "INR",
+  ...Object.fromEntries(
+    Object.entries(CURRENCY_SYMBOLS).map(([code, symbol]) => [symbol, code])
+  ),
   A$: "AUD",
   C$: "CAD",
-  CA$: "CAD",
 };
 
 const SALARY =
@@ -51,7 +50,7 @@ type Spot = typeof Place.Type;
 const amount = (text: string | undefined) =>
   text === undefined ? null : Number(text.replaceAll(",", ""));
 
-export const breezyPay = (salary: string) => {
+const payOf = (salary: string) => {
   const [, symbol = "", low, high, period] = SALARY.exec(salary) ?? [];
   const currency =
     CURRENCIES[symbol] ?? (/^[A-Z]{3}$/u.test(symbol) ? symbol : null);
@@ -61,10 +60,7 @@ export const breezyPay = (salary: string) => {
 };
 
 const nameOf = ({ city, country, name, state }: Spot) =>
-  Arr.dedupe(
-    [city, state?.name, country?.name].flatMap((part) => part || [])
-  ).join(", ") ||
-  (name ?? "");
+  placeName(city, state?.name, country?.name) || (name ?? "");
 
 const workplaceOf = (spot: Spot | undefined): Workplace | null => {
   const arranged = spot?.remote_details?.value ?? "";
@@ -97,7 +93,7 @@ export const breezy: AtsConnector = {
             ? position.locations
             : Arr.fromNullishOr(position.location)
           ).map((spot) => unaddressed(nameOf(spot))),
-          pay: breezyPay(position.salary ?? ""),
+          pay: payOf(position.salary ?? ""),
           postedAt: position.published_date,
           title: position.name,
           url: position.url,

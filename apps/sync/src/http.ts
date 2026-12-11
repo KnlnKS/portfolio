@@ -100,23 +100,20 @@ export const fetchPage = (url: string) =>
     }))
   );
 
+export const broken = (url: string, cause: unknown) =>
+  new SourceError({ cause, status: null, url });
+
+export const missing = (url: string, cause: unknown) =>
+  new SourceError({ cause, status: NOT_FOUND, url });
+
 export const fetchStaying = (url: string, within: string) =>
   fetchPage(url).pipe(
     Effect.flatMap((page) =>
       page.url.startsWith(within)
         ? Effect.succeed(page.html)
-        : Effect.fail(
-            new SourceError({
-              cause: `Nothing here: it forwards to ${page.url}`,
-              status: NOT_FOUND,
-              url,
-            })
-          )
+        : Effect.fail(missing(url, `Nothing here: it forwards to ${page.url}`))
     )
   );
-
-export const broken = (url: string, cause: unknown) =>
-  new SourceError({ cause, status: null, url });
 
 export const decodeFrom =
   <A>(url: string, schema: Schema.Codec<A, unknown>) =>

@@ -1,7 +1,7 @@
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import { BOARD_SLUG, matches } from "./connector.ts";
+import { BOARD_SLUG, matches, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const NOT_ACCOUNTS = new Set(["apply", "www", "jobs", "resources"]);
@@ -39,10 +39,8 @@ interface Spot {
 }
 
 const placeOf = ({ city, country, region }: Spot) => {
-  const parts = Arr.dedupe(
-    [city, region, country].flatMap((part) => part || [])
-  );
-  return { address: parts.join(", "), name: parts.join(", ") };
+  const name = placeName(city, region, country);
+  return { address: name, name };
 };
 
 export const workable: AtsConnector = {

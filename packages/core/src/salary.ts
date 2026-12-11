@@ -7,7 +7,7 @@ export const Salary = Schema.Struct({
 });
 export type Salary = typeof Salary.Type;
 
-const SYMBOLS: Readonly<Record<string, string>> = {
+export const CURRENCY_SYMBOLS: Readonly<Record<string, string>> = {
   CAD: "CA$",
   EUR: "€",
   GBP: "£",
@@ -65,7 +65,7 @@ export const formatSalary = (min: number, max: number, currency: string) => {
   if (high <= 0) {
     return "";
   }
-  const symbol = SYMBOLS[currency] ?? `${currency} `;
+  const symbol = CURRENCY_SYMBOLS[currency] ?? `${currency} `;
   const low = min || high;
   if (low === high) {
     return `${symbol}${compact(high)}`;

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
-import { breezy, breezyPay } from "../src/ats/breezy.ts";
+import { breezy } from "../src/ats/breezy.ts";
 import { memory, serving } from "./support.ts";
 
 const BOARD = "https://acme.breezy.hr/json?verbose=true";
@@ -13,43 +13,47 @@ const position = (fields: object) => ({
   ...fields,
 });
 
+const read = (positions: readonly object[]) =>
+  breezy
+    .postings("acme")
+    .pipe(
+      Effect.provide([serving({ [BOARD]: positions }).layer, memory().layer])
+    );
+
 describe("breezy", () => {
-  it("reads the pay a position states, in a range, from a floor or as one figure", () => {
-    expect(breezyPay("€85,000 – €105,000 / year")).toStrictEqual([
-      { currency: "EUR", max: 105_000, min: 85_000 },
-    ]);
-    expect(breezyPay("$2,000+ / month")).toStrictEqual([
-      { currency: "USD", max: 24_000, min: 24_000 },
-    ]);
-    expect(breezyPay("$55 / hour")).toStrictEqual([
-      { currency: "USD", max: 114_400, min: 114_400 },
-    ]);
-    expect(breezyPay("Competitive")).toStrictEqual([]);
-  });
+  it.effect(
+    "reads the pay a position states, in a range, from a floor or as one figure",
+    Effect.fnUntraced(function* pay() {
+      const postings = yield* read(
+        [
+          "€85,000 – €105,000 / year",
+          "$2,000+ / month",
+          "A$55 / hour",
+          "Competitive",
+        ].map((salary) => position({ salary }))
+      );
+      expect(postings.map((posting) => posting.pay)).toStrictEqual([
+        [{ currency: "EUR", max: 105_000, min: 85_000 }],
+        [{ currency: "USD", max: 24_000, min: 24_000 }],
+        [{ currency: "AUD", max: 114_400, min: 114_400 }],
+        [],
+      ]);
+    })
+  );
 
   it.effect(
     "takes the workplace from how a position is arranged before its remote flag",
     Effect.fnUntraced(function* workplaces() {
-      const postings = yield* breezy.postings("acme").pipe(
-        Effect.provide([
-          serving({
-            [BOARD]: [
-              position({
-                location: {
-                  is_remote: true,
-                  remote_details: { value: "hybrid" },
-                },
-              }),
-              position({
-                location: { remote_details: { value: "remote-location" } },
-              }),
-              position({ location: { is_remote: true } }),
-              position({ location: { city: "Berlin", is_remote: false } }),
-            ],
-          }).layer,
-          memory().layer,
-        ])
-      );
+      const postings = yield* read([
+        position({
+          location: { is_remote: true, remote_details: { value: "hybrid" } },
+        }),
+        position({
+          location: { remote_details: { value: "remote-location" } },
+        }),
+        position({ location: { is_remote: true } }),
+        position({ location: { city: "Berlin", is_remote: false } }),
+      ]);
       expect(postings.map(({ workplace }) => workplace)).toStrictEqual([
         "hybrid",
         "remote",

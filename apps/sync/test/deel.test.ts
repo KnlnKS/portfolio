@@ -7,8 +7,6 @@ import { memory, refuse, web } from "./support.ts";
 const BOARD = "https://jobs.deel.com/acme";
 const JOB = "0a1b2c3d-0000-4000-8000-000000000001";
 const JOB_PAGE = `${BOARD}/job-details/${JOB}/overview`;
-const OTHER = "0a1b2c3d-0000-4000-8000-000000000002";
-const OTHER_PAGE = `${BOARD}/job-details/${OTHER}/overview`;
 
 const described = (value: object) =>
   `<html><script type="application/ld+json">{"@type":"Organization","name":"Acme"}</script><script type="application/ld+json">${JSON.stringify(value)}</script></html>`;
@@ -22,14 +20,14 @@ const site = (pages: Readonly<Record<string, string>>) =>
 
 describe("deel", () => {
   it.effect(
-    "lists the jobs a board's structured data names, reads each job's posting, and calls a job remote only when every place it names is",
+    "lists the jobs a board's structured data names and reads each job's posting",
     Effect.fnUntraced(function* board() {
-      const [posting, other] = yield* deel.postings("acme").pipe(
+      const postings = yield* deel.postings("acme").pipe(
         Effect.provide([
           site({
             [BOARD]: described({
               "@type": "ItemList",
-              itemListElement: [{ url: JOB_PAGE }, { url: OTHER_PAGE }],
+              itemListElement: [{ url: JOB_PAGE }],
             }),
             [JOB_PAGE]: described({
               "@type": "JobPosting",
@@ -42,26 +40,17 @@ describe("deel", () => {
               title: "Engineer",
               url: JOB_PAGE,
             }),
-            [OTHER_PAGE]: described({
-              "@type": "JobPosting",
-              jobLocation: [
-                { address: { addressLocality: "Remote" } },
-                { address: { addressLocality: "London" } },
-              ],
-              title: "Designer",
-              url: OTHER_PAGE,
-            }),
           }).layer,
           memory().layer,
         ])
       );
-      expect(posting).toMatchObject({
-        employment: "Full-time",
-        id: JOB,
-        pay: [{ currency: "GBP", max: 90_000, min: 70_000 }],
-        workplace: "remote",
-      });
-      expect(other?.workplace).toBeNull();
+      expect(postings).toMatchObject([
+        {
+          id: JOB,
+          locations: [{ address: "", name: "Remote" }],
+          pay: [{ currency: "GBP", max: 90_000, min: 70_000 }],
+        },
+      ]);
     })
   );
 

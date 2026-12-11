@@ -1,7 +1,6 @@
-import { classifyWorkplace } from "@portfolio/core/classify";
 import { Array as Arr, Effect, Schema } from "effect";
 
-import { SourceError, fetchStaying, maybe, parseJson } from "../http.ts";
+import { broken, fetchStaying, maybe, missing, parseJson } from "../http.ts";
 import {
   BOARD_SLUG,
   annual,
@@ -12,7 +11,6 @@ import {
 import type { AtsConnector } from "./connector.ts";
 
 const HOST = "https://jobs.deel.com";
-const NOT_FOUND = 404;
 const NOT_BOARDS = new Set(["_next", "api", "job-boards"]);
 const STRUCTURED =
   /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/giu;
@@ -65,21 +63,10 @@ const boardPage = (board: string) => {
   return fetchStaying(url, url).pipe(
     Effect.filterOrFail(
       (html) => !/<title>\s*Job Board Not Found/iu.test(html),
-      () =>
-        new SourceError({ cause: "No such job board", status: NOT_FOUND, url })
+      () => missing(url, "No such job board")
     )
   );
 };
-
-const employmentOf = (types: readonly string[]) =>
-  types
-    .map((type) =>
-      type
-        .toLowerCase()
-        .replaceAll("_", "-")
-        .replace(/^./u, (first) => first.toUpperCase())
-    )
-    .join(", ");
 
 export const deel: AtsConnector = {
   ats: "deel",
@@ -111,25 +98,18 @@ export const deel: AtsConnector = {
         Effect.flatMap(([posted]) =>
           posted
             ? Effect.succeed(posted)
-            : Effect.fail(
-                new SourceError({
-                  cause: "The job page describes no job",
-                  status: null,
-                  url: listed.url,
-                })
-              )
+            : Effect.fail(broken(listed.url, "The job page describes no job"))
         ),
         Effect.map((posted) => {
-          const places = (posted.jobLocation ?? []).flatMap(
-            ({ address }) => address?.addressLocality ?? []
-          );
           const salary = posted.baseSalary;
           return {
             department: "",
             description: posted.description ?? "",
-            employment: employmentOf(posted.employmentType ?? []),
+            employment: (posted.employmentType ?? []).join(", "),
             id: listed.id,
-            locations: places.map((place) => unaddressed(place)),
+            locations: (posted.jobLocation ?? [])
+              .flatMap(({ address }) => address?.addressLocality ?? [])
+              .map((place) => unaddressed(place)),
             pay: Arr.fromNullishOr(
               annual(
                 salary?.value?.minValue,
@@ -141,11 +121,7 @@ export const deel: AtsConnector = {
             postedAt: posted.datePosted,
             title: posted.title,
             url: posted.url,
-            workplace:
-              places.length > 0 &&
-              places.every((place) => classifyWorkplace(place) === "remote")
-                ? ("remote" as const)
-                : null,
+            workplace: null,
           };
         })
       )

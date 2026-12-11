@@ -193,6 +193,9 @@ const CAREERS = "https://acme.com/careers";
 const lever = (...ids: readonly string[]) =>
   ids.map((id) => `https://jobs.lever.co/${id}/1`).join(" ");
 const link = (href: string) => `<a href="${href}">Careers</a>`;
+const script = (name: string) => `<script src="/js/${name}.js"></script>`;
+const jobs = (id: number) =>
+  `<a href="/apply?gh_jid=${id}">Role</a><a href="https://apply.workable.com/j/${id}A">Role</a>`;
 
 const site = (
   pages: Readonly<Record<string, string | Response>>,
@@ -496,6 +499,25 @@ describe("detect", () => {
     })
   );
 
+  it.effect("follows no job that a page on somebody else's site names", () =>
+    Effect.gen(function* foreignLead() {
+      const found = yield* detected(
+        site(
+          {
+            [HOME]: link("https://jobs.example.org/"),
+            "https://apply.workable.com/j/96D3C67C3E": "",
+            "https://jobs.example.org/": `<a href="https://apply.workable.com/j/96D3C67C3E">Role</a>`,
+          },
+          {
+            "https://apply.workable.com/j/96D3C67C3E":
+              "https://apply.workable.com/staffing/j/96D3C67C3E",
+          }
+        )
+      );
+      expect(found).toStrictEqual({ boards: [], guessed: true });
+    })
+  );
+
   it.effect(
     "reads the scripts only its careers page loads when no page names a board",
     () =>
@@ -515,6 +537,64 @@ describe("detect", () => {
           boards: ["lever:trueml"],
           guessed: false,
         });
+      })
+  );
+
+  it.effect(
+    "reads first the scripts whose path speaks of jobs or names a system as a whole word",
+    () =>
+      Effect.gen(function* spoken() {
+        const chunks = Array.from({ length: 8 }, (_, at) =>
+          script(`chunk-${at}`)
+        ).join("");
+        const served = site({
+          "https://acme.com/js/greenhouse.js": lever("trueml"),
+          [CAREERS]: `${chunks}${script("management")}${script("greenhouse")}`,
+          [HOME]: link("/careers"),
+        });
+        expect(yield* detected(served)).toStrictEqual({
+          boards: ["lever:trueml"],
+          guessed: false,
+        });
+        expect(served.asked.map(({ url }) => url)).not.toContain(
+          "https://acme.com/js/management.js"
+        );
+      })
+  );
+
+  it.effect("reads no script that somebody else's site serves", () =>
+    Effect.gen(function* foreign() {
+      const found = yield* detected(
+        site({
+          "https://cdn.example.org/jobs.js": lever("trueml"),
+          [CAREERS]: `<script src="https://cdn.example.org/jobs.js"></script>`,
+          [HOME]: link("/careers"),
+        })
+      );
+      expect(found).toStrictEqual({ boards: [], guessed: true });
+    })
+  );
+
+  it.effect(
+    "follows the first job of each system on a page, and three jobs at most from a round of pages",
+    () =>
+      Effect.gen(function* fewLeads() {
+        const served = site({
+          "https://acme.com/jobs": jobs(3),
+          "https://acme.com/join-us": jobs(4),
+          [CAREERS]: `${jobs(1)}${jobs(2)}`,
+          [HOME]: `${link("/careers")}${link("/jobs")}${link("/join-us")}`,
+        });
+        yield* detected(served);
+        expect(
+          served.asked
+            .map(({ url }) => url)
+            .filter((url) => /token=|\/j\//u.test(url))
+        ).toStrictEqual([
+          "https://boards.greenhouse.io/embed/job_app?token=1",
+          "https://apply.workable.com/j/1A",
+          "https://boards.greenhouse.io/embed/job_app?token=3",
+        ]);
       })
   );
 });

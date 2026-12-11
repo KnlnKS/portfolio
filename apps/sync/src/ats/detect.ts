@@ -1,5 +1,6 @@
 import { slugify } from "@portfolio/core/ids";
 import { Effect } from "effect";
+import { constTrue } from "effect/Function";
 
 import { fetchPage, isMissing } from "../http.ts";
 import { companyDomain, isWithin, squash } from "../url.ts";
@@ -12,11 +13,12 @@ interface Prospect {
 }
 
 interface Page {
-  readonly asked: string;
   readonly html: string;
+  readonly own: boolean;
   readonly url: string;
-  readonly vouched?: boolean;
 }
+
+type Read = readonly (readonly Page[])[];
 
 const NOT_BOARDS = new Set(["api", "embed", "jobs", "v0", "v1"]);
 const CAREERS =
@@ -80,7 +82,7 @@ const candidates = (prospect: Prospect, own: string, all = own) => {
   ];
 };
 
-const careerLinks = (html: string, base: string) => {
+const careerLinks = ({ html, url: base }: Page) => {
   const anchors = Array.from(
     html.matchAll(ANCHOR),
     ([, href = "", text = ""]) => ({
@@ -100,12 +102,19 @@ const careerLinks = (html: string, base: string) => {
   );
 };
 
-const load = (urls: readonly string[]) =>
+const load = (
+  urls: readonly string[],
+  own: (...addresses: readonly string[]) => boolean
+) =>
   Effect.forEach(
     urls,
     (asked) =>
       fetchPage(asked).pipe(
-        Effect.map((page): Page => ({ ...page, asked })),
+        Effect.map(({ html, url }): Page => ({
+          html,
+          own: own(asked, url),
+          url,
+        })),
         Effect.timeout("20 seconds"),
         Effect.orElseSucceed(() => null)
       ),
@@ -115,8 +124,10 @@ const load = (urls: readonly string[]) =>
 const text = (pages: readonly Page[]) =>
   pages.map(({ html, url }) => `${url}\n${html}`).join("\n");
 
-const vouched = (pages: readonly Page[]) =>
-  pages.map((page): Page => ({ ...page, vouched: true }));
+const isOwn = ({ own }: Page) => own;
+
+const boardsOn = (prospect: Prospect, pages: readonly Page[]) =>
+  candidates(prospect, text(pages.filter(isOwn)), text(pages));
 
 const leadsIn = ({ html }: Page) => {
   const page = unescape(html);
@@ -125,81 +136,74 @@ const leadsIn = ({ html }: Page) => {
   );
 };
 
-const scriptsIn = ({ html, url }: Page) =>
-  Array.from(html.matchAll(SCRIPT), ([, src = ""]) =>
-    URL.parse(unescape(src), url)
-  ).flatMap((script) =>
-    script?.protocol.startsWith("http") ? [script.href] : []
-  );
+const scriptsIn = ({ html, url }: Page) => [
+  ...new Set(
+    Array.from(html.matchAll(SCRIPT), ([, src = ""]) =>
+      URL.parse(unescape(src), url)
+    ).flatMap((script) =>
+      script?.protocol.startsWith("http") ? [script.href] : []
+    )
+  ),
+];
 
 const SPEAKS_OF_JOBS = new RegExp(
-  [CAREERS.source, ...Object.keys(connectors)].join("|"),
+  `${CAREERS.source}|(?<![a-z])(?:${Object.keys(connectors).join("|")})(?![a-z])`,
   "iu"
 );
 
 const speaks = (script: string) =>
   Number(SPEAKS_OF_JOBS.test(URL.parse(script)?.pathname ?? ""));
 
-const ranked = (read: readonly Page[], careers: readonly Page[]) => {
+const careerScripts = ([home = [], ...hops]: Read) => {
+  const careers = hops.flat().filter(isOwn).map(scriptsIn);
   const uses = new Map<string, number>();
-  for (const script of read.flatMap((page) => [...new Set(scriptsIn(page))])) {
+  for (const script of [...home.map(scriptsIn), ...careers].flat()) {
     uses.set(script, (uses.get(script) ?? 0) + 1);
   }
-  return [...new Set(careers.flatMap(scriptsIn))].toSorted(
+  return [...new Set(careers.flat())].toSorted(
     (a, b) => speaks(b) - speaks(a) || (uses.get(a) ?? 0) - (uses.get(b) ?? 0)
   );
 };
 
 const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
-  const home = yield* load([`https://${prospect.domain}`]);
+  const home = yield* load([`https://${prospect.domain}`], constTrue);
   const sites = [
     prospect.domain,
     ...home.flatMap(({ url }) => companyDomain(url) ?? []),
   ];
-  const own = ({ asked, url, vouched: lead }: Page) =>
-    lead === true ||
-    sites.some((site) => isWithin(asked, site) || isWithin(url, site));
+  const ours = (...urls: readonly string[]) =>
+    urls.some((url) => sites.some((site) => isWithin(url, site)));
   const seen = new Set<string>();
   const unseen = (urls: readonly string[]) =>
     urls.filter((url) => !seen.has(url) && seen.add(url));
-  const followed = Effect.fn("detect.followed")(function* followed(
-    found: readonly Page[]
-  ) {
-    const leads = unseen(found.filter(own).flatMap(leadsIn));
-    return [...found, ...vouched(yield* load(leads.slice(0, LEADS_AT_MOST)))];
-  });
-  let pages = yield* followed(home);
-  const read = [...pages];
-  const boards = () =>
-    candidates(prospect, text(pages.filter(own)), text(pages));
+  const hop = (follow: number) => (read: Read) =>
+    load(
+      unseen((read.at(-1) ?? []).flatMap(careerLinks)).slice(0, follow),
+      ours
+    );
+  const scripts = (read: Read) =>
+    load(
+      unseen(careerScripts(read).filter((script) => ours(script))).slice(
+        0,
+        SCRIPTS_AT_MOST
+      ),
+      constTrue
+    );
 
-  for (const follow of HOPS) {
-    const found = boards();
+  const read: Page[][] = [];
+  for (const stage of [() => Effect.succeed(home), ...HOPS.map(hop), scripts]) {
+    const pages = yield* stage(read);
+    read.push(pages);
+    const leads = unseen(pages.filter(isOwn).flatMap(leadsIn));
+    const found = boardsOn(prospect, [
+      ...pages,
+      ...(yield* load(leads.slice(0, LEADS_AT_MOST), constTrue)),
+    ]);
     if (found.length > 0) {
       return { found, sites };
     }
-    pages = yield* followed(
-      yield* load(
-        unseen(pages.flatMap(({ html, url }) => careerLinks(html, url))).slice(
-          0,
-          follow
-        )
-      )
-    );
-    read.push(...pages);
   }
-  const found = boards();
-  if (found.length > 0) {
-    return { found, sites };
-  }
-  const scripts = unseen(
-    ranked(
-      read.filter(own),
-      read.filter((page) => !home.includes(page) && own(page))
-    ).filter((script) => sites.some((site) => isWithin(script, site)))
-  );
-  pages = vouched(yield* load(scripts.slice(0, SCRIPTS_AT_MOST)));
-  return { found: boards(), sites };
+  return { found: [], sites };
 });
 
 export const names = (said: string, site: string) =>

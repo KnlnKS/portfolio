@@ -1,6 +1,6 @@
 import { Ats, Workplace } from "@portfolio/core/domain";
 import { Salary, usdRate } from "@portfolio/core/salary";
-import { Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
 import type { SourceError } from "../http.ts";
@@ -19,6 +19,9 @@ export const Location = Schema.Struct({
 export type Location = typeof Location.Type;
 
 export const unaddressed = (name: string): Location => ({ address: "", name });
+
+export const placeName = (...parts: readonly (string | undefined)[]) =>
+  Arr.dedupe(parts.flatMap((part) => part || [])).join(", ");
 
 export const Posting = Schema.Struct({
   department: Schema.String,
