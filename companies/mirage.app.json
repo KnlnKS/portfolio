@@ -6,11 +6,18 @@
     "a16z",
     "general-catalyst",
     "index-ventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "sequoia"
   ],
   "board": {
     "ats": "ashby",
     "board": "mirage"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "captions.ai"
+    ],
+    "why": "captions.ai forwards here: Captions renamed Mirage; both records carry Mirage's Ashby board."
+  }
 }

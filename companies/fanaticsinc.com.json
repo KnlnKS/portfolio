@@ -4,11 +4,18 @@
   "description": "Fanatics is a global sports platform that redefines the way fans buy, bet, and collect.",
   "investors": [
     "insight-partners",
-    "thrive-capital"
+    "thrive-capital",
+    "a16z"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "fanaticsinc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "fanatics.com"
+    ],
+    "why": "fanatics.com forwards here: the retail site of Fanatics, whose corporate site and Greenhouse board are fanaticsinc.com."
+  }
 }

@@ -4,7 +4,8 @@
   "description": "Clipboard Health is an app-based talent marketplace that matches healthcare professionals with open shifts at healthcare facilities near them.",
   "investors": [
     "sequoia",
-    "ivp"
+    "ivp",
+    "y-combinator"
   ],
   "board": {
     "ats": "ashby",
@@ -14,6 +15,9 @@
   "override": {
     "name": "Clipboard",
     "fallback": "active",
-    "why": "Its domain forwards to its rebranded live site, clipboard.com, and no sale is reported. Renamed Clipboard Health to Clipboard; clipboardhealth.com forwards to clipboard.com."
+    "aliases": [
+      "clipboardworks.com"
+    ],
+    "why": "Its domain forwards to its rebranded live site, clipboard.com, and no sale is reported. Renamed Clipboard Health to Clipboard; clipboardhealth.com forwards to clipboard.com. clipboardworks.com forwards here: both forward to clipboard.com and carry Clipboard's Ashby board."
   }
 }

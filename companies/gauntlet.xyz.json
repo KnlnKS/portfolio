@@ -1,7 +1,9 @@
 {
   "name": "Gauntlet",
+  "description": "We design modern yield strategies for institutional capital. Fintechs, exchanges, wallets, issuers, and financial institutions use Gauntlet Vaults to drive smarter yields and optimize growth.",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "first-round"
   ],
   "board": {
     "ats": "lever",
@@ -10,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "aliases": [
+      "gauntlet.network"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. gauntlet.network forwards here: Gauntlet's former domain; both records carry Gauntlet's Lever board."
   }
 }

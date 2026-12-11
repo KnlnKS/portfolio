@@ -3,12 +3,21 @@
   "status": "active",
   "description": "Community-first crypto analytics platform",
   "investors": [
-    "union-square-ventures"
+    "union-square-ventures",
+    "coatue",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",
     "board": "dune"
   },
   "guessed": true,
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "dune.xyz",
+      "duneanalytics.com"
+    ],
+    "why": "dune.xyz forwards here: Dune's former domain; all three records carry Dune's Ashby board. duneanalytics.com forwards here: Dune Analytics renamed Dune; all three records carry Dune's Ashby board."
+  }
 }

@@ -10,7 +10,11 @@
   },
   "searched": "2026-12-09",
   "override": {
+    "name": "Section",
     "fallback": "active",
-    "why": "section4.com forwards to sectionai.com, the same education company under its new name Section, which is live."
+    "aliases": [
+      "sectionschool.com"
+    ],
+    "why": "section4.com forwards to sectionai.com, the same education company under its new name Section, which is live. sectionschool.com forwards here: both forward to sectionai.com and carry Section's Dover board. Section4 is now Section; its site is sectionai.com."
   }
 }

@@ -11,5 +11,11 @@
     "ats": "greenhouse",
     "board": "stackblitz"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "bolt.new"
+    ],
+    "why": "bolt.new forwards here: Bolt is the product of StackBlitz; both records carry its Greenhouse board."
+  }
 }

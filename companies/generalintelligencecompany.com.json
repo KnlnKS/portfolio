@@ -9,5 +9,11 @@
     "ats": "ashby",
     "board": "generalintelligencecompany"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "cofounder.co"
+    ],
+    "why": "cofounder.co forwards here: Cofounder is the product of The General Intelligence Company; both records carry its Ashby board."
+  }
 }

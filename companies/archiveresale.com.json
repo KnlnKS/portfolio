@@ -2,7 +2,8 @@
   "name": "Archive",
   "description": "Making it simple for innovative retail brands to launch their own secondhand resale marketplace.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "lightspeed"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current resale marketplace content, and no sale or shutdown is reported."
+    "aliases": [
+      "archiveresale.co"
+    ],
+    "why": "Its site is live with current resale marketplace content, and no sale or shutdown is reported. archiveresale.co forwards here: archiveresale.co no longer answers and both records carry Archive's Ashby board."
   }
 }

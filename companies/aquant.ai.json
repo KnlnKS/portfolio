@@ -3,11 +3,19 @@
   "status": "active",
   "description": "Aquant is an enterprise AI platform that uses machine learning to learn clients' enterprises' unique language and use it to maximize equipment uptime, prescribing and diagnosing both service and warranty issues as well…",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "lightspeed"
   ],
   "board": {
     "ats": "ashby",
     "board": "aquant"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Aquant",
+    "aliases": [
+      "aquant.io"
+    ],
+    "why": "aquant.io forwards here: aquant.io no longer answers and both records carry Aquant's Ashby board. The company calls itself Aquant; Aquant.io was its old domain."
+  }
 }

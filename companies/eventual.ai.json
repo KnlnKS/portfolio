@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Multimodal data processing",
   "investors": [
-    "felicis"
+    "felicis",
+    "y-combinator"
   ],
   "board": {
     "ats": "ashby",
@@ -12,8 +13,9 @@
   "searched": "2026-12-10",
   "override": {
     "aliases": [
-      "eventualcomputing.com"
+      "eventualcomputing.com",
+      "daft.ai"
     ],
-    "why": "eventualcomputing.com forwards here: domain change."
+    "why": "eventualcomputing.com forwards here: domain change. daft.ai forwards here: Daft is the product of Eventual; both records carry Eventual's Ashby board."
   }
 }
