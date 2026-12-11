@@ -6,5 +6,9 @@
     "lightspeed",
     "battery-ventures"
   ],
+  "board": {
+    "ats": "comeet",
+    "board": "scodix/77.00D"
+  },
   "searched": "2026-12-11"
 }

@@ -6,5 +6,9 @@
     "y-combinator",
     "first-round"
   ],
+  "board": {
+    "ats": "rippling",
+    "board": "pineparkhealth"
+  },
   "searched": "2026-12-11"
 }

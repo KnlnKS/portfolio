@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "sanabiotech"
+  },
+  "searched": "2026-12-11"
 }

@@ -6,5 +6,9 @@
     "bond",
     "scale-venture-partners"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "greenhouse",
+    "board": "locusrobotics"
+  },
+  "searched": "2026-12-11"
 }

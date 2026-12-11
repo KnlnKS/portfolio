@@ -7,7 +7,11 @@
     "y-combinator",
     "craft-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "dover",
+    "board": "shef"
+  },
+  "searched": "2026-12-11",
   "override": {
     "aliases": [
       "myshef.com"

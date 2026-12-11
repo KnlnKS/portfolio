@@ -7,5 +7,9 @@
     "battery-ventures",
     "greylock"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "comeet",
+    "board": "tenzai/1B.002"
+  },
+  "searched": "2026-12-11"
 }

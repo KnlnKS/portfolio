@@ -8,5 +8,9 @@
     "general-catalyst",
     "lux-capital"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "vardaspace"
+  },
+  "searched": "2026-12-11"
 }

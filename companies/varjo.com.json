@@ -4,6 +4,10 @@
   "investors": [
     "atomico"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "varjo-1"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "public",
