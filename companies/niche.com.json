@@ -5,5 +5,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "nichecom"
+  },
+  "searched": "2026-12-11"
 }

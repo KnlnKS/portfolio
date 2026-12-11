@@ -3,7 +3,11 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "seedlegals"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site responds, and no sale or shutdown is reported."

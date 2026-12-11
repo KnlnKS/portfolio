@@ -4,7 +4,11 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "bamboohr",
+    "board": "juliahub"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

@@ -5,5 +5,9 @@
   "investors": [
     "union-square-ventures"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "anthro"
+  },
   "searched": "2026-12-11"
 }

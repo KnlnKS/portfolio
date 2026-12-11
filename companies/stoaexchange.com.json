@@ -5,5 +5,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "dover",
+    "board": "stoaexchange"
+  },
+  "searched": "2026-12-11"
 }

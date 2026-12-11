@@ -4,7 +4,11 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "usemate"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with a 2026 copyright and a current browser extension, and no sale or shutdown is reported."

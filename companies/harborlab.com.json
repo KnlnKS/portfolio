@@ -4,6 +4,10 @@
   "investors": [
     "atomico"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "harborlab"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",

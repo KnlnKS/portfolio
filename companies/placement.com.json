@@ -4,5 +4,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "workable",
+    "board": "exec"
+  },
+  "searched": "2026-12-11"
 }

@@ -5,5 +5,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "workable",
+    "board": "sorting-robotics"
+  },
+  "searched": "2026-12-11"
 }

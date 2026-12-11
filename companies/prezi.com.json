@@ -5,5 +5,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "bamboohr",
+    "board": "prezi"
+  },
+  "searched": "2026-12-11"
 }

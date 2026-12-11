@@ -4,5 +4,9 @@
   "investors": [
     "coatue"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "flexcompute"
+  },
   "searched": "2026-12-11"
 }

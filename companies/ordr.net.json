@@ -5,5 +5,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "workable",
+    "board": "ordr-2"
+  },
+  "searched": "2026-12-11"
 }

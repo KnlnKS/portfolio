@@ -6,5 +6,9 @@
     "lightspeed",
     "index-ventures"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "teads1"
+  },
   "searched": "2026-12-11"
 }

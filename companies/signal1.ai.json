@@ -4,7 +4,11 @@
   "investors": [
     "radical-ventures"
   ],
-  "searched": "2026-12-10",
+  "board": {
+    "ats": "bamboohr",
+    "board": "signal1"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

@@ -5,5 +5,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "bamboohr",
+    "board": "screenpointmedical"
+  },
+  "searched": "2026-12-11"
 }

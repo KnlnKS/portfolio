@@ -4,5 +4,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "workable",
+    "board": "idoven"
+  },
+  "searched": "2026-12-11"
 }

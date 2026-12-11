@@ -5,5 +5,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "workable",
+    "board": "dlthub"
+  },
+  "searched": "2026-12-11"
 }

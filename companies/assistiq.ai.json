@@ -5,5 +5,9 @@
   "investors": [
     "battery-ventures"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "assistiq"
+  },
   "searched": "2026-12-11"
 }

@@ -4,6 +4,10 @@
   "investors": [
     "union-square-ventures"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "generalintelligencecompany"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",

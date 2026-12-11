@@ -3,7 +3,11 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "justpark"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current parking services, and no sale or shutdown is reported."

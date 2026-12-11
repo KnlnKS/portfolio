@@ -6,5 +6,9 @@
     "kleiner-perkins",
     "norwest"
   ],
+  "board": {
+    "ats": "lever",
+    "board": "extremenetworks"
+  },
   "searched": "2026-12-11"
 }

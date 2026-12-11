@@ -5,5 +5,9 @@
   "investors": [
     "ivp"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "curology"
+  },
   "searched": "2026-12-11"
 }

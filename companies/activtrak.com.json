@@ -5,5 +5,9 @@
   "investors": [
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "activtrak"
+  },
   "searched": "2026-12-11"
 }
