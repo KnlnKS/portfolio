@@ -1,0 +1,13 @@
+{
+  "name": "Quizlet",
+  "status": "active",
+  "description": "Quizlet builds simple tools that let you study anything, anywhere",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quizlet-inc"
+  },
+  "searched": "2026-12-11"
+}

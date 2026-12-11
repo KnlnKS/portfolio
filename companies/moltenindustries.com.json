@@ -1,0 +1,13 @@
+{
+  "name": "Molten Industries",
+  "status": "active",
+  "description": "Molten makes graphite and hydrogen from natural gas",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "moltenindustries"
+  },
+  "searched": "2026-12-11"
+}

@@ -1,8 +1,10 @@
 {
   "name": "Accompany Health",
-  "description": "Accompany Health is on a mission to give patients with complex needs the dignified, high-quality care they deserve but rarely receive. A primary, behavioral, and social care provider, Accompany Health walks alongside…",
+  "status": "active",
+  "description": "Accompany Health is on a mission to give patients with complex needs the dignified, high-quality care they deserve but rarely receive.",
   "investors": [
-    "gv"
+    "gv",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

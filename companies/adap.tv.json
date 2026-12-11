@@ -1,0 +1,11 @@
+{
+  "name": "Adap.tv",
+  "description": "Adap.tv, now a part of ONE by AOL, is transforming the way programmatic video advertising is bought and sold.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by AOL in 2013."
+  }
+}

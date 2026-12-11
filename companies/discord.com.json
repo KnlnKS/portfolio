@@ -1,14 +1,15 @@
 {
   "name": "Discord",
   "status": "active",
-  "description": "Discord operates as a voice, video, and text communication service to talk and hang out with friends and communities. It was originally created for people who loved to play games, but these passionate people realized it…",
+  "description": "Discord operates as a voice, video, and text communication service to talk and hang out with friends and communities.",
   "investors": [
     "general-catalyst",
     "index-ventures",
     "bessemer",
     "greylock",
     "coatue",
-    "accel"
+    "accel",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

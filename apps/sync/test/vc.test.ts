@@ -1,5 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
-import { Effect, Schema } from "effect";
+import { Effect, Fiber, Schema } from "effect";
+import { TestClock } from "effect/testing";
 
 import { WEBSITES } from "../src/overrides.ts";
 import {
@@ -12,17 +13,22 @@ import {
   withBoard,
 } from "../src/vc/connector.ts";
 import type { PortfolioCompany } from "../src/vc/connector.ts";
-import {
-  ConsiderSessions,
-  consider,
-  considerHints,
-} from "../src/vc/consider.ts";
+import { ConsiderBoards, consider, considerHints } from "../src/vc/consider.ts";
 import { gvStatus } from "../src/vc/gv.ts";
 import { investors } from "../src/vc/registry.ts";
 import { sanity } from "../src/vc/sanity.ts";
+import { sapphireStatus } from "../src/vc/sapphire.ts";
 import { webflow } from "../src/vc/webflow.ts";
 import { wordpress } from "../src/vc/wordpress.ts";
-import { CONSIDER, memory, refuse, serving, signedIn, web } from "./support.ts";
+import {
+  CONSIDER,
+  memory,
+  refuse,
+  serving,
+  signedIn,
+  slow,
+  web,
+} from "./support.ts";
 
 describe("text", () => {
   it("reads markup as one line of plain words", () => {
@@ -99,6 +105,7 @@ describe("exitIn", () => {
       "Merged with Crunchtime": "acquired",
       "NASDAQ: POSH; later acquired by Naver": "acquired",
       "NYSE: SNOW": "public",
+      "Nasdaq: FEYE": "public",
       "Note: f.k.a. illicopro": undefined,
       "Publicly listed: 2021": "public",
     });
@@ -114,6 +121,17 @@ describe("gvStatus", () => {
       "NASDAQ: ARMO<br>Acquired by Eli Lilly, 2018": "acquired",
       "NASDAQ: HOOD": "public",
       "NASDAQ: RVMD, Acquired EQRx 2023": "public",
+    });
+  });
+});
+
+describe("sapphireStatus", () => {
+  it("reads a card's filter classes, a sale after a listing as the sale", () => {
+    readEach(sapphireStatus, {
+      "filter__domain filter__ma filter__ipo": "acquired",
+      "filter__domain filter__region": undefined,
+      "filter__ipo filter__category": "public",
+      "filter__private filter__stage": "active",
     });
   });
 });
@@ -144,7 +162,12 @@ describe("withBoard", () => {
       Effect.gen(function* joined() {
         const companies = yield* withBoard(
           Effect.succeed<PortfolioCompany[]>([
-            { name: "Acme, Inc.", status: "acquired", website: "acme.de" },
+            {
+              description: "",
+              name: "Acme, Inc.",
+              status: "acquired",
+              website: "acme.de",
+            },
             { description: "Rockets", name: "Orbit" },
             { name: "Solo", status: "inactive", website: "solo.dev" },
           ]),
@@ -333,7 +356,7 @@ describe("consider", () => {
         );
 
         const companies = yield* consider(CONSIDER, "firm").pipe(
-          Effect.provide(site.layer)
+          Effect.provide([site.layer, ConsiderBoards.layer])
         );
 
         expect(companies).toStrictEqual([
@@ -379,7 +402,7 @@ describe("consider", () => {
         );
 
         const companies = yield* consider(CONSIDER, "firm", ["firm-pe"]).pipe(
-          Effect.provide(site.layer)
+          Effect.provide([site.layer, ConsiderBoards.layer])
         );
 
         expect(companies.map(({ name }) => name)).toStrictEqual([
@@ -388,9 +411,56 @@ describe("consider", () => {
         ]);
       })
   );
+
+  it.effect(
+    "asks for eight things at once, however many firms' boards are read",
+    () =>
+      Effect.gen(function* burst() {
+        const site = slow(
+          () => new Response('{"csrfToken":"t0k3n","companies":[]}')
+        );
+        const boards = yield* Effect.all(
+          Array.from({ length: 13 }, (_, firm) =>
+            consider(`https://jobs.firm${firm}.vc`, "firm")
+          ),
+          { concurrency: "unbounded" }
+        ).pipe(
+          Effect.provide([site.layer, ConsiderBoards.layer]),
+          Effect.forkChild
+        );
+        yield* TestClock.adjust("1 minute");
+        expect(yield* Fiber.join(boards)).toHaveLength(13);
+        expect(site.atOnce.most).toBe(8);
+      })
+  );
 });
 
 describe("considerHints", () => {
+  it.effect("asks with the session the board's companies were read with", () =>
+    Effect.gen(function* shared() {
+      const site = signedIn((url) =>
+        Response.json(
+          url.endsWith("search-jobs")
+            ? { jobs: [] }
+            : { companies: [{ id: "Acme", name: "Acme" }] }
+        )
+      );
+
+      yield* consider(CONSIDER, "firm").pipe(
+        Effect.flatMap((companies) =>
+          considerHints(companies.flatMap(({ consider: at }) => at ?? []))
+        ),
+        Effect.provide([site.layer, ConsiderBoards.layer])
+      );
+
+      expect(site.asked.map(({ url }) => url.split("/").at(-1))).toStrictEqual([
+        "jobs",
+        "search-companies",
+        "search-jobs",
+      ]);
+    })
+  );
+
   it.effect("signs in once per board and asks for each company's jobs", () =>
     Effect.gen(function* hints() {
       const site = signedIn(() =>
@@ -402,7 +472,7 @@ describe("considerHints", () => {
       const found = yield* considerHints([
         listedAt("Acme"),
         listedAt("Orbit"),
-      ]).pipe(Effect.provide([site.layer, ConsiderSessions.layer]));
+      ]).pipe(Effect.provide([site.layer, ConsiderBoards.layer]));
 
       expect(found).toStrictEqual([
         "https://jobs.lever.co/acme/1",
@@ -428,7 +498,7 @@ describe("considerHints", () => {
       const found = yield* considerHints([
         listedAt("Acme"),
         listedAt("Orbit"),
-      ]).pipe(Effect.provide([site.layer, ConsiderSessions.layer]));
+      ]).pipe(Effect.provide([site.layer, ConsiderBoards.layer]));
 
       expect(found).toStrictEqual([]);
       expect(site.asked).toHaveLength(1);

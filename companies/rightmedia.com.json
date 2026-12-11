@@ -1,0 +1,11 @@
+{
+  "name": "Right Media",
+  "description": "Right Media is the host of the Right Media Exchange, a platform for targeting audiences and monetizing digital media.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Right Media was acquired by Yahoo in 2007, and the domain now redirects to a domain-sale page."
+  }
+}

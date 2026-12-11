@@ -1,0 +1,11 @@
+{
+  "name": "scoutbee",
+  "description": "Scoutbee’s mission is to help the right purchasers and the right suppliers connect, anywhere in the world. Scoutbee delivers procurement teams a smarter supplier discovery suite.",
+  "investors": [
+    "atomico"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Its site now reads Coupa acquires Scoutbee and Scoutbee: A Coupa Company."
+  }
+}

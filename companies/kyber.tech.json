@@ -1,10 +1,10 @@
 {
   "name": "Kyber",
-  "description": "Kyber is building the real-time infrastructure that makes machines feel local. Kyber technology helps enable instant, secure, and reliable remote control and observation of remote desktops, robots, drones, autonomous…",
+  "description": "Kyber is building the real-time infrastructure that makes machines feel local.",
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

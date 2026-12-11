@@ -1,0 +1,16 @@
+{
+  "name": "Tantalus",
+  "description": "Tantalus Systems provides smart grid solutions for advanced metering, demand response, and conservation for electric and water utilities.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "tantalussystems"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Its site is live and says Tantalus trades on the TSX and OTCQX, with Q3 2026 results issued in November 2026 and no takeover reported."
+  }
+}

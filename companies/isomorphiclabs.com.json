@@ -1,5 +1,6 @@
 {
   "name": "Isomorphic Labs",
+  "status": "active",
   "description": "Isomorphic Labs is combining frontier AI with rigorous science to solve all disease.",
   "investors": [
     "sequoia",
@@ -7,7 +8,8 @@
     "gv",
     "thrive-capital",
     "iconiq",
-    "bond"
+    "bond",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

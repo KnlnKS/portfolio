@@ -1,0 +1,10 @@
+{
+  "name": "IControl Networks",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "iControl Networks was acquired by Comcast in 2016, and its product line lives on under xfinity.com."
+  }
+}

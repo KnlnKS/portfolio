@@ -1,0 +1,11 @@
+{
+  "name": "Gravity",
+  "description": "Gravity works with publishers and advertisers to deliver highly personalized content to users.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by AOL in 2014 for about $90M."
+  }
+}

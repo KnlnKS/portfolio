@@ -1,8 +1,10 @@
 {
   "name": "Kubecost",
   "status": "active",
+  "description": "IBM Kubecost provides real-time cost visibility and insights for teams using Kubernetes, helping you continuously reduce your cloud costs.",
   "investors": [
-    "coatue"
+    "coatue",
+    "first-round"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-11"
 }

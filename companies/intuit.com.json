@@ -1,0 +1,12 @@
+{
+  "name": "Intuit",
+  "description": "Powering prosperity around the world",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Trades on Nasdaq as INTU."
+  }
+}

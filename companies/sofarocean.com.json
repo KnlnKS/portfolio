@@ -1,8 +1,10 @@
 {
   "name": "Sofar Ocean",
-  "description": "Sofar Ocean is a build-accessible ocean sensing and exploration tool for ocean enthusiasts, industry, and conservation. The company builds accessible tools for ocean enthusiasts, industry, and conservation, operating a…",
+  "status": "active",
+  "description": "Sofar Ocean is a build-accessible ocean sensing and exploration tool for ocean enthusiasts, industry, and conservation.",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "union-square-ventures"
   ],
   "override": {
     "fallback": "active",

@@ -1,9 +1,10 @@
 {
   "name": "Sofar Sounds",
   "status": "active",
-  "description": "Sofar Sounds is a global community creating space where music matters. Founded in London in 2009, Sofar brings guests and artists together in unique locations, without the distractions that plague other live events.…",
+  "description": "Sofar Sounds is a global community creating space where music matters. Founded in London in 2009, Sofar brings guests and artists together in unique locations, without the distractions that plague other live events.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "union-square-ventures"
   ],
   "override": {
     "board": {

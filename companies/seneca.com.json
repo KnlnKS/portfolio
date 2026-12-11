@@ -1,0 +1,15 @@
+{
+  "name": "Seneca",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "seneca"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at seneca.com and it raised a $60M round in October 2025 for wildfire defense."
+  }
+}

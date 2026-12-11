@@ -1,0 +1,16 @@
+{
+  "name": "Dexory",
+  "description": "Dexory captures real-time insights of warehouse operations using fully autonomous robots and Artificial Intelligence.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dexory"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Independent and raised a $100M Series C in October 2025."
+  }
+}

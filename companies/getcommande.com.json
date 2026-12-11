@@ -1,8 +1,10 @@
 {
   "name": "Command E",
-  "description": "Search all your apps. All your tabs. All in one place. Don’t just save time—strategize how you spend it with Dropbox Dash, your AI-powered universal search tool. Keep your key information just a few clicks away, so you…",
+  "status": "acquired",
+  "description": "Search all your apps. All your tabs. All in one place. Don’t just save time—strategize how you spend it with Dropbox Dash, your AI-powered universal search tool.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "amplify-partners"
   ],
   "override": {
     "fallback": "acquired",

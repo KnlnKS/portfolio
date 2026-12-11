@@ -1,10 +1,10 @@
 {
   "name": "Airs.ai",
-  "description": "Solda.AI builds brand-custom, multilingual AI voice agents for banks and fintechs. The platform autonomously handles inbound and outbound calls, messages, and emails across a wide range of industry-specific scenarios,…",
+  "description": "Solda.AI builds brand-custom, multilingual AI voice agents for banks and fintechs.",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live, and no sale or shutdown is reported."

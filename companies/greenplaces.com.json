@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Software platform providing full visibility into carbon emissions",
   "investors": [
-    "felicis"
+    "felicis",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

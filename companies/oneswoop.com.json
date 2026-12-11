@@ -3,5 +3,8 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain does not answer, and CB Insights lists OneSwoop as acquired by Norwich Union in 2008."
+  }
 }

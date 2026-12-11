@@ -1,0 +1,16 @@
+{
+  "name": "ODIN",
+  "description": "Odin is the first fully integrated software platform for managing workforce risk on enterprise scale construction sites.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "odinlabs"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at useodin.com presenting ODIN as an operating platform, with no sale or shutdown notice."
+  }
+}

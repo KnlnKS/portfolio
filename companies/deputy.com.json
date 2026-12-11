@@ -1,0 +1,13 @@
+{
+  "name": "Deputy",
+  "status": "active",
+  "description": "A workforce management software solution",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "deputy"
+  },
+  "searched": "2026-12-11"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Conduit Commerce",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Operating and reported acquiring Wally in 2025, with no sale or shutdown reported."
+  }
+}

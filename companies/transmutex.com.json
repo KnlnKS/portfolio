@@ -1,0 +1,13 @@
+{
+  "name": "Transmutex",
+  "status": "active",
+  "description": "Transmutex is an engineering company that turns existing nuclear waste into clean energy and produces radioisotopes for medical and industrial applications.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "transmutex"
+  },
+  "searched": "2026-12-11"
+}

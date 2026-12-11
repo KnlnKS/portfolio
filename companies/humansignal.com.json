@@ -1,0 +1,16 @@
+{
+  "name": "HumanSignal",
+  "description": "HumanSignal powers internal data labeling operations to achieve the most competitive and differentiated ML/AI models at scale.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "humansignal"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "HumanSignal is independent and kept shipping Label Studio products through 2026, and bought Erud AI in 2025."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ethos",
+  "status": "active",
+  "description": "AI-powered human readiness for mission outcomes.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ethos"
+  },
+  "searched": "2026-12-11"
+}

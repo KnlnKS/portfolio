@@ -1,0 +1,12 @@
+{
+  "name": "Fortinet",
+  "description": "Fortinet is a provider of network security appliances that include firewalls, security gateways, and complementary products.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Trades on Nasdaq as FTNT."
+  }
+}

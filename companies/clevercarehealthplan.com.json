@@ -1,8 +1,10 @@
 {
   "name": "Clever Care",
-  "description": "Clever Care delivers a culturally sensitive approach to your overall care. Our healthcare solutions offer our members better access to the services they need in the language they understand. We deliver on our commitment…",
+  "status": "active",
+  "description": "Clever Care delivers a culturally sensitive approach to your overall care. Our healthcare solutions offer our members better access to the services they need in the language they understand.",
   "investors": [
-    "gv"
+    "gv",
+    "norwest"
   ],
   "searched": "2026-12-08",
   "override": {

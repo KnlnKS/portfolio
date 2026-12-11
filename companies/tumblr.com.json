@@ -1,10 +1,11 @@
 {
   "name": "Tumblr",
   "status": "acquired",
-  "description": "Tumblr is a short-form, mixed-media blogging platform focused on visuals and multimedia. Acquired by Yahoo in 2013, Tumblr attracts hundreds of millions of unique visitors who follow hundreds of millions of blogs. The…",
+  "description": "Tumblr is a short-form, mixed-media blogging platform focused on visuals and multimedia. Acquired by Yahoo in 2013, Tumblr attracts hundreds of millions of unique visitors who follow hundreds of millions of blogs.",
   "investors": [
     "sequoia",
     "insight-partners",
-    "menlo-ventures"
+    "menlo-ventures",
+    "union-square-ventures"
   ]
 }

@@ -1,9 +1,10 @@
 {
   "name": "Ansible Health",
   "status": "active",
-  "description": "AnsibleHealth is an early-stage venture-backed MD-led (ex-Googler, Columbia MD/ PhD) healthcare startup that provides tech-enhanced home-based healthcare services to patients suffering from COPD in the United States.…",
+  "description": "AnsibleHealth is an early-stage venture-backed MD-led (ex-Googler, Columbia MD/ PhD) healthcare startup that provides tech-enhanced home-based healthcare services to patients suffering from COPD in the United States.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

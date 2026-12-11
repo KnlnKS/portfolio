@@ -1,6 +1,6 @@
 {
   "name": "balena",
-  "description": "Balena is a complete set of tools for building, deploying, and managing fleets of connected Linux devices. We provide infrastructure and tools for fleet owners so they can focus on developing their applications and…",
+  "description": "Balena is a complete set of tools for building, deploying, and managing fleets of connected Linux devices.",
   "investors": [
     "threshold-ventures"
   ],

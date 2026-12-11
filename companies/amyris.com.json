@@ -1,0 +1,15 @@
+{
+  "name": "Amyris",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "amyrisinc"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live; Amyris left Chapter 11 in May 2024 as a private company."
+  }
+}

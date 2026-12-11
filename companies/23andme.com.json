@@ -1,10 +1,11 @@
 {
   "name": "23andMe",
   "status": "public",
-  "description": "23andMe is a leading consumer genetics and research company. Founded in 2006, the company’s mission is to help people access, understand, and benefit from the human genome. 23andMe has pioneered direct access to genetic…",
+  "description": "23andMe is a leading consumer genetics and research company. Founded in 2006, the company’s mission is to help people access, understand, and benefit from the human genome.",
   "investors": [
     "sequoia",
-    "gv"
+    "gv",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "rippling",

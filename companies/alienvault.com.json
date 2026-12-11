@@ -1,0 +1,10 @@
+{
+  "name": "AlienVault",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by AT&T in 2018 and became AT&T Cybersecurity."
+  }
+}

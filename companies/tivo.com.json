@@ -1,0 +1,11 @@
+{
+  "name": "Tivo",
+  "description": "TiVo is a digital video recorder that allows users to save TV programs for later viewing based on an electronic TV programming schedule.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "TiVo was acquired by Xperi in 2020, and the combined company later took the TiVo name."
+  }
+}

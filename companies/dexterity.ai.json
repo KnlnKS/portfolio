@@ -4,7 +4,8 @@
   "description": "Dexterity, Inc. creates intelligent robots with human-like dexterity that enable customers to unlock the maximum value of their workforce.",
   "investors": [
     "lightspeed",
-    "obvious-ventures"
+    "obvious-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "lever",

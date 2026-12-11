@@ -1,8 +1,10 @@
 {
   "name": "Zelis",
+  "status": "active",
   "description": "Modernizing the healthcare financial experience by optimizing every step of the payments cycle.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "norwest"
   ],
   "searched": "2026-12-08",
   "override": {

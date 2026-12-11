@@ -1,0 +1,17 @@
+{
+  "name": "Strive Health",
+  "description": "Strive delivers compassionate kidney care the way it should be done.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "strivehealth"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Strive Health raised $550M in 2025 and announced new executives in late 2026, with no sale or IPO reported."
+  }
+}

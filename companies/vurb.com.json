@@ -1,0 +1,11 @@
+{
+  "name": "Vurb",
+  "description": "Vurb is a local app helping consumers find local things to do and letting them save their ideas.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Its site says Vurb was taken offline, and Snapchat agreed to acquire it in 2016."
+  }
+}

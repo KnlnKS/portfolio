@@ -1,0 +1,11 @@
+{
+  "name": "Zimbra",
+  "description": "Zimbra offers open-source e-mail, address book, calendar, tasks, and collaboration software.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "zimbra.com is run by Synacor, Inc., which took Zimbra over from VMware in 2015 (Yahoo had bought it in 2007)."
+  }
+}

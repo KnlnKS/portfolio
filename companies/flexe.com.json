@@ -1,0 +1,17 @@
+{
+  "name": "Flexe",
+  "description": "Flexe delivers innovative eCommerce fulfillment, retail distribution, and network capacity programs to the Fortune 500.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "flexe"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Flexe is operating independently in 2026, launching its Spot Warehousing Index, with no acquisition reported."
+  }
+}

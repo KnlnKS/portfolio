@@ -1,0 +1,16 @@
+{
+  "name": "Trackonomy",
+  "description": "At Trackonomy, we are pioneering a transformative network of interconnected objects. Our goal is to bring inanimate objects to life, giving them the ability to converse, think, and interact in real-time.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "trackonomysystems"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site answers, and it announced partnerships with Delta Cargo in late 2025 and CTT in December 2025 with no sale reported."
+  }
+}

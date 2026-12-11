@@ -1,7 +1,7 @@
 {
   "name": "Sourcegraph",
   "status": "active",
-  "description": "Sourcegraph is a universal code search tool. It helps developers find and fix things faster across all their code. Sourcegraph also searches every open-source repository so engineers can explore, learn and reference the…",
+  "description": "Sourcegraph is a universal code search tool. It helps developers find and fix things faster across all their code.",
   "investors": [
     "sequoia",
     "a16z",
@@ -9,7 +9,9 @@
     "lux-capital",
     "craft-ventures",
     "coatue",
-    "felicis"
+    "felicis",
+    "redpoint",
+    "amplify-partners"
   ],
   "board": {
     "ats": "greenhouse",

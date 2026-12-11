@@ -1,8 +1,9 @@
 {
   "name": "Ande",
-  "description": "Ande is the AI-native network for corporate entertainment, connecting the enterprises that book with the vendors that serve them. Every experience is booked, managed, and measured for the enterprise, and every vendor…",
+  "description": "Ande is the AI-native network for corporate entertainment, connecting the enterprises that book with the vendors that serve them.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

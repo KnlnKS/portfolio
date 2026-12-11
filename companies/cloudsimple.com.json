@@ -1,0 +1,11 @@
+{
+  "name": "CloudSimple",
+  "description": "CloudSimple is a provider of a next-generation cloud-based platform designed to offer cloud infrastructure services.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Google in 2020 and became Google Cloud VMware Engine."
+  }
+}

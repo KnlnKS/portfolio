@@ -1,10 +1,11 @@
 {
   "name": "G2",
   "status": "active",
-  "description": "G2 is a platform to share business software reviews in real-time. It leverages more than 1.3 million user reviews to drive better purchasing decisions. G2 is used by business professionals, buyers, investors, and…",
+  "description": "G2 is a platform to share business software reviews in real-time. It leverages more than 1.3 million user reviews to drive better purchasing decisions.",
   "investors": [
     "salesforce-ventures",
-    "accel"
+    "accel",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

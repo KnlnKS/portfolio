@@ -1,0 +1,12 @@
+{
+  "name": "Railway",
+  "description": "Railway is the cloud that takes the complexity out of shipping software.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a status page and changelog and no acquisition is reported."
+  }
+}

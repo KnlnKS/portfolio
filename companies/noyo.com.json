@@ -1,0 +1,13 @@
+{
+  "name": "Noyo",
+  "status": "active",
+  "description": "The first operating system for employee benefits, transforming how enrollment data is managed, exchanged, and used across the entire ecosystem.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "noyocareers"
+  },
+  "searched": "2026-12-11"
+}

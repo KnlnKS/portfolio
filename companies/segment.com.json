@@ -5,7 +5,9 @@
   "investors": [
     "y-combinator",
     "accel",
-    "gv"
+    "gv",
+    "kleiner-perkins",
+    "sapphire-ventures"
   ],
   "override": {
     "aliases": [

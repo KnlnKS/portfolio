@@ -1,0 +1,11 @@
+{
+  "name": "Sequin",
+  "description": "Sequin sends Postgres changes to your applications and services. It's designed to never miss an insert, update, or delete and provide exactly-once processing of all changes.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Its site announces that Sequin shut down on October 23, 2025, leaving only the open-source code."
+  }
+}

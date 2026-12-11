@@ -1,10 +1,11 @@
 {
   "name": "Tractian",
   "status": "active",
-  "description": "Tractian develops industrial monitoring hardware and software that help businesses manage equipment health, maintenance activities, and production performance. Its solutions include wireless sensors that collect machine…",
+  "description": "Tractian develops industrial monitoring hardware and software that help businesses manage equipment health, maintenance activities, and production performance.",
   "investors": [
     "general-catalyst",
-    "y-combinator"
+    "y-combinator",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-10"
 }

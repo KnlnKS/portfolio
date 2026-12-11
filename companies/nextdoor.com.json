@@ -7,7 +7,10 @@
     "greylock",
     "coatue",
     "gv",
-    "bond"
+    "bond",
+    "kleiner-perkins",
+    "redpoint",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,0 +1,12 @@
+{
+  "name": "Strise",
+  "description": "Strise spearheads the AML Intelligence revolution, marking a shift where AML teams are not just a cost but vital enablers for organizations.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Strise is a funded AML startup with a live site and no reported sale or shutdown."
+  }
+}

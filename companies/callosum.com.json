@@ -1,0 +1,16 @@
+{
+  "name": "Callosum",
+  "description": "Callosum provides data analytics, artificial intelligence, and digital engineering services for data management and use.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "callosum"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Callosum is operating and reportedly raised new funding in 2026; no acquisition was found."
+  }
+}

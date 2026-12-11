@@ -1,9 +1,10 @@
 {
   "name": "Torch",
   "status": "acquired",
-  "description": "We empower leaders to evolve as fast as the world around them through contextual coaching that transforms both individuals and organizations. By aligning development with your company's unique culture and goals, our…",
+  "description": "We empower leaders to evolve as fast as the world around them through contextual coaching that transforms both individuals and organizations.",
   "investors": [
     "y-combinator",
-    "obvious-ventures"
+    "obvious-ventures",
+    "norwest"
   ]
 }

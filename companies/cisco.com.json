@@ -1,9 +1,10 @@
 {
   "name": "Cisco",
   "status": "public",
-  "description": "Cisco was one of the first companies to sell commercially successful routers for multiple network protocols. Today Cisco connects people, data and processes through its cloud-computing applications and services. Its…",
+  "description": "Cisco was one of the first companies to sell commercially successful routers for multiple network protocols. Today Cisco connects people, data and processes through its cloud-computing applications and services.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08"
 }

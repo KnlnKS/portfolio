@@ -1,9 +1,8 @@
 {
   "name": "Dr. Treat",
-  "status": "active",
+  "status": "inactive",
   "description": "“One Medical for pets.”",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

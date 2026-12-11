@@ -3,7 +3,8 @@
   "status": "active",
   "description": "AI enabled marketplace matching trucks with jobs",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

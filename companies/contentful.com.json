@@ -1,9 +1,10 @@
 {
   "name": "Contentful",
   "status": "acquired",
-  "description": "Contentful offers automated translation, audience segmentation, and performance analytics to assist marketing and product teams with campaign deployment. The platform utilizes Artificial Intelligence to generate content…",
+  "description": "Contentful offers automated translation, audience segmentation, and performance analytics to assist marketing and product teams with campaign deployment.",
   "investors": [
     "general-catalyst",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "sapphire-ventures"
   ]
 }

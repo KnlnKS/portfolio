@@ -1,10 +1,11 @@
 {
   "name": "KAYAK",
   "status": "acquired",
-  "description": "By consolidating search functions for hundreds of travel companies, KAYAK became a one-stop shop for plane tickets, hotels, cars and travel packages. Its app solves a number of travel logistic issues on several…",
+  "description": "By consolidating search functions for hundreds of travel companies, KAYAK became a one-stop shop for plane tickets, hotels, cars and travel packages.",
   "investors": [
     "sequoia",
     "general-catalyst",
-    "accel"
+    "accel",
+    "norwest"
   ]
 }

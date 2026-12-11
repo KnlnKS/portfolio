@@ -1,0 +1,12 @@
+{
+  "name": "GlowLabs",
+  "description": "Development company for the Glow protocol, a protocol that rewards solar farms with tokens when they produce carbon credits.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to glow.org, a live site for Glow's solar crowdfunding and protocol with a glowlabs-org GitHub link and no sale reported."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SpringPath",
+  "description": "Springpath is hyperconvergence software that turns standard servers of choice into a single pool of compute and storage resources.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Cisco in 2017."
+  }
+}

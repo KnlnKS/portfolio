@@ -1,10 +1,11 @@
 {
   "name": "Anomali",
   "status": "active",
-  "description": "Anomali delivers the leading AI-Powered Security and IT Operations Platform. Only Anomali integrates ETL, SIEM, Next-Gen SIEM, XDR, UEBA, SOAR, and TIP into one powerful platform. At the center is the Anomali Copilot…",
+  "description": "Anomali delivers the leading AI-Powered Security and IT Operations Platform. Only Anomali integrates ETL, SIEM, Next-Gen SIEM, XDR, UEBA, SOAR, and TIP into one powerful platform.",
   "investors": [
     "general-catalyst",
-    "gv"
+    "gv",
+    "ivp"
   ],
   "board": {
     "ats": "lever",

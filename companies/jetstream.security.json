@@ -1,0 +1,12 @@
+{
+  "name": "JetStream",
+  "description": "JetStream opens the AI black box to enable trust in AI.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "JetStream Security raised a $34M seed in March 2026 and is still operating."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Kazeon",
+  "description": "Kazeon Systems develops and provides electronic discovery solutions in the United States.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Kazeon Systems was acquired by EMC in 2009."
+  }
+}

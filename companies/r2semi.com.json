@@ -1,10 +1,10 @@
 {
   "name": "R2 Semiconductor",
-  "description": "R2 Semiconductor, Inc. is a fabless Semiconductor Company led by experienced industry veterans. R2 Semiconductor is working on a new class of power management technology that will revolutionize the industry. The Company…",
+  "description": "R2 Semiconductor, Inc. is a fabless Semiconductor Company led by experienced industry veterans. R2 Semiconductor is working on a new class of power management technology that will revolutionize the industry.",
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its domain responds and blocks automated requests, and no sale or shutdown was found."

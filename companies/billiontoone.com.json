@@ -3,7 +3,8 @@
   "status": "public",
   "description": "The genetic testing platform detecting and measuring disease.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "norwest"
   ],
   "board": {
     "ats": "greenhouse",

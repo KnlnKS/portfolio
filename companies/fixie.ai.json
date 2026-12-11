@@ -1,0 +1,11 @@
+{
+  "name": "Fixie",
+  "description": "Fixie is the automation platform for Large Language Models (LLMs).",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Fixie, renamed Ultravox, was acquired by Inworld, reported by GeekWire in 2026."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Castlight Health",
+  "description": "Simplifying the complexities of healthcare",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Castlight Health went public as CSLT and was acquired by Vera Whole Health in 2022."
+  }
+}

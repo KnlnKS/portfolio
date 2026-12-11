@@ -1,0 +1,13 @@
+{
+  "name": "Budge Studios",
+  "status": "active",
+  "description": "Developer and publisher of digital interactive entertainment for children.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "budge"
+  },
+  "searched": "2026-12-11"
+}

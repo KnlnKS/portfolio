@@ -1,7 +1,7 @@
 {
   "name": "Fastino",
   "status": "active",
-  "description": "Fastino Labs is a research lab based in Palo Alto, California, building small language models and tooling such as Pioneer to inference and fine-tune language models. The company is the creator of Pioneer, a platform…",
+  "description": "Fastino Labs is a research lab based in Palo Alto, California, building small language models and tooling such as Pioneer to inference and fine-tune language models.",
   "investors": [
     "khosla-ventures",
     "insight-partners"

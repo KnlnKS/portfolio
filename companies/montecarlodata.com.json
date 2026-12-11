@@ -1,11 +1,13 @@
 {
   "name": "Monte Carlo Data",
   "status": "active",
-  "description": "As businesses increasingly rely on data to drive better decision-making, it’s mission-critical that this data is accurate and reliable. Billed by Forbes as the New Relic for data teams and backed by Accel and GGV, Monte…",
+  "description": "As businesses increasingly rely on data to drive better decision-making, it’s mission-critical that this data is accurate and reliable.",
   "investors": [
     "salesforce-ventures",
     "accel",
-    "iconiq"
+    "iconiq",
+    "redpoint",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

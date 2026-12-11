@@ -1,7 +1,7 @@
 {
   "name": "Cumulus Labs",
   "status": "active",
-  "description": "GPU cloud with custom inference SLAs",
+  "description": "GPU cloud with SOTA inference SLAs",
   "investors": [
     "y-combinator"
   ],

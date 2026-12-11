@@ -1,7 +1,10 @@
 {
   "name": "Neocis",
+  "status": "active",
+  "description": "Transforming dental surgery with advanced robotics.",
   "investors": [
-    "nventures"
+    "nventures",
+    "norwest"
   ],
   "searched": "2026-12-08",
   "override": {

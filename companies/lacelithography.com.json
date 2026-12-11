@@ -1,0 +1,12 @@
+{
+  "name": "Lace Lithography",
+  "description": "Lace Lithography develops chip patterning technology, aiming to extend Moore's Law and enable future chip production.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

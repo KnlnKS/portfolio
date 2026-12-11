@@ -1,7 +1,7 @@
 {
   "name": "Lacework",
   "status": "acquired",
-  "description": "Lacework is a security platform for cloud generation that provides automated threat defense and intrusion detection for cloud workloads. Its platform automates every aspect of security, including configuration…",
+  "description": "Lacework is a security platform for cloud generation that provides automated threat defense and intrusion detection for cloud workloads.",
   "investors": [
     "general-catalyst",
     "gv"

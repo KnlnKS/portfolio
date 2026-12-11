@@ -1,0 +1,12 @@
+{
+  "name": "Treet",
+  "description": "Treet is a branded resale solution that helps brands drive revenue growth, increase LTV, and acquire customers while minimizing their carbon footprint.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with 2026 holiday-season content and no sale is mentioned."
+  }
+}

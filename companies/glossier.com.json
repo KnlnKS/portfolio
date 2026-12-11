@@ -1,10 +1,12 @@
 {
   "name": "Glossier",
+  "status": "active",
   "description": "Glossier is an online direct-to-consumer beauty brand. With products inspired by the people who use them and a mission to amplify their voices through beauty, Glossier celebrates individuality and personal choice.",
   "investors": [
     "sequoia",
     "index-ventures",
-    "thrive-capital"
+    "thrive-capital",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

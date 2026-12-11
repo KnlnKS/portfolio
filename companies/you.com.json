@@ -1,8 +1,10 @@
 {
   "name": "You.com",
-  "description": "You.com is an AI-powered search and productivity platform that combines conversational search, large language models, and integrated apps to deliver contextual, personalized answers. By blending traditional search…",
+  "status": "active",
+  "description": "You.com is an AI-powered search and productivity platform that combines conversational search, large language models, and integrated apps to deliver contextual, personalized answers.",
   "investors": [
-    "radical-ventures"
+    "radical-ventures",
+    "norwest"
   ],
   "board": {
     "ats": "greenhouse",

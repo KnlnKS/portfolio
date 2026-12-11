@@ -1,12 +1,12 @@
 {
   "name": "Decart",
-  "description": "The Decart efficient AI platform provides an order of magnitude improvement in both training and inferencing of the largest generative models. Leveraging these advanced capabilities, Decart is able to train foundational…",
+  "description": "The Decart efficient AI platform provides an order of magnitude improvement in both training and inferencing of the largest generative models.",
   "investors": [
     "sequoia",
     "zeev-ventures",
     "radical-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

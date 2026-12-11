@@ -1,10 +1,12 @@
 {
   "name": "Superhuman",
-  "status": "active",
-  "description": "Superhuman is a software platform that weaves social insights into a workflow. The platform supports Gmail shortcuts and more allowing its users to snooze a conversation at any time so they focus on what matters, and…",
+  "status": "acquired",
+  "description": "Superhuman is a software platform that weaves social insights into a workflow.",
   "investors": [
     "a16z",
-    "coatue"
-  ],
-  "searched": "2026-12-08"
+    "coatue",
+    "kleiner-perkins",
+    "ivp",
+    "first-round"
+  ]
 }

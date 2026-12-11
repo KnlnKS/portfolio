@@ -1,13 +1,14 @@
 {
   "name": "Arena",
   "status": "active",
-  "description": "Created by researchers from UC Berkeley, Arena (formerly LMArena) is a community-powered platform for understanding AI performance in the real world. Tens of millions of builders, researchers, and creative professionals…",
+  "description": "Created by researchers from UC Berkeley, Arena (formerly LMArena) is a community-powered platform for understanding AI performance in the real world.",
   "investors": [
     "a16z",
     "lightspeed",
     "khosla-ventures",
     "salesforce-ventures",
-    "felicis"
+    "felicis",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

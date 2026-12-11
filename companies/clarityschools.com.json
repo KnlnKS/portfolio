@@ -1,0 +1,16 @@
+{
+  "name": "Clarity",
+  "description": "The Clarity platform helps K-12 private schools attract, enroll, and retain today’s families.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "clarity"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at clarityschools.com with a 2026 copyright and recent blog posts, and no sale is reported."
+  }
+}

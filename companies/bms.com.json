@@ -1,0 +1,10 @@
+{
+  "name": "iPierian",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "iPierian was acquired by Bristol-Myers Squibb in 2014; the caption BMS is the buyer, and bms.com is Bristol-Myers Squibb's domain."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tally",
+  "description": "Tally is a consumer tech company pioneering full-service financial automation.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Tally wound down its business and shut down in 2024."
+  }
+}

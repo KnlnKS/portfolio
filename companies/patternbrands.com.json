@@ -1,0 +1,11 @@
+{
+  "name": "Pattern",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as Pattern Brands, a family of consumer brands distinct from the Nasdaq-listed Pattern Group, and no sale is reported."
+  }
+}

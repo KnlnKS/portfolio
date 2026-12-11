@@ -1,8 +1,9 @@
 {
   "name": "Zed",
-  "description": "Zed is a next-generation open-source, multiplayer code editor designed for high-performance collaboration with humans and AI. Founded by the creators of Atom and Electron, Zed is designed to make software creation…",
+  "description": "Zed is a next-generation open-source, multiplayer code editor designed for high-performance collaboration with humans and AI.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

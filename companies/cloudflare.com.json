@@ -1,0 +1,14 @@
+{
+  "name": "Cloudflare",
+  "status": "public",
+  "description": "Cloudflare is helping to build a better Internet",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cloudflare"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

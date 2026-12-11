@@ -1,7 +1,7 @@
 {
   "name": "NotCo",
   "status": "active",
-  "description": "NotCo provides a generative formulation engine that explores combination options for ingredients to propose viable concepts computationally. Its data ingestion system utilizes agentic retrieval to incorporate scientific…",
+  "description": "NotCo provides a generative formulation engine that explores combination options for ingredients to propose viable concepts computationally.",
   "investors": [
     "general-catalyst"
   ],

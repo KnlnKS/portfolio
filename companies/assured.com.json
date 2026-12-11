@@ -1,8 +1,10 @@
 {
   "name": "Assured",
-  "description": "Assured is the most widely deployed Frontier AI Platform for P&C, working across tens of millions of claims a year and trusted by 6 of the top 10 US carriers. Our Forward Deployed Team builds with you and ships…",
+  "status": "active",
+  "description": "Assured is the most widely deployed Frontier AI Platform for P&C, working across tens of millions of claims a year and trusted by 6 of the top 10 US carriers.",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

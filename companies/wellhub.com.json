@@ -1,0 +1,12 @@
+{
+  "name": "Wellhub",
+  "description": "Wellhub's mission is to defeat inactivity. They help companies revolutionize how inactive employees engage in physical activity, driving lasting behavioral change.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at wellhub.com as Gympass US, LLC (Wellhub) with a 2026 copyright and no sale notice."
+  }
+}

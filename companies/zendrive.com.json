@@ -1,0 +1,11 @@
+{
+  "name": "Zendrive",
+  "description": "At Zendrive, our mission is simple yet profound: to make roads safer through data and analytics.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Intuit bought Zendrive's technology and team for Credit Karma in 2024."
+  }
+}

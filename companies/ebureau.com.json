@@ -1,0 +1,11 @@
+{
+  "name": "eBureau",
+  "description": "eBureau offers real-time lead evaluation services.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by TransUnion in 2016."
+  }
+}

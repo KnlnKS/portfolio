@@ -3,7 +3,8 @@
   "description": "Ripcord is on a mission to take the world paperless, turning paper records trapped in warehouses into meaningful data using advanced robotics and computer vision.",
   "investors": [
     "lux-capital",
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-10",
   "override": {

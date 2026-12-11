@@ -1,11 +1,12 @@
 {
   "name": "Front",
   "status": "active",
-  "description": "Front is a communication hub for building strong customer relationships on digital channels. For many businesses, almost every customer conversation can make or break the relationship — the stakes are that high. Front…",
+  "description": "Front is a communication hub for building strong customer relationships on digital channels. For many businesses, almost every customer conversation can make or break the relationship — the stakes are that high.",
   "investors": [
     "salesforce-ventures",
     "y-combinator",
-    "coatue"
+    "coatue",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

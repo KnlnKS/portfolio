@@ -1,0 +1,12 @@
+{
+  "name": "Thyrocare",
+  "description": "Leading diagnostics services provider in India.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Thyrocare is listed on the NSE and BSE; PharmEasy took a controlling stake in 2021 but it remains a listed company."
+  }
+}

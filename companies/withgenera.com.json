@@ -1,0 +1,16 @@
+{
+  "name": "Genera",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "genera"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at withgenera.com as an AI deployment company with no sale notice."
+  }
+}

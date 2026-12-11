@@ -1,8 +1,10 @@
 {
   "name": "CircleUp",
+  "status": "active",
   "description": "CircleUp is the investment marketplace for consumer brands. It helping entrepreneurs to thrive by giving them the capital and resources they need, while improving and expanding investment opportunities for all types of…",
   "investors": [
-    "gv"
+    "gv",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08",
   "override": {

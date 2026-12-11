@@ -1,11 +1,12 @@
 {
   "name": "Wonderful",
   "status": "active",
-  "description": "Wonderful develops an enterprise AI platform that helps organizations build, deploy, manage, and improve AI agents and applications for business workflows. Its platform supports multiple AI models, data sources,…",
+  "description": "Wonderful develops an enterprise AI platform that helps organizations build, deploy, manage, and improve AI agents and applications for business workflows.",
   "investors": [
     "insight-partners",
     "index-ventures",
-    "bessemer"
+    "bessemer",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

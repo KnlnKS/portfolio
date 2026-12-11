@@ -1,12 +1,13 @@
 {
   "name": "BetterUp",
   "status": "active",
-  "description": "BetterUp is a mobile-based coaching platform that brings personalized professional coaching to employees at all levels. We help managers lead better, teams perform better, and employees thrive personally and inspire…",
+  "description": "BetterUp is a mobile-based coaching platform that brings personalized professional coaching to employees at all levels.",
   "investors": [
     "lightspeed",
     "salesforce-ventures",
     "threshold-ventures",
-    "iconiq"
+    "iconiq",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

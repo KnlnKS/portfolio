@@ -1,0 +1,12 @@
+{
+  "name": "Dux",
+  "description": "Dux is closing the gap between attack speed and defense capability.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at dux.io describing Dux as an agentic exposure management provider, and no sale or shutdown is reported."
+  }
+}

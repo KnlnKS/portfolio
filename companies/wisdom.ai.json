@@ -1,7 +1,10 @@
 {
   "name": "Wisdom AI",
+  "status": "active",
+  "description": "The AI data analyst for the enterprise",
   "investors": [
-    "nventures"
+    "nventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

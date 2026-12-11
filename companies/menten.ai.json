@@ -1,7 +1,7 @@
 {
   "name": "Menten AI",
   "status": "active",
-  "description": "Menten AI designs new protein drugs and enzymes using quantum computers and machine learning. Proteins are large molecules that can twist into many shapes. Discovering the right shape for a protein to be a drug or a…",
+  "description": "Menten AI designs new protein drugs and enzymes using quantum computers and machine learning. Proteins are large molecules that can twist into many shapes.",
   "investors": [
     "khosla-ventures",
     "y-combinator"

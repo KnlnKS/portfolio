@@ -1,0 +1,12 @@
+{
+  "name": "Trust Machines",
+  "description": "We’re unleashing the Bitcoin economy by leveraging Bitcoin layers. Our layer-agnostic approach is key to building the largest ecosystem of applications on the Bitcoin blockchain.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright for Nassau Machines Inc., and no sale is mentioned."
+  }
+}

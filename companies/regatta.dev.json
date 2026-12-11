@@ -1,7 +1,7 @@
 {
   "name": "Regatta Data",
   "status": "active",
-  "description": "Regatta is an elastic, bulletproof, extreme-performance transactional and analytical database. Execute parallel queries on real-time data alongside fast distributed transactions. Linearly scale performance on…",
+  "description": "Regatta is an elastic, bulletproof, extreme-performance transactional and analytical database. Execute parallel queries on real-time data alongside fast distributed transactions.",
   "investors": [
     "salesforce-ventures"
   ],

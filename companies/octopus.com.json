@@ -1,7 +1,7 @@
 {
   "name": "Octopus Deploy",
   "status": "active",
-  "description": "Octopus Deploy sets the standard for Continuous Delivery (CD), empowering software teams to deliver value in an agile way. Globally, more than 4,000 organizations rely on our Continuous Delivery, GitOps, and release…",
+  "description": "Octopus Deploy sets the standard for deployment automation for DevOps. We help software teams deploy freely – when and where they need, in a routine way.",
   "investors": [
     "insight-partners"
   ],

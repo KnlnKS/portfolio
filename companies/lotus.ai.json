@@ -1,0 +1,13 @@
+{
+  "name": "Lotus Health AI",
+  "status": "active",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lotus"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

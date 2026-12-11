@@ -1,0 +1,11 @@
+{
+  "name": "Dishcraft",
+  "description": "Dishcraft Daily is a full-service dishware delivery service that uses robotics and AI to improve sustainability, efficiency and the dining experience of food service operations.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Unreasonable Group's listing says Dishcraft Robotics is no longer operating."
+  }
+}

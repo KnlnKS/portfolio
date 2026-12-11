@@ -1,9 +1,10 @@
 {
   "name": "Current",
   "status": "active",
-  "description": "Current is a US fintech platform dedicated to empowering Americans in their pursuit of a brighter financial future. They strive to transform lives by offering innovative and motivational solutions tailored to members'…",
+  "description": "Current is a US fintech platform dedicated to empowering Americans in their pursuit of a brighter financial future.",
   "investors": [
-    "a16z"
+    "a16z",
+    "sapphire-ventures"
   ],
   "override": {
     "board": {

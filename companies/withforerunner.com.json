@@ -1,0 +1,13 @@
+{
+  "name": "Forerunner",
+  "status": "active",
+  "description": "AI-powered operations platform for local government",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "forerunner"
+  },
+  "searched": "2026-12-11"
+}

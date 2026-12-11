@@ -1,0 +1,13 @@
+{
+  "name": "Antithesis",
+  "status": "active",
+  "description": "Antithesis is one of the pioneers of Deterministic Simulation Testing: their platform runs your complete system, exhaustively analyzes its behavior, and exposes bugs as quickly as agents introduce them.",
+  "investors": [
+    "amplify-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "antithesis"
+  },
+  "searched": "2026-12-11"
+}

@@ -1,7 +1,7 @@
 {
   "name": "Growth Book",
   "status": "active",
-  "description": "Growth Book is an open source feature flagging and A/B testing platform that helps companies make better data-driven product decisions. Our platform gives any company the power of a customized deployment and A/B testing…",
+  "description": "Growth Book is an open source feature flagging and A/B testing platform that helps companies make better data-driven product decisions.",
   "investors": [
     "khosla-ventures",
     "y-combinator"

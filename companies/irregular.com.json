@@ -1,9 +1,10 @@
 {
   "name": "Irregular",
-  "description": "Irregular is a frontier security lab protecting increasingly capable and sophisticated AI systems. It builds next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI…",
+  "description": "Irregular is a frontier security lab protecting increasingly capable and sophisticated AI systems.",
   "investors": [
     "sequoia",
-    "thrive-capital"
+    "thrive-capital",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

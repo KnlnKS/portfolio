@@ -1,0 +1,13 @@
+{
+  "name": "StackHawk",
+  "status": "active",
+  "description": "Empowering engineers to easily find and fix application security bugs at any stage of software development.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "stackhawk"
+  },
+  "searched": "2026-12-11"
+}

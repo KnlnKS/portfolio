@@ -1,0 +1,14 @@
+{
+  "name": "SoFi",
+  "status": "public",
+  "description": "A leader in marketplace lending",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sofi"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Pilot Fiber",
+  "status": "active",
+  "description": "Pilot is a new kind of ISP.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pilot-fiber"
+  },
+  "searched": "2026-12-11"
+}

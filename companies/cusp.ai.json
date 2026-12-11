@@ -1,9 +1,11 @@
 {
   "name": "CuspAI",
-  "description": "CuspAI was founded in 2024 by Dr. Chad Edwards and Prof. Max Welling to build the AI system for materials discovery. Through its 'AI Materials Foundry' - a global network of over 45 partners, including NVIDIA and Meta -…",
+  "status": "active",
+  "description": "CuspAI was founded in 2024 by Dr. Chad Edwards and Prof. Max Welling to build the AI system for materials discovery.",
   "investors": [
     "lightspeed",
-    "nventures"
+    "nventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

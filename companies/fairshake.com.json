@@ -1,0 +1,11 @@
+{
+  "name": "FairShake",
+  "description": "FairShake Inc. was a startup to help everyday people achieve fair resolutions in disputes with the world’s largest companies, by transforming the bureaucratic nightmare of a consumer arbitration claim into a simple,…",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The site's own about page says it was published by FairShake Inc., which is now defunct, and only a consumer-rights information page remains."
+  }
+}

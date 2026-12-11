@@ -1,0 +1,12 @@
+{
+  "name": "CareCloud",
+  "description": "Cloud-based healthcare IT solutions.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Trades on Nasdaq as CCLD."
+  }
+}

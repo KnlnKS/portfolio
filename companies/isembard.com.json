@@ -1,0 +1,14 @@
+{
+  "name": "Isembard",
+  "status": "active",
+  "description": "Isembard is building the industrial base of the West through a connected network of factories, operators and software.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "isembard"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

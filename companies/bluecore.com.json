@@ -1,8 +1,10 @@
 {
   "name": "Bluecore",
+  "status": "acquired",
   "description": "Bluecore’s retail shopper identification and customer movement technology quickly generates incremental revenue for enterprise brands by turning more anonymous shoppers into known customers, and repeatedly and…",
   "investors": [
-    "felicis"
+    "felicis",
+    "norwest"
   ],
   "override": {
     "fallback": "acquired",

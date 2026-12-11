@@ -1,0 +1,11 @@
+{
+  "name": "Nueclear Healthcare Ltd.",
+  "description": "Radiology diagnostics company in India.",
+  "investors": [
+    "norwest"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Nueclear is a subsidiary of Thyrocare (acquired around 2018) and its site says it is powered by Thyrocare."
+  }
+}

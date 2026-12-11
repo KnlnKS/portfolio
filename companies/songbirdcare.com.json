@@ -1,0 +1,11 @@
+{
+  "name": "Songbird Therapy",
+  "description": "Songbird Therapy is a modern provider of in-home and digital children's autism care, transforming care with thoughtful technology.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain does not answer, and a post by its founders says Songbird was acquired by autism care provider Kyo."
+  }
+}

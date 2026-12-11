@@ -1,0 +1,11 @@
+{
+  "name": "RenewaFi",
+  "description": "RenewaFi helps renewable energy professionals price and source offtake agreements. The company's platform combines a neutral price tracker with an anonymous marketplace.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Pexapark acquired RenewaFi, announced February 24, 2025, and the domain forwards to pexapark.com."
+  }
+}

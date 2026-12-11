@@ -1,0 +1,16 @@
+{
+  "name": "Didero",
+  "description": "Didero is the AI execution layer for physical spend. Our AI agents sit on top of your ERP, turn demand and inventory signals into purchasing action, and chase suppliers so your team doesn't have to.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "didero"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Independent and raised a $30M round in February 2026."
+  }
+}

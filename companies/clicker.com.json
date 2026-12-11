@@ -1,0 +1,11 @@
+{
+  "name": "Clicker",
+  "description": "Clicker is an online platform for viewing TV shows, reading episode reviews, keeping up with breaking news, and joining fan communities.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by CBS Interactive in 2011, and clicker.com now redirects to TV.com."
+  }
+}

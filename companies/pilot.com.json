@@ -1,10 +1,11 @@
 {
   "name": "Pilot",
-  "description": "Pilot is the largest provider of bookkeeping, tax preparation and CFO services for startups and small businesses. It combines intelligent software with world-class accountants to deliver quality books at an affordable…",
+  "description": "Pilot is the largest provider of bookkeeping, tax preparation and CFO services for startups and small businesses.",
   "investors": [
     "sequoia",
     "index-ventures",
-    "south-park-commons"
+    "south-park-commons",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

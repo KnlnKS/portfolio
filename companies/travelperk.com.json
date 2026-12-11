@@ -1,8 +1,9 @@
 {
   "name": "TravelPerk",
-  "description": "The intelligent platform for travel and spend. Perk’s powerful platform automates time-consuming tasks like travel bookings, expenses, and invoice processing. So your people can focus on real work, with real impact.…",
+  "description": "Perk integrates corporate travel booking, corporate card issuance, expense tracking, and event management into a central system.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "atomico"
   ],
   "searched": "2026-12-08",
   "override": {

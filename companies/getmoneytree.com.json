@@ -1,9 +1,12 @@
 {
   "name": "MoneyTree",
-  "status": "active",
-  "description": "Since its inception, Money Tree brings together members of various nationalities from the same mission, with data from all people through a secure and reliable platform rooted in the privacy-by-design philosophy. We aim…",
+  "description": "Since its inception, Money Tree brings together members of various nationalities from the same mission, with data from all people through a secure and reliable platform rooted in the privacy-by-design philosophy.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current products and no sale or shutdown mentioned."
+  }
 }

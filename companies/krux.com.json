@@ -1,8 +1,10 @@
 {
   "name": "Krux Digital",
-  "description": "Krux helps companies deliver personalized commerce, media, and marketing experiences to the right people, in the right way, at the right time across all devices, browsers, and operating systems. Krux’s cloud-based data…",
+  "status": "acquired",
+  "description": "Krux helps companies deliver personalized commerce, media, and marketing experiences to the right people, in the right way, at the right time across all devices, browsers, and operating systems.",
   "investors": [
-    "accel"
+    "accel",
+    "sapphire-ventures"
   ],
   "override": {
     "fallback": "acquired",

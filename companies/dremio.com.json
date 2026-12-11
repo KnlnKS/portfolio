@@ -1,14 +1,12 @@
 {
   "name": "Dremio",
-  "status": "active",
-  "description": "Dremio is the SQL Lakehouse Platform company, enabling companies to leverage open data architectures. Dremio’s SQL Lakehouse Platform simplifies data engineering and eliminates the need to copy and move data to…",
+  "status": "acquired",
+  "description": "Dremio is the SQL Lakehouse Platform company, enabling companies to leverage open data architectures.",
   "investors": [
     "lightspeed",
-    "insight-partners"
-  ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "dremio"
-  },
-  "searched": "2026-12-08"
+    "insight-partners",
+    "redpoint",
+    "norwest",
+    "sapphire-ventures"
+  ]
 }

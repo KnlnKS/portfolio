@@ -1,5 +1,7 @@
 import { a16z } from "./a16z.ts";
 import { accel } from "./accel.ts";
+import { amplify } from "./amplify.ts";
+import { atomico } from "./atomico.ts";
 import { bainCapitalVentures } from "./bain-capital-ventures.ts";
 import { battery } from "./battery.ts";
 import { bedrock } from "./bedrock.ts";
@@ -11,6 +13,7 @@ import { conviction } from "./conviction.ts";
 import { craft } from "./craft.ts";
 import { eightVc } from "./eight-vc.ts";
 import { felicis } from "./felicis.ts";
+import { firstRound } from "./first-round.ts";
 import { foundersFund } from "./founders-fund.ts";
 import { generalCatalyst } from "./general-catalyst.ts";
 import { greylock } from "./greylock.ts";
@@ -18,20 +21,26 @@ import { gv } from "./gv.ts";
 import { iconiq } from "./iconiq.ts";
 import { indexVentures } from "./index-ventures.ts";
 import { insight } from "./insight.ts";
+import { ivp } from "./ivp.ts";
 import { khosla } from "./khosla.ts";
+import { kleinerPerkins } from "./kleiner-perkins.ts";
 import { lightspeed } from "./lightspeed.ts";
 import { lux } from "./lux.ts";
 import { menlo } from "./menlo.ts";
+import { norwest } from "./norwest.ts";
 import { nventures } from "./nventures.ts";
 import { obvious } from "./obvious.ts";
 import { radical } from "./radical.ts";
+import { redpoint } from "./redpoint.ts";
 import { ribbit } from "./ribbit.ts";
 import { salesforceVentures } from "./salesforce-ventures.ts";
+import { sapphire } from "./sapphire.ts";
 import { scale } from "./scale.ts";
 import { sequoia } from "./sequoia.ts";
 import { southParkCommons } from "./south-park-commons.ts";
 import { threshold } from "./threshold.ts";
 import { thrive } from "./thrive.ts";
+import { unionSquareVentures } from "./union-square-ventures.ts";
 import { yCombinator } from "./y-combinator.ts";
 import { zeev } from "./zeev.ts";
 
@@ -71,4 +80,13 @@ export const investors: readonly VcConnector[] = [
   bond,
   radical,
   scale,
+  kleinerPerkins,
+  redpoint,
+  ivp,
+  unionSquareVentures,
+  firstRound,
+  norwest,
+  atomico,
+  amplify,
+  sapphire,
 ];

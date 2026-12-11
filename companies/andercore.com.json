@@ -1,0 +1,16 @@
+{
+  "name": "Andercore",
+  "description": "Andercore is the AI-native supplier of record for industrial materials and goods in Europe, starting with energy and infrastructure. Andercore signs the contract, takes title, carries the credit, and delivers.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "andercore"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "It is a recent venture-backed startup with a live site, and no sale or shutdown is reported."
+  }
+}

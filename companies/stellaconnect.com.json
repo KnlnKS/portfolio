@@ -1,7 +1,9 @@
 {
   "name": "Stella Connect",
   "status": "acquired",
+  "description": "Customer feedback and quality management platform built specifically for customer service teams.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "norwest"
   ]
 }

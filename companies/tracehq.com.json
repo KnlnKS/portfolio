@@ -1,0 +1,11 @@
+{
+  "name": "Trace",
+  "description": "Trace is a pioneering workforce planning and spend management platform. We build software for companies to plan and manage their most important investments.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Its site reads TraceHQ, A Paylocity Company, and says the standalone product is being sunset in early 2026 after Paylocity acquired it."
+  }
+}

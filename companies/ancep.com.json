@@ -1,0 +1,13 @@
+{
+  "name": "Ancep",
+  "status": "active",
+  "description": "AI agents for commercial insurance brokers",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ancep"
+  },
+  "searched": "2026-12-11"
+}

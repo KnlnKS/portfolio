@@ -1,0 +1,14 @@
+{
+  "name": "NerdWallet",
+  "status": "public",
+  "description": "Giving consumers clarity around key financial decisions at every stage of their lives",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nerdwallet"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

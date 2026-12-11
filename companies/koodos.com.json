@@ -1,0 +1,12 @@
+{
+  "name": "Koodos",
+  "description": "Koodos lets you turn any content you love on the internet into a customizable NFT, creating a collection that meaningfully represents who you are online.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as Koodos Labs (Shelf app) with a 2026 footer, and no sale or shutdown notice was found."
+  }
+}

@@ -1,7 +1,9 @@
 {
   "name": "The Players' Tribune",
   "status": "acquired",
+  "description": "The first content platform created, curated, and controlled by athletes, providing unique insight into the daily sports conversation",
   "investors": [
-    "gv"
+    "gv",
+    "ivp"
   ]
 }

@@ -1,7 +1,9 @@
 {
   "name": "Internet Brands",
   "status": "acquired",
+  "description": "Internet Brands integrates web solutions for businesses with media websites for consumers in key vertical markets.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "redpoint"
   ]
 }

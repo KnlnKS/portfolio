@@ -1,0 +1,13 @@
+{
+  "name": "Ostrom",
+  "status": "active",
+  "description": "An energy company structurally aligned to help its customers manage their energy consumption.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ostrom"
+  },
+  "searched": "2026-12-11"
+}

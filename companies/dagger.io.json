@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Develop your CI/CD pipelines as code and run them anywhere",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "redpoint"
   ],
   "searched": "2026-12-08"
 }

@@ -8,7 +8,7 @@ import { discover } from "./discover.ts";
 import { Records } from "./records.ts";
 import { Store } from "./store.ts";
 import { sync } from "./sync.ts";
-import { ConsiderSessions } from "./vc/consider.ts";
+import { ConsiderBoards } from "./vc/consider.ts";
 
 const run = Command.make(
   "sync",
@@ -61,7 +61,7 @@ NodeRuntime.runMain(
         Store.layer(".cache"),
         Records.layer("../../companies"),
         Reading.layer,
-        ConsiderSessions.layer
+        ConsiderBoards.layer
       ).pipe(Layer.provideMerge(NodeServices.layer))
     )
   ),

@@ -1,0 +1,11 @@
+{
+  "name": "Neuron23",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright and June 2026 news, describing an independent company with its own investors."
+  }
+}

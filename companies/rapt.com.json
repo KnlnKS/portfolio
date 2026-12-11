@@ -1,9 +1,9 @@
 {
   "name": "RAPT Therapeutics",
   "status": "public",
-  "description": "RAPT is a clinical-stage immunology-based biopharmaceutical company focused on discovering, developing and commercializing novel therapies for patients living with inflammatory and immunological diseases. Utilizing our…",
   "investors": [
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08"
 }

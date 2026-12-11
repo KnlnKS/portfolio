@@ -1,6 +1,6 @@
 {
   "name": "Feldera",
-  "description": "Feldera is a fast query engine with the unmatched ability to evaluate arbitrary SQL programs incrementally, over any number of live and historical data sources. It can process millions of events per second and scale to…",
+  "description": "Feldera is a fast query engine with the unmatched ability to evaluate arbitrary SQL programs incrementally, over any number of live and historical data sources.",
   "investors": [
     "battery-ventures"
   ],

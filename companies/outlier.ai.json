@@ -1,0 +1,11 @@
+{
+  "name": "Outlier AI",
+  "description": "Outlier shut down in 2022, this page remains as a memory of our company and on the resumes of our team. Business intelligence is ready for a change.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "SoundCommerce bought the original Outlier AI team in May 2022, and the domain is now Scale AI's unrelated Outlier platform."
+  }
+}

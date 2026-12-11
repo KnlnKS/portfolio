@@ -1,0 +1,10 @@
+{
+  "name": "Epizyme",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Ipsen in 2022 after trading as EPZM."
+  }
+}

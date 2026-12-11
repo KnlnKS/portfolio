@@ -1,8 +1,10 @@
 {
   "name": "Omio",
   "status": "active",
+  "description": "Omio offers a multi-mode search tool that compares and combines rail, air, bus, and car for destinations.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "atomico"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-11"
 }

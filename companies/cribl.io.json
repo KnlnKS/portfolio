@@ -1,11 +1,13 @@
 {
   "name": "Cribl",
   "status": "active",
-  "description": "Founded by three ex-Splunkers on a mission to get the most out of machine data, Cribl helps customers easily sift through data to find the nuggets they need. Its innovative and customizable controls route security and…",
+  "description": "Founded by three ex-Splunkers on a mission to get the most out of machine data, Cribl helps customers easily sift through data to find the nuggets they need.",
   "investors": [
     "sequoia",
     "greylock",
-    "gv"
+    "gv",
+    "redpoint",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

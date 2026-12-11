@@ -1,8 +1,10 @@
 {
   "name": "Nooks",
   "status": "active",
+  "description": "The AI-powered sales pipeline.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

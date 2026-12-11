@@ -1,10 +1,11 @@
 {
   "name": "Monday.com",
   "status": "public",
-  "description": "monday.com Work OS is an open platform that democratizes the power of software so organizations can easily build work management tools and software applications to fit their every need. The platform intuitively connects…",
+  "description": "monday.com Work OS is an open platform that democratizes the power of software so organizations can easily build work management tools and software applications to fit their every need.",
   "investors": [
     "insight-partners",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

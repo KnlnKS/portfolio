@@ -1,0 +1,16 @@
+{
+  "name": "Wonder Studios",
+  "description": "Wonder Studios is an AI-centric creative production studio reimagining how entertainment content is developed and delivered.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "wonderstudios"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at wonderstudios.com with a 2026 copyright and no sale notice."
+  }
+}

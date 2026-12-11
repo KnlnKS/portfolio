@@ -1,0 +1,16 @@
+{
+  "name": "JetInsight",
+  "description": "JetInsight's best-in-class quoting and fleet management software helps aircraft charter operators run and grow safer, more efficient, and more profitable businesses.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "jetinsight"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "JetInsight is a live private company exhibiting at 2026 aviation events, with no sale reported."
+  }
+}

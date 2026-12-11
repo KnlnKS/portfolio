@@ -1,0 +1,14 @@
+{
+  "name": "Superlogical",
+  "status": "active",
+  "description": "Superlogical is building the multiplexer for all work.",
+  "investors": [
+    "amplify-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "superlogical"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

@@ -1,10 +1,11 @@
 {
   "name": "Daybreak",
   "status": "active",
-  "description": "Daybreak partners with youth, families, and schools to create personalized, easily accessible, and affordable mental health programs. We provide counseling and medication support to help with anxiety, motivation,…",
+  "description": "Daybreak partners with youth, families, and schools to create personalized, easily accessible, and affordable mental health programs.",
   "investors": [
     "lightspeed",
-    "y-combinator"
+    "y-combinator",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

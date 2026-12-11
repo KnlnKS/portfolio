@@ -1,10 +1,11 @@
 {
   "name": "Domo",
   "status": "public",
-  "description": "Domo transforms business by putting data to work for everyone. Domo’s low-code data app platform goes beyond traditional business intelligence and analytics to enable anyone to create data apps to power any action in…",
+  "description": "Domo transforms business by putting data to work for everyone.",
   "investors": [
     "salesforce-ventures",
-    "greylock"
+    "greylock",
+    "ivp"
   ],
   "searched": "2026-12-08"
 }

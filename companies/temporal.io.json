@@ -1,12 +1,14 @@
 {
   "name": "Temporal Technologies",
   "status": "active",
-  "description": "Temporal enables any software application to handle failures gracefully and in a user-friendly way. At its core, it is an open-source microservice orchestration platform for writing durable workflows as code. It makes…",
+  "description": "Temporal enables any software application to handle failures gracefully and in a user-friendly way. At its core, it is an open-source microservice orchestration platform for writing durable workflows as code.",
   "investors": [
     "sequoia",
     "a16z",
     "lightspeed",
-    "index-ventures"
+    "index-ventures",
+    "amplify-partners",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

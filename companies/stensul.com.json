@@ -1,0 +1,16 @@
+{
+  "name": "Stensul",
+  "description": "The Stensul Email and Landing Page Creation Platform™ dramatically reduces creation time - by up to 90% - so teams can better focus on improving email and landing page performance.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stensul"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 footer, and no sale or shutdown is reported."
+  }
+}

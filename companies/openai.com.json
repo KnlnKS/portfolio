@@ -1,7 +1,7 @@
 {
   "name": "OpenAI",
   "status": "active",
-  "description": "OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. It is dedicated to putting safety and human needs ahead of profit, and…",
+  "description": "OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity.",
   "investors": [
     "sequoia",
     "a16z",
@@ -13,7 +13,8 @@
     "coatue",
     "thrive-capital",
     "iconiq",
-    "bond"
+    "bond",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

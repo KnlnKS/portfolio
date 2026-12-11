@@ -1,13 +1,14 @@
 {
   "name": "Opendoor",
   "status": "public",
-  "description": "Opendoor is an operator of an online real estate marketplace used to streamline the sales process of home buying and selling. It helps sellers to receive an offer without listing or showing their home and buyers to…",
+  "description": "Opendoor is an operator of an online real estate marketplace used to streamline the sales process of home buying and selling.",
   "investors": [
     "a16z",
     "craft-ventures",
     "coatue",
     "gv",
-    "felicis"
+    "felicis",
+    "norwest"
   ],
   "searched": "2026-12-08"
 }

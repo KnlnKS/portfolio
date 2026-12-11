@@ -1,9 +1,11 @@
 {
   "name": "SigFox",
-  "status": "active",
-  "description": "Sigfox is the initiator of the 0G network and the world’s leading IoT (Internet of Things) service provider. Its global network, available in 60 countries with 1 billion people covered, allows billions of devices to…",
+  "description": "Sigfox is the initiator of the 0G network and the world’s leading IoT (Internet of Things) service provider.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Its site shows a banner saying Sigfox is now part of UnaBiz and lists UnaBiz SAS in the footer."
+  }
 }

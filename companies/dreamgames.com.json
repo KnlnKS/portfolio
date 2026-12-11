@@ -1,8 +1,16 @@
 {
   "name": "Dream Games",
+  "status": "active",
+  "description": "A next-generation mobile gaming company and the developer of Royal Match",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "ivp"
   ],
+  "board": {
+    "ats": "lever",
+    "board": "dreamgames"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "acquired",
     "why": "CVC Capital Partners bought into Dream Games in May 2025 at about a $5 billion valuation, becoming its sole equity partner."

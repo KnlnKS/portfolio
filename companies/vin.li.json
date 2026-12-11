@@ -1,0 +1,11 @@
+{
+  "name": "Vinli",
+  "description": "Vinli is the preferred mobility intelligence partner for the largest fleet and insurance organizations in the world.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Sofico acquired Vinli in June 2026 and the domain now forwards to sofico.global."
+  }
+}

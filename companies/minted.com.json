@@ -1,0 +1,13 @@
+{
+  "name": "Minted",
+  "status": "active",
+  "description": "An online marketplace for independent design and art.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "minted"
+  },
+  "searched": "2026-12-11"
+}

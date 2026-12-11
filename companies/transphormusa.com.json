@@ -1,12 +1,11 @@
 {
   "name": "Transphorm",
   "status": "public",
-  "description": "Transphorm is redefining power conversion, enabling significant energy savings across the grid. Transphorm's ultra-efficient power modules eliminate up to 90% of all electric conversion losses. The company completed its…",
+  "description": "Transphorm is redefining power conversion, enabling significant energy savings across the grid. Transphorm's ultra-efficient power modules eliminate up to 90% of all electric conversion losses.",
   "investors": [
     "lux-capital",
     "gv"
   ],
-  "searched": "2026-12-10",
   "override": {
     "status": "acquired",
     "why": "Renesas completed its purchase on 20 June 2024. Lux still lists it as public, and GV misspells the sale (\"Acuired by Renesas\"). Checked 2026-12-10."

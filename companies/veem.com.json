@@ -1,8 +1,9 @@
 {
   "name": "Veem",
-  "description": "Trusted by more than 1M businesses in over 100 countries, Veem is the market leader in automating accounts payables and receivables for businesses. Started with the intention of making business payments as simple as…",
+  "description": "Trusted by more than 1M businesses in over 100 countries, Veem is the market leader in automating accounts payables and receivables for businesses.",
   "investors": [
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08",
   "override": {

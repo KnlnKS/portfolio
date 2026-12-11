@@ -1,7 +1,7 @@
 {
   "name": "Docker",
   "status": "acquired",
-  "description": "Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications. Consisting of Docker Engine, a portable, lightweight runtime and packaging tool, and Docker Hub, a cloud service…",
+  "description": "Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications.",
   "investors": [
     "lightspeed",
     "insight-partners",

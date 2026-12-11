@@ -1,0 +1,12 @@
+{
+  "name": "Uniplaces",
+  "description": "Uniplaces is creating a trusted, global brand for student accommodation. They believe in making accommodation easier for students and accommodation providers.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 footer and no acquisition is mentioned."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OneLogin",
+  "description": "Single sign-on and access management",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by One Identity (Quest Software) in 2021."
+  }
+}

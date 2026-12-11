@@ -1,0 +1,16 @@
+{
+  "name": "Pinwheel",
+  "description": "Pinwheel helps banks win primacy with user-centric solutions that deepen relationships and grow lifetime value.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pinwheelapi"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to pinwheelapi.com, the live site of Pinwheel, with no acquisition notice."
+  }
+}

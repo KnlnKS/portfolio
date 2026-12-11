@@ -1,0 +1,16 @@
+{
+  "name": "Boulder",
+  "description": "Telehealth addiction treatment on your terms and timeline - grounded in kindness, respect, and unconditional support.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "boulder-care"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at boulder.care with a 2026 copyright and it raised funding in 2024; no sale is reported."
+  }
+}

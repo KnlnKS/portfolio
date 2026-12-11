@@ -1,0 +1,11 @@
+{
+  "name": "One Safe",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright and working sign-up, and no sale is reported."
+  }
+}

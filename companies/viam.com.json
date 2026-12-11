@@ -1,8 +1,10 @@
 {
   "name": "Viam",
-  "description": "Viam is a robotics company that aims to build products that help people's daily lives. Viam is revolutionizing software and hardware integration for a wide range of devices, including industrial robots, smart home…",
+  "status": "active",
+  "description": "Viam is a robotics company that aims to build products that help people's daily lives.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

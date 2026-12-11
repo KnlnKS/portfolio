@@ -1,7 +1,7 @@
 {
   "name": "ResolveAI",
   "status": "active",
-  "description": "ResolveAI’s multi-agent system operates across code, infrastructure, and telemetry to triage alerts, investigate incidents, and help with production debugging. Rather than just correlating signals or summarizing logs,…",
+  "description": "ResolveAI’s multi-agent system operates across code, infrastructure, and telemetry to triage alerts, investigate incidents, and help with production debugging.",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

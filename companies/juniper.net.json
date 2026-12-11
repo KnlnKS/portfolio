@@ -1,0 +1,12 @@
+{
+  "name": "Juniper Networks",
+  "description": "Delivering web traffic through routers",
+  "investors": [
+    "kleiner-perkins",
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Hewlett Packard Enterprise, closing July 2, 2025."
+  }
+}

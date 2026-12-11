@@ -1,11 +1,12 @@
 {
   "name": "Material Security",
   "status": "active",
-  "description": "Organizations of all shapes and sizes trust Material to provide visibility, defense-in-depth, and security infrastructure for Microsoft 365 and Google Workspace. Material helps reduce the attack surface with powerful…",
+  "description": "Organizations of all shapes and sizes trust Material to provide visibility, defense-in-depth, and security infrastructure for Microsoft 365 and Google Workspace.",
   "investors": [
     "a16z",
     "south-park-commons",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

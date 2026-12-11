@@ -1,9 +1,12 @@
 {
   "name": "Tribble",
-  "status": "active",
   "description": "Tribble is positioned to be the world’s first AI-driven GTM automation platform to drive alignment and efficiency across Product, Product Marketing, Marketing & Sales teams.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The live site shows Tribble, Inc. selling its Respond and Engage products with no acquisition notice."
+  }
 }

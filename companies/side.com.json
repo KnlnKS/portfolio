@@ -1,11 +1,12 @@
 {
   "name": "Side",
   "status": "active",
-  "description": "Side transforms agents, teams, and independent brokerages into businesses and boutique brands. It partners with the best agents, helping them with proprietary technology and a premier support team so they can be more…",
+  "description": "Side transforms agents, teams, and independent brokerages into businesses and boutique brands.",
   "investors": [
     "8vc",
     "coatue",
-    "iconiq"
+    "iconiq",
+    "sapphire-ventures"
   ],
   "override": {
     "board": {

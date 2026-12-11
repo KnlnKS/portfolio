@@ -1,0 +1,16 @@
+{
+  "name": "Pair Eyewear",
+  "description": "With a life so ever-evolving, you need a look you’ll love every step of the way. At Pair, we believe in every opportunity to express individual style, including your eyewear.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "paireyewear"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its store is live with a 2026 copyright and no closure notice."
+  }
+}

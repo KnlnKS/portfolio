@@ -1,0 +1,14 @@
+{
+  "name": "SoundCloud",
+  "status": "active",
+  "description": "The leading audio platform connecting users to the world’s largest community of music and audio creators",
+  "investors": [
+    "ivp",
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "soundcloud71"
+  },
+  "searched": "2026-12-11"
+}

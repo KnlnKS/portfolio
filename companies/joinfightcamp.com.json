@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Home boxing gym with motion trackers that compute punches and reps.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "ivp"
   ],
   "searched": "2026-12-08"
 }

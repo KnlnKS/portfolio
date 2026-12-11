@@ -1,7 +1,7 @@
 {
   "name": "StackBlitz",
   "status": "active",
-  "description": "StackBlitz is a software company that provides a browser-based IDE (Integrated Development Environment) for web development. It allows creating Angular, React, and Vue projects and takes care of installing dependencies,…",
+  "description": "StackBlitz is a software company that provides a browser-based IDE (Integrated Development Environment) for web development.",
   "investors": [
     "insight-partners",
     "greylock",

@@ -1,0 +1,12 @@
+{
+  "name": "Legl",
+  "description": "Legl’s award-winning platform helps firms to digitise and automate core business operations like payments, onboarding and AML compliance",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Oxyzo Financial Services",
+  "description": "We, at Oxyzo, pride ourselves in having a deep understanding of SMEs ' business needs.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Oxyzo is a majority-owned subsidiary of OfBusiness still operating and acquiring companies in 2026, with no sale of Oxyzo itself reported."
+  }
+}

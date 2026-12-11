@@ -1,8 +1,10 @@
 {
   "name": "Watershed",
-  "description": "Watershed is a software platform helping companies get to net zero carbon. Its platform equips customers to run a climate program the way they would their business: It analyzes a company’s full carbon footprint,…",
+  "status": "active",
+  "description": "Watershed is a software platform helping companies get to net zero carbon.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

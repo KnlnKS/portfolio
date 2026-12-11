@@ -1,0 +1,16 @@
+{
+  "name": "Rue Four",
+  "description": "Rue Four is building the modern ordering platform transforming practice workflow for medical aesthetic professionals, their people, and their patients. Streamlining in office and at home care, starting with procurement.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "joinrue"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain serves the live Rue Four site for medical practice procurement, with no acquisition mentioned."
+  }
+}

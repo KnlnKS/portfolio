@@ -1,7 +1,7 @@
 {
   "name": "Codecov",
   "status": "acquired",
-  "description": "Testing newly released code is essential for building successful products and new features. A major pain point when testing new code is the struggle to understand what sections of code were tested, and what sections…",
+  "description": "Testing newly released code is essential for building successful products and new features.",
   "investors": [
     "bain-capital-ventures",
     "accel"

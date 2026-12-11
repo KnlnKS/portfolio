@@ -1,10 +1,12 @@
 {
   "name": "DuckDuckGo",
-  "description": "At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all. That's why millions of people choose…",
+  "status": "active",
+  "description": "At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all.",
   "investors": [
     "insight-partners",
     "lux-capital",
-    "thrive-capital"
+    "thrive-capital",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08",
   "override": {

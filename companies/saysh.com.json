@@ -1,0 +1,12 @@
+{
+  "name": "Saysh",
+  "description": "Founded by Allyson Felix, the most decorated track and field athlete of all time, Saysh is a community-centered lifestyle brand for, and by, women.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with products on sale (copyright 2026) and mentions no sale or closure."
+  }
+}

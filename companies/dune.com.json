@@ -1,0 +1,14 @@
+{
+  "name": "Dune",
+  "status": "active",
+  "description": "Community-first crypto analytics platform",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dune"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

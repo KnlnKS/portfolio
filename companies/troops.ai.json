@@ -1,0 +1,11 @@
+{
+  "name": "Troops",
+  "description": "At Troops, we’re on a mission to make business software that works for humans.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Salesforce in 2022 to become part of Slack."
+  }
+}

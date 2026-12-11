@@ -1,7 +1,8 @@
 {
   "name": "Eisen",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

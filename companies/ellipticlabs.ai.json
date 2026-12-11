@@ -1,0 +1,11 @@
+{
+  "name": "Elliptic",
+  "description": "Griz is a Stripe-founded, First Round backed start-up on a mission to scale data science the way Figma scaled design.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain no longer resolves, and nothing shows the data-science startup operating since First Round backed it."
+  }
+}

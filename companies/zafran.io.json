@@ -1,6 +1,6 @@
 {
   "name": "Zafran",
-  "description": "Zafran is a threat exposure management platform that integrates with security tools to reveal, remediate and mitigate all infrastructure risks. Its agentless approach reveals what is truly exploitable, while reducing…",
+  "description": "Zafran is a threat exposure management platform that integrates with security tools to reveal, remediate and mitigate all infrastructure risks.",
   "investors": [
     "sequoia",
     "menlo-ventures"

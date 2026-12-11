@@ -1,0 +1,11 @@
+{
+  "name": "Astorian",
+  "description": "We are connecting the built world. Astorian is an online marketplace to organize the $1.5 trillion spent annually on services, supplies, and utilities for America's buildings.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Its domain now serves gambling spam, and nothing shows the marketplace operating or sold since."
+  }
+}

@@ -1,10 +1,11 @@
 {
   "name": "AppZen",
   "status": "active",
-  "description": "AppZen is the first artificial intelligence solution for business process automation. AppZen’s platform uses AI to automate auditing and instantly detect compliance issues and fraud — across expense reports, contracts,…",
+  "description": "AppZen is the first artificial intelligence solution for business process automation.",
   "investors": [
     "lightspeed",
-    "coatue"
+    "coatue",
+    "redpoint"
   ],
   "board": {
     "ats": "lever",

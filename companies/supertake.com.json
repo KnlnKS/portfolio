@@ -1,0 +1,12 @@
+{
+  "name": "Supertake",
+  "description": "AI that turns your ideas into investments.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright and the company recently announced a $20M seed round."
+  }
+}

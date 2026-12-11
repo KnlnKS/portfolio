@@ -1,9 +1,10 @@
 {
   "name": "Logixboard",
   "status": "active",
-  "description": "Logixboard is a white-labeled customer experience software that helps logistics service providers increase sales and retain customers. It connects directly to your internal software and can be launched in less than…",
+  "description": "Logixboard is a white-labeled customer experience software that helps logistics service providers increase sales and retain customers.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "redpoint"
   ],
   "board": {
     "ats": "gem",

@@ -1,0 +1,11 @@
+{
+  "name": "AOL",
+  "description": "Bringing consumers online",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "AOL was acquired by Verizon in 2015 (later folded into Yahoo under Apollo)."
+  }
+}

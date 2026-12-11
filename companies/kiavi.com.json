@@ -1,14 +1,11 @@
 {
   "name": "Kiavi",
+  "status": "acquired",
+  "description": "With more than $30+ billion in funded loans, Kiavi is one of the nation’s largest private lenders to residential real estate investors (“REIs”).",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "first-round"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "kiavi"
-  },
-  "guessed": true,
-  "searched": "2026-12-09",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current lending products, and no sale or shutdown is reported."

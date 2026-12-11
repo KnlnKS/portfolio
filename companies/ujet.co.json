@@ -1,7 +1,9 @@
 {
   "name": "UJET",
+  "status": "active",
   "investors": [
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,7 +1,7 @@
 {
   "name": "Skild AI",
   "status": "active",
-  "description": "Skild AI is building a scalable AI foundation model for robotics to unlock intelligence in the embodied, physical world. This general-purpose model will enable the use of low-cost robots across a broad range of…",
+  "description": "Skild AI is building a scalable AI foundation model for robotics to unlock intelligence in the embodied, physical world.",
   "investors": [
     "sequoia",
     "lightspeed",

@@ -1,0 +1,11 @@
+{
+  "name": "LightStep",
+  "description": "Lightstep enables teams to detect and resolve regressions quickly, regardless of system scale or complexity.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "ServiceNow acquired Lightstep in 2021."
+  }
+}

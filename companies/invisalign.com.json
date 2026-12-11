@@ -1,0 +1,11 @@
+{
+  "name": "Align Technology",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Align Technology trades on Nasdaq as ALGN."
+  }
+}

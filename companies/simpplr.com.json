@@ -1,9 +1,11 @@
 {
   "name": "Simpplr",
   "status": "active",
-  "description": "Simpplr is the leading AI-powered employee experience platform. Organizations use our forward-looking, adaptable products to deliver personalized experiences that inspire and engage their employees. Wherever people…",
+  "description": "Simpplr is the leading AI-powered employee experience platform. Organizations use our forward-looking, adaptable products to deliver personalized experiences that inspire and engage their employees.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "norwest",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

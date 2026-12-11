@@ -1,0 +1,10 @@
+{
+  "name": "Beam Dental",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain forwards to beambenefits.com, whose pages state Beam's insurance entities are wholly owned subsidiaries of Principal Financial Group."
+  }
+}

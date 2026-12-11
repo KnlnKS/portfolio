@@ -1,0 +1,10 @@
+{
+  "name": "Lotus Development",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Lotus Development was acquired by IBM in 1995, and the old domain redirects to ibm.com."
+  }
+}

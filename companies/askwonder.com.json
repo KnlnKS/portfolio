@@ -1,0 +1,11 @@
+{
+  "name": "Wonder",
+  "description": "Wonder was a human-in-the-loop + AI radar for corporate strategy that began as a manual, expert-researcher-driven platform often described as the human ChatGPT.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain no longer resolves, and a directory notes the New York entity was dissolved as of 2025, with no acquisition reported."
+  }
+}

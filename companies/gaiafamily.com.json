@@ -1,0 +1,16 @@
+{
+  "name": "Gaia",
+  "description": "Gaia combines reproductive health data with financial technology to make IVF treatments more accessible, affordable, and personal.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gaiafamily"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Gaia is operating its IVF financing service, with partnerships announced in late 2025 and no sale reported."
+  }
+}

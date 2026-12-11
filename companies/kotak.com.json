@@ -1,0 +1,12 @@
+{
+  "name": "Kotak Mahindra Bank",
+  "description": "Private sector bank in India.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "The domain forwards to kotak.bank.in, and Kotak Mahindra Bank trades on NSE and BSE as KOTAKBANK."
+  }
+}

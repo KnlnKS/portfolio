@@ -1,14 +1,16 @@
 {
   "name": "Harvey",
   "status": "active",
-  "description": "Harvey is a generative AI company backed by Sequoia and OpenAI. They partner with elite law firms and professional service providers to augment their expertise with cutting edge AI to tackle the world’s most complex…",
+  "description": "Harvey is a generative AI company backed by Sequoia and OpenAI.",
   "investors": [
     "sequoia",
     "a16z",
     "lightspeed",
     "coatue",
     "conviction",
-    "gv"
+    "gv",
+    "kleiner-perkins",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

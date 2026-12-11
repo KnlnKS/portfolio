@@ -1,5 +1,6 @@
 {
   "name": "Sierra",
+  "status": "active",
   "description": "Sierra is a conversational AI platform for businesses. It helps companies elevate customer experience through AI agents that they can personalize to act as extensions of their brand.",
   "investors": [
     "sequoia",
@@ -7,7 +8,8 @@
     "conviction",
     "gv",
     "thrive-capital",
-    "iconiq"
+    "iconiq",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

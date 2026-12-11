@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Subsea geothermal power",
   "investors": [
-    "felicis"
+    "felicis",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

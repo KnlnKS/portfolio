@@ -3,6 +3,7 @@
   "status": "acquired",
   "description": "Build React components visually",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "kleiner-perkins"
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "name": "Ketera",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Kleiner's caption Deem is the buyer, which acquired Ketera in 2010, and Deem is now part of Vela Software and Juniper Travel."
+  }
+}

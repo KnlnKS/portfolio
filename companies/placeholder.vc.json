@@ -1,0 +1,12 @@
+{
+  "name": "Placeholder",
+  "description": "Placeholder venture capital partnership that invests in decentralized information networks.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, describes a firm with three funds, and shows posts through September 2025 and a 2026 seed investment."
+  }
+}

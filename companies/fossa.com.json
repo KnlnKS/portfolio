@@ -1,8 +1,10 @@
 {
   "name": "Fossa",
+  "status": "active",
   "description": "Modernizing open-source management and security.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",

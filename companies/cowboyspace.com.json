@@ -1,10 +1,12 @@
 {
   "name": "Cowboy Space Corporation",
   "status": "active",
+  "description": "Orbital infrastructure for the AI era",
   "investors": [
     "a16z",
     "ribbit-capital",
-    "index-ventures"
+    "index-ventures",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

@@ -1,7 +1,10 @@
 {
   "name": "Gradium",
+  "status": "active",
+  "description": "Gradium builds the technological backbone, models and infrastructure, to support all voice applications.",
   "investors": [
-    "nventures"
+    "nventures",
+    "amplify-partners"
   ],
   "searched": "2026-12-08",
   "override": {

@@ -1,6 +1,6 @@
 {
   "name": "Gravity",
-  "description": "Gravity is exploiting the unused half of the grid trapped in distribution. We are building a new MVDC grid edge which connects all power sources and loads, starting with EV batteries, for the most abundant and resilient…",
+  "description": "Gravity is exploiting the unused half of the grid trapped in distribution.",
   "investors": [
     "gv"
   ],

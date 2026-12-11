@@ -1,0 +1,16 @@
+{
+  "name": "Healx",
+  "description": "Healx is a rare disease biotechnology company that uses generative AI for drug discovery.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "healx"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Healx is a private company that dosed a first patient in a July 2026 trial, with no sale reported."
+  }
+}

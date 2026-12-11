@@ -1,9 +1,10 @@
 {
   "name": "Ro",
   "status": "active",
-  "description": "Ro distributes prescriptive and over-the-counter medical products addressing weight management, sexual wellness, fertility, hair restoration, dermatology, and general health needs. Patients access custom diagnostic…",
+  "description": "Ro distributes prescriptive and over-the-counter medical products addressing weight management, sexual wellness, fertility, hair restoration, dermatology, and general health needs.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "union-square-ventures"
   ],
   "override": {
     "board": {

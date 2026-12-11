@@ -1,0 +1,12 @@
+{
+  "name": "&Open",
+  "description": "We’re &Open, the secret sauce in your tech stack. We help you make connections, nurture relationships and ultimately grow revenue — and we do it with gifting.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale of &Open is reported."
+  }
+}

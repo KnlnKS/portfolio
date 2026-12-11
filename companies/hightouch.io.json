@@ -1,9 +1,11 @@
 {
   "name": "Hightouch",
+  "status": "active",
   "description": "Enabling companies to activate their data warehouse to power personalized marketing and business operations.",
   "investors": [
     "bain-capital-ventures",
-    "iconiq"
+    "iconiq",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

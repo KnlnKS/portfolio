@@ -1,0 +1,14 @@
+{
+  "name": "Rezolv",
+  "status": "active",
+  "description": "A leading AI-native lending technology platform.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rezolv"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

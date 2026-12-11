@@ -1,12 +1,14 @@
 {
   "name": "Motive",
   "status": "active",
-  "description": "Motive develops technology that connects and automates physical operations for businesses across various industries. The company provides a platform that combines telematics, fleet management, compliance tools,…",
+  "description": "Motive develops technology that connects and automates physical operations for businesses across various industries.",
   "investors": [
     "insight-partners",
     "index-ventures",
     "gv",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "kleiner-perkins",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

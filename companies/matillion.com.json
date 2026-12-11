@@ -1,11 +1,12 @@
 {
   "name": "Matillion",
   "status": "active",
-  "description": "Matillion makes the world’s data useful with an easy-to-use, cloud-native data integration platform. Matillion delivers rapid returns on cloud investments for global enterprise customers, helping them wield data as…",
+  "description": "Matillion makes the world’s data useful with an easy-to-use, cloud-native data integration platform.",
   "investors": [
     "lightspeed",
     "battery-ventures",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "lever",

@@ -1,15 +1,22 @@
 import { describe, expect, it } from "@effect/vitest";
 import { between } from "@portfolio/core/test/support";
-import { Effect, Exit, Fiber, Layer, Schema } from "effect";
-import { HttpClient, HttpClientResponse } from "effect/http";
+import { Effect, Exit, Fiber, Schema } from "effect";
 import { TestClock } from "effect/testing";
 
 import { Reading, findBoard, isDue, readBoard } from "../src/board.ts";
 import type { Company } from "../src/companies.ts";
 import { UNSEARCHED } from "../src/records.ts";
 import type { Finding } from "../src/records.ts";
-import { ConsiderSessions } from "../src/vc/consider.ts";
-import { CONSIDER, memory, refuse, serving, signedIn, web } from "./support.ts";
+import { ConsiderBoards } from "../src/vc/consider.ts";
+import {
+  CONSIDER,
+  memory,
+  refuse,
+  serving,
+  signedIn,
+  slow,
+  web,
+} from "./support.ts";
 
 const TODAY = 20_000;
 
@@ -54,7 +61,7 @@ const find = (
       site.layer,
       memory().layer,
       Reading.layer,
-      ConsiderSessions.layer,
+      ConsiderBoards.layer,
     ])
   );
 
@@ -96,32 +103,18 @@ describe("readBoard", () => {
     "reads sixteen boards at once, however many companies are in flight",
     () =>
       Effect.gen(function* bounded() {
-        let reading = 0;
-        let most = 0;
-        const slow = HttpClient.make((request) =>
-          Effect.gen(function* answer() {
-            reading += 1;
-            most = Math.max(most, reading);
-            yield* Effect.sleep("1 second");
-            reading -= 1;
-            return HttpClientResponse.fromWeb(request, Response.json([ROLE]));
-          })
-        );
+        const site = slow(() => Response.json([ROLE]));
         const boards = yield* Effect.forEach(
           Array.from({ length: 40 }, (_, at) => onLever(`acme-${at}`)),
           readBoard,
           { concurrency: "unbounded" }
         ).pipe(
-          Effect.provide([
-            Layer.succeed(HttpClient.HttpClient, slow),
-            memory().layer,
-            Reading.layer,
-          ]),
+          Effect.provide([site.layer, memory().layer, Reading.layer]),
           Effect.forkChild
         );
         yield* TestClock.adjust("1 minute");
         expect(yield* Fiber.join(boards)).toHaveLength(40);
-        expect(most).toBe(16);
+        expect(site.atOnce.most).toBe(16);
       })
   );
 });

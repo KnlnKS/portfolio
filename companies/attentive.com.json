@@ -1,12 +1,15 @@
 {
   "name": "Attentive Mobile",
   "status": "active",
-  "description": "Attentive® is the most comprehensive text message marketing solution, driving 20.5% of total online revenue for businesses by creating thoughtful SMS experiences. Using real-time behavioral data, Attentive makes it…",
+  "description": "Attentive® is the most comprehensive text message marketing solution, driving 20.5% of total online revenue for businesses by creating thoughtful SMS experiences.",
   "investors": [
     "sequoia",
     "bain-capital-ventures",
     "coatue",
-    "felicis"
+    "felicis",
+    "ivp",
+    "atomico",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

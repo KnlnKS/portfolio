@@ -1,0 +1,14 @@
+{
+  "name": "Fabric",
+  "status": "active",
+  "description": "Fabric is a headless commerce platform providing the freedom to enrich customer experiences for the modern business.",
+  "investors": [
+    "redpoint",
+    "norwest"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "fabric-inc"
+  },
+  "searched": "2026-12-11"
+}

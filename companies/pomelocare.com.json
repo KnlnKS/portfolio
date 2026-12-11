@@ -3,7 +3,9 @@
   "status": "active",
   "description": "Virtual medical practice for maternal, neonatal, and women’s health",
   "investors": [
-    "a16z"
+    "a16z",
+    "first-round",
+    "atomico"
   ],
   "override": {
     "board": {

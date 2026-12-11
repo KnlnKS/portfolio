@@ -2,7 +2,8 @@
   "name": "Lumilens",
   "description": "Providing next-gen photonic interconnects for massively scaling AI compute infrastructure.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

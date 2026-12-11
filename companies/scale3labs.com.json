@@ -1,0 +1,12 @@
+{
+  "name": "Scale3",
+  "description": "Scale3 is an open devops and telemetry platform for web 3.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as Scale3 Labs with sign-in and demo links and no shutdown or acquisition notice."
+  }
+}

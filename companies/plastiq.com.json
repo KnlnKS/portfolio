@@ -1,0 +1,11 @@
+{
+  "name": "Plastiq",
+  "description": "We’re Plastiq, Powered by Priority. We’ve helped tens of thousands of businesses improve cash flow with instant access to working capital, while automating and enabling control over all aspects of accounts payable and…",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Plastiq filed Chapter 11 in May 2023 and its assets were bought by Priority Technology Holdings in July 2023; the site now reads Plastiq, Powered by Priority."
+  }
+}

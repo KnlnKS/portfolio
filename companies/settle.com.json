@@ -1,7 +1,9 @@
 {
   "name": "Settle",
+  "description": "Settle is an all-in-one payments solution tailored to the needs of growing e-commerce brands.",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08",
   "override": {

@@ -1,8 +1,10 @@
 {
   "name": "Mindbloom",
+  "status": "active",
   "description": "Mindbloom is a mental health and wellbeing brand helping people achieve personal and clinical breakthroughs with at-home, clinician-prescribed psychedelic therapies.",
   "investors": [
-    "8vc"
+    "8vc",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "gem",

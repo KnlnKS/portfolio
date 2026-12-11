@@ -1,9 +1,11 @@
 {
   "name": "Tala",
-  "description": "Tala is the AI-native credit infrastructure that connects global capital to the global majority. We combine proprietary risk intelligence with an expanding network of capital and distribution partners to power credit…",
+  "status": "active",
+  "description": "Tala is the AI-native credit infrastructure that connects global capital to the global majority.",
   "investors": [
     "ribbit-capital",
-    "gv"
+    "gv",
+    "ivp"
   ],
   "board": {
     "ats": "lever",

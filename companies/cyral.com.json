@@ -1,0 +1,11 @@
+{
+  "name": "Cyral",
+  "description": "Cyral is the first cloud-native Security as Code solution to protect the modern data layer.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Varonis in March 2025."
+  }
+}

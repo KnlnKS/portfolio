@@ -1,8 +1,10 @@
 {
   "name": "Luna Park",
-  "description": "Our mission is to close the quality gap between online and offline experiences with the people you care about. Luna Park is an online platform designed to engage distributed teams through interactive and collaborate ice…",
+  "status": "active",
+  "description": "Our mission is to close the quality gap between online and offline experiences with the people you care about.",
   "investors": [
-    "gv"
+    "gv",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08",
   "override": {

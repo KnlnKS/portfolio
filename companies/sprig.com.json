@@ -1,10 +1,11 @@
 {
   "name": "Sprig",
   "status": "active",
-  "description": "Sprig is the product development lifecycle research platform and is on a mission to make experiences that matter. Companies use Sprig’s Concept and Usability Testing and In-Product Surveys to get research insights from…",
+  "description": "Sprig is the product development lifecycle research platform and is on a mission to make experiences that matter.",
   "investors": [
     "a16z",
-    "accel"
+    "accel",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

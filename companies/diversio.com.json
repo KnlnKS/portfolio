@@ -1,0 +1,12 @@
+{
+  "name": "Diversio",
+  "description": "Diversio is the people intelligence platform that measures, tracks, and improves diversity & inclusion.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Independent and bought CCDI Consulting in 2024, with no sale of Diversio reported."
+  }
+}

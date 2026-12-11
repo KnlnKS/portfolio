@@ -1,11 +1,13 @@
 {
   "name": "Netskope",
   "status": "public",
-  "description": "Netskope, a global cybersecurity leader, secures and accelerates organizations without sacrificing security or network performance. The fast and resilient architecture of its Netskope One platform enables customers to…",
+  "description": "Netskope, a global cybersecurity leader, secures and accelerates organizations without sacrificing security or network performance.",
   "investors": [
     "lightspeed",
     "accel",
-    "iconiq"
+    "iconiq",
+    "kleiner-perkins",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,0 +1,13 @@
+{
+  "name": "Enterpret",
+  "status": "active",
+  "description": "Customer intelligence platform",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "enterpret"
+  },
+  "searched": "2026-12-11"
+}

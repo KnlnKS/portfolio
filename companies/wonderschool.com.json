@@ -1,9 +1,10 @@
 {
   "name": "Wonderschool",
   "status": "active",
-  "description": "At Wonderschool, our mission is to provide quality child care to every child in the world. There is a major shortage of affordable childcare and preschools in the United States; and at the same time, many early…",
+  "description": "At Wonderschool, our mission is to provide quality child care to every child in the world.",
   "investors": [
-    "a16z"
+    "a16z",
+    "first-round"
   ],
   "board": {
     "ats": "greenhouse",

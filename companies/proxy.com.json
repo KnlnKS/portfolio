@@ -1,0 +1,11 @@
+{
+  "name": "Proxy",
+  "description": "Reclaiming our data & privacy in a web3 world. People > users Proxy is making a way for people to own their data, take back their privacy, and control how they are identified by the services they use.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Proxy, the digital identity startup, was acquired by Oura in 2023."
+  }
+}

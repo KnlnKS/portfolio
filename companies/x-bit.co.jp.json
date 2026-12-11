@@ -1,9 +1,11 @@
 {
   "name": "Xbit",
-  "status": "active",
   "description": "X-bit offers a chatbot service that enables shop owners to gather availabilities from employees and create shift schedules.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Its site carries a notice that Xbit, Inc. was absorbed by SmartHR on November 1, 2026, with SmartHR as the surviving company."
+  }
 }

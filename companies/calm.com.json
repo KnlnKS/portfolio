@@ -1,10 +1,11 @@
 {
   "name": "Calm",
   "status": "active",
-  "description": "Calm is a leading global health and wellness brand with the #1 app for sleep, meditation, and relaxation. The company is on a mission to make the world happier and healthier. With hundreds of hours of original audio…",
+  "description": "Calm is a leading global health and wellness brand with the #1 app for sleep, meditation, and relaxation. The company is on a mission to make the world happier and healthier.",
   "investors": [
     "lightspeed",
-    "insight-partners"
+    "insight-partners",
+    "norwest"
   ],
   "board": {
     "ats": "greenhouse",

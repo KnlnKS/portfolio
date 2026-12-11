@@ -3,7 +3,8 @@
   "status": "active",
   "description": "The Exploration Company is a space logistics company that aspires to build a private space transportation services business, initially for moving cargo to and from space, and eventually for ferrying human astronauts.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "atomico"
   ],
   "board": {
     "ats": "ashby",

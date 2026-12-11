@@ -1,8 +1,10 @@
 {
   "name": "Yieldmo",
+  "status": "active",
   "description": "Yieldmo is an advertising platform that helps brands invent creative experiences through tech and AI, using custom ad formats, proprietary attention signals, predictive format selection, and privacy-safe premium…",
   "investors": [
-    "gv"
+    "gv",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

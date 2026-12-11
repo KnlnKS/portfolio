@@ -1,0 +1,16 @@
+{
+  "name": "IEX",
+  "status": "active",
+  "description": "A registered U.S. stock exchange, facilitating the trading of U.S. equities.",
+  "investors": [
+    "sapphire-ventures",
+    "bain-capital-ventures",
+    "iconiq",
+    "ivp"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "iex"
+  },
+  "searched": "2026-12-11"
+}

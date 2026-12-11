@@ -1,0 +1,11 @@
+{
+  "name": "Corner Health",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Operating and raised $32.5M in seed and Series A funding in mid-2026."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Homeward",
+  "status": "active",
+  "description": "A modern home finance company.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "homeward"
+  },
+  "searched": "2026-12-11"
+}

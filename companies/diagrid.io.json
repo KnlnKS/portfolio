@@ -1,0 +1,14 @@
+{
+  "name": "Diagrid",
+  "status": "active",
+  "description": "Enables enterprises to build reliable, secure distributed systems and AI agents.",
+  "investors": [
+    "norwest",
+    "amplify-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "diagrid"
+  },
+  "searched": "2026-12-11"
+}

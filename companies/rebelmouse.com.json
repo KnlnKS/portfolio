@@ -1,0 +1,11 @@
+{
+  "name": "RebelMouse",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live (copyright 2026) and mentions no acquisition."
+  }
+}

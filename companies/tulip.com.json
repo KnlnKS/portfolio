@@ -1,9 +1,10 @@
 {
   "name": "Tulip",
   "status": "active",
-  "description": "Tulip provides a suite of cloud-based solutions that let retailers overcome industry challenges and set a new standard for omnichannel commerce. Partnered with Apple and Salesforce, Tulip equips sophisticated retailers…",
+  "description": "Tulip provides a suite of cloud-based solutions that let retailers overcome industry challenges and set a new standard for omnichannel commerce.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "bamboohr",

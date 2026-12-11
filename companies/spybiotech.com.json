@@ -1,10 +1,10 @@
 {
   "name": "SpyBiotech",
-  "description": "Spun out of the University of Oxford in 2017, SpyBiotech is a clinically validated vaccine company built on proprietary protein \"superglue\" technology. It snaps antigens onto a vaccine scaffold in a single step, giving…",
+  "description": "Spun out of the University of Oxford in 2017, SpyBiotech is a clinically validated vaccine company built on proprietary protein \"superglue\" technology.",
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current pipeline pages, and no sale or shutdown was found."

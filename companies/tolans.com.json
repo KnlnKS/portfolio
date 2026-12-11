@@ -1,8 +1,10 @@
 {
   "name": "Tolan",
+  "status": "active",
   "description": "AI companion",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

@@ -1,11 +1,12 @@
 {
   "name": "Privacera",
   "status": "active",
-  "description": "Privacera is a SaaS data security and governance platform that enables data sharing without compromising regulatory compliance. It provides security for sensitive data across multiple cloud services such as AWS, Azure,…",
+  "description": "Privacera is a SaaS data security and governance platform that enables data sharing without compromising regulatory compliance.",
   "investors": [
     "insight-partners",
     "battery-ventures",
-    "accel"
+    "accel",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-08"
 }

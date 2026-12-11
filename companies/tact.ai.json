@@ -4,7 +4,8 @@
   "description": "Tact.ai is on a mission to help life science organizations nurture meaningful customer engagement through our human-friendly software.",
   "investors": [
     "salesforce-ventures",
-    "accel"
+    "accel",
+    "redpoint"
   ],
   "override": {
     "status": "acquired",

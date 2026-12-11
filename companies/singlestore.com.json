@@ -1,12 +1,13 @@
 {
   "name": "SingleStore",
   "status": "acquired",
-  "description": "SingleStore is a provider of a database for operational analytics and cloud-native applications. It provides global enterprises with an intelligent database that works on any cloud, on-premises, or as a service. It runs…",
+  "description": "SingleStore is a provider of a database for operational analytics and cloud-native applications. It provides global enterprises with an intelligent database that works on any cloud, on-premises, or as a service.",
   "investors": [
     "insight-partners",
     "y-combinator",
     "accel",
-    "gv"
+    "gv",
+    "first-round"
   ],
   "override": {
     "aliases": [

@@ -1,0 +1,16 @@
+{
+  "name": "Andrenam",
+  "description": "Andrenam is building an AI-powered, distributed maritime sensing network for persistent autonomous awareness from surface to seabed.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "andrenam"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "It is a recent venture-backed startup with a live site, and no sale or shutdown is reported."
+  }
+}

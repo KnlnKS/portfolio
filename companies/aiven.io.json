@@ -1,9 +1,11 @@
 {
   "name": "Aiven",
   "status": "active",
-  "description": "Aiven provides managed open source data technologies, like PostgreSQL, Kafka, OpenSearch and M3, on all major US and European clouds. Aiven offers its services in a CloudOps environment that helps companies leverage the…",
+  "description": "Aiven provides managed open source data technologies, like PostgreSQL, Kafka, OpenSearch and M3, on all major US and European clouds.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "ivp",
+    "atomico"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-11"
 }

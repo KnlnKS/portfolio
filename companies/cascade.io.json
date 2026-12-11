@@ -1,0 +1,12 @@
+{
+  "name": "Cascade",
+  "description": "Cascade is the advanced analysis tool built for teams. Cascade offers a complete number-crunching toolkit, from data cleaning to regressions, correlations, and predictions.",
+  "investors": [
+    "redpoint",
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Its site is a retrospective saying the team stopped in 2023, and the founder has written about shutting it down."
+  }
+}

@@ -2,7 +2,8 @@
   "name": "Keplar",
   "description": "AI-powered customer research at scale",
   "investors": [
-    "south-park-commons"
+    "south-park-commons",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

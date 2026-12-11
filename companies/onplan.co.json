@@ -1,0 +1,12 @@
+{
+  "name": "OnPlan",
+  "description": "OnPlan lets users run FP&A more easily, confidently, and quickly by keeping the flexibility and modeling power of spreadsheets and adding visualizations, integrations, and collaboration to give you financial modeling…",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with posts dated September and October 2026, and no acquisition is confirmed."
+  }
+}

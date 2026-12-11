@@ -1,11 +1,12 @@
 {
   "name": "LaunchDarkly",
   "status": "active",
-  "description": "LaunchDarkly is the first scalable feature management platform, enabling development teams to innovate faster by transforming software delivery. It allows gradual, safe feature releases to user segments across any…",
+  "description": "LaunchDarkly is the first scalable feature management platform, enabling development teams to innovate faster by transforming software delivery.",
   "investors": [
     "insight-partners",
     "bessemer",
-    "threshold-ventures"
+    "threshold-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

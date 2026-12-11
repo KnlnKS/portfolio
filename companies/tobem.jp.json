@@ -1,9 +1,12 @@
 {
   "name": "ToBe Marketing",
-  "status": "active",
   "description": "ToBe Marketing is an information technology company that provides services to combine marketing automation and CRM.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The live site is toBe Marketing, Inc. with a 2026 copyright and no acquisition or closure notice."
+  }
 }

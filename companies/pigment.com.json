@@ -1,0 +1,13 @@
+{
+  "name": "Pigment",
+  "status": "active",
+  "description": "A business planning platform for forward-thinking organizations",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "pigment"
+  },
+  "searched": "2026-12-11"
+}

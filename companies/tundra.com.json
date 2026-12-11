@@ -1,0 +1,11 @@
+{
+  "name": "Tundra",
+  "description": "Tundra is the modern wholesale marketplace that allows buyers and suppliers to transact online with no fees or markups.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Tundra announced in July 2023 that it was shutting down its marketplace, and the site no longer loads."
+  }
+}

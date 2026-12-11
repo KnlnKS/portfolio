@@ -3,6 +3,7 @@
   "status": "acquired",
   "description": "Dead simple blogs by email",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "redpoint"
   ]
 }

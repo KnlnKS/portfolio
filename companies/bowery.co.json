@@ -1,0 +1,11 @@
+{
+  "name": "Bowery Farming",
+  "description": "At Bowery, we’re not afraid of big, delicious plans. We’re helping secure the future of food by growing smart produce that’s more reliable and less harmful—wherever it’s needed.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Bowery Farming closed all its farms and shut down in November 2024."
+  }
+}

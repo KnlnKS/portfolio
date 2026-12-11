@@ -1,0 +1,12 @@
+{
+  "name": "Guide",
+  "description": "Guide is building a first-of-its-kind hiring collaboration platform that puts the candidate in the driver's seat.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site at guide.co is live with an AI recruiting coordinator vision, and no sale or shutdown is reported."
+  }
+}

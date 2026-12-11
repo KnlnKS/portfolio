@@ -1,7 +1,10 @@
 {
   "name": "Yext",
+  "status": "public",
+  "description": "The local online advertising company focused on making business listings simple",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

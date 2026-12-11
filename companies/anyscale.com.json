@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Anyscale and their developer platform, Ray, help developers scale machine learning workloads in the cloud—without the cost or expertise required to manage complex infrastructure.",
   "investors": [
-    "a16z"
+    "a16z",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

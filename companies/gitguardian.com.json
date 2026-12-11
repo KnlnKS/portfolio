@@ -1,9 +1,10 @@
 {
   "name": "GitGuardian",
   "status": "active",
-  "description": "GitGuardian provides a platform for detecting and managing sensitive digital credentials and machine identities within software development environments. The company’s solutions scan source code repositories, cloud…",
+  "description": "GitGuardian provides a platform for detecting and managing sensitive digital credentials and machine identities within software development environments.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-10"
 }

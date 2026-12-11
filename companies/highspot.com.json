@@ -1,9 +1,10 @@
 {
   "name": "Highspot",
   "status": "acquired",
-  "description": "Highspot helps companies worldwide improve the performance of their sales teams by turning strategic initiatives into business outcomes. Our unified sales enablement platform gives revenue teams a single solution to…",
+  "description": "Highspot helps companies worldwide improve the performance of their sales teams by turning strategic initiatives into business outcomes.",
   "investors": [
     "salesforce-ventures",
-    "iconiq"
+    "iconiq",
+    "sapphire-ventures"
   ]
 }

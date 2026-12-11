@@ -1,8 +1,9 @@
 {
   "name": "Ping",
   "status": "acquired",
-  "description": "Ping Identity provides cloud-based identity management software for companies and government organizations. They help enterprises achieve Zero Trust identity-defined security and more personalized, streamlined user…",
+  "description": "Ping Identity provides cloud-based identity management software for companies and government organizations.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "sapphire-ventures"
   ]
 }

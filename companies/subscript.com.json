@@ -1,0 +1,12 @@
+{
+  "name": "Subscript",
+  "description": "It's time to wave goodbye to old-school billing and analytics software. 👋 𝐌𝐞𝐞𝐭 𝐒𝐮𝐛𝐬𝐜𝐫𝐢𝐩𝐭. The modern, flexible way to invoice customers and track B2B SaaS metrics.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 footer and a Series A announcement, and no sale is reported."
+  }
+}

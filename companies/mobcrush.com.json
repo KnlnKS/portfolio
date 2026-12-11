@@ -1,0 +1,10 @@
+{
+  "name": "Mobcrush",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Super League Gaming acquired Mobcrush in 2021."
+  }
+}

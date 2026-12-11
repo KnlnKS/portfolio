@@ -1,7 +1,7 @@
 {
   "name": "Salt Security",
   "status": "active",
-  "description": "Salt Security protects the APIs that form the core of every modern application. Its patented API Protection Platform is the only API security solution that combines the power of cloud-scale big data and time-tested…",
+  "description": "Salt Security protects the APIs that form the core of every modern application.",
   "investors": [
     "sequoia",
     "y-combinator"

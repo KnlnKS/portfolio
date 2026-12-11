@@ -1,0 +1,10 @@
+{
+  "name": "CloudPhysics",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Kleiner's caption HPE is the buyer; Hewlett Packard Enterprise acquired CloudPhysics in 2018."
+  }
+}

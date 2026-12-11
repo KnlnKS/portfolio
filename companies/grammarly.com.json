@@ -1,8 +1,10 @@
 {
   "name": "Grammarly",
-  "description": "Superhuman delivers an AI-powered productivity platform designed to assist with writing, collaboration, email management, and task automation. The platform supports integrations with tools such as Google Workspace,…",
+  "status": "active",
+  "description": "Superhuman delivers an AI-powered productivity platform designed to assist with writing, collaboration, email management, and task automation.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "ivp"
   ],
   "searched": "2026-12-08",
   "override": {

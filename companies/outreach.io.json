@@ -1,10 +1,11 @@
 {
   "name": "Outreach.io",
   "status": "active",
-  "description": "Outreach, the first and only Sales Execution Platform, helps revenue teams bring intelligence to workflows, unlock full visibility across the entire revenue cycle, and commit their forecasts with confidence. Outreach is…",
+  "description": "Outreach, the first and only Sales Execution Platform, helps revenue teams bring intelligence to workflows, unlock full visibility across the entire revenue cycle, and commit their forecasts with confidence.",
   "investors": [
     "sequoia",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "lever",

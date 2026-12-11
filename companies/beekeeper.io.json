@@ -1,0 +1,11 @@
+{
+  "name": "Beekeeper",
+  "description": "Beekeeper is a mobile-first communication platform that reaches every shift, location, and language through real-time messaging and targeted streams.",
+  "investors": [
+    "atomico"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Beekeeper merged into LumApps in July 2025 and is now part of LumApps."
+  }
+}

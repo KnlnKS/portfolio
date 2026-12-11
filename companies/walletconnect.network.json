@@ -1,0 +1,12 @@
+{
+  "name": "WalletConnect Foundation",
+  "description": "The WalletConnect Network is the onchain UX ecosystem powering 150 million connections for over 23 million users across 600 wallets, 40K projects, and all chains.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to walletconnect.com, a live site presenting WalletConnect's network and products with no acquisition notice."
+  }
+}

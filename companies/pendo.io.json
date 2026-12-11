@@ -1,10 +1,11 @@
 {
   "name": "Pendo",
   "status": "active",
-  "description": "Pendo is the only platform to combine in-product engagement with robust product data and user feedback. With the ability to quickly take action on these qualitative and quantitative insights, product teams can make more…",
+  "description": "Pendo is the only platform to combine in-product engagement with robust product data and user feedback.",
   "investors": [
     "salesforce-ventures",
-    "battery-ventures"
+    "battery-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

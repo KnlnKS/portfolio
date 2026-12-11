@@ -1,0 +1,13 @@
+{
+  "name": "Chef Robotics",
+  "status": "active",
+  "description": "Chef leads transformation in food companies by increasing production volume with flexible robotics and machine learning.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "chef-robotics"
+  },
+  "searched": "2026-12-11"
+}

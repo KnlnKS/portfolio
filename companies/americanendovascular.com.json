@@ -1,0 +1,12 @@
+{
+  "name": "American Endovascular",
+  "description": "Outpatient centers for treatment of peripheral artery disease.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current locations and 2026 patient reviews, and no sale is reported."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Source Health",
+  "description": "The operating system for digital health Our secure APIs and SDKs power everything from intake to remote monitoring.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain is for sale at GoDaddy, and nothing is reported of it after its 2022 seed round."
+  }
+}

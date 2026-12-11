@@ -1,0 +1,11 @@
+{
+  "name": "Xilinx",
+  "description": "Programmable silicon",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "XLNX is a ticker; Xilinx was acquired by AMD in 2022."
+  }
+}

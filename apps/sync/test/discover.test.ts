@@ -6,7 +6,7 @@ import { Reading } from "../src/board.ts";
 import { discover } from "../src/discover.ts";
 import { Records, UNSEARCHED } from "../src/records.ts";
 import type { CompanyRecord } from "../src/records.ts";
-import { ConsiderSessions } from "../src/vc/consider.ts";
+import { ConsiderBoards } from "../src/vc/consider.ts";
 import { memory, refuse, web } from "./support.ts";
 
 const RECORDED = new Map<string, CompanyRecord>([
@@ -55,7 +55,7 @@ describe("discover", () => {
               Records.layer(root),
               memory().layer,
               Reading.layer,
-              ConsiderSessions.layer
+              ConsiderBoards.layer
             ).pipe(Layer.provideMerge(unreachable))
           )
         );

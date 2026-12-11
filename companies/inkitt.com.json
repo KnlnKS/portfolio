@@ -1,8 +1,10 @@
 {
   "name": "Inkitt",
+  "status": "active",
   "description": "Hyper-personalized stories powered by AI",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "kleiner-perkins"
   ],
   "override": {
     "fallback": "active",

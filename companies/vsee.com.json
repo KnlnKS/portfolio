@@ -1,9 +1,12 @@
 {
   "name": "Vsee",
-  "status": "active",
   "description": "VSee is your one-stop shop for designing, building, and hosting a complete online telehealth platform that makes doctor video consultations simple for both patients and providers.VSee’s simple, secure video chat was…",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its telehealth site is live; the listed VSee Health sold the platform back to co-founder Milton Chen in May 2026, so it is private."
+  }
 }

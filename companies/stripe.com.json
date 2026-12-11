@@ -1,7 +1,7 @@
 {
   "name": "Stripe",
   "status": "active",
-  "description": "Stripe is building an economic infrastructure for the internet. Businesses of every size, from new startups to public companies like Salesforce and Facebook, use the company’s software to accept online payments and run…",
+  "description": "Stripe is building an economic infrastructure for the internet.",
   "investors": [
     "sequoia",
     "a16z",
@@ -15,7 +15,11 @@
     "coatue",
     "gv",
     "thrive-capital",
-    "iconiq"
+    "iconiq",
+    "kleiner-perkins",
+    "redpoint",
+    "union-square-ventures",
+    "atomico"
   ],
   "board": {
     "ats": "greenhouse",

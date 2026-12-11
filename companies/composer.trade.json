@@ -1,0 +1,11 @@
+{
+  "name": "Composer",
+  "description": "What if the experience of managing investing strategies not only didn’t suck, but actually delighted? Our mission is to create investing software that feels fun, stimulating and creative.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "SoFi bought Composer in June 2026 and its site now reads Composer by SoFi."
+  }
+}

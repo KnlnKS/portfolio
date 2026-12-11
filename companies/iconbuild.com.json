@@ -1,9 +1,11 @@
 {
   "name": "ICON",
+  "status": "active",
   "description": "ICON is the global leader in construction technology, developing robotics, intelligent software systems, and advanced materials that are changing the way the world builds on Earth and beyond.",
   "investors": [
     "8vc",
-    "bond"
+    "bond",
+    "norwest"
   ],
   "override": {
     "fallback": "active",

@@ -1,0 +1,12 @@
+{
+  "name": "Shipwell",
+  "description": "Shipwell gives shippers and their teams the tools to run smart, resilient supply chains.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with 2026 content and it only sold its brokerage division to CloudTrucks in 2024."
+  }
+}

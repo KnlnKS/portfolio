@@ -1,7 +1,10 @@
 {
   "name": "Shape Security",
   "status": "acquired",
+  "description": "Defense against malicious automated cyber-attacks.",
   "investors": [
-    "gv"
+    "gv",
+    "kleiner-perkins",
+    "norwest"
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "name": "Sitka",
+  "description": "Meet your value-based specialty network. Sitka’s video telehealth platform connects primary care providers to our virtual specialty provider network.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "AristaMD acquired and merged with Sitka in November 2023, and the domain no longer serves a site."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Nuna",
+  "status": "active",
+  "description": "We are crafting an innovative patient experience that incorporates the latest advancements in AI.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nuna"
+  },
+  "searched": "2026-12-11"
+}

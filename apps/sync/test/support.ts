@@ -39,6 +39,25 @@ export const web = (answer: (asked: Asked) => Response) => {
   };
 };
 
+export const slow = (answer: () => Response) => {
+  const atOnce = { most: 0, now: 0 };
+  return {
+    atOnce,
+    layer: Layer.succeed(
+      HttpClient.HttpClient,
+      HttpClient.make((request) =>
+        Effect.gen(function* answered() {
+          atOnce.now += 1;
+          atOnce.most = Math.max(atOnce.most, atOnce.now);
+          yield* Effect.sleep("1 second");
+          atOnce.now -= 1;
+          return HttpClientResponse.fromWeb(request, answer());
+        })
+      )
+    ),
+  };
+};
+
 export const refuse = (status: number) => new Response(null, { status });
 
 export const CONSIDER = "https://jobs.firm.vc";

@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Stripe for HSA/FSA payments",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,15 @@
+{
+  "name": "GumGum",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gumgum"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "GumGum is still an independent private ad company that bought JustPremium and Playground xyz in 2021, with no later sale reported."
+  }
+}

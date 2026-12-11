@@ -1,7 +1,7 @@
 {
   "name": "EngFlow",
   "status": "active",
-  "description": "EngFlow is a build acceleration startup that builds source code and runs tests on their local machines. It optimizes software development by providing fast builds and tests, making build results more accessible, and…",
+  "description": "EngFlow is a build acceleration startup that builds source code and runs tests on their local machines.",
   "investors": [
     "a16z"
   ],

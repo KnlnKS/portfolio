@@ -1,10 +1,10 @@
 {
   "name": "FORWARD__Space",
-  "description": "Forward Space is a company that specializes in workplace solutions and furnishings, offering services like design, installation, and a Fast Forward Program for small-to-medium-sized businesses. Forward Space helps…",
+  "description": "Forward Space is a company that specializes in workplace solutions and furnishings, offering services like design, installation, and a Fast Forward Program for small-to-medium-sized businesses.",
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current offerings and no sale or shutdown is reported."

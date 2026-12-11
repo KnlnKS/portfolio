@@ -1,7 +1,9 @@
 {
   "name": "Granola",
+  "status": "active",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

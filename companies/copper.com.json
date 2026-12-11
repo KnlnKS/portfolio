@@ -1,8 +1,10 @@
 {
   "name": "Copper",
-  "description": "Copper is the only client and project management tool that's a Recommended for Google Workspace app. Copper appears directly in Gmail, Calendar and Drive, so you never have to switch tabs to add contacts, track…",
+  "status": "active",
+  "description": "Copper is the only client and project management tool that's a Recommended for Google Workspace app.",
   "investors": [
-    "gv"
+    "gv",
+    "norwest"
   ],
   "board": {
     "ats": "lever",

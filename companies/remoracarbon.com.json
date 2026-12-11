@@ -3,7 +3,9 @@
   "status": "active",
   "description": "Modular carbon capture",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "union-square-ventures",
+    "first-round"
   ],
   "override": {
     "board": {

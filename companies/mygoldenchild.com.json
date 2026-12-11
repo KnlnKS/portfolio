@@ -1,0 +1,12 @@
+{
+  "name": "Golden Child",
+  "description": "Golden Child aims to raise the standards for pet nutrition by providing fresh, high-quality dog food.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and it launched its fresh dog food line in 2026."
+  }
+}

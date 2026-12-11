@@ -1,0 +1,16 @@
+{
+  "name": "AccuRx",
+  "description": "Accurx is where conversations happen with and about patients. Through one easy-to-use platform, we help everyone involved in a patient’s care to communicate and collaborate.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "accurx"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown of Accurx is reported (it has only made acquisitions itself)."
+  }
+}

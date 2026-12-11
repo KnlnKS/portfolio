@@ -1,0 +1,12 @@
+{
+  "name": "Goose",
+  "description": "Backed by top investors, Goose is on a mission to equip the pet service industry with long sought-after capabilities including self-service pet parent booking and profile management, pricing optimization, and customer…",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Goose raised a $13.4M seed in 2025 and its site is live, with no sale or shutdown reported."
+  }
+}

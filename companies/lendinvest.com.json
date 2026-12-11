@@ -1,0 +1,12 @@
+{
+  "name": "LendInvest",
+  "description": "LendInvest operates an online marketplace for property lending and investing.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "LendInvest plc trades on the London market as LINV and published FY26 results in July 2026 with no takeover reported."
+  }
+}

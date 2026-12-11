@@ -1,0 +1,13 @@
+{
+  "name": "Future",
+  "status": "active",
+  "description": "Personalized fitness and wellness coaching",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "future"
+  },
+  "searched": "2026-12-11"
+}

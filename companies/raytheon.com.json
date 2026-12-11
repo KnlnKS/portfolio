@@ -1,0 +1,10 @@
+{
+  "name": "Oakley Networks",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Oakley Networks was acquired by Raytheon in 2007, and the caption is the buyer."
+  }
+}

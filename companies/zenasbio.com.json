@@ -1,0 +1,13 @@
+{
+  "name": "Zenas BioPharma",
+  "status": "active",
+  "description": "A biopharmaceutical company developing inflammation and immunology-directed therapies.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zenasbio"
+  },
+  "searched": "2026-12-11"
+}

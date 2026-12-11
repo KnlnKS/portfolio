@@ -1,11 +1,12 @@
 {
   "name": "PlanetScale",
   "status": "active",
-  "description": "PlanetScale was founded in 2018 by the creators of Vitess - an open source project born at Youtube and hosted by CNCF that runs very large OLTP workloads at companies such as GitHub, Slack and Square. PlanetScale…",
+  "description": "PlanetScale was founded in 2018 by the creators of Vitess - an open source project born at Youtube and hosted by CNCF that runs very large OLTP workloads at companies such as GitHub, Slack and Square.",
   "investors": [
     "a16z",
     "insight-partners",
-    "south-park-commons"
+    "south-park-commons",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

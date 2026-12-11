@@ -1,9 +1,10 @@
 {
   "name": "Brocade",
   "status": "public",
-  "description": "Brocade is a notable provider of comprehensive network solutions that help organizations transition smoothly to a virtualized world where applications and information reside anywhere. Today, Brocade solutions are used…",
+  "description": "Brocade is a notable provider of comprehensive network solutions that help organizations transition smoothly to a virtualized world where applications and information reside anywhere.",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "norwest"
   ],
   "searched": "2026-12-08"
 }

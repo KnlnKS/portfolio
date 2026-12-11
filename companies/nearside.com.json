@@ -1,0 +1,11 @@
+{
+  "name": "Nearside",
+  "description": "At Nearside, we believe that starting a business should be easier. Our mission is to provide accessible, transparent, and fair checking and lending products to help people start and grow their businesses.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Plastiq acquired Nearside in 2022 and wound it down that November, and the domain now forwards to a name-sale page."
+  }
+}

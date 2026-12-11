@@ -1,9 +1,12 @@
 {
   "name": "Reactor",
-  "description": "Reactor is the developer platform for real-time AI video models. The company builds the inference infrastructure layer that real-time video and world models require: persistent state across interactions, bidirectional…",
+  "status": "active",
+  "description": "Reactor is the developer platform for real-time AI video models.",
   "investors": [
     "lightspeed",
-    "nventures"
+    "nventures",
+    "amplify-partners",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

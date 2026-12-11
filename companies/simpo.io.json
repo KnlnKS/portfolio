@@ -1,0 +1,11 @@
+{
+  "name": "Simpo",
+  "description": "Simpo is a zero-configuration onboarding and support platform built for the digital enterprise.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain does not answer, and WalkMe bought Simpo's technology and team in late 2021 after Simpo began shutting down."
+  }
+}

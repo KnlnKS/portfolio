@@ -1,0 +1,17 @@
+{
+  "name": "Subject",
+  "description": "We empower districts with accredited middle and high school original credit, credit recovery, and multilingual courses that meet the needs of today’s learners and educators.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "subject"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

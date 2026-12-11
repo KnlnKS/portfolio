@@ -1,0 +1,10 @@
+{
+  "name": "Genomic Health",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Exact Sciences in 2019."
+  }
+}

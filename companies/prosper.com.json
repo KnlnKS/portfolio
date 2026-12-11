@@ -1,0 +1,13 @@
+{
+  "name": "Prosper",
+  "status": "active",
+  "description": "A leading peer-to-peer lending company",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "prosper"
+  },
+  "searched": "2026-12-11"
+}

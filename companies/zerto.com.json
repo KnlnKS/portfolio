@@ -1,7 +1,9 @@
 {
   "name": "Zerto",
   "status": "acquired",
+  "description": "The world’s leading provider of disaster recovery software for virtualized and cloud environments",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "ivp"
   ]
 }

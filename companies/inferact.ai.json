@@ -1,10 +1,11 @@
 {
   "name": "Inferact",
   "status": "active",
-  "description": "Inferact was founded by the creators and core maintainers of vLLM, the de facto standard open-source inference engine. The company builds inference systems at the intersection of model innovation and hardware…",
+  "description": "Inferact was founded by the creators and core maintainers of vLLM, the de facto standard open-source inference engine.",
   "investors": [
     "sequoia",
-    "a16z"
+    "a16z",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

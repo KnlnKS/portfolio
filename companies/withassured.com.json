@@ -1,0 +1,15 @@
+{
+  "name": "Assured",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "assured-health"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at withassured.com, announcing a $19M Series A, with no sale notice."
+  }
+}

@@ -4,7 +4,8 @@
   "description": "Vapi is a voice AI developer platform that abstracts away the complexity of building conversational voice agents on top of 3rd party AI models.",
   "investors": [
     "bessemer",
-    "y-combinator"
+    "y-combinator",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

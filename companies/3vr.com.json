@@ -1,0 +1,10 @@
+{
+  "name": "3VR",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Identiv in 2015 (the Kleiner Perkins caption names the buyer, not a ticker)."
+  }
+}

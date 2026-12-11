@@ -1,0 +1,11 @@
+{
+  "name": "Clearwell Systems",
+  "description": "Clearwell Systems offers an e-discovery platform and app that enables companies to manage their legal, regulatory and investigative matters.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Symantec in 2011."
+  }
+}

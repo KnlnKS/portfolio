@@ -1,0 +1,11 @@
+{
+  "name": "Height",
+  "description": "Height is the first collaboration platform built for the entire team. With Height, users can collaborate faster with real-time tasks, chat, and adaptive workflows.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Height announced in March 2025 that it was shutting down and stopped service on September 24, 2025, with no buyer."
+  }
+}

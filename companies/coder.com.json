@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Coder provides open-source tools and an enterprise platform that makes it easier to configure, secure, and scale development environments.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

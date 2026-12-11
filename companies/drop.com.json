@@ -1,0 +1,11 @@
+{
+  "name": "Drop",
+  "description": "Drop is designing products differently. By tapping into the collective wisdom of passionate people and applying it to our curated selections and exclusive designs, we deliver inventive products that fuel your interests.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Corsair acquired Drop's assets in 2023 and folded it into Corsair."
+  }
+}

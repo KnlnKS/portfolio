@@ -1,12 +1,14 @@
 {
   "name": "Baseten",
   "status": "active",
-  "description": "Baseten provides a platform for training, deploying, and serving Artificial Intelligence models in production environments. It supports open-source, fine-tuned, and custom models, converting them into API endpoints with…",
+  "description": "Baseten provides a platform for training, deploying, and serving Artificial Intelligence models in production environments.",
   "investors": [
     "battery-ventures",
     "south-park-commons",
     "greylock",
-    "conviction"
+    "conviction",
+    "ivp",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

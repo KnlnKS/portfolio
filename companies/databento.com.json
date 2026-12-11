@@ -1,0 +1,17 @@
+{
+  "name": "Databento",
+  "description": "Databento provides real-time and historical market data APIs. Access data for equities, futures, options, and more with one integration.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "databento"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Independent and raised a $100M Series C in November 2026."
+  }
+}

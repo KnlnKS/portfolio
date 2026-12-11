@@ -1,8 +1,9 @@
 {
   "name": "IdeaFlow",
-  "description": "IdeaFlow is a startup from MIT that came out of research working to extend the human mind into the computer. Its core product is a shared brain for organizations, a human-AI hybrid Web platform that enables teams of…",
+  "description": "IdeaFlow is a startup from MIT that came out of research working to extend the human mind into the computer.",
   "investors": [
-    "8vc"
+    "8vc",
+    "first-round"
   ],
   "searched": "2026-12-08",
   "override": {

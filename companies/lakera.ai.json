@@ -1,0 +1,11 @@
+{
+  "name": "Lakera",
+  "description": "Lakera is a real-time GenAI security company. The company is dedicated to ensuring the safe and responsible development and deployment of artificial intelligence technologies.",
+  "investors": [
+    "atomico"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Check Point Software acquired Lakera in 2025."
+  }
+}

@@ -1,10 +1,10 @@
 {
   "name": "Evergreen",
-  "description": "Omeat is a food startup that has pioneered a scalable way to produce cultivated meat that’s delicious, affordable, orders-of-magnitude more sustainable than conventional meat, and doesn’t involve sacrificing an animal.…",
+  "description": "Omeat is a food startup that has pioneered a scalable way to produce cultivated meat that’s delicious, affordable, orders-of-magnitude more sustainable than conventional meat, and doesn’t involve sacrificing an animal.",
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Omeat rebranded as Evergreen Select and raised $6M in February 2026; its site is live."

@@ -1,0 +1,13 @@
+{
+  "name": "Arcade",
+  "status": "active",
+  "description": "Platform for interactive content creation",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arcade"
+  },
+  "searched": "2026-12-11"
+}

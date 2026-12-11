@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Cybersecurity services for cyberattack detection",
   "investors": [
-    "accel"
+    "accel",
+    "redpoint"
   ],
   "board": {
     "ats": "comeet",

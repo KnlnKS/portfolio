@@ -1,8 +1,10 @@
 {
   "name": "Dune",
   "status": "active",
+  "description": "Analytics by and for the crypto community.",
   "investors": [
-    "coatue"
+    "coatue",
+    "redpoint"
   ],
   "override": {
     "board": {

@@ -1,0 +1,13 @@
+{
+  "name": "Efficient Computer",
+  "status": "active",
+  "description": "Efficient Computer builds ultra-low-power processors designed to bring programmable intelligence to energy-constrained devices like EVs, robots, and edge hardware.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "efficientcomputer"
+  },
+  "searched": "2026-12-11"
+}

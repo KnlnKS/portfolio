@@ -1,8 +1,12 @@
 {
   "name": "OnDeck",
   "status": "public",
+  "description": "A leading online platform for small business lending",
   "investors": [
-    "gv"
+    "gv",
+    "ivp",
+    "first-round",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

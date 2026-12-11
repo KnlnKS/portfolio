@@ -1,0 +1,13 @@
+{
+  "name": "General Intelligence",
+  "status": "active",
+  "description": "The General Intelligence Company is an applied AI lab working towards automating businesses full-stack with AI.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "generalintelligencecompany"
+  },
+  "searched": "2026-12-11"
+}

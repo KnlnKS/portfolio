@@ -1,8 +1,10 @@
 {
   "name": "Quikr",
   "status": "active",
+  "description": "Online classifieds platform in India.",
   "investors": [
-    "coatue"
+    "coatue",
+    "norwest"
   ],
   "searched": "2026-12-08"
 }

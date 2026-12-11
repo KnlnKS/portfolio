@@ -1,0 +1,12 @@
+{
+  "name": "Plato",
+  "description": "Plato operates as a sales intelligence platform for wholesale.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with the Plato field sales app for wholesale distributors, and no sale is reported."
+  }
+}

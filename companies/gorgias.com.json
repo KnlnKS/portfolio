@@ -1,0 +1,15 @@
+{
+  "name": "Gorgias",
+  "status": "active",
+  "description": "Gorgias is the #1 rated helpdesk for ecommerce merchants.",
+  "investors": [
+    "amplify-partners",
+    "sapphire-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gorgias"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

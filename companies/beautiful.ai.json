@@ -1,9 +1,10 @@
 {
   "name": "beautiful.ai",
   "status": "active",
-  "description": "The Beautiful.ai team has spent decades working on presentations—writing them, designing them, and building software to make them. During that time, we’ve watched way too many people bang their heads against the wall…",
+  "description": "The Beautiful.ai team has spent decades working on presentations—writing them, designing them, and building software to make them.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "first-round"
   ],
   "board": {
     "ats": "greenhouse",

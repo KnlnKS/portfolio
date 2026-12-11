@@ -1,7 +1,7 @@
 {
   "name": "Expanso",
   "status": "active",
-  "description": "Expanso, building upon their open-source Bacalhau Project, offers a platform for efficient and secure computation. It helps customers orchestrate jobs to run directly where data is generated and stored, thereby…",
+  "description": "Expanso, building upon their open-source Bacalhau Project, offers a platform for efficient and secure computation.",
   "investors": [
     "general-catalyst"
   ],

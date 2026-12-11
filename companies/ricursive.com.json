@@ -1,7 +1,7 @@
 {
   "name": "Ricursive Intelligence",
   "status": "active",
-  "description": "Ricursive builds the AI stack that designs, verifies and closes silicon, so models and chips co-evolve in a tight loop. It enables a paradigm shift from fabless to “designless”: clients select the tradeoffs that matter…",
+  "description": "Ricursive builds the AI stack that designs, verifies and closes silicon, so models and chips co-evolve in a tight loop.",
   "investors": [
     "sequoia",
     "lightspeed",

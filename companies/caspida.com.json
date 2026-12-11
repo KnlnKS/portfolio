@@ -1,0 +1,11 @@
+{
+  "name": "Caspida",
+  "description": "Caspida is focused on hidden threat detection using advanced machine learning.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Splunk in 2015."
+  }
+}

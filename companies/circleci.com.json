@@ -1,10 +1,12 @@
 {
   "name": "CircleCI",
   "status": "active",
-  "description": "CircleCI is CI/CD built to accelerate code delivery with limitless scale and speed. We help engineering teams validate code autonomously and ship with confidence at AI speed. Trusted by thousands of teams worldwide to…",
+  "description": "CircleCI is CI/CD built to accelerate code delivery with limitless scale and speed. We help engineering teams validate code autonomously and ship with confidence at AI speed.",
   "investors": [
     "threshold-ventures",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "ivp",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

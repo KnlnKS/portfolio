@@ -1,0 +1,11 @@
+{
+  "name": "Airlift Technologies",
+  "description": "Founded in 2019, Airlift is on a mission to build a world of self-empowerment using technology-backed logistics solutions that enable safe, reliable and affordable access to necessities.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Airlift announced a permanent shutdown in July 2022 after funding fell through, and its domain now serves a blank page."
+  }
+}

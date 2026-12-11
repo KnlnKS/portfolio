@@ -1,0 +1,16 @@
+{
+  "name": "Ben",
+  "description": "Ben is the all-in-one employee benefits platform for any company to personalize benefits and rewards. Our secret? Marrying a modern software (SaaS) platform with per-employee Mastercards and financial infrastructure.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ben"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at thanksben.com with a 2025 footer for Thanks Ben Ltd, and no sale is mentioned."
+  }
+}

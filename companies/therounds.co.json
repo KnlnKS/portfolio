@@ -1,0 +1,12 @@
+{
+  "name": "The Rounds",
+  "description": "The Rounds, a psychic home manager to keep your home stocked, by refilling and delivering all the essentials and neighborhood favorites—from toilet paper to local coffee—without so much packaging waste from cardboard…",
+  "investors": [
+    "redpoint",
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Misfits Market, as its own description states."
+  }
+}

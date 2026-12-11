@@ -1,6 +1,6 @@
 {
   "name": "Scanner",
-  "description": "AI agents are reshaping how security teams investigate threats, and they need a radically different kind of data layer to do it. Scanner indexes security logs directly in S3, making petabytes of data searchable in…",
+  "description": "AI agents are reshaping how security teams investigate threats, and they need a radically different kind of data layer to do it.",
   "investors": [
     "sequoia"
   ],

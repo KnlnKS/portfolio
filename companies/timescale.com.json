@@ -1,0 +1,12 @@
+{
+  "name": "Timescale",
+  "description": "Timescale is a leading relational database for time-series, supercharging PostgreSQL for fast, scalable, easy analytics.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to tigerdata.com, which presents itself as from the creators of TimescaleDB, with no acquisition mentioned."
+  }
+}

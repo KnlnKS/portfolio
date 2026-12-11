@@ -3,7 +3,9 @@
   "status": "public",
   "description": "Enterprise flash storage and data management.",
   "investors": [
-    "greylock"
+    "greylock",
+    "redpoint",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

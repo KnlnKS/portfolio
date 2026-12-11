@@ -1,0 +1,11 @@
+{
+  "name": "Echo AI",
+  "description": "The first generative AI-native Conversation Intelligence platform",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Calabrio (Thoma Bravo) in December 2024, confirmed by the press release."
+  }
+}

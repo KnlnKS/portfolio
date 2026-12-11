@@ -1,0 +1,12 @@
+{
+  "name": "CloudNC",
+  "description": "CloudNC develops advanced software that enables factories to autonomously manufacture precision parts.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Still independent and raised a $20M Series B extension in September 2026."
+  }
+}

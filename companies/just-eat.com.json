@@ -1,0 +1,11 @@
+{
+  "name": "Just Eat",
+  "description": "JustEat operates a global marketplace for online food delivery, providing customers with an easy and secure way to order and pay for food from Restaurant Partners.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Just Eat Takeaway.com was acquired by Prosus, with the offer completed in October 2025."
+  }
+}

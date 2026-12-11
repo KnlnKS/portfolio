@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Powers OTT online video providers with video developer tools.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "atomico"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,7 +1,10 @@
 {
   "name": "Venice",
+  "status": "active",
+  "description": "Venice is the adaptive privileged access platform for the AI era.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "ivp"
   ],
   "searched": "2026-12-08",
   "override": {

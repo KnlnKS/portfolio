@@ -1,8 +1,10 @@
 {
   "name": "Vay",
   "status": "active",
+  "description": "Vay's door-to-door car rental service is live in central Las Vegas, Nevada! Experience the convenience of by-the-minute rental cars delivered driverlessly to your location.",
   "investors": [
-    "coatue"
+    "coatue",
+    "atomico"
   ],
   "override": {
     "board": {

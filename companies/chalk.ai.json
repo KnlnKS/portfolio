@@ -1,7 +1,7 @@
 {
   "name": "Chalk",
   "status": "active",
-  "description": "Chalk is the platform for production AI: context, runtime, and learning for your agents and models. Chalk gives you the infrastructure to build, run, and improve production AI in your own cloud: Context: Serve fresh,…",
+  "description": "Chalk is the platform for production AI: context, runtime, and learning for your agents and models.",
   "investors": [
     "general-catalyst",
     "felicis"

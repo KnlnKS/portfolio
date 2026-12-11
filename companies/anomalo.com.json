@@ -1,0 +1,14 @@
+{
+  "name": "Anomalo",
+  "status": "active",
+  "description": "Leverages the power of Agentic AI to autonomously monitor, investigate, surface, and report on what matters across your data.",
+  "investors": [
+    "first-round",
+    "norwest"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "anomalo"
+  },
+  "searched": "2026-12-11"
+}

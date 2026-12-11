@@ -1,0 +1,13 @@
+{
+  "name": "SkyPilot",
+  "status": "active",
+  "description": "SkyPilot, born out of UC Berkeley's Sky Computing Lab, lets AI teams run training, inference, and batch jobs across any cloud, Kubernetes cluster, or on-prem GPUs.",
+  "investors": [
+    "amplify-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "skypilot"
+  },
+  "searched": "2026-12-11"
+}

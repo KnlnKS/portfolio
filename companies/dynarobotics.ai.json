@@ -1,0 +1,16 @@
+{
+  "name": "Dyna Robotics",
+  "description": "Dyna Robotics is at the forefront of revolutionizing robotic manipulation with cutting-edge foundation models.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dyna-robotics"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to dyna.co, a live site for Dyna Robotics Inc. showing deployed robots, with no acquisition mentioned."
+  }
+}

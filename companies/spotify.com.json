@@ -5,7 +5,9 @@
   "investors": [
     "founders-fund",
     "coatue",
-    "accel"
+    "accel",
+    "kleiner-perkins",
+    "norwest"
   ],
   "override": {
     "board": {

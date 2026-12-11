@@ -1,7 +1,7 @@
 {
   "name": "Aqua Security",
   "status": "active",
-  "description": "Aqua Security enables enterprises to secure their container-based applications from development to production, accelerating container adoption and bridging the gap between DevOps and IT security. Aqua’s Container…",
+  "description": "Aqua Security enables enterprises to secure their container-based applications from development to production, accelerating container adoption and bridging the gap between DevOps and IT security.",
   "investors": [
     "lightspeed",
     "insight-partners"

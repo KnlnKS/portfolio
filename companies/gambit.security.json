@@ -1,0 +1,13 @@
+{
+  "name": "Gambit",
+  "status": "active",
+  "description": "AI-native resilience platform",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "gambit_security/ba.00e"
+  },
+  "searched": "2026-12-11"
+}

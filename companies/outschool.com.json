@@ -1,12 +1,13 @@
 {
   "name": "Outschool",
   "status": "active",
-  "description": "Outschool offers live online education experiences that connect real-life teachers with learners in small-group settings to explore everything from Minecraft, Pokemon and Cooking to Chemistry, Algebra, and Literature.…",
+  "description": "Outschool offers live online education experiences that connect real-life teachers with learners in small-group settings to explore everything from Minecraft, Pokemon and Cooking to Chemistry, Algebra, and Literature.",
   "investors": [
     "lightspeed",
     "y-combinator",
     "coatue",
-    "bond"
+    "bond",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

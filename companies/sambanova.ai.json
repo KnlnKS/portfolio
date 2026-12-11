@@ -1,7 +1,7 @@
 {
   "name": "SambaNova",
   "status": "active",
-  "description": "SambaNova develops artificial intelligence computing infrastructure that combines AI processors, hardware systems, and software for deploying and managing AI inference workloads. Its platform supports cloud,…",
+  "description": "SambaNova develops artificial intelligence computing infrastructure that combines AI processors, hardware systems, and software for deploying and managing AI inference workloads.",
   "investors": [
     "battery-ventures",
     "gv"

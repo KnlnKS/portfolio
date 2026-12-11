@@ -1,9 +1,10 @@
 {
   "name": "Imper.ai",
   "status": "active",
-  "description": "Imper.ai prevents AI-driven impersonation and social engineering attacks at the first point of contact. Its real-time platform analyzes the digital breadcrumbs that hackers cannot fake, including device telemetry,…",
+  "description": "Imper.ai prevents AI-driven impersonation and social engineering attacks at the first point of contact.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

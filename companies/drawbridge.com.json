@@ -1,0 +1,10 @@
+{
+  "name": "Drawbridge",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Kleiner's caption is the buyer; LinkedIn acquired Drawbridge in 2019."
+  }
+}

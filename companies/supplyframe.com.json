@@ -1,0 +1,10 @@
+{
+  "name": "Supplyframe",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Siemens in 2021, matching the Siemens caption on the Kleiner Perkins listing."
+  }
+}

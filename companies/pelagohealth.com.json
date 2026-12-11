@@ -3,7 +3,8 @@
   "status": "active",
   "description": "The world's first digital clinic for substance use management",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "atomico"
   ],
   "override": {
     "board": {

@@ -1,0 +1,11 @@
+{
+  "name": "Harmonic Lightwaves",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Harmonic Lightwaves is now Harmonic Inc, which trades on Nasdaq as HLIT."
+  }
+}

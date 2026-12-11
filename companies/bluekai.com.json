@@ -1,7 +1,9 @@
 {
   "name": "BlueKai",
   "status": "acquired",
+  "description": "BlueKai is a data management platform that provides third-party data for use in a company's intelligent marketing activities.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "redpoint"
   ]
 }

@@ -1,13 +1,15 @@
 {
   "name": "fal",
   "status": "active",
-  "description": "fal is redefining the generative-media infrastructure layer for the AI era. As the leading platform for real-time video, image, audio and 3D generation, fal is building the world’s first Generative Media Cloud—designed…",
+  "description": "fal is redefining the generative-media infrastructure layer for the AI era.",
   "investors": [
     "sequoia",
     "a16z",
     "bessemer",
     "battery-ventures",
-    "nventures"
+    "nventures",
+    "kleiner-perkins",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

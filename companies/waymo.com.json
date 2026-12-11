@@ -6,7 +6,8 @@
     "sequoia",
     "a16z",
     "bessemer",
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ],
   "override": {
     "board": {

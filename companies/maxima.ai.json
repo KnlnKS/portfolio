@@ -1,0 +1,14 @@
+{
+  "name": "Maxima",
+  "status": "active",
+  "description": "Enterprise accounting automation",
+  "investors": [
+    "kleiner-perkins",
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "maxima"
+  },
+  "searched": "2026-12-11"
+}

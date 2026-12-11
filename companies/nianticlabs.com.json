@@ -1,9 +1,10 @@
 {
   "name": "Niantic, Inc.",
   "status": "acquired",
-  "description": "Niantic focuses on developing games that encourage outdoor activity and social engagement. It aims to create products for movement, exploration, and face-to-face social interaction. Its notable products include Ingress…",
+  "description": "Niantic focuses on developing games that encourage outdoor activity and social engagement. It aims to create products for movement, exploration, and face-to-face social interaction.",
   "investors": [
     "battery-ventures",
-    "coatue"
+    "coatue",
+    "ivp"
   ]
 }

@@ -1,7 +1,10 @@
 {
   "name": "PayScale",
+  "status": "acquired",
+  "description": "Acquired by Warburg Pincus (2014)",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "sapphire-ventures"
   ],
   "override": {
     "fallback": "acquired",

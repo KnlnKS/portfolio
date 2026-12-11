@@ -1,0 +1,11 @@
+{
+  "name": "Sagimet Biosciences",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Sagimet IPO'd in 2023 and trades on Nasdaq as SGMT; its site is live and mentions no acquisition."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ritual",
+  "status": "active",
+  "description": "Reinventing the daily vitamin.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "ritual"
+  },
+  "searched": "2026-12-11"
+}

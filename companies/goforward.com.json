@@ -1,0 +1,11 @@
+{
+  "name": "Forward",
+  "description": "Forward is a startup redesigning the way we deliver healthcare using all the technologies healthcare has neglected: sensors, mobile, and AI.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Forward shut down abruptly in November 2024 after raising about $400M, per Becker's and Fierce Healthcare."
+  }
+}

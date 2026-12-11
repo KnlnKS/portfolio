@@ -1,8 +1,10 @@
 {
   "name": "Teamshares",
-  "description": "Teamshares is an employee ownership platform for small businesses, driven by proprietary software, education, and financial products. Its mission is to create $10 billion of new wealth for employees through stock…",
+  "status": "active",
+  "description": "Teamshares is an employee ownership platform for small businesses, driven by proprietary software, education, and financial products.",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "lever",

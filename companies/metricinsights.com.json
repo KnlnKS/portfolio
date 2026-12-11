@@ -1,0 +1,12 @@
+{
+  "name": "Metric Insights",
+  "description": "Metric Insights, the leader in Business Intelligence Governance and Optimization, can transform your organization’s BI landscape.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

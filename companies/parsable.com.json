@@ -1,10 +1,11 @@
 {
   "name": "Parsable",
   "status": "active",
-  "description": "Parsable empowers industrial workers with modern digital tools to improve productivity, quality and safety. The Parsable Connected Worker Platform transforms static, paper-based procedures into mobile and interactive…",
+  "description": "Parsable empowers industrial workers with modern digital tools to improve productivity, quality and safety.",
   "investors": [
     "lightspeed",
-    "gv"
+    "gv",
+    "first-round"
   ],
   "searched": "2026-12-08"
 }

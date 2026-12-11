@@ -1,7 +1,7 @@
 {
   "name": "AttackIQ",
   "status": "active",
-  "description": "AttackIQ provides a Breach & Attack Simulation (BAS) platform that enables organizations to test and measure the effectiveness of their security controls. It supports the MITRE ATT&CK Matrix, a curated knowledge base…",
+  "description": "AttackIQ provides a Breach & Attack Simulation (BAS) platform that enables organizations to test and measure the effectiveness of their security controls.",
   "investors": [
     "khosla-ventures",
     "index-ventures",

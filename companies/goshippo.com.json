@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Shippo helps businesses navigate the complexities of shipping.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "rippling",

@@ -1,0 +1,11 @@
+{
+  "name": "Primitives",
+  "description": "At Primitives, we believe crypto wallets will be ubiquitous platforms for transaction and communication.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain no longer resolves, and nothing is reported of the wallet company after its 2022 seed round."
+  }
+}

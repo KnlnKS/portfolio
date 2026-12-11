@@ -1,0 +1,14 @@
+{
+  "name": "ZipRecruiter",
+  "status": "public",
+  "description": "The market-leading hiring platform for small and medium sized businesses",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ziprecruiter"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

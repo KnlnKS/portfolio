@@ -1,7 +1,10 @@
 {
   "name": "Stash",
+  "status": "active",
+  "description": "Stash is on a mission to provide all Americans with the education, tools and guidance needed to unlock their own financial opportunity.",
   "investors": [
-    "coatue"
+    "coatue",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08",
   "override": {

@@ -1,0 +1,11 @@
+{
+  "name": "Spark Thermionics",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Spark Thermionics is a funded startup with no reported sale or shutdown."
+  }
+}

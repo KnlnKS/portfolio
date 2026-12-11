@@ -1,0 +1,13 @@
+{
+  "name": "Rewst",
+  "status": "active",
+  "description": "Rewst is a Robotic Process Automation (RPA) platform that integrates your tools. No coding or agents required.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "rewst"
+  },
+  "searched": "2026-12-11"
+}

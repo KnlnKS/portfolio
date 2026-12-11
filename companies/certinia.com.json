@@ -1,9 +1,12 @@
 {
   "name": "Certinia",
-  "status": "active",
   "description": "Certinia is the leading global provider of AI-powered Professional Services Automation (PSA), unifying sales, delivery, finance, and customer success on a single record to act with certainty across the entire services…",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "The site is live and Certinia is the acquirer in a current headline (Moonnox), with no sale of Certinia itself shown."
+  }
 }

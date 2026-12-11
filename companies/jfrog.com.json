@@ -1,9 +1,11 @@
 {
   "name": "JFrog",
   "status": "public",
+  "description": "Empowers developers to code high-quality applications.",
   "investors": [
     "insight-partners",
-    "battery-ventures"
+    "battery-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

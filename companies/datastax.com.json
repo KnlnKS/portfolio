@@ -1,9 +1,10 @@
 {
   "name": "DataStax",
   "status": "acquired",
-  "description": "DataStax is the real-time data company for building production Generative AI applications. DataStax provides the real-time vector data and retrieval-augmented generation (RAG) capabilities that Gen AI apps need, with…",
+  "description": "DataStax is the real-time data company for building production Generative AI applications.",
   "investors": [
     "lightspeed",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "kleiner-perkins"
   ]
 }

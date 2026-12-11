@@ -1,10 +1,10 @@
 {
   "name": "Career Karma",
-  "description": "Career Karma helps people find their human path in an AI world. Careers today aren't linear, they're built through skill-building, reinvention, and the occasional leap of faith. We help people navigate that path with a…",
+  "description": "Career Karma helps people find their human path in an AI world. Careers today aren't linear, they're built through skill-building, reinvention, and the occasional leap of faith.",
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with a 2026 copyright and current career content, and no sale or shutdown is reported."

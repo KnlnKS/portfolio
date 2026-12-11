@@ -1,8 +1,10 @@
 {
   "name": "Spring",
   "status": "active",
+  "description": "Spring gives scientists superpowers. We put world-leading technology and easy-to-use software in the hands of researchers working to understand and battle disease.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "first-round"
   ],
   "searched": "2026-12-08"
 }

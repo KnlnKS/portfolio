@@ -1,8 +1,10 @@
 {
   "name": "Cortex",
+  "status": "active",
   "description": "Cortex helps engineering teams improve their service-oriented architecture. It catalogs their services and reveals their performance in terms of quality initiatives, security audits and other tasks.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

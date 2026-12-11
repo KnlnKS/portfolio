@@ -3,7 +3,8 @@
   "status": "active",
   "description": "AI-powered cross-platform document research tool",
   "investors": [
-    "accel"
+    "accel",
+    "ivp"
   ],
   "board": {
     "ats": "gem",

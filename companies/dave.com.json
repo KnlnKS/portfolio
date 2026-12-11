@@ -1,0 +1,13 @@
+{
+  "name": "Dave",
+  "status": "public",
+  "description": "App-based financial services platform.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dave"
+  },
+  "searched": "2026-12-11"
+}

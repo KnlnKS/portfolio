@@ -1,0 +1,12 @@
+{
+  "name": "Visio",
+  "description": "Danger provides the software platform and hardware behind T-Mobile’s Sidekick phone.",
+  "investors": [
+    "kleiner-perkins",
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Visio and Danger, the two companies listed at this domain, were bought by Microsoft in 2000 and 2008."
+  }
+}

@@ -1,14 +1,16 @@
 {
   "name": "Whatnot",
   "status": "active",
-  "description": "Whatnot is the largest live shopping platform in North America, the U.K. and Europe. It brings people together through live, interactive shows where anyone can buy, sell, and connect over the things they love. From…",
+  "description": "Whatnot is the largest live shopping platform in North America, the U.K. and Europe. It brings people together through live, interactive shows where anyone can buy, sell, and connect over the things they love.",
   "investors": [
     "sequoia",
     "a16z",
     "lightspeed",
     "y-combinator",
     "iconiq",
-    "bond"
+    "bond",
+    "kleiner-perkins",
+    "redpoint"
   ],
   "searched": "2026-12-08"
 }

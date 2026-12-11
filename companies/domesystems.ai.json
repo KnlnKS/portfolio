@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Dome Systems builds agent-native infrastructure.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

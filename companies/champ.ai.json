@@ -1,0 +1,16 @@
+{
+  "name": "Champ AI",
+  "description": "Champ AI builds autonomous agents that browse, read, call, and work on behalf of your team, so enterprises can scale back-office operations without adding headcount.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "champ"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at champ.ai with a 2026 copyright, and no sale is reported."
+  }
+}

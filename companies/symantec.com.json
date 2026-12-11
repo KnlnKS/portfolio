@@ -1,0 +1,10 @@
+{
+  "name": "Symantec",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Symantec's enterprise business was sold to Broadcom in 2019 and symantec.com is now Broadcom's, while the consumer arm became NortonLifeLock and then Gen Digital."
+  }
+}

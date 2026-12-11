@@ -1,0 +1,13 @@
+{
+  "name": "WHOOP",
+  "status": "active",
+  "description": "The human performance company providing a membership for 24/7 coaching to improve health",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "whoop"
+  },
+  "searched": "2026-12-11"
+}

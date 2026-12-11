@@ -1,0 +1,17 @@
+{
+  "name": "Owner",
+  "description": "Owner.com offers the all-in-one solution for restaurants to manage their online presence.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "owner"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Owner is a live private company for restaurant online ordering, and no sale is reported."
+  }
+}

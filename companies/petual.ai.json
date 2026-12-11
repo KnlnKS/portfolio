@@ -1,0 +1,15 @@
+{
+  "name": "Petual",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "petual"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "It forwards to petual.com, a live SOX control-testing company whose page cites a $25M Series A led by ICONIQ and no acquisition."
+  }
+}

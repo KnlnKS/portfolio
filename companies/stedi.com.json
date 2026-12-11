@@ -1,7 +1,11 @@
 {
   "name": "Stedi",
+  "status": "active",
+  "description": "Programmable healthcare clearinghouse and EDI platform",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "union-square-ventures",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,10 @@
+{
+  "name": "Breathe Technologies",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Breathe Technologies was acquired by Hill-Rom (Hillrom), the caption being the buyer."
+  }
+}

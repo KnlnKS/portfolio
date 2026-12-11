@@ -1,8 +1,10 @@
 {
   "name": "ujet.cx",
-  "description": "UJET is the Experience Center: a cloud-native platform that replaces the fragmented contact center stack. Enterprises run customer service across 4 to 10 disconnected tools and agents pay for it by swiveling between…",
+  "status": "active",
+  "description": "UJET is the Experience Center: a cloud-native platform that replaces the fragmented contact center stack.",
   "investors": [
-    "gv"
+    "gv",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

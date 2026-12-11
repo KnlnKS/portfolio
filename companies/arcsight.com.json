@@ -1,0 +1,10 @@
+{
+  "name": "ArcSight",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Hewlett-Packard in 2010."
+  }
+}

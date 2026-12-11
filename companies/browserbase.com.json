@@ -1,0 +1,13 @@
+{
+  "name": "Browserbase",
+  "status": "active",
+  "description": "Browser infrastructure for AI agents & applications",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "browserbaseinc"
+  },
+  "searched": "2026-12-11"
+}

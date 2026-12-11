@@ -1,9 +1,10 @@
 {
   "name": "Dwolla",
   "status": "active",
-  "description": "Dwolla is a payment services provider powering innovations with sophisticated account-to-account payment solutions. Dwolla’s modern API simplifies the complex process of integrating with the various payment networks to…",
+  "description": "Dwolla is a payment services provider powering innovations with sophisticated account-to-account payment solutions.",
   "investors": [
-    "a16z"
+    "a16z",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08"
 }

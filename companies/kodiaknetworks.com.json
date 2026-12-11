@@ -1,0 +1,11 @@
+{
+  "name": "Kodiak Networks",
+  "description": "Kodiak Networks provides wireless operators with mobile solutions that promote community-based communication.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Motorola Solutions acquired Kodiak Networks in 2018."
+  }
+}

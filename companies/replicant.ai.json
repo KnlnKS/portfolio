@@ -1,9 +1,10 @@
 {
   "name": "Replicant",
   "status": "active",
-  "description": "Replicant helps companies automate their most common customer service calls while empowering agents to focus on more complex and nuanced customer challenges. Replicant’s AI platform allows consumers to engage in natural…",
+  "description": "Replicant helps companies automate their most common customer service calls while empowering agents to focus on more complex and nuanced customer challenges.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",

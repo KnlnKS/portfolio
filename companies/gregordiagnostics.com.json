@@ -1,0 +1,12 @@
+{
+  "name": "Gregor Diagnostics",
+  "description": "Gregor Diagnostics is a molecular diagnostics company developing a revolutionary new screening test for prostate cancer.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Still a private company developing its prostate cancer test, with a January 2025 outreach deck and no sale or shutdown reported."
+  }
+}

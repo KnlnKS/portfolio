@@ -1,0 +1,11 @@
+{
+  "name": "StorSimple",
+  "description": "StorSimple is a hybrid storage solution providing storage performance and data protection for enterprise storages.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Microsoft in 2012."
+  }
+}

@@ -1,9 +1,10 @@
 {
   "name": "CADDi",
   "status": "active",
-  "description": "CADDi is a global manufacturing technology company driven by the vision to accelerate physical innovation tenfold. CADDi’s Manufacturing AI Data Platform analyzes, structures, contextualizes, and connects data that has…",
+  "description": "CADDi is a global manufacturing technology company driven by the vision to accelerate physical innovation tenfold.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "atomico"
   ],
   "searched": "2026-12-08"
 }

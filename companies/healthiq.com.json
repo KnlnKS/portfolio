@@ -1,0 +1,11 @@
+{
+  "name": "Health IQ",
+  "description": "Ready to be part of something huge? How about revolutionizing health insurance for seniors?",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Health IQ filed for Chapter 7 liquidation in August 2023, and its site no longer loads."
+  }
+}

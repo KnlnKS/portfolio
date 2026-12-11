@@ -1,7 +1,7 @@
 {
   "name": "Chai Discovery",
   "status": "active",
-  "description": "Chai Discovery is building a world where new medicines are not found through trial and error, but designed with the precision, speed and scale of modern engineering. Chai’s models are designed to reason about biological…",
+  "description": "Chai Discovery is building a world where new medicines are not found through trial and error, but designed with the precision, speed and scale of modern engineering.",
   "investors": [
     "sequoia",
     "menlo-ventures",
@@ -9,7 +9,10 @@
     "index-ventures",
     "battery-ventures",
     "bain-capital-ventures",
-    "thrive-capital"
+    "thrive-capital",
+    "kleiner-perkins",
+    "amplify-partners",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

@@ -1,7 +1,10 @@
 {
   "name": "fomo",
+  "status": "active",
+  "description": "fomo is a social-first trading platform building a simpler way to access on-chain markets.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

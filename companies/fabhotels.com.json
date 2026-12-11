@@ -1,9 +1,12 @@
 {
   "name": "FabHotels",
-  "status": "active",
-  "description": "Digitally-native budget hotel chain",
+  "description": "FabHotels provides its clients with a budget hotel chain in India. It partners with smaller hotels for providing standardized services to budget travelers.",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with bookings and a 2026 copyright to Travelstack Tech Limited, and no sale or shutdown is reported."
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "Safety CLI Cybersecurity",
+  "description": "Safety CLI is a Python dependency vulnerability scanner designed to enhance software supply chain security by detecting packages with known vulnerabilities and malicious packages in local development environments,…",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "safety"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to getsafety.com, which is the live site of Safety CLI Cybersecurity Inc. with no acquisition mentioned."
+  }
+}

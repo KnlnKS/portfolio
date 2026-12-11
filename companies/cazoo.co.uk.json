@@ -1,9 +1,10 @@
 {
   "name": "Cazoo",
-  "status": "active",
-  "description": "Cazoo is an online used car marketplace designed to transform the way people buy, finance, or rent used cars. Its platform lets users buy, finance, or rent a used car entirely online and have it delivered to their door…",
+  "status": "public",
+  "description": "Cazoo is an online used car marketplace designed to transform the way people buy, finance, or rent used cars.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-08"
 }

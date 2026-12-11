@@ -1,0 +1,11 @@
+{
+  "name": "Intent Media",
+  "description": "Intent is the data science company for online commerce and travel brands that predicts user behavior in real-time to identify the future value of every user.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Skift reported Intent Media shut down in October 2020, and the domain now serves an unrelated spam travel and gambling blog."
+  }
+}

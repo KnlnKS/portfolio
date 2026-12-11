@@ -1,0 +1,17 @@
+{
+  "name": "Tem.",
+  "description": "Tem provides a modern utility infrastructure that bypasses traditional wholesale market layers and intermediaries to establish predictable pricing frameworks.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tem"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at tem.energy, a UK energy transaction company, with no sale or shutdown reported."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Astro",
+  "description": "Astro Technology built an innovative suite of workplace messaging, collaboration, and AI products. They were acquired by Slack in 2018.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Slack in 2018, as the company's own description and records state."
+  }
+}

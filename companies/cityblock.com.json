@@ -1,11 +1,12 @@
 {
   "name": "Cityblock Health",
   "status": "active",
-  "description": "Cityblock Health is a tech-driven provider for communities with complex needs. It focuses on investing upstream in highly personalized, prevention-oriented health and social care to ultimately drive down costs and…",
+  "description": "Cityblock Health is a tech-driven provider for communities with complex needs.",
   "investors": [
     "general-catalyst",
     "8vc",
-    "thrive-capital"
+    "thrive-capital",
+    "redpoint"
   ],
   "searched": "2026-12-08"
 }

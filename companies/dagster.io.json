@@ -1,10 +1,10 @@
 {
   "name": "Dagster",
-  "status": "active",
+  "status": "acquired",
   "description": "Dagster is a data orchestration platform for the development, production and observation of data assets.",
   "investors": [
     "sequoia",
-    "coatue"
-  ],
-  "searched": "2026-12-08"
+    "coatue",
+    "amplify-partners"
+  ]
 }

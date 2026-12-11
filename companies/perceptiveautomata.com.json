@@ -1,0 +1,11 @@
+{
+  "name": "Perceptive Automata",
+  "description": "Perceptive Automata was founded in 2016 by a team of Harvard and MIT computer vision researchers, neuroscientists, software engineers, and machine learning experts to solve what is often described as the hardest problem…",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Its site returns not found and it ceased operations in 2022."
+  }
+}

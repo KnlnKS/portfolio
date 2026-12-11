@@ -1,0 +1,11 @@
+{
+  "name": "Remotion",
+  "description": "Multiplayer collaboration for macOS.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "OpenAI acquired the team behind Multi (formerly Remotion) in 2024, and the domain forwards to multi.app."
+  }
+}

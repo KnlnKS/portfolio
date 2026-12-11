@@ -3,7 +3,8 @@
   "status": "active",
   "description": "RudderStack is the Agentic Customer Data Platform. It gives data teams a warehouse native foundation for reliable pipelines, governance, and identity resolution, and gives marketers self-serve access to that same data…",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "rippling",

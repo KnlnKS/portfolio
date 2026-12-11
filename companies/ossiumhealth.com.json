@@ -1,9 +1,10 @@
 {
   "name": "Ossium Health",
   "status": "active",
-  "description": "Ossium builds a bone marrow bank to treat blood cancers, improve organ transplantation, and repair damage from radiation. The cells of the immune system are the human body’s natural defenders against disease. At Ossium,…",
+  "description": "Ossium builds a bone marrow bank to treat blood cancers, improve organ transplantation, and repair damage from radiation. The cells of the immune system are the human body’s natural defenders against disease.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "first-round"
   ],
   "board": {
     "ats": "greenhouse",

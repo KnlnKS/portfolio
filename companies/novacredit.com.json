@@ -1,11 +1,13 @@
 {
   "name": "Nova Credit",
   "status": "active",
-  "description": "Nova Credit is a credit infrastructure and analytics company that enables businesses to grow responsibly through alternative credit data. As a Consumer Reporting Agency (CRA), Nova Credit leverages its unique data…",
+  "description": "Nova Credit is a credit infrastructure and analytics company that enables businesses to grow responsibly through alternative credit data.",
   "investors": [
     "general-catalyst",
     "index-ventures",
-    "y-combinator"
+    "y-combinator",
+    "kleiner-perkins",
+    "first-round"
   ],
   "board": {
     "ats": "greenhouse",

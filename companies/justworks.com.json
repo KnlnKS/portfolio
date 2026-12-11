@@ -1,10 +1,13 @@
 {
   "name": "Justworks",
+  "status": "active",
   "description": "Building a one-stop shop for HR tools, payroll and compliance to remove the busyness from growing a business.",
   "investors": [
     "index-ventures",
     "bain-capital-ventures",
-    "thrive-capital"
+    "thrive-capital",
+    "redpoint",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

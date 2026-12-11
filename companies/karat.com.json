@@ -1,0 +1,13 @@
+{
+  "name": "Karat",
+  "status": "active",
+  "description": "Technical interviewing that is data-informed and human-driven.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "karat"
+  },
+  "searched": "2026-12-11"
+}

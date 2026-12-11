@@ -1,10 +1,11 @@
 {
   "name": "Tanium",
   "status": "active",
-  "description": "Tanium Inc. provides systems management solutions to Fortune 500 customers. The company's product capabilities include Instant Querying that enables enterprises to identify and diagnose problems as they occur, and to…",
+  "description": "Tanium Inc. provides systems management solutions to Fortune 500 customers.",
   "investors": [
     "a16z",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

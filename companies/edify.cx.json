@@ -1,0 +1,11 @@
+{
+  "name": "Edify",
+  "description": "Edify is a one-window, global communications platform with the tools to connect every person, system, and channel inside and outside an organization.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Avaya in May 2024, per Avaya's announcement."
+  }
+}

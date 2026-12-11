@@ -3,6 +3,8 @@
   "status": "acquired",
   "description": "Relationship intelligence platform for professional team",
   "investors": [
-    "accel"
+    "accel",
+    "kleiner-perkins",
+    "redpoint"
   ]
 }

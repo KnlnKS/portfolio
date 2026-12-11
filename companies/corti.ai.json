@@ -1,0 +1,16 @@
+{
+  "name": "Corti",
+  "description": "Trusted by leading healthcare providers to enhance millions of patient interactions, with seamless integration into your workflow.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "corti"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Independent Copenhagen company still launching products through 2026."
+  }
+}

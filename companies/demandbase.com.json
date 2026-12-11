@@ -1,10 +1,11 @@
 {
   "name": "Demandbase",
   "status": "active",
-  "description": "Demandbase specializes in account-based marketing offering AI-enabled ABM platform. It is dedicated to helping B2B marketers achieve greater business impact.The company pioneered the ABM category nearly a decade ago,…",
+  "description": "Demandbase specializes in account-based marketing offering AI-enabled ABM platform.",
   "investors": [
     "salesforce-ventures",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",

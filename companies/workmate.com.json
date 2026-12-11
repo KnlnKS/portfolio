@@ -1,0 +1,12 @@
+{
+  "name": "Workmate",
+  "description": "Workmate is your AI teammate who helps you fly through your emails and reclaim headspace to focus on what matters most.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at workmate.com as an enterprise AI company with no sale notice."
+  }
+}

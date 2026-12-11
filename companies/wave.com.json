@@ -1,12 +1,13 @@
 {
   "name": "Wave Mobile Money",
   "status": "active",
-  "description": "Wave Mobile Money provides an app-based financial solution to save, transfer, and borrow money. Wave Mobile Money is on a mission to make Africa the first cashless continent. On a continent where less than 10% of the…",
+  "description": "Wave Mobile Money provides an app-based financial solution to save, transfer, and borrow money. Wave Mobile Money is on a mission to make Africa the first cashless continent.",
   "investors": [
     "khosla-ventures",
     "founders-fund",
     "ribbit-capital",
-    "y-combinator"
+    "y-combinator",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

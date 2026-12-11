@@ -1,10 +1,11 @@
 {
   "name": "BitGo",
   "status": "public",
-  "description": "BitGo (NYSE: BTGO) is the digital asset infrastructure company providing the foundation for the digital asset economy. Founded in 2013 by technologist Mike Belshe, the company was established on the conviction that…",
+  "description": "BitGo (NYSE: BTGO) is the digital asset infrastructure company providing the foundation for the digital asset economy.",
   "investors": [
     "bain-capital-ventures",
-    "craft-ventures"
+    "craft-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

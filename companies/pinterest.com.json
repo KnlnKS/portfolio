@@ -1,10 +1,11 @@
 {
   "name": "Pinterest",
   "status": "public",
-  "description": "Pinterest is a visual discovery and planning tool. People use the site and apps to get ideas for their future, such as recipes, places to travel, and products to buy, and save the things they love to their own boards.…",
+  "description": "Pinterest is a visual discovery and planning tool. People use the site and apps to get ideas for their future, such as recipes, places to travel, and products to buy, and save the things they love to their own boards.",
   "investors": [
     "a16z",
-    "bessemer"
+    "bessemer",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

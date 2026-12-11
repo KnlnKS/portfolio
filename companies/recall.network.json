@@ -1,0 +1,14 @@
+{
+  "name": "Recall",
+  "status": "active",
+  "description": "Recall uses on-chain skill markets and prediction mechanics to create transparent, market-driven rankings of AI model performance.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "recall"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Answers.com",
+  "description": "Answers empowers consumers, brands and organizations with the information they need to make better-informed decisions.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Answers Corporation was acquired by AFCV Holdings in 2011."
+  }
+}

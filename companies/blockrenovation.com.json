@@ -1,10 +1,10 @@
 {
   "name": "Block Renovation",
-  "description": "Block is a renovation platform transforming the $400 billion renovation industry. Doing a home renovation is a very stressful and hard process. Block simplifies the process and gives homeowners certainty on outcomes,…",
+  "description": "Block is a renovation platform transforming the $400 billion renovation industry. Doing a home renovation is a very stressful and hard process.",
   "investors": [
     "obvious-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current renovation services, and no sale or shutdown is reported."

@@ -1,0 +1,13 @@
+{
+  "name": "Multiply",
+  "status": "active",
+  "description": "Making homeownership more accessible",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "multiply"
+  },
+  "searched": "2026-12-11"
+}

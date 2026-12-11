@@ -2,7 +2,8 @@
   "name": "Thena",
   "description": "Thena is a customer engagement platform designed to help companies acquire, service, and grow B2B customers on messaging platforms like Slack and Teams.",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "first-round"
   ],
   "board": {
     "ats": "greenhouse",

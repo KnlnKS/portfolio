@@ -1,14 +1,10 @@
 {
   "name": "Qventus",
-  "status": "active",
+  "status": "acquired",
   "description": "Qventus optimizes decisions in hospitals in real time to reduce costs, improve quality and experience.",
   "investors": [
     "bessemer",
-    "y-combinator"
-  ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "qventus"
-  },
-  "searched": "2026-12-08"
+    "y-combinator",
+    "norwest"
+  ]
 }

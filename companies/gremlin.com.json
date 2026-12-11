@@ -1,7 +1,11 @@
 {
   "name": "Gremlin",
+  "status": "active",
+  "description": "Gremlin empowers engineering organizations to harden system reliability by proactively testing resilience at scale.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "redpoint",
+    "amplify-partners"
   ],
   "board": {
     "ats": "greenhouse",

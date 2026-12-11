@@ -1,0 +1,11 @@
+{
+  "name": "Auditude",
+  "description": "Auditude, a video management and monetization tech company, helps content owners manage their ad serving needs around professional videos.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Auditude was acquired by Adobe in 2011, and the domain is Adobe's."
+  }
+}

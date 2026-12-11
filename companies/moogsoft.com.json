@@ -1,0 +1,11 @@
+{
+  "name": "Moogsoft",
+  "description": "Moogsoft is a pioneer and leading provider of AIOps solutions that help IT teams work faster and smarter.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Dell Technologies acquired Moogsoft in 2023."
+  }
+}

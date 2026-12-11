@@ -1,7 +1,9 @@
 {
   "name": "Greg",
+  "description": "Greg is changing the way humans live alongside plants 🌱 ⚡️ 🌍 We believe that everyone should understand how plants work and be able to participate in solutions to the existential challenges our planet is facing, from…",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "first-round"
   ],
   "searched": "2026-12-08",
   "override": {

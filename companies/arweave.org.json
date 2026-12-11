@@ -1,9 +1,10 @@
 {
   "name": "Arweave",
   "status": "active",
-  "description": "Arweave is an information technology company that specializes in data storage, blockchain, and serverless web. It features a software platform thet offers unparalleled levels of data replication and security for users…",
+  "description": "Arweave is an information technology company that specializes in data storage, blockchain, and serverless web.",
   "investors": [
-    "a16z"
+    "a16z",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08"
 }

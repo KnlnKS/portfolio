@@ -1,0 +1,16 @@
+{
+  "name": "Frontier Health",
+  "description": "Delivering superhuman co-workers to supercharge your healthcare workforce.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "frontier-health"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Frontier Health raised a $16M seed led by Atomico in June 2026 and is operating."
+  }
+}

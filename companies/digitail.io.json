@@ -1,0 +1,12 @@
+{
+  "name": "Digitail",
+  "description": "Digitail is a veterinary platform for practice management developed by the SC Digitail Innovation company.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to digitail.com, which is live behind bot protection, and no sale or shutdown is reported."
+  }
+}

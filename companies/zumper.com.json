@@ -1,0 +1,16 @@
+{
+  "name": "Zumper",
+  "description": "With hundreds of thousands of homes, condos, and apartments for rent, it’s easy to find your fresh start on Zumper. Browse, search, tour, and book your next place, instantly.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "zumper"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at zumper.com as Zumper Inc. with a 2026 copyright, describing itself as privately owned."
+  }
+}

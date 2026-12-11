@@ -1,0 +1,12 @@
+{
+  "name": "Cofounder",
+  "description": "The General Intelligence Company is building highly-capable ai agents to run entire businesses autonomously.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Product of The General Intelligence Company, which raised a USV-led seed round and is operating."
+  }
+}

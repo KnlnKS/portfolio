@@ -1,0 +1,11 @@
+{
+  "name": "Boom.tv",
+  "description": "Our mission is to bring game influencer communities together through fun and interactive gaming content on live streams, thereby helping influencers engage and monetize their audience.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "BoomTV closed its doors in 2023 after a decade running esports tournaments, per Esports Insider."
+  }
+}

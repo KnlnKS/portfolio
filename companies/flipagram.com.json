@@ -1,0 +1,10 @@
+{
+  "name": "Flipagram",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by ByteDance in 2017."
+  }
+}

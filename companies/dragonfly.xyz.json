@@ -1,0 +1,16 @@
+{
+  "name": "Dragonfly",
+  "description": "We Manage Crypto Asset Hedge Funds",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "dragonfly-careers"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to dragonfly.com, a live investment firm that closed a $650M fund in February 2026."
+  }
+}

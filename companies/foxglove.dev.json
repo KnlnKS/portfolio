@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Foxglove is an observability, visualization and data management software platform for robotics.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

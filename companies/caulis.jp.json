@@ -1,9 +1,12 @@
 {
   "name": "Caulis",
-  "status": "active",
   "description": "Caulis is a cybersecurity startup that is building an open security platform for every single device.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "public",
+    "why": "Its live site says CAULIS INC. is listed on the Tokyo Stock Exchange Growth Market, with no acquisition notice."
+  }
 }

@@ -1,0 +1,11 @@
+{
+  "name": "Canonic Security",
+  "description": "Canonic is a SaaS Application Security platform that continuously profiles apps and user accounts, identifies suspicious or out-of-policy behavior, and automatically reduces the SaaS attack surface.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Zscaler in February 2023."
+  }
+}

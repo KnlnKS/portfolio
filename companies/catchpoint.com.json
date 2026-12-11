@@ -1,8 +1,9 @@
 {
   "name": "Catchpoint Systems",
   "status": "acquired",
-  "description": "Catchpoint is the enterprise-proven Digital Experience Observability industry leader, empowering teams to confidently own the end user experience. By providing unparalleled visibility and insight, Fortune 500…",
+  "description": "Catchpoint is the enterprise-proven Digital Experience Observability industry leader, empowering teams to confidently own the end user experience.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "sapphire-ventures"
   ]
 }

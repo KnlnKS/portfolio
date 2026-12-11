@@ -1,11 +1,12 @@
 {
   "name": "Cameo",
   "status": "active",
-  "description": "Cameo is a marketplace where fans can buy personalized video shoutouts from over 10,000 athletes, actors, and influencers. We create the most personalized and authentic fan experiences on Earth and help talent monetize…",
+  "description": "Cameo is a marketplace where fans can buy personalized video shoutouts from over 10,000 athletes, actors, and influencers.",
   "investors": [
     "lightspeed",
     "bain-capital-ventures",
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08"
 }

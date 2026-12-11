@@ -1,0 +1,11 @@
+{
+  "name": "Evergrow",
+  "description": "Evergrow creates systems that direct capital to carbon project development.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain now belongs to an unrelated lawn-care marketing agency, and nothing is reported of the carbon startup after 2023."
+  }
+}

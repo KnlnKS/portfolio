@@ -1,0 +1,10 @@
+{
+  "name": "Millennium Pharmaceuticals",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Millennium Pharmaceuticals was acquired by Takeda in 2008, and its domain is now takeda.com."
+  }
+}

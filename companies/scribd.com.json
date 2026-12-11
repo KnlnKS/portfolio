@@ -3,7 +3,8 @@
   "status": "active",
   "description": "World's largest online library.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

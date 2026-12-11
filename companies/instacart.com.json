@@ -1,14 +1,15 @@
 {
   "name": "Instacart",
   "status": "public",
-  "description": "Instacart is building the best way for people around the world to shop for groceries and get them delivered instantly. With its vast network of pre-existing grocers and drivers, Instacart offers tremendous inventory and…",
+  "description": "Instacart is building the best way for people around the world to shop for groceries and get them delivered instantly.",
   "investors": [
     "sequoia",
     "a16z",
     "khosla-ventures",
     "general-catalyst",
     "y-combinator",
-    "coatue"
+    "coatue",
+    "kleiner-perkins"
   ],
   "override": {
     "board": {

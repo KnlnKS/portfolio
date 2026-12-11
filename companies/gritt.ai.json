@@ -1,8 +1,11 @@
 {
   "name": "Gritt",
-  "description": "Gritt is an intelligent system that combines robotics and AI to build the infrastructure that pulls society forward. Gritt deploys via simple attachments to common equipment found on construction sites and performs…",
+  "status": "active",
+  "description": "Gritt is an intelligent system that combines robotics and AI to build the infrastructure that pulls society forward.",
   "investors": [
-    "obvious-ventures"
+    "obvious-ventures",
+    "union-square-ventures",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

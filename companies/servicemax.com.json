@@ -1,0 +1,10 @@
+{
+  "name": "ServiceMax",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by GE in 2016 and then by PTC in 2023."
+  }
+}

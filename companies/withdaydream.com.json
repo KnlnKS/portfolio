@@ -1,0 +1,16 @@
+{
+  "name": "Daydream",
+  "description": "daydream is a leading AI-native agency that delivers an unfair advantage in organic search by combining a proven methodology with SEO agents and dedicated experts through full-service support.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "withdaydream"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at withdaydream.com as daydream Labs, Inc. with 2026 press and no sale notice."
+  }
+}

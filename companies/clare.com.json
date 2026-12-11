@@ -1,0 +1,12 @@
+{
+  "name": "Clare",
+  "description": "Clare is a next generation paint brand that’s completely reimagined the paint shopping experience for today's consumer.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at clare.com as Clare Paint LLC with 2026 promotions, and no sale is reported."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Genentech",
+  "description": "Pioneering medical breakthroughs with biotechnology",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Genentech was acquired by Roche in 2009 and runs as a Roche member."
+  }
+}

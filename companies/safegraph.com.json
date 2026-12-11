@@ -1,0 +1,12 @@
+{
+  "name": "SafeGraph",
+  "description": "SafeGraph builds and maintains data sets to help accelerate machine learning and AI.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live (copyright 2026) and no acquisition or shutdown was found."
+  }
+}

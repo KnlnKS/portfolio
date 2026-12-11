@@ -1,8 +1,10 @@
 {
   "name": "soona",
+  "status": "active",
   "description": "Producing high-quality content virtually for e-commerce merchants.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08",
   "override": {

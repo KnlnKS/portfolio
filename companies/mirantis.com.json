@@ -1,10 +1,11 @@
 {
   "name": "Mirantis",
-  "description": "Mirantis develops cloud infrastructure and container management software that enables organizations to build, operate, and scale applications across multi-cloud, hybrid, and edge environments. The company provides…",
+  "status": "acquired",
+  "description": "Mirantis develops cloud infrastructure and container management software that enables organizations to build, operate, and scale applications across multi-cloud, hybrid, and edge environments.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "sapphire-ventures"
   ],
-  "searched": "2026-12-08",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

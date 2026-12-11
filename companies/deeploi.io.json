@@ -1,0 +1,12 @@
+{
+  "name": "deeploi",
+  "description": "Deeploi is building Europe's #1 IT Operating System, solving the daily IT struggle of employees at SMEs.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Independent Berlin startup that raised a seed round in 2024, with no sale reported."
+  }
+}

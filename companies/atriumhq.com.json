@@ -1,0 +1,11 @@
+{
+  "name": "Atrium",
+  "description": "Fullcast is the leading AI-native Revenue platform that unifies planning, execution, and performance across go-to-market teams.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Atrium, the sales analytics company, was acquired by Fullcast in August 2025."
+  }
+}

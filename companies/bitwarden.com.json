@@ -1,9 +1,10 @@
 {
   "name": "Bitwarden",
   "status": "active",
-  "description": "Bitwarden is an open-source password management solution for individuals, teams, and business organizations. It enables users to store, share, and sync sensitive data. The company was founded in 2015 and is…",
+  "description": "Bitwarden is an open-source password management solution for individuals, teams, and business organizations. It enables users to store, share, and sync sensitive data.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

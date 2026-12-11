@@ -1,10 +1,11 @@
 {
   "name": "HoneyBook",
   "status": "active",
-  "description": "HoneyBook is the leading AI-powered business management platform for service-based entrepreneurs. Designed to enhance—not replace—independent professionals, HoneyBook’s AI-driven tools help businesses attract leads,…",
+  "description": "HoneyBook is the leading AI-powered business management platform for service-based entrepreneurs.",
   "investors": [
     "battery-ventures",
-    "zeev-ventures"
+    "zeev-ventures",
+    "norwest"
   ],
   "override": {
     "board": {

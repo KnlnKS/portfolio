@@ -4,7 +4,9 @@
   "description": "Hex is an all in one collaborative, AI-powered workspace for data science and analytics. Its notebook interface allows data teams to go from quick queries to deep-dive analyses to interactive data apps.",
   "investors": [
     "sequoia",
-    "a16z"
+    "a16z",
+    "redpoint",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

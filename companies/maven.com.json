@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Maven is a developer of an online cohort-based leadership program designed to create a community where anyone can start their own course.",
   "investors": [
-    "a16z"
+    "a16z",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,10 @@
+{
+  "name": "Relayr",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Relayr was acquired by Munich Re (via HSB) in 2018, and the domain now redirects to an unrelated site."
+  }
+}

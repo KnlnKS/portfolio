@@ -1,0 +1,16 @@
+{
+  "name": "Steno",
+  "description": "Steno offers exceptional court reporting services combined with best-in-class technology and deferred payment options. Steno was built by tech and legal experts who saw a need for a better experience.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "steno-careers-page"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 footer and no sale or shutdown is reported."
+  }
+}

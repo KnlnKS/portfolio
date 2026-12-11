@@ -1,8 +1,10 @@
 {
   "name": "Wabi AI",
   "status": "active",
+  "description": "The AI assistant you use together",
   "investors": [
-    "a16z"
+    "a16z",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

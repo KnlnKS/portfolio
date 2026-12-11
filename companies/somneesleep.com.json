@@ -1,10 +1,10 @@
 {
   "name": "Somnee",
-  "description": "Developer of a brain stimulation technology designed to improve sleep quality and efficiency and create better sleep through neuroscience. The company's system uses multi-modal brain stimulation that is personalized for…",
+  "description": "Developer of a brain stimulation technology designed to improve sleep quality and efficiency and create better sleep through neuroscience.",
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live, and no sale or shutdown is reported."

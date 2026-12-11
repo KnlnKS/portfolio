@@ -1,8 +1,10 @@
 {
   "name": "StarTree (Cortexdata)",
+  "status": "active",
   "description": "Driving the user-facing analytics revolution with a seamless and fully managed real-time analytics cloud solution from the original developers of Apache Pinot.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

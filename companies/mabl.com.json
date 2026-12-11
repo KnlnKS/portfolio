@@ -1,8 +1,10 @@
 {
   "name": "mabl",
-  "description": "mabl is the agentic testing platform that gives you coverage that builds itself, runs itself, and recovers itself so teams can ship at the speed of AI coding agents with confidence. Built on AI since 2017, mabl's skills…",
+  "status": "active",
+  "description": "mabl is the agentic testing platform that gives you coverage that builds itself, runs itself, and recovers itself so teams can ship at the speed of AI coding agents with confidence.",
   "investors": [
-    "gv"
+    "gv",
+    "amplify-partners"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,9 +1,11 @@
 {
   "name": "NewLimit",
+  "status": "active",
   "description": "NewLimit is a biotechnology company working to extend human healthspan by developing epigenetic reprogramming therapies.",
   "investors": [
     "8vc",
-    "thrive-capital"
+    "thrive-capital",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

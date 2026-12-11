@@ -1,9 +1,10 @@
 {
   "name": "Liberate",
   "status": "active",
-  "description": "Liberate Innovations is a technology company focused on developing AI-powered software solutions for the insurance industry. It provides tools that help insurance organizations automate customer interactions, service…",
+  "description": "Liberate Innovations is a technology company focused on developing AI-powered software solutions for the insurance industry.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

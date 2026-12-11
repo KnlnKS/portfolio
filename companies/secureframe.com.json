@@ -1,0 +1,13 @@
+{
+  "name": "Secureframe",
+  "status": "active",
+  "description": "Security & compliance automation",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "secureframe"
+  },
+  "searched": "2026-12-11"
+}

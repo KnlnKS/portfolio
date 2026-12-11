@@ -1,7 +1,7 @@
 {
   "name": "Fragment",
   "status": "active",
-  "description": "Fragment automates complex, exception-heavy transactional workflows inside large enterprises. Processes like source-to-pay and order-to-cash span fragmented systems and inconsistent data, requiring shared services and…",
+  "description": "Fragment automates complex, exception-heavy transactional workflows inside large enterprises.",
   "investors": [
     "general-catalyst",
     "8vc"

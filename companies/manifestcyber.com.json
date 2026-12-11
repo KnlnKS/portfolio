@@ -1,0 +1,16 @@
+{
+  "name": "Manifest",
+  "description": "Manifest Cyber is a leader in AI and software supply chain security, empowering federal agencies, regulators, and Fortune 500 leaders across healthcare, automotive, and defense.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "manifest"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and it issued product news in July 2026, with no sale reported."
+  }
+}

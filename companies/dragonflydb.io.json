@@ -1,0 +1,12 @@
+{
+  "name": "Dragonfly",
+  "description": "DragonflyDB is rethinking what an in-memory datastore should look and behave like, with the goal of building something significantly more performant and easier to scale than Redis.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as an independent Redis-compatible data store with no acquisition mentioned."
+  }
+}

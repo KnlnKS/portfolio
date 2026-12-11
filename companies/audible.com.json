@@ -1,7 +1,8 @@
 {
   "name": "Audible",
   "investors": [
-    "zeev-ventures"
+    "zeev-ventures",
+    "kleiner-perkins"
   ],
   "override": {
     "fallback": "acquired",

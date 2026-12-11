@@ -1,11 +1,12 @@
 {
   "name": "Protocol Labs",
-  "status": "active",
-  "description": "Protocol Labs is an open-source research, development, and deployment laboratory. Our projects include IPFS, Filecoin, libp2p, and many more. We aim to make human existence orders of magnitude better through technology.…",
+  "status": "public",
+  "description": "Protocol Labs is an open-source research, development, and deployment laboratory. Our projects include IPFS, Filecoin, libp2p, and many more. We aim to make human existence orders of magnitude better through technology.",
   "investors": [
     "sequoia",
     "a16z",
-    "y-combinator"
+    "y-combinator",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

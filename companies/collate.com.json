@@ -1,0 +1,17 @@
+{
+  "name": "Collate",
+  "description": "Collate automates regulatory-documentation workflows using generative AI for diagnostics, medical device and drug-development firms, from concept through market launch.",
+  "investors": [
+    "redpoint",
+    "first-round"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "collate"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Independent AI paperwork startup that raised a $95M round in 2026, with no sale reported."
+  }
+}

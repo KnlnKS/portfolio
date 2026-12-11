@@ -1,0 +1,17 @@
+{
+  "name": "Suki",
+  "description": "Suki delivers ambient clinical intelligence that powers documentation, revenue cycle, and clinical reasoning.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "suki"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and Suki announced a $90M Series E in October 2026 with no sale reported."
+  }
+}

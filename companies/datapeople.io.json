@@ -1,0 +1,11 @@
+{
+  "name": "Datapeople",
+  "description": "Datapeople, now part of Payscale, is an AI-powered Talent Attraction and Productivity platform.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Its own description says it is now part of Payscale."
+  }
+}

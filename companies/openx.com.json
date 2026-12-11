@@ -1,7 +1,10 @@
 {
   "name": "OpenX",
+  "status": "active",
+  "description": "Powering highly relevant advertising at a global scale.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "lever",

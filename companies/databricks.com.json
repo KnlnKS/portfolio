@@ -1,7 +1,7 @@
 {
   "name": "Databricks",
   "status": "active",
-  "description": "Databricks is the pioneer of the data lakehouse, a unified platform for data science, machine learning, data engineering, and analytics. Founded by the original creators of Apache Spark™, Delta Lake and MLflow,…",
+  "description": "Databricks is the pioneer of the data lakehouse, a unified platform for data science, machine learning, data engineering, and analytics.",
   "investors": [
     "a16z",
     "lightspeed",
@@ -12,7 +12,8 @@
     "coatue",
     "thrive-capital",
     "iconiq",
-    "bond"
+    "bond",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

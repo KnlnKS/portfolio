@@ -3,7 +3,8 @@
   "status": "public",
   "description": "On-demand subscription commerce and billing solutions.",
   "investors": [
-    "greylock"
+    "greylock",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

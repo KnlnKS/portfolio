@@ -1,7 +1,7 @@
 {
   "name": "Root",
   "status": "active",
-  "description": "Root provides AI-driven vulnerability remediation for open-source software, containers, and dependencies. Its platform uses specialized AI agents to detect, research, patch, test, and deliver fixes for security…",
+  "description": "Root provides AI-driven vulnerability remediation for open-source software, containers, and dependencies.",
   "investors": [
     "insight-partners"
   ],

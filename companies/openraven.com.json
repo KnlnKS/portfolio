@@ -1,0 +1,11 @@
+{
+  "name": "Open Raven",
+  "description": "Open Raven is a leader in automated multi-cloud data security.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Formstack in June 2024, and the domain no longer resolves."
+  }
+}

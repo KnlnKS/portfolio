@@ -1,0 +1,14 @@
+{
+  "name": "Duolingo",
+  "status": "public",
+  "description": "The world's best way to learn a language",
+  "investors": [
+    "kleiner-perkins",
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "duolingo"
+  },
+  "searched": "2026-12-11"
+}

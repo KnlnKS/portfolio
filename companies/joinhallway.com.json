@@ -1,10 +1,10 @@
 {
   "name": "Hallway",
-  "description": "Avatars are virtual reflections of our true selves, allowing people to choose how they present themselves to the world. Hallway combines AI and ML with off-the-shelf hardware to empower 3D content and creativity for…",
+  "description": "Avatars are virtual reflections of our true selves, allowing people to choose how they present themselves to the world.",
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "The domain forwards to hallway.ai, which is live as a browser agent product, and no sale or shutdown is reported."

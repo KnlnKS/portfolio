@@ -1,7 +1,10 @@
 {
   "name": "Livongo",
   "status": "acquired",
+  "description": "Empowers people with chronic conditions to live better and healthier lives.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "kleiner-perkins",
+    "sapphire-ventures"
   ]
 }

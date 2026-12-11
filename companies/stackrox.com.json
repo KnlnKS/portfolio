@@ -1,0 +1,9 @@
+{
+  "name": "StackRox",
+  "status": "acquired",
+  "description": "StackRox helps enterprises secure their containers and Kubernetes environments at scale.",
+  "investors": [
+    "redpoint",
+    "amplify-partners"
+  ]
+}

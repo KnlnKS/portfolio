@@ -1,0 +1,12 @@
+{
+  "name": "Mondoo",
+  "description": "Mondoo identifies, prioritizes, and addresses risks in your entire IT infrastructure from a single interface - covering on-prem, cloud, SaaS, and endpoints.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to mondoo.com, which shipped products through October 2026, and no sale is reported."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Gumroad",
+  "description": "Gumroad enables creatives to sell directly to their audience — so that they can make a living doing what they love.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Gumroad is still operating independently and made a 2026 acquisition of the Small Bets community."
+  }
+}

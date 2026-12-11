@@ -1,8 +1,10 @@
 {
   "name": "Discovery Loop",
-  "description": "Developer of artificial intelligence systems designed to automate experimental loops in science and engineering. The company's technology automates experimental loops by utilizing artificial intelligence models and…",
+  "status": "active",
+  "description": "Developer of artificial intelligence systems designed to automate experimental loops in science and engineering.",
   "investors": [
-    "radical-ventures"
+    "radical-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

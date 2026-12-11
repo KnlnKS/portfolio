@@ -1,10 +1,11 @@
 {
   "name": "AuthZed",
   "status": "active",
-  "description": "AuthZed is a company focused on providing solutions for building fine-grained authorization services. The company offers a managed service called AuthZed Dedicated, which provides a production-ready version of its…",
+  "description": "AuthZed is a company focused on providing solutions for building fine-grained authorization services.",
   "investors": [
     "general-catalyst",
-    "y-combinator"
+    "y-combinator",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

@@ -1,11 +1,11 @@
 {
   "name": "Mojo Vision",
-  "description": "Mojo Vision is focused on developing and commercializing high-performance micro-LED display technology for consumer, enterprise, and government applications. The company combines breakthrough technology, leading display…",
+  "description": "Mojo Vision is focused on developing and commercializing high-performance micro-LED display technology for consumer, enterprise, and government applications.",
   "investors": [
     "khosla-ventures",
     "8vc"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current micro-LED display pages, and no sale or shutdown is reported."

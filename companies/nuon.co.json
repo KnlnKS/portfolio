@@ -1,0 +1,12 @@
+{
+  "name": "Nuon",
+  "description": "Nuon enables businesses to create fully managed versions of their apps that run directly in their customers’ cloud accounts through a \"Bring Your Own Cloud\" (BYOC) platform.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Reports through late 2025 show it operating after its 2024 launch with 16.5 million dollars, and no sale is reported."
+  }
+}

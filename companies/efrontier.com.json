@@ -1,0 +1,11 @@
+{
+  "name": "Efficient Frontier",
+  "description": "Efficient Frontier, an online performance and social media marketing platform, manages social media campaigns for advertisers and agencies.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Adobe in 2011."
+  }
+}

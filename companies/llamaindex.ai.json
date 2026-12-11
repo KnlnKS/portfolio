@@ -3,7 +3,8 @@
   "status": "active",
   "description": "The data framework for LLMs.",
   "investors": [
-    "greylock"
+    "greylock",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",

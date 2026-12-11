@@ -2,7 +2,8 @@
   "name": "Orca Security",
   "description": "Cloud workload security software platform that delivers deeper security visibility into Amazon Web Services, Microsoft Azure, and Google Cloud Platform",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

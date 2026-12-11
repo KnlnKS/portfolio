@@ -1,0 +1,13 @@
+{
+  "name": "Face Reality",
+  "status": "active",
+  "description": "Award-winning acne brand dedicated to making clear skin possible.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "facereality"
+  },
+  "searched": "2026-12-11"
+}

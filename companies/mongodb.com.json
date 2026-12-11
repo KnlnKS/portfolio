@@ -4,7 +4,8 @@
   "description": "MongoDB is the leading general-purpose database platform designed to unleash the power of software and data for developers and their applications.",
   "investors": [
     "sequoia",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

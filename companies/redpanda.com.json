@@ -1,7 +1,7 @@
 {
   "name": "Redpanda",
   "status": "active",
-  "description": "Redpanda is building the modern streaming data platform for developers. API-compatible with Apache Kafka, Redpanda introduces a breakthrough architecture and disruptive capabilities that make it a simpler, faster, more…",
+  "description": "Redpanda is building the modern streaming data platform for developers.",
   "investors": [
     "lightspeed",
     "gv"

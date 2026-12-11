@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Modern human risk management platform.",
   "investors": [
-    "greylock"
+    "greylock",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

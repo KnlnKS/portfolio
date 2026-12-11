@@ -1,0 +1,13 @@
+{
+  "name": "Nimble",
+  "status": "active",
+  "description": "Enterprise platform for real-time agentic web search that turns the public web into trusted, decision-grade data for AI systems and business-critical workflows.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "nimbleway/09.00f"
+  },
+  "searched": "2026-12-11"
+}

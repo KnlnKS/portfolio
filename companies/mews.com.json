@@ -1,10 +1,11 @@
 {
   "name": "Mews",
   "status": "active",
-  "description": "The Founder of Mews, Richard Valtr, and CEO & Matthijs Welle, are former hoteliers with a serious passion for technology and service. Their mission is to transform an entire industry with cloud solutions that make…",
+  "description": "The Founder of Mews, Richard Valtr, and CEO & Matthijs Welle, are former hoteliers with a serious passion for technology and service.",
   "investors": [
     "salesforce-ventures",
-    "battery-ventures"
+    "battery-ventures",
+    "atomico"
   ],
   "searched": "2026-12-08"
 }

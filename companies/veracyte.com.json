@@ -1,0 +1,15 @@
+{
+  "name": "Veracyte",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "veracyte"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "The caption VCYT is a stock ticker; Veracyte trades on Nasdaq as VCYT."
+  }
+}

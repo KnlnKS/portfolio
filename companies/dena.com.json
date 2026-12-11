@@ -1,0 +1,10 @@
+{
+  "name": "ngmoco",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "ngmoco was bought by DeNA in October 2010; the domain is DeNA's own site."
+  }
+}

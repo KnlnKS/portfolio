@@ -1,0 +1,11 @@
+{
+  "name": "LoopNet",
+  "description": "LoopNet is an online marketplace for commercial real estate and businesses for sale in the United States.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "CoStar Group acquired LoopNet in 2012."
+  }
+}

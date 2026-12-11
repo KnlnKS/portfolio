@@ -1,0 +1,11 @@
+{
+  "name": "SideDish",
+  "description": "AI Superpowers for conferences, expos and trade shows",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain no longer resolves, and no sale or later activity of SideDish is reported."
+  }
+}

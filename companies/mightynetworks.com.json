@@ -1,0 +1,15 @@
+{
+  "name": "Mighty Networks",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "mightynetworks"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to onmighty.com, a live Mighty Networks site with 2026 copyright and current pricing, and no sale is reported."
+  }
+}

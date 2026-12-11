@@ -1,0 +1,13 @@
+{
+  "name": "Qumulo",
+  "status": "active",
+  "description": "Modern enterprises have to manage exponentially-growing exabyte-scale data stores comprised mostly of unstructured data.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "qumulo"
+  },
+  "searched": "2026-12-11"
+}

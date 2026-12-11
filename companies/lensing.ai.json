@@ -1,0 +1,12 @@
+{
+  "name": "Lensing",
+  "description": "Lensing is an AI-native ERP for fast-growing companies, replacing legacy systems like NetSuite and Intacct with a platform that handles complex finance and operations without costly customization.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

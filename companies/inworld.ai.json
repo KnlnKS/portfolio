@@ -1,8 +1,10 @@
 {
   "name": "Inworld AI",
-  "description": "Inworld Runtime is here: the first AI runtime engineered to scale consumer applications. It lets developers go from prototype to production faster and supports user growth from 10 to 10 million users with minimal code…",
+  "status": "active",
+  "description": "Inworld Runtime is here: the first AI runtime engineered to scale consumer applications.",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

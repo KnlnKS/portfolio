@@ -1,0 +1,12 @@
+{
+  "name": "Voyce.me",
+  "description": "VoyceMe is a first-of-its-kind platform that centralizes the manga and anime fandom experience, drawing two million monthly active users.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site at voyce.me serves the VoyceMe app with a 2026 copyright and no sale or shutdown notice."
+  }
+}

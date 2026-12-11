@@ -1,7 +1,9 @@
 {
   "name": "Instrumental",
+  "description": "Instrumental was founded by ex-Apple product design engineers Anna-Katrina Shedletsky and Samuel Weiss with a mission to eliminate $2T in electronic manufacturing waste.",
   "investors": [
-    "nventures"
+    "nventures",
+    "first-round"
   ],
   "board": {
     "ats": "gem",

@@ -1,7 +1,8 @@
 {
   "name": "Built",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

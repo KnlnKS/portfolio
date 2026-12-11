@@ -1,7 +1,7 @@
 {
   "name": "Conntour",
   "status": "active",
-  "description": "Conntour enables organizations to query thousands of security cameras using natural language. Users can search past footage (“Find a man with tattoos on his left arm”), configure real-time alerts (“Notify me if someone…",
+  "description": "Conntour enables organizations to query thousands of security cameras using natural language.",
   "investors": [
     "general-catalyst",
     "y-combinator"

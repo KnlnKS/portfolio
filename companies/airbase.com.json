@@ -1,9 +1,10 @@
 {
   "name": "Airbase",
   "status": "acquired",
-  "description": "Airbase is a spend management platform for small and midsize companies. It automates accounting and operational workflows for a faster close, real-time reporting, and a consistent platform experience for all non-payroll…",
+  "description": "Airbase is a spend management platform for small and midsize companies.",
   "investors": [
     "menlo-ventures",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "first-round"
   ]
 }

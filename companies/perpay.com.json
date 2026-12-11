@@ -1,0 +1,16 @@
+{
+  "name": "Perpay",
+  "description": "About Us: We believe everyone deserves a chance to improve their financial future.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "perpay"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at perpay.com (copyright 2026) and no sale or shutdown is reported."
+  }
+}

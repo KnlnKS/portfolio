@@ -1,0 +1,11 @@
+{
+  "name": "Kentik",
+  "description": "Kentik is a network management platform that provides visibility, performance, and security services to digital enterprises.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Infoblox announced the acquisition of Kentik in July 2026 and completed it in August 2026."
+  }
+}

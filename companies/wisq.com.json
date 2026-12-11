@@ -1,0 +1,13 @@
+{
+  "name": "Wisq",
+  "status": "active",
+  "description": "An agentic HR platform that automates HR service delivery, operations and processes.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "wisq-careers"
+  },
+  "searched": "2026-12-11"
+}

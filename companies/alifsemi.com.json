@@ -1,9 +1,10 @@
 {
   "name": "Alif Semiconductor",
   "status": "active",
-  "description": "Alif Semiconductor is the industry-leading supplier of next-generation secure AI/ML-enabled 32-bit microcontrollers. Since 2019, Alif's expanding offering of microcontrollers and fusion processors has been…",
+  "description": "Alif Semiconductor is the industry-leading supplier of next-generation secure AI/ML-enabled 32-bit microcontrollers.",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "lever",

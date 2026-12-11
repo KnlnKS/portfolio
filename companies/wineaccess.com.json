@@ -1,0 +1,11 @@
+{
+  "name": "Wine Access",
+  "description": "Access to the world's most extraordinary wines, direct from the source.",
+  "investors": [
+    "norwest"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Full Glass Wine Co. acquired Wine Access, per a December 2024 law-firm announcement, although the site itself returns 403."
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "Plaid",
   "status": "active",
-  "description": "Plaid is focused on democratizing financial services through technology. They build beautiful consumer experiences, developer-friendly infrastructure, and intelligent tools that give everyone the ability to create…",
+  "description": "Plaid is focused on democratizing financial services through technology.",
   "investors": [
     "a16z",
     "ribbit-capital",
@@ -9,7 +9,9 @@
     "coatue",
     "gv",
     "thrive-capital",
-    "felicis"
+    "felicis",
+    "kleiner-perkins",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",

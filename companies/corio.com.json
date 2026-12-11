@@ -1,0 +1,10 @@
+{
+  "name": "Corio",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Kleiner's caption IBM is the buyer; IBM acquired Corio in 2005."
+  }
+}

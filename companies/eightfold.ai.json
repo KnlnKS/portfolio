@@ -1,11 +1,12 @@
 {
   "name": "Eightfold",
   "status": "active",
-  "description": "Eightfold.ai® delivers the Talent Intelligence Platform™, an effective way for companies to retain top performers, upskill and reskill the workforce, recruit top talent efficiently, and reach diversity goals.…",
+  "description": "Eightfold.ai® delivers the Talent Intelligence Platform™, an effective way for companies to retain top performers, upskill and reskill the workforce, recruit top talent efficiently, and reach diversity goals.",
   "investors": [
     "lightspeed",
     "general-catalyst",
-    "south-park-commons"
+    "south-park-commons",
+    "ivp"
   ],
   "searched": "2026-12-08"
 }

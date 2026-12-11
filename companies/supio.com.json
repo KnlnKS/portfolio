@@ -1,0 +1,13 @@
+{
+  "name": "Supio",
+  "status": "active",
+  "description": "A superior AI for law firms.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "supio"
+  },
+  "searched": "2026-12-11"
+}

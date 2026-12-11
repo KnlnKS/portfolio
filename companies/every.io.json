@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Banking + Payroll/Benefits + Bookkeeping + Tax in one place",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

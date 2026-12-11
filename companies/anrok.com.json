@@ -1,10 +1,12 @@
 {
   "name": "Anrok",
-  "description": "Anrok is an end-to-end compliance solution for finance leaders of SaaS businesses. With a Supreme Court ruling increasing the paperwork required for software companies, Anrok allows them to track state nexus thresholds,…",
+  "status": "active",
+  "description": "Anrok is an end-to-end compliance solution for finance leaders of SaaS businesses.",
   "investors": [
     "sequoia",
     "khosla-ventures",
-    "index-ventures"
+    "index-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

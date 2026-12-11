@@ -3,7 +3,9 @@
   "status": "active",
   "description": "The Human Diagnosis Project.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "union-square-ventures",
+    "first-round"
   ],
   "searched": "2026-12-10"
 }

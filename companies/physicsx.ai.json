@@ -1,10 +1,11 @@
 {
   "name": "PhysicsX",
   "status": "active",
-  "description": "PhysicsX is a physical AI company on a mission to accelerate innovation and overhaul what engineering and manufacturing look like today. The company is building a new software stack to deliver deep AI enablement across…",
+  "description": "PhysicsX is a physical AI company on a mission to accelerate innovation and overhaul what engineering and manufacturing look like today.",
   "investors": [
     "general-catalyst",
-    "nventures"
+    "nventures",
+    "atomico"
   ],
   "board": {
     "ats": "greenhouse",

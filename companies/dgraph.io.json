@@ -2,7 +2,8 @@
   "name": "Dgraph Labs",
   "description": "Distributed, low-latency, high-throughput graph database",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "redpoint"
   ],
   "override": {
     "fallback": "acquired",

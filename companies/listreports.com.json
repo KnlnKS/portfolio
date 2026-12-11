@@ -1,0 +1,11 @@
+{
+  "name": "ListReports",
+  "description": "At ListReports®, we believe technology should work for you, not against you. We are transforming the real estate industry with products that are easy to use and effective for your business.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "MBS Highway (now Highway) acquired ListReports in November 2022."
+  }
+}

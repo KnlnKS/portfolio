@@ -1,0 +1,11 @@
+{
+  "name": "Simplifeye",
+  "description": "Finding great healthcare is hard. Simplifeye is transforming how practices engage with patients by introducing frictionless workflow to all interactions.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Vyne Dental in April 2023, and the domain redirects to vynedental.com."
+  }
+}

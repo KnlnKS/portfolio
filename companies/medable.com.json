@@ -1,10 +1,12 @@
 {
   "name": "Medable",
-  "description": "Medable is on a mission to get effective therapies to patients faster by transforming clinical drug development with disruptive technologies. The company’s digital platform streamlines design, recruitment, retention and…",
+  "status": "active",
+  "description": "Medable is on a mission to get effective therapies to patients faster by transforming clinical drug development with disruptive technologies.",
   "investors": [
-    "obvious-ventures"
+    "obvious-ventures",
+    "sapphire-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown was found."

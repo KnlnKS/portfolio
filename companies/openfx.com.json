@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Modern FX infrastructure",
   "investors": [
-    "accel"
+    "accel",
+    "atomico"
   ],
   "override": {
     "board": {

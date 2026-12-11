@@ -1,0 +1,12 @@
+{
+  "name": "Google",
+  "description": "Organizing the world's information",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Google is part of Alphabet, which trades on Nasdaq as GOOG and GOOGL."
+  }
+}

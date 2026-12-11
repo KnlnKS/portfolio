@@ -1,8 +1,12 @@
 {
   "name": "Humu",
+  "status": "active",
+  "description": "Behavioral change software that combines science and machine learning to help people grow",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "ivp"
   ],
+  "searched": "2026-12-11",
   "override": {
     "fallback": "acquired",
     "why": "Perceptyx acquired Humu in August 2023, and the domain is now listed for sale."

@@ -1,0 +1,13 @@
+{
+  "name": "Trovy",
+  "status": "active",
+  "description": "Your home's equity, in your wallet",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "trovy"
+  },
+  "searched": "2026-12-11"
+}

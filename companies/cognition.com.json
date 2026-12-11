@@ -9,7 +9,9 @@
     "south-park-commons",
     "greylock",
     "accel",
-    "bond"
+    "bond",
+    "kleiner-perkins",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

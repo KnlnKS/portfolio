@@ -1,0 +1,13 @@
+{
+  "name": "Defense Unicorns",
+  "status": "active",
+  "description": "Continuous software delivery for national security missions.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "defenseunicorns"
+  },
+  "searched": "2026-12-11"
+}

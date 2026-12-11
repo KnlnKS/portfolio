@@ -1,9 +1,9 @@
 {
   "name": "SnapRoute",
-  "status": "active",
+  "status": "acquired",
   "description": "Open source network stack for the enterprise.",
   "investors": [
-    "lightspeed"
-  ],
-  "searched": "2026-12-10"
+    "lightspeed",
+    "norwest"
+  ]
 }

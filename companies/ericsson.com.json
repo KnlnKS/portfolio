@@ -1,0 +1,10 @@
+{
+  "name": "RedBack Networks",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Redback Networks was acquired by Ericsson in January 2007; the domain is Ericsson's own site."
+  }
+}

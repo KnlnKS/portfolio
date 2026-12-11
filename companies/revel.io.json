@@ -1,11 +1,12 @@
 {
   "name": "Revel",
   "status": "active",
-  "description": "Revel offers a software platform designed to streamline the development, deployment, and management of hardware systems across diverse industries. The platform features an intuitive command-and-control interface paired…",
+  "description": "Revel offers a software platform designed to streamline the development, deployment, and management of hardware systems across diverse industries.",
   "investors": [
     "index-ventures",
     "thrive-capital",
-    "felicis"
+    "felicis",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

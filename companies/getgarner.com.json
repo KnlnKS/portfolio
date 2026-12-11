@@ -1,9 +1,10 @@
 {
   "name": "Garner Health",
-  "description": "Garner Health helps employers enrich employee benefits and reduce costs without changing plans or networks. Its proprietary claims database identifies the doctors with the most accurate diagnoses and the best patient…",
+  "description": "Garner Health helps employers enrich employee benefits and reduce costs without changing plans or networks.",
   "investors": [
     "sequoia",
-    "thrive-capital"
+    "thrive-capital",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

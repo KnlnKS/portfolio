@@ -1,7 +1,10 @@
 {
   "name": "WeTravel",
+  "status": "active",
+  "description": "The operating system for multi-day travel businesses",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

@@ -1,7 +1,7 @@
 {
   "name": "Laminar",
   "status": "active",
-  "description": "Laminar is building AI agents that work alongside development teams to handle complex DevOps workflows through natural conversation. Developers can describe what they need, and Laminar’s agents handle the underlying…",
+  "description": "Laminar is building AI agents that work alongside development teams to handle complex DevOps workflows through natural conversation.",
   "investors": [
     "salesforce-ventures",
     "y-combinator"

@@ -1,0 +1,16 @@
+{
+  "name": "Restate",
+  "description": "Restate is the simplest way to build resilient applications.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "restate"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live (2026) and says it runs in production at customers, with no acquisition."
+  }
+}

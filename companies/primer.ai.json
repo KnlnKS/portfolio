@@ -1,8 +1,10 @@
 {
   "name": "Primer",
+  "status": "active",
   "description": "Primer builds machines that read and write.",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "amplify-partners"
   ],
   "searched": "2026-12-08",
   "override": {

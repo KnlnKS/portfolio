@@ -1,0 +1,11 @@
+{
+  "name": "Gem",
+  "description": "Gem is a cryptocurrency API company that powers fiat-to-crypto onramps for some of the largest companies in the cryptocurrency industry.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Blockdaemon in March 2022."
+  }
+}

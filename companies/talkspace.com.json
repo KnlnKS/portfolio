@@ -1,0 +1,13 @@
+{
+  "name": "Talkspace",
+  "status": "public",
+  "description": "Leading virtual behavioral healthcare provider committed to helping people lead healthier, happier lives through access to high-quality mental healthcare.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "talkspacepsychiatry"
+  },
+  "searched": "2026-12-11"
+}

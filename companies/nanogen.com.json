@@ -1,0 +1,10 @@
+{
+  "name": "Nanogen",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Nanogen filed for Chapter 11 in 2009 and sold its assets to Elitech and DxCon; the domain now belongs to an unrelated hair-fibre company."
+  }
+}

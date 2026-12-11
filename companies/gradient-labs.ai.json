@@ -1,0 +1,16 @@
+{
+  "name": "Gradient Labs",
+  "description": "Gradient Labs is a London-based AI startup founded in 2023 by Dimitri Masin, Danai Antoniou, and Neal Lathia.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gradient-labs"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Gradient Labs raised a $26M Series A in June 2026 and no sale or shutdown is reported."
+  }
+}

@@ -1,10 +1,11 @@
 {
   "name": "Coval",
   "status": "active",
-  "description": "Coval accelerates AI agent development with automated testing for chat, voice, and other objective-oriented systems. Many engineering teams are racing to market with AI agents, but slow manual testing processes are…",
+  "description": "Coval accelerates AI agent development with automated testing for chat, voice, and other objective-oriented systems.",
   "investors": [
     "general-catalyst",
-    "y-combinator"
+    "y-combinator",
+    "norwest"
   ],
   "searched": "2026-12-08",
   "override": {

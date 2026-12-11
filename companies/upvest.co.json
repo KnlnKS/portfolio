@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Upvest is an investment API that empowers financial institutions to offer investment products in their app with a modular, scalable, and accessible alternative.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

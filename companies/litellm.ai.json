@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Call every LLM API like it's OpenAI [100+ LLMs]",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

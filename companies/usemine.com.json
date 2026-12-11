@@ -3,6 +3,7 @@
   "status": "inactive",
   "description": "The AI personal finance company.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "kleiner-perkins"
   ]
 }

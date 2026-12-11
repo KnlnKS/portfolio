@@ -1,0 +1,11 @@
+{
+  "name": "Cloud.com",
+  "description": "Cloud.com develops an open source cloud orchestration software product for the implementation of cloud computing environments.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Citrix in July 2011."
+  }
+}

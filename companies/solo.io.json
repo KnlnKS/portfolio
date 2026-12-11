@@ -1,0 +1,16 @@
+{
+  "name": "Solo.io",
+  "description": "Solo.io develops open-source and enterprise software that helps enterprises adopt and operate innovative cloud-native technologies like microservices, serverless and service mesh.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "soloioinc"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Solo.io is an independent company with a live site, and no sale or shutdown is reported."
+  }
+}

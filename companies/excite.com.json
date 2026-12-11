@@ -1,0 +1,10 @@
+{
+  "name": "Excite@Home",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Excite@Home went bankrupt in 2001 and was liquidated, and the domain does not answer."
+  }
+}

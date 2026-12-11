@@ -2,7 +2,8 @@
   "name": "Opsani",
   "description": "Automates the tuning of infrastructure for cloud applications & measures how application performance responds",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "redpoint"
   ],
   "override": {
     "fallback": "acquired",

@@ -1,0 +1,11 @@
+{
+  "name": "Scribe",
+  "description": "Go beyond your mind's limitations. Personalized AI powered by what you've seen, said, and heard. Founders: Dan Siroker, Brett Bejcek, Paul Stamatiou",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Scribe became Rewind, then Limitless, which Meta acquired in December 2025; the domain now forwards to an unrelated scribe.com."
+  }
+}

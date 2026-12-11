@@ -1,0 +1,13 @@
+{
+  "name": "Scratch Financial",
+  "status": "active",
+  "description": "A pioneering veterinary financial technology platform offering services like payment and client engagement platforms designed to simplify financial transactions for clients and veterinarians alike.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "scratch-financial"
+  },
+  "searched": "2026-12-11"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Exponential.fi",
+  "description": "YO, short for Yield Optimizer, connects capital to the best yield across 50+ DeFi protocols while balancing risk and reward through its novel risk-adjusted approach.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The Exponential team launched the YO yield product in May 2025, the domain forwards to yo.xyz, and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Classiq",
+  "status": "active",
+  "description": "Developer of software for quantum algorithms. The company's software technology helps teams model, synthesize, and analyze previously impossible quantum circuits.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "classiq/f7.008"
+  },
+  "searched": "2026-12-11"
+}

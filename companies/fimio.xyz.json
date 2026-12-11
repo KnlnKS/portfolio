@@ -1,0 +1,11 @@
+{
+  "name": "Fimio",
+  "description": "Fimio is bringing trust to the trustless web.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain now forwards to google.com, and nothing is reported of it after a 2022 seed listing."
+  }
+}

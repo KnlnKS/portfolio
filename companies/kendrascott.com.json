@@ -1,0 +1,12 @@
+{
+  "name": "Kendra Scott",
+  "description": "Leading jewelry and lifestyle brand.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The site is live under Kendra Scott, LLC with current promotions and no acquisition notice."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Brave Health",
+  "status": "active",
+  "description": "Brave is on a mission to expand access to high-quality, affordable mental healthcare for everyone.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bravehealth"
+  },
+  "searched": "2026-12-11"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Carbon Engineering",
+  "description": "Carbon Engineering (CE) is a Canadian-based clean energy company leading the commercialization of groundbreaking technology that captures CO₂ directly from air, and a second technology that synthesizes it into clean,…",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Occidental in 2023."
+  }
+}

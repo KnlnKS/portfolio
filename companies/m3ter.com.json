@@ -1,9 +1,10 @@
 {
   "name": "M3ter",
   "status": "active",
-  "description": "M3ter powers every type of usage-based, outcome-based, and hybrid pricing for companies at all stages of growth. By plugging into your existing systems, M3ter ingests and enriches usage data, applies pricing of any…",
+  "description": "M3ter powers every type of usage-based, outcome-based, and hybrid pricing for companies at all stages of growth.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08"
 }

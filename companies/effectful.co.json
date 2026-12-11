@@ -1,0 +1,9 @@
+{
+  "name": "Effectful",
+  "status": "active",
+  "description": "Effectful provides primitives for building end-to-end applications in TypeScript.",
+  "investors": [
+    "amplify-partners"
+  ],
+  "searched": "2026-12-11"
+}

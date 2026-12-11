@@ -1,7 +1,7 @@
 {
   "name": "Ayar Labs",
   "status": "active",
-  "description": "Ayar Labs uses silicon photonics and microring-based architectures to increase bandwidth, reduce latency, and improve power efficiency in accelerator and XPU environments. The company’s TeraPHY optical engine integrates…",
+  "description": "Ayar Labs uses silicon photonics and microring-based architectures to increase bandwidth, reduce latency, and improve power efficiency in accelerator and XPU environments.",
   "investors": [
     "insight-partners"
   ],

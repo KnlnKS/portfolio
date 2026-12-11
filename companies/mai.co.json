@@ -1,0 +1,13 @@
+{
+  "name": "MAI",
+  "status": "active",
+  "description": "Performance marketing AI",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mai"
+  },
+  "searched": "2026-12-11"
+}

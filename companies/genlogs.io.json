@@ -3,7 +3,8 @@
   "status": "active",
   "description": "GenLogs is a freight intelligence company that offers truck carrier mapping services via AI-driven roadside sensors.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "ivp"
   ],
   "board": {
     "ats": "rippling",

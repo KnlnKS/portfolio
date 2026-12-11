@@ -1,12 +1,14 @@
 {
   "name": "Box",
   "status": "public",
-  "description": "Simple sharing Box.net's online file storage makes it easy to securely share content as a link or a shared folder with anyone—inside or outside your company. Full-featured collaboration Create an online workspace where…",
+  "description": "Simple sharing Box.net's online file storage makes it easy to securely share content as a link or a shared folder with anyone—inside or outside your company.",
   "investors": [
     "a16z",
     "bessemer",
     "salesforce-ventures",
-    "coatue"
+    "coatue",
+    "kleiner-perkins",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-08"
 }

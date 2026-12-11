@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Consumer finance for the next billion.",
   "investors": [
-    "greylock"
+    "greylock",
+    "union-square-ventures"
   ],
   "override": {
     "board": {

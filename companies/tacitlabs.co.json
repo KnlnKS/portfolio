@@ -1,0 +1,14 @@
+{
+  "name": "Tacit Labs",
+  "status": "active",
+  "description": "Tacit Labs works with leading AI labs and biopharma companies to challenge the frontier of model capabilities in the life sciences.",
+  "investors": [
+    "sequoia",
+    "a16z"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tacit-labs"
+  },
+  "searched": "2026-12-11"
+}

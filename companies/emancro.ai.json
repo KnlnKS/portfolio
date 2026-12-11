@@ -1,9 +1,12 @@
 {
   "name": "Emancro",
-  "description": "Emancro’s mission is to build general-purpose hospital logistics robots that perform a wide variety of tasks such as organizing and distributing medication and medical supplies within hospitals. In this way, robots are…",
+  "status": "active",
+  "description": "Emancro’s mission is to build general-purpose hospital logistics robots that perform a wide variety of tasks such as organizing and distributing medication and medical supplies within hospitals.",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "amplify-partners"
   ],
+  "searched": "2026-12-11",
   "override": {
     "fallback": "inactive",
     "why": "emancro.ai no longer resolves, and only a small github.io page was found with no recent news."

@@ -1,0 +1,13 @@
+{
+  "name": "Kickstarter",
+  "status": "active",
+  "description": "Kickstarter is the world's largest funding platform for creative projects.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "kickstarter"
+  },
+  "searched": "2026-12-11"
+}

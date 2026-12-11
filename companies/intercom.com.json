@@ -1,16 +1,14 @@
 {
   "name": "Intercom",
+  "status": "acquired",
   "description": "Customer messaging and support platform combining chat, help center, and AI agents.",
   "investors": [
     "index-ventures",
     "craft-ventures",
-    "gv"
+    "gv",
+    "kleiner-perkins",
+    "sapphire-ventures"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "intercom"
-  },
-  "searched": "2026-12-08",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current AI support products, and it remains an independent private company."

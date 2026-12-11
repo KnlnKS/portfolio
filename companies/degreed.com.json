@@ -1,0 +1,13 @@
+{
+  "name": "Degreed",
+  "status": "active",
+  "description": "The workforce upskilling platform for one in three Fortune 50 companies.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "degreed"
+  },
+  "searched": "2026-12-11"
+}

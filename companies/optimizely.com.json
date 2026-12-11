@@ -1,7 +1,7 @@
 {
   "name": "Optimizely",
   "status": "acquired",
-  "description": "Optimizely is a digital experience platform for unlocking digital potential, content, commerce, and optimization. Optimizely develops web content management and digital experience software. Their application combines…",
+  "description": "Optimizely is a digital experience platform for unlocking digital potential, content, commerce, and optimization. Optimizely develops web content management and digital experience software.",
   "investors": [
     "a16z",
     "insight-partners",
@@ -9,6 +9,7 @@
     "battery-ventures",
     "y-combinator",
     "bain-capital-ventures",
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ]
 }

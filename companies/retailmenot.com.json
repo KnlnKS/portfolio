@@ -1,8 +1,9 @@
 {
   "name": "RetailMeNot",
-  "status": "public",
+  "status": "acquired",
+  "description": "The world's leading marketplace for online coupons and deals.",
   "investors": [
-    "gv"
-  ],
-  "searched": "2026-12-08"
+    "gv",
+    "norwest"
+  ]
 }

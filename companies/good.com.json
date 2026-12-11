@@ -1,0 +1,10 @@
+{
+  "name": "Good Technology",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Good Technology was bought by BlackBerry in 2015, after Motorola Mobility's earlier stake; the caption Motorola names a past buyer, not a ticker."
+  }
+}

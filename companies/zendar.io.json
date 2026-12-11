@@ -1,7 +1,7 @@
 {
   "name": "Zendar",
   "status": "active",
-  "description": "Zendar develops AI-powered imaging radar technology for autonomous vehicles and robotics. The company builds high-resolution radar hardware and software that enables precise 3D perception, object detection, and…",
+  "description": "Zendar develops AI-powered imaging radar technology for autonomous vehicles and robotics.",
   "investors": [
     "khosla-ventures",
     "y-combinator"

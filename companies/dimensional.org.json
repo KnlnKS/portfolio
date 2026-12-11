@@ -1,0 +1,13 @@
+{
+  "name": "DimensionalOS",
+  "status": "active",
+  "description": "Open-source, agent-native operating system for generalist robotics.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dimensional"
+  },
+  "searched": "2026-12-11"
+}

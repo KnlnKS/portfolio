@@ -1,0 +1,12 @@
+{
+  "name": "Collective Retreats",
+  "description": "Collective Retreats is an experiential travel company redefining the accommodations experience for travelers through a collection of unique luxury retreats in unexpected places.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current bookings and no acquisition or closure is reported."
+  }
+}

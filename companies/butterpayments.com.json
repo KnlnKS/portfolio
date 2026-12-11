@@ -1,0 +1,12 @@
+{
+  "name": "Butter Payments",
+  "description": "Helping the world’s greatest subscription companies recover millions of dollars in revenue lost to failed payments.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with products and a January 2026 press release, and no sale is mentioned."
+  }
+}

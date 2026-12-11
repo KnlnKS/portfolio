@@ -1,9 +1,12 @@
 {
   "name": "Viably",
-  "status": "active",
-  "description": "Viably is a free all-in-one banking, insights, and financial management app designed specifically for small business owners. Viably has built a small business banking experience backed by your business data, with…",
+  "description": "Viably is a free all-in-one banking, insights, and financial management app designed specifically for small business owners.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The site says Viably is becoming Axifi with the same team and product, which is a rename and not a sale."
+  }
 }

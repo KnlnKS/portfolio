@@ -1,7 +1,9 @@
 {
   "name": "Omni Analytics",
+  "description": "Omni is the only BI platform that combines the consistency of a shared data model with the freedom of SQL",
   "investors": [
-    "gv"
+    "gv",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

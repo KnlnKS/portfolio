@@ -1,14 +1,15 @@
 {
   "name": "Rillet",
   "status": "active",
-  "description": "Rillet is the AI-native ERP made to tailor fit the workflows of accountants and a full replacement for legacy ERPs. Fast-growing companies use Rillet to enable a smarter close with native integrations, automated journal…",
+  "description": "Rillet is the AI-native ERP made to tailor fit the workflows of accountants and a full replacement for legacy ERPs.",
   "investors": [
     "sequoia",
     "a16z",
     "battery-ventures",
     "bain-capital-ventures",
     "iconiq",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

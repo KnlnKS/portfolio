@@ -1,9 +1,11 @@
 {
   "name": "Minit",
-  "status": "active",
   "description": "We believe that every organization can achieve digital transformation and operational excellence. That’s why we are on a mission to create a world where every process is easily and automatically analyzed and improved.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain serves a certificate for an unrelated host, and Microsoft announced it acquired Minit in March 2022."
+  }
 }

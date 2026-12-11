@@ -1,10 +1,11 @@
 {
   "name": "Mithril",
   "status": "active",
-  "description": "Mithril is orchestrating the world’s compute capacity, making it universally accessible for AI workloads. Its GPU cloud services deliver performance, reliability and flexibility for managing training runs, serving…",
+  "description": "Mithril is orchestrating the world’s compute capacity, making it universally accessible for AI workloads.",
   "investors": [
     "sequoia",
-    "lightspeed"
+    "lightspeed",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

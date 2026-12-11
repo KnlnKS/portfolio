@@ -1,10 +1,10 @@
 {
   "name": "ConcertoCare",
-  "description": "Offering three distinct in-home care models, ConcertoCare is reshaping healthcare delivery with a human-first, tech-enabled approach. Powered by its proprietary population health and analytics engine, Patient3D®, the…",
+  "description": "Offering three distinct in-home care models, ConcertoCare is reshaping healthcare delivery with a human-first, tech-enabled approach.",
   "investors": [
     "obvious-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current care models, and no sale or shutdown is reported."

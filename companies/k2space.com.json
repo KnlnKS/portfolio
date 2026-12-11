@@ -4,7 +4,10 @@
   "description": "K2 Space develops innovative satellite buses, supporting space missions with efficient design and performance across various orbits.",
   "investors": [
     "lightspeed",
-    "iconiq"
+    "iconiq",
+    "kleiner-perkins",
+    "redpoint",
+    "first-round"
   ],
   "board": {
     "ats": "greenhouse",

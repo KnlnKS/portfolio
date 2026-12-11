@@ -1,13 +1,14 @@
 {
   "name": "Onebrief",
   "status": "active",
-  "description": "Onebrief is a software platform that supports operational planning, real-time collaboration, and decision workflows for military staffs and command teams. It provides a unified workspace where live, synchronized data,…",
+  "description": "Onebrief is a software platform that supports operational planning, real-time collaboration, and decision workflows for military staffs and command teams.",
   "investors": [
     "insight-partners",
     "general-catalyst",
     "salesforce-ventures",
     "battery-ventures",
-    "y-combinator"
+    "y-combinator",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

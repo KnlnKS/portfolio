@@ -1,7 +1,9 @@
 {
   "name": "Narrative Science",
   "status": "acquired",
+  "description": "Acquired by Salesforce (2021)",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "sapphire-ventures"
   ]
 }

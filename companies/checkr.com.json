@@ -1,14 +1,15 @@
 {
   "name": "Checkr",
   "status": "active",
-  "description": "Checkr is a software company that provides background screening and workforce monitoring services for businesses. Its platform includes features such as criminal record checks, employment and education verifications,…",
+  "description": "Checkr is a software company that provides background screening and workforce monitoring services for businesses.",
   "investors": [
     "khosla-ventures",
     "y-combinator",
     "coatue",
     "accel",
     "gv",
-    "bond"
+    "bond",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

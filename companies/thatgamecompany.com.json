@@ -1,8 +1,10 @@
 {
   "name": "thatgamecompany",
-  "description": "thatgamecompany designs and develops artistically crafted, broadly accessible video games that push the boundaries of interactive entertainment. We respect our players and want to contribute meaningful, enriching…",
+  "status": "active",
+  "description": "thatgamecompany designs and develops artistically crafted, broadly accessible video games that push the boundaries of interactive entertainment.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

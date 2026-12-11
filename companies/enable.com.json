@@ -1,11 +1,12 @@
 {
   "name": "Enable",
   "status": "active",
-  "description": "Enable helps manufacturers, distributors, and retailers turn rebates into a strategic growth engine. Enable's easy-to-use, collaborate, scalable rebate management platform lets you take control of your rebates, showing…",
+  "description": "Enable helps manufacturers, distributors, and retailers turn rebates into a strategic growth engine.",
   "investors": [
     "lightspeed",
     "insight-partners",
-    "menlo-ventures"
+    "menlo-ventures",
+    "norwest"
   ],
   "board": {
     "ats": "lever",

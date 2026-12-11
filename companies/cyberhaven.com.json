@@ -1,0 +1,16 @@
+{
+  "name": "Cyberhaven",
+  "description": "Cyberhaven is data protection made simple, accurate, and comprehensive.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cyberhaven"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Raised a $100M Series D in 2025 and is still independent in 2026."
+  }
+}

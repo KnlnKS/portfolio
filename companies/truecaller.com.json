@@ -1,0 +1,16 @@
+{
+  "name": "Truecaller",
+  "description": "Global caller ID and call blocking mobile application",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "truecaller"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Trades on Nasdaq Stockholm as TRUE B."
+  }
+}

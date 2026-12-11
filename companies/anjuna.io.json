@@ -1,7 +1,7 @@
 {
   "name": "Anjuna",
   "status": "active",
-  "description": "Anjuna Security enables enterprises to safely run sensitive workloads in public clouds using confidential computing technologies that create hardware-enforced secure environments. Its platform protects data and…",
+  "description": "Anjuna Security enables enterprises to safely run sensitive workloads in public clouds using confidential computing technologies that create hardware-enforced secure environments.",
   "investors": [
     "insight-partners",
     "y-combinator"

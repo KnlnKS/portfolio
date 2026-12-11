@@ -1,0 +1,12 @@
+{
+  "name": "DraftKings",
+  "description": "DraftKings is a digital sports entertainment and gaming company created to fuel the competitive spirits of sports fans with products across daily fantasy, regulated gaming, and digital media.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Trades on Nasdaq as DKNG."
+  }
+}

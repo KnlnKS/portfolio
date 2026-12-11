@@ -1,0 +1,13 @@
+{
+  "name": "Brilliant",
+  "status": "active",
+  "description": "Brilliant helps people excel in STEM, in less time, with more purpose and joy",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "brilliant"
+  },
+  "searched": "2026-12-11"
+}

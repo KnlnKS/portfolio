@@ -1,7 +1,9 @@
 {
   "name": "ankar.ai",
+  "description": "Ankar AI operates as a next-generation AI Intellectual Property platform.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "atomico"
   ],
   "board": {
     "ats": "ashby",

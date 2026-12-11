@@ -1,8 +1,10 @@
 {
   "name": "OpenEnglish",
   "status": "active",
+  "description": "Open English is an educational technology company focused on English language learning for the Latin American and U.S. Hispanic markets.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "redpoint"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-11"
 }

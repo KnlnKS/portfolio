@@ -1,0 +1,16 @@
+{
+  "name": "Arketa",
+  "description": "Arketa is an all-in-1 business platform designed to run and grow modern fitness businesses - from individual instructors to multi-location studios.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arketa"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to arketa.com, a live site for the studio management platform, with no acquisition mentioned."
+  }
+}

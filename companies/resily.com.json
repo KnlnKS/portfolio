@@ -1,9 +1,11 @@
 {
   "name": "Resily",
-  "status": "active",
   "description": "Resily is a provider of an information infrastructure intended to accurately grasp the situation of the entire company, centered on OKR, and promote speedy and high-quality communication.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "Advantage Risk Management (8769) bought Resily in July 2023 and announced in November 2024 it would absorb it by merger, and the domain is now a coming-soon page."
+  }
 }

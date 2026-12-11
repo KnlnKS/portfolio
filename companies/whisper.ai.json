@@ -1,0 +1,11 @@
+{
+  "name": "Whisper.ai",
+  "description": "Whisper is a team of artificial intelligence, hearing care, hardware, and software experts coming together to solve the challenge of providing better hearing.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain does not answer, and Whisper AI withdrew its hearing aid system from the market in June 2023 with refunds, with only an unverified aggregator claim of a later asset sale."
+  }
+}

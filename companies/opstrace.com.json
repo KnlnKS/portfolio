@@ -1,0 +1,10 @@
+{
+  "name": "Opstrace",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by GitLab in 2021."
+  }
+}

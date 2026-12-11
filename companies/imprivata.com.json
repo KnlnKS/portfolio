@@ -1,8 +1,10 @@
 {
   "name": "Imprivata",
   "status": "public",
+  "description": "Providing healthcare organizations globally with a security and identity platform.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-08"
 }

@@ -1,8 +1,10 @@
 {
   "name": "Sabre",
   "status": "public",
+  "description": "Technology solutions for the travel and tourism industry.",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "norwest"
   ],
   "searched": "2026-12-08"
 }

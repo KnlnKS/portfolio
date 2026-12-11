@@ -1,0 +1,13 @@
+{
+  "name": "Wyze",
+  "status": "active",
+  "description": "The next generation of accessible and affordable smart home products.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "wyzecam-com"
+  },
+  "searched": "2026-12-11"
+}

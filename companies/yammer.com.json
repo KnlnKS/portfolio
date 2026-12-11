@@ -3,6 +3,7 @@
   "status": "acquired",
   "description": "The first Enterprise Social Network, for internal company communication and collaboration.",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "kleiner-perkins"
   ]
 }

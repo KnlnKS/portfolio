@@ -1,8 +1,10 @@
 {
   "name": "Alife",
-  "description": "Alife develops artificial intelligence tools to assist physicians in increasing a patient's chances of pregnancy success. The company has a mission of helping people have healthy children and connects fertility…",
+  "status": "active",
+  "description": "Alife develops artificial intelligence tools to assist physicians in increasing a patient's chances of pregnancy success.",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08",
   "override": {

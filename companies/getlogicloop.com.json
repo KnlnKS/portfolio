@@ -1,0 +1,11 @@
+{
+  "name": "LogicLoop",
+  "description": "LogicLoop, now part of Hummingbird, empowers operations teams to set up alerts and automations on top of company data – without needing engineers. Want data superpowers? Visit logicloop.com.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Hummingbird in September 2024."
+  }
+}

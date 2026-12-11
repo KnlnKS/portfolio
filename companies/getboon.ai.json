@@ -1,0 +1,16 @@
+{
+  "name": "Boon",
+  "description": "Boon is an AI workflow platform for commercial fleets.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "boon"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at getboon.ai, and no sale or shutdown is reported."
+  }
+}

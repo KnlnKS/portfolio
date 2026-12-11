@@ -1,0 +1,11 @@
+{
+  "name": "Bravado",
+  "description": "Bravado is the community platform exclusively for sales professionals offering online tools and events that help members amplify their voices, build their personal brands, connect with other sales professionals.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain no longer resolves, and nothing is reported of it after its 2022 Series B."
+  }
+}

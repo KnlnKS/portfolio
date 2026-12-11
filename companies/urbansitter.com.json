@@ -1,0 +1,12 @@
+{
+  "name": "UrbanSitter",
+  "description": "At UrbanSitter, it's our mission to empower families and caregivers by reinventing the process of finding and booking trusted care.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live behind a bot check; UrbanSitter absorbed Kinside in 2025, and no sale of UrbanSitter is reported."
+  }
+}

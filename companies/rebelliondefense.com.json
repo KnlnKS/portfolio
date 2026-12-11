@@ -1,10 +1,11 @@
 {
   "name": "Rebellion Defense",
   "status": "active",
-  "description": "Rebellion Defense turns data into a decision advantage, developing advanced software to stay ahead of national security threats. It equips warfighters with cutting-edge capabilities to detect, deter, and outpace…",
+  "description": "Rebellion Defense turns data into a decision advantage, developing advanced software to stay ahead of national security threats.",
   "investors": [
     "insight-partners",
-    "8vc"
+    "8vc",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-10"
 }

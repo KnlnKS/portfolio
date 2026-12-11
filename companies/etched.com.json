@@ -1,11 +1,13 @@
 {
   "name": "Etched",
-  "description": "Etched builds frontier inference clusters designed to run the world’s most advanced AI models faster and more efficiently. It has pioneered technologies including Low Voltage Inference and Cluster Scale Memory, which…",
+  "status": "active",
+  "description": "Etched builds frontier inference clusters designed to run the world’s most advanced AI models faster and more efficiently.",
   "investors": [
     "sequoia",
     "ribbit-capital",
     "bain-capital-ventures",
-    "radical-ventures"
+    "radical-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

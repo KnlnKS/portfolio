@@ -1,8 +1,10 @@
 {
   "name": "Reevoai",
-  "description": "Reevo offers an integrated sales platform that supports go-to-market teams through every stage of the revenue process, from prospecting and outreach to deal closing and post-sale management. It enables users to source…",
+  "status": "active",
+  "description": "Reevo offers an integrated sales platform that supports go-to-market teams through every stage of the revenue process, from prospecting and outreach to deal closing and post-sale management.",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

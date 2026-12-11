@@ -1,7 +1,10 @@
 {
   "name": "Turnitin (iParadigms)",
+  "status": "acquired",
+  "description": "Technology to improve student writing.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "norwest"
   ],
   "override": {
     "fallback": "acquired",

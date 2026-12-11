@@ -2,7 +2,8 @@
   "name": "Manifest",
   "description": "Manifest OS enables law firms to provide legal services faster and focus on what matters by empowering them with a unified brand standard, centralized back office, and powerful AI-native software suite.",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "first-round"
   ],
   "override": {
     "fallback": "active",

@@ -1,0 +1,10 @@
+{
+  "name": "EdgeSpring",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Salesforce bought EdgeSpring in June 2013; the domain is Salesforce's own site."
+  }
+}

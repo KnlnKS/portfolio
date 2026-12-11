@@ -1,9 +1,10 @@
 {
   "name": "Glow",
-  "description": "Glow is the Endpoint AI company. As AI changes how people work, creating a new generation of risks that traditional reactive tools can’t keep up with, Glow is rethinking endpoint security from the ground up. The…",
+  "description": "Glow is the Endpoint AI company. As AI changes how people work, creating a new generation of risks that traditional reactive tools can’t keep up with, Glow is rethinking endpoint security from the ground up.",
   "investors": [
     "sequoia",
-    "index-ventures"
+    "index-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

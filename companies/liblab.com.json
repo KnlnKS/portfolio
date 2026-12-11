@@ -1,6 +1,6 @@
 {
   "name": "Liblab",
-  "description": "LibLab provides SDK-as-a-service for companies who want to have SDKs for their APIs. It generates and maintains client libraries like SDKs in multiple languages using best practices. Its core service is open source, and…",
+  "description": "LibLab provides SDK-as-a-service for companies who want to have SDKs for their APIs. It generates and maintains client libraries like SDKs in multiple languages using best practices.",
   "investors": [
     "insight-partners"
   ],

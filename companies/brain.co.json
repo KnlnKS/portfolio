@@ -1,0 +1,13 @@
+{
+  "name": "Brain Co.",
+  "status": "active",
+  "description": "Bringing AI to the world's most important institutions",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "brainco"
+  },
+  "searched": "2026-12-11"
+}

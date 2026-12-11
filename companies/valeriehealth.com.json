@@ -1,9 +1,10 @@
 {
   "name": "Valerie Health",
   "status": "active",
-  "description": "Developer of an AI-based healthcare operations tool designed to improve the performance of specialty practices. The company's AI tool streamlines operations and improves profitability, revenue management, and patient…",
+  "description": "Developer of an AI-based healthcare operations tool designed to improve the performance of specialty practices.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

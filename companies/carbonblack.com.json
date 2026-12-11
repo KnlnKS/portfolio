@@ -1,0 +1,10 @@
+{
+  "name": "Carbon Black",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Carbon Black went public as CBLK and was then acquired by VMware in 2019."
+  }
+}

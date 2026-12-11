@@ -1,12 +1,13 @@
 {
   "name": "Netlify",
   "status": "active",
-  "description": "Netlify is enabling a new de-coupled web architecture via unique infrastructure that provides consolidated workflows for developers and business a like. All the different services needed to create global high-performant…",
+  "description": "Netlify is enabling a new de-coupled web architecture via unique infrastructure that provides consolidated workflows for developers and business a like.",
   "investors": [
     "a16z",
     "menlo-ventures",
     "bessemer",
-    "bond"
+    "bond",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

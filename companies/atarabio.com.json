@@ -1,0 +1,11 @@
+{
+  "name": "Atara Bio",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Atara Biotherapeutics trades on Nasdaq as ATRA and reported third-quarter 2026 results on 10 November 2026."
+  }
+}

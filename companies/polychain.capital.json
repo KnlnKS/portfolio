@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Polychain Capital manages the world's premier blockchain asset hedge fund. Polychain Capital is committed to exceptional returns for investors through actively managed portfolios of these blockchain assets.",
   "investors": [
-    "a16z"
+    "a16z",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

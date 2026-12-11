@@ -1,0 +1,16 @@
+{
+  "name": "Dune Analytics",
+  "description": "Instantly create and share analysis of Ethereum data. Smart contract data is converted to a human-readable format that can be queried with SQL.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dune"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Dune's site is live at duneanalytics.com, and no sale or shutdown is reported."
+  }
+}

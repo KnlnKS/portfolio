@@ -1,0 +1,17 @@
+{
+  "name": "Amari",
+  "description": "Amari AI equips global brokerages with the autonomous entry infrastructure needed to thrive in a volatile trade market.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "amari"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
+}

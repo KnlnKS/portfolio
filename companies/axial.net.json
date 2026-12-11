@@ -1,0 +1,16 @@
+{
+  "name": "Axial",
+  "description": "Axial is the trusted financial technology platform for business owners and their M&A advisors to safely and intelligently research, connect and transact with strategic and financial capital partners.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "axial"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site answers behind a bot check and it published Q1 and Q2 2026 deal rankings as an independent platform, with at most a private-equity ownership stake reported."
+  }
+}

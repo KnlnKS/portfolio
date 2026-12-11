@@ -1,0 +1,11 @@
+{
+  "name": "TruSignal",
+  "description": "TruSignal uses AI-powered predictive scoring to make big data actionable for a people-based approach to martech.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "TransUnion agreed to buy TruSignal in May 2019 per its newsroom and trade press, and the old domain only serves a mismatched hosting certificate."
+  }
+}

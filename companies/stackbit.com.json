@@ -1,0 +1,11 @@
+{
+  "name": "Stackbit",
+  "description": "Stackbit is powering the modern, composable web stack. Enterprise customers (TELUS, Takeda, Wellster, Abodu) and their award-winning agency partners (AKQA, Novvum, Rangle, Havas, Appnovation, Apply) use Stackbit's Site…",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Netlify in 2022."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Otis",
+  "status": "active",
+  "description": "Otis lets anyone invest in cultural assets.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "public"
+  },
+  "searched": "2026-12-11"
+}

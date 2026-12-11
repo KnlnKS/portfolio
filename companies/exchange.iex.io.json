@@ -1,10 +1,7 @@
 {
   "name": "IEX",
   "description": "Moving finance forward as a stock exchange designed to deliver high-performance results for all investors.",
-  "investors": [
-    "bain-capital-ventures",
-    "iconiq"
-  ],
+  "investors": [],
   "board": {
     "ats": "greenhouse",
     "board": "iex"

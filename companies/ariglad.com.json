@@ -1,9 +1,8 @@
 {
   "name": "Ariglad",
-  "status": "active",
+  "status": "acquired",
   "description": "Knowledge base maintenance on auto-pilot",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

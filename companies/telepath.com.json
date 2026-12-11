@@ -1,0 +1,11 @@
+{
+  "name": "Telepath",
+  "description": "Telepath is a new kind of social network.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Telepath announced it was shutting down its social network; the domain now hosts an unrelated AI research site."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Matchpoint Therapeutics",
+  "status": "active",
+  "description": "Biotechnology company pioneering the discovery of precision covalent medicines.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "matchpointtx"
+  },
+  "searched": "2026-12-11"
+}

@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Autonomous, real-time AI medical scribe and clinical workflow platform",
   "investors": [
-    "a16z"
+    "a16z",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

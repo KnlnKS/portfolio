@@ -4,7 +4,8 @@
   "description": "Investment management platform",
   "investors": [
     "ribbit-capital",
-    "felicis"
+    "felicis",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

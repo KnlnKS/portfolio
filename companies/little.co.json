@@ -1,0 +1,12 @@
+{
+  "name": "Stealth",
+  "description": "We’re building the next generation of the TV operating system, reimagining the experience at the intersection of television, streaming, and how people discover and search.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a waitlist page for a new product, and no sale or shutdown was found though little public information exists."
+  }
+}

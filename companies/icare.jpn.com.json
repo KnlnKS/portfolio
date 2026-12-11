@@ -1,9 +1,12 @@
 {
   "name": "Carely",
-  "status": "active",
   "description": "iCARE provides an employee healthcare management service.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to icare-carely.co.jp, the live site of iCARE Inc., with no sale or shutdown noted."
+  }
 }

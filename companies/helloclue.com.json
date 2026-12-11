@@ -1,0 +1,13 @@
+{
+  "name": "Clue",
+  "status": "active",
+  "description": "Clue is a cycle tracking app that gives personal insights into female health.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "helloclue"
+  },
+  "searched": "2026-12-11"
+}

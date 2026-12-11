@@ -1,7 +1,7 @@
 {
   "name": "BrowserStack",
   "status": "active",
-  "description": "BrowserStack is a software testing platform that runs more than two million tests per day across 15 global data centers. It enables Microsoft, Twitter, Barclays, Expedia, and more than 25,000 customers to produce…",
+  "description": "BrowserStack is a software testing platform that runs more than two million tests per day across 15 global data centers.",
   "investors": [
     "insight-partners",
     "accel",

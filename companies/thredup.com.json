@@ -1,0 +1,12 @@
+{
+  "name": "thredUP",
+  "description": "thredUP is the world’s largest fashion resale platform, inspiring a new generation to think secondhand first.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Trades on Nasdaq as TDUP since its 2021 IPO."
+  }
+}

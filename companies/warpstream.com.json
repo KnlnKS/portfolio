@@ -3,6 +3,7 @@
   "status": "acquired",
   "description": "Cloud-native data streaming infrastructure.",
   "investors": [
-    "greylock"
+    "greylock",
+    "amplify-partners"
   ]
 }

@@ -1,9 +1,10 @@
 {
   "name": "Beyond Meat",
   "status": "public",
-  "description": "Beyond Meat’s mission is to create mass-market solutions that perfectly replace animal protein with plant protein. Beyond Meat is dedicated to improving human health, positively impacting climate change, conserving…",
+  "description": "Beyond Meat’s mission is to create mass-market solutions that perfectly replace animal protein with plant protein.",
   "investors": [
-    "obvious-ventures"
+    "obvious-ventures",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08"
 }

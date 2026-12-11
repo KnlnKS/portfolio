@@ -1,0 +1,14 @@
+{
+  "name": "DataLane",
+  "status": "active",
+  "description": "DataLane is building the identity platform for the local economy, mapping every local business in America so companies can find and verify real owners.",
+  "investors": [
+    "amplify-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "datalane"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

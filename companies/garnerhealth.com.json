@@ -1,7 +1,10 @@
 {
   "name": "Garner Health",
+  "status": "active",
+  "description": "Improving the quality of American healthcare",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

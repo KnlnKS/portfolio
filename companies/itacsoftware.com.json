@@ -1,0 +1,11 @@
+{
+  "name": "iTAC Software",
+  "description": "Provides Internet-enabled information and communication technologies for the manufacturing industry.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Dürr AG in December 2015."
+  }
+}

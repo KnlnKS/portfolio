@@ -1,9 +1,10 @@
 {
   "name": "Celona",
   "status": "active",
-  "description": "Celona, provider of an innovative networking platform for enterprise 5G, enables new generation of AI-powered business critical apps at work and helps organizations accelerate their digital transformation journey.…",
+  "description": "Celona, provider of an innovative networking platform for enterprise 5G, enables new generation of AI-powered business critical apps at work and helps organizations accelerate their digital transformation journey.",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "norwest"
   ],
   "searched": "2026-12-08"
 }

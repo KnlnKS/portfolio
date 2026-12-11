@@ -1,0 +1,11 @@
+{
+  "name": "CodeSandbox",
+  "description": "CodeSandbox provides instant cloud development environments that keep developers in flow.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Kleiner's caption is the buyer; Together AI acquired CodeSandbox in December 2024."
+  }
+}

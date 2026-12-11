@@ -1,12 +1,14 @@
 {
   "name": "Suno",
   "status": "active",
-  "description": "Suno is building a future where anyone can make great music. Whether you're a shower singer or a charting artist, we break barriers between you and the song you dream of making. No instrument needed, just imagination.…",
+  "description": "Suno is building a future where anyone can make great music. Whether you're a shower singer or a charting artist, we break barriers between you and the song you dream of making. No instrument needed, just imagination.",
   "investors": [
     "lightspeed",
     "menlo-ventures",
     "nventures",
-    "bond"
+    "bond",
+    "ivp",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

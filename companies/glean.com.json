@@ -1,14 +1,17 @@
 {
   "name": "Glean",
   "status": "active",
-  "description": "Glean is the work assistant with intuition. It brings all your company’s knowledge together, so you can search for exactly what you need and discover the things you should know. Glean searches across all your company’s…",
+  "description": "Glean is the work assistant with intuition. It brings all your company’s knowledge together, so you can search for exactly what you need and discover the things you should know.",
   "investors": [
     "sequoia",
     "lightspeed",
     "general-catalyst",
     "craft-ventures",
     "coatue",
-    "iconiq"
+    "iconiq",
+    "kleiner-perkins",
+    "ivp",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,0 +1,11 @@
+{
+  "name": "Abstract",
+  "description": "Abstract started from a question. Specifically, \"Why don't designers have proper version control?\" And so our first product was born: a tool to manage, version, and document design files in one place.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Adobe acquired Abstract Notebooks (the design version control tool) in January 2022."
+  }
+}

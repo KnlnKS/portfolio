@@ -1,10 +1,10 @@
 {
   "name": "Invisible AI",
-  "description": "Invisible AI is a next-generation computer vision company that offers a no-code, edge-based visual intelligence platform to improve quality, productivity, and safety in manufacturing industries. Its low-bandwidth and…",
+  "description": "Invisible AI is a next-generation computer vision company that offers a no-code, edge-based visual intelligence platform to improve quality, productivity, and safety in manufacturing industries.",
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current manufacturing vision products, and no sale or shutdown was found."

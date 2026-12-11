@@ -1,11 +1,12 @@
 {
   "name": "Assort Health",
   "status": "active",
-  "description": "Since its launch in 2023, Assort Health now handles millions of inbound calls on behalf of its customers without the need for human intervention. Assort today can replace phone, SMS, and web patient interactions with AI…",
+  "description": "Since its launch in 2023, Assort Health now handles millions of inbound calls on behalf of its customers without the need for human intervention.",
   "investors": [
     "lightspeed",
     "menlo-ventures",
-    "felicis"
+    "felicis",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

@@ -1,8 +1,10 @@
 {
   "name": "Shriram Finance Limited",
-  "description": "Shriram Finance is the country’s one of the biggest retail NBFC offering credit solutions for commercial vehicles, two-wheeler loans, car loans, gold loans, personal and small business loans. We are part of the 50 year…",
+  "status": "public",
+  "description": "Shriram Finance is the country’s one of the biggest retail NBFC offering credit solutions for commercial vehicles, two-wheeler loans, car loans, gold loans, personal and small business loans.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "norwest"
   ],
   "searched": "2026-12-08",
   "override": {

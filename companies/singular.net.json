@@ -1,9 +1,10 @@
 {
   "name": "Singular",
   "status": "active",
-  "description": "Singular is a marketing intelligence platform that unifies marketing analytics, giving marketers actionable insights from previously siloed data. By connecting upper funnel marketing data with lower-funnel attribution…",
+  "description": "Singular is a marketing intelligence platform that unifies marketing analytics, giving marketers actionable insights from previously siloed data.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",

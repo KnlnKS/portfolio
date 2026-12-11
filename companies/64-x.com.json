@@ -1,0 +1,11 @@
+{
+  "name": "64x",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to 64xbio.com, the live site of 64x Bio, which shows a recent product launch and no sale."
+  }
+}

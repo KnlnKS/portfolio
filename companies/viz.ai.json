@@ -1,12 +1,13 @@
 {
   "name": "viz.ai",
   "status": "active",
-  "description": "Viz.ai is a healthcare AI company founded in 2016 that uses artificial intelligence to accelerate care coordination and reduce delays between patients and life-saving treatments. The company has developed over 50…",
+  "description": "Viz.ai is a healthcare AI company founded in 2016 that uses artificial intelligence to accelerate care coordination and reduce delays between patients and life-saving treatments.",
   "investors": [
     "insight-partners",
     "gv",
     "threshold-ventures",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

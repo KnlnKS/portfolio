@@ -1,0 +1,11 @@
+{
+  "name": "Compaq Computer Corporation",
+  "description": "Bringing portable computing to the world",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Compaq merged into HP in May 2002, and the domain now belongs to Hewlett Packard Enterprise."
+  }
+}

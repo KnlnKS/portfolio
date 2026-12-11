@@ -1,9 +1,11 @@
 {
   "name": "Clari",
-  "description": "Clari’s revenue operations platform uses AI to automatically harvest data from multiple enterprise systems across the entire revenue process, with the goal of creating transparency. Their end-to-end sales analytics and…",
+  "status": "acquired",
+  "description": "Clari’s revenue operations platform uses AI to automatically harvest data from multiple enterprise systems across the entire revenue process, with the goal of creating transparency.",
   "investors": [
     "sequoia",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "sapphire-ventures"
   ],
   "override": {
     "fallback": "acquired",

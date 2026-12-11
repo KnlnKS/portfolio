@@ -1,9 +1,10 @@
 {
   "name": "Apple",
   "status": "public",
-  "description": "Apple revolutionized personal technology with the Macintosh in 1984. It has repeatedly transformed the way humans interact with computers with the iPhone, iPod, MacBook, iMac and other products. Today it is the largest…",
+  "description": "Apple revolutionized personal technology with the Macintosh in 1984. It has repeatedly transformed the way humans interact with computers with the iPhone, iPod, MacBook, iMac and other products.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08"
 }

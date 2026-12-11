@@ -1,0 +1,14 @@
+{
+  "name": "Sublime Security",
+  "status": "active",
+  "description": "The new standard for email security",
+  "investors": [
+    "ivp"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sublime-security"
+  },
+  "guessed": true,
+  "searched": "2026-12-11"
+}

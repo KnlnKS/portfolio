@@ -1,0 +1,13 @@
+{
+  "name": "Meroxa",
+  "status": "active",
+  "description": "Meroxa is a data streaming platform designed to create a real-time data infrastructure.",
+  "investors": [
+    "amplify-partners"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "meroxa"
+  },
+  "searched": "2026-12-11"
+}

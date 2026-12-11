@@ -1,0 +1,14 @@
+{
+  "name": "Legion",
+  "status": "active",
+  "description": "Legion Technologies delivers the industry’s most innovative workforce management platform. It enables businesses to maximize labor efficiency and employee engagement simultaneously.",
+  "investors": [
+    "first-round",
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "legion"
+  },
+  "searched": "2026-12-11"
+}

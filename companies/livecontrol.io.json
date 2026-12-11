@@ -1,8 +1,10 @@
 {
   "name": "LiveControl",
   "status": "active",
+  "description": "Whether it's university conferences, government meetings, or worship services, LiveControl has become the premier, full service solution for producing live video.",
   "investors": [
-    "coatue"
+    "coatue",
+    "first-round"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-11"
 }

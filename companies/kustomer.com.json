@@ -1,10 +1,12 @@
 {
   "name": "Kustomer",
   "status": "active",
-  "description": "Kustomer is the omnichannel SaaS CRM platform reimagining enterprise customer service to deliver standout experiences. It scales to meet the needs of any contact center and business by unifying data from multiple…",
+  "description": "Kustomer is the omnichannel SaaS CRM platform reimagining enterprise customer service to deliver standout experiences.",
   "investors": [
     "battery-ventures",
-    "coatue"
+    "coatue",
+    "redpoint",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",

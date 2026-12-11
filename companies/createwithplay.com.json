@@ -1,0 +1,11 @@
+{
+  "name": "Play",
+  "description": "The first native iOS design tool built for creating mobile products. Design, prototype, and collaborate directly from your phone.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Apple acquired assets of Play's developer Rabbit 3 Times in 2026 and the apps were wound down."
+  }
+}

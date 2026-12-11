@@ -1,8 +1,10 @@
 {
   "name": "fermyon",
+  "status": "acquired",
   "description": "Fermyon Technologies is a software development company building the next wave of cloud compute, powered by WebAssembly.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "amplify-partners"
   ],
   "override": {
     "fallback": "acquired",

@@ -1,0 +1,16 @@
+{
+  "name": "Better Mortgage",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "better-mortgage"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Trades on Nasdaq as BETR (Better Home & Finance Holding Company) and reported quarterly results in 2026."
+  }
+}

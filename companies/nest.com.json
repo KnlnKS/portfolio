@@ -1,9 +1,10 @@
 {
   "name": "Nest",
   "status": "acquired",
-  "description": "Nest reinvents unloved but important home products, like the thermostat and smoke alarm. The company focuses on delighting customers with simple, beautiful and thoughtful hardware, software and services. The Nest…",
+  "description": "Nest reinvents unloved but important home products, like the thermostat and smoke alarm. The company focuses on delighting customers with simple, beautiful and thoughtful hardware, software and services.",
   "investors": [
     "lightspeed",
-    "gv"
+    "gv",
+    "kleiner-perkins"
   ]
 }

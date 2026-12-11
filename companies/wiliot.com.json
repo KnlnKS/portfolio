@@ -1,0 +1,13 @@
+{
+  "name": "Wiliot",
+  "status": "active",
+  "description": "Battery-free Bluetooth technology for the IoT market.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "wiliot/f6.003"
+  },
+  "searched": "2026-12-11"
+}

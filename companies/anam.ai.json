@@ -1,0 +1,17 @@
+{
+  "name": "Anam",
+  "description": "Anam is building lifelike AI personas indistinguishable from real people, powering sales agents and enablement tools that drive conversion and adoption.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "anam"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and it is a venture-backed startup with no reported sale or shutdown."
+  }
+}

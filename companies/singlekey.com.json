@@ -1,0 +1,12 @@
+{
+  "name": "SingleKey",
+  "description": "SingleKey is a start-up fintech company based in Toronto, Ontario.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site answers (403 to automated requests, forwarding to singlekey.com/en-us), and 2025 news shows it operating with no sale reported."
+  }
+}

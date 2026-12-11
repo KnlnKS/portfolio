@@ -1,7 +1,7 @@
 {
   "name": "Replay",
   "status": "active",
-  "description": "Replay is a browser that records all of the contexts needed to fix bugs faster. It enables team members to jump to any point in the execution, add Console logs on the fly, and squash bugs. It was founded in 2021 and is…",
+  "description": "Replay is a browser that records all of the contexts needed to fix bugs faster. It enables team members to jump to any point in the execution, add Console logs on the fly, and squash bugs.",
   "investors": [
     "a16z"
   ],

@@ -1,0 +1,16 @@
+{
+  "name": "Alt",
+  "description": "At Alt, we’re on a mission to unlock the value of alternative assets, and looking for talented people who share our vision. Our platform enables users to sell, buy, value, and securely store their collectible cards.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alt"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to alt.xyz, the same collectibles company's live site, and 2026 news reports it raising funding with no sale reported."
+  }
+}

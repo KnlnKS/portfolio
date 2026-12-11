@@ -1,8 +1,10 @@
 {
   "name": "TuneIn",
-  "description": "TuneIn, the world’s leading live audio service, brings together live radio, sports, news, music, podcasts, and audiobooks from around the globe. With more than 75 million monthly active users, TuneIn is one of the most…",
+  "status": "active",
+  "description": "TuneIn, the world’s leading live audio service, brings together live radio, sports, news, music, podcasts, and audiobooks from around the globe.",
   "investors": [
-    "gv"
+    "gv",
+    "ivp"
   ],
   "searched": "2026-12-08",
   "override": {

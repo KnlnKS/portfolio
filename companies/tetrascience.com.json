@@ -1,10 +1,11 @@
 {
   "name": "TetraScience",
   "status": "active",
-  "description": "TetraScience is the Scientific Data and AI Company building Tetra OS, the operating system for scientific intelligence. Tetra OS integrates the Data Foundry, Use Case Factory, Tetra AI, and Sciborgs into a single,…",
+  "description": "TetraScience is the Scientific Data and AI Company building Tetra OS, the operating system for scientific intelligence.",
   "investors": [
     "insight-partners",
-    "y-combinator"
+    "y-combinator",
+    "first-round"
   ],
   "searched": "2026-12-10"
 }

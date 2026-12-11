@@ -1,0 +1,9 @@
+{
+  "name": "Bitbison",
+  "status": "active",
+  "description": "Bitbison catches software supply chain attacks before release by analyzing build activity and blocking releases that fail security checks.",
+  "investors": [
+    "amplify-partners"
+  ],
+  "searched": "2026-12-11"
+}

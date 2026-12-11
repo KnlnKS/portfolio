@@ -1,0 +1,13 @@
+{
+  "name": "Newsela",
+  "status": "active",
+  "description": "Newsela is a fast-growing education technology startup with a single ambitious goal: Meaningful classroom learning for every student.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "newsela"
+  },
+  "searched": "2026-12-11"
+}

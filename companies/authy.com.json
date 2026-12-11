@@ -1,7 +1,7 @@
 {
   "name": "Authy",
   "status": "acquired",
-  "description": "Authy provides an API for developers to customize the user experience when adding two-factor authentication and multiple add-ons for apps. Authy provides a two-factor authentication smartphone application for consumers,…",
+  "description": "Authy provides an API for developers to customize the user experience when adding two-factor authentication and multiple add-ons for apps.",
   "investors": [
     "a16z",
     "y-combinator"

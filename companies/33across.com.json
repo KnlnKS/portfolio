@@ -1,0 +1,12 @@
+{
+  "name": "33Across",
+  "description": "33Across is a technology company focused on solving the challenge of consumer attention for automated advertising.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site answers behind a bot check, it announced a Valpak partnership in March 2026, and although a sale process was reported no completed sale was found."
+  }
+}

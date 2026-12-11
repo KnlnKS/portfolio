@@ -1,10 +1,12 @@
 {
   "name": "TaxBit",
   "status": "active",
-  "description": "TaxBit is a cryptocurrency tax and accounting software that automates tax calculations and reports on cryptocurrency transactions. With TaxBit, users can link their exchanges and wallets to seamlessly pull their…",
+  "description": "TaxBit is a cryptocurrency tax and accounting software that automates tax calculations and reports on cryptocurrency transactions.",
   "investors": [
     "insight-partners",
-    "ribbit-capital"
+    "ribbit-capital",
+    "ivp",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

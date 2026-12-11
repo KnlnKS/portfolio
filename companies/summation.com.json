@@ -1,0 +1,13 @@
+{
+  "name": "Summation",
+  "status": "active",
+  "description": "AI analyst",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "summation"
+  },
+  "searched": "2026-12-11"
+}

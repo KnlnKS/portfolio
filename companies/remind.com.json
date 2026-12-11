@@ -1,0 +1,12 @@
+{
+  "name": "Remind",
+  "description": "Remind is a communication platform that reaches students and families where they are. We believe that relationships drive success in education, and we’re building a platform that supports learning wherever it happens.",
+  "investors": [
+    "kleiner-perkins",
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by ParentSquare in late 2023, and Remind's own site now points to ParentSquare."
+  }
+}

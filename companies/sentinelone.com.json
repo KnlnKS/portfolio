@@ -1,9 +1,10 @@
 {
   "name": "sentinelone",
-  "description": "SentinelOne is a cybersecurity company that delivers autonomous, AI-powered solutions for preventing, detecting, and responding to cyber threats across endpoints, cloud workloads, identities, and data. Its flagship…",
+  "description": "SentinelOne is a cybersecurity company that delivers autonomous, AI-powered solutions for preventing, detecting, and responding to cyber threats across endpoints, cloud workloads, identities, and data.",
   "investors": [
     "insight-partners",
-    "accel"
+    "accel",
+    "redpoint"
   ],
   "searched": "2026-12-08",
   "override": {

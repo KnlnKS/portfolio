@@ -13,6 +13,7 @@ import { WEBSITES } from "../overrides.ts";
 import { remembered } from "../store.ts";
 import type { Store } from "../store.ts";
 import { domainOf, squash } from "../url.ts";
+import type { ConsiderBoards } from "./consider.ts";
 
 export const ConsiderListing = Schema.Struct({
   board: Schema.String,
@@ -36,7 +37,7 @@ export interface VcConnector {
   readonly portfolio: Effect.Effect<
     readonly PortfolioCompany[],
     SourceError,
-    HttpClient.HttpClient | Store
+    HttpClient.HttpClient | Store | ConsiderBoards
   >;
 }
 
@@ -74,7 +75,7 @@ export const statusOf = (word = "") => WORDS[word.trim().toLowerCase()];
 
 const ACQUIRED = /\b(?:ac?quired|acquisition|m&a|merged)\b/iu;
 const PUBLIC = /\b(?:ipo|public(?:ly)?)\b/iu;
-const TICKER = /^\s*[A-Z]+:/u;
+const TICKER = /^\s*(?:[A-Z]+|Nasdaq):/u;
 
 export const exitIn = (prose = ""): CompanyStatus | undefined =>
   (ACQUIRED.test(prose) && "acquired") ||
@@ -108,7 +109,7 @@ export const withBoard = <R1, R2>(
         paired.add(own);
         return {
           ...company,
-          description: own.description ?? company.description,
+          description: own.description || company.description,
           name: own.name,
           status: own.status ?? company.status,
           website: company.website ?? own.website,

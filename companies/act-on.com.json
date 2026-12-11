@@ -1,0 +1,11 @@
+{
+  "name": "Act-On Software",
+  "description": "AI-driven marketing automation to create, measure, and refine campaigns faster.",
+  "investors": [
+    "norwest"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Banzai International in 2025 in a deal valued around $53 million."
+  }
+}

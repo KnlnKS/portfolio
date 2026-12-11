@@ -1,0 +1,16 @@
+{
+  "name": "LightForce",
+  "description": "What is the future of orthodontics? We believe that the future is what happens When medicine, art, and technology converge. The patient is at the center of every decision, So the standard is raised to personalized care.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lightforceorthodontics"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

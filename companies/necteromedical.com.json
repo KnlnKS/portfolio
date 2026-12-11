@@ -1,0 +1,12 @@
+{
+  "name": "Nectero Medical",
+  "description": "Nectero Therapeutics, the operating name (DBA) of Nectero Medical, Inc., is a clinical-stage biotech company pioneering novel therapies with the potential to treat aneurysmal disease and improve patients’ lives.",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to necterotherapeutics.com, whose footer names Nectero Medical, Inc. (DBA Nectero Therapeutics) with a 2026 copyright, and no sale or shutdown is reported."
+  }
+}

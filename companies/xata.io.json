@@ -1,7 +1,9 @@
 {
   "name": "Xata",
+  "description": "Xata is the go-to serverless database that feels like a spreadsheet.",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "redpoint"
   ],
   "searched": "2026-12-08",
   "override": {

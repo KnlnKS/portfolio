@@ -1,7 +1,12 @@
 {
   "name": "LendingClub",
+  "status": "public",
+  "description": "Lending Club is an online marketplace for creditworthy borrowers and savvy investors.",
   "investors": [
-    "coatue"
+    "coatue",
+    "kleiner-perkins",
+    "union-square-ventures",
+    "norwest"
   ],
   "searched": "2026-12-08",
   "override": {

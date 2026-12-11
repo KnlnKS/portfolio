@@ -1,10 +1,11 @@
 {
   "name": "Alteryx",
-  "status": "active",
-  "description": "Alteryx provides an enterprise analytics and automation platform. Its products enable organizations to prepare and integrate data, automate analytical workflows, build predictive models, generate insights, and use…",
+  "status": "public",
+  "description": "Alteryx provides an enterprise analytics and automation platform.",
   "investors": [
     "insight-partners",
-    "iconiq"
+    "iconiq",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-08"
 }

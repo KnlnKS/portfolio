@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Propel’s mission is to enable Americans with low income to improve their financial health. Propel’s free app, Providers (formerly Fresh EBT), is used by over five million Americans across the country each month.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

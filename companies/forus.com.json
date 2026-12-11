@@ -1,12 +1,13 @@
 {
   "name": "Forus",
   "status": "active",
-  "description": "Forus accelerates medicine for the people who need it, prescribe it, and create it. We are building the AI-powered network that connects doctors, pharmacies, payers, and biopharma to bring new science to patients.…",
+  "description": "Forus accelerates medicine for the people who need it, prescribe it, and create it. We are building the AI-powered network that connects doctors, pharmacies, payers, and biopharma to bring new science to patients.",
   "investors": [
     "general-catalyst",
     "bain-capital-ventures",
     "accel",
-    "thrive-capital"
+    "thrive-capital",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

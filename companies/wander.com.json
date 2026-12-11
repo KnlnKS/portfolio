@@ -1,0 +1,16 @@
+{
+  "name": "Wander",
+  "description": "Wander is a network of smart homes in empowering places.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "wander"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at wander.com as Wander.com, Inc. with a 2026 copyright and no sale notice."
+  }
+}

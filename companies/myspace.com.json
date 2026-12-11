@@ -1,0 +1,11 @@
+{
+  "name": "MySpace",
+  "description": "MySpace is a social networking site that enables members to make friends, write blog posts, add music, and customize their MySpace pages.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "News Corp acquired MySpace in 2005, and Specific Media bought it in 2011."
+  }
+}

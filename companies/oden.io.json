@@ -1,0 +1,16 @@
+{
+  "name": "Oden Technologies",
+  "description": "Oden Technologies creates data capture and analytics platforms that can monitor and optimize production in real-time from any device.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "oden-technologies"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Oden raised a 28.5 million dollar Series B in 2024 and no acquisition is reported."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Spreadsheet.com",
+  "description": "Spreadsheet.com is a collaborative work management system now owned by Veeva Systems and no longer available as a public service.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Veeva Systems and no longer offered as a public service."
+  }
+}

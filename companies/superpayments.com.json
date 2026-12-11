@@ -3,7 +3,8 @@
   "status": "active",
   "description": "Closed loop payments system",
   "investors": [
-    "accel"
+    "accel",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

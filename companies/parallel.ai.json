@@ -1,10 +1,13 @@
 {
   "name": "Parallel Web Systems",
+  "status": "active",
   "description": "Parallel Web Systems is the highest accuracy web search for your AI.",
   "investors": [
     "sequoia",
     "khosla-ventures",
-    "index-ventures"
+    "index-ventures",
+    "kleiner-perkins",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

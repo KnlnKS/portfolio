@@ -1,0 +1,16 @@
+{
+  "name": "Highlight",
+  "description": "Highlight is the definitive product intelligence platform delivering fast, meaningful insights throughout the innovation lifecycle, enabling brands to create products people love.",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "highlight-careers"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as a CPG product testing platform, and the LaunchDarkly deal in 2025 was for a different company (highlight.io)."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Avo",
+  "description": "Avo is defining the future of the community in the workplace.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain no longer resolves and the Avo office-delivery startup ceased operating in 2024 after mass layoffs in 2022."
+  }
+}

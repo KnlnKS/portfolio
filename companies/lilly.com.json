@@ -1,0 +1,10 @@
+{
+  "name": "ARMO BioSciences",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Eli Lilly acquired ARMO BioSciences in 2018."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ask.com",
+  "description": "Ask.com is a provider of an online search engine that is focused on providing answers to questions, blending search with answers from real people using a specialized routing technology.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Ask Jeeves was acquired by IAC in 2005."
+  }
+}

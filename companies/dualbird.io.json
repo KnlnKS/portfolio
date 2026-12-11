@@ -1,6 +1,6 @@
 {
   "name": "DualBird",
-  "description": "DualBird is a data and AI infrastructure company that accelerates existing Apache Spark and Iceberg deployments with cloud-native, hardware-grade acceleration — no code changes or migration required. Founded by veterans…",
+  "description": "DualBird is a data and AI infrastructure company that accelerates existing Apache Spark and Iceberg deployments with cloud-native, hardware-grade acceleration — no code changes or migration required.",
   "investors": [
     "lightspeed"
   ],

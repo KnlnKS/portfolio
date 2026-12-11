@@ -1,9 +1,11 @@
 {
   "name": "Silverline",
-  "status": "active",
-  "description": "Silverline creates rewarding experiences for our team, our clients, and the world we live in. We tailor digital transformation solutions to meet your specific needs by leveraging insights acquired through 10+ years in…",
+  "description": "Silverline creates rewarding experiences for our team, our clients, and the world we live in.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "fallback": "acquired",
+    "why": "The live site brands the firm as Mphasis Silverline throughout, showing Mphasis bought Silverline."
+  }
 }

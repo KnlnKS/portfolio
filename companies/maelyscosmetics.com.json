@@ -1,0 +1,13 @@
+{
+  "name": "MAËLYS",
+  "status": "active",
+  "description": "A prestige, DTC body-care brand offering clinically proven formulas that visibly sculpt and smooth, helping customers feel confident in their skin.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "maelyscosmetics/68.002"
+  },
+  "searched": "2026-12-11"
+}

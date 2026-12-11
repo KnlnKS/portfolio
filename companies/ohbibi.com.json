@@ -1,0 +1,12 @@
+{
+  "name": "Oh BiBi",
+  "description": "Oh BiBi Games is a French mobile games studio. It was founded by Stanislas Dewavrin and Martial Valery, who had both previously worked on GAMeloft’s hits Minion Rush and Asphalt.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The Paris studio is still operating with 2026 projects reported, and no sale is reported."
+  }
+}

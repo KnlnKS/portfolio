@@ -1,7 +1,9 @@
 {
   "name": "Currencycloud",
   "status": "acquired",
+  "description": "Acquired by Visa (2021)",
   "investors": [
-    "gv"
+    "gv",
+    "sapphire-ventures"
   ]
 }

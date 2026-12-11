@@ -1,9 +1,10 @@
 {
   "name": "Oracle",
   "status": "public",
-  "description": "For decades, Oracle has engineered integrated hardware and software systems for some of the largest companies in the world. Oracle optimizes cloud monitoring and storage, develops databases and enterprises, and provides…",
+  "description": "For decades, Oracle has engineered integrated hardware and software systems for some of the largest companies in the world.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08"
 }

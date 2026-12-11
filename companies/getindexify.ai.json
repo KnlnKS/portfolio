@@ -1,0 +1,16 @@
+{
+  "name": "Indexify",
+  "description": "TensorLake is building Indexify, a streaming ETL engine for building LLM applications, which uses Retrieval Augmented Generation.",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "tensorlake"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "The domain forwards to tensorlake.ai, the live site of Indexify's maker TensorLake, and no sale or shutdown is reported."
+  }
+}

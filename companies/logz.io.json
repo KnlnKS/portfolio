@@ -1,7 +1,7 @@
 {
   "name": "Logz.io",
   "status": "active",
-  "description": "Logz.io provides an intelligent and scalable machine data analytics platform built on ELK and Grafana. Designed for monitoring modern applications, Logz.io combines cloud-native simplicity and scalability with…",
+  "description": "Logz.io provides an intelligent and scalable machine data analytics platform built on ELK and Grafana.",
   "investors": [
     "general-catalyst"
   ],

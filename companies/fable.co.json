@@ -1,0 +1,12 @@
+{
+  "name": "Fable",
+  "description": "Fable is a social platform built for people who enjoy books and stories.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at fable.co, and no sale or shutdown is reported."
+  }
+}

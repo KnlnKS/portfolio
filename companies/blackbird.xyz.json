@@ -1,8 +1,10 @@
 {
   "name": "Blackbird.xyz",
   "status": "active",
+  "description": "Blackbird is the loyalty company that rewards people who love restaurants.",
   "investors": [
-    "a16z"
+    "a16z",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

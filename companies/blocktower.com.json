@@ -1,0 +1,11 @@
+{
+  "name": "BlockTower Capital",
+  "description": "BlockTower is an institutional investment firm, applying professional trading, venture investing, credit underwriting, and portfolio management to digital and traditional assets.",
+  "investors": [
+    "union-square-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "The domain redirects to Arca, which acquired BlockTower; the announcement says BlockTower became Arca on April 30, 2025."
+  }
+}

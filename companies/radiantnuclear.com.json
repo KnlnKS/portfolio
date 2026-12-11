@@ -1,10 +1,11 @@
 {
   "name": "Radiant",
   "status": "active",
-  "description": "Radiant develops a portable and zero-emissions power source that works anywhere. Its patented portable nuclear microreactor is the brainchild of former SpaceX engineers who have experience quickly bringing real products…",
+  "description": "Radiant develops a portable and zero-emissions power source that works anywhere.",
   "investors": [
     "a16z",
-    "felicis"
+    "felicis",
+    "union-square-ventures"
   ],
   "override": {
     "board": {

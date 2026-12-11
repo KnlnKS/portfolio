@@ -1,7 +1,10 @@
 {
   "name": "Nous Research",
+  "status": "active",
+  "description": "Open-source AI lab behind the Hermes models and Psyche decentralized training.",
   "investors": [
-    "nventures"
+    "nventures",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

@@ -1,7 +1,10 @@
 {
   "name": "VAST Data",
+  "status": "active",
+  "description": "AI operating system company powering the next generation of intelligent systems with a unified software infrastructure stack that was purpose-built to unlock the full potential of AI.",
   "investors": [
-    "bond"
+    "bond",
+    "norwest"
   ],
   "searched": "2026-12-10",
   "override": {

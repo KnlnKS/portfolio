@@ -1,0 +1,12 @@
+{
+  "name": "Anvyl",
+  "description": "Anvyl empowers supply chain teams with real-time visibility, automation, and collaboration, to save time and money.",
+  "investors": [
+    "redpoint",
+    "first-round"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Sage acquired Anvyl in October 2024 and rebranded it Sage Supply Chain Intelligence in 2025."
+  }
+}

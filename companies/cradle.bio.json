@@ -1,7 +1,10 @@
 {
   "name": "Cradle",
+  "status": "active",
+  "description": "Protein engineering without the guesswork",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

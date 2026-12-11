@@ -1,0 +1,12 @@
+{
+  "name": "Jobandtalent",
+  "description": "Job&Talent is a world-leading marketplace for essential work. We match great people with great companies through our platform. Technology is our superpower, and we use it to help people find reliable and flexible work.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Jobandtalent remains independent, with a minority stake taken by Kinnevik in 2026 and no sale of the company reported."
+  }
+}

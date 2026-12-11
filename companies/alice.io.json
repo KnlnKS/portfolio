@@ -1,0 +1,13 @@
+{
+  "name": "Alice",
+  "status": "active",
+  "description": "A trust, safety, and security company built for the GenAI era.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "alice/d5.005"
+  },
+  "searched": "2026-12-11"
+}

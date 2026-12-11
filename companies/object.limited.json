@@ -1,0 +1,11 @@
+{
+  "name": "Object Limited",
+  "description": "Object Limited is a shoppable field guide for sourcing secondhand treasure.",
+  "investors": [
+    "first-round"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain no longer resolves and the company's own notice says Object Limited is closed."
+  }
+}

@@ -1,9 +1,10 @@
 {
   "name": "Nova Labs",
-  "status": "active",
+  "status": "public",
   "description": "Nova Labs creates technologies and services that shape the future of connectivity.",
   "investors": [
-    "a16z"
+    "a16z",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "greenhouse",

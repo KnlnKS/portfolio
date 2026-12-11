@@ -1,8 +1,10 @@
 {
   "name": "Found",
-  "description": "Found is one of the largest telehealth weight care providers in the U.S. having conducted close to 1M clinical consults. Our evidence-based metabolic care platform is transforming how obesity and diabetes are treated…",
+  "status": "active",
+  "description": "Found is one of the largest telehealth weight care providers in the U.S. having conducted close to 1M clinical consults.",
   "investors": [
-    "gv"
+    "gv",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",

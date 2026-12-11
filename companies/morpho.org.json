@@ -1,7 +1,9 @@
 {
   "name": "Morpho",
+  "description": "Decentralized lending protocol on Ethereum",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

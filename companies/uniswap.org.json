@@ -1,10 +1,11 @@
 {
   "name": "Uniswap",
-  "status": "active",
+  "status": "public",
   "description": "The Uniswap Protocol is a decentralized trading and automated market-making protocol on Ethereum.",
   "investors": [
     "a16z",
-    "ribbit-capital"
+    "ribbit-capital",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

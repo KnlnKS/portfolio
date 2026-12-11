@@ -2,7 +2,8 @@
   "name": "Lilt",
   "description": "Lilt is the leading AI solution for enterprise translations. Their stack, made up of our Contextual AI Engine, Connector APIs, and Human Adaptive Feedback, enables global organizations to adopt a true AI translation…",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

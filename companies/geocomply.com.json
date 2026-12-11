@@ -1,0 +1,13 @@
+{
+  "name": "GeoComply",
+  "status": "active",
+  "description": "Geolocation compliance, fraud-detection, and cybersecurity services for fintech, iGaming, and media.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "geocomply-2"
+  },
+  "searched": "2026-12-11"
+}

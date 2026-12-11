@@ -1,9 +1,10 @@
 {
   "name": "Preset",
   "status": "active",
-  "description": "Preset is an open analytics data platform, built on Apache Superset™, that makes any team productive with data. With an intuitive visual interface, Preset empowers users to explore and analyze their data. Flexible…",
+  "description": "Preset is an open analytics data platform, built on Apache Superset™, that makes any team productive with data. With an intuitive visual interface, Preset empowers users to explore and analyze their data.",
   "investors": [
-    "a16z"
+    "a16z",
+    "redpoint"
   ],
   "searched": "2026-12-08"
 }

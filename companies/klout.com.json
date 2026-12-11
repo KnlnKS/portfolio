@@ -1,0 +1,10 @@
+{
+  "name": "Klout",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Lithium Technologies acquired Klout in 2014, as the Kleiner Perkins caption says."
+  }
+}

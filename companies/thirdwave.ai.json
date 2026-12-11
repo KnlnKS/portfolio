@@ -1,0 +1,13 @@
+{
+  "name": "Third Wave Automation",
+  "status": "active",
+  "description": "Advanced autonomous forklifts.",
+  "investors": [
+    "norwest"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "thirdwaveautomation"
+  },
+  "searched": "2026-12-11"
+}

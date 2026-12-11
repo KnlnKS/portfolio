@@ -1,8 +1,10 @@
 {
   "name": "Deliverect",
   "status": "active",
+  "description": "Deliverect integrates all online orders with restaurants existing point-of-sale and offers a suite of omni-channel restaurant management tools.",
   "investors": [
-    "coatue"
+    "coatue",
+    "redpoint"
   ],
   "searched": "2026-12-08"
 }

@@ -1,0 +1,16 @@
+{
+  "name": "RenoFi",
+  "description": "1 mission - make renovations possible. NMLS #1802847 / #2412741 (www.nmlsconsumeraccess.org) Phone: 855-736-6341 - 1189 Lancaster Avenue, Suite 207, Berwyn, PA 19312",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "renofi"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with current reviews and mentions no acquisition."
+  }
+}

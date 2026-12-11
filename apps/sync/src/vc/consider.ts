@@ -1,4 +1,4 @@
-import { Cache, Context, Effect, Layer, Schema } from "effect";
+import { Cache, Context, Effect, Layer, Schema, Semaphore } from "effect";
 import type { HttpClient } from "effect/http";
 
 import { capture, fetchJson, fetchPage, maybe } from "../http.ts";
@@ -35,51 +35,64 @@ const signIn = Effect.fn("consider.signIn")(function* signIn(origin: string) {
   return { cookie, token } satisfies Session;
 });
 
-const search = <A>(
-  { board, origin }: Omit<ConsiderListing, "company">,
-  session: Session,
-  kind: "companies" | "jobs",
-  schema: Schema.Codec<A, unknown>,
-  { query, size }: { readonly query: object; readonly size: number }
-) =>
-  fetchJson(`${origin}/api-boards/search-${kind}`, schema, {
-    body: { board: { id: board, isParent: true }, meta: { size }, query },
-    headers: { cookie: session.cookie, "x-csrf-token": session.token },
-  });
-
-export class ConsiderSessions extends Context.Service<
-  ConsiderSessions,
-  Cache.Cache<string, Session, SourceError, HttpClient.HttpClient>
->()("sync/ConsiderSessions") {
+export class ConsiderBoards extends Context.Service<
+  ConsiderBoards,
+  {
+    readonly sessions: Cache.Cache<
+      string,
+      Session,
+      SourceError,
+      HttpClient.HttpClient
+    >;
+    readonly turns: Semaphore.Semaphore;
+  }
+>()("sync/ConsiderBoards") {
   static readonly layer = Layer.effect(
-    ConsiderSessions,
-    Cache.make({
-      capacity: 64,
-      lookup: (origin: string) =>
-        signIn(origin).pipe(
-          Effect.tapError((refusal) =>
-            Effect.logWarning(`${origin} gives no hints this run`, refusal)
-          )
-        ),
-      requireServicesAt: "lookup",
+    ConsiderBoards,
+    Effect.gen(function* shared() {
+      const turns = yield* Semaphore.make(8);
+      const sessions = yield* Cache.make({
+        capacity: 64,
+        lookup: (origin: string) =>
+          signIn(origin).pipe(
+            turns.withPermits(1),
+            Effect.tapError((refusal) =>
+              Effect.logWarning(`${origin} gives no hints this run`, refusal)
+            )
+          ),
+        requireServicesAt: "lookup",
+      });
+      return { sessions, turns };
     })
   );
 }
 
+const search = Effect.fn("consider.search")(function* search<A>(
+  { board, origin }: Omit<ConsiderListing, "company">,
+  kind: "companies" | "jobs",
+  schema: Schema.Codec<A, unknown>,
+  { query, size }: { readonly query: object; readonly size: number }
+) {
+  const { sessions, turns } = yield* ConsiderBoards;
+  const session = yield* Cache.get(sessions, origin);
+  return yield* turns.withPermits(1)(
+    fetchJson(`${origin}/api-boards/search-${kind}`, schema, {
+      body: { board: { id: board, isParent: true }, meta: { size }, query },
+      headers: { cookie: session.cookie, "x-csrf-token": session.token },
+    })
+  );
+});
+
 export const considerHints = Effect.fn("considerHints")(function* hints(
   listings: readonly ConsiderListing[]
 ) {
-  const sessions = yield* ConsiderSessions;
   const found = yield* Effect.forEach(
     listings,
     (listing) =>
-      Cache.get(sessions, listing.origin).pipe(
-        Effect.flatMap((session) =>
-          search(listing, session, "jobs", Jobs, {
-            query: { companies: [listing.company] },
-            size: HINTS,
-          })
-        ),
+      search(listing, "jobs", Jobs, {
+        query: { companies: [listing.company] },
+        size: HINTS,
+      }).pipe(
         Effect.map(({ jobs }) =>
           jobs.flatMap(({ applyUrl }) => applyUrl ?? [])
         ),
@@ -97,10 +110,12 @@ export const consider = Effect.fn("consider")(function* consider(
 ) {
   const { companies } = yield* search(
     { board, origin },
-    yield* signIn(origin),
     "companies",
     Companies,
-    { query: { promoteFeatured: true }, size: COMPANIES_AT_MOST }
+    {
+      query: { promoteFeatured: true },
+      size: COMPANIES_AT_MOST,
+    }
   );
   return companies
     .filter(

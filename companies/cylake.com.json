@@ -1,10 +1,11 @@
 {
   "name": "Cylake",
   "status": "active",
-  "description": "Cylake is building a complete, AI-native, data-driven cybersecurity platform for the world’s largest and most regulated institutions. Its platform is designed for full data sovereignty and operates entirely on-premises…",
+  "description": "Cylake is building a complete, AI-native, data-driven cybersecurity platform for the world’s largest and most regulated institutions.",
   "investors": [
     "lightspeed",
-    "greylock"
+    "greylock",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",

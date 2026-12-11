@@ -1,10 +1,10 @@
 {
   "name": "Core",
-  "description": "#1 Construction Field Execution Platform. Schedules, Logistics, Drawings, Messaging for Supers. Schedule activities integrated with your systems. Easiest to create look aheads you can view on maps, drawings, messaging…",
+  "description": "#1 Construction Field Execution Platform. Schedules, Logistics, Drawings, Messaging for Supers. Schedule activities integrated with your systems.",
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "The domain forwards to builtbycore.co, a live site, and no sale or shutdown is reported."

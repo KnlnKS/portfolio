@@ -1,0 +1,16 @@
+{
+  "name": "Light",
+  "description": "Light is a financial platform that offers fully automated general ledger and other accounting solution services for multinational companies through software.",
+  "investors": [
+    "atomico"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "light-inc"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

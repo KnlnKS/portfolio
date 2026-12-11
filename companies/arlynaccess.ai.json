@@ -1,0 +1,16 @@
+{
+  "name": "Arlyn AI",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arlyn-ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "It is a 2026 startup mapping US drug access data, and no sale or shutdown is reported."
+  }
+}

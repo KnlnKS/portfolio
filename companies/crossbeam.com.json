@@ -1,10 +1,12 @@
 {
   "name": "Crossbeam",
   "status": "active",
-  "description": "Crossbeam is a partner ecosystem that helps companies build more valuable partnerships. By acting as an escrow for data, Crossbeam allows companies to find overlapping customers and prospects with their partners while…",
+  "description": "Crossbeam is a partner ecosystem that helps companies build more valuable partnerships.",
   "investors": [
     "a16z",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "redpoint",
+    "first-round"
   ],
   "searched": "2026-12-08"
 }

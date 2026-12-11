@@ -1,11 +1,12 @@
 {
   "name": "Mercury",
   "status": "active",
-  "description": "Mercury is a financial technology company that connects start ups and SMBs seamlessly to banking services. From setting up the first account, to managing expenses, bill pay, invoicing, accounting and capital, Mercury is…",
+  "description": "Mercury is a financial technology company that connects start ups and SMBs seamlessly to banking services.",
   "investors": [
     "sequoia",
     "a16z",
-    "coatue"
+    "coatue",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

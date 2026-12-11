@@ -1,0 +1,11 @@
+{
+  "name": "Acompli",
+  "description": "Acompli is a mobile email application which functions as an all-in-one productivity app for iPhone.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Microsoft in 2014 and became Outlook mobile."
+  }
+}

@@ -1,10 +1,11 @@
 {
   "name": "Tetrate",
   "status": "active",
-  "description": "Tetrate partners with enterprises in their journey to app modernization. The company is an enterprise-ready service mesh for any workload in any environment. Tetrate's service mesh platform makes it easy for DevOps,…",
+  "description": "Tetrate partners with enterprises in their journey to app modernization. The company is an enterprise-ready service mesh for any workload in any environment.",
   "investors": [
     "8vc",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "sapphire-ventures"
   ],
   "searched": "2026-12-10"
 }

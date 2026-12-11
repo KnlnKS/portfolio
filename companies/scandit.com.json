@@ -4,7 +4,8 @@
   "description": "Scandit helps enterprises around the world by moving scanning-enabled routine processes onto smart devices, all powered by our computer vision solutions.",
   "investors": [
     "salesforce-ventures",
-    "gv"
+    "gv",
+    "atomico"
   ],
   "board": {
     "ats": "greenhouse",

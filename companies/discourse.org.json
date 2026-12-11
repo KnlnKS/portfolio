@@ -1,0 +1,12 @@
+{
+  "name": "Discourse",
+  "description": "Discourse is a powerful community platform that enhances online communication by combining the power of long-form discussion with real-time chat.",
+  "investors": [
+    "first-round"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Still operating its own live site and no sale is reported."
+  }
+}

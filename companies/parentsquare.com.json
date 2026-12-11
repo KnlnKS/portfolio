@@ -1,0 +1,16 @@
+{
+  "name": "ParentSquare",
+  "description": "ParentSquare, a rapidly growing Santa Barbara-based company, is revolutionizing the landscape of school-home communication.",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "parentsquare"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright as ParentSquare, Inc., and no sale is reported."
+  }
+}

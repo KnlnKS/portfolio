@@ -1,10 +1,10 @@
 {
   "name": "Meltano",
-  "description": "Meltano is the declarative code-first data integration engine -- open source and easily programmable. Say goodbye to writing, maintaining, and scaling your own API integrations. Unlock 600+ APIs and DBs and realize your…",
+  "description": "Meltano is the declarative code-first data integration engine -- open source and easily programmable. Say goodbye to writing, maintaining, and scaling your own API integrations.",
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current AI-ready data products, and no sale or shutdown was found."

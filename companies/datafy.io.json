@@ -1,7 +1,7 @@
 {
   "name": "Datafy",
   "status": "active",
-  "description": "Datafy.io is a developer of a cloud storage optimization platform designed to automate AWS EBS volume management. The company provides autonomous storage scaling, utilization monitoring, Kubernetes persistent volume…",
+  "description": "Datafy.io is a developer of a cloud storage optimization platform designed to automate AWS EBS volume management.",
   "investors": [
     "insight-partners"
   ],

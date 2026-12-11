@@ -1,0 +1,10 @@
+{
+  "name": "Crescendo Bioscience",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Kleiner's caption is the buyer; Myriad Genetics acquired Crescendo Bioscience in 2018."
+  }
+}

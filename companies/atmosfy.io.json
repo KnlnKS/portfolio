@@ -1,0 +1,12 @@
+{
+  "name": "Atmosfy",
+  "description": "Atmosfy is the fastest growing platform globally for live video of dining and nightlife.",
+  "investors": [
+    "redpoint"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live at atmosfy.io with current product pages, and no sale or shutdown is reported."
+  }
+}

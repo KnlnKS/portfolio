@@ -1,0 +1,12 @@
+{
+  "name": "Varjo",
+  "description": "Varjo (pronounced var-yo) makes revolutionary VR/XR hardware and software that together allow you to see and experience virtual and augmented content just as clearly as you see the analog world around us.",
+  "investors": [
+    "atomico"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "Its site is live, and Varjo Technologies listed on Nasdaq First North Growth Market Finland under VARJO on 4 December 2026 after its IPO."
+  }
+}

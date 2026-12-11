@@ -3,6 +3,7 @@
   "status": "acquired",
   "description": "Bun is an incredibly fast all-in-one JavaScript toolkit",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "kleiner-perkins"
   ]
 }

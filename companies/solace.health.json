@@ -1,9 +1,11 @@
 {
   "name": "Solace",
+  "status": "active",
   "description": "Solace connects Medicare patients with certified healthcare advocates who help patients navigate their complex care journeys.",
   "investors": [
     "menlo-ventures",
-    "craft-ventures"
+    "craft-ventures",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",

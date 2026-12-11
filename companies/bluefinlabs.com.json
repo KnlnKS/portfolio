@@ -1,0 +1,11 @@
+{
+  "name": "Bluefin Labs",
+  "description": "BlueFin, acquired by Twitter in February 2013, provides social TV analytics and tracking.",
+  "investors": [
+    "redpoint"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Acquired by Twitter in February 2013."
+  }
+}

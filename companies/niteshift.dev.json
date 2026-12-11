@@ -3,7 +3,8 @@
   "status": "active",
   "description": "The full-stack cloud for coding agents.",
   "investors": [
-    "greylock"
+    "greylock",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

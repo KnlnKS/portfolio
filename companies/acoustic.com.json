@@ -1,0 +1,11 @@
+{
+  "name": "Tealeaf",
+  "description": "Analytics solution that provides the ability to capture and manage each visitor interaction on your website or mobile application.",
+  "investors": [
+    "sapphire-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "why": "Tealeaf was acquired by IBM in 2012; the domain now belongs to Acoustic, the later spin-out of IBM's marketing business."
+  }
+}

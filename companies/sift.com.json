@@ -1,10 +1,12 @@
 {
   "name": "Sift",
   "status": "active",
-  "description": "Sift is helping people trust the internet and empowering online business across the world. Sift believes trust and safety are fundamental to every online interaction. As the pioneers of Digital Trust & Safety, we help…",
+  "description": "Sift is helping people trust the internet and empowering online business across the world. Sift believes trust and safety are fundamental to every online interaction.",
   "investors": [
     "insight-partners",
-    "y-combinator"
+    "y-combinator",
+    "union-square-ventures",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,11 @@
+{
+  "name": "Pacific Biosciences of California",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "public",
+    "why": "The domain forwards to pacb.com, which shows Q3 2026 results and investor materials, and the company trades on Nasdaq as PACB."
+  }
+}

@@ -1,8 +1,10 @@
 {
   "name": "Fastly",
+  "status": "public",
   "description": "Content delivery network platform that provides developers with the tools they need to build the most groundbreaking apps",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "amplify-partners"
   ],
   "board": {
     "ats": "greenhouse",
