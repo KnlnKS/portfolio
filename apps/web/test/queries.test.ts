@@ -59,13 +59,16 @@ describe("toJobQuery", () => {
     ).toMatchObject({ hide: [], only: ["ramp-1"] });
   });
 
-  it("puts the closest titles first once there are words to be close to", () => {
+  it("puts the closest titles first only while there are words to be close to", () => {
     expect(toJobQuery({ page: 1, q: "staff" }, NO_PREFS).sort).toBe(
       "relevance"
     );
     expect(
       toJobQuery({ page: 1, q: "staff", sort: "newest" }, NO_PREFS).sort
     ).toBe("newest");
+    expect(toJobQuery({ page: 1, sort: "relevance" }, NO_PREFS).sort).toBe(
+      "newest"
+    );
   });
 });
 
@@ -90,7 +93,7 @@ describe("toCompanyQuery", () => {
       page: 2,
       q: "ai",
       sort: "name",
-      statuses: ["public", "acquired"],
+      status: ["public", "acquired"],
     });
   });
 });

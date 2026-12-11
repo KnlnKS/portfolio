@@ -178,7 +178,7 @@
 }
 
 .settings [aria-pressed="true"],
-.settings .on {
+.settings .on > .icon-button {
   background: var(--on-surface);
   color: var(--surface);
 }
@@ -279,6 +279,10 @@
     opacity: 0;
     translate: 0 -6px;
   }
+}
+
+.options [role="radiogroup"] {
+  display: grid;
 }
 
 main:has(.options:popover-open) > .body {

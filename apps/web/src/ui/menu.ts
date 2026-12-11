@@ -7,7 +7,7 @@ import { ListNavigation } from "effect/ui/kit";
 import { ChevronDown, Square, SquareCheck, SquareMinus } from "lucide";
 
 import { list as listed, toggled } from "../routes.ts";
-import { Icon, Logo, Popover, focus } from "./controls.ts";
+import { Icon, Logo, Pick, Popover, focus } from "./controls.ts";
 import { count, titled } from "./format.ts";
 
 const Option = Schema.Struct({
@@ -232,8 +232,23 @@ export const Menu = Html.component({
     return Popover(
       h,
       title,
-      names.length > 0 &&
-        (names.length > 2 ? `${title}: ${names.length}` : names.join(", ")),
+      names.length > 0,
+      Pick(
+        h,
+        (names.length > 2 ? `${title}: ${names.length}` : names.join(", ")) ||
+          title
+      )
+        .on("click", MenuMessage.ClickedPick())
+        .on(
+          "keydown",
+          HtmlKeyboard.shortcuts([
+            {
+              key: "ArrowDown",
+              message: MenuMessage.PressedArrow({ to: stops[0] ?? null }),
+            },
+          ]),
+          { preventDefault: true }
+        ),
       [
         search &&
           h.input
@@ -303,11 +318,7 @@ export const Menu = Html.component({
                   .children(Icon(h, ChevronDown))
             );
         }),
-      ],
-      {
-        entered: MenuMessage.PressedArrow({ to: stops[0] ?? null }),
-        opened: MenuMessage.ClickedPick(),
-      }
+      ]
     );
   },
 });
@@ -315,17 +326,12 @@ export const Menu = Html.component({
 export const menusFor =
   <M, N extends string>(
     h: Html.H<M>,
-    search: Readonly<Partial<Record<N, string | undefined>>>,
+    picks: Readonly<Partial<Record<N, string | undefined>>>,
     set: (name: N) => (change: { readonly value: string }) => M
   ) =>
-  (name: N, title: string, options: readonly Option[], filter = false) =>
+  (name: N, title: string, list: readonly Option[], { search = false } = {}) =>
     Menu(h, {
       key: name,
       onEmit: set(name),
-      props: {
-        list: options,
-        picked: listed(search[name]),
-        search: filter,
-        title,
-      },
+      props: { list, picked: listed(picks[name]), search, title },
     });

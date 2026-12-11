@@ -10,10 +10,7 @@ import { GetOverview, listedIn } from "../../overview.ts";
 import {
   AppRoute,
   COMPANY_FILTERS,
-  COMPANY_FILTER_ROW,
   CompaniesRoute,
-  clearFilters,
-  filtered,
   goToPage,
   setFilter,
 } from "../../routes.ts";
@@ -35,16 +32,11 @@ const SORT_NAMES = {
   name: "Name, A to Z",
 } as const;
 
-const ORDERS = COMPANY_SORTS.map(
-  (order) => [order, SORT_NAMES[order]] as const
-);
-
 const CompaniesMessage = UiSchema.TaggedEnum({
   ChangedFilter: {
     name: Schema.Literals(COMPANY_FILTERS),
     value: Schema.String,
   },
-  ClickedFilters: {},
   ClickedPage: { page: Schema.Int },
 });
 
@@ -55,7 +47,7 @@ const set =
 
 const CompaniesPageNoDeps = Html.component({
   message: CompaniesMessage,
-  model: Schema.Struct({ filtering: Schema.Boolean }),
+  model: Schema.Struct({}),
   name: "CompaniesPage",
   props: Schema.Struct({ live: Schema.Boolean, route: CompaniesRoute }),
   queries: {
@@ -68,57 +60,56 @@ const CompaniesPageNoDeps = Html.component({
   },
 }).make({
   head: () => [Head.title("Companies")],
-  init: ($) => ({
-    filtering: filtered($.props.route.search, COMPANY_FILTER_ROW),
-  }),
+  init: () => ({}),
   update: {
     ChangedFilter: ($, { name, value }) =>
       $.run(setFilter($.props.route, name, value)),
-    ClickedFilters: ($) =>
-      $.model.filtering
-        ? $.evolve({ filtering: false }).run(
-            clearFilters($.props.route, COMPANY_FILTER_ROW)
-          )
-        : $.evolve({ filtering: true }),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
   },
-  view: (h, { filtering }) => {
-    const { search } = h.props.route;
+  view: (h) => {
+    const { route } = h.props;
+    const { search } = route;
     const { companies } = h.queries;
     const menu = menusFor(h, search, set);
     return h.main(
-      FilterBand(
-        h,
-        SearchField(h, {
-          onEmit: set("q"),
-          props: {
-            autofocus: false,
-            hint:
-              AsyncResult.isSuccess(companies) && companies.value.total > 0
-                ? `Search ${companyCount(companies.value.total)}`
-                : "Search companies",
-            title: "Search companies",
-            value: search.q ?? "",
-          },
-        }),
-        {
+      FilterBand(h, {
+        key: "filters",
+        props: { route },
+        slots: {
+          search: SearchField(h, {
+            onEmit: set("q"),
+            props: {
+              autofocus: false,
+              hint:
+                AsyncResult.isSuccess(companies) && companies.value.total > 0
+                  ? `Search ${companyCount(companies.value.total)}`
+                  : "Search companies",
+              title: "Search companies",
+              value: search.q ?? "",
+            },
+          }),
           menus: [
             menu(
               "inv",
               "Investor",
               flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
-              true
+              { search: true }
             ),
             menu("status", "Status", named(STATUSES)),
             Toggle(h, "Hiring now", search.hiring, set("hiring")),
           ],
-          open: filtering,
           settings: [
-            SortMenu(h, ORDERS, toCompanyQuery(search).sort, set("sort")),
+            SortMenu(
+              h,
+              SORT_NAMES,
+              COMPANY_SORTS,
+              toCompanyQuery(search).sort,
+              ALL_COMPANIES.sort,
+              set("sort")
+            ),
           ],
-          toggle: CompaniesMessage.ClickedFilters(),
-        }
-      ),
+        },
+      }),
       Results(h, companies, {
         list: (found) => [
           Rows(

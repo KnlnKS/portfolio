@@ -13,9 +13,7 @@ import {
   Circle,
   CircleDot,
   ExternalLink as ExternalIcon,
-  ListFilter,
   Star,
-  X,
 } from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
@@ -189,23 +187,6 @@ export const TextButton = <M>(
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
   IconToggle(h, "Save", Star, saved, message, "save");
 
-export const FilterButton = <M>(
-  h: Html.H<M>,
-  panel: string,
-  open: boolean,
-  message: M
-) =>
-  h.button
-    .class("filter-button")
-    .attrs({
-      "aria-controls": panel,
-      "aria-expanded": `${open}`,
-      "aria-label": open ? "Clear filters" : "Filters",
-      type: "button",
-    })
-    .on("click", message)
-    .children(Icon(h, open ? X : ListFilter));
-
 export const Toggle = <M>(
   h: Html.H<M>,
   title: string,
@@ -218,74 +199,67 @@ export const Toggle = <M>(
     .on("click", set({ value: value ? "" : "1" }))
     .children(title);
 
+type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;
+
+export const Pick = <M>(h: Html.H<M>, text: string) =>
+  h.button.class("pick").children(text, Icon(h, ChevronDown));
+
 const menuId = (title: string) =>
   `${title.toLowerCase().replaceAll(" ", "-")}-menu`;
 
 export const Popover = <M>(
   h: Html.H<M>,
   title: string,
-  summary: string | false,
-  body: View.Children<M, never>,
-  on?: { readonly entered: M; readonly opened: M }
+  lit: boolean,
+  trigger: Button<M>,
+  body: View.Children<M, never>
 ) => {
   const id = menuId(title);
-  const pick = h.button
-    .class("pick")
-    .attrs({ popovertarget: id, type: "button" })
-    .children(summary || title, Icon(h, ChevronDown));
   return h.div
-    .class("menu", summary !== false && "on")
+    .class("menu", lit && "on")
     .children(
-      on === undefined
-        ? pick
-        : pick
-            .on("click", on.opened)
-            .on(
-              "keydown",
-              HtmlKeyboard.shortcuts([
-                { key: "ArrowDown", message: on.entered },
-              ]),
-              { preventDefault: true }
-            ),
+      trigger.attrs({ popovertarget: id, type: "button" }),
       h.div.class("options").attrs({ id, popover: "auto" }).children(body)
     );
 };
 
-export const SortMenu = <M>(
+export const SortMenu = <M, A extends string>(
   h: Html.H<M>,
-  orders: readonly (readonly [value: string, name: string])[],
-  value: string,
+  names: Readonly<Record<A, string>>,
+  orders: readonly A[],
+  value: A,
+  fallback: A,
   set: (change: Change) => M
 ) => {
-  const id = menuId("Sort");
-  const name = orders.find(([order]) => order === value)?.[1];
-  return h.div.class("menu").children(
+  const name = (order: A): string => names[order];
+  return Popover(
+    h,
+    "Sort",
+    value !== fallback,
     h.button
-      .class("icon-button", value !== orders[0]?.[0] && "on")
-      .attrs({
-        "aria-label": name ? `Sort: ${name}` : "Sort",
-        popovertarget: id,
-        type: "button",
-      })
+      .class("icon-button")
+      .attr("aria-label", `Sort: ${name(value)}`)
       .children(Icon(h, ArrowDownUp)),
-    h.div
-      .class("options")
-      .attrs({ "aria-label": "Sort", id, popover: "auto", role: "radiogroup" })
-      .children(
-        orders.map(([order, label], at) =>
+    [
+      h.div.attrs({ "aria-label": "Sort", role: "radiogroup" }).children(
+        orders.map((order) =>
           h.button
             .key(order)
             .attrs({
               "aria-checked": `${order === value}`,
-              popovertarget: id,
+              popovertarget: menuId("Sort"),
               popovertargetaction: "hide",
               role: "radio",
               type: "button",
             })
-            .on("click", set({ value: at === 0 ? "" : order }))
-            .children(Icon(h, order === value ? CircleDot : Circle), label)
+            .on("click", set({ value: order === fallback ? "" : order }))
+            .children(
+              Icon(h, order === value ? CircleDot : Circle),
+              name(order)
+            )
         )
-      )
+      ),
+    ]
   );
 };
 
@@ -301,7 +275,7 @@ export const Slider = <M>(
     stops.findIndex(([stop]) => stop === value)
   );
   const name = stops[at]?.[1] ?? title;
-  return Popover(h, title, at > 0 && name, [
+  return Popover(h, title, at > 0, Pick(h, at > 0 ? name : title), [
     h.label.class("slider").children(
       name,
       h.input

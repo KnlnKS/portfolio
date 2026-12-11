@@ -9,7 +9,7 @@ import {
   searchCompanies,
 } from "../src/companies.ts";
 import type { CompanyQuery } from "../src/companies.ts";
-import { COMPANY_SORTS, CompanyStatus, PAGE_SIZE } from "../src/domain.ts";
+import { CompanySort, CompanyStatus, PAGE_SIZE } from "../src/domain.ts";
 import type { CompanyRow } from "../src/domain.ts";
 import { tokens } from "../src/text.ts";
 import {
@@ -37,8 +37,8 @@ const Filters = Schema.Struct({
   investors: oneTo(2, InvestorSlug),
   page: between(1, 3),
   q: Schema.Literals(["ramp", "LABS ai", "data  linear", "zzz"]),
-  sort: Schema.Literals(COMPANY_SORTS),
-  statuses: oneTo(2, CompanyStatus),
+  sort: CompanySort,
+  status: oneTo(2, CompanyStatus),
 });
 
 const listed = (
@@ -56,8 +56,8 @@ const matches = (company: CompanyRow, query: CompanyQuery) => {
   const known = backedBy(query.investors);
   return (
     (!query.hiring || company.jobs > 0) &&
-    (query.statuses.length === 0 ||
-      (company.status !== null && query.statuses.includes(company.status))) &&
+    (query.status.length === 0 ||
+      (company.status !== null && query.status.includes(company.status))) &&
     (known.length === 0 ||
       known.some((slug) => company.investors.includes(slug))) &&
     tokens(query.q).every((token) => company.name.toLowerCase().includes(token))
@@ -79,7 +79,7 @@ describe("searchCompanies", () => {
         encodeDirectory(investors, rows).buffer
       );
       const byJobs = rows.toSorted(
-        (a, b) => b.jobs - a.jobs || a.name.localeCompare(b.name)
+        (a, b) => b.jobs - a.jobs || byName(a.name, b.name)
       );
       const expected = (
         query.sort === "name"

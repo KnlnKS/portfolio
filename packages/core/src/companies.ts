@@ -1,7 +1,7 @@
 import { Schema } from "effect";
 
 import {
-  COMPANY_SORTS,
+  CompanySort,
   CompanyStatus,
   Investor,
   PAGE_SIZE,
@@ -26,8 +26,8 @@ export const CompanyQuery = Schema.Struct({
   investors: Schema.Array(Schema.String),
   page: Schema.Int,
   q: Schema.String,
-  sort: Schema.Literals(COMPANY_SORTS),
-  statuses: Schema.Array(CompanyStatus),
+  sort: CompanySort,
+  status: Schema.Array(CompanyStatus),
 });
 export type CompanyQuery = typeof CompanyQuery.Type;
 
@@ -37,7 +37,7 @@ export const ALL_COMPANIES: CompanyQuery = {
   page: 1,
   q: "",
   sort: "jobs",
-  statuses: [],
+  status: [],
 };
 
 export const { compare: byName } = new Intl.Collator(undefined, {
@@ -52,7 +52,7 @@ export const encodeDirectory = (
   companies: readonly CompanyRow[]
 ) => {
   const rows = companies.toSorted(
-    (a, b) => b.jobs - a.jobs || a.name.localeCompare(b.name)
+    (a, b) => b.jobs - a.jobs || byName(a.name, b.name)
   );
   return encodeTable({ investors } satisfies typeof DirectoryMeta.Type, {
     description: rows.map((row) => row.description),
@@ -114,7 +114,7 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
     directory.investors,
     query.investors
   );
-  const statuses = query.statuses.map((status) => code(STATUSES, status));
+  const statuses = query.status.map((status) => code(STATUSES, status));
   const order = query.sort === "name" ? directory.alphabetical() : undefined;
   const first = Math.max(0, query.page - 1) * PAGE_SIZE;
   const rows: CompanyRow[] = [];

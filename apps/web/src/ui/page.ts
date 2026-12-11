@@ -1,8 +1,12 @@
+import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
+import { Router, UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
-import type { Html } from "effect/ui/html";
+import { Html } from "effect/ui/html";
+import { ListFilter, X } from "lucide";
 
-import { FilterButton } from "./controls.ts";
+import { ListRoute, clearFilters, filtered } from "../routes.ts";
+import { Icon } from "./controls.ts";
 
 export const Band = <M>(
   h: Html.H<M>,
@@ -19,33 +23,60 @@ export const Heading = <M>(
   ...line: View.Children<M, never>
 ) => Band(h, [h.h1(title)], h.p.class("line").children(line));
 
-export const FilterBand = <M>(
-  h: Html.H<M>,
-  search: View.Content<M>,
-  filters: {
-    readonly menus: View.Children<M, never>;
-    readonly open: boolean;
-    readonly settings: View.Children<M, never>;
-    readonly toggle: M;
-  }
-) =>
-  Band(
-    h,
-    [
-      search,
-      h.span
-        .class("tips")
-        .children(FilterButton(h, "filters", filters.open, filters.toggle)),
-    ],
-    h.div
-      .class("filters")
-      .id("filters")
-      .attr("hidden", filters.open ? undefined : "")
-      .children(
-        h.div.class("line").children(filters.menus),
-        h.span.class("tips", "flush", "settings").children(filters.settings)
-      )
-  ).attr("role", "search");
+const FilterMessage = UiSchema.TaggedEnum({
+  ClickedFilters: {},
+  Navigated: { filtering: Schema.Boolean },
+});
+
+export const FilterBand = Html.component({
+  message: FilterMessage,
+  model: Schema.Struct({ open: Schema.Boolean }),
+  name: "FilterBand",
+  props: Schema.Struct({ route: ListRoute }),
+  slots: ["search", "menus", "settings"],
+}).make({
+  init: ($) => ({ open: filtered($.props.route) }),
+  subscriptions: ({ props }) => [
+    Router.subscription(ListRoute, props.route, (route) =>
+      FilterMessage.Navigated({ filtering: filtered(route) })
+    ),
+  ],
+  update: {
+    ClickedFilters: ($) =>
+      $.model.open
+        ? $.evolve({ open: false }).run(clearFilters($.props.route))
+        : $.evolve({ open: true }),
+    Navigated: ($, { filtering }) =>
+      $.evolve({ open: $.model.open || filtering }),
+  },
+  view: (h, { open }) =>
+    Band(
+      h,
+      [
+        h.slots.search,
+        h.span.class("tips").children(
+          h.button
+            .class("filter-button")
+            .attrs({
+              "aria-controls": "filters",
+              "aria-expanded": `${open}`,
+              "aria-label": open ? "Clear filters" : "Filters",
+              type: "button",
+            })
+            .on("click", FilterMessage.ClickedFilters())
+            .children(Icon(h, open ? X : ListFilter))
+        ),
+      ],
+      h.div
+        .class("filters")
+        .id("filters")
+        .attr("hidden", open ? undefined : "")
+        .children(
+          h.div.class("line").children(h.slots.menus),
+          h.span.class("tips", "flush", "settings").children(h.slots.settings)
+        )
+    ).attr("role", "search"),
+});
 
 export const Results = <M, A, E, C extends View.Children<M>>(
   h: Html.H<M>,
