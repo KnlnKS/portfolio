@@ -5,5 +5,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "inactive",
+    "why": "CoSine Communications wound down its business in 2004; webfinanceholding.com is an unrelated company's site."
+  }
 }

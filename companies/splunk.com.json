@@ -4,5 +4,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Cisco in 2024; its site's footer reads \"Cisco Systems\" and its careers link goes to Cisco."
+  }
 }
