@@ -37,6 +37,7 @@ export type Posting = typeof Posting.Type;
 export interface AtsConnector {
   readonly ats: Ats;
   readonly find: (html: string) => readonly string[];
+  readonly leads?: (html: string) => readonly string[];
   readonly vouching?: (
     board: string
   ) => Effect.Effect<string, SourceError, HttpClient.HttpClient>;

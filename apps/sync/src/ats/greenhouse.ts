@@ -85,7 +85,19 @@ export const greenhouse: AtsConnector = {
       html,
       new RegExp(`boards-api\\.greenhouse\\.io/v1/boards/${BOARD_SLUG}`, "giu")
     ),
+    ...matches(
+      html,
+      new RegExp(
+        `greenhouse[_-]?board(?:[_-]?(?:token|id|name))?["']?\\s*[:=]\\s*["']${BOARD_SLUG}["']`,
+        "giu"
+      )
+    ),
   ],
+  leads: (html) =>
+    Array.from(
+      html.matchAll(/[?&]gh_jid=(\d+)/gu),
+      ([, job]) => `https://boards.greenhouse.io/embed/job_app?token=${job}`
+    ),
   vouching: (board) =>
     board.includes(".")
       ? Effect.succeed("")

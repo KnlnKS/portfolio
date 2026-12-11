@@ -60,7 +60,13 @@ export const workable: AtsConnector = {
         html,
         new RegExp(String.raw`\b${BOARD_SLUG}\.workable\.com`, "giu")
       ),
+      ...matches(html, /\bwhr_embed\(\s*(\d+)/gu),
     ].filter((board) => !NOT_ACCOUNTS.has(board)),
+  leads: (html) =>
+    Array.from(
+      html.matchAll(/apply\.workable\.com\/j\/([\dA-F]+)\b/giu),
+      ([, job]) => `https://apply.workable.com/j/${job}`
+    ),
   postings: (board) =>
     fetchJson(
       `https://apply.workable.com/api/v1/widget/accounts/${board}?details=true`,

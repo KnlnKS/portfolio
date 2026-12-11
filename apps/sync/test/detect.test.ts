@@ -116,6 +116,54 @@ describe("findBoards", () => {
     ).toStrictEqual(["comeet:oligosecurity/5a.00b"]);
   });
 
+  it("reads Comeet's setup when the page carries it as an escaped string", () => {
+    expect(
+      boards(
+        String.raw`{"children":"COMEET.init({\n \"token\": \"1B16C4BD\",\n \"company-uid\": \"B1.001\",\n \"company-name\": \"overwolf\"\n });"}`
+      )
+    ).toStrictEqual(["comeet:overwolf/b1.001"]);
+  });
+
+  it("reads a Workable account its widget is set up with by number", () => {
+    expect(
+      boards(
+        `whr(document).ready(() => { whr_embed(659213, {"base":"jobs"}); });`
+      )
+    ).toStrictEqual(["workable:659213"]);
+  });
+
+  it("reads a Greenhouse board a page names in its settings", () => {
+    expect(
+      boards(`
+        env: {"PUBLIC_BASE_URL":"https://block.xyz","PUBLIC_GREENHOUSE_BOARD":"block"}
+        <div data-greenhouse-board-token="acme"></div>
+        const greenhouseBoard = 'figma';
+        greenhouse: { region: "us" }
+      `)
+    ).toStrictEqual([
+      "greenhouse:block",
+      "greenhouse:acme",
+      "greenhouse:figma",
+    ]);
+  });
+
+  it("reads SmartRecruiters' and Deel's hosted pages and API", () => {
+    expect(
+      boards(`
+        <a href="https://careers.smartrecruiters.com/IFTTT">Careers</a>
+        <a href="https://jobs.smartrecruiters.com/DNAnexus/744000158468109-analyst">Role</a>
+        <a href="https://jobs.smartrecruiters.com/oneclick-ui/company/x">Apply</a>
+        <a href="https://jobs.deel.com/job-boards/klarna">Careers</a>
+        <a href="https://jobs.deel.com/c13fd56a-3062-4177-ab2c-58b8207c9956/job-details/1/overview">Role</a>
+      `)
+    ).toStrictEqual([
+      "deel:klarna",
+      "deel:c13fd56a-3062-4177-ab2c-58b8207c9956",
+      "smartrecruiters:ifttt",
+      "smartrecruiters:dnanexus",
+    ]);
+  });
+
   it("reads the board Gem's embed names, not the script that embeds it", () => {
     expect(
       boards(`
@@ -401,6 +449,72 @@ describe("detect", () => {
           "https://jobs.ashbyhq.com/acme.com",
           "https://jobs.ashbyhq.com/acmelabs",
         ]);
+      })
+  );
+
+  it.effect(
+    "follows a Greenhouse job id on its own page to the board it belongs to",
+    () =>
+      Effect.gen(function* jobId() {
+        const found = yield* detected(
+          site(
+            {
+              [HOME]: `<a href="/careers/apply/?gh_jid=8352717">Designer</a>`,
+              "https://boards.greenhouse.io/embed/job_app?token=8352717": "",
+            },
+            {
+              "https://boards.greenhouse.io/embed/job_app?token=8352717":
+                "https://job-boards.greenhouse.io/embed/job_app?for=dibs&token=8352717",
+            }
+          )
+        );
+        expect(found).toStrictEqual({
+          boards: ["greenhouse:dibs"],
+          guessed: false,
+        });
+      })
+  );
+
+  it.effect("follows a Workable job's short link to its account", () =>
+    Effect.gen(function* shortLink() {
+      const found = yield* detected(
+        site(
+          {
+            [HOME]: `<a href="https://apply.workable.com/j/96D3C67C3E">Role</a>`,
+            "https://apply.workable.com/j/96D3C67C3E": "",
+          },
+          {
+            "https://apply.workable.com/j/96D3C67C3E":
+              "https://apply.workable.com/panorama-education/j/96D3C67C3E",
+          }
+        )
+      );
+      expect(found).toStrictEqual({
+        boards: ["workable:panorama-education"],
+        guessed: false,
+      });
+    })
+  );
+
+  it.effect(
+    "reads the scripts only its careers page loads when no page names a board",
+    () =>
+      Effect.gen(function* scripts() {
+        const shared = Array.from(
+          { length: 9 },
+          (_, at) => `<script src="/_next/static/chunks/${at}.js"></script>`
+        ).join("");
+        const found = yield* detected(
+          site({
+            "https://acme.com/_next/static/chunks/page-1f.js": `fetch("https://api.lever.co/v0/postings/trueml")`,
+            [CAREERS]: `${shared}<script src="/_next/static/chunks/page-1f.js"></script>`,
+            [HOME]: `${shared}${link("/careers")}`,
+          })
+        );
+        expect(found).toStrictEqual({
+          boards: ["lever:trueml"],
+          guessed: false,
+        });
       })
   );
 });

@@ -15,6 +15,7 @@ interface Page {
   readonly asked: string;
   readonly html: string;
   readonly url: string;
+  readonly vouched?: boolean;
 }
 
 const NOT_BOARDS = new Set(["api", "embed", "jobs", "v0", "v1"]);
@@ -23,6 +24,9 @@ const CAREERS =
 const ANCHOR = /<a\b[^>]*?href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/giu;
 const HOPS = [3, 2];
 const UNNAMED_AT_MOST = 3;
+const LEADS_AT_MOST = 3;
+const SCRIPTS_AT_MOST = 8;
+const SCRIPT = /<script\b[^>]*?\bsrc=["']([^"']+)["']/giu;
 
 const ESCAPES: Readonly<Record<string, string>> = {
   "%2f": "/",
@@ -30,6 +34,7 @@ const ESCAPES: Readonly<Record<string, string>> = {
   "%3d": "=",
   "%3f": "?",
   "&amp;": "&",
+  '\\"': '"',
   "\\/": "/",
   "\\u002f": "/",
 };
@@ -110,30 +115,90 @@ const load = (urls: readonly string[]) =>
 const text = (pages: readonly Page[]) =>
   pages.map(({ html, url }) => `${url}\n${html}`).join("\n");
 
+const vouched = (pages: readonly Page[]) =>
+  pages.map((page): Page => ({ ...page, vouched: true }));
+
+const leadsIn = ({ html }: Page) => {
+  const page = unescape(html);
+  return Object.values(connectors).flatMap(
+    ({ leads }) => leads?.(page).slice(0, 1) ?? []
+  );
+};
+
+const scriptsIn = ({ html, url }: Page) =>
+  Array.from(html.matchAll(SCRIPT), ([, src = ""]) =>
+    URL.parse(unescape(src), url)
+  ).flatMap((script) =>
+    script?.protocol.startsWith("http") ? [script.href] : []
+  );
+
+const SPEAKS_OF_JOBS = new RegExp(
+  [CAREERS.source, ...Object.keys(connectors)].join("|"),
+  "iu"
+);
+
+const speaks = (script: string) =>
+  Number(SPEAKS_OF_JOBS.test(URL.parse(script)?.pathname ?? ""));
+
+const ranked = (read: readonly Page[], careers: readonly Page[]) => {
+  const uses = new Map<string, number>();
+  for (const script of read.flatMap((page) => [...new Set(scriptsIn(page))])) {
+    uses.set(script, (uses.get(script) ?? 0) + 1);
+  }
+  return [...new Set(careers.flatMap(scriptsIn))].toSorted(
+    (a, b) => speaks(b) - speaks(a) || (uses.get(a) ?? 0) - (uses.get(b) ?? 0)
+  );
+};
+
 const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
-  let pages = yield* load([`https://${prospect.domain}`]);
+  const home = yield* load([`https://${prospect.domain}`]);
   const sites = [
     prospect.domain,
-    ...pages.flatMap(({ url }) => companyDomain(url) ?? []),
+    ...home.flatMap(({ url }) => companyDomain(url) ?? []),
   ];
-  const own = ({ asked, url }: Page) =>
+  const own = ({ asked, url, vouched: lead }: Page) =>
+    lead === true ||
     sites.some((site) => isWithin(asked, site) || isWithin(url, site));
+  const seen = new Set<string>();
+  const unseen = (urls: readonly string[]) =>
+    urls.filter((url) => !seen.has(url) && seen.add(url));
+  const followed = Effect.fn("detect.followed")(function* followed(
+    found: readonly Page[]
+  ) {
+    const leads = unseen(found.filter(own).flatMap(leadsIn));
+    return [...found, ...vouched(yield* load(leads.slice(0, LEADS_AT_MOST)))];
+  });
+  let pages = yield* followed(home);
+  const read = [...pages];
   const boards = () =>
     candidates(prospect, text(pages.filter(own)), text(pages));
-  const seen = new Set<string>();
 
   for (const follow of HOPS) {
     const found = boards();
     if (found.length > 0) {
       return { found, sites };
     }
-    pages = yield* load(
-      pages
-        .flatMap(({ html, url }) => careerLinks(html, url))
-        .filter((url) => !seen.has(url) && seen.add(url))
-        .slice(0, follow)
+    pages = yield* followed(
+      yield* load(
+        unseen(pages.flatMap(({ html, url }) => careerLinks(html, url))).slice(
+          0,
+          follow
+        )
+      )
     );
+    read.push(...pages);
   }
+  const found = boards();
+  if (found.length > 0) {
+    return { found, sites };
+  }
+  const scripts = unseen(
+    ranked(
+      read.filter(own),
+      read.filter((page) => !home.includes(page) && own(page))
+    ).filter((script) => sites.some((site) => isWithin(script, site)))
+  );
+  pages = vouched(yield* load(scripts.slice(0, SCRIPTS_AT_MOST)));
   return { found: boards(), sites };
 });
 
