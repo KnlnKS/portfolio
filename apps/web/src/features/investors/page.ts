@@ -2,11 +2,10 @@ import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head } from "effect/ui";
 import { Html } from "effect/ui/html";
-import { ExternalLink } from "lucide";
 
 import { GetOverview, listedIn } from "../../overview.ts";
 import { AppRoute } from "../../routes.ts";
-import { Icon, Logo } from "../../ui/controls.ts";
+import { ExternalLink, Logo } from "../../ui/controls.ts";
 import { companyCount, counted } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
@@ -53,10 +52,7 @@ const InvestorsPageNoDeps = Html.component({
               )
               .children(companyCount(investor.companies)),
             h.span.class("end").children(counted(investor.jobs, "job")),
-            h.a
-              .class("over", "soft", "end", "website")
-              .attrs({ href: investor.url, rel: "noopener", target: "_blank" })
-              .children("Website", Icon(h, ExternalLink)),
+            ExternalLink(h, investor.url, "Website", "over", "soft", "end"),
           ]
         )
       )

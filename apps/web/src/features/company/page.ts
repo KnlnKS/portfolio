@@ -7,8 +7,8 @@ import { Html } from "effect/ui/html";
 import { GetCompany } from "../../company.ts";
 import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
-import { Logo } from "../../ui/controls.ts";
-import { count, counted, titled } from "../../ui/format.ts";
+import { ExternalLink, Logo } from "../../ui/controls.ts";
+import { count, titled } from "../../ui/format.ts";
 import { InvestorLinks, JobRows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
 
@@ -60,36 +60,32 @@ const CompanyPageNoDeps = Html.component({
             search: { company: company.slug },
           });
           return [
-            h.section.class("band").children(
-              h.h1(Logo(h, company.domain, 64), company.name),
-              h.p.class("lede").children(company.description),
-              h.p.class("facts").children(
-                company.status && titled(company.status),
-                h.a
-                  .attrs({
-                    href: `https://${company.domain}`,
-                    rel: "noopener",
-                    target: "_blank",
-                  })
-                  .children(company.domain),
-                InvestorLinks(h, investors, "Companies")
-              )
-            ),
+            h.section
+              .class("band")
+              .children(
+                h.h1(Logo(h, company.domain, 64), company.name),
+                h.p.class("lede").children(company.description),
+                h.p
+                  .class("facts")
+                  .children(
+                    company.status && titled(company.status),
+                    ExternalLink(
+                      h,
+                      `https://${company.domain}`,
+                      company.domain
+                    ),
+                    InvestorLinks(h, investors, "Companies")
+                  )
+              ),
             h.div.class("body").children(
-              h.p
-                .class("summary")
-                .children(
-                  (isClosed(company.status) &&
-                    "Jobs are not indexed for companies that were acquired or shut down.") ||
-                    (jobs.total === 0
-                      ? "No open jobs found on a supported job board."
-                      : [
-                          counted(jobs.total, "open job"),
-                          h.a
-                            .attr("href", allJobs)
-                            .children("Search and filter them"),
-                        ])
-                ),
+              jobs.total === 0 &&
+                h.p
+                  .class("summary")
+                  .children(
+                    isClosed(company.status)
+                      ? "Jobs are not indexed for companies that were acquired or shut down."
+                      : "No open jobs found on a supported job board."
+                  ),
               JobRows(h, {
                 onSave: (key) => CompanyMessage.ClickedSave({ key }),
                 rows: jobs.rows,

@@ -137,11 +137,7 @@ const AppNoDeps = Html.component({
               h.a.attr("href", AppRoute.Jobs.href()).children("All jobs")
             )
           ),
-      }),
-      h.footer(
-        "Jobs are read daily from each company's own job board. ",
-        h.a.attr("href", AppRoute.Investors.href()).children("Sources")
-      )
+      })
     );
   },
 });

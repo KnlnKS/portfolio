@@ -88,8 +88,7 @@ select {
 
 .top,
 .band,
-.body,
-footer {
+.body {
   padding-inline: var(--edge);
 }
 
@@ -97,6 +96,11 @@ footer {
   flex: none;
   width: 1em;
   height: 1em;
+}
+
+.external .icon {
+  margin-left: 0.3em;
+  vertical-align: -0.1em;
 }
 
 .top,
@@ -196,7 +200,7 @@ main {
   margin-bottom: var(--space-3);
 }
 
-.facts a,
+.facts a:not(.external),
 .employer a {
   display: inline-flex;
   gap: var(--space-1);
@@ -231,13 +235,6 @@ main {
 [aria-busy="true"] > .groups,
 [aria-busy="true"] > .rows {
   opacity: 0.6;
-}
-
-footer {
-  padding-block: var(--space-4) var(--space-6);
-  border-top: 1px solid var(--rule);
-  color: var(--ink-soft);
-  font-size: var(--text-s);
 }
 
 .prose {

@@ -158,11 +158,6 @@
   translate: 0 -50%;
 }
 
-.website .icon {
-  margin-left: 0.3em;
-  vertical-align: -0.1em;
-}
-
 .more {
   display: block;
   width: 100%;
@@ -254,7 +249,7 @@
 
   .company-row .about,
   .company-row .status,
-  .investor-row .website {
+  .investor-row .external {
     display: none;
   }
 

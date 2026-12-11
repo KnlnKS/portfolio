@@ -7,7 +7,13 @@ import {
   HtmlKeyboard,
   HtmlSubscription,
 } from "effect/ui/html";
-import { ChevronDown, ListFilter, Star, X } from "lucide";
+import {
+  ChevronDown,
+  ExternalLink as ExternalIcon,
+  ListFilter,
+  Star,
+  X,
+} from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
 import { count } from "./format.ts";
@@ -79,6 +85,17 @@ export const Logo = <M>(
     src: `https://www.google.com/s2/favicons?sz=${size > 32 ? 128 : 64}&domain=${domain}`,
     width: `${size}`,
   });
+
+export const ExternalLink = <M>(
+  h: Html.H<M>,
+  href: string,
+  text: string,
+  ...kinds: readonly string[]
+) =>
+  h.a
+    .class("external", ...kinds)
+    .attrs({ href, rel: "noopener", target: "_blank" })
+    .children(text, Icon(h, ExternalIcon));
 
 export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>
   HtmlCommand.focus(ref, () => Component.noop);
