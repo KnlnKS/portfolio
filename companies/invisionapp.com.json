@@ -7,5 +7,9 @@
     "accel",
     "iconiq"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "inactive",
+    "why": "Shut down: InVision shut down its design products end of 2024; Miro took over customers/Freehand. Our status active is wrong. miro.com record status 'acquired' looks wrong"
+  }
 }

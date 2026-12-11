@@ -5,5 +5,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Oracle in 2006; portal.com now forwards to oracle.com."
+  }
 }

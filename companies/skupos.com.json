@@ -4,5 +4,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by PDI Technologies in 2023; skupos.com now forwards to pdiessentials.com."
+  }
 }

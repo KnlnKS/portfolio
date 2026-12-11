@@ -7,5 +7,9 @@
     "gv",
     "first-round"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by CAI Software in 2024; parsable.com now forwards to caisoft.com."
+  }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Shut down: FrontRow wound down operations mid-2023 (TechCrunch, Inc42)"
+  }
 }

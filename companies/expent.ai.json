@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "hyperproof"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Hyperproof in 2025; expent.ai now forwards to hyperproof.io."
+  }
 }

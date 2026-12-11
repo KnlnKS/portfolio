@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "workboard"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by WorkBoard in 2025; quantive.com now forwards to workboard.com."
+  }
 }

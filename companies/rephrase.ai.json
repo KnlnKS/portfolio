@@ -5,5 +5,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Adobe in 2023; rephrase.ai now forwards to rephraseai.com."
+  }
 }

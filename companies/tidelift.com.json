@@ -8,5 +8,9 @@
     "ats": "lever",
     "board": "sonarsource"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Sonar in 2024; tidelift.com now forwards to sonarsource.com."
+  }
 }

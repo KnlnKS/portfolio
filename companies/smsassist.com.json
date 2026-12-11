@@ -8,5 +8,9 @@
     "ats": "lever",
     "board": "lessen"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Lessen in 2022; smsassist.com now forwards to lessen.com."
+  }
 }

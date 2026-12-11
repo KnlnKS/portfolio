@@ -5,7 +5,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
-    "why": "The domain forwards to faceu.mobi, a live Faceu selfie app page, and no sale or shutdown was confirmed."
+    "status": "acquired",
+    "why": "Acquired by ByteDance in 2018; faceu.net now forwards to faceu.mobi."
   }
 }

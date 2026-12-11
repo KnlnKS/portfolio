@@ -6,5 +6,9 @@
     "coatue",
     "first-round"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by IBM in 2024; kubecost.com now forwards to ibm.com."
+  }
 }

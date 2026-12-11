@@ -5,5 +5,9 @@
   "investors": [
     "sapphire-ventures"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Google in 2021; fitbit.com now forwards to google.com."
+  }
 }

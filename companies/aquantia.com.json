@@ -5,5 +5,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Marvell in 2019; aquantia.com now forwards to marvell.com."
+  }
 }

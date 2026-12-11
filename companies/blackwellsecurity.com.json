@@ -6,7 +6,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "status": "acquired",
+    "why": "Acquired by Ostra Security in 2025; blackwellsecurity.com now forwards to ostrasecurity.com."
   }
 }

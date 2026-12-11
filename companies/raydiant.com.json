@@ -6,7 +6,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
-    "why": "raydiant.com no longer resolves, but www.raydiant.com redirects to displai.ai, which appears to be a rebrand."
+    "status": "acquired",
+    "why": "Acquired by Displai Systems in 2025; raydiant.com now forwards to displai.ai."
   }
 }

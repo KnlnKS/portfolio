@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "flipp"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Flipp in 2019; reebee.com now forwards to flipp.com."
+  }
 }

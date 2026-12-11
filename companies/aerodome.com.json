@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "flock%20safety"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Flock Safety in 2024; aerodome.com now forwards to flocksafety.com."
+  }
 }

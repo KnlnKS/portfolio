@@ -5,7 +5,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
-    "why": "The domain resolves behind a Cloudflare check, and no sale or shutdown was found."
+    "status": "acquired",
+    "why": "Acquired by Interpublic Group in 2015; pursway.com now forwards to omnicommedia.com."
   }
 }

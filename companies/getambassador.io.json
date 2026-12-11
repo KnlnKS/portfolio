@@ -5,5 +5,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Gravitee in 2025; getambassador.io now forwards to landing.gravitee.io."
+  }
 }

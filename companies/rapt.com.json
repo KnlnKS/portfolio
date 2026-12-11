@@ -5,5 +5,9 @@
     "gv",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by GSK in 2026; rapt.com now forwards to gsk.com."
+  }
 }

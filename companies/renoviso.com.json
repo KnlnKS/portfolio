@@ -5,5 +5,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "renoviso.com now forwards to simple2give.com, a parked or unrelated page."
+  }
 }

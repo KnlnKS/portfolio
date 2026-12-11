@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "public"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Public in 2022; withotis.com now forwards to public.com."
+  }
 }

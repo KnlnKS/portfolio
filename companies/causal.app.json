@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "lucanetgroup"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by LucaNet in 2024; causal.app now forwards to lucanet.com."
+  }
 }

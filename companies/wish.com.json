@@ -8,5 +8,9 @@
     "coatue",
     "felicis"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Qoo10 in 2024; wish.com now forwards to wish.shop."
+  }
 }

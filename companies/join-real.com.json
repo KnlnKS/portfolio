@@ -5,5 +5,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "join-real.com now forwards to cakhiaqq.cc, a parked or unrelated page."
+  }
 }

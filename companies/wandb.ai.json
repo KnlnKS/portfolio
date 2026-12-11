@@ -6,5 +6,9 @@
     "insight-partners",
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by CoreWeave in 2025; wandb.ai now forwards to coreweave.com."
+  }
 }

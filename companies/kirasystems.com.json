@@ -4,5 +4,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Litera in 2021; kirasystems.com now forwards to litera.com."
+  }
 }

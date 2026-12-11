@@ -5,5 +5,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Boston Scientific in 2024; silkroadmed.com now forwards to bostonscientific.com."
+  }
 }

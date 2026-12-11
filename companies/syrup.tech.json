@@ -5,5 +5,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Anaplan in 2024; syrup.tech now forwards to anaplan.com."
+  }
 }

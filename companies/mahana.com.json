@@ -6,7 +6,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
-    "why": "The domain forwards to nervahealth.com, a live site for the same company under a new name."
+    "status": "acquired",
+    "why": "Acquired by Nerva in 2025; mahana.com now forwards to nervahealth.com."
   }
 }
