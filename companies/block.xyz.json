@@ -11,5 +11,11 @@
     "board": "block"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "squareup.com"
+    ],
+    "why": "Square is Block's seller business; Block was named Square until 2021, and its careers are on Block's board."
+  }
 }

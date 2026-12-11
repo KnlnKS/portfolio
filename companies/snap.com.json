@@ -5,5 +5,11 @@
   "investors": [
     "ivp"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "snapchat.com"
+    ],
+    "why": "snapchat.com is Snap's app site; the company is Snap."
+  }
 }
