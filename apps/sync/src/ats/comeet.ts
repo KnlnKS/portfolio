@@ -2,6 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { capture, fetchStaying, maybe, parseJson } from "../http.ts";
+import { unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const HOSTED = "https://www.comeet.com/jobs";
@@ -76,9 +77,9 @@ export const comeet: AtsConnector = {
             .join(""),
           employment: position.employment_type ?? "",
           id: position.uid,
-          locations: [position.location?.name ?? ""],
+          locations: [unaddressed(position.location?.name ?? "")],
+          pay: [],
           postedAt: position.time_updated,
-          salary: null,
           title: position.name,
           url:
             position.url_active_page ?? position.url_comeet_hosted_page ?? url,

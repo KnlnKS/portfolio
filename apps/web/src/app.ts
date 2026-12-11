@@ -26,6 +26,7 @@ const AppNoDeps = Html.component({
     live: Schema.Boolean,
     prefs: Prefs,
     route: AppRoute,
+    visit: Schema.Int,
   }),
   name: "App",
   props: Schema.Struct({ route: AppRoute }),
@@ -40,9 +41,12 @@ const AppNoDeps = Html.component({
     }),
   ],
   init: ($) =>
-    $.set({ live: false, prefs: NO_PREFS, route: $.props.route }).run(
-      LoadPrefs.make({}).pipe(Command.map(AppMessage.LoadedPrefs))
-    ),
+    $.set({
+      live: false,
+      prefs: NO_PREFS,
+      route: $.props.route,
+      visit: 0,
+    }).run(LoadPrefs.make({}).pipe(Command.map(AppMessage.LoadedPrefs))),
   subscriptions: ({ model }) => [
     Router.subscription(AppRoute, model.route, (route) =>
       AppMessage.ChangedRoute({ route })
@@ -60,13 +64,15 @@ const AppNoDeps = Html.component({
         StorePrefs.make(prefs).pipe(Command.asNoop)
       );
     },
-    ChangedRoute: ($, { route }) =>
-      AppRoute.printPath(route) === AppRoute.printPath($.model.route)
-        ? $.evolve({ route })
-        : $.evolve({ route }).viewTransition(["page"]),
+    ChangedRoute: ($, { route }) => {
+      const next = $.evolve({ route, visit: $.model.visit + 1 });
+      return AppRoute.printPath(route) === AppRoute.printPath($.model.route)
+        ? next
+        : next.viewTransition(["page"]);
+    },
     LoadedPrefs: ($, prefs) => $.evolve({ live: true, prefs }),
   },
-  view: (h, { live, prefs, route }) => {
+  view: (h, { live, prefs, route, visit }) => {
     const tab = (href: string, text: string, current: boolean) =>
       h.a
         .attrs({ "aria-current": current ? "page" : undefined, href })
@@ -115,16 +121,13 @@ const AppNoDeps = Html.component({
           JobPage(h, {
             key,
             onEmit: changedPrefs,
-            props: {
-              job: params.key,
-              saved: prefs.saved.includes(params.key),
-            },
+            props: { job: params.key, saved: prefs.saved },
           }),
         Jobs: (jobs) =>
           JobsPage(h, {
             key,
             onEmit: changedPrefs,
-            props: { live, prefs, route: jobs },
+            props: { live, prefs, route: jobs, visit },
           }),
         NotFound: () =>
           h.main(

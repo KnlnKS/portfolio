@@ -1,6 +1,7 @@
 import type { Place } from "@portfolio/core/places";
 import { searchable } from "@portfolio/core/text";
 
+import type { Location } from "./ats/connector.ts";
 import {
   countryOf,
   gazetteer,
@@ -158,9 +159,16 @@ const townBefore = (
           (other.kind === "state" && countryOf(other) !== country)
       )
     );
+  const [whole] = spans;
+  const known =
+    spans.length === 1 && whole?.length === town.length
+      ? whole.readings.find(({ area }) => area.parent === state)?.area
+      : undefined;
   return named
     ? {
-        area: makeArea("city", `${town.join(" ")}, ${state.suffix}`, state, 0),
+        area:
+          known ??
+          makeArea("city", `${town.join(" ")}, ${state.suffix}`, state, 0),
         spans,
       }
     : undefined;
@@ -197,6 +205,55 @@ const smallestAlone = ({ kind }: Area) =>
   kind === "city" ? LONE_CITY_POPULATION : 0;
 const smallestExtra = () => EXTRA_PLACE_POPULATION;
 
+const liesBy = (area: Area, address: Area) => {
+  const home = (address.kind === "city" && address.parent) || address;
+  return within(area, home) || within(address, area);
+};
+
+const enclosing = (area: Area, spans: readonly Span[]) =>
+  new Set(
+    spans.flatMap(({ readings }) =>
+      readings
+        .map(({ area: outer }) => outer)
+        .filter((outer) => outer.kind !== "region" && within(area, outer))
+    )
+  ).size;
+
+const dwarfedIn = ({ readings }: Span) => {
+  const largest = Math.max(
+    ...readings.map((reading) =>
+      reading.area.kind === "city" ? weighed(reading) : 0
+    )
+  );
+  return (reading: Reading) =>
+    reading.area.kind === "city" && weighed(reading) * DWARFED <= largest;
+};
+
+const addressed = (
+  spans: readonly Span[],
+  address: readonly Area[]
+): readonly Span[] =>
+  spans.map((span) => {
+    const dwarfed = dwarfedIn(span);
+    const near = span.readings.filter(
+      (reading) =>
+        address.includes(reading.area) ||
+        (!dwarfed(reading) && address.some((at) => liesBy(reading.area, at)))
+    );
+    if (near.length === 0) {
+      return span;
+    }
+    const rest = spans.filter((other) => other !== span);
+    const most = Math.max(
+      ...span.readings.map(({ area }) => enclosing(area, rest))
+    );
+    const there = near.filter(({ area }) => enclosing(area, rest) === most);
+    const favoured = there.some(({ name }) => name === "favourite")
+      ? there
+      : there.map(({ area }): Reading => ({ area, name: "favourite" }));
+    return there.length > 0 ? { ...span, readings: favoured } : span;
+  });
+
 const best = (
   words: readonly string[],
   open: readonly Span[],
@@ -209,25 +266,15 @@ const best = (
     const others = new Set(
       rest.flatMap(({ readings }) => readings.map(({ area }) => area))
     );
-    const largest = Math.max(
-      ...span.readings.map((reading) =>
-        reading.area.kind === "city" ? weighed(reading) : 0
-      )
-    );
+    const dwarfed = dwarfedIn(span);
     for (const reading of narrowed(span, board)) {
       const { area } = reading;
-      const dwarfed =
-        area.kind === "city" && weighed(reading) * DWARFED <= largest;
-      const backers = dwarfed
-        ? rest.filter((other) => backs(words, span, other))
-        : rest;
-      const support = new Set(
-        backers.flatMap(({ readings }) =>
-          readings
-            .map(({ area: outer }) => outer)
-            .filter((outer) => outer.kind !== "region" && within(area, outer))
-        )
-      ).size;
+      const support = enclosing(
+        area,
+        dwarfed(reading)
+          ? rest.filter((other) => backs(words, span, other))
+          : rest
+      );
       const echoed = others.has(area);
       const favoured = reading.name === "favourite";
       const backed = support > 0 || echoed || favoured;
@@ -255,11 +302,16 @@ const best = (
   return top;
 };
 
-const resolvePiece = (index: Gazetteer, piece: string, board: Board) => {
+const resolvePiece = (
+  index: Gazetteer,
+  piece: string,
+  board: Board,
+  address: readonly Area[]
+) => {
   const words = piece.match(WORDS) ?? [];
   const { spans, unknown } = spansOf(index, words);
   const found: Named[] = [];
-  let open = spans;
+  let open = addressed(spans, address);
   for (
     let choice = best(words, open, board, smallestAlone);
     choice;
@@ -292,29 +344,45 @@ const mostSpecific = (named: readonly Named[]) => {
   const unique = [
     ...new Map(named.map((one) => [one.place.join("\n"), one])).values(),
   ];
-  return unique
-    .filter(({ area }) => !unique.some((other) => within(other.area, area)))
-    .map(({ place }) => place);
+  return unique.filter(
+    ({ area }) => !unique.some((other) => within(other.area, area))
+  );
 };
+
+const currencyOf = ({ currencies }: Gazetteer, area: Area) => {
+  const country = countryOf(area);
+  return country && currencies.get(country);
+};
+
+export interface Located {
+  readonly currencies: readonly string[];
+  readonly places: readonly Place[];
+}
 
 export const locator = (geography: Geography) => {
   const index = gazetteer(geography);
   const reader = (board: Board) => {
     const resolved = new Map<string, readonly Named[]>();
-    const placesIn = (location: string) => {
-      const named = location
+    const namedIn = (phrase: string, address: readonly Area[]) =>
+      phrase
         .split(PIECES)
-        .flatMap((piece) => resolvePiece(index, piece, board));
+        .flatMap((piece) => resolvePiece(index, piece, board, address));
+    const placesIn = ({ address, name }: Location) => {
+      const named = namedIn(
+        name,
+        namedIn(address, []).map(({ area }) => area)
+      );
       return named.length > 1 ? named.filter(({ span }) => !span.zone) : named;
     };
-    return (location: string) => {
-      const known = resolved.get(location) ?? placesIn(location);
-      resolved.set(location, known);
+    return (location: Location) => {
+      const key = `${location.name}\n${location.address}`;
+      const known = resolved.get(key) ?? placesIn(location);
+      resolved.set(key, known);
       return known;
     };
   };
   const alone = reader(NOWHERE);
-  return (postings: readonly (readonly string[])[]) => {
+  return (postings: readonly (readonly Location[])[]) => {
     const certain = postings
       .flat()
       .flatMap((location) => alone(location))
@@ -326,7 +394,16 @@ export const locator = (geography: Geography) => {
         .filter((country) => country !== undefined)
     );
     const read = reader({ countries, places });
-    return (locations: readonly string[]) =>
-      mostSpecific(locations.flatMap((location) => read(location)));
+    return (locations: readonly Location[]): Located => {
+      const named = mostSpecific(
+        locations.flatMap((location) => read(location))
+      );
+      return {
+        currencies: named
+          .map(({ area }) => currencyOf(index, area))
+          .filter((currency) => currency !== undefined),
+        places: named.map(({ place }) => place),
+      };
+    };
   };
 };

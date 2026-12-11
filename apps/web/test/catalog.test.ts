@@ -39,7 +39,10 @@ const indexes = Effect.all({
   ),
   "index.bin": gzip(
     encodeJobIndex({
-      companies: [ramp, linear],
+      companies: [ramp, linear].map((company) => ({
+        ...company,
+        status: null,
+      })),
       investors: [],
       jobs: [job(0, 1, "Engineer"), job(0, 2, "Designer")],
       syncedAt: "2026-01-01",
@@ -100,22 +103,25 @@ describe("Catalog.layerIndex", () => {
   );
 });
 
+const firstJobs = {
+  companies: 2,
+  counts: { fn: [], investors: [], level: [], status: [], workplace: [] },
+  groups: [],
+  jobs: 9,
+};
+
 describe("Catalog.layerFirstPage", () => {
   it.effect("answers with the first page the sync wrote", () =>
     Effect.gen(function* firstPage() {
       const served = site({
         "companies.json": '{"rows":[],"total":7}',
-        "jobs.json": '{"companies":2,"groups":[],"jobs":9}',
+        "jobs.json": JSON.stringify(firstJobs),
       });
       const catalog = yield* Effect.provide(
         Catalog,
         Catalog.layerFirstPage.pipe(Layer.provide(served.layer))
       );
-      expect(yield* catalog.jobs(ALL_JOBS)).toStrictEqual({
-        companies: 2,
-        groups: [],
-        jobs: 9,
-      });
+      expect(yield* catalog.jobs(ALL_JOBS)).toStrictEqual(firstJobs);
       expect(yield* catalog.companies(ALL_COMPANIES)).toStrictEqual({
         rows: [],
         total: 7,

@@ -11,8 +11,8 @@ export const COUNTRIES = `${DUMP}/countryInfo.txt`;
 const Text = Schema.String;
 const Count = Schema.FiniteFromString;
 
-const Country = Schema.Tuple([Text, Text, Text, Count, Text]);
-const COUNTRY_COLUMNS = [0, 1, 4, 7, 8];
+const Country = Schema.Tuple([Text, Text, Text, Count, Text, Text]);
+const COUNTRY_COLUMNS = [0, 1, 4, 7, 8, 10];
 
 const Region = Schema.Tuple([Text, Text, Text]);
 const REGION_COLUMNS = [0, 1, 2];

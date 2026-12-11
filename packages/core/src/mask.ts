@@ -2,14 +2,6 @@ import type { Investor } from "./domain.ts";
 
 const WORD_BITS = 32;
 
-export const bitmask = (codes: Iterable<number>) => {
-  let mask = 0;
-  for (const code of codes) {
-    mask |= 1 << code;
-  }
-  return mask;
-};
-
 const wordsFor = (investors: readonly Investor[]) =>
   Math.ceil(investors.length / WORD_BITS);
 
@@ -66,4 +58,25 @@ export const markBacked = (
   return wanted.some((word) => word !== 0)
     ? overlapping(masks, wanted)
     : undefined;
+};
+
+const lowestBit = (word: number) => 31 - Math.clz32(word & -word);
+
+export const sumBacked = (
+  investors: readonly Investor[],
+  masks: Uint32Array,
+  amounts: Uint32Array
+) => {
+  const words = wordsFor(investors);
+  const sums = investors.map(() => 0);
+  for (let at = 0; at < masks.length; at += 1) {
+    const amount = amounts[Math.floor(at / words)] ?? 0;
+    let rest = amount > 0 ? (masks[at] ?? 0) : 0;
+    while (rest !== 0) {
+      const bit = (at % words) * WORD_BITS + lowestBit(rest);
+      sums[bit] = (sums[bit] ?? 0) + amount;
+      rest &= rest - 1;
+    }
+  }
+  return sums;
 };

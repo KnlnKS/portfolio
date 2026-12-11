@@ -106,6 +106,50 @@
   scrollbar-width: none;
 }
 
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@keyframes fade-scrolled-edges {
+  0% {
+    --fade-start: 0;
+    --fade-end: 3rem;
+  }
+
+  8%,
+  92% {
+    --fade-start: 3rem;
+    --fade-end: 3rem;
+  }
+
+  100% {
+    --fade-start: 3rem;
+    --fade-end: 0;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .line {
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 var(--fade-start),
+      #000 calc(100% - var(--fade-end)),
+      transparent
+    );
+    animation: fade-scrolled-edges linear both;
+    animation-timeline: scroll(self inline);
+  }
+}
+
 .filters {
   transition:
     opacity 200ms var(--ease-out),
@@ -121,17 +165,6 @@
   transition-duration: 120ms;
 }
 
-.filter-actions {
-  display: flex;
-  gap: var(--space-4);
-  margin-left: auto;
-  font-size: var(--text-m);
-}
-
-.filter-actions:empty {
-  display: none;
-}
-
 .pick,
 .toggle {
   cursor: pointer;
@@ -144,6 +177,11 @@
   align-items: center;
   text-decoration: underline 1px;
   text-underline-offset: 0.25em;
+  transition: transform 160ms var(--ease-out);
+}
+
+.pick:active {
+  transform: scale(0.97);
 }
 
 .pick .icon {
@@ -157,7 +195,7 @@
 
 .toggle {
   padding: 0.1em 0.75em 0.15em;
-  border: 1px solid var(--on-blue-soft);
+  border: 1px solid var(--on-surface-soft);
   border-radius: 999px;
   transition:
     background-color 150ms var(--ease-out),
@@ -170,10 +208,33 @@
 }
 
 .toggle[aria-pressed="true"] {
-  border-color: var(--on-blue);
-  background: var(--on-blue);
-  color: var(--blue);
+  border-color: var(--on-surface);
+  background: var(--on-surface);
+  color: var(--surface);
   font-weight: 500;
+}
+
+.select {
+  display: inline-flex;
+  align-items: center;
+}
+
+.select select {
+  padding: 0 1.1em 0 0;
+  border: 0;
+  background: none;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+  appearance: none;
+  field-sizing: content;
+}
+
+.select .icon {
+  width: 0.8em;
+  height: 0.8em;
+  margin-left: -0.9em;
+  pointer-events: none;
 }
 
 .menu {
@@ -198,10 +259,9 @@
   position-anchor: --menu;
   position-area: block-end span-inline-end;
   position-try-fallbacks: flip-inline;
-  transform-origin: top left;
   transition:
     opacity 150ms var(--ease-out),
-    transform 150ms var(--ease-out);
+    translate 150ms var(--ease-out);
 }
 
 .options:popover-open {
@@ -209,12 +269,37 @@
 
   @starting-style {
     opacity: 0;
-    transform: scale(0.97);
+    translate: 0 -6px;
   }
 }
 
 main:has(.options:popover-open) > .body {
   pointer-events: none;
+}
+
+.options .filter {
+  position: sticky;
+  top: calc(-1 * var(--space-1));
+  z-index: 1;
+  margin: calc(-1 * var(--space-1)) calc(-1 * var(--space-1)) var(--space-1);
+  padding: var(--space-2);
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  outline: none;
+  background: var(--paper);
+  font: inherit;
+  appearance: none;
+}
+
+.options .filter:focus-visible {
+  border-bottom-color: var(--ink);
+}
+
+.options .none {
+  margin: 0;
+  padding: var(--space-1);
+  color: var(--ink-soft);
 }
 
 .choice {
@@ -236,6 +321,13 @@ main:has(.options:popover-open) > .body {
 
 .choice > [role="checkbox"] {
   flex: 1;
+}
+
+.options .tally {
+  margin-left: auto;
+  padding-left: var(--space-4);
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
 }
 
 .choice .logo {
@@ -398,6 +490,10 @@ main:has(.options:popover-open) > .body {
     scale 125ms var(--ease-out);
 }
 
+.tips [aria-expanded="true"]::after {
+  display: none;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .tips:hover {
     --tip: 1;
@@ -437,8 +533,14 @@ main:has(.options:popover-open) > .body {
     background: var(--rule);
   }
 
+  .pick:hover,
+  .select:hover select,
+  .text-button:hover {
+    text-decoration-thickness: 2px;
+  }
+
   .toggle[aria-pressed="false"]:hover {
-    border-color: var(--on-blue);
+    border-color: var(--on-surface);
   }
 
   .button:hover {
@@ -448,6 +550,7 @@ main:has(.options:popover-open) > .body {
 
 @media (prefers-reduced-motion: reduce) {
   .button,
+  .pick,
   .toggle,
   .text-button,
   .icon-button,

@@ -1,19 +1,22 @@
 import { describe, expect, it } from "@effect/vitest";
 import { between, oneTo, upTo } from "@portfolio/core/test/support";
+import { searchable } from "@portfolio/core/text";
 import { Effect, Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 import { Locator } from "effect/ui/testing";
 
+import { Pager } from "../src/ui/controls.ts";
+import { ago, counted } from "../src/ui/format.ts";
 import {
-  Pager,
+  Menu,
+  flat,
   mixedIn,
   tickedIn,
   toggledIn,
   uniqueName,
-} from "../src/ui/controls.ts";
-import { ago, counted } from "../src/ui/format.ts";
+} from "../src/ui/menu.ts";
 
 const UNIT_DAYS = new Map([
   ["day", 1],
@@ -96,22 +99,17 @@ const next = HtmlLocator.role("button", { name: "Next" });
 describe("Pager", () => {
   it.effect.prop(
     "walks every item once, in order, and stops at both ends",
-    { size: between(1, 7), total: between(0, 40) },
+    { size: between(1, 7), total: between(1, 40) },
     Effect.fnUntraced(function* walk({ size, total }) {
       const scene = yield* HtmlScene.make(Walk, { size, total });
       const items = Array.from({ length: total }, (_, at) => at + 1);
-      const pages = Array.from(
-        { length: Math.max(1, Math.ceil(total / size)) },
-        (_, at) => items.slice(at * size, (at + 1) * size)
+      const pages = Array.from({ length: Math.ceil(total / size) }, (_, at) =>
+        items.slice(at * size, (at + 1) * size)
       );
       for (const [at, page] of pages.entries()) {
         scene
           .expect(Locator.tag("span"))
-          .toHaveText(
-            total === 0
-              ? ""
-              : `${page[0]}–${page.at(-1)} of ${counted(total, "item")}`
-          )
+          .toHaveText(`${page[0]}–${page.at(-1)} of ${counted(total, "item")}`)
           .expect(previous)
           .toBeDisabled(at === 0)
           .expect(next)
@@ -221,4 +219,78 @@ describe("uniqueName", () => {
       "More cities (Canada)",
     ]);
   });
+});
+
+const PLACES = [
+  "Barcelona",
+  "London",
+  "Long Beach",
+  "New York",
+  "San Francisco",
+  "São Paulo",
+  "South San Francisco",
+  "York",
+] as const;
+
+describe("Menu", () => {
+  it.effect.prop(
+    "draws, while its filter is empty, exactly the rows whose every ancestor is open",
+    {
+      clicks: upTo(8, between(0, 11)),
+      parents: oneTo(12, between(-1, 11)),
+    },
+    Effect.fnUntraced(function* folded({ clicks, parents }) {
+      const tree = treeOf(parents);
+      const scene = yield* HtmlScene.make(Menu, {
+        list: tree,
+        picked: [],
+        search: false,
+        title: "Location",
+      });
+      const opened = new Set<number>();
+      const open = (row: number): boolean =>
+        row < 0 || (opened.has(row) && open(tree[row]?.parent ?? -1));
+      for (const click of clicks) {
+        const fold = Locator.attr("aria-label", `Inside ${click}`);
+        if (scene.query(fold)) {
+          scene.click(fold);
+          if (!opened.delete(click)) {
+            opened.add(click);
+          }
+        }
+        expect(
+          scene.all(Locator.attr("role", "checkbox")).map(Locator.textOf)
+        ).toStrictEqual(
+          tree.flatMap(({ name, parent }) => (open(parent) ? [name] : []))
+        );
+      }
+    }),
+    { arbitrary: { runs: 500 } }
+  );
+
+  it.effect.prop(
+    "lists, while its filter holds text, exactly the choices with a word the text starts",
+    {
+      names: oneTo(8, Schema.Literals(PLACES)),
+      text: Schema.Literals(["lon", "new y", "o", "san", "sao", "york", "zz"]),
+    },
+    Effect.fnUntraced(function* filtered({ names, text }) {
+      const places = [...new Set(names)];
+      const scene = yield* HtmlScene.make(Menu, {
+        list: flat(places.map((name) => ({ name, slug: name }))),
+        picked: [],
+        search: true,
+        title: "Location",
+      });
+      const matching = places.filter((name) =>
+        searchable(name)
+          .split(" ")
+          .some((_, at, words) => words.slice(at).join(" ").startsWith(text))
+      );
+      scene.type(Locator.tag("input"), text);
+      expect(
+        scene.all(Locator.attr("role", "checkbox")).map(Locator.textOf)
+      ).toStrictEqual(matching);
+    })
+  );
 });

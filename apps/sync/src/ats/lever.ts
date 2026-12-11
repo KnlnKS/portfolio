@@ -1,8 +1,8 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
-import { annual, matches } from "./connector.ts";
+import { annual, matches, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const Postings = Schema.Array(
@@ -39,13 +39,6 @@ const Postings = Schema.Array(
   })
 );
 
-const period = (interval = "") => {
-  if (interval.includes("hour")) {
-    return "hour";
-  }
-  return interval.includes("month") ? "month" : "year";
-};
-
 const descriptionOf = (posting: (typeof Postings.Type)[number]) =>
   [
     posting.description ?? "",
@@ -77,16 +70,20 @@ export const lever: AtsConnector = {
           description: descriptionOf(posting),
           employment: posting.categories?.commitment ?? "",
           id: posting.id,
-          locations: posting.categories?.allLocations ?? [
-            posting.categories?.location ?? "",
-          ],
-          postedAt: posting.createdAt,
-          salary: annual(
-            posting.salaryRange?.min,
-            posting.salaryRange?.max,
-            posting.salaryRange?.currency,
-            period(posting.salaryRange?.interval)
+          locations: (
+            posting.categories?.allLocations ?? [
+              posting.categories?.location ?? "",
+            ]
+          ).map((place) => unaddressed(place)),
+          pay: Arr.fromNullishOr(
+            annual(
+              posting.salaryRange?.min,
+              posting.salaryRange?.max,
+              posting.salaryRange?.currency,
+              posting.salaryRange?.interval
+            )
           ),
+          postedAt: posting.createdAt,
           title: posting.text,
           url: posting.hostedUrl,
           workplace: classifyWorkplace(posting.workplaceType ?? ""),

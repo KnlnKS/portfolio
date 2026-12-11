@@ -109,6 +109,7 @@ export interface Reading {
 
 export interface Gazetteer {
   readonly codes: Map<string, Reading[]>;
+  readonly currencies: Map<Area, string>;
   readonly names: Map<string, Reading[]>;
 }
 
@@ -173,12 +174,12 @@ const addRegions = ({ names }: Gazetteer) => {
 };
 
 const addCountries = (
-  { codes, names }: Gazetteer,
+  { codes, currencies, names }: Gazetteer,
   countries: Geography["countries"],
   regions: ReadonlyMap<string, Area>
 ) => {
   const nations = new Map<string, Area>();
-  for (const [code, iso3, name, population, continent] of countries) {
+  for (const [code, iso3, name, population, continent, currency] of countries) {
     const label = COUNTRY_LABELS[code] ?? name;
     const country = makeArea(
       "country",
@@ -192,6 +193,7 @@ const addCountries = (
       COUNTRY_SHORT_NAMES[code] ?? label
     );
     nations.set(code, country);
+    currencies.set(country, currency);
     for (const nickname of [
       name,
       country.label,
@@ -287,7 +289,11 @@ export const gazetteer = ({
   countries,
   regions,
 }: Geography): Gazetteer => {
-  const index: Gazetteer = { codes: new Map(), names: new Map() };
+  const index: Gazetteer = {
+    codes: new Map(),
+    currencies: new Map(),
+    names: new Map(),
+  };
   const nations = addCountries(index, countries, addRegions(index));
   addCities(index, cities, nations, addStates(index, regions, nations));
   return index;

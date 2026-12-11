@@ -1,8 +1,8 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import { annual, incremental, matches } from "./connector.ts";
+import { annual, incremental, matches, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://jobs.dover.com/api/v1";
@@ -41,12 +41,6 @@ const Job = Schema.Struct({
   workplace_type: maybe(Schema.String),
 });
 
-const PERIODS: Readonly<Record<string, "hour" | "month" | "week">> = {
-  HOURLY: "hour",
-  MONTHLY: "month",
-  WEEKLY: "week",
-};
-
 const listed = (board: string) =>
   fetchJson(`${API}/careers-page-slug/${board}`, CareersPage).pipe(
     Effect.flatMap(({ id }) =>
@@ -80,16 +74,20 @@ export const dover: AtsConnector = {
           description: job.user_provided_description ?? "",
           employment: pay?.employment_type ?? "",
           id: listing.id,
-          locations: (job.locations ?? []).map(({ name }) => name ?? ""),
+          locations: (job.locations ?? []).map(({ name }) =>
+            unaddressed(name ?? "")
+          ),
+          pay: Arr.fromNullishOr(
+            pay?.open_to_sharing_comp
+              ? annual(
+                  pay.lower_bound,
+                  pay.upper_bound,
+                  pay.currency_code,
+                  pay.salary_range_type
+                )
+              : null
+          ),
           postedAt: job.created,
-          salary: pay?.open_to_sharing_comp
-            ? annual(
-                pay.lower_bound,
-                pay.upper_bound,
-                pay.currency_code,
-                PERIODS[pay.salary_range_type ?? ""] ?? "year"
-              )
-            : null,
           title: listing.title,
           url: `https://jobs.dover.com/${board}/${listing.id}`,
           workplace: classifyWorkplace(

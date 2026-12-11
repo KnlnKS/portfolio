@@ -1,19 +1,15 @@
-import { ROOT, depthsOf, markDescendants } from "@portfolio/core/tree";
-import type { Choice } from "@portfolio/core/tree";
-import type { View } from "effect/ui";
-import type { Html } from "effect/ui/html";
+import { Schema } from "effect";
+import { Component, UiSchema } from "effect/ui";
+import type { Renderer, View } from "effect/ui";
 import {
-  ChevronDown,
-  ListFilter,
-  Square,
-  SquareCheck,
-  SquareMinus,
-  Star,
-  X,
-} from "lucide";
+  Html,
+  HtmlCommand,
+  HtmlKeyboard,
+  HtmlSubscription,
+} from "effect/ui/html";
+import { ChevronDown, ListFilter, Star, X } from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
-import { toggled } from "../routes.ts";
 import { count } from "./format.ts";
 
 const SHAPES = [
@@ -38,7 +34,7 @@ const written = (attrs: SVGProps): Record<string, string> =>
     )
   );
 
-const Icon = <M>(h: Html.H<M>, node: IconNode) =>
+export const Icon = <M>(h: Html.H<M>, node: IconNode) =>
   h.svg
     .class("icon")
     .attrs({
@@ -84,30 +80,75 @@ export const Logo = <M>(
     width: `${size}`,
   });
 
+export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>
+  HtmlCommand.focus(ref, () => Component.noop);
+
 interface Change {
   readonly value: string;
 }
 
-interface Option extends Choice {
-  readonly domain?: string;
-}
+const SearchMessage = UiSchema.TaggedEnum({
+  PressedEscape: {},
+  PressedSlash: {},
+  Typed: { value: Schema.String },
+});
 
-export const flat = (
-  options: readonly Omit<Option, "parent">[]
-): readonly Option[] => options.map((option) => ({ ...option, parent: ROOT }));
+const SearchEvent = UiSchema.TaggedEnum({ Changed: { value: Schema.String } });
 
-export const SearchField = <M>(
-  h: Html.H<M>,
-  title: string,
-  value: string | undefined,
-  set: (change: Change) => M,
-  hint = title
-) =>
-  h.input
-    .class("search")
-    .attrs({ "aria-label": title, placeholder: hint, type: "search" })
-    .value(value ?? "")
-    .on("input", set);
+const Search = Html.ref("Search", "input");
+
+export const SearchField = Html.component({
+  events: SearchEvent,
+  message: SearchMessage,
+  model: Schema.Struct({}),
+  name: "SearchField",
+  props: Schema.Struct({
+    autofocus: Schema.Boolean,
+    hint: Schema.String,
+    title: Schema.String,
+    value: Schema.String,
+  }),
+}).make({
+  init: () => ({}),
+  subscriptions: () => [
+    HtmlSubscription.shortcuts([
+      { key: "/", message: SearchMessage.PressedSlash() },
+    ]),
+  ],
+  update: {
+    PressedEscape: ($) => $.emit(SearchEvent.Changed({ value: "" })),
+    PressedSlash: ($) => $.run(focus(Search)),
+    Typed: ($, { value }) => $.emit(SearchEvent.Changed({ value })),
+  },
+  view: (h) =>
+    h.input
+      .class("search")
+      .ref(Search)
+      .attrs({
+        "aria-keyshortcuts": "/",
+        "aria-label": h.props.title,
+        autofocus: h.props.autofocus ? "" : undefined,
+        placeholder: h.props.hint,
+        type: "search",
+      })
+      .value(h.props.value)
+      .on("input", ({ value }) => SearchMessage.Typed({ value }))
+      .on(
+        "keydown",
+        HtmlKeyboard.shortcuts(
+          h.props.value === ""
+            ? []
+            : [
+                {
+                  key: "Escape",
+                  message: SearchMessage.PressedEscape(),
+                  whileTyping: true,
+                },
+              ]
+        ),
+        { preventDefault: true }
+      ),
+});
 
 export const TextButton = <M>(
   h: Html.H<M>,
@@ -122,9 +163,13 @@ export const TextButton = <M>(
     .children(text);
 
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  IconButton(h, "Save", Star, message, "save", saved && "on").attr(
-    "aria-pressed",
-    `${saved}`
+  IconButton(
+    h,
+    saved ? "Unsave" : "Save",
+    Star,
+    message,
+    "save",
+    saved && "on"
   );
 
 export const HideButton = <M>(h: Html.H<M>, message: M) =>
@@ -163,88 +208,32 @@ export const Toggle = <M>(
     .on("click", set({ value: value ? "" : "1" }))
     .children(title);
 
-const parentsOf = (list: readonly Choice[]) => list.map(({ parent }) => parent);
-
-export const tickedIn = (
-  list: readonly Choice[],
-  picked: readonly string[]
-) => {
-  const chosen = new Set(picked);
-  return markDescendants(
-    parentsOf(list),
-    Uint8Array.from(list, ({ slug }) => (chosen.has(slug) ? 1 : 0))
+export const Select = <M>(
+  h: Html.H<M>,
+  title: string,
+  options: readonly (readonly [value: string, name: string])[],
+  value: string,
+  set: (change: Change) => M
+) =>
+  h.label.class("select").children(
+    h.select
+      .attr("aria-label", title)
+      .value(value)
+      .on("change", set)
+      .children(
+        options.map(([stop, name]) =>
+          h.option.key(stop).attr("value", stop).children(name)
+        )
+      ),
+    Icon(h, ChevronDown)
   );
-};
 
-export const mixedIn = (list: readonly Choice[], ticked: Uint8Array) => {
-  const mixed = new Uint8Array(list.length);
-  for (let row = list.length - 1; row >= 0; row -= 1) {
-    const parent = list[row]?.parent ?? ROOT;
-    if (
-      parent !== ROOT &&
-      ticked[parent] !== 1 &&
-      (ticked[row] === 1 || mixed[row] === 1)
-    ) {
-      mixed[parent] = 1;
-    }
-  }
-  return mixed;
-};
-
-export const toggledIn = (
-  list: readonly Choice[],
-  picked: readonly string[],
-  at: number
-) => {
-  const ticked = tickedIn(list, picked);
-  const on = ticked[at] === 1 ? 0 : 1;
-  const inside = new Set([at]);
-  for (let row = at; row < list.length; row += 1) {
-    if (row === at || inside.has(list[row]?.parent ?? ROOT)) {
-      inside.add(row);
-      ticked[row] = on;
-    }
-  }
-  if (on === 0) {
-    for (
-      let up = list[at]?.parent ?? ROOT;
-      up !== ROOT;
-      up = list[up]?.parent ?? ROOT
-    ) {
-      ticked[up] = 0;
-    }
-  }
-  const parents = new Set<number>();
-  const short = new Set<number>();
-  for (let row = list.length - 1; row >= 0; row -= 1) {
-    if (parents.has(row) && !short.has(row)) {
-      ticked[row] = 1;
-    }
-    const parent = list[row]?.parent ?? ROOT;
-    parents.add(parent);
-    if (ticked[row] === 0) {
-      short.add(parent);
-    }
-  }
-  return list.flatMap(({ parent, slug }, row) =>
-    ticked[row] === 1 && ticked[parent] !== 1 ? [slug] : []
-  );
-};
-
-export const uniqueName = (list: readonly Choice[], at: number) => {
-  const { name = "", parent = ROOT } = list[at] ?? {};
-  const above = list[parent];
-  return above && list.some((other, row) => row !== at && other.name === name)
-    ? `${name} (${above.name})`
-    : name;
-};
-
-const Popover = <M>(
+export const Popover = <M>(
   h: Html.H<M>,
   title: string,
   summary: string | false,
   body: View.Children<M, never>,
-  opened?: M
+  on?: { readonly entered: M; readonly opened: M }
 ) => {
   const id = `${title.toLowerCase().replaceAll(" ", "-")}-menu`;
   const pick = h.button
@@ -254,103 +243,19 @@ const Popover = <M>(
   return h.div
     .class("menu", summary !== false && "on")
     .children(
-      opened === undefined ? pick : pick.on("click", opened),
+      on === undefined
+        ? pick
+        : pick
+            .on("click", on.opened)
+            .on(
+              "keydown",
+              HtmlKeyboard.shortcuts([
+                { key: "ArrowDown", message: on.entered },
+              ]),
+              { preventDefault: true }
+            ),
       h.div.class("options").attrs({ id, popover: "auto" }).children(body)
     );
-};
-
-const CHECKS = {
-  false: Square,
-  mixed: SquareMinus,
-  true: SquareCheck,
-} as const;
-
-const checkedAt = (ticked: Uint8Array, mixed: Uint8Array, at: number) => {
-  if (ticked[at] === 1) {
-    return "true";
-  }
-  return mixed[at] === 1 ? "mixed" : "false";
-};
-
-export interface Fold<M> {
-  readonly open: readonly string[];
-  readonly set: (open: readonly string[]) => M;
-}
-
-export const Menu = <M>(
-  h: Html.H<M>,
-  title: string,
-  list: readonly Option[],
-  picked: readonly string[],
-  set: (change: Change) => M,
-  fold?: Fold<M>
-) => {
-  const ticked = tickedIn(list, picked);
-  const mixed = mixedIn(list, ticked);
-  const parents = parentsOf(list);
-  const depth = depthsOf(parents);
-  const nested = new Set(parents);
-  const open = new Set(fold?.open);
-  const shown = Uint8Array.from(list, ({ parent }) =>
-    parent === ROOT || fold === undefined ? 1 : 0
-  );
-  for (const [at, { parent }] of list.entries()) {
-    if (shown[parent] === 1 && open.has(list[parent]?.slug ?? "")) {
-      shown[at] = 1;
-    }
-  }
-  const chosen = new Set(picked);
-  const names = list.flatMap(({ slug }, at) =>
-    chosen.has(slug) ? [uniqueName(list, at)] : []
-  );
-  return Popover(
-    h,
-    title,
-    names.length > 0 &&
-      (names.length > 2 ? `${title}: ${names.length}` : names.join(", ")),
-    list.flatMap(({ domain, name, slug }, at) => {
-      const checked = checkedAt(ticked, mixed, at);
-      return shown[at] === 1
-        ? [
-            h.div
-              .key(slug)
-              .class(
-                "choice",
-                ticked[at] === 1 && !chosen.has(slug) && "implied"
-              )
-              .attr("data-depth", `${depth[at]}`)
-              .children(
-                h.button
-                  .attrs({
-                    "aria-checked": checked,
-                    role: "checkbox",
-                    type: "button",
-                  })
-                  .on("click", () =>
-                    set({ value: toggledIn(list, picked, at).join(",") })
-                  )
-                  .children(
-                    Icon(h, CHECKS[checked]),
-                    domain !== undefined && Logo(h, domain, 24),
-                    name
-                  ),
-                fold !== undefined &&
-                  nested.has(at) &&
-                  h.button
-                    .class("fold")
-                    .attrs({
-                      "aria-expanded": `${open.has(slug)}`,
-                      "aria-label": `Inside ${name}`,
-                      type: "button",
-                    })
-                    .on("click", fold.set(toggled(fold.open, slug)))
-                    .children(Icon(h, ChevronDown))
-              ),
-          ]
-        : [];
-    }),
-    fold?.set(list.flatMap(({ slug }, at) => (mixed[at] === 1 ? [slug] : [])))
-  );
 };
 
 export const Slider = <M>(
@@ -391,6 +296,7 @@ export const Pager = <M>(
   totalled: (total: number) => string,
   go: (page: number) => M
 ) => {
+  const first = (page - 1) * size + 1;
   const last = Math.min(total, page * size);
   return h.nav
     .class("pager")
@@ -398,8 +304,9 @@ export const Pager = <M>(
     .children(
       TextButton(h, "Previous", go(page - 1)).disabled(page <= 1),
       h.span(
-        total > 0 &&
-          `${count((page - 1) * size + 1)}–${count(last)} of ${totalled(total)}`
+        first > last
+          ? `No page ${count(page)} of ${totalled(total)}`
+          : `${count(first)}–${count(last)} of ${totalled(total)}`
       ),
       TextButton(h, "Next", go(page + 1)).disabled(last >= total)
     );

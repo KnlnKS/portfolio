@@ -2,10 +2,11 @@ import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head } from "effect/ui";
 import { Html } from "effect/ui/html";
+import { ExternalLink } from "lucide";
 
 import { GetOverview, listedIn } from "../../overview.ts";
 import { AppRoute } from "../../routes.ts";
-import { Logo } from "../../ui/controls.ts";
+import { Icon, Logo } from "../../ui/controls.ts";
 import { companyCount, counted } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
@@ -27,7 +28,7 @@ const InvestorsPageNoDeps = Html.component({
           ? "Investors did not load"
           : "Investors",
         AsyncResult.isSuccess(h.queries.overview) &&
-          `${counted(h.queries.overview.value.investors.length, "firm")} whose portfolios are read daily`
+          `${counted(h.queries.overview.value.investors.length, "firm")}, read daily`
       ),
       h.div.class("body").children(
         Rows(
@@ -53,9 +54,9 @@ const InvestorsPageNoDeps = Html.component({
               .children(companyCount(investor.companies)),
             h.span.class("end").children(counted(investor.jobs, "job")),
             h.a
-              .class("over", "soft", "end", "portfolio")
+              .class("over", "soft", "end", "website")
               .attrs({ href: investor.url, rel: "noopener", target: "_blank" })
-              .children("Portfolio"),
+              .children("Website", Icon(h, ExternalLink)),
           ]
         )
       )

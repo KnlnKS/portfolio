@@ -1,5 +1,5 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 
 import {
   capture,
@@ -11,22 +11,39 @@ import {
 import { annual, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
+const Components = Schema.Array(
+  Schema.Struct({
+    compensationType: maybe(Schema.String),
+    currencyCode: maybe(Schema.String),
+    interval: maybe(Schema.String),
+    maxValue: maybe(Schema.Number),
+    minValue: maybe(Schema.Number),
+  })
+);
+
+const Spot = Schema.Struct({
+  address: Schema.NullOr(
+    Schema.Struct({
+      postalAddress: Schema.Struct({
+        addressCountry: maybe(Schema.String),
+        addressLocality: maybe(Schema.String),
+        addressRegion: maybe(Schema.String),
+      }),
+    })
+  ),
+  location: maybe(Schema.String),
+});
+
 const Board = Schema.Struct({
   jobs: Schema.Array(
     Schema.Struct({
+      ...Spot.fields,
       compensation: maybe(
         Schema.Struct({
-          summaryComponents: maybe(
-            Schema.Array(
-              Schema.Struct({
-                compensationType: maybe(Schema.String),
-                currencyCode: maybe(Schema.String),
-                interval: maybe(Schema.String),
-                maxValue: maybe(Schema.Number),
-                minValue: maybe(Schema.Number),
-              })
-            )
+          compensationTiers: Schema.Array(
+            Schema.Struct({ components: maybe(Components) })
           ),
+          summaryComponents: maybe(Components),
         })
       ),
       department: maybe(Schema.String),
@@ -36,11 +53,8 @@ const Board = Schema.Struct({
       isListed: maybe(Schema.Boolean),
       isRemote: maybe(Schema.Boolean),
       jobUrl: Schema.String,
-      location: maybe(Schema.String),
       publishedAt: maybe(Schema.String),
-      secondaryLocations: maybe(
-        Schema.Array(Schema.Struct({ location: maybe(Schema.String) }))
-      ),
+      secondaryLocations: maybe(Schema.Array(Spot)),
       team: maybe(Schema.String),
       title: Schema.String,
       workplaceType: maybe(Schema.String),
@@ -56,16 +70,38 @@ const ORGANIZATION =
 
 type Job = (typeof Board.Type)["jobs"][number];
 
-const salaryOf = ({ compensation }: Job) => {
-  const salary = compensation?.summaryComponents?.find(
-    ({ compensationType }) => compensationType === "Salary"
-  );
-  return annual(
-    salary?.minValue,
-    salary?.maxValue,
-    salary?.currencyCode,
-    salary?.interval?.includes("HOUR") ? "hour" : "year"
-  );
+const payOf = ({ compensation }: Job) =>
+  [
+    compensation?.summaryComponents,
+    ...(compensation?.compensationTiers ?? []).map(
+      ({ components }) => components
+    ),
+  ].flatMap((components) => {
+    const salary = components?.find(
+      ({ compensationType }) => compensationType === "Salary"
+    );
+    return Arr.fromNullishOr(
+      annual(
+        salary?.minValue,
+        salary?.maxValue,
+        salary?.currencyCode,
+        salary?.interval
+      )
+    );
+  });
+
+const locationOf = ({ address, location }: typeof Spot.Type) => {
+  const postal = address?.postalAddress;
+  return {
+    address: Arr.dedupe(
+      [
+        postal?.addressLocality,
+        postal?.addressRegion,
+        postal?.addressCountry,
+      ].flatMap((part) => part ?? [])
+    ).join(", "),
+    name: location ?? "",
+  };
 };
 
 const workplaceOf = ({ isRemote, workplaceType }: Job) =>
@@ -99,14 +135,9 @@ export const ashby: AtsConnector = {
             description: job.descriptionHtml ?? "",
             employment: job.employmentType ?? "",
             id: job.id,
-            locations: [
-              job.location ?? "",
-              ...(job.secondaryLocations ?? []).map(
-                ({ location }) => location ?? ""
-              ),
-            ],
+            locations: [job, ...(job.secondaryLocations ?? [])].map(locationOf),
+            pay: payOf(job),
             postedAt: job.publishedAt,
-            salary: salaryOf(job),
             title: job.title,
             url: job.jobUrl,
             workplace: workplaceOf(job),

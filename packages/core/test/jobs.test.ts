@@ -2,17 +2,22 @@ import { describe, expect, it } from "@effect/vitest";
 import { Schema, Struct } from "effect";
 
 import {
+  CompanyStatus,
+  FUNCTIONS,
   GROUPS_PER_PAGE,
   GROUP_ROWS,
   JobFunction,
+  LEVELS,
   Level,
   PAGE_SIZE,
+  STATUSES,
+  WORKPLACES,
   Workplace,
   epochDay,
 } from "../src/domain.ts";
 import type { JobRow } from "../src/domain.ts";
 import { jobKey } from "../src/ids.ts";
-import type { JobQuery } from "../src/jobs.ts";
+import type { IndexedCompany, JobQuery } from "../src/jobs.ts";
 import {
   ALL_JOBS,
   decodeJobIndex,
@@ -26,37 +31,42 @@ import { InvestorSlug, between, investors, oneTo, upTo } from "./support.ts";
 
 const DAY = 86_400_000;
 
-const ramp = {
+const ramp: IndexedCompany = {
   domain: "ramp.com",
   investors: ["alpha"],
   name: "Ramp",
   slug: "ramp",
+  status: "public",
 };
-const companies = [
+const companies: readonly IndexedCompany[] = [
   ramp,
   {
     domain: "linear.app",
     investors: ["alpha", "gamma"],
     name: "Linear",
     slug: "linear",
+    status: "active",
   },
   {
     domain: "acme.co",
     investors: ["beta"],
     name: "Acme Data Co",
     slug: "acme-co",
+    status: null,
   },
   {
     domain: "constructor.io",
     investors: ["beta"],
     name: "Constructor",
     slug: "constructor",
+    status: "active",
   },
   ...Array.from({ length: 2 * GROUPS_PER_PAGE }, (_, at) => ({
     domain: `small${at}.example`,
     investors: at % 2 === 0 ? ["gamma"] : [],
     name: `Small ${at}`,
     slug: `small-${at}`,
+    status: STATUSES[at % 3] ?? null,
   })),
 ];
 const BUSY = 4;
@@ -138,6 +148,8 @@ const Filters = Schema.Struct({
     Schema.Literals(["ramp", "constructor", "small-1"]),
     between(0, 12)
   ),
+  sort: Schema.Literals(["relevance", "salary"]),
+  status: oneTo(2, CompanyStatus),
   workplace: oneTo(2, Workplace),
 });
 
@@ -156,9 +168,9 @@ const thousands = (amount = 0) => Math.round(amount / 1000);
 const among = <A>(selected: readonly A[], value: A | null) =>
   selected.length === 0 || selected.some((one) => one === value);
 
-const pays = ({ salary }: Listed, least: number) =>
-  least === 0 ||
-  thousands(salary?.max) * usdRate(salary?.currency ?? "") >= least;
+const floorOf = ({ salary }: Listed) =>
+  (thousands(salary?.min) || thousands(salary?.max)) *
+  usdRate(salary?.currency ?? "");
 
 const NAMED_DEPTHS = [0, 1, 3];
 
@@ -200,7 +212,8 @@ const matches = (
     query.company === "" || query.company === company.slug,
     known.length === 0 ||
       known.some((slug) => company.investors.includes(slug)),
-    pays(job, query.minSalary),
+    among(query.status, company.status),
+    floorOf(job) >= query.minSalary,
     located(job, query, listed),
     query.only === null || query.only.includes(key),
     !query.hide.includes(key),
@@ -231,15 +244,77 @@ const rowOf = (job: Listed, today: number): JobRow => ({
   workplace: job.workplace,
 });
 
+const closeness = (job: Listed, query: JobQuery) => {
+  const words = tokens(query.q);
+  const title = job.title.toLowerCase();
+  if (!words.every((word) => title.includes(word))) {
+    return [1, 0];
+  }
+  return [title.includes(words.join(" ")) ? 3 : 2, -title.length];
+};
+
+const scoreOf = (job: Listed, query: JobQuery) => {
+  if (query.sort === "salary") {
+    return [Math.round(floorOf(job)), 0];
+  }
+  return query.sort === "newest" || tokens(query.q).length === 0
+    ? [0, 0]
+    : closeness(job, query);
+};
+
+const bestFirst = (expected: readonly Listed[], query: JobQuery) =>
+  expected.toSorted((one, other) => {
+    const [rank = 0, near = 0] = scoreOf(one, query);
+    const [otherRank = 0, otherNear = 0] = scoreOf(other, query);
+    return otherRank - rank || otherNear - near;
+  });
+
+const tallied = <A>(
+  values: readonly A[],
+  jobs: readonly Listed[],
+  has: (job: Listed, value: A) => boolean
+) => values.map((value) => jobs.filter((job) => has(job, value)).length);
+
 const groupedBy = (
-  expected: readonly Listed[],
+  listed: readonly Listed[],
   query: JobQuery,
-  today: number
+  today: number,
+  menu: readonly string[]
 ) => {
+  const matching = (asked: JobQuery) =>
+    listed.filter((job) => matches(job, asked, today, menu));
+  const expected = bestFirst(matching(query), query);
   const hiring = [...new Set(expected.map(companyOf))];
   const first = (query.page - 1) * GROUPS_PER_PAGE;
   return {
     companies: hiring.length,
+    counts: {
+      fn: tallied(
+        FUNCTIONS,
+        matching({ ...query, fn: [] }),
+        (job, fn) => job.fn === fn
+      ),
+      investors: tallied(
+        investors,
+        matching({ ...query, investors: [] }),
+        (job, { slug }) => companyOf(job).investors.includes(slug)
+      ),
+      level: tallied(
+        LEVELS,
+        matching({ ...query, level: [] }),
+        (job, level) => job.level === level
+      ),
+      status: tallied(
+        STATUSES,
+        matching({ ...query, status: [] }),
+        (job, status) => companyOf(job).status === status
+      ),
+      workplace: tallied(
+        WORKPLACES,
+        matching({ ...query, workplace: [] }),
+        (job, workplace) => job.workplace === workplace
+      ),
+    },
     groups: hiring.slice(first, first + GROUPS_PER_PAGE).map((company) => {
       const own = expected.filter((job) => companyOf(job) === company);
       const opened = company.slug === query.company ? PAGE_SIZE : GROUP_ROWS;
@@ -247,7 +322,7 @@ const groupedBy = (
         ? query.shown[company.slug]
         : opened;
       return {
-        company,
+        company: Struct.omit(company, ["status"]),
         rows: own.slice(0, shown).map((job) => rowOf(job, today)),
         total: own.length,
       };
@@ -285,15 +360,14 @@ const expectSearched = (
     .map(titled)
     .toSorted((a, b) => b.postedAtMillis - a.postedAtMillis);
   const menu = index.meta.places.map(({ slug }) => slug);
-  const expected = listed.filter((job) => matches(job, query, today, menu));
   expect(searchJobs(index, query, today)).toStrictEqual(
-    groupedBy(expected, query, today)
+    groupedBy(listed, query, today, menu)
   );
 };
 
 describe("searchJobs", () => {
   it.prop(
-    "answers any query as a plain filter over the jobs would, grouped by company with the newest job first",
+    "answers any query as a plain filter over the jobs would, grouped by company in the order asked for, counting what each menu choice would leave",
     {
       filters: Filters,
       jobs: upTo(130, Job),
@@ -354,6 +428,39 @@ describe("searchJobs", () => {
     expect(
       searchJobs(index, { ...ALL_JOBS, places: ["united-states.more"] }, 0).jobs
     ).toBe(150);
+  });
+
+  it("puts a title that holds the words side by side above one that scatters them, a shorter title above a longer, and a match on the company's name last", () => {
+    const closest = [
+      "Staff Ramp",
+      "Staff Ramp Engineer",
+      "Ramp Staff",
+      "Staff",
+    ];
+    const index = decodeJobIndex(
+      encodeJobIndex({
+        companies,
+        investors,
+        jobs: closest.map((title, id) => ({
+          ...placedJob([]),
+          id,
+          postedAtMillis: id * DAY,
+          title,
+        })),
+        syncedAt: "",
+      }).buffer
+    );
+    const [found] = searchJobs(
+      index,
+      {
+        ...ALL_JOBS,
+        q: "staff ramp",
+        shown: { ramp: closest.length },
+        sort: "relevance",
+      },
+      0
+    ).groups;
+    expect(found?.rows.map(({ title }) => title)).toStrictEqual(closest);
   });
 
   it("refuses more hiring companies than the company column can number", () => {

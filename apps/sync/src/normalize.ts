@@ -3,16 +3,18 @@ import {
   classifyLevel,
   classifyWorkplace,
 } from "@portfolio/core/classify";
+import { epochDay } from "@portfolio/core/domain";
 import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
-import type { Place } from "@portfolio/core/places";
-import { formatSalary } from "@portfolio/core/salary";
+import { formatSalary, usdRate } from "@portfolio/core/salary";
+import type { Salary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
 import { DateTime, Option } from "effect";
 
-import type { Posting, BoardRef } from "./ats/connector.ts";
+import type { BoardRef, Location, Posting } from "./ats/connector.ts";
 import { describe } from "./description.ts";
+import type { Located } from "./places.ts";
 
 const EMPLOYMENT = [
   [/full|_ft\b/iu, "Full-time"],
@@ -21,7 +23,27 @@ const EMPLOYMENT = [
   [/contract|temp|freelance/iu, "Contract"],
 ] as const;
 
-const LOWEST_ANNUAL_PAY = 1000;
+const LOWEST_ANNUAL_PAY = 5000;
+const HIGHEST_ANNUAL_PAY_USD = 2_000_000;
+const MOST_CURRENCIES_DIFFER = 6;
+
+const worth = ({ currency, max }: Salary) => max * usdRate(currency);
+
+const isAYearsPay = (pay: Salary) =>
+  pay.max >= LOWEST_ANNUAL_PAY && worth(pay) <= HIGHEST_ANNUAL_PAY_USD;
+
+const agreeing = (pay: readonly Salary[]) => {
+  const tops = new Map<string, number>();
+  for (const one of pay.filter((each) => worth(each) > 0)) {
+    tops.set(one.currency, Math.max(tops.get(one.currency) ?? 0, worth(one)));
+  }
+  const highest = Math.max(...tops.values());
+  const lowest = Math.min(...tops.values());
+  return highest > lowest * MOST_CURRENCIES_DIFFER ? [] : pay;
+};
+
+const paidThere = (pay: readonly Salary[], currencies: readonly string[]) =>
+  pay.find(({ currency }) => currencies.includes(currency)) ?? pay[0] ?? null;
 
 const employmentOf = (raw: string) =>
   EMPLOYMENT.find(([pattern]) => pattern.test(raw))?.[1] ?? "";
@@ -37,11 +59,11 @@ export const normalize = (
   { ats, board }: BoardRef,
   posting: Posting,
   now: number,
-  locate: (locations: readonly string[]) => readonly Place[]
+  locate: (locations: readonly Location[]) => Located
 ): NormalizedJob => {
   const id = hash32(`${ats}:${board}:${posting.id}`);
   const title = oneLine(posting.title);
-  const places = locate(posting.locations);
+  const { currencies, places } = locate(posting.locations);
   const postedAtMillis = Math.min(
     now,
     Option.match(
@@ -51,16 +73,18 @@ export const normalize = (
       { onNone: () => now, onSome: DateTime.toEpochMillis }
     )
   );
-  const salary =
-    posting.salary && posting.salary.max >= LOWEST_ANNUAL_PAY
-      ? posting.salary
-      : null;
+  const salary = paidThere(
+    agreeing(posting.pay.filter(isAYearsPay)),
+    currencies
+  );
   const classified = {
     fn: classifyFunction(title, posting.department),
     level: classifyLevel(title),
     workplace:
       posting.workplace ??
-      classifyWorkplace([title, ...posting.locations].join(" ")),
+      classifyWorkplace(
+        [title, ...posting.locations.map(({ name }) => name)].join(" ")
+      ),
   };
 
   return {
@@ -73,10 +97,7 @@ export const normalize = (
       description: describe(posting.description),
       employment: employmentOf(posting.employment),
       location: places.map((place) => place.at(-1)).join(" · "),
-      posted: DateTime.formatUtc(DateTime.makeUnsafe(postedAtMillis), {
-        dateStyle: "medium",
-        locale: "en-US",
-      }),
+      postedDay: epochDay(postedAtMillis),
       salary: salary
         ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
         : "",

@@ -1,6 +1,7 @@
 import { Schema } from "effect";
 
 import {
+  CompanyStatus,
   FUNCTIONS,
   GROUPS_PER_PAGE,
   GROUP_ROWS,
@@ -10,12 +11,14 @@ import {
   LEVELS,
   Level,
   PAGE_SIZE,
+  STATUSES,
+  Sort,
   WORKPLACES,
   Workplace,
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
-import { bitmask, investorMasks, investorSlugs, markBacked } from "./mask.ts";
+import { investorMasks, investorSlugs, markBacked, sumBacked } from "./mask.ts";
 import { decodePlaces, encodePlaces, locationOf, setsIn } from "./places.ts";
 import type { Place } from "./places.ts";
 import { formatSalary, usdRate } from "./salary.ts";
@@ -48,6 +51,8 @@ export const JobQuery = Schema.Struct({
   places: Schema.Array(Schema.String),
   q: Schema.String,
   shown: Schema.Record(Schema.String, Schema.Int),
+  sort: Sort,
+  status: Schema.Array(CompanyStatus),
   workplace: Schema.Array(Workplace),
 });
 export type JobQuery = typeof JobQuery.Type;
@@ -65,6 +70,8 @@ export const ALL_JOBS: JobQuery = {
   places: [],
   q: "",
   shown: {},
+  sort: "newest",
+  status: [],
   workplace: [],
 };
 
@@ -89,6 +96,10 @@ export const Overview = Schema.Struct({
 });
 export type Overview = typeof Overview.Type;
 
+export interface IndexedCompany extends CompanyRef {
+  readonly status: CompanyStatus | null;
+}
+
 export interface IndexedJob {
   readonly company: number;
   readonly fn: JobFunction | null;
@@ -104,7 +115,7 @@ export interface IndexedJob {
 const MAX_COMPANIES = 2 ** 16;
 
 export const encodeJobIndex = (input: {
-  readonly companies: readonly CompanyRef[];
+  readonly companies: readonly IndexedCompany[];
   readonly investors: readonly Investor[];
   readonly jobs: readonly IndexedJob[];
   readonly syncedAt: string;
@@ -129,6 +140,9 @@ export const encodeJobIndex = (input: {
     ),
     companyName: input.companies.map((company) => foldable(company.name)),
     companySlug: input.companies.map((company) => company.slug),
+    companyStatus: Uint8Array.from(input.companies, (company) =>
+      code(STATUSES, company.status)
+    ),
     currency: Uint8Array.from(jobs, (job) =>
       job.salary ? currencies.id(job.salary.currency) : 0
     ),
@@ -180,6 +194,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     companyName,
     companyNameLower: lazy(() => companyName.text.toLowerCase()),
     companySlug,
+    companyStatus: u8(table, "companyStatus"),
     count: title.count,
     currency: u8(table, "currency"),
     fn: u8(table, "fn"),
@@ -228,15 +243,63 @@ const rowAt = (
 
 type Check = (at: number, owner: number) => boolean;
 
-const oneOf = <A>(
-  column: Uint8Array,
-  values: readonly A[],
-  selected: readonly A[]
-): Check | undefined => {
-  const mask = bitmask(selected.map((value) => code(values, value)));
-  return mask === 0
+interface Facet {
+  readonly codes: ArrayLike<number>;
+  readonly counts: Uint32Array;
+  readonly passing: Uint8Array | undefined;
+}
+
+const wantedIn = <A>(values: readonly A[], selected: readonly A[]) =>
+  selected.length === 0
     ? undefined
-    : (at) => (mask & (1 << (column[at] ?? 0))) !== 0;
+    : Uint8Array.from([
+        0,
+        ...values.map((value) => Number(selected.includes(value))),
+      ]);
+
+const facetsOf = (index: JobIndex, query: JobQuery) => {
+  const ofJob = <A>(
+    codes: Uint8Array,
+    values: readonly A[],
+    selected: readonly A[]
+  ): Facet => ({
+    codes,
+    counts: new Uint32Array(values.length + 1),
+    passing: wantedIn(values, selected),
+  });
+  const ofCompany = (passing: Uint8Array | undefined): Facet => ({
+    codes: index.company,
+    counts: new Uint32Array(index.companySlug.count),
+    passing,
+  });
+  const status = wantedIn(STATUSES, query.status);
+  return {
+    fn: ofJob(index.fn, FUNCTIONS, query.fn),
+    investors: ofCompany(
+      markBacked(index.meta.investors, index.companyInvestors, query.investors)
+    ),
+    level: ofJob(index.level, LEVELS, query.level),
+    status: ofCompany(
+      status && index.companyStatus.map((kind) => status[kind] ?? 0)
+    ),
+    workplace: ofJob(index.workplace, WORKPLACES, query.workplace),
+  };
+};
+
+const tally = ({ codes, counts }: Facet, at: number) => {
+  const slot = codes[at] ?? 0;
+  counts[slot] = (counts[slot] ?? 0) + 1;
+};
+
+const counted = (counts: Uint32Array) => [...counts.subarray(1)];
+
+const countedBy = (codes: Uint8Array, amounts: Uint32Array, kinds: number) => {
+  const sums = new Uint32Array(kinds + 1);
+  for (const [row, amount] of amounts.entries()) {
+    const slot = codes[row] ?? 0;
+    sums[slot] = (sums[slot] ?? 0) + amount;
+  }
+  return counted(sums);
 };
 
 const pack = (owner: number, id: number) => owner * 2 ** 32 + id;
@@ -250,32 +313,44 @@ const packKeys = (index: JobIndex, keys: readonly string[]) =>
     })
   );
 
-const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
-  const checks: (Check | undefined)[] = [
-    oneOf(index.workplace, WORKPLACES, query.workplace),
-    oneOf(index.fn, FUNCTIONS, query.fn),
-    oneOf(index.level, LEVELS, query.level),
-  ];
+const usdFloor = (index: JobIndex) => {
+  const rates = index.meta.currencies.map(usdRate);
+  return (at: number) =>
+    (index.salaryMin[at] || index.salaryMax[at] || 0) *
+    (rates[index.currency[at] ?? 0] ?? 0);
+};
+
+interface Word {
+  readonly names: Uint8Array;
+  readonly needle: string;
+  readonly titles: Uint8Array;
+}
+
+const wordsIn = (index: JobIndex, query: JobQuery): Word[] =>
+  tokens(query.q).map((needle) => ({
+    names: markHits(index.companyNameLower(), index.companyName, needle),
+    needle,
+    titles: markHits(index.titleLower(), index.title, needle),
+  }));
+
+const checksFor = (
+  index: JobIndex,
+  query: JobQuery,
+  words: readonly Word[]
+): Check[] => {
+  const checks: Check[] = words.map(
+    ({ names, titles }) =>
+      (at, owner) =>
+        titles[at] === 1 || names[owner] === 1
+  );
 
   if (query.company) {
     const company = index.companyIndex().get(query.company);
     checks.push((_, owner) => owner === company);
   }
-  const backed = markBacked(
-    index.meta.investors,
-    index.companyInvestors,
-    query.investors
-  );
-  if (backed) {
-    checks.push((_, owner) => backed[owner] === 1);
-  }
   if (query.minSalary > 0) {
-    const rates = index.meta.currencies.map(usdRate);
-    checks.push(
-      (at) =>
-        (index.salaryMax[at] ?? 0) * (rates[index.currency[at] ?? 0] ?? 0) >=
-        query.minSalary
-    );
+    const floor = usdFloor(index);
+    checks.push((at) => floor(at) >= query.minSalary);
   }
   if (query.places.length > 0) {
     const hits = setsIn(index.places, index.meta.places, query.places);
@@ -289,29 +364,59 @@ const checksFor = (index: JobIndex, query: JobQuery): Check[] => {
     const hide = packKeys(index, query.hide);
     checks.push((at, owner) => !hide.has(pack(owner, index.id[at] ?? 0)));
   }
-  for (const needle of tokens(query.q)) {
-    const titles = markHits(index.titleLower(), index.title, needle);
-    const names = markHits(index.companyNameLower(), index.companyName, needle);
-    checks.push((at, owner) => titles[at] === 1 || names[owner] === 1);
-  }
-
-  return checks.filter((check) => check !== undefined);
+  return checks;
 };
 
-export const searchJobs = (
+type Score = (at: number) => number;
+
+const RANK = 2 ** 20;
+
+const scoreFor = (
   index: JobIndex,
   query: JobQuery,
-  today: number
-): JobGroups => {
-  const checks = checksFor(index, query);
-  const oldest = query.days > 0 ? today - query.days : 0;
-  const first = Math.max(0, query.page - 1) * GROUPS_PER_PAGE;
-  const shown = new Map(Object.entries(query.shown));
-  const rowsFor = (slug: string) =>
-    shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS);
-  const rank = new Map<number, number>();
-  const groups: { company: CompanyRef; rows: JobRow[]; total: number }[] = [];
-  let jobs = 0;
+  words: readonly Word[]
+): Score | undefined => {
+  if (query.sort === "salary") {
+    const floor = usdFloor(index);
+    return (at) => Math.round(floor(at));
+  }
+  const [only] = words;
+  if (query.sort === "newest" || !only) {
+    return undefined;
+  }
+  const { offsets } = index.title;
+  const phrase =
+    words.length === 1
+      ? only.titles
+      : markHits(
+          index.titleLower(),
+          index.title,
+          words.map(({ needle }) => needle).join(" ")
+        );
+  return (at) => {
+    if (words.some(({ titles }) => titles[at] !== 1)) {
+      return RANK;
+    }
+    const length = (offsets[at + 1] ?? 0) - (offsets[at] ?? 0);
+    return (phrase[at] === 1 ? 3 : 2) * RANK - Math.min(RANK - 1, length);
+  };
+};
+
+const matched = (
+  index: JobIndex,
+  oldest: number,
+  checks: readonly Check[],
+  facets: ReturnType<typeof facetsOf>
+) => {
+  const ofJobs = [facets.fn, facets.level, facets.workplace];
+  const ofCompanies = [facets.investors, facets.status];
+  const narrowing = [...ofJobs, ...ofCompanies].filter(
+    ({ passing }) => passing !== undefined
+  );
+  const hiring: number[] = [];
+  const hits = new Uint32Array(index.count);
+  const totals = new Uint32Array(index.companySlug.count);
+  let found = 0;
 
   for (let at = 0; at < index.count; at += 1) {
     if ((index.posted[at] ?? 0) < oldest) {
@@ -319,24 +424,125 @@ export const searchJobs = (
     }
     const owner = index.company[at] ?? 0;
     if (checks.every((check) => check(at, owner))) {
-      jobs += 1;
-      const seen = rank.get(owner) ?? rank.size;
-      if (seen === rank.size) {
-        rank.set(owner, seen);
-        if (seen >= first && groups.length < GROUPS_PER_PAGE) {
-          groups.push({ company: companyAt(index, owner), rows: [], total: 0 });
+      let missed: Facet | undefined;
+      let misses = 0;
+      for (const facet of narrowing) {
+        if (facet.passing?.[facet.codes[at] ?? 0] !== 1) {
+          missed = facet;
+          misses += 1;
         }
       }
-      const group = groups[seen - first];
-      if (group) {
-        const { slug } = group.company;
-        group.total += 1;
-        if (group.rows.length < rowsFor(slug)) {
-          group.rows.push(rowAt(index, at, slug, today));
+      if (misses === 0) {
+        hits[found] = at;
+        found += 1;
+        if (totals[owner] === 0) {
+          hiring.push(owner);
         }
+        totals[owner] = (totals[owner] ?? 0) + 1;
+        for (const facet of ofJobs) {
+          tally(facet, at);
+        }
+      } else if (misses === 1 && missed) {
+        tally(missed, at);
       }
     }
   }
+  for (const { counts } of ofCompanies) {
+    for (const [owner, total] of totals.entries()) {
+      counts[owner] = (counts[owner] ?? 0) + total;
+    }
+  }
+  return { hiring, hits: hits.subarray(0, found), totals };
+};
 
-  return { companies: rank.size, groups, jobs };
+const ranked = (index: JobIndex, hits: Uint32Array, score: Score) => {
+  const companies = index.companySlug.count;
+  const best = new Uint32Array(companies);
+  const highest = new Float64Array(companies).fill(Number.NEGATIVE_INFINITY);
+  const scores = new Float64Array(index.count);
+  for (const at of hits) {
+    const owner = index.company[at] ?? 0;
+    const mine = score(at);
+    scores[at] = mine;
+    if (mine > (highest[owner] ?? 0)) {
+      highest[owner] = mine;
+      best[owner] = at;
+    }
+  }
+  return {
+    companies: (one: number, other: number) =>
+      (highest[other] ?? 0) - (highest[one] ?? 0) ||
+      (best[one] ?? 0) - (best[other] ?? 0),
+    rows: (one: number, other: number) =>
+      (scores[other] ?? 0) - (scores[one] ?? 0),
+  };
+};
+
+export const searchJobs = (
+  index: JobIndex,
+  query: JobQuery,
+  today: number
+): JobGroups => {
+  const words = wordsIn(index, query);
+  const facets = facetsOf(index, query);
+  const { hiring, hits, totals } = matched(
+    index,
+    query.days > 0 ? today - query.days : 0,
+    checksFor(index, query, words),
+    facets
+  );
+  const score = scoreFor(index, query, words);
+  const order = score && ranked(index, hits, score);
+  const first = Math.max(0, query.page - 1) * GROUPS_PER_PAGE;
+  const page = (order ? hiring.toSorted(order.companies) : hiring).slice(
+    first,
+    first + GROUPS_PER_PAGE
+  );
+  const placed = new Int32Array(totals.length).fill(-1);
+  for (const [place, owner] of page.entries()) {
+    placed[owner] = place;
+  }
+  const rows: number[][] = page.map(() => []);
+  for (const at of hits) {
+    const place = placed[index.company[at] ?? 0] ?? -1;
+    if (place >= 0) {
+      rows[place]?.push(at);
+    }
+  }
+  const shown = new Map(Object.entries(query.shown));
+
+  return {
+    companies: hiring.length,
+    counts: {
+      fn: counted(facets.fn.counts),
+      investors: sumBacked(
+        index.meta.investors,
+        index.companyInvestors,
+        facets.investors.counts
+      ),
+      level: counted(facets.level.counts),
+      status: countedBy(
+        index.companyStatus,
+        facets.status.counts,
+        STATUSES.length
+      ),
+      workplace: counted(facets.workplace.counts),
+    },
+    groups: page.map((owner, place) => {
+      const company = companyAt(index, owner);
+      const { slug } = company;
+      const own = rows[place] ?? [];
+      return {
+        company,
+        rows: (order ? own.toSorted(order.rows) : own)
+          .slice(
+            0,
+            shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS)
+          )
+          .map((at) => rowAt(index, at, slug, today)),
+        total: totals[owner] ?? 0,
+      };
+    }),
+    jobs: hits.length,
+  };
 };

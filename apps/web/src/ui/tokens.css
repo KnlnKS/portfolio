@@ -7,6 +7,9 @@
   --on-blue: #fff;
   --on-blue-soft: rgb(255 255 255 / 0.62);
   --on-blue-pressed: #e3e8f6;
+  --surface: var(--paper);
+  --on-surface: var(--ink);
+  --on-surface-soft: var(--ink-soft);
 
   --font: "IBM Plex Serif", Georgia, "Times New Roman", serif;
   --text-s: 0.9375rem;

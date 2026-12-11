@@ -11,6 +11,12 @@ const portfolio = (slug: string, companies: PortfolioCompany[]) => ({
 
 const NO_ALIASES = new Map<string, string>();
 
+const described = (description: string) =>
+  mergeCompanies(
+    [portfolio("a", [{ description, name: "Ramp", website: "ramp.com" }])],
+    NO_ALIASES
+  )[0]?.description;
+
 describe("mergeCompanies", () => {
   it("keeps one company per site, with every investor and the furthest status", () => {
     const merged = mergeCompanies(
@@ -50,6 +56,21 @@ describe("mergeCompanies", () => {
       ["apple.com", "b", "public"],
       ["roblox.com", "b+a", "public"],
     ]);
+  });
+
+  it("ends a long description at its last whole sentence, or at a word when it has none to end at", () => {
+    const sentence = `${"Ramp saves companies time and money ".repeat(3).trim()}.`;
+    const rambling = "Ramp is the finance platform for ".repeat(9);
+    expect(described(sentence)).toBe(sentence);
+    expect(described(`${sentence} ${sentence} ${sentence}`)).toBe(
+      `${sentence} ${sentence}`
+    );
+    expect(described(rambling)).toBe(
+      `${rambling.slice(0, 220).replace(/\s+\S*$/u, "")}…`
+    );
+    expect(described(`Hi. ${rambling}`)).toBe(
+      `${`Hi. ${rambling}`.slice(0, 220).replace(/\s+\S*$/u, "")}…`
+    );
   });
 
   it("lists no investor as a portfolio company", () => {

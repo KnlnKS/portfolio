@@ -1,9 +1,9 @@
 import type { CompanyRef, Investor, JobRow } from "@portfolio/core/domain";
 import type { View } from "effect/ui";
-import type { Html } from "effect/ui/html";
+import { Html } from "effect/ui/html";
 
 import { AppRoute } from "../routes.ts";
-import { HideButton, Logo, SaveButton } from "./controls.ts";
+import { HideButton, Logo, SaveButton, TextButton } from "./controls.ts";
 import { ago, titled } from "./format.ts";
 
 const InvestorMarks = <M>(
@@ -25,6 +25,18 @@ const InvestorMarks = <M>(
       )
   );
 
+export const InvestorLinks = <M>(
+  h: Html.H<M>,
+  investors: readonly Investor[],
+  route: "Companies" | "Jobs"
+) =>
+  investors.map(({ domain, name, slug }) =>
+    h.a
+      .key(slug)
+      .attr("href", AppRoute[route].href({ search: { inv: slug } }))
+      .children(Logo(h, domain, 24), name)
+  );
+
 export const Rows = <M, A, C extends View.Children<M>>(
   h: Html.H<M>,
   kind: "company" | "investor" | "job",
@@ -40,10 +52,21 @@ export const Rows = <M, A, C extends View.Children<M>>(
       )
     );
 
+export const JobTitle = Html.ref("JobTitle", "a");
+export const JobUndo = Html.ref("JobUndo", "button");
+
 export const JobRows = <M>(
   h: Html.H<M>,
-  options: {
-    readonly onHide?: (key: string) => M;
+  {
+    hiding,
+    onSave,
+    rows,
+    saved,
+  }: {
+    readonly hiding?: {
+      readonly hidden: readonly string[];
+      readonly onToggle: (key: string) => M;
+    };
     readonly onSave: (key: string) => M;
     readonly rows: readonly JobRow[];
     readonly saved: readonly string[];
@@ -52,35 +75,44 @@ export const JobRows = <M>(
   Rows(
     h,
     "job",
-    options.rows,
+    rows,
     (row) => row.key,
-    (row) => [
-      h.div.class("name").children(
-        h.a
-          .class("title")
-          .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
-          .children(row.title),
-        h.span
-          .class("tips")
-          .children(
-            SaveButton(
-              h,
-              options.saved.includes(row.key),
-              options.onSave(row.key)
+    (row) =>
+      hiding?.hidden.includes(row.key)
+        ? [
+            h.p
+              .class("undo", "soft")
+              .children(
+                h.span(`Hidden: ${row.title}`),
+                TextButton(h, "Undo", hiding.onToggle(row.key)).ref(
+                  JobUndo.at(row.key)
+                )
+              ),
+          ]
+        : [
+            h.div.class("name").children(
+              h.a
+                .class("title")
+                .ref(JobTitle.at(row.key))
+                .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
+                .children(row.title),
+              h.span
+                .class("tips")
+                .children(
+                  SaveButton(h, saved.includes(row.key), onSave(row.key)),
+                  hiding && HideButton(h, hiding.onToggle(row.key))
+                )
             ),
-            options.onHide && HideButton(h, options.onHide(row.key))
-          )
-      ),
-      h.span
-        .class("where", "soft")
-        .children(
-          [row.workplace && titled(row.workplace), row.location]
-            .filter(Boolean)
-            .join(" · ")
-        ),
-      h.span.class("pay").children(row.salary),
-      h.span.class("age", "soft", "end").children(ago(row.age)),
-    ]
+            h.span
+              .class("where", "soft")
+              .children(
+                [row.workplace && titled(row.workplace), row.location]
+                  .filter(Boolean)
+                  .join(" · ")
+              ),
+            h.span.class("pay").children(row.salary),
+            h.span.class("age", "soft", "end").children(ago(row.age)),
+          ]
   );
 
 export const CompanyGroup = <M, C extends View.Children<M>>(

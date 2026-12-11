@@ -2,7 +2,7 @@ import type { Workplace } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
 import { fetchStaying, maybe, parseJson } from "../http.ts";
-import { incremental, matches } from "./connector.ts";
+import { incremental, matches, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const Place = Schema.Struct({
@@ -84,9 +84,9 @@ export const bamboohr: AtsConnector = {
           description: jobOpening.description ?? "",
           employment: opening.employmentStatusLabel ?? "",
           id: opening.id,
-          locations: [placeOf(opening)],
+          locations: [unaddressed(placeOf(opening))],
+          pay: [],
           postedAt: jobOpening.datePosted,
-          salary: null,
           title: opening.jobOpeningName,
           url: `${site(board)}/${opening.id}`,
           workplace: workplaceOf(opening),

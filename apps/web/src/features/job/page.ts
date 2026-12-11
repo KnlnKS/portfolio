@@ -1,24 +1,38 @@
-import { Schema } from "effect";
+import { parseJobKey } from "@portfolio/core/ids";
+import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html, Markdown } from "effect/ui/html";
 
+import { GetCompany } from "../../company.ts";
 import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
 import { Logo, SaveButton } from "../../ui/controls.ts";
-import { titled } from "../../ui/format.ts";
+import { ago, count, titled } from "../../ui/format.ts";
+import { InvestorLinks, JobRows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
 import { GetJob } from "./query.ts";
 
-const JobMessage = UiSchema.TaggedEnum({ ClickedSave: {} });
+const OTHER_JOBS = 5;
+
+const JobMessage = UiSchema.TaggedEnum({
+  ClickedSave: { key: Schema.String },
+});
 
 const JobPageNoDeps = Html.component({
   events: PrefsEvent,
   message: JobMessage,
   model: Schema.Struct({}),
   name: "JobPage",
-  props: Schema.Struct({ job: Schema.String, saved: Schema.Boolean }),
+  props: Schema.Struct({
+    job: Schema.String,
+    saved: Schema.Array(Schema.String),
+  }),
   queries: {
+    company: {
+      args: ({ props }) => ({ slug: parseJobKey(props.job).companySlug }),
+      query: GetCompany,
+    },
     detail: { args: ({ props }) => ({ key: props.job }), query: GetJob },
   },
 }).make({
@@ -30,10 +44,18 @@ const JobPageNoDeps = Html.component({
   },
   init: () => ({}),
   update: {
-    ClickedSave: ($) => $.emit(PrefsEvent.ToggledSaved({ key: $.props.job })),
+    ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
   },
-  view: (h) =>
-    h.main(
+  view: (h) => {
+    const { job: key, saved } = h.props;
+    const company = AsyncResult.isSuccess(h.queries.company)
+      ? h.queries.company.value
+      : null;
+    const others =
+      company?.jobs.rows
+        .filter((row) => row.key !== key)
+        .slice(0, OTHER_JOBS) ?? [];
+    return h.main(
       AsyncResult.match(h.queries.detail, {
         onFailure: () => Heading(h, "This job did not load"),
         onInitial: () => h.section.class("band").attr("aria-busy", "true"),
@@ -69,10 +91,15 @@ const JobPageNoDeps = Html.component({
                         job.employment,
                         job.department,
                         job.salary,
-                        `Posted ${job.posted}`,
+                        `Posted ${ago(job.age).toLowerCase()}`,
                       ]
                         .filter(Boolean)
                         .join(" · ")
+                    ),
+                  h.p
+                    .class("facts", "backers")
+                    .children(
+                      InvestorLinks(h, company?.investors ?? [], "Jobs")
                     ),
                   h.p.class("actions").children(
                     h.a
@@ -86,16 +113,47 @@ const JobPageNoDeps = Html.component({
                     h.span
                       .class("tips")
                       .children(
-                        SaveButton(h, h.props.saved, JobMessage.ClickedSave())
+                        SaveButton(
+                          h,
+                          saved.includes(key),
+                          JobMessage.ClickedSave({ key })
+                        )
                       )
                   )
                 ),
-                h.article
-                  .class("body")
-                  .children(Markdown.view(h, job.description).class("prose")),
+                h.article.class("body").children(
+                  Markdown.view(h, job.description).class("prose"),
+                  company &&
+                    others.length > 0 &&
+                    h.section.class("others").children(
+                      h.h2(`More at ${job.company.name}`),
+                      JobRows(h, {
+                        onSave: (other) =>
+                          JobMessage.ClickedSave({ key: other }),
+                        rows: others,
+                        saved,
+                      }),
+                      company.jobs.total > others.length + 1 &&
+                        h.p.class("note").children(
+                          h.a
+                            .attr(
+                              "href",
+                              AppRoute.Jobs.href({
+                                search: { company: job.company.slug },
+                              })
+                            )
+                            .children(
+                              `All ${count(company.jobs.total)} jobs at ${job.company.name}`
+                            )
+                        )
+                    )
+                ),
               ],
       })
-    ),
+    );
+  },
 });
 
-export const JobPage = JobPageNoDeps.pipe(Component.provide(GetJob.layer));
+export const JobPage = JobPageNoDeps.pipe(
+  Component.provide(Layer.mergeAll(GetJob.layer, GetCompany.layer))
+);

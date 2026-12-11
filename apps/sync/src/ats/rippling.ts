@@ -1,8 +1,14 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { BOARD_SLUG, annual, incremental, matches } from "./connector.ts";
+import {
+  BOARD_SLUG,
+  annual,
+  incremental,
+  matches,
+  unaddressed,
+} from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://api.rippling.com/platform/api/ats/v2/board";
@@ -78,28 +84,31 @@ export const rippling: AtsConnector = {
       ).pipe(Effect.map((lists) => lists.flatMap((list) => list.items))),
     (board, item) =>
       fetchJson(`${API}/${board}/jobs/${item.id}`, Detail).pipe(
-        Effect.map((detail) => {
-          const [pay] = detail.payRangeDetails ?? [];
-          return {
-            department: item.department?.name ?? "",
-            description: `${detail.description?.company ?? ""}${detail.description?.role ?? ""}`,
-            employment: detail.employmentType?.id ?? "",
-            id: item.id,
-            locations: (item.locations ?? []).map(({ name }) => name ?? ""),
-            postedAt: detail.createdOn,
-            salary: annual(
-              pay?.rangeStart,
-              pay?.rangeEnd,
-              pay?.currency,
-              pay?.frequency === "HOUR" ? "hour" : "year"
-            ),
-            title: item.name,
-            url: item.url,
-            workplace: classifyWorkplace(
-              item.locations?.[0]?.workplaceType ?? ""
-            ),
-          };
-        })
+        Effect.map((detail) => ({
+          department: item.department?.name ?? "",
+          description: `${detail.description?.company ?? ""}${detail.description?.role ?? ""}`,
+          employment: detail.employmentType?.id ?? "",
+          id: item.id,
+          locations: (item.locations ?? []).map(({ name }) =>
+            unaddressed(name ?? "")
+          ),
+          pay: (detail.payRangeDetails ?? []).flatMap((range) =>
+            Arr.fromNullishOr(
+              annual(
+                range.rangeStart,
+                range.rangeEnd,
+                range.currency,
+                range.frequency
+              )
+            )
+          ),
+          postedAt: detail.createdOn,
+          title: item.name,
+          url: item.url,
+          workplace: classifyWorkplace(
+            item.locations?.[0]?.workplaceType ?? ""
+          ),
+        }))
       )
   ),
 };

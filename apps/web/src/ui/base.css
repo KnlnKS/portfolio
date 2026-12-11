@@ -93,15 +93,6 @@ footer {
   padding-inline: var(--edge);
 }
 
-.unseen {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
 .icon {
   flex: none;
   width: 1em;
@@ -110,8 +101,12 @@ footer {
 
 .top,
 .band {
-  background: var(--blue);
-  color: var(--on-blue);
+  --surface: var(--blue);
+  --on-surface: var(--on-blue);
+  --on-surface-soft: var(--on-blue-soft);
+
+  background: var(--surface);
+  color: var(--on-surface);
 }
 
 .top {
@@ -185,8 +180,20 @@ main {
   margin-top: var(--space-4);
 }
 
+.backers {
+  min-height: 24px;
+}
+
 .employer {
   margin-bottom: var(--space-2);
+}
+
+.others {
+  margin-top: var(--space-6);
+}
+
+.others h2 {
+  margin-bottom: var(--space-3);
 }
 
 .facts a,
@@ -200,9 +207,25 @@ main {
   padding-bottom: var(--space-6);
 }
 
-.note {
+.note,
+.summary {
   padding-block: var(--space-4);
   color: var(--ink-soft);
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  align-items: baseline;
+  padding-bottom: 0;
+}
+
+.summary-actions {
+  display: flex;
+  gap: var(--space-4);
+  align-items: baseline;
+  margin-left: auto;
 }
 
 [aria-busy="true"] > .groups,

@@ -1,5 +1,5 @@
 import { Ats, Workplace } from "@portfolio/core/domain";
-import { Salary } from "@portfolio/core/salary";
+import { Salary, usdRate } from "@portfolio/core/salary";
 import { Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
@@ -12,14 +12,22 @@ export type BoardRef = typeof BoardRef.Type;
 export const BOARD_SLUG = String.raw`([a-z0-9][\w.-]*)`;
 const DETAILS_AT_ONCE = 6;
 
+export const Location = Schema.Struct({
+  address: Schema.String,
+  name: Schema.String,
+});
+export type Location = typeof Location.Type;
+
+export const unaddressed = (name: string): Location => ({ address: "", name });
+
 export const Posting = Schema.Struct({
   department: Schema.String,
   description: Schema.String,
   employment: Schema.String,
   id: Schema.String,
-  locations: Schema.Array(Schema.String),
+  locations: Schema.Array(Location),
+  pay: Schema.Array(Salary),
   postedAt: Schema.optional(Schema.Union([Schema.String, Schema.Number])),
-  salary: Schema.NullOr(Salary),
   title: Schema.String,
   url: Schema.String,
   workplace: Schema.NullOr(Workplace),
@@ -73,22 +81,34 @@ export const matches = (
   board = (match: RegExpExecArray) => (match[1] ?? "").toLowerCase()
 ) => [...new Set(Array.from(html.matchAll(pattern), board))];
 
-const PERIODS = { hour: 2080, month: 12, week: 52, year: 1 } as const;
+const HOURS_A_YEAR = 2080;
+const RATES = [
+  ["hour", HOURS_A_YEAR],
+  ["week", 52],
+  ["month", 12],
+] as const;
+const MOST_AN_UNNAMED_HOUR_PAYS = 100;
+const MOST_A_RATE_PAYS_USD = 500_000;
+
+const timesAYear = (period: string, high: number, usd: number) => {
+  const named = period.toLowerCase();
+  const times =
+    RATES.find(([word]) => named.includes(word))?.[1] ??
+    (high < MOST_AN_UNNAMED_HOUR_PAYS ? HOURS_A_YEAR : 1);
+  return high * times * usd > MOST_A_RATE_PAYS_USD ? 1 : times;
+};
 
 export const annual = (
   min: number | null | undefined,
   max: number | null | undefined,
   currency: string | null | undefined,
-  period: keyof typeof PERIODS = "year"
+  period?: string | null
 ): Salary | null => {
   const high = max ?? min ?? 0;
   if (!currency || high <= 0) {
     return null;
   }
-  const factor = PERIODS[period];
-  return {
-    currency: currency.toUpperCase(),
-    max: high * factor,
-    min: (min ?? high) * factor,
-  };
+  const code = currency.toUpperCase();
+  const times = timesAYear(period ?? "", high, usdRate(code));
+  return { currency: code, max: high * times, min: (min ?? high) * times };
 };

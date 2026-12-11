@@ -1,10 +1,10 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
 import { fetchJson, fetchJsonCached, fetchText, maybe } from "../http.ts";
 import type { SourceError } from "../http.ts";
-import { BOARD_SLUG, annual, matches } from "./connector.ts";
+import { BOARD_SLUG, annual, matches, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
@@ -45,17 +45,17 @@ const Board = Schema.Struct({
 
 type Job = (typeof Board.Type)["jobs"][number];
 
-const salaryOf = ({ pay_input_ranges }: Job) => {
-  const range = pay_input_ranges?.[0];
-  const max = (range?.max_cents ?? 0) / 100;
-  const hourly = /hour/iu.test(range?.title ?? "") || (max > 0 && max < 1000);
-  return annual(
-    (range?.min_cents ?? 0) / 100,
-    max,
-    range?.currency_type,
-    hourly ? "hour" : "year"
+const payOf = ({ pay_input_ranges }: Job) =>
+  (pay_input_ranges ?? []).flatMap((range) =>
+    Arr.fromNullishOr(
+      annual(
+        (range.min_cents ?? 0) / 100,
+        (range.max_cents ?? 0) / 100,
+        range.currency_type,
+        range.title
+      )
+    )
   );
-};
 
 const workplaceOf = ({ metadata }: Job) => {
   const type = metadata?.find(({ name }) =>
@@ -118,9 +118,11 @@ export const greenhouse: AtsConnector = {
           description: decodeHTML(job.content ?? ""),
           employment: "",
           id: String(job.id),
-          locations: (job.location?.name ?? "").split(/\s*[|•;]\s*/u),
+          locations: (job.location?.name ?? "")
+            .split(/\s*[|•;]\s*/u)
+            .map((place) => unaddressed(place)),
+          pay: payOf(job),
           postedAt: job.first_published ?? job.updated_at,
-          salary: salaryOf(job),
           title: job.title,
           url: job.absolute_url,
           workplace: workplaceOf(job),

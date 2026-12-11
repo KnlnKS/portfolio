@@ -25,6 +25,8 @@ describe("toJobQuery", () => {
           pay: "150000.9",
           q: "staff",
           saved: "1",
+          sort: "salary",
+          status: "public,thriving",
           wp: "remote",
         },
         { hidden: ["ramp-1"], saved: ["ramp-2"] }
@@ -42,8 +44,19 @@ describe("toJobQuery", () => {
       places: ["new-york-ny", "london-uk"],
       q: "staff",
       shown: {},
+      sort: "salary",
+      status: ["public"],
       workplace: ["remote"],
     });
+  });
+
+  it("puts the closest titles first once there are words to be close to", () => {
+    expect(toJobQuery({ page: 1, q: "staff" }, NO_PREFS).sort).toBe(
+      "relevance"
+    );
+    expect(
+      toJobQuery({ page: 1, q: "staff", sort: "newest" }, NO_PREFS).sort
+    ).toBe("newest");
   });
 });
 

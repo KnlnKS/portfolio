@@ -23,11 +23,18 @@ export interface Portfolio {
   readonly investor: Investor;
 }
 
+const WHOLE_SENTENCES = /^.{60,}[.!?](?=\s)/u;
+
 const brief = (description = "") => {
   const line = oneLine(description);
-  return line.length > DESCRIPTION
-    ? `${line.slice(0, DESCRIPTION).replace(/\s+\S*$/u, "")}…`
-    : line;
+  if (line.length <= DESCRIPTION) {
+    return line;
+  }
+  const clipped = line.slice(0, DESCRIPTION + 1);
+  return (
+    WHOLE_SENTENCES.exec(clipped)?.[0] ??
+    `${clipped.slice(0, DESCRIPTION).replace(/\s+\S*$/u, "")}…`
+  );
 };
 
 const rank = (status?: CompanyStatus | null) =>

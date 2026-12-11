@@ -50,6 +50,10 @@ export const STATUSES = ["active", "public", "inactive", "acquired"] as const;
 export const CompanyStatus = Schema.Literals(STATUSES);
 export type CompanyStatus = typeof CompanyStatus.Type;
 
+export const SORTS = ["newest", "relevance", "salary"] as const;
+export const Sort = Schema.Literals(SORTS);
+export type Sort = typeof Sort.Type;
+
 export const isClosed = (status: CompanyStatus | null | undefined) =>
   status === "acquired" || status === "inactive";
 
@@ -91,7 +95,7 @@ export const JobDetail = Schema.Struct({
   fn: Schema.NullOr(JobFunction),
   level: Schema.NullOr(Level),
   location: Schema.String,
-  posted: Schema.String,
+  postedDay: Schema.Int,
   salary: Schema.String,
   title: Schema.String,
   workplace: Schema.NullOr(Workplace),
@@ -119,8 +123,17 @@ const paged = <S extends Schema.Top>(row: S) =>
 export const CompanyList = paged(CompanyRow);
 export type CompanyList = typeof CompanyList.Type;
 
+const Counts = Schema.Array(Schema.Int);
+
 export const JobGroups = Schema.Struct({
   companies: Schema.Int,
+  counts: Schema.Struct({
+    fn: Counts,
+    investors: Counts,
+    level: Counts,
+    status: Counts,
+    workplace: Counts,
+  }),
   groups: Schema.Array(
     Schema.Struct({ company: CompanyRef, ...paged(JobRow).fields })
   ),

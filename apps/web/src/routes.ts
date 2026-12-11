@@ -7,7 +7,7 @@ const page = Schema.Int.check(Schema.isGreaterThanOrEqualTo(1)).pipe(
 );
 
 const companyFilters = { hiring: text, inv: text, q: text };
-const jobFilters = {
+const jobFilterRow = {
   company: text,
   days: text,
   fn: text,
@@ -15,13 +15,14 @@ const jobFilters = {
   level: text,
   loc: text,
   pay: text,
-  q: text,
-  saved: text,
+  status: text,
   wp: text,
 };
+const jobFilters = { ...jobFilterRow, q: text, saved: text, sort: text };
 
 export const COMPANY_FILTERS = Struct.keys(companyFilters);
 export const JOB_FILTERS = Struct.keys(jobFilters);
+export const JOB_FILTER_ROW = Struct.keys(jobFilterRow);
 
 export const AppRoute = Route.union({
   Companies: Route.make("/companies", { search: { ...companyFilters, page } }),

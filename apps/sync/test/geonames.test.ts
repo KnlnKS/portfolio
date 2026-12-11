@@ -33,7 +33,14 @@ const row = (cells: Readonly<Record<number, string>>, width: number) =>
   Array.from({ length: width }, (_, at) => cells[at] ?? "").join("\t");
 
 const COUNTRY = row(
-  { 0: "US", 1: "USA", 4: "United States", 7: "331000000", 8: "NA" },
+  {
+    0: "US",
+    1: "USA",
+    4: "United States",
+    7: "331000000",
+    8: "NA",
+    10: "USD",
+  },
   19
 );
 const REGION = "US.TX\tTexas\tTexas\t4736286";
@@ -69,7 +76,7 @@ describe("geography", () => {
       const files = yield* geography.pipe(Effect.provide(site.layer));
       expect(files).toStrictEqual({
         cities: [["Austin", "Austin", "Austin TX,Ostin", "US", "TX", 961_855]],
-        countries: [["US", "USA", "United States", 331_000_000, "NA"]],
+        countries: [["US", "USA", "United States", 331_000_000, "NA", "USD"]],
         regions: [["US.TX", "Texas", "Texas"]],
       });
     })

@@ -2,6 +2,8 @@ import {
   FUNCTIONS,
   JobGroups,
   LEVELS,
+  SORTS,
+  STATUSES,
   WORKPLACES,
 } from "@portfolio/core/domain";
 import { JobQuery } from "@portfolio/core/jobs";
@@ -45,5 +47,7 @@ export const toJobQuery = (
   places: list(search.loc),
   q: search.q ?? "",
   shown,
+  sort: among(SORTS, search.sort)[0] ?? (search.q ? "relevance" : "newest"),
+  status: among(STATUSES, search.status),
   workplace: among(WORKPLACES, search.wp),
 });

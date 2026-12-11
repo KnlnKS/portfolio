@@ -17,34 +17,41 @@ export const Heading = <M>(
   ...line: View.Children<M, never>
 ) => Band(h, [h.h1(title)], h.p.class("line").children(line));
 
-export const Tally = <M, A, E>(
-  h: Html.H<M>,
-  result: AsyncResult.AsyncResult<A, E>,
-  options: {
-    readonly order: string;
-    readonly things: string;
-    readonly total: (found: A) => string;
-  }
-) =>
-  h.p
-    .class("unseen")
-    .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
-    .children(
-      AsyncResult.match(result, {
-        onFailure: () =>
-          `The ${options.things} did not load. Reload to try again.`,
-        onInitial: () => `Loading ${options.things}`,
-        onSuccess: ({ value }) => `${options.total(value)}, ${options.order}`,
-      })
-    );
-
 export const Results = <M, A, E, C extends View.Children<M>>(
   h: Html.H<M>,
   result: AsyncResult.AsyncResult<A, E>,
-  children: (found: A) => C
-) =>
-  AsyncResult.isSuccess(result) &&
-  h.div
+  options: {
+    readonly actions?: View.Children<M, never>;
+    readonly list: (found: A) => C;
+    readonly tally: (found: A) => string;
+    readonly things: string;
+    readonly total: (found: A) => number;
+  }
+) => {
+  const found =
+    AsyncResult.isSuccess(result) && options.total(result.value) > 0
+      ? result.value
+      : undefined;
+  return h.div
     .class("body")
     .attr("aria-busy", `${result.waiting}`)
-    .children(children(result.value));
+    .children(
+      h.div.class("summary").children(
+        h.p
+          .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
+          .children(
+            AsyncResult.match(result, {
+              onFailure: () =>
+                `The ${options.things} did not load. Reload to try again.`,
+              onInitial: () => `Loading ${options.things}`,
+              onSuccess: () =>
+                found
+                  ? options.tally(found)
+                  : `No ${options.things} match. Try fewer words or fewer filters.`,
+            })
+          ),
+        options.actions
+      ),
+      found && options.list(found)
+    );
+};

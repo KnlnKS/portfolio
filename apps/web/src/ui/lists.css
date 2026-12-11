@@ -1,6 +1,8 @@
 .logo {
   flex: none;
   border-radius: var(--corner);
+  outline: 1px solid rgb(0 0 0 / 0.1);
+  outline-offset: -1px;
   background: var(--paper);
 }
 
@@ -58,7 +60,7 @@
   contain-intrinsic-size: auto var(--row);
 }
 
-.body > .rows > .row:first-child {
+.body > .rows:first-child > .row:first-child {
   border-top: 0;
 }
 
@@ -109,6 +111,22 @@
   outline-offset: -2px;
 }
 
+.row .undo {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.undo > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.undo .text-button {
+  color: var(--blue);
+}
+
 .row .soft,
 .row .icon-button {
   color: var(--ink-soft);
@@ -140,6 +158,11 @@
   translate: 0 -50%;
 }
 
+.website .icon {
+  margin-left: 0.3em;
+  vertical-align: -0.1em;
+}
+
 .more {
   display: block;
   width: 100%;
@@ -148,9 +171,14 @@
 }
 
 @media (pointer: coarse) {
+  .row .tips {
+    gap: var(--space-4);
+    margin-left: auto;
+  }
+
   .row .icon-button::before {
     position: absolute;
-    inset: calc(-1 * var(--space-2)) calc(var(--space-2) / -2);
+    inset: -13px;
     content: "";
   }
 }
@@ -226,7 +254,7 @@
 
   .company-row .about,
   .company-row .status,
-  .investor-row .portfolio {
+  .investor-row .website {
     display: none;
   }
 
@@ -235,6 +263,22 @@
   }
 
   .investor-row {
-    grid-template-columns: 32px minmax(0, 1fr) auto auto;
+    grid-template:
+      "logo name name" auto
+      "logo companies jobs" auto / 32px auto 1fr;
+    gap: 0 var(--space-2);
+  }
+
+  .investor-row .logo {
+    grid-area: logo;
+  }
+
+  .investor-row .title {
+    grid-area: name;
+  }
+
+  .investor-row .end {
+    font-size: var(--text-s);
+    text-align: left;
   }
 }

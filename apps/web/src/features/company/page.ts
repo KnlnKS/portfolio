@@ -4,13 +4,13 @@ import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
+import { GetCompany } from "../../company.ts";
 import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
 import { Logo } from "../../ui/controls.ts";
 import { count, counted, titled } from "../../ui/format.ts";
-import { JobRows } from "../../ui/lists.ts";
+import { InvestorLinks, JobRows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
-import { GetCompany } from "./query.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
   ClickedSave: { key: Schema.String },
@@ -56,6 +56,9 @@ const CompanyPageNoDeps = Html.component({
             );
           }
           const { company, investors, jobs } = value;
+          const allJobs = AppRoute.Jobs.href({
+            search: { company: company.slug },
+          });
           return [
             h.section.class("band").children(
               h.h1(Logo(h, company.domain, 64), company.name),
@@ -69,26 +72,23 @@ const CompanyPageNoDeps = Html.component({
                     target: "_blank",
                   })
                   .children(company.domain),
-                investors.map(({ domain, name, slug }) =>
-                  h.a
-                    .key(slug)
-                    .attr(
-                      "href",
-                      AppRoute.Companies.href({ search: { inv: slug } })
-                    )
-                    .children(Logo(h, domain, 24), name)
-                )
+                InvestorLinks(h, investors, "Companies")
               )
             ),
             h.div.class("body").children(
               h.p
-                .class("note")
+                .class("summary")
                 .children(
                   (isClosed(company.status) &&
                     "Jobs are not indexed for companies that were acquired or shut down.") ||
                     (jobs.total === 0
                       ? "No open jobs found on a supported job board."
-                      : counted(jobs.total, "open job"))
+                      : [
+                          counted(jobs.total, "open job"),
+                          h.a
+                            .attr("href", allJobs)
+                            .children("Search and filter them"),
+                        ])
                 ),
               JobRows(h, {
                 onSave: (key) => CompanyMessage.ClickedSave({ key }),
@@ -96,16 +96,13 @@ const CompanyPageNoDeps = Html.component({
                 saved: h.props.saved,
               }),
               jobs.total > jobs.rows.length &&
-                h.p.class("note").children(
-                  h.a
-                    .attr(
-                      "href",
-                      AppRoute.Jobs.href({
-                        search: { company: company.slug },
-                      })
-                    )
-                    .children(`All ${count(jobs.total)} jobs`)
-                )
+                h.p
+                  .class("note")
+                  .children(
+                    h.a
+                      .attr("href", allJobs)
+                      .children(`All ${count(jobs.total)} jobs`)
+                  )
             ),
           ];
         },
