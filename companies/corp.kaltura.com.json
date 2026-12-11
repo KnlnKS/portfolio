@@ -5,5 +5,9 @@
   "investors": [
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "comeet",
+    "board": "kaltura/e2.00d"
+  },
   "searched": "2026-12-11"
 }

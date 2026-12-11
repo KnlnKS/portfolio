@@ -6,5 +6,9 @@
     "bessemer",
     "accel"
   ],
+  "board": {
+    "ats": "comeet",
+    "board": "fiverr/60.002"
+  },
   "searched": "2026-12-11"
 }

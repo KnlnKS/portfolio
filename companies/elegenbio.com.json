@@ -6,5 +6,9 @@
     "a16z",
     "8vc"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "rippling",
+    "board": "elegen"
+  },
+  "searched": "2026-12-11"
 }

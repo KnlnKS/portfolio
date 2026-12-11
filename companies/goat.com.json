@@ -7,5 +7,9 @@
     "accel",
     "first-round"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "goatgroup"
+  },
+  "searched": "2026-12-11"
 }

@@ -9,5 +9,9 @@
     "iconiq",
     "redpoint"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "guild"
+  },
+  "searched": "2026-12-11"
 }

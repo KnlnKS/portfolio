@@ -6,7 +6,11 @@
     "nventures",
     "threshold-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "greenhouse",
+    "board": "freeformfuturecorp"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "aliases": [

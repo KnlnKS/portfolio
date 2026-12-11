@@ -5,7 +5,11 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-10",
+  "board": {
+    "ats": "rippling",
+    "board": "door"
+  },
+  "searched": "2026-12-11",
   "override": {
     "name": "DOOR",
     "why": "Renamed Latch to DOOR; latch.com forwards to door.com."

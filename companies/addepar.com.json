@@ -5,7 +5,11 @@
     "craft-ventures",
     "8vc"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "greenhouse",
+    "board": "addepar1"
+  },
+  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or IPO is reported."

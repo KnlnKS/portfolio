@@ -6,5 +6,9 @@
     "a16z",
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "workable",
+    "board": "belong-6"
+  },
+  "searched": "2026-12-11"
 }

@@ -6,5 +6,9 @@
     "a16z",
     "bond"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "rippling",
+    "board": "join-the-hipcamp-team"
+  },
+  "searched": "2026-12-11"
 }

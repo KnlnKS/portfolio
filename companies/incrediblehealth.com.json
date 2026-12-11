@@ -6,7 +6,11 @@
     "a16z",
     "obvious-ventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "rippling",
+    "board": "incredible-health"
+  },
+  "searched": "2026-12-11",
   "override": {
     "aliases": [
       "incrediblehq.com"
