@@ -6,5 +6,9 @@
     "a16z",
     "coatue"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "codi.com is parked and for sale."
+  }
 }

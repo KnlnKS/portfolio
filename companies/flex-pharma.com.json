@@ -5,5 +5,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Merged into Salarius in 2019; flex-pharma.com now serves an unrelated pharmacy site."
+  }
 }

@@ -7,5 +7,9 @@
     "accel",
     "felicis"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Its homepage is \"A note from Team Ascend\" announcing that it is winding down."
+  }
 }

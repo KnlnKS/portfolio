@@ -6,5 +6,9 @@
     "y-combinator",
     "craft-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Its site's banner says Explo is joining Omni."
+  }
 }

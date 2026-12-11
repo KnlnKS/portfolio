@@ -5,5 +5,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Taken private by Clearlake in 2021."
+  }
 }

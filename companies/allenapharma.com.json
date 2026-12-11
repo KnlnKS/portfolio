@@ -5,5 +5,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Wound down in 2022; allenapharma.com no longer answers."
+  }
 }

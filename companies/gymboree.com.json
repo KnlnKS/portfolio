@@ -5,5 +5,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "A brand of The Children's Place, as its site's footer says."
+  }
 }

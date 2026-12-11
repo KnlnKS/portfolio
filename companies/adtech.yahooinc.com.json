@@ -4,5 +4,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "status": "acquired",
+    "why": "JumpTap was acquired by Millennial Media in 2013, now part of Yahoo, whose ad site this is."
+  }
 }

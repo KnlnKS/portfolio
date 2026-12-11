@@ -6,5 +6,9 @@
     "sequoia",
     "craft-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Taken private by Bending Spoons; its careers page forwards to jobs.bendingspoons.com."
+  }
 }

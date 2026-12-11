@@ -8,5 +8,9 @@
     "redpoint",
     "ivp"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by IBM in 2025; its site reads \"HashiCorp, an IBM company\" and its careers page sends to ibm.com."
+  }
 }

@@ -7,5 +7,9 @@
     "iconiq",
     "sapphire-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Taken private by Clearlake and Insight Partners in 2024."
+  }
 }
