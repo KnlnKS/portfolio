@@ -7,7 +7,13 @@ import type { AtsConnector } from "./connector.ts";
 
 const API = "https://jobs.dover.com/api/v1";
 
-const CareersPage = Schema.Struct({ id: Schema.String });
+const CAREERS_PAGE_ID = String.raw`[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}`;
+const IS_CAREERS_PAGE_ID = new RegExp(`^${CAREERS_PAGE_ID}$`, "u");
+
+const CareersPage = Schema.Struct({
+  id: Schema.String,
+  slug: maybe(Schema.String),
+});
 
 const Groups = Schema.Array(
   Schema.Struct({
@@ -41,18 +47,29 @@ const Job = Schema.Struct({
   workplace_type: maybe(Schema.String),
 });
 
+const careersPage = (board: string) =>
+  fetchJson(
+    IS_CAREERS_PAGE_ID.test(board)
+      ? `${API}/careers-page/${board}`
+      : `${API}/careers-page-slug/${board}`,
+    CareersPage
+  );
+
 const listed = (board: string) =>
-  fetchJson(`${API}/careers-page-slug/${board}`, CareersPage).pipe(
-    Effect.flatMap(({ id }) =>
-      fetchJson(`${API}/job-groups/${id}/job-groups`, Groups)
+  careersPage(board).pipe(
+    Effect.flatMap(({ id, slug }) =>
+      fetchJson(`${API}/job-groups/${id}/job-groups`, Groups).pipe(
+        Effect.map((groups) => ({ groups, page: slug ?? board }))
+      )
     ),
-    Effect.map((groups) =>
+    Effect.map(({ groups, page }) =>
       groups.flatMap((group) =>
         group.jobs
           .filter((job) => job.is_published !== false && job.is_sample !== true)
           .map((job) => ({
             ...job,
             department: group.id ? (group.name ?? "") : "",
+            page,
           }))
       )
     )
@@ -60,12 +77,20 @@ const listed = (board: string) =>
 
 export const dover: AtsConnector = {
   ats: "dover",
-  find: (html) =>
-    matches(
+  find: (html) => [
+    ...matches(
       html,
-      /(?:jobs\.dover\.com|app\.dover\.com\/(?:jobs|apply))\/([a-z0-9][\w-]*)/giu
+      /(?:jobs\.dover\.com|app\.dover\.com\/(?:jobs|apply))\/(?![\w-]+\/careers\/)([a-z0-9][\w-]*)/giu
     ),
-  postings: incremental("dover", listed, (board, listing) =>
+    ...matches(
+      html,
+      new RegExp(
+        String.raw`dover\.com/[\w-]+/careers/(${CAREERS_PAGE_ID})`,
+        "giu"
+      )
+    ),
+  ],
+  postings: incremental("dover", listed, (_board, listing) =>
     fetchJson(`${API}/inbound/application-portal-job/${listing.id}`, Job).pipe(
       Effect.map((job) => {
         const pay = job.compensation;
@@ -89,7 +114,7 @@ export const dover: AtsConnector = {
           ),
           postedAt: job.created,
           title: listing.title,
-          url: `https://jobs.dover.com/${board}/${listing.id}`,
+          url: `https://jobs.dover.com/${listing.page}/${listing.id}`,
           workplace: classifyWorkplace(
             (job.workplace_type ?? "").replaceAll("_", " ")
           ),

@@ -92,6 +92,18 @@ describe("findBoards", () => {
     ]);
   });
 
+  it("reads a Dover careers page linked by its id, and never takes Dover's own board from that link", () => {
+    expect(
+      boards(`
+        <a href="https://app.dover.com/dover/careers/545c34b3-ffe3-4794-b26b-8e3ab2701f93">Careers</a>
+        <a href="https://jobs.dover.com/dover/careers/64B57C81-9467-4ad2-9c8c-128f553157b5?src=app">Jobs</a>
+      `)
+    ).toStrictEqual([
+      "dover:545c34b3-ffe3-4794-b26b-8e3ab2701f93",
+      "dover:64b57c81-9467-4ad2-9c8c-128f553157b5",
+    ]);
+  });
+
   it("reads the company Comeet's script is set up for", () => {
     expect(
       boards(`
