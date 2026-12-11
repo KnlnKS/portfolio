@@ -1,4 +1,4 @@
-import { Schema } from "effect";
+import { Array, Order, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head } from "effect/ui";
 import { Html } from "effect/ui/html";
@@ -9,6 +9,10 @@ import { ExternalLink, Logo } from "../../ui/controls.ts";
 import { companyCount, counted } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
+
+const byName = Order.mapInput(Order.String, (investor: { name: string }) =>
+  investor.name.toLowerCase()
+);
 
 const InvestorsPageNoDeps = Html.component({
   message: Schema.Never,
@@ -33,7 +37,10 @@ const InvestorsPageNoDeps = Html.component({
         Rows(
           h,
           "investor",
-          listedIn(h.queries.overview, (loaded) => loaded.investors),
+          Array.sort(
+            listedIn(h.queries.overview, (loaded) => loaded.investors),
+            byName
+          ),
           (investor) => investor.slug,
           (investor) => [
             Logo(h, investor.domain, 32),
