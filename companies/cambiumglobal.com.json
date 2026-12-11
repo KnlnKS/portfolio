@@ -11,6 +11,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current materials content, and no sale or shutdown is reported."
+    "aliases": [
+      "cambium-usa.com"
+    ],
+    "why": "Its site is live with current materials content, and no sale or shutdown is reported. cambium-usa.com forwards here: domain change."
   }
 }

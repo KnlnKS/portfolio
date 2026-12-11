@@ -3,12 +3,19 @@
   "status": "active",
   "description": "Automating Compliance for Construction",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "khosla-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "dili"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "dili.ai"
+    ],
+    "why": "dili.ai forwards here: domain change."
+  }
 }

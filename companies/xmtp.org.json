@@ -3,11 +3,19 @@
   "status": "active",
   "description": "XMTP is the open layer for chat-based apps, connecting messengers, agents, and mini-apps into one permissionless network.",
   "investors": [
-    "union-square-ventures"
+    "union-square-ventures",
+    "a16z",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",
     "board": "xmtp%20labs"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "xmtp.com"
+    ],
+    "why": "xmtp.com forwards here: domain change."
+  }
 }

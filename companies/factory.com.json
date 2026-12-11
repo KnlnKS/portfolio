@@ -2,7 +2,12 @@
   "name": "Factory",
   "description": "Factory brings autonomy to software engineering with Droids that automate coding, testing, and deployment for startups and enterprises.",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "sequoia",
+    "khosla-ventures",
+    "insight-partners",
+    "lux-capital",
+    "nventures"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +16,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "factory.ai"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. factory.ai forwards here: domain change."
   }
 }

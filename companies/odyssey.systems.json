@@ -1,7 +1,9 @@
 {
   "name": "Odyssey",
+  "description": "Odyssey is an AI lab pioneering world models: causal, multimodal systems that learn to simulate and interact with the world.",
   "investors": [
-    "nventures"
+    "nventures",
+    "gv"
   ],
   "board": {
     "ats": "ashby",
@@ -10,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and is where odyssey.world now redirects; no sale or shutdown was found."
+    "aliases": [
+      "odyssey.world"
+    ],
+    "why": "Its site is live and is where odyssey.world now redirects; no sale or shutdown was found. odyssey.world forwards here: domain change."
   }
 }

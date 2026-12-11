@@ -1,7 +1,9 @@
 {
   "name": "Sublime Security",
+  "description": "The new standard for email security",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "ivp"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +13,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "sublimesecurity.com"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. sublimesecurity.com forwards here: domain change."
   }
 }

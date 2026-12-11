@@ -4,11 +4,18 @@
   "description": "Moment offers a modern, comprehensive, and accessible all-in-one solution for fixed income.",
   "investors": [
     "a16z",
-    "index-ventures"
+    "index-ventures",
+    "lightspeed"
   ],
   "board": {
     "ats": "ashby",
     "board": "moment"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "withmoment.com"
+    ],
+    "why": "withmoment.com forwards here: domain change."
+  }
 }

@@ -3,7 +3,8 @@
   "description": "Imagine plucking a couple of experienced machinists from the 1890s and dropping them into a state-of-the-art factory in 1925. They would find the layout and pace of production disorienting.",
   "investors": [
     "nventures",
-    "radical-ventures"
+    "radical-ventures",
+    "index-ventures"
   ],
   "board": {
     "ats": "ashby",
@@ -12,6 +13,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current content, and no sale or shutdown was found."
+    "aliases": [
+      "inherentlaboratories.com"
+    ],
+    "why": "Its site is live with current content, and no sale or shutdown was found. inherentlaboratories.com forwards here: domain change."
   }
 }

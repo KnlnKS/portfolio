@@ -11,6 +11,9 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "aliases": [
+      "lightforceortho.com"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. lightforceortho.com forwards here: domain change."
   }
 }

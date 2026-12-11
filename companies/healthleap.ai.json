@@ -2,7 +2,8 @@
   "name": "Healthleap",
   "description": "Healthleap shows hospital clinicians which patients need them first. Its software reads the EHR of every inpatient each night. It screens each patient for conditions that often go undiagnosed.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "aliases": [
+      "healthleap.io"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. healthleap.io forwards here: domain change."
   }
 }

@@ -4,11 +4,18 @@
   "description": "Petual's AI agents deliver audit testing results from any dataset in minutes, with better than human precision.",
   "investors": [
     "a16z",
-    "iconiq"
+    "iconiq",
+    "first-round"
   ],
   "board": {
     "ats": "ashby",
     "board": "petual"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "petual.ai"
+    ],
+    "why": "petual.ai forwards here: domain change."
+  }
 }

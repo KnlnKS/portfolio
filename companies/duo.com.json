@@ -1,7 +1,15 @@
 {
   "name": "Duo Security",
   "status": "acquired",
+  "description": "Duo Security helps defend organizations against data breaches by making security easy and effective.",
   "investors": [
-    "gv"
-  ]
+    "gv",
+    "redpoint"
+  ],
+  "override": {
+    "aliases": [
+      "duosecurity.com"
+    ],
+    "why": "duosecurity.com forwards here: Duo domain change (Cisco-owned)."
+  }
 }

@@ -7,6 +7,9 @@
   "searched": "2026-12-10",
   "override": {
     "fallback": "public",
-    "why": "Listed on the ASX as OFX since its 2013 IPO as OzForex, and its site is live."
+    "aliases": [
+      "ozforex.com.au"
+    ],
+    "why": "Listed on the ASX as OFX since its 2013 IPO as OzForex, and its site is live. ozforex.com.au forwards here: OzForex renamed OFX 2015; our status active vs ofx.com public - it is the same listed company."
   }
 }

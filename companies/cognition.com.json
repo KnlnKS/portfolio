@@ -11,11 +11,26 @@
     "accel",
     "bond",
     "kleiner-perkins",
-    "ivp"
+    "ivp",
+    "founders-fund",
+    "conviction",
+    "khosla-ventures",
+    "ribbit-capital",
+    "lux-capital",
+    "battery-ventures",
+    "bain-capital-ventures",
+    "8vc"
   ],
   "board": {
     "ats": "ashby",
     "board": "cognition"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "cognition-labs.com",
+      "cognition.ai"
+    ],
+    "why": "cognition-labs.com forwards here: Cognition domain change. cognition.ai forwards here: Cognition domain change."
+  }
 }

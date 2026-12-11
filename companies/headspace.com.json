@@ -3,7 +3,14 @@
   "status": "active",
   "description": "Ginger is an on-demand mental health company that brings together behavioral health coaches, therapists, and psychiatrists, who work as a team to deliver personalized care, right through your smartphone.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "khosla-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "headspacehealth.com"
+    ],
+    "why": "headspacehealth.com forwards here: Headspace Health (Headspace + Ginger merger) now operates as Headspace; headspace.com record named Ginger."
+  }
 }

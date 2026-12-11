@@ -11,6 +11,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with a 2026 copyright and current delivery robots."
+    "aliases": [
+      "savioke.com"
+    ],
+    "why": "Its site is live with a 2026 copyright and current delivery robots. savioke.com forwards here: Savioke renamed Relay Robotics 2021."
   }
 }

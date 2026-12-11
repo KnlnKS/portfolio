@@ -14,5 +14,11 @@
     "ats": "greenhouse",
     "board": "togetherai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "together.xyz"
+    ],
+    "why": "together.xyz forwards here: domain change."
+  }
 }

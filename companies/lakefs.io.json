@@ -3,7 +3,14 @@
   "status": "active",
   "description": "Delivering modern data engineering.",
   "investors": [
-    "norwest"
+    "norwest",
+    "zeev-ventures"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "treeverse.io"
+    ],
+    "why": "treeverse.io forwards here: Treeverse is the company behind lakeFS."
+  }
 }

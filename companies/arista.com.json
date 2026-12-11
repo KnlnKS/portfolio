@@ -4,7 +4,14 @@
   "description": "Software-driven cloud networking solutions.",
   "investors": [
     "greylock",
-    "accel"
+    "accel",
+    "redpoint"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "aristanetworks.com"
+    ],
+    "why": "aristanetworks.com forwards here: Arista domain change."
+  }
 }

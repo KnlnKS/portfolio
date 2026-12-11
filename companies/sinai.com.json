@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Enterprise software to quantify cost-effective decarbonization…",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "obvious-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "sinaitechnologiesinc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "sinaitechnologies.com"
+    ],
+    "why": "sinaitechnologies.com forwards here: domain change."
+  }
 }

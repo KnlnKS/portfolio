@@ -3,7 +3,8 @@
   "description": "Decentralized lending protocol on Ethereum",
   "investors": [
     "ribbit-capital",
-    "union-square-ventures"
+    "union-square-ventures",
+    "a16z"
   ],
   "board": {
     "ats": "ashby",
@@ -12,6 +13,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "aliases": [
+      "morpho.xyz"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. morpho.xyz forwards here: domain change."
   }
 }

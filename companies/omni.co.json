@@ -4,7 +4,8 @@
   "investors": [
     "gv",
     "iconiq",
-    "first-round"
+    "first-round",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",
@@ -13,6 +14,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current product pages, and no sale or shutdown was found."
+    "aliases": [
+      "exploreomni.com"
+    ],
+    "why": "Its site is live with current product pages, and no sale or shutdown was found. exploreomni.com forwards here: Omni domain change."
   }
 }

@@ -7,6 +7,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live as Cre8tor.App, formerly RecordGram, and no sale or shutdown is reported."
+    "aliases": [
+      "recordgram.com"
+    ],
+    "why": "Its site is live as Cre8tor.App, formerly RecordGram, and no sale or shutdown is reported. recordgram.com forwards here: RecordGram is listed as Cre8tor.App (same company)."
   }
 }

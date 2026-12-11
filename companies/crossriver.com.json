@@ -4,11 +4,18 @@
   "description": "Cross River provides full-stack technology infrastructure to help businesses to deliver core fintech solutions at scale—from payments and cards to lending and crypto—to businesses and consumers across the globe.",
   "investors": [
     "a16z",
-    "ribbit-capital"
+    "ribbit-capital",
+    "battery-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "crossriverbank"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "crossriverbank.com"
+    ],
+    "why": "crossriverbank.com forwards here: domain change."
+  }
 }

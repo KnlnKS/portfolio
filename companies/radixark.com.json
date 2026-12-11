@@ -1,7 +1,9 @@
 {
   "name": "RadixArk",
+  "description": "AI infrastructure for large-scale inference and training",
   "investors": [
-    "nventures"
+    "nventures",
+    "accel"
   ],
   "board": {
     "ats": "ashby",
@@ -10,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live describing AI inference and training systems, and no sale or shutdown is reported."
+    "aliases": [
+      "radixark.ai"
+    ],
+    "why": "Its site is live describing AI inference and training systems, and no sale or shutdown is reported. radixark.ai forwards here: domain change."
   }
 }

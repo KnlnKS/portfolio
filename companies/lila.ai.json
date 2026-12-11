@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Lila Sciences is a platform that uses artificial intelligence to support research in life sciences, chemical sciences, and materials sciences.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "nventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "lilasciences"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "lilasciences.com"
+    ],
+    "why": "lilasciences.com forwards here: domain change."
+  }
 }

@@ -3,6 +3,18 @@
   "status": "acquired",
   "description": "Identity security for the modern workforce",
   "investors": [
-    "felicis"
-  ]
+    "felicis",
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "c1"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "conductorone.com"
+    ],
+    "why": "conductorone.com forwards here: ConductorOne rebranded as C1; c1.ai record status 'acquired' looks wrong."
+  }
 }

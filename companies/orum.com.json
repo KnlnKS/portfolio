@@ -12,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "The domain is Orum's own live site, and no sale or shutdown is reported."
+    "aliases": [
+      "orumhq.com"
+    ],
+    "why": "The domain is Orum's own live site, and no sale or shutdown is reported. orumhq.com forwards here: domain change; orum.com record name 'Josh Orum' looks wrong."
   }
 }

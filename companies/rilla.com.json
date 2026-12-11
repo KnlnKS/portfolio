@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Rilla is an AI coaching platform for in-person sales.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "gv"
   ],
   "board": {
     "ats": "ashby",
     "board": "rilla"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "rillavoice.com"
+    ],
+    "why": "rillavoice.com forwards here: domain change."
+  }
 }

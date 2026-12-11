@@ -3,11 +3,20 @@
   "status": "active",
   "description": "Hebbia builds institutional intelligence for the world's leading asset managers, investment banks, professional services firms, and Fortune 500 companies by turning scattered data, workflows, and expertise into a shared…",
   "investors": [
-    "a16z"
+    "a16z",
+    "index-ventures",
+    "gv",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "hebbia-ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "hebbia.ai"
+    ],
+    "why": "hebbia.ai forwards here: domain change."
+  }
 }

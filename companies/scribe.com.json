@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Scribe instantly captures how your business actually works, giving your teams & AI agents the context they need to do their best work.",
   "investors": [
-    "amplify-partners"
+    "amplify-partners",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",
     "board": "scribe"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "scribehow.com"
+    ],
+    "why": "scribehow.com forwards here: ScribeHow moved to scribe.com."
+  }
 }

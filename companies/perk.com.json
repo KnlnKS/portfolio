@@ -1,13 +1,21 @@
 {
   "name": "Perk",
   "status": "active",
+  "description": "Perk integrates corporate travel booking, corporate card issuance, expense tracking, and event management into a central system.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "atomico"
   ],
   "board": {
     "ats": "ashby",
     "board": "perk"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "travelperk.com"
+    ],
+    "why": "travelperk.com forwards here: TravelPerk renamed Perk 2025."
+  }
 }

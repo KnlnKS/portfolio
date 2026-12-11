@@ -4,11 +4,20 @@
   "description": "The leading Composable CDP and AI Decisioning platform",
   "investors": [
     "y-combinator",
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "bain-capital-ventures",
+    "iconiq",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",
     "board": "hightouch-inc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "hightouch.io"
+    ],
+    "why": "hightouch.io forwards here: domain change."
+  }
 }

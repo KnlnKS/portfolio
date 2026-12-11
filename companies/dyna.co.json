@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "dyna-robotics"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "dynarobotics.ai"
+    ],
+    "why": "dynarobotics.ai forwards here: domain change."
+  }
 }

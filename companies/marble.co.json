@@ -1,8 +1,16 @@
 {
   "name": "Flare",
   "status": "active",
+  "description": "Marble is a human kind of law firm that makes the experience of getting quality legal care easy.",
   "investors": [
-    "zeev-ventures"
+    "zeev-ventures",
+    "insight-partners"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "themarbleway.com"
+    ],
+    "why": "themarbleway.com forwards here: marble.co is Marble Law's own site; Flare is the tech platform serving Marble Law (same owner Themis-Tech); lands_on record name Flare looks wrong."
+  }
 }

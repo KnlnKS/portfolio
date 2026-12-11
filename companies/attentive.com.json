@@ -15,5 +15,11 @@
     "ats": "greenhouse",
     "board": "attentive"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "attentivemobile.com"
+    ],
+    "why": "attentivemobile.com forwards here: Attentive domain change."
+  }
 }

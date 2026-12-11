@@ -1,11 +1,16 @@
 {
   "name": "Crossmint",
+  "description": "Crossmint is a one-stop-shop developer platform for building modern financial applications, from the next generation of fintechs to applications that leverage AI agent–driven commerce.",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "first-round"
   ],
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "crossmint.io"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. crossmint.io forwards here: domain change."
   }
 }

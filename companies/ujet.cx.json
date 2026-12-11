@@ -4,7 +4,8 @@
   "description": "UJET is the Experience Center: a cloud-native platform that replaces the fragmented contact center stack.",
   "investors": [
     "gv",
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",
@@ -13,6 +14,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+    "aliases": [
+      "ujet.co"
+    ],
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported. ujet.co forwards here: domain change."
   }
 }

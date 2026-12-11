@@ -1,12 +1,20 @@
 {
   "name": "Pinwheel",
   "status": "active",
+  "description": "Pinwheel helps banks win primacy with user-centric solutions that deepen relationships and grow lifetime value.",
   "investors": [
-    "coatue"
+    "coatue",
+    "first-round"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "pinwheelapi"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "getpinwheel.com"
+    ],
+    "why": "getpinwheel.com forwards here: domain change."
+  }
 }

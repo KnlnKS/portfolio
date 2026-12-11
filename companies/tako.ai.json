@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Tako is a modern workforce management platform designed to simplify payroll and employee data management for mid-sized companies in Brazil.",
   "investors": [
-    "a16z"
+    "a16z",
+    "ribbit-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "tako"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "usetako.com"
+    ],
+    "why": "usetako.com forwards here: domain change."
+  }
 }

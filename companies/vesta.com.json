@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Vesta provides next-generation LOS that enables lenders across the board to build customized workflows that enable a more efficient, easy-to-use, and expedient lending process.",
   "investors": [
-    "a16z"
+    "a16z",
+    "bain-capital-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "vesta"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "usevesta.com"
+    ],
+    "why": "usevesta.com forwards here: domain change."
+  }
 }

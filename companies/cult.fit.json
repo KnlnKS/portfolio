@@ -8,6 +8,9 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current fitness offerings, and no sale or shutdown is reported."
+    "aliases": [
+      "cure.fit"
+    ],
+    "why": "Its site is live with current fitness offerings, and no sale or shutdown is reported. cure.fit forwards here: Cure.fit renamed Cult.fit 2021; record names on the two look swapped."
   }
 }

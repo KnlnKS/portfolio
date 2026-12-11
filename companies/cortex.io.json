@@ -5,11 +5,19 @@
   "investors": [
     "y-combinator",
     "craft-ventures",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "sequoia",
+    "ivp"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "cortex"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "getcortexapp.com"
+    ],
+    "why": "getcortexapp.com forwards here: domain change."
+  }
 }

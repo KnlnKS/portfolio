@@ -10,5 +10,11 @@
     "ats": "greenhouse",
     "board": "sambanovasystems"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "sambanovasystems.com"
+    ],
+    "why": "sambanovasystems.com forwards here: domain change."
+  }
 }

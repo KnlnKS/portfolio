@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Software that streams data from databases to warehouses in real-time",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "general-catalyst"
   ],
   "board": {
     "ats": "ashby",
     "board": "artie"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "artie.so"
+    ],
+    "why": "artie.so forwards here: domain change."
+  }
 }

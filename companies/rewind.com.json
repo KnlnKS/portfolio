@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Rewind protects businesses by backing up their SaaS data.",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "insight-partners"
   ],
   "board": {
     "ats": "ashby",
     "board": "rewind"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "rewind.io"
+    ],
+    "why": "rewind.io forwards here: domain change."
+  }
 }

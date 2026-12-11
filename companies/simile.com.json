@@ -2,7 +2,8 @@
   "name": "Simile",
   "description": "AI-driven simulations that show how and why customers, employees, or populations respond to change.",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "index-ventures"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "simile.ai"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. simile.ai forwards here: domain change."
   }
 }

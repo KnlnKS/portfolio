@@ -3,11 +3,15 @@
   "description": "Adentro empowers businesses to bridge the gap between online marketing and in-store sales.",
   "investors": [
     "bain-capital-ventures",
-    "felicis"
+    "felicis",
+    "8vc"
   ],
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "aliases": [
+      "zenreach.com"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. zenreach.com forwards here: Zenreach rebranded Adentro 2021."
   }
 }

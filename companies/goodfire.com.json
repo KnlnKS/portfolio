@@ -2,7 +2,10 @@
   "name": "Goodfire",
   "description": "The science of understanding AI",
   "investors": [
-    "south-park-commons"
+    "south-park-commons",
+    "lightspeed",
+    "menlo-ventures",
+    "salesforce-ventures"
   ],
   "override": {
     "fallback": "active",
@@ -10,6 +13,9 @@
       "ats": "greenhouse",
       "board": "goodfire"
     },
-    "why": "The Greenhouse board goodfire is Goodfire, the AI interpretability lab, hiring in San Francisco, checked by hand. It never names goodfire.com, so a guess at it cannot be confirmed. Its site is live with current research and products, and no sale or shutdown is reported."
+    "aliases": [
+      "goodfire.ai"
+    ],
+    "why": "The Greenhouse board goodfire is Goodfire, the AI interpretability lab, hiring in San Francisco, checked by hand. It never names goodfire.com, so a guess at it cannot be confirmed. Its site is live with current research and products, and no sale or shutdown is reported. goodfire.ai forwards here: domain change."
   }
 }

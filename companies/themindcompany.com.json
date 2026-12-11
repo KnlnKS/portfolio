@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Brain training app designed to boost skills",
   "investors": [
-    "felicis"
+    "felicis",
+    "sequoia"
   ],
   "board": {
     "ats": "rippling",
     "board": "the-mind-company"
   },
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "elevateapp.com"
+    ],
+    "why": "elevateapp.com forwards here: Elevate app's company site."
+  }
 }

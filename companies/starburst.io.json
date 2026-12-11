@@ -4,11 +4,19 @@
   "description": "Starburst offers a full-featured data lake analytics platform, built on open source Trino.",
   "investors": [
     "a16z",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "index-ventures",
+    "coatue"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "starbursttalentcommunity"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "starburstdata.com"
+    ],
+    "why": "starburstdata.com forwards here: domain change."
+  }
 }

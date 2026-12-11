@@ -4,11 +4,18 @@
   "description": "The AI Native ERP for the fastest growing companies.",
   "investors": [
     "ribbit-capital",
-    "y-combinator"
+    "y-combinator",
+    "accel"
   ],
   "board": {
     "ats": "ashby",
     "board": "campfire"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "meetcampfire.com"
+    ],
+    "why": "meetcampfire.com forwards here: domain change."
+  }
 }

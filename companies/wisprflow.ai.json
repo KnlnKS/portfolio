@@ -12,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with a current product, and no sale or shutdown is reported."
+    "aliases": [
+      "flowvoice.ai"
+    ],
+    "why": "Its site is live with a current product, and no sale or shutdown is reported. flowvoice.ai forwards here: Wispr Flow domain."
   }
 }

@@ -1,9 +1,11 @@
 {
   "name": "Granola",
   "status": "active",
+  "description": "Granola is using LLMs to build smarter, more humane work tools that automate busywork and free you up to think bigger. Our bold vision is to build the context-aware workspace of the future.",
   "investors": [
     "index-ventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "lightspeed"
   ],
   "board": {
     "ats": "ashby",
@@ -12,6 +14,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "granola.so"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. granola.so forwards here: domain change."
   }
 }

@@ -5,11 +5,19 @@
   "investors": [
     "menlo-ventures",
     "index-ventures",
-    "y-combinator"
+    "y-combinator",
+    "thrive-capital",
+    "atomico"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "usenourish"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "usenourish.com"
+    ],
+    "why": "usenourish.com forwards here: domain change."
+  }
 }

@@ -1,7 +1,9 @@
 {
   "name": "PolyAI",
+  "description": "Superhuman customer support voice assistants powered by AI",
   "investors": [
-    "nventures"
+    "nventures",
+    "khosla-ventures"
   ],
   "board": {
     "ats": "greenhouse",
@@ -10,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current voice assistant products, and no sale or shutdown was found."
+    "aliases": [
+      "polyai.com"
+    ],
+    "why": "Its site is live with current voice assistant products, and no sale or shutdown was found. polyai.com forwards here: domain change."
   }
 }

@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Crazy fast, open source infra for AI agents to use the Internet",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "accel"
   ],
   "board": {
     "ats": "ashby",
     "board": "usekernel"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "onkernel.com"
+    ],
+    "why": "onkernel.com forwards here: domain change."
+  }
 }

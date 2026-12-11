@@ -1,11 +1,16 @@
 {
   "name": "Morse Money",
+  "description": "The money button for your phone.",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "union-square-ventures"
   ],
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "aliases": [
+      "sling.money"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. sling.money forwards here: Sling Money rebranded as Morse Apr 2026."
   }
 }

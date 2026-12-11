@@ -6,6 +6,9 @@
   ],
   "override": {
     "fallback": "acquired",
-    "why": "Harness acquired Qwiet AI, and its site is now titled 'Qwiet AI by Harness'."
+    "aliases": [
+      "shiftleft.io"
+    ],
+    "why": "Harness acquired Qwiet AI, and its site is now titled 'Qwiet AI by Harness'. shiftleft.io forwards here: ShiftLeft renamed Qwiet AI."
   }
 }

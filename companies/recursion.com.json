@@ -6,11 +6,18 @@
     "menlo-ventures",
     "lux-capital",
     "felicis",
-    "amplify-partners"
+    "amplify-partners",
+    "obvious-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "recursionpharmaceuticals"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "recursionpharma.com"
+    ],
+    "why": "recursionpharma.com forwards here: domain change."
+  }
 }

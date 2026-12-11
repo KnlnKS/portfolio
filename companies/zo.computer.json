@@ -6,5 +6,11 @@
     "lightspeed",
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "substrate.run"
+    ],
+    "why": "substrate.run forwards here: Substrate founders (Rob Cheung) became Zo Computer; same company renamed."
+  }
 }

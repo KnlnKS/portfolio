@@ -5,11 +5,18 @@
   "investors": [
     "lightspeed",
     "battery-ventures",
-    "y-combinator"
+    "y-combinator",
+    "general-catalyst"
   ],
   "board": {
     "ats": "ashby",
     "board": "triomics"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "triomics.in"
+    ],
+    "why": "triomics.in forwards here: domain change."
+  }
 }

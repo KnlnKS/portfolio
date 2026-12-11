@@ -1,7 +1,8 @@
 {
   "name": "Peloton",
   "investors": [
-    "coatue"
+    "coatue",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",
@@ -11,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "public",
-    "why": "Listed on NASDAQ as PTON since its 2019 IPO, and its site is live."
+    "aliases": [
+      "pelotoncycle.com"
+    ],
+    "why": "Listed on NASDAQ as PTON since its 2019 IPO, and its site is live. pelotoncycle.com forwards here: domain change."
   }
 }

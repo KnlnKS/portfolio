@@ -3,7 +3,15 @@
   "status": "public",
   "description": "An industry leader in identity theft protection",
   "investors": [
-    "ivp"
+    "ivp",
+    "bessemer",
+    "kleiner-perkins"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "lifelock.com"
+    ],
+    "why": "lifelock.com forwards here: LifeLock under Norton (Gen Digital)."
+  }
 }

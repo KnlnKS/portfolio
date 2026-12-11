@@ -4,11 +4,18 @@
   "description": "Phantom is the leading non-custodial crypto wallet, designed for mass adoption.",
   "investors": [
     "sequoia",
-    "a16z"
+    "a16z",
+    "lightspeed"
   ],
   "board": {
     "ats": "ashby",
     "board": "phantom"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "phantom.app"
+    ],
+    "why": "phantom.app forwards here: domain change."
+  }
 }

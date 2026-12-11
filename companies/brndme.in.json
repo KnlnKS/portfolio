@@ -2,11 +2,16 @@
   "name": "brndme.in",
   "description": "At Brnd.me (formerly Mensa Brands), we set out with a bold vision - to create India’s most beloved consumer brands across fashion, beauty, FMCG, and home decor.",
   "investors": [
-    "accel"
+    "accel",
+    "norwest"
   ],
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current brand content, and no sale or shutdown is reported."
+    "aliases": [
+      "brndme.co.in",
+      "mensabrands.com"
+    ],
+    "why": "Its site is live with current brand content, and no sale or shutdown is reported. brndme.co.in forwards here: Mensa Brands rebranded as BRND.ME; both domains are the same company. mensabrands.com forwards here: Mensa Brands rebranded BRND.ME."
   }
 }

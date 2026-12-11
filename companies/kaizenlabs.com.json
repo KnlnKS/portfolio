@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Application layer for America's mission-critical services",
   "investors": [
-    "accel"
+    "accel",
+    "a16z"
   ],
   "board": {
     "ats": "ashby",
     "board": "kaizenlabs"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "kaizenlabs.co"
+    ],
+    "why": "kaizenlabs.co forwards here: domain change."
+  }
 }

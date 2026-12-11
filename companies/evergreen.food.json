@@ -7,6 +7,9 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Omeat rebranded as Evergreen Select and raised $6M in February 2026; its site is live."
+    "aliases": [
+      "omeat.com"
+    ],
+    "why": "Omeat rebranded as Evergreen Select and raised $6M in February 2026; its site is live. omeat.com forwards here: Omeat rebranded as Evergreen (Evergreen Select) Feb 2026."
   }
 }

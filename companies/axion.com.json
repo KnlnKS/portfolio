@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Axion provides an AI-powered observability platform that transforms how manufacturers detect, investigate, and resolve quality issues impacting customers.",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "bessemer"
   ],
   "board": {
     "ats": "ashby",
     "board": "axion"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "axionray.com"
+    ],
+    "why": "axionray.com forwards here: Axion Ray rebranded Axion."
+  }
 }

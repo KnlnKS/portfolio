@@ -10,5 +10,11 @@
     "ats": "lever",
     "board": "curai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "curai.com"
+    ],
+    "why": "curai.com forwards here: domain change."
+  }
 }

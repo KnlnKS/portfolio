@@ -8,11 +8,18 @@
     "greylock",
     "conviction",
     "ivp",
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "bond"
   ],
   "board": {
     "ats": "ashby",
     "board": "baseten"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "baseten.com"
+    ],
+    "why": "baseten.com forwards here: domain change."
+  }
 }

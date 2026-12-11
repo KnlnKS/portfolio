@@ -6,11 +6,20 @@
     "accel",
     "radical-ventures",
     "redpoint",
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "sequoia",
+    "lightspeed",
+    "coatue"
   ],
   "board": {
     "ats": "comeet",
     "board": "cyera/17.008"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "aliases": [
+      "cyera.io"
+    ],
+    "why": "cyera.io forwards here: domain change."
+  }
 }

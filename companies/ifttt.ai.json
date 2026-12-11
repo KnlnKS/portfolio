@@ -3,7 +3,14 @@
   "status": "active",
   "description": "IFTTT (aka IF This Then That) automates your business and home so that you can save time and get more done. Over 25 million individuals have used IFTTT to automate workflows that save multiple hours out of a typical day.",
   "investors": [
-    "a16z"
+    "a16z",
+    "norwest"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "ifttt.com"
+    ],
+    "why": "ifttt.com forwards here: domain change."
+  }
 }

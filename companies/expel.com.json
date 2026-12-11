@@ -4,11 +4,18 @@
   "description": "Expel is the leading agentic MDR provider. Our solutions use AI to improve the speed and accuracy of our human expertise.",
   "investors": [
     "battery-ventures",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "index-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "expel"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "expel.io"
+    ],
+    "why": "expel.io forwards here: domain change."
+  }
 }

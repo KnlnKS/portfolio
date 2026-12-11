@@ -3,11 +3,18 @@
   "status": "active",
   "description": "A business planning platform for forward-thinking organizations",
   "investors": [
-    "ivp"
+    "ivp",
+    "iconiq"
   ],
   "board": {
     "ats": "lever",
     "board": "pigment"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "gopigment.com"
+    ],
+    "why": "gopigment.com forwards here: domain change."
+  }
 }

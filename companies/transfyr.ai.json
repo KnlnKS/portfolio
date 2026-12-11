@@ -3,11 +3,18 @@
   "status": "active",
   "description": "AI-enabled reproducibility infrastructure to unlock commercial distribution of scientific innovations",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "lux-capital"
   ],
   "board": {
     "ats": "dover",
     "board": "transfyr"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "aliases": [
+      "transfyr.bio"
+    ],
+    "why": "transfyr.bio forwards here: domain change."
+  }
 }

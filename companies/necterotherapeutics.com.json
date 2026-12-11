@@ -5,5 +5,11 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "necteromedical.com"
+    ],
+    "why": "necteromedical.com forwards here: domain change."
+  }
 }

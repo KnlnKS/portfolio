@@ -11,5 +11,11 @@
     "board": "radar"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "radar.io"
+    ],
+    "why": "radar.io forwards here: domain change."
+  }
 }

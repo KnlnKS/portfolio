@@ -2,11 +2,19 @@
   "name": "Outsmart",
   "description": "Outsmart, a mission-driven startup rethinking higher education for the age of AI.",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "lightspeed"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "outsmart"
+  },
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live, and no sale or shutdown is reported."
+    "aliases": [
+      "outsmartcollege.com"
+    ],
+    "why": "Its site is live, and no sale or shutdown is reported. outsmartcollege.com forwards here: domain change."
   }
 }

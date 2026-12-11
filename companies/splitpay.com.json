@@ -2,11 +2,15 @@
   "name": "Split Pay",
   "description": "Split your largest bills",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "thrive-capital"
   ],
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Its site is live, and no sale or shutdown is reported."
+    "aliases": [
+      "rent.app"
+    ],
+    "why": "Its site is live, and no sale or shutdown is reported. rent.app forwards here: Rent App renamed Split Pay; same company and team."
   }
 }

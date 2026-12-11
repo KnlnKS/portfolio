@@ -12,5 +12,11 @@
     "board": "g2"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "g2crowd.com"
+    ],
+    "why": "g2crowd.com forwards here: G2 Crowd renamed G2."
+  }
 }

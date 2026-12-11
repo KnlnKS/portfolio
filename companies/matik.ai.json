@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Matik provides an online platform that generates personalized customer presentations in minutes. The platform automatically generates native Google Slide or PowerPoint presentations with customized data inputs.",
   "investors": [
-    "a16z"
+    "a16z",
+    "menlo-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "matik"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "matik.io"
+    ],
+    "why": "matik.io forwards here: domain change."
+  }
 }

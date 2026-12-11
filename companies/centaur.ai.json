@@ -3,7 +3,14 @@
   "status": "active",
   "description": "We Create Superior Data By Making Annotation Competitive",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "centaurlabs.com"
+    ],
+    "why": "centaurlabs.com forwards here: Centaur Labs domain change."
+  }
 }

@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Applied AI for Construction",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "accel"
   ],
   "board": {
     "ats": "ashby",
     "board": "agave"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "agaveapi.com"
+    ],
+    "why": "agaveapi.com forwards here: Agave domain change."
+  }
 }

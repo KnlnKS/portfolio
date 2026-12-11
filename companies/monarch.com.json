@@ -2,7 +2,8 @@
   "name": "Monarch",
   "description": "Monarch is a money management platform that helps users create a financial plan, budget, and track their goals.",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "accel"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+    "aliases": [
+      "monarchmoney.com"
+    ],
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported. monarchmoney.com forwards here: domain change."
   }
 }

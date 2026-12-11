@@ -6,11 +6,18 @@
     "a16z",
     "menlo-ventures",
     "felicis",
-    "radical-ventures"
+    "radical-ventures",
+    "nventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "genesis-molecular-ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "genesistherapeutics.ai"
+    ],
+    "why": "genesistherapeutics.ai forwards here: domain change."
+  }
 }

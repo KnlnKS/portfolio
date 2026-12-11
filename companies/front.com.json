@@ -6,11 +6,20 @@
     "salesforce-ventures",
     "y-combinator",
     "coatue",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "sequoia",
+    "battery-ventures",
+    "threshold-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "frontcareers"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "frontapp.com"
+    ],
+    "why": "frontapp.com forwards here: domain change."
+  }
 }

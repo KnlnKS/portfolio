@@ -9,5 +9,11 @@
     "ats": "ashby",
     "board": "eventualcomputing"
   },
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "eventualcomputing.com"
+    ],
+    "why": "eventualcomputing.com forwards here: domain change."
+  }
 }

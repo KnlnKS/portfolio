@@ -5,11 +5,18 @@
   "investors": [
     "a16z",
     "lightspeed",
-    "iconiq"
+    "iconiq",
+    "y-combinator"
   ],
   "board": {
     "ats": "lever",
     "board": "people-ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "people.ai"
+    ],
+    "why": "people.ai forwards here: People.ai renamed Backstory Apr 2026."
+  }
 }

@@ -3,12 +3,19 @@
   "status": "active",
   "description": "Good Data uses cloud computing to deliver a business intelligence solution as an on-demand service.",
   "investors": [
-    "a16z"
+    "a16z",
+    "general-catalyst"
   ],
   "board": {
     "ats": "ashby",
     "board": "gooddata"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "gooddata.com"
+    ],
+    "why": "gooddata.com forwards here: domain change."
+  }
 }

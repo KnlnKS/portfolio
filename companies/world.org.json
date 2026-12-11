@@ -2,7 +2,8 @@
   "name": "World",
   "description": "Worldcoin is building the world's largest identity and financial network to serve as a public utility, giving ownership to everyone.",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "a16z"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live as the World project (formerly Worldcoin), and no sale or shutdown is reported."
+    "aliases": [
+      "worldcoin.org"
+    ],
+    "why": "Its site is live as the World project (formerly Worldcoin), and no sale or shutdown is reported. worldcoin.org forwards here: Worldcoin renamed World 2024."
   }
 }

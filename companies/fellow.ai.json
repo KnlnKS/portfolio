@@ -3,11 +3,18 @@
   "status": "active",
   "description": "The best tool for meetings",
   "investors": [
-    "felicis"
+    "felicis",
+    "craft-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "fellowai"
   },
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "fellow.app"
+    ],
+    "why": "fellow.app forwards here: domain change."
+  }
 }

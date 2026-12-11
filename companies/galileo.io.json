@@ -3,7 +3,9 @@
   "description": "Galileo pairs technology with thoughtful clinical design to make the highest quality healthcare affordable to everyone.",
   "investors": [
     "lux-capital",
-    "8vc"
+    "8vc",
+    "obvious-ventures",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",
@@ -12,6 +14,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live offering virtual care and no sale or shutdown is reported."
+    "aliases": [
+      "galileohealth.com"
+    ],
+    "why": "Its site is live offering virtual care and no sale or shutdown is reported. galileohealth.com forwards here: Galileo health domain change."
   }
 }

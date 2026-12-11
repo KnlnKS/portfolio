@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "within.ai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "klarity.ai"
+    ],
+    "why": "klarity.ai forwards here: Klarity (YC S18) rebranded as Within in 2025."
+  }
 }

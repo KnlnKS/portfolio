@@ -6,6 +6,13 @@
     "a16z",
     "general-catalyst",
     "8vc",
-    "radical-ventures"
-  ]
+    "radical-ventures",
+    "first-round"
+  ],
+  "override": {
+    "aliases": [
+      "preparedapp.com"
+    ],
+    "why": "preparedapp.com forwards here: domain change."
+  }
 }

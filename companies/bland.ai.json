@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Bland AI provides a voice AI platform that enables organizations to build, deploy, and manage automated phone agents for inbound and outbound conversations.",
   "investors": [
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "y-combinator"
   ],
   "board": {
     "ats": "ashby",
     "board": "bland"
   },
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "bland.com"
+    ],
+    "why": "bland.com forwards here: domain change."
+  }
 }

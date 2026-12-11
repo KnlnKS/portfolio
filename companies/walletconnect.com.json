@@ -5,5 +5,11 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "walletconnect.network"
+    ],
+    "why": "walletconnect.network forwards here: WalletConnect network/foundation domain forwards to the WalletConnect company site (Reown rebranded back to WalletConnect); one org for jobs."
+  }
 }

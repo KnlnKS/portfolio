@@ -1,8 +1,16 @@
 {
   "name": "Fenris Games",
   "status": "active",
+  "description": "Fenris Creations is a leading game developer recognized for building deep, player-driven virtual worlds shaped by freedom, conflict, and community.",
   "investors": [
-    "a16z"
+    "a16z",
+    "lightspeed"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "ccpgames.com"
+    ],
+    "why": "ccpgames.com forwards here: CCP Games bought itself back from Pearl Abyss in 2025 and renamed to Fenris Creations."
+  }
 }

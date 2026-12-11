@@ -7,6 +7,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current pipeline content, and no sale or shutdown is reported."
+    "aliases": [
+      "genedit.com"
+    ],
+    "why": "Its site is live with current pipeline content, and no sale or shutdown is reported. genedit.com forwards here: GenEdit renamed BreezeBio Feb 2026."
   }
 }

@@ -1,8 +1,16 @@
 {
   "name": "Own Company",
   "status": "active",
+  "description": "The leading cloud-to-cloud backup and restore platform.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "sapphire-ventures"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "ownbackup.com"
+    ],
+    "why": "ownbackup.com forwards here: OwnBackup renamed Own; Salesforce acquired Own 2024, so owndata.com status active is also wrong."
+  }
 }

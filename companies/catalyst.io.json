@@ -6,6 +6,9 @@
   ],
   "override": {
     "fallback": "acquired",
-    "why": "Catalyst, the customer success software company, merged into Totango, and its site now says it is part of Totango."
+    "aliases": [
+      "getcatalyst.io"
+    ],
+    "why": "Catalyst, the customer success software company, merged into Totango, and its site now says it is part of Totango. getcatalyst.io forwards here: Catalyst domain change; Catalyst merged with Totango 2024, so status active doubtful."
   }
 }

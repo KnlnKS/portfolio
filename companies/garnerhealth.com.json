@@ -4,7 +4,10 @@
   "description": "Improving the quality of American healthcare",
   "investors": [
     "index-ventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "sequoia",
+    "thrive-capital",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",
@@ -13,6 +16,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products and no sale or shutdown is reported."
+    "aliases": [
+      "getgarner.com"
+    ],
+    "why": "Its site is live with current products and no sale or shutdown is reported. getgarner.com forwards here: domain change."
   }
 }

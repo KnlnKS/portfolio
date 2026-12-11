@@ -11,6 +11,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site responds (blocked to automated requests) and the company, formerly Redoxblox, has no reported sale or shutdown."
+    "aliases": [
+      "redoxblox.com"
+    ],
+    "why": "Its site responds (blocked to automated requests) and the company, formerly Redoxblox, has no reported sale or shutdown. redoxblox.com forwards here: Redoxblox rebranded as Tempo Mar 2026."
   }
 }

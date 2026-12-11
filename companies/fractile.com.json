@@ -2,7 +2,13 @@
   "name": "Fractile",
   "description": "Advancing the frontier of AI takes two kinds of companies: those that build the models, and those that build the hardware they run on and have been working full-stack to build chips and systems that tackle this problem:…",
   "investors": [
-    "thrive-capital"
+    "thrive-capital",
+    "lightspeed",
+    "bain-capital-ventures",
+    "8vc",
+    "accel",
+    "felicis",
+    "redpoint"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +17,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current content and no sale or shutdown is reported."
+    "aliases": [
+      "fractile.ai"
+    ],
+    "why": "Its site is live with current content and no sale or shutdown is reported. fractile.ai forwards here: domain change."
   }
 }

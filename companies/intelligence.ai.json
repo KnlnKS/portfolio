@@ -1,7 +1,9 @@
 {
   "name": "Intelligence",
+  "description": "World's largest crowdsourced benchmark for AI-generated design",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "y-combinator"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +13,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with a 2026 copyright, and no sale or shutdown was found."
+    "aliases": [
+      "designarena.ai"
+    ],
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown was found. designarena.ai forwards here: Design Arena is the product of the company Intelligence (raised seed 2026)."
   }
 }

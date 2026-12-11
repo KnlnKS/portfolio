@@ -2,7 +2,8 @@
   "name": "Skai",
   "description": "Skai is the leading omnichannel platform for commerce media, enabling brands and agencies to connect data, insights, and execution across the world’s largest publishers and retailers.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "bain-capital-ventures"
   ],
   "board": {
     "ats": "comeet",
@@ -11,6 +12,9 @@
   "searched": "2026-12-09",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "kenshoo.com"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. kenshoo.com forwards here: Kenshoo renamed Skai 2021."
   }
 }

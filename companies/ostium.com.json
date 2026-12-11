@@ -1,8 +1,15 @@
 {
   "name": "Ostium Labs",
   "status": "active",
+  "description": "Ostium delivers a decentralized trading platform that enables leveraged trading of real-world assets, including stocks, commodities, indices, foreign exchange, and cryptocurrencies, directly on-chain.",
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "ostium.io"
+    ],
+    "why": "ostium.io forwards here: domain change."
+  }
 }

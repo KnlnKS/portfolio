@@ -3,11 +3,18 @@
   "status": "active",
   "investors": [
     "ribbit-capital",
-    "coatue"
+    "coatue",
+    "index-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "alan"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "alan.eu"
+    ],
+    "why": "alan.eu forwards here: Alan domain change."
+  }
 }

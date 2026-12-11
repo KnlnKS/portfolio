@@ -6,5 +6,11 @@
     "salesforce-ventures",
     "y-combinator",
     "accel"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "useavenue.com"
+    ],
+    "why": "useavenue.com forwards here: domain change; avenue.app is live, so its status acquired is doubtful."
+  }
 }

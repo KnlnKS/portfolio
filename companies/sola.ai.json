@@ -1,12 +1,21 @@
 {
   "name": "Sola",
   "status": "active",
+  "description": "Copilot for Robotic Process Automation",
   "investors": [
-    "a16z"
+    "a16z",
+    "y-combinator",
+    "conviction"
   ],
   "board": {
     "ats": "ashby",
     "board": "sola"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "sola-solutions.com"
+    ],
+    "why": "sola-solutions.com forwards here: domain change."
+  }
 }

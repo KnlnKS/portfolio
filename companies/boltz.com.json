@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Software and infrastructure to make frontier biomolecular AI accessible to more scientists",
   "investors": [
-    "a16z"
+    "a16z",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",
     "board": "boltz"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "boltz.bio"
+    ],
+    "why": "boltz.bio forwards here: domain change."
+  }
 }

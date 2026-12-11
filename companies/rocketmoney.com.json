@@ -2,10 +2,15 @@
   "name": "Rocket Money",
   "description": "Rocket Money (formerly Truebill) is a leading personal finance app with the mission to empower people to live their best financial lives.",
   "investors": [
-    "accel"
+    "accel",
+    "bessemer",
+    "y-combinator"
   ],
   "override": {
     "fallback": "acquired",
-    "why": "Rocket Companies acquired Truebill, now Rocket Money, in 2021."
+    "aliases": [
+      "truebill.com"
+    ],
+    "why": "Rocket Companies acquired Truebill, now Rocket Money, in 2021. truebill.com forwards here: Truebill renamed Rocket Money after Rocket Companies acquired it 2021."
   }
 }

@@ -6,11 +6,18 @@
     "a16z",
     "gv",
     "felicis",
-    "ivp"
+    "ivp",
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "pindropsecurity"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "pindropsecurity.com"
+    ],
+    "why": "pindropsecurity.com forwards here: domain change."
+  }
 }

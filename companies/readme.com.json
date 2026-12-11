@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "readme"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "readme.io"
+    ],
+    "why": "readme.io forwards here: domain change."
+  }
 }

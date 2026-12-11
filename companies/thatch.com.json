@@ -1,13 +1,24 @@
 {
   "name": "Thatch",
   "status": "active",
+  "description": "Healthcare fintech platform for modern employer benefits, starting with ICHRA",
   "investors": [
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "a16z",
+    "general-catalyst",
+    "index-ventures",
+    "gv"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "thatch"
   },
   "guessed": true,
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "thatch.ai"
+    ],
+    "why": "thatch.ai forwards here: domain change."
+  }
 }

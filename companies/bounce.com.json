@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Bounce provides luggage storage for travelers and tourists in cities across the world.",
   "investors": [
-    "a16z"
+    "a16z",
+    "general-catalyst"
   ],
   "board": {
     "ats": "ashby",
     "board": "bounce"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "usebounce.com"
+    ],
+    "why": "usebounce.com forwards here: domain change."
+  }
 }

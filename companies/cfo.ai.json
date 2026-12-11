@@ -1,8 +1,20 @@
 {
   "name": "CFO.ai",
   "status": "active",
+  "description": "We're building a consumer-grade social product that reinvents how business financials are presented through modern design and engineering.",
   "investors": [
-    "a16z"
+    "a16z",
+    "lightspeed"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "ashby",
+    "board": "runway"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "runway.cfo.ai"
+    ],
+    "why": "runway.cfo.ai forwards here: Runway Financial now operates as cfo.ai (formerly Runway)."
+  }
 }

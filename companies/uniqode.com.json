@@ -7,6 +7,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current QR code products, and no sale or shutdown is reported."
+    "aliases": [
+      "mobstac.com"
+    ],
+    "why": "Its site is live with current QR code products, and no sale or shutdown is reported. mobstac.com forwards here: Beaconstac renamed Uniqode."
   }
 }

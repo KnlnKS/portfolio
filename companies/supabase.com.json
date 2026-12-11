@@ -6,11 +6,20 @@
     "salesforce-ventures",
     "y-combinator",
     "craft-ventures",
-    "accel"
+    "accel",
+    "lightspeed",
+    "coatue",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",
     "board": "supabase"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "supabase.io"
+    ],
+    "why": "supabase.io forwards here: domain change."
+  }
 }

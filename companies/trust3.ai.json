@@ -1,8 +1,18 @@
 {
   "name": "Trust3 AI",
   "status": "active",
+  "description": "Privacera is a SaaS data security and governance platform that enables data sharing without compromising regulatory compliance.",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "battery-ventures",
+    "accel",
+    "sapphire-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "privacera.com"
+    ],
+    "why": "privacera.com forwards here: Privacera rebranded as Trust3 AI Mar 2026."
+  }
 }

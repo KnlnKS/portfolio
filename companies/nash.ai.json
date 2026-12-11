@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Nash is a delivery orchestration platform that enables businesses to organize and manage their delivery. Nash enables businesses to reliably deliver.",
   "investors": [
-    "a16z"
+    "a16z",
+    "y-combinator"
   ],
   "board": {
     "ats": "ashby",
     "board": "nash"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "usenash.com"
+    ],
+    "why": "usenash.com forwards here: domain change."
+  }
 }

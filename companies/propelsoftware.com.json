@@ -2,7 +2,8 @@
   "name": "Propel Software",
   "description": "Propel helps product companies grow revenue and increase business value. Our unified PLM, QMS, and PIM platform combines product data, collaboration, and agentic AI so teams can work smarter and faster.",
   "investors": [
-    "norwest"
+    "norwest",
+    "salesforce-ventures"
   ],
   "board": {
     "ats": "lever",
@@ -11,6 +12,9 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Its site is live (Redwood City, 2026 awards and products) and mentions no acquisition."
+    "aliases": [
+      "propelplm.com"
+    ],
+    "why": "Its site is live (Redwood City, 2026 awards and products) and mentions no acquisition. propelplm.com forwards here: domain change."
   }
 }

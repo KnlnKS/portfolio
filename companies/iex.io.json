@@ -12,5 +12,11 @@
     "ats": "greenhouse",
     "board": "iex"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "exchange.iex.io"
+    ],
+    "why": "exchange.iex.io forwards here: IEX subdomain."
+  }
 }

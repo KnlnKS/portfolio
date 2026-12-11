@@ -2,11 +2,15 @@
   "name": "Teladoc Health",
   "description": "Teladoc Health is a virtual health provider with a telehealth platform delivering 24-hour, on-demand healthcare via mobile devices, the Internet, video, and phone.",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "kleiner-perkins"
   ],
   "searched": "2026-12-08",
   "override": {
     "fallback": "public",
-    "why": "Listed on the NYSE as TDOC since its 2015 IPO."
+    "aliases": [
+      "teladoc.com"
+    ],
+    "why": "Listed on the NYSE as TDOC since its 2015 IPO. teladoc.com forwards here: domain change."
   }
 }

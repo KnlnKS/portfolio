@@ -6,11 +6,18 @@
     "ribbit-capital",
     "felicis",
     "iconiq",
-    "bond"
+    "bond",
+    "zeev-ventures"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "hippo70"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "myhippo.com"
+    ],
+    "why": "myhippo.com forwards here: domain change."
+  }
 }

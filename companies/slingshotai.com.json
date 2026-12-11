@@ -4,12 +4,19 @@
   "description": "Mental health AI",
   "investors": [
     "felicis",
-    "radical-ventures"
+    "radical-ventures",
+    "a16z"
   ],
   "board": {
     "ats": "ashby",
     "board": "slingshotai"
   },
   "guessed": true,
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "slingshot.xyz"
+    ],
+    "why": "slingshot.xyz forwards here: domain change."
+  }
 }

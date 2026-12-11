@@ -3,6 +3,13 @@
   "status": "acquired",
   "description": "Banking & Funding for Startups",
   "investors": [
-    "y-combinator"
-  ]
+    "y-combinator",
+    "bain-capital-ventures"
+  ],
+  "override": {
+    "aliases": [
+      "arc.tech"
+    ],
+    "why": "arc.tech forwards here: Arc moved domain; joinarc.com says Arc is joining Axos, so arc.tech status active is wrong."
+  }
 }

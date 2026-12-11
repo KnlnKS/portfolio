@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "cogent-security"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "cogent.security"
+    ],
+    "why": "cogent.security forwards here: domain change."
+  }
 }

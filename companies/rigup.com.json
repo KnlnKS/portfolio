@@ -3,11 +3,18 @@
   "status": "active",
   "description": "By effectively maintaining a database of energy market workers, Rigup enables better matching of supply and demand, resulting in significantly improved time-to-hire and visibility for both independent contractors and…",
   "investors": [
-    "a16z"
+    "a16z",
+    "founders-fund"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "rigup"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "workrise.com"
+    ],
+    "why": "workrise.com forwards here: RigUp renamed Workrise 2021."
+  }
 }

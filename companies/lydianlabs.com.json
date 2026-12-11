@@ -11,6 +11,9 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and it is hiring, with no sale or shutdown reported."
+    "aliases": [
+      "lydianlabsinc.com"
+    ],
+    "why": "Its site is live and it is hiring, with no sale or shutdown reported. lydianlabsinc.com forwards here: domain change."
   }
 }

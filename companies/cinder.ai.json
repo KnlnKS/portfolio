@@ -4,11 +4,18 @@
   "description": "Infrastructure to protect companies from AI abuse",
   "investors": [
     "y-combinator",
-    "radical-ventures"
+    "radical-ventures",
+    "accel"
   ],
   "board": {
     "ats": "ashby",
     "board": "cinder"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "cinder.co"
+    ],
+    "why": "cinder.co forwards here: domain change."
+  }
 }

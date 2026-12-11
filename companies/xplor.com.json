@@ -1,7 +1,14 @@
 {
   "name": "Xplor Technologies",
   "status": "acquired",
+  "description": "Clubessential Holdings is the provider of enterprise membership and club management software solutions to the private and public clubs, college athletic, health and fitness, and parks and recreation markets.",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "clubessentialholdings.com"
+    ],
+    "why": "clubessentialholdings.com forwards here: Clubessential Holdings and Xplor Technologies merged (announced Sep 2025, closed) into one company under the Xplor brand."
+  }
 }

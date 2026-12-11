@@ -3,11 +3,18 @@
   "status": "active",
   "description": "ConductorAI builds AI software that helps government agencies and enterprises review documents, apply complex policies, and accelerate compliance and approval workflows.",
   "investors": [
-    "a16z"
+    "a16z",
+    "lux-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "conductorai"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "conductorai.co"
+    ],
+    "why": "conductorai.co forwards here: domain change."
+  }
 }

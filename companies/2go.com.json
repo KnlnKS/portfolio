@@ -4,5 +4,11 @@
   "description": "Invoice app for professionals",
   "investors": [
     "accel"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "invoice2go.com"
+    ],
+    "why": "invoice2go.com forwards here: Invoice2go domain (acquired by BILL 2021)."
+  }
 }

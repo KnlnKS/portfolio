@@ -5,5 +5,11 @@
   "investors": [
     "coatue",
     "gv"
-  ]
+  ],
+  "override": {
+    "aliases": [
+      "jetpack.io"
+    ],
+    "why": "jetpack.io forwards here: Jetpack.io renamed Jetify 2024; jetify.com record status 'acquired' should be checked."
+  }
 }

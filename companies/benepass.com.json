@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Pre-tax and lifestyle benefits, managed in one place.",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "threshold-ventures"
   ],
   "board": {
     "ats": "ashby",
     "board": "benepass"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "getbenepass.com"
+    ],
+    "why": "getbenepass.com forwards here: domain change."
+  }
 }

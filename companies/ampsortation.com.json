@@ -12,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live under the AMP Sortation name, and no sale or shutdown is reported."
+    "aliases": [
+      "amprobotics.com"
+    ],
+    "why": "Its site is live under the AMP Sortation name, and no sale or shutdown is reported. amprobotics.com forwards here: AMP Robotics rebranded to AMP in Feb 2024 and launched AMPSortation.com."
   }
 }

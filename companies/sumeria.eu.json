@@ -5,5 +5,11 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "lydia-app.com"
+    ],
+    "why": "lydia-app.com forwards here: Lydia moved its app/brand to Sumeria (Lydia Solutions' neobank) ; same company."
+  }
 }

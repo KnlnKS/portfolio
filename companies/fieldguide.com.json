@@ -3,11 +3,19 @@
   "status": "active",
   "description": "Vertical AI for Audit & Advisory Firms",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "bessemer",
+    "8vc"
   ],
   "board": {
     "ats": "ashby",
     "board": "fieldguide"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "fieldguide.io"
+    ],
+    "why": "fieldguide.io forwards here: domain change."
+  }
 }

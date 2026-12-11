@@ -4,11 +4,18 @@
   "description": "Formal builds network security software that helps companies control employee and AI agent access to databases, APIs, and cloud infrastructure, enforce permissions, and audit activity.",
   "investors": [
     "a16z",
-    "y-combinator"
+    "y-combinator",
+    "thrive-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "formal"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "joinformal.com"
+    ],
+    "why": "joinformal.com forwards here: domain change."
+  }
 }

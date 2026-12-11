@@ -3,7 +3,14 @@
   "status": "active",
   "description": "Run an army of coding agents",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "union-square-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "superset.sh"
+    ],
+    "why": "superset.sh forwards here: Superset renamed Paradev."
+  }
 }

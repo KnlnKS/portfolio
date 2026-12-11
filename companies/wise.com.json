@@ -5,7 +5,14 @@
   "investors": [
     "a16z",
     "index-ventures",
-    "ivp"
+    "ivp",
+    "sapphire-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "transferwise.com"
+    ],
+    "why": "transferwise.com forwards here: TransferWise renamed Wise 2021."
+  }
 }

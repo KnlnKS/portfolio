@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "dovetail"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "dovetailapp.com"
+    ],
+    "why": "dovetailapp.com forwards here: domain change."
+  }
 }

@@ -3,7 +3,10 @@
   "description": "Rain develops and operates cutting edge digital asset authorization and settlement infrastructure in concert with its innovative payment card solutions.",
   "investors": [
     "lightspeed",
-    "iconiq"
+    "iconiq",
+    "khosla-ventures",
+    "norwest",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",
@@ -12,6 +15,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current stablecoin card products, and no sale or shutdown is reported."
+    "aliases": [
+      "raincards.xyz"
+    ],
+    "why": "Its site is live with current stablecoin card products, and no sale or shutdown is reported. raincards.xyz forwards here: domain change."
   }
 }

@@ -7,6 +7,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current company data products, and no sale or shutdown was found."
+    "aliases": [
+      "probeinformation.com"
+    ],
+    "why": "Its site is live with current company data products, and no sale or shutdown was found. probeinformation.com forwards here: Probe Information renamed Probe42."
   }
 }

@@ -1,6 +1,7 @@
 {
   "name": "Hyperfine Research",
   "status": "public",
+  "description": "The Swoop® system brings MR brain imaging within reach. Our mission is to revolutionize patient care globally through transformational, accessible, clinically relevant diagnostic imaging and data solutions.",
   "investors": [
     "gv"
   ],
@@ -8,5 +9,11 @@
     "ats": "greenhouse",
     "board": "hyperfine53"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "hyperfine.io"
+    ],
+    "why": "hyperfine.io forwards here: domain change."
+  }
 }

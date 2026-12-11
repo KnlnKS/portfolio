@@ -9,5 +9,11 @@
     "ats": "ashby",
     "board": "goodstack"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "poweredbypercent.com"
+    ],
+    "why": "poweredbypercent.com forwards here: Percent rebranded as Goodstack."
+  }
 }

@@ -3,6 +3,13 @@
   "status": "acquired",
   "description": "Talk live instead of typing.",
   "investors": [
-    "greylock"
-  ]
+    "greylock",
+    "first-round"
+  ],
+  "override": {
+    "aliases": [
+      "remotion.com"
+    ],
+    "why": "remotion.com forwards here: Remotion renamed Multi 2023 (Multi later acquired by OpenAI 2024)."
+  }
 }

@@ -11,6 +11,9 @@
   "searched": "2026-12-09",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current clinical-stage programs, and no sale or shutdown is reported."
+    "aliases": [
+      "myeloidtx.com"
+    ],
+    "why": "Its site is live with current clinical-stage programs, and no sale or shutdown is reported. myeloidtx.com forwards here: Myeloid Therapeutics renamed Create Medicines 2025."
   }
 }

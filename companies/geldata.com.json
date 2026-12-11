@@ -7,6 +7,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live and no sale or shutdown is reported."
+    "aliases": [
+      "edgedb.com"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. edgedb.com forwards here: EdgeDB renamed Gel (geldata.com) 2025."
   }
 }

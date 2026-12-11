@@ -4,7 +4,8 @@
   "description": "The AI data analyst for the enterprise",
   "investors": [
     "nventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "coatue"
   ],
   "board": {
     "ats": "ashby",
@@ -13,6 +14,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current product pages, and no sale or shutdown is reported."
+    "aliases": [
+      "askwisdom.ai"
+    ],
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported. askwisdom.ai forwards here: domain change."
   }
 }

@@ -2,7 +2,8 @@
   "name": "Origin",
   "description": "Origin is a technology company enabling organizations to compound and secure their intelligence. Most companies' AI gets smarter for their vendor, not for them – every prompt teaches someone else's model.",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "insight-partners"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +12,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "prelude.org"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. prelude.org forwards here: Prelude Security renamed Origin Jul 2026."
   }
 }

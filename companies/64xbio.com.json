@@ -6,5 +6,11 @@
     "y-combinator",
     "first-round"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "64-x.com"
+    ],
+    "why": "64-x.com forwards here: 64x Bio domain change."
+  }
 }

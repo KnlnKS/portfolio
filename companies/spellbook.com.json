@@ -2,7 +2,8 @@
   "name": "Spellbook",
   "description": "Spellbook is the most popular AI suite for commercial lawyers. It helps legal teams draft and review contracts 10x faster, with greater precision—right in Microsoft Word.",
   "investors": [
-    "threshold-ventures"
+    "threshold-ventures",
+    "khosla-ventures"
   ],
   "board": {
     "ats": "ashby",
@@ -11,6 +12,9 @@
   "searched": "2026-12-10",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current legal AI products, and no sale or shutdown is reported."
+    "aliases": [
+      "spellbook.legal"
+    ],
+    "why": "Its site is live with current legal AI products, and no sale or shutdown is reported. spellbook.legal forwards here: domain change."
   }
 }

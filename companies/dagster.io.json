@@ -5,6 +5,13 @@
   "investors": [
     "sequoia",
     "coatue",
-    "amplify-partners"
-  ]
+    "amplify-partners",
+    "index-ventures"
+  ],
+  "override": {
+    "aliases": [
+      "elementl.com"
+    ],
+    "why": "elementl.com forwards here: Elementl renamed Dagster Labs; dagster.io record status 'acquired' looks wrong."
+  }
 }

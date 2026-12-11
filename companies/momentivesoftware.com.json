@@ -11,6 +11,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site responds and no sale or shutdown is reported for the independent private company."
+    "aliases": [
+      "communitybrands.com"
+    ],
+    "why": "Its site responds and no sale or shutdown is reported for the independent private company. communitybrands.com forwards here: Community Brands rebranded as Momentive Software 2023."
   }
 }

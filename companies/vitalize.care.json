@@ -3,11 +3,18 @@
   "status": "active",
   "description": "Transforming how health systems optimize labor",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "norwest"
   ],
   "board": {
     "ats": "ashby",
     "board": "vitalize"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "vitalizecare.co"
+    ],
+    "why": "vitalizecare.co forwards here: domain change."
+  }
 }
