@@ -2,23 +2,29 @@ import type { Ats } from "@portfolio/core/domain";
 
 import { ashby } from "./ashby.ts";
 import { bamboohr } from "./bamboohr.ts";
+import { breezy } from "./breezy.ts";
 import { comeet } from "./comeet.ts";
 import type { AtsConnector } from "./connector.ts";
+import { deel } from "./deel.ts";
 import { dover } from "./dover.ts";
 import { gem } from "./gem.ts";
 import { greenhouse } from "./greenhouse.ts";
 import { lever } from "./lever.ts";
 import { rippling } from "./rippling.ts";
+import { smartrecruiters } from "./smartrecruiters.ts";
 import { workable } from "./workable.ts";
 
 export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   ashby,
   bamboohr,
+  breezy,
   comeet,
+  deel,
   dover,
   gem,
   greenhouse,
   lever,
   rippling,
+  smartrecruiters,
   workable,
 };
