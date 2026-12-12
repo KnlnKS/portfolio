@@ -1,9 +1,10 @@
 {
   "name": "RadixArk",
+  "status": "active",
   "description": "AI infrastructure for large-scale inference and training",
   "investors": [
-    "nventures",
-    "accel"
+    "accel",
+    "nventures"
   ],
   "board": {
     "ats": "ashby",

@@ -1,10 +1,10 @@
 {
   "name": "Kaizen",
   "status": "active",
-  "description": "Application layer for America's mission-critical services",
+  "description": "Kaizen builds and runs the application layer for America's mission-critical services, helping federal agencies replace legacy systems with AI-native applications that warfighters, public servants, Veterans, and citizens…",
   "investors": [
-    "accel",
-    "a16z"
+    "a16z",
+    "accel"
   ],
   "board": {
     "ats": "ashby",

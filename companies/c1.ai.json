@@ -1,16 +1,11 @@
 {
-  "name": "C1",
+  "name": "ConductorOne",
   "status": "acquired",
-  "description": "Identity security for the modern workforce",
+  "description": "Cloud permission management and governance",
   "investors": [
-    "felicis",
-    "accel"
+    "accel",
+    "felicis"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "c1"
-  },
-  "searched": "2026-12-08",
   "override": {
     "aliases": [
       "conductorone.com"

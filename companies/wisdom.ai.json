@@ -3,9 +3,9 @@
   "status": "active",
   "description": "The AI data analyst for the enterprise",
   "investors": [
+    "coatue",
     "nventures",
-    "kleiner-perkins",
-    "coatue"
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

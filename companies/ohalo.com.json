@@ -1,9 +1,9 @@
 {
-  "name": "Ohalo",
-  "description": "Agricultural biotechnology to help farmers grow more food with fewer natural resources.",
+  "name": "Ohalo Genetics",
+  "description": "Ohalo Genetics is an agriculture and biotechnology company that accelerates the growth of crops.",
   "investors": [
-    "craft-ventures",
-    "khosla-ventures"
+    "khosla-ventures",
+    "craft-ventures"
   ],
   "board": {
     "ats": "greenhouse",

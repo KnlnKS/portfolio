@@ -5,7 +5,6 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-11",
   "override": {
     "status": "inactive",
     "why": "aesthetic.com now forwards to atom.com, a parked or unrelated page."

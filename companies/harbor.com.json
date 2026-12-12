@@ -5,11 +5,6 @@
   "investors": [
     "a16z"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "bitgo"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by BitGo in 2020; harbor.com now forwards to bitgo.com."

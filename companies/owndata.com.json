@@ -1,12 +1,11 @@
 {
   "name": "Own Company",
-  "status": "active",
+  "status": "acquired",
   "description": "The leading cloud-to-cloud backup and restore platform.",
   "investors": [
     "insight-partners",
     "sapphire-ventures"
   ],
-  "searched": "2026-12-10",
   "override": {
     "aliases": [
       "ownbackup.com"

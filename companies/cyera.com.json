@@ -1,15 +1,15 @@
 {
   "name": "Cyera",
   "status": "active",
-  "description": "Cloud data security platform",
+  "description": "Cyera gives organizations instant Data Reality, taking the guesswork out of cloud data security.",
   "investors": [
+    "sequoia",
+    "lightspeed",
+    "coatue",
     "accel",
     "radical-ventures",
     "redpoint",
-    "sapphire-ventures",
-    "sequoia",
-    "lightspeed",
-    "coatue"
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "comeet",

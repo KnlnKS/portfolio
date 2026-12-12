@@ -5,11 +5,6 @@
   "investors": [
     "lightspeed"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "array"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by Array in 2024; payitoff.io now forwards to array.com."

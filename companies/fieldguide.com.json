@@ -1,10 +1,10 @@
 {
   "name": "Fieldguide",
   "status": "active",
-  "description": "Vertical AI for Audit & Advisory Firms",
+  "description": "Fieldguide is an AI-powered engagement platform for Assurance and Advisory firms.",
   "investors": [
-    "y-combinator",
     "bessemer",
+    "y-combinator",
     "8vc"
   ],
   "board": {

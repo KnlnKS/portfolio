@@ -1,7 +1,7 @@
 {
   "name": "Alpaca",
   "status": "active",
-  "description": "API-first stock and crypto brokerage platform",
+  "description": "Agent-first brokerage and clearing infrastructure",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,6 @@
 {
   "name": "Morse Money",
+  "status": "active",
   "description": "The money button for your phone.",
   "investors": [
     "ribbit-capital",

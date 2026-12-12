@@ -1,12 +1,13 @@
 {
   "name": "Fractile",
-  "description": "Advancing the frontier of AI takes two kinds of companies: those that build the models, and those that build the hardware they run on and have been working full-stack to build chips and systems that tackle this problem:…",
+  "status": "active",
+  "description": "Fractile is building the chips that let frontier AI run at the speed it’s used.",
   "investors": [
-    "thrive-capital",
     "lightspeed",
     "bain-capital-ventures",
     "8vc",
     "accel",
+    "thrive-capital",
     "felicis",
     "redpoint"
   ],

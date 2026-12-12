@@ -1,6 +1,7 @@
 {
-  "name": "Uniqode (Formerly Beaconstac)",
-  "description": "Uniqode (formerly known as Beaconstac) is a QR Code generator platform that is focused on enhancing operational efficiency, elevating customer engagement, assessing the ROI of physical marketing channels, and reducing…",
+  "name": "Beaconstac",
+  "status": "active",
+  "description": "Cloud-based mobile marketing platform for physical-to-digital experience management",
   "investors": [
     "accel"
   ],

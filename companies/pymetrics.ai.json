@@ -1,9 +1,11 @@
 {
   "name": "Pymetrics",
+  "status": "active",
   "description": "Pymetrics develops neuroscience-based assessment and prediction technology to transform the way companies hire, retain, and develop their employees.",
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "why": "Harver completed its acquisition of pymetrics in August 2022 per Harver's release; the domain no longer answers."

@@ -1,10 +1,10 @@
 {
-  "name": "Eventual Computing",
+  "name": "Eventual",
   "status": "active",
-  "description": "Multimodal data processing",
+  "description": "Building the AI data engine for any modality and scale",
   "investors": [
-    "felicis",
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

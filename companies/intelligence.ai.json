@@ -1,6 +1,7 @@
 {
   "name": "Intelligence",
-  "description": "World's largest crowdsourced benchmark for AI-generated design",
+  "status": "active",
+  "description": "Bringing humanity to intelligence. Creators of DesignArena.",
   "investors": [
     "index-ventures",
     "y-combinator"

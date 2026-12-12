@@ -1,9 +1,10 @@
 {
   "name": "Archive",
-  "description": "Making it simple for innovative retail brands to launch their own secondhand resale marketplace.",
+  "status": "active",
+  "description": "Archive is a resale technology partner for brands to incorporate secondhand into their existing retail business.",
   "investors": [
-    "bain-capital-ventures",
-    "lightspeed"
+    "lightspeed",
+    "bain-capital-ventures"
   ],
   "board": {
     "ats": "ashby",

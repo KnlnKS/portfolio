@@ -1,9 +1,11 @@
 {
   "name": "Basiq",
+  "status": "active",
   "description": "Basiq is an aggregation platform for acquiring financial data. It provides access to financial institutions through APIs.",
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "why": "The live site states Basiq Pty Ltd is a wholly-owned subsidiary of Cuscal Limited, so it has been bought by Cuscal."

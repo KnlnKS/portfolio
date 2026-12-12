@@ -1,13 +1,13 @@
 {
   "name": "Hightouch",
   "status": "active",
-  "description": "The leading Composable CDP and AI Decisioning platform",
+  "description": "The AI harness for marketing",
   "investors": [
     "y-combinator",
-    "sapphire-ventures",
     "bain-capital-ventures",
     "iconiq",
-    "amplify-partners"
+    "amplify-partners",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "ashby",

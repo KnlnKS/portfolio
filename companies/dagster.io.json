@@ -4,9 +4,9 @@
   "description": "Dagster is a data orchestration platform for the development, production and observation of data assets.",
   "investors": [
     "sequoia",
+    "index-ventures",
     "coatue",
-    "amplify-partners",
-    "index-ventures"
+    "amplify-partners"
   ],
   "override": {
     "aliases": [

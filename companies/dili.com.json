@@ -1,10 +1,10 @@
 {
-  "name": "dili",
+  "name": "Dili (Yc S23)",
   "status": "active",
-  "description": "Automating Compliance for Construction",
+  "description": "Dili provides an AI-powered compliance automation platform for construction, infrastructure, energy, and manufacturing projects.",
   "investors": [
-    "y-combinator",
-    "khosla-ventures"
+    "khosla-ventures",
+    "y-combinator"
   ],
   "board": {
     "ats": "ashby",

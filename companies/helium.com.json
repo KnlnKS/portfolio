@@ -1,9 +1,10 @@
 {
-  "name": "Helium",
-  "description": "#ThePeoplesNetwork represents a paradigm shift for decentralized wireless infrastructure, powered by the Solana Blockchain.",
+  "name": "Nova Labs",
+  "status": "public",
+  "description": "Nova Labs creates technologies and services that shape the future of connectivity.",
   "investors": [
-    "gv",
     "a16z",
+    "gv",
     "union-square-ventures"
   ],
   "board": {

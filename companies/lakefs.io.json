@@ -1,10 +1,10 @@
 {
-  "name": "lakeFS",
+  "name": "Treeverse",
   "status": "active",
   "description": "Delivering modern data engineering.",
   "investors": [
-    "norwest",
-    "zeev-ventures"
+    "zeev-ventures",
+    "norwest"
   ],
   "searched": "2026-12-11",
   "override": {

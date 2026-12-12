@@ -4,7 +4,7 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-12",
   "override": {
     "fallback": "active",
     "why": "CtrlStack renamed itself QueryPal, and ctrlstack.com forwards to the live querypal.com."

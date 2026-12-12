@@ -1,11 +1,11 @@
 {
-  "name": "ujet.cx",
+  "name": "UJET",
   "status": "active",
   "description": "UJET is the Experience Center: a cloud-native platform that replaces the fragmented contact center stack.",
   "investors": [
     "gv",
-    "sapphire-ventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

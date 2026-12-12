@@ -1,9 +1,10 @@
 {
-  "name": "World",
-  "description": "Worldcoin is building the world's largest identity and financial network to serve as a public utility, giving ownership to everyone.",
+  "name": "Worldcoin",
+  "status": "active",
+  "description": "Worldcoin is a digital currency that will launch by giving a free share to every human on Earth.",
   "investors": [
-    "khosla-ventures",
-    "a16z"
+    "a16z",
+    "khosla-ventures"
   ],
   "board": {
     "ats": "ashby",

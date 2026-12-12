@@ -6,7 +6,6 @@
     "sequoia",
     "norwest"
   ],
-  "searched": "2026-12-10",
   "override": {
     "status": "acquired",
     "why": "Acquired by STG (Trellix) in 2021; fireeye.com now forwards to trellix.com."

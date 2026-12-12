@@ -3,9 +3,9 @@
   "status": "active",
   "description": "Granola is using LLMs to build smarter, more humane work tools that automate busywork and free you up to think bigger. Our bold vision is to build the context-aware workspace of the future.",
   "investors": [
+    "lightspeed",
     "index-ventures",
-    "kleiner-perkins",
-    "lightspeed"
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

@@ -1,10 +1,11 @@
 {
-  "name": "HealthPlix Technologies Private Limited",
-  "description": "HealthPlix has pioneered the digitization of healthcare through its future-ready AI-powered EMR platform for doctors in India.",
+  "name": "Healthplix",
+  "status": "active",
+  "description": "Healthplix is India's largest EMR — it's the only software used by specialists and doctors when they're seeing patients.",
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-12",
   "override": {
     "fallback": "active",
     "aliases": [

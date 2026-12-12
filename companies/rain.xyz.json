@@ -1,10 +1,11 @@
 {
   "name": "Rain",
+  "status": "active",
   "description": "Rain develops and operates cutting edge digital asset authorization and settlement infrastructure in concert with its innovative payment card solutions.",
   "investors": [
     "lightspeed",
-    "iconiq",
     "khosla-ventures",
+    "iconiq",
     "norwest",
     "sapphire-ventures"
   ],

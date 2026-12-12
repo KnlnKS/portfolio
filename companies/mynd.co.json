@@ -5,11 +5,6 @@
   "investors": [
     "lightspeed"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "roofstock"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by Roofstock in 2024; mynd.co now forwards to roofstock.com."

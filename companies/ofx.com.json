@@ -1,6 +1,7 @@
 {
-  "name": "Ofx",
-  "description": "OFX is a global provider of online international payment services for personal and business customers, formerly known as the OzForex Group Limited.",
+  "name": "OzForex",
+  "status": "active",
+  "description": "International money transfer service",
   "investors": [
     "accel"
   ],

@@ -1,6 +1,7 @@
 {
-  "name": "Probe42",
-  "description": "Probe Information is an information services company that specializes in financial data and simplifying data sourcing work.",
+  "name": "Probe Information",
+  "status": "active",
+  "description": "Information services with a specialization in financial data",
   "investors": [
     "accel"
   ],

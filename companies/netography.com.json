@@ -6,11 +6,6 @@
     "a16z",
     "bessemer"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "vectranetworks"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by Vectra AI in 2025; netography.com now forwards to vectra.ai."

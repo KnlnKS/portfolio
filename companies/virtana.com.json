@@ -1,6 +1,7 @@
 {
-  "name": "Virtana",
-  "description": "Virtana delivers the deepest and broadest observability platform for hybrid and multi-cloud, with full-stack AI observability that spans applications, services, data pipelines, GPUs, CPUs, networks, and storage.",
+  "name": "Virtual Instruments",
+  "status": "active",
+  "description": "Virtual Instruments ensures the performance and availability of mission-critical applications by providing a comprehensive infrastructure optimization platform.",
   "investors": [
     "lightspeed"
   ],

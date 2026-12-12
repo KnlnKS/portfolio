@@ -1,10 +1,10 @@
 {
-  "name": "Bland",
+  "name": "Bland AI",
   "status": "active",
-  "description": "Bland AI provides a voice AI platform that enables organizations to build, deploy, and manage automated phone agents for inbound and outbound conversations.",
+  "description": "The enterprise platform for AI phone calls",
   "investors": [
-    "scale-venture-partners",
-    "y-combinator"
+    "y-combinator",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "ashby",

@@ -1,10 +1,11 @@
 {
-  "name": "GLG",
-  "description": "GLG is the world’s leading platform for trusted human expertise, connecting decision makers to the precise intelligence they need to gain a strategic edge.",
+  "name": "Gerson Lehrman Group (GLG)",
+  "status": "active",
+  "description": "Gerson Lehrman Group (GLG) is the world's leading platform connecting business to insight.",
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-12",
   "override": {
     "fallback": "active",
     "aliases": [

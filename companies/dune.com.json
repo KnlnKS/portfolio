@@ -1,11 +1,11 @@
 {
   "name": "Dune",
   "status": "active",
-  "description": "Community-first crypto analytics platform",
+  "description": "Analytics by and for the crypto community.",
   "investors": [
-    "union-square-ventures",
     "coatue",
-    "redpoint"
+    "redpoint",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

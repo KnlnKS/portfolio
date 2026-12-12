@@ -1,15 +1,15 @@
 {
   "name": "Front",
   "status": "active",
-  "description": "Front is a communication hub for building strong customer relationships on digital channels. For many businesses, almost every customer conversation can make or break the relationship — the stakes are that high.",
+  "description": "Front is the AI-powered customer service platform built for collaboration.",
   "investors": [
+    "sequoia",
     "salesforce-ventures",
+    "battery-ventures",
     "y-combinator",
     "coatue",
-    "kleiner-perkins",
-    "sequoia",
-    "battery-ventures",
-    "threshold-ventures"
+    "threshold-ventures",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

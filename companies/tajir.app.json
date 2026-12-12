@@ -1,13 +1,8 @@
 {
   "name": "Tajir",
-  "status": "active",
+  "status": "inactive",
   "description": "The one-stop shop for mom-and-pop stores in Pakistan to buy inventory.",
   "investors": [
     "y-combinator"
-  ],
-  "board": {
-    "ats": "ashby",
-    "board": "tajir"
-  },
-  "searched": "2026-12-08"
+  ]
 }

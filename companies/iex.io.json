@@ -1,12 +1,12 @@
 {
   "name": "IEX",
   "status": "active",
-  "description": "A registered U.S. stock exchange, facilitating the trading of U.S. equities.",
+  "description": "Moving finance forward as a stock exchange designed to deliver high-performance results for all investors.",
   "investors": [
-    "sapphire-ventures",
     "bain-capital-ventures",
     "iconiq",
-    "ivp"
+    "ivp",
+    "sapphire-ventures"
   ],
   "board": {
     "ats": "greenhouse",

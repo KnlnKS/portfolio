@@ -1,10 +1,10 @@
 {
   "name": "Elevate",
   "status": "active",
-  "description": "Brain training app designed to boost skills",
+  "description": "Elevate is a new type of cognitive-training tool designed to build communication and analytical skills.",
   "investors": [
-    "felicis",
-    "sequoia"
+    "sequoia",
+    "felicis"
   ],
   "board": {
     "ats": "rippling",

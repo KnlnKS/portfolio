@@ -2,9 +2,7 @@
   "name": "Rocket Money",
   "description": "Rocket Money (formerly Truebill) is a leading personal finance app with the mission to empower people to live their best financial lives.",
   "investors": [
-    "accel",
-    "bessemer",
-    "y-combinator"
+    "accel"
   ],
   "override": {
     "fallback": "acquired",

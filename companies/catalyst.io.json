@@ -1,9 +1,11 @@
 {
-  "name": "Catalyst Software",
-  "description": "Catalyst, now part of Totango, empowers teams to identify and capitalize on expansion and upsell opportunities, driving recurring revenue growth.",
+  "name": "Catalyst",
+  "status": "active",
+  "description": "Customer management software",
   "investors": [
     "accel"
   ],
+  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "aliases": [

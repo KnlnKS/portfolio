@@ -1,10 +1,10 @@
 {
-  "name": "Ginger",
+  "name": "Headspace Health",
   "status": "active",
-  "description": "Ginger is an on-demand mental health company that brings together behavioral health coaches, therapists, and psychiatrists, who work as a team to deliver personalized care, right through your smartphone.",
+  "description": "In-the-moment care for every emotion",
   "investors": [
-    "bessemer",
-    "khosla-ventures"
+    "khosla-ventures",
+    "bessemer"
   ],
   "searched": "2026-12-08",
   "override": {

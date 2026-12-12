@@ -1,10 +1,10 @@
 {
   "name": "Fellow",
   "status": "active",
-  "description": "The best tool for meetings",
+  "description": "Meeting productivity app for agendas, notes, and action items.",
   "investors": [
-    "felicis",
-    "craft-ventures"
+    "craft-ventures",
+    "felicis"
   ],
   "board": {
     "ats": "ashby",

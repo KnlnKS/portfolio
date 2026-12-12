@@ -1,5 +1,6 @@
 {
   "name": "Toreta",
+  "status": "active",
   "description": "Toreta develops tools specializing in reservation and customer ledger systems for restaurants.",
   "investors": [
     "salesforce-ventures"

@@ -1,13 +1,13 @@
 {
-  "name": "Mirage",
+  "name": "Captions",
   "status": "active",
-  "description": "Mirage is redefining short-form video with frontier AI research.",
+  "description": "Captions is an AI-powered creative studio. Their goal is to enable anyone, anywhere to produce studio-quality videos with just a few quick taps.",
   "investors": [
+    "sequoia",
     "a16z",
     "general-catalyst",
     "index-ventures",
-    "kleiner-perkins",
-    "sequoia"
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

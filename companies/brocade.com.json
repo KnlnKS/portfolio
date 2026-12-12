@@ -6,7 +6,6 @@
     "lightspeed",
     "norwest"
   ],
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by Broadcom in 2017; brocade.com now forwards to broadcom.com."

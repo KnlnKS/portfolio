@@ -1,10 +1,10 @@
 {
   "name": "Pigment",
   "status": "active",
-  "description": "A business planning platform for forward-thinking organizations",
+  "description": "A business planning platform that helps business leaders drive growth, adapt to change and future-proof their business",
   "investors": [
-    "ivp",
-    "iconiq"
+    "iconiq",
+    "ivp"
   ],
   "board": {
     "ats": "lever",

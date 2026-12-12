@@ -1,13 +1,13 @@
 {
-  "name": "Thatch",
+  "name": "Thatch Health",
   "status": "active",
   "description": "Healthcare fintech platform for modern employer benefits, starting with ICHRA",
   "investors": [
-    "scale-venture-partners",
     "a16z",
     "general-catalyst",
     "index-ventures",
-    "gv"
+    "gv",
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "greenhouse",

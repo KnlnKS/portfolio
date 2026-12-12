@@ -1,12 +1,12 @@
 {
   "name": "Backstory",
   "status": "active",
-  "description": "Most tools show you what happened. Backstory tells you what it means and what to do next. Built on your team's real deals, not benchmarks or a black-box score.",
+  "description": "People.ai is the leading AI data platform for go-to-market teams, powering trillions in pipeline and revenue for the world's top enterprises.",
   "investors": [
     "a16z",
     "lightspeed",
-    "iconiq",
-    "y-combinator"
+    "y-combinator",
+    "iconiq"
   ],
   "board": {
     "ats": "lever",

@@ -1,9 +1,11 @@
 {
   "name": "NS1",
+  "status": "active",
   "description": "The internet and applications powering our world depend on NS1. Billions of people connect to work, school, entertainment, and healthcare and stay informed because of the company’s innovative technology.",
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by IBM in early 2023, and the domain forwards to ibm.com."

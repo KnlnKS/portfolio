@@ -1,11 +1,11 @@
 {
   "name": "XMTP Labs",
   "status": "active",
-  "description": "XMTP is the open layer for chat-based apps, connecting messengers, agents, and mini-apps into one permissionless network.",
+  "description": "XMTP is an open, crypto-native communication protocol that connects communities, applications, and users. It was founded in 2021 and is based in Austin, Texas.",
   "investors": [
-    "union-square-ventures",
     "a16z",
-    "redpoint"
+    "redpoint",
+    "union-square-ventures"
   ],
   "board": {
     "ats": "ashby",

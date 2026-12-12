@@ -1,10 +1,10 @@
 {
   "name": "Artie",
   "status": "active",
-  "description": "Software that streams data from databases to warehouses in real-time",
+  "description": "Developer of a data integration platform designed to eliminate latency and reduce computational overhead.",
   "investors": [
-    "y-combinator",
-    "general-catalyst"
+    "general-catalyst",
+    "y-combinator"
   ],
   "board": {
     "ats": "ashby",

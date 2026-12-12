@@ -1,10 +1,10 @@
 {
-  "name": "Inherent Laboratories",
+  "name": "Inherent",
   "description": "Imagine plucking a couple of experienced machinists from the 1890s and dropping them into a state-of-the-art factory in 1925. They would find the layout and pace of production disorienting.",
   "investors": [
+    "index-ventures",
     "nventures",
-    "radical-ventures",
-    "index-ventures"
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",

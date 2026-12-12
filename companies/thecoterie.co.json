@@ -5,11 +5,6 @@
   "investors": [
     "a16z"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "allocate"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by Allocate in 2025; thecoterie.co now forwards to allocate.co."

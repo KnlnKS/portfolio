@@ -1,9 +1,9 @@
 {
   "name": "Trackonomy",
-  "description": "At Trackonomy, we are pioneering a transformative network of interconnected objects. Our goal is to bring inanimate objects to life, giving them the ability to converse, think, and interact in real-time.",
+  "description": "Whether by land, air, or sea, Trackonomy gives you true end-to-end visibility of your shipments across the globe.",
   "investors": [
-    "kleiner-perkins",
-    "8vc"
+    "8vc",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "greenhouse",

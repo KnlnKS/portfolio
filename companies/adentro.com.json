@@ -3,10 +3,14 @@
   "description": "Adentro empowers businesses to bridge the gap between online marketing and in-store sales.",
   "investors": [
     "bain-capital-ventures",
-    "felicis",
-    "8vc"
+    "8vc",
+    "felicis"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "adentro"
+  },
+  "searched": "2026-12-12",
   "override": {
     "fallback": "active",
     "aliases": [

@@ -4,10 +4,10 @@
   "description": "Rogo is the AI operating system for finance. With a suite of agents purpose-built for Wall Street, it’s trained to understand how bankers and investors actually work: from sourcing, diligence and modeling, to turning…",
   "investors": [
     "sequoia",
-    "general-catalyst",
-    "kleiner-perkins",
     "khosla-ventures",
-    "thrive-capital"
+    "general-catalyst",
+    "thrive-capital",
+    "kleiner-perkins"
   ],
   "board": {
     "ats": "ashby",

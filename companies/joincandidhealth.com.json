@@ -1,9 +1,7 @@
 {
   "name": "Candid Health",
-  "status": "active",
-  "description": "The autonomous revenue cycle management platform.",
+  "description": "Candid Health is building a modern medical payments platform that enables healthcare providers to focus on delivering high-quality, affordable and accessible care, rather than spending half their time figuring out how…",
   "investors": [
-    "y-combinator",
     "8vc",
     "first-round"
   ],

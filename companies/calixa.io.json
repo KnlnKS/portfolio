@@ -1,10 +1,12 @@
 {
   "name": "Calixa",
+  "status": "active",
   "description": "Calixa is a GTM platform that gives teams the product insights they need to find, close, and grow customers amidst a sea of self-serve signups.",
   "investors": [
     "salesforce-ventures",
     "kleiner-perkins"
   ],
+  "searched": "2026-12-12",
   "override": {
     "fallback": "inactive",
     "why": "The domain now forwards to an unrelated gambling site, and its product is listed as retired in June 2026."

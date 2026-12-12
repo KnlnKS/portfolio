@@ -1,6 +1,7 @@
 {
-  "name": "Cre8tor.app",
-  "description": "Cre8tor.app (formerly RecordGram) is the first mobile music and video recording studio that allows instant song collaboration between amateur artists and award winning music producers.",
+  "name": "RecordGram",
+  "status": "active",
+  "description": "There are millions of people that have a burning desire to be a music artist. However, they either don’t have access to quality producers or they can’t afford to pursue a career in music. RecordGram solves their problem.",
   "investors": [
     "lightspeed"
   ],

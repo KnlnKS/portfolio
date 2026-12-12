@@ -1,9 +1,10 @@
 {
-  "name": "Propel Software",
-  "description": "Propel helps product companies grow revenue and increase business value. Our unified PLM, QMS, and PIM platform combines product data, collaboration, and agentic AI so teams can work smarter and faster.",
+  "name": "Propel Software Solutions, Inc.",
+  "status": "active",
+  "description": "Propel helps companies achieve product success by connecting the people, systems, and processes needed to deliver products from concept to customer.",
   "investors": [
-    "norwest",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "norwest"
   ],
   "board": {
     "ats": "lever",

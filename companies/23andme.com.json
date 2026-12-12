@@ -7,11 +7,6 @@
     "gv",
     "sapphire-ventures"
   ],
-  "board": {
-    "ats": "rippling",
-    "board": "23andme"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by TTAM Research Institute in 2025; 23andme.com now forwards to 23andme.org."

@@ -3,9 +3,9 @@
   "status": "active",
   "description": "Expel is the leading agentic MDR provider. Our solutions use AI to improve the speed and accuracy of our human expertise.",
   "investors": [
+    "index-ventures",
     "battery-ventures",
-    "scale-venture-partners",
-    "index-ventures"
+    "scale-venture-partners"
   ],
   "board": {
     "ats": "greenhouse",

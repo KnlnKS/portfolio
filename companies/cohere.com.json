@@ -1,10 +1,11 @@
 {
   "name": "Cohere",
-  "description": "Cohere's offerings include generative models for text and reasoning, speech recognition systems, and tools for embedding and reranking data to improve search and discovery.",
+  "status": "active",
+  "description": "Cohere provides unprecedented access to affordable, easy-to-deploy large language models.",
   "investors": [
     "index-ventures",
-    "radical-ventures",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",

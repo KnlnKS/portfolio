@@ -1,9 +1,9 @@
 {
-  "name": "Noto",
+  "name": "Hi Clark",
   "description": "Noto makes software for schools and other lesson-based businesses to manage registration, scheduling, payments and communication with students and parents.",
   "investors": [
-    "south-park-commons",
-    "lightspeed"
+    "lightspeed",
+    "south-park-commons"
   ],
   "board": {
     "ats": "ashby",

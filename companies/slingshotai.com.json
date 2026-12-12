@@ -1,11 +1,11 @@
 {
-  "name": "Slingshot",
+  "name": "Slingshot AI",
   "status": "active",
-  "description": "Mental health AI",
+  "description": "The first AI designed for therapy, built on the first foundation model for psychology",
   "investors": [
+    "a16z",
     "felicis",
-    "radical-ventures",
-    "a16z"
+    "radical-ventures"
   ],
   "board": {
     "ats": "ashby",

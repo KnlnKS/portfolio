@@ -1,11 +1,12 @@
 {
   "name": "Goodfire",
-  "description": "The science of understanding AI",
+  "status": "active",
+  "description": "Goodfire’s mission is to advance humanity's understanding of AI by examining the inner workings of advanced AI models (or “AI Interpretability”).",
   "investors": [
-    "south-park-commons",
     "lightspeed",
     "menlo-ventures",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "south-park-commons"
   ],
   "override": {
     "fallback": "active",

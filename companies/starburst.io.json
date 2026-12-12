@@ -4,8 +4,8 @@
   "description": "Starburst offers a full-featured data lake analytics platform, built on open source Trino.",
   "investors": [
     "a16z",
-    "salesforce-ventures",
     "index-ventures",
+    "salesforce-ventures",
     "coatue"
   ],
   "board": {

@@ -1,14 +1,14 @@
 {
   "name": "Supabase",
   "status": "active",
-  "description": "Supabase is the open-source Postgres platform giving developers a complete backend — database, auth, storage, realtime, and more — through a single SDK.",
+  "description": "Supabase is an open source Firebase alternative, built by developers for developers. Supabase adds auth, realtime, storage, restful APIs, and edge functions to Postgres without a single line of code.",
   "investors": [
+    "lightspeed",
     "salesforce-ventures",
     "y-combinator",
     "craft-ventures",
-    "accel",
-    "lightspeed",
     "coatue",
+    "accel",
     "felicis"
   ],
   "board": {

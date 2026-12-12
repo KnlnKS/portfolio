@@ -5,7 +5,6 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08",
   "override": {
     "status": "inactive",
     "why": "moonfish.com now forwards to atom.com, a parked or unrelated page."

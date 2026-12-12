@@ -1,10 +1,11 @@
 {
   "name": "Autoro",
+  "status": "active",
   "description": "Autoro is a cloud-native RPA software that can be started only with a browser.",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-12",
   "override": {
     "fallback": "active",
     "why": "The live site says Tutorial Inc. renamed itself Autoro Inc. in August 2022, which is a rename and not a sale."

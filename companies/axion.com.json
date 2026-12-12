@@ -1,10 +1,10 @@
 {
   "name": "Axion",
   "status": "active",
-  "description": "Axion provides an AI-powered observability platform that transforms how manufacturers detect, investigate, and resolve quality issues impacting customers.",
+  "description": "Axion is an integrity intelligence platform that automates engineering and quality analytics for manufacturing teams.",
   "investors": [
-    "salesforce-ventures",
-    "bessemer"
+    "bessemer",
+    "salesforce-ventures"
   ],
   "board": {
     "ats": "ashby",

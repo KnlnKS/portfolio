@@ -1,12 +1,12 @@
 {
   "name": "Cortex",
   "status": "active",
-  "description": "Cortex is the Internal Developer Portal eliminating “developer tax”…",
+  "description": "Cortex helps engineering teams improve their service-oriented architecture. It catalogs their services and reveals their performance in terms of quality initiatives, security audits and other tasks.",
   "investors": [
+    "sequoia",
     "y-combinator",
     "craft-ventures",
     "scale-venture-partners",
-    "sequoia",
     "ivp"
   ],
   "board": {

@@ -1,9 +1,9 @@
 {
-  "name": "Outsmart",
-  "description": "Outsmart, a mission-driven startup rethinking higher education for the age of AI.",
+  "name": "Outsmart College",
+  "description": "Rebuilding higher-ed in the AI era — smarter, faster, and way more fun than lectures and debt.",
   "investors": [
-    "khosla-ventures",
-    "lightspeed"
+    "lightspeed",
+    "khosla-ventures"
   ],
   "board": {
     "ats": "ashby",

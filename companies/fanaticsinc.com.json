@@ -1,11 +1,11 @@
 {
   "name": "Fanatics",
   "status": "active",
-  "description": "Fanatics is a global sports platform that redefines the way fans buy, bet, and collect.",
+  "description": "Fanatics is the largest destination and fulfillment provider for licensed sports apparel.",
   "investors": [
+    "a16z",
     "insight-partners",
-    "thrive-capital",
-    "a16z"
+    "thrive-capital"
   ],
   "board": {
     "ats": "greenhouse",

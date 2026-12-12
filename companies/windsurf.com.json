@@ -6,11 +6,6 @@
     "general-catalyst",
     "kleiner-perkins"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "cognition"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by Cognition in 2025; windsurf.com now forwards to devin.ai."

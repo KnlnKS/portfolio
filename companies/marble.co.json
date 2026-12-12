@@ -1,10 +1,10 @@
 {
-  "name": "Flare",
+  "name": "Marble Law",
   "status": "active",
   "description": "Marble is a human kind of law firm that makes the experience of getting quality legal care easy.",
   "investors": [
-    "zeev-ventures",
-    "insight-partners"
+    "insight-partners",
+    "zeev-ventures"
   ],
   "searched": "2026-12-10",
   "override": {

@@ -1,10 +1,10 @@
 {
-  "name": "geldata.com",
-  "description": "We're giving it to them with the world's first graph-relational database: the maintainability of a strict schema paired with the ability to easily link objects.",
+  "name": "Gel Data",
+  "status": "acquired",
+  "description": "Open-source graph-relational database",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08",
   "override": {
     "fallback": "active",
     "aliases": [

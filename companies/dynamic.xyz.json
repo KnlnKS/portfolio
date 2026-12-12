@@ -5,11 +5,6 @@
   "investors": [
     "a16z"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "fireblocks"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Acquired by Fireblocks in 2025; dynamic.xyz now forwards to fireblocks.com."
