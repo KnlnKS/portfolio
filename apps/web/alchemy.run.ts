@@ -11,6 +11,7 @@ export default Alchemy.Stack(
       command: "pnpm build",
       main: "./src/worker.ts",
       memo: false,
+      name: "portfolio",
       outdir: "dist/client",
     });
     return { url: site.url };
