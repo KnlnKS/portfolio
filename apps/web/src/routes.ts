@@ -6,8 +6,14 @@ const page = Schema.Int.check(Schema.isGreaterThanOrEqualTo(1)).pipe(
   Schema.withDecodingDefaultKey(Effect.succeed(1))
 );
 
-const companyFilterRow = { hiring: text, inv: text, sort: text, status: text };
-const jobFilterRow = {
+const companyFilters = {
+  hiring: text,
+  inv: text,
+  q: text,
+  sort: text,
+  status: text,
+};
+const jobFilters = {
   company: text,
   days: text,
   fn: text,
@@ -16,20 +22,14 @@ const jobFilterRow = {
   loc: text,
   only: text,
   pay: text,
+  q: text,
   sort: text,
   status: text,
   wp: text,
 };
-const companyFilters = { ...companyFilterRow, q: text };
-const jobFilters = { ...jobFilterRow, q: text };
 
 export const COMPANY_FILTERS = Struct.keys(companyFilters);
 export const JOB_FILTERS = Struct.keys(jobFilters);
-
-const FILTER_ROWS = {
-  Companies: Struct.keys(companyFilterRow),
-  Jobs: Struct.keys(jobFilterRow),
-};
 
 export const AppRoute = Route.union({
   Companies: Route.make("/companies", { search: { ...companyFilters, page } }),
@@ -66,19 +66,6 @@ const patchFilters = (
 
 export const setFilter = (route: ListRoute, name: string, value: string) =>
   patchFilters(route, { [name]: value || undefined });
-
-const rowOf = (route: ListRoute): readonly string[] => FILTER_ROWS[route._tag];
-
-export const clearFilters = (route: ListRoute) =>
-  patchFilters(
-    route,
-    Object.fromEntries(rowOf(route).map((name) => [name, undefined]))
-  );
-
-export const filtered = (route: ListRoute) => {
-  const search: Readonly<Record<string, unknown>> = route.search;
-  return rowOf(route).some((name) => Boolean(search[name]));
-};
 
 export const goToPage = (route: ListRoute, to: number) =>
   Router.patchSearch(

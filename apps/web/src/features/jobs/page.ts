@@ -191,53 +191,49 @@ const JobsPageNoDeps = Html.component({
 
     return h.main(
       FilterBand(h, {
-        key: "filters",
-        props: { route },
-        slots: {
-          search: SearchField(h, {
-            onEmit: set("q"),
-            props: {
-              autofocus: true,
-              hint:
-                AsyncResult.isSuccess(jobs) && jobs.value.jobs > 0
-                  ? `Search ${tally(jobs.value)}`
-                  : "Search jobs",
-              title: "Search titles and companies",
-              value: search.q ?? "",
-            },
+        search: SearchField(h, {
+          onEmit: set("q"),
+          props: {
+            autofocus: true,
+            hint:
+              AsyncResult.isSuccess(jobs) && jobs.value.jobs > 0
+                ? `Search ${tally(jobs.value)}`
+                : "Search jobs",
+            title: "Search titles and companies",
+            value: search.q ?? "",
+          },
+        }),
+        menus: [
+          search.company &&
+            Toggle(h, `At ${employer}`, search.company, set("company")),
+          menu(
+            "loc",
+            "Location",
+            listedIn(h.queries.overview, (loaded) => loaded.meta.places),
+            { search: true }
+          ),
+          menu("inv", "Investor", flat(investors, counts?.investors), {
+            search: true,
           }),
-          menus: [
-            search.company &&
-              Toggle(h, `At ${employer}`, search.company, set("company")),
-            menu(
-              "loc",
-              "Location",
-              listedIn(h.queries.overview, (loaded) => loaded.meta.places),
-              { search: true }
-            ),
-            menu("inv", "Investor", flat(investors, counts?.investors), {
-              search: true,
-            }),
-            menu("wp", "Workplace", named(WORKPLACES, counts?.workplace)),
-            menu("fn", "Function", named(FUNCTIONS, counts?.fn)),
-            menu("level", "Level", named(LEVELS, counts?.level)),
-            Slider(h, "Salary", PAY, search.pay, set("pay")),
-            Slider(h, "Date posted", POSTED, search.days, set("days")),
-            menu(
-              "status",
-              "Status",
-              named(STATUSES, counts?.status).filter(
-                ({ count: left, slug }) =>
-                  left !== 0 || list(search.status).includes(slug)
-              )
-            ),
-          ],
-          settings: [
-            only("saved", Star, "save"),
-            only("hidden", Eye),
-            SortMenu(h, SORT_NAMES, orders, sort, fallback, set("sort")),
-          ],
-        },
+          menu("wp", "Workplace", named(WORKPLACES, counts?.workplace)),
+          menu("fn", "Function", named(FUNCTIONS, counts?.fn)),
+          menu("level", "Level", named(LEVELS, counts?.level)),
+          Slider(h, "Salary", PAY, search.pay, set("pay")),
+          Slider(h, "Date posted", POSTED, search.days, set("days")),
+          menu(
+            "status",
+            "Status",
+            named(STATUSES, counts?.status).filter(
+              ({ count: left, slug }) =>
+                left !== 0 || list(search.status).includes(slug)
+            )
+          ),
+        ],
+        settings: [
+          only("saved", Star, "save"),
+          only("hidden", Eye),
+          SortMenu(h, SORT_NAMES, orders, sort, fallback, set("sort")),
+        ],
       }),
       Results(h, jobs, {
         list: (found) => [
