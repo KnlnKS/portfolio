@@ -73,38 +73,42 @@ const CompaniesPageNoDeps = Html.component({
     const menu = menusFor(h, search, set);
     return h.main(
       FilterBand(h, {
-        search: SearchField(h, {
-          onEmit: set("q"),
-          props: {
-            autofocus: false,
-            hint:
-              AsyncResult.isSuccess(companies) && companies.value.total > 0
-                ? `Search ${companyCount(companies.value.total)}`
-                : "Search companies",
-            title: "Search companies",
-            value: search.q ?? "",
-          },
-        }),
-        menus: [
-          menu(
-            "inv",
-            "Investor",
-            flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
-            { search: true }
-          ),
-          menu("status", "Status", named(STATUSES)),
-          Toggle(h, "Hiring now", search.hiring, set("hiring")),
-        ],
-        settings: [
-          SortMenu(
-            h,
-            SORT_NAMES,
-            COMPANY_SORTS,
-            toCompanyQuery(search).sort,
-            ALL_COMPANIES.sort,
-            set("sort")
-          ),
-        ],
+        key: "filters",
+        props: { route },
+        slots: {
+          search: SearchField(h, {
+            onEmit: set("q"),
+            props: {
+              autofocus: false,
+              hint:
+                AsyncResult.isSuccess(companies) && companies.value.total > 0
+                  ? `Search ${companyCount(companies.value.total)}`
+                  : "Search companies",
+              title: "Search companies",
+              value: search.q ?? "",
+            },
+          }),
+          menus: [
+            menu(
+              "inv",
+              "Investor",
+              flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
+              { search: true }
+            ),
+            menu("status", "Status", named(STATUSES)),
+            Toggle(h, "Hiring now", search.hiring, set("hiring")),
+          ],
+          settings: [
+            SortMenu(
+              h,
+              SORT_NAMES,
+              COMPANY_SORTS,
+              toCompanyQuery(search).sort,
+              ALL_COMPANIES.sort,
+              set("sort")
+            ),
+          ],
+        },
       }),
       Results(h, companies, {
         list: (found) => [

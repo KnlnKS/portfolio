@@ -2,7 +2,8 @@
 .pick,
 .toggle,
 .text-button,
-.icon-button {
+.icon-button,
+.clear-button {
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -52,6 +53,28 @@
 
 .search::-webkit-search-cancel-button {
   display: none;
+}
+
+.clear-button {
+  display: inline-flex;
+  flex: none;
+  margin-block: -1em;
+  padding: var(--space-1);
+  color: var(--on-blue-soft);
+  font-size: var(--text-l);
+  cursor: pointer;
+  transition:
+    color 150ms ease,
+    transform 160ms var(--ease-out);
+}
+
+.clear-button .icon {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+.clear-button:active {
+  transform: scale(0.97);
 }
 
 .line {
@@ -469,6 +492,10 @@ main:has(.options:popover-open) > .body {
 }
 
 @media (hover: hover) and (pointer: fine) {
+  .clear-button:hover {
+    color: var(--on-blue);
+  }
+
   .tips:hover {
     --tip: 1;
 
@@ -522,7 +549,8 @@ main:has(.options:popover-open) > .body {
   .pick,
   .toggle,
   .text-button,
-  .icon-button {
+  .icon-button,
+  .clear-button {
     transition: none;
   }
 

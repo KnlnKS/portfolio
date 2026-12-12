@@ -1,6 +1,12 @@
+import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
+import { UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
-import type { Html } from "effect/ui/html";
+import { Html } from "effect/ui/html";
+import { X } from "lucide";
+
+import { ListRoute, clearFilters, filtered } from "../routes.ts";
+import { Icon } from "./controls.ts";
 
 export const Band = <M>(
   h: Html.H<M>,
@@ -17,24 +23,39 @@ export const Heading = <M>(
   ...line: View.Children<M, never>
 ) => Band(h, [h.h1(title)], h.p.class("line").children(line));
 
-export const FilterBand = <M>(
-  h: Html.H<M>,
-  slots: {
-    readonly menus: View.Children<M, never>;
-    readonly search: View.Child<M>;
-    readonly settings: View.Children<M, never>;
-  }
-) =>
-  Band(
-    h,
-    [slots.search],
-    h.div
-      .class("filters")
-      .children(
-        h.div.class("line").children(slots.menus),
-        h.span.class("tips", "flush", "settings").children(slots.settings)
-      )
-  ).attr("role", "search");
+const FilterMessage = UiSchema.TaggedEnum({ ClickedClear: {} });
+
+export const FilterBand = Html.component({
+  message: FilterMessage,
+  model: Schema.Struct({}),
+  name: "FilterBand",
+  props: Schema.Struct({ route: ListRoute }),
+  slots: ["search", "menus", "settings"],
+}).make({
+  init: () => ({}),
+  update: {
+    ClickedClear: ($) => $.run(clearFilters($.props.route)),
+  },
+  view: (h) =>
+    Band(
+      h,
+      [
+        h.slots.search,
+        filtered(h.props.route) &&
+          h.button
+            .class("clear-button")
+            .attrs({ "aria-label": "Clear filters", type: "button" })
+            .on("click", FilterMessage.ClickedClear())
+            .children(Icon(h, X)),
+      ],
+      h.div
+        .class("filters")
+        .children(
+          h.div.class("line").children(h.slots.menus),
+          h.span.class("tips", "flush", "settings").children(h.slots.settings)
+        )
+    ).attr("role", "search"),
+});
 
 export const Results = <M, A, E, C extends View.Children<M>>(
   h: Html.H<M>,

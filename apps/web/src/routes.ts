@@ -67,6 +67,19 @@ const patchFilters = (
 export const setFilter = (route: ListRoute, name: string, value: string) =>
   patchFilters(route, { [name]: value || undefined });
 
+const active = (route: ListRoute) =>
+  Object.entries<unknown>(route.search).filter(
+    ([name, value]) => name !== "page" && Boolean(value)
+  );
+
+export const clearFilters = (route: ListRoute) =>
+  patchFilters(
+    route,
+    Object.fromEntries(active(route).map(([name]) => [name, undefined]))
+  );
+
+export const filtered = (route: ListRoute) => active(route).length > 0;
+
 export const goToPage = (route: ListRoute, to: number) =>
   Router.patchSearch(
     AppRoute,
