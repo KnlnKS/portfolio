@@ -105,7 +105,7 @@ export const JobRows = <M>(
                   hiding &&
                     IconToggle(
                       h,
-                      "Hide",
+                      hiding.hidden.includes(row.key) ? "Unhide" : "Hide",
                       EyeOff,
                       hiding.hidden.includes(row.key),
                       hiding.onToggle(row.key)
