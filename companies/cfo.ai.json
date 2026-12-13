@@ -5,7 +5,8 @@
   "describedBy": "lightspeed",
   "investors": [
     "a16z",
-    "lightspeed"
+    "lightspeed",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",
@@ -14,8 +15,9 @@
   "searched": "2026-12-08",
   "override": {
     "aliases": [
-      "runway.cfo.ai"
+      "runway.cfo.ai",
+      "runway.com"
     ],
-    "why": "runway.cfo.ai forwards here: Runway Financial now operates as cfo.ai (formerly Runway)."
+    "why": "runway.cfo.ai forwards here, and Runway Financial renamed itself cfo.ai in September 2026; runway.com, where Initialized lists it, now serves the video company Runway (runwayml.com)."
   }
 }
