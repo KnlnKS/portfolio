@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live in 2026, now making private-label beauty and fragrance for retailers."
+  }
 }

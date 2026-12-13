@@ -5,5 +5,9 @@
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Voltra has grown from its EV-charging API into a wider energy-infrastructure platform; its Dover board is under the slug voltra."
+  }
 }

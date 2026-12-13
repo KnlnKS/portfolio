@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Nara recalled all its infant formula in June 2026 and sells nothing for now, but says it plans to bring the formula back."
+  }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Uprise partnered with HoneyBook in December 2025, and its site is live."
+  }
 }

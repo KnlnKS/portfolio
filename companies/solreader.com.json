@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "inactive",
+    "why": "In February 2026 it said the Sol Reader is no longer for sale, no V2 will be made, and the project is being open-sourced."
+  }
 }

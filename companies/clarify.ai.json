@@ -5,5 +5,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Clarify bought Seam AI in July 2026, and its Ashby board lists the roles on clarify.ai/careers."
+  }
 }

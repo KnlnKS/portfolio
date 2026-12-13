@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "The shoe brand's site is live with 2026 articles, and it sells through Nordstrom."
+  }
 }

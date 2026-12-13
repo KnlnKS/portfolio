@@ -5,5 +5,9 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Relativity bought Gavel in June 2026, and gavel.io shows a banner saying so."
+  }
 }

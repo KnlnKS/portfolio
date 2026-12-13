@@ -4,5 +4,9 @@
   "describedBy": "neo",
   "investors": [
     "neo"
-  ]
+  ],
+  "override": {
+    "fallback": "active",
+    "why": "Espa launched in May 2026 with backing from Neo and Village Global, and its Ashby board lists its roles."
+  }
 }

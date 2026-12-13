@@ -5,5 +5,9 @@
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as Parfait with new product lines, and no sale or shutdown is reported."
+  }
 }

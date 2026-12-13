@@ -5,5 +5,9 @@
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Maev launched on Amazon in June 2026 and released a fish-based food in July 2026."
+  }
 }

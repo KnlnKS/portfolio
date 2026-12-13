@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Lygos Finance announced it had acquired Atomic Finance in August 2025, and the consumer app was shut down."
+  }
 }

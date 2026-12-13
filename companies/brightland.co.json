@@ -5,5 +5,9 @@
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its store is live with holiday 2026 ordering and a June 2026 product launch."
+  }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and says it has no openings, and no sale is confirmed."
+  }
 }

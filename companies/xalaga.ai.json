@@ -5,5 +5,9 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a careers page for its surgical-robotics work."
+  }
 }

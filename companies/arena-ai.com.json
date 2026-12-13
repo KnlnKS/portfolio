@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "arena-ai.com forwards to arenaphysica.com, which announced a global deployment with Mercedes-Benz in 2026."
+  }
 }

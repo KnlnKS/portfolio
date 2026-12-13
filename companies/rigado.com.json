@@ -5,5 +5,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, still selling the Rigado retail IoT network, and no sale of the company is reported."
+  }
 }

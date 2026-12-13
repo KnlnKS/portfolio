@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its trading platform is live in 2026 after a $6.9M seed led by Initialized in October 2024."
+  }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "active",
+    "why": "Alix raised a $20M Series A led by Acrew in July 2025, and its about page links to its Dover board."
+  }
 }

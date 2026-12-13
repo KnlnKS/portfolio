@@ -4,5 +4,9 @@
   "describedBy": "contrary",
   "investors": [
     "contrary"
-  ]
+  ],
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and its Ashby board lists about 10 roles at FSH Technologies in Philadelphia."
+  }
 }

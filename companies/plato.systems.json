@@ -5,5 +5,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "inactive",
+    "why": "plato.systems no longer resolves, and the newest news found is from September 2024."
+  }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Parcha renamed itself Grep AI and launched AI Swarms in October 2026; its Work at a Startup page is grep-ai."
+  }
 }

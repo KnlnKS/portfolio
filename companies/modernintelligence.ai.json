@@ -5,5 +5,9 @@
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and links to its Lever board, and no sale or shutdown is reported."
+  }
 }

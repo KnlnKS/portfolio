@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "No Scrubs launched in Los Angeles and Silicon Valley in 2026 after a $2M pre-seed led by Initialized."
+  }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "substrate.industries forwards to joinsubstrate.com, a live equipment-financing platform, after a seed round in October 2025."
+  }
 }

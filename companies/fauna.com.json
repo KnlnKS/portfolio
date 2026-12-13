@@ -5,5 +5,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "status": "inactive",
+    "why": "Fauna shut down, switching off its hosted database on May 30, 2025, and fauna.com no longer responds."
+  }
 }

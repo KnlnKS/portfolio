@@ -4,5 +4,9 @@
   "describedBy": "initialized",
   "investors": [
     "initialized"
-  ]
+  ],
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and no sale or shutdown is reported."
+  }
 }

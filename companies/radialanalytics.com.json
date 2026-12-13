@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "active",
+    "why": "It now operates as Radial at radialcare.com, which is live with a Bamboo Health partnership."
+  }
 }

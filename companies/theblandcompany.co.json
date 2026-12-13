@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "The Bland Company raised a $2.7M pre-seed led by Initialized in February 2026."
+  }
 }

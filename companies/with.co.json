@@ -4,5 +4,9 @@
   "describedBy": "initialized",
   "investors": [
     "initialized"
-  ]
+  ],
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, now moving neighbourhood buildings into community ownership; its Ashby board names with.co, and is empty for now."
+  }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Makora raised an $8.5M seed led by M13 in 2025 and another round in 2026, and its site is live."
+  }
 }

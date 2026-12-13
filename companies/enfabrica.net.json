@@ -5,5 +5,9 @@
   "investors": [
     "spark-capital"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Nvidia paid about $900M in September 2025 to hire its CEO and engineers and license its technology without buying the company, which still hires."
+  }
 }

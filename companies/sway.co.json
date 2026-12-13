@@ -4,5 +4,9 @@
   "describedBy": "neo",
   "investors": [
     "neo"
-  ]
+  ],
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, with blog posts from March and September 2026."
+  }
 }

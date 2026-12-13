@@ -5,5 +5,9 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with steady 2026 customer reviews, and no sale or shutdown is reported."
+  }
 }

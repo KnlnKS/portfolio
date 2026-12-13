@@ -5,5 +5,9 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "active",
+    "why": "Its store is live, selling its suncare through Amazon."
+  }
 }

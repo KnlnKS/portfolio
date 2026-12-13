@@ -5,5 +5,9 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Arrived launched its Secondary Market in November 2025, and its site is live; arrived.breezy.hr is its board, empty for now."
+  }
 }
