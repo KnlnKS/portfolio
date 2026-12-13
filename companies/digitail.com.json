@@ -8,9 +8,13 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",
+    "board": {
+      "ats": "leapsome",
+      "board": "digitail-inc-2"
+    },
     "aliases": [
       "digitail.io"
     ],
-    "why": "The domain forwards to digitail.com, which is live behind bot protection, and no sale or shutdown is reported."
+    "why": "The Leapsome portal digitail-inc-2 is Digitail, checked by hand: it names Digitail Inc. and links digitail.io, and its postings describe Digitail's veterinary practice platform. The domain forwards to digitail.com, which is live behind bot protection, and no sale or shutdown is reported."
   }
 }

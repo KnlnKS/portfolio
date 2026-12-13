@@ -10,6 +10,7 @@ import { dover } from "./dover.ts";
 import { gem } from "./gem.ts";
 import { greenhouse } from "./greenhouse.ts";
 import { hibob } from "./hibob.ts";
+import { leapsome } from "./leapsome.ts";
 import { lever } from "./lever.ts";
 import { rippling } from "./rippling.ts";
 import { smartrecruiters } from "./smartrecruiters.ts";
@@ -25,6 +26,7 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   gem,
   greenhouse,
   hibob,
+  leapsome,
   lever,
   rippling,
   smartrecruiters,

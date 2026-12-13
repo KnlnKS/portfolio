@@ -30,9 +30,10 @@ Measured over 13,704 figures from some 1,250 boards (December 2026).
 - **Breezy**: `location.is_remote` is also true for hybrid; `remote_details.value` says which.
 - **SmartRecruiters**: a missing company is an empty list, not a 404.
 - **Deel**: a missing board is a 200 titled "Job Board Not Found".
+- **Leapsome**: a portal lists postings without descriptions, so each is asked once. Its page shows the portal's shared opening and closing around every description.
 - **HiBob**: `/api/job-ad` serves a whole site with descriptions, and answers 401 without a `companyidentifier` header naming the subdomain. An unknown company is also a 401, not a 404.
 - **YC** (Work at a Startup) is not read: about two in three of its 1,466 hiring companies had no other board, but www.ycombinator.com answers about fifteen requests a minute, too slow for an hourly sync.
-- Gem, BambooHR, Dover, Comeet, Workable, Breezy, SmartRecruiters, Deel and HiBob say nothing cheap to check a guess against, so their boards are found only where a page links them.
+- Gem, BambooHR, Dover, Comeet, Workable, Breezy, SmartRecruiters, Deel, HiBob and Leapsome say nothing cheap to check a guess against, so their boards are found only where a page links them.
 - Of 5,374 boardless companies' careers pages, Workable was on 57 and Breezy on 26, ahead of every other unread system but YC's and Workday.
 
 ## Finding a company's board (`detect.ts`)

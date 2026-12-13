@@ -15,6 +15,7 @@ export const Ats = Schema.Literals([
   "smartrecruiters",
   "deel",
   "hibob",
+  "leapsome",
 ]);
 export type Ats = typeof Ats.Type;
 
@@ -28,6 +29,7 @@ export const ATS_NAMES: Readonly<Record<Ats, string>> = {
   gem: "Gem",
   greenhouse: "Greenhouse",
   hibob: "HiBob",
+  leapsome: "Leapsome",
   lever: "Lever",
   rippling: "Rippling",
   smartrecruiters: "SmartRecruiters",

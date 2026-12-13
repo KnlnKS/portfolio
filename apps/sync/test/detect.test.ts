@@ -100,6 +100,16 @@ describe("findBoards", () => {
     ).toStrictEqual(["hibob:cloudnc"]);
   });
 
+  it("reads a Leapsome portal from its page or a job's link, never its own paths", () => {
+    expect(
+      boards(`
+        <a href="https://jobs.leapsome.com/digitail-inc-2/jobs/talent-people-partner-2">Role</a>
+        <a href="https://jobs.leapsome.com/acme">Careers</a>
+        <script src="https://jobs.leapsome.com/app/public-documents/client.js"></script>
+      `)
+    ).toStrictEqual(["leapsome:digitail-inc-2", "leapsome:acme"]);
+  });
+
   it("reads a Dover careers page linked by its id, and never takes Dover's own board from that link", () => {
     expect(
       boards(`
