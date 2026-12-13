@@ -45,6 +45,12 @@ const agreeing = (pay: readonly Salary[]) => {
 const paidThere = (pay: readonly Salary[], currencies: readonly string[]) =>
   pay.find(({ currency }) => currencies.includes(currency)) ?? pay[0] ?? null;
 
+const PLACEHOLDER =
+  /^(?:sample|test|dummy|placeholder|example)(?: (?:job|posting|position|role|opening))?$/iu;
+
+export const isPlaceholder = (title: string) =>
+  PLACEHOLDER.test(oneLine(title));
+
 const employmentOf = (raw: string) =>
   EMPLOYMENT.find(([pattern]) => pattern.test(raw))?.[1] ?? "";
 

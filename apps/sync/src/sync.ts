@@ -11,7 +11,7 @@ import {
 import { settleClaims } from "./claims.ts";
 import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
-import { normalize } from "./normalize.ts";
+import { isPlaceholder, normalize } from "./normalize.ts";
 import { locator } from "./places.ts";
 import { Records, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
@@ -65,7 +65,11 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         return { company, guessed, jobs: [], ref: null };
       }
       const postings = yield* readBoard(board).pipe(
-        Effect.map((all) => all.filter(({ department }) => owns(department))),
+        Effect.map((all) =>
+          all.filter(
+            ({ department, title }) => owns(department) && !isPlaceholder(title)
+          )
+        ),
         Effect.catch((error) =>
           warnUnread(company.name, board, error).pipe(Effect.as([]))
         )

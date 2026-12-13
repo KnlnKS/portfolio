@@ -2,7 +2,7 @@ import { describe, expect, it } from "@effect/vitest";
 import type { Salary } from "@portfolio/core/salary";
 
 import type { Posting } from "../src/ats/connector.ts";
-import { normalize } from "../src/normalize.ts";
+import { isPlaceholder, normalize } from "../src/normalize.ts";
 
 const normalized = (
   posting: Partial<Posting>,
@@ -37,6 +37,25 @@ const flat = (max: number, currency = "USD"): Salary => ({
   currency,
   max,
   min: max,
+});
+
+describe("isPlaceholder", () => {
+  it("knows a posting that only stands in for one, and no job named after testing or samples", () => {
+    expect(
+      ["Sample Job", "test", " Dummy  Posting ", "Placeholder"].map(
+        isPlaceholder
+      )
+    ).toStrictEqual([true, true, true, true]);
+    expect(
+      [
+        "Test Engineer",
+        "Sample Coordinator",
+        "Job Sample",
+        "General Application",
+        "<insert your dream job here>",
+      ].map(isPlaceholder)
+    ).toStrictEqual([false, false, false, false, false]);
+  });
 });
 
 describe("normalize", () => {
