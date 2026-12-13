@@ -172,6 +172,22 @@ describe("effective", () => {
     ]);
   });
 
+  it("tells a company in a person's words, credited to no firm", () => {
+    const { describedBy, description } = effective({
+      ...found,
+      describedBy: "redpoint",
+      description: "Pure Storage sells flash storage.",
+      override: {
+        description: "Everpure sells flash storage.",
+        why: "checked",
+      },
+    });
+    expect({ describedBy, description }).toStrictEqual({
+      describedBy: "",
+      description: "Everpure sells flash storage.",
+    });
+  });
+
   it("owns every department of its board unless a person names the ones that are its own", () => {
     const { owns } = effective(found);
     const { owns: ownsListed } = effective({

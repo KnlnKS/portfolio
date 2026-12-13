@@ -66,6 +66,7 @@ export const Override = Schema.Struct({
   aliases: Schema.optional(Schema.Array(Schema.String)),
   board: Schema.optional(Schema.NullOr(BoardRef)),
   departments: Schema.optional(Schema.Array(Schema.String)),
+  description: Schema.optional(Schema.String),
   fallback: Schema.optional(CompanyStatus),
   name: Schema.optional(Schema.String),
   status: Schema.optional(CompanyStatus),
@@ -125,6 +126,10 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
   const departments = override?.departments;
   const company = {
     ...corrected(record, override),
+    ...(override?.description !== undefined && {
+      describedBy: "",
+      description: override.description,
+    }),
     owns: (department: string) =>
       departments === undefined || departments.includes(department),
   };
