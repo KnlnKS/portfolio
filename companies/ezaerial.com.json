@@ -1,0 +1,17 @@
+{
+  "name": "Easy Aerial",
+  "description": "Military-grade autonomous Drone-in-a-Box solutions designed to meet security needs both on the move and on the ground.",
+  "describedBy": "easyaerial.com",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "EZ Aerial",
+    "fallback": "active",
+    "aliases": [
+      "easyaerial.com"
+    ],
+    "why": "The domain forwards to the live ezaerial.com site, and no sale or shutdown was found. easyaerial.com forwards to ezaerial.com, where the company now calls itself EZ Aerial."
+  }
+}

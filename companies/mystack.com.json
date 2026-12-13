@@ -1,0 +1,16 @@
+{
+  "name": "Stack Health",
+  "description": "Stack Health builds personalized health plans to accelerate the transition to healthcare being owned by individuals.",
+  "describedBy": "8vc",
+  "investors": [
+    "8vc"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "stackhealthcare.com"
+    ],
+    "why": "The domain forwards to mystack.com, which is live and still branded Stack Health. stackhealthcare.com forwards to mystack.com, whose footer reads © 2026 Stack Healthcare, Inc."
+  }
+}

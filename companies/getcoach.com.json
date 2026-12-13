@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Coach",
+    "why": "Its site writes the name as 'Coach' ('Coach (formerly Coach IA)'), not 'COACH'."
+  }
 }

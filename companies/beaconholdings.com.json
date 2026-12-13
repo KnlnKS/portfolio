@@ -1,0 +1,20 @@
+{
+  "name": "Beacon Acquisition Corp",
+  "description": "Beacon acquires and grows essential businesses. With our centralized platform, we empower founders with the technology and expertise to better serve their customers.",
+  "describedBy": "general-catalyst",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "beaconholdings"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "beacon.inc"
+    ],
+    "why": "The domain is Beacon Holdings, a live software acquirer with current careers pages, and no sale or shutdown is reported. beacon.inc forwards to beaconholdings.com, signed '© 2026 Beacon Acquisition Corp.', the site Beacon's 2026 Business Wire releases link to."
+  }
+}

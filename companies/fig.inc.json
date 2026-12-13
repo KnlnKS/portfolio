@@ -1,0 +1,17 @@
+{
+  "name": "Metarch",
+  "description": "AI that learns and acts continually",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Fig",
+    "fallback": "active",
+    "aliases": [
+      "metarch.ai"
+    ],
+    "why": "The domain forwards to fig.inc, a live site with no sale or shutdown reported, though it may not be the same company. metarch.ai forwards to fig.inc, a frontier AI lab whose blog still runs on metarch.ghost.io."
+  }
+}

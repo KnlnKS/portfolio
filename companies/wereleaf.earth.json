@@ -1,0 +1,16 @@
+{
+  "name": "Releaf Earth",
+  "status": "active",
+  "description": "Turning food waste into Biochar to remove CO2 from the atmsophere",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-13",
+  "override": {
+    "aliases": [
+      "releaf.africa"
+    ],
+    "why": "releaf.africa forwards to wereleaf.earth, Releaf Earth's own site with the same biochar business."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "General Radar",
+  "status": "active",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "genrad.io"
+    ],
+    "why": "genrad.io forwards to genrad.com, the site of General Radar Corp."
+  }
+}

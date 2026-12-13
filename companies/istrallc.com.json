@@ -1,0 +1,18 @@
+{
+  "name": "Istra Research",
+  "status": "active",
+  "description": "Istra Research is a quantitative financial research firm focused on high frequency trading strategies.",
+  "describedBy": "battery-ventures",
+  "investors": [
+    "battery-ventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Istra",
+    "description": "Istra is a quantitative trading firm that builds data-driven algorithms and fast technology to trade in financial markets.",
+    "aliases": [
+      "istraresearch.com"
+    ],
+    "why": "istraresearch.com forwards to istrallc.com, where the firm calls itself Istra (Istra LLC)."
+  }
+}

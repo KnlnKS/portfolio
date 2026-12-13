@@ -1,0 +1,22 @@
+{
+  "name": "LendingClub",
+  "status": "public",
+  "description": "Lending Club is an online marketplace for creditworthy borrowers and savvy investors.",
+  "describedBy": "union-square-ventures",
+  "investors": [
+    "coatue",
+    "kleiner-perkins",
+    "union-square-ventures",
+    "norwest"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Happen Bank",
+    "fallback": "public",
+    "description": "Happen Bank, formerly LendingClub, offers personal loans, debt consolidation and home improvement loans, plus high-yield savings and CDs.",
+    "aliases": [
+      "lendingclub.com"
+    ],
+    "why": "LendingClub, listed on the NYSE since its 2014 IPO, now operates as Happen Bank and its site redirects to happen.com. Renamed LendingClub to Happen Bank; lendingclub.com forwards to happen.com. lendingclub.com forwards to happen.com, titled 'Happen Bank, formerly LendingClub'. The record already uses the name Happen Bank."
+  }
+}

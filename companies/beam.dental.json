@@ -4,7 +4,8 @@
     "kleiner-perkins"
   ],
   "override": {
+    "name": "Beam",
     "fallback": "acquired",
-    "why": "The domain forwards to beambenefits.com, whose pages state Beam's insurance entities are wholly owned subsidiaries of Principal Financial Group."
+    "why": "The domain forwards to beambenefits.com, whose pages state Beam's insurance entities are wholly owned subsidiaries of Principal Financial Group. Its site at beambenefits.com is titled 'Beam | Employee Benefits Provider (Formerly Beam Dental)', and Principal Financial Group completed its acquisition of Beam Benefits in 2026, so the acquired status stays."
   }
 }

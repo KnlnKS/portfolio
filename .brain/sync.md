@@ -21,6 +21,7 @@
 Every company an investor lists has a record at `companies/<domain>.json`: its name, status, description and who wrote it, investors, board, whether that board was guessed, and the day it was last searched for one. Discovery rewrites all of it each day except `override`, which only a person writes and which wins over anything a site says, `fallback` aside:
 
 - `name` and `status`: what the sites have wrong. The board search matches against the corrected name.
+- `description`: words checked by hand, credited to no firm, for a company the investors still describe by an old name (Everpure's opened "Pure Storage is").
 - `fallback`: a status checked by hand for a company no site settles. It gives way as soon as a site says one, since a hand check goes stale: the 2,486 written in December 2026 sat in `status` at first, where a firm reporting a sale later would have been ignored and the company's jobs kept.
 - `board`: a board checked by hand, or `null` for a company that has none. Either way the company is never searched.
 - `aliases`: other domains the company is listed under, folded into this one. Two domains under one name are one company only when one forwards to the other: in December 2026, 57 of 450 names on the site under several domains were, and the rest were namesakes (Cohere and YC's Cohere, two Warps, two Zeds), so a name alone never merges records. The kept domain is the one they land on, or the company's own when they land on a buyer's site (Segment, Intacct).

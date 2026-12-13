@@ -1,0 +1,17 @@
+{
+  "name": "RadPod",
+  "status": "active",
+  "description": "Compound gives buy-side teams always-on AI deal agents. Like an analyst on your team, they watch your companies and build models, decks and memos.",
+  "describedBy": "radpod.ai",
+  "investors": [
+    "coatue"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Compound",
+    "aliases": [
+      "radpod.ai"
+    ],
+    "why": "radpod.ai now forwards to getcompound.ai, and radpod.ai itself was earlier retitled 'Compound - The AI Analyst for Finance'; the RadPod finance-agent product (Show HN, 2025) is now Compound."
+  }
+}

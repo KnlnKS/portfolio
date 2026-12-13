@@ -13,5 +13,9 @@
     "ats": "greenhouse",
     "board": "ltse"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "LTSE",
+    "why": "Its site calls itself LTSE (The Long-Term Stock Exchange), not 'LTSE Services, Inc.'."
+  }
 }

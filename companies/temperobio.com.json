@@ -11,7 +11,8 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "status": "inactive",
     "fallback": "active",
-    "why": "The domain forwards to the live Aditum Bio site, which presents Tempero Bio as a portfolio company; no sale was found."
+    "why": "The domain forwards to the live Aditum Bio site, which presents Tempero Bio as a portfolio company; no sale was found. Endpoints reported on 23 Apr 2026 that Tempero Bio was closing after a serious safety event, and temperobio.com now forwards to its founder Aditum Bio's site."
   }
 }

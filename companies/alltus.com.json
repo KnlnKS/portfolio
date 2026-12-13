@@ -1,0 +1,22 @@
+{
+  "name": "Just Appraised",
+  "status": "active",
+  "description": "Just Appraised makes software for local governments.",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "just-appraised-jobs"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Alltus",
+    "description": "Alltus makes AI software for local governments, from deeds and exemptions to 311 and resident service.",
+    "aliases": [
+      "justappraised.com"
+    ],
+    "why": "Its homepage at alltus.com says 'Just Appraised is now Alltus. Same company, same team'."
+  }
+}

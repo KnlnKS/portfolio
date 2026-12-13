@@ -1,0 +1,17 @@
+{
+  "name": "Cajal Neuroscience",
+  "description": "Cajal Therapeutics is a drug discovery company focused on serious diseases.",
+  "describedBy": "lux-capital",
+  "investors": [
+    "lux-capital"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Cajal Therapeutics",
+    "fallback": "active",
+    "aliases": [
+      "cajalneuro.com"
+    ],
+    "why": "The domain forwards to cajal-tx.com, a live site, and no sale or shutdown is reported. Renamed Cajal Neuroscience to Cajal Therapeutics; cajalneuro.com forwards to cajal-tx.com. cajalneuro.com forwards to cajal-tx.com, Cajal Therapeutics' own site."
+  }
+}

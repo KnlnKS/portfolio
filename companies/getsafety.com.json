@@ -1,0 +1,20 @@
+{
+  "name": "Safety CLI Cybersecurity",
+  "description": "Safety gives security teams real-time visibility and governance over every AI tool, package, MCP server, and IDE extension across their developer fleet.",
+  "describedBy": "safetycli.com",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "safety"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "safetycli.com"
+    ],
+    "why": "The domain forwards to getsafety.com, which is the live site of Safety CLI Cybersecurity Inc. with no acquisition mentioned. safetycli.com forwards to getsafety.com, whose footer reads © Safety CLI Cybersecurity Inc., so the company kept its name and changed domain."
+  }
+}

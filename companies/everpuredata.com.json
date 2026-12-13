@@ -1,0 +1,23 @@
+{
+  "name": "Everpure",
+  "status": "public",
+  "description": "Pure Storage is an all-flash enterprise storage company that enables broad deployment of flash in data centers.",
+  "describedBy": "redpoint",
+  "investors": [
+    "greylock",
+    "redpoint",
+    "ivp"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "purestorage"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "description": "Everpure offers an enterprise data cloud that unifies a company's data for apps, analytics and AI in one platform.",
+    "aliases": [
+      "purestorage.com"
+    ],
+    "why": "purestorage.com forwards to everpuredata.com, titled 'Everpure (formerly Pure Storage)'. The record already uses the name Everpure."
+  }
+}

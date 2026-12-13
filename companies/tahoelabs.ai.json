@@ -1,0 +1,21 @@
+{
+  "name": "Tahoe Therapeutics",
+  "status": "active",
+  "description": "Tahoe maps how chemistry perturbs biology to build a virtual model of the human cell.",
+  "describedBy": "amplify-partners",
+  "investors": [
+    "general-catalyst",
+    "amplify-partners"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "tahoebio-ai"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "tahoebio.ai"
+    ],
+    "why": "tahoebio.ai forwards to tahoelabs.ai, which shows the same Tahoe team and the footer © Tahoe Bio."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Forge Automation",
+  "status": "active",
+  "description": "Software Enabled CNC Parts Supplier",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "aliases": [
+      "forgeautomation.ca"
+    ],
+    "why": "forgeautomation.ca forwards to forgejobshop.com, titled 'Forge Automation: CNC Parts in 4 Days or Less'."
+  }
+}

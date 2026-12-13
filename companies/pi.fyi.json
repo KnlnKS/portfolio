@@ -1,0 +1,16 @@
+{
+  "name": "Perfectly Imperfect",
+  "description": "PI.FYI is where people share what they love. Real recommendations from real people. Food, music, books, movies, places, and everything in between.",
+  "describedBy": "perfectlyimperfect.fyi",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "perfectlyimperfect.fyi"
+    ],
+    "why": "The domain forwards to the live PI.FYI site under the name Perfectly Imperfect. perfectlyimperfect.fyi forwards to pi.fyi, titled 'Perfectly Imperfect | PI.FYI'."
+  }
+}

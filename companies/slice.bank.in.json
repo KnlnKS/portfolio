@@ -1,0 +1,17 @@
+{
+  "name": "Slice Pay",
+  "status": "active",
+  "description": "slice is India's best credit card challenger to pay bills, manage expenses, and unlock rewards",
+  "describedBy": "insight-partners",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "slice",
+    "aliases": [
+      "sliceit.com"
+    ],
+    "why": "sliceit.com forwards to slice.bank.in: slice now operates as slice small finance bank ltd. and writes its name as 'slice'."
+  }
+}

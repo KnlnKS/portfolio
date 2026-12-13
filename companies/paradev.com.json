@@ -9,9 +9,10 @@
   ],
   "searched": "2026-12-08",
   "override": {
+    "name": "Paradev",
     "aliases": [
       "superset.sh"
     ],
-    "why": "superset.sh forwards here: Superset renamed Paradev."
+    "why": "superset.sh forwards here: Superset renamed Paradev. Its site reads 'Superset is now Paradev', so the name is just Paradev, without the '(formerly Superset)' the record carries."
   }
 }

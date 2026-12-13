@@ -1,0 +1,16 @@
+{
+  "name": "Mino Games",
+  "status": "active",
+  "description": "Mobile games company",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "minomonsters.com"
+    ],
+    "why": "minomonsters.com now forwards to a private WordPress site, while Mino Games' live site is minogames.com."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "MirrorTab",
+  "description": "MirrorTab is now Haven Enterprise. Same technology, same team, under the Haven name.",
+  "describedBy": "mirrortab.com",
+  "investors": [
+    "gv"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Haven",
+    "fallback": "active",
+    "description": "Haven makes browser security: an extension that catches phishing links, and Haven Enterprise, which keeps an app's code and tokens out of the browser.",
+    "aliases": [
+      "mirrortab.com"
+    ],
+    "why": "Its site is live with current product pages, and no sale or shutdown is reported. Renamed MirrorTab to Haven; mirrortab.com forwards to starthaven.com. mirrortab.com forwards to starthaven.com: 'MirrorTab is now Haven Enterprise. Same technology, same team', and 'MirrorTab Corp continues to operate Haven'. The record already uses the name Haven."
+  }
+}

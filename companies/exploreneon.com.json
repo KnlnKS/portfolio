@@ -1,0 +1,17 @@
+{
+  "name": "Bentocart",
+  "status": "active",
+  "description": "Neon - Eats and Treats, Bay Area wide delivery.",
+  "describedBy": "bentocart.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Neon",
+    "aliases": [
+      "bentocart.com"
+    ],
+    "why": "Bentocart merged with bakery-delivery service Pastel in 2022 and now trades as Neon at exploreneon.com, per its site and company profiles."
+  }
+}

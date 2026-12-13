@@ -1,0 +1,17 @@
+{
+  "name": "Myria",
+  "status": "active",
+  "description": "A marketplace of luxury services for the ultra-wealthy",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "The Blue",
+    "aliases": [
+      "myria.us"
+    ],
+    "why": "myria.us forwards to the.blue, signed '© 2026 The Blue, Inc.', whose membership applications still go to app.myria.us."
+  }
+}

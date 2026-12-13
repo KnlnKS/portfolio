@@ -1,0 +1,18 @@
+{
+  "name": "BIOMx",
+  "description": "BiomX discovers and develops innovative microbiome therapeutics. The company's mission is to develop novel therapeutics for preventing and treating diseases in which microbiome imbalances have been implicated. BiomX's microbiome modulation technologies are based on the cutting-edge innovative research of its scientific collaborators: Professor Rotem Sorek, PhD, and Dr. Eran Elinav, MD, PhD, both of the Weizmann Institute of Science, and Professor Timothy K. Lu, MD, PhD, of the Massachusetts Institute of Technology.",
+  "describedBy": "8vc",
+  "investors": [
+    "8vc"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "name": "Tessera Defense and Homeland Security",
+    "fallback": "public",
+    "description": "Tessera Defense and Homeland Security builds an AI physical security platform that predicts, senses and responds to threats.",
+    "aliases": [
+      "biomx.com"
+    ],
+    "why": "BiomX, listed on NYSE American, became Tessera Defense and Homeland Security (HLSQ) in September 2026, and the domain now shows Tessera. Renamed BIOMx to Tessera Defense and Homeland Security; biomx.com forwards to tesserainc.ai. Its site at tesserainc.ai says 'BiomX Inc. (NYSE American: PHGE) is now Tessera Defense and Homeland Security Inc. (NYSE American: HLSQ)'."
+  }
+}

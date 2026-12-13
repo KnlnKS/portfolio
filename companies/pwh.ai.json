@@ -1,0 +1,16 @@
+{
+  "name": "Powerhouse AI",
+  "status": "active",
+  "description": "Vision-powered warehouse automation: maximizing performance and value",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "powerhouseai.com"
+    ],
+    "why": "powerhouseai.com forwards to pwh.ai, the Powerhouse AI site, which lists info@powerhouseai.com."
+  }
+}

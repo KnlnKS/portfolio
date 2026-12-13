@@ -1,0 +1,18 @@
+{
+  "name": "Gritstone Bio",
+  "status": "public",
+  "description": "Nexoplex",
+  "describedBy": "gritstoneoncology.com",
+  "investors": [
+    "gv"
+  ],
+  "override": {
+    "name": "Nexoplex Bio",
+    "status": "active",
+    "description": "Nexoplex Bio develops multi-specific antibody immunotherapies that bind tumor targets and help a patient's immune system destroy cancer cells.",
+    "aliases": [
+      "gritstoneoncology.com"
+    ],
+    "why": "Acquired by Seattle Project Corp. in 2024; gritstoneoncology.com now forwards to nexoplexbio.com. Nexoplex Bio's news page (17 Mar 2026) reads 'Gritstone bio is now Nexoplex bio': after emerging from Chapter 11 it changed its name and is privately developing bispecific antibodies, so it was not acquired."
+  }
+}

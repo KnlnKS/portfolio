@@ -1,0 +1,22 @@
+{
+  "name": "Nexus One",
+  "status": "active",
+  "description": "Nexus Cognitive develops data analytics and digital-maturity software.",
+  "describedBy": "insight-partners",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nexus-cognitive"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "name": "NexusOne",
+    "description": "NexusOne is a data platform that puts one control plane over legacy, on-prem and cloud systems to make data ready for AI.",
+    "aliases": [
+      "nexuscognitive.com"
+    ],
+    "why": "nexuscognitive.com forwards to nx1.io, where the company calls itself NexusOne."
+  }
+}

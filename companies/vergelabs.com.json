@@ -1,0 +1,22 @@
+{
+  "name": "Verge Genomics",
+  "status": "active",
+  "description": "We use human data and AI to develop better drugs faster.",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator",
+    "threshold-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "verge-labs"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Verge Labs",
+    "aliases": [
+      "vergegenomics.com"
+    ],
+    "why": "vergegenomics.com forwards to vergelabs.com, where the company calls itself Verge Labs and describes its decade of human tissue data in neurological disease."
+  }
+}

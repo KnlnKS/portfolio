@@ -1,0 +1,14 @@
+{
+  "name": "Phia",
+  "status": "active",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "gophia.com"
+    ],
+    "why": "gophia.com forwards to Phia's Chrome extension, whose publisher is phia.com; Phia's own site is phia.com."
+  }
+}

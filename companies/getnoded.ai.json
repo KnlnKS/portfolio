@@ -1,0 +1,16 @@
+{
+  "name": "Noded AI",
+  "status": "active",
+  "description": "AI-based notetaking and knowledge productivity application.",
+  "describedBy": "bessemer",
+  "investors": [
+    "bessemer"
+  ],
+  "searched": "2026-12-12",
+  "override": {
+    "aliases": [
+      "noded.so"
+    ],
+    "why": "noded.so forwards to getnoded.ai, signed '© 2026 Noded AI'."
+  }
+}

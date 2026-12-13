@@ -1,0 +1,18 @@
+{
+  "name": "Safara",
+  "description": "Log in to Safara. Book hotels, earn up to 10x back, and enjoy curated luxury stays.",
+  "describedBy": "safara.com",
+  "investors": [
+    "sequoia"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Drift",
+    "fallback": "active",
+    "description": "Drift is an invite-only luxury travel agency that gives travel advisors in-house tools for quotes, client booking and CRM, with VIP hotel perks.",
+    "aliases": [
+      "safara.com"
+    ],
+    "why": "The domain forwards to godrift.com, a live hotel booking app that appears to be Safara under a new name. Safara Travel is retiring the Safara app and safara.com: from 1 Oct 2026 members sign in to Drift (godrift.com), the luxury travel agency the same team launched, per Safara's terms and a founder's post."
+  }
+}

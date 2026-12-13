@@ -1,0 +1,21 @@
+{
+  "name": "Cobalt Robotics",
+  "status": "active",
+  "description": "Cobalt AI compares camera, access control, edge device and company policy data for real-time response to security threats, reducing unwanted alarm noise by up to 95%.",
+  "describedBy": "cobaltrobotics.com",
+  "investors": [
+    "sequoia",
+    "coatue"
+  ],
+  "override": {
+    "name": "Cobalt AI",
+    "board": {
+      "ats": "lever",
+      "board": "cobaltrobotics"
+    },
+    "aliases": [
+      "cobaltrobotics.com"
+    ],
+    "why": "The Lever board cobaltrobotics is Cobalt Robotics, checked by hand: postings name cobaltrobotics.com and its security robots and patrol services. cobaltrobotics.com links no board that discovery could find or confirm. Cobalt Robotics was renamed Cobalt AI after Dean Drako bought it in June 2024, per Business Wire; its site is now cobaltai.com."
+  }
+}

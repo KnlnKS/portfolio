@@ -1,0 +1,20 @@
+{
+  "name": "Dominion Dynamics",
+  "status": "active",
+  "description": "Dominion Dynamics builds platforms that integrate sensor data and autonomous assets for real-time command and control.",
+  "describedBy": "bessemer",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dominion%20dynamics"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "dominion-dynamics.com"
+    ],
+    "why": "dominion-dynamics.com forwards to defendthedominion.com, whose site name is Dominion Dynamics."
+  }
+}

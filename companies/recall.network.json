@@ -11,5 +11,9 @@
     "board": "recall"
   },
   "guessed": true,
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "inactive",
+    "why": "The Recall Foundation announced on 30 Oct 2026 that it is winding down Recall Labs, the Recall Network and the RECALL token, and recall.network now serves a GitHub Pages 404."
+  }
 }

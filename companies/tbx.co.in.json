@@ -1,0 +1,18 @@
+{
+  "name": "Transbnk",
+  "status": "active",
+  "description": "TransBnk is building the common operating system for a corporate banking landscape underserved by tech solutions.",
+  "describedBy": "bessemer",
+  "investors": [
+    "bessemer"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "name": "TBX",
+    "description": "TBX builds corporate banking infrastructure that helps banks and enterprises run treasury, payments, collections, reconciliation and banking workflows.",
+    "aliases": [
+      "transbnk.co.in"
+    ],
+    "why": "Its site at tbx.co.in is titled 'TBX (formerly TransBnk) | Corporate Banking Infrastructure'."
+  }
+}

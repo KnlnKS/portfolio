@@ -1,0 +1,15 @@
+{
+  "name": "Endeavor Group Holdings",
+  "status": "active",
+  "investors": [
+    "coatue"
+  ],
+  "searched": "2026-12-13",
+  "override": {
+    "name": "WME Group",
+    "aliases": [
+      "endeavorco.com"
+    ],
+    "why": "Renamed Endeavor Group Holdings to WME Group; endeavorco.com forwards to wmegrp.com. Silver Lake took Endeavor private in March 2025 and renamed it WME Group, per Music Business Worldwide; endeavorco.com forwards to wmegrp.com (behind a Cloudflare check)."
+  }
+}
