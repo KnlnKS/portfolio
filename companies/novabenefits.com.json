@@ -1,7 +1,8 @@
 {
   "name": "Nova Benefits",
   "status": "active",
-  "description": "Nova Benefits is an India-based health benefits platform that helps companies get suitable and personalized benefits for their employees including: health insurance, doctor consultations, claim settlement, mental…",
+  "description": "We help companies find affordable health insurance and wellness benefits that their employees can trust.",
+  "describedBy": "novabenefits.com",
   "investors": [
     "bessemer"
   ],

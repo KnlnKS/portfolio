@@ -1,6 +1,7 @@
 {
   "name": "DNAnexus",
-  "description": "Founded in 2009, DNAnexus is the world's most trusted platform for omics data enablement, transforming the most complex data in healthcare into a governed, AI‑ready, reusable asset.",
+  "description": "DNAnexus is the trusted global standard for managing, analyzing and collaborating on large-scale multi-omic and clinical data to advance precision health.",
+  "describedBy": "dnanexus.com",
   "investors": [
     "gv"
   ],

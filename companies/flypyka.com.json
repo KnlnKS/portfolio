@@ -1,7 +1,8 @@
 {
   "name": "Pyka",
   "status": "active",
-  "description": "Autonomous electric airplanes",
+  "description": "We are harnessing automation and electrification to make aviation safer, cleaner, and more cost-effective than ever before.",
+  "describedBy": "flypyka.com",
   "investors": [
     "y-combinator",
     "obvious-ventures"

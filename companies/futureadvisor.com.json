@@ -2,6 +2,7 @@
   "name": "FutureAdvisor",
   "status": "acquired",
   "description": "The online financial management service for everyone.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Skyramp",
-  "description": "Skyramp is an AI-driven testing platform that acts like a personal QA engineer for your dev team.",
+  "description": "Skyramp is an AI-driven testing platform that acts like a personal QA engineer for your dev team. It automatically generates functional and performance tests in seconds, covering everything from API endpoints to full user flows, allowing teams to ship with confidence on every release.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

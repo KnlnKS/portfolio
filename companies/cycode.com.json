@@ -1,7 +1,8 @@
 {
   "name": "Cycode",
   "status": "active",
-  "description": "Cycode is the only Complete Agentic Development Security Platform, securing AI development from prompt to runtime.",
+  "description": "Cycode secures DevOps pipelines and provides full visibility into enterprise development infrastructure. Powered by its knowledge graph, Cycode’s advanced detection capabilities correlate event data and user activity across the SDLC to create contextual insights and automate remediation. Cycode delivers security, governance and pipeline integrity without disrupting developers’ velocity.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

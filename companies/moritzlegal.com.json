@@ -2,6 +2,7 @@
   "name": "Moritz",
   "status": "active",
   "description": "Global AI-native law firm handling legal work with same-day turnaround",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "AccessOwl",
   "status": "active",
   "description": "Managing your Employees' Access to SaaS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Stock Unlock",
   "status": "active",
   "description": "Web-app | investment education and analysis tools for retail investors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

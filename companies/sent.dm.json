@@ -2,6 +2,7 @@
   "name": "Sent",
   "status": "active",
   "description": "Sent is the unified API for sending messages across SMS, WhatsApp, and RCS.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

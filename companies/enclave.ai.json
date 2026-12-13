@@ -1,6 +1,7 @@
 {
   "name": "Enclave",
-  "description": "AI writes code faster than teams can review it. Enclave keeps up.",
+  "description": "Enclave's AI security agents hunt for vulnerabilities in your code, pentest your apps, review PRs, and prove which findings are exploitable in your cloud.",
+  "describedBy": "enclave.ai",
   "investors": [
     "8vc"
   ],

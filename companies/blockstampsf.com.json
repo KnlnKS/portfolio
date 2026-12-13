@@ -2,6 +2,7 @@
   "name": "Blockstamp",
   "status": "inactive",
   "description": "Blockstamp is an asset management software for industrial equipment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

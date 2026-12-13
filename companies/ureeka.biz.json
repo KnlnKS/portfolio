@@ -1,15 +1,10 @@
 {
   "name": "Ureeka",
-  "status": "active",
-  "description": "Ureeka is the ultimate small business growth engine built by successful entrepreneurs who know the formula proven to drive growth. From retail to CPG, services to direct to consumer, we help transform ideas into results.",
+  "description": "Confidently build and plan your business idea or start an LLC today for $0 plus state fees with personalized Velo® AI guidance and expert support.",
+  "describedBy": "ureeka.biz",
   "investors": [
     "salesforce-ventures"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "zenbusiness"
-  },
-  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "why": "ZenBusiness acquired Ureeka in September 2022, and the domain now forwards to zenbusiness.com."

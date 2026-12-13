@@ -2,6 +2,7 @@
   "name": "Paceline Bio",
   "status": "active",
   "description": "Biospecimen logistics & operations layer to accelerate drug dev",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

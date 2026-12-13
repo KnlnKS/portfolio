@@ -2,6 +2,7 @@
   "name": "Parrot",
   "status": "acquired",
   "description": "Parrot, now part of Filevine, is an AI-powered remote deposition platform that helps attorneys improve and accelerate outcomes.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ]

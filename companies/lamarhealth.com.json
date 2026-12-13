@@ -2,6 +2,7 @@
   "name": "Lamar Health",
   "status": "active",
   "description": "Take Care of Shitty Paperwork for Expensive Drugs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

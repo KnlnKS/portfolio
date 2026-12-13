@@ -2,6 +2,7 @@
   "name": "Mystery.org",
   "status": "acquired",
   "description": "We help kids stay curious by creating better explanations.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Transcend",
   "status": "active",
-  "description": "Data-use permissions, built into your systems",
+  "description": "Transcend is the data privacy infrastructure that makes it simple to give your users control over their personal data.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "south-park-commons",

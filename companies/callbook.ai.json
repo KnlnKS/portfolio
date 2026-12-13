@@ -2,6 +2,7 @@
   "name": "Callbook AI",
   "status": "active",
   "description": "AI collections agency for late stage portfolios",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

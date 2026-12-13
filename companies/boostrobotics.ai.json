@@ -2,6 +2,7 @@
   "name": "Boost Robotics",
   "status": "active",
   "description": "Robots for the inspection and maintenance of data centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

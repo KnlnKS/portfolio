@@ -2,6 +2,7 @@
   "name": "Optura",
   "status": "active",
   "description": "Optura is an AI orchestration company committed to transforming healthcare by unlocking the full potential of artificial intelligence.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Fleetline",
   "status": "active",
   "description": "Optimizing fleet planning with data driven algorithms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

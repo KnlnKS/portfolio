@@ -1,6 +1,7 @@
 {
   "name": "Miga",
-  "description": "Miga is a virtual cardiometabolic clinic that combines a character-driven, gamified app (akin to Duolingo) with full-stack clinical services (labs, devices, pharmacy, lifestyle) across obesity, hypertension, diabetes,…",
+  "description": "Miga is a virtual cardiometabolic clinic that combines a character-driven, gamified app (akin to Duolingo) with full-stack clinical services (labs, devices, pharmacy, lifestyle) across obesity, hypertension, diabetes, and hyperlipidemia. Founded by Jarrad Aguirre, MD, and Dre Limberopoulos, Miga is building the future of cardiometabolic health.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

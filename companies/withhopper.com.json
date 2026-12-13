@@ -2,6 +2,7 @@
   "name": "Hopper",
   "status": "active",
   "description": "The Inference cloud for voice",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

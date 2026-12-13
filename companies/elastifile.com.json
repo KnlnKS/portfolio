@@ -1,7 +1,8 @@
 {
   "name": "Elastifile",
   "status": "acquired",
-  "description": "Elastifile helps organizations accelerate business in the cloud era, by augmenting cloud capabilities with enterprise-grade, scale-out file storage.",
+  "description": "Elastifile helps organizations adapt and accelerate their business in the cloud era.",
+  "describedBy": "battery-ventures",
   "investors": [
     "lightspeed",
     "battery-ventures"

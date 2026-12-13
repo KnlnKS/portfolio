@@ -2,6 +2,7 @@
   "name": "Payna",
   "status": "active",
   "description": "AI Licensing Agent for Regulated Industries",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

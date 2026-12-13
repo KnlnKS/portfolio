@@ -2,6 +2,7 @@
   "name": "kapa.ai",
   "status": "active",
   "description": "The fastest way to build AI assistants on technical content",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

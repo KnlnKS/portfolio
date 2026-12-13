@@ -1,7 +1,8 @@
 {
   "name": "Humanly",
   "status": "active",
-  "description": "We empower the world’s hiring teams to grow engaged, high-performing…",
+  "description": "Automate screening, scheduling, and interviews with AI. Humanly helps high-volume hiring teams fill roles faster, reduce no-shows, and stay fully staffed.",
+  "describedBy": "humanly.io",
   "investors": [
     "y-combinator"
   ],

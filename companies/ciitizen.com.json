@@ -2,6 +2,7 @@
   "name": "Ciitizen",
   "status": "acquired",
   "description": "Giving patients control over their health records by collecting, summarizing and encoding full medical records for patients, caregivers and researchers",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

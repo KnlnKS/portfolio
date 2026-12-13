@@ -1,7 +1,8 @@
 {
   "name": "Windsurf",
   "status": "active",
-  "description": "Windsurf offers an AI coding assistant designed to enhance developers' productivity. The platform features an integrated development environment that simplifies coding tasks and streamlines workflows.",
+  "description": "Manage any agent, locally or in the cloud, from one command center. Plan, review, and ship with a team of agents.",
+  "describedBy": "windsurf.com",
   "investors": [
     "general-catalyst",
     "kleiner-perkins"

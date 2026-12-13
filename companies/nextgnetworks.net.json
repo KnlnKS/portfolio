@@ -2,6 +2,7 @@
   "name": "NextG Networks",
   "status": "acquired",
   "description": "Distributed antenna systems",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

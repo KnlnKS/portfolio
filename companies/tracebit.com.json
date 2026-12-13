@@ -2,6 +2,7 @@
   "name": "Tracebit",
   "status": "active",
   "description": "Cloud-native cyber deception",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

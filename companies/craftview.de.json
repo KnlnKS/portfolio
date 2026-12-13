@@ -1,7 +1,8 @@
 {
   "name": "Craftview",
   "status": "active",
-  "description": "CraftView provides design software tools, configuration, training, and technical assistance for the trade and construction industry.",
+  "description": "Craftview provides business management software and mobile tools for SME craftsmen companies located primarily in Europe.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

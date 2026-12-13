@@ -1,7 +1,8 @@
 {
   "name": "oneNav",
   "status": "active",
-  "description": "oneNav is developing L5-direct™ GNSS receiver technology offering low-cost, low-power COTS solutions for high volume markets.",
+  "description": "First pure L5 GNSS receiver supercharged by artificial intelligence.",
+  "describedBy": "norwest",
   "investors": [
     "gv",
     "norwest"

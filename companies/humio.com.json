@@ -2,6 +2,7 @@
   "name": "Humio",
   "status": "acquired",
   "description": "Time-series logging and aggregation platform for event analysis",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

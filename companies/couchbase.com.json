@@ -2,6 +2,7 @@
   "name": "Couchbase",
   "status": "public",
   "description": "No-SQL database for business-critical applications",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

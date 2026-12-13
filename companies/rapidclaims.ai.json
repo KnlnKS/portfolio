@@ -1,7 +1,8 @@
 {
   "name": "RapidClaims",
   "status": "active",
-  "description": "AI-powered revenue cycle management",
+  "description": "AI-powered revenue cycle automation that improves coding accuracy, cuts claim denials, and accelerates revenue. See how RapidClaims works.",
+  "describedBy": "rapidclaims.ai",
   "investors": [
     "accel"
   ],

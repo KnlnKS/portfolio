@@ -1,6 +1,8 @@
 {
   "name": "Shizuku AI",
   "status": "active",
+  "description": "When a single droplet falls, ripples awaken across the quiet waters—an AI Companion, close with you from morning to quiet nights.",
+  "describedBy": "shizuku.ai",
   "investors": [
     "a16z"
   ],

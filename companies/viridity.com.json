@@ -1,6 +1,8 @@
 {
   "name": "Viridity",
   "status": "acquired",
+  "description": "Viridity is reinventing energy management in the data center from the application down through the entire IT stack, using visual modeling to drastically cut the energy costs of the data center and to extend the useful life of a corporate data center by years.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

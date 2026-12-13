@@ -2,6 +2,7 @@
   "name": "Tule",
   "status": "acquired",
   "description": "Help farmers make irrigation decisions with sensors / computer vision",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

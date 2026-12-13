@@ -1,7 +1,8 @@
 {
   "name": "SentiLink",
   "status": "active",
-  "description": "SentiLink is a technology company that helps in detecting and blocking synthetic identities.",
+  "description": "Identity verification and fraud detection platform focused on synthetic identity fraud for lenders.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "craft-ventures",

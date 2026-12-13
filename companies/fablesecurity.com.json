@@ -1,7 +1,8 @@
 {
   "name": "Fable",
   "status": "active",
-  "description": "Modern human risk management platform.",
+  "description": "Fable Security is a cybersecurity startup focused on tackling human risk. We first partnered with Fable for their Series A in 2025.",
+  "describedBy": "redpoint",
   "investors": [
     "greylock",
     "redpoint"

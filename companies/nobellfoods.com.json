@@ -2,6 +2,7 @@
   "name": "Alpine Bio",
   "status": "active",
   "description": "Genetically engineered plant-based biomanufacturing platform, starting with plant-based cheese",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

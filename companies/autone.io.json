@@ -1,7 +1,8 @@
 {
   "name": "autone",
   "status": "acquired",
-  "description": "Autone is an intelligent, invisible engine designed to make inventory management smarter and easier. It aims to help customers become heroes and make the retail industry run better.",
+  "description": "Inventory management SaaS for Retail & Consumer brands",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

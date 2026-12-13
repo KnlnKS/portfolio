@@ -1,7 +1,8 @@
 {
   "name": "Nuvemshop Tiendanube",
   "status": "active",
-  "description": "Nuvemshop (also known as Tiendanube in Spanish-speaking Latin America) is the only D2C e-commerce platform built specifically for Latin America.",
+  "description": "eCommerce platform for merchants in Latin America",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

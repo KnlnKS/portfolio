@@ -2,6 +2,7 @@
   "name": "BillGuard",
   "status": "acquired",
   "description": "BillGuard is a personal-finance security service. In October 2015, BillGuard was acquired by Prosper Marketplace.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

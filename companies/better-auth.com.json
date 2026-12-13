@@ -2,6 +2,7 @@
   "name": "Better Auth",
   "status": "active",
   "description": "The authentication framework for TypeScript",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

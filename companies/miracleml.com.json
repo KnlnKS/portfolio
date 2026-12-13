@@ -2,6 +2,7 @@
   "name": "Miracle",
   "status": "active",
   "description": "Accelerate clinical trials with real-time, actionable insights",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

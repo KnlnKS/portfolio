@@ -1,7 +1,8 @@
 {
   "name": "Procurement Sciences",
   "status": "active",
-  "description": "Procurement Sciences develops an AI-powered software platform tailored to businesses that pursue government contracts.",
+  "description": "Procurement Sciences AI helps you find, manage & bid on federal, state, & local government opportunities. Use AI for proposals & win more government contracts.",
+  "describedBy": "procurementsciences.com",
   "investors": [
     "battery-ventures"
   ],

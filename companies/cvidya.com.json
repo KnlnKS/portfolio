@@ -1,6 +1,8 @@
 {
   "name": "cVidya Networks",
   "status": "acquired",
+  "description": "cVidya Networks is a global leader and innovative provider of revenue-intelligence solutions for telecom, media and entertainment service providers.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -2,6 +2,7 @@
   "name": "Pimlico",
   "status": "active",
   "description": "Pimlico is an infrastructure platform for building the next generation of Ethereum smart accounts.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

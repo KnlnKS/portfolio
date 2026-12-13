@@ -2,6 +2,7 @@
   "name": "Tranqui Finanzas",
   "status": "active",
   "description": "Debt Management for Latin America.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

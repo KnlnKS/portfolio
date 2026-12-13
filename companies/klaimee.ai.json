@@ -2,6 +2,7 @@
   "name": "Klaimee",
   "status": "active",
   "description": "Liability insurance for AI Agents. You deploy agents, we cover you.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Pasture Biosciences",
-  "description": "Building a vaccine for cattle to reduce their methane emissions",
+  "description": "We're building a vaccine that combats methane-producing microbes in bovine immune systems, reducing a major accelerant towards a climate catastrophe.",
+  "describedBy": "pasturebio.com",
   "investors": [
     "bain-capital-ventures"
   ],

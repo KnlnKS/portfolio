@@ -2,6 +2,7 @@
   "name": "Presto",
   "status": "active",
   "description": "Presto enable fleets to charge on-the-go at thousands of public fast-charging stations.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

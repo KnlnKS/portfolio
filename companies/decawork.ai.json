@@ -2,6 +2,7 @@
   "name": "Decawork",
   "status": "active",
   "description": "Training company-specific models that approve AI actions.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

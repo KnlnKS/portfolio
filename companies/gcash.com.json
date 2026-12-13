@@ -1,7 +1,8 @@
 {
   "name": "GCash",
   "status": "active",
-  "description": "Mynt is a partnership between Globe Telecom, the Ayala Corporation, and Ant Financial. Mynt's five key services include payments, remittances, loans, business solutions, and platforms.",
+  "description": "GCash is a mobile payments service, enabling users to manage financial transactions via a virtual wallet.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

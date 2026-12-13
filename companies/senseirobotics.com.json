@@ -2,6 +2,7 @@
   "name": "Sensei",
   "status": "active",
   "description": "Robotic Training Data at Scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Scheduling Wizard",
   "status": "active",
   "description": "Logistics infrastructure to modernize healthcare operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

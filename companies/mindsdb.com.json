@@ -1,7 +1,8 @@
 {
   "name": "MindsDB",
   "status": "active",
-  "description": "Connect, Unify, Respond to any data, anywhere with human-level…",
+  "description": "Access leading AI models through one API or delegate work to MindsHub Agents. Choose your models, collaborate with your team, and control access and spending.",
+  "describedBy": "mindsdb.com",
   "investors": [
     "y-combinator",
     "nventures"

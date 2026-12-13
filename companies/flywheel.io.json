@@ -1,6 +1,7 @@
 {
   "name": "Flywheel",
-  "description": "Flywheel is the revolutionary research data management platform powering healthcare innovation by accelerating collaboration, enabling machine learning, and streamlining the massive task of data aggregation, curation,…",
+  "description": "Flywheel is a medical image management system that streamlines imaging data aggregation, harmonization, management and analysis at scale.",
+  "describedBy": "flywheel.io",
   "investors": [
     "8vc",
     "nventures"

@@ -2,6 +2,7 @@
   "name": "TovenAI",
   "status": "active",
   "description": "AI agents for compliance at institutional trading firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

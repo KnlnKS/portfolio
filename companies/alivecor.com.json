@@ -1,6 +1,7 @@
 {
   "name": "AliveCor",
   "description": "Transforming cardiologic care using deep learning",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

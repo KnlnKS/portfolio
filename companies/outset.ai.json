@@ -1,7 +1,8 @@
 {
   "name": "Outset",
   "status": "active",
-  "description": "AI-powered user interviews",
+  "description": "Outset is the most advanced AI-moderated research platform for running high-quality qualitative research at scale.",
+  "describedBy": "8vc",
   "investors": [
     "y-combinator",
     "8vc",

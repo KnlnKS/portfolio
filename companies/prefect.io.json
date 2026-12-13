@@ -2,6 +2,7 @@
   "name": "Prefect",
   "status": "active",
   "description": "Prefect is a data workflow management system, designed for modern infrastructure.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

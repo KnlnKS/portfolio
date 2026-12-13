@@ -1,7 +1,8 @@
 {
   "name": "Bubble",
   "status": "active",
-  "description": "Bubble is a no-code development platform that enables users to create web and mobile applications. It provides tools for building applications without the need for traditional coding.",
+  "description": "Build with AI when you want speed, edit visually when you want precision — design, database, logic, and privacy rules. Go from idea to launched app fast.",
+  "describedBy": "bubble.io",
   "investors": [
     "insight-partners"
   ],

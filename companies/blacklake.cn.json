@@ -1,6 +1,7 @@
 {
   "name": "Black Lake Technologies",
-  "description": "Black Lake Technologies is an industrial tech company, revolutionizing manufacturing enterprises with a suite of cloud-based collaboration SaaS that digitally transform shopfloor activities and analyze real-time data.",
+  "description": "Black Lake Technologies is an industrial tech company, revolutionizing manufacturing enterprises with a suite of cloud-based collaboration SaaS that digitally transform shopfloor activities and analyze real-time data. We enable factory staff (from management to frontier workers) to conveniently collaborate, interpret data, extract insights, and take immediate actions. Our clients range from SME factories to Fortune 500, whose production and supply chain management are made easier by Black Lake. Our investors include Temasek, CITIC PE, Lightspeed, GSR Ventures, BAI Capital, GGV Capital, China Renaissance and ZhenFund, with over USD 120 million funding raised to date. 「黑湖科技」是一家正飞速成长的工业科技公司，为自我革新的制造型企业提供基于云端的数据协同和分析工具。通过微服务化的制造协同组件，完成数据和信息在生产现场端到端的聚合和传递，通过实时数据分析平台，结合机器学习和数据建模，帮助制造业客户提高效率，降低成本，实现数据实时驱动决策。 我们的近五千名早期客户涵盖中小型企业到财富500强集团。我们的机构投资者包括：淡马锡、中信产业基金、金沙江创投、BAI资本、纪源资本、光速创投、真格基金等，融资总额超过8亿元人民币。",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

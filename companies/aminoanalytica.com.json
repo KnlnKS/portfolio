@@ -2,6 +2,7 @@
   "name": "AminoAnalytica",
   "status": "active",
   "description": "The AI scientist for always-on biodefense",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

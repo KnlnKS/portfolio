@@ -1,6 +1,7 @@
 {
   "name": "Macroscope",
-  "description": "Macroscope helps companies understand the status of everything happening within their software development process.",
+  "description": "Macroscope helps companies understand the status of everything happening within their software development process. It gives you a birds eye view of how the codebase is changing, how the product is evolving, and what everybody is working on — all using the codebase as a source of truth.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

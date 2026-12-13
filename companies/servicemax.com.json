@@ -1,5 +1,7 @@
 {
   "name": "ServiceMax",
+  "description": "PTC ServiceMax cloud-based field service management software improves technician productivity, streamlines operational efficiency, and boosts equipment uptime.",
+  "describedBy": "servicemax.com",
   "investors": [
     "kleiner-perkins"
   ],

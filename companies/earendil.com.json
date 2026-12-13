@@ -1,7 +1,8 @@
 {
   "name": "Earendil",
   "status": "active",
-  "description": "Software and open protocols for human agency",
+  "description": "Earendil crafts software and open protocols to strengthen human agency, bridge division, and cultivate lasting joy.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "accel",
     "union-square-ventures"

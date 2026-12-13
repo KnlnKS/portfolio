@@ -1,7 +1,8 @@
 {
   "name": "Tolan",
   "status": "active",
-  "description": "AI companion",
+  "description": "Tolan is building friendly guides that support people in their everyday lives",
+  "describedBy": "union-square-ventures",
   "investors": [
     "khosla-ventures",
     "union-square-ventures"

@@ -1,6 +1,7 @@
 {
   "name": "Arcol",
   "description": "Collaborative, cloud-based design software for architects and designers.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

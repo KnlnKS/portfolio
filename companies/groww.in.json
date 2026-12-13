@@ -1,7 +1,8 @@
 {
   "name": "Groww",
   "status": "public",
-  "description": "Making financial services simple, transparent and delightful.",
+  "description": "Mutual fund and stock investing platform, with a mission to democratize access to financial markets across India",
+  "describedBy": "iconiq",
   "investors": [
     "ribbit-capital",
     "y-combinator",

@@ -1,5 +1,7 @@
 {
   "name": "d/dx",
+  "description": "Automated research for the world's hardest problems. We build systems that automate the process of discovery.",
+  "describedBy": "ddx.inc",
   "investors": [
     "nventures"
   ],

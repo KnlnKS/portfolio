@@ -2,6 +2,7 @@
   "name": "Soco",
   "status": "active",
   "description": "Visual AI shopping",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

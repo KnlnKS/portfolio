@@ -2,6 +2,7 @@
   "name": "Mindstate Design Labs",
   "status": "active",
   "description": "Programmable biology company for psychoactive effect design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Luko",
   "status": "active",
-  "description": "Online home insurance",
+  "description": "Luko by Allianz Direct est votre assureur en ligne : 🏠 assurance habitation, 🚗 assurance auto, ✈ assurance voyage. ✔️Meilleur prix et souscription en 2min",
+  "describedBy": "luko.eu",
   "investors": [
     "accel"
   ],

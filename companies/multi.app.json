@@ -2,6 +2,7 @@
   "name": "Multi",
   "status": "acquired",
   "description": "Talk live instead of typing.",
+  "describedBy": "greylock",
   "investors": [
     "greylock",
     "first-round"

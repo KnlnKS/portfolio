@@ -2,6 +2,7 @@
   "name": "Overshoot",
   "status": "active",
   "description": "We optimize inference stacks for teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

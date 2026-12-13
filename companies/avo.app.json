@@ -2,6 +2,7 @@
   "name": "Avo",
   "status": "active",
   "description": "Fixing data quality in product analytics.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

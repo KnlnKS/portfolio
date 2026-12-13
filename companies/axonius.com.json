@@ -1,7 +1,8 @@
 {
   "name": "Axonius",
   "status": "active",
-  "description": "Axonius is the cybersecurity asset management platform that gives organizations a comprehensive asset inventory, uncovers security solution coverage gaps, and automatically validates and enforces security policies.",
+  "description": "Axonius is the cybersecurity asset management platform that lets IT and Security teams see devices for what they are to manage & secure all.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer",

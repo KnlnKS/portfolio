@@ -1,7 +1,8 @@
 {
   "name": "Saturn",
   "status": "active",
-  "description": "Saturn is a social network that operates on a temporal basis. Saturn organizes chaotic high school schedules and connects students with the people and information that are most important to them.",
+  "description": "Saturn is a New York-based community-centric social platform built around events, groups, and the calendar - currently rolling out in U.S. high schools. It is the fastest way to manage and share your schedule with friends.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "general-catalyst",

@@ -2,6 +2,7 @@
   "name": "Common Fabric",
   "status": "active",
   "description": "Common Fabric is a social computing lab building a medium for software that revolves around people, not apps.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

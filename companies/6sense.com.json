@@ -1,7 +1,8 @@
 {
   "name": "6Sense",
   "status": "active",
-  "description": "6sense reinvents the way organizations create, manage, and convert pipelines to revenue.",
+  "description": "6sense is a B2B predictive intelligence engine for sales and marketing.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures",

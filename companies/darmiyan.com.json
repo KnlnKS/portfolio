@@ -2,6 +2,7 @@
   "name": "Darmiyan",
   "status": "active",
   "description": "Early detection of Alzheimer's disease",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

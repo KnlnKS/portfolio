@@ -1,7 +1,8 @@
 {
   "name": "Sirka",
   "status": "active",
-  "description": "Noom for Southeast Asia",
+  "description": "Klinik metabolik pertama di Indonesia. Suntik GLP-1, obat oral resep dokter, dan ahli gizi untuk turun berat badan, diabetes, dan PCOS. Konsultasi gratis.",
+  "describedBy": "sirka.io",
   "investors": [
     "y-combinator"
   ],

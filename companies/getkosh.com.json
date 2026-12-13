@@ -2,6 +2,7 @@
   "name": "Kosh",
   "status": "active",
   "description": "Creating Microfinance 2.0.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

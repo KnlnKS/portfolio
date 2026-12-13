@@ -1,6 +1,7 @@
 {
   "name": "Clicker",
   "description": "Clicker is an online platform for viewing TV shows, reading episode reviews, keeping up with breaking news, and joining fan communities.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

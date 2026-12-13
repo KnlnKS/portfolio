@@ -2,6 +2,7 @@
   "name": "AON3D",
   "status": "active",
   "description": "Additive Manufacturing with advanced materials",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Artie",
   "status": "active",
-  "description": "Developer of a data integration platform designed to eliminate latency and reduce computational overhead.",
+  "description": "Software that streams data from databases to warehouses in real-time",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

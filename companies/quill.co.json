@@ -2,6 +2,7 @@
   "name": "Quill",
   "status": "active",
   "description": "Fullstack API and management platform for dashboards and reporting",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

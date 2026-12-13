@@ -1,6 +1,7 @@
 {
   "name": "Pascal",
-  "description": "On-demand building maintenance",
+  "description": "Document site visits with Pascal Capture on iPhone, iPad and Android. Use the open-source Pascal Editor to turn a room scan into an editable building model.",
+  "describedBy": "pascal.app",
   "investors": [
     "south-park-commons"
   ],

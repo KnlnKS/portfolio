@@ -2,6 +2,7 @@
   "name": "Airbase",
   "status": "active",
   "description": "Airbase builds the unified software infrastructure for radio-frequency spectrum licensing, coordination, and intelligence.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

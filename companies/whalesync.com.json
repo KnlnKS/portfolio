@@ -2,6 +2,7 @@
   "name": "Whalesync",
   "status": "active",
   "description": "Two-way sync for your CRM, spreadsheets, database, and website",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

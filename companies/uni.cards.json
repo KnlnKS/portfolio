@@ -2,6 +2,7 @@
   "name": "Uni",
   "status": "active",
   "description": "Uni is an innovative financial technology company that delivers clutter-breaking credit products to consumers in India.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "general-catalyst",

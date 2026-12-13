@@ -1,6 +1,7 @@
 {
   "name": "The Black Tux",
   "description": "The Black Tux is a men's fashion marketplace that makes renting tuxedos, suits, and other men’s formalwear accessories simple, stylish, and affordable.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "first-round"

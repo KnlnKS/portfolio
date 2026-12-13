@@ -1,7 +1,8 @@
 {
   "name": "Aiven",
   "status": "active",
-  "description": "Aiven provides managed open source data technologies, like PostgreSQL, Kafka, OpenSearch and M3, on all major US and European clouds.",
+  "description": "A software company that combines the best open source technologies with cloud infrastructure",
+  "describedBy": "ivp",
   "investors": [
     "salesforce-ventures",
     "ivp",

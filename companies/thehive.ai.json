@@ -1,7 +1,8 @@
 {
   "name": "Hive",
   "status": "active",
-  "description": "Hive is the leading provider of cloud-based AI solutions to understand, search, and generate content, and is trusted by hundreds of the world’s largest and most innovative organizations.",
+  "description": "Hive offers AI-based solutions for content moderation, visual search, and other applications.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "8vc"

@@ -2,6 +2,7 @@
   "name": "Onco.com",
   "status": "acquired",
   "description": "Internet aggregator for cancer care",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

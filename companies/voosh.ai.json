@@ -2,6 +2,7 @@
   "name": "Voosh",
   "status": "active",
   "description": "Making Restaurants more data-driven!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

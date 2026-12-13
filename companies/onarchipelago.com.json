@@ -1,7 +1,8 @@
 {
   "name": "Archipelago",
   "status": "active",
-  "description": "Archipelago is an AI-powered commercial property risk platform that delivers real-time visibility into how to better manage risk, improve portfolio resilience, and add value to portfolios through intelligent insurance…",
+  "description": "Archipelago helps you overcome challenges you experience in working with traditional spreadsheet property schedules.",
+  "describedBy": "onarchipelago.com",
   "investors": [
     "scale-venture-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "NEAR",
   "status": "active",
-  "description": "NEAR Protocol is a community-operated cloud which forms the backbone infrastructure of the Open Web stack and supports an entirely wave of new applications that will be built using open technologies.",
+  "description": "Near is a blockchain built to be simple, secure, and scalable.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "amplify-partners"

@@ -1,6 +1,7 @@
 {
   "name": "Delphina",
-  "description": "Delphina helps Data Science teams drive business impact faster by automating routine work.",
+  "description": "Delphina is an LLM-powered copilot for data science that accelerates how teams build, deploy, and improve predictive AI models.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Glider",
   "status": "inactive",
   "description": "We filter distracting emails away from your inbox.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

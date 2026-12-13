@@ -1,6 +1,7 @@
 {
   "name": "Vareto",
   "description": "Vareto is a strategic finance platform that powers company planning, reporting, and operational decision-making for enterprise-scale businesses.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "gv"

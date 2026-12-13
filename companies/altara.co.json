@@ -2,6 +2,7 @@
   "name": "Altara",
   "status": "active",
   "description": "Scientific intelligence platform for the physical sciences.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

@@ -2,6 +2,7 @@
   "name": "Sennu AI",
   "status": "active",
   "description": "We turn traditional companies into AI companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

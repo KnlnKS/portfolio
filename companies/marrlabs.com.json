@@ -2,6 +2,7 @@
   "name": "Marr Labs",
   "status": "acquired",
   "description": "AI-voice agents that are indistinguishable from humans.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

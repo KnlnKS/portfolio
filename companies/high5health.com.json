@@ -2,6 +2,7 @@
   "name": "HighFive Healthcare",
   "status": "active",
   "description": "Provider of endodontics and oral surgery services with locations across the Southern US.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

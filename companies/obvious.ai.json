@@ -1,6 +1,8 @@
 {
   "name": "Obvious",
   "status": "active",
+  "description": "Removing barriers between humans and data",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

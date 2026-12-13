@@ -2,6 +2,7 @@
   "name": "Precious",
   "status": "active",
   "description": "AI to curate your baby photos",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

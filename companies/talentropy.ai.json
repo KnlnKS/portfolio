@@ -2,6 +2,7 @@
   "name": "Talentropy.ai",
   "status": "active",
   "description": "AI solution that streamlines candidate screening and recruitment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

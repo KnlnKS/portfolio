@@ -1,6 +1,7 @@
 {
   "name": "P-1 AI",
-  "description": "P-1 AI is a technology company focused on developing an Artificial General Engineering Intelligence (AGEI) designed to help humanity design physical systems with far greater efficiency and complexity than currently…",
+  "description": "Archie is an AI engineer for the physical world. He works as a member of your engineering team, in the tools your engineers already use.",
+  "describedBy": "p-1.ai",
   "investors": [
     "radical-ventures"
   ],

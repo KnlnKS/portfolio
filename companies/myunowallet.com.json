@@ -2,6 +2,7 @@
   "name": "Uno Wallet",
   "status": "active",
   "description": "The AI mobile wallet that replaces Apple Pay",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

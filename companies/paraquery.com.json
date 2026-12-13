@@ -2,6 +2,7 @@
   "name": "ParaQuery",
   "status": "active",
   "description": "Managed GPU-accelerated Spark + SQL at 2x speed and half the cost",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

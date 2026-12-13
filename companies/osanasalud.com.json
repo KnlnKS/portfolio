@@ -2,6 +2,7 @@
   "name": "Osana",
   "status": "active",
   "description": "API-connected healthcare infrastructure in LATAM.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

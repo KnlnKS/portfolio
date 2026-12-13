@@ -1,7 +1,8 @@
 {
   "name": "InVision",
   "status": "active",
-  "description": "Digital project design, workflow and collaboration platform",
+  "description": "Digital product design platform that enables creative collaboration across teams and geographies",
+  "describedBy": "iconiq",
   "investors": [
     "battery-ventures",
     "accel",

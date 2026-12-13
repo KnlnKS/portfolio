@@ -1,7 +1,8 @@
 {
   "name": "QuantumScape",
   "status": "public",
-  "description": "QuantumScape is on a mission to transform energy storage with solid-state lithium-metal battery technology.",
+  "description": "Transforming energy storage with solid-state lithium-metal batteries. Higher energy density, faster charging, enhanced safety for EVs, data centers & more.",
+  "describedBy": "quantumscape.com",
   "investors": [
     "lightspeed",
     "khosla-ventures",

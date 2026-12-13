@@ -2,6 +2,7 @@
   "name": "SigOpt",
   "status": "acquired",
   "description": "SigOpt is the optimization platform for everything.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

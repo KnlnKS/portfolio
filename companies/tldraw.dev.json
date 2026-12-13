@@ -2,6 +2,7 @@
   "name": "tldraw",
   "status": "active",
   "description": "The tldraw SDK provides a complete canvas experience as a React component.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

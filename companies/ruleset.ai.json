@@ -2,6 +2,7 @@
   "name": "Ruleset",
   "status": "inactive",
   "description": "The SaaS Decision Engine for Lenders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

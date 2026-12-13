@@ -2,6 +2,7 @@
   "name": "Foreman",
   "status": "active",
   "description": "Keeping contractors on the job site, not behind a desk.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Tonkean",
   "status": "active",
-  "description": "Tonkean is the operating system for operations teams. Tonkean's Adaptive Business Operations platform allows ops teams to build & deploy software adaptive modules that focus on the business logic of a particular process…",
+  "description": "No-code process orchestration system",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

@@ -2,6 +2,7 @@
   "name": "Pirouette Pharma",
   "status": "active",
   "description": "We make injections as easy as pushing a button!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

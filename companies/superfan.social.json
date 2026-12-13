@@ -1,6 +1,7 @@
 {
   "name": "Superfan",
-  "description": "Superfan is the social platform for music fans. We believe the best parts of being a fan can't be algorithmically generated, and that artists and the people who love their music deserve a direct relationship, not one…",
+  "description": "Superfan is the home for your music life. Get a weekly recap of your listening, log the concerts you go to, catalog your vinyl, and see what your friends are into.",
+  "describedBy": "superfan.social",
   "investors": [
     "lightspeed"
   ],

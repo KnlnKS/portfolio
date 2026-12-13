@@ -1,6 +1,7 @@
 {
   "name": "Credit Genie",
-  "description": "Financial wellness platform",
+  "description": "Access Cash Boosts from $10 to $500, subject to eligibility, with no credit check or interest, plus tools to track spending, subscriptions, and cash flow.",
+  "describedBy": "creditgenie.com",
   "investors": [
     "khosla-ventures"
   ],

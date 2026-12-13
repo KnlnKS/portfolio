@@ -2,6 +2,7 @@
   "name": "Lawyaw",
   "status": "acquired",
   "description": "Automating document-based workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

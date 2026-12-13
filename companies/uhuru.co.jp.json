@@ -2,6 +2,7 @@
   "name": "Uhuru",
   "status": "active",
   "description": "Uhuru is a technology service company that provides cloud and integration servcies for Salesforce.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

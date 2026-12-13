@@ -1,7 +1,8 @@
 {
   "name": "Mine",
   "status": "inactive",
-  "description": "The AI personal finance company.",
+  "description": "Your future, your finances, your control.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "y-combinator",
     "kleiner-perkins"

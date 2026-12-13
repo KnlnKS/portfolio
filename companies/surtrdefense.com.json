@@ -2,6 +2,7 @@
   "name": "Surtr Defense Systems",
   "status": "active",
   "description": "The hardware-agnostic operating system for drone defense",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

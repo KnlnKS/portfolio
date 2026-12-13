@@ -1,6 +1,7 @@
 {
   "name": "Gladia",
-  "description": "Powered by generative AI, Gladia is an audio intelligence API distinguished by exceptional accuracy and speed of transcription, extended multilingual capabilities, and state-of-the-art features, including speaker…",
+  "description": "Powered by generative AI, Gladia is an audio intelligence API distinguished by exceptional accuracy and speed of transcription, extended multilingual capabilities, and state-of-the-art features, including speaker separation, word-level timestamps, and code-switching. It allows companies to easily embed language AI into their products to derive valuable insights from audio data.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

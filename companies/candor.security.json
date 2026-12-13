@@ -1,7 +1,8 @@
 {
   "name": "Candor",
   "status": "active",
-  "description": "Protect your data and stop insider risk",
+  "description": "Candor is an AI-powered DLP and insider risk platform that helps enterprises detect sensitive data movement, investigate threats, and stop data loss.",
+  "describedBy": "candor.security",
   "investors": [
     "y-combinator"
   ],

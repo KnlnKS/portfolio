@@ -2,6 +2,7 @@
   "name": "Diffusion Studio",
   "status": "active",
   "description": "Turn your agent into a professional video editor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "End Close",
   "status": "active",
   "description": "AI powered reconciliation for high-volume payments companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

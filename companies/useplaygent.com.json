@@ -1,7 +1,8 @@
 {
   "name": "Playgent",
   "status": "active",
-  "description": "Sandboxes for AI agents",
+  "description": "Simulation environments for testing AI agents",
+  "describedBy": "useplaygent.com",
   "investors": [
     "y-combinator"
   ],

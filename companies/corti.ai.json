@@ -1,6 +1,7 @@
 {
   "name": "Corti",
   "description": "Trusted by leading healthcare providers to enhance millions of patient interactions, with seamless integration into your workflow.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

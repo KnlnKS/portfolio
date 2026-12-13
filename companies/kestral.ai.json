@@ -2,6 +2,7 @@
   "name": "Kestral",
   "status": "active",
   "description": "We automate your entire product development lifecycle.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

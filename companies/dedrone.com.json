@@ -2,6 +2,7 @@
   "name": "Dedrone",
   "status": "acquired",
   "description": "Dedrone is the international market and technology leader in the field of drone detection.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "felicis"

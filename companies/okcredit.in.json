@@ -1,7 +1,8 @@
 {
   "name": "OkCredit",
   "status": "active",
-  "description": "OkCredit is a mobile-based digital ledger for small business owners and their customers to enable recording of credit/payment transactions digitally all across the country.",
+  "description": "Simple and secure bookkeeping for Indian businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

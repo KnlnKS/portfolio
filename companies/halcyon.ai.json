@@ -1,6 +1,7 @@
 {
   "name": "Halcyon",
   "description": "Stopping ransomware attacks with an automated defensive platform.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

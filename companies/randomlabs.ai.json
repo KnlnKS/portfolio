@@ -2,6 +2,7 @@
   "name": "Random Labs",
   "status": "active",
   "description": "Random labs is building long running autonomous coding agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "FightCamp",
   "status": "active",
-  "description": "Home boxing gym with motion trackers that compute punches and reps.",
+  "description": "The at-home boxing and kickboxing leader in connected fitness",
+  "describedBy": "ivp",
   "investors": [
     "y-combinator",
     "ivp"

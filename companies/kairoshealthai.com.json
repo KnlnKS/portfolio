@@ -1,7 +1,8 @@
 {
   "name": "Kairos Health",
   "status": "active",
-  "description": "Healthcare practices on autopilot",
+  "description": "The AI that runs your practice on autopilot",
+  "describedBy": "kairoshealthai.com",
   "investors": [
     "y-combinator"
   ],

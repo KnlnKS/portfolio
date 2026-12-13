@@ -2,6 +2,7 @@
   "name": "Beryl8",
   "status": "public",
   "description": "Beryl8 is a digital technology consulting company with a comprehensive offering in CRM, Analytics, and Digital Technology with specialization in CRM systems with Salesforce.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

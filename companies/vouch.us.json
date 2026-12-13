@@ -1,7 +1,8 @@
 {
   "name": "Vouch",
   "status": "active",
-  "description": "Insurance and risk management tools for startups and growth-stage…",
+  "description": "Vouch Insurance is a new kind of insurance company for startups. Built by founders for founders, we’ve re-designed everything about business insurance from scratch so you can move faster.",
+  "describedBy": "index-ventures",
   "investors": [
     "ribbit-capital",
     "index-ventures",

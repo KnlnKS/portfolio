@@ -1,7 +1,8 @@
 {
   "name": "relateIQ",
   "status": "acquired",
-  "description": "Relationship intelligence platform for professional team",
+  "description": "RelateIQ, acquired by Salesforce, is a relationship intelligence solution which automatically captures emails, calls and appointments in real time.",
+  "describedBy": "redpoint",
   "investors": [
     "accel",
     "kleiner-perkins",

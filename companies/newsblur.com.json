@@ -2,6 +2,7 @@
   "name": "NewsBlur",
   "status": "active",
   "description": "NewsBlur is a personalized news reader",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

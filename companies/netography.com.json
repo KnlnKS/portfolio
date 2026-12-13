@@ -1,7 +1,8 @@
 {
   "name": "Netography",
   "status": "active",
-  "description": "Turn any device in your network into a security asset. Netography, through remote monitoring and analysis, allows your network secures itself with or without your direction.",
+  "description": "Netography is a network security platform intended to detect and block malicious traffic to defend networks.",
+  "describedBy": "bessemer",
   "investors": [
     "a16z",
     "bessemer"

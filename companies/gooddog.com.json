@@ -2,6 +2,7 @@
   "name": "Good Dog",
   "status": "active",
   "description": "Marketplace that helps users find dogs from reputable breeders, shelters and rescues",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

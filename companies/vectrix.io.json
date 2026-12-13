@@ -2,6 +2,7 @@
   "name": "Vectrix",
   "status": "acquired",
   "description": "Scan your SaaS apps and instantly identify security issues",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

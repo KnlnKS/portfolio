@@ -2,6 +2,7 @@
   "name": "Zenoti",
   "status": "active",
   "description": "All-in-one cloud software for healthcare and wellness",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

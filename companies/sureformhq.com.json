@@ -2,6 +2,7 @@
   "name": "Sureform",
   "status": "active",
   "description": "Real-world company data for frontier AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

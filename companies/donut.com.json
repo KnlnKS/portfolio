@@ -2,6 +2,7 @@
   "name": "Donut",
   "status": "active",
   "description": "A software tool that helping others connect virtually",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

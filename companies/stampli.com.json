@@ -1,7 +1,8 @@
 {
   "name": "Stampli",
   "status": "active",
-  "description": "Stampli is the stress-free finance operations platform. Its AI-driven procure-to-pay solution runs processes from request through payment while remaining fully aligned to the ERP as the system of record, mirroring…",
+  "description": "Connect Procurement, Accounts Payable, Vendor Management, Expenses, and Payments in one ERP-integrated Procure-to-Pay platform with Billy.",
+  "describedBy": "stampli.com",
   "investors": [
     "insight-partners"
   ],

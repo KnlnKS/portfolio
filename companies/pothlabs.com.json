@@ -2,6 +2,7 @@
   "name": "Poth Labs",
   "status": "active",
   "description": "The customer brain that connects data to explain customer behavior",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

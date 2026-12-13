@@ -2,6 +2,7 @@
   "name": "webapp.io",
   "status": "acquired",
   "description": "Build webapps faster with 10x better CI/CD + preview envs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

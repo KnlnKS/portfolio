@@ -1,7 +1,8 @@
 {
   "name": "Parameter",
   "status": "active",
-  "description": "AI pentesting, that works!",
+  "description": "Autonomous AI agents that pentest like a real adversary, with continuous penetration testing across your code, cloud and dependencies, every finding proven.",
+  "describedBy": "parameter.ai",
   "investors": [
     "y-combinator"
   ],

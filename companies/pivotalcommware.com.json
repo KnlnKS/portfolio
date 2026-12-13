@@ -1,6 +1,7 @@
 {
   "name": "Pivotal Commware",
   "description": "Pivotal Commware uses metamaterials technology to improve communications from moving targets such as cars, planes and drones, among other applications.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

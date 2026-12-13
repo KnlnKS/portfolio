@@ -1,7 +1,8 @@
 {
   "name": "BetterUp",
   "status": "active",
-  "description": "BetterUp is a mobile-based coaching platform that brings personalized professional coaching to employees at all levels.",
+  "description": "Mobile professional coaching, counseling + mentorship.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

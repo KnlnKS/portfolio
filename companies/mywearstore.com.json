@@ -2,6 +2,7 @@
   "name": "MyWear",
   "status": "active",
   "description": "Mass-customization and on-demand manufacturing platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

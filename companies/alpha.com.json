@@ -2,6 +2,7 @@
   "name": "Alpha Technologies",
   "status": "public",
   "description": "Solutions for communication, commercial, industrial and renewable energy markets",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

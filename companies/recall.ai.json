@@ -1,7 +1,8 @@
 {
   "name": "Recall AI",
   "status": "active",
-  "description": "Recall AI provides a unified API and developer platform for capturing and managing video & audio content from across major platforms including Zoom, Microsoft Teams, Google Meet, and Webex.",
+  "description": "The API to get recordings, transcripts, and metadata from meetings",
+  "describedBy": "y-combinator",
   "investors": [
     "bessemer",
     "salesforce-ventures",

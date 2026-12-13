@@ -1,6 +1,7 @@
 {
   "name": "Spotnana",
-  "description": "Spotnana powers unparalleled global travel experiences. They are rebuilding the infrastructure of the travel industry in order to bring freedom, simplicity, and trust to travelers everywhere.",
+  "description": "Corporate travel management platform that offers access to an open stack of microservices that connect with any relevant third-party travel solution provider",
+  "describedBy": "iconiq",
   "investors": [
     "8vc",
     "iconiq"

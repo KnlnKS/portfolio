@@ -1,7 +1,8 @@
 {
   "name": "Endowus",
   "status": "active",
-  "description": "Endowus is an influential fee-only wealth-tech platform in Asia.",
+  "description": "Endowus is an influential fee-only wealth-tech platform in Asia. Headquartered in Singapore, they are among the pioneers in digital advisors to span both private wealth and public pension savings (CPF & SRS), helping everyone grow their wealth with expert advice, institutional access to financial solutions, low & fair fees, and a delightful personalised digital wealth experience.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

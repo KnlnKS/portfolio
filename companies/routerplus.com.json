@@ -2,6 +2,7 @@
   "name": "RouterPlus",
   "status": "active",
   "description": "Marketplace for AI inference: the right model at the best price",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

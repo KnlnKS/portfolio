@@ -1,7 +1,8 @@
 {
   "name": "Temporal Technologies",
   "status": "active",
-  "description": "Temporal enables any software application to handle failures gracefully and in a user-friendly way. At its core, it is an open-source microservice orchestration platform for writing durable workflows as code.",
+  "description": "Temporal enables developers to write highly reliable and scalable applications.",
+  "describedBy": "amplify-partners",
   "investors": [
     "sequoia",
     "a16z",

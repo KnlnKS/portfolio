@@ -2,6 +2,7 @@
   "name": "Freshpaint",
   "status": "active",
   "description": "Customer data collection, safeguarding, & activation for healthcare",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "threshold-ventures"

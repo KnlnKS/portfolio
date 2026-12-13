@@ -2,6 +2,7 @@
   "name": "Datos IO",
   "status": "acquired",
   "description": "Datos IO is defining the new paradigm of ‘single source of truth’ across traditional and emerging data stores (Big Data stores, NoSQL data stores, and Cloud Native stores). Stealth-mode enterprise software start-up.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

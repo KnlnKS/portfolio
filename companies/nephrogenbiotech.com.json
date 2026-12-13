@@ -2,6 +2,7 @@
   "name": "Nephrogen",
   "status": "active",
   "description": "Curative genetic medicines for kidney diseases",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

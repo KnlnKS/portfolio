@@ -2,6 +2,7 @@
   "name": "Framebase",
   "status": "inactive",
   "description": "API for video.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

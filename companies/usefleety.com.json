@@ -2,6 +2,7 @@
   "name": "Fleety",
   "status": "active",
   "description": "Operating system for trades, starting with dispatch.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

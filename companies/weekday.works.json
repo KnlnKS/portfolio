@@ -2,6 +2,7 @@
   "name": "Weekday",
   "status": "active",
   "description": "AI recruiter that runs outbound sourcing campaigns to find top talent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

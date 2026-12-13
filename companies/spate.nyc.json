@@ -1,7 +1,8 @@
 {
   "name": "SPATE",
   "status": "active",
-  "description": "Trends prediction for marketers",
+  "description": "Leverage AI-powered trend forecasting for beauty, wellness, personal care and food brands. Spate predicts consumer trends with unmatched accuracy.",
+  "describedBy": "spate.nyc",
   "investors": [
     "y-combinator"
   ],

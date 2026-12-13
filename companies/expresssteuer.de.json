@@ -1,5 +1,7 @@
 {
   "name": "ExpressSteuer",
+  "description": "ExpressSteuer wants to reimagine fintech products for the working class and middle class, starting with taxes. The mission is that everyone can reclaim the overpaid taxes from the tax office - regardless of income, language barriers or knowledge of the tax system.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

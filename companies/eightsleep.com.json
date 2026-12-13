@@ -1,7 +1,8 @@
 {
   "name": "Eight",
   "status": "active",
-  "description": "Fueling human potential through optimal sleep",
+  "description": "A sleep system designed for deeper recovery.",
+  "describedBy": "craft-ventures",
   "investors": [
     "khosla-ventures",
     "general-catalyst",

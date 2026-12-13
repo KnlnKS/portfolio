@@ -2,6 +2,7 @@
   "name": "Pharmeasy",
   "status": "active",
   "description": "Pharmeasy is a mobile pharmacy marketplace in India.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Zanbazaar",
   "status": "inactive",
   "description": "Community-curated catalogs for product recommendations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

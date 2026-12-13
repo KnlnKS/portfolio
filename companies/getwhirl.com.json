@@ -2,6 +2,7 @@
   "name": "Whirl",
   "status": "inactive",
   "description": "Pay instantly with your fingerprint.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

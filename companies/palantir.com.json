@@ -2,6 +2,7 @@
   "name": "Palantir",
   "status": "public",
   "description": "Palantir’s ground-breaking software allows analysts to understand vast quantities of information.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "craft-ventures",

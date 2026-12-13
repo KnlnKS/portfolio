@@ -2,6 +2,7 @@
   "name": "Trieve",
   "status": "acquired",
   "description": "All-in-one API for search, RAG, & recommendations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

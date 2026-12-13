@@ -2,6 +2,7 @@
   "name": "SpadeWorks",
   "status": "active",
   "description": "AI agents that turn every call into revenue for trade businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

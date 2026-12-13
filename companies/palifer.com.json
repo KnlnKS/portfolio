@@ -2,6 +2,7 @@
   "name": "Palifer",
   "status": "acquired",
   "description": "Predictive maintenance models for trains and heavy industry",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

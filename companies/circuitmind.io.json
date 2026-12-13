@@ -1,7 +1,8 @@
 {
   "name": "Circuit Mind",
   "status": "active",
-  "description": "AI-driven platform that automates electronic circuit board design, turning high-level requirements into production-ready schematics and bills of materials in seconds.",
+  "description": "Generate, verify, and optimize hardware designs with provable accuracy, inside your ECAD tools. Validated by Los Alamos National Laboratory.",
+  "describedBy": "circuitmind.io",
   "investors": [
     "norwest"
   ],

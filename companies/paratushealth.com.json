@@ -2,6 +2,7 @@
   "name": "Paratus Health",
   "status": "active",
   "description": "healthcare AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

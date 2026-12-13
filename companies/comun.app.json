@@ -1,6 +1,7 @@
 {
   "name": "Comun",
   "description": "Comun makes a mobile money app for Latinos in the US, with a US checking account, a debit card and money transfers to Latin America.",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons",
     "redpoint"

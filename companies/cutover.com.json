@@ -1,5 +1,7 @@
 {
   "name": "Cutover",
+  "description": "Cutover's cloud-hosted Collaborative Automation platform connects teams and technology, helping you manage disaster recovery, migration, and release.",
+  "describedBy": "cutover.com",
   "investors": [
     "index-ventures"
   ],

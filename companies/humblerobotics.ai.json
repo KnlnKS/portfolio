@@ -1,6 +1,7 @@
 {
   "name": "Humble Robotics",
-  "description": "Humble makes fully autonomous, electric haulers designed for the most efficient, cost-effective commercial freight transportation.",
+  "description": "Humble makes fully autonomous, electric haulers designed for the most efficient, cost-effective commercial freight transportation. Humble’s Class 8 vehicles are purpose-built to handle complex logistics scenarios, blending vision-language-action (VLA) models and robust, lightweight hardware on a universal platform that supports multiple vehicle configurations.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "SiPhox",
   "status": "active",
-  "description": "SiPhox was founded by Diedrik Vermeulen and Michael Dubrovsky one month BC (Before Covid) in 2020.",
+  "description": "At-Home health monitoring with silicon photonic chips for data centers",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

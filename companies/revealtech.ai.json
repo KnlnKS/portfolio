@@ -1,6 +1,7 @@
 {
   "name": "Reveal Technology",
-  "description": "Reveal Technology is a visual analytics and edge artificial intelligence company that offers a defense tech platform and AI products that generate critical intelligence for military and public safety users.",
+  "description": "Reveal builds mission software that enables warriors to plan, execute, and win at the tactical edge.",
+  "describedBy": "revealtech.ai",
   "investors": [
     "8vc"
   ],

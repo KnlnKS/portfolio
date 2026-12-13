@@ -1,6 +1,8 @@
 {
   "name": "Tamara",
   "status": "active",
+  "description": "Split purchases into up to 24 months with no late fees. Enjoy a flexible, Sharia-compliant payment experience at thousands of stores across Saudi Arabia.",
+  "describedBy": "tamara.co",
   "investors": [
     "coatue"
   ],

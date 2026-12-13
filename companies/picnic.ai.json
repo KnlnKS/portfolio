@@ -2,6 +2,7 @@
   "name": "PicnicAI",
   "status": "active",
   "description": "Intelligence to accelerate human health.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

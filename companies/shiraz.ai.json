@@ -2,6 +2,7 @@
   "name": "Shiraz AI",
   "status": "active",
   "description": "Robots that learn on the job",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

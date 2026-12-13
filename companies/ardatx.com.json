@@ -2,6 +2,7 @@
   "name": "Arda Therapeutics",
   "status": "active",
   "description": "Treating chronic diseases of aging by clearing targeted sub-populations of pathogenic cells",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "gv"

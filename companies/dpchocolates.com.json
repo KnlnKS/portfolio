@@ -2,6 +2,7 @@
   "name": "DP Chocolates",
   "status": "active",
   "description": "Manufacturer of premium cocoa and chocolate products for food industry professionals.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

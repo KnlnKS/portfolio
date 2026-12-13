@@ -2,6 +2,7 @@
   "name": "LogosGuard",
   "status": "active",
   "description": "The sensitive data redaction layer for AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Monzo",
   "status": "active",
-  "description": "Monzo (previously Mondo) is a bank for people who live their lives on their smartphones and is targeted at people who want to get things done with a click and who don’t see the need for branches and checkbooks.",
+  "description": "Monzo is a digital bank offering personal and business banking services.",
+  "describedBy": "general-catalyst",
   "investors": [
     "ribbit-capital",
     "general-catalyst",

@@ -1,7 +1,8 @@
 {
   "name": "Cenevo",
   "status": "active",
-  "description": "Cenevo is a UK-based life sciences technology company specializing in laboratory management software, AI-powered automation, and scientific data management solutions.",
+  "description": "Cenevo Software's Mosaic delivers comprehensive sample management for all types of sample inventory in any size of organization.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

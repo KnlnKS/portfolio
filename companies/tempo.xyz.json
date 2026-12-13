@@ -1,6 +1,7 @@
 {
   "name": "Tempo",
-  "description": "Tempo is a payments-first Layer 1 blockchain incubated by Stripe and Paradigm, purpose-built for stablecoin payments at scale.",
+  "description": "Tempo is a purpose-built blockchain for stablecoin financial products. Build global payments, stablecoin accounts, and institutional settlement.",
+  "describedBy": "tempo.xyz",
   "investors": [
     "ribbit-capital",
     "thrive-capital"

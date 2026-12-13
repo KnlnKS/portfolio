@@ -2,6 +2,7 @@
   "name": "Blaxel",
   "status": "acquired",
   "description": "The infrastructure for autonomous agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

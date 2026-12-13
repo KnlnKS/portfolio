@@ -2,6 +2,7 @@
   "name": "Seezo",
   "status": "active",
   "description": "Generative AI-powered platform for security design reviews",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

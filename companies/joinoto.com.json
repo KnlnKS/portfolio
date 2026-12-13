@@ -2,6 +2,7 @@
   "name": "Oto",
   "status": "active",
   "description": "Digital program for tinnitus",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

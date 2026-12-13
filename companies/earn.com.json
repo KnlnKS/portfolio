@@ -1,7 +1,8 @@
 {
   "name": "Earn.com",
   "status": "acquired",
-  "description": "Earn money for replying to emails and completing tasks. We're building a token-based social network, where senders pay users in digital currency to complete tasks and reply to emails.",
+  "description": "Earn money for replying to emails and completing tasks. We're building a token-based social network, where senders pay users in digital currency to complete tasks and reply to emails. If we're successful, it will be one of the first major applications of digital currency for the regular user.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

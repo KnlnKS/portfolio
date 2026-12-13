@@ -1,7 +1,8 @@
 {
   "name": "Celo",
   "status": "active",
-  "description": "Celo is an open platform that makes financial tools accessible to anyone with a mobile phone. Its mission is to build a monetary system that creates the conditions of prosperity for all.",
+  "description": "Celo is an Ethereum L2 powering fast, low-cost payments, native stablecoins, and DeFi apps — driving real-world adoption and financial inclusion worldwide.",
+  "describedBy": "celo.org",
   "investors": [
     "general-catalyst"
   ],

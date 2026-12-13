@@ -2,6 +2,7 @@
   "name": "Wild Moose",
   "status": "active",
   "description": "Automating root cause analysis with generative AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

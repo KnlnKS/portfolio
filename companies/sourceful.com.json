@@ -1,6 +1,8 @@
 {
   "name": "Sourceful",
   "status": "active",
+  "description": "The all-in-one platform for sustainable sourcing",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "coatue"

@@ -2,6 +2,7 @@
   "name": "Collar",
   "status": "active",
   "description": "Agent-To-Agent Exchange, starting with investor relations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

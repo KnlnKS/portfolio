@@ -1,7 +1,8 @@
 {
   "name": "Dialtone",
   "status": "active",
-  "description": "AI Agents for Enterprises",
+  "description": "Deploy Dialtone Agents to automate your workflows, and use them from your chat and email systems - all with your existing enterprise security controls.",
+  "describedBy": "usedialtone.com",
   "investors": [
     "y-combinator"
   ],

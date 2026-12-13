@@ -1,7 +1,8 @@
 {
   "name": "LeadGenius",
   "status": "active",
-  "description": "LeadGenius is an account-based marketing and lead generation…",
+  "description": "Real-time, compliant B2B contact data and buyer intelligence worldwide. Find decision-makers, activate leads and scale revenue with precision.",
+  "describedBy": "leadgenius.com",
   "investors": [
     "y-combinator"
   ],

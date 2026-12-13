@@ -2,6 +2,7 @@
   "name": "Marker",
   "status": "active",
   "description": "Platform + FDEs that rebuild enterprises agent-first",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

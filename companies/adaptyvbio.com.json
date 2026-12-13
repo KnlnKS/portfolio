@@ -2,6 +2,7 @@
   "name": "Adaptyv",
   "status": "active",
   "description": "We're building fully automated labs for protein engineering",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

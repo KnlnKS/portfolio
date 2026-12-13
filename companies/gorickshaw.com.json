@@ -2,6 +2,7 @@
   "name": "Rickshaw",
   "status": "acquired",
   "description": "Same day local delivery, via API. Currently operating in SF.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

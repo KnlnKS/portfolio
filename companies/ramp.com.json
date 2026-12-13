@@ -1,7 +1,8 @@
 {
   "name": "Ramp",
   "status": "active",
-  "description": "Ramp provides spend management, corporate cards and accounts payable solutions to help businesses optimize finance operations in a single platform.",
+  "description": "Ramp is the finance automation platform designed to save you time and money.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "lightspeed",

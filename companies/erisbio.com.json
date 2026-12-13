@@ -2,6 +2,7 @@
   "name": "Eris Biotech",
   "status": "active",
   "description": "Our drugs engage the immune system to fight tumors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

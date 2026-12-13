@@ -1,6 +1,7 @@
 {
   "name": "Tundra",
   "description": "Tundra is the modern wholesale marketplace that allows buyers and suppliers to transact online with no fees or markups.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

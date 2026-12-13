@@ -2,6 +2,7 @@
   "name": "Linzumi",
   "status": "active",
   "description": "Team chat to command all your company's coding agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

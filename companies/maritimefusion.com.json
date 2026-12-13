@@ -2,6 +2,7 @@
   "name": "Maritime Fusion",
   "status": "active",
   "description": "Fusion reactors for ships",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

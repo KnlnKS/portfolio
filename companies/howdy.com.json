@@ -2,6 +2,7 @@
   "name": "Howdy.com",
   "status": "active",
   "description": "We help US tech companies hire and manage software engineers in LATAM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "obvious-ventures"

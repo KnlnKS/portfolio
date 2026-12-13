@@ -2,6 +2,7 @@
   "name": "Glimpse",
   "status": "acquired",
   "description": "A social video chat.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Ruby Card",
   "status": "active",
   "description": "Neobank for e-commerce businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

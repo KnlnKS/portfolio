@@ -1,6 +1,7 @@
 {
   "name": "Fin",
-  "description": "Fin is a next-generation payments platform built for high-value, global, and instant transactions.",
+  "description": "Fin enables users and businesses to move millions of dollars instantly—whether to other Fin users, directly into bank accounts, or across crypto rails.",
+  "describedBy": "fin.tech",
   "investors": [
     "sequoia"
   ],

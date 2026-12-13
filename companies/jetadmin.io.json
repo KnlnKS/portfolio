@@ -1,7 +1,8 @@
 {
   "name": "Jet Admin",
   "status": "active",
-  "description": "No-code business app builder",
+  "description": "Connect to the Postgres, MySQL, REST API or spreadsheet you already use 200+ integrations. Enterprise governance built in from day one.",
+  "describedBy": "jetadmin.io",
   "investors": [
     "y-combinator"
   ],

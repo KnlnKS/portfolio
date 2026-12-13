@@ -2,6 +2,7 @@
   "name": "Lawn Love",
   "status": "acquired",
   "description": "Modern, on-demand lawn care service. Get a quote in two minutes.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

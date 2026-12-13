@@ -2,6 +2,7 @@
   "name": "Soomgo",
   "status": "acquired",
   "description": "Local services marketplace that connects providers with new customers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

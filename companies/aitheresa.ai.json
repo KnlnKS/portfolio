@@ -1,6 +1,7 @@
 {
   "name": "AI Theresa",
   "description": "Self-evolving AI Forward Deployed Engineer",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

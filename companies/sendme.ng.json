@@ -2,6 +2,7 @@
   "name": "Sendme, Inc",
   "status": "inactive",
   "description": "On demand provider of meat to households and food businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

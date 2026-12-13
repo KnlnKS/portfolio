@@ -2,6 +2,7 @@
   "name": "Trela",
   "status": "active",
   "description": "Your one-stop shop to eat well in Brazil",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

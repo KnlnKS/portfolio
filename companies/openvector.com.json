@@ -2,6 +2,7 @@
   "name": "OpenVector",
   "status": "active",
   "description": "AI that turns any camera to an autonomous worker with real-time vision",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

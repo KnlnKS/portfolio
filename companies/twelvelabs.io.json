@@ -1,6 +1,7 @@
 {
   "name": "Twelve Labs",
-  "description": "TwelveLabs develops artificial intelligence models and infrastructure for understanding, searching, and analyzing video content.",
+  "description": "Twelve Labs builds multimodal AI that understands video with human-like comprehension, making massive video libraries as searchable and analyzable as text.",
+  "describedBy": "radical-ventures",
   "investors": [
     "index-ventures",
     "nventures",

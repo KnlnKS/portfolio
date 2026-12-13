@@ -2,6 +2,7 @@
   "name": "TensorZero",
   "status": "active",
   "description": "TensorZero is an open-source API platform that helps LLM applications graduate from simple API wrappers into robust, defensible AI products.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

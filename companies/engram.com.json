@@ -1,7 +1,8 @@
 {
   "name": "Engram",
   "status": "active",
-  "description": "Engram trains AI on your unique context so it can match or beat frontier models while using between 1% and 10% as many tokens.",
+  "description": "Engram is building AI that learns from you and deeply understands your work.",
+  "describedBy": "amplify-partners",
   "investors": [
     "sequoia",
     "general-catalyst",

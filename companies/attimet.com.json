@@ -2,6 +2,7 @@
   "name": "attimet",
   "status": "active",
   "description": "Building the Prime Radiant",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

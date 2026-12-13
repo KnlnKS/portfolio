@@ -1,7 +1,8 @@
 {
   "name": "Hippo",
   "status": "public",
-  "description": "Property insurance company",
+  "description": "Direct-to-consumer home insurance provider driven by a differentiated underwriting engine to provide instantaneous quotes to consumers online",
+  "describedBy": "iconiq",
   "investors": [
     "ribbit-capital",
     "felicis",

@@ -1,7 +1,8 @@
 {
   "name": "Radiant",
   "status": "active",
-  "description": "Radiant develops a portable and zero-emissions power source that works anywhere.",
+  "description": "Radiant is building mass-produced, portable nuclear microreactors",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "felicis",

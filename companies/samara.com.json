@@ -2,6 +2,7 @@
   "name": "Samara",
   "status": "active",
   "description": "Samara is a home services company that provides home renovation, interior design, and architectural services.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "8vc",

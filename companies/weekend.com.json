@@ -1,7 +1,8 @@
 {
   "name": "Volley",
   "status": "active",
-  "description": "Volley is a notable developer of AI-powered games for Amazon Alexa, Roku TVs, and mobile devices. Our games attract millions of users every month.",
+  "description": "Play Jeopardy!, Wheel of Fortune, Song Quiz and more on your TV with voice controls. Free 7-day trial. Available on Roku, Fire TV, Samsung and LG.",
+  "describedBy": "weekend.com",
   "investors": [
     "lightspeed",
     "y-combinator"

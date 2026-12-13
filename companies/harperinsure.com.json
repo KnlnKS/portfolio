@@ -2,6 +2,7 @@
   "name": "Harper",
   "status": "active",
   "description": "AI-native commercial insurance brokerage",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

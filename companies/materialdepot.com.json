@@ -1,7 +1,8 @@
 {
   "name": "Material Depot",
   "status": "active",
-  "description": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
+  "description": "Marketplace for interior designing materials",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

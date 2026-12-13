@@ -2,6 +2,7 @@
   "name": "VedaBio",
   "status": "active",
   "description": "CRISPR powered Diagnostics with results in minutes.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

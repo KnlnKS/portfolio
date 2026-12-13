@@ -1,7 +1,8 @@
 {
   "name": "Crunchtime",
   "status": "acquired",
-  "description": "Crunchtime offers a cloud-based enterprise restaurant management platform that is being used by Tier-1 restaurants and hospitality companies.",
+  "description": "Crunchtime is a provider of enterprise-management solutions for the hospitality industries. Crunchtime's back-office solutions help customers reduce food and beverage costs, track inventory items, drive labor efficiencies, and better manage the quality and consistency of their foodservice operations. Complementary acquisitions during Battery’s investment period include DiscoverLink.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

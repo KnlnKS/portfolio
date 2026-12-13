@@ -1,7 +1,8 @@
 {
   "name": "Pantheon",
   "status": "active",
-  "description": "Pantheon is a web-based platform for open-source Drupal and WordPress websites.",
+  "description": "Pantheon.io is the platform built for WordPress, Drupal, and Next.js. We deliver your business needs to build, host, and manage with digital speed and agility.",
+  "describedBy": "pantheon.io",
   "investors": [
     "scale-venture-partners",
     "first-round"

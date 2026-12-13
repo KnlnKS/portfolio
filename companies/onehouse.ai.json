@@ -1,7 +1,8 @@
 {
   "name": "Onehouse",
   "status": "active",
-  "description": "The universal data lakehouse.",
+  "description": "Managed cloud data lakehouse built on Apache Hudi for fast, open analytics.",
+  "describedBy": "craft-ventures",
   "investors": [
     "greylock",
     "craft-ventures"

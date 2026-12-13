@@ -2,6 +2,7 @@
   "name": "Lucid",
   "status": "active",
   "description": "interactive video models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

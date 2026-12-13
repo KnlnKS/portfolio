@@ -1,7 +1,8 @@
 {
   "name": "Moneyview",
   "status": "public",
-  "description": "Financial inclusion for India",
+  "description": "Mobile-first personal finance management",
+  "describedBy": "accel",
   "investors": [
     "ribbit-capital",
     "south-park-commons",

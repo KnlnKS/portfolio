@@ -2,6 +2,7 @@
   "name": "Agari",
   "status": "acquired",
   "description": "Security against advanced phishing attacks.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

@@ -2,6 +2,7 @@
   "name": "Voyage Labs",
   "status": "active",
   "description": "AI agent that helps everyone experience more of the world.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

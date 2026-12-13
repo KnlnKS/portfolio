@@ -1,7 +1,8 @@
 {
   "name": "Vanilla",
   "status": "active",
-  "description": "Vanilla is the world’s first Estate Advisory Platform, purpose-built by advisors and estate professionals to help wealth management firms deliver a holistic, modern estate planning experience to their clients.",
+  "description": "Guide clients through every stage of estate planning in one platform. Documents in all 50 states, AI summaries, visualizations, and scenario modeling.",
+  "describedBy": "justvanilla.com",
   "investors": [
     "insight-partners"
   ],

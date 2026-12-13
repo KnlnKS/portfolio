@@ -1,7 +1,8 @@
 {
   "name": "Ochre Bio",
   "status": "active",
-  "description": "Ochre Bio develops genomic medicines to rejuvenate donors' livers before transplant, so that everyone who needs a new liver gets one.",
+  "description": "Ochre Bio is developing therapies for the biggest liver health challenges.",
+  "describedBy": "ochre-bio.com",
   "investors": [
     "khosla-ventures",
     "y-combinator"

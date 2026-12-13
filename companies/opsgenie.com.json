@@ -1,6 +1,8 @@
 {
   "name": "OpsGenie",
   "status": "acquired",
+  "description": "OpsGenie is an alerting and on-call management solution for development and operations teams. OpsGenie provides the tools needed to design actionable alerts, manage on-call schedules and escalations, and ensure the right people are notified of IT incidents at the right time, using multiple notification methods.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

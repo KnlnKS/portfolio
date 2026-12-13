@@ -1,7 +1,8 @@
 {
   "name": "Finix",
   "status": "active",
-  "description": "Finix is a payments infrastructure platform that facilitates payments, push-to-card disbursements, and additional financial services required by companies bringing payments in-house.",
+  "description": "Increasing revenue and reducing costs with world-class payment experiences for software platforms.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "lightspeed",
     "insight-partners",

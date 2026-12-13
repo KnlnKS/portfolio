@@ -2,6 +2,7 @@
   "name": "Reflex",
   "status": "active",
   "description": "Reflex allows developers to build their entire web apps in a single language.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "y-combinator"

@@ -1,7 +1,8 @@
 {
   "name": "Narvar",
   "status": "active",
-  "description": "Narvar is an intelligent post-purchase platform that builds loyalty through personalized experiences and smart actions, empowering brands to create lifelong customer relationships.",
+  "description": "Intelligent customer experience platform for retailers",
+  "describedBy": "accel",
   "investors": [
     "battery-ventures",
     "accel",

@@ -1,6 +1,7 @@
 {
   "name": "Dragonfly",
-  "description": "DragonflyDB is rethinking what an in-memory datastore should look and behave like, with the goal of building something significantly more performant and easier to scale than Redis.",
+  "description": "DragonflyDB is the fastest memory store in the universe.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

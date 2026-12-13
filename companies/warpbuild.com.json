@@ -2,6 +2,7 @@
   "name": "WarpBuild",
   "status": "active",
   "description": "Accelerate software development with WarpBuild's 10x faster CI infra.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

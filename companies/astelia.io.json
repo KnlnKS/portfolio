@@ -1,5 +1,7 @@
 {
   "name": "Astelia",
+  "description": "Astelia is the only platform that reveals true vulnerability exposure through reachability analysis.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

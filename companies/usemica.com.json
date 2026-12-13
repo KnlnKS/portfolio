@@ -2,6 +2,7 @@
   "name": "Mica AI",
   "status": "active",
   "description": "Turn employees' AI skills into shared company infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

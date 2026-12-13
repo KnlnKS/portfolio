@@ -2,6 +2,7 @@
   "name": "Paragon",
   "status": "active",
   "description": "The embedded integration platform for SaaS apps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Alpha-9 Oncology",
   "status": "active",
   "description": "Clinical-stage radiopharma pipeline of peptide-based, best-in-class oncology therapies",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "lightspeed",

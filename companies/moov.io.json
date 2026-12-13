@@ -1,7 +1,8 @@
 {
   "name": "Moov",
   "status": "active",
-  "description": "Moov is developing an open source platform enabling users to quickly deploy basic financial service tools. Moov is rebuilding banking infrastructure for a cloud-native world without any legacy technology dependencies.",
+  "description": "Attacking typical payment processing as the all-in-one modern acquirer processor, issuing processor and program manager.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "a16z",
     "bain-capital-ventures"

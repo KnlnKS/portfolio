@@ -1,7 +1,8 @@
 {
   "name": "FlickPlay",
   "status": "active",
-  "description": "FlickPlay is the real-life application for the explosion of digital art and collectibles. As a part social part game platform, at FlickPlay people can unlock, flex and rent digital goods.",
+  "description": "FlickPlay is the real-life application for the explosion of digital art and collectibles. As a part social part game platform, at FlickPlay people can unlock, flex and rent digital goods. FlickPlay's map allows for users to interact in real time with digital experiences (in the form of AR collectibles) around them, empowering creators to build an economy around their digital realities while creating shareable memories.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

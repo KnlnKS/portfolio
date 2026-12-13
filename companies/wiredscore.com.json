@@ -1,7 +1,8 @@
 {
   "name": "WiredScore",
   "status": "acquired",
-  "description": "WiredScore is the company behind Wired Certification, the international digital connectivity rating system for commercial office buildings. WiredScore was acquired by Meter in April 2026.",
+  "description": "WiredScore is the organisation that sets the global standard for technology in the built world through certification and education.",
+  "describedBy": "wiredscore.com",
   "investors": [
     "bessemer"
   ]

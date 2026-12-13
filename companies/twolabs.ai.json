@@ -2,6 +2,7 @@
   "name": "Twolabs",
   "status": "active",
   "description": "RL environments for physical engineering work.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Steinmetz",
   "status": "active",
-  "description": "Next-Generation Power Electronics",
+  "description": "Advanced motor controllers for electric vehicles with 99%+ efficiency and >100 kW/L power density. Explore MC0-10, MC0-250, and MC0-500.",
+  "describedBy": "steinmetzmotors.com",
   "investors": [
     "y-combinator"
   ],

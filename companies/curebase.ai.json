@@ -2,6 +2,7 @@
   "name": "Curebase",
   "status": "active",
   "description": "Modern, AI-powered clinical trial software platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

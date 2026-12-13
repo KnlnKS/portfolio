@@ -2,6 +2,7 @@
   "name": "Mentorcam",
   "status": "inactive",
   "description": "Mentorship from leaders of the world's best companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

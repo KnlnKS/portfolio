@@ -1,7 +1,8 @@
 {
   "name": "Knowledge Work",
   "status": "active",
-  "description": "Knowledge Work offers a localized sales enablement tool built for the Japanese market that helps assist customers with effective sharing of sales collateral, designing learning content and quizzes to prepare for the…",
+  "description": "Knowledge Work offers a localized sales enablement tool built for the Japanese market that helps assist customers with effective sharing of sales collateral, designing learning content and quizzes to prepare for the next sales meetings, and analyzing who is good at selling in a sales organization and which rep should attend the meetings.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

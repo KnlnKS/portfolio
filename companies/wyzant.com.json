@@ -2,6 +2,7 @@
   "name": "WyzAnt",
   "status": "acquired",
   "description": "Online marketplace for finding private tutors",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -2,6 +2,7 @@
   "name": "tash",
   "status": "active",
   "description": "The S&P of Trading Cards",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

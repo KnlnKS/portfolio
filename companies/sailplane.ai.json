@@ -1,6 +1,7 @@
 {
   "name": "Sailplane",
-  "description": "Sailplane is a technology company focused on Hierarchical Planning AI research. The company is backed by venture capital and develops solutions that explore advanced methods for decision-making processes.",
+  "description": "Sailplane builds AI agents that carry hardware expertise from the factory floor to the production fleet.",
+  "describedBy": "sailplane.ai",
   "investors": [
     "khosla-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Farmwise",
   "status": "acquired",
-  "description": "At FarmWise we believe that farming can be done at the plant level at scale leveraging the diversity of biological systems.",
+  "description": "FarmWise helps farmers become more efficient and grow food more sustainably.",
+  "describedBy": "farmwise.io",
   "investors": [
     "gv"
   ]

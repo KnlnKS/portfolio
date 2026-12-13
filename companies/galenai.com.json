@@ -2,6 +2,7 @@
   "name": "Galen AI",
   "status": "acquired",
   "description": "Personal AI healthcare agent, powered by clinical and wearable data.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

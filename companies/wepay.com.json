@@ -2,6 +2,7 @@
   "name": "WePay",
   "status": "acquired",
   "description": "Payments for platform businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

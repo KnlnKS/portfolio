@@ -2,6 +2,7 @@
   "name": "Duet Machines",
   "status": "active",
   "description": "Specialized models that replace your frontier API",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

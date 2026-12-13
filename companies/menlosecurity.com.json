@@ -1,7 +1,8 @@
 {
   "name": "Menlo",
   "status": "active",
-  "description": "Menlo Security provides a cloud-based isolation platform that protects organizations from cyberattacks by eliminating the threat of malware from websites, documents, and emails.",
+  "description": "Menlo Security provides a cloud-based isolation platform that protects organizations from cyberattacks by eliminating the threat of malware from websites, documents, and emails. Menlo Security is trusted by major global businesses, including Fortune 500 companies and financial services institutions, and backed by Vista Equity Partners, Neuberger Berman, General Catalyst, Sutter Hill Ventures, Engineering Capital, Osage University Partners, American Express Ventures, Ericsson Ventures, HSBC, and JP Morgan Chase. Menlo Security was founded in 2012 and is headquartered in Mountain View, California.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

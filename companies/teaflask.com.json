@@ -2,6 +2,7 @@
   "name": "Teaflask",
   "status": "active",
   "description": "Make your product AI native by tomorrow.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

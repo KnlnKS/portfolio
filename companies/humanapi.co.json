@@ -2,6 +2,7 @@
   "name": "HumanAPI",
   "status": "acquired",
   "description": "Human API is a health data infrastructure platform that aggregates patient data from over 50 sources, and unifyies it into a single pipeline.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

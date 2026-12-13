@@ -2,6 +2,7 @@
   "name": "CedarDB",
   "status": "active",
   "description": "CedarDB is a Postgres-compatible database that unites transactional and analytical workloads in a single high-performance system.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Sourcegraph",
   "status": "active",
-  "description": "Sourcegraph is a universal code search tool. It helps developers find and fix things faster across all their code.",
+  "description": "Sourcegraph makes code search universal so developers can work on solving problems.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "a16z",

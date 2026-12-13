@@ -2,6 +2,7 @@
   "name": "Meilisearch",
   "status": "active",
   "description": "An open-source, blazingly fast, and hyper-relevant search engine",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

@@ -2,6 +2,7 @@
   "name": "Planet A Foods",
   "status": "active",
   "description": "Building the next generation food ingredient champion.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

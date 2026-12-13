@@ -2,6 +2,7 @@
   "name": "Homestead",
   "status": "inactive",
   "description": "Homestead is a real estate development platform for homeowners",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

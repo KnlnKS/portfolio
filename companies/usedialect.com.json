@@ -2,6 +2,7 @@
   "name": "Dialect",
   "status": "inactive",
   "description": "AI copilot for forms, questionnaires & RFX",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

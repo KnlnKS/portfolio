@@ -2,6 +2,7 @@
   "name": "Brainboard",
   "status": "active",
   "description": "Visually design and manage cloud infrastructures.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

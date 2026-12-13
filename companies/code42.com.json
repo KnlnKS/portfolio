@@ -2,6 +2,7 @@
   "name": "Code 42",
   "status": "active",
   "description": "Data loss protection, visibility and recovery",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "cloud humans",
   "status": "active",
   "description": "AI-powered customer service for startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

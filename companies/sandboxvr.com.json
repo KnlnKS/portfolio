@@ -1,7 +1,8 @@
 {
   "name": "Sandbox VR",
   "status": "active",
-  "description": "Sandbox VR is a socially immersive gaming experience combinining full-body motion capture and high-quality haptics to provide unprecedented realism and completely immersive experiences.",
+  "description": "Virtual reality entertainment venues offering full-body immersive experiences.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "craft-ventures"

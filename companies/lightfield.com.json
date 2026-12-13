@@ -1,7 +1,8 @@
 {
   "name": "Lightfield",
   "status": "active",
-  "description": "An AI-native CRM that builds a self-updating view of the business from customer interactions, giving sales teams shared context while its agents manage research, follow-ups, pipeline, and forecasting.",
+  "description": "Lightfield is an AI-native CRM for companies to capture, analyze, and understand everything about their customers.",
+  "describedBy": "lightfield.com",
   "investors": [
     "a16z",
     "lightspeed",

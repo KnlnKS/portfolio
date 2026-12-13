@@ -1,6 +1,7 @@
 {
   "name": "NuID",
-  "description": "NuID is a pioneer in trustless authentication and decentralized digital identity.",
+  "description": "Secure, simple, and trustlessles authentication API for developers and businesses. Enhance privacy and security by eliminating password storage.",
+  "describedBy": "nuid.io",
   "investors": [
     "8vc"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Hebbia",
   "status": "active",
-  "description": "Hebbia builds institutional intelligence for the world's leading asset managers, investment banks, professional services firms, and Fortune 500 companies by turning scattered data, workflows, and expertise into a shared…",
+  "description": "The leading AI platform for finance, used by the world's leading asset managers, investment banks, law firms and Fortune 500 companies.",
+  "describedBy": "hebbia.com",
   "investors": [
     "a16z",
     "index-ventures",

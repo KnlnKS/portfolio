@@ -2,6 +2,7 @@
   "name": "Kik",
   "status": "active",
   "description": "Kik is a real-time mobile messaging application.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

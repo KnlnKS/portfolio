@@ -2,6 +2,7 @@
   "name": "Turso",
   "status": "acquired",
   "description": "A new generation backend-as-a-service that goes with you from Prototype to Production.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

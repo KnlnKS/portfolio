@@ -2,6 +2,7 @@
   "name": "Selfin",
   "status": "active",
   "description": "Institutional liquidity across prediction markets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

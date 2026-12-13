@@ -1,6 +1,7 @@
 {
   "name": "Rally Video",
   "description": "Video conference platform that enables multiple conversations in parallel and provides a new way of connecting",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Palisade",
   "status": "active",
   "description": "AI-native sales agents that run marketplaces",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

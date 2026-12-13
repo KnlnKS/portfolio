@@ -1,7 +1,8 @@
 {
   "name": "TytoCare",
   "status": "active",
-  "description": "TytoCare is a mobile-health platform and device that allows anyone to perform self-physical examinations and remote diagnosis.",
+  "description": "Tyto Care is transforming primary care by putting health in the hands of consumers. The telehealth company, co-founded by Dedi Gilad and Ofer Tzadik in 2012, seamlessly connects people to clinicians to provide the best virtual home examination and diagnosis solutions. Tyto Care's solutions are designed to enable a comprehensive medical exam from any location and include a hand-held, all-in-one tool for examining the heart, lungs, skin, ears, throat, abdomen, and body temperature; a complete telehealth platform for sharing exam data, conducting live video exams, and scheduling visits; a cloud-based data repository with analytics; and built-in guidance technology and machine learning algorithms to ensure accuracy and ease of use for patients using the device at home. The platform also allows for simple integration with electronic health records systems, third party exam tools, and other telehealth platforms.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

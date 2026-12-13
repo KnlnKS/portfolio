@@ -2,6 +2,7 @@
   "name": "Conjur",
   "status": "acquired",
   "description": "Conjur, acquired by CyberArk, is a comprehensive security orchestration platform",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ]

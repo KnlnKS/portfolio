@@ -2,6 +2,7 @@
   "name": "Variance",
   "status": "active",
   "description": "AI Agents for Fraud Review and Investigations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

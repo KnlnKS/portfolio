@@ -2,6 +2,7 @@
   "name": "Chestnut",
   "status": "active",
   "description": "The first AI mortgage lender",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

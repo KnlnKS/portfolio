@@ -1,6 +1,7 @@
 {
   "name": "Websim",
-  "description": "Imagine and build, in your browser",
+  "description": "Explore interactive worlds on Websim — watch, play, and make games, episodes, and memes together.",
+  "describedBy": "websim.ai",
   "investors": [
     "south-park-commons"
   ],

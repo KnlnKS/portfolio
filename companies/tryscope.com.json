@@ -2,6 +2,7 @@
   "name": "Scope",
   "status": "active",
   "description": "We help software companies get discovered and used by AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

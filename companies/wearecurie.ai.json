@@ -1,6 +1,7 @@
 {
   "name": "Curie",
   "description": "Curie is a voice-driven AI assistant for clinicians.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

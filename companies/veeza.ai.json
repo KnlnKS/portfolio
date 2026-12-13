@@ -2,6 +2,7 @@
   "name": "Veeza AI",
   "status": "active",
   "description": "AI tourist visa agent for people with weak passports.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

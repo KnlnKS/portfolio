@@ -1,6 +1,7 @@
 {
   "name": "Relativity",
   "description": "E-Discovery software solution that helps corporations, governments, and law firms manage litigation, investigation, and FOIA requests",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Duolingo",
   "status": "public",
-  "description": "The world's best way to learn a language",
+  "description": "Duolingo is a platform to learn languages while simultaneously translating the web.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "kleiner-perkins",
     "union-square-ventures"

@@ -2,6 +2,7 @@
   "name": "Supper",
   "status": "active",
   "description": "The AI Data Agent for High-Growth Companies",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

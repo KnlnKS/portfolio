@@ -2,6 +2,7 @@
   "name": "Haystack",
   "status": "active",
   "description": "Replay real customer journeys against every change before you ship",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

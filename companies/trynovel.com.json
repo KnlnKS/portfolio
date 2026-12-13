@@ -2,6 +2,7 @@
   "name": "Novel",
   "status": "active",
   "description": "Novel is your international business bank account",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

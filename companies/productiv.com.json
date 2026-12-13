@@ -2,6 +2,7 @@
   "name": "Productiv",
   "status": "active",
   "description": "Enterprise-class SaaS management platform",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "ivp"

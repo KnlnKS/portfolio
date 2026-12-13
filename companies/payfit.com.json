@@ -2,6 +2,7 @@
   "name": "Payfit",
   "status": "active",
   "description": "Integrated payroll and HR management software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

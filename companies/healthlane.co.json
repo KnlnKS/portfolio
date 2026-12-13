@@ -2,6 +2,7 @@
   "name": "Healthlane",
   "status": "active",
   "description": "Africa's Preventative Health System",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Chert",
   "status": "active",
-  "description": "iMessage infrastructure for business",
+  "description": "Build agents and applications on iMessage and FaceTime. Chert provides messaging APIs and connects your agent to native audio and video calls.",
+  "describedBy": "trychert.com",
   "investors": [
     "y-combinator"
   ],

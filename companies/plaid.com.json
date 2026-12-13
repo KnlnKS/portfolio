@@ -1,7 +1,8 @@
 {
   "name": "Plaid",
   "status": "active",
-  "description": "Plaid is focused on democratizing financial services through technology.",
+  "description": "The easiest way for users to connect their bank accounts to an app.",
+  "describedBy": "index-ventures",
   "investors": [
     "a16z",
     "ribbit-capital",

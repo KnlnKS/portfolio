@@ -2,6 +2,7 @@
   "name": "Onyx Private",
   "status": "acquired",
   "description": "A modern and more accessible private bank for the new generation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

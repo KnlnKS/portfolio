@@ -2,6 +2,7 @@
   "name": "GlowRoad",
   "status": "acquired",
   "description": "Social e-commerce platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

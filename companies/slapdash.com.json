@@ -2,6 +2,7 @@
   "name": "Slapdash",
   "status": "acquired",
   "description": "Work at the speed of thought",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

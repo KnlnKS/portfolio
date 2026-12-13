@@ -2,6 +2,7 @@
   "name": "Compose.ai",
   "status": "active",
   "description": "Cut your writing time by 40% with AI-powered autocomplete",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

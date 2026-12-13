@@ -2,6 +2,7 @@
   "name": "Hypermile",
   "status": "acquired",
   "description": "Driver co-pilot to make trucking more efficient",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

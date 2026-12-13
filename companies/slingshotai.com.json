@@ -2,6 +2,7 @@
   "name": "Slingshot AI",
   "status": "active",
   "description": "The first AI designed for therapy, built on the first foundation model for psychology",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "felicis",

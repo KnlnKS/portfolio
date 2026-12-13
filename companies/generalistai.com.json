@@ -1,7 +1,8 @@
 {
   "name": "Generalist",
   "status": "active",
-  "description": "Generalist is a frontier lab for robot intelligence that trains robot foundation models, which generalize across thousands of form factors, environments, and tasks.",
+  "description": "A frontier AI research and product-driven company building general intelligence for the physical world.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "8vc",
     "nventures",

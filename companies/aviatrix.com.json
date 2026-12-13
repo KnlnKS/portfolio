@@ -1,7 +1,8 @@
 {
   "name": "Aviatrix",
   "status": "active",
-  "description": "For enterprises struggling to secure cloud workloads, Aviatrix® offers a single solution for pervasive cloud security.",
+  "description": "One platform to contain breaches, stop data exfiltration, and encrypt every cloud crossing, under your keys. Trusted by 500+ Enterprises. Get a demo.",
+  "describedBy": "aviatrix.com",
   "investors": [
     "insight-partners",
     "general-catalyst",

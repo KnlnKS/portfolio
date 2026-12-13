@@ -1,5 +1,7 @@
 {
   "name": "Forma",
+  "description": "Forma’s flexible benefits software helps companies offer competitive benefits packages while reducing costs. Select from LSA, FSA, HSA, and HRA.",
+  "describedBy": "joinforma.com",
   "investors": [
     "ribbit-capital"
   ],

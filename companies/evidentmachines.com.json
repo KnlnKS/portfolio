@@ -2,6 +2,7 @@
   "name": "Evident Machines",
   "status": "active",
   "description": "Autonomous labs for electrical engineering",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

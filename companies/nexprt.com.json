@@ -2,6 +2,7 @@
   "name": "Nexprt",
   "status": "active",
   "description": "Nexprt is a cross border US/Asia B2B marketplace targeting design first categories such as home and decor.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Abstract",
-  "description": "Abstract started from a question. Specifically, \"Why don't designers have proper version control?\" And so our first product was born: a tool to manage, version, and document design files in one place.",
+  "description": "Abstract",
+  "describedBy": "abstract.app",
   "investors": [
     "first-round"
   ],

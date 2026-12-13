@@ -1,6 +1,8 @@
 {
   "name": "Galileo",
   "status": "acquired",
+  "description": "Galileo is a machine learning data intelligence platform for data scientists working with unstructured data.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

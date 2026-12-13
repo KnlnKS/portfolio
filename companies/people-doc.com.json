@@ -2,6 +2,7 @@
   "name": "PeopleDoc",
   "status": "acquired",
   "description": "Cloud-based HR service delivery platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

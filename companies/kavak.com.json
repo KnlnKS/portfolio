@@ -2,6 +2,7 @@
   "name": "Kavak",
   "status": "active",
   "description": "KAVAK is an online platform that offers insight into buying and selling used cars.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "founders-fund",

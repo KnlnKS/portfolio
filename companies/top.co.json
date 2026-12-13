@@ -1,5 +1,7 @@
 {
   "name": "TOP Group",
+  "description": "Powerful Toolkit to Build on TON",
+  "describedBy": "top.co",
   "investors": [
     "ribbit-capital"
   ],

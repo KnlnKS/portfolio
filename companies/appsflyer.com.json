@@ -1,7 +1,8 @@
 {
   "name": "AppsFlyer",
   "status": "acquired",
-  "description": "AppsFlyer helps brands make good choices for their business and their customers through innovative, privacy-preserving measurement, analytics, fraud protection, and engagement technologies.",
+  "description": "AppsFlyer helps brands make good choices for their business and their customers through innovative, privacy-preserving measurement, analytics, fraud protection, and engagement technologies. Built on the idea that brands can increase customer privacy while providing exceptional experiences, AppsFlyer empowers thousands of creators and 8,000+technology partners to create better, more meaningful customer relationships.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ]

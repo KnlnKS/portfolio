@@ -1,7 +1,8 @@
 {
   "name": "ServiceNow",
   "status": "public",
-  "description": "ServiceNow is a digital workflow engine that increases productivity by simplifying work. Its suite of products make it easy to predict, prioritize and proactively manage work.",
+  "description": "Digital workflows that let employees work the way they want to.",
+  "describedBy": "greylock",
   "investors": [
     "sequoia",
     "greylock"

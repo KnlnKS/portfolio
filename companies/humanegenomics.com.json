@@ -1,7 +1,8 @@
 {
   "name": "Humane Genomics",
   "status": "active",
-  "description": "A platform to make artificial viruses as cancer therapeutics.",
+  "description": "Platform for developing synthetic viruses that can reprogram cells",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

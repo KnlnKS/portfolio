@@ -2,6 +2,7 @@
   "name": "LunaBill",
   "status": "active",
   "description": "AI Voice callers for healthcare billing teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

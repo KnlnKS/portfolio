@@ -1,7 +1,8 @@
 {
   "name": "CodeSecure",
   "status": "acquired",
-  "description": "CodeSecure specializes in creating software assurance tools and advanced cybersecurity solutions. The company's focus is on protecting embedded mission-critical devices from both failures and cyber-attacks.",
+  "description": "CodeSecure is a global provider of application security testing (AST) solutions used by the world’s most security conscious organizations to detect, measure, analyze and resolve vulnerabilities for software they develop or use. CodeSecure products enable rapid DevSecOps deployments while also securing their software supply chains.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

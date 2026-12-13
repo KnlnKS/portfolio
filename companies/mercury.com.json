@@ -1,7 +1,8 @@
 {
   "name": "Mercury",
   "status": "active",
-  "description": "Mercury is a financial technology company that connects start ups and SMBs seamlessly to banking services.",
+  "description": "Building full-stack banking for startups.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sequoia",
     "a16z",

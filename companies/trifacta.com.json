@@ -2,6 +2,7 @@
   "name": "Trifacta",
   "status": "acquired",
   "description": "AI-powered data cleaning and preparation platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

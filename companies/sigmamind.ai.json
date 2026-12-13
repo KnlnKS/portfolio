@@ -2,6 +2,7 @@
   "name": "SigmaMind AI",
   "status": "active",
   "description": "Voice AI platform purpose-built for contact centers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

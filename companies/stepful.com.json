@@ -2,6 +2,7 @@
   "name": "Stepful",
   "status": "active",
   "description": "Healthcare Workforce Training System",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

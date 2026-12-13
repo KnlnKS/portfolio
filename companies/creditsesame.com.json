@@ -1,6 +1,7 @@
 {
   "name": "Credit Sesame",
   "description": "Credit Sesame helps people take control of their credit and save money with smarter loans.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

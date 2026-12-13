@@ -2,6 +2,7 @@
   "name": "HealthSherpa",
   "status": "active",
   "description": "Private sector Healthcare.gov.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

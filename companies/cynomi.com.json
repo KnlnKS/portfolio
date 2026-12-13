@@ -1,7 +1,8 @@
 {
   "name": "Cynomi",
   "status": "active",
-  "description": "Cynomi offers an AI-driven platform that automates risk and compliance assessments, streamlining the workflow for virtual Chief Information Security Officers (vCISOs).",
+  "description": "The intelligence layer for MSP, MSSP and vCISO security, compliance and advisory. CISO Intelligence runs every client's program and grows security revenue.",
+  "describedBy": "cynomi.com",
   "investors": [
     "insight-partners"
   ],

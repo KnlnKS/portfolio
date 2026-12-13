@@ -1,7 +1,8 @@
 {
   "name": "soona",
   "status": "active",
-  "description": "Producing high-quality content virtually for e-commerce merchants.",
+  "description": "Soona allows you to create, manage, and optimize product content for all your listings and channels.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "bain-capital-ventures",
     "union-square-ventures"

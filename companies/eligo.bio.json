@@ -1,6 +1,7 @@
 {
   "name": "Eligo Bioscience",
-  "description": "Eligobiotics is a developer of antibiotics intended to treat microbiome precision and bacteria-associated diseases.",
+  "description": "Eligo Bioscience is deploying in vivo gene editing technologies against microbiome targets to address diseases with high unmet needs.",
+  "describedBy": "eligo.bio",
   "investors": [
     "khosla-ventures"
   ],

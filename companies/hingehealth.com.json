@@ -1,7 +1,8 @@
 {
   "name": "Hinge Health",
   "status": "public",
-  "description": "Hing Health provides digital healthcare alternatives for treating musculoskeletal pain. It offers wearable motion sensors, an application platform, and access to physical therapists, physicians, and health coaches.",
+  "description": "Hinge Health offers virtual physical therapy and more for joints, muscles, pelvic health, and migraine pain. Check your eligibility to get started.",
+  "describedBy": "hingehealth.com",
   "investors": [
     "insight-partners",
     "bessemer",

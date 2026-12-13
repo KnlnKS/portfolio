@@ -1,7 +1,8 @@
 {
   "name": "Caucus",
   "status": "inactive",
-  "description": "AI CRM for Government",
+  "description": "Caucus helps government employees work more efficiently with AI-powered tools that integrate across existing systems.",
+  "describedBy": "usecaucus.com",
   "investors": [
     "y-combinator"
   ]

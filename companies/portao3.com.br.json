@@ -2,6 +2,7 @@
   "name": "Portão 3",
   "status": "active",
   "description": "We are the frictionless way for companies to make payments.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

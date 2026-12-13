@@ -1,6 +1,7 @@
 {
   "name": "Candex",
   "description": "Vendor management and payment platform for enterprise procurement teams.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "LiveKit",
   "description": "LiveKit makes it easy to build live audio or video experiences into your mobile app, game or website.",
+  "describedBy": "redpoint",
   "investors": [
     "index-ventures",
     "redpoint"

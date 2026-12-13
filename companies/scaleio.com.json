@@ -2,6 +2,7 @@
   "name": "ScaleIO",
   "status": "acquired",
   "description": "Ultra-scalable data storage system.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

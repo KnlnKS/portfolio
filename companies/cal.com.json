@@ -1,6 +1,7 @@
 {
   "name": "Cal.com",
-  "description": "Tired of the email tennis when scheduling a meeting? Cal.com is the scheduling platform that is open-source, white-label, privacy-first and developer friendly.",
+  "description": "The highest-rated scheduling system that helps you grow your business and better find time.",
+  "describedBy": "cal.com",
   "investors": [
     "obvious-ventures"
   ],

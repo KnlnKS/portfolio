@@ -2,6 +2,7 @@
   "name": "Canopi",
   "status": "inactive",
   "description": "API to measure and eliminate carbon emissions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

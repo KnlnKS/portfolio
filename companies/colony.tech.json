@@ -2,6 +2,7 @@
   "name": "Colony",
   "status": "active",
   "description": "Long-range drone network for world data collection",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Dezerv",
   "status": "active",
   "description": "Investment advisory and portfolio management platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

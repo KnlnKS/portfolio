@@ -2,6 +2,7 @@
   "name": "Zippi",
   "status": "active",
   "description": "Payment Platform for LatAm Micro and Small Businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

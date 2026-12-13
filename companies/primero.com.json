@@ -1,6 +1,8 @@
 {
   "name": "Primero",
   "status": "active",
+  "description": "The AI Transformation Company of Latin America.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Pecan AI",
   "status": "active",
   "description": "Pecan helps business intelligence, operations, and revenue teams predict mission-critical outcomes.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "gv"

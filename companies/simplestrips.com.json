@@ -2,6 +2,7 @@
   "name": "Simple Strips",
   "status": "inactive",
   "description": "Low-cost blood glucose test strips scanned with a smartphone camera…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

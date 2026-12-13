@@ -2,6 +2,7 @@
   "name": "SnapRoute",
   "status": "acquired",
   "description": "Open source network stack for the enterprise.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "norwest"

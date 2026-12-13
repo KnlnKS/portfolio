@@ -1,7 +1,8 @@
 {
   "name": "Keybase.io",
   "status": "acquired",
-  "description": "Keybase is working hard to bring all the promise of public key cryptography to regular people.",
+  "description": "Keybase is for keeping everyone's chats and files safe, from families to communities to companies. MacOS, Windows, Linux, iPhone, and Android.",
+  "describedBy": "keybase.io",
   "investors": [
     "a16z"
   ]

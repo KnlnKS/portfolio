@@ -2,6 +2,7 @@
   "name": "Siftly",
   "status": "active",
   "description": "Get your brand discovered and recommended by ChatGPT",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

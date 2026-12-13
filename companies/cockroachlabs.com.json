@@ -1,7 +1,8 @@
 {
   "name": "Cockroach Labs",
   "status": "active",
-  "description": "Cockroach Labs provides a cloud-native, distributed SQL database for critical enterprise applications.",
+  "description": "Cockroach is the company behind CockroachDB, an open-source, distributed SQL database.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "index-ventures",

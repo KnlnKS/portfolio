@@ -1,7 +1,8 @@
 {
   "name": "Bringg",
   "status": "active",
-  "description": "Bringg is the delivery management platform market leader, serving over 800 customers globally.",
+  "description": "Bringg is the world’s last-mile performance engine, built to help retailers and logistics providers deliver new economies of scale.",
+  "describedBy": "bringg.com",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

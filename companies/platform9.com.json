@@ -1,6 +1,7 @@
 {
   "name": "Platform9",
-  "description": "Platform9 is a leader in simplifying enterprise private clouds. Our flagship product, Private Cloud Director, turns existing infrastructure into a full-featured private cloud.",
+  "description": "Platform9 enables freedom in cloud computing for enterprises that need the ability to run private, edge or hybrid clouds.",
+  "describedBy": "redpoint",
   "investors": [
     "menlo-ventures",
     "redpoint"

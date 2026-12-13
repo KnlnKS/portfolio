@@ -2,6 +2,7 @@
   "name": "Snowman Logistics",
   "status": "public",
   "description": "Integrated temperature-controlled logistics service provider.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

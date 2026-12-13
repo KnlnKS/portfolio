@@ -2,6 +2,7 @@
   "name": "Sentiyen",
   "status": "active",
   "description": "Conversational AI assistants using your knowledge",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

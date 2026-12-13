@@ -2,6 +2,7 @@
   "name": "Bluestone",
   "status": "public",
   "description": "Retailer of fine jewelry and accessories",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

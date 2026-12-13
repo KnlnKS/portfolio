@@ -1,6 +1,8 @@
 {
   "name": "Kensho",
   "status": "acquired",
+  "description": "Kensho Technologies, an S&P Global company, provides AI infrastructure, ML and NLP building blocks, and data retrieval solutions powering trusted agentic workflows in business and finance. Explore the Kensho LLM-ready API, core capabilities like Kensho Extract, and our industry-leading AI research.",
+  "describedBy": "kensho.com",
   "investors": [
     "general-catalyst",
     "gv"

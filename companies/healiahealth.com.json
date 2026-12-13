@@ -2,6 +2,7 @@
   "name": "Healia",
   "status": "active",
   "description": "Modern health insurance for dual income families",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

@@ -2,6 +2,7 @@
   "name": "Covestor",
   "status": "acquired",
   "description": "Covestor is an online investment management platform.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

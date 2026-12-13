@@ -2,6 +2,7 @@
   "name": "Ease Health",
   "status": "active",
   "description": "Vertical operating system for behavioral health, including EHR, RCM, and AI solutions",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

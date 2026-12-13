@@ -1,7 +1,8 @@
 {
   "name": "Alchemy",
   "status": "active",
-  "description": "Alchemy is building a web3 operating system and developer platform that helps developers build on modern blockchains.",
+  "description": "Alchemy is blockchain development made easy.",
+  "describedBy": "redpoint",
   "investors": [
     "a16z",
     "lightspeed",

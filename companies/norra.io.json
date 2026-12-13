@@ -2,6 +2,7 @@
   "name": "Norra",
   "status": "active",
   "description": "The AI equipment manager for post-acute care",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

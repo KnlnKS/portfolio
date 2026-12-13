@@ -1,7 +1,8 @@
 {
   "name": "Pretzel AI",
   "status": "active",
-  "description": "AI tooling",
+  "description": "Building cutting-edge artificial intelligence products",
+  "describedBy": "withpretzel.com",
   "investors": [
     "y-combinator"
   ],

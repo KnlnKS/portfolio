@@ -2,6 +2,7 @@
   "name": "Makani Science",
   "status": "active",
   "description": "Reinventing respiration monitoring",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

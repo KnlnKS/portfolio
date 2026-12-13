@@ -2,6 +2,7 @@
   "name": "GoComm",
   "status": "inactive",
   "description": "Mobile communications platform for teams working on live events",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

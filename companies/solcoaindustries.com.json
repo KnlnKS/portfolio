@@ -1,7 +1,8 @@
 {
   "name": "Solcoa",
   "status": "active",
-  "description": "Making rare earth metals in America",
+  "description": "Solcoa makes the rare earth metals behind every electric motor, generator, and speaker on Earth",
+  "describedBy": "felicis",
   "investors": [
     "bain-capital-ventures",
     "felicis"

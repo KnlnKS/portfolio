@@ -1,7 +1,8 @@
 {
   "name": "Pinecone",
   "status": "active",
-  "description": "Pinecone develops a vector database that makes it easy to connect company data with generative AI models.",
+  "description": "Pinecone makes it easy to build high-performance AI applications with its managed, cloud-native vector database and simple API.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures",

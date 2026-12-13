@@ -2,6 +2,7 @@
   "name": "Circle Medical",
   "status": "active",
   "description": "Modern primary care via video and in-person",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

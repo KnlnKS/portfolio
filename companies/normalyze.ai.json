@@ -1,7 +1,8 @@
 {
   "name": "Normalyze",
   "status": "acquired",
-  "description": "Normalyze is an agentless scanning platform that continuously discovers sensitive data and access paths to it from other resources across all your cloud environments.",
+  "description": "Normalyze is a pioneering provider of cloud data security solutions helping customers secure their data, applications, identities and infrastructure across public clouds.",
+  "describedBy": "battery-ventures",
   "investors": [
     "lightspeed",
     "battery-ventures"

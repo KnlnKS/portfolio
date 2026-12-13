@@ -1,7 +1,8 @@
 {
   "name": "Kunduz",
   "status": "active",
-  "description": "Kunduz provides instant answers to students' questions and makes…",
+  "description": "A 24/7 homework app for students to get expert help in math and science",
+  "describedBy": "kunduz.com",
   "investors": [
     "y-combinator"
   ],

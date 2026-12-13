@@ -1,7 +1,8 @@
 {
   "name": "Short Story",
   "status": "active",
-  "description": "Modern ecommerce for petite women",
+  "description": "Curated styles for the modern petite woman. Discover high quality fashion, tailored to your petite frame, delivered to your door.",
+  "describedBy": "shortstorybox.com",
   "investors": [
     "y-combinator"
   ],

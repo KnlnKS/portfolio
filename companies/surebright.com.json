@@ -2,6 +2,7 @@
   "name": "SureBright",
   "status": "active",
   "description": "Apple Care-like warranty program for every retailer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Birch Biosciences",
   "status": "active",
   "description": "We recycle plastic using engineered enzymes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

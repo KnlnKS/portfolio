@@ -2,6 +2,7 @@
   "name": "Aorato",
   "status": "acquired",
   "description": "Enterprise security solutions for Active Directory protection",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

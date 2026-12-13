@@ -1,7 +1,8 @@
 {
   "name": "Warp",
   "status": "active",
-  "description": "Warp is the AI-native employee management platform for ambitious companies. Payroll, compliance, and benefits that handle themselves so founders keep building and HR focuses on people. Built for speed as you scale.",
+  "description": "Warp is an AI-native employee management platform that automates core people operations across payroll, HRIS, benefits administration and IT management.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "y-combinator"

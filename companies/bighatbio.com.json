@@ -2,6 +2,7 @@
   "name": "BigHat Biosciences",
   "status": "active",
   "description": "Better biologics faster, via ML-guided multi-parameter optimization and de novo design",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "8vc"

@@ -2,6 +2,7 @@
   "name": "Brainbase Labs",
   "status": "active",
   "description": "Internal agent infrastructure for enterprise",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

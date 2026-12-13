@@ -2,6 +2,7 @@
   "name": "Xero",
   "status": "public",
   "description": "Cloud accounting software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

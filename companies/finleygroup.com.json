@@ -1,6 +1,7 @@
 {
   "name": "The Finley Group",
   "description": "Helps growing companies access debt capital by streamlining due diligence, ensuring compliance, and automating capital provider reporting.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

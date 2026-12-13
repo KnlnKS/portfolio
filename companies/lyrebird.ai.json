@@ -2,6 +2,7 @@
   "name": "Lyrebird.ai",
   "status": "acquired",
   "description": "Lyrebird offers a new generation of speech synthesis technologies for developers.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

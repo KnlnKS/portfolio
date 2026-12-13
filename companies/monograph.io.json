@@ -1,5 +1,7 @@
 {
   "name": "Monograph",
+  "description": "Take control of your firm's financial health with an easy-to-use budget tracking solution built for architecture, landscape, and interior firms.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

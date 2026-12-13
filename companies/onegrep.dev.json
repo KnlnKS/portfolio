@@ -2,6 +2,7 @@
   "name": "OneGrep",
   "status": "active",
   "description": "AI Agent for DevOps Workflow Automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

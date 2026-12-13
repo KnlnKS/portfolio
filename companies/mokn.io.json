@@ -1,6 +1,7 @@
 {
   "name": "MokN",
-  "description": "MokN offers the first real technical response to ID theft, ingeniously using Active Identity Recovery.",
+  "description": "Phish-back your credentials from attackers using contextualized deceptive technology.",
+  "describedBy": "mokn.io",
   "investors": [
     "gv"
   ],

@@ -2,6 +2,7 @@
   "name": "SoFi",
   "status": "public",
   "description": "A leader in marketplace lending",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

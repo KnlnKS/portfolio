@@ -2,6 +2,7 @@
   "name": "Sisyphus Labs",
   "status": "active",
   "description": "Dori, the super-agent that works like you",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

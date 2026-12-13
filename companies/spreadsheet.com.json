@@ -1,6 +1,7 @@
 {
   "name": "Spreadsheet.com",
-  "description": "Spreadsheet.com is a collaborative work management system now owned by Veeva Systems and no longer available as a public service.",
+  "description": "Spreadsheet.com was an online spreadsheet that worked like a database and project manager. Here is what it was, who built it, and a video of it in action.",
+  "describedBy": "spreadsheet.com",
   "investors": [
     "first-round"
   ],

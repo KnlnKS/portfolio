@@ -1,6 +1,8 @@
 {
   "name": "LiveIntent",
   "status": "acquired",
+  "description": "LiveIntent is a smarter way to market and advertise in email. The LiveIntent platform helps over 450 brands deliver marketing and advertising messages to over 117MM unique, engaged people each month, in emails sent by 750 top US publishers and brands to their loyal subscribers.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

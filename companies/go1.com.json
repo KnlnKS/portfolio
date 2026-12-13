@@ -1,7 +1,8 @@
 {
   "name": "GO1",
   "status": "active",
-  "description": "Go1 makes it easy for organisations to learn, with the world’s most comprehensive online library of learning resources.",
+  "description": "A learning platform that enables you to train your staff or customers.",
+  "describedBy": "y-combinator",
   "investors": [
     "salesforce-ventures",
     "y-combinator"

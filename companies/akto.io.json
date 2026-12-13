@@ -1,7 +1,8 @@
 {
   "name": "Akto",
   "status": "active",
-  "description": "Plug and play API security",
+  "description": "Akto is a platform for securing APIs and assists in quickly discovering APIs, running tests, and identifying business logic weaknesses.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

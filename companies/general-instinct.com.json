@@ -2,6 +2,7 @@
   "name": "General Instinct",
   "status": "active",
   "description": "Deployment infrastructure for Physical AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

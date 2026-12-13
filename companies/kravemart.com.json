@@ -2,6 +2,7 @@
   "name": "Krave Mart",
   "status": "active",
   "description": "Grocery Delivery in Pakistan",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

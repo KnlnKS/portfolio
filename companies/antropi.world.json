@@ -2,6 +2,7 @@
   "name": "Antropi Robotics",
   "status": "active",
   "description": "Autonomous factories that turn designs into metal parts, in days",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

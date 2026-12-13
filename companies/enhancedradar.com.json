@@ -1,7 +1,8 @@
 {
   "name": "Enhanced Radar",
   "status": "active",
-  "description": "AI systems for aviation",
+  "description": "Know more, sooner. Make better decisions. Enhanced Radar builds AI systems that give aviation professionals real-time operational insight.",
+  "describedBy": "enhancedradar.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Alude",
   "status": "active",
-  "description": "We offer free software that automates bureaucracy for real-estate…",
+  "description": "Gestão de aluguel, análise de ficha, assinatura eletrônica, captação de imóveis e mais. O sistema para imobiliária que seu negócio precisa. Teste grátis!",
+  "describedBy": "alude.com.br",
   "investors": [
     "y-combinator"
   ],

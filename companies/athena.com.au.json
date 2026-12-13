@@ -1,7 +1,8 @@
 {
   "name": "Athena",
   "status": "active",
-  "description": "Athena is on a mission to save Australians a whole lot of money and help pay off their home loan faster.",
+  "description": "Athena is on a mission to save Australians a whole lot of money and help pay off their home loan faster. Athena was founded in June 2017 by Nathan Walsh and Michael Starkey to revolutionise the home loan industry and make it better in every way. Athena built an innovative digital home loan platform to",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

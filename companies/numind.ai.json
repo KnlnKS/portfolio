@@ -2,6 +2,7 @@
   "name": "NuMind",
   "status": "active",
   "description": "The LLM provider for Document Extraction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

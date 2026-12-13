@@ -2,6 +2,7 @@
   "name": "FrontRow",
   "status": "active",
   "description": "FrontRow is a learning and community platform focused on creative arts and sports that enables everyone to pursue their passions.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

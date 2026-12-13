@@ -1,7 +1,8 @@
 {
   "name": "PhysicsX",
   "status": "active",
-  "description": "PhysicsX is a physical AI company on a mission to accelerate innovation and overhaul what engineering and manufacturing look like today.",
+  "description": "PhysicsX specializes in using advanced physics simulations for industrial applications.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "nventures",

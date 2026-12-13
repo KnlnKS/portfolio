@@ -1,7 +1,8 @@
 {
   "name": "United Dwelling",
   "status": "active",
-  "description": "United Dwelling is on a mission to build high-quality, affordable homes for all. We deliver on this promise with an innovative solution: transforming garages and backyards into beautiful, smartly-designed rental homes.",
+  "description": "United Dwelling is on a mission to build high-quality, affordable homes for all. We deliver on this promise with an innovative solution: transforming garages and backyards into beautiful, smartly-designed rental homes. By rethinking how homeowners utilize their property, we can make a profound and positive change in communities by adding more housing, while giving owners an opportunity to increase their property value and earn additional income.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

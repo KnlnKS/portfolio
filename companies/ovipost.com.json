@@ -2,6 +2,7 @@
   "name": "Ovipost",
   "status": "inactive",
   "description": "Automated insect farming",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Care.com",
   "status": "public",
   "description": "The largest online care destination in the world",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

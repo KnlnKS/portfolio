@@ -2,6 +2,7 @@
   "name": "Velvet",
   "status": "active",
   "description": "Expressive conversational AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

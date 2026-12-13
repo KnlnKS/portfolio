@@ -1,6 +1,7 @@
 {
   "name": "Auxilius",
   "description": "Helping biotechs bring therapeutics to market faster by managing clinical trial R&D spend",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

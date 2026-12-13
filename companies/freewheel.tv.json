@@ -1,6 +1,8 @@
 {
   "name": "FreeWheel",
   "status": "acquired",
+  "description": "FreeWheel gives enterprise-level media companies the infrastructure they need to create scaled, profitable content businesses in the new media landscape.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

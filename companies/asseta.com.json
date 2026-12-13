@@ -2,6 +2,7 @@
   "name": "Asseta",
   "status": "active",
   "description": "Sourcing marketplace for semiconductor fab spare parts.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

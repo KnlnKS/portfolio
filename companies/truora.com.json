@@ -1,7 +1,8 @@
 {
   "name": "Truora",
   "status": "active",
-  "description": "Reliable background checks & fraud prevention tools for Latin America.",
+  "description": "Safe solutions in background checks and identity theft detection",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

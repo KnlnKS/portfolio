@@ -2,6 +2,7 @@
   "name": "Maverix",
   "status": "acquired",
   "description": "Ready-to-cook food solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

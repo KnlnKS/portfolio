@@ -1,7 +1,8 @@
 {
   "name": "Hashnode",
   "status": "active",
-  "description": "Hashnode is a free content creation platform that enables developers to create a full-fledged & optimized blog mapped to their custom domain for free.Using Hashnode gives you a huge advantage: Google and other search…",
+  "description": "Content creation platform for developers",
+  "describedBy": "accel",
   "investors": [
     "salesforce-ventures",
     "accel"

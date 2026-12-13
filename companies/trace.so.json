@@ -2,6 +2,7 @@
   "name": "Trace",
   "status": "active",
   "description": "Context-aware orchestration between humans and AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

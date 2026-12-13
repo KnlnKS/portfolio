@@ -1,7 +1,8 @@
 {
   "name": "Titan",
   "status": "active",
-  "description": "Titan operates as an AI holding company focused on transforming IT services through its augmented AI platform.",
+  "description": "Titan acquires and grows owner-run managed service providers, bringing a sales engine, operational support, and purpose-built technology to each business.",
+  "describedBy": "titanmsp.ai",
   "investors": [
     "general-catalyst",
     "8vc"

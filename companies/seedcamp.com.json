@@ -1,5 +1,7 @@
 {
   "name": "Seedcamp",
+  "description": "Seedcamp is the world’s best connected international seed investment network and Europe’s leading micro-seed investment and mentoring programme.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Variant",
   "status": "active",
-  "description": "Creative intelligence",
+  "description": "Enter an idea for an app or site and see endless design options just by scrolling.",
+  "describedBy": "variant.com",
   "investors": [
     "y-combinator"
   ],

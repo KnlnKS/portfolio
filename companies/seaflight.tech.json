@@ -2,6 +2,7 @@
   "name": "Seaflight Technologies",
   "status": "active",
   "description": "We make the world's most efficient aircraft",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

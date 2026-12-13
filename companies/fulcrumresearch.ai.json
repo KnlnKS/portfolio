@@ -2,6 +2,7 @@
   "name": "Fulcrum",
   "status": "active",
   "description": "The agentic debugger for AI systems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

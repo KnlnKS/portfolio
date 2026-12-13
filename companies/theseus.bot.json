@@ -2,6 +2,7 @@
   "name": "Theseus Robotics",
   "status": "active",
   "description": "Humanoids to restock retail shelves & pick orders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

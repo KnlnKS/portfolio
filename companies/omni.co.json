@@ -1,6 +1,7 @@
 {
   "name": "Omni Analytics",
-  "description": "Omni is an AI analytics platform that empowers everyone—regardless of technical ability—to easily analyze data using AI, spreadsheets, SQL, or point-and-click interfaces.",
+  "description": "Omni is the only BI platform that combines the consistency of a shared data model with the freedom of SQL",
+  "describedBy": "redpoint",
   "investors": [
     "gv",
     "iconiq",

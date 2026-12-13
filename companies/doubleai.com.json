@@ -1,7 +1,8 @@
 {
   "name": "doubleAI",
   "status": "active",
-  "description": "Founded by Prof. Amnon Shashua and Prof. Shai Shalev-Shwartz (the CEO and CTO of Mobileye), doubleAI's mission is to develop systems capable of long, rigorous reasoning under uncertainty.",
+  "description": "doubleAI is building Artificial Expert Intelligence (AEI), focused initially on optimizing low-level code.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer",

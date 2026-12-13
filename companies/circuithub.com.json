@@ -1,7 +1,8 @@
 {
   "name": "CircuitHub",
   "status": "active",
-  "description": "On-Demand Electronics Manufacturing",
+  "description": "Rapid, low-cost manufacturing for fast-moving robotics companies.",
+  "describedBy": "circuithub.com",
   "investors": [
     "y-combinator",
     "gv"

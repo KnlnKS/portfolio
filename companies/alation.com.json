@@ -1,7 +1,8 @@
 {
   "name": "Alation",
   "status": "active",
-  "description": "Alation is the leader in enterprise data intelligence solutions including data search & discovery, data governance, data stewardship, analytics, and digital transformation.",
+  "description": "Enterprise collaborative data platform empowering enterprise employees.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "salesforce-ventures",
     "sapphire-ventures"

@@ -1,6 +1,7 @@
 {
   "name": "Until",
   "description": "Until is building the medical infrastructure to pause biological time: starting with organ-scale reversible cryopreservation, and methodically scaling to whole-body preservation.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "lux-capital"

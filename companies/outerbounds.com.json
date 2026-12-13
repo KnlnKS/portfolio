@@ -2,6 +2,7 @@
   "name": "Outerbounds",
   "status": "active",
   "description": "Outerbounds allows you to design and develop ML and data applications easily with open-source Metaflow.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

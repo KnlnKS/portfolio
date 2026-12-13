@@ -2,6 +2,7 @@
   "name": "Humand",
   "status": "active",
   "description": "All-in-one app for internal communication and HR",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Natoma",
   "status": "acquired",
-  "description": "A platform to secure, automate, and govern Non-Human Identities.",
+  "description": "A fully managed platform that enables AI agents to securely connect to enterprise data and tools.",
+  "describedBy": "norwest",
   "investors": [
     "greylock",
     "norwest"

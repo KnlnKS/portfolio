@@ -2,6 +2,7 @@
   "name": "Fabraix",
   "status": "active",
   "description": "The world's frontier hacker of AI agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

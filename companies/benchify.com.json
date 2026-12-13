@@ -2,6 +2,7 @@
   "name": "Benchify",
   "status": "active",
   "description": "Executable healthcare contracts",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

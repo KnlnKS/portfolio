@@ -2,6 +2,7 @@
   "name": "Benchmark",
   "status": "acquired",
   "description": "Decision infrastructure for investment firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

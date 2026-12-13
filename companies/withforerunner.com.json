@@ -2,6 +2,7 @@
   "name": "Forerunner",
   "status": "active",
   "description": "AI-powered operations platform for local government",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

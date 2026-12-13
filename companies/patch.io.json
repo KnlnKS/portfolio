@@ -1,7 +1,8 @@
 {
   "name": "Patch",
   "status": "active",
-  "description": "Patch is the AI-native services company that helps enterprises secure the environmental resources they need to grow sustainably.",
+  "description": "Patch is the AI-native services company for environmental markets. One platform for carbon, RECs, and SAFc — embedded experts, proprietary data, built-in AI.",
+  "describedBy": "patch.io",
   "investors": [
     "a16z",
     "coatue"

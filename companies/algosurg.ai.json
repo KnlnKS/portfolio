@@ -2,6 +2,7 @@
   "name": "AlgoSurg Inc",
   "status": "active",
   "description": "Surgical AI for medical device companies: Patient scan to robot-ready…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

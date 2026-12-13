@@ -2,6 +2,7 @@
   "name": "Community Phone Company",
   "status": "active",
   "description": "The phone that gives families peace of mind about aging parents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

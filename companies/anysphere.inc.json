@@ -1,6 +1,7 @@
 {
   "name": "Anysphere",
-  "description": "Anysphere is an artificial intelligence software company that develops Cursor, an AI-powered code editor and software development platform.",
+  "description": "Cursor is an applied research lab working on the future of programming.",
+  "describedBy": "anysphere.inc",
   "investors": [
     "thrive-capital"
   ],

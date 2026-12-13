@@ -1,7 +1,8 @@
 {
   "name": "Mark43",
   "status": "active",
-  "description": "Mark43 creates the next generation of law enforcement software that allows police to collect, manage, analyze, and share information.",
+  "description": "Mark43 offers cloud-based public safety software for law enforcement agencies.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

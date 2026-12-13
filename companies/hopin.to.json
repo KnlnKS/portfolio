@@ -2,6 +2,7 @@
   "name": "Hopin",
   "status": "acquired",
   "description": "Virtual events platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Posterous",
   "status": "acquired",
-  "description": "Dead simple blogs by email",
+  "description": "Posterous is an innovative company focused on making blogging simple.",
+  "describedBy": "redpoint",
   "investors": [
     "y-combinator",
     "redpoint"

@@ -1,7 +1,8 @@
 {
   "name": "Huntress",
   "status": "active",
-  "description": "Protect Your Endpoints, Identities, Logs, and Employees. The agentic managed security platform for peace of mind.",
+  "description": "The managed security platform for the 99%",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "kleiner-perkins",
     "sapphire-ventures"

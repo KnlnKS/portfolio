@@ -2,6 +2,7 @@
   "name": "Emote",
   "status": "active",
   "description": "Catch student behavior problems before they start.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

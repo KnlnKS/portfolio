@@ -2,6 +2,7 @@
   "name": "CashBook",
   "status": "active",
   "description": "Ramp for Indian Businesses - UPI Wallets for Employee Expenses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Raid Base",
   "status": "active",
-  "description": "Raid Base is a video game development company. The team is made of developers who actively play games and we established this studio to begin a more intimate dialogue with our players.",
+  "description": "We develop experiences that match the level of commitment and enthusiasm that connoisseur players put into the games they love.",
+  "describedBy": "raidbase.com",
   "investors": [
     "a16z"
   ],

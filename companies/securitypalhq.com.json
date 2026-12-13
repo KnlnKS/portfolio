@@ -1,6 +1,7 @@
 {
   "name": "SecurityPal",
   "description": "Completes security questionnaires for companies, blending humans and AI.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

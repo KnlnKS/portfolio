@@ -2,6 +2,7 @@
   "name": "Bud",
   "status": "acquired",
   "description": "Agent with a computer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

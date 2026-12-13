@@ -1,6 +1,7 @@
 {
   "name": "Tweed",
-  "description": "Corsa is a fintech company that develops an AI-powered operating system for compliance and risk management in regulated financial institutions and fintech businesses.",
+  "description": "Corsa is a fintech company that develops an AI-powered operating system for compliance and risk management in regulated financial institutions and fintech businesses. Its platform integrates customer identity, transaction monitoring, fraud detection, anti-money laundering, and financial risk data across traditional banking and blockchain networks. It provides AI-driven tools for alert prioritization, customer due diligence, investigations, risk assessment, and regulatory reporting.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

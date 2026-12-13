@@ -1,7 +1,8 @@
 {
   "name": "Searchlight",
   "status": "acquired",
-  "description": "Talent AI improving quality of hire",
+  "description": "Reference assessment platform for finding talent",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

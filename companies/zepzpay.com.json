@@ -2,6 +2,7 @@
   "name": "Zepz",
   "status": "active",
   "description": "International money transfer service",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

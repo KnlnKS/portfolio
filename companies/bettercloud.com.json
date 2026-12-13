@@ -2,6 +2,7 @@
   "name": "BetterCloud",
   "status": "active",
   "description": "Using zero-touch SaaS operations to empower IT to transform the employee experience, centralize data protection and maximize operational efficiency.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "accel"

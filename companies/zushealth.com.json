@@ -2,6 +2,7 @@
   "name": "Zus Health",
   "status": "active",
   "description": "Shared medical record platform providing full patient context at the point of care",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

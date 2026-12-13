@@ -2,6 +2,7 @@
   "name": "Proton",
   "status": "active",
   "description": "AI-powered sales platform for distributors",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

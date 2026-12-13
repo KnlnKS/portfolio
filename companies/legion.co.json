@@ -1,7 +1,8 @@
 {
   "name": "Legion",
   "status": "active",
-  "description": "Legion Technologies delivers the industry’s most innovative workforce management platform. It enables businesses to maximize labor efficiency and employee engagement simultaneously.",
+  "description": "AI-powered, mobile-first workforce engagement platform.",
+  "describedBy": "norwest",
   "investors": [
     "first-round",
     "norwest"

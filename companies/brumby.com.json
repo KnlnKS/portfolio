@@ -2,6 +2,7 @@
   "name": "Brumby",
   "status": "active",
   "description": "Robot Cowboys that Herd Cattle with AI Drones",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

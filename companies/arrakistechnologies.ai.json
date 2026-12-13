@@ -2,6 +2,7 @@
   "name": "Arrakis",
   "status": "active",
   "description": "Secure AI agents for the physical economy",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

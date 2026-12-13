@@ -2,6 +2,7 @@
   "name": "Hepatx",
   "status": "active",
   "description": "Replacing organ transplant with an infusion",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

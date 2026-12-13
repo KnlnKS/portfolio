@@ -2,6 +2,7 @@
   "name": "Operator.io",
   "status": "active",
   "description": "Operator.io is OpenClaw that just works",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

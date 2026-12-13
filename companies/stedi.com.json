@@ -2,6 +2,7 @@
   "name": "Stedi",
   "status": "active",
   "description": "Programmable healthcare clearinghouse and EDI platform",
+  "describedBy": "union-square-ventures",
   "investors": [
     "ribbit-capital",
     "union-square-ventures",

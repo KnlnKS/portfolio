@@ -1,7 +1,8 @@
 {
   "name": "Laurel",
   "status": "active",
-  "description": "Laurel is the work intelligence platform for professional services.",
+  "description": "AI timekeeping that grows profit and happiness",
+  "describedBy": "ivp",
   "investors": [
     "gv",
     "ivp",

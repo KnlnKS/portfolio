@@ -1,7 +1,8 @@
 {
   "name": "Corridor",
   "status": "acquired",
-  "description": "Secure AI coding at the source",
+  "description": "Secure AI Coding at the Source. Corridor accelerates AI coding by preventing security flaws before they're even written.",
+  "describedBy": "corridor.dev",
   "investors": [
     "conviction",
     "felicis"

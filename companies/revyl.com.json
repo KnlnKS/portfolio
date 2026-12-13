@@ -2,6 +2,7 @@
   "name": "Revyl",
   "status": "active",
   "description": "Verification infrastructure for cloud agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

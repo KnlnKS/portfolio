@@ -1,7 +1,8 @@
 {
   "name": "Omanta",
   "status": "active",
-  "description": "A research lab for one",
+  "description": "A personal research lab built around your biology, your options, and what comes next.",
+  "describedBy": "omanta.com",
   "investors": [
     "y-combinator"
   ],

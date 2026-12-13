@@ -2,6 +2,7 @@
   "name": "Kairos",
   "status": "active",
   "description": "The most performant trading terminal for prediction markets.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

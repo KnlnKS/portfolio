@@ -1,5 +1,7 @@
 {
   "name": "Atlar",
+  "description": "Atlar is the AI-native treasury platform behind Lovable, Mangopay, and Tide. Manage cash, payments, forecasting, and investments in one place, with AI agents.",
+  "describedBy": "atlar.com",
   "investors": [
     "index-ventures"
   ],

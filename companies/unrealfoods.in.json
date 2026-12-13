@@ -1,6 +1,7 @@
 {
   "name": "Unreal Foods",
   "description": "Unreal Foods identifies breakout food & beverage concepts around the world and brings them to India with operational excellence, cultural sensitivity, and a strong creator-led growth engine.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

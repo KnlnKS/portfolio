@@ -1,6 +1,7 @@
 {
   "name": "House of X",
   "description": "House of X is a creator commerce company which leverages technology to help creators launch, build and scale their own D2C brands.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

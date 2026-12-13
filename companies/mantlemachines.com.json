@@ -2,6 +2,7 @@
   "name": "Mantle Machines",
   "status": "active",
   "description": "The pit crew for machines and robots.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

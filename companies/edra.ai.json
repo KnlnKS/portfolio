@@ -1,6 +1,7 @@
 {
   "name": "Edra",
-  "description": "Edra creates, deploys and updates executable knowledge for AI agents in the enterprise.",
+  "description": "Edra studies your operations, turns your team's tribal knowledge into SOPs, and powers AI agents that execute them - all from the data you already have.",
+  "describedBy": "8vc",
   "investors": [
     "sequoia",
     "8vc"

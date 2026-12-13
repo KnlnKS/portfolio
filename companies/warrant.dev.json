@@ -2,6 +2,7 @@
   "name": "Warrant",
   "status": "acquired",
   "description": "Authorization and access control as a service.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

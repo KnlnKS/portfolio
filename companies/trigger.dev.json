@@ -2,6 +2,7 @@
   "name": "Trigger.dev",
   "status": "active",
   "description": "Build and deploy fully‑managed AI agents and workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

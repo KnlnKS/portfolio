@@ -2,6 +2,7 @@
   "name": "Karbon Card",
   "status": "active",
   "description": "Corporate Card solution for Indian businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

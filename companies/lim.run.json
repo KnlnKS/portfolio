@@ -2,6 +2,7 @@
   "name": "Limrun",
   "status": "active",
   "description": "Extend cloud sandboxes with iOS, Android and more",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

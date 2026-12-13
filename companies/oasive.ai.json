@@ -1,7 +1,8 @@
 {
   "name": "Oasive",
   "status": "active",
-  "description": "Credit research for bond investors",
+  "description": "Research for institutional fixed income teams: municipal credit monitoring, agency MBS prepayment analysis, and macro and rates research.",
+  "describedBy": "oasive.ai",
   "investors": [
     "y-combinator"
   ],

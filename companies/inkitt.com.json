@@ -2,6 +2,7 @@
   "name": "Inkitt",
   "status": "active",
   "description": "Hyper-personalized stories powered by AI",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "kleiner-perkins"

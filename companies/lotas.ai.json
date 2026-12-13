@@ -2,6 +2,7 @@
   "name": "Lotas",
   "status": "active",
   "description": "AI for quantitative trading",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

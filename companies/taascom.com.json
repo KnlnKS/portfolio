@@ -2,6 +2,7 @@
   "name": "Taascom",
   "status": "active",
   "description": "Business model strategy transformation for the service-based economy",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

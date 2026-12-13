@@ -1,7 +1,8 @@
 {
   "name": "Infiot",
   "status": "acquired",
-  "description": "Infiot’s mission is to break the barriers of the physical perimeter and level the playing field by bringing services for a Remote-First world to every remote user, sites, and IoT devices in a highly simple and scalable…",
+  "description": "Infiot’s mission is to break the barriers of the physical perimeter and level the playing field by bringing services for a Remote-First world to every remote user, sites, and IoT devices in a highly simple and scalable manner. Infiot has built a pioneering Intelligent Access platform, a cloud-delivered thin, wireless edge with converged connectivity, zero trust security, and AI-powered edge intelligence. Together with powerful analytics and predictive insights, Infiot has all the necessary ingredients to democratize the edge and to support the modern enterprise everywhere.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

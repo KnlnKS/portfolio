@@ -1,7 +1,8 @@
 {
   "name": "Maven",
   "status": "active",
-  "description": "Maven is the largest virtual clinic for women and family health that provides holistic care. Maven’s platform cuts costs and drives better health outcomes for parents and children alike.",
+  "description": "Maven Clinic offers virtual care for women and families, providing services from fertility to pediatrics.",
+  "describedBy": "general-catalyst",
   "investors": [
     "sequoia",
     "general-catalyst",

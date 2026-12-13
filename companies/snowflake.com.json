@@ -1,7 +1,8 @@
 {
   "name": "Snowflake",
   "status": "public",
-  "description": "Snowflake powers the data cloud. It is a solution for all things data: warehousing, lakes, engineering, science, application development and sharing.",
+  "description": "Snowflake is a SaaS-based cloud data warehousing platform designed to safely and efficiently store, transform, and analyze business data.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "salesforce-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Sava Trust Company",
   "status": "active",
-  "description": "Building the future of trusts",
+  "description": "We’re a chartered Nevada trust company. Every trust has a named officer, and one platform shows families, attorneys and advisors each step as it happens.",
+  "describedBy": "savatrustcompany.com",
   "investors": [
     "y-combinator"
   ],

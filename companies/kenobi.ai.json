@@ -2,6 +2,7 @@
   "name": "Kenobi",
   "status": "active",
   "description": "Personalize your landing site for each vistor, in one line of code.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

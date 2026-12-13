@@ -2,6 +2,7 @@
   "name": "ModernLoop",
   "status": "active",
   "description": "ModernLoop helps teams automate and streamline recruiting operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "accel"

@@ -2,6 +2,7 @@
   "name": "Synvivia",
   "status": "active",
   "description": "Synvivia applies chemical control over cell behavior",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

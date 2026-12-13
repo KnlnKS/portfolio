@@ -2,6 +2,7 @@
   "name": "Haplotype Labs",
   "status": "active",
   "description": "Personalized prevention using genetics and AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

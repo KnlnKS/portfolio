@@ -2,6 +2,7 @@
   "name": "FinSynth",
   "status": "active",
   "description": "Co-pilot of public market professionals",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

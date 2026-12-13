@@ -1,7 +1,8 @@
 {
   "name": "nsave",
   "status": "active",
-  "description": "nsave offers trusted offshore USD, EUR and GBP accounts for people from countries with unstable economies and high inflation.",
+  "description": "Trusted $€£ accounts abroad for people from unstable economies.",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator"

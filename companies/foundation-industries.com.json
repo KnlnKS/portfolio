@@ -2,6 +2,7 @@
   "name": "Foundation Industries",
   "status": "active",
   "description": "We supply hard tech companies with critical components.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

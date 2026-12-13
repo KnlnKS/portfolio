@@ -1,6 +1,7 @@
 {
   "name": "Nuitee",
   "description": "Infrastructure APIs tailored for the travel sector",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

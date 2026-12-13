@@ -2,6 +2,7 @@
   "name": "Remy",
   "status": "inactive",
   "description": "Making it simpler for medical clinics to work with insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

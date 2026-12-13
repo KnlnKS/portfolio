@@ -2,6 +2,7 @@
   "name": "Relaw",
   "status": "active",
   "description": "AI Legal OS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

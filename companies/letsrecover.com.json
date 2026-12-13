@@ -2,6 +2,7 @@
   "name": "Recover",
   "status": "active",
   "description": "Government-funded online addiction treatment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Smashgg",
   "status": "acquired",
   "description": "eSports tournament organization platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

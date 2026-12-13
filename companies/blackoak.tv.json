@@ -2,6 +2,7 @@
   "name": "BlackOakTV",
   "status": "inactive",
   "description": "A video subscription platform serving black viewers and creators.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

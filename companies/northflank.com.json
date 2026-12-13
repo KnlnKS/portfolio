@@ -1,6 +1,7 @@
 {
   "name": "Northflank",
   "description": "Deploying and scaling any workload, on any cloud, with a unified developer platform.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

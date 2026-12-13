@@ -1,7 +1,8 @@
 {
   "name": "Entropik",
   "status": "active",
-  "description": "Entropik is an online emotion intelligence SaaS platform that helps brands measure the cognitive and emotional responses of consumers by using artificial intelligence and machine learning to track user activation and…",
+  "description": "Decode is a user research and consumer research platform with AI research agents. Run UX, consumer, creative and shopper studies with real people.",
+  "describedBy": "entropik.io",
   "investors": [
     "bessemer"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "DataSift (MediaSift Inc.)",
+  "description": "DataSift Inc. is the platform the powers the social economy, enabling companies to aggregate, filter and extract insights from the billions of public social conversations on Twitter, leading social networks and millions of other sources. DataSift provides access to both real-time and historical social data to uncover insights and trends that relate to brands, businesses, financial markets, news and public opinion. Key investors include Insight Venture Partners, Scale Venture Partners, Upfront Ventures and IA Ventures. DataSift has offices in San Francisco, New York City and Reading, U.K.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Tracecat",
   "status": "active",
   "description": "Open-source agentic security automation platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Didero",
-  "description": "Didero is the AI execution layer for physical spend. Our AI agents sit on top of your ERP, turn demand and inventory signals into purchasing action, and chase suppliers so your team doesn't have to.",
+  "description": "Didero is the leading agentic system for procurement: AI agents that automate sourcing, purchase orders and AP for manufacturers and distributors.",
+  "describedBy": "didero.ai",
   "investors": [
     "first-round"
   ],

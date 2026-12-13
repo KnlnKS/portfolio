@@ -2,6 +2,7 @@
   "name": "Datavolo",
   "status": "acquired",
   "description": "Datavolo is a SaaS company that allows organizations to harness the power of their unstructured data.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ]

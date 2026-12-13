@@ -2,6 +2,7 @@
   "name": "Astranis",
   "status": "active",
   "description": "Astranis builds advanced satellites for high orbits.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "lux-capital",

@@ -2,6 +2,7 @@
   "name": "Humanloop",
   "status": "acquired",
   "description": "Humanloop is the LLM evals platform for enterprises.",
+  "describedBy": "y-combinator",
   "investors": [
     "index-ventures",
     "y-combinator"

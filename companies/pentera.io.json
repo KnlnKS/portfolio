@@ -1,7 +1,8 @@
 {
   "name": "Pentera",
   "status": "active",
-  "description": "Pentera is the market leader in AI-powered Security Validation, equipping enterprises with the platform to proactively test all their cybersecurity controls against the latest cyber attacks.",
+  "description": "The Pentera Platform executes AI-driven adversarial testing in production to validate exploitability, prioritize remediation, and reduce exposure.",
+  "describedBy": "pentera.io",
   "investors": [
     "insight-partners"
   ],

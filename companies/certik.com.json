@@ -1,7 +1,8 @@
 {
   "name": "Certik",
   "status": "active",
-  "description": "CertiK is a pioneer in blockchain security, utilizing best-in-class Formal Verification and AI technology to secure and monitor blockchains, smart contracts, and Web3 apps.",
+  "description": "CertiK is a pioneer in blockchain security, utilizing best-in-class AI technology to secure and monitor blockchain protocols and smart contracts.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners",

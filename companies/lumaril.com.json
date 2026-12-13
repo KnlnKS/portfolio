@@ -1,7 +1,8 @@
 {
   "name": "Lumaril",
   "status": "active",
-  "description": "Lumaril builds software that brings artificial intelligence and automation to industrial-scale processes.",
+  "description": "Lumaril applies intelligence to increase real-world physical production.",
+  "describedBy": "lumaril.com",
   "investors": [
     "general-catalyst",
     "lux-capital",

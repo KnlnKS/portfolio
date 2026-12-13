@@ -2,6 +2,7 @@
   "name": "Odys Aviation",
   "status": "active",
   "description": "Vertical takeoff and landing aircraft for major airlines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

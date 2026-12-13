@@ -2,6 +2,7 @@
   "name": "Current",
   "status": "active",
   "description": "Run hundreds of coding agents and stay in control",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

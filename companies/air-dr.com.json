@@ -1,7 +1,8 @@
 {
   "name": "Air Doctor",
   "status": "active",
-  "description": "Air Doctor helps travelers find a doctor while abroad. Recognizing the difficulty in finding quality health care while away from home, Air Doctor simplifies the process of finding a general practitioner or specialist…",
+  "description": "Air Doctor provides a global medical network and makes it accessible for anyone looking for private medical care.",
+  "describedBy": "air-dr.com",
   "investors": [
     "lightspeed"
   ],

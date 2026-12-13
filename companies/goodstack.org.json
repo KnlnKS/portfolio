@@ -1,7 +1,8 @@
 {
   "name": "GoodStack",
   "status": "active",
-  "description": "🌎 Goodstack is on a mission to revolutionize how the world does good by connecting companies, employees, and customers to causes through the largest purpose-driven network on the planet.",
+  "description": "Goodstack is on a mission to make it easy to do good. Unlock your nonprofit's potential with our tailored software discounts and fundraising tools.",
+  "describedBy": "goodstack.org",
   "investors": [
     "general-catalyst"
   ],

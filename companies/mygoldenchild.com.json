@@ -1,6 +1,7 @@
 {
   "name": "Golden Child",
   "description": "Golden Child aims to raise the standards for pet nutrition by providing fresh, high-quality dog food.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -2,6 +2,7 @@
   "name": "Amika",
   "status": "active",
   "description": "Turn any spare computer into agent devboxes or CI runners",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

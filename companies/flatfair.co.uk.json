@@ -1,5 +1,7 @@
 {
   "name": "flatfair",
+  "description": "The home of deposit-free renting. Tenants pay a small one-off fee and landlords get up to 12 weeks' protection compared to a traditional deposit.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

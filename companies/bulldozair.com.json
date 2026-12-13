@@ -2,6 +2,7 @@
   "name": "Bulldozair",
   "status": "acquired",
   "description": "Construction management platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

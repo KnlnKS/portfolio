@@ -2,6 +2,7 @@
   "name": "Gravity Sketch",
   "status": "active",
   "description": "3D design and collaboration platform",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv"

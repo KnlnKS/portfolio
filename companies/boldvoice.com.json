@@ -2,6 +2,7 @@
   "name": "BoldVoice",
   "status": "active",
   "description": "Speech and accent coaching app for non-native English speakers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

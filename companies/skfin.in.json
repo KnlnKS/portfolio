@@ -2,6 +2,7 @@
   "name": "SK Finance",
   "status": "active",
   "description": "Financial solutions for purchasing commercial vehicles.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -2,6 +2,7 @@
   "name": "Bridge Neurotech",
   "status": "active",
   "description": "Bridge Neurotech combines world-class engineering and frontier AI models to unlock the imagination.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

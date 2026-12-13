@@ -1,7 +1,8 @@
 {
   "name": "Checkout.com",
   "status": "active",
-  "description": "Checkout.com provides the fastest, most reliable payments in more than 150 currencies, with in-country acquiring, world-class fraud filters, and reporting through one API.",
+  "description": "Boost your acceptance rate, cut processing costs, fight fraud, and create extraordinary customer experiences with Checkout.com's payment solutions.",
+  "describedBy": "checkout.com",
   "investors": [
     "insight-partners",
     "ribbit-capital",

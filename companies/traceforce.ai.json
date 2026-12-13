@@ -1,7 +1,8 @@
 {
   "name": "Traceforce",
   "status": "active",
-  "description": "CrowdStrike for AI Agents",
+  "description": "On-device AI security for browser AI, desktop apps and CLI agents. See every AI app and MCP on each device, track every tool call, and set up in 15 minutes.",
+  "describedBy": "traceforce.ai",
   "investors": [
     "y-combinator"
   ],

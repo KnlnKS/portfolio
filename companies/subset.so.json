@@ -1,5 +1,7 @@
 {
   "name": "Subset",
+  "description": "Subset is a collaborative spreadsheet on an endless canvas.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

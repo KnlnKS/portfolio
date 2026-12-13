@@ -2,6 +2,7 @@
   "name": "Tapestry",
   "status": "active",
   "description": "Onchain social app and protocol focused on generative apps",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

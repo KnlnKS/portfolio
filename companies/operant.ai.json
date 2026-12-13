@@ -2,6 +2,7 @@
   "name": "Operant",
   "status": "active",
   "description": "The runtime application protection platform",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

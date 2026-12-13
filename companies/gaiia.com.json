@@ -2,6 +2,7 @@
   "name": "gaiia",
   "status": "active",
   "description": "all-in-one operating system (OS) for telcos",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

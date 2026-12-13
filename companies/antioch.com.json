@@ -2,6 +2,7 @@
   "name": "Antioch",
   "status": "active",
   "description": "The simulation platform for physical AI.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

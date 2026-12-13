@@ -2,6 +2,7 @@
   "name": "ServiceChannel",
   "status": "acquired",
   "description": "Facilities management platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

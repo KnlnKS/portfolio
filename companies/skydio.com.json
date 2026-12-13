@@ -2,6 +2,7 @@
   "name": "Skydio",
   "status": "active",
   "description": "By leveraging breakthrough AI, Skydio creates the world's most intelligent flying machines for user by consumers, enterprises, and government customers.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "accel",

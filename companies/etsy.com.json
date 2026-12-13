@@ -1,7 +1,8 @@
 {
   "name": "Etsy",
   "status": "public",
-  "description": "E-commerce platform for buying and selling vintage and handmade goods",
+  "description": "Etsy is an online marketplace for creative products made and sold by artisanal businesses.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "accel",
     "union-square-ventures"

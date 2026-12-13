@@ -2,6 +2,7 @@
   "name": "Gas Pos",
   "status": "active",
   "description": "Modern Point of Sale for Gas Stations and Truck Stops",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

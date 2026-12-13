@@ -1,6 +1,8 @@
 {
   "name": "One Medical",
   "status": "public",
+  "description": "One Medical is committed to providing the best primary care through exceptional quality, a world-class experience, and second-to-none technology. Our highly-rated doctors take most insurance plans and are accepting new patients.",
+  "describedBy": "onemedical.com",
   "investors": [
     "gv"
   ],

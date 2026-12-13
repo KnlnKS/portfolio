@@ -1,7 +1,8 @@
 {
   "name": "Juniper Square",
   "status": "active",
-  "description": "Investment management platform",
+  "description": "Juniper Square is transforming the private funds industry with easy-to-use software that streamlines fundraising, investment administration, and investor reporting.",
+  "describedBy": "redpoint",
   "investors": [
     "ribbit-capital",
     "felicis",

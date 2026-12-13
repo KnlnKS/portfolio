@@ -2,6 +2,7 @@
   "name": "Spire Health",
   "status": "acquired",
   "description": "Remote patient monitoring for lung disease patients.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

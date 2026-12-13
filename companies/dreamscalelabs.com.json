@@ -2,6 +2,7 @@
   "name": "Dreamscale Labs",
   "status": "active",
   "description": "Cloud inference for robotics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

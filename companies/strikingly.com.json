@@ -2,6 +2,7 @@
   "name": "Strikingly",
   "status": "active",
   "description": "The easiest way to create a beautiful, mobile optimized website.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

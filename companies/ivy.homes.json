@@ -1,7 +1,8 @@
 {
   "name": "Ivy homes",
   "status": "active",
-  "description": "Ivy Homes makes instant offers to buy homes in India.",
+  "description": "We make instant offers to buy homes in India",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

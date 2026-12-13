@@ -2,6 +2,7 @@
   "name": "Alex",
   "status": "active",
   "description": "The Cursor for Xcode",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

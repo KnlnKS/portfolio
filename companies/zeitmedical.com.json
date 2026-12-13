@@ -2,6 +2,7 @@
   "name": "Zeit Medical",
   "status": "inactive",
   "description": "Immediate stroke detection at home",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

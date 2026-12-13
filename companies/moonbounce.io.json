@@ -1,7 +1,8 @@
 {
   "name": "Moonbounce",
   "status": "active",
-  "description": "The Moonbounce patented AI control engine closes the gap between intention and outcome, giving teams the real-time insight and nuanced control they need to create with conviction at any scale.",
+  "description": "Moonbounce makes the judgment calls rules can’t settle: refunds, disputes, approvals, agent actions. It learns how your team decides and answers in one call.",
+  "describedBy": "moonbounce.io",
   "investors": [
     "amplify-partners"
   ],

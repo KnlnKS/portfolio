@@ -2,6 +2,7 @@
   "name": "ShipBob",
   "status": "active",
   "description": "ShipBob is a tech-enabled 3PL that offers simple, fast, and affordable e-commerce fulfillment for direct-to-consumer brands.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "y-combinator",

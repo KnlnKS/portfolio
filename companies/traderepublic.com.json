@@ -1,7 +1,8 @@
 {
   "name": "Trade Republic",
   "status": "active",
-  "description": "Trade Republic is a technology company with a German banking license that makes capital markets accessible and affordable for everyone.",
+  "description": "Trade Republic is a European platform for commission-free mobile investing.",
+  "describedBy": "founders-fund",
   "investors": [
     "sequoia",
     "founders-fund",

@@ -1,7 +1,8 @@
 {
   "name": "Haus",
   "status": "active",
-  "description": "Haus is a marketing experimentation platform that maximizes growth through incrementality testing and efficient budget allocation, using decision science and econometrics.",
+  "description": "Make smarter enterprise marketing investments with Haus’ AI-powered causal marketing platform and expert guidance.",
+  "describedBy": "haus.io",
   "investors": [
     "insight-partners"
   ],

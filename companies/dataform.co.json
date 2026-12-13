@@ -2,6 +2,7 @@
   "name": "Dataform",
   "status": "acquired",
   "description": "Manage data in Snowflake, BigQuery, and Redshift",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

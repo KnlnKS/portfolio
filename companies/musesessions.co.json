@@ -1,7 +1,8 @@
 {
   "name": "Muse App Inc",
   "status": "active",
-  "description": "Luis Caballero, born in Oklahoma City, acquired a diverse set of self-taught skills at an early age, including music production, website development, and social media growth.",
+  "description": "Muse is a virtual music studio. Download the Muse app to record, produce, and collaborate in real-time. Join our community and make music online with any DAW.",
+  "describedBy": "musesessions.co",
   "investors": [
     "a16z"
   ],

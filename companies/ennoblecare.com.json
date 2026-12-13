@@ -2,6 +2,7 @@
   "name": "Ennoble Care",
   "status": "active",
   "description": "A home-based primary care, palliative care, and hospice service provider.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

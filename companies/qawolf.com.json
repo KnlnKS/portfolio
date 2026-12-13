@@ -1,7 +1,8 @@
 {
   "name": "QA Wolf",
   "status": "active",
-  "description": "QA Wolf gets engineering teams to 80% automated E2E test coverage, fast - and keeps it there.",
+  "description": "The end-to-end automated testing platform for web apps",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "threshold-ventures",
     "scale-venture-partners"

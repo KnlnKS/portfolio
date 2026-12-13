@@ -1,7 +1,8 @@
 {
   "name": "Boostly",
   "status": "active",
-  "description": "Premier growth platform for restaurants",
+  "description": "Boostly turns every in-person guest into a text club member, a Google review and a repeat visit, with employee tap cards and gamified text marketing.",
+  "describedBy": "boostly.com",
   "investors": [
     "y-combinator"
   ],

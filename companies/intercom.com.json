@@ -1,7 +1,8 @@
 {
   "name": "Intercom",
   "status": "acquired",
-  "description": "Customer messaging and support platform combining chat, help center, and AI agents.",
+  "description": "Intercom is a fundamentally new way for internet businesses to communicate with customers, personally, at scale.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "craft-ventures",

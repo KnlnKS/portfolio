@@ -1,7 +1,8 @@
 {
   "name": "Theta Lake",
   "status": "active",
-  "description": "Theta Lake provides security and compliance for modern collaboration platforms using frictionless integrations with Cisco Webex, Microsoft Teams, RingCentral, Zoom, and more.",
+  "description": "Theta Lake provides compliance and security for modern collaboration platforms.",
+  "describedBy": "battery-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

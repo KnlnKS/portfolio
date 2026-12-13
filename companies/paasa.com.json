@@ -2,6 +2,7 @@
   "name": "Paasa",
   "status": "active",
   "description": "Invest in Global Stocks, ETFs, and Strategies from India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "ENGIE Insight Services",
+  "description": "Ecova is a total energy and sustainability management company. The company's purpose with respect to energy consumption is to see more, save more and sustain more for clients. Using insights based on consumption, cost and carbon footprint data spanning thousands of utilities, hundreds of thousands of business sites and millions of households, Ecova provides fully managed, technology-optimized solutions for saving resources, which in turn increase returns, lower risks, and enhance reputations. Ecova is the combination of three industry leaders: Cadence Network, Advantage IQ and Ecova. In 2011, the combined companies changed their name to Ecova.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Popcorn",
   "status": "active",
   "description": "AI-powered video platform",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

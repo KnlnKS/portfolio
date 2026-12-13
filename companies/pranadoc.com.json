@@ -2,6 +2,7 @@
   "name": "Prana",
   "status": "active",
   "description": "An AI primary care doctor in your pocket",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Plazza",
   "status": "active",
   "description": "Online pharmacy",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

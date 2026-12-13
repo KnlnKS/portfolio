@@ -2,6 +2,7 @@
   "name": "Webflow",
   "status": "active",
   "description": "Professional website design and publishing platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "accel"

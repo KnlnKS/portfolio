@@ -2,6 +2,7 @@
   "name": "Latent",
   "status": "active",
   "description": "Automated post-training for LLMs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

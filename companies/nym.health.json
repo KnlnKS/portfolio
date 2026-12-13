@@ -1,7 +1,8 @@
 {
   "name": "NYM",
   "status": "active",
-  "description": "Nym’s team is working to enable fully automated, efficient and transparent revenue cycle management for healthcare providers.",
+  "description": "Nym is a NLU based autonomous medical coding technology that enables healthcare facilities to optimize their revenue cycle processes.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer",

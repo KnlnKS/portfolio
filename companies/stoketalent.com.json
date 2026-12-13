@@ -1,6 +1,8 @@
 {
   "name": "Stoke Talent",
   "status": "acquired",
+  "description": "On-demand talent management platform that meets the needs of today's rapidly changing market.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

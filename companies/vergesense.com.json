@@ -1,7 +1,8 @@
 {
   "name": "VergeSense",
   "status": "active",
-  "description": "AI-Powered Building Management",
+  "description": "VergeSense Meridian is the Workplace AI platform that unifies all signals into live forecasts, scenario models, and automation—future-proofing your workplace.",
+  "describedBy": "vergesense.com",
   "investors": [
     "y-combinator",
     "scale-venture-partners"

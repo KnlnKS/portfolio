@@ -2,6 +2,7 @@
   "name": "Infinia",
   "status": "active",
   "description": "Move money programmatically - built for developers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

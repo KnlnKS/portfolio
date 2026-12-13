@@ -1,5 +1,7 @@
 {
   "name": "Sybase",
+  "description": "SAP acquired Sybase in 2010 to drive forward the realization of its in-memory computing vision.",
+  "describedBy": "sybase.com",
   "investors": [
     "kleiner-perkins"
   ],

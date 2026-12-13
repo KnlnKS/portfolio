@@ -2,6 +2,7 @@
   "name": "MovingLake",
   "status": "active",
   "description": "Realtime Data Connectors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

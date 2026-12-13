@@ -2,6 +2,7 @@
   "name": "Zynq",
   "status": "acquired",
   "description": "Office management platform that optimizes your hybrid workplace",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

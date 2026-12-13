@@ -1,6 +1,7 @@
 {
   "name": "Folio",
   "description": "Folio is a financial operations platform tailored for the hospitality sector that simplifies complex back-office processes, enabling properties to gain a competitive edge.",
+  "describedBy": "thrive-capital",
   "investors": [
     "thrive-capital"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Telepath",
   "description": "Telepath is a new kind of social network.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

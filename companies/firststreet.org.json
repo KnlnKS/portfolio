@@ -1,7 +1,8 @@
 {
   "name": "First Street",
   "status": "active",
-  "description": "First Street develops climate risk analytics software that models the financial impact of physical climate hazards on properties and infrastructure.",
+  "description": "We exist to make the connection between climate and financial risk at scale for financial institutions, companies and governments.",
+  "describedBy": "firststreet.org",
   "investors": [
     "general-catalyst"
   ],

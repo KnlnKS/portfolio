@@ -1,6 +1,7 @@
 {
   "name": "Akkio",
   "description": "Improving how to build and deploy AI with business data—without coding.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

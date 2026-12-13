@@ -1,6 +1,8 @@
 {
   "name": "Bugsnag",
   "status": "acquired",
+  "description": "Unlock performance & error monitoring for your application with BugSnag. Monitor, analyze, and optimize in real time to ensure a seamless user experience.",
+  "describedBy": "bugsnag.com",
   "investors": [
     "gv"
   ]

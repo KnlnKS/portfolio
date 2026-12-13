@@ -2,6 +2,7 @@
   "name": "teaBOT",
   "status": "active",
   "description": "A robot that makes tea!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

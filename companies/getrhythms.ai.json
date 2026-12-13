@@ -2,6 +2,7 @@
   "name": "Rhythms",
   "status": "active",
   "description": "AI operating system to enhance enterprise productivity",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

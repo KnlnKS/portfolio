@@ -1,7 +1,8 @@
 {
   "name": "SnapLogic",
   "status": "active",
-  "description": "SnapLogic provides a platform for enterprise cloud and big data integration.",
+  "description": "SnapLogic provides a platform for enterprise cloud and big data integration. The company's Intelligent Integration Platform accelerates data and process flow across applications, databases, data warehouses, big data streams, and IoT deployments. Whether on-premises or in the cloud. It also enables the unification of multiple endpoints, including SaaS, ERP applications, APIs, data warehouses, big data, and “things” – all on a single platform.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

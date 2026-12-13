@@ -1,7 +1,8 @@
 {
   "name": "Bannerman",
   "status": "inactive",
-  "description": "Security Guard Company Marketplace",
+  "description": "Bannerman books security guards anywhere in the US by matching each request with a licensed, insured local guarding company. For events or ongoing coverage.",
+  "describedBy": "bannerman.com",
   "investors": [
     "y-combinator"
   ]

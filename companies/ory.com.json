@@ -1,7 +1,8 @@
 {
   "name": "ORY",
   "status": "active",
-  "description": "With tens of thousands of active projects, and billions of identities managed across its open-source and managed environments, Ory is on a mission to redefine what it means to secure digital identities (Customers,…",
+  "description": "Ory delivers identity and access management (IAM) for applications, enterprises, and AI agents. Cloud-native, API-first, and self-hostable.",
+  "describedBy": "ory.com",
   "investors": [
     "insight-partners"
   ],

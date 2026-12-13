@@ -2,6 +2,7 @@
   "name": "Orca Aerospace",
   "status": "active",
   "description": "AI satellite operators that live onboard the vehicle",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

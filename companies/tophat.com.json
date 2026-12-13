@@ -1,7 +1,8 @@
 {
   "name": "Top Hat",
   "status": "active",
-  "description": "We’re revolutionizing higher education. Intuitive teaching tools. Interactive textbooks. Actionable insights. Top Hat is purpose-built to make learning engaging, accessible, and connected, wherever learning takes place.",
+  "description": "Transform your course with Top Hat. Engage students with in-class polls, quizzes, and discussions, AI-powered assistance, and personalized content. Learn more!",
+  "describedBy": "tophat.com",
   "investors": [
     "felicis",
     "union-square-ventures"

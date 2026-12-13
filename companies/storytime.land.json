@@ -1,6 +1,7 @@
 {
   "name": "Storytime",
   "description": "Create and share visual novels",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

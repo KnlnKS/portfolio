@@ -2,6 +2,7 @@
   "name": "Lumius",
   "status": "active",
   "description": "Fast, smart, accessible 3D ultrasound that anyone can use",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

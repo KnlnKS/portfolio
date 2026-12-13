@@ -1,7 +1,8 @@
 {
   "name": "Aerones",
   "status": "active",
-  "description": "Robotics for wind turbine maintenance.",
+  "description": "Robotic wind turbine service company offering maintenance, inspection and repairs worldwide. Reduce downtime and improve the efficiency of your wind park",
+  "describedBy": "aerones.com",
   "investors": [
     "y-combinator"
   ],

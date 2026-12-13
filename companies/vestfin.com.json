@@ -2,6 +2,7 @@
   "name": "Vest",
   "status": "acquired",
   "description": "Bringing wider access to financial derivatives.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

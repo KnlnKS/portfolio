@@ -2,6 +2,7 @@
   "name": "Mass Magnetics",
   "status": "active",
   "description": "USA-made magnetics for robotics and defense.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

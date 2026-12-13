@@ -2,6 +2,7 @@
   "name": "HENRY",
   "status": "active",
   "description": "We train AI engineers and connect them with companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

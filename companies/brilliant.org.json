@@ -2,6 +2,7 @@
   "name": "Brilliant",
   "status": "active",
   "description": "Brilliant helps people excel in STEM, in less time, with more purpose and joy",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

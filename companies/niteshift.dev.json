@@ -1,7 +1,8 @@
 {
   "name": "Niteshift",
   "status": "active",
-  "description": "The full-stack cloud for coding agents.",
+  "description": "Niteshift is the full-stack cloud for coding agents, giving every agent a real environment to run, verify, and ship its work.",
+  "describedBy": "amplify-partners",
   "investors": [
     "greylock",
     "amplify-partners"

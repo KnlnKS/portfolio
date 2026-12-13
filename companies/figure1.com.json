@@ -2,6 +2,7 @@
   "name": "Figure 1",
   "status": "acquired",
   "description": "Figure1 is a network of healthcare professionals sharing images and other content.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

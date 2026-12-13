@@ -1,6 +1,7 @@
 {
   "name": "Worktrace AI",
   "description": "Worktrace AI is built by AI engineers and researchers from OpenAI, Microsoft, Google DeepMind, MIT, and Meta, with a goal to enable seamless agentic transformation within enterprises.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

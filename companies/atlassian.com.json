@@ -2,6 +2,7 @@
   "name": "Atlassian",
   "status": "public",
   "description": "Collaboration, development, and issue tracking software for teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

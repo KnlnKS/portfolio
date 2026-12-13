@@ -1,6 +1,7 @@
 {
   "name": "Bitterroot Bio",
   "description": "Harnessing the power of immunotherapy to develop and deliver transformative medicines for patients with cardiovascular disease",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

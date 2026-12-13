@@ -1,6 +1,7 @@
 {
   "name": "Rhoda",
-  "description": "Redefining robotic intelligence",
+  "description": "Provider of a foundational model for robotics based in San Jose, California. The company is currently operating in Stealth Mode.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "nventures"

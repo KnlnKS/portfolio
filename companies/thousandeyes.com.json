@@ -1,7 +1,8 @@
 {
   "name": "ThousandEyes",
   "status": "acquired",
-  "description": "ThousandEyes is an internet performance and digital experience monitoring company that arms everyone—engineers, teams, developers and end users—with instant insights across all connected devices within an organization.",
+  "description": "ThousandEyes empowers businesses to see, understand, and improve the experience for every user and every application over any network.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "sequoia",
     "salesforce-ventures",

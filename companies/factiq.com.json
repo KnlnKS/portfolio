@@ -2,6 +2,7 @@
   "name": "FactIQ",
   "status": "active",
   "description": "Economic and financial intel for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Openhouse",
   "status": "active",
   "description": "Social learning platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Waymark",
   "status": "active",
   "description": "Community-based and virtual-first clinical care for rising risk Medicaid patients",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "lux-capital"

@@ -1,6 +1,7 @@
 {
   "name": "Particle Health",
   "description": "Particle Health is an API designed for healthcare innovators that gives access to vital medical data.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

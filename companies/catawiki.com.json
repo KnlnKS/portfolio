@@ -2,6 +2,7 @@
   "name": "Catawiki",
   "status": "active",
   "description": "Online catalogue and auction house for collectibles",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

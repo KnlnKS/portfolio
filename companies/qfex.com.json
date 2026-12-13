@@ -1,7 +1,8 @@
 {
   "name": "QFEX",
   "status": "active",
-  "description": "QFEX is the 24/7 exchange for traditional financial markets. We let you trade US equities, commodities, and FX pairs with (or without) leverages of up to 50x.",
+  "description": "QFEX is the first exchange that brings 24/7, high frequency direct trading to confident investors, without the need for a broker.",
+  "describedBy": "qfex.com",
   "investors": [
     "general-catalyst",
     "y-combinator"

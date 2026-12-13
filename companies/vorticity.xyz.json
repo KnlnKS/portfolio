@@ -2,6 +2,7 @@
   "name": "Vorticity",
   "status": "active",
   "description": "The Fastest Scientific Computing Platform on the Planet",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

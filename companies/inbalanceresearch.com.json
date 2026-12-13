@@ -2,6 +2,7 @@
   "name": "inBalance",
   "status": "acquired",
   "description": "Electricity price forecasts for energy storage, ev charging, etc.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

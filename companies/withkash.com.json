@@ -2,6 +2,7 @@
   "name": "Kash",
   "status": "acquired",
   "description": "We are fixing how money works.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

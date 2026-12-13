@@ -1,7 +1,8 @@
 {
   "name": "Anchorage",
   "status": "active",
-  "description": "Anchorage Digital is a regulated crypto platform that provides institutions with integrated financial services and infrastructure solutions.",
+  "description": "Anchorage is a premier digital asset platform for institutions.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "khosla-ventures",

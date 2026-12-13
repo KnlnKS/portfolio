@@ -2,6 +2,7 @@
   "name": "Deepgram",
   "status": "active",
   "description": "Making voice AI conversations actually conversational",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

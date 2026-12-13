@@ -1,7 +1,8 @@
 {
   "name": "Diode",
   "status": "active",
-  "description": "Automate circuit board design using AI",
+  "description": "Ship hardware, fast. Automate circuit board manufacturing, from design to delivery.",
+  "describedBy": "diode.computer",
   "investors": [
     "a16z",
     "y-combinator"

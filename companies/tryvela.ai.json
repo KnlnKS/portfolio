@@ -2,6 +2,7 @@
   "name": "Vela",
   "status": "active",
   "description": "AI Recruiting Coordinator for Executive Search",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

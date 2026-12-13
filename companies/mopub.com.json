@@ -2,6 +2,7 @@
   "name": "MoPub",
   "status": "acquired",
   "description": "Mobile monetization platform for publishers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

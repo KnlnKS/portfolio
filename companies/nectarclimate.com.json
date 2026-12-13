@@ -2,6 +2,7 @@
   "name": "Nectar",
   "status": "active",
   "description": "Manage energy cost & usage with AI for facility & sustainability teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

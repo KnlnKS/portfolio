@@ -1,7 +1,8 @@
 {
   "name": "Inovalon",
   "status": "active",
-  "description": "Inovalon is a leading technology company that combines advanced cloud-based data analytics and data-driven intervention platforms to achieve meaningful impact in clinical and quality outcomes, utilization, and financial…",
+  "description": "A technology company combining data analytics and targeted interventions to achieve meaningful impact across the healthcare landscape.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

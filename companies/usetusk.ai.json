@@ -2,6 +2,7 @@
   "name": "Tusk",
   "status": "inactive",
   "description": "AI agent that generates unit and integration tests",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

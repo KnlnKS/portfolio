@@ -2,6 +2,7 @@
   "name": "Superunit",
   "status": "active",
   "description": "Faster, more profitable background checks with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

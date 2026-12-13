@@ -1,7 +1,8 @@
 {
   "name": "Rupa Health",
   "status": "acquired",
-  "description": "Rupa Health makes root cause medicine accessible to all, starting with a specialty lab ordering and diagnostics platform. Rupa Health was acquired by Fullscript in October 2024.",
+  "description": "Order, track & get results from 30+ lab companies in one place.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "bessemer",
     "union-square-ventures",

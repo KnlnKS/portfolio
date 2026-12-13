@@ -1,6 +1,7 @@
 {
   "name": "Datica",
   "description": "Software to securely connect third-party products with major EMR products",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

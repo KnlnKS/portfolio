@@ -2,6 +2,7 @@
   "name": "Wheelys Café",
   "status": "inactive",
   "description": "Worlds smallest and friendliest café franchise. \"The Bike-Powered…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

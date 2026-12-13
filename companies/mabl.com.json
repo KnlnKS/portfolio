@@ -1,7 +1,8 @@
 {
   "name": "mabl",
   "status": "active",
-  "description": "mabl is the agentic testing platform that gives you coverage that builds itself, runs itself, and recovers itself so teams can ship at the speed of AI coding agents with confidence.",
+  "description": "mabl is the enterprise SaaS leader of intelligent test automation for quality engineering.",
+  "describedBy": "amplify-partners",
   "investors": [
     "gv",
     "amplify-partners"

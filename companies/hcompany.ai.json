@@ -2,6 +2,7 @@
   "name": "H Company",
   "status": "active",
   "description": "Outrageous AI capabilities for task automation & decision-making",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

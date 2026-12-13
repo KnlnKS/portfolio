@@ -2,6 +2,7 @@
   "name": "ThreeFlow",
   "status": "active",
   "description": "Enterprise software for employee benefits brokers and carriers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

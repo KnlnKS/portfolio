@@ -2,6 +2,7 @@
   "name": "Lindy",
   "status": "active",
   "description": "Lindy is an AI assistant that can help with all your tasks, from calendar management and email drafting to contract sending and beyond.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "battery-ventures",

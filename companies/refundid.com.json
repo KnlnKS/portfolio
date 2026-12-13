@@ -1,7 +1,8 @@
 {
   "name": "Refundid",
   "status": "active",
-  "description": "Refundid provides eCommerce customers instant refunds for their online returns.",
+  "description": "Refundid provides eCommerce customers instant refunds for their online returns. We front customers their refund even before they ship back their items and allow partner retailers up to 3 weeks to receive and inspect the return. By eliminating the current 2-3-week refund wait time for customers and placing no risk of faulty returns on our",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Oportun",
   "status": "public",
-  "description": "Consumer lending to the Hispanic community.",
+  "description": "A mission-driven, high growth financial services company serving the credit needs of the growing Hispanic market",
+  "describedBy": "ivp",
   "investors": [
     "greylock",
     "ivp"

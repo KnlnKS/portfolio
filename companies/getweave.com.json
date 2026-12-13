@@ -1,7 +1,8 @@
 {
   "name": "Weave",
   "status": "acquired",
-  "description": "Weave is a communication company helping practitioners increase and maintain their patient base by building stronger relationships. Weave became a public company in November 2021.",
+  "description": "Customer communication and payments platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "bessemer",
     "y-combinator"

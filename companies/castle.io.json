@@ -1,7 +1,8 @@
 {
   "name": "Castle",
   "status": "active",
-  "description": "Block bots & bad behavior",
+  "description": "Keep out fake accounts. Protect real ones.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator",

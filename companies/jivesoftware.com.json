@@ -2,6 +2,7 @@
   "name": "Jive Software",
   "status": "acquired",
   "description": "Jive pioneered Social Business Software combining the power of social networking, collaboration and community.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "kleiner-perkins"

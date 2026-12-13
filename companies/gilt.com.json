@@ -2,6 +2,7 @@
   "name": "Gilt Groupe",
   "status": "acquired",
   "description": "Online luxury retailer.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

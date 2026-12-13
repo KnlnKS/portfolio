@@ -2,6 +2,7 @@
   "name": "Legendary",
   "status": "acquired",
   "description": "Film, TV and comics media producer and distributor",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

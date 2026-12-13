@@ -2,6 +2,7 @@
   "name": "BotCity",
   "status": "active",
   "description": "Observability and Governance for AI-Generated Python scripts.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Daze",
   "status": "active",
   "description": "Daze is an AI-powered messaging app that focuses on creative, free-form, and customizable conversations.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures"

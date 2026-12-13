@@ -1,7 +1,8 @@
 {
   "name": "HubSpot",
   "status": "public",
-  "description": "HubSpot does away with the needle-in-the-haystack approach to targeting consumers, allowing companies to manage marketing tools with one system.",
+  "description": "HubSpot's customer platform includes all the marketing, sales, customer service, and CRM software you need to grow your business.",
+  "describedBy": "hubspot.com",
   "investors": [
     "sequoia",
     "general-catalyst",

@@ -2,6 +2,7 @@
   "name": "Confluent",
   "status": "public",
   "description": "Founded by the Apache Kafka team at LinkedIn, Confluent is a streaming data platform that helps companies access enterprise data in real time.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "index-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Verusen",
   "status": "active",
-  "description": "Verusen is a Supply Chain Intelligence company that uses AI to provide complex global supply chains visibility, digitization, and predictive inventory for materials management.",
+  "description": "Verusen's AI-powered MRO inventory optimization platform allows manufacturers to overcome traditional data issues for better MRO decisions.",
+  "describedBy": "verusen.com",
   "investors": [
     "scale-venture-partners"
   ],

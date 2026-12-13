@@ -1,6 +1,7 @@
 {
   "name": "Berry Health",
-  "description": "Berry Health is committed to unlocking healthcare in Africa and breaking stigma in health through technology.",
+  "description": "Berry Health is committed to unlocking healthcare in Africa and breaking stigma in health through technology. The company’s mission is to improve lives by treating important but underserved and stigmatised conditions, while increasing patient agency. Berry Health is a consumer health startup that offers remote diagnosis and treatment for chronic medical conditions.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Chef Robotics",
   "status": "active",
-  "description": "Chef leads transformation in food companies by increasing production volume with flexible robotics and machine learning.",
+  "description": "Chef Robotics brings intelligent, adaptable automation to food manufacturers. Scale meal assembly with robots built for the real world.",
+  "describedBy": "chefrobotics.ai",
   "investors": [
     "kleiner-perkins"
   ],

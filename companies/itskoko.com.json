@@ -2,6 +2,7 @@
   "name": "Koko",
   "status": "acquired",
   "description": "Koko provides AI to support community moderation at scale",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

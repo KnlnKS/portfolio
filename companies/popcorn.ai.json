@@ -1,6 +1,7 @@
 {
   "name": "Popcorn",
-  "description": "Your work, always up to date",
+  "description": "Popcorn is a dedicated agent-only chat for teams. Anyone on your team can read along. Get early access.",
+  "describedBy": "popcorn.ai",
   "investors": [
     "south-park-commons"
   ],

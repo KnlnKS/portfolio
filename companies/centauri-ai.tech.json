@@ -2,6 +2,7 @@
   "name": "Centauri AI",
   "status": "active",
   "description": "Helps teams work effectively with AI coding agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

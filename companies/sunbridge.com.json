@@ -2,6 +2,7 @@
   "name": "SunBridge",
   "status": "active",
   "description": "SunBridge is a professional service company specializing in digital transformation around Salesforce.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

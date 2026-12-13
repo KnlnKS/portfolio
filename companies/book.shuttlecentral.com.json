@@ -2,6 +2,7 @@
   "name": "Shuttle Central",
   "status": "active",
   "description": "Helping travel companies to sell transportation online",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

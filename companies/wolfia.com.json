@@ -2,6 +2,7 @@
   "name": "Wolfia",
   "status": "active",
   "description": "We help security, legal and sales teams answer customer questions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "LiquidMetal AI",
   "description": "LiquidMetal AI (fka Seaplane) builds your AI infused application on top of the worldclass Cloudflare infrastructure.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

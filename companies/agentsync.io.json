@@ -1,6 +1,7 @@
 {
   "name": "Agentsync",
   "description": "Compliance and licensing infrastructure for insurance carriers, brokers, and agencies.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Visibl Semiconductors",
   "status": "active",
-  "description": "Custom silicon for power electronics",
+  "description": "Visibl gives hardware companies a faster path to custom silicon — from concept to production.",
+  "describedBy": "visiblsemi.com",
   "investors": [
     "y-combinator"
   ],

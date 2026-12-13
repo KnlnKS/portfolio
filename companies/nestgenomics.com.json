@@ -2,6 +2,7 @@
   "name": "Nest Genomics",
   "status": "active",
   "description": "Software to launch and integrate genetics into clinical care",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

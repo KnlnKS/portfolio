@@ -1,6 +1,8 @@
 {
   "name": "JAMF",
   "status": "acquired",
+  "description": "The standard in Apple enterprise management.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

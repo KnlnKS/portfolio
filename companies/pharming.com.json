@@ -2,6 +2,7 @@
   "name": "Pharming Group",
   "status": "public",
   "description": "A global biopharmaceutical company developing and commercializing innovative protein replacement therapies and precision medicines to serve the unserved rare disease patient.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

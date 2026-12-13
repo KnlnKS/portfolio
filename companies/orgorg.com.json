@@ -2,6 +2,7 @@
   "name": "OrgOrg",
   "status": "active",
   "description": "Organizational productivity suite for companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

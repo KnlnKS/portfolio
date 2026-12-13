@@ -2,6 +2,7 @@
   "name": "hoop.dev",
   "status": "active",
   "description": "Code review for DevOps tasks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Galini",
   "status": "active",
   "description": "Compliance guardrails-as-a-service for AI applications",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

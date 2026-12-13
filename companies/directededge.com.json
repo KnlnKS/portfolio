@@ -2,6 +2,7 @@
   "name": "Directed Edge",
   "status": "active",
   "description": "Product recommendations.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

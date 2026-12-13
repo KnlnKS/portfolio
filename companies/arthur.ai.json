@@ -1,5 +1,7 @@
 {
   "name": "ArthurAI",
+  "description": "Arthur unites security, finance, and the teams shipping AI on one control plane for AI you can trust. Measure, monitor, and govern enterprise AI at scale.",
+  "describedBy": "arthur.ai",
   "investors": [
     "index-ventures"
   ],

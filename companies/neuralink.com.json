@@ -1,6 +1,7 @@
 {
   "name": "Neuralink",
-  "description": "Neuralink is building a brain-computer interface to restore autonomy to those with unmet medical needs today and unlock human potential tomorrow.",
+  "description": "Neuralink is developing ultra-high bandwidth brain-machine interfaces to connect humans and computers.",
+  "describedBy": "founders-fund",
   "investors": [
     "sequoia",
     "lightspeed",

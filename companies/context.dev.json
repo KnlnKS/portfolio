@@ -1,7 +1,8 @@
 {
   "name": "Context.dev",
   "status": "active",
-  "description": "Web data API for agents",
+  "description": "One API to scrape, enrich, and understand the web.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator"

@@ -1,7 +1,8 @@
 {
   "name": "Gem",
   "status": "acquired",
-  "description": "Talent engagement platform",
+  "description": "All-in-one recruiting platform that enables talent acquisition teams to find, engage, and nurture top talent",
+  "describedBy": "iconiq",
   "investors": [
     "y-combinator",
     "greylock",

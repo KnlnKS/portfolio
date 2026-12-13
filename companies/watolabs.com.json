@@ -1,7 +1,8 @@
 {
   "name": "Wato",
   "status": "active",
-  "description": "The control point for AI agents at work.",
+  "description": "Lab building environments and models for real infrastructure work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

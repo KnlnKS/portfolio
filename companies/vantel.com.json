@@ -2,6 +2,7 @@
   "name": "Vantel",
   "status": "active",
   "description": "AI Platform for Commercial Insurance Brokerages",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

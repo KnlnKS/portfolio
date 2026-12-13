@@ -2,6 +2,7 @@
   "name": "GhostEye",
   "status": "active",
   "description": "Your always-on red team.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

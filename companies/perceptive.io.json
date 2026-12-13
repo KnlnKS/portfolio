@@ -2,6 +2,7 @@
   "name": "Perceptive Technologies",
   "status": "active",
   "description": "Automated tooth cutting for dentists using imaging, AI and robotics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Alloy",
   "status": "active",
-  "description": "AI prototyping tool for product managers",
+  "description": "Simplifying all aspects of integration development.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

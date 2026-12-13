@@ -1,11 +1,10 @@
 {
   "name": "NS1",
-  "status": "active",
-  "description": "The internet and applications powering our world depend on NS1. Billions of people connect to work, school, entertainment, and healthcare and stay informed because of the company’s innovative technology.",
+  "description": "IBM NS1 Connect provides managed authoritative DNS with anycast routing and automated failover to reduce latency, improve resilience and keep apps available.",
+  "describedBy": "ns1.com",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by IBM in early 2023, and the domain forwards to ibm.com."

@@ -1,6 +1,7 @@
 {
   "name": "Nuon",
-  "description": "Nuon enables businesses to create fully managed versions of their apps that run directly in their customers’ cloud accounts through a \"Bring Your Own Cloud\" (BYOC) platform.",
+  "description": "Nuon helps you run your app on your customer's cloud.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

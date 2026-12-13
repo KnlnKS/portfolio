@@ -1,7 +1,8 @@
 {
   "name": "Sentio",
   "status": "active",
-  "description": "Sentio's mission is to accelerate DApp proliferation by bringing the best and battle-tested developer tools, infrastructure and philosophy to the crypto world.",
+  "description": "End-to-end observability platform to help you gain insights, secure assets and troubleshoot transactions for your decentralized applications.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

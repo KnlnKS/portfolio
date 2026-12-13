@@ -2,6 +2,7 @@
   "name": "Raven",
   "status": "active",
   "description": "Cybersecurity company that protects applications at runtime and prevents both known and unknown attacks in real time.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

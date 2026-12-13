@@ -1,7 +1,8 @@
 {
   "name": "Signiant",
   "status": "active",
-  "description": "Signiant's enterprise software provides people and systems with fast, reliable, secure global access to valuable media assets — regardless of storage type or location.",
+  "description": "Signiant provides secure, accelerated file-transfer software to the media and entertainment industry.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

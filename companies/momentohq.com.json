@@ -1,6 +1,7 @@
 {
   "name": "Momento",
   "description": "Making databases fast and indestructible with serverless cache.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

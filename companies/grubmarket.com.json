@@ -1,7 +1,8 @@
 {
   "name": "GrubMarket",
   "status": "active",
-  "description": "GrubMarket is an AI-powered B2B eCommerce company operating in the American food supply chain industry.",
+  "description": "AI-powered technology enabler and digital transformer of American…",
+  "describedBy": "y-combinator",
   "investors": [
     "battery-ventures",
     "y-combinator"

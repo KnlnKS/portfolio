@@ -2,6 +2,7 @@
   "name": "Neighbor",
   "status": "active",
   "description": "Neighbor is a peer-to-peer storage company that connects hosts with unused space to renters in need of affordable storage.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

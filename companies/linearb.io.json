@@ -1,7 +1,8 @@
 {
   "name": "LinearB",
   "status": "active",
-  "description": "LinearB is an engineering efficiency tool that correlates data across your tools to identify bottlenecks and automate developer workflow optimization.",
+  "description": "LinearB is software delivery intelligence for dev teams.",
+  "describedBy": "battery-ventures",
   "investors": [
     "salesforce-ventures",
     "battery-ventures"

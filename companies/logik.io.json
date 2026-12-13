@@ -1,7 +1,8 @@
 {
   "name": "Logik.io",
   "status": "acquired",
-  "description": "Logik.io is a high-performance Commerce Logic Engine, a solution enabling businesses to sell their products and services more effectively through direct sales teams and digital commerce channels with more guided,…",
+  "description": "Logik.io is a high-performance Commerce Logic Engine, a solution enabling businesses to sell their products and services more effectively through direct sales teams and digital commerce channels with more guided, flexible, and interactive selling experiences.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ]

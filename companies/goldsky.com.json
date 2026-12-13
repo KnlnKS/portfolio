@@ -1,7 +1,8 @@
 {
   "name": "Goldsky",
   "status": "active",
-  "description": "Goldsky provides real-time access to data stored on blockchains and lets developers transform, enhance, and integrate that data with real-time streams to meet their custom needs.",
+  "description": "Goldsky provides real-time, high performance indexing via subgraphs and data replication pipelines.",
+  "describedBy": "amplify-partners",
   "investors": [
     "lux-capital",
     "felicis",

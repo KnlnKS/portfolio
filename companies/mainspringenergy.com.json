@@ -2,6 +2,7 @@
   "name": "Mainspring Energy",
   "status": "active",
   "description": "Local power generation for a zero-carbon future",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

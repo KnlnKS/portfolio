@@ -1,6 +1,7 @@
 {
   "name": "Dollhouse",
   "description": "Interactive AI shows",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

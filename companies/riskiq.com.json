@@ -1,6 +1,8 @@
 {
   "name": "RiskIQ",
   "status": "acquired",
+  "description": "RiskIQ detects online threats that exploit customers and damage enterprise brands. The company discovers and continuously analyzes web and mobile assets from the user perspective to detect malware, fraud and brand infringements.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

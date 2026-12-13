@@ -2,6 +2,7 @@
   "name": "Verato",
   "status": "active",
   "description": "Verato helps healthcare enterprises maintain identity data and more accurately link customer records within and across enterprises.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

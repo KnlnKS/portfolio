@@ -1,7 +1,8 @@
 {
   "name": "Tumblr",
   "status": "acquired",
-  "description": "Tumblr is a short-form, mixed-media blogging platform focused on visuals and multimedia. Acquired by Yahoo in 2013, Tumblr attracts hundreds of millions of unique visitors who follow hundreds of millions of blogs.",
+  "description": "Tumblr is a microblogging platform and social networking website that allows users to post multimedia and other content to a short-form blog.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "insight-partners",

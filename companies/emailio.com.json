@@ -2,6 +2,7 @@
   "name": "Emailio",
   "status": "active",
   "description": "Email built for wellness",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

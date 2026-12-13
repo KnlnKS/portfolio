@@ -1,6 +1,7 @@
 {
   "name": "Amnic",
-  "description": "Amnic is a cloud cost management and engineering intelligence platform powered by context-aware AI agents.",
+  "description": "Amnic AI is a FinOps OS powered by AI agents to streamline cloud cost management and role-specific agents to automate reporting, RCA, and anomaly detection.",
+  "describedBy": "amnic.com",
   "investors": [
     "8vc"
   ],

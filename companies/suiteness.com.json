@@ -2,6 +2,7 @@
   "name": "Suiteness",
   "status": "active",
   "description": "Book guaranteed connecting rooms and suites at hotels",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

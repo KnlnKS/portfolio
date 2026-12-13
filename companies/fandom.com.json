@@ -2,6 +2,7 @@
   "name": "Fandom",
   "status": "acquired",
   "description": "Fandom runs a network of pop culture sites. Fandom was acquired in 2018 by TPG.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "ivp",

@@ -2,6 +2,7 @@
   "name": "CoArena",
   "status": "active",
   "description": "The biggest crowdsourced benchmark for Computer-Use",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Reploy",
   "status": "inactive",
   "description": "Instant, shareable staging environments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

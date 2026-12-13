@@ -2,6 +2,7 @@
   "name": "Mercator",
   "status": "inactive",
   "description": "AI-assisted data analytics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

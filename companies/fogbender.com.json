@@ -2,6 +2,7 @@
   "name": "Fogbender",
   "status": "active",
   "description": "Customer support tool purpose-built for companies that sell APIs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

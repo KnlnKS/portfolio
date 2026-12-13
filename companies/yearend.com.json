@@ -2,6 +2,7 @@
   "name": "yearend",
   "status": "active",
   "description": "Optimize your equity and taxes in real-time.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

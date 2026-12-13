@@ -2,6 +2,7 @@
   "name": "RunAnywhere",
   "status": "active",
   "description": "Inference research at the frontier. Faster, cheaper frontier models…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

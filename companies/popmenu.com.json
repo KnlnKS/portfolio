@@ -2,6 +2,7 @@
   "name": "Popmenu",
   "status": "active",
   "description": "SaaS platform for restaurants with tools that attract and engage guests",
+  "describedBy": "felicis",
   "investors": [
     "felicis",
     "salesforce-ventures"

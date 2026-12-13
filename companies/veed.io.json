@@ -1,6 +1,7 @@
 {
   "name": "VEED",
-  "description": "VEED is an AI video creation platform that enables marketers, founders, and scaling businesses to go from idea to social-ready video in minutes.",
+  "description": "Generate and edit in one workflow. Create talking heads, edit with AI, dub videos, and add subtitles — all in VEED. Built for marketers and solopreneurs",
+  "describedBy": "veed.io",
   "investors": [
     "sequoia"
   ],

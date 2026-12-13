@@ -1,6 +1,7 @@
 {
   "name": "Almanac Health",
-  "description": "Almanac Health is a research-validated clinical AI platform that brings specialist-grade knowledge to clinicians at the point of care.",
+  "description": "Ask clinical questions, explore medical evidence, and get help with everyday work. Your conversations, files, and tools together in one place.",
+  "describedBy": "almanac.chat",
   "investors": [
     "lightspeed",
     "general-catalyst"

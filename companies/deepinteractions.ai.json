@@ -2,6 +2,7 @@
   "name": "Deep Interactions",
   "status": "active",
   "description": "Multiplayer AI app builder",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

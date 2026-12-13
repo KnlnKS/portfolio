@@ -1,7 +1,8 @@
 {
   "name": "Lightrun",
   "status": "active",
-  "description": "Lightrun offers tools that enable developers to gain insights from live applications without interrupting their operations.",
+  "description": "Lightrun builds AI agents with operational context to prevent and resolve failures across your enterprise software, systems, and processes.",
+  "describedBy": "lightrun.com",
   "investors": [
     "insight-partners",
     "accel"

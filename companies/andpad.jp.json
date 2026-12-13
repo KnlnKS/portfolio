@@ -2,6 +2,7 @@
   "name": "Andpad",
   "status": "active",
   "description": "Andpad is a cloud-based construction management product allowing users in construction industry to store and use necessary documents and photos.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

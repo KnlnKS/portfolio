@@ -2,6 +2,7 @@
   "name": "Coderhouse",
   "status": "active",
   "description": "Live online courses that turn learners into builders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

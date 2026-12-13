@@ -1,7 +1,8 @@
 {
   "name": "Industrial Next",
   "status": "active",
-  "description": "Industrial Next develops the fundamental technologies for flexible and intelligent production automation, beginning with intelligent vision, for which we are jointly creating the hardware and software to work in unison.",
+  "description": "AI-defined factories for manufacturing. Industrial Next builds robotic work cells powered by proprietary foundation models without programming.",
+  "describedBy": "industrialnext.ai",
   "investors": [
     "khosla-ventures",
     "y-combinator"

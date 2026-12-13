@@ -2,6 +2,7 @@
   "name": "Gravy",
   "status": "active",
   "description": "Agents that move money, trade stocks, and file taxes.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

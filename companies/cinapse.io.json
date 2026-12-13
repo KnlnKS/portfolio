@@ -2,6 +2,7 @@
   "name": "Cinapse",
   "status": "active",
   "description": "The Operating System of Hollywood",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

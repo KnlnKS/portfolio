@@ -2,6 +2,7 @@
   "name": "OffDeal",
   "status": "active",
   "description": "AI-native investment bank for small businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "radical-ventures"

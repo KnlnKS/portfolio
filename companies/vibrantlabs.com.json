@@ -1,7 +1,8 @@
 {
   "name": "Vibrant Labs",
   "status": "active",
-  "description": "Autonomously scaling environments",
+  "description": "We are an applied research lab building novel data harvesting techniques.",
+  "describedBy": "vibrantlabs.com",
   "investors": [
     "y-combinator"
   ],

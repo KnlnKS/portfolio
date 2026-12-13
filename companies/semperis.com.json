@@ -1,7 +1,8 @@
 {
   "name": "Semperis",
   "status": "active",
-  "description": "Semperis is an enterprise identity protection company that enables organizations to quickly recover from accidental or malicious changes and disasters that compromise Active Directory, on-premises, and on-cloud.",
+  "description": "Semperis is the industry's most comprehensive Active Directory security and recovery platform, protecting hybrid AD environments from identity-based attacks.",
+  "describedBy": "semperis.com",
   "investors": [
     "insight-partners"
   ],

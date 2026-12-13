@@ -2,6 +2,7 @@
   "name": "EzDubs",
   "status": "acquired",
   "description": "Real-time speech translation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

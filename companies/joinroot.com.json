@@ -1,7 +1,8 @@
 {
   "name": "ROOT",
   "status": "public",
-  "description": "Root Insurance is a property-casualty insurtech that offers personalized, affordable coverage in an app.",
+  "description": "Root is the insurance company that’s built for consumers. Root gives users rates they earn, based on how they actually drive.",
+  "describedBy": "redpoint",
   "investors": [
     "ribbit-capital",
     "coatue",

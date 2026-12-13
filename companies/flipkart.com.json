@@ -1,7 +1,8 @@
 {
   "name": "Flipkart",
   "status": "acquired",
-  "description": "E-commerce marketplace",
+  "description": "India's largest online eCommerce website that offers over 150 million products across 80+ categories",
+  "describedBy": "iconiq",
   "investors": [
     "accel",
     "iconiq"

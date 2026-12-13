@@ -2,6 +2,7 @@
   "name": "Psylaris",
   "status": "active",
   "description": "Psychotherapy through autonomous and personalized VR-sessions.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

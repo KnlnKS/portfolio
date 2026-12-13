@@ -1,7 +1,8 @@
 {
   "name": "Mine",
   "status": "active",
-  "description": "Mine, operating through its MineOS enterprise platform, is a privacy technology and AI governance company that provides software for managing organizational data privacy, regulatory compliance, and risk.",
+  "description": "Mine automates daily privacy and compliance operations in a no-code approach, helping mid-to-large size organizations to avoid manual and repetitive tasks.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

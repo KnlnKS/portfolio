@@ -1,7 +1,8 @@
 {
   "name": "kweliTV",
   "status": "active",
-  "description": "DeShuna Spencer grew up in Memphis and developed a love for reading and storytelling from a young age.",
+  "description": "kweliTV is a Black streaming service that curates indie Black movies, documentaries, shows, kids series and live events that celebrates global Black stories.",
+  "describedBy": "kweli.tv",
   "investors": [
     "a16z"
   ],

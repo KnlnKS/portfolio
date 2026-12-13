@@ -1,7 +1,8 @@
 {
   "name": "Nutanix",
   "status": "public",
-  "description": "Founded in 2009, Nutanix is the first company to offer a radically simple compute and storage infrastructure for implementing enterprise-class virtualization without complex and expensive network storage (SAN or NAS).",
+  "description": "A global leader in cloud software and hyper-converged infrastructure solutions, making infrastructure invisible.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "lightspeed",
     "khosla-ventures",

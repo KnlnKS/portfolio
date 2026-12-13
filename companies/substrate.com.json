@@ -1,7 +1,8 @@
 {
   "name": "Substrate",
   "status": "active",
-  "description": "Substrate builds a semiconductor foundry to revitalize semiconductor production capabilities.",
+  "description": "Substrate is building America's next-generation semiconductor foundry",
+  "describedBy": "substrate.com",
   "investors": [
     "general-catalyst"
   ],

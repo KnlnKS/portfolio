@@ -2,6 +2,7 @@
   "name": "Replicas",
   "status": "active",
   "description": "Run any coding agent harness in the cloud",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

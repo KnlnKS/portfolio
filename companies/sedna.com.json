@@ -1,7 +1,8 @@
 {
   "name": "SEDNA",
   "status": "active",
-  "description": "Sedna is comprised of two products - Stream and Pulse - providing a data-driven communication platform specifically designed to transform the shipping and supply chain industry.",
+  "description": "Sedna is a data-driven communication platform built to drive profitability in Maritime.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

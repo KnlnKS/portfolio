@@ -1,6 +1,8 @@
 {
   "name": "Valsoft Corporation",
   "status": "active",
+  "description": "Valsoft acquires and develops vertical market software businesses that provide mission-critical solutions. 150+ companies. 20+ industries. 14+ countries.",
+  "describedBy": "valsoftcorp.com",
   "investors": [
     "coatue"
   ],

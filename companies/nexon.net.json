@@ -1,5 +1,7 @@
 {
   "name": "Nexon Inc",
+  "description": "Nexon is a South Korean video game developer and publisher of online games and MMORPGs. Founded in Seoul in 1994, Nexon released the world's first graphic MMORPG, The Kingdom of the Winds, in 1995. Nexon also pioneered the free-to-play and micro-transaction business model. Nexon's games include Atlantica Online, Combat Arms, Dungeon Fighter, Mabinogi, MapleStory, Vindictus, Dragon Nest and Kart Rider.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

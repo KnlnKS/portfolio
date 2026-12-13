@@ -2,6 +2,7 @@
   "name": "Wyze",
   "status": "active",
   "description": "The next generation of accessible and affordable smart home products.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

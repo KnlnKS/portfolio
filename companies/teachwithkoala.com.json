@@ -2,6 +2,7 @@
   "name": "Koala",
   "status": "active",
   "description": "Minecraft for Teachers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

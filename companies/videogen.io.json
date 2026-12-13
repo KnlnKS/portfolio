@@ -2,6 +2,7 @@
   "name": "VideoGen",
   "status": "active",
   "description": "Create professional videos in minutes with AI, online or via API",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

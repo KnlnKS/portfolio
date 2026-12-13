@@ -1,7 +1,8 @@
 {
   "name": "Bramante",
   "status": "active",
-  "description": "Life sciences reagents and software",
+  "description": "Cell culture media, standard buffers, bacterial media, and reagent stocks made in Cambridge, MA with fair upfront pricing.",
+  "describedBy": "bramantebio.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Peer",
   "status": "active",
   "description": "Your AI-native freight partner",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

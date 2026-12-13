@@ -1,7 +1,8 @@
 {
   "name": "Wandera",
   "status": "acquired",
-  "description": "Wandera pioneered the secure mobile gateway to help organizations protect their data and gain better visibility and control over their mobile data usage. Wandera was acquired by JAMF in May 2021.",
+  "description": "We help organizations succeed with Apple providing ability to manage Apple devices, connect users to resources and protect your business from cyber threats.",
+  "describedBy": "wandera.com",
   "investors": [
     "bessemer",
     "sapphire-ventures"

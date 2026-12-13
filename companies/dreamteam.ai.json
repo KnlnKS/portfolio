@@ -2,6 +2,7 @@
   "name": "Dreamteam",
   "status": "active",
   "description": "AI native customer relationship management platform for B2B sales teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

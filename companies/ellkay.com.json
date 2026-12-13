@@ -1,7 +1,8 @@
 {
   "name": "ELLKAY",
   "status": "active",
-  "description": "ELLKAY provides healthcare connectivity solutions to its clients. The company’s range of solutions includes diagnostic laboratories, EMR, PMS, ACO, and HIE.",
+  "description": "Trusted data migration, archiving, and connectivity solutions powering interoperability across the entire healthcare ecosystem.",
+  "describedBy": "ellkay.com",
   "investors": [
     "insight-partners"
   ],

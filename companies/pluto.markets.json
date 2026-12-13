@@ -2,6 +2,7 @@
   "name": "Pluto.markets",
   "status": "active",
   "description": "Modern Investment Product for 100m underserved Europeans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

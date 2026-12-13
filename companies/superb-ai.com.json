@@ -2,6 +2,7 @@
   "name": "Superb AI",
   "status": "active",
   "description": "Superb AI provides end-to-end computer vision MLOps platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

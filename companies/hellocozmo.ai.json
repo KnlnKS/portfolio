@@ -2,6 +2,7 @@
   "name": "Cozmo AI",
   "status": "active",
   "description": "End-to-end AI agents for property claims, from loss report to estimate",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

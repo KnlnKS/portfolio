@@ -1,5 +1,7 @@
 {
   "name": "BRINC",
+  "description": "BRINC is a US company developing tech in the service of public safety. Known for Drone as First Responder, indoor tactical drones and more.",
+  "describedBy": "brincdrones.com",
   "investors": [
     "index-ventures"
   ],

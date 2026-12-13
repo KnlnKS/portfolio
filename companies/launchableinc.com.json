@@ -1,6 +1,7 @@
 {
   "name": "Launchable",
-  "description": "Launchable is an intelligence platform layer for all software testing that shortens wait times for testing, speeds up, and optimizes CI pipeline efficiency to ship higher-quality software faster.",
+  "description": "Launchable is an intelligence platform layer for all software testing that shortens wait times for testing, speeds up, and optimizes CI pipeline efficiency to ship higher-quality software faster. Through machine learning in Launchable’s SaaS, developers and Dev teams can test what matters and find bugs faster, reduce risk, increase commit frequency, and decrease time-to-production, all leading to Continuous Quality. Test what matters at launchableinc.com",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

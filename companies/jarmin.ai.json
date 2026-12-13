@@ -2,6 +2,7 @@
   "name": "Jarmin",
   "status": "active",
   "description": "AI Employees for human-level roles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

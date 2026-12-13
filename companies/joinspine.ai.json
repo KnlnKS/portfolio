@@ -2,6 +2,7 @@
   "name": "Spine",
   "status": "active",
   "description": "We run benefits, payroll & compliance for startups, for free",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

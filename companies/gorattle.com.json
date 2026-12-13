@@ -1,7 +1,8 @@
 {
   "name": "Rattle",
   "status": "active",
-  "description": "Rattle allows revenueOps and CRO teams to run their entire workflows over Slack and Teams.",
+  "description": "Rattle is the only revenue orchestration platform that services all customer-facing departments across an organization. While teams continue to deal with growing tech stacks siloed in disparate ecosystems, Rattle becomes the connective tissue enabling teams of all sizes to eliminate inefficiencies and effectively update their systems bidirectionally through the channels they use most. Rattle has helped thousands of revenue leaders and employees lead more productive and predictable sales cycles. To learn more, future Rattlers can go to gorattle.com and sign up for trial.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners",

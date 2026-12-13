@@ -2,6 +2,7 @@
   "name": "Orion Security",
   "status": "active",
   "description": "Detects and prevents data loss across SaaS, email, cloud, AI tools, and endpoints using intelligent, context-aware, proprietary AI agents.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

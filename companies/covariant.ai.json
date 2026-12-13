@@ -1,12 +1,13 @@
 {
   "name": "Covariant.ai",
-  "status": "acquired",
-  "description": "Covariant is building a universal AI that allows robots to see, reason and act on the world around them.",
+  "status": "active",
+  "description": "Covariant is an AI Robotics company developing a universal AI that enables robots to see, reason, and act.",
+  "describedBy": "amplify-partners",
   "investors": [
     "index-ventures",
     "lux-capital",
     "coatue",
-    "radical-ventures",
     "amplify-partners"
-  ]
+  ],
+  "searched": "2026-12-13"
 }

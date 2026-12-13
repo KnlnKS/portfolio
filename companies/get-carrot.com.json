@@ -2,6 +2,7 @@
   "name": "Carrot Fertility",
   "status": "active",
   "description": "Customized fertility benefits for modern companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

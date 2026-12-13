@@ -1,5 +1,7 @@
 {
   "name": "Tekion",
+  "description": "The first and fastest cloud-native automotive retail platform.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

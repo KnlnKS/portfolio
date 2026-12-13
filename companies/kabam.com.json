@@ -2,6 +2,7 @@
   "name": "Kabam",
   "status": "acquired",
   "description": "Kabam develops free-to-play games for mobile devices and web platforms.",
+  "describedBy": "redpoint",
   "investors": [
     "gv",
     "redpoint"

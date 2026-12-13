@@ -2,6 +2,7 @@
   "name": "Laylo",
   "status": "active",
   "description": "The CRM powering iconic musicians and events",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

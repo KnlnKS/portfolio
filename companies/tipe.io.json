@@ -2,6 +2,7 @@
   "name": "Tipe",
   "status": "inactive",
   "description": "Open-source, customizable, headless CMS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

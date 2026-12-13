@@ -1,7 +1,8 @@
 {
   "name": "Superhuman",
   "status": "acquired",
-  "description": "Superhuman is a software platform that weaves social insights into a workflow.",
+  "description": "Superpowers, everywhere you work. Mail, Docs, and AI that work in every app and tab.",
+  "describedBy": "ivp",
   "investors": [
     "a16z",
     "coatue",

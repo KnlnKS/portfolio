@@ -2,6 +2,7 @@
   "name": "OpenFX",
   "status": "active",
   "description": "Modern FX infrastructure",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "atomico"

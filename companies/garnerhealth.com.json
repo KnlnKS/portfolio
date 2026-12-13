@@ -1,7 +1,8 @@
 {
   "name": "Garner Health",
   "status": "active",
-  "description": "Garner Health helps employers enrich employee benefits and reduce costs without changing plans or networks.",
+  "description": "Improving the quality of American healthcare",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "sequoia",
     "index-ventures",

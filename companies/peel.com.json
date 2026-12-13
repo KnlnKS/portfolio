@@ -1,6 +1,7 @@
 {
   "name": "Peel",
   "description": "Peel is the leading universal home control and video content discovery platform with 130M+ users worldwide, generating 140B+ remote commands.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

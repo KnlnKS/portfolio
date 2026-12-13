@@ -2,6 +2,7 @@
   "name": "Opsolutely",
   "status": "acquired",
   "description": "Automated deployments for software teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "The Rounds",
-  "description": "The Rounds, a psychic home manager to keep your home stocked, by refilling and delivering all the essentials and neighborhood favorites—from toilet paper to local coffee—without so much packaging waste from cardboard…",
+  "description": "The Rounds offers delivery service with zero waste by refilling empty containers.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint",
     "first-round"

@@ -2,6 +2,7 @@
   "name": "Komodor",
   "status": "active",
   "description": "Incident response tool",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "felicis"

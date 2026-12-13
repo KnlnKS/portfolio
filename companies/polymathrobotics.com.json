@@ -2,6 +2,7 @@
   "name": "Polymath Robotics",
   "status": "active",
   "description": "General Autonomy for Industrial Vehicles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

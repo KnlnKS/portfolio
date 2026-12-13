@@ -1,7 +1,8 @@
 {
   "name": "Zetwerk",
   "status": "active",
-  "description": "Zetwerk is a strategic, trusted manufacturing marketplace for industrials, aerial vehicles, defense systems, aircraft parts, renewables and solar as well as electronics and apparel.",
+  "description": "On-demand manufacturing marketplace for machine components",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

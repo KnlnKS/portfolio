@@ -1,7 +1,8 @@
 {
   "name": "Apricot",
   "status": "active",
-  "description": "Apricot is the solution for completing accurate, compliant OASIS and routine visit paperwork while employing generative AI technology to do the hard lifting so that home health nurses may focus on patient care.",
+  "description": "Apricot streamlines home health care documentation with AI, enabling clinicians to focus on patient care by reducing paperwork time. It offers a user-friendly platform that integrates seamlessly into existing workflows, improving efficiency and care quality while empowering clinicians to handle more patients effectively. Learn more at apricothealth.ai.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

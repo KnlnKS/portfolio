@@ -2,6 +2,7 @@
   "name": "Comena",
   "status": "active",
   "description": "AI agents for distributors and manufacturers to automate order entry.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

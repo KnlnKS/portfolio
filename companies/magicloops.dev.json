@@ -1,7 +1,8 @@
 {
   "name": "Magic Loops",
   "status": "active",
-  "description": "Program computers with natural language",
+  "description": "Combine LLMs and code to create simple automations",
+  "describedBy": "magicloops.dev",
   "investors": [
     "y-combinator"
   ],

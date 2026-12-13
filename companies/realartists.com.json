@@ -2,6 +2,7 @@
   "name": "Real Artists",
   "status": "inactive",
   "description": "We make a fast and native issue tracker for software projects.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

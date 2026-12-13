@@ -2,6 +2,7 @@
   "name": "JubileeTV",
   "status": "active",
   "description": "Helping families support their aging loved ones.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

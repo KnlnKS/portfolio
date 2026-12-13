@@ -2,6 +2,7 @@
   "name": "DailyDoctor",
   "status": "inactive",
   "description": "Daily telehealth care for people with COPD, CHF, hypertension, and…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Twilight",
-  "description": "Twilight is a neutral liquidity and messaging layer that enables financial institutions to move cash and collateral across blockchain networks and settlement systems.",
+  "description": "Put collateral and credit to work onchain and off, privately and around the clock.",
+  "describedBy": "twilight.co",
   "investors": [
     "sequoia"
   ],

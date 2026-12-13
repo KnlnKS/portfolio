@@ -1,7 +1,8 @@
 {
   "name": "Blank Street",
   "status": "active",
-  "description": "Blank Street is a coffee chain that offers coffee as a daily ritual that more people can enjoy, in places convenient to their lives.",
+  "description": "Blank Street is a coffee chain that offers coffee as a daily ritual that more people can enjoy, in places convenient to their lives. Its automated espresso machines consistently produce consistent coffee, allowing baristas to be more interactive and build relationships. Customers can order ahead of time using their app, streamlining their experience. Their vendors (outsourced milk and pastries) are excellent, allowing them to concentrate on the coffee.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Glimmer",
   "status": "inactive",
   "description": "AI search for massive PDFs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

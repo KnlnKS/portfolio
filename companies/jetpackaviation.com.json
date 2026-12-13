@@ -2,6 +2,7 @@
   "name": "JetPack Aviation",
   "status": "active",
   "description": "Flying motorcycles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

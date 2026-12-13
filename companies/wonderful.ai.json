@@ -1,7 +1,8 @@
 {
   "name": "Wonderful",
   "status": "active",
-  "description": "Wonderful develops an enterprise AI platform that helps organizations build, deploy, manage, and improve AI agents and applications for business workflows.",
+  "description": "Wonderful is an agentic enterprise platform using a local deployment to deliver enterprise-grade AI agents to every market and every language.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "index-ventures",

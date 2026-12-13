@@ -2,6 +2,7 @@
   "name": "OpenLake Technologies",
   "status": "active",
   "description": "OpenLake lets companies deploy models that improve in real time",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

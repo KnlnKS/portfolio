@@ -2,6 +2,7 @@
   "name": "Capacitive",
   "status": "active",
   "description": "The data gateway for agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

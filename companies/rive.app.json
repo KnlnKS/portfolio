@@ -1,7 +1,8 @@
 {
   "name": "Rive",
   "status": "active",
-  "description": "Rive is a real-time interactive design tool that allows you to design, animate, and immediately integrate your assets into any platform thanks to our open source runtimes.",
+  "description": "Behind Duolingo and Spotify Wrapped. Build 2D and 3D games, apps, and interactive UI with your coding agent and pro design and animation tools.",
+  "describedBy": "rive.app",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Port",
   "status": "active",
   "description": "Port provides an internal developer portal for the software development lifecycle and DevOps sectors.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "accel"

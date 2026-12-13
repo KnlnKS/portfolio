@@ -1,7 +1,8 @@
 {
   "name": "Chatfuel",
   "status": "active",
-  "description": "Platform to easily create chatbots to engage with audiences on…",
+  "description": "Chatfuel's AI agent replies, qualifies, books, and follows up on WhatsApp, Instagram, and Facebook — automatically. Official Meta Business Partner.",
+  "describedBy": "chatfuel.com",
   "investors": [
     "y-combinator"
   ],

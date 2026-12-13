@@ -2,6 +2,7 @@
   "name": "The Breakaway",
   "status": "active",
   "description": "The personal coach and companion for cyclists.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

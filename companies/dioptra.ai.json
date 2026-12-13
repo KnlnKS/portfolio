@@ -2,6 +2,7 @@
   "name": "Dioptra",
   "status": "acquired",
   "description": "Automated contract review with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "TreeX Robotics",
-  "description": "TreeX is bringing physical AI to the field at scale. TreeX replaces human field crews with fleets of physical AI-powered autonomous workers that perform high-skill field operations as an on-demand labor service,…",
+  "description": "TreeX is bringing physical AI to the field at scale. TreeX replaces human field crews with fleets of physical AI-powered autonomous workers that perform high-skill field operations as an on-demand labor service, regardless of terrain or ground conditions",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

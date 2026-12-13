@@ -1,6 +1,7 @@
 {
   "name": "Centricity",
-  "description": "Centricity is a SaaS-based investment management platform designed to empower finance and investment professionals in establishing independent practices.",
+  "description": "Centricity is a SaaS-based investment management platform designed to empower finance and investment professionals in establishing independent practices. It provides digital transactional capabilities and a diversified product suite, delivering a family office experience to investors across the emerging affluent, affluent, and high-net-worth categories.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

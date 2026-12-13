@@ -2,6 +2,7 @@
   "name": "Flipturn",
   "status": "active",
   "description": "Electric vehicle charging management platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

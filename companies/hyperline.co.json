@@ -1,5 +1,7 @@
 {
   "name": "Hyperline",
+  "description": "Usage-based billing and quote-to-cash for AI companies: real-time metering, credits and commits, CPQ, invoicing and revenue recognition in one platform.",
+  "describedBy": "hyperline.co",
   "investors": [
     "index-ventures"
   ],

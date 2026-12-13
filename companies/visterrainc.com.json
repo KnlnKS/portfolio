@@ -1,7 +1,8 @@
 {
   "name": "Visterra",
   "status": "acquired",
-  "description": "Visterra rationally designs more effective therapeutics and vaccines based on a groundbreaking technology platform built around a unique structural understanding of how a virus interacts with human cells.",
+  "description": "Visterra rationally designs more effective therapeutics and vaccines based on a groundbreaking technology platform built around a unique structural understanding of how a virus interacts with human cells. Visterra was acquired by Otsuka Pharmaceutical in 2018.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ]

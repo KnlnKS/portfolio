@@ -2,6 +2,7 @@
   "name": "Manifold",
   "status": "active",
   "description": "Drop-in robotic labor that works on Day 1",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

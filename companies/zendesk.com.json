@@ -2,6 +2,7 @@
   "name": "Zendesk",
   "status": "public",
   "description": "Zendesk is a service-first CRM company that builds support, sales, and customer engagement software designed to foster better customer relationships.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint",
     "ivp"

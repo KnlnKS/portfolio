@@ -2,6 +2,7 @@
   "name": "Smyte",
   "status": "acquired",
   "description": "Smyte stops bad actors on social networks and marketplaces.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Orchard Robotics",
   "status": "acquired",
-  "description": "Orchard Robotics develops an operating system that enables precision agriculture driven by robots and AI. Its camera systems and computer vision software gather precise data for the visible fruit on any tree.",
+  "description": "Orchard Robotics develops an operating system that enables precision agriculture driven by robots and AI. Its camera systems and computer vision software gather precise data for the visible fruit on any tree. It is utilized by growers, packers, and marketers to manage crop load and supply chains.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ]

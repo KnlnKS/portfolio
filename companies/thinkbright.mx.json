@@ -1,7 +1,8 @@
 {
   "name": "Bright",
   "status": "active",
-  "description": "Sunrun for the developing world",
+  "description": "Solar panel systems for the developing world",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis",

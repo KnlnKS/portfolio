@@ -2,6 +2,7 @@
   "name": "Structured Labs",
   "status": "inactive",
   "description": "The publishing layer for the agentic internet",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

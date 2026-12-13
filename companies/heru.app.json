@@ -1,7 +1,8 @@
 {
   "name": "Heru",
   "status": "active",
-  "description": "Tax Automation Infrastructure",
+  "description": "¿Trabajas por tu cuenta o en Uber, DiDi o Rappi? heru conecta tu RFC y presenta tus declaraciones cada mes. Automático, y con contador si lo necesitas.",
+  "describedBy": "heru.app",
   "investors": [
     "y-combinator"
   ],

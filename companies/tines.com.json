@@ -2,6 +2,7 @@
   "name": "Tines",
   "status": "active",
   "description": "Tines is an automation platform designed to allow security teams to automate repetitive manual tasks.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "accel",

@@ -2,6 +2,7 @@
   "name": "Zefchain",
   "status": "active",
   "description": "Linera is the power of decentralization for everyone, everywhere. It is a multi-chain infrastructure designed for highly scalable web3 applications.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

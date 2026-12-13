@@ -2,6 +2,7 @@
   "name": "Risklytics",
   "status": "active",
   "description": "Insurance for Frontier Tech",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

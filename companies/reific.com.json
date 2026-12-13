@@ -2,6 +2,7 @@
   "name": "Reific",
   "status": "active",
   "description": "RL environments for superhuman reasoning over time",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

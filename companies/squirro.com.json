@@ -1,7 +1,8 @@
 {
   "name": "Squirro",
   "status": "active",
-  "description": "Squirro marries data from any source with your intent, and your context to intelligently augment decision-making – right when you need it!",
+  "description": "Enterprise AI search and agents on what your company knows, from SharePoint to SAP. Every answer shows its source. Agents check with you before they act.",
+  "describedBy": "squirro.com",
   "investors": [
     "salesforce-ventures"
   ],

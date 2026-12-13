@@ -1,7 +1,8 @@
 {
   "name": "Cure.Fit",
   "status": "active",
-  "description": "Health and fitness, all in one",
+  "description": "Digital and offline health and fitness experiences",
+  "describedBy": "accel",
   "investors": [
     "south-park-commons",
     "accel"

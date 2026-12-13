@@ -1,7 +1,8 @@
 {
   "name": "Hootsuite",
   "status": "active",
-  "description": "Hootsuite offers tools to schedule posts, monitor brand mentions, and track audience sentiment across numerous social networks and review websites.",
+  "description": "Social media marketing and management platform",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

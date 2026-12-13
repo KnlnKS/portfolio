@@ -1,6 +1,7 @@
 {
   "name": "Eagle",
-  "description": "Eagle exists to reenergize the engineering profession. We build software that helps civil, structural, and MEP engineers design critical infrastructure at 10x speed.",
+  "description": "The U.S. wants to build but can’t. Eagle partners with exceptional firms to put frontier technology in the hands of the engineers who need it most.",
+  "describedBy": "eagleeng.com",
   "investors": [
     "lightspeed"
   ],

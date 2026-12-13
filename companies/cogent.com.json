@@ -2,6 +2,7 @@
   "name": "Cogent",
   "status": "active",
   "description": "Building autonomous agents that close the execution gap in cybersecurity",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "greylock"

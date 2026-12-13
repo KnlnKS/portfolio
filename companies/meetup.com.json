@@ -2,6 +2,7 @@
   "name": "Meetup",
   "status": "acquired",
   "description": "Meetup brings people together in thousands of cities to do what they want to do in life",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

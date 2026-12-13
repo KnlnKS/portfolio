@@ -2,6 +2,7 @@
   "name": "Platfora",
   "status": "acquired",
   "description": "Platfora is the first company to harness the potential of Hadoop so that any business user can explore, interact with, and derive insight from massive data sets, and all via an intuitive and dynamic interface.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "battery-ventures"

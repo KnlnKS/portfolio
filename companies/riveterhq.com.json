@@ -1,7 +1,8 @@
 {
   "name": "Riveter",
   "status": "active",
-  "description": "Turn the web into structured data",
+  "description": "Riveter finds and structures data from the web using AI agents. Describe what you need and get a finished, structured dataset through a single API.",
+  "describedBy": "riveterhq.com",
   "investors": [
     "y-combinator"
   ],

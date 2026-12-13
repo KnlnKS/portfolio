@@ -1,6 +1,7 @@
 {
   "name": "Cosmos",
-  "description": "Your space for inspiration.",
+  "description": "Your space for inspiration",
+  "describedBy": "cosmos.so",
   "investors": [
     "gv"
   ],

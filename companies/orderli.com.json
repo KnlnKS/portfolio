@@ -1,7 +1,8 @@
 {
   "name": "Orderli",
   "status": "active",
-  "description": "Square for Europe",
+  "description": "Ordering system for any venue: QR at the table, a self-service kiosk or your own webshop. Orders go straight to your POS or printer. Book a demo.",
+  "describedBy": "orderli.com",
   "investors": [
     "y-combinator"
   ],

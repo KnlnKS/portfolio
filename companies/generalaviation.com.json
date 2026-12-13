@@ -2,6 +2,7 @@
   "name": "General Aviation Company",
   "status": "active",
   "description": "Fixing air traffic control with remote towers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

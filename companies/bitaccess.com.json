@@ -2,6 +2,7 @@
   "name": "Bitaccess",
   "status": "acquired",
   "description": "We make bitcoin simple.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Dexter",
   "status": "active",
   "description": "Spend Intelligence for Complex Enterprises",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

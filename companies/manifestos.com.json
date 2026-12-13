@@ -1,7 +1,8 @@
 {
   "name": "Manifest o.s.",
   "status": "active",
-  "description": "Manifest OS is a legal technology company that provides infrastructure and operational support for law firms through a centralized platform and AI-based tools.",
+  "description": "AI-native law firm replacing billable hours with fixed-fee prices",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "menlo-ventures",
     "kleiner-perkins"

@@ -2,6 +2,7 @@
   "name": "Tuxebo",
   "status": "inactive",
   "description": "Online marketplace for equipment rental",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

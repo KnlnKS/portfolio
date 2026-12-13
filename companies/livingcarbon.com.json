@@ -1,7 +1,8 @@
 {
   "name": "Living Carbon",
   "status": "active",
-  "description": "maximizing biomass on low quality land",
+  "description": "Living Carbon transforms marginal land into high-value environmental assets by combining advanced tree biotechnology with innovative reforestation.",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

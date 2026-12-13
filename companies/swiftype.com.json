@@ -2,6 +2,7 @@
   "name": "Swiftype",
   "status": "acquired",
   "description": "Swiftype is a provider of SaaS-based site and enterprise search platform used to fully customize the search experience on websites.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

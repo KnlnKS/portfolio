@@ -2,6 +2,7 @@
   "name": "Superorder",
   "status": "active",
   "description": "AI customer reputation & performance management for restaurant chains.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

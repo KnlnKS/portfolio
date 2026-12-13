@@ -2,6 +2,7 @@
   "name": "Delfino AI",
   "status": "active",
   "description": "Generative AI for administrative automation in healthcare",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

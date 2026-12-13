@@ -2,6 +2,7 @@
   "name": "IncidentFox",
   "status": "active",
   "description": "AI SRE agent that triages, coordinates, and fixes production incidents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

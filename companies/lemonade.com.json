@@ -1,7 +1,8 @@
 {
   "name": "Lemonade",
   "status": "public",
-  "description": "Lemonade operates as a full-stack insurance company powered by AI and behavioral economics and driven by social good. It is a licensed insurance carrier, offering homeowners and renters insurance.",
+  "description": "Lemonade provides renters and homeowners insurance powered by AI.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "gv"

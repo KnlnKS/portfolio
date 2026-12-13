@@ -2,6 +2,7 @@
   "name": "Themis",
   "status": "active",
   "description": "Compliance collaboration tool for companies",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

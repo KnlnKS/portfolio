@@ -1,5 +1,7 @@
 {
   "name": "FabFitFun",
+  "description": "FabFitFun - Beauty, Fitness, Lifestyle",
+  "describedBy": "fabfitfun.com",
   "investors": [
     "kleiner-perkins"
   ],

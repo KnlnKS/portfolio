@@ -2,6 +2,7 @@
   "name": "X1",
   "status": "acquired",
   "description": "Credit card that sets limits based on income rather than credit score.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ]

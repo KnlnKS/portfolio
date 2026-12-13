@@ -1,7 +1,8 @@
 {
   "name": "Intrinsic",
   "status": "acquired",
-  "description": "GitStar protects data in web-applications and increases developers' productivity. It enforces data security policies on web-applications regardless of what the rest of an application's code does.",
+  "description": "GitStar protects data in web-applications and increases developers' productivity. It enforces data security policies on web-applications regardless of what the rest of an application's code does. This separation has the obvious benefit of preventing vulnerabilities but also improves developers performance by offloading security from them.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

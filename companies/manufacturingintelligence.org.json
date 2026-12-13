@@ -1,7 +1,8 @@
 {
   "name": "HERA",
   "status": "active",
-  "description": "Agents for Industrials",
+  "description": "HERA checks drawings, drafts documents, and reviews revisions. Every finding traced to its source and governing requirement.",
+  "describedBy": "manufacturingintelligence.org",
   "investors": [
     "y-combinator"
   ],

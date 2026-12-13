@@ -1,6 +1,7 @@
 {
   "name": "eGenesis",
   "description": "Human-compatible organs for transplantation",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "lux-capital"

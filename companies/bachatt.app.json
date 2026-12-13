@@ -1,7 +1,8 @@
 {
   "name": "Bachatt",
   "status": "active",
-  "description": "Bachatt is a daily savings app for India’s self employed population, enabling microsavings and other financial services for an underserved middle income population.",
+  "description": "Daily savings app",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

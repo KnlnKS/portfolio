@@ -1,6 +1,7 @@
 {
   "name": "Elyn",
   "description": "Elyn provides a return management and exchange portal that helps brands optimize their online profitability.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

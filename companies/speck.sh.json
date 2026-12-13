@@ -2,6 +2,7 @@
   "name": "Speck",
   "status": "acquired",
   "description": "AI Notetaker that automates all your admin work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

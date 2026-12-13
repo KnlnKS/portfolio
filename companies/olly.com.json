@@ -1,7 +1,8 @@
 {
   "name": "Olly",
   "status": "acquired",
-  "description": "Founded in 2014, OLLY is a maker of premium nutrition products that combine essential nutrients, simple formats, and deliciously inspired flavors.",
+  "description": "At OLLY, we believe happiness is an inside job. We know that the right blend of nutrients can help us stay strong, balanced and energetic.",
+  "describedBy": "olly.com",
   "investors": [
     "obvious-ventures"
   ]

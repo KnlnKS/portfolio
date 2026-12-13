@@ -2,6 +2,7 @@
   "name": "Fusion I/O",
   "status": "public",
   "description": "Flash storage that acts like a SAN; circumvents the need to build out massive parallel storage.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

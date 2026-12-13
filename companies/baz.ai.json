@@ -1,7 +1,8 @@
 {
   "name": "Baz",
   "status": "active",
-  "description": "Baz gives development teams a clear understanding of how every change aligns with their specs, designs, standards and protocols.",
+  "description": "A cloud-native control platform for managing and reviewing code.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Netskope",
   "status": "public",
-  "description": "Netskope, a global cybersecurity leader, secures and accelerates organizations without sacrificing security or network performance.",
+  "description": "Enterprise network security platform that helps customers apply zero trust principles to protect sensitive data",
+  "describedBy": "iconiq",
   "investors": [
     "lightspeed",
     "accel",

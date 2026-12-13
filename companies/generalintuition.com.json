@@ -2,6 +2,7 @@
   "name": "General Intuition",
   "status": "active",
   "description": "AI lab building world models",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

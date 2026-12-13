@@ -1,7 +1,8 @@
 {
   "name": "Maum Capital",
   "status": "active",
-  "description": "The Maum Group is an investment firm transforming businesses by inviting those who resonate deeply with their vision.",
+  "description": "The Maum Group is an investment firm transforming businesses by inviting those who resonate deeply with their vision. They possess knowledge of the Korean market that will generate undeniable value by providing a platform for those with the potential to bring impact to our society and the Global markets. The Maum Group is based in Palo Alto, California.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

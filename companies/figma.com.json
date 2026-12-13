@@ -1,7 +1,8 @@
 {
   "name": "Figma",
   "status": "public",
-  "description": "Figma is the first web-based collaborative design tool. Multiple people can jump in a file at the same time, so they can design, prototype, copy code and gather feedback in one place.",
+  "description": "A design platform for teams who build products together.",
+  "describedBy": "index-ventures",
   "investors": [
     "sequoia",
     "a16z",

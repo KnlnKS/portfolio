@@ -2,6 +2,7 @@
   "name": "exe.dev",
   "status": "active",
   "description": "Exe.dev is building a new generation of cloud infrastructure for developers and their agents.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

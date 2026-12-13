@@ -1,6 +1,7 @@
 {
   "name": "EnduroSat",
   "description": "EnduroSat is transforming the complex satellite industry into a streamlined data service.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "gv"

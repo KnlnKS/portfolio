@@ -1,6 +1,8 @@
 {
   "name": "DayOne",
   "status": "active",
+  "description": "DayOne is a pioneering data center company delivering sustainable, interconnected infrastructure across Asia-Pacific and Europe. Discover our solutions.",
+  "describedBy": "dayonedc.com",
   "investors": [
     "coatue"
   ],

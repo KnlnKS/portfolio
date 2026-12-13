@@ -1,7 +1,8 @@
 {
   "name": "Neuromorphic",
   "status": "active",
-  "description": "Building robots to automate wetlabs",
+  "description": "Frontier robotics to automate wet labs. Neuromorphic — Based In San Francisco.",
+  "describedBy": "neuromorphic.vision",
   "investors": [
     "y-combinator"
   ],

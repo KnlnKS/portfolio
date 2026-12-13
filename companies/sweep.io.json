@@ -1,7 +1,8 @@
 {
   "name": "Sweep",
   "status": "acquired",
-  "description": "Sweep.io creates CRM applications for scaling and customizing SalesForce configurations.",
+  "description": "Sweep.io creates CRM applications for scaling and customizing Salesforce configurations.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "bessemer"

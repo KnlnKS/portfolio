@@ -2,6 +2,7 @@
   "name": "Pushbullet",
   "status": "active",
   "description": "Push things to your other things.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

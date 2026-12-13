@@ -2,6 +2,7 @@
   "name": "SunBorne",
   "status": "active",
   "description": "Sunborne Systems is a manufacturing company that provides sustainable fuel solutions and technology to reduce carbon emissions.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

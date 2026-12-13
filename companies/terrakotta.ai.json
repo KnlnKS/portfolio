@@ -2,6 +2,7 @@
   "name": "Terrakotta",
   "status": "active",
   "description": "AI prospecting for commercial real estate",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Instacrops",
   "status": "active",
   "description": "Helping farmers maximize crop yield",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

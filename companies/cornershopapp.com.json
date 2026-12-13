@@ -2,6 +2,7 @@
   "name": "Cornershop",
   "status": "acquired",
   "description": "On-demand grocery delivery service.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

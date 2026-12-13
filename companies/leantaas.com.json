@@ -1,7 +1,8 @@
 {
   "name": "LeanTaaS",
   "status": "active",
-  "description": "LeanTaaS is a software company whose offerings rely on advanced data science to significantly improve the operational performance of hospitals and clinics.",
+  "description": "Ready to unlock your healthcare capacity? Discover how LeanTaaS transforms hospital operations with AI and healthcare predictive analytics.",
+  "describedBy": "leantaas.com",
   "investors": [
     "insight-partners"
   ],

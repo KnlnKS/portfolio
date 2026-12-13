@@ -2,6 +2,7 @@
   "name": "Pangolin",
   "status": "active",
   "description": "Open networking and security for your workforce, AI agents, and infra",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

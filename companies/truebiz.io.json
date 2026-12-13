@@ -2,6 +2,7 @@
   "name": "TrueBiz",
   "status": "active",
   "description": "Instant Background Checks for Businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Beakon",
-  "description": "Beakon is a cloud-based, total risk management solution, it is our core business.",
+  "description": "Beakon’s AI listens to live first-responder radio across the US and monitors news and social worldwide — turning raw signal into verified threat intelligence in real time.",
+  "describedBy": "beakon.com",
   "investors": [
     "first-round"
   ],

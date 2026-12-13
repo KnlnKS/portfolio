@@ -1,7 +1,8 @@
 {
   "name": "Vaya",
   "status": "active",
-  "description": "AI-driven Vedic astrology platform",
+  "description": "Vaya is a Vedic astrology startup powered by Artificial Intelligence.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

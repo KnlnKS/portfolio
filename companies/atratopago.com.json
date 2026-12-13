@@ -1,7 +1,8 @@
 {
   "name": "Atrato",
   "status": "active",
-  "description": "Enabling consumers split the cost of purchases without a credit card",
+  "description": "Buy now, pay later solution for merchants in Mexico",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

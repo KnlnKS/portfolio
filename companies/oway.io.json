@@ -2,6 +2,7 @@
   "name": "Oway",
   "status": "active",
   "description": "Building the open operating system for the automated physical economy.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

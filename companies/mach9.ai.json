@@ -1,7 +1,8 @@
 {
   "name": "Mach9",
   "status": "active",
-  "description": "AI CAD Software for Civil Engineering",
+  "description": "Turn reality capture into complete deliverables faster. Mach9 automatically drafts features from scans at centimeter-level accuracy and infrastructure scale.",
+  "describedBy": "mach9.ai",
   "investors": [
     "y-combinator",
     "first-round"

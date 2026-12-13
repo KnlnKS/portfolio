@@ -1,7 +1,8 @@
 {
   "name": "CHEQ",
   "status": "active",
-  "description": "CHEQ is trusted by more than 15,000 companies—from the Fortune 50 to emerging disruptors—to enable and protect each critical touchpoint in the rapidly evolving, human-AI customer journey.",
+  "description": "CHEQ is the marketing team's security suite, trusted by over 10,000 customers worldwide to protect their funnels, sites and analytics from bots and fake users.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

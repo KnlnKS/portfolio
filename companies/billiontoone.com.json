@@ -1,7 +1,8 @@
 {
   "name": "BillionToOne",
   "status": "public",
-  "description": "The genetic testing platform detecting and measuring disease.",
+  "description": "A genetic testing platform that detects and measures disease at the molecular level.",
+  "describedBy": "norwest",
   "investors": [
     "y-combinator",
     "norwest"

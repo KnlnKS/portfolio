@@ -1,6 +1,7 @@
 {
   "name": "Preview",
-  "description": "Preview is the professional platform where AI video production runs. Producers, directors and artists plan, generate, review and deliver together, from first idea to editor handover.",
+  "description": "One platform to storyboard, generate, and direct. Move from chaotic ideation to final cut without leaving the flow.",
+  "describedBy": "preview.io",
   "investors": [
     "sequoia"
   ],

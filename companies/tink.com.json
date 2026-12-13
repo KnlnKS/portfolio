@@ -1,5 +1,7 @@
 {
   "name": "Tink",
+  "description": "Tink’s open banking platform has over 6000 connections to European banks and institutions, and offers enriched and categorised financial data – through 1 API.",
+  "describedBy": "tink.com",
   "investors": [
     "insight-partners"
   ],

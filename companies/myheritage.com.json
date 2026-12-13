@@ -1,7 +1,8 @@
 {
   "name": "MyHeritage",
   "status": "acquired",
-  "description": "MyHeritage is an online service for building family trees, conducting genealogy research and connecting with distant family members. MyHeritage was acquired by Francisco Partners in February 2021.",
+  "description": "Create your family tree. Take a MyHeritage DNA test for ancestry and genetic testing. Access 43.4 billion historical records for genealogy research.",
+  "describedBy": "myheritage.com",
   "investors": [
     "index-ventures",
     "bessemer",

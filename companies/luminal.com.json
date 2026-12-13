@@ -1,7 +1,8 @@
 {
   "name": "Luminal",
   "status": "active",
-  "description": "Making AI run fast on any hardware.",
+  "description": "Revolutionizing AI infrastructure with complier driving GPU optimization",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

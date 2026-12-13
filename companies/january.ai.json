@@ -1,6 +1,7 @@
 {
   "name": "January AI",
-  "description": "January AI is a precision health technology company building the intelligence infrastructure behind the next generation of health and wellness products.",
+  "description": "Build better health experiences without building the health intelligence underneath them. Meal Scan, device-free glucose prediction, and the Health Context Engine, through APIs or complete experiences.",
+  "describedBy": "january.ai",
   "investors": [
     "felicis"
   ],

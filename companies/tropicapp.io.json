@@ -1,7 +1,8 @@
 {
   "name": "Tropic",
   "status": "active",
-  "description": "Tropic empowers finance and procurement teams to manage tech spending with ease. It integrates unbiased market data with spend management tools that help buyers reduce costs, boost efficiency, and maintain visibility.",
+  "description": "Tropic is intelligent procurement software that gives finance and procurement teams control of AI and SaaS spend — cut costs and automate every purchase.",
+  "describedBy": "tropicapp.io",
   "investors": [
     "insight-partners"
   ],

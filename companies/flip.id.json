@@ -1,7 +1,8 @@
 {
   "name": "Flip",
   "status": "active",
-  "description": "Flip operates as a platform that allows users to send money securely without a transaction fee.",
+  "description": "Raih cashback tiap belanja online, transfer gratis ke mana aja, hingga kirim uang murah ke luar negeri bareng Flip, teman hemat tiap hari.",
+  "describedBy": "flip.id",
   "investors": [
     "insight-partners"
   ],

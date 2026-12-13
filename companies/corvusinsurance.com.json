@@ -1,7 +1,8 @@
 {
   "name": "Corvus Insurance",
   "status": "acquired",
-  "description": "Corvus by Travelers is a team of underwriters, technologists, and cybersecurity pros on a mission to reduce cyber risk and make organizations safer.",
+  "description": "Corvus Insurance is the leading provider of commercial insurance products built on advanced data science, with an AI-driven approach to empowering brokers and policyholders to better predict and prevent loss. With each Smart Commercial Insurance® policy, Corvus supplies proprietary Dynamic Loss Prevention® reports to inform policyholders of critical cyber risk areas and provide actionable security recommendations. Founded in 2017 by a team of veteran entrepreneurs from the insurance and technology industries, Corvus is backed by Bain Capital Ventures, Hudson Structured Capital Management, MTech Capital, Obvious Ventures, .406 Ventures, and Telstra Ventures. The company is headquartered in Boston, Massachusetts, and has offices across the U.S.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "bain-capital-ventures",

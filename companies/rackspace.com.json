@@ -2,6 +2,7 @@
   "name": "Rackspace",
   "status": "public",
   "description": "Rackspace offers hybrid multicloud solutions, including applications, data, security and AI, across every industry.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "norwest"

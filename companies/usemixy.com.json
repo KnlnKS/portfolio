@@ -2,6 +2,7 @@
   "name": "Mixy",
   "status": "active",
   "description": "Make mashups without knowing how to DJ",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

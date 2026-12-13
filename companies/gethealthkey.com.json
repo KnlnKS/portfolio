@@ -2,6 +2,7 @@
   "name": "HealthKey",
   "status": "active",
   "description": "AI-powered Patient Identification for Clinical Trials",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

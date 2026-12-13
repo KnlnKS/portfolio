@@ -2,6 +2,7 @@
   "name": "Rally",
   "status": "active",
   "description": "Platform for buying and selling equity shares in collectible assets",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

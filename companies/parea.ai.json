@@ -2,6 +2,7 @@
   "name": "Parea",
   "status": "active",
   "description": "Test, evaluate & observe your LLM applications",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

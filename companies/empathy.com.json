@@ -1,7 +1,8 @@
 {
   "name": "Empathy",
   "status": "active",
-  "description": "Empathy is a leading technology company transforming the way people plan for and navigate life’s toughest moments.",
+  "description": "Empathy is an innovative technology company transforming the way the world deals with grief and the loss of a loved one.",
+  "describedBy": "index-ventures",
   "investors": [
     "general-catalyst",
     "index-ventures"

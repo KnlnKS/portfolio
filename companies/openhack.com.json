@@ -2,6 +2,7 @@
   "name": "OpenHack",
   "status": "active",
   "description": "Always-on AI security engineer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

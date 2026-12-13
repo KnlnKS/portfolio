@@ -1,7 +1,8 @@
 {
   "name": "Doccla",
   "status": "active",
-  "description": "Doccla is the virtual ward company. We are the pioneers of tech-agnostic virtual wards.",
+  "description": "Doccla offers remote patient monitoring solutions for hospitals and healthcare providers.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

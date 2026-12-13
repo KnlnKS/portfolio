@@ -1,6 +1,7 @@
 {
   "name": "ReOwn",
-  "description": "An open source software supply chain security platform that helps developers apply and continuously enforce security policies and best practices across project repositories.",
+  "description": "Reown provides powerful and performant infrastructure for developing best-in-class blockchain apps.",
+  "describedBy": "reown.com",
   "investors": [
     "union-square-ventures"
   ],

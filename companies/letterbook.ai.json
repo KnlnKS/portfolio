@@ -1,7 +1,8 @@
 {
   "name": "Letterbook",
   "status": "active",
-  "description": "AI-native customer support platform",
+  "description": "Letterbook is an AI-native customer support platform that helps teams deliver faster, smarter support.",
+  "describedBy": "letterbook.ai",
   "investors": [
     "y-combinator"
   ],

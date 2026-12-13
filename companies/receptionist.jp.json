@@ -1,7 +1,8 @@
 {
   "name": "Receptionist",
   "status": "active",
-  "description": "Receptionist is an iPad-powered unmanned reception system, a cloud-based reception service that substitutes existing messaging tools from Facebook, Slack, etc., through an iPad app.",
+  "description": "RECEPTIONISTは、導入法人数・売上シェアNo.1のクラウド受付システムです。iPad1台で来客を担当者のスマホやチャットに直接通知し、取次業務95%削減・来客対応コスト85%削減を実現します。",
+  "describedBy": "receptionist.jp",
   "investors": [
     "salesforce-ventures"
   ],

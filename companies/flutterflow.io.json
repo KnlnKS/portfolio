@@ -2,6 +2,7 @@
   "name": "FlutterFlow",
   "status": "active",
   "description": "Application Development Platform (Native Mobile + Web Apps)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

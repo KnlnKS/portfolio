@@ -2,6 +2,7 @@
   "name": "Units",
   "status": "active",
   "description": "Units builds full-stack AI education infrastructure.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

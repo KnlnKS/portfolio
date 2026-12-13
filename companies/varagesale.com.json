@@ -1,7 +1,8 @@
 {
   "name": "VarageSale",
   "status": "acquired",
-  "description": "VarageSale is a platform where local groups form communities to buy, sell and hangout. Members of the groups list items for sale, comment on them and discuss whether they want to purchase.",
+  "description": "VarageSale is the family-friendly app to buy and sell new and used items locally. Trusted by millions, shop with verified people within your own community.",
+  "describedBy": "varagesale.com",
   "investors": [
     "lightspeed"
   ]

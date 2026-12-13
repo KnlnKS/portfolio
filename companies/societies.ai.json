@@ -2,6 +2,7 @@
   "name": "Artificial Societies",
   "status": "active",
   "description": "Foundational model of human societies for consequential decisions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

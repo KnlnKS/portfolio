@@ -2,6 +2,7 @@
   "name": "Flowdash",
   "status": "acquired",
   "description": "Quickly build internal tools for your ops team's manual workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

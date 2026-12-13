@@ -2,6 +2,7 @@
   "name": "LegalZoom",
   "status": "public",
   "description": "A leading provider of legal documents helping people launch and live their dreams",
+  "describedBy": "ivp",
   "investors": [
     "kleiner-perkins",
     "ivp"

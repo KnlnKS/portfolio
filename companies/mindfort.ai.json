@@ -2,6 +2,7 @@
   "name": "MindFort",
   "status": "active",
   "description": "Autonomous Security Swarms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

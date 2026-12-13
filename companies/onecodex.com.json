@@ -2,6 +2,7 @@
   "name": "One Codex",
   "status": "acquired",
   "description": "Data platform for metagenomics and the microbiome.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

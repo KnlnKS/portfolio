@@ -1,6 +1,7 @@
 {
   "name": "Magnus Medical",
   "description": "Magnus Medical develops a closed-loop neuromodulation technology to effectively treat intractable neurological and psychiatric disorders.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Onebrief",
   "status": "active",
-  "description": "Onebrief is a software platform that supports operational planning, real-time collaboration, and decision workflows for military staffs and command teams.",
+  "description": "Onebrief makes military headquarters run seamlessly",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "general-catalyst",

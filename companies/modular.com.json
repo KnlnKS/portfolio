@@ -1,7 +1,8 @@
 {
   "name": "Modular",
   "status": "acquired",
-  "description": "Modular provides an AI infrastructure platform designed for GPU portability and unparalleled performance in AI workloads.",
+  "description": "Modular offers AI infrastructure solutions to accelerate machine learning development and deployment.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "greylock",

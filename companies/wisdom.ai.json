@@ -2,6 +2,7 @@
   "name": "Wisdom AI",
   "status": "active",
   "description": "The AI data analyst for the enterprise",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "coatue",
     "nventures",

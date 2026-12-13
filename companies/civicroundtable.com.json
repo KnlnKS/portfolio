@@ -1,7 +1,8 @@
 {
   "name": "Civic Roundtable",
   "status": "active",
-  "description": "Civic Roundtable is an AI-powered government operations platform built to help public servants coordinate mission-critical work across agencies, programs, and partner organizations.",
+  "description": "Civic Roundtable is an AI-powered government operations platform built to help public servants coordinate mission-critical work across agencies, programs, and partner organizations. Trusted by public servants at 4,000+ organizations across all 50 states, Civic Roundtable provides a secure workspace for collaboration, knowledge sharing, stakeholder coordination, and AI-powered workflows across complex public sector initiatives. The platform is used for initiatives including emergency management, homelessness response, elections, economic development, workforce programs, and public health coordination. Civic Roundtable combines collaboration workspaces, searchable knowledge management, ecosystem CRM, forms, documents, and AI-powered automation in a single platform designed specifically for government operations. Headquartered in Boston and built in AWS GovCloud, Civic Roundtable is backed by General Catalyst and emerged from the Harvard Innovation Labs.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

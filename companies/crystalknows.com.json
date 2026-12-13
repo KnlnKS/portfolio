@@ -2,6 +2,7 @@
   "name": "Crystal",
   "status": "active",
   "description": "Crystal helps you communicate with anyone based on their unique personality.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

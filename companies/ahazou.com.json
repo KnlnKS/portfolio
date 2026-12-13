@@ -1,7 +1,8 @@
 {
   "name": "Ahazou",
   "status": "active",
-  "description": "Podium for local businesses in Latam",
+  "description": "Conheça o aplicativo que vai profissionalizar a maneira que você se comunica nas redes sociais. Venha ver!",
+  "describedBy": "ahazou.com",
   "investors": [
     "y-combinator"
   ],

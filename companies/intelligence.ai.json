@@ -1,7 +1,8 @@
 {
   "name": "Intelligence",
   "status": "active",
-  "description": "Bringing humanity to intelligence. Creators of DesignArena.",
+  "description": "Intelligence is building Design Arena, the universal interface between human intent and AI, to create the real-world feedback and distribution layer for AI.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator"

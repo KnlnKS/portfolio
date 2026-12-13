@@ -1,7 +1,8 @@
 {
   "name": "Machenta",
   "status": "active",
-  "description": "Instant learning for robotics",
+  "description": "Instant Robot Learning. One demonstration, no further training.",
+  "describedBy": "machenta.com",
   "investors": [
     "union-square-ventures"
   ],

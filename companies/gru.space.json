@@ -2,6 +2,7 @@
   "name": "GRU Space",
   "status": "active",
   "description": "Moon Hotel -> The Intergalactic Construction Company of Earth",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

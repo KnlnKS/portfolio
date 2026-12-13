@@ -1,7 +1,8 @@
 {
   "name": "Warmly,",
   "status": "acquired",
-  "description": "[Acquired by HubSpot in 2026] Autonomous sales platform to auto-email…",
+  "description": "Warmly identifies anonymous website visitors, enriches them with intent data, and engages buyers through AI chat and email. Pipeline impact in weeks.",
+  "describedBy": "warmly.ai",
   "investors": [
     "y-combinator",
     "felicis"

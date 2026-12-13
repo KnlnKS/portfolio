@@ -2,6 +2,7 @@
   "name": "Conifer",
   "status": "active",
   "description": "Intelligent decisions for critical AI operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

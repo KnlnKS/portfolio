@@ -1,6 +1,7 @@
 {
   "name": "TAP",
   "description": "TAP || 8VC",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

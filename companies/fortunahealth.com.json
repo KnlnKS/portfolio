@@ -2,6 +2,7 @@
   "name": "Fortuna Health",
   "status": "active",
   "description": "Co-pilot for Medicaid eligibility and enrollment",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

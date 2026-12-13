@@ -1,6 +1,7 @@
 {
   "name": "Enzymit",
   "description": "Cell-free biomanufacturing platform",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

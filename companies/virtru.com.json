@@ -2,6 +2,7 @@
   "name": "Virtru",
   "status": "active",
   "description": "Virtru is the provider of a data security platform designed to eliminate the tradeoff between data protection and ease of use for businesses.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "iconiq"

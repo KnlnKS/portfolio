@@ -1,7 +1,8 @@
 {
   "name": "Requestly",
   "status": "acquired",
-  "description": "Open-Source Postman alternative",
+  "description": "Design, build and test APIs in one place. The Git-native API client, enterprise-ready, used by 300,000+ developers.",
+  "describedBy": "requestly.com",
   "investors": [
     "y-combinator"
   ]

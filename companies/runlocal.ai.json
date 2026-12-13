@@ -2,6 +2,7 @@
   "name": "RunLocal AI",
   "status": "active",
   "description": "AI agent that optimizes inference for embedded compute like Jetson",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

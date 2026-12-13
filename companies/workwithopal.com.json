@@ -2,6 +2,7 @@
   "name": "Opal",
   "status": "active",
   "description": "Enterprise marketing collaboration platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

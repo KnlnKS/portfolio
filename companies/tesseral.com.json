@@ -2,6 +2,7 @@
   "name": "Tesseral",
   "status": "inactive",
   "description": "The open source platform for managing identity in business software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

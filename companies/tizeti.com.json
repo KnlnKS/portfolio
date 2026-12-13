@@ -2,6 +2,7 @@
   "name": "Tizeti",
   "status": "active",
   "description": "ISP for Africa",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

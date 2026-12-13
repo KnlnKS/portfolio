@@ -2,6 +2,7 @@
   "name": "Medisas",
   "status": "inactive",
   "description": "Medisas builds workflow & collaboration software for hospitals.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Transform",
   "description": "Transform is the first centralized 'metrics store' that empowers data analysts to deliver accurate, timely, and confident insights.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

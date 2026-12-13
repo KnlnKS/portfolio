@@ -2,6 +2,7 @@
   "name": "Kairox Systems",
   "status": "active",
   "description": "Autonomous drones that fly and swim",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

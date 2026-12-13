@@ -2,6 +2,7 @@
   "name": "Prox",
   "status": "active",
   "description": "Robotics deployment for critical industries.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Prenuvo",
   "status": "active",
   "description": "Hardware and AI to provide whole-body MRI scans and give people more insights about their health",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

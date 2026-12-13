@@ -1,6 +1,7 @@
 {
   "name": "Freeform",
-  "description": "Freeform is a 3D printing company offering metal 3D printing solutions for manufacturing companies.",
+  "description": "Freeform is a 3D printing company offering metal 3D printing solutions for manufacturing companies. Freeform deploys software-defined, self-sufficient metal 3D printing factories around the world, bringing software scalability to physical production. Freeform's technology stack combines advanced sensing, real-time controls, and data-driven learning to produce digitally verified, flawless parts at previously unheard-of speeds and costs.",
+  "describedBy": "8vc",
   "investors": [
     "8vc",
     "nventures",

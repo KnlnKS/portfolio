@@ -2,6 +2,7 @@
   "name": "Metis",
   "status": "acquired",
   "description": "Infrastructure to build reliable agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

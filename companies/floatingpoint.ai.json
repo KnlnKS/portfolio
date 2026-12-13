@@ -2,6 +2,7 @@
   "name": "floatingpoint",
   "status": "acquired",
   "description": "Datasets and evals to push the frontier of visual intelligence.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

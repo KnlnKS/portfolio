@@ -2,6 +2,7 @@
   "name": "buildspace",
   "status": "inactive",
   "description": "we're the place where people build cool shit.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Demisto",
   "status": "acquired",
-  "description": "Security orchestration, automation, and response (SOAR) platform.",
+  "description": "Automated incident response platform for security operations",
+  "describedBy": "accel",
   "investors": [
     "greylock",
     "accel"

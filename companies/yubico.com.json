@@ -1,7 +1,8 @@
 {
   "name": "Yubico",
   "status": "active",
-  "description": "Yubico sets new global standards for simple and secure access to computers, mobile devices, servers, and internet accounts.",
+  "description": "Get the YubiKey, the #1 security key, offering strong two factor authentication from industry leader Yubico.",
+  "describedBy": "yubico.com",
   "investors": [
     "a16z"
   ],

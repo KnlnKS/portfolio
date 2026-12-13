@@ -2,6 +2,7 @@
   "name": "Carma",
   "status": "active",
   "description": "Carma is a fully digital used car dealership, offering a large range of quality pre-owned vehicles at fixed prices, delivered to the home.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

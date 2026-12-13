@@ -2,6 +2,7 @@
   "name": "Finn",
   "status": "active",
   "description": "AI Wealth Manager",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

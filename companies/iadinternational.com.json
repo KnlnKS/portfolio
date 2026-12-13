@@ -1,7 +1,8 @@
 {
   "name": "IAD",
   "status": "active",
-  "description": "IAD Group is a Real Estate company that offers a personalized service to accompany clients in their projects at the right price.",
+  "description": "Created in 2008, iad is a real estate network exclusively made up of independent commercial agents registered in the special register of commercial agents and whose activity is the marketing of real estate network. The DNA of iad is based on 3 pillars: real estate, the internet, and network marketing. Based in Lieusaint in Seine et Marne, iad is the leading French network of real estate agents in terms of number of advisers.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Chronicle",
   "status": "active",
   "description": "An interactive alternative presentation tool",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

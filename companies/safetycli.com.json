@@ -1,6 +1,7 @@
 {
   "name": "Safety CLI Cybersecurity",
-  "description": "Safety CLI is a Python dependency vulnerability scanner designed to enhance software supply chain security by detecting packages with known vulnerabilities and malicious packages in local development environments,…",
+  "description": "Safety gives security teams real-time visibility and governance over every AI tool, package, MCP server, and IDE extension across their developer fleet.",
+  "describedBy": "safetycli.com",
   "investors": [
     "first-round"
   ],

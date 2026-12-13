@@ -2,6 +2,7 @@
   "name": "Shape Security",
   "status": "acquired",
   "description": "Defense against malicious automated cyber-attacks.",
+  "describedBy": "norwest",
   "investors": [
     "gv",
     "kleiner-perkins",

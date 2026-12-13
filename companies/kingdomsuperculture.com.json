@@ -2,6 +2,7 @@
   "name": "Kingdom",
   "status": "active",
   "description": "Clinically-validated ingredients from natural microbes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

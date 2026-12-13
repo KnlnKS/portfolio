@@ -1,7 +1,8 @@
 {
   "name": "Flick",
   "status": "active",
-  "description": "We Handle AI. You Direct Films.",
+  "description": "Flick is an AI filmmaking platform for storytellers to script, generate, and edit cinematic films—all on one canvas. Free to start.",
+  "describedBy": "flick.art",
   "investors": [
     "y-combinator",
     "gv"

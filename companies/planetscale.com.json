@@ -1,7 +1,8 @@
 {
   "name": "PlanetScale",
   "status": "active",
-  "description": "PlanetScale was founded in 2018 by the creators of Vitess - an open source project born at Youtube and hosted by CNCF that runs very large OLTP workloads at companies such as GitHub, Slack and Square.",
+  "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
+  "describedBy": "planetscale.com",
   "investors": [
     "a16z",
     "insight-partners",

@@ -2,6 +2,7 @@
   "name": "SmartAsset",
   "status": "active",
   "description": "Marketplace connecting consumers to financial advisors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

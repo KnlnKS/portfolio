@@ -2,6 +2,7 @@
   "name": "The Third Place",
   "status": "active",
   "description": "Subscriptions for neighborhood businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

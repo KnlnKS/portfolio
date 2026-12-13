@@ -2,6 +2,7 @@
   "name": "Cheers",
   "status": "active",
   "description": "Helping AI choose the best local business",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "OfBusiness",
   "status": "active",
   "description": "Technology-driven SME financing platform.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

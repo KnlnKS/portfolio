@@ -1,7 +1,8 @@
 {
   "name": "Plixer",
   "status": "active",
-  "description": "Plixer provides a security and network intelligence platform that supports fast and efficient incident response. The solution allows you to gain visibility into cloud applications, security events, and network traffic.",
+  "description": "Plixer provides a security and network intelligence platform that supports fast and efficient incident response. The solution allows you to gain visibility into cloud applications, security events and network traffic.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

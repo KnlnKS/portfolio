@@ -2,6 +2,7 @@
   "name": "Clarify Health Solutions",
   "status": "active",
   "description": "Clarify Health Solutions develops an intelligence platform that delivers insights across healthcare.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

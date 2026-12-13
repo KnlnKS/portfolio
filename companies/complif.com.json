@@ -2,6 +2,7 @@
   "name": "Complif",
   "status": "active",
   "description": "Compliance tools & AI agents for financial entities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

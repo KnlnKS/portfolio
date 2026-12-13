@@ -1,7 +1,8 @@
 {
   "name": "Chia",
   "status": "active",
-  "description": "Chia Network is building a blockchain platform based on Proofs of space and time to make a cryptocurrency that is less wasteful, more decentralized, and more secure.",
+  "description": "Chia is settlement infrastructure with security and control built into the token, for compliant markets and hardened applications.",
+  "describedBy": "chia.net",
   "investors": [
     "a16z",
     "greylock"

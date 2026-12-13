@@ -2,6 +2,7 @@
   "name": "cmux",
   "status": "active",
   "description": "Open source applied AI lab building next-gen devtools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

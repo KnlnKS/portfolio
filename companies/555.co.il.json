@@ -1,6 +1,8 @@
 {
   "name": "IDI Direct Insurance",
   "status": "public",
+  "description": "Direct IDI Holdings LTD (IDI Direct Insurance) is the leading direct-to-consumer insurance carrier in Israel. Through its subsidiaries, the company offers a variety of personal and business insurance policies, including automobile, home, life and personal accident / disability.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

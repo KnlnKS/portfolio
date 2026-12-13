@@ -1,6 +1,7 @@
 {
   "name": "Tacto",
-  "description": "Tacto is the AI-based operating system for future-proof supply chains in mid-sized industrials.",
+  "description": "Tacto is an AI-based supply-chain operating system tailored specifically to the needs of mid-sized industrial companies.",
+  "describedBy": "index-ventures",
   "investors": [
     "sequoia",
     "index-ventures"

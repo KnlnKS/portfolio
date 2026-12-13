@@ -2,6 +2,7 @@
   "name": "arnata",
   "status": "active",
   "description": "AI workers for the logistics industry.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Phota Labs",
   "status": "active",
-  "description": "Phota Labs develops research and products in personalized visual generation.",
+  "description": "Phota Labs builds AI models and agents for photography: Phota, your personal photo assistant, the Phota API for developers and Phota Enterprise for business.",
+  "describedBy": "photalabs.com",
   "investors": [
     "a16z"
   ],

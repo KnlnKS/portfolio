@@ -2,6 +2,7 @@
   "name": "Atlia",
   "status": "active",
   "description": "The AI-native property management company for short-term rentals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

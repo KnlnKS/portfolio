@@ -2,6 +2,7 @@
   "name": "Treblo",
   "status": "active",
   "description": "Create hit songs with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

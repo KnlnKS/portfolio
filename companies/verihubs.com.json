@@ -2,6 +2,7 @@
   "name": "Verihubs",
   "status": "active",
   "description": "AI-powered Deepfake Detection",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

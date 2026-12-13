@@ -1,7 +1,8 @@
 {
   "name": "Misfits Market",
   "status": "active",
-  "description": "Misfits Market is a provider of subscription box service used to reduce the waste of food.",
+  "description": "Subscription box service for organically sourced produce",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

@@ -1,6 +1,7 @@
 {
   "name": "Abacus",
   "description": "Abacus helps tax firms eliminate manual data entry workflows with intelligent document processing that integrates with Excel and your filing software—no training required.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

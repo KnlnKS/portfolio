@@ -2,6 +2,7 @@
   "name": "Illuminant Surgical",
   "status": "active",
   "description": "A new way of seeing inside the human body.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

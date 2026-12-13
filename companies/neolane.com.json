@@ -1,6 +1,8 @@
 {
   "name": "Neolane",
   "status": "acquired",
+  "description": "Neolane provides the only conversational marketing technology that empowers organizations to build and sustain one-to-one lifetime dialogues, dramatically increasing revenue and marketing efficiency.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Cheiron",
   "description": "Cheiron is building the AI-native operating system for drug development—where biopharma teams execute scientific, clinical, regulatory, and competitive workflows end to end on a unified intelligence layer.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

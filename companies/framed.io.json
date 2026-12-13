@@ -2,6 +2,7 @@
   "name": "Framed Data",
   "status": "acquired",
   "description": "Predicted churn for enterprises. (Acquired by Block)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

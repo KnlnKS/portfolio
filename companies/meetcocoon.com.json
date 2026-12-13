@@ -1,5 +1,7 @@
 {
   "name": "Cocoon",
+  "description": "Employee leave, as it should be",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "first-round"

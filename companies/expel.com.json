@@ -1,7 +1,8 @@
 {
   "name": "Expel",
   "status": "active",
-  "description": "Expel is the leading agentic MDR provider. Our solutions use AI to improve the speed and accuracy of our human expertise.",
+  "description": "Expel is a recognized, leading managed detection and response (MDR) provider offering transparent service and a 14-minute MTTR on high/critical incidents.",
+  "describedBy": "expel.com",
   "investors": [
     "index-ventures",
     "battery-ventures",

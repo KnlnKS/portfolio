@@ -2,6 +2,7 @@
   "name": "Kaya",
   "status": "active",
   "description": "Marketing agency for startups: 10x cheaper, better and faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

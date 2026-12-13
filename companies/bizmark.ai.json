@@ -2,6 +2,7 @@
   "name": "Bizmark",
   "status": "active",
   "description": "OpenClaw for manufacturers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

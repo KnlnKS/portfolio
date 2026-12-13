@@ -2,6 +2,7 @@
   "name": "Vespper",
   "status": "active",
   "description": "The best DOCX MCP for agents to edit microsoft word documents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Blackwing Finance",
   "description": "Margin trading without liquidations",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

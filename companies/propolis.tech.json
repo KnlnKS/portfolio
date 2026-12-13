@@ -2,6 +2,7 @@
   "name": "Propolis",
   "status": "acquired",
   "description": "Hands off QA via intelligent browser agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

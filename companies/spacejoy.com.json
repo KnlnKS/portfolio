@@ -2,6 +2,7 @@
   "name": "Spacejoy",
   "status": "active",
   "description": "Interactive, 3D interior design platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

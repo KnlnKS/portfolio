@@ -2,6 +2,7 @@
   "name": "Omnara",
   "status": "active",
   "description": "The Open-Source Alternative to Claude Managed Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

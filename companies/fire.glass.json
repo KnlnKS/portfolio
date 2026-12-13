@@ -2,6 +2,7 @@
   "name": "Fireglass",
   "status": "acquired",
   "description": "Fireglass specializes in an area of security called “browser isolation”, a technology that creates virtual websites allowing users to browse any content without having viruses touch their network.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

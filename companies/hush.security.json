@@ -1,7 +1,8 @@
 {
   "name": "Hush Security",
   "status": "active",
-  "description": "Hush Security is an Israel-based cybersecurity company headquartered in Tel Aviv, specializing in identity security and access governance for AI agents, machine identities, and cloud workloads.",
+  "description": "Hush Security is a unified access and governance platform that enables secretless infrastructure and real time policy enforcement for AI and non-human identities.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

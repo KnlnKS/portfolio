@@ -1,6 +1,7 @@
 {
   "name": "Maven AGI",
   "description": "Maven AGI is transforming enterprise customer support through the power of Generative AI.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

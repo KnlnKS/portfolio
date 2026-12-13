@@ -1,7 +1,8 @@
 {
   "name": "Cabal",
   "status": "active",
-  "description": "Private workspace for founders, investors, and advisors to collaborate",
+  "description": "Private workspace for startup founders, investors, and advisors to collaborate.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "craft-ventures"

@@ -1,6 +1,7 @@
 {
   "name": "Numetric",
-  "description": "Numetric is a traffic safety analytics technology solution provider that empowers state and local agencies to be more efficient, data-driven, and focused in making their roadways safer via a cloud-based platform of SaaS…",
+  "description": "Numetric, a Traffic Safety Analytics Solution Provider, empowers state and local agencies to achieve greater confidence and consensus around resource investment decisions and save more lives on our roadways. It accomplishes this through its off-the-shelf, configurable, cloud-based Traffic Safety Analytics Platform and its suite of easy-to-use applications which are purpose-built to allow agencies to perform critical analyses faster and with more depth, easily share data with all relevant groups, and make more informed decisions to optimize investments and reduce fatal crashes.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Curve Health",
   "status": "active",
-  "description": "Curve Health is senior care, connected. We create a demonstrated bridge between skilled nursing facilities, EMS, and hospitals by combining telemedicine, a health information exchange, predictive analytics, and smart…",
+  "description": "Providing operational efficiencies, reducing costs, and improving resident care with the only virtual care solution for skilled nursing facilities.",
+  "describedBy": "curvehealth.com",
   "investors": [
     "lightspeed"
   ],

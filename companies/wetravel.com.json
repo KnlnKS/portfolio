@@ -1,7 +1,8 @@
 {
   "name": "WeTravel",
   "status": "active",
-  "description": "The operating system for multi-day travel businesses",
+  "description": "A complete booking and payment solution for multi-day and group travel companies of all sizes.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "sapphire-ventures"

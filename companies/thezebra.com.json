@@ -2,6 +2,7 @@
   "name": "The Zebra",
   "status": "active",
   "description": "Auto and home insurance comparison platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

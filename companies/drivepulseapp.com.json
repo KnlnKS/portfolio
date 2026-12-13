@@ -2,6 +2,7 @@
   "name": "Drive Pulse",
   "status": "inactive",
   "description": "Device tracks & monitors your car",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

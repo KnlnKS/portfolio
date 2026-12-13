@@ -2,6 +2,7 @@
   "name": "Synphony",
   "status": "active",
   "description": "Train and deploy robots for any task in any embodiment, quickly.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

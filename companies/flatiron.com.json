@@ -1,6 +1,8 @@
 {
   "name": "Flatiron Health",
   "status": "acquired",
+  "description": "Flatiron Health transforms oncology by leveraging real-world data and AI to provide actionable insights, improving patient outcomes and advancing cancer research globally.",
+  "describedBy": "flatiron.com",
   "investors": [
     "gv",
     "first-round"

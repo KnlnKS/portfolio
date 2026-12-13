@@ -1,6 +1,7 @@
 {
   "name": "Auditude",
   "description": "Auditude, a video management and monetization tech company, helps content owners manage their ad serving needs around professional videos.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

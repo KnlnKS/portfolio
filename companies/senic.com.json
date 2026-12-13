@@ -2,6 +2,7 @@
   "name": "Senic",
   "status": "acquired",
   "description": "Simple Controls for Sonos, Philips Hue and other Smart Home products",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

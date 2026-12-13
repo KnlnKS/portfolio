@@ -2,6 +2,7 @@
   "name": "C2FO",
   "status": "active",
   "description": "C2FO is a global marketplace for working capital transactions.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

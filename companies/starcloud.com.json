@@ -1,7 +1,8 @@
 {
   "name": "Starcloud",
   "status": "active",
-  "description": "Data centers in space",
+  "description": "Explore Starcloud's pioneering data centers in space, offering 90% lower electricity costs and 24/7 solar-powered efficiency. Join us today & learn more!",
+  "describedBy": "starcloud.com",
   "investors": [
     "y-combinator",
     "nventures"

@@ -2,6 +2,7 @@
   "name": "Violet Labs",
   "status": "active",
   "description": "Cloud-based data integration for complex hardware engineering",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

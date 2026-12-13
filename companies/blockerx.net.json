@@ -2,6 +2,7 @@
   "name": "Atmana",
   "status": "active",
   "description": "Apps to control technology addictions/ helping startups hire engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Precip",
   "status": "active",
   "description": "High precision AI weather",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

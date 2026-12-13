@@ -1,6 +1,7 @@
 {
   "name": "Exponent Energy",
-  "description": "Exponent Energy is a B2B energy stack company operating in the electric mobility sector. They are a notable battery provider and charging network for commercial vehicle OEMs in India.",
+  "description": "Find out how we charge any vehicle fully in 15 minutes with our full energy stack technology of battery, charger and everything in between",
+  "describedBy": "exponent.energy",
   "investors": [
     "lightspeed"
   ],

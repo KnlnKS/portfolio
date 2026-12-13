@@ -1,7 +1,8 @@
 {
   "name": "Hutsy",
   "status": "inactive",
-  "description": "Home Buying on Autopilot",
+  "description": "Hutsy is a new way to buy a home for the modern home buyer. We make the process streamlined, convenient and transparent.",
+  "describedBy": "hutsy.co",
   "investors": [
     "y-combinator"
   ]

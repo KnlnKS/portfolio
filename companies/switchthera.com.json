@@ -1,7 +1,8 @@
 {
   "name": "Switch Therapeutics",
   "status": "active",
-  "description": "Switch Therapeutics is a biotech company that develops RNAi therapies based on technology. The company was founded in 2020 and is based in San Francisco, California, United States.",
+  "description": "A preclinical stage biotechnology company pioneering a new way to use RNA science to treat diseases",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

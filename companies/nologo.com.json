@@ -2,6 +2,7 @@
   "name": "No Logo",
   "status": "active",
   "description": "Turn ideas into physical products",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

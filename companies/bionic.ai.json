@@ -1,6 +1,8 @@
 {
   "name": "Bionic",
   "status": "acquired",
+  "description": "Bionic, a leader in application intelligence, gives enterprises control over the chaos created by the onslaught of new and updated applications pushed to production every day.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures"

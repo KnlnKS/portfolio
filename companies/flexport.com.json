@@ -1,7 +1,8 @@
 {
   "name": "Flexport",
   "status": "active",
-  "description": "Flexport is the technology platform for global logistics—empowering buyers, sellers, and their logistics partners with the technology and services to grow and innovate.",
+  "description": "Full-service global freight forwarder and logistics platform",
+  "describedBy": "felicis",
   "investors": [
     "a16z",
     "founders-fund",

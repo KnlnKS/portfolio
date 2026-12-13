@@ -1,6 +1,7 @@
 {
   "name": "TinyFish",
   "description": "Run thousands of enterprise workflows every minute.",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

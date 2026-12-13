@@ -2,6 +2,7 @@
   "name": "Ruta Health",
   "status": "inactive",
   "description": "Async personalized and actionable health education by real doctors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

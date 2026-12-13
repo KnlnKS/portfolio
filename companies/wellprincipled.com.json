@@ -2,6 +2,7 @@
   "name": "Well Principled",
   "status": "active",
   "description": "The neural engine for autonomous robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Styra",
   "status": "acquired",
-  "description": "Declarative authorization service for cloud-native security",
+  "description": "Styra enables enterprises to define, enforce and monitor policy across their cloud-native environments.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "accel"

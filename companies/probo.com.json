@@ -2,6 +2,7 @@
   "name": "Probo",
   "status": "active",
   "description": "We help you get compliant while you focus on your business.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

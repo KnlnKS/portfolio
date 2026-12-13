@@ -2,6 +2,7 @@
   "name": "Wagetap",
   "status": "active",
   "description": "Access up to $2,000 of your wage in advance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

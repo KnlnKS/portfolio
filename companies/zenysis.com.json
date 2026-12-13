@@ -2,6 +2,7 @@
   "name": "Zenysis",
   "status": "active",
   "description": "Building powerful data analysis software for developing countries.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

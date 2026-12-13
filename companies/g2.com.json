@@ -1,7 +1,8 @@
 {
   "name": "G2",
   "status": "active",
-  "description": "G2 is a platform to share business software reviews in real-time. It leverages more than 1.3 million user reviews to drive better purchasing decisions.",
+  "description": "The marketplace revolutionizing how businesses discover, buy and manage software and services",
+  "describedBy": "ivp",
   "investors": [
     "salesforce-ventures",
     "accel",

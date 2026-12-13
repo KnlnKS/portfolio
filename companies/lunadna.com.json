@@ -1,6 +1,7 @@
 {
   "name": "Luna",
   "description": "Public Benefit Corporation that owns and operates LunaDNA, a secure genomic and medical research marketplace",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

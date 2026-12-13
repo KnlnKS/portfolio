@@ -2,6 +2,7 @@
   "name": "Axle",
   "status": "active",
   "description": "AI-native clearinghouse for insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

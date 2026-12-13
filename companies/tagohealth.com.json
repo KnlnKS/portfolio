@@ -2,6 +2,7 @@
   "name": "Tago Health (formerly BentoLabs AI)",
   "status": "active",
   "description": "AI agents for healthcare denials and accounts receivable",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

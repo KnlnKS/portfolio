@@ -2,6 +2,7 @@
   "name": "AmpUp",
   "status": "active",
   "description": "We make EV charging as simple and reliable as LED lights",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

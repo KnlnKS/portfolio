@@ -1,7 +1,8 @@
 {
   "name": "Secureframe",
   "status": "active",
-  "description": "Security & compliance automation",
+  "description": "Get compliant, mitigate risk, and build trust with customers using automation backed by world-class experts.",
+  "describedBy": "secureframe.com",
   "investors": [
     "kleiner-perkins"
   ],

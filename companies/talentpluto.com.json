@@ -1,7 +1,8 @@
 {
   "name": "Pluto",
   "status": "active",
-  "description": "Professional agent for your career",
+  "description": "Pluto is an AI voice agent that learns your story in 10 minutes and makes you discoverable to the right people and AI agents.",
+  "describedBy": "talentpluto.com",
   "investors": [
     "y-combinator"
   ],

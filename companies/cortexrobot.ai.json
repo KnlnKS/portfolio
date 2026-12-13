@@ -2,6 +2,7 @@
   "name": "Cortex AI",
   "status": "active",
   "description": "Large-scale real-world robot & human data for embodied AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

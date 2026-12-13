@@ -1,7 +1,8 @@
 {
   "name": "Pactum",
   "status": "active",
-  "description": "Pactum is an AI platform that automates commercial negotiations for businesses, allowing sales teams to engage in personalized discussions with suppliers.",
+  "description": "Pactum digital workers run indirect procurement from intake to purchase order, guided by your policies and strategy.",
+  "describedBy": "pactum.com",
   "investors": [
     "insight-partners",
     "atomico"

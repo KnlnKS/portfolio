@@ -1,6 +1,7 @@
 {
   "name": "Instock",
-  "description": "Instock is delivering the first fully as-a-Service goods-to-person (G2P) system for eCommerce operations.",
+  "description": "Instock offers a gravity-defying eCommerce fulfillment.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

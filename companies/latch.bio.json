@@ -2,6 +2,7 @@
   "name": "Latch Bio",
   "status": "active",
   "description": "Latch Bio is a first-of-a-kind web-based platform that enables any biologist to analyze CRISPR data without any code or cloud infrastructure setup.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "coatue"

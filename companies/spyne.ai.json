@@ -2,6 +2,7 @@
   "name": "Spyne",
   "status": "active",
   "description": "AI-powered car photography solutions for dealerships",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

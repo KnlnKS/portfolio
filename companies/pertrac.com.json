@@ -1,5 +1,7 @@
 {
   "name": "PerTrac",
+  "description": "PerTrac provides sophisticated analytics, reporting and communications software and services for investment professionals, including pensions, family offices, hedge funds, long-only managers, endowments, sovereign wealth funds, funds of funds and industry service providers. More than 1,400 organizations in 50 countries rely on PerTrac software solutions to help them maximize returns, reduce risk and operate more efficiently.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Comprehend",
   "status": "acquired",
-  "description": "Comprehend Systems, Inc. was formed in 2010 in California by an entrepreneurial team that has several decades of combined experience with clinical trials and software development.",
+  "description": "SaaS to increase speed and quality of clinical trials.",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Miniswap",
   "status": "active",
   "description": "The Marketplace for Complex Hobbies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

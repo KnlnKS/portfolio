@@ -1,7 +1,8 @@
 {
   "name": "Lynks",
   "status": "active",
-  "description": "Lynks is an e-commerce company that makes high demand products…",
+  "description": "اشترِ من المتاجر العالمية وأنت في مصر: ملابس وأحذية وحقائب وساعات أصلية. سعر واحد شامل الشحن الدولي والجمارك والضريبة. أو الصق رابط المنتج.",
+  "describedBy": "lynks.com",
   "investors": [
     "y-combinator"
   ],

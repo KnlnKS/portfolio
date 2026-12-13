@@ -1,7 +1,8 @@
 {
   "name": "Verkada",
   "status": "active",
-  "description": "Verkada is reinventing video security for the enterprise with a hybrid cloud security solution that makes it simple to manage devices at scale.",
+  "description": "Modern security solutions that help enterprises run safer, smarter buildings",
+  "describedBy": "felicis",
   "investors": [
     "sequoia",
     "lightspeed",

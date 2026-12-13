@@ -2,6 +2,7 @@
   "name": "Briefer",
   "status": "inactive",
   "description": "The collaborative data platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

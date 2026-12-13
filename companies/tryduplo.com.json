@@ -1,7 +1,8 @@
 {
   "name": "Duplo",
   "status": "active",
-  "description": "Venmo for B2B in Africa",
+  "description": "Duplo helps African businesses simplify their financial operations through expense management, payment collections, e-invoicing, and centralized treasury.",
+  "describedBy": "tryduplo.com",
   "investors": [
     "y-combinator"
   ],

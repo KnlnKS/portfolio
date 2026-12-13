@@ -2,6 +2,7 @@
   "name": "Ultrasonium",
   "status": "active",
   "description": "Metal manufacturing, faster, cheaper, and more versatile.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

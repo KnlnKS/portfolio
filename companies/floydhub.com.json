@@ -2,6 +2,7 @@
   "name": "FloydHub",
   "status": "inactive",
   "description": "ML Platform for developing, training and deploying ML models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

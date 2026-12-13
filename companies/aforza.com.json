@@ -1,7 +1,8 @@
 {
   "name": "Aforza",
   "status": "active",
-  "description": "Aforza provides a suite of industry cloud and mobile applications built specifically to address the needs of the consumer goods industry; across modern, traditional and hybrid trade models.",
+  "description": "Aforza is the global leader in Agentic Field Execution: plan every visit, guide every rep, prove the work with AI and automate what comes next.",
+  "describedBy": "aforza.com",
   "investors": [
     "salesforce-ventures"
   ],

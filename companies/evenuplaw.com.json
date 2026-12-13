@@ -1,7 +1,8 @@
 {
   "name": "EvenUp",
   "status": "active",
-  "description": "EvenUp is a venture-backed generative AI startup that ensures injury victims are awarded the full value of their claims, expanding the $100B+ in awards granted to injury victims each year.",
+  "description": "EvenUp turns medical docs and case files into AI-driven demand packages for injury lawyers.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer",

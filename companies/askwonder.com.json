@@ -1,6 +1,7 @@
 {
   "name": "Wonder",
-  "description": "Wonder was a human-in-the-loop + AI radar for corporate strategy that began as a manual, expert-researcher-driven platform often described as the human ChatGPT.",
+  "description": "Wonder was a human-in-the-loop + AI radar for corporate strategy that began as a manual, expert-researcher-driven platform often described as the human ChatGPT. Every company deploys dozens of strategies and hundreds of initiatives to maintain or grow market position. How do they know which bet to double down on or kill, and when? Wonder tracks and synthesizes thousands of disparate signals in real-time, so they can innovate, while others deteriorate.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

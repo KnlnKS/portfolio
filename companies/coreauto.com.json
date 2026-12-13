@@ -1,6 +1,7 @@
 {
   "name": "Core Automation",
-  "description": "We're building the world's most automated AI lab. Our objective is to build systems that optimize and automate work, starting with research itself.",
+  "description": "The world’s most automated AI lab.",
+  "describedBy": "coreauto.com",
   "investors": [
     "nventures",
     "threshold-ventures"

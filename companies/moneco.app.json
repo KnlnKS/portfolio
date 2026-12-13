@@ -1,7 +1,8 @@
 {
   "name": "Moneco",
   "status": "active",
-  "description": "Neobank for Francophone Africa",
+  "description": "Ouvre ton compte international en quelques minutes — virements SEPA, carte Visa, Mobile Money et transferts vers l'Afrique.",
+  "describedBy": "moneco.app",
   "investors": [
     "y-combinator"
   ],

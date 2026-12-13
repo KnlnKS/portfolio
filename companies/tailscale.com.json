@@ -1,7 +1,8 @@
 {
   "name": "Tailscale",
   "status": "active",
-  "description": "Tailscale develops a software-defined networking platform that simplifies the creation of secure private networks using the WireGuard protocol.",
+  "description": "Zero-configuration virtual private networks (VPNs) for secure connectivity",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

@@ -2,6 +2,7 @@
   "name": "Risely AI",
   "status": "active",
   "description": "AI agents that automate administrative work across college campuses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

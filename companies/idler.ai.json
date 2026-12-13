@@ -2,6 +2,7 @@
   "name": "idler",
   "status": "active",
   "description": "Hill-climb any benchmark, for any model, in any domain.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

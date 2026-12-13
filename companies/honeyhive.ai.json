@@ -1,6 +1,7 @@
 {
   "name": "HoneyHive",
   "description": "HoneyHive Cloud is an enterprise platform purpose-built for testing, debugging, and monitoring LLM apps.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

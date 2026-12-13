@@ -2,6 +2,7 @@
   "name": "Quindar",
   "status": "active",
   "description": "Infrastructure for Space",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "erad",
   "status": "active",
   "description": "Non-dilutive funding and payments in the Middle East",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

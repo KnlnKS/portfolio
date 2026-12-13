@@ -2,6 +2,7 @@
   "name": "Hatchet",
   "status": "active",
   "description": "The orchestration platform for teams who ship.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

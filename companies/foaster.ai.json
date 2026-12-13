@@ -2,6 +2,7 @@
   "name": "Foaster",
   "status": "active",
   "description": "AI infrastructure for consulting teams to run engagements with agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

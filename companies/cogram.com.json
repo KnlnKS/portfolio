@@ -2,6 +2,7 @@
   "name": "Cogram",
   "status": "active",
   "description": "The AI Platform for Architects and Engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

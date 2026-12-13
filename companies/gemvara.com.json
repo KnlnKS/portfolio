@@ -2,6 +2,7 @@
   "name": "Gemvara",
   "status": "acquired",
   "description": "Online retailer of fine jewelry.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

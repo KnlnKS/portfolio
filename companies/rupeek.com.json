@@ -2,6 +2,7 @@
   "name": "Rupeek",
   "status": "active",
   "description": "Asset-backed gold loan facilitator",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

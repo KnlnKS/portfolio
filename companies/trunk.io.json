@@ -1,7 +1,8 @@
 {
   "name": "Trunk",
   "status": "active",
-  "description": "Trunk is a DevEx toolkit that enables you to ship code quickly while maintaining the guardrails necessary for a large team. Founded in 2021 and is based in San Francisco, California, United States.",
+  "description": "Trunk only runs the CI jobs your PR needs, quarantines flaky tests and runs a parallel merge queue. Trusted by Brex, Ramp and Zillow.",
+  "describedBy": "trunk.io",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Sanifu",
   "status": "active",
   "description": "Automate the repetitive work spreadsheets are used for",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

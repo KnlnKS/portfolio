@@ -1,6 +1,7 @@
 {
   "name": "Manifest",
-  "description": "Manifest Cyber is a leader in AI and software supply chain security, empowering federal agencies, regulators, and Fortune 500 leaders across healthcare, automotive, and defense.",
+  "description": "Manifest secures the software and AI supply chains behind the technology enterprises build and buy, with inside-out visibility across dependencies, binaries, vulnerabilities, provenance, and AI models.",
+  "describedBy": "manifestcyber.com",
   "investors": [
     "first-round"
   ],

@@ -2,6 +2,7 @@
   "name": "Lambda Tea",
   "status": "inactive",
   "description": "We build self-serve bubble tea dispensers! :D",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

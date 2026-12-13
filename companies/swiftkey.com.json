@@ -2,6 +2,7 @@
   "name": "Swiftkey",
   "status": "acquired",
   "description": "AI-based smartphone keyboard technology",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

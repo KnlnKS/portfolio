@@ -1,7 +1,8 @@
 {
   "name": "Office Ally",
   "status": "active",
-  "description": "Office Ally operates a national healthcare network connecting providers and payers across commercial, government, and property & casualty markets.",
+  "description": "Discover Office Ally's comprehensive suite of healthcare solutions including Practice Mate, Service Center, Revenue Recovery, Insurance Discovery, & more.",
+  "describedBy": "cms.officeally.com",
   "investors": [
     "bessemer"
   ],

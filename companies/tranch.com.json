@@ -2,6 +2,7 @@
   "name": "Tranch",
   "status": "acquired",
   "description": "Tranch is the invoice to payments platform for enterprises.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

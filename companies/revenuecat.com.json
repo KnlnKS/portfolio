@@ -1,7 +1,8 @@
 {
   "name": "RevenueCat",
   "status": "active",
-  "description": "Build and grow your app business",
+  "description": "The better way to build subscription apps.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator",

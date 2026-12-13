@@ -1,7 +1,8 @@
 {
   "name": "Segment",
   "status": "acquired",
-  "description": "Software and APIs to collect, clean, and control customer data.",
+  "description": "Customer data platform for marketing and analytics",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel",

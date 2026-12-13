@@ -1,7 +1,8 @@
 {
   "name": "Qualified",
   "status": "acquired",
-  "description": "Qualified.com is a conversational sales and marketing platform that is purpose-built for companies that use Salesforce.",
+  "description": "San Francisco-based B2B conversational marketing startup.",
+  "describedBy": "norwest",
   "investors": [
     "salesforce-ventures",
     "redpoint",

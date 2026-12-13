@@ -2,6 +2,7 @@
   "name": "Fresco",
   "status": "active",
   "description": "AI copilot for construction estimators",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

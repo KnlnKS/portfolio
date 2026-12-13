@@ -1,7 +1,8 @@
 {
   "name": "Red Hat",
   "status": "acquired",
-  "description": "Open source for the enterprise.",
+  "description": "Red Hat is the world’s leading provider of enterprise open source solutions, including high-performing Linux, cloud, container, and Kubernetes technologies.",
+  "describedBy": "redhat.com",
   "investors": [
     "greylock"
   ]

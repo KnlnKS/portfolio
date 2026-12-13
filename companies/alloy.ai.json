@@ -1,6 +1,7 @@
 {
   "name": "Alloy",
   "description": "Alloy is an intelligent supply and demand synchronization platform purpose-built for companies that make, move, and sell goods.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "8vc"

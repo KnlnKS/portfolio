@@ -1,5 +1,7 @@
 {
   "name": "Tiney",
+  "description": "Find amazing childcare near you",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

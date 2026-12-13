@@ -2,6 +2,7 @@
   "name": "Karmen",
   "status": "active",
   "description": "Your AI scheduling assistant for construction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

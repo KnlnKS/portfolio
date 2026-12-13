@@ -1,7 +1,8 @@
 {
   "name": "Overtime",
   "status": "active",
-  "description": "Overtime is a sports network for the next generation of fans. We use tech, new platforms, and new formats to drive 75 million minutes of watch time each month.",
+  "description": "Overtime is a sports network for the next generation of fans. We use tech, new platforms, and new formats to drive 75 million minutes of watch time each month. Based in NYC, Overtime is funded by top VC firms like Andreessen Horowitz and Greycroft Ventures as well as industry leaders like Kevin Durant and former NBA Commissioner David Stern.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

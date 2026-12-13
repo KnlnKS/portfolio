@@ -2,6 +2,7 @@
   "name": "Adravision",
   "status": "active",
   "description": "Automation for dental clinics and insurance companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

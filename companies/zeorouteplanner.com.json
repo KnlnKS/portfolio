@@ -2,6 +2,7 @@
   "name": "Zeo Route Planner",
   "status": "active",
   "description": "Route Optimisation platform for SMB in delivery & home services.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

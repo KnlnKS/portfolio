@@ -2,6 +2,7 @@
   "name": "Gametime",
   "status": "active",
   "description": "Last-minute ticket purchasing for entertainment events",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv"

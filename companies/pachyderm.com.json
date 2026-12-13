@@ -2,6 +2,7 @@
   "name": "Pachyderm",
   "status": "acquired",
   "description": "Data Versioning, Data Pipelines, and Data Lineage",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

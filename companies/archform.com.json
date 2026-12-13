@@ -2,6 +2,7 @@
   "name": "ArchForm",
   "status": "active",
   "description": "Replacing orthodontic braces with our clear aligner and software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

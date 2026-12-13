@@ -1,6 +1,7 @@
 {
   "name": "Acorns",
   "description": "Specializing in micro-investing and robo-investing.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

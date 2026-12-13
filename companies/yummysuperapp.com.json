@@ -2,6 +2,7 @@
   "name": "Yummy",
   "status": "active",
   "description": "The everything app for LATAM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Volopay",
   "status": "active",
   "description": "Brex for South East Asia - Corporate cards & automated payments.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Assembly",
   "status": "inactive",
-  "description": "Create remarkable client experiences",
+  "description": "Community platform for building and running software products.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

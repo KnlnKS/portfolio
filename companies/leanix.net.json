@@ -1,6 +1,8 @@
 {
   "name": "LeanIX",
   "status": "active",
+  "description": "LeanIX offers a Software-as-a-Service (SaaS) application for Enterprise Architecture (EA), which enables organizations to make faster, data-driven decisions. Hundreds of global brands such as Adidas, DHL, Merck, Vodafone, and Zalando use the LeanIX software to increase transparency, visibility and drive real-time efficiencies. LeanIX addresses IT’s critical need to ensure high-quality, real-time data is accessible to the people who need it. Use cases include application rationalization, technology risk management, and the shift from monolithic architectures to microservices. LeanIX was founded in 2012 by Jörg Beyer and André Christ. The company is headquartered in Bonn, Germany, with an office in Boston, Massachusetts.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

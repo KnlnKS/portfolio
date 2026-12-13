@@ -2,6 +2,7 @@
   "name": "Downtobid",
   "status": "acquired",
   "description": "Using AI to understand construction plans faster.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

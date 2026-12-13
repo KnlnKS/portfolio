@@ -1,6 +1,7 @@
 {
   "name": "Primitives",
-  "description": "At Primitives, we believe crypto wallets will be ubiquitous platforms for transaction and communication.",
+  "description": "At Primitives, we believe crypto wallets will be ubiquitous platforms for transaction and communication. We are working to build the most accessible crypto wallet and the easiest, most joyful way to create and share NFTs. Our thesis is that wallets can be gateways to social networking and that NFTs will be a key token of digital identity. On Primitives, everyone is a creator.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

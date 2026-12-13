@@ -2,6 +2,7 @@
   "name": "Gander",
   "status": "acquired",
   "description": "Automation System for Global Aviation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "MadCap",
   "status": "active",
-  "description": "MadCap Software, Inc. is a leading software provider of technical communication tools used to create knowledge bases, online Help systems, policy and procedure manuals, software documentation, and more.",
+  "description": "MadCap creates, manages and publishes content for technical documentation, chatbots and AI, learning & development programs and more.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

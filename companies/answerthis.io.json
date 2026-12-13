@@ -2,6 +2,7 @@
   "name": "AnswerThis",
   "status": "active",
   "description": "End-to-end workspace to accelerate scientific discovery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

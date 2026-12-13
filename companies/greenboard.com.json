@@ -1,7 +1,8 @@
 {
   "name": "Greenboard",
   "status": "active",
-  "description": "Fintechs, private funds, and wealth managers all use Greenboard to consolidate compliance software functionality onto a single modern platform that uses AI to detect risk and reduce tedium.",
+  "description": "Modern OS for the financial back office.",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

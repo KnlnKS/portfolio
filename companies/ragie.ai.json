@@ -1,6 +1,7 @@
 {
   "name": "Ragie",
   "description": "Managed retrieval-augmented generation service that helps developers add knowledge to AI apps.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

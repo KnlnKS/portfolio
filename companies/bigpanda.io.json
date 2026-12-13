@@ -2,6 +2,7 @@
   "name": "BigPanda",
   "status": "active",
   "description": "BigPanda improves how IT teams manage data. It analyzes IT alerts from fragmented clouds, applications and systems, and turns them into actionable insights.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "insight-partners",

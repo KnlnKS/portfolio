@@ -1,7 +1,8 @@
 {
   "name": "Stord",
   "status": "active",
-  "description": "Founded in 2015 and headquartered in the heart of Atlanta’s vibrant tech community, Stord is pioneering Cloud Supply Chain. Cloud Supply Chain is the convergence of the digital and physical elements of logistics.",
+  "description": "Stord is the cloud supply chain, bringing together warehousing, freight and fulfillment – in a single, integrated platform.",
+  "describedBy": "lux-capital",
   "investors": [
     "salesforce-ventures",
     "lux-capital",

@@ -2,6 +2,7 @@
   "name": "Ben",
   "status": "inactive",
   "description": "The easiest way to learn about, buy, and store cryptocurrency.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Jumprope",
   "status": "acquired",
-  "description": "Jumprope is the place to discover, create and share step-by-step how-to videos. You don’t need any video-editing experience to create useful and engaging recipes, beauty tutorials, fitness routines and more.",
+  "description": "High-quality jump ropes for every style: speed ropes for double unders, freestyle for tricks, and beaded for beginners. Fun, durable, and affordable.",
+  "describedBy": "jumprope.com",
   "investors": [
     "lightspeed"
   ]

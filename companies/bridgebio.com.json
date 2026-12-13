@@ -1,7 +1,8 @@
 {
   "name": "BridgeBio",
   "status": "public",
-  "description": "BridgeBio develops breakthrough medicines for genetic diseases.",
+  "description": "Discover BridgeBio, a unique biotechnology company advancing genetic medicines via a decentralized model linking expert teams and shared infrastructure.",
+  "describedBy": "bridgebio.com",
   "investors": [
     "sequoia"
   ],

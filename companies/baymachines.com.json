@@ -2,6 +2,7 @@
   "name": "BayMachines",
   "status": "active",
   "description": "Air-gapped compute for defense contractors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

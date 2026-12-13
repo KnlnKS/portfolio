@@ -2,6 +2,7 @@
   "name": "Paragon AI",
   "status": "active",
   "description": "Turns your sales calls into CRM data, automatically.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

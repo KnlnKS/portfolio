@@ -1,6 +1,7 @@
 {
   "name": "Luzia",
-  "description": "Luzia developed an AI technology to transcribe audio communications on WhatsApp.",
+  "description": "Luzia es tu asistente de IA gratis: escribe, traduce, resuelve dudas y crea imágenes, en la app o en WhatsApp. Siempre lista para ayudarte.",
+  "describedBy": "luzia.com",
   "investors": [
     "khosla-ventures"
   ],

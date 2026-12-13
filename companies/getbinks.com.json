@@ -2,6 +2,7 @@
   "name": "Binks",
   "status": "active",
   "description": "A zero inventory, zero returns factory-to-consumer apparel company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

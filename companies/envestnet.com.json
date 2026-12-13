@@ -2,6 +2,7 @@
   "name": "Envestnet",
   "status": "active",
   "description": "A leading provider of intelligent systems for wealth management and financial wellness.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

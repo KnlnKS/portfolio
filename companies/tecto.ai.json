@@ -2,6 +2,7 @@
   "name": "TectoAI",
   "status": "inactive",
   "description": "A Platform for AI Governance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

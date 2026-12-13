@@ -2,6 +2,7 @@
   "name": "sizeless",
   "status": "active",
   "description": "The spatial AI to plan, build and maintain the world's infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Manatee",
   "status": "inactive",
   "description": "DocSend for demos.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

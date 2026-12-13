@@ -2,6 +2,7 @@
   "name": "Trackingplan",
   "status": "active",
   "description": "The AI agent for Digital Analytics & Performance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

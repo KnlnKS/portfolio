@@ -2,6 +2,7 @@
   "name": "Standard Signal",
   "status": "active",
   "description": "Quant hedge fund where AI researches and executes every trade…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Axiom",
   "description": "Axiom is building a self-improving, superintelligent reasoner, starting with an AI mathematician.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

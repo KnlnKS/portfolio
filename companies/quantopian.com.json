@@ -2,6 +2,7 @@
   "name": "Quantopian",
   "status": "acquired",
   "description": "Quantopian inspires talented people to write investment algos. Select authors may license their algos to us and get paid for performance.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "bessemer"

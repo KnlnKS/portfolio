@@ -1,7 +1,8 @@
 {
   "name": "SolarEdge",
   "status": "public",
-  "description": "Founded in late 2006, SolarEdge Technologies provides distributed power harvesting solution with build in panel level monitoring and full safety solution.",
+  "description": "End-to-end solar power optimization and monitoring solutions.",
+  "describedBy": "norwest",
   "investors": [
     "lightspeed",
     "norwest"

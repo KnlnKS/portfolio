@@ -2,6 +2,7 @@
   "name": "Kiosk",
   "status": "active",
   "description": "Kiosk offers on-chain assets that are essential for social media clients that build feedback loops between assets and communities.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "union-square-ventures"

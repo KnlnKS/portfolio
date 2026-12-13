@@ -1,7 +1,8 @@
 {
   "name": "HotelTonight",
   "status": "acquired",
-  "description": "Booking platform for last-minute hotel deals",
+  "description": "HotelTonight is the only hotel booking application that is made for mobile from the ground up.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "coatue",

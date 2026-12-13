@@ -1,7 +1,8 @@
 {
   "name": "Handoff",
   "status": "active",
-  "description": "AI estimator & agent for remodelers.",
+  "description": "Build estimates, organize the work, and track project costs and payments with an AI assistant built for residential builders and remodelers.",
+  "describedBy": "handoff.ai",
   "investors": [
     "y-combinator"
   ],

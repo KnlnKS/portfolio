@@ -1,6 +1,7 @@
 {
   "name": "Bespoke Labs",
   "description": "Bespoke Labs is a venture funded startup creating AI tools for data curation and post-training LLMs.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

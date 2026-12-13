@@ -2,6 +2,7 @@
   "name": "Aftercare",
   "status": "active",
   "description": "Conversational AI surveys with intelligent follow-up questions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

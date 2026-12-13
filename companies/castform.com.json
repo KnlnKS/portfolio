@@ -1,6 +1,7 @@
 {
   "name": "castform.com",
   "description": "Post-training, simplified. Frontier performance from open-source models, at open-source prices.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

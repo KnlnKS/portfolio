@@ -1,6 +1,7 @@
 {
   "name": "Enfusion",
   "description": "Cloud-native, end-to-end software platform for institutional asset managers to streamline core investment operations",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

@@ -2,6 +2,7 @@
   "name": "Verse Medical",
   "status": "active",
   "description": "AI-enabled ordering for medical equipment & supplies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "sapphire-ventures"

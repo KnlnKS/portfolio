@@ -1,7 +1,8 @@
 {
   "name": "Winn.ai",
   "status": "active",
-  "description": "WINN.AI delivers in-call guidance, prompts, and contextual insights that help representatives follow defined sales motions while conversations are happening.",
+  "description": "Winn.AI is built for the salesperson on the front lines.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Integral",
   "status": "active",
-  "description": "Integral is a financial technology company providing digital accounting, payroll, tax compliance, and advisory services for businesses.",
+  "description": "Integral is a financial technology company providing digital accounting, payroll, tax compliance, and advisory services for businesses. Its platform combines automated financial processes with support from tax professionals, covering bookkeeping, tax returns, and annual financial statements.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

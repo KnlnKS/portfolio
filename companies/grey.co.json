@@ -2,6 +2,7 @@
   "name": "Grey",
   "status": "active",
   "description": "Banking services for remote workers and digital nomads",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

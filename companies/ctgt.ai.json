@@ -1,7 +1,8 @@
 {
   "name": "CTGT",
   "status": "active",
-  "description": "CTGT builds efficient, trustworthy AI, preventing errors and maximizing ROI with secure, reliable enterprise-grade solutions.",
+  "description": "The deterministic layer for frontier intelligence",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

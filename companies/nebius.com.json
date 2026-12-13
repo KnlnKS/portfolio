@@ -1,6 +1,7 @@
 {
   "name": "Nebius",
   "description": "Critical Infrastructure for AI Explorers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

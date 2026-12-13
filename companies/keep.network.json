@@ -2,6 +2,7 @@
   "name": "Keep Network",
   "status": "active",
   "description": "Keep helps contracts harness the full power of the public blockchain by enabling deep interactivity with private data. It is an off-chain container for private data.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

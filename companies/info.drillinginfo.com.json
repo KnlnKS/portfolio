@@ -1,6 +1,8 @@
 {
   "name": "Drillinginfo",
   "status": "acquired",
+  "description": "Drillinginfo is a SaaS and data analytics company for energy exploration decision support, helping the oil and gas industry achieve better, faster results. The company’s predictive/prescriptive decision platform combines intelligence, analytics, tools, and services in one seamless system to deliver value at every stage of the E&P process.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

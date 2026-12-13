@@ -1,6 +1,7 @@
 {
   "name": "SkySelect",
-  "description": "SkySelect is a parts procurement service and technology for the $100B aircraft material industry.",
+  "description": "Business-to-business marketplace for aircraft spare parts and repair stations to a network of supply brokers",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "lux-capital",
     "bain-capital-ventures"

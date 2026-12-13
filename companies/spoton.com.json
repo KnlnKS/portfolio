@@ -1,7 +1,8 @@
 {
   "name": "SpotOn",
   "status": "active",
-  "description": "SpotOn offers an end-to-end cloud-based tech stack for small business owners, including software to help process payments, market the business, pull reports, manage customer loyalty programs, manage customer reviews,…",
+  "description": "Run a more profitable restaurant with SpotOn. Point-of-sale. Online ordering. Reservations. Team management. Rapid funding. AI profit analysis. And more.",
+  "describedBy": "spoton.com",
   "investors": [
     "a16z",
     "coatue"

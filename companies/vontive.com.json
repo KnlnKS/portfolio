@@ -1,6 +1,7 @@
 {
   "name": "Vontive",
-  "description": "A first-of-its-kind embedded mortgage platform, Vontive creates an entirely new and digital way to finance investment properties.",
+  "description": "Vontive is the infrastructure for business-purpose lending in the United States.",
+  "describedBy": "vontive.com",
   "investors": [
     "8vc"
   ],

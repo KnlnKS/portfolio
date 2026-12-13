@@ -2,6 +2,7 @@
   "name": "Standard Gaussian",
   "status": "active",
   "description": "World models for finance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

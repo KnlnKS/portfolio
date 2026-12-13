@@ -1,7 +1,8 @@
 {
   "name": "Primer",
   "status": "active",
-  "description": "Primer is a tool for B2B sellers and marketers to access and combine rich data that not only builds out a robust and quality audience as your top of funnel but also guides GTM teams on how to effectively engage that…",
+  "description": "Primer is a tool for B2B sellers and marketers to access and combine rich data that not only builds out a robust and quality audience as your top of funnel but also guides GTM teams on how to effectively engage that funnel via automated workflows.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

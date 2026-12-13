@@ -2,6 +2,7 @@
   "name": "Saffron",
   "status": "active",
   "description": "Helping your company find 10x engineers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

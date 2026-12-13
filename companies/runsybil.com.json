@@ -1,6 +1,7 @@
 {
   "name": "Runsybil",
-  "description": "RunSybil is an AI-driven offensive security platform that continuously evaluates applications and infrastructure for vulnerabilities.",
+  "description": "Sybil continuously tests your applications like a real attacker, validates every finding before you see it, and helps your team fix what matters. Book a demo.",
+  "describedBy": "runsybil.com",
   "investors": [
     "khosla-ventures",
     "menlo-ventures",

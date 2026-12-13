@@ -2,6 +2,7 @@
   "name": "Abstra",
   "status": "active",
   "description": "Automate finance operations with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

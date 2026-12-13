@@ -2,6 +2,7 @@
   "name": "Sparkles",
   "status": "active",
   "description": "Make everyone on your team an engineer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

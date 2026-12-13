@@ -1,7 +1,8 @@
 {
   "name": "LanceDB",
   "status": "active",
-  "description": "Lance is an open-source file storage format designed specifically for multi-modal data, that is finding strong pull with AI training and other high-performance workloads.",
+  "description": "Open-source, serverless vectordb for production-scale generative AI",
+  "describedBy": "y-combinator",
   "investors": [
     "bessemer",
     "y-combinator"

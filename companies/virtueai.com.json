@@ -1,7 +1,8 @@
 {
   "name": "Virtue AI",
   "status": "active",
-  "description": "The AI Security & Compliance Platform for Your Applications. Virtue AI helps enterprises secure their AI systems and agents from development to deployment—accelerating time to market while ensuring trust, compliance,…",
+  "description": "The AI Security & Compliance Platform for Your Applications. Virtue AI helps enterprises secure their AI systems and agents from development to deployment—accelerating time to market while ensuring trust, compliance, and resilience.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

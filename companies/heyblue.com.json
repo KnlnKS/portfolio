@@ -2,6 +2,7 @@
   "name": "Blue",
   "status": "active",
   "description": "AI rebuilt coding. We’re rebuilding the phone",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

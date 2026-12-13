@@ -2,6 +2,7 @@
   "name": "Draftbit",
   "status": "active",
   "description": "Build mobile apps, web apps, and games with AI. Start for free.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

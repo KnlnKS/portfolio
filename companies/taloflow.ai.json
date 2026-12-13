@@ -1,7 +1,8 @@
 {
   "name": "Taloflow",
   "status": "active",
-  "description": "Better, faster tech vendor research",
+  "description": "Taloflow is your all-in-one solution to automate the research, comparisons, and reporting for consulting teams enabling tech procurement and deal strategy.",
+  "describedBy": "taloflow.ai",
   "investors": [
     "y-combinator"
   ],

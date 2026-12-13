@@ -1,7 +1,8 @@
 {
   "name": "Infinite Athlete",
   "status": "active",
-  "description": "Born out of the idea that the world can do better in all aspects of sports and live events – the fan, the game, and the athlete experience – Infinite Athlete’s mission is to create a single technological foundation…",
+  "description": "Our mission is to build an operating system for sports that powers infinite innovation and makes sports better for the fan, the game, and the athlete.",
+  "describedBy": "infiniteathlete.ai",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "MessageParty",
   "status": "inactive",
   "description": "Local chat.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

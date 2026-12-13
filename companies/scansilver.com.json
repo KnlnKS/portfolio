@@ -2,6 +2,7 @@
   "name": "Silver",
   "status": "inactive",
   "description": "Low cost consumer device for toxin detection.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

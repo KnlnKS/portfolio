@@ -2,6 +2,7 @@
   "name": "Transcriptic",
   "status": "inactive",
   "description": "The robotic cloud laboratory for the life sciences.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

@@ -1,6 +1,7 @@
 {
   "name": "Reindeer AI",
-  "description": "Reindeer AI empowers enterprises to streamline operations by automating high‑volume, labor‑intensive digital processes.",
+  "description": "Keeping AI agents up to date with your evolving processes, workflows, and policies feels like a full-time job. Reindeer makes it easy to maintain every agent.",
+  "describedBy": "reindeer.ai",
   "investors": [
     "lightspeed"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Shelf",
   "status": "active",
-  "description": "Shelf is an AI data model that turns scattered enterprise knowledge into high-quality, structured, contextualized information so AI can reason and act with precision.",
+  "description": "Shelf is a knowledge automation platform that helps contact centers surface the best answers to agents and customers.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

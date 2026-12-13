@@ -1,7 +1,8 @@
 {
   "name": "AirHelp",
   "status": "active",
-  "description": "AirHelp is an impact organization aiming to improve passengers' rights and experience globally.",
+  "description": "AirHelp helps air passengers get compensation for delayed, cancelled…",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "MeetAnyway",
   "status": "inactive",
   "description": "We help run engaging online conferences.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

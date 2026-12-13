@@ -2,6 +2,7 @@
   "name": "Agency",
   "status": "active",
   "description": "Agency replaces traditional security and compliance headcount with AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

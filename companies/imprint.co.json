@@ -1,7 +1,8 @@
 {
   "name": "Imprint",
   "status": "active",
-  "description": "Co-branded financial products",
+  "description": "Modern loyalty based credit card solutions",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "khosla-ventures",
     "ribbit-capital",

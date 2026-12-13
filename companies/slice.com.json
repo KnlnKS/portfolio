@@ -1,7 +1,8 @@
 {
   "name": "Slice",
   "status": "acquired",
-  "description": "Slice provides the simplest way to organize your online purchases.",
+  "description": "Slice provides the simplest way to organize your online purchases. Slice automatically pulls information from electronic receipts in your inbox and presents it all in one place, making it easy to see what you’ve bought, track the progress of your orders and access important information such as shipment notifications and customer service numbers.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

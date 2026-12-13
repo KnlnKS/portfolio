@@ -1,6 +1,7 @@
 {
   "name": "Pi Health",
-  "description": "Pi Health is an AI-powered oncology clinical trial and research technology company committed to transforming global access to innovative medicines.",
+  "description": "Pi Health is an AI-powered oncology clinical trial and research technology company committed to transforming global access to innovative medicines. Founded in 2021, the team is focused on empowering life science companies to develop medicines faster and reach diverse patient populations via their clinical trial platform. The organization’s health system partnerships include oncology centers across the US, Brazil, Australia and India, as well as a new cancer hospital in Hyderabad, India, which embodies Pi Health’s mission to bring modern, efficient and equitable trials to populations worldwide.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

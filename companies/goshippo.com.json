@@ -2,6 +2,7 @@
   "name": "Shippo",
   "status": "active",
   "description": "Shippo helps businesses navigate the complexities of shipping.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "union-square-ventures"

@@ -2,6 +2,7 @@
   "name": "Munily",
   "status": "active",
   "description": "Access control management app for Latam´s gated communities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Golden Analytics",
-  "description": "Golden Analytics develops an AI-native business intelligence platform that automates analytics workflows from data connection through insight delivery.",
+  "description": "Golden is an AI-native business intelligence platform that automates data prep and generates dashboards instantly. Built for enterprise analytics teams.",
+  "describedBy": "goldenanalytics.com",
   "investors": [
     "insight-partners"
   ],

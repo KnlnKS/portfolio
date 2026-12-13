@@ -2,6 +2,7 @@
   "name": "Veles",
   "status": "active",
   "description": "CPQ for humans and agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

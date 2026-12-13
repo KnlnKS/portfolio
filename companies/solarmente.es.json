@@ -2,6 +2,7 @@
   "name": "SolarMente",
   "status": "inactive",
   "description": "Home electrification at $0 upfront cost",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Boosted",
   "status": "acquired",
   "description": "Simple, fun, and fast electric vehicles.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

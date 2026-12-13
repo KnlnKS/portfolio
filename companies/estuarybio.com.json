@@ -1,5 +1,7 @@
 {
   "name": "Estuary Biotherapeutics",
+  "description": "Estuary Bio is a kidney company working to end autosomal dominant polycystic kidney disease.",
+  "describedBy": "estuarybio.com",
   "investors": [
     "gv"
   ],

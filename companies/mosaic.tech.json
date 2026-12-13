@@ -1,7 +1,8 @@
 {
   "name": "Mosaic",
   "status": "active",
-  "description": "Mosaic.tech combines big data and machine learning that provides predictive reporting capabilities, leveling the playing field, and giving startups tools and insights for large enterprises.",
+  "description": "Mosaic.tech combines big data and machine learning that provides predictive reporting capabilities, leveling the playing field, and giving startups tools and insights for large enterprises. Its one-click integrations and real-time analytics offer clear insights and straightforward recommendations. Mosaic provides greater visibility into the most important dynamics of the business. Founded in 2019, Mosaic.tech is headquartered in San Diego, California.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

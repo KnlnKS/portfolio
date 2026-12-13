@@ -1,7 +1,8 @@
 {
   "name": "Niantic, Inc.",
   "status": "acquired",
-  "description": "Niantic focuses on developing games that encourage outdoor activity and social engagement. It aims to create products for movement, exploration, and face-to-face social interaction.",
+  "description": "Niantic builds mobile real-world experiences that foster fun, exploration, discovery and social interaction through augmented reality technology.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "coatue",

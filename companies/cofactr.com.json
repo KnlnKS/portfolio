@@ -1,7 +1,8 @@
 {
   "name": "Cofactr",
   "status": "active",
-  "description": "AI-Powered Electronics Supply Chain Infrastructure",
+  "description": "Automating the electronics supply chain for hardware teams.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

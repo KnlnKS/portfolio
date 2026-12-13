@@ -2,6 +2,7 @@
   "name": "SchemeFlow",
   "status": "active",
   "description": "AI Report Generation for Engineering & Environmental Review",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

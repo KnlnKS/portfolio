@@ -2,6 +2,7 @@
   "name": "PromptArmor",
   "status": "active",
   "description": "LLM Security and Compliance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Fluently",
   "status": "active",
   "description": "AI language tutor for speaking practice with instant feedback",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Alice.tech",
   "status": "active",
-  "description": "AI-driven exam prep",
+  "description": "Upload your slides, notes and readings, and Alice makes a podcast, a chat, a quiz, flashcards and an explainer video from them.",
+  "describedBy": "alice.tech",
   "investors": [
     "y-combinator"
   ],

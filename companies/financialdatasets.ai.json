@@ -2,6 +2,7 @@
   "name": "Financial Datasets",
   "status": "active",
   "description": "Connect your agent to the stock market",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Flora Fauna",
   "description": "Flora is building an AI-powered 'infinite canvas' for creative professionals.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

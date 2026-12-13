@@ -2,6 +2,7 @@
   "name": "Orb",
   "status": "acquired",
   "description": "The modern pricing platform to bill for seats, consumption, and everything in between.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "south-park-commons",

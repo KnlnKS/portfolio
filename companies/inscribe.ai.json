@@ -2,6 +2,7 @@
   "name": "Inscribe",
   "status": "active",
   "description": "AI Document Fraud Detection for Banks, Credit Unions & Lenders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "threshold-ventures"

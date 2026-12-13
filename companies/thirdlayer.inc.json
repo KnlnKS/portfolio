@@ -1,7 +1,8 @@
 {
   "name": "Thirdlayer",
   "status": "active",
-  "description": "Continual learning for enterprise AI",
+  "description": "Thirdlayer — own the intelligence behind your operations.",
+  "describedBy": "thirdlayer.inc",
   "investors": [
     "y-combinator"
   ],

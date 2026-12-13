@@ -2,6 +2,7 @@
   "name": "Shadeform",
   "status": "active",
   "description": "The GPU Cloud Marketplace",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

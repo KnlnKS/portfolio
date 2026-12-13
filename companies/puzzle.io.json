@@ -1,7 +1,8 @@
 {
   "name": "Puzzle",
   "status": "active",
-  "description": "Puzzle Financial is a modern data platform for startups.",
+  "description": "The new standard in accounting software for startups",
+  "describedBy": "felicis",
   "investors": [
     "general-catalyst",
     "felicis"

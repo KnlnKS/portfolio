@@ -1,7 +1,8 @@
 {
   "name": "n26",
   "status": "active",
-  "description": "N26 offers mobile banking solutions to customers in the European Union through its subsidiary. It provides international money transfer, investment, overdraft, and cash withdrawal and deposits at stores.",
+  "description": "N26 is the first bank you'll love. Beautifully simple, 100% mobile, and trusted by millions. Open your free bank account in minutes.",
+  "describedBy": "n26.com",
   "investors": [
     "insight-partners",
     "battery-ventures",

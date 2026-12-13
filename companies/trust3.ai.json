@@ -1,7 +1,8 @@
 {
   "name": "Trust3 AI",
   "status": "active",
-  "description": "Privacera is a SaaS data security and governance platform that enables data sharing without compromising regulatory compliance.",
+  "description": "Open-source cybersecurity tools for developers",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "battery-ventures",

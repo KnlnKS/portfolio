@@ -1,7 +1,8 @@
 {
   "name": "SpryPoint",
   "status": "active",
-  "description": "SpryPoint builds amazing cloud-based enterprise software for electric, water, gas, and telecom utilities.",
+  "description": "A modern customer and operations software built by utility people for utility people.",
+  "describedBy": "norwest",
   "investors": [
     "insight-partners",
     "norwest"

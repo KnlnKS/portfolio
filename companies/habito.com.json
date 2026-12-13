@@ -1,6 +1,7 @@
 {
   "name": "Habito",
-  "description": "Habito provides Habito Plus, a homebuying service that brings a buyer’s mortgage application, conveyancing needs, and surveys under one solution, and a proprietary broker portal, which gives more than 3,000 external…",
+  "description": "Habito provides Habito Plus, a homebuying service that brings a buyer’s mortgage application, conveyancing needs, and surveys under one solution, and a proprietary broker portal, which gives more than 3,000 external brokers exclusive access to the company’s own buy-to-let mortgage products and Instant Decision technology capabilities. The firm is now looking to bring to market a suite of innovative residential mortgage products for all types of homeowners.",
+  "describedBy": "atomico",
   "investors": [
     "ribbit-capital",
     "atomico"

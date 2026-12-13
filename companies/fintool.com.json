@@ -1,7 +1,8 @@
 {
   "name": "Fintool",
   "status": "acquired",
-  "description": "Fintool is building the financial copilot for public equity investors, helping discover financial insights beyond the reach of human analysis, summarize annual reports, and compute numbers.",
+  "description": "Financial copilot for institutional investors",
+  "describedBy": "y-combinator",
   "investors": [
     "menlo-ventures",
     "y-combinator"

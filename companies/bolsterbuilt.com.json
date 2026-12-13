@@ -2,6 +2,7 @@
   "name": "Bolster",
   "status": "active",
   "description": "The platform for buying, selling and managing residential construction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

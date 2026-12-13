@@ -1,7 +1,8 @@
 {
   "name": "Quantum Machines",
   "status": "active",
-  "description": "Quantum Machines (QM) builds the technology that controls quantum computers, helping companies and researchers operate, optimize, and scale their quantum systems.",
+  "description": "Quantum Machines (QM) is working to build the first generation of quantum controllers. QM is developing the systems which allow the realization of the potential of quantum computers. They are building the operation and control systems of quantum computers - hardware and software.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

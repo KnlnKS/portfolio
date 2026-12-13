@@ -1,7 +1,8 @@
 {
   "name": "Parasma",
   "status": "active",
-  "description": "Replacing GPUs with human brain cells",
+  "description": "Parasma is training human brain cells for compute.",
+  "describedBy": "parasma.com",
   "investors": [
     "y-combinator"
   ],

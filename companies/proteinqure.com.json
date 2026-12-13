@@ -1,6 +1,7 @@
 {
   "name": "ProteinQure",
   "description": "ProteinQure is a biotech company focused on the design of novel exotic peptides with broad therapeutic applications.",
+  "describedBy": "proteinqure.com",
   "investors": [
     "8vc",
     "felicis"

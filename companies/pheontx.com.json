@@ -1,7 +1,8 @@
 {
   "name": "Pheon Therapeutics",
   "status": "active",
-  "description": "Pheon Therapeutics is an Antibody Drug Conjugate (ADC) specialist developing a pipeline of ADCs, based on novel targets and novel linker payloads, to treat solid tumors.",
+  "description": "Pheon Therapeutics is an Antibody Drug Conjugate (ADC) specialist developing a pipeline of ADCs, based on novel targets and novel linker payloads, to treat solid tumors. Pheon’s lead program is a first-in-class ADC against a novel target that is highly overexpressed in solid tumors across a broad range of hard-to-treat cancer types. Pheon is backed by expert, specialist healthcare investors TCGX, Atlas Venture, BVF Partners, Brandon Capital, Forbion, Lightspeed Venture Partners (Lightspeed), Perceptive Advisors, and Research Corporation Technologies. Pheon has a world class, proven leadership team that brings together the best of ADC engineering, clinical and managerial expertise, and track record.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

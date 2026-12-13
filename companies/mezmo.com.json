@@ -2,6 +2,7 @@
   "name": "Mezmo",
   "status": "active",
   "description": "Observability platform to control all of your log data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

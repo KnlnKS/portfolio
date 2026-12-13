@@ -1,7 +1,8 @@
 {
   "name": "Rebolt",
   "status": "active",
-  "description": "Agentic AI for aircraft maintenance",
+  "description": "Rebolt runs autonomous workflows on top of your existing maintenance systems to give MROs more capacity. Agents do the work. Engineers review and sign.",
+  "describedBy": "rebolt.ai",
   "investors": [
     "y-combinator"
   ],

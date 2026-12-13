@@ -1,5 +1,7 @@
 {
   "name": "Phaidra",
+  "description": "The AI-powered virtual plant operator that helps mission-critical facilities like data centers improve energy efficiency, plant stability, and sustainability.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Turbonomic (IBM)",
   "status": "acquired",
   "description": "Making infrastructure spend, data center refresh costs and engineering time more efficient with smarter resource management.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "kleiner-perkins"

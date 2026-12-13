@@ -2,6 +2,7 @@
   "name": "Openbenchmarks",
   "status": "active",
   "description": "We help humans & agents pick tools via Independent Benchmarks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Skip the Dishes",
   "status": "acquired",
   "description": "Online food delivery service",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ]

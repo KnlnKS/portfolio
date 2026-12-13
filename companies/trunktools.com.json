@@ -1,7 +1,8 @@
 {
   "name": "Trunk Tools",
   "status": "active",
-  "description": "Trunk Tools offers an AI-driven platform designed to automate construction-specific workflows. The company focuses on enhancing team efficiency in the construction industry through tailored solutions.",
+  "description": "Trunk Tools is the trusted construction AI Platform.",
+  "describedBy": "redpoint",
   "investors": [
     "insight-partners",
     "redpoint"

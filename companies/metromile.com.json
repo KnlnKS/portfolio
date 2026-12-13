@@ -1,6 +1,8 @@
 {
   "name": "Metromile",
   "status": "public",
+  "description": "Using mobile, cloud and data technology, MetroMile’s mission is to change the car insurance industry by developing a new range of smart products which save time and money for people who drive less.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

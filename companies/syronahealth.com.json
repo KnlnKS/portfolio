@@ -2,6 +2,7 @@
   "name": "Syrona Health",
   "status": "active",
   "description": "Employee benefit for reproductive and hormone health",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

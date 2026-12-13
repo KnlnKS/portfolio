@@ -2,6 +2,7 @@
   "name": "Applied Electrodynamics, Inc.",
   "status": "active",
   "description": "A new kind of camera that can see through walls.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

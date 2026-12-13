@@ -1,7 +1,8 @@
 {
   "name": "Perk",
   "status": "active",
-  "description": "Perk integrates corporate travel booking, corporate card issuance, expense tracking, and event management into a central system.",
+  "description": "Perk offers the freedom travelers want, and the control companies need. Enjoy an industry-leading travel inventory, 24/7 support and easy booking.",
+  "describedBy": "perk.com",
   "investors": [
     "general-catalyst",
     "atomico"

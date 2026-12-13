@@ -1,6 +1,7 @@
 {
   "name": "Guided Energy",
-  "description": "Guided Energy is an all-in-one EV fleet and energy management system.",
+  "description": "Guided Energy is an all-in-one EV fleet and energy management system. Leveraging AI and deep integrations across the EV ecosystem, the Guided platform gives customers an easier and cheaper way to deploy, charge and manage their electric fleet.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

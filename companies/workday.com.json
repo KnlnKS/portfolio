@@ -2,6 +2,7 @@
   "name": "Workday",
   "status": "public",
   "description": "HR, financial and payroll software in the cloud.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

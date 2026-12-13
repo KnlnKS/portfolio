@@ -1,6 +1,7 @@
 {
   "name": "Caldera",
-  "description": "Caldera specializes in building high-performance, customizable, and application-specific layer-two blockchains.",
+  "description": "Caldera is a network of interconnected, purpose-built blockchains, settling on Ethereum.",
+  "describedBy": "caldera.xyz",
   "investors": [
     "sequoia"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Generation Lab",
   "status": "active",
-  "description": "At-home biological aging diagnostics",
+  "description": "Optimize health with advanced DNA methylation testing & personalized action plan. Biomarkers for anti-aging assessments across 21 body organs & functions",
+  "describedBy": "generationlab.com",
   "investors": [
     "accel"
   ],

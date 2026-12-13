@@ -1,7 +1,8 @@
 {
   "name": "Adri AI",
   "status": "active",
-  "description": "Your AI Partner for SAP Development",
+  "description": "Use AI agents to dig deeper into your client's business processes and catch every critical detail",
+  "describedBy": "getadri.ai",
   "investors": [
     "y-combinator"
   ],

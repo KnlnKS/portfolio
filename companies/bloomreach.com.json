@@ -1,7 +1,8 @@
 {
   "name": "BloomReach",
   "status": "active",
-  "description": "BloomReach enables that level of personalization by combining the power of unified customer and product data with the speed and scale of AI-optimization, helping your brand deliver customer journeys so personalized,…",
+  "description": "Empowering brands to deliver personalized customer experiences.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

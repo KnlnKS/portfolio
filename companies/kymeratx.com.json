@@ -1,7 +1,8 @@
 {
   "name": "Kymera Therapeutics",
   "status": "public",
-  "description": "Kymera Therapeutics is a biotechnology company pioneering a transformative new approach to treating previously untreatable diseases. Kymera went public in August 2020 (NASDAQ: KYMR).",
+  "description": "Kymera is inventing a new generation of small molecule medicines by tackling the root cause of disease with targeted protein degradation.",
+  "describedBy": "kymeratx.com",
   "investors": [
     "bessemer"
   ],

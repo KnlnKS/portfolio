@@ -1,6 +1,7 @@
 {
   "name": "Pact",
-  "description": "Pact develops a platform that automates asynchronous task management and communication. It tracks commitments between people at work. Pacts are created within Slack and updated by each person using automated messages.",
+  "description": "Pact develops a platform that automates asynchronous task management and communication. It tracks commitments between people at work. Pacts are created within Slack and updated by each person using automated messages. Analytics on past performance and current blockers are sent frequently to drive accountability and trust without extra meetings.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

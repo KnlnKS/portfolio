@@ -1,6 +1,8 @@
 {
   "name": "Planview",
   "status": "active",
+  "description": "Prioritize enterprise project, product, and service initiatives, make plans real within constraints, and pivot with certainty when things change.",
+  "describedBy": "planview.com",
   "investors": [
     "insight-partners"
   ],

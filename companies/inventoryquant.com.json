@@ -2,6 +2,7 @@
   "name": "InventoryQuant",
   "status": "active",
   "description": "We automate the inventory process in insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Cedar",
   "status": "active",
   "description": "Patient engagement and payments platform to connect patients, providers, payers, and financial assistance into one simple experience",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "founders-fund",

@@ -1,6 +1,7 @@
 {
   "name": "Sendoso",
   "description": "Corporate gifting and direct mail platform for sales and marketing teams.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures",
     "felicis"

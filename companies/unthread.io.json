@@ -2,6 +2,7 @@
   "name": "Unthread",
   "status": "acquired",
   "description": "AI helpdesk built for Slack & Teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

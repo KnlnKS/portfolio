@@ -1,7 +1,8 @@
 {
   "name": ".Wave",
   "status": "active",
-  "description": "Inference for real-time AI",
+  "description": "Dedicated inference with guaranteed latency. Streaming models for speech and conversation.",
+  "describedBy": "dotwave.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Bus.com",
   "status": "inactive",
   "description": "The easiest way to charter a bus in North America.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

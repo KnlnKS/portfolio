@@ -1,7 +1,8 @@
 {
   "name": "Urbint",
   "status": "acquired",
-  "description": "Urbint was founded on the idea that, with real-world data and artificial intelligence, we could efficiently and accurately predict and prevent incidents that threaten critical infrastructure, workers, the community, and…",
+  "description": "Urbint was founded on the idea that, with real-world data and artificial intelligence, we could efficiently and accurately predict and prevent incidents that threaten critical infrastructure, workers, the community, and the environment. We first applied our technology to underground utilities, identifying facilities at risk of leaks or third-party damages. Utilities throughout North America improved their",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ]

@@ -2,6 +2,7 @@
   "name": "Fabius",
   "status": "inactive",
   "description": "AI to improve Sales Calls",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

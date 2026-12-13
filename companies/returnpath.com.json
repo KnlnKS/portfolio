@@ -2,6 +2,7 @@
   "name": "Return Path",
   "status": "acquired",
   "description": "Return Path is building email intelligence products and services.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures",
     "sapphire-ventures"

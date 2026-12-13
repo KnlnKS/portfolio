@@ -1,7 +1,8 @@
 {
   "name": "Teleport",
   "status": "acquired",
-  "description": "Teleport is creating a world where free people move around and every single government will be competing for every single citizen.",
+  "description": "Teleport is creating a world where free people move around and every single government will be competing for every single citizen. As a start we are building software for startup people to find the best place where to live and work. Startups work increasingly in globally distributed teams, but picking the right place to be at any given time is still a taunting task, depending on 1) who you are (a founder looking to hire or an employee looking for a job; developer, designer or marketeer), 2) what you need to accomplish (be closer to your customers or work remotely, reduce cost and extend your runway, find like-minded people to build with, a tax and regulatory environment with least friction) and 3) what qualities of life make you happy and productive. We cut the painful research process to find your next place from two weeks to two minutes, and once you know where you need to be our software will help you get there smoothly, too. Our first released product optimizes your location in the San Francisco Bay Area and we are expanding to a long list of startup hubs around the world.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

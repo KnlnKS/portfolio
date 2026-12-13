@@ -2,6 +2,7 @@
   "name": "Copper Health",
   "status": "active",
   "description": "Modern patient engagement and remote therapeutic monitoring platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

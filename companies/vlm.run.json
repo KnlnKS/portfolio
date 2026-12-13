@@ -1,6 +1,7 @@
 {
   "name": "VLM Run",
-  "description": "The gateway for visual intelligence",
+  "description": "Parse documents and videos into structured, actionable outputs through one API.",
+  "describedBy": "vlm.run",
   "investors": [
     "south-park-commons"
   ],

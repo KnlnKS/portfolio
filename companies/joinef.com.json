@@ -2,6 +2,7 @@
   "name": "Entrepreneur First",
   "status": "active",
   "description": "Turning exceptional individuals into exceptional founders.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

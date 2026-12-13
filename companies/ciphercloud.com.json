@@ -1,5 +1,7 @@
 {
   "name": "CipherCloud",
+  "description": "CipherCloud is the leader in cloud information protection, enabling organisations to securely adopt cloud applications by overcoming data privacy, residency, security and regulatory compliance risks.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

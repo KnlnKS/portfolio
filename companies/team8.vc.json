@@ -2,6 +2,7 @@
   "name": "Team8",
   "status": "active",
   "description": "Team8 is a cybersecurity think tank and venture creation foundry.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

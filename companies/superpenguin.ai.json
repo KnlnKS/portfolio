@@ -2,6 +2,7 @@
   "name": "Carrot Labs",
   "status": "active",
   "description": "Cost optimization for AI products and coding agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

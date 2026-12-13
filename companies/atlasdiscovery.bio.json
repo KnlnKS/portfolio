@@ -1,7 +1,8 @@
 {
   "name": "Atlas Discovery",
   "status": "active",
-  "description": "AI-native pharma company",
+  "description": "Atlas Discovery is an AI-native pharma company. Our biomedical AI agents connect existing knowledge to identify drug-rescue opportunities for rare diseases.",
+  "describedBy": "atlasdiscovery.bio",
   "investors": [
     "y-combinator"
   ],

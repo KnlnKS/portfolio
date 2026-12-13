@@ -1,7 +1,8 @@
 {
   "name": "Valerie Health",
   "status": "active",
-  "description": "Developer of an AI-based healthcare operations tool designed to improve the performance of specialty practices.",
+  "description": "Valerie Health automates the front office for independent provider groups, helping them deliver better care, drive efficiency, and grow.",
+  "describedBy": "redpoint",
   "investors": [
     "general-catalyst",
     "redpoint"

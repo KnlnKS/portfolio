@@ -2,6 +2,7 @@
   "name": "Swan",
   "status": "active",
   "description": "Banking-as-a-Service platform for European companies",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "DisputeNinja",
   "status": "active",
   "description": "Automate your chargebacks with AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

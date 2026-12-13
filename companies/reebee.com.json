@@ -2,6 +2,7 @@
   "name": "Reebee",
   "status": "active",
   "description": "Flyer app.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

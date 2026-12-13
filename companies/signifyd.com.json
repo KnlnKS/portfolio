@@ -1,6 +1,7 @@
 {
   "name": "Signifyd",
-  "description": "Signifyd is the world’s largest provider of guaranteed fraud protection, protecting online retailers against fraud and chargebacks with a 100% financial guarantee for every approved order.",
+  "description": "Recognizing the true identity and intent behind every payment using transactional and behavioral data.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "menlo-ventures",
     "bain-capital-ventures"

@@ -2,6 +2,7 @@
   "name": "Nimble Rx",
   "status": "active",
   "description": "Nimble RX is an online pharmacy that offers fast, easy and secure delivery. Nimble RX’s technology platform is the largest of its kind in the world.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "y-combinator",

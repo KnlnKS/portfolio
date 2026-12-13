@@ -1,6 +1,7 @@
 {
   "name": "Turbonomic",
   "description": "Application resource management platform that ensures applications always get the compute, storage, and network they need to perform",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

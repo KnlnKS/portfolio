@@ -2,6 +2,7 @@
   "name": "Perfekto",
   "status": "inactive",
   "description": "Grocery subscription service against food waste in Latam",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

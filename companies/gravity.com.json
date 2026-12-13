@@ -1,6 +1,7 @@
 {
   "name": "Gravity",
   "description": "Gravity works with publishers and advertisers to deliver highly personalized content to users.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

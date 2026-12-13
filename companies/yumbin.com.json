@@ -2,6 +2,7 @@
   "name": "Yumbin",
   "status": "inactive",
   "description": "App replaces office vending.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

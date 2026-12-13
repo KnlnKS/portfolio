@@ -1,7 +1,8 @@
 {
   "name": "Smartex",
   "status": "active",
-  "description": "Smartex solves fundamental problems impacting the global textile supply chain. Our AI-based solutions are eliminating waste at the source of the textile manufacturing chain.",
+  "description": "Physical supply chain intelligence for fashion, starting at the fabric. Smartex inspects every meter for mills, factories and brands: a single source of truth.",
+  "describedBy": "smartex.ai",
   "investors": [
     "lightspeed"
   ],

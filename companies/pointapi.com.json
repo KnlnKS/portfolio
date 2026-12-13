@@ -2,6 +2,7 @@
   "name": "Point API",
   "status": "inactive",
   "description": "Point stores things you send over and over again and helps you re-use…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

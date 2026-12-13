@@ -2,6 +2,7 @@
   "name": "Vathys",
   "status": "inactive",
   "description": "Accelerating machine learning through software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

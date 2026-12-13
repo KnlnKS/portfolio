@@ -2,6 +2,7 @@
   "name": "Forge Robotics",
   "status": "active",
   "description": "A robotics intelligence system for metal fabrication",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

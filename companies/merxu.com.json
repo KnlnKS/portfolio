@@ -2,6 +2,7 @@
   "name": "merXu",
   "status": "active",
   "description": "B2B marketplace",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

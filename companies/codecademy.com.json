@@ -2,6 +2,7 @@
   "name": "Codecademy",
   "status": "acquired",
   "description": "The leading online learning platform for technical skills.",
+  "describedBy": "y-combinator",
   "investors": [
     "index-ventures",
     "y-combinator"

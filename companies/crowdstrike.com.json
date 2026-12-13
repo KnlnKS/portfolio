@@ -1,7 +1,8 @@
 {
   "name": "CrowdStrike",
   "status": "public",
-  "description": "Comprehensive, cloud-native enterprise security solutions‍",
+  "description": "Cloud-native security platform for protecting critical areas of enterprise risk",
+  "describedBy": "iconiq",
   "investors": [
     "accel",
     "iconiq",

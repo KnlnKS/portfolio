@@ -2,6 +2,7 @@
   "name": "Slite",
   "status": "active",
   "description": "The self-maintaining knowledge base",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

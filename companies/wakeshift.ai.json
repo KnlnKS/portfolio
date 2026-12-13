@@ -2,6 +2,7 @@
   "name": "Wakeshift",
   "status": "active",
   "description": "The Wake-up Call for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

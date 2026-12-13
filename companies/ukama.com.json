@@ -2,6 +2,7 @@
   "name": "Ukama",
   "status": "active",
   "description": "Empowering anyone to build cellular network",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

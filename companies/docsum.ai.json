@@ -1,7 +1,8 @@
 {
   "name": "Docsum",
   "status": "active",
-  "description": "AI contract repository",
+  "description": "Docsum helps legal, sales, and finance teams review, negotiate, and manage contracts with AI-assisted redlining and real-time collaboration.",
+  "describedBy": "docsum.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Slingshot",
   "status": "acquired",
   "description": "Analyze medical records in seconds",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Nevis",
-  "description": "Nevis is an AI platform built for wealth management that automates the core operational work of advisory firms.",
+  "description": "AI that helps financial advisors grow and spend more time with clients",
+  "describedBy": "neviswealth.com",
   "investors": [
     "sequoia",
     "ribbit-capital",

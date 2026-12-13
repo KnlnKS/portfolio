@@ -1,7 +1,8 @@
 {
   "name": "Panorama Education",
   "status": "active",
-  "description": "Improving education for every student.",
+  "description": "Discover how Panorama’s secure, AI-driven educational software for schools helps 2,000+ districts improve academics, MTSS, school climate, and student outcomes.",
+  "describedBy": "panoramaed.com",
   "investors": [
     "y-combinator",
     "gv"

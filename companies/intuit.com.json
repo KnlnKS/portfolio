@@ -1,6 +1,7 @@
 {
   "name": "Intuit",
   "description": "Powering prosperity around the world",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

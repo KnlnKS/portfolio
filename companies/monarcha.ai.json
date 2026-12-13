@@ -1,7 +1,8 @@
 {
   "name": "Monarcha",
   "status": "active",
-  "description": "Turn maps into data",
+  "description": "Monarcha builds predictive intelligence for the structured data that runs the enterprise.",
+  "describedBy": "monarcha.ai",
   "investors": [
     "y-combinator"
   ],

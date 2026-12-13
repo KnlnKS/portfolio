@@ -1,6 +1,7 @@
 {
   "name": "DianaHR",
-  "description": "DianaHR provides human resources solutions powered by artificial intelligence, focusing on streamlining HR tasks for small businesses.",
+  "description": "DianaHR provides human resources solutions powered by artificial intelligence, focusing on streamlining HR tasks for small businesses. The platform automates processes such as employee onboarding, leave management, performance tracking, and document organization, reducing administrative workload. It also offers tools for attendance monitoring, payroll support, and employee data management, centralizing HR operations in a single interface. Its AI capabilities help generate insights on workforce trends and optimize HR workflows. The platform is designed to simplify routine HR tasks, allowing small business teams to manage personnel efficiently and maintain organized records.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Portalform",
   "status": "active",
   "description": "Build and host internal tools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

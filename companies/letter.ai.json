@@ -1,7 +1,8 @@
 {
   "name": "Letter AI",
   "status": "active",
-  "description": "Letter AI offers a generative AI-powered revenue enablement platform that helps sales and enablement teams create, organize, and deliver content, training, coaching, and buyer engagement tools.",
+  "description": "End-to-end content, learning, & deal intelligence for B2B sales teams",
+  "describedBy": "y-combinator",
   "investors": [
     "battery-ventures",
     "y-combinator"

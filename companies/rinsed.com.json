@@ -2,6 +2,7 @@
   "name": "Rinsed",
   "status": "active",
   "description": "Software to run car washes moving to a monthly subscription model",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

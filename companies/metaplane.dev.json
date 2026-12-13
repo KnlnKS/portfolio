@@ -2,6 +2,7 @@
   "name": "Metaplane",
   "status": "acquired",
   "description": "Data observability for modern data teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "felicis"

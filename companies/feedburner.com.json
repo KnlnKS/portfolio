@@ -2,6 +2,7 @@
   "name": "FeedBurner",
   "status": "acquired",
   "description": "Feedburner is a feed management service.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

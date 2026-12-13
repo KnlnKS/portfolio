@@ -2,6 +2,7 @@
   "name": "Karate Labs",
   "status": "active",
   "description": "Open-source API & UI test automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Plix",
   "status": "active",
-  "description": "Plix builds AI body cameras and software for frontline teams, helping employers detect incidents, review video evidence, automate reporting, and improve worker safety.",
+  "description": "Plix is a wearable AI camera that records every job, checks the work against your standard and gives technicians hands-free answers.",
+  "describedBy": "plix.ai",
   "investors": [
     "a16z"
   ],

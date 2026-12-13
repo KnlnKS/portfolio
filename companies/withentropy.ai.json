@@ -2,6 +2,7 @@
   "name": "Entropy",
   "status": "active",
   "description": "Autonomous intake and RCM for specialty clinics.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Pendo",
   "status": "active",
-  "description": "Pendo is the only platform to combine in-product engagement with robust product data and user feedback.",
+  "description": "A product cloud that provides user insight, user guidance and user communication.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "salesforce-ventures",
     "battery-ventures",

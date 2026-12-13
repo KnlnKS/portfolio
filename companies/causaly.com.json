@@ -1,6 +1,7 @@
 {
   "name": "Causaly",
-  "description": "Causaly is a production-grade generative AI platform for research insights and knowledge automation adopted by thousands of scientists.",
+  "description": "An operating system for biomedical and health data",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "iconiq"

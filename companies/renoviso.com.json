@@ -2,6 +2,7 @@
   "name": "Renoviso",
   "status": "active",
   "description": "Renoviso is a provider of home renovation services.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Parametric",
   "status": "active",
   "description": "Physical businesses that run themselves",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

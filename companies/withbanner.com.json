@@ -2,6 +2,7 @@
   "name": "Banner",
   "status": "acquired",
   "description": "Banner makes software for CRE owners to manage capital spend",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

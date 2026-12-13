@@ -1,7 +1,8 @@
 {
   "name": "Higgsfield",
   "status": "active",
-  "description": "Higgsfield combines cinematic intelligence and a unified creative workflow, giving creators, marketing agencies, and filmmakers the power to produce cinematic-quality video and visuals at any scale.",
+  "description": "AI powered video image generation platform",
+  "describedBy": "accel",
   "investors": [
     "menlo-ventures",
     "accel"

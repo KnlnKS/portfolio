@@ -1,6 +1,7 @@
 {
   "name": "Synthetic",
-  "description": "Synthetic provides an autonomous accounting agent that processes financial data and produces completed monthly books with minimal manual input.",
+  "description": "Autonomous accounting for software businesses",
+  "describedBy": "synthetic.ai",
   "investors": [
     "khosla-ventures"
   ],

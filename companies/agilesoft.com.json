@@ -2,6 +2,7 @@
   "name": "Agile Software",
   "status": "acquired",
   "description": "Product lifecycle management (PLM) software solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

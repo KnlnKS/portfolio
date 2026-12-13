@@ -1,6 +1,7 @@
 {
   "name": "Tray",
-  "description": "Tray.io provides a cloud-based software integration platform for automators. Tray.io believes that any organization can and should automate.",
+  "description": "Tray is the AI orchestration platform. Tray Helix runs the code your teams build with AI. Tray iPaaS runs workflows: integrations, automations, APIs and MCP.",
+  "describedBy": "tray.io",
   "investors": [
     "insight-partners"
   ],

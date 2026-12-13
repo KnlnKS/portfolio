@@ -2,6 +2,7 @@
   "name": "Bayes Impact",
   "status": "active",
   "description": "Tech nonprofit building the future of public services.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

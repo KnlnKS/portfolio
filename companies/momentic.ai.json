@@ -2,6 +2,7 @@
   "name": "Momentic",
   "status": "active",
   "description": "Mo, the AI QA engineer that bug-bashes your app before every release",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

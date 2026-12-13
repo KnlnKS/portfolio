@@ -2,6 +2,7 @@
   "name": "Talking Computers",
   "status": "active",
   "description": "Real-time interaction models for voice agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

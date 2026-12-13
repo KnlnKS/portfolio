@@ -2,6 +2,7 @@
   "name": "Ultima Genomics",
   "status": "active",
   "description": "Novel DNA sequencing architecture to scale the ultra low cost whole genome",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "lightspeed",

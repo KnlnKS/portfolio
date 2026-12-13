@@ -2,6 +2,7 @@
   "name": "Quivly AI",
   "status": "active",
   "description": "AI agents that grow revenue from existing customers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

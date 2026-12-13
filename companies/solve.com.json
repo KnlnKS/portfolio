@@ -1,7 +1,8 @@
 {
   "name": "Solve",
   "status": "acquired",
-  "description": "We save travelers hours by meeting them at their arrival gate,…",
+  "description": "Solve provides free access to medical and scientific knowledge, empowering researchers and healthcare professionals worldwide.",
+  "describedBy": "solve.com",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Control Seat",
   "status": "active",
-  "description": "AI that runs factories.",
+  "description": "Catch developing equipment problems, understand likely causes, and know what to check with Control Seat sensors, existing plant data, or both.",
+  "describedBy": "controlseat.com",
   "investors": [
     "y-combinator"
   ],

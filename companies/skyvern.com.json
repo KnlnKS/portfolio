@@ -2,6 +2,7 @@
   "name": "Skyvern",
   "status": "active",
   "description": "Open Source AI Agent to automate browser workflows via an API",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

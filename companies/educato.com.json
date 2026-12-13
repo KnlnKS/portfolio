@@ -2,6 +2,7 @@
   "name": "Educato",
   "status": "active",
   "description": "Worldwide exam-prep platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

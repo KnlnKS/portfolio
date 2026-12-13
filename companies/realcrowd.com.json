@@ -2,6 +2,7 @@
   "name": "RealCrowd",
   "status": "acquired",
   "description": "Direct real estate investing marketplace",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

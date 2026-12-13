@@ -1,7 +1,8 @@
 {
   "name": "Snackpass",
   "status": "active",
-  "description": "The Snackpass mission is to make restaurant operators successful and guests happy. Their vision is to build the best all-in-one platform for quick-serve restaurants. Snackpass is mobile order meets social.",
+  "description": "Mobile ordering and rewards app for local restaurants.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "general-catalyst",

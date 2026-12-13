@@ -1,7 +1,8 @@
 {
   "name": "Scanbase",
   "status": "active",
-  "description": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
+  "description": "Scanbase makes it easy to convert photos of rapid diagnostic tests into positive or negative results.",
+  "describedBy": "scanbase.com",
   "investors": [
     "y-combinator"
   ],

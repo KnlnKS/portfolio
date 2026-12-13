@@ -2,6 +2,7 @@
   "name": "Numerion Labs",
   "status": "active",
   "description": "Artificial intelligence for drug discovery.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

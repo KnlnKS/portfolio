@@ -2,6 +2,7 @@
   "name": "Avout",
   "status": "active",
   "description": "Financing the physical buildout of the American frontier",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

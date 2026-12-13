@@ -2,6 +2,7 @@
   "name": "Oda",
   "status": "active",
   "description": "AI Agent for Home Design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

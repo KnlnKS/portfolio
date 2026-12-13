@@ -2,6 +2,7 @@
   "name": "Laminar",
   "status": "active",
   "description": "Understand why your AI agent breaks. Iterate fast to fix it.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

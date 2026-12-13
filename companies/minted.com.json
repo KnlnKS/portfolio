@@ -2,6 +2,7 @@
   "name": "Minted",
   "status": "active",
   "description": "An online marketplace for independent design and art.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

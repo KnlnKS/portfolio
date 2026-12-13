@@ -2,6 +2,7 @@
   "name": "Chef",
   "status": "acquired",
   "description": "Chef, now part of Progress, Chef is a continuous automation platform.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ]

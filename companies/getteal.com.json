@@ -2,6 +2,7 @@
   "name": "Teal Health",
   "status": "active",
   "description": "At-home cervical cancer screening for all women",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

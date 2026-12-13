@@ -2,6 +2,7 @@
   "name": "Xeol",
   "status": "acquired",
   "description": "Close your outdated dependency attack vector",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

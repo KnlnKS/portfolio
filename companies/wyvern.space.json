@@ -2,6 +2,7 @@
   "name": "Wyvern",
   "status": "active",
   "description": "High-res hyperspectral pictures of Earth from space",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

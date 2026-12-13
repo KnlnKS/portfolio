@@ -2,6 +2,7 @@
   "name": "Logarithm Labs",
   "status": "active",
   "description": "Easy button to use data for your daily operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

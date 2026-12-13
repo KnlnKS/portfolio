@@ -1,7 +1,8 @@
 {
   "name": "Milo",
   "status": "inactive",
-  "description": "The Family AI - a copilot for parents to tackle the invisible load of…",
+  "description": "Your AI collaborator built specially to help you manage the invisible load of running and raising a family",
+  "describedBy": "joinmilo.com",
   "investors": [
     "y-combinator"
   ]

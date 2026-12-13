@@ -2,6 +2,7 @@
   "name": "FlashDrive",
   "status": "active",
   "description": "One shared drive for your team and all your AI agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

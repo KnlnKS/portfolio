@@ -2,6 +2,7 @@
   "name": "Inversion Semiconductor",
   "status": "active",
   "description": "Manufacturing the most powerful chips, 15x faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

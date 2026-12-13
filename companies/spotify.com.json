@@ -2,6 +2,7 @@
   "name": "Spotify",
   "status": "public",
   "description": "Spotify provides users with a free, legal music library of more than 20 million tracks.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "coatue",

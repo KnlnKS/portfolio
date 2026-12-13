@@ -1,7 +1,8 @@
 {
   "name": "Istra Research",
   "status": "active",
-  "description": "Istra Research Ltd. is an Israel-based quantitative trading and financial technology company specializing in algorithmic trading, statistical research, and high-performance computing.",
+  "description": "Istra Research is a quantitative financial research firm focused on high frequency trading strategies.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

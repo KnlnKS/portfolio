@@ -2,6 +2,7 @@
   "name": "Scentbird",
   "status": "active",
   "description": "Scentbird is a luxury fragrance subscription service.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

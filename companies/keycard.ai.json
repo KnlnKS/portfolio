@@ -2,6 +2,7 @@
   "name": "Keycard",
   "status": "active",
   "description": "Accelerate agent adoption without sacrificing control. Bring policy, context, and accountability to every agent interaction.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

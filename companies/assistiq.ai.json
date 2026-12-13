@@ -1,7 +1,8 @@
 {
   "name": "AssistIQ",
   "status": "active",
-  "description": "AssistIQ is a Canada-based healthcare technology company specializing in AI-powered medical supply management, surgical inventory tracking, and hospital operational efficiency.",
+  "description": "AssistIQ is streamlining healthcare charge-capture management with cutting-edge computer vision, artificial intelligence (AI) and machine learning that transforms the way supplies and implants are managed in the operating room and procedural areas.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Asakana",
   "status": "active",
   "description": "Back-office automation for food distributors, no behavior change",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

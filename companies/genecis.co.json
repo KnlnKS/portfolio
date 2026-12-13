@@ -1,7 +1,8 @@
 {
   "name": "Genecis",
   "status": "active",
-  "description": "Genecis is an early-stage organic waste processing startup that uses biotechnology to convert waste into biodegradable plastics and other high-value materials.",
+  "description": "Makes guilt-free plastics from food waste",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

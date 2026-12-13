@@ -1,6 +1,7 @@
 {
   "name": "biomodal",
-  "description": "biomodal is an omics based life-sciences technology and analytics company delivering products that bring the dynamism of our ever-changing biology into focus.",
+  "description": "biomodal's duet platform reads genetics, methylation and fragmentomics from the same DNA molecule — integrated multiomic insight from a single sample.",
+  "describedBy": "biomodal.com",
   "investors": [
     "sequoia",
     "gv"

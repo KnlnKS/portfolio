@@ -2,6 +2,7 @@
   "name": "Yodlee",
   "status": "public",
   "description": "Data aggregation and analytics for digital financial services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

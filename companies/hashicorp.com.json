@@ -1,7 +1,8 @@
 {
   "name": "HashiCorp",
   "status": "public",
-  "description": "HashiCorp enables organizations to provision, secure, and run any infrastructure for any application. HashiCorp went public in December 2021 (NASDAQ: HCP) and IBM announced it will acquire HashiCorp in 2024.",
+  "description": "HashiCorp solves development, operations, and security challenges in infrastructure so organizations can focus on business-critical tasks.",
+  "describedBy": "redpoint",
   "investors": [
     "bessemer",
     "iconiq",

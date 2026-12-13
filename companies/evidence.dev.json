@@ -1,7 +1,8 @@
 {
   "name": "Evidence",
   "status": "active",
-  "description": "Business intelligence as code",
+  "description": "Evidence is an open source, code-based alternative to drag-and-drop BI tools. Build polished data products with just SQL and markdown.",
+  "describedBy": "evidence.dev",
   "investors": [
     "y-combinator"
   ],

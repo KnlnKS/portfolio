@@ -2,6 +2,7 @@
   "name": "Axial",
   "status": "active",
   "description": "Accelerated Physics Kernels for Computational Engineering",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

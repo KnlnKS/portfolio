@@ -2,6 +2,7 @@
   "name": "Aqua Voice",
   "status": "active",
   "description": "Frontier Voice Input - write 4x faster than typing.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

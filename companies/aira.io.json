@@ -1,6 +1,7 @@
 {
   "name": "Aira",
-  "description": "Called a Godsend by The New York Times, Aira is on a mission to make the world accessible anywhere, anytime. They provide on-demand, remote visual interpretation services for the blind and low vision community.",
+  "description": "Called a Godsend by The New York Times, Aira is on a mission to make the world accessible anywhere, anytime. They provide on-demand, remote visual interpretation services for the blind and low vision community. Download the app, press a button, and your phone's camera streams a live video to one of our highly screened Visual Interpreters.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

@@ -2,6 +2,7 @@
   "name": "Curri",
   "status": "active",
   "description": "Curri is a logistics platform that assists to move construction-related materials, parts, and tools on demand.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator"

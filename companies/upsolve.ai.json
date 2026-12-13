@@ -2,6 +2,7 @@
   "name": "Upsolve AI",
   "status": "active",
   "description": "Deploy trustworthy data agent that know your business",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

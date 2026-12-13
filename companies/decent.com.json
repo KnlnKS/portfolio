@@ -1,7 +1,8 @@
 {
   "name": "Decent",
   "status": "active",
-  "description": "Decent offers more affordable health insurance options for the self-employed by aligning incentives to improve health, reduce costs, and put members at the center of their care.",
+  "description": "Your health plan should get better year-round. Not just once a year.",
+  "describedBy": "y-combinator",
   "investors": [
     "menlo-ventures",
     "lux-capital",

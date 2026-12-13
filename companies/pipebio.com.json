@@ -2,6 +2,7 @@
   "name": "PipeBio",
   "status": "acquired",
   "description": "PipeBio is a SaaS bioinformatics platform to develop antibody drugs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

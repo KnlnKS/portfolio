@@ -2,6 +2,7 @@
   "name": "Platypus",
   "status": "inactive",
   "description": "The Distributed Data Operating System",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

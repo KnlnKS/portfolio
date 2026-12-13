@@ -1,6 +1,8 @@
 {
   "name": "Workstream",
   "status": "active",
+  "description": "Simplify operations and elevate worker experience. Access data, track milestones, automate hiring, and ensure compliance. See why top companies trust us.",
+  "describedBy": "workstream.us",
   "investors": [
     "coatue",
     "bond"

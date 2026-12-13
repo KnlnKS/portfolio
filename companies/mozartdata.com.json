@@ -2,6 +2,7 @@
   "name": "Mozart Data",
   "status": "active",
   "description": "The easiest way to set up a modern data stack",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "craft-ventures"

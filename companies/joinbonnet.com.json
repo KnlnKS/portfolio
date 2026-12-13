@@ -1,7 +1,8 @@
 {
   "name": "Bonnet",
   "status": "acquired",
-  "description": "Bonnet is a user-friendly platform that aggregates EV charge points across numerous charging networks, allowing EV drivers to use and identify available charging points through one simple app - making charging electric…",
+  "description": "Plan your route, charge your car and pay for all your charging with Europe’s best & most reliable choice of chargers",
+  "describedBy": "gv",
   "investors": [
     "lightspeed",
     "gv"

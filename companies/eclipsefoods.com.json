@@ -1,7 +1,8 @@
 {
   "name": "Eclipse Foods",
   "status": "active",
-  "description": "Eclipse Foods is building the future of dairy using micelles, the…",
+  "description": "Non-dairy soft serve, ice cream, and customizable dessert bases. Exceptional taste, texture, and performance made for foodservice.",
+  "describedBy": "eclipsefoods.com",
   "investors": [
     "y-combinator"
   ],

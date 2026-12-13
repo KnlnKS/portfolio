@@ -1,7 +1,8 @@
 {
   "name": "telli",
   "status": "active",
-  "description": "intelligent interactions",
+  "description": "telli helps businesses transform customer experience with AI agents that handle conversations and complete the work behind them.",
+  "describedBy": "telli.com",
   "investors": [
     "y-combinator"
   ],

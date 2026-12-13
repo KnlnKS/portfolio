@@ -1,7 +1,8 @@
 {
   "name": "Fabheads",
   "status": "active",
-  "description": "composite product fabrication solutions",
+  "description": "Automated carbon fiber manufacturer. Composite manufacturing for aerospace, defence, drones, marine and robotics — tubes, plates and custom parts.",
+  "describedBy": "fabheads.com",
   "investors": [
     "accel"
   ],

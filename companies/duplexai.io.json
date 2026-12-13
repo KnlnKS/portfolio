@@ -1,6 +1,7 @@
 {
   "name": "Duplex AI",
   "description": "Natural, full-duplex voice AI for enterprises",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

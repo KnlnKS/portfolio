@@ -1,7 +1,8 @@
 {
   "name": "humans&",
   "status": "active",
-  "description": "No one changes the world alone. AI models are rapidly learning to reason better, code faster, and take actions in the world with increasing autonomy.",
+  "description": "A human-centric frontier AI lab that reimagines AI not just as a tool for automation, but as the connective tissue that strengthens how people interact together",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "gv",
     "felicis",

@@ -1,5 +1,7 @@
 {
   "name": "Edison Scientific",
+  "description": "Edison is an AI scientist that autonomously reads, reasons, and experiments across disciplines. Accelerate your research with the world’s first unified AI platform for scientific discovery.",
+  "describedBy": "edisonscientific.com",
   "investors": [
     "nventures"
   ],

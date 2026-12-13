@@ -2,6 +2,7 @@
   "name": "Portals",
   "status": "active",
   "description": "A browser-based metaverse built for everyone.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

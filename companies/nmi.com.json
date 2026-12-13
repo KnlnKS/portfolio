@@ -1,7 +1,8 @@
 {
   "name": "NMI",
   "status": "active",
-  "description": "NMI provides payments enablement technology that enables ISOs, VARs, ISVs, and payment facilitators to offer their own branded payment gateway services, allowing them to benefit from being a payment gateway without…",
+  "description": "NMI powers $700B+ in annual transactions for 6,000+ partners. The modular payments platform for ISOs, SaaS, banks, and PayFacs. Explore our solutions.",
+  "describedBy": "nmi.com",
   "investors": [
     "insight-partners"
   ],

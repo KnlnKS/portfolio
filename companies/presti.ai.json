@@ -2,6 +2,7 @@
   "name": "Presti AI",
   "status": "active",
   "description": "Helping furniture companies create product visuals with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

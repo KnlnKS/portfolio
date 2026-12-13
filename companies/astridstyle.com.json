@@ -1,6 +1,7 @@
 {
   "name": "Yaysay",
   "description": "Yaysay is a discovery-based shopping app that uses AI-powered personalization and gamification to bring the thrill of off-price treasure hunting to your fingertips.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

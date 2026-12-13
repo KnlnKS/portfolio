@@ -2,6 +2,7 @@
   "name": "Invofox",
   "status": "active",
   "description": "Invofox is the document parsing and data extraction API for software…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

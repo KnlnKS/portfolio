@@ -2,6 +2,7 @@
   "name": "StratumAI",
   "status": "active",
   "description": "AI that tells mining companies where to mine to maximize profits",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

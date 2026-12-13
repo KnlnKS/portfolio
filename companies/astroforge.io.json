@@ -2,6 +2,7 @@
   "name": "AstroForge",
   "status": "active",
   "description": "We Mine Asteroids",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Fitia",
   "status": "active",
   "description": "Automated Meal Planner & Nutrition Tracking",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

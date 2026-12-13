@@ -1,7 +1,8 @@
 {
   "name": "Ladder",
   "status": "active",
-  "description": "Ladder is a strength training app that provides a workout plan every single day.",
+  "description": "Get stronger & workout more. Free 7 day trial, no credit card needed!",
+  "describedBy": "joinladder.com",
   "investors": [
     "general-catalyst"
   ],

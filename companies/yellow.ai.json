@@ -1,7 +1,8 @@
 {
   "name": "Yellow.ai",
   "status": "active",
-  "description": "Yellow.ai is recognized by Gartner as a notable player in conversational AI. The company provides enterprise GPT for autonomous customer and employee experience.",
+  "description": "Conversational CX Automation Platform, with the best of AI and human intelligence to automate customer experience",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

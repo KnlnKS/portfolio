@@ -1,7 +1,8 @@
 {
   "name": "Pontera",
   "status": "active",
-  "description": "Pontera (formerly FeeX) is a Fintech company that helps financial advisors report on, manage, and trade their clients' held-away accounts, including 401(k)s, 403(b)s, HSAs and more.",
+  "description": "Infrastructure for modern, connected retirement planning. Connect, manage, and grow held-away accounts with Pontera.",
+  "describedBy": "pontera.com",
   "investors": [
     "lightspeed",
     "iconiq"

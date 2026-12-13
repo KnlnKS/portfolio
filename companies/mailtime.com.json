@@ -2,6 +2,7 @@
   "name": "MailTime",
   "status": "active",
   "description": "Emails as quick and easy as text messaging.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

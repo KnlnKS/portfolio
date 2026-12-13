@@ -1,7 +1,8 @@
 {
   "name": "Reliability Won",
   "status": "active",
-  "description": "Reliability Won is a United States-based industrial services group specializing in asset reliability, condition monitoring, predictive maintenance, and machinery performance improvement.",
+  "description": "Reliability Won is a worldwide provider of condition-monitoring and asset-reliability training & accredited certification, consulting, lubrication & oil analysis testing, and software.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Mithril",
   "status": "active",
-  "description": "Mithril is orchestrating the world’s compute capacity, making it universally accessible for AI workloads.",
+  "description": "Mithril orchestrates multi-cloud GPUs so you don't have to. Provision GPU VMs and run ML workloads through a single platform with transparent pricing.",
+  "describedBy": "mithril.ai",
   "investors": [
     "sequoia",
     "lightspeed",

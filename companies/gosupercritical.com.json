@@ -1,6 +1,7 @@
 {
   "name": "Supercritical",
-  "description": "The climate crisis is the single biggest threat to humanity. Supercritical's mission is to help businesses get to net zero and to scale carbon removal technologies.",
+  "description": "The climate crisis is the single biggest threat to humanity. Supercritical's mission is to help businesses get to net zero and to scale carbon removal technologies. We're building software to enable companies to understand their climate impact and purchase high quality carbon removal offsets. Carbon removal includes nature-based solutions like trees and cutting-edge technologies that literally pull carbon from the sky and store it underground for millennia. We need to scale to remove 10 billion tons a year by 2050 to stay below 1.5 degrees of warming. This is over 14,000x the rate we are removing carbon at today. We've only removed a few thousand tonnes to date. This will be a trillion dollar industry by 2050.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

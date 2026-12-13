@@ -2,6 +2,7 @@
   "name": "Rovi Health",
   "status": "active",
   "description": "AI healthcare concierge for employees",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

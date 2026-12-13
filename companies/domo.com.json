@@ -1,7 +1,8 @@
 {
   "name": "Domo",
   "status": "public",
-  "description": "Domo transforms business by putting data to work for everyone.",
+  "description": "A cloud-based executive management platform that gives users direct, real-time access to the information they care about, all in one place",
+  "describedBy": "ivp",
   "investors": [
     "salesforce-ventures",
     "greylock",

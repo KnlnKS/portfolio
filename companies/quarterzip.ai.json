@@ -1,7 +1,8 @@
 {
   "name": "Quarterzip",
   "status": "active",
-  "description": "AI‑driven onboarding",
+  "description": "Quarterzip's AI agents run one-to-one enablement sessions with every employee, tailored to their role, so AI adoption and impact grow across every team.",
+  "describedBy": "quarterzip.ai",
   "investors": [
     "felicis"
   ],

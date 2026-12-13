@@ -1,7 +1,8 @@
 {
   "name": "Iron Fish",
   "status": "active",
-  "description": "Iron Fish is a Layer 1 blockchain that provides the strongest privacy guarantees on every single transaction.",
+  "description": "Iron Fish is a novel cryptocurrency focused on privacy and accessibility. Iron Fish is a Layer 1 blockchain that provides the strongest privacy guarantees on every single transaction.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z"

@@ -1,6 +1,7 @@
 {
   "name": "Wonolo",
-  "description": "Wonolo is an on-demand staffing platform redefining the way businesses find talent for their immediate labor needs.",
+  "description": "Wonolo is an on-demand staffing platform redefining the way businesses find talent for their immediate labor needs. Wonolo provides a broad range of jobs, from warehouse, delivery and merchandising to event staffing and admin.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "bain-capital-ventures"

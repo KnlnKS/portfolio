@@ -2,6 +2,7 @@
   "name": "Aptible",
   "status": "acquired",
   "description": "Aptible builds digital healthcare tools that streamline the HIPAA compliance process for web and mobile applications.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "y-combinator"

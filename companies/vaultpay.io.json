@@ -2,6 +2,7 @@
   "name": "VaultPay",
   "status": "active",
   "description": "Digital banking platform for the 30 million smartphone users in DRC.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

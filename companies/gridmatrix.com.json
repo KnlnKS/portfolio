@@ -1,6 +1,7 @@
 {
   "name": "GridMatrix",
-  "description": "GridMatrix's software helps cities reduce traffic congestion, emissions, and accidents by unlocking the power of their existing infrastructure.",
+  "description": "GridMatrix's software helps cities reduce traffic congestion, emissions, and accidents by unlocking the power of their existing infrastructure. Using intersection cameras, GridMatrix enables real-time insights and analytics to optimize intersection efficiency and safety.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

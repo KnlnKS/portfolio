@@ -1,7 +1,8 @@
 {
   "name": "Cofactor Genomics",
   "status": "active",
-  "description": "Cofactor Genomics is a biotech company whose mission is to enable drug development, medical research, and personalized medicine using RNA-based information and technologies.",
+  "description": "Cofactor closes the precision medicine gap with predictive diagnostics",
+  "describedBy": "y-combinator",
   "investors": [
     "menlo-ventures",
     "y-combinator"

@@ -1,6 +1,8 @@
 {
   "name": "Send The Trend",
   "status": "acquired",
+  "description": "Send the Trend, Inc is an online destination for women’s fashion accessories. The site has been called the “eHarmony of accessories,” for featuring customized product recommendations, based on consumer style preferences and profiles.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

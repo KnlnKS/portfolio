@@ -2,6 +2,7 @@
   "name": "Auro Robotics",
   "status": "acquired",
   "description": "Autonomous shuttles for campus-like environments.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

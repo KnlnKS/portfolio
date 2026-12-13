@@ -1,7 +1,8 @@
 {
   "name": "CueIn",
   "status": "active",
-  "description": "Cuein is a co-pilot for customer experience teams that unifies all customer support data in one place, and answers any kind of question with generative AI.",
+  "description": "Transform Customer Experience. Better answers, reduced escalations, fewer abandonments and happier customers.",
+  "describedBy": "cuein.ai",
   "investors": [
     "lightspeed"
   ],

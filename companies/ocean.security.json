@@ -1,6 +1,7 @@
 {
   "name": "Ocean Security",
-  "description": "Ocean is an agentic email security platform built for the era of AI-powered attacks.",
+  "description": "Ocean is an agentic email security platform built for the era of AI-powered attacks. The platform uses a network of AI agents to investigate every email in real time, analyzing behavior, validating intent, and uncovering hidden threats that traditional email security tools miss. Led by former nation-state operators and elite AI researchers, Ocean protects Global Fortune 500 organizations and hundreds of thousands of employee mailboxes globally.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

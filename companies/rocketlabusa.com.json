@@ -1,7 +1,8 @@
 {
   "name": "Rocket Lab",
   "status": "public",
-  "description": "Frequent, reliable access to space",
+  "description": "Rocket Lab delivers a range of complete rocket systems and technologies for fast and low-cost payload deployment. Rocket Lab announced to go public in merger with SPAC Vector Acquisition Corp in March 2021. Rocket Lab went public in August 2021 (NASDAQ: RKLB).",
+  "describedBy": "bessemer",
   "investors": [
     "khosla-ventures",
     "bessemer"

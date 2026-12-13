@@ -2,6 +2,7 @@
   "name": "Spendflo",
   "status": "active",
   "description": "AI-native procurement orchestration for renewals, spend control, and visibility",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

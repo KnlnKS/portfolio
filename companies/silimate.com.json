@@ -2,6 +2,7 @@
   "name": "Silimate",
   "status": "active",
   "description": "Fast, efficient agents for chip design and debug",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

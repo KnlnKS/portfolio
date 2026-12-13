@@ -1,7 +1,8 @@
 {
   "name": "ZBiotics Company",
   "status": "active",
-  "description": "ZBiotics is a synthetic biology company founded in 2016 and headquartered in San Francisco, California. The company bioengineers probiotic bacteria for nutraceutical and other applications.",
+  "description": "ZBiotics makes genetically engineered probiotics.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

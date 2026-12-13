@@ -2,6 +2,7 @@
   "name": "GazeHawk",
   "status": "acquired",
   "description": "Eyetracking using webcams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

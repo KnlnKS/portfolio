@@ -1,7 +1,8 @@
 {
   "name": "Anthropic",
   "status": "public",
-  "description": "Anthropic is an AI safety and research company that builds reliable, interpretable and steerable AI systems.",
+  "description": "Anthropic is an AI safety and research company that builds reliable, interpretable, and steerable AI systems.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "lightspeed",

@@ -2,6 +2,7 @@
   "name": "Swarm",
   "status": "acquired",
   "description": "Low-cost satellite network for connecting IoT devices anywhere on earth, now part of SpaceX.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ]

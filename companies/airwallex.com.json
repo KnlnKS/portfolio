@@ -1,7 +1,8 @@
 {
   "name": "Airwallex",
   "status": "active",
-  "description": "Airwallex is a global payments platform with a mission to empower businesses of all sizes to grow without borders, and by doing so, contribute to the global economy.",
+  "description": "Airwallex is a global payments platform with a mission to empower businesses of all sizes to grow without borders, and by doing so, contribute to the global economy. With technology at its core, Airwallex has built a financial infrastructure and platform to help businesses manage online payments, treasury and payout globally, without the constraints of",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

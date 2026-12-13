@@ -1,7 +1,8 @@
 {
   "name": "Entire",
   "status": "active",
-  "description": "AI-native developer platform",
+  "description": "Host code and agent sessions together on a fast, distributed Git network. Give your agents the context to understand, collaborate, and ship.",
+  "describedBy": "entire.io",
   "investors": [
     "felicis"
   ],

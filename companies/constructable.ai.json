@@ -1,7 +1,8 @@
 {
   "name": "Constructable",
   "status": "active",
-  "description": "Building the next Procore",
+  "description": "All-in-one construction management software with simplified workflows—and predictable, monthly pricing.",
+  "describedBy": "constructable.ai",
   "investors": [
     "y-combinator"
   ],

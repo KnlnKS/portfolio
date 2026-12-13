@@ -2,6 +2,7 @@
   "name": "SEON",
   "status": "active",
   "description": "Fighting fraud and protecting online businesses",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

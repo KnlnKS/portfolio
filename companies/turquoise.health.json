@@ -2,6 +2,7 @@
   "name": "Turquoise Health",
   "status": "active",
   "description": "Healthcare price transparency and contract negotiation platform",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "bessemer"

@@ -2,6 +2,7 @@
   "name": "Luthor",
   "status": "active",
   "description": "Marketing compliance for regulated financial services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

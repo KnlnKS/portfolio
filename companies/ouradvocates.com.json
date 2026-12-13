@@ -1,6 +1,7 @@
 {
   "name": "Advocate",
-  "description": "Advocate provides a technology-enabled platform that assists Americans in applying for federal disability benefits. It supports users in navigating the claims process by combining digital tools with service delivery.",
+  "description": "Advocate helps thousands of workers claim Social Security benefits quickly and easily. Find out if you’re eligible and get expert support today.",
+  "describedBy": "ouradvocates.com",
   "investors": [
     "khosla-ventures"
   ],

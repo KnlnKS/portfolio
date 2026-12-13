@@ -1,5 +1,7 @@
 {
   "name": "BrightGo",
+  "description": "Your janitorial operating system that stops time theft and terminations.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

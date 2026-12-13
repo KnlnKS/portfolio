@@ -1,6 +1,7 @@
 {
   "name": "kwik",
   "description": "Re-order products at the push of a button.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

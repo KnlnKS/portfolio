@@ -1,6 +1,7 @@
 {
   "name": "Glue",
-  "description": "Better work chat for the AI era.",
+  "description": "Glue is an AI-assisted chat platform that helps teams turn talk into action.",
+  "describedBy": "glue.ai",
   "investors": [
     "craft-ventures"
   ],

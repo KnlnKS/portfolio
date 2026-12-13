@@ -1,7 +1,8 @@
 {
   "name": "Cowboy Space Corporation",
   "status": "active",
-  "description": "Orbital infrastructure for the AI era",
+  "description": "Earth's energy grid can't run at the pace of AI. We are building a space-based power grid with solar-powered GPU data centers in Low Earth Orbit.",
+  "describedBy": "cowboyspace.com",
   "investors": [
     "a16z",
     "ribbit-capital",

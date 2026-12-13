@@ -1,7 +1,8 @@
 {
   "name": "Aktoria Robotics",
   "status": "active",
-  "description": "Human as API for robots",
+  "description": "Robotics teleoperation and fleet management platform",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

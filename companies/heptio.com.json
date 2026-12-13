@@ -1,7 +1,8 @@
 {
   "name": "Heptio",
   "status": "acquired",
-  "description": "All businesses must become software businesses to compete in an increasingly-connected world.",
+  "description": "Support for the Kubernetes ecosystem",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

@@ -2,6 +2,7 @@
   "name": "throxy",
   "status": "active",
   "description": "Vertical AI agents running B2B outbound on autopilot, with human SDRs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

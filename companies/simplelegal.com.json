@@ -2,6 +2,7 @@
   "name": "SimpleLegal",
   "status": "acquired",
   "description": "Legal Operations for corporate legal teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

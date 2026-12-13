@@ -1,7 +1,8 @@
 {
   "name": "CityMall",
   "status": "active",
-  "description": "CityMall is a community commerce platform focused on 300 million new to internet users living in small cities, towns, and villages in India.",
+  "description": "Bringing the benefits of e-commerce to the next billion users in India via community commerce.",
+  "describedBy": "norwest",
   "investors": [
     "general-catalyst",
     "accel",

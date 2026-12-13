@@ -2,6 +2,7 @@
   "name": "Revolve Surgical",
   "status": "active",
   "description": "Surgical robotics for every operating room",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

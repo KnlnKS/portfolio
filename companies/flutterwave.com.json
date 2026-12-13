@@ -1,7 +1,8 @@
 {
   "name": "Flutterwave",
   "status": "active",
-  "description": "Flutterwave is a financial technology company that provides payment infrastructure for businesses, financial institutions, and developers, enabling them to accept and send payments across multiple markets and payment…",
+  "description": "Flutterwave is a fintech payments platform for rapidly scaling cross-border B2B payments on the African continent and beyond.",
+  "describedBy": "lux-capital",
   "investors": [
     "insight-partners",
     "salesforce-ventures",

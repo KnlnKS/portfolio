@@ -2,6 +2,7 @@
   "name": "Aside",
   "status": "active",
   "description": "The browser built to do real work for you",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

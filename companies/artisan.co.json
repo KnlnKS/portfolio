@@ -2,6 +2,7 @@
   "name": "Artisan",
   "status": "active",
   "description": "AI employees that take on real work, starting with sales",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

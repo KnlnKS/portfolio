@@ -2,6 +2,7 @@
   "name": "Fashinza",
   "status": "active",
   "description": "Trend forecasting and sourcing marketplace for fashion brands and retailers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

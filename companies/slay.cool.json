@@ -1,6 +1,7 @@
 {
   "name": "SLAY",
-  "description": "Born is an AI company that develops AI characters for social applications. The company builds AI characters that can grow, evolve, and connect with users like humans.",
+  "description": "Born is an AI company that develops AI characters for social applications. The company builds AI characters that can grow, evolve, and connect with users like humans. These AI characters are integrated into social apps as virtual companions for users.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

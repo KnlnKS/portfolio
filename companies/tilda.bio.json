@@ -1,6 +1,7 @@
 {
   "name": "Tilda",
-  "description": "Tilda Research, based in San Francisco, is an innovator in clinical research execution.",
+  "description": "Tilda's AI Teammates run clinical operations workflows autonomously with unparalleled quality and speed, inside the systems trial teams already use.",
+  "describedBy": "tilda.bio",
   "investors": [
     "8vc"
   ],

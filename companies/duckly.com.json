@@ -2,6 +2,7 @@
   "name": "Duckly",
   "status": "inactive",
   "description": "Video chat with real-time collaboration.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

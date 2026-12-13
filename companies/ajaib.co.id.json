@@ -1,7 +1,8 @@
 {
   "name": "Ajaib",
   "status": "active",
-  "description": "Consumer fintech for Indonesia",
+  "description": "Stock brokerage platform in Indonesia that enables customers to buy and sell stocks, ETFs, and mutual funds",
+  "describedBy": "iconiq",
   "investors": [
     "ribbit-capital",
     "y-combinator",

@@ -2,6 +2,7 @@
   "name": "Fetch",
   "status": "inactive",
   "description": "Marketplace for self-service truck rental.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

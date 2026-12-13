@@ -1,7 +1,8 @@
 {
   "name": "Zenefits",
   "status": "acquired",
-  "description": "Zenefits manages your benefits, payroll, and HR so you don't have to. No more paperwork. No more headaches. Zenefits is 100% no-fingers-crossed-behind-our-back free, all online, and completely paperless.",
+  "description": "HR software that helps small and midsize companies empower their modern workforce, manage change and stay compliant",
+  "describedBy": "ivp",
   "investors": [
     "a16z",
     "insight-partners",

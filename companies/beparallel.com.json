@@ -2,6 +2,7 @@
   "name": "Parallel",
   "status": "active",
   "description": "AI agents that run hospitals' hardest workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "index-ventures",
     "y-combinator"

@@ -1,6 +1,7 @@
 {
   "name": "Guide",
-  "description": "Guide is building a first-of-its-kind hiring collaboration platform that puts the candidate in the driver's seat.",
+  "description": "Let AI schedule your interviews with human-level candidate experience and accuracy.",
+  "describedBy": "guide.co",
   "investors": [
     "first-round"
   ],

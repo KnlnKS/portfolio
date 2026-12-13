@@ -2,6 +2,7 @@
   "name": "Sagaland",
   "status": "active",
   "description": "AI entertainment platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

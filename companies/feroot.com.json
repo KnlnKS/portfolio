@@ -2,6 +2,7 @@
   "name": "Feroot Security",
   "status": "active",
   "description": "AI-powered Compliance Platform for PCI 4, CCPA, HIPAA, CIPA, 50+ laws",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

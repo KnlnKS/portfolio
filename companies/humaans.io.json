@@ -2,6 +2,7 @@
   "name": "Humaans",
   "status": "active",
   "description": "AI-Powered HRIS for high performing teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

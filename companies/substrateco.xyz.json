@@ -2,6 +2,7 @@
   "name": "Substrate",
   "status": "active",
   "description": "Open-source agentic Slack: a workspace for you and your agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Click",
   "status": "active",
-  "description": "Managed Agents API",
+  "description": "Managed agents, durable sessions, tools, and isolated sandboxes. One API.",
+  "describedBy": "useclick.ai",
   "investors": [
     "y-combinator"
   ],

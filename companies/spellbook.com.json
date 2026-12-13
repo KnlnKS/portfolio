@@ -1,6 +1,7 @@
 {
   "name": "Spellbook",
   "description": "Legal AI contract review & drafting",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "threshold-ventures"

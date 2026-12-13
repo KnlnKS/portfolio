@@ -2,6 +2,7 @@
   "name": "Derya",
   "status": "active",
   "description": "AI Brokers for Industrial Trade",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Cardboard",
   "status": "active",
   "description": "AI video editor (raw footage into finished videos)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

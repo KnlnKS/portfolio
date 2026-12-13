@@ -1,6 +1,8 @@
 {
   "name": "Boost Insurance",
   "status": "active",
+  "description": "Boost enables companies in any industry to offer digital insurance products to their customers through a fully integrated experience embedded in their front-end environment.",
+  "describedBy": "boostplatform.io",
   "investors": [
     "coatue"
   ],

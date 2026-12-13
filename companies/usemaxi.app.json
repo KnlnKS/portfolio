@@ -2,6 +2,7 @@
   "name": "Maxi",
   "status": "active",
   "description": "AI Agent for your personal finances",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "BigID",
   "status": "active",
   "description": "BigID aims to transform how enterprise protect and manage the privacy of personal data.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "salesforce-ventures",

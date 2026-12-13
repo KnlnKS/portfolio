@@ -1,7 +1,8 @@
 {
   "name": "Wordsmith",
   "status": "active",
-  "description": "Wordsmith AI develops artificial intelligence software for in-house legal teams, helping them manage legal work, review documents, conduct research, and respond to legal requests within existing business workflows.",
+  "description": "A secure AI workplace built for in-house lawyers.",
+  "describedBy": "index-ventures",
   "investors": [
     "general-catalyst",
     "index-ventures"

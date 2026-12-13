@@ -2,6 +2,7 @@
   "name": "Dropprint Genomics",
   "status": "acquired",
   "description": "The better way to run single cell genomics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

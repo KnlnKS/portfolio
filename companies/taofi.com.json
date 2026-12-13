@@ -2,6 +2,7 @@
   "name": "TaoFi",
   "status": "acquired",
   "description": "The financial layer for decentralized AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

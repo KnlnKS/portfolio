@@ -1,7 +1,8 @@
 {
   "name": "Double",
   "status": "active",
-  "description": "We make software for bookkeepers.",
+  "description": "AI-powered, ledger-integrated close management for accounting firms and teams. Automate manual work, gain real-time visibility, and close the books faster.",
+  "describedBy": "doublehq.com",
   "investors": [
     "y-combinator"
   ],

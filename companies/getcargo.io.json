@@ -2,6 +2,7 @@
   "name": "Cargo",
   "status": "active",
   "description": "Build your GTM workforce",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

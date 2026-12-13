@@ -1,7 +1,8 @@
 {
   "name": "Talos",
   "status": "active",
-  "description": "Talos Trading is an institutional technology infrastructure provider that connects all crypto ecosystem participants to support a full trading lifecycle. Based in New York, NY.",
+  "description": "Talos is the institutional platform to trade and manage digital assets, unifying OEMS, PMS and data across the investment lifecycle, with 100+ providers.",
+  "describedBy": "talos.com",
   "investors": [
     "a16z"
   ],

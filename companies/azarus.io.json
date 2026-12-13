@@ -1,6 +1,8 @@
 {
   "name": "Azarus",
   "status": "active",
+  "description": "A short video that explains how Azarus Challenges work on streaming platforms. Take a look and start to Play Rewarded!.",
+  "describedBy": "azarus.io",
   "investors": [
     "kleiner-perkins"
   ],

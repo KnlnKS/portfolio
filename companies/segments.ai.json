@@ -2,6 +2,7 @@
   "name": "Segments.ai",
   "status": "acquired",
   "description": "Build better computer vision models by building better datasets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

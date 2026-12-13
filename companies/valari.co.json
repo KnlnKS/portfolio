@@ -2,6 +2,7 @@
   "name": "Valari",
   "status": "inactive",
   "description": "Embedded finance platform for LatAm.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

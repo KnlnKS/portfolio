@@ -1,7 +1,8 @@
 {
   "name": "Contrast Security",
   "status": "active",
-  "description": "Contrast Security is a code security tool developer that embeds code analysis and attacks prevention directly into the software.",
+  "description": "Contrast Security is a provider of security technology that enables software applications to protect themselves against cyberattacks, heralding the new era of self-protecting software.",
+  "describedBy": "battery-ventures",
   "investors": [
     "general-catalyst",
     "battery-ventures"

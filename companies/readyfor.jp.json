@@ -2,6 +2,7 @@
   "name": "Readyfor",
   "status": "active",
   "description": "READYFOR is a Japanese crowdfunding platform for the social good projects.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

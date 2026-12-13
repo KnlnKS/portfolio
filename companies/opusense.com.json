@@ -2,6 +2,7 @@
   "name": "Opusense AI",
   "status": "active",
   "description": "AI for Field Inspection Reports",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Anfin",
   "status": "active",
   "description": "A multi-asset trading platform dedicated to retail investors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

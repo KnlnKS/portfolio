@@ -2,6 +2,7 @@
   "name": "Pigeon",
   "status": "inactive",
   "description": "Simplifying loans with your friends & family.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

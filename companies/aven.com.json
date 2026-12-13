@@ -1,7 +1,8 @@
 {
   "name": "Aven",
   "status": "active",
-  "description": "Credit card using your home equity for lower rates",
+  "description": "Our mission is to provide the lowest cost, most convenient, and most transparent access to capital.",
+  "describedBy": "founders-fund",
   "investors": [
     "khosla-ventures",
     "founders-fund",

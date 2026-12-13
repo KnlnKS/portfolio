@@ -2,6 +2,7 @@
   "name": "Toolify",
   "status": "inactive",
   "description": "Build internal tools with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Careswitch",
-  "description": "Careswitch is rethinking the home care industry to increase opportunities and well-being for all those involved.",
+  "description": "Careswitch is rethinking the home care industry to increase opportunities and well-being for all those involved. They provide a single software platform that streamlines and automates the operations of a home care company to enhance its efficiency. Care planning, scheduling, documentation, and payroll are handled by this surprisingly straightforward software. It also contains the sole carer app that has been shown to facilitate caregiving tasks and reduce errors.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

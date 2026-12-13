@@ -2,6 +2,7 @@
   "name": "Browserbase",
   "status": "active",
   "description": "Browser infrastructure for AI agents & applications",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

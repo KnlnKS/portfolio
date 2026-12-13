@@ -1,7 +1,8 @@
 {
   "name": "OpenInvest",
   "status": "acquired",
-  "description": "OpenInvest's mission is to mainstream socially responsible investing.",
+  "description": "Values based personalization at scale for asset and wealth management",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

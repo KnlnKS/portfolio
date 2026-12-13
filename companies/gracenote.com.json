@@ -2,6 +2,7 @@
   "name": "Gracenote",
   "status": "acquired",
   "description": "Gracenote is an entertainment data and technology provider across music, video and sports. Gracenote was acquired by Sony.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

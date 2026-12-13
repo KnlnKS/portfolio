@@ -2,6 +2,7 @@
   "name": "Sentry",
   "status": "active",
   "description": "Application monitoring and error tracking software",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "bond"

@@ -2,6 +2,7 @@
   "name": "SimplyInsured",
   "status": "active",
   "description": "We sell health insurance to small businesses 100% online.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

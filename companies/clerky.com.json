@@ -2,6 +2,7 @@
   "name": "Clerky",
   "status": "acquired",
   "description": "Makes legal paperwork easy for startups and their attorneys.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

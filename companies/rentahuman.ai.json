@@ -2,6 +2,7 @@
   "name": "RentAHuman",
   "status": "active",
   "description": "Marketplace for AI agents to hire humans.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

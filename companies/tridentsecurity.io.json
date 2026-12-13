@@ -2,6 +2,7 @@
   "name": "Trident",
   "status": "active",
   "description": "Autonomous offensive security agents. The best defense is offense",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

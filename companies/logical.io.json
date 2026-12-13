@@ -2,6 +2,7 @@
   "name": "Logical",
   "status": "active",
   "description": "Proactive AI that knows what's important",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

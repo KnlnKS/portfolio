@@ -1,7 +1,8 @@
 {
   "name": "Orange Health",
   "status": "active",
-  "description": "Orange Health is a health tech startup that allows doctors to deliver diagnostic lab services to patients remotely.",
+  "description": "Tech led on-demand fastest diagnostics at home",
+  "describedBy": "accel",
   "investors": [
     "general-catalyst",
     "y-combinator",

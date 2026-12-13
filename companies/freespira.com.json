@@ -1,7 +1,8 @@
 {
   "name": "Freespira",
   "status": "active",
-  "description": "Freespira, Inc. is the maker of Freespira, a FDA-cleared digital therapeutic proven to significantly reduce or eliminate symptoms of panic attacks, panic disorder, and post-traumatic stress disorder (PTSD) in just 28…",
+  "description": "Freespira, Inc. is the maker of Freespira, a FDA-cleared digital therapeutic proven to significantly reduce or eliminate symptoms of panic attacks, panic disorder, and post-traumatic stress disorder (PTSD) in just 28 days by training users to normalize respiratory irregularities. Find out how at www.freespira.com",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

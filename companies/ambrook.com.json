@@ -1,6 +1,7 @@
 {
   "name": "Ambrook",
-  "description": "Ambrook provides financial management software for farms and other family-run businesses.",
+  "description": "Ambrook provides financial management software for farms and other family-run businesses. Its platform combines accounting, bookkeeping, invoicing, bill payments, expense tracking, cash flow management, analytics, and reporting to help organizations manage finances and business operations through a unified system.",
+  "describedBy": "thrive-capital",
   "investors": [
     "thrive-capital"
   ],

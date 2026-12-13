@@ -1,7 +1,8 @@
 {
   "name": "Resolve Systems",
   "status": "active",
-  "description": "Resolve Systems was founded by individuals with extensive experience in working with IT Operations, Security Operations, Network Operations, and Customer Care.",
+  "description": "Automate infrastructure, network and cloud operations across every legacy and modern tool. Resolve incidents 99% faster with governed workflows you control.",
+  "describedBy": "resolve.io",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Atla",
   "status": "inactive",
   "description": "The improvement engine for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

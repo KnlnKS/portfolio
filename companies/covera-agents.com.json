@@ -2,6 +2,7 @@
   "name": "Covera",
   "status": "active",
   "description": "The AI quoting system for insurance brokers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

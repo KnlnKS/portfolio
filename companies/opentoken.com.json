@@ -1,6 +1,7 @@
 {
   "name": "OpenToken",
   "description": "Platform facilitating simple and safe token sale participation",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

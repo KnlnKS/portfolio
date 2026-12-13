@@ -2,6 +2,7 @@
   "name": "NerdWallet",
   "status": "public",
   "description": "Giving consumers clarity around key financial decisions at every stage of their lives",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

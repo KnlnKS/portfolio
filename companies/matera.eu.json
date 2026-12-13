@@ -1,5 +1,7 @@
 {
   "name": "Matera",
+  "description": "Matera est un syndic de copropriété permettant aux propriétaires de gérer efficacement leur immeuble. Nous avons des bureaux dans toute la France.",
+  "describedBy": "matera.eu",
   "investors": [
     "index-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Increase",
   "status": "active",
   "description": "API-first banking for ambitious technology companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

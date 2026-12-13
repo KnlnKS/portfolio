@@ -2,6 +2,7 @@
   "name": "Brevian",
   "status": "active",
   "description": "No-code platform to build custom, secure AI agents",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

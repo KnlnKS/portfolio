@@ -2,6 +2,7 @@
   "name": "Quantierra",
   "status": "active",
   "description": "Sourcing investment real estate",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

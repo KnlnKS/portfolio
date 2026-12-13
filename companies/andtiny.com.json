@@ -2,6 +2,7 @@
   "name": "Tiny",
   "status": "active",
   "description": "A new kind of ERP system for factories",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

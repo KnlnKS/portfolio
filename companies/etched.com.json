@@ -1,7 +1,8 @@
 {
   "name": "Etched",
   "status": "active",
-  "description": "Etched builds frontier inference clusters designed to run the world’s most advanced AI models faster and more efficiently.",
+  "description": "Co-designed chips, racks, and software to push the pareto frontier to best-in-class throughput and interactivity.",
+  "describedBy": "etched.com",
   "investors": [
     "sequoia",
     "ribbit-capital",

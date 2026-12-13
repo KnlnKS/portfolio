@@ -2,6 +2,7 @@
   "name": "Mural Health",
   "status": "active",
   "description": "Mural Health is a firm that develops technology for clinical trials and is committed to making it simple for people to take part in studies.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

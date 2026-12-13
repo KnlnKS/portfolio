@@ -1,7 +1,8 @@
 {
   "name": "Ornn",
   "status": "active",
-  "description": "Ornn builds market infrastructure for GPU compute, combining pricing benchmarks with a marketplace that lets AI companies secure capacity and resell unused reservations.",
+  "description": "Ornn is the market for compute: buy, sell and hedge GPU capacity, priced against OCPI, the GPU price index built from settled trades.",
+  "describedBy": "ornn.com",
   "investors": [
     "a16z",
     "thrive-capital"

@@ -1,7 +1,8 @@
 {
   "name": "DataRobot",
   "status": "active",
-  "description": "DataRobot delivers AI technology and ROI enablement services to global enterprises competing in today’s intelligence revolution.",
+  "description": "An enterprise machine learning platform.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "salesforce-ventures",
     "norwest",

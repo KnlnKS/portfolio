@@ -2,6 +2,7 @@
   "name": "Ceramic",
   "status": "active",
   "description": "Decentralized network for composable web3 data",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

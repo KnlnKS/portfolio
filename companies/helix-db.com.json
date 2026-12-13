@@ -2,6 +2,7 @@
   "name": "HelixDB",
   "status": "active",
   "description": "The fastest & most scalable graph-vector database on the market",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

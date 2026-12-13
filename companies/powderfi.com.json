@@ -2,6 +2,7 @@
   "name": "Powder",
   "status": "active",
   "description": "AI Agents for precise document analysis",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

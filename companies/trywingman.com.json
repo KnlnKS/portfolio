@@ -2,6 +2,7 @@
   "name": "Wingman",
   "status": "acquired",
   "description": "Wingman helps inside sales reps with coaching while they're on a call.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

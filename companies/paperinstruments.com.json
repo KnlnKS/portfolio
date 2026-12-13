@@ -2,6 +2,7 @@
   "name": "Paper Instruments",
   "status": "active",
   "description": "Open-source frontier models for knowledge work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

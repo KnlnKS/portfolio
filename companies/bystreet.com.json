@@ -2,6 +2,7 @@
   "name": "Bystreet",
   "status": "active",
   "description": "Global intelligence on property owners and decision-makers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

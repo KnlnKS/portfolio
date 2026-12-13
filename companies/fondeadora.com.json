@@ -2,6 +2,7 @@
   "name": "Fondeadora",
   "status": "active",
   "description": "We are connecting every single Mexican to the financial system.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

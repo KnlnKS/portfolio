@@ -1,7 +1,8 @@
 {
   "name": "Carta",
   "status": "active",
-  "description": "Carta is the leading provider of equity management and company-building solutions that underpin the multi trillion-dollar private market ecosystem.",
+  "description": "Carta is a software platform for founders, investors, and employees to manage cap tables, equity, and ownership.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "lightspeed",

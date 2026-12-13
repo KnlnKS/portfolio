@@ -1,6 +1,7 @@
 {
   "name": "Fortinet",
   "description": "Fortinet is a provider of network security appliances that include firewalls, security gateways, and complementary products.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

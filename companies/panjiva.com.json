@@ -1,6 +1,8 @@
 {
   "name": "Panjiva",
   "status": "acquired",
+  "description": "Panjiva is an online resource for sourcing executives to gain credible and valuable knowledge about suppliers and manufacturers around the world. By providing the most comprehensive data in an easy to use format, Panjiva informs the decisions that facilitate doing business globally.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

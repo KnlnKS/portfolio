@@ -2,6 +2,7 @@
   "name": "Alpaca",
   "status": "active",
   "description": "Agent-first brokerage and clearing infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

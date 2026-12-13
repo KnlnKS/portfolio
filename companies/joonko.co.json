@@ -1,6 +1,8 @@
 {
   "name": "joonko",
   "status": "active",
+  "description": "Joonko's talent ecosystem enables talent acquisition managers to enrich the top of their talent pipeline with pre-qualified diverse talent and exchange silver medalist candidates.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

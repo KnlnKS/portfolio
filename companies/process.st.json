@@ -2,6 +2,7 @@
   "name": "Process Street",
   "status": "active",
   "description": "Business process workflow optimization platform for teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

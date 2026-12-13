@@ -2,6 +2,7 @@
   "name": "OpenInt",
   "status": "acquired",
   "description": "Open Source Embedded Product Integrations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

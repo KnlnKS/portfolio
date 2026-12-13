@@ -2,6 +2,7 @@
   "name": "Uber",
   "status": "public",
   "description": "Uber is an on-demand ride-hailing and delivery service. Its three-sided marketplace connects consumers, drivers and merchants.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "menlo-ventures",

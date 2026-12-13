@@ -2,6 +2,7 @@
   "name": "HoverChat",
   "status": "inactive",
   "description": "Message without interrupting what you're doing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

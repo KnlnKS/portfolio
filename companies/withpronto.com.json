@@ -1,7 +1,8 @@
 {
   "name": "Pronto",
   "status": "active",
-  "description": "Pronto is an on-demand home services platform that connects users with professionals for household tasks such as cleaning, laundry, mopping, dusting, window and bathroom cleaning, and other domestic help.",
+  "description": "Streamlines on-demand home cleaning in India, matching users with vetted professionals for deep cleans and routine tasks through a seamless booking experience.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "general-catalyst",
     "bain-capital-ventures"

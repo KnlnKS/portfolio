@@ -1,7 +1,8 @@
 {
   "name": "SpaceX",
   "status": "public",
-  "description": "SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft.",
+  "description": "Aerospace company building reusable rockets and the Starlink satellite internet network.",
+  "describedBy": "craft-ventures",
   "investors": [
     "sequoia",
     "founders-fund",

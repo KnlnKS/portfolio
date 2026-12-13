@@ -2,6 +2,7 @@
   "name": "Bevy",
   "status": "active",
   "description": "Virtual conference and community events software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

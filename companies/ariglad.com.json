@@ -2,6 +2,7 @@
   "name": "Ariglad",
   "status": "acquired",
   "description": "Knowledge base maintenance on auto-pilot",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

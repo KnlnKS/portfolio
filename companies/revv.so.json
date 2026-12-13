@@ -2,6 +2,7 @@
   "name": "Revv",
   "status": "active",
   "description": "Revv is a leading Electronic Signature and Document Automation Platform for SMBs globally. Revv was acquired by another firm in 2022.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "GV20 Therapeutics",
   "status": "active",
+  "description": "We utilize high throughput functional genomics and AI approaches to identify novel cancer immunology drug targets, and discover and develop effective antibody drugs in cancer. GV20's proprietary antibody drug discovery engine has helped establish a solid portfolio of immuno-oncology antibody drug candidates for cancer treatment",
+  "describedBy": "gv20tx.com",
   "investors": [
     "coatue"
   ],

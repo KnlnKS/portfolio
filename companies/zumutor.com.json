@@ -2,6 +2,7 @@
   "name": "Zumutor",
   "status": "active",
   "description": "Immuno-Oncology company developing biosimilars and biobetters",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "MDAlgorithms",
   "status": "active",
-  "description": "MDAlgorithms uses smart algorithms, computer vision, and AI to provide real-time mobile tools for people with health disorders.",
+  "description": "Democratizing Dermatology with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "BBN Technologies",
   "status": "acquired",
   "description": "Research and development in defense, networking, and speech recognition technologies",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

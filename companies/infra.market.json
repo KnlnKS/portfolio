@@ -2,6 +2,7 @@
   "name": "Infra.Market",
   "status": "active",
   "description": "Online construction materials marketplace",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

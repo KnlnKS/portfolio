@@ -1,6 +1,7 @@
 {
   "name": "Compaq Computer Corporation",
   "description": "Bringing portable computing to the world",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

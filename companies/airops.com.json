@@ -2,6 +2,7 @@
   "name": "AirOps",
   "status": "active",
   "description": "A content engineering platform for AI search.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

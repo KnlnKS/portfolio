@@ -1,6 +1,7 @@
 {
   "name": "Inforcer",
-  "description": "Inforcer develops a cloud-based platform that helps Managed Service Providers simplify the administration and security of Microsoft 365 environments.",
+  "description": "The multi-tenant platform built for MSPs. Manage, secure, and support Microsoft 365 and Copilot, with threat detection and response built in. Book a demo.",
+  "describedBy": "inforcer.com",
   "investors": [
     "insight-partners"
   ],

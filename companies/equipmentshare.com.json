@@ -1,7 +1,8 @@
 {
   "name": "EquipmentShare",
   "status": "public",
-  "description": "EquipmentShare is a construction solutions provider that combines equipment rental, retail, and service operations with its cloud-based T3 platform.",
+  "description": "Cloud solutions for the construction industry.",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "y-combinator"

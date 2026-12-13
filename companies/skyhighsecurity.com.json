@@ -2,6 +2,7 @@
   "name": "Skyhigh",
   "status": "acquired",
   "description": "Discover, analyze and control the usage and risk of all your cloud services.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

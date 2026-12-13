@@ -2,6 +2,7 @@
   "name": "Hive Health",
   "status": "active",
   "description": "Simplified digital health insurance for Filipino SMBs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Lokal",
   "status": "active",
   "description": "Local news, information and classifieds for India's small town users",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

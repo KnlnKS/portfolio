@@ -2,6 +2,7 @@
   "name": "Dominion Dynamics",
   "status": "active",
   "description": "Dominion Dynamics builds platforms that integrate sensor data and autonomous assets for real-time command and control.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

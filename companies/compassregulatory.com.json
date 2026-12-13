@@ -1,6 +1,7 @@
 {
   "name": "Compass Regulatory",
-  "description": "Compass Regulatory builds a regulatory and compliance platform for the agriculture industry. The company assists agriculture companies, starting with crop input developers, in navigating complex regulatory landscapes.",
+  "description": "Compass Regulatory builds a regulatory and compliance platform for the agriculture industry. The company assists agriculture companies, starting with crop input developers, in navigating complex regulatory landscapes. Their services include compliance management, regulatory strategy, and support for product approvals. The platform aims to streamline regulatory processes and ensure adherence to industry standards.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

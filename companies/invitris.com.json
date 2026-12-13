@@ -2,6 +2,7 @@
   "name": "Invitris",
   "status": "active",
   "description": "Creating new protein-based drugs at scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

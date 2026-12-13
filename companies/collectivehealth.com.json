@@ -1,6 +1,7 @@
 {
   "name": "Collective Health",
-  "description": "Collective Health is the leading health benefits platform that brings together medical, dental, vision, pharmacy, and program partners into an integrated solution that better enables employees and their families to…",
+  "description": "Collective Health is the first integrated solution that allows self-funded employers to administer health insurance plans, control costs, and take care of their people—all in one place.",
+  "describedBy": "redpoint",
   "investors": [
     "gv",
     "redpoint"

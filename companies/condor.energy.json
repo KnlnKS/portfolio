@@ -2,6 +2,7 @@
   "name": "Condor Energy",
   "status": "active",
   "description": "Software for enterprise energy procurement.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

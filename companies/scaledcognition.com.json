@@ -1,6 +1,7 @@
 {
   "name": "Scaled Cognition",
-  "description": "Scaled Cognition offers a model that ensures customer interactions are based on verified answers that adhere to company policies, eliminating guesswork.",
+  "description": "Scaled Cognition offers a model that ensures customer interactions are based on verified answers that adhere to company policies, eliminating guesswork. The platform emphasizes deterministic intelligence for Customer Experience (CX), designed to handle complexity while maintaining policy compliance. The company builds its own AI models and deployment platform, including APT-1, to support customer experience workflows, policy adherence, and automated task execution. Its technology emphasizes deterministic behavior, consistency across repeated interactions, and integration with existing enterprise infrastructure. Scaled Cognition also provides tools for monitoring, simulation, and evaluation to help organizations validate AI performance before deployment. The company enables deployment options in cloud, virtual private cloud, or on-premises environments to meet operational and data security requirements.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

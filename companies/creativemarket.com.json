@@ -2,6 +2,7 @@
   "name": "Creative Market",
   "status": "acquired",
   "description": "Marketplace for graphic design assets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Trengo",
   "status": "active",
-  "description": "Trengo is an omnichannel communication platform helping businesses connect with their customers.",
+  "description": "One inbox for all customer contact channels. Social messaging, Chat, Email, Voice & Text.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

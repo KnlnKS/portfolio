@@ -1,6 +1,8 @@
 {
   "name": "Slice Pay",
   "status": "active",
+  "description": "slice is India's best credit card challenger to pay bills, manage expenses, and unlock rewards",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

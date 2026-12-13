@@ -2,6 +2,7 @@
   "name": "Automorphic",
   "status": "active",
   "description": "Infuse knowledge into language models with just 10 samples",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

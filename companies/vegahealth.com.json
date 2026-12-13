@@ -2,6 +2,7 @@
   "name": "Vega Health",
   "status": "active",
   "description": "Vega Health connects health systems with curated AI tools, offering evaluation, governance, deployment, and monitoring support.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

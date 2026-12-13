@@ -2,6 +2,7 @@
   "name": "BIOS Health",
   "status": "active",
   "description": "Neural interfaces to understand and use nerve data in medicine.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

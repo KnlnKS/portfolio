@@ -1,7 +1,8 @@
 {
   "name": "Posthaven",
   "status": "active",
-  "description": "Blog site.",
+  "description": "We'll never get acquired. We'll never shut down. You pay, we keep the lights on.",
+  "describedBy": "posthaven.com",
   "investors": [
     "y-combinator"
   ],

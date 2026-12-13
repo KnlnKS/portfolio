@@ -2,6 +2,7 @@
   "name": "Kite",
   "status": "active",
   "description": "Screen recorder for stunning product demo videos",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

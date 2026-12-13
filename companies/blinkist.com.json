@@ -1,7 +1,8 @@
 {
   "name": "Blinkist",
   "status": "active",
-  "description": "Where do the world’s smartest people get their ideas? From great books. Blinkist distills the key insights of 2,500+ bestselling nonfiction books into powerful 15-minute reads or listens for your mobile device.",
+  "description": "Blinkist is a mobile learning company that distills key insights from outstanding nonfiction books into fifteen-minute, made-for-mobile reads. Our mission is to make great knowledge engaging, inspiring, and accessible for the modern reader. Based in Berlin, Blinkist has been serving curious minds since 2013 and is currently available for iOS, Android, Kindle and web.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

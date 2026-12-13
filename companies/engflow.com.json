@@ -1,7 +1,8 @@
 {
   "name": "EngFlow",
   "status": "active",
-  "description": "EngFlow is a build acceleration startup that builds source code and runs tests on their local machines.",
+  "description": "Faster builds and tests, shareable build and test results, Bazel improvements: created by the Bazel experts, we deliver solutions that keep engineers in flow.",
+  "describedBy": "engflow.com",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "PromptFoo",
   "status": "acquired",
   "description": "PromptFoo is an open source tool for the evaluation and testing of llm prompts that has started to pivot into the security and compliance use case.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "insight-partners"

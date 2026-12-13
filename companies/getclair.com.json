@@ -1,6 +1,7 @@
 {
   "name": "Clair",
-  "description": "Clair is a mission-driven fintech company offering embedded earned wage access products to break the traditional two-week pay cycle by giving people access to their money as soon as they’ve earned it, at no cost to…",
+  "description": "Clair is a mission-driven fintech company offering embedded earned wage access products to break the traditional two-week pay cycle by giving people access to their money as soon as they’ve earned it, at no cost to employers. Supported by its partnership with national bank Pathward, N.A., Clair is available at over 49,000 work locations across 29 different industries, increasing retention and financial wellness amid front-line worker shortages.",
+  "describedBy": "thrive-capital",
   "investors": [
     "thrive-capital"
   ],

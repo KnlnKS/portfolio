@@ -1,7 +1,8 @@
 {
   "name": "Kodex",
   "status": "active",
-  "description": "Kodex manages relationships, workflows, and secure file transfer with government agencies who are seeking confidential and restricted information on your company's users.",
+  "description": "Easiest way for companies to process data requests from governments",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

@@ -1,7 +1,8 @@
 {
   "name": "Aspire",
   "status": "active",
-  "description": "Aspire operates an all-in-one finance operating system for small and medium sized businesses in South East Asia.",
+  "description": "All-in-one Finance OS for businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

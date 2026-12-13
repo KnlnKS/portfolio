@@ -1,7 +1,8 @@
 {
   "name": "Avant-garde",
   "status": "active",
-  "description": "Avant-garde Health partners with leading health care providers committed to improving the value of care.",
+  "description": "Healthcare data analytics for detailed cost analysis, evaluation of clinical operations, and optimization of patient outcomes.",
+  "describedBy": "avantgardehealth.com",
   "investors": [
     "general-catalyst"
   ],

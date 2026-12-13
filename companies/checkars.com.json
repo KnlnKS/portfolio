@@ -2,6 +2,7 @@
   "name": "Checkars",
   "status": "acquired",
   "description": "E-commerce site where you can buy certified used-cars in Latin America",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

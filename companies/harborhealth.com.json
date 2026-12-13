@@ -1,7 +1,8 @@
 {
   "name": "Harbor Health",
   "status": "active",
-  "description": "Harbor Health is a multi-specialty clinic group that provides smarter health care using technology.",
+  "description": "Harbor was created by people with decades of experience who wanted health to actually—and finally—work. Today, they're realizing their shared vision. From those who give health to those who figure out how to pay for it, they're all working together to run this totally new model of co-created health in Austin.",
+  "describedBy": "8vc",
   "investors": [
     "general-catalyst",
     "8vc"

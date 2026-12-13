@@ -2,6 +2,7 @@
   "name": "Morada Uno",
   "status": "active",
   "description": "We underwrite and insure house rentals in Latam",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

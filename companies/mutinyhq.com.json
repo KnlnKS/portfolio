@@ -1,7 +1,8 @@
 {
   "name": "Mutiny",
   "status": "active",
-  "description": "Mutiny is a no-code AI platform helping marketers convert their top-of-funnel demand into revenue without engineers.",
+  "description": "Your AI agent for creating anything customer-facing, in minutes.",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "insight-partners",

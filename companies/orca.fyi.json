@@ -2,6 +2,7 @@
   "name": "Orca",
   "status": "active",
   "description": "Banking for Gen Z, on steroids.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

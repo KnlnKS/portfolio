@@ -1,7 +1,8 @@
 {
   "name": "SparkGift",
   "status": "inactive",
-  "description": "SparkGift makes it easy to send stocks and index funds as gifts to…",
+  "description": "SparkGift helps you give stock as a gift to friends and family. Choose from 6000+ stocks and exchange traded funds.",
+  "describedBy": "sparkgift.com",
   "investors": [
     "y-combinator"
   ]

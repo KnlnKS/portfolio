@@ -2,6 +2,7 @@
   "name": "Silogy",
   "status": "active",
   "description": "An AI-powered test and debug platform for chip developers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

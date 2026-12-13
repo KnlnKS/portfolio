@@ -2,6 +2,7 @@
   "name": "LinkGrep",
   "status": "active",
   "description": "AI browser copilot for teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

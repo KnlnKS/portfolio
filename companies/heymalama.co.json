@@ -2,6 +2,7 @@
   "name": "Malama Health",
   "status": "active",
   "description": "Making motherhood safe, not scary",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

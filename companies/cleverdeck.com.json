@@ -1,7 +1,8 @@
 {
   "name": "CleverDeck",
   "status": "active",
-  "description": "Collaborate with an artist to commission original artwork you'll live…",
+  "description": "Spaced repetition language flashcards for iPhone and iPad. Learn the 3000 most common words in Spanish, French, Japanese, Chinese and more, with native audio.",
+  "describedBy": "cleverdeck.com",
   "investors": [
     "y-combinator"
   ],

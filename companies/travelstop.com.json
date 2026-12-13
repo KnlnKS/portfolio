@@ -2,6 +2,7 @@
   "name": "Travelstop",
   "status": "acquired",
   "description": "Business travel and expense management",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

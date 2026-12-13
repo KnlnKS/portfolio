@@ -2,6 +2,7 @@
   "name": "Tingles",
   "status": "inactive",
   "description": "Find content that helps you relax and fall asleep.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

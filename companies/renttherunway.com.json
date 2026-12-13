@@ -2,6 +2,7 @@
   "name": "Rent the Runway",
   "status": "public",
   "description": "Transforming the way modern women get dressed.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "kleiner-perkins"

@@ -1,7 +1,8 @@
 {
   "name": "Jamsocket",
   "status": "acquired",
-  "description": "Run compute-intensive apps in a browser",
+  "description": "Jamsocket, a backend platform for building sync engines, is joining Modal.",
+  "describedBy": "jamsocket.com",
   "investors": [
     "y-combinator"
   ]

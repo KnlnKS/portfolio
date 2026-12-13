@@ -2,6 +2,7 @@
   "name": "Argo",
   "status": "active",
   "description": "A social streaming platform powered by creators and fans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

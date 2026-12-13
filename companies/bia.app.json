@@ -1,6 +1,7 @@
 {
   "name": "Bia Energy",
-  "description": "Bia Energy is a next-generation energy retailer transforming Latin America’s electricity market.",
+  "description": "Cámbiate a Bia: energía para tu empresa con tarifas competitivas, medidor inteligente y todas tus sedes en una plataforma. +4.200 usuarios empresariales.",
+  "describedBy": "bia.app",
   "investors": [
     "8vc"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "NUVACORE",
-  "description": "NUVACORE is developing high-performance, area-efficient CPU technology for the AI era.",
+  "description": "NUVACORE is developing high-performance, area-efficient CPU technology for the AI era. The company is advancing a Core First approach to CPU innovation, pushing the boundaries of performance and efficiency for next-generation data center infrastructure.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

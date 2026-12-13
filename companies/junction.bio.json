@@ -1,7 +1,8 @@
 {
   "name": "Junction Bioscience",
   "status": "active",
-  "description": "Industrializing structural biology",
+  "description": "A new class of hardware for biology and the factory to run it. The first scalable data factory for structural biology.",
+  "describedBy": "junction.bio",
   "investors": [
     "y-combinator"
   ],

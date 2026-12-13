@@ -2,6 +2,7 @@
   "name": "Doppel",
   "status": "active",
   "description": "Doppel is an AI-powered cybersecurity defense platform that combats social engineering attacks against brands and individuals.",
+  "describedBy": "bessemer",
   "investors": [
     "a16z",
     "bessemer",

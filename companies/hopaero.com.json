@@ -2,6 +2,7 @@
   "name": "Hop Aero",
   "status": "active",
   "description": "Rocket cargo delivery to contested environments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

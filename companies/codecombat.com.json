@@ -1,7 +1,8 @@
 {
   "name": "CodeCombat",
   "status": "active",
-  "description": "CodeCombat is a multiplayer programming game for learning how to code. CodeCombat creates game-based computer science programs that engage and captivate students as they learn to type real code.",
+  "description": "Game that teaches computer science to middle and high school kids.",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

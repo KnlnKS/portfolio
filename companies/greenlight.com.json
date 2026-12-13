@@ -2,6 +2,7 @@
   "name": "Greenlight",
   "status": "active",
   "description": "Greenlight is a banking app for families that teaches kids and teens how to earn, save, spend wisely, and invest.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "bond"

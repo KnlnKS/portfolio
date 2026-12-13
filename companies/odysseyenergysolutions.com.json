@@ -2,6 +2,7 @@
   "name": "Odyssey Energy",
   "status": "active",
   "description": "Digital platform for financing and deploying distributed renewable energy.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "A.Team",
   "status": "active",
-  "description": "A.Team builds proprietary agentic intelligence systems for consumer-facing enterprises, turning fragmented data, institutional knowledge, and historical decisions into a single self-improving intelligence layer that…",
+  "description": "Applied AI for CPG brands. Agentic specialists catch trends, flag media spend at risk, and build the business review, with forward deployed engineers.",
+  "describedBy": "a.team",
   "investors": [
     "insight-partners"
   ],

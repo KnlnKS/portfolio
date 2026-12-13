@@ -1,6 +1,8 @@
 {
   "name": "SwayBrand, Inc.",
   "status": "active",
+  "description": "The SwayBrand creator workspace.",
+  "describedBy": "swaybrand.com",
   "investors": [
     "a16z"
   ],

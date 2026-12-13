@@ -1,6 +1,7 @@
 {
   "name": "beehiiv",
-  "description": "We're empowering creators to create, monetize, and grow by building a powerful and robust newsletter platform, built by newsletter people.",
+  "description": "beehiiv is the newsletter platform built for creators, publishers, and businesses. Grow, publish, and monetize your audience in one place.",
+  "describedBy": "beehiiv.com",
   "investors": [
     "lightspeed"
   ],

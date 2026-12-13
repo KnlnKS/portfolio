@@ -2,6 +2,7 @@
   "name": "Yarn",
   "status": "active",
   "description": "Yarn is the video product for agentic GTM teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

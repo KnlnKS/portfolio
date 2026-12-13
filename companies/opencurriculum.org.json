@@ -1,7 +1,8 @@
 {
   "name": "OpenCurriculum",
   "status": "active",
-  "description": "Helping K-12 teachers and school administrators build awesome…",
+  "description": "OpenCurriculum: Lesson planning, unit planning, and curriculum mapping and alignment software for K-12 schools tools",
+  "describedBy": "opencurriculum.org",
   "investors": [
     "y-combinator"
   ],

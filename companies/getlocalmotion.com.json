@@ -1,7 +1,8 @@
 {
   "name": "Local Motion",
   "status": "acquired",
-  "description": "Local Motion provides car sharing and mobility management technologies. Our technology powers smart fleets for corporations, campuses and government. Stop sharing the keys, start optimizing your assets!",
+  "description": "Local Motion provides car sharing and mobility management technologies. Our technology powers smart fleets for corporations, campuses and government. Stop sharing the keys, start optimizing your assets! We've developed a smalltelematics device that we install in any vehicle. Employees save time by switching from using keys to using their badge to access vehicles. We provide a web-based dashboard that helps manager's control the fleet and make hard decisions. Managers can monitor activity, lower maintenance costs and decide how to rightsize their fleet.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

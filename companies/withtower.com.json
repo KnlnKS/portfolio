@@ -2,6 +2,7 @@
   "name": "Tower",
   "status": "active",
   "description": "M&A due diligence platform powered by AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

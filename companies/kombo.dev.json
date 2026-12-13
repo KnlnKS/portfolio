@@ -2,6 +2,7 @@
   "name": "Kombo",
   "status": "active",
   "description": "Unified API for HR, payroll and recruiting software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

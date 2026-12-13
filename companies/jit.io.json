@@ -1,7 +1,8 @@
 {
   "name": "Jit",
   "status": "active",
-  "description": "Jit is a security platform that develops AI-powered tools for application and cloud security, helping teams efficiently identify, assess, and respond to vulnerabilities.",
+  "description": "JIT is a platform that enables development teams to embrace the MVS approach and iteratively proceed in a just-in-time way.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

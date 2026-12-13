@@ -2,6 +2,7 @@
   "name": "Streak",
   "status": "active",
   "description": "Streak transforms Gmail into a powerful CRM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Cone",
   "status": "active",
   "description": "Work operating system for professional service businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "ReasonBlocks",
   "status": "active",
   "description": "Jet: a fast AI assistant that uses your Mac.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

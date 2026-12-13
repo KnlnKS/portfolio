@@ -2,6 +2,7 @@
   "name": "Bloomy",
   "status": "active",
   "description": "AI-native learning for every school",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

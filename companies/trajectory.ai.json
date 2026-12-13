@@ -1,7 +1,8 @@
 {
   "name": "Trajectory",
   "status": "active",
-  "description": "Trajectory is the easiest and most intuitive tool to post-train models of your own.",
+  "description": "Trajectory is building a continual learning platform that helps enterprises post-train their own models based on their product usage telemetry",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "bessemer",

@@ -2,6 +2,7 @@
   "name": "Terragia",
   "status": "active",
   "description": "Terragia Biofuel provides the technology to drive the next generation of biofuels.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "MAI",
   "status": "active",
-  "description": "Performance marketing AI",
+  "description": "Give MAI a goal and the rules to work within. It finds opportunities, manages spend, and follows up on results across your ad accounts.",
+  "describedBy": "mai.co",
   "investors": [
     "kleiner-perkins"
   ],

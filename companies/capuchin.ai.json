@@ -2,6 +2,7 @@
   "name": "Capuchin",
   "status": "active",
   "description": "Search and automation for engineer-to-order companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

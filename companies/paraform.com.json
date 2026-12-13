@@ -1,7 +1,8 @@
 {
   "name": "Paraform",
   "status": "active",
-  "description": "AI-powered recruiting marketplace",
+  "description": "The AI hiring platform pairing recruiters with agents to fill roles faster",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "felicis",
     "scale-venture-partners"

@@ -2,6 +2,7 @@
   "name": "Human Interest",
   "status": "active",
   "description": "The 401(k) for small and medium-sized businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

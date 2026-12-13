@@ -1,7 +1,8 @@
 {
   "name": "Void",
   "status": "active",
-  "description": "The open source Cursor alternative",
+  "description": "Creators of GlassJS and the Void Editor.",
+  "describedBy": "useglass.ai",
   "investors": [
     "y-combinator"
   ],

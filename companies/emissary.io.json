@@ -1,6 +1,7 @@
 {
   "name": "Emissary",
-  "description": "Enterprise deals are hard to find, manage and close. Emissary accelerates sales processes by replacing guesswork with insights and alerting sellers to risks they can’t learn anywhere else.",
+  "description": "Enterprise deals are hard to find, manage and close. Emissary accelerates sales processes by replacing guesswork with insights and alerting sellers to risks they can’t learn anywhere else. We offer platform-based insights and 1:1 deal coaching specifically tailored to help sales teams navigate complex deals more effectively across the world’s largest organizations. Emissary is built upon a network of senior-level executives who have been thoroughly vetted to ensure they can offer top-quality insights and coaching to enterprise sellers. No data scraping. No generic information. Just insights direct from the people who know.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

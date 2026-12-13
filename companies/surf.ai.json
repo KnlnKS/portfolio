@@ -1,7 +1,8 @@
 {
   "name": "Surf AI",
   "status": "active",
-  "description": "AI security posture automation platform",
+  "description": "In a world of AI attackers, remediation can no longer be done at human speed. Surf AI is the only way to maintain security posture at the speed of AI.",
+  "describedBy": "surf.ai",
   "investors": [
     "accel"
   ],

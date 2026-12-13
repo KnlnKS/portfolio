@@ -1,7 +1,8 @@
 {
   "name": "AfterQuery",
   "status": "active",
-  "description": "Applied research lab curating data solutions for foundation model…",
+  "description": "AfterQuery captures how experts reason and turns real-world professional work into high-quality training data for frontier foundation models.",
+  "describedBy": "afterquery.com",
   "investors": [
     "y-combinator"
   ],

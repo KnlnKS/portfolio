@@ -1,6 +1,7 @@
 {
   "name": "Turing",
-  "description": "Turing delivers top-tier talent, data, and tools to help AI labs improve model performance—and enables enterprises to turn those models into powerful, production-ready systems.",
+  "description": "Turing powers frontier AI labs with datasets, RL environments, and expert talent - and helps Fortune 500 deploy and scale AI agents in production",
+  "describedBy": "turing.com",
   "investors": [
     "menlo-ventures"
   ],

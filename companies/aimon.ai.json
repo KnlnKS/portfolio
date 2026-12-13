@@ -2,6 +2,7 @@
   "name": "AIMon",
   "status": "active",
   "description": "AIMon enables reliable adoption of Enterprise Generative AI.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

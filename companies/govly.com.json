@@ -1,7 +1,8 @@
 {
   "name": "Govly",
   "status": "active",
-  "description": "Govly is building a market network for government contracting, like AngelList for government procurement.",
+  "description": "The #1 Market Network for Government Contractors.",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "y-combinator",

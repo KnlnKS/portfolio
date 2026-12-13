@@ -2,6 +2,7 @@
   "name": "Cosmic Robotics",
   "status": "active",
   "description": "Autonomous construction on Earth and beyond",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

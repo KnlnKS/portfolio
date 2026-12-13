@@ -1,6 +1,7 @@
 {
   "name": "Tome",
-  "description": "Tome radically changes the way sales teams get deals done, with custom LLMs that assist reps throughout every stage of the sales process.",
+  "description": "Tome is a new storytelling format that gives your work and ideas the edge they deserve. We believe that if more people can share compelling stories, we get one step closer to a society that acts on its best ideas.",
+  "describedBy": "lightspeed",
   "investors": [
     "8vc",
     "lightspeed"

@@ -1,7 +1,8 @@
 {
   "name": "Fastshot",
   "status": "active",
-  "description": "Lovable for mobile apps",
+  "description": "Describe your app and Fastshot's AI builds a native iOS and Android app in minutes. Publish to the App Store and Google Play, with ads and subscriptions.",
+  "describedBy": "fastshot.ai",
   "investors": [
     "y-combinator"
   ],

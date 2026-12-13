@@ -1,7 +1,8 @@
 {
   "name": "Bronco AI",
   "status": "active",
-  "description": "AI for ASIC Design Verification",
+  "description": "Bronco is an end-to-end AI system that finds and fixes chip bugs sooner.",
+  "describedBy": "bronco.ai",
   "investors": [
     "y-combinator"
   ],

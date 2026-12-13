@@ -2,6 +2,7 @@
   "name": "Finosu",
   "status": "active",
   "description": "AI Native Consumer Loan Servicer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

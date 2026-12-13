@@ -1,7 +1,8 @@
 {
   "name": "Neo",
   "status": "active",
-  "description": "Neo helps SecOps teams regain control across modern AI-driven enterprises by revealing, understanding, and enforcing policies across every device, browser, identity, and traditional application, covering both human and…",
+  "description": "Agentic software control platform to secure organizations' agentic software environments.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "bessemer",

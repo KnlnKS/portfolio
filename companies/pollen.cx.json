@@ -2,6 +2,7 @@
   "name": "Pollen",
   "status": "active",
   "description": "AI employees trained on your firm's workflows.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

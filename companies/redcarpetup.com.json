@@ -2,6 +2,7 @@
   "name": "RedCarpetUp",
   "status": "active",
   "description": "Credit cards for Indians that banks cannot see",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

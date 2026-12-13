@@ -2,6 +2,7 @@
   "name": "SmartHop",
   "status": "active",
   "description": "SmartHop is an AI-powered \"business-in-a-box\" platform that empowers small trucking companies and owner-operators to earn more while doing less.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

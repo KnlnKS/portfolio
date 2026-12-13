@@ -1,6 +1,7 @@
 {
   "name": "Cogsy",
-  "description": "Cogsy is an operations platform that makes it easy for DTC brands to always have the inventory they need to grow at the pace they desire.",
+  "description": "Cogsy helps DTC brands eliminate manual spreadsheets and guesswork to automatically order the right inventory at optimal levels and grow in the best way possible.",
+  "describedBy": "accel",
   "investors": [
     "bain-capital-ventures",
     "accel"

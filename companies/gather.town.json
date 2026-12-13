@@ -2,6 +2,7 @@
   "name": "Gather",
   "status": "acquired",
   "description": "Gather is building a social platform that fosters authentic connections. Its platform combines video chat with virtual spaces to make conversations more human.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "index-ventures",

@@ -2,6 +2,7 @@
   "name": "DataSuite",
   "status": "active",
   "description": "Dataset Management for AI Trainers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

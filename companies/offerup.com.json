@@ -2,6 +2,7 @@
   "name": "OfferUp",
   "status": "active",
   "description": "OfferUp provides an online and mobile C2C marketplace app for people to buy and sell electronics, furniture, and cars.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "coatue"

@@ -2,6 +2,7 @@
   "name": "Finmark",
   "status": "acquired",
   "description": "Finmark provides financial planning and modeling software for startups. Finmark was acquired by Bill.com in November 2022.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Memoir",
   "status": "active",
   "description": "AI in your calls",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

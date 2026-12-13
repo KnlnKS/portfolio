@@ -1,7 +1,8 @@
 {
   "name": "Merge",
   "status": "active",
-  "description": "Unified API for integrations",
+  "description": "Merge is the universal context engine for AI. One platform connects your agents to company data, tools, and models to reinvent what your business can do.",
+  "describedBy": "merge.dev",
   "investors": [
     "accel"
   ],

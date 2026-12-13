@@ -2,6 +2,7 @@
   "name": "Clerked",
   "status": "active",
   "description": "AI clerks that automate your payables",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

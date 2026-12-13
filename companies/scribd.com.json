@@ -1,7 +1,8 @@
 {
   "name": "Scribd",
   "status": "active",
-  "description": "World's largest online library.",
+  "description": "Scribd is an unlimited reading subscription that offers access to books, audiobooks, magazine articles, documents and more.",
+  "describedBy": "redpoint",
   "investors": [
     "y-combinator",
     "redpoint"

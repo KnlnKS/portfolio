@@ -1,7 +1,8 @@
 {
   "name": "Doomersion",
   "status": "active",
-  "description": "Doomscroll to learn languages",
+  "description": "Short videos in your target language, matched to your level. Tap any word for its meaning. Download Doomlingo on iOS and Android.",
+  "describedBy": "doomersion.com",
   "investors": [
     "y-combinator"
   ],

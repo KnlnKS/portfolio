@@ -2,6 +2,7 @@
   "name": "Upgrade",
   "status": "active",
   "description": "Upgrade is an online credit platform combining consumer loans with credit monitoring and credit education tools.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "ribbit-capital",
     "coatue",

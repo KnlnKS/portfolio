@@ -1,7 +1,8 @@
 {
   "name": "Varda",
   "status": "active",
-  "description": "Manufacturing in space",
+  "description": "Varda is making the worlds first space factories, bringing high-value materials that can only be fabricated in microgravity, back down to earth.",
+  "describedBy": "founders-fund",
   "investors": [
     "khosla-ventures",
     "founders-fund",

@@ -1,6 +1,7 @@
 {
   "name": "Avnera Inc.",
   "description": "Avnera is a fabless semiconductor company developing integrated analogy system-on-chip technology for consumer audio and voice applications.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

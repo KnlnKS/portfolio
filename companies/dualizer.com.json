@@ -2,6 +2,7 @@
   "name": "Dualizer",
   "status": "active",
   "description": "Agentic physics simulation that debottlenecks manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

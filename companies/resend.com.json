@@ -1,7 +1,8 @@
 {
   "name": "Resend",
   "status": "active",
-  "description": "Resend is modernizing the email experience for developers. They're focused on building an email platform around React.js and serverless development, helping developers like myself send programmatic emails without hating…",
+  "description": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
+  "describedBy": "resend.com",
   "investors": [
     "a16z",
     "y-combinator"

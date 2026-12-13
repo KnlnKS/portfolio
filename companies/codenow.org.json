@@ -1,7 +1,8 @@
 {
   "name": "CodeNow",
   "status": "active",
-  "description": "Our mission is to diversify the talent pipeline of students who…",
+  "description": "CodeNOW is the governed execution layer for AI-powered software delivery — making every action auditable, stoppable, and structurally controlled.",
+  "describedBy": "codenow.org",
   "investors": [
     "y-combinator"
   ],

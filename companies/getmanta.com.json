@@ -1,7 +1,8 @@
 {
   "name": "Manta",
   "status": "acquired",
-  "description": "Manta reinvents data lineage and provides organizations with complete visibility into the flow of information to improve productivity, boost data governance and eliminate costly manual processes.",
+  "description": "Manta reinvents data lineage and provides organizations with complete visibility into the flow of information to improve productivity, boost data governance and eliminate costly manual processes. IBM announced to acquire Manta in October 2023.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

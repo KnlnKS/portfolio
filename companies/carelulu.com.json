@@ -1,6 +1,7 @@
 {
   "name": "CareLuLu",
-  "description": "CareLuLu is the easiest way for parents to find a daycare or preschool that fits their family's needs. CareLuLu's online marketplace allows parents to quickly find and compare child care options.",
+  "description": "Find trusted local child care providers: see photos, prices, hours and verified parent reviews for licensed home daycares, childcare centers and preschools!",
+  "describedBy": "carelulu.com",
   "investors": [
     "khosla-ventures"
   ],

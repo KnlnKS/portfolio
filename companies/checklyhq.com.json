@@ -2,6 +2,7 @@
   "name": "Checkly",
   "status": "active",
   "description": "Active monitoring platform for developers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

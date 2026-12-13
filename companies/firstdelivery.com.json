@@ -2,6 +2,7 @@
   "name": "FIRST",
   "status": "active",
   "description": "The best way for any business to offer delivery.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

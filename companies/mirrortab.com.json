@@ -1,6 +1,7 @@
 {
   "name": "MirrorTab",
-  "description": "We protect customer-facing web sessions by eliminating the session-layer attack surface. Our technology runs entirely server-side—no code changes, no installs.",
+  "description": "MirrorTab is now Haven Enterprise. Same technology, same team, under the Haven name.",
+  "describedBy": "mirrortab.com",
   "investors": [
     "gv"
   ],

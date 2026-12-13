@@ -1,7 +1,8 @@
 {
   "name": "Spike",
   "status": "active",
-  "description": "Spike is the future of email. The Spike app transforms your inbox into a chat-like interface and brings all your messaging, collaboration, tasks, and video/audio calls into one place.",
+  "description": "Stay organized, respond faster, and boost productivity with Spike's AI-powered email platform",
+  "describedBy": "spikenow.com",
   "investors": [
     "insight-partners"
   ],

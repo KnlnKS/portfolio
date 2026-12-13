@@ -2,6 +2,7 @@
   "name": "Stilta",
   "status": "active",
   "description": "Agentic AI for intellectual property",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

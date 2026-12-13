@@ -2,6 +2,7 @@
   "name": "Tilion",
   "status": "active",
   "description": "Super fast, unblockable browser infra for agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

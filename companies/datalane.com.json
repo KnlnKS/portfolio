@@ -2,6 +2,7 @@
   "name": "DataLane",
   "status": "active",
   "description": "DataLane is building the identity platform for the local economy, mapping every local business in America so companies can find and verify real owners.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

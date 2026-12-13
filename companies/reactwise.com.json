@@ -2,6 +2,7 @@
   "name": "ReactWise",
   "status": "active",
   "description": "AI Co-Pilot for Chemical Process Optimization",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

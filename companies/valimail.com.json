@@ -1,7 +1,8 @@
 {
   "name": "Valimail",
   "status": "active",
-  "description": "Valimail’s DMARC solution provides automated, reliable email authentication, achieving enforcement 4X faster than competitors.",
+  "description": "Protect your business from phishing and spoofing 4x faster with Valimail’s automated DMARC, DKIM, and SPF email authentication solutions.",
+  "describedBy": "valimail.com",
   "investors": [
     "insight-partners"
   ],

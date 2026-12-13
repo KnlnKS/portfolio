@@ -2,6 +2,7 @@
   "name": "Proto",
   "status": "active",
   "description": "The coding agent for product design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

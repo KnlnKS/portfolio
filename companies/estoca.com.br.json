@@ -2,6 +2,7 @@
   "name": "Estoca",
   "status": "active",
   "description": "The Logistics Operating System for E-commerce in LatAm",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

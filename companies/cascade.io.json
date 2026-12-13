@@ -1,6 +1,7 @@
 {
   "name": "Cascade",
-  "description": "Cascade is the advanced analysis tool built for teams. Cascade offers a complete number-crunching toolkit, from data cleaning to regressions, correlations, and predictions.",
+  "description": "Transform data, trigger actions and distribute insights, all without code.",
+  "describedBy": "first-round",
   "investors": [
     "redpoint",
     "first-round"

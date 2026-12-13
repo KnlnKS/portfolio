@@ -2,6 +2,7 @@
   "name": "Biodock",
   "status": "active",
   "description": "Software platform for AI-powered microscopy image analysis and data storage",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

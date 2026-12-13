@@ -2,6 +2,7 @@
   "name": "autarc",
   "status": "active",
   "description": "autarc is the agentic OS for energy installers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Infisical",
   "status": "active",
   "description": "Security infrastructure for developers and agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

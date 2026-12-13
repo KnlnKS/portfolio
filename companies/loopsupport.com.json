@@ -2,6 +2,7 @@
   "name": "Loop Support",
   "status": "acquired",
   "description": "Predict job applicant performance for entry-level support roles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

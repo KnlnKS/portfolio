@@ -1,6 +1,8 @@
 {
   "name": "TechProcess Solutions",
   "status": "acquired",
+  "description": "TechProcess Solutions Limited (TPSL), is a provider of transaction and payment processing services across a spectrum of industries in India. Its services include processing transactions (debit & credit) for the telecom, insurance, mutual funds, credit cards, banks and NBFC’s.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Driver",
   "status": "active",
-  "description": "Context for Codebases",
+  "description": "Driver investigates tickets using your code and past resolutions, giving support teams clear answers and next steps.",
+  "describedBy": "driver.ai",
   "investors": [
     "y-combinator",
     "gv"

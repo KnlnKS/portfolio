@@ -1,6 +1,8 @@
 {
   "name": "Equal IQ",
   "status": "active",
+  "description": "We help music rights holders understand the value of their rights and access financing.",
+  "describedBy": "equal-iq.com",
   "investors": [
     "a16z"
   ],

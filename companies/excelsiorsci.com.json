@@ -1,6 +1,7 @@
 {
   "name": "Excelsior Sciences",
   "description": "AI-based design and robotic synthesis of chemistry",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

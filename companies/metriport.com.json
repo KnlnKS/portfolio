@@ -2,6 +2,7 @@
   "name": "Metriport",
   "status": "active",
   "description": "Healthcare data infrastructure for next generation care delivery.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

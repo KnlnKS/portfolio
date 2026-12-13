@@ -1,6 +1,7 @@
 {
   "name": "Wisy Platforms, Inc.",
-  "description": "Wisy’s AI Agents deliver real-time insights that help CPG brands move faster, optimize resources, and grow market share with precision.",
+  "description": "Wisy uses image recognition to turn shelf photos into next best actions ranked by revenue, so field teams fix out-of-stocks and sell more on every visit.",
+  "describedBy": "wisy.ai",
   "investors": [
     "8vc"
   ],

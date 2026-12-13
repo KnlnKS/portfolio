@@ -1,7 +1,8 @@
 {
   "name": "LlamaIndex",
   "status": "active",
-  "description": "The data framework for LLMs.",
+  "description": "A simple, flexible framework for building knowledge assistants using LLMs connected to your enterprise data.",
+  "describedBy": "norwest",
   "investors": [
     "greylock",
     "norwest"

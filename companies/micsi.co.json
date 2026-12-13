@@ -2,6 +2,7 @@
   "name": "MICSI",
   "status": "active",
   "description": "Higher resolution MRI with faster scan times.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

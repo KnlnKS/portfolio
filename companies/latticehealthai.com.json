@@ -2,6 +2,7 @@
   "name": "Lattice Health",
   "status": "active",
   "description": "Monitoring and governance for deployed medical imaging AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

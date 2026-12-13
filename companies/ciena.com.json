@@ -1,7 +1,8 @@
 {
   "name": "Ciena",
   "status": "public",
-  "description": "Ciena collaborates with customers worldwide to unlock the strategic potential of their networks and fundamentally change the way they perform and compete.",
+  "description": "Ciena is a global supplier of telecommunications networking equipment, software, and services. Ciena went public in 1997 (NASDAQ: CIEN).",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer",

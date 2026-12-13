@@ -1,7 +1,8 @@
 {
   "name": "Litmus Automation",
   "status": "active",
-  "description": "Litmus is an IIoT company that enables data collection, analytics, and management with an Intelligent Edge Computing Platform for Industrial IoT.",
+  "description": "Litmus is the leading Industrial Edge Data Platform that helps the world's largest manufacturers connect, contextualize, and govern OT data to accelerate Industrial AI. Recognized by Gartner as a Challenger in the Magic Quadrant for Global Industrial IoT Platforms, powers real-time data pipelines from edge to cloud with 250+ out-of-the-box connectors-accelerating digital transformation and enabling Industrial AI at scale. Trusted by global leaders and working alongside partners such as Microsoft, Google Cloud, AWS, Databricks, Oracle Cloud, and Dell Technologies, Litmus delivers enterprise-grade solutions that unlock the full value of industrial data. Learn more at www.litmus.io.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

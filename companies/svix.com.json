@@ -1,7 +1,8 @@
 {
   "name": "Svix",
   "status": "active",
-  "description": "Svix is the enterprise ready webhook service. Their simple API lets you build a state-of-the-art webhooks sending solution in minutes so you can focus on your business.",
+  "description": "Enterprise ready webhooks service, open-source and in the cloud",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

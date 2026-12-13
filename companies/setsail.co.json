@@ -1,5 +1,7 @@
 {
   "name": "SetSail",
+  "description": "SetSail is a sales data platform that automates sales activity capture, provides revenue intelligence, and improves sales performance to drive more revenue.",
+  "describedBy": "setsail.co",
   "investors": [
     "insight-partners"
   ],

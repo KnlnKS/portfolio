@@ -2,6 +2,7 @@
   "name": "Scispot",
   "status": "active",
   "description": "The Best Data Infrastructure for Biotechs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Mirana Toys",
   "status": "active",
-  "description": "Electronic toy manufacturing company",
+  "description": "Mirana Toys designs and develops toys for kids.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

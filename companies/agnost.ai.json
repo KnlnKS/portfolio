@@ -2,6 +2,7 @@
   "name": "Agnost AI",
   "status": "active",
   "description": "We find where AI agents fail, then train better models to run them",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

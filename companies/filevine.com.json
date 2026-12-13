@@ -1,7 +1,8 @@
 {
   "name": "Filevine",
   "status": "active",
-  "description": "Filevine provides an operating intelligence platform for legal practices. The software offers case management, document assembly, lead management, and billing features.",
+  "description": "LOIS is Filevine's legal AI software for law firms and legal teams that works across every matter: reading, writing, and executing real casework.",
+  "describedBy": "filevine.com",
   "investors": [
     "insight-partners",
     "accel"

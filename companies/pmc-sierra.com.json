@@ -1,6 +1,7 @@
 {
   "name": "PMC-Sierra",
-  "description": "PMC-Sierra was acquired by Microsemi Corporation in January 2016. For the latest company updates, please visit the Microsemi LinkedIn page at http://www.linkedin.com/company/microsemi.",
+  "description": "PMC-Sierra was acquired by Microsemi Corporation in January 2016. For the latest company updates, please visit the Microsemi LinkedIn page at http://www.linkedin.com/company/microsemi. Microsemi Corporation, a wholly owned subsidiary of Microchip Technology Inc. (Nasdaq: MCHP), offers a comprehensive portfolio of semiconductor and system solutions for communications, defense & security, aerospace and industrial markets. Products include high-performance and radiation-hardened analog mixed-signal integrated circuits, FPGAs, SoCs and ASICs; power management products; timing and synchronization devices and precise time solutions, setting the world's standard for time; voice processing devices; RF solutions; discrete components; enterprise storage and communication solutions, security technologies and scalable anti-tamper products; Ethernet solutions; Power-over-Ethernet ICs and midspans; as well as custom design capabilities and services. Microsemi is headquartered in Aliso Viejo, California.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

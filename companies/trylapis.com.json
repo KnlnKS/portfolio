@@ -1,7 +1,8 @@
 {
   "name": "Lapis",
   "status": "active",
-  "description": "AI that creates and runs ads, end-end",
+  "description": "Lapis connects paid ad creation, ChatGPT campaigns, matched landing pages, experimentation, and performance learning in one operating system for paid growth.",
+  "describedBy": "trylapis.com",
   "investors": [
     "y-combinator"
   ],

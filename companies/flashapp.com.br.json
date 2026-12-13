@@ -1,7 +1,8 @@
 {
   "name": "Flash",
   "status": "active",
-  "description": "Flash provides an integrated platform for managing employee benefits, human resources, time and attendance, corporate expenses, reimbursements, and corporate cards.",
+  "description": "Flash is a next-generation benefits platform that empowers employees to consolidate all their benefits money and spend it at any place, at any time.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

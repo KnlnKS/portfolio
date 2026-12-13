@@ -2,6 +2,7 @@
   "name": "BaseFrame",
   "status": "active",
   "description": "Detect what AI can automate for your team",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

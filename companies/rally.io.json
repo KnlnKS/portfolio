@@ -1,5 +1,7 @@
 {
   "name": "Rally",
+  "description": "Rally enables creators to launch independent micro economies for their fan communities via ethereum-powered creator coins.",
+  "describedBy": "rally.io",
   "investors": [
     "battery-ventures"
   ],

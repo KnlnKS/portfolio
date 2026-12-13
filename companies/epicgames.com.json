@@ -1,7 +1,8 @@
 {
   "name": "Epic Games",
   "status": "active",
-  "description": "Founded in 1991, Epic Games is an American company founded by CEO Tim Sweeney. The company is headquartered in Cary, North Carolina and has more than 40 offices worldwide.",
+  "description": "Interactive entertainment company that develops games and offers its game engine technology to other developers",
+  "describedBy": "iconiq",
   "investors": [
     "lightspeed",
     "kleiner-perkins",

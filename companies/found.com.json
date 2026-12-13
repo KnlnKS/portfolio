@@ -1,7 +1,8 @@
 {
   "name": "Found",
   "status": "active",
-  "description": "Found gives self-employed people the support and confidence to work for themselves. It offers an all-in-one business banking, bookkeeping and tax solution for self-employed businesses.",
+  "description": "Found provides an all-in-one banking solution for small businesses and the self-employed with integrated bookkeeping, taxes, and invoicing.",
+  "describedBy": "founders-fund",
   "investors": [
     "sequoia",
     "lightspeed",

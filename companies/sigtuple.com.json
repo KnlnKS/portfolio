@@ -2,6 +2,7 @@
   "name": "SigTuple",
   "status": "active",
   "description": "Data driven intelligence for healthcare",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

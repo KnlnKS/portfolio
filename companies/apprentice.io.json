@@ -1,7 +1,8 @@
 {
   "name": "apprentice.io",
   "status": "active",
-  "description": "Apprentice is The Manufacturing AI Company. Since 2014, we've built intelligent, mission-critical systems that empower teams to automate workflows they never thought possible.",
+  "description": "Apprentice.io is an intelligent software company that builds solutions for global life science teams to increase speed to market, improve product yield and decrease deviations so that critical drugs get to market faster, with higher reliability. Run entire batch campaigns and leverage data for continuous process improvement and make your organization’s existing procedures with smart augmented data. Optimize supply chains and perform predictive consumable/raw material management, smart equipment tracking and preventive maintenance scheduling. Use language-independent global collaboration tools to elevate teams and seamlessly communicate in suite or out of suite, increasing speed to resolution and decreasing travel. Apprentice unlocks the power behind an organization’s data, delivering them to a new intelligent world of smart manufacturing.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "iconiq"

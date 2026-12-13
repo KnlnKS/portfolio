@@ -2,6 +2,7 @@
   "name": "Furientis",
   "status": "active",
   "description": "Furientis is building low-cost, high-manufacturability defensive interceptors.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

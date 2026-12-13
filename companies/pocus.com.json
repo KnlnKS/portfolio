@@ -1,7 +1,8 @@
 {
   "name": "Pocus",
   "status": "active",
-  "description": "Pocus is the first Product-Led Sales platform that turns product data into revenue.",
+  "description": "Help 10x sales teams with AI-driven sales playbooks, account research, and prospecting. Equip reps with precise signals to power every GTM playbook across the entire customer journey.",
+  "describedBy": "pocus.com",
   "investors": [
     "coatue",
     "first-round"

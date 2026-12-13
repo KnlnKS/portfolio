@@ -2,6 +2,7 @@
   "name": "AvidXchange",
   "status": "public",
   "description": "Automating the accounts payable process for middle-market businesses to boost efficiency, accuracy and speed.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "sapphire-ventures"

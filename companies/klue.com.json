@@ -1,7 +1,8 @@
 {
   "name": "Klue",
   "status": "active",
-  "description": "Klue is an AI-powered Competitive Enablement platform designed to help product marketers collect, curate, and deliver actionable competitor insights to empower revenue teams to win more business.",
+  "description": "Competitive intelligence platform that helps sales and marketing teams win deals against rivals.",
+  "describedBy": "craft-ventures",
   "investors": [
     "salesforce-ventures",
     "craft-ventures"

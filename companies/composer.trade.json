@@ -1,6 +1,7 @@
 {
   "name": "Composer",
-  "description": "What if the experience of managing investing strategies not only didn’t suck, but actually delighted? Our mission is to create investing software that feels fun, stimulating and creative.",
+  "description": "Meet Composer by SoFi, the automated trading platform and investment app. Build trading algorithms with AI, backtest them, then execute—all in one platform. No coding skills required.",
+  "describedBy": "composer.trade",
   "investors": [
     "first-round"
   ],

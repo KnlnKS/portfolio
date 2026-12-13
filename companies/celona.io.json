@@ -1,7 +1,8 @@
 {
   "name": "Celona",
   "status": "active",
-  "description": "Celona, provider of an innovative networking platform for enterprise 5G, enables new generation of AI-powered business critical apps at work and helps organizations accelerate their digital transformation journey.",
+  "description": "A turnkey private 5G solution designed for enterprises, providing secure, reliable wireless connectivity to meet growing business demands.",
+  "describedBy": "norwest",
   "investors": [
     "lightspeed",
     "norwest"

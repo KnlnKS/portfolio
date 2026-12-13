@@ -1,5 +1,7 @@
 {
   "name": "Echo AI",
+  "description": "Echo AI (fka Pathlight) is a Realtime Performance Management (RPM) platform that allows large, customer-facing teams to move faster than ever before. By consolidating performance data, coaching, and communication in one place, the platform empowers data-driven management at every layer of the organizational chart. Based in San Francisco, CA, the company is backed by such investors as Kleiner Perkins, Quiet Capital, Jeremy Stoppelman CEO of Yelp and Dylan Smith co-founder and CFO of Box, among others.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

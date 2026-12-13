@@ -1,7 +1,8 @@
 {
   "name": "Alma",
   "status": "acquired",
-  "description": "Alma is a membership-based network for mental health care providers that aims to improve access to high-quality, affordable mental health care.",
+  "description": "Alma makes it easy to find high-quality, affordable mental health care.",
+  "describedBy": "helloalma.com",
   "investors": [
     "insight-partners",
     "first-round"

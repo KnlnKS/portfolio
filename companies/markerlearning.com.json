@@ -2,6 +2,7 @@
   "name": "Marker Learning",
   "status": "active",
   "description": "Learning disabilities diagnostics and support platform",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "salesforce-ventures"

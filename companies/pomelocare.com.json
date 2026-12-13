@@ -2,6 +2,7 @@
   "name": "Pomelo Care",
   "status": "active",
   "description": "Virtual medical practice for maternal, neonatal, and women’s health",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "first-round",

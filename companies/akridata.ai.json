@@ -2,6 +2,7 @@
   "name": "Akridata",
   "status": "active",
   "description": "AI information solutions for Autonomous Vehicles",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

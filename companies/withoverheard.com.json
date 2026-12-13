@@ -2,6 +2,7 @@
   "name": "Overheard",
   "status": "active",
   "description": "AI-run customer research at scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

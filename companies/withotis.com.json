@@ -2,6 +2,7 @@
   "name": "Otis",
   "status": "active",
   "description": "Otis lets anyone invest in cultural assets.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

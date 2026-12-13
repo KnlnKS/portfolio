@@ -1,6 +1,7 @@
 {
   "name": "MightyAI",
-  "description": "Get your brand discovered by AI",
+  "description": "MightyAI agents research, write, launch and report on your campaigns, on ChatGPT Ads, Meta, Google and what comes next. You approve, or let them run.",
+  "describedBy": "mightyai.app",
   "investors": [
     "south-park-commons"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "IonQ",
   "status": "public",
+  "description": "IonQ delivers trapped ion quantum computing systems, cloud access, and enterprise solutions for real-world quantum applications.",
+  "describedBy": "ionq.co",
   "investors": [
     "gv"
   ],

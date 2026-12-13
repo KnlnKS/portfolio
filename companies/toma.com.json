@@ -2,6 +2,7 @@
   "name": "Toma",
   "status": "active",
   "description": "Toma builds AI agents that automate customer communications and operational tasks for automotive dealerships.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Spellbrush",
   "status": "active",
   "description": "Making Anime Real",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

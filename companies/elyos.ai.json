@@ -2,6 +2,7 @@
   "name": "Elyos AI",
   "status": "active",
   "description": "AI Customer Service Agents for trades and field services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

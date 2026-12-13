@@ -2,6 +2,7 @@
   "name": "Gigs Live",
   "status": "inactive",
   "description": "Video publishing and monetization platform for creators and artists",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

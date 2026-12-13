@@ -2,6 +2,7 @@
   "name": "Soon",
   "status": "active",
   "description": "Automated sweep account, invest without the stress of speculating",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

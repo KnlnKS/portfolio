@@ -2,6 +2,7 @@
   "name": "Speedscale",
   "status": "active",
   "description": "Accelerate development by simulating production conditions with real…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

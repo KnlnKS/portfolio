@@ -2,6 +2,7 @@
   "name": "Enjamb Labs",
   "status": "active",
   "description": "Earned Intelligence. Data, RL environments and custom models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

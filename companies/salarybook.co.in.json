@@ -2,6 +2,7 @@
   "name": "SalaryBook",
   "status": "active",
   "description": "Mobile first solution for Payroll, employee & expense management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

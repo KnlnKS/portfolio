@@ -1,7 +1,8 @@
 {
   "name": "Born",
   "status": "active",
-  "description": "Consumer AI for social connection",
+  "description": "We believe that your next favorite human… isn't.",
+  "describedBy": "born.com",
   "investors": [
     "accel"
   ],

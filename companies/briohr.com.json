@@ -2,6 +2,7 @@
   "name": "BrioHR",
   "status": "active",
   "description": "All-in-one HR management platform for SMEs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

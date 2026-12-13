@@ -2,6 +2,7 @@
   "name": "Forge",
   "status": "active",
   "description": "AI native freight forwarder and customs broker",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

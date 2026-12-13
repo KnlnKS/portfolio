@@ -1,7 +1,8 @@
 {
   "name": "Ryft",
   "status": "acquired",
-  "description": "Ryft is developing a cross-platform data layer for ‘lakehouses’, an emerging architecture that combines the key benefits of data lakes (scalability and flexibility) and data warehouses (simplicity and accessibility).",
+  "description": "Ryft is developing a cross-platform data layer for ‘lakehouses’, an emerging architecture that combines the key benefits of data lakes (scalability and flexibility) and data warehouses (simplicity and accessibility). Ryft was acquired by Cyera in April 2026.",
+  "describedBy": "bessemer",
   "investors": [
     "index-ventures",
     "bessemer"

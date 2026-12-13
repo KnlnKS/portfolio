@@ -2,6 +2,7 @@
   "name": "Terranox AI",
   "status": "active",
   "description": "The first AI-powered uranium discovery company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

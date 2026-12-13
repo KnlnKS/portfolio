@@ -2,6 +2,7 @@
   "name": "Apportable",
   "status": "acquired",
   "description": "iOS porting",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

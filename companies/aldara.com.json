@@ -2,6 +2,7 @@
   "name": "Aldara",
   "status": "inactive",
   "description": "HOA manager with automated operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Lapse",
-  "description": "THE INVITE-ONLY DISPOSABLE CAMERA",
+  "description": "A camera for living in the moment and a new kind of social photo journal.",
+  "describedBy": "lapse.app",
   "investors": [
     "gv"
   ],

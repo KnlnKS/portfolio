@@ -2,6 +2,7 @@
   "name": "compliant-llm",
   "status": "active",
   "description": "Detect every data leak into third-party GenAI tools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

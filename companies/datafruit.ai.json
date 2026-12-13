@@ -2,6 +2,7 @@
   "name": "Datafruit",
   "status": "active",
   "description": "The AI workspace for software implementations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

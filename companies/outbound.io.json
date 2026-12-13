@@ -2,6 +2,7 @@
   "name": "Outbound",
   "status": "acquired",
   "description": "Create automated messages -- email, iOS/Android push, SMS and web…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

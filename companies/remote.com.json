@@ -2,6 +2,7 @@
   "name": "Remote",
   "status": "active",
   "description": "Remote is the financial operating system for the global workforce.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "general-catalyst",

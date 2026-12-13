@@ -2,6 +2,7 @@
   "name": "Meru Health",
   "status": "active",
   "description": "An online provider for greater mental health",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

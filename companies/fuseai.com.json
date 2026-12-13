@@ -1,7 +1,8 @@
 {
   "name": "Fuse AI",
   "status": "active",
-  "description": "Agentic Sales Platform",
+  "description": "Fuse AI is sales superintelligence for modern revenue teams. Find the right prospects, automate outbound, uncover buyer signals, and close more deals.",
+  "describedBy": "fuseai.com",
   "investors": [
     "y-combinator"
   ],

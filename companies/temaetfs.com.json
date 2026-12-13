@@ -1,7 +1,8 @@
 {
   "name": "Tema",
   "status": "active",
-  "description": "ETFs investment platform",
+  "description": "ETF platform focused on expert-led, institutional grade thematic ETFs.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "accel"

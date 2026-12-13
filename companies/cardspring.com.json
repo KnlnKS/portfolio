@@ -2,6 +2,7 @@
   "name": "CardSpring",
   "status": "acquired",
   "description": "API for developers to write applications for payments",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

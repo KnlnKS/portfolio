@@ -2,6 +2,7 @@
   "name": "Mundo AI",
   "status": "active",
   "description": "The data layer for perceptual intelligence",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

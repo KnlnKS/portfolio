@@ -1,7 +1,8 @@
 {
   "name": "Plain",
   "status": "active",
-  "description": "Plain is a United Kingdom-based software company headquartered in London, specializing in AI-powered customer support and customer service infrastructure for B2B technology businesses.",
+  "description": "The API-first customer support platform",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "battery-ventures"

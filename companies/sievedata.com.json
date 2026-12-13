@@ -1,7 +1,8 @@
 {
   "name": "Sieve",
   "status": "active",
-  "description": "The multimodal data lab",
+  "description": "High-quality video, audio, image, and interaction data for frontier AI.",
+  "describedBy": "sievedata.com",
   "investors": [
     "y-combinator"
   ],

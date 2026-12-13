@@ -2,6 +2,7 @@
   "name": "MindPortal",
   "status": "inactive",
   "description": "Thought-to-Language AI Models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Beam",
   "status": "active",
   "description": "Financial management platform for construction industry",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

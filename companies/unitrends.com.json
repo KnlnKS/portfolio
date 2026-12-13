@@ -1,6 +1,8 @@
 {
   "name": "Unitrends",
   "status": "active",
+  "description": "Unitrends all-in-one enterprise backup and continuity increases uptime and confidence in a world in which IT professionals must do more with less.",
+  "describedBy": "unitrends.com",
   "investors": [
     "insight-partners"
   ],

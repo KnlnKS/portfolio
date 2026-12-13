@@ -2,6 +2,7 @@
   "name": "Simple Healthkit",
   "status": "active",
   "description": "Accessible diagnostics for everyone.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

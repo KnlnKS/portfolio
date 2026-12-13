@@ -1,7 +1,8 @@
 {
   "name": "Workwell Technologies",
   "status": "active",
-  "description": "Workwell™ Technologies is the leader in time and attendance solutions built specifically for small and mid-size companies.",
+  "description": "Workwell is a provider of time and attendance solutions for small and mid-size companies.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

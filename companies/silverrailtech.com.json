@@ -2,6 +2,7 @@
   "name": "SilverRail",
   "status": "acquired",
   "description": "Technical solutions for railway and travel distributors",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

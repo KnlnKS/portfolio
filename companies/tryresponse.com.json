@@ -2,6 +2,7 @@
   "name": "Response",
   "status": "active",
   "description": "Organizing the world's inventory.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

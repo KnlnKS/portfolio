@@ -2,6 +2,7 @@
   "name": "Bobidi",
   "status": "active",
   "description": "Restaurant Loyalty Using Quiz",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

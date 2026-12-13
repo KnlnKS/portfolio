@@ -1,7 +1,8 @@
 {
   "name": "Mintlify",
   "status": "active",
-  "description": "Mintlify is the intelligent knowledge platform that helps companies build, maintain, and serve technical documentation at scale.",
+  "description": "Setting the modern standard for developer documentation.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "a16z",
     "salesforce-ventures",

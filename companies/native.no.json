@@ -1,7 +1,8 @@
 {
   "name": "Native",
   "status": "active",
-  "description": "Instinct for marketing",
+  "description": "Get a plan for your business. Native publishes posts and runs ads. Reply to comments and DMs in one inbox.",
+  "describedBy": "native.no",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Prepared",
   "status": "acquired",
-  "description": "Prepared is an end-to-end assistive AI platform that consolidates critical tools and data to a single screen, empowering call-takers, dispatchers, and supervisors with an all-in-one toolbox that fundamentally…",
+  "description": "The end-to-end assistive AI platform for emergency response. Seamless AI assistance integrated into every stage of the emergency response process.",
+  "describedBy": "prepared911.com",
   "investors": [
     "a16z",
     "general-catalyst",

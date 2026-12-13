@@ -2,6 +2,7 @@
   "name": "Venuetastic",
   "status": "inactive",
   "description": "Venue marketplace.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

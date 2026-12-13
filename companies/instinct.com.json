@@ -1,7 +1,8 @@
 {
   "name": "Instinct",
   "status": "active",
-  "description": "Instinct is an AI agent that handles the deeply personal nuances of everyday life.",
+  "description": "Instinct is a personal assistant that understands your work and proactively takes action across your applications and devices.",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "index-ventures",

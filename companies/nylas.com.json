@@ -2,6 +2,7 @@
   "name": "Nylas",
   "status": "active",
   "description": "Nylas is API platform designed to streamline enterprise communications.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "8vc"

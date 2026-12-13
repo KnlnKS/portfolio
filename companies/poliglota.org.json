@@ -2,6 +2,7 @@
   "name": "Poliglota",
   "status": "active",
   "description": "The online language school for Latam, with groups led by an instructor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

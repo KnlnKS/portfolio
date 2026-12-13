@@ -2,6 +2,7 @@
   "name": "MediSearch",
   "status": "active",
   "description": "Search engine for trustworthy medical information.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

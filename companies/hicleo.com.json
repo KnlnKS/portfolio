@@ -2,6 +2,7 @@
   "name": "Cleo",
   "status": "active",
   "description": "Comprehensive global family benefits platform.",
+  "describedBy": "greylock",
   "investors": [
     "greylock",
     "felicis"

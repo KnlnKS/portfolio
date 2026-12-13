@@ -1,6 +1,7 @@
 {
   "name": "Kotak Mahindra Bank",
   "description": "Private sector bank in India.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

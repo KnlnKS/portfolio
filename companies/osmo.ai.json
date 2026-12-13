@@ -1,6 +1,7 @@
 {
   "name": "Osmo",
   "description": "Osmo is using an odor map and Generative AI to create a new generation of better, safer, environmentally-friendly aroma molecules.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "gv"

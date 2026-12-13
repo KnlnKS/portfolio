@@ -1,6 +1,7 @@
 {
   "name": "Modus",
-  "description": "Modus empowers the AI-native accounting firm, enabling our partner firms to deliver the highest quality services in a fraction of the time.",
+  "description": "Modus is an AI-native audit & assurance firm delivering faster financial statement, 401(k), SOC, and nonprofit audits for growing companies.",
+  "describedBy": "modusalliance.com",
   "investors": [
     "lightspeed"
   ],

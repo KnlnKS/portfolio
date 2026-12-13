@@ -1,7 +1,8 @@
 {
   "name": "Simular",
   "status": "active",
-  "description": "AI agents that use your computer",
+  "description": "Delivering product grade autonomy across platforms",
+  "describedBy": "felicis",
   "investors": [
     "south-park-commons",
     "nventures",

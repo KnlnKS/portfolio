@@ -1,7 +1,8 @@
 {
   "name": "Portside",
   "status": "active",
-  "description": "Portside is an aircraft data, reporting, and analytics platform for individual and corporate plane owners.",
+  "description": "Portside is aviation management software delivering one integrated flight deck for scheduling, safety, and financial operations across your fleet.",
+  "describedBy": "portside.co",
   "investors": [
     "insight-partners"
   ],

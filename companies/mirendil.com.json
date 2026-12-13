@@ -2,6 +2,7 @@
   "name": "Mirendil",
   "status": "active",
   "description": "Mirendil is an artificial intelligence research company that develops systems designed to automate and improve the process of AI research and development.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "battery-ventures",

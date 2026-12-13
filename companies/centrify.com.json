@@ -2,6 +2,7 @@
   "name": "Centrify",
   "status": "acquired",
   "description": "A privileged access management leader that provides security for modern, hybrid enterprises",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

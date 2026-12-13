@@ -2,6 +2,7 @@
   "name": "Covie",
   "status": "inactive",
   "description": "Programmatic building blocks for transacting with insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

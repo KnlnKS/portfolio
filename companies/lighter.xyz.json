@@ -2,6 +2,7 @@
   "name": "Lighter",
   "status": "active",
   "description": "Lighter is a decentralized exchange for crypto trading that uses zero-knowledge proofs to verify order matching and liquidations on Ethereum.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "founders-fund",

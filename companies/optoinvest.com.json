@@ -1,6 +1,7 @@
 {
   "name": "Opto",
-  "description": "Opto's investment platform provides financial advisors with expert insights and tools to help them discover, execute, and service private investment strategies that help their clients build long term wealth.",
+  "description": "Opto Investments offers a complete solution for independent investment advisors to access private market investments.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Elisity",
   "status": "active",
-  "description": "Elisity provides an identity-based microsegmentation platform that helps organizations implement Zero Trust security, protect critical infrastructure, and manage network access.",
+  "description": "Elisity delivers identity-based microsegmentation for users, devices, workloads and AI agents to help contain lateral movement across your network.",
+  "describedBy": "elisity.com",
   "investors": [
     "insight-partners"
   ],

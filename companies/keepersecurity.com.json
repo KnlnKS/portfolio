@@ -1,7 +1,8 @@
 {
   "name": "Keeper Security",
   "status": "active",
-  "description": "Keeper Security, Inc. (Keeper) is a cybersecurity platform for preventing password-related data breaches and cyber threats.",
+  "description": "Keeper is the unified control plane for privileged access, secrets, remote connections, endpoints and databases in a single zero-trust platform.",
+  "describedBy": "keepersecurity.com",
   "investors": [
     "insight-partners"
   ],

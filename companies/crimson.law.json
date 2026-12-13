@@ -2,6 +2,7 @@
   "name": "Crimson",
   "status": "active",
   "description": "The AI Associate for Litigation Lawyers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

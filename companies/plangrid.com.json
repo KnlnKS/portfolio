@@ -1,7 +1,8 @@
 {
   "name": "PlanGrid",
   "status": "acquired",
-  "description": "Plangrid’s software brings blueprints and construction plans to the cloud, doing away with physical markups. It gets contractors and architects on the same page for instantaneous collaboration.",
+  "description": "Mobile applications for the construction industry.",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator",

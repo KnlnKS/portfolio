@@ -1,7 +1,8 @@
 {
   "name": "StackBlitz",
   "status": "active",
-  "description": "StackBlitz is a software company that provides a browser-based IDE (Integrated Development Environment) for web development.",
+  "description": "The fastest and most secure IDE for web development.",
+  "describedBy": "greylock",
   "investors": [
     "insight-partners",
     "greylock",

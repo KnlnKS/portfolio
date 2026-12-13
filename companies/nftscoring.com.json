@@ -2,6 +2,7 @@
   "name": "NFTScoring",
   "status": "inactive",
   "description": "The NFT exchange for traders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

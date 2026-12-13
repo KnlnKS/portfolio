@@ -1,7 +1,8 @@
 {
   "name": "Fixify",
   "status": "active",
-  "description": "Fixify provides an AI-assisted help desk platform for IT support operations. The platform integrates automation with human analysts to handle IT issues, manage tickets, and generate operational insights.",
+  "description": "Enabling businesses to offer world-class IT support to their employees without the hassle and overhead of building a big internal team",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

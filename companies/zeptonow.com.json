@@ -1,7 +1,8 @@
 {
   "name": "Zepto",
   "status": "active",
-  "description": "Zepto is leading the transformation of the quick grocery delivery landscape in India with their fast 10-minute delivery model, using cutting-edge technology, precise execution, and state-of-the-art logistics to ensure…",
+  "description": "Zepto is India's leading quick-commerce company, delivering groceries and daily essentials in minutes through a dense network of dark stores across 70+ cities.",
+  "describedBy": "general-catalyst",
   "investors": [
     "lightspeed",
     "general-catalyst",

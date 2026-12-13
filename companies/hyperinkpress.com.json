@@ -2,6 +2,7 @@
   "name": "Hyperink",
   "status": "inactive",
   "description": "Ebook publisher.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

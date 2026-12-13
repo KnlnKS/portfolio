@@ -2,6 +2,7 @@
   "name": "Deploy Robotics",
   "status": "active",
   "description": "Deploying AI powered robots to automate complex tasks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

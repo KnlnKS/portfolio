@@ -1,6 +1,7 @@
 {
   "name": "Uncountable",
-  "description": "Uncountable provides a unified R&D laboratory informatics platform for digital transformation in industrial research and development.",
+  "description": "Uncountable is the AI platform that unifies R&D, QC, and PLM data across the full product lifecycle, for traceability, compliance, and faster decisions.",
+  "describedBy": "uncountable.com",
   "investors": [
     "8vc"
   ],

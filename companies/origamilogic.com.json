@@ -1,7 +1,8 @@
 {
   "name": "Origami Logic",
   "status": "acquired",
-  "description": "Origami Logic is developing a breakthrough product for visual, self-service analytics specifically built for marketers.",
+  "description": "Marketing analytics services",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

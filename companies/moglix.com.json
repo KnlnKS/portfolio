@@ -2,6 +2,7 @@
   "name": "Moglix",
   "status": "active",
   "description": "Marketplace for industrial supplies",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

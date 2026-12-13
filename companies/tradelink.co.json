@@ -1,7 +1,8 @@
 {
   "name": "TradeLink",
   "status": "active",
-  "description": "TradeLink is a creator of a platform for digital delivery and transportation information intended to link customers, vendors, and logistics service providers.",
+  "description": "TradeLink radically simplifies supply chain collaboration between all involved supply partners for efficient and predictive logistics.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

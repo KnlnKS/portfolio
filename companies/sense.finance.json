@@ -1,6 +1,7 @@
 {
   "name": "Sense Finance",
-  "description": "DeFi fixed income platform",
+  "description": "Adding dimension to DeFi",
+  "describedBy": "sense.finance",
   "investors": [
     "bain-capital-ventures"
   ],

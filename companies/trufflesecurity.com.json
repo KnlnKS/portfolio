@@ -1,7 +1,8 @@
 {
   "name": "Truffle Security",
   "status": "active",
-  "description": "Truffle Security is a cybersecurity company that offers network management software solutions for private keys and credentials.",
+  "description": "Truffle Security is a cybersecurity company that offers network management software solutions for private keys and credentials. The company's software scans the system environment for secrets like private keys and credentials, tracks and manages code within the intuitive management interface as well as authenticates with secure workflows toavoid username and password breaches, helping clients to protect information and reports before an infringement occurs.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

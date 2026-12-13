@@ -1,7 +1,8 @@
 {
   "name": "Astro",
   "status": "active",
-  "description": "Astro is the web framework for building content-driven websites including blogs, marketing, and e-commerce. If you need a website that loads fast with great SEO, then Astro is for you.",
+  "description": "Astro is an Indonesian quick commerce start-up platform that provides groceries and essentials in 2 hrs.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

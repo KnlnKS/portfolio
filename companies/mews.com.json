@@ -1,7 +1,8 @@
 {
   "name": "Mews",
   "status": "active",
-  "description": "The Founder of Mews, Richard Valtr, and CEO & Matthijs Welle, are former hoteliers with a serious passion for technology and service.",
+  "description": "Mews makes cloud-based property management software that helps hotels, hostels and apartment groups automate their operations so they can focus on their guests.",
+  "describedBy": "battery-ventures",
   "investors": [
     "salesforce-ventures",
     "battery-ventures",

@@ -2,6 +2,7 @@
   "name": "Alex",
   "status": "active",
   "description": "Alex is the AI recruiter for hiring great people.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

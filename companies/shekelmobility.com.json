@@ -2,6 +2,7 @@
   "name": "Shekel Mobility",
   "status": "active",
   "description": "Financial and trade infrastructure for Africa's car dealers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

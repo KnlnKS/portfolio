@@ -2,6 +2,7 @@
   "name": "Notabene",
   "status": "active",
   "description": "The Notabene platform is the trust layer for global money movement.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

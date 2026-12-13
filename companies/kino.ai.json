@@ -2,6 +2,7 @@
   "name": "Kino AI",
   "status": "active",
   "description": "A video editor your team and coding agents work in together",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

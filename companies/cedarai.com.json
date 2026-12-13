@@ -2,6 +2,7 @@
   "name": "Cedar",
   "status": "active",
   "description": "AI company providing operational planning software for rail yards",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

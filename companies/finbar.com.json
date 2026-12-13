@@ -2,6 +2,7 @@
   "name": "Finbar",
   "status": "active",
   "description": "Financial intelligence for every investor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

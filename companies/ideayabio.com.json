@@ -1,7 +1,8 @@
 {
   "name": "Ideaya Biosciences",
   "status": "public",
-  "description": "IDEAYA is an oncology-focused precision medicine company. Our teams are committed to the discovery and development of targeted therapeutics for patient populations selected using molecular diagnostics.",
+  "description": "Discover IDEAYA Biosciences' precision oncology approach targeting cancer vulnerabilities to develop transformative therapies for hard-to-treat cancers.",
+  "describedBy": "ideayabio.com",
   "investors": [
     "gv"
   ],

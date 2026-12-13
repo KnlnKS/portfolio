@@ -2,6 +2,7 @@
   "name": "InEvent",
   "status": "active",
   "description": "In-Person, Hybrid and Virtual Event Management Software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

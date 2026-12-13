@@ -2,6 +2,7 @@
   "name": "GroMo",
   "status": "active",
   "description": "App for independent agents to sell financial products in India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

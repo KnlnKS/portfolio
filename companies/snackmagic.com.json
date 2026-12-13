@@ -1,6 +1,7 @@
 {
   "name": "SnackMagic",
   "description": "Build-your-own snack box gifting service for employees, clients, and event attendees.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

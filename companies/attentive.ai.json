@@ -1,7 +1,8 @@
 {
   "name": "Attentive.ai",
   "status": "active",
-  "description": "Attentive is a SaaS-based company building an end-to-end technology platform for commercial and residential outdoor service businesses, including landscape maintenance, snow removal, paving maintenance, pest control,…",
+  "description": "Attentive.ai is a single platform for AI takeoff, estimating, and BIM management solutions, built to carry projects seamlessly from planning to construction.",
+  "describedBy": "attentive.ai",
   "investors": [
     "insight-partners"
   ],

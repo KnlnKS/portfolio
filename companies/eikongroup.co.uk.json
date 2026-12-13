@@ -1,6 +1,7 @@
 {
   "name": "Eikon Group",
-  "description": "EIKON facilitates the intermediate creative and global distribution requirements to master, localise, deliver, and archive content from theatrical to OTT, and distribute to any medium or platform for worldwide release.",
+  "description": "EIKON facilitates the intermediate creative and global distribution requirements to master, localise, deliver, and archive content from theatrical to OTT, and distribute to any medium or platform for worldwide release. Whether you're a Hollywood studio, independent distributor, broadcaster, OTT provider, or VOD platform owner, we offer a wide range of creative and technical services to suit your needs. We've built a fantastic reputation for service, quality, and security, thanks to our passionate and talented teams. Our state-of-the-art facilities in London and Los Angeles are designed to be completely flexible, delivering world-class digital mastering and localisation.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Coldreach",
   "status": "active",
   "description": "Find the best leads with custom intent signals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

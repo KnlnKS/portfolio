@@ -2,6 +2,7 @@
   "name": "Degla Inc",
   "status": "active",
   "description": "Your intent. Onboard autonomous execution.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

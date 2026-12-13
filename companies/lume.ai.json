@@ -1,7 +1,8 @@
 {
   "name": "Lume",
   "status": "acquired",
-  "description": "Lume assists engineering teams in creating and maintaining bespoke data connections without the need for code.",
+  "description": "Speed up customer implementation with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Tastemaker",
   "status": "inactive",
   "description": "Interior design marketplace and online retailer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

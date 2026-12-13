@@ -1,6 +1,8 @@
 {
   "name": "Blockboard",
   "status": "acquired",
+  "description": "Blockboard is a mobile bulletin board that uses your iPhone to connect you with your neighbors. If it’s about your neighborhood, you can find it or post it on Blockboard.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

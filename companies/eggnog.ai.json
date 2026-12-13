@@ -2,6 +2,7 @@
   "name": "Eggnog",
   "status": "active",
   "description": "AI-native entertainment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Actuate",
   "status": "acquired",
   "description": "Enterprise reporting and business intelligence solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

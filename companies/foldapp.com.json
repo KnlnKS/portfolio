@@ -2,6 +2,7 @@
   "name": "Fold",
   "status": "public",
   "description": "Fold builds apps for spending bitcoin in the real world.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

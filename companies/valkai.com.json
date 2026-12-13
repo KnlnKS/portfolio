@@ -1,7 +1,8 @@
 {
   "name": "Valkai",
   "status": "active",
-  "description": "Valkai builds agent systems for life sciences. It connects directly to pharmaceutical and life sciences companies' own systems and data and combines public and private sources, so its agents can act reliably at…",
+  "description": "Valkai builds agent systems for the life sciences",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "a16z",

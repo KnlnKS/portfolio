@@ -1,6 +1,7 @@
 {
   "name": "Echelon AI",
   "description": "Automating enterprise IT services and implementation with AI agents",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

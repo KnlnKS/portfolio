@@ -1,7 +1,8 @@
 {
   "name": "Orchid Labs",
   "status": "active",
-  "description": "Orchid Labs is an open-source project committed to ending surveillance and censorship on the internet.",
+  "description": "A decentralized marketplace for AI, storage, and bandwidth",
+  "describedBy": "orchid.com",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Detect",
   "status": "active",
   "description": "Digital technologies for the industrial ecosystem",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

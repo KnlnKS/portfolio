@@ -2,6 +2,7 @@
   "name": "Ancep",
   "status": "active",
   "description": "AI agents for commercial insurance brokers",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

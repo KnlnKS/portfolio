@@ -1,6 +1,7 @@
 {
   "name": "Maxinsights",
-  "description": "Training data for physical AI",
+  "description": "Global collection. Structured data. A continuous learning loop for Physical AI.",
+  "describedBy": "maxinsights.ai",
   "investors": [
     "south-park-commons"
   ],

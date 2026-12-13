@@ -1,7 +1,8 @@
 {
   "name": "Workit Health",
   "status": "active",
-  "description": "Workit Health is the industry-leading provider of clinically proven telemedicine treatment for substance use disorder, offering online therapy, medication-assisted treatment, psychiatric support, and primary care via…",
+  "description": "Workit Health is transforming how care for addiction is addressed and treated with a private, online program to kick addictive behaviors.",
+  "describedBy": "lux-capital",
   "investors": [
     "insight-partners",
     "lux-capital"

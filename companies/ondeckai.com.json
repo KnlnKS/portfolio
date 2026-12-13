@@ -2,6 +2,7 @@
   "name": "OnDeck AI",
   "status": "active",
   "description": "Analyze any footage, without training a model",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

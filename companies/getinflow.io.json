@@ -2,6 +2,7 @@
   "name": "Inflow",
   "status": "acquired",
   "description": "A self-help app for people to manage their ADHD.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

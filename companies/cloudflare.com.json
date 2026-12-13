@@ -2,6 +2,7 @@
   "name": "Cloudflare",
   "status": "public",
   "description": "Cloudflare is helping to build a better Internet",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

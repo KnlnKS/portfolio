@@ -1,7 +1,8 @@
 {
   "name": "Automat",
   "status": "active",
-  "description": "Automat is building the infrastructure for agentic work. AI agents that don't just follow scripts but reason about goals, adapt to changing conditions, and operate any computer application autonomously — the same way a…",
+  "description": "Business Automations Simplified. Managed automations (RPA) built and maintained by AI",
+  "describedBy": "felicis",
   "investors": [
     "khosla-ventures",
     "y-combinator",

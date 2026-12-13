@@ -2,6 +2,7 @@
   "name": "SharpestMinds",
   "status": "inactive",
   "description": "Peer-to-peer mentorships through income-share agreements.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Ario",
   "description": "An AI assistant that helps families automate scheduling, shopping, and planning while keeping data private.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

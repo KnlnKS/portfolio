@@ -1,6 +1,7 @@
 {
   "name": "Aryn AI",
-  "description": "Aryn develops an artificial intelligence platform designed to process and analyze document collections.",
+  "description": "Aryn develops an artificial intelligence platform designed to process and analyze document collections. Its system supports Optical Character Recognition, table extraction, layout parsing, and document segmentation to produce structured outputs such as JSON or Markdown. The platform enables users to query and analyze information through natural language, combining database-style operators with AI-based processing. It also integrates with the open-source Sycamore library, which allows the creation of custom workflows for enrichment, chunking, and loading of documents into search or vector stores.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

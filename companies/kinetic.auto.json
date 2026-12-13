@@ -1,6 +1,7 @@
 {
   "name": "Kinetic",
   "description": "Kinetic is ushering in the next generation of mobility (EVs, AVs) with a network of highly automated service centers.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

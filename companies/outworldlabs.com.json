@@ -2,6 +2,7 @@
   "name": "Outworld Labs",
   "status": "active",
   "description": "Robotics simulation indistinguishable from reality",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Watershed",
   "status": "active",
   "description": "Watershed is a verticalized Bio-IT cloud data lab technology that finds bioinformatics tools for biologists, helping biologists and bioinformaticians with assistance for more efficient and effective experimentation.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

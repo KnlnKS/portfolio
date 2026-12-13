@@ -1,6 +1,8 @@
 {
   "name": "Snapboard",
   "status": "inactive",
+  "description": "Snapboard is no longer being worked on. We're now building Bookfolio — accounting software that has accountants built in.",
+  "describedBy": "snapboard.io",
   "investors": [
     "y-combinator"
   ]

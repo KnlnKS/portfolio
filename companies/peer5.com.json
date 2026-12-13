@@ -2,6 +2,7 @@
   "name": "Peer5",
   "status": "acquired",
   "description": "P2P delivery network that enables high quality video streaming",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

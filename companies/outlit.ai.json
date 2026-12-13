@@ -1,7 +1,8 @@
 {
   "name": "Outlit",
   "status": "active",
-  "description": "Protect and Grow Long-tail Revenue",
+  "description": "Outlit monitors your customers, follows up when they stall or are ready to buy more, and alerts your team before a customer leaves.",
+  "describedBy": "outlit.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Nominal",
   "status": "active",
-  "description": "Nominal builds the essential software stack that enables hardware teams to test and iterate as rapidly as software teams.",
+  "description": "Nominal is the hardware intelligence platform. Connect hardware data, engineering context, and AI to investigate problems and build better machines faster.",
+  "describedBy": "nominal.io",
   "investors": [
     "sequoia",
     "lightspeed",

@@ -1,7 +1,8 @@
 {
   "name": "Thycotic",
   "status": "active",
-  "description": "Delinea is a provider of Privileged Access Management (PAM) solutions that make security seamless for the modern, hybrid enterprise.",
+  "description": "Try Delinea's AI-driven identity security, authorization and PAM solutions to secure privileged access across your organization in real time.",
+  "describedBy": "delinea.com",
   "investors": [
     "insight-partners"
   ],

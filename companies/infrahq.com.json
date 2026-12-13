@@ -1,6 +1,7 @@
 {
   "name": "Infra",
   "description": "Modern infrastructure access",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

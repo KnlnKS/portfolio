@@ -2,6 +2,7 @@
   "name": "Supermedium",
   "status": "active",
   "description": "VR space of immersive utilities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Winnie",
   "status": "active",
-  "description": "Winnie is a marketplace for child care built on powerful data systems and backed by a trusted community of parents and providers.",
+  "description": "Winnie is a marketplace for child care built on powerful data systems and backed by a trusted community of parents and providers. Parents use Winnie to discover high-quality local daycares and preschools and learn all about their programs including detailed descriptions, photos, tuition information, licensing status, availability data, and more.Child care providers use Winnie to",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

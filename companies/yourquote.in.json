@@ -2,6 +2,7 @@
   "name": "YourQuote",
   "status": "inactive",
   "description": "YourQuote is India's largest writing platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Stack Overflow",
   "status": "acquired",
-  "description": "Stack Exchange Inc. operates a network of question and answer sites.",
+  "description": "Stop losing knowledge in Slack threads and wikis. Stack Internal keeps your team's expertise organized and easy to find.",
+  "describedBy": "stackoverflowbusiness.com",
   "investors": [
     "a16z"
   ]

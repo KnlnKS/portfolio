@@ -2,6 +2,7 @@
   "name": "Homeward",
   "status": "active",
   "description": "A modern home finance company.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

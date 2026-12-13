@@ -2,6 +2,7 @@
   "name": "Marble",
   "status": "active",
   "description": "The autonomous back-of-house for restaurants.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Carwow",
   "status": "active",
-  "description": "Carwow helps to connect car buyers to car dealers to make the process as efficient and cost-effective as possible while enabling consumers to interact with an official dealer throughout the transaction process.",
+  "description": "New and used car buying platform for franchised dealers",
+  "describedBy": "accel",
   "investors": [
     "bessemer",
     "accel"

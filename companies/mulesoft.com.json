@@ -1,7 +1,8 @@
 {
   "name": "Mulesoft",
   "status": "acquired",
-  "description": "MuleSoft makes it easy to connect the world’s applications, data and devices. We provide a software platform that enables organizations to easily build application networks using APIs.",
+  "description": "A provider of a software platform that enables organizations to create a network of applications, data sources and devices",
+  "describedBy": "ivp",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

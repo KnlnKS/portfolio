@@ -2,6 +2,7 @@
   "name": "Time is Ltd",
   "status": "active",
   "description": "Inter-company productivity analytics",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

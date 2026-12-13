@@ -2,6 +2,7 @@
   "name": "Modal",
   "status": "active",
   "description": "Modal is a serverless compute platform that makes it easy for developers to run compute-intensive workloads like ML inference, fine-tuning, and batch jobs.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "general-catalyst",

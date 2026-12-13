@@ -2,6 +2,7 @@
   "name": "mlop",
   "status": "active",
   "description": "Experiment tracking for training ML models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

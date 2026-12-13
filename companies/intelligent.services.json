@@ -2,6 +2,7 @@
   "name": "Intelligent",
   "status": "inactive",
   "description": "Demand Forecasting as a Service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

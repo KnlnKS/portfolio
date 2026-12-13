@@ -2,6 +2,7 @@
   "name": "Probe Information",
   "status": "active",
   "description": "Information services with a specialization in financial data",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

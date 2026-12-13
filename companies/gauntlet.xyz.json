@@ -1,6 +1,7 @@
 {
   "name": "Gauntlet",
-  "description": "We design modern yield strategies for institutional capital. Fintechs, exchanges, wallets, issuers, and financial institutions use Gauntlet Vaults to drive smarter yields and optimize growth.",
+  "description": "Gauntlet is crypto's premier yield curator. Fintechs, exchanges, asset managers and issuers partner with Gauntlet for Earn programs and non-custodial vaults.",
+  "describedBy": "gauntlet.xyz",
   "investors": [
     "ribbit-capital",
     "first-round"

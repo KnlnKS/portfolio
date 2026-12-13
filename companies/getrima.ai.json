@@ -2,6 +2,7 @@
   "name": "Rima AI (formerly Garage)",
   "status": "active",
   "description": "Document and spreadsheet automation for accountants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

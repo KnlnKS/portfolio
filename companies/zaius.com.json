@@ -1,5 +1,7 @@
 {
   "name": "Zaius",
+  "description": "The customer data platform (CDP) that helps you scale data across every channel at record breaking speed.",
+  "describedBy": "zaius.com",
   "investors": [
     "insight-partners"
   ],

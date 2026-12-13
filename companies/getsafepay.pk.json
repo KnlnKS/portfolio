@@ -2,6 +2,7 @@
   "name": "Safepay",
   "status": "active",
   "description": "Digital payments for businesses in Pakistan",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

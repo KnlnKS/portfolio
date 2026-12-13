@@ -2,6 +2,7 @@
   "name": "Daqstra",
   "status": "active",
   "description": "AI-native test infrastructure layer for hardware companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

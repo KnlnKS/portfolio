@@ -2,6 +2,7 @@
   "name": "Aizome",
   "status": "active",
   "description": "Delivers identity, control, and intent verification for every AI agent in your enterprise.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -2,6 +2,7 @@
   "name": "DataNitro",
   "status": "inactive",
   "description": "We speed up Excel.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Frizzle",
   "status": "active",
   "description": "AI Grading for Teachers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

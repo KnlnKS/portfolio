@@ -2,6 +2,7 @@
   "name": "HyperTrader",
   "status": "active",
   "description": "The Trading Terminal For Crypto Traders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

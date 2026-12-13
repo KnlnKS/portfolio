@@ -1,7 +1,8 @@
 {
   "name": "Arimo",
   "status": "acquired",
-  "description": "Arimo is an information technology company that specializes in the fields of big data, machine learning, business analytics, visualizations, and data intelligence.",
+  "description": "Arimo is an information technology company that specializes in the fields of big data, machine learning, business analytics, visualizations, and data intelligence. It harnesses the behaviors of machines, devices, customers, and other entities to provide the most accurate predictions utilizing Deep Learning.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

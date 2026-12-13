@@ -1,6 +1,7 @@
 {
   "name": "Scalar Capital",
-  "description": "Cryptoasset fund investment",
+  "description": "Crypto investment firm.",
+  "describedBy": "scalar.capital",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "OtterTune",
   "status": "active",
-  "description": "Database tuning service",
+  "description": "OtterTune was an automated database tuning service out of Carnegie Mellon University. It is dead.",
+  "describedBy": "ottertune.com",
   "investors": [
     "accel"
   ],

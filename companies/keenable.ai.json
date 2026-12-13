@@ -2,6 +2,7 @@
   "name": "Keenable.ai",
   "status": "active",
   "description": "Large search index for AI model providers and agents",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "conviction"

@@ -1,7 +1,8 @@
 {
   "name": "Swimm",
   "status": "active",
-  "description": "Swimm is a knowledge management tool for code built so every developer can quickly understand code and contribute to it.",
+  "description": "We build what you need, grounded in your existing system, and leave your team an agent-ready foundation to keep building on, with Swimm or on their own.",
+  "describedBy": "swimm.io",
   "investors": [
     "insight-partners"
   ],

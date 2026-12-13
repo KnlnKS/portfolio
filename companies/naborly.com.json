@@ -2,6 +2,7 @@
   "name": "Naborly",
   "status": "acquired",
   "description": "A credit bureau for the renting generation.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

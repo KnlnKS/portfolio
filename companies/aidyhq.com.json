@@ -2,6 +2,7 @@
   "name": "Aidy",
   "status": "active",
   "description": "Mobile app helping people better manage chronic health conditions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

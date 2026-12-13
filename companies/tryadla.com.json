@@ -2,6 +2,7 @@
   "name": "Adla",
   "status": "inactive",
   "description": "Department store for e-commerce",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

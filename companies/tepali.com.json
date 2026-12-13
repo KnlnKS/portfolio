@@ -2,6 +2,7 @@
   "name": "Tepali",
   "status": "active",
   "description": "AI EMR for medical aesthetics & wellness",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Lovable",
   "status": "active",
-  "description": "AI app builder for everyone",
+  "description": "Lovable is a platform that lets you build apps and websites by chatting with AI.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "khosla-ventures",
     "menlo-ventures",

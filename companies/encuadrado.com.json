@@ -2,6 +2,7 @@
   "name": "Encuadrado",
   "status": "active",
   "description": "Payments and scheduling for services professionals in LATAM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

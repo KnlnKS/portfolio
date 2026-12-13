@@ -1,7 +1,8 @@
 {
   "name": "Rival",
   "status": "acquired",
-  "description": "Rival is building the platform for the most coveted live events on the planet.",
+  "description": "See every brand in the category side by side: logos, colors, typography, packaging and more. Built for brand designers researching their competitors.",
+  "describedBy": "rival.co",
   "investors": [
     "a16z"
   ]

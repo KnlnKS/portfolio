@@ -2,6 +2,7 @@
   "name": "Skillsync",
   "status": "active",
   "description": "Substack for agent skills",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

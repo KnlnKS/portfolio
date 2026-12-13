@@ -1,6 +1,7 @@
 {
   "name": "Inflammatix",
   "description": "Rapid diagnostic tests that read the immune system",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

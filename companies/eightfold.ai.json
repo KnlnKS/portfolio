@@ -1,7 +1,8 @@
 {
   "name": "Eightfold",
   "status": "active",
-  "description": "Eightfold.ai® delivers the Talent Intelligence Platform™, an effective way for companies to retain top performers, upskill and reskill the workforce, recruit top talent efficiently, and reach diversity goals.",
+  "description": "Eightfold uses AI to help companies with talent acquisition, management, and retention.",
+  "describedBy": "general-catalyst",
   "investors": [
     "lightspeed",
     "general-catalyst",

@@ -2,6 +2,7 @@
   "name": "Attain",
   "status": "active",
   "description": "One-Stop Shop for Convenience Store Inventory",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

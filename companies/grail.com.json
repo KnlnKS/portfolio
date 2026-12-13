@@ -1,7 +1,8 @@
 {
   "name": "Grail",
   "status": "public",
-  "description": "Our mission is to detect cancer early, when it can be cured. We are working to change the trajectory of cancer mortality and bring stakeholders together to adopt innovative, safe, and effective technologies that can…",
+  "description": "GRAIL is a healthcare company pioneering new technologies to advance early cancer detection. Discover our mission to detect cancer early, when it can be cured.",
+  "describedBy": "grail.com",
   "investors": [
     "gv"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Camp",
   "status": "active",
-  "description": "A Nouns DAO governance client",
+  "description": "Nouns Camp closed on September 30, 2026. Thank you for being part of it.",
+  "describedBy": "nouns.camp",
   "investors": [
     "y-combinator"
   ],

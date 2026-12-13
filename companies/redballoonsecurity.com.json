@@ -1,6 +1,7 @@
 {
   "name": "Red Balloon Security",
   "description": "Using on-device security to defend embedded devices where they're most vulnerable.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

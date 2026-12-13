@@ -1,7 +1,8 @@
 {
   "name": "Wealthsimple",
   "status": "active",
-  "description": "Powerful financial tools to help you grow and manage your money.",
+  "description": "Wealthsimple provides financial tools to help you grow and manage your money.",
+  "describedBy": "redpoint",
   "investors": [
     "greylock",
     "iconiq",

@@ -2,6 +2,7 @@
   "name": "FacilityOS",
   "status": "active",
   "description": "FacilityOS specializes in facility management and provides visitor management software solutions.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

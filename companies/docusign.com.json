@@ -1,7 +1,8 @@
 {
   "name": "DocuSign",
   "status": "public",
-  "description": "DocuSign makes it easy and fast to get documents signed with the world's largest electronic signature platform. Docusign went public in April 2018 (NASDAQ: DOCU).",
+  "description": "Cloud-based electronic signature platform that helps organizations connect and automate how they prepare, sign, act on, and manage agreements",
+  "describedBy": "iconiq",
   "investors": [
     "insight-partners",
     "bessemer",

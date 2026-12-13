@@ -1,6 +1,7 @@
 {
   "name": "Unit21",
-  "description": "AI risk infrastructure for fraud and AML",
+  "description": "No-code software solution for risk and compliance teams to monitor suspicious activity",
+  "describedBy": "iconiq",
   "investors": [
     "south-park-commons",
     "iconiq"

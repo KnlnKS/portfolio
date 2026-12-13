@@ -1,6 +1,7 @@
 {
   "name": "GoodRx",
   "description": "Consumer-focused digital healthcare platform to provide all Americans with access to affordable prescription drug prices and quality care",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

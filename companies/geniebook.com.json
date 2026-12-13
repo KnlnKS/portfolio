@@ -1,7 +1,8 @@
 {
   "name": "Geniebook",
   "status": "active",
-  "description": "Geniebook is an education technology company for K-12 students across Southeast Asia, including Singapore, Vietnam and Malaysia.",
+  "description": "Beyond generic tuition, Geniebook offers a personalised alternative to standard tuition centres to help your child excel in PSLE, O-level and A-level.",
+  "describedBy": "geniebook.com",
   "investors": [
     "lightspeed"
   ],

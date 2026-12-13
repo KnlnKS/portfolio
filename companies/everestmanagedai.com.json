@@ -2,6 +2,7 @@
   "name": "Everest",
   "status": "active",
   "description": "AI for IT consulting firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Muni",
   "status": "active",
-  "description": "Muni is a social-community buying platform seeking to transform e-commerce in LATAM by leveraging the power of people to bring savings and convenience to middle-income households in the region.",
+  "description": "Muni is a social-community buying platform seeking to transform e-commerce in LATAM by leveraging the power of people to bring savings and convenience to middle-income households in the region. Muni now serves over 15,000 communities across Colombia, Brazil, and Mexico. End-users of Muni enjoy commonly consumed items at prices up to 40% lower than the competition, with no extra shipping or service fees.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

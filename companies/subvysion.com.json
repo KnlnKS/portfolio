@@ -2,6 +2,7 @@
   "name": "SubVysion",
   "status": "active",
   "description": "Autonomous rovers to make the ‘Google Maps’ of underground utilities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

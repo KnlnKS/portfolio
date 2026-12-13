@@ -2,6 +2,7 @@
   "name": "Shipamax",
   "status": "acquired",
   "description": "Simple, end-to-end automation for logistics orgs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

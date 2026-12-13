@@ -2,6 +2,7 @@
   "name": "Haber",
   "status": "active",
   "description": "AI-driven automation to maximize efficiency & output in process industries",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "RendaloMaq",
   "status": "active",
   "description": "Tech-powered equipment rentals in Latam.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

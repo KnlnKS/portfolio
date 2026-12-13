@@ -1,7 +1,8 @@
 {
   "name": "Lumos",
   "status": "active",
-  "description": "Lumos is the first AppStore for companies. Employees can receive access to the right apps and permissions for the right amount of time. Technology gives us superpowers.",
+  "description": "Lumos is the first AppStore for companies. Employees can receive access to the right apps and permissions for the right amount of time. Technology gives us superpowers. We believe equipping everyone with superpowers quickly and securely. That’s why we are building Lumos, the first AppStore for companies. Employees can go to their Company AppStore and receive the right access to the right apps and permissions for the right amount of time.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "scale-venture-partners"

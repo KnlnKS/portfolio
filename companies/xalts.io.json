@@ -2,6 +2,7 @@
   "name": "Xalts",
   "status": "active",
   "description": "Vertical AI Agents for treasury and finance teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

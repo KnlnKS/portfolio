@@ -2,6 +2,7 @@
   "name": "Runtime",
   "status": "active",
   "description": "The AI agent harness for payment teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

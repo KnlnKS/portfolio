@@ -1,7 +1,8 @@
 {
   "name": "CloudBolt Software",
   "status": "active",
-  "description": "CloudBolt provides solutions to help enterprises manage and govern their hybrid cloud and optimize their automation strategy.",
+  "description": "Build, manage, and optimize cloud and AI infrastructure across hybrid and multi-cloud environments with CloudBolt.",
+  "describedBy": "cloudbolt.io",
   "investors": [
     "insight-partners"
   ],

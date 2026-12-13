@@ -1,7 +1,8 @@
 {
   "name": "Bond",
   "status": "active",
-  "description": "Your AI Chief of Staff",
+  "description": "Bond reads your email, Slack and calendar, and tells you what you'd otherwise forget.",
+  "describedBy": "bondapp.io",
   "investors": [
     "y-combinator"
   ],

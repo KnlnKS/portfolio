@@ -2,6 +2,7 @@
   "name": "Mytos",
   "status": "active",
   "description": "Robotic human cell manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "RTHM",
   "status": "active",
   "description": "Self-learning care for complex illness",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

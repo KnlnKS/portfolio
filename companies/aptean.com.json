@@ -1,7 +1,8 @@
 {
   "name": "Aptean",
   "status": "active",
-  "description": "Aptean provides industry-focused mission-critical enterprise software solutions. It provides ERP solutions to streamline business operations, manage resources efficiently, and improve productivity.",
+  "description": "Aptean is one of the world’s leading providers of purpose-built, industry-specific software that helps manufacturers and distributors effectively run and grow their businesses.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

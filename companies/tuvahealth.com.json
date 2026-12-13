@@ -2,6 +2,7 @@
   "name": "Tuva Health",
   "status": "active",
   "description": "Open source software that cleans and transforms messy healthcare data.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

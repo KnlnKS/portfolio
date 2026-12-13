@@ -1,7 +1,8 @@
 {
   "name": "XMTP Labs",
   "status": "active",
-  "description": "XMTP is an open, crypto-native communication protocol that connects communities, applications, and users. It was founded in 2021 and is based in Austin, Texas.",
+  "description": "XMTP is the communication protocol and network for web3 and crypto.",
+  "describedBy": "redpoint",
   "investors": [
     "a16z",
     "redpoint",

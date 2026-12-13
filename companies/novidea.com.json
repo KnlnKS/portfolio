@@ -1,7 +1,8 @@
 {
   "name": "Novidea",
   "status": "active",
-  "description": "Novidea is a leading global provider of the data-driven platform that enables brokers, agents, and MGAs to drive operational efficiencies and growth across the entire distribution lifecycle.",
+  "description": "Novidea provides real-time business intelligence and seamless workflow management for brokers, agents, MGAs and corporate risk management.",
+  "describedBy": "battery-ventures",
   "investors": [
     "salesforce-ventures",
     "battery-ventures"

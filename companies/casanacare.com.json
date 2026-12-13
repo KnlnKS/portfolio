@@ -1,7 +1,8 @@
 {
   "name": "Casana",
   "status": "active",
-  "description": "Casana is changing the way healthcare does business with a smart toilet seat that enables effortless, integrated, and consistent in-home health monitoring.",
+  "description": "Casana's Smart Seat is a smart toilet seat that checks your heart rate, blood oxygen and blood pressure trends in the comfort of your home.",
+  "describedBy": "casanacare.com",
   "investors": [
     "general-catalyst"
   ],

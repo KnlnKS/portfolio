@@ -1,6 +1,8 @@
 {
   "name": "VSS Monitoring",
   "status": "acquired",
+  "description": "VSS Monitoring is an intelligent distributed traffic capture, the industry’s only system-based architecture for network and security monitoring.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "RhyGaze",
   "description": "A scientific revolution in vision restoration.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

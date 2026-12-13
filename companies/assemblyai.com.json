@@ -1,7 +1,8 @@
 {
   "name": "AssemblyAI",
   "status": "active",
-  "description": "Speech AI technology development and advancement are the main goals of the AssemblyAI company. Building and scaling extremely accurate, user-friendly, and secure speech recognition models is the main focus of their work.",
+  "description": "API platform that transcribes audio data",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "y-combinator",

@@ -2,6 +2,7 @@
   "name": "Elithia",
   "status": "active",
   "description": "AI-native expert witness reports",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Waffle",
   "status": "active",
-  "description": "AI Video Editor",
+  "description": "Waffle's AI agents make ads with your product, run them on Meta, Google, YouTube, LinkedIn and ChatGPT, and keep your social media, website and email going.",
+  "describedBy": "waffle.ai",
   "investors": [
     "y-combinator"
   ],

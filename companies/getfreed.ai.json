@@ -1,7 +1,8 @@
 {
   "name": "Freed",
   "status": "active",
-  "description": "Freed is an AI clinician assistant that automates visit preparation, documentation, EHR interactions and other burdensome clinical tasks.",
+  "description": "Human-quality notes at the point of care, helping clinicians spend more time with their patients during the day and less time on documentation after hours",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "sequoia",
     "scale-venture-partners"

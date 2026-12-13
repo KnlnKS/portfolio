@@ -1,7 +1,8 @@
 {
   "name": "Bevel",
   "status": "active",
-  "description": "Bevel is a holistic health and performance platform designed to empower users to take control of their well-being.",
+  "description": "Bevel is the connected health coach that turns your wearables, bloodwork, and lifestyle into personalized recommendations.",
+  "describedBy": "bevel.health",
   "investors": [
     "general-catalyst",
     "south-park-commons"

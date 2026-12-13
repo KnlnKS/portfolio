@@ -1,7 +1,8 @@
 {
   "name": "TeamSpirit",
   "status": "public",
-  "description": "TeamSpirit specializes in building and providing companies with our cloud-based teamSpirit Workforce Success Platform.Today, no company can communicate its value without providing services that adapt to the various and…",
+  "description": "TeamSpirit specializes in building and providing companies with our cloud-based teamSpirit Workforce Success Platform.Today, no company can communicate its value without providing services that adapt to the various and diverse needs of end users. More and more, companies are required to make a shift from a labor-intensive paradigm to a broader,knowledge-intensive, service-based orientation. Employees, too,",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

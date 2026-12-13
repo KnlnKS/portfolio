@@ -1,6 +1,7 @@
 {
   "name": "Bienville Capital",
-  "description": "Bienville is an investment advisory and asset management business managing capital on behalf of family offices and top-performing institutional investors.",
+  "description": "Bienville is an investment firm offering Asset Management and Advisory Services across both public and private markets.",
+  "describedBy": "bienvillecapital.com",
   "investors": [
     "8vc"
   ],

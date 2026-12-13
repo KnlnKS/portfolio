@@ -1,7 +1,8 @@
 {
   "name": "Together AI",
   "status": "active",
-  "description": "Together AI provides a cloud platform for developing, training, fine-tuning, and deploying generative artificial intelligence models using open-source technologies.",
+  "description": "Together's aim is to help create open models that outrival closed models and establish open-source as the default way to incorporate AI.",
+  "describedBy": "lux-capital",
   "investors": [
     "general-catalyst",
     "salesforce-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Quartzy",
   "status": "active",
-  "description": "Quartzy provides the only complete solution for lab management that includes the world’s most comprehensive catalog of more than 3M lab supplies and deals backed by 1,000's of top suppliers.",
+  "description": "Quartzy helps biotech and academic labs order supplies, track inventory, and manage procurement in one platform, from first lab bench to IPO.",
+  "describedBy": "quartzy.com",
   "investors": [
     "khosla-ventures",
     "y-combinator"

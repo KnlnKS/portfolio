@@ -1,5 +1,7 @@
 {
   "name": "Acronis",
+  "description": "Acronis offers storage management solutions that are technically advanced for mission-critical applications but easy to use. The company provides disaster recovery, backup and restore, partitioning, boot management, privacy, data migration, and other storage management products for enterprises, corporations and consumers of any qualification. Acronis has offices in the United States, Europe and Asia and sells its products through retail outlets, resellers and on the Web.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

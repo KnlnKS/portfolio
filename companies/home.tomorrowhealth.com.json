@@ -2,6 +2,7 @@
   "name": "Tomorrow Health",
   "status": "active",
   "description": "Tech-enabled home health services marketplace, starting with medical equipment",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "obvious-ventures",

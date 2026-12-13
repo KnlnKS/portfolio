@@ -2,6 +2,7 @@
   "name": "Heart Aerospace",
   "status": "active",
   "description": "Heart makes electric airplanes with an all-electric range of 250 miles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

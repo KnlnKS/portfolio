@@ -2,6 +2,7 @@
   "name": "Niles",
   "status": "inactive",
   "description": "Knowledge Assistant for Work.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

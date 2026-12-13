@@ -2,6 +2,7 @@
   "name": "Common Paper",
   "status": "active",
   "description": "The SAFE for commercial contracts",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

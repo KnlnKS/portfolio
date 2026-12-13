@@ -2,6 +2,7 @@
   "name": "Bits to Atoms",
   "status": "active",
   "description": "Match job seekers to roles at deep technology startups.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

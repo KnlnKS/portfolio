@@ -1,6 +1,7 @@
 {
   "name": "WiChorus",
   "description": "WiChorus provides 4G core infrastructure products to enable operators to deploy WiMAX and LTE networks.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

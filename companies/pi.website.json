@@ -2,6 +2,7 @@
   "name": "Physical Intelligence",
   "status": "active",
   "description": "Physical Intelligence is bringing general-purpose AI into the physical world.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "index-ventures",
     "salesforce-ventures",

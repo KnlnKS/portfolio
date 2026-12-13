@@ -1,7 +1,8 @@
 {
   "name": "Wibond",
   "status": "active",
-  "description": "Affirm for LATAM",
+  "description": "Paga a tu red de clientes en una wallet marca blanca y habilita servicios financieros integrados al momento.",
+  "describedBy": "wibond.co",
   "investors": [
     "y-combinator"
   ],

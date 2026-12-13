@@ -1,7 +1,8 @@
 {
   "name": "SpecterOps",
   "status": "active",
-  "description": "SpecterOps is a cybersecurity company that provides products, services, and training solutions to help enterprises defend against advanced attacks.",
+  "description": "Stop identity attacks before they happen. SpecterOps provides Identity Attack Path Management from an attacker's perspective. Creators of BloodHound.",
+  "describedBy": "specterops.io",
   "investors": [
     "insight-partners"
   ],

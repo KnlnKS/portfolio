@@ -2,6 +2,7 @@
   "name": "Syrup",
   "status": "active",
   "description": "AI-powered inventory optimization",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

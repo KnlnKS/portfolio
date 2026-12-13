@@ -1,7 +1,8 @@
 {
   "name": "Atlan",
   "status": "active",
-  "description": "Atlan is the active metadata platform for modern data teams, offering unified data discovery, cataloging, lineage, and governance for seamless collaboration and empowerment.",
+  "description": "The missing context layer for enterprise AI. Atlan gives every AI agent the data graph, business logic, and governance to act on trusted data.",
+  "describedBy": "atlan.com",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

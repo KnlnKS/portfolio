@@ -1,5 +1,7 @@
 {
   "name": "Illuminate Education",
+  "description": "Let’s transform education together. Get answers to your questions to increase student and educator success.",
+  "describedBy": "illuminateed.com",
   "investors": [
     "insight-partners"
   ],

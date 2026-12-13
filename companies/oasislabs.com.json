@@ -1,7 +1,8 @@
 {
   "name": "Oasis Labs",
   "status": "active",
-  "description": "Oasis Labs is a privacy-first cloud computing platform on blockchain technology.",
+  "description": "Oasis Labs is building an all-in-one tool for controlling and sharing data.",
+  "describedBy": "lux-capital",
   "investors": [
     "a16z",
     "lux-capital"

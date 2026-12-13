@@ -2,6 +2,7 @@
   "name": "Nabhdrishti Aerospace",
   "status": "active",
   "description": "Micro gas turbines for power generation and aviation",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

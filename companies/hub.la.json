@@ -2,6 +2,7 @@
   "name": "Hubla",
   "status": "active",
   "description": "All-in-one platform for creators to sell courses and subscriptions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "ProvenMetal",
   "status": "active",
   "description": "AI-native electronics manufacturing for the American industrial base",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

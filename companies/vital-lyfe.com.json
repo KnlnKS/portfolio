@@ -1,7 +1,8 @@
 {
   "name": "Vital Lyfe",
   "status": "active",
-  "description": "Vital Lyfe is a Climatech product manufacturer that develops systems to produce safe drinking water from a range of natural sources, including seawater, without reliance on centralized infrastructure.",
+  "description": "Vital Lyfe is a Climatech product manufacturer that develops systems to produce safe drinking water from a range of natural sources, including seawater, without reliance on centralized infrastructure. The company designs portable water-making hardware that combines filtration, purification, and engineering principles adapted from aerospace to enable autonomous operation in diverse environments. Its offerings aim to serve use cases where traditional water infrastructure is limited or unavailable, such as humanitarian relief, maritime operations, disaster response, and off-grid communities. Vital Lyfe provides hardware platforms alongside supporting software for monitoring and management of water quality and system performance. The company engages with partners in sectors like non-governmental organizations, maritime organizations, and outdoor or expedition users to deploy and validate its solutions. It continues to refine and scale its technologies toward broader market availability and expanded field applications.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

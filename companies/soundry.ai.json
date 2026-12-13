@@ -1,7 +1,8 @@
 {
   "name": "Soundry AI",
   "status": "inactive",
-  "description": "Remix any song into any style",
+  "description": "Soundry AI builds generative tools for musicians, producers, and DJs through Groove and Sample Planet.",
+  "describedBy": "soundry.ai",
   "investors": [
     "y-combinator"
   ]

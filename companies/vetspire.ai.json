@@ -2,6 +2,7 @@
   "name": "Vetspire",
   "status": "active",
   "description": "Vetspire is a cloud-based veterinary practice management platform and medical records system powered by artificial intelligence.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

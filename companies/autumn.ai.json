@@ -2,6 +2,7 @@
   "name": "Autumn",
   "status": "active",
   "description": "The people-intelligence company.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

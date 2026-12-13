@@ -1,6 +1,7 @@
 {
   "name": "Qure AI",
-  "description": "Qure.ai is a health tech company leveraging deep learning and Artificial Intelligence (AI) to make healthcare more accessible and equitable globally.",
+  "description": "Qure.ai is a health tech company leveraging deep learning and Artificial Intelligence (AI) to make healthcare more accessible and equitable globally. Their AI solutions enable efficient detection and management of conditions like Tuberculosis (TB), Lung Cancer, and Stroke, supporting clinicians and advancing innovations in the pharmaceutical and medical device sectors.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -2,6 +2,7 @@
   "name": "Wufoo",
   "status": "acquired",
   "description": "Online form builder.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

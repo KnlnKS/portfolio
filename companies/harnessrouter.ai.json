@@ -2,6 +2,7 @@
   "name": "HarnessRouter",
   "status": "active",
   "description": "The world's first unified interface for agent harnesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

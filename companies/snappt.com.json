@@ -1,7 +1,8 @@
 {
   "name": "Snappt",
   "status": "active",
-  "description": "Snappt is a document verification platform specifically designed for the multifamily housing industry, utilizing both technology and human expertise to detect fraud and verify income.",
+  "description": "Prevent tenant fraud which leads to evictions and bad debt. Stop fraud in its tracks with Snappt's unparalleled accuracy, catching 99.8% of edited documents.",
+  "describedBy": "snappt.com",
   "investors": [
     "insight-partners"
   ],

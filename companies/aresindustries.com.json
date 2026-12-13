@@ -2,6 +2,7 @@
   "name": "Ares Industries",
   "status": "active",
   "description": "Building low-cost cruise missiles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "DuckDuckGo",
   "status": "active",
-  "description": "At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all.",
+  "description": "DuckDuckGo is the Internet privacy company for everyone who’s had enough of online tracking and wants to take back their privacy now.",
+  "describedBy": "lux-capital",
   "investors": [
     "insight-partners",
     "lux-capital",

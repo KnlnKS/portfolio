@@ -2,6 +2,7 @@
   "name": "Parallax",
   "status": "active",
   "description": "The AI energy company.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

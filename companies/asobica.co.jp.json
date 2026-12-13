@@ -2,6 +2,7 @@
   "name": "Asobica",
   "status": "active",
   "description": "Asobica provides a community-focused customer success automation platform called “Coorum”.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

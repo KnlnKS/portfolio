@@ -2,6 +2,7 @@
   "name": "Ångström AI",
   "status": "active",
   "description": "Gen AI molecular simulations that reproduce wetlab results",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

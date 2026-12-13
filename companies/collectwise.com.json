@@ -2,6 +2,7 @@
   "name": "CollectWise",
   "status": "active",
   "description": "Automating consumer debt collection with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

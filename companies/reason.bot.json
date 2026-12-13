@@ -2,6 +2,7 @@
   "name": "Reason",
   "status": "active",
   "description": "Reason is world's most effective agent on cost per task",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

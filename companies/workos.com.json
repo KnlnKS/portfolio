@@ -1,7 +1,8 @@
 {
   "name": "WorkOS",
   "status": "active",
-  "description": "WorkOS is a developer platform that helps make cloud apps enterprise-ready. Our APIs lower the barrier to enterprise by adding features that IT departments require: SSO, Audit Trail, Directory Sync and more.",
+  "description": "Provides APIs and tools that help developers quickly make their applications \"enterprise-ready.\"",
+  "describedBy": "craft-ventures",
   "investors": [
     "lightspeed",
     "craft-ventures",

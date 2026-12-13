@@ -2,6 +2,7 @@
   "name": "Pay Swifter",
   "status": "acquired",
   "description": "Stripe for Cannabis",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

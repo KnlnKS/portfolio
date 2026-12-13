@@ -1,7 +1,8 @@
 {
   "name": "Split",
   "status": "acquired",
-  "description": "Split is the platform for controlled rollout—the best way to target new features to the right audience and protect your customers from failure.",
+  "description": "Feature delivery platform",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

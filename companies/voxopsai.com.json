@@ -2,6 +2,7 @@
   "name": "VoxOps AI",
   "status": "active",
   "description": "Voice AI for Automotive",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

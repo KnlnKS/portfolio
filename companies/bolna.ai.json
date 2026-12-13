@@ -2,6 +2,7 @@
   "name": "Bolna",
   "status": "active",
   "description": "Bolna offers voice AI agents that transform businesses to qualify leads, boost sales, automate customer support, and streamline recruitment.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator"

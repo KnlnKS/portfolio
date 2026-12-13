@@ -2,6 +2,7 @@
   "name": "Dazz",
   "status": "acquired",
   "description": "The cloud security remediation platform.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

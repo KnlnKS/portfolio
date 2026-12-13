@@ -2,6 +2,7 @@
   "name": "Monogram Health",
   "status": "active",
   "description": "Leading multispecialty provider of in-home, evidence-based care for patients with multiple chronic conditions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

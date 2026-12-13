@@ -2,6 +2,7 @@
   "name": "BLUUMBIO",
   "status": "active",
   "description": "We make bacteria and plants that clean up pollution.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

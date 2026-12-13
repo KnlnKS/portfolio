@@ -1,6 +1,7 @@
 {
   "name": "Flux",
   "description": "Helping hardware teams build better products through collaboration, live simulation, and a community library of parts.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "8vc"

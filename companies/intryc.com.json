@@ -1,7 +1,8 @@
 {
   "name": "Intryc (Yc S24)",
   "status": "active",
-  "description": "Consumer enterprises have millions of customer support tickets annually. They need to constantly evaluate support agents’ performance and compliance.",
+  "description": "AI QA platform for support teams: AutoQA on up to 100% of conversations, custom scorecards, calibration, disputes, compliance, coaching and simulations.",
+  "describedBy": "intryc.com",
   "investors": [
     "general-catalyst",
     "y-combinator"

@@ -1,6 +1,7 @@
 {
   "name": "Halo Health",
-  "description": "Halo Health is revolutionizing primary mental healthcare with its immediate access to clinical assessments and psychiatric care, both in person and virtually.",
+  "description": "Halo Health is revolutionizing primary mental healthcare with its immediate access to clinical assessments and psychiatric care, both in person and virtually. Halo served over 1,000 patients in their first year, keeping 95% of their patients out of the emergency rooms for psychiatric emergencies. They developed a full continuum of outpatient services to deliver comprehensive wrap-around care for a diverse patient population, ranging from those covered by medicaid to those commercially insured.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

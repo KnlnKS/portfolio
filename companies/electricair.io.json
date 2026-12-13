@@ -2,6 +2,7 @@
   "name": "Electric Air",
   "status": "active",
   "description": "Tech-enabled heat pump contractor that cuts costs by 60%",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

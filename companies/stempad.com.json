@@ -1,7 +1,8 @@
 {
   "name": "Stempad",
   "status": "active",
-  "description": "Notion for science",
+  "description": "Write fast scientific notes with just your keyboard, all in your browser.",
+  "describedBy": "stempad.com",
   "investors": [
     "y-combinator"
   ],

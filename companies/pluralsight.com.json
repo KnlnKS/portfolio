@@ -1,7 +1,8 @@
 {
   "name": "Pluralsight",
   "status": "public",
-  "description": "Online education courses for developers, IT admins, and creative professionals",
+  "description": "Technology workforce development platform that helps companies and teams build better products",
+  "describedBy": "iconiq",
   "investors": [
     "insight-partners",
     "felicis",

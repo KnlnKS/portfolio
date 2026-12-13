@@ -1,7 +1,8 @@
 {
   "name": "Obsidian Therapeutics",
   "status": "public",
-  "description": "Obsidian Therapeutics is pioneering controllable cell and gene therapies to deliver transformative outcomes for patients with intractable diseases.",
+  "description": "Obsidian Therapeutics is using its proprietary cytoDRiVE® platform to harness the power of proteins to engineer precision medicines.",
+  "describedBy": "obsidiantx.com",
   "investors": [
     "gv"
   ],

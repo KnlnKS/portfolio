@@ -2,6 +2,7 @@
   "name": "Houm",
   "status": "active",
   "description": "All-in-one real estate marketplace for Latin America",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

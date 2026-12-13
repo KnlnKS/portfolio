@@ -1,6 +1,7 @@
 {
   "name": "The Sentience Company",
-  "description": "Your portable digital memory",
+  "description": "Building the personal AI that thinks, remembers, and acts like you",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "south-park-commons",
     "bain-capital-ventures"

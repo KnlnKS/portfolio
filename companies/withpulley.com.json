@@ -1,6 +1,7 @@
 {
   "name": "Pulley",
   "description": "Construction permitting, made predictable",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

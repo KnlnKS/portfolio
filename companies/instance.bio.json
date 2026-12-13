@@ -2,6 +2,7 @@
   "name": "Instance",
   "status": "active",
   "description": "High-throughput DNA synthesis generating AI training data for biology.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

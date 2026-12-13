@@ -1,7 +1,8 @@
 {
   "name": "AlgoTest",
   "status": "active",
-  "description": "Ecosystem for options trading in India",
+  "description": "AlgoTest is a no-code algo trading software in India for retail traders to build, backtest, paper trade, and automate algo trading strategies.",
+  "describedBy": "algotest.in",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Middesk",
   "status": "active",
-  "description": "Middesk delivers business verifications, legal and regulatory checks, and industry classification products to businesses that work with businesses.",
+  "description": "The leading identity platform automating business verification and underwriting decisions",
+  "describedBy": "insight-partners",
   "investors": [
     "sequoia",
     "insight-partners",

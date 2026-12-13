@@ -1,7 +1,8 @@
 {
   "name": "Darwinbox",
   "status": "active",
-  "description": "Darwinbox is a Gartner-recognized Human Capital Management (HCM) platform built for the large enterprises to attract, engage, and nurture their most critical resource - talent.",
+  "description": "Darwinbox is a leading provider of cloud-based Human Resources Management Software (HRMS). With a new-age enterprise-focused HR Technology suite, Darwinbox engages and empowers employees across the entire lifecycle (hire-to-retire) with a smarter, simpler & mobile-first HR Tech experience powered by AI and Machine Learning",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures"

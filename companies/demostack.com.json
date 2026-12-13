@@ -1,7 +1,8 @@
 {
   "name": "Demostack",
   "status": "active",
-  "description": "Demostack is the world's first demo experience platform. Demostack helps SaaS revenue leaders accelerate growth with custom demos at scale.",
+  "description": "Demostack delivers tailored product demos that drive discovery, build connection, and win more business.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

@@ -1,6 +1,7 @@
 {
   "name": "Pravāh",
-  "description": "Pravah provides tools that generate demand and generation forecasts across multiple time horizons, incorporating variability from factors such as distributed energy sources.",
+  "description": "Pravah provides tools that generate demand and generation forecasts across multiple time horizons, incorporating variability from factors such as distributed energy sources. Its platform applies graph-based models to simulate how conditions propagate through grid networks, even with incomplete or noisy data. It also uses computer vision to map infrastructure and identify gaps in asset visibility. The system enables utilities to run probabilistic simulations to evaluate potential risks and operational scenarios before they occur.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

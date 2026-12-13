@@ -1,7 +1,8 @@
 {
   "name": "Granular",
   "status": "acquired",
-  "description": "Solum makes a field-deployable measurement tool that can give answers on soil nutrient needs.",
+  "description": "Solum makes a field-deployable measurement tool that can give answers on soil nutrient needs. Their services and tools give farmers analystics that they can improve their yields by applying fertilizer in the right amount, at the right place, and at the right time.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "gv"

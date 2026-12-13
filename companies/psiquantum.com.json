@@ -1,6 +1,7 @@
 {
   "name": "PsiQuantum",
-  "description": "PsiQuantum is using silicon photonics to build the world’s first useful quantum computer, applying existing semiconductor and photonics manufacturing processes.",
+  "description": "PsiQuantum is building the world’s first useful quantum computer.",
+  "describedBy": "redpoint",
   "investors": [
     "founders-fund",
     "ribbit-capital",

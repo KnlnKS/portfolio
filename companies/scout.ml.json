@@ -2,6 +2,7 @@
   "name": "Scout",
   "status": "inactive",
   "description": "Dead simple CI/CD for ML teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

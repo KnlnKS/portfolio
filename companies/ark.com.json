@@ -2,6 +2,7 @@
   "name": "Ark",
   "status": "inactive",
   "description": "Ark organizes the world's social information.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

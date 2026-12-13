@@ -2,6 +2,7 @@
   "name": "Selency",
   "status": "active",
   "description": "Community marketplace for buying and selling used furniture and décor",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

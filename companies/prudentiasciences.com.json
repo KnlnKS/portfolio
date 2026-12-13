@@ -1,6 +1,7 @@
 {
   "name": "Prudentia Sciences",
   "description": "Prudentia’s AI-powered technology accelerates investment in breakthrough therapies that change the world.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

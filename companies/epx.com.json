@@ -1,5 +1,7 @@
 {
   "name": "Electronic payment Exchange Inc",
+  "description": "Founded in 1979, EPX is a full-service ePayment processing company, which specializes in enabling businesses to accept credit card, debit card and electronic check transactions. Notable EPX milestones have included: processing the first Internet credit card and electronic check transactions, developing the first real-time transaction reporting website and creating the first merchant financial risk transfer processing guarantee for banks. EPX has a vast array of clients, from small businesses to Fortune 500 companies, and currently processes over $5 billion in Internet transactions a year.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

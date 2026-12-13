@@ -1,7 +1,8 @@
 {
   "name": "refine",
   "status": "active",
-  "description": "Open-source Retool for enterprise",
+  "description": "Build enterprise internal tools and B2B apps 10x faster with Refine agents. Experience the future of vibe coding and AI-led development.",
+  "describedBy": "refine.dev",
   "investors": [
     "y-combinator"
   ],

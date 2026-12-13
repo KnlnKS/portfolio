@@ -2,6 +2,7 @@
   "name": "Lamin",
   "status": "active",
   "description": "Open data platform for traceable, multimodal AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Cloudchipr",
   "status": "active",
-  "description": "The #1 Actionable FinOps Platform",
+  "description": "Achieve granular cloud and AI cost attribution across your infrastructure and trigger automated workflows to fix inefficiencies in real-time.",
+  "describedBy": "cloudchipr.com",
   "investors": [
     "y-combinator"
   ],

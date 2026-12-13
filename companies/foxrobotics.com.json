@@ -1,6 +1,7 @@
 {
   "name": "Fox Robotics",
-  "description": "Fox Robotics develops autonomous forklift systems designed to automate trailer loading and unloading operations in warehouses and distribution centers.",
+  "description": "Fox Robotics develops autonomous forklift systems designed to automate trailer loading and unloading operations in warehouses and distribution centers. Its primary product, the FoxBot ATL, is an autonomous electric forklift that uses machine learning, computer vision, LiDAR, and real-time planning technologies to identify, pick, and transport pallets within loading dock environments. The company’s systems are built on standard forklift platforms equipped with safety-certified sensors and support both autonomous and manual operation. Fox Robotics' technology is intended to handle common warehouse conditions, including damaged or double-stacked pallets, while adapting to changing layouts through live mapping and localization. The company focuses on automating pallet movement at warehouse loading docks to improve the consistency and safety of material handling workflows.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

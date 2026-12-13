@@ -2,6 +2,7 @@
   "name": "The Ticket Fairy",
   "status": "active",
   "description": "Revenue generation for live events",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

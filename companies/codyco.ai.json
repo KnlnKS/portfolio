@@ -2,6 +2,7 @@
   "name": "Codyco",
   "status": "active",
   "description": "The AI Reservation Team for Hotel Groups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

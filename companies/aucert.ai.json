@@ -2,6 +2,7 @@
   "name": "Aucert",
   "status": "active",
   "description": "Expert AI agents that explore, understand, and verify mobile apps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

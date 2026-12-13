@@ -2,6 +2,7 @@
   "name": "Onshore",
   "status": "active",
   "description": "AI for corporate tax",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Ifp Institut Für Produktqualität",
   "description": "Institut für Produktqualität is offering analytics and laboratory services for the Food, Feed, Water & Pharmaceutical sectors.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

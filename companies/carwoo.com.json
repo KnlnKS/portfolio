@@ -2,6 +2,7 @@
   "name": "CarWoo",
   "status": "inactive",
   "description": "The best way to buy a new car.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

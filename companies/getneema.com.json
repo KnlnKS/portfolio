@@ -1,7 +1,8 @@
 {
   "name": "Neema",
   "status": "inactive",
-  "description": "Neema is an app for unbanked workers, which provides a checking…",
+  "description": "A global payments platform powering successful transactions to anywhere in the world",
+  "describedBy": "getneema.com",
   "investors": [
     "y-combinator"
   ]

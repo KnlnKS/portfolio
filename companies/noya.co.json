@@ -1,7 +1,8 @@
 {
   "name": "Noya",
   "status": "inactive",
-  "description": "Radically reducing capital costs and build time for direct air capture",
+  "description": "Noya is accelerating the world's transition to carbon negativity by removing CO2 from the air with direct air carbon capture technology.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

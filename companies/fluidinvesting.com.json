@@ -2,6 +2,7 @@
   "name": "Fluid Markets",
   "status": "active",
   "description": "Invest in public companies KPIs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

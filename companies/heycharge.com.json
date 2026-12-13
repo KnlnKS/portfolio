@@ -2,6 +2,7 @@
   "name": "HeyCharge",
   "status": "active",
   "description": "Low-cost, high-scale EV charging platform for apartments (and more).",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

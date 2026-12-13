@@ -2,6 +2,7 @@
   "name": "Nozomio",
   "status": "active",
   "description": "creators of folk.com",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

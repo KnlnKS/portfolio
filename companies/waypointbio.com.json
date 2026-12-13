@@ -1,6 +1,8 @@
 {
   "name": "Waypoint Bio",
   "status": "active",
+  "description": "Optimizing cell therapy with spatial biology.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Names & Faces",
   "status": "active",
   "description": "Technology to create fast, visual indexes of people and organizations.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "accel"

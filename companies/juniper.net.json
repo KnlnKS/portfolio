@@ -1,6 +1,7 @@
 {
   "name": "Juniper Networks",
-  "description": "Delivering web traffic through routers",
+  "description": "Juniper Networks is a news network that designs, develops, and sells products and services, along with network infrastructure.",
+  "describedBy": "redpoint",
   "investors": [
     "kleiner-perkins",
     "redpoint"

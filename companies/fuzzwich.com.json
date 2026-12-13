@@ -1,6 +1,8 @@
 {
   "name": "Fuzzwich",
   "status": "inactive",
+  "description": "Fuzzwich is an early-access project for making short, playful cartoons: pick a scene, add original characters, type the lines. Free accounts are open; the cartoon editor is still in development.",
+  "describedBy": "fuzzwich.com",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Champ",
   "status": "active",
   "description": "AI SDR",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

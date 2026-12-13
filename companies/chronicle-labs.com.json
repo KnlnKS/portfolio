@@ -2,6 +2,7 @@
   "name": "Chronicle Labs",
   "status": "active",
   "description": "Staging Environments for Enterprise AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

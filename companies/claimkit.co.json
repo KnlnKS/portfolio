@@ -2,6 +2,7 @@
   "name": "ClaimKit",
   "status": "active",
   "description": "AI-native R&D tax firm",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

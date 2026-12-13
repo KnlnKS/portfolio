@@ -2,6 +2,7 @@
   "name": "Tremendous",
   "status": "active",
   "description": "How businesses send money to people at scale. Fast, free, global.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

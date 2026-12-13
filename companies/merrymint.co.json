@@ -1,7 +1,8 @@
 {
   "name": "MerryMint",
   "status": "inactive",
-  "description": "Virtual activities for remote teams",
+  "description": "Virtual activities for remote teams. Discover online workshops and experiences that your employees can do together from home for team building.",
+  "describedBy": "merrymint.co",
   "investors": [
     "y-combinator"
   ]

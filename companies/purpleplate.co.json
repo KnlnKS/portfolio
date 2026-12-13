@@ -2,6 +2,7 @@
   "name": "Purple Plate",
   "status": "inactive",
   "description": "We license brands for delivery and pick-up",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

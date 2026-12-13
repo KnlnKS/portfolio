@@ -2,6 +2,7 @@
   "name": "Orbio Earth",
   "status": "active",
   "description": "Tracking methane emissions with satellites",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

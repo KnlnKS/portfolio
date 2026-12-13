@@ -1,7 +1,8 @@
 {
   "name": "Bird",
   "status": "active",
-  "description": "The world’s largest omnichannel communications platform",
+  "description": "Zero friction, omnichannel communication",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

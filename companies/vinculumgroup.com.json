@@ -2,6 +2,7 @@
   "name": "Vinculum",
   "status": "active",
   "description": "Omnichannel retailing for SaaS-based products",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

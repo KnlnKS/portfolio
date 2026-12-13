@@ -1,7 +1,8 @@
 {
   "name": "Omio",
   "status": "active",
-  "description": "Omio offers a multi-mode search tool that compares and combines rail, air, bus, and car for destinations.",
+  "description": "Omio (formerly GoEuro) is an innovative travel platform that combines and compares rail, air, bus and car for European destinations. Omio allows travellers to plan their entire journey from any point, with the ability to select multiple preferences, based on individual needs.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "atomico"

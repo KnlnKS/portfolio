@@ -1,7 +1,8 @@
 {
   "name": "Fordefi",
   "status": "active",
-  "description": "Fordefi is what we believe to be the first institutional MPC wallet and security platform built for DeFi.",
+  "description": "Fordefi is the first institutional MPC wallet and security platform purpose-built for DeFi.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

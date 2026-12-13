@@ -2,6 +2,7 @@
   "name": "RadixArk",
   "status": "active",
   "description": "AI infrastructure for large-scale inference and training",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "nventures"

@@ -1,7 +1,8 @@
 {
   "name": "BigCommerce",
   "status": "active",
-  "description": "BigCommerce is a cloud e-commerce platform for established and growing businesses. It combines enterprise functionality, an open architecture, an app ecosystem, and market performance.",
+  "description": "Power modern buying experiences across brands, regions, and channels — all from a single, scalable foundation. Learn more.",
+  "describedBy": "bigcommerce.com",
   "investors": [
     "general-catalyst"
   ],

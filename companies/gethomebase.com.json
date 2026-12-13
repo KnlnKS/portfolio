@@ -2,6 +2,7 @@
   "name": "Homebase",
   "status": "active",
   "description": "Personalized rent-to-own real estate financing using technology in SEA",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

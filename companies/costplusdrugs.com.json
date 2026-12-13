@@ -2,6 +2,7 @@
   "name": "Mark Cuban Cost Plus Drug Company, PBC",
   "status": "active",
   "description": "Making low cost versions of high cost generic drugs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

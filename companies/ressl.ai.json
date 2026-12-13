@@ -2,6 +2,7 @@
   "name": "Ressl AI",
   "status": "active",
   "description": "Train, eval and build autonomous agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

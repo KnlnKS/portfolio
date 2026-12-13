@@ -2,6 +2,7 @@
   "name": "Reworkd",
   "status": "active",
   "description": "The simplest way to extract web data at scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

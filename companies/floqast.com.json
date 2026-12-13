@@ -1,7 +1,8 @@
 {
   "name": "FloQast",
   "status": "active",
-  "description": "FloQast provides a cloud-based accounting transformation platform that automates workflow and close management processes, enabling accounting departments to efficiently centralize tasks and documentation for a faster…",
+  "description": "FloQast is close management software created by accountants for accountants to close faster and more accurately.",
+  "describedBy": "redpoint",
   "investors": [
     "insight-partners",
     "iconiq",

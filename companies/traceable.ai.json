@@ -2,6 +2,7 @@
   "name": "Traceable",
   "status": "active",
   "description": "API security for cloud-native apps",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

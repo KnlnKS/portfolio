@@ -1,7 +1,8 @@
 {
   "name": "Jeeves",
   "status": "active",
-  "description": "Jeeves is a fintech that brings financial solutions to empower businesses globally.",
+  "description": "International banking infrastructure for global startups.",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

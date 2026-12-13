@@ -2,6 +2,7 @@
   "name": "VISO",
   "status": "active",
   "description": "End-to-end computer vision infrastructure.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

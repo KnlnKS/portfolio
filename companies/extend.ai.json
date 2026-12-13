@@ -2,6 +2,7 @@
   "name": "Extend",
   "status": "active",
   "description": "Production-ready document processing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

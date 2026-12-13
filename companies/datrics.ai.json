@@ -2,6 +2,7 @@
   "name": "Datrics",
   "status": "active",
   "description": "Generative AI Healthcare Coding Automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

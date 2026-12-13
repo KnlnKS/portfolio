@@ -2,6 +2,7 @@
   "name": "Spect",
   "status": "inactive",
   "description": "Value-based retinal screening in primary care to prevent blindness.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

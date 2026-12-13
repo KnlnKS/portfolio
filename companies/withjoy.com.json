@@ -1,7 +1,8 @@
 {
   "name": "Joy",
   "status": "active",
-  "description": "Joy is a wedding company that gives couples a smarter way to plan their big day.",
+  "description": "Plan your wedding with Joy: a free wedding website, zero-fee cash funds, online RSVP and invitations, all in one place.",
+  "describedBy": "withjoy.com",
   "investors": [
     "general-catalyst",
     "y-combinator"

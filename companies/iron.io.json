@@ -1,7 +1,8 @@
 {
   "name": "Iron.io",
   "status": "acquired",
-  "description": "Acquired by Xenon Ventures (2017)",
+  "description": "DevOps serverless application tools to run background tasks with Docker containers and manage messaging queues with cloud elasticity and no vendor lock-in",
+  "describedBy": "iron.io",
   "investors": [
     "sapphire-ventures"
   ]

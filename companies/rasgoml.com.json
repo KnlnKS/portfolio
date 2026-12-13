@@ -1,5 +1,7 @@
 {
   "name": "Rasgo",
+  "description": "Rasgo's mission is to amplify the impact of data science to the organization by enabling every data scientists to generate valuable and trusted insights from data at 10x velocity. The company is backed by Insight Partners, Unusual Ventures, and Omaha Capital, and has offices in Raleigh, NC and New York City with remote employees across the US.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Kodiak AI",
   "status": "public",
-  "description": "Adaptable and reliable, through the endless demands of a world in constant motion, Kodiak helps you get the job done.",
+  "description": "Kodiak AI is working to make long-haul autonomous trucks a reality and to revolutionize freight transportation.",
+  "describedBy": "battery-ventures",
   "investors": [
     "lightspeed",
     "battery-ventures"

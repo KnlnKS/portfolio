@@ -2,6 +2,7 @@
   "name": "Forge Automation",
   "status": "active",
   "description": "Software Enabled CNC Parts Supplier",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

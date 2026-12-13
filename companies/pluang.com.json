@@ -2,6 +2,7 @@
   "name": "Pluang",
   "status": "active",
   "description": "Financial technology application for micro-savings and micro-investment",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

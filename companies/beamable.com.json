@@ -1,6 +1,7 @@
 {
   "name": "Beamable",
-  "description": "Build Fast. Launch Smart. No Limits. That's Beamable. The game backend platform that helps studios build, operate, and scale live games faster - without reinventing the infrastructure.",
+  "description": "One line of code is all you need to build your own custom server logic via microservices along with a world of LiveOps tools and live services.",
+  "describedBy": "beamable.com",
   "investors": [
     "gv"
   ],

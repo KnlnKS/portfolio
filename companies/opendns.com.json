@@ -1,7 +1,8 @@
 {
   "name": "OpenDNS",
   "status": "acquired",
-  "description": "OpenDNS is a suite of consumer products aimed at making the internet faster, safer and more reliable.",
+  "description": "Internet infrastructure security and services.",
+  "describedBy": "greylock",
   "investors": [
     "sequoia",
     "greylock"

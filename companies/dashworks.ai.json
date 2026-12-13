@@ -1,7 +1,8 @@
 {
   "name": "Dashworks",
   "status": "acquired",
-  "description": "Your team's intelligent start page.",
+  "description": "Dashworks unifies your company's data across tools to create a unified knowledge base. Ask questions in natural language and get precise answers instantly.",
+  "describedBy": "dashworks.ai",
   "investors": [
     "y-combinator",
     "south-park-commons"

@@ -2,6 +2,7 @@
   "name": "Overlord",
   "status": "active",
   "description": "AI Accountability Partner",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

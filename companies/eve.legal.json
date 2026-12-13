@@ -1,7 +1,8 @@
 {
   "name": "Eve",
   "status": "active",
-  "description": "Eve is the Legal AI for Plaintiff Law Firms. Eve handles the heavy lifting of legal cases—from intake to resolution.",
+  "description": "Eve is the legal AI platform built for the full plaintiff case lifecycle: handle more cases, reduce time on desk, and increase settlement values.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "lightspeed",

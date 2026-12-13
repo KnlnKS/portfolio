@@ -1,7 +1,8 @@
 {
   "name": "Ledger Investing",
   "status": "active",
-  "description": "Marketplace for insurance securitization.",
+  "description": "Online marketplace powering interactions between investors and insurance carriers",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

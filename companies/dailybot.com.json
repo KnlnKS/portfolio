@@ -2,6 +2,7 @@
   "name": "Dailybot",
   "status": "active",
   "description": "Make all team work visible — people and AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

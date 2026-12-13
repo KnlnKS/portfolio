@@ -2,6 +2,7 @@
   "name": "Swamp Club",
   "status": "active",
   "description": "Swamp lets teams build with AI by composing repeatable behaviors instead of token-hungry agents, across any harness or API.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

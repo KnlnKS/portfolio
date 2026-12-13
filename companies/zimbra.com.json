@@ -1,6 +1,7 @@
 {
   "name": "Zimbra",
   "description": "Zimbra offers open-source e-mail, address book, calendar, tasks, and collaboration software.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

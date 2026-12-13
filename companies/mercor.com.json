@@ -2,6 +2,7 @@
   "name": "Mercor",
   "status": "active",
   "description": "Mercor is an AI-powered hiring platform that matches talent with the opportunities they’re best suited for.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "general-catalyst",

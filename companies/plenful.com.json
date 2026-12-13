@@ -1,7 +1,8 @@
 {
   "name": "Plenful",
   "status": "active",
-  "description": "Plenful partners with healthcare organizations to increase revenue, decrease costs, and optimize workflows through their no-code automation and AI-enabled platform.",
+  "description": "Plenful's AI platform runs the core operations behind every therapy, from intake and prior auth to 340B and MFP, for 120+ healthcare organizations.",
+  "describedBy": "plenful.com",
   "investors": [
     "bessemer"
   ],

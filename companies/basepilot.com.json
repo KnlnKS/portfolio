@@ -2,6 +2,7 @@
   "name": "Basepilot",
   "status": "active",
   "description": "AI agents for insurance claims",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

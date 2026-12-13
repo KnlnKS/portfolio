@@ -2,6 +2,7 @@
   "name": "BotBuilt",
   "status": "active",
   "description": "We use robots to build houses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "iRhythm",
   "status": "public",
   "description": "Cardiac monitoring and diagnostic solutions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

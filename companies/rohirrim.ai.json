@@ -1,7 +1,8 @@
 {
   "name": "Rohirrim",
   "status": "active",
-  "description": "Rohan is a Generative AI platform that applies document understanding to ingest an entire data catalog (.ppt, .pdf, .doc, email, Slack channel, reports, marketing material, proposal library, white papers, etc.) and…",
+  "description": "Rohirrim leverages LLMs to help large enterprise contractors streamline their proposals to government RFPs.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

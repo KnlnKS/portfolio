@@ -1,7 +1,8 @@
 {
   "name": "AiPrise",
   "status": "active",
-  "description": "AI-powered Global Compliance Platform",
+  "description": "The global compliance platform. End-to-end KYB, the global KYC network, and AI agents in one API across 200+ countries. Replace the multi-vendor stack.",
+  "describedBy": "aiprise.com",
   "investors": [
     "y-combinator"
   ],

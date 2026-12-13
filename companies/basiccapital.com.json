@@ -1,6 +1,7 @@
 {
   "name": "Basic Capital",
   "description": "Basic Capital is an end-to-end retirement benefits platform; handling all aspects of 401(k) setup, administration, and employee experience.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

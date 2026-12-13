@@ -1,7 +1,8 @@
 {
   "name": "Google",
   "status": "public",
-  "description": "Google founders Larry Page and Sergey Brin wanted to organize the world’s information. The result is Google Search, the world’s most popular way to find information online.",
+  "description": "Google founders Larry Page and Sergey Brin wanted to organize the world’s information. The result is Google Search, the world’s most popular way to find information online. Google’s products include email, maps, news, shopping, payment processing and more. Google continues to invest in an open web and new technologies that improve our way of life.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "accel",

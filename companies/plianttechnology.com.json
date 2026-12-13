@@ -1,7 +1,8 @@
 {
   "name": "Pliant Technology",
   "status": "acquired",
-  "description": "Pliant Technology pioneered the introduction of high performance SSDs into mission critical data center environments through the development of the industry’s first SAS controller purpose-built for use with leading edge…",
+  "description": "Pliant Technology pioneered the introduction of high performance SSDs into mission critical data center environments through the development of the industry’s first SAS controller purpose-built for use with leading edge SLC and MLC NAND Flash. The company was acquired by SanDisk (NASDAQ:SNDK) in May 2011.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

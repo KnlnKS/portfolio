@@ -1,7 +1,8 @@
 {
   "name": "inDinero",
   "status": "active",
-  "description": "Financial dashboard for businesses.",
+  "description": "Indinero provides accounting services, bookkeeping and accounting, tax services, and virtual CFO services to businesses large and small.",
+  "describedBy": "indinero.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Weave",
-  "description": "AI for fashion design and production",
+  "description": "Weave is the AI-powered platform for fashion design and manufacturing. Design with AI, see true-to-life 3D fit on your body, and produce on demand.",
+  "describedBy": "weave.gl",
   "investors": [
     "south-park-commons"
   ],

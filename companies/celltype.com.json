@@ -2,6 +2,7 @@
   "name": "CellType",
   "status": "active",
   "description": "The agentic drug company. We simulate human biology.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

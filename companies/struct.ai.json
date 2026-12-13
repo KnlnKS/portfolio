@@ -2,6 +2,7 @@
   "name": "Struct",
   "status": "active",
   "description": "Agent-native observability, 10x cheaper & 20x faster than Datadog",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

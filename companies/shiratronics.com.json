@@ -2,6 +2,7 @@
   "name": "ShiraTronics",
   "status": "active",
   "description": "Clinical-stage medical device company dedicated to advancing neurostimulation therapies for people living with chronic migraine.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

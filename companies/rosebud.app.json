@@ -2,6 +2,7 @@
   "name": "Rosebud",
   "status": "active",
   "description": "Therapist-backed AI journal built to support personal growth and emotional well-being.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

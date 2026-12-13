@@ -1,6 +1,7 @@
 {
   "name": "Super",
   "description": "Super is an insurtech company that offers a subscription service for home care and repair.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "8vc"

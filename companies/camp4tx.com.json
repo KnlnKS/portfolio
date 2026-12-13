@@ -2,6 +2,7 @@
   "name": "Camp4",
   "status": "public",
   "description": "RNA medicines for increasing gene dosage in haploinsufficient diseases",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

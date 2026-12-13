@@ -2,6 +2,7 @@
   "name": "CRI",
   "status": "active",
   "description": "Carr, Riggs & Ingram provides tax, audit, assurance and business consulting services.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Moby Analytics",
   "status": "active",
   "description": "AI financial auditors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

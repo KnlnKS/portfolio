@@ -1,6 +1,7 @@
 {
   "name": "BambooHR LLC",
-  "description": "BambooHR is online HR software for small and medium-sized businesses that have outgrown using spreadsheets to manage their employee information.",
+  "description": "HR software for small and medium-sized businesses that have outgrown spreadsheets, automating many of the most tedious HR functions",
+  "describedBy": "iconiq",
   "investors": [
     "8vc",
     "iconiq"

@@ -2,6 +2,7 @@
   "name": "Selera Medical",
   "status": "inactive",
   "description": "One-time, device-based treatment for heart failure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

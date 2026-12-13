@@ -2,6 +2,7 @@
   "name": "VComply",
   "status": "active",
   "description": "Integrated governance, risk and compliance management",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

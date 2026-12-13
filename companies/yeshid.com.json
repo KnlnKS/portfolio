@@ -2,6 +2,7 @@
   "name": "YeshID",
   "status": "active",
   "description": "YeshID develops an identity and access management software that is simple and easy to use.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Mezli",
   "status": "inactive",
   "description": "Autonomous restaurants that make great, affordable meals.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

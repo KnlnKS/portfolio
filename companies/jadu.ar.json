@@ -1,7 +1,8 @@
 {
   "name": "Jadu",
   "status": "active",
-  "description": "Jadu AR Inc. is an augmented reality company building immersive mobile games powered by custom technology that brings high-fidelity spatial gameplay to mobile devices.",
+  "description": "JADU turns shared photos and videos into one immersive 3D memory you can explore across time, space, and point of view, powered by the Core Memory engine.",
+  "describedBy": "jadu.ar",
   "investors": [
     "general-catalyst"
   ],

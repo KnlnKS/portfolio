@@ -2,6 +2,7 @@
   "name": "General Context Labs",
   "status": "active",
   "description": "Building Products and Datasets for Frontier Models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

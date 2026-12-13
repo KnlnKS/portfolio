@@ -2,6 +2,7 @@
   "name": "Electric",
   "status": "active",
   "description": "Electric provides all-in-one, real-time tech support for small and mid-size businesses.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "salesforce-ventures"

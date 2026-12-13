@@ -2,6 +2,7 @@
   "name": "Leaping",
   "status": "active",
   "description": "Automate bug resolution",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

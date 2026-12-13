@@ -2,6 +2,7 @@
   "name": "Drip",
   "status": "inactive",
   "description": "Shop and pay in installments anywhere",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

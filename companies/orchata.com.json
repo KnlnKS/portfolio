@@ -2,6 +2,7 @@
   "name": "Orchata",
   "status": "inactive",
   "description": "Groceries delivered in 20 min in Latinamerica",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Portworx",
   "status": "acquired",
-  "description": "Acquired by Pure Storage (2020)",
+  "description": "Automate, protect, and unify Kubernetes storage and data services across cloud and on-prem environments. Try Portworx or explore the platform.",
+  "describedBy": "portworx.com",
   "investors": [
     "sapphire-ventures"
   ]

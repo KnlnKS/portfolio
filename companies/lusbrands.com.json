@@ -1,7 +1,8 @@
 {
   "name": "LUS Brands",
   "status": "active",
-  "description": "Hair care products for curly hair.",
+  "description": "Curly hair products designed to simplify curl care. Expertly formulated for effortless definition, hydration, and frizz reduction.",
+  "describedBy": "lusbrands.com",
   "investors": [
     "y-combinator"
   ],

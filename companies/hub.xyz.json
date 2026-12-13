@@ -2,6 +2,7 @@
   "name": "Hub Labs",
   "status": "active",
   "description": "Deployment and data infrastructure for Embodied AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

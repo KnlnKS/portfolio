@@ -2,6 +2,7 @@
   "name": "Capmo",
   "status": "active",
   "description": "Capmo is a construction management platform designed to facilitate task management operations.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

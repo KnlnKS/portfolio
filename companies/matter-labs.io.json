@@ -1,7 +1,8 @@
 {
   "name": "Matter Labs",
   "status": "active",
-  "description": "Matter Labs is scaling Ethereum with zero-knowledge proofs to accelerate public blockchain adoption.",
+  "description": "Matter Labs builds the technology that helps institutions and individuals control their digital assets. Explore Prividium, our platform for institutions.",
+  "describedBy": "matter-labs.io",
   "investors": [
     "a16z",
     "union-square-ventures"

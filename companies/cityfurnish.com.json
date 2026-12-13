@@ -2,6 +2,7 @@
   "name": "Cityfurnish",
   "status": "active",
   "description": "Cityfurnish - Commitment-free furniture rentals for a better you!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

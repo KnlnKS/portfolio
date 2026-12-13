@@ -1,7 +1,8 @@
 {
   "name": "dYdX",
   "status": "active",
-  "description": "dYdX is a leading decentralized exchange offering Perpetual, Margin, & Spot trading, as well as borrow / lend pools on Ethereum.",
+  "description": "Decentralized derivatives protocol that allows for the creation of entirely new asset classes",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "a16z",
     "bain-capital-ventures"

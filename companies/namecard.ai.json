@@ -2,6 +2,7 @@
   "name": "Namecard.ai",
   "status": "active",
   "description": "AI-powered business matchmaking",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

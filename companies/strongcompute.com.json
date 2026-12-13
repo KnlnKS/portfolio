@@ -2,6 +2,7 @@
   "name": "Strong Compute",
   "status": "active",
   "description": "10x-1000x faster compute for Neural Network training",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

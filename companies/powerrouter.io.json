@@ -2,6 +2,7 @@
   "name": "PowerRouter",
   "status": "active",
   "description": "PowerRouter helps sales teams with lead routing in Salesforce",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

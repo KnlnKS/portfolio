@@ -2,6 +2,7 @@
   "name": "Atlog",
   "status": "active",
   "description": "Outbound voice and text AI without a prompt",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

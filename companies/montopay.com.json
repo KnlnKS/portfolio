@@ -2,6 +2,7 @@
   "name": "Monto",
   "status": "active",
   "description": "Helping companies get paid from all customers' AP platforms.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

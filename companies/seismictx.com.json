@@ -1,7 +1,8 @@
 {
   "name": "Seismic Therapeutic",
   "status": "active",
-  "description": "Seismic Therapeutic is The Machine Learning Immunology Company; a biotechnology company integrating machine learning across the entire biologics discovery process to accelerate immunology drug development.",
+  "description": "Seismic Therapeutic is a biotechnology company advancing machine learning for immunology drug development.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer",

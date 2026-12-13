@@ -2,6 +2,7 @@
   "name": "FollowUpThen",
   "status": "active",
   "description": "FollowUpThen is an email-based personal assistant that sends you…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

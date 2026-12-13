@@ -1,7 +1,8 @@
 {
   "name": "Unlearn.AI",
   "status": "active",
-  "description": "Unlearn.AI is a biotech AI company that develops a digital twin service for clinical trials. Digital twins enhance healthcare by assessing health risks before a disease manifests its symptoms, according to some experts.",
+  "description": "Discover how Unlearn uses AI to create digital twins of clinical trial participants, streamlining clinical development and enabling confident decision-making.",
+  "describedBy": "unlearn.ai",
   "investors": [
     "insight-partners",
     "8vc",

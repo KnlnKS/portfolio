@@ -1,7 +1,8 @@
 {
   "name": "Yubi",
   "status": "active",
-  "description": "Yubi operates a notable multi-product credit marketplace in India and fulfilment platform by helping borrowers and lenders discover, execute, and monitor credit transactions seamlessly.",
+  "description": "Yubi (fka CredAvenue) is a fully integrated, unified digital platform that helps discover, trade, execute and fulfil debt solutions for investors.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners"

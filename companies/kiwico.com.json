@@ -2,6 +2,7 @@
   "name": "KiwiCo",
   "status": "active",
   "description": "A subscription box for projects with imaginative play and hands-on learning",
+  "describedBy": "felicis",
   "investors": [
     "felicis",
     "first-round"

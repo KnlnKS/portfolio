@@ -1,7 +1,8 @@
 {
   "name": "FWB",
   "status": "active",
-  "description": "FWB is a new kind of social network. Home to many subcultures, FWB exists as an ecosystem of symbiotic relationships, a decentralized creative studio, and a never-ending group chat.",
+  "description": "FWB is a members club for people building culture on the internet.",
+  "describedBy": "fwb.help",
   "investors": [
     "a16z"
   ],

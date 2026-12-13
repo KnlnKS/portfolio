@@ -2,6 +2,7 @@
   "name": "Panacea",
   "status": "active",
   "description": "Bringing therapies to patients faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

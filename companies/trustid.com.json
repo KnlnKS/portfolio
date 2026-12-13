@@ -2,6 +2,7 @@
   "name": "TRUSTID",
   "status": "acquired",
   "description": "Security for telephone commerce.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

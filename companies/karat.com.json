@@ -2,6 +2,7 @@
   "name": "Karat",
   "status": "active",
   "description": "Technical interviewing that is data-informed and human-driven.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

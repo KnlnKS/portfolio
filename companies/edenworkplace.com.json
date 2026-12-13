@@ -2,6 +2,7 @@
   "name": "Eden",
   "status": "acquired",
   "description": "Workplace software for people-centric companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

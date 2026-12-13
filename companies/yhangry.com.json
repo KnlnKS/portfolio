@@ -2,6 +2,7 @@
   "name": "yhangry",
   "status": "active",
   "description": "Marketplace for private chefs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

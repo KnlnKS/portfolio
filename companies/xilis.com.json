@@ -1,6 +1,7 @@
 {
   "name": "Xilis",
-  "description": "Xilis is a biotechnology company that develops technologies to guide precision therapy for cancer patients and accelerate drug discovery.",
+  "description": "Xilis is a biotechnology company that develops technologies to guide precision therapy for cancer patients and accelerate drug discovery. The company's platform enables diagnostics, drug screening, and scalable patient-derived models for drug discovery, enabling physicians and pharmaceutical companies to develop tailored treatments for patients by conducting drug screening.",
+  "describedBy": "8vc",
   "investors": [
     "8vc",
     "gv",

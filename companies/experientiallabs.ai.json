@@ -2,6 +2,7 @@
   "name": "Experiential Labs",
   "status": "active",
   "description": "Open source AI gateway that turns your traffic into better models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

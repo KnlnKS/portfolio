@@ -2,6 +2,7 @@
   "name": "Polemos Industries",
   "status": "active",
   "description": "AI-guided ballistic missiles, built for mass manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Jetty",
+  "description": "Jetty is the financial services company for real estate. Our products are designed to improve the financial lives of renters and their property managers.",
+  "describedBy": "jetty.com",
   "investors": [
     "ribbit-capital"
   ],

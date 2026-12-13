@@ -1,7 +1,8 @@
 {
   "name": "BitBoard",
   "status": "active",
-  "description": "AI agents for healthcare operations.",
+  "description": "BitBoard builds AI agents for healthcare operations.",
+  "describedBy": "bitboard.work",
   "investors": [
     "y-combinator"
   ],

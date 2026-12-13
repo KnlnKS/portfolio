@@ -2,6 +2,7 @@
   "name": "Curology",
   "status": "active",
   "description": "A full-service skincare company offering access to expert dermatologists and personalized treatment plans",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

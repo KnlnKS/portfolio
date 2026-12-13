@@ -2,6 +2,7 @@
   "name": "Mindset Health",
   "status": "active",
   "description": "Building AI therapeutics for physical health conditions like IBS.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

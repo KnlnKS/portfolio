@@ -1,7 +1,8 @@
 {
   "name": "Allium",
   "status": "active",
-  "description": "Allium provides onchain data infrastructure for every team, delivered to any destination at any latency. Query with SQL, get your API keys, or get data in your environment with datashares and streams.",
+  "description": "Allium is a fast and comprehensive blockchain data platform for enterprises.",
+  "describedBy": "amplify-partners",
   "investors": [
     "kleiner-perkins",
     "amplify-partners"

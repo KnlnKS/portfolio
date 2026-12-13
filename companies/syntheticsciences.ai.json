@@ -1,7 +1,8 @@
 {
   "name": "Synthetic Sciences",
   "status": "active",
-  "description": "Infrastructure for Autonomous Science",
+  "description": "Synthetic Sciences is an AI research lab building tools, evaluations, environments and labs to accelerate discovery in the empirical sciences.",
+  "describedBy": "syntheticsciences.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Metorial",
   "status": "active",
-  "description": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
+  "description": "One MCP URL behind your SSO. 1,000+ integrations, role-based tool access, audit logs and shared skills, in Claude, ChatGPT and Cursor. Open source.",
+  "describedBy": "metorial.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Predibase",
   "status": "acquired",
   "description": "Engineering platform for productionizing open-source AI.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

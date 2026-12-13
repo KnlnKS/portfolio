@@ -1,6 +1,7 @@
 {
   "name": "The Mobile First Company",
-  "description": "The Mobile-First Company builds smart, mobile-first software designed for small businesses that need simple, focused solutions to everyday challenges.",
+  "description": "The Mobile-First Company builds smart, mobile-first software designed for small businesses that need simple, focused solutions to everyday challenges. By prioritizing speed, precision, and ease of use, they’re empowering businesses to ditch outdated tools and make their mobile devices their primary business tool. Their mission is to create high-quality, targeted apps that connect seamlessly, making work faster and smoother across industries like retail and healthcare.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

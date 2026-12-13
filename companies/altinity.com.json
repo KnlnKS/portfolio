@@ -2,6 +2,7 @@
   "name": "Altinity",
   "status": "active",
   "description": "Software and service provider for ClickHouse – an open-source data warehouse",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Gumloop",
   "status": "active",
   "description": "The multiplayer AI agent builder. Let anyone build, IT controls access",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

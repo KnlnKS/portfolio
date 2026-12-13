@@ -2,6 +2,7 @@
   "name": "Swayable",
   "status": "active",
   "description": "Swayable predicts consumer opinion and the impact of content",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

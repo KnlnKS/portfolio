@@ -2,6 +2,7 @@
   "name": "Hubble",
   "status": "active",
   "description": "AI-native retrieval engine for medical records",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

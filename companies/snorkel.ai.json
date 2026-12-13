@@ -1,7 +1,8 @@
 {
   "name": "Snorkel AI",
   "status": "active",
-  "description": "Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI.",
+  "description": "Snorkel AI builds specialized training data, benchmarks, and evaluation environments that help frontier models and agents perform in high-stakes domains.",
+  "describedBy": "snorkel.ai",
   "investors": [
     "lightspeed",
     "insight-partners",

@@ -1,7 +1,8 @@
 {
   "name": "Vooma",
   "status": "active",
-  "description": "Automation platform for logistics",
+  "description": "AI agents for freight brokers that automate quoting and load building.",
+  "describedBy": "craft-ventures",
   "investors": [
     "index-ventures",
     "y-combinator",

@@ -2,6 +2,7 @@
   "name": "Operon",
   "status": "active",
   "description": "Agentic data layer for manufacturing & process industries.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "NeueHealth",
   "status": "public",
-  "description": "NeueHealth is a consumer focused health plan offering simple and affordable health insurance. NeueHealth (NEUE), fka Bright Health (BHG) went public in June 2021.",
+  "description": "Bright Health is a new, brighter approach to healthcare, built for individuals. One that is easy to manage, personalized, and more affordable, giving people the quality care they deserve.",
+  "describedBy": "redpoint",
   "investors": [
     "bessemer",
     "redpoint"

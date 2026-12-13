@@ -1,6 +1,7 @@
 {
   "name": "Fruitful",
   "description": "Fruitful is an app that offers personalized financial advice to users.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "8vc"

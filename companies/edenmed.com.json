@@ -2,6 +2,7 @@
   "name": "Eden",
   "status": "active",
   "description": "Eden is a MedTech agency that develops non-invasive health technology designed to democratize access to early cancer risk assessment.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "y-combinator"

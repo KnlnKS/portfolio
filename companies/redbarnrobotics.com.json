@@ -2,6 +2,7 @@
   "name": "Red Barn Robotics",
   "status": "active",
   "description": "A Roomba for weeds on a farm.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

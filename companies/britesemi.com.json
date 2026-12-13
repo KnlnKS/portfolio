@@ -1,6 +1,7 @@
 {
   "name": "Brite Semiconductor",
   "description": "Fabless semiconductor design and production services.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

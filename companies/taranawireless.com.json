@@ -1,6 +1,7 @@
 {
   "name": "Tarana Wireless",
-  "description": "Tarana Wireless™ has pioneered a carrier-class universal wireless transport solution that is a breakthrough innovation with deterministic True NLOS performance, ubiquitous coverage, multi-kilometer range,…",
+  "description": "Tarana Wireless™ has pioneered a carrier-class universal wireless transport solution that is a breakthrough innovation with deterministic True NLOS performance, ubiquitous coverage, multi-kilometer range, industry-leading spectral efficiency, unprecedented capacity and scalability, zero-touch operation, and considerably lower total cost of ownership. It has the flexibility to be deployed for a wide range of applications including small cell backhaul, last mile fiber extension, tactical mobile operations, and more. Visit www.TaranaWireless.com for additional information.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

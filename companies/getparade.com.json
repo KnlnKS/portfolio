@@ -2,6 +2,7 @@
   "name": "Parade",
   "status": "inactive",
   "description": "Launch your company without hiring a designer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

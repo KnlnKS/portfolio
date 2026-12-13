@@ -2,6 +2,7 @@
   "name": "VeriSIM Life",
   "status": "active",
   "description": "VeriSIM Life is building AI enabled biosimulation models.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Dingdong Maicai",
   "status": "active",
+  "description": "叮咚买菜作为优质生鲜新零售的代表，为用户提供手机下单、0元起送、最快29分钟送达的便利购物体验，就像用户身边的共享大冰箱——品类全面、即需即达、活鱼活虾也能送到家。",
+  "describedBy": "100.me",
   "investors": [
     "coatue"
   ],

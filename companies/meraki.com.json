@@ -1,7 +1,8 @@
 {
   "name": "Meraki",
   "status": "acquired",
-  "description": "Meraki offered a complete system of networking products, doing away with market fragmentation so companies could leverage quality network connections.",
+  "description": "Meraki offered a complete system of networking products, doing away with market fragmentation so companies could leverage quality network connections. Now part of Cisco, Meraki still provides routing and security solutions for home and enterprise networks through its hardware and cloud-based solutions.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ]

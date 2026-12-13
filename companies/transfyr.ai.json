@@ -1,7 +1,8 @@
 {
   "name": "Transfyr",
   "status": "active",
-  "description": "AI-enabled reproducibility infrastructure to unlock commercial distribution of scientific innovations",
+  "description": "Frontier science at the speed of software, unconstrained by context",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "lux-capital"

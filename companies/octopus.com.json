@@ -1,7 +1,8 @@
 {
   "name": "Octopus Deploy",
   "status": "active",
-  "description": "Octopus Deploy sets the standard for deployment automation for DevOps. We help software teams deploy freely – when and where they need, in a routine way.",
+  "description": "Founded in 2012, Octopus Deploy has enabled thousands of companies to automate software deployments and complete their Continuous Delivery pipeline. Octopus Deploy provides best-in-class release management, deployment automation, and ops automation in a friendly platform. With the broadest range of supported application types and deployment targets, from on-premises to cloud-native and PaaS, Octopus is ideal for automating even the most complex deployments. Enterprises use Octopus Deploy to create consistency, meet compliance objectives, and tame complexity across thousands of projects.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

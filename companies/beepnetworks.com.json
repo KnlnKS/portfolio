@@ -2,6 +2,7 @@
   "name": "Beep",
   "status": "inactive",
   "description": "Cellular networks for IoT.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

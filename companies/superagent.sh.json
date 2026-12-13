@@ -2,6 +2,7 @@
   "name": "Superagent",
   "status": "active",
   "description": "Defend your software from attacks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

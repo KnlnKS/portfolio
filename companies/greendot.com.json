@@ -1,7 +1,8 @@
 {
   "name": "Green Dot",
   "status": "public",
-  "description": "Green Dot is a financial technology and bank holding company.",
+  "description": "Discover Green Dot's Cash Back Bank Account which offers the richest debit card with cash back, free cash deposits, and free ATM withdrawals!",
+  "describedBy": "greendot.com",
   "investors": [
     "sequoia"
   ],

@@ -2,6 +2,7 @@
   "name": "Corveus Medical",
   "status": "active",
   "description": "Catheter-based solution to treat chronic heart failure.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Deci AI",
+  "description": "NVIDIA invents the GPU and drives advances in AI, HPC, gaming, creative design, autonomous vehicles, and robotics.",
+  "describedBy": "deci.ai",
   "investors": [
     "insight-partners"
   ],

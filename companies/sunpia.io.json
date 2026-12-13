@@ -2,6 +2,7 @@
   "name": "Sunpia",
   "status": "active",
   "description": "Deploy serverless without rewriting code",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

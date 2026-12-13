@@ -1,7 +1,8 @@
 {
   "name": "Facio",
   "status": "active",
-  "description": "Salary advance to employees in Brazil.",
+  "description": "Contrate o Crédito Fácil e pague de volta quando receber",
+  "describedBy": "facio.com.br",
   "investors": [
     "y-combinator"
   ],

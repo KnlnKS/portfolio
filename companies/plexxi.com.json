@@ -1,7 +1,8 @@
 {
   "name": "Plexxi",
   "status": "acquired",
-  "description": "Plexxi was founded by networking pros who have the perspective that comes with experience to get at the root of what’s wrong with today’s complex, inefficient costly data center networks, and tackle it head-on.",
+  "description": "Plexxi was founded by networking pros who have the perspective that comes with experience to get at the root of what’s wrong with today’s complex, inefficient costly data center networks, and tackle it head-on. The company offers the first and only affinity-driven networking solution, specifically built for the fluid and dynamic nature of today’s data center computing needs. Company was acquired by Hewlett Packard in 2018.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "gv"

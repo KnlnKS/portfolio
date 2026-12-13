@@ -2,6 +2,7 @@
   "name": "Unify",
   "status": "active",
   "description": "Models that keep learning",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

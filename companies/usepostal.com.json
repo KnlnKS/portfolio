@@ -2,6 +2,7 @@
   "name": "Postal",
   "status": "active",
   "description": "An AI native virtual address & mailroom for businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

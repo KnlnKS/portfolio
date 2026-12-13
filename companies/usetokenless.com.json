@@ -2,6 +2,7 @@
   "name": "Tokenless",
   "status": "active",
   "description": "We find flaws in RL environments and evals and help you fix them.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Statsig",
   "status": "acquired",
-  "description": "Statsig powers A/B tests and experiments for web and mobile applications, automatically optimize app experiences with zero effort, and give a comprehensive view of what’s driving impact.",
+  "description": "Empowering teams to build smarter, faster, and more user-centric products through real-time, AI-powered experimentation.",
+  "describedBy": "iconiq",
   "investors": [
     "sequoia",
     "iconiq"

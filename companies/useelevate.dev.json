@@ -2,6 +2,7 @@
   "name": "Elevate",
   "status": "active",
   "description": "Automated AI data integrations for roll-ups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "south-park-commons"

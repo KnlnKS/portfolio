@@ -1,7 +1,8 @@
 {
   "name": "Agave",
   "status": "active",
-  "description": "Applied AI for Construction",
+  "description": "API to access data across all construction systems",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

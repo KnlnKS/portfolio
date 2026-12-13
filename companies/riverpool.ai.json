@@ -1,6 +1,7 @@
 {
   "name": "RiverPool",
-  "description": "RiverPool is building the next generation of AI-powered data infrastructure, helping organizations reimagine how they interact with their data warehouses.",
+  "description": "RiverPool is building the next generation of AI-powered data infrastructure, helping organizations reimagine how they interact with their data warehouses. Our platform combines modern data architectures, AI, and agentic workflows to enable teams to unlock business value from their data faster and more effectively.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Origin",
   "status": "active",
-  "description": "Origin is a technology company enabling organizations to compound and secure their intelligence. Most companies' AI gets smarter for their vendor, not for them – every prompt teaches someone else's model.",
+  "description": "Monitor the agents working across your organization. Follow their actions and investigate unexpected behavior in the traces they leave.",
+  "describedBy": "originhq.com",
   "investors": [
     "sequoia",
     "insight-partners"

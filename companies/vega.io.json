@@ -2,6 +2,7 @@
   "name": "Vega Security",
   "status": "active",
   "description": "Cybersecurity services for cyberattack detection",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "redpoint"

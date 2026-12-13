@@ -2,6 +2,7 @@
   "name": "BlindPay",
   "status": "active",
   "description": "Stablecoin API for global payments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

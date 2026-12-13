@@ -1,6 +1,7 @@
 {
   "name": "Fieldworks AI",
-  "description": "AI-native construction management",
+  "description": "PMO services for everyone building factories in America. First-principles construction management and AI-native software from the team behind Giga Texas.",
+  "describedBy": "fieldworks.ai",
   "investors": [
     "south-park-commons"
   ],

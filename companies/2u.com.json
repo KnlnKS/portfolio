@@ -1,7 +1,8 @@
 {
   "name": "2U",
   "status": "public",
-  "description": "2U is a SaaS platform that provides schools with the comprehensive operating infrastructure. In March 2014, 2U went public (NASDAQ: TWOU).",
+  "description": "2U is a cloud based platform that helps universities power digital and in-person educational offerings and provides comprehensive operating infrastructure.",
+  "describedBy": "redpoint",
   "investors": [
     "bessemer",
     "redpoint"

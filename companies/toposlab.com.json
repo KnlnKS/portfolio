@@ -1,7 +1,8 @@
 {
   "name": "Topos",
   "status": "active",
-  "description": "Unleashing Swarms",
+  "description": "Swarmageddon is an applied AI lab building agent swarms to formalize problems and verify reasoning beyond mathematics.",
+  "describedBy": "toposlab.com",
   "investors": [
     "y-combinator"
   ],

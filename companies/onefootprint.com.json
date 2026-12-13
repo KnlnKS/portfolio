@@ -1,5 +1,7 @@
 {
   "name": "Footprint",
+  "description": "The agentic platform that learns your compliance program and runs it end-to-end.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

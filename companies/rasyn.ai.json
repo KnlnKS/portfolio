@@ -1,7 +1,8 @@
 {
   "name": "Rasyn",
   "status": "active",
-  "description": "Making chemicals 100,000x faster",
+  "description": "The world runs on chemistry. Rasyn is a research lab building the data, tools and evaluations that teach AI to understand it.",
+  "describedBy": "rasyn.ai",
   "investors": [
     "y-combinator"
   ],

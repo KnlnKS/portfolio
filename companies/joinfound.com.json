@@ -1,7 +1,8 @@
 {
   "name": "Found",
   "status": "active",
-  "description": "Found is one of the largest telehealth weight care providers in the U.S. having conducted close to 1M clinical consults.",
+  "description": "A digital-first integrated weight care management company",
+  "describedBy": "ivp",
   "investors": [
     "gv",
     "ivp"

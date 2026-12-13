@@ -1,7 +1,8 @@
 {
   "name": "7cups",
   "status": "active",
-  "description": "7 Cups is an emotional support service that matches up people that…",
+  "description": "Whether you’re looking for a therapist or just someone to talk to right now during some difficult times, 7 Cups is for you. Start for free today.",
+  "describedBy": "7cups.com",
   "investors": [
     "y-combinator"
   ],

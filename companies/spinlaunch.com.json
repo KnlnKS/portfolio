@@ -1,7 +1,8 @@
 {
   "name": "SpinLaunch",
   "status": "active",
-  "description": "Meridian Space has developed a fundamentally new model for sovereign space infrastructure.",
+  "description": "SpinLaunch is building mass accelerator infrastructure for the lunar economy, moving payloads from the Moon to orbit and beyond without rockets.",
+  "describedBy": "spinlaunch.com",
   "investors": [
     "gv",
     "kleiner-perkins"

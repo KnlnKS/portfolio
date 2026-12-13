@@ -2,6 +2,7 @@
   "name": "Simplex",
   "status": "active",
   "description": "AI agents to enroll providers with payors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

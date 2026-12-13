@@ -2,6 +2,7 @@
   "name": "ANSR",
   "status": "active",
   "description": "Global Capability Center (GCC) establishment and management",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

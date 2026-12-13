@@ -1,6 +1,7 @@
 {
   "name": "Dgraph Labs",
-  "description": "Distributed, low-latency, high-throughput graph database",
+  "description": "Not everything can fit in rows and columns. Dgraph is the fast, transactional, and native GraphQL database.",
+  "describedBy": "redpoint",
   "investors": [
     "bain-capital-ventures",
     "redpoint"

@@ -1,6 +1,8 @@
 {
   "name": "StormForge",
   "status": "active",
+  "description": "StormForge by CloudBolt automates Kubernetes optimization: cutting costs up to 80% without sacrificing performance.",
+  "describedBy": "stormforge.io",
   "investors": [
     "insight-partners"
   ],

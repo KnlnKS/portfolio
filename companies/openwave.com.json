@@ -2,6 +2,7 @@
   "name": "Phone.com",
   "status": "public",
   "description": "Mobile Internet Software Platform. IPO, 1999.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

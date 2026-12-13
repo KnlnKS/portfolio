@@ -1,7 +1,8 @@
 {
   "name": "AirGarage",
   "status": "active",
-  "description": "AirGarage is the 21st century parking operator. We handle everything it takes to run your parking asset. We are a full stack parking operator that helps real estate owners monetize their parking assets.",
+  "description": "AirGarage provides full-service parking management for property owners, streamlining operations and maximizing revenue. Get a free parking analysis today.",
+  "describedBy": "airgarage.com",
   "investors": [
     "a16z"
   ],

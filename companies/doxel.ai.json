@@ -1,7 +1,8 @@
 {
   "name": "Doxel",
   "status": "active",
-  "description": "<b>What we do</b><br><br> Human error in construction costs the world about $3 Trillion/yr and is largely responsible for over 50% of construction projects running over schedule.",
+  "description": "Automated construction progress tracking brings actionable insights to executives and makes the job easier for the field.",
+  "describedBy": "doxel.ai",
   "investors": [
     "a16z",
     "insight-partners"

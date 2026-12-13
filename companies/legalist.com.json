@@ -1,7 +1,8 @@
 {
   "name": "Legalist",
   "status": "active",
-  "description": "Legal investment firm",
+  "description": "Legalist is a $2B tech-enabled alternative asset manager investing in litigation finance, government receivables, and special situations.",
+  "describedBy": "legalist.com",
   "investors": [
     "y-combinator"
   ],

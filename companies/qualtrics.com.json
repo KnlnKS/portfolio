@@ -1,7 +1,8 @@
 {
   "name": "Qualtrics",
   "status": "acquired",
-  "description": "Qualtrics is a single system of record for all experience data.",
+  "description": "Simulate customer and employee experiences before they happen, predict what comes next, and take intelligent action that drives better outcomes.",
+  "describedBy": "qualtrics.com",
   "investors": [
     "sequoia",
     "insight-partners",

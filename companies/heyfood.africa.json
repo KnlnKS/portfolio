@@ -2,6 +2,7 @@
   "name": "Heyfood",
   "status": "active",
   "description": "Doordash for Africa",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

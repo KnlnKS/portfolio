@@ -1,7 +1,8 @@
 {
   "name": "Matik",
   "status": "active",
-  "description": "Matik provides an online platform that generates personalized customer presentations in minutes. The platform automatically generates native Google Slide or PowerPoint presentations with customized data inputs.",
+  "description": "Matik enables companies to personalize data-driven content in minutes, adding tailored numbers, tables, and charts directly into decks and PDFs.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures"

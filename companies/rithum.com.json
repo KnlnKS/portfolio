@@ -1,7 +1,8 @@
 {
   "name": "Rithum",
   "status": "active",
-  "description": "Rithum is a global commerce platform formed by the merger of CommerceHub, ChannelAdvisor, and Dsco, serving over 40,000 brands, retailers, and suppliers to manage the entire e-commerce lifecycle.",
+  "description": "Rithum is the connected commerce operations platform helping brands and retailers list, fulfill, and optimize products across every channel.",
+  "describedBy": "rithum.com",
   "investors": [
     "insight-partners"
   ],

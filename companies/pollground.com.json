@@ -2,6 +2,7 @@
   "name": "Pollground",
   "status": "inactive",
   "description": "Online polls.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

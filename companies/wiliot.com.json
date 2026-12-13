@@ -2,6 +2,7 @@
   "name": "Wiliot",
   "status": "active",
   "description": "Battery-free Bluetooth technology for the IoT market.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

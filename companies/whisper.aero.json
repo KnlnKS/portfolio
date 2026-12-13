@@ -1,6 +1,7 @@
 {
   "name": "Whisper Aero",
   "description": "Whisper Aero makes next-generation components for drones and aircrafts, allowing them to operate more cleanly, efficiently, and quietly than ever before.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "lux-capital"

@@ -2,6 +2,7 @@
   "name": "Quizlet",
   "status": "active",
   "description": "Quizlet builds simple tools that let you study anything, anywhere",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

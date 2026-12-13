@@ -2,6 +2,7 @@
   "name": "Milliray",
   "status": "active",
   "description": "Technology to detect and track small drones",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Radiant Security",
-  "description": "Radiant Security is a SecOps solution that empowers security operations centers (SOCs) to leverage AI to streamline and automate their day-to-day workflows.",
+  "description": "Radiant is now owned by Cribl. For more information, visit: https://cribl.io/products/detect/",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

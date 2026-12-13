@@ -1,6 +1,7 @@
 {
   "name": "Wheelocity",
-  "description": "Wheelocity is solving for fresh-commerce in India, starting with fruits & vegetables.",
+  "description": "Wheelocity is solving for fresh-commerce in India, starting with fruits & vegetables. The company began by building B2B supply chain from farm to dark stores for customers such as Zomato Hyperpure, Swiggy Instamart, Blinkit, and others. It is now leveraging its network to build out a B2B2C network for Bharat.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

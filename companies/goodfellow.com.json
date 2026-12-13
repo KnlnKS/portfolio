@@ -1,7 +1,8 @@
 {
   "name": "Goodfellow",
   "status": "active",
-  "description": "Goodfellow is a United Kingdom-based advanced materials supplier headquartered in Huntingdon, Cambridgeshire.",
+  "description": "Goodfellow supplies a comprehensive range of highly specialized materials (metals, alloys, ceramics, polymers, compounds, and composites) and related contract manufacturing and laboratory testing services to research and industrial markets.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

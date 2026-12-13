@@ -1,7 +1,8 @@
 {
   "name": "Synctera",
   "status": "active",
-  "description": "Synctera is a partnership banking marketplace connecting community banks with FinTech platforms.",
+  "description": "Synctera is a partnership banking marketplace connecting community banks with FinTech platforms. The platform reduces risk, ensures compliance and speeds launches to market for FinTechs and banks alike, Synctera creates meaningful connections between community banks seeking more customers and FinTech platforms that need a licensed partner to operate in the US. Launched in 2020, the company was co-founded by CEO Peter Hazlehurst, former head of Uber Money, head of Google Wallet and CPO at Yodlee, as well as CTO, Kris Hansen and Head of Product, Dominik Weisserth.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

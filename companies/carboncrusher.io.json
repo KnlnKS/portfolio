@@ -2,6 +2,7 @@
   "name": "Carbon Crusher",
   "status": "active",
   "description": "We make carbon negative roads",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

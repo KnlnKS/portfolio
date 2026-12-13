@@ -1,7 +1,8 @@
 {
   "name": "Vectra",
   "status": "active",
-  "description": "Vectra AI develops an AI-driven integrated attack signal for threat detection and response. It empowers hybrid and multi-cloud enterprises to see and stop advanced attacks before they become breaches.",
+  "description": "AI-powered threat detection and response cybersecurity platform",
+  "describedBy": "accel",
   "investors": [
     "khosla-ventures",
     "accel"

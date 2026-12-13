@@ -2,6 +2,7 @@
   "name": "Rhumbix",
   "status": "acquired",
   "description": "Mobile tools designed for the blue-collar workforce.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

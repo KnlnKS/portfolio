@@ -2,6 +2,7 @@
   "name": "Matano",
   "status": "active",
   "description": "Cloud Native SIEM (alternative to Splunk/Elastic)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

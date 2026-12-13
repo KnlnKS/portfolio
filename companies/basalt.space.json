@@ -1,7 +1,8 @@
 {
   "name": "Basalt",
   "status": "active",
-  "description": "Constellations as a Service",
+  "description": "Constellations-as-a-Service. Browse Basalt's tailored satellite platforms — Observer and Lantern.",
+  "describedBy": "basalt.space",
   "investors": [
     "y-combinator"
   ],

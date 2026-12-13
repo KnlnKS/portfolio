@@ -1,6 +1,7 @@
 {
   "name": "Autoscience",
-  "description": "Autoscience merges science and tech to automate vehicles, improving safety, efficiency, and performance. It integrates AI, robotics, and materials science to transform transportation.",
+  "description": "Autoscience builds AI systems that train state-of-the-art models for frontier and applied AI labs.",
+  "describedBy": "autoscience.ai",
   "investors": [
     "general-catalyst"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Ridepanda",
   "description": "Ridepanda is an online e-ride shop that offers electric vehicles with maintenance support and theft protection.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

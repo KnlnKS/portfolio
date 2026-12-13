@@ -1,7 +1,8 @@
 {
   "name": "Code Metal",
   "status": "active",
-  "description": "Code Metal provides verifiable code translation and optimization of AI-driven and legacy code across any development environment.",
+  "description": "AI developer tools for edge environments",
+  "describedBy": "accel",
   "investors": [
     "salesforce-ventures",
     "accel"

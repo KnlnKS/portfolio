@@ -1,5 +1,7 @@
 {
   "name": "Hoop",
+  "description": "The AI powered to-do list that writes itself.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

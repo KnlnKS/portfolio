@@ -1,7 +1,8 @@
 {
   "name": "Blitzy",
   "status": "active",
-  "description": "Meet Blitzy, the only autonomous code generation platform with infinite code context, purpose-built for large, complex enterprise-scale codebases.",
+  "description": "Blitzy is an autonomous software development platform for the enterprise.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

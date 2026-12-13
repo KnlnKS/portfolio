@@ -2,6 +2,7 @@
   "name": "Blixo",
   "status": "active",
   "description": "Accounts receivable automation to help companies get paid faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

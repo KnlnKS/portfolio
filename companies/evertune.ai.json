@@ -1,7 +1,8 @@
 {
   "name": "Evertune",
   "status": "active",
-  "description": "AI marketing platform for brands",
+  "description": "From earned mentions to paid retargeting, Evertune powers every step in one platform.",
+  "describedBy": "evertune.ai",
   "investors": [
     "felicis"
   ],

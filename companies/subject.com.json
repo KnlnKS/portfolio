@@ -1,6 +1,7 @@
 {
   "name": "Subject",
-  "description": "We empower districts with accredited middle and high school original credit, credit recovery, and multilingual courses that meet the needs of today’s learners and educators.",
+  "description": "Empower students with engaging, video-first curriculum from Subject.com for better outcomes in K-12 education. Increase graduation rates and student success.",
+  "describedBy": "subject.com",
   "investors": [
     "kleiner-perkins"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Safe Superintelligence",
   "status": "active",
-  "description": "The world’s first straight-shot SSI lab, with one goal and one product: a safe superintelligence.",
+  "description": "Safe Superintelligence (SSI) is an AI research lab working to build superintelligent AI, with safety and capabilities developed together from the outset.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z"

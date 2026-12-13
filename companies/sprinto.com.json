@@ -2,6 +2,7 @@
   "name": "Sprinto",
   "status": "active",
   "description": "Security assessment software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

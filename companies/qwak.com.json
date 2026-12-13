@@ -1,7 +1,8 @@
 {
   "name": "Qwak",
   "status": "acquired",
-  "description": "Qwak is an end-to-end production machine learning (ML) platform that reduces the friction between the ML research and the production phases. JFrog announced to acquire Qwak in June 2024.",
+  "description": "All you need to deliver production AI applications at speed, from the beginning to high-scale. Build, deploy, manage and monitor GenAI and LLMs to ML.",
+  "describedBy": "qwak.com",
   "investors": [
     "bessemer"
   ]

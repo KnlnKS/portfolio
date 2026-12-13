@@ -1,7 +1,8 @@
 {
   "name": "Forage",
   "status": "acquired",
-  "description": "Forage delivers skill-building experiences for students through virtual work experience courses, developed in partnership with high-caliber companies, including: JPMorgan Chase & Co., Microsoft, Accenture, General…",
+  "description": "Online job simulations for companies to train, and then hire, students",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Pit.AI",
   "status": "inactive",
   "description": "Solving intelligence for investment management.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

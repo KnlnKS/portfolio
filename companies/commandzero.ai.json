@@ -1,7 +1,8 @@
 {
   "name": "Command Zero",
   "status": "active",
-  "description": "Command Zero is an autonomous and AI-assisted cyber investigation platform that transforms security operations in complex enterprise environments.",
+  "description": "AI SOC platform with autonomous and AI-assisted investigation modes. Run the full Tier-1 to Tier-3 lifecycle across identity, endpoint, cloud, and SaaS.",
+  "describedBy": "commandzero.ai",
   "investors": [
     "a16z",
     "insight-partners"

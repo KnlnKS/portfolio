@@ -1,7 +1,8 @@
 {
   "name": "Plutto",
   "status": "active",
-  "description": "Supply-chain risk management and compliance platform for Latin…",
+  "description": "Plataforma de gestión de riesgo de terceros para empresas B2B en LATAM: evaluación de proveedores, debida diligencia y compliance con fuentes oficiales.",
+  "describedBy": "getplutto.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Amazon",
   "description": "Earth’s most customer-centric company",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

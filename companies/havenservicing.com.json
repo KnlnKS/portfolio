@@ -2,6 +2,7 @@
   "name": "Haven",
   "status": "active",
   "description": "Homeownership reimagined for the 21st century.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

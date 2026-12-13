@@ -2,6 +2,7 @@
   "name": "Combinely",
   "status": "active",
   "description": "AI Coworker for Accountants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

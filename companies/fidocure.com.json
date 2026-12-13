@@ -2,6 +2,7 @@
   "name": "FidoCure",
   "status": "active",
   "description": "Precision medicine for dogs and humans who love them",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

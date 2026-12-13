@@ -2,6 +2,7 @@
   "name": "Agrostar",
   "status": "active",
   "description": "eCommerce platform for agricultural products",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

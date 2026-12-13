@@ -2,6 +2,7 @@
   "name": "CodeCrafters",
   "status": "active",
   "description": "Programming courses for experienced engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

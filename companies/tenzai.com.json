@@ -1,7 +1,8 @@
 {
   "name": "Tenzai",
   "status": "active",
-  "description": "Tenzai is an AI-native cybersecurity company building cutting-edge AI hackers to ensure enterprises deliver unbreakable code.",
+  "description": "Tenzai is pioneering AI-driven offensive security by automating the discovery and exploitation of software vulnerabilities.",
+  "describedBy": "battery-ventures",
   "investors": [
     "lux-capital",
     "battery-ventures",

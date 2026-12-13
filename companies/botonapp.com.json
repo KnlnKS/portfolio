@@ -2,6 +2,7 @@
   "name": "Boton",
   "status": "active",
   "description": "Accounting software with an AI agent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

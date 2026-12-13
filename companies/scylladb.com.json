@@ -2,6 +2,7 @@
   "name": "ScyllaDB",
   "status": "active",
   "description": "ScyllaDB is a high performance NoSQL database compatible with Apache Cassandra.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

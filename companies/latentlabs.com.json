@@ -1,6 +1,7 @@
 {
   "name": "Latent Labs",
-  "description": "Latent Labs is making biology programmable to transform health and sustainability for the benefit of all. We are a frontier AI lab building foundational models that capture the fundamentals of biology.",
+  "description": "Founded by a key architect of DeepMind's Nobel Prize-winning AlphaFold2, Latent Labs builds AI foundation models that make biology programmable through de novo protein design.",
+  "describedBy": "radical-ventures",
   "investors": [
     "nventures",
     "radical-ventures"

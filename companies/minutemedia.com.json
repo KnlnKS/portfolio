@@ -1,7 +1,8 @@
 {
   "name": "Minute Media",
   "status": "active",
-  "description": "Minute is a global technology and content company built for the future of sports consumption.",
+  "description": "Minute Media is a sports media and technology company, powered by authentic and socially driven content. They develop products that enable fans to create, publish, share and distribute sports content around the world.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

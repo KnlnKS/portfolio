@@ -2,6 +2,7 @@
   "name": "QUIK",
   "status": "active",
   "description": "Building the operating system for business in LATAM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

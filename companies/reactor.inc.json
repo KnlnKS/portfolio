@@ -1,7 +1,8 @@
 {
   "name": "Reactor",
   "status": "active",
-  "description": "Reactor is the developer platform for real-time AI video models.",
+  "description": "Reactor is building the developer platform for real-time world models.",
+  "describedBy": "amplify-partners",
   "investors": [
     "lightspeed",
     "nventures",

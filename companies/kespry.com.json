@@ -1,7 +1,8 @@
 {
   "name": "Kespry",
   "status": "acquired",
-  "description": "Kespry is the leading aerial intelligence platform provider that is transforming how organizations capture, analyze and share business insights.",
+  "description": "Kespry’s drone-based aerial intelligence platform enables enterprises to transform how they capture, analyze and share insights about their business, providing the information needed to accelerate their operations. Purpose-built for industrial use, Kespry’s platform delivers the data needed to close claims faster, measure stockpiles, survey mines more accurately, and operate earthworks projects more efficiently, all while",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures"

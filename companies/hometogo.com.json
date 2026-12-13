@@ -1,7 +1,8 @@
 {
   "name": "HomeToGo",
   "status": "active",
-  "description": "HomeToGo has the world's largest selection of vacation rentals, listing millions of offers from thousands of trusted partners, including Airbnb, Booking.com, Vrbo, and TripAdvisor.",
+  "description": "Find your dream vacation rental on HomeToGo. We list millions of cabins, condos, houses, and other vacation rentals around the world so you save up to 40%!",
+  "describedBy": "hometogo.com",
   "investors": [
     "insight-partners"
   ],

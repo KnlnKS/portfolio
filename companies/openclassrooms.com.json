@@ -1,7 +1,8 @@
 {
   "name": "OpenClassrooms",
   "status": "active",
-  "description": "OpenClassrooms is a global online education to employment platform, on a mission to make quality education and career advancement accessible to all.",
+  "description": "OpenClassrooms is a global online education to employment platform, on a mission to make quality education and career advancement accessible to all. OpenClassrooms offers a combination of top-quality online coursework with individual mentorships, project-based work, career counseling, and a job guarantee for degree-track students. The OpenClassrooms online platform makes top-quality training programs and talent sourcing",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

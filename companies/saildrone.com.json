@@ -1,6 +1,7 @@
 {
   "name": "Saildrone",
   "description": "Saildrone collects valuable ocean data using a fleet of unmanned, autonomous sailing drones.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "bond"

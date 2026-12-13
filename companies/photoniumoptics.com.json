@@ -2,6 +2,7 @@
   "name": "Photonium",
   "status": "active",
   "description": "AI-Powered Optical Consulting & Software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

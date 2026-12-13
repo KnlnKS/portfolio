@@ -2,6 +2,7 @@
   "name": "Mendelia",
   "status": "active",
   "description": "AI-powered back office employees for surgical practices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Appirio",
   "status": "acquired",
-  "description": "Appirio is a global services company that helps customers create next-generation Worker & Customer Experiences using the latest cloud technologies.",
+  "description": "Appirio is a global services company that helps customers create next-generation Worker & Customer Experiences using the latest cloud technologies. Our free-thinking consultants deliver unmatched customer value by creating actionable strategies that deliver results quickly and help organizations adapt to a new experience-driven era. We do this by harnessing the power of one of the",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ]

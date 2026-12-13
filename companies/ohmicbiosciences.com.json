@@ -2,6 +2,7 @@
   "name": "Ohmic Biosciences",
   "status": "active",
   "description": "Genetically engineering plants for disease resistance.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

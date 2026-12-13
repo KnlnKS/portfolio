@@ -1,6 +1,8 @@
 {
   "name": "Our Next Energy",
   "status": "active",
+  "description": "ONE is a Michigan-based energy storage company focused on engineering batteries that accelerate U.S. domestic manufacturing and energy resilience.",
+  "describedBy": "one.ai",
   "investors": [
     "coatue"
   ],

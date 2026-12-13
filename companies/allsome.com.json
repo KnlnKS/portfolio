@@ -2,6 +2,7 @@
   "name": "AllSome Fulfillment",
   "status": "active",
   "description": "Fulfillment platform to build Southeast Asia e-commerce operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

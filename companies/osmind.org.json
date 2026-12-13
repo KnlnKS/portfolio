@@ -1,7 +1,8 @@
 {
   "name": "Osmind",
   "status": "active",
-  "description": "Osmind is a San Francisco–based public benefit corporation led by scientists, technologists, and psychiatrists to advance new evidence-based medicine that helps people living with moderate to severe mental health…",
+  "description": "Platform for breakthrough mental health research and treatment",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

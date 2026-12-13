@@ -1,7 +1,8 @@
 {
   "name": "Zelis",
   "status": "active",
-  "description": "Modernizing the healthcare financial experience by optimizing every step of the payments cycle.",
+  "description": "Provider of healthcare technology solutions that bridge the gaps and align interests across payers, providers, and healthcare consumers.",
+  "describedBy": "norwest",
   "investors": [
     "bain-capital-ventures",
     "norwest"

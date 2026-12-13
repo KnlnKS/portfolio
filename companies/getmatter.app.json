@@ -1,7 +1,8 @@
 {
   "name": "Matter",
   "status": "active",
-  "description": "Building the future of reading",
+  "description": "Save articles, newsletters, PDFs and podcasts to one place. Read them in careful type or listen in a natural voice. Free for unlimited saves.",
+  "describedBy": "getmatter.app",
   "investors": [
     "y-combinator",
     "gv"

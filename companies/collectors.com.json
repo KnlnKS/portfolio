@@ -1,6 +1,7 @@
 {
   "name": "Collectors",
-  "description": "Collectors provides a solution for collectible authentication and management.",
+  "description": "The infrastructure that powers trust, security, and opportunity in collectibles.",
+  "describedBy": "collectors.com",
   "investors": [
     "thrive-capital"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Keen Technologies",
   "description": "Keen Technologies is John Carmack’s AGI effort.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

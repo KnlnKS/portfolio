@@ -2,6 +2,7 @@
   "name": "Zencoder",
   "status": "acquired",
   "description": "Video Encoding API, Open source video player (video.js)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

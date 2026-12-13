@@ -1,6 +1,7 @@
 {
   "name": "Restate",
   "description": "Restate is the simplest way to build resilient applications.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

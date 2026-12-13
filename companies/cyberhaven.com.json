@@ -1,6 +1,7 @@
 {
   "name": "Cyberhaven",
   "description": "Cyberhaven is data protection made simple, accurate, and comprehensive.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

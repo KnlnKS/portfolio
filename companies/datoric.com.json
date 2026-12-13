@@ -2,6 +2,7 @@
   "name": "Datoric",
   "status": "active",
   "description": "The training data R&D engine for physical AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

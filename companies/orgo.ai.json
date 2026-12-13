@@ -1,7 +1,8 @@
 {
   "name": "Orgo",
   "status": "active",
-  "description": "Computers for Agents",
+  "description": "Secure, always-on Linux, Windows and Mac computers for AI agents. Give each agent its own desktop. Used by 1,000+ teams.",
+  "describedBy": "orgo.ai",
   "investors": [
     "y-combinator"
   ],

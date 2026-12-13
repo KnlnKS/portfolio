@@ -1,7 +1,8 @@
 {
   "name": "Redox",
   "status": "active",
-  "description": "Redox accelerates the development and distribution of healthcare software solutions with a full-service integration platform to securely and efficiently exchange data.",
+  "description": "Healthcare organizations use Redox to connect once and exchange data anywhere.",
+  "describedBy": "redoxengine.com",
   "investors": [
     "battery-ventures"
   ],

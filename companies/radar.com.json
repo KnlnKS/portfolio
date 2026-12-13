@@ -1,7 +1,8 @@
 {
   "name": "Radar Labs",
   "status": "active",
-  "description": "Radar is a location data infrastructure platform that helps growth and product teams to build location-aware app experiences. It provides a location platform for mobile applications.",
+  "description": "Radar helps teams fight fraud, optimize operations, and engage customers, powered by the most accurate, real-time location and device signals.",
+  "describedBy": "radar.com",
   "investors": [
     "insight-partners",
     "accel"

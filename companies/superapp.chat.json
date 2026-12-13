@@ -2,6 +2,7 @@
   "name": "SuperApp",
   "status": "active",
   "description": "The AI collaboration super app.",
+  "describedBy": "greylock",
   "investors": [
     "a16z",
     "greylock"

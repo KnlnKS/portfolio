@@ -2,6 +2,7 @@
   "name": "Woz",
   "status": "acquired",
   "description": "Claude Code plugin that reduces token consumption and cost by 50%",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

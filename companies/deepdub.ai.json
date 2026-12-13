@@ -1,7 +1,8 @@
 {
   "name": "deepdub",
   "status": "active",
-  "description": "Deepdub provides an AI-based dubbing service for entertainment content, using AI algorithms and deep learning.",
+  "description": "Scale up dubbing for your productions faster and more cost-efficiently than ever with the end-to-end localization platform made for voice production.",
+  "describedBy": "deepdub.ai",
   "investors": [
     "insight-partners"
   ],

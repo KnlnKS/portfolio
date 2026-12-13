@@ -2,6 +2,7 @@
   "name": "Brightmail",
   "status": "acquired",
   "description": "Email security and anti-spam solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

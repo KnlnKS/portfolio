@@ -1,5 +1,7 @@
 {
   "name": "shunra",
+  "description": "Shunra's solutions empower organizations to address service level and performance concerns before rollout. The Shunra VE solution creates an exact replica of the production network environment, enabling IT professionals to safely develop, test and experiment with applications and infrastructure before deployment, and effectively plan for growth and change. Tailored for networking, performance and testing professionals, and software developers, Shunra VE facilitates collaboration across IT disciplines so IT organizations can quickly and more efficiently uncover and resolve problems before they impact the business. Over 1,500 leading enterprises and technology vendors worldwide are using Shunra's award-winning solutions including 3M, Boeing, Cisco, Dow Chemical, EMC, FedEx, General Electric, General Motors, JPMorgan Chase, Kelly Services, Merrill Lynch, Motorola, Nestle, Pitney Bowes, and Vodafone.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

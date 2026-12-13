@@ -2,6 +2,7 @@
   "name": "Neynar",
   "status": "active",
   "description": "Developer tools for building on open social protocols",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

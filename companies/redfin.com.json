@@ -2,6 +2,7 @@
   "name": "Redfin",
   "status": "public",
   "description": "Customer-first real estate brokerage.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

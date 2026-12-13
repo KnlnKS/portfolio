@@ -2,6 +2,7 @@
   "name": "Cohesity",
   "status": "active",
   "description": "Cohesity’s cloud-based platform makes it easy to back up, manage and extract value from enterprise data.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "battery-ventures",

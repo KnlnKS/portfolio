@@ -1,6 +1,7 @@
 {
   "name": "tessl.io",
-  "description": "Software development platform for the AI era",
+  "description": "Tessl is an open software development platform that reimagines how software is created in the AI era.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "accel",

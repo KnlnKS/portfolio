@@ -1,5 +1,7 @@
 {
   "name": "Jagex",
+  "description": "Jagex creates living, player-shaped worlds. Home of RuneScape, we build games that evolve for decades - grounded in integrity, creativity, and community.",
+  "describedBy": "jagex.com",
   "investors": [
     "insight-partners"
   ],

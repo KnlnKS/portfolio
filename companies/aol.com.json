@@ -1,6 +1,7 @@
 {
   "name": "AOL",
-  "description": "Bringing consumers online",
+  "description": "Discover the latest breaking news in the U.S. and around the world — politics, weather, entertainment, lifestyle, finance, sports and much more.",
+  "describedBy": "aol.com",
   "investors": [
     "kleiner-perkins"
   ],

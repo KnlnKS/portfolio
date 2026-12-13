@@ -2,6 +2,7 @@
   "name": "Neodocs",
   "status": "active",
   "description": "Instant lab tests on your smartphone",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Dune Security",
   "description": "An adaptive security awareness platform that runs personalized phishing simulations and training for employees.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "MagicBell",
   "status": "active",
   "description": "The notification inbox for web/mobile applications.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

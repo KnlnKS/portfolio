@@ -2,6 +2,7 @@
   "name": "GroundTruth",
   "status": "active",
   "description": "The leading global technology platform driving in-store visits and sales by leveraging location as the primary source of intent",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Vir Biotechnology",
   "status": "public",
-  "description": "At Vir Biotechnology, Inc., we leverage the immense potential of the immune system to transform lives by discovering and developing medicines for serious infectious diseases and cancer.",
+  "description": "Vir is leveraging immunologic breakthroughs to address unmet patient needs in infectious disease and beyond.",
+  "describedBy": "vir.bio",
   "investors": [
     "gv"
   ],

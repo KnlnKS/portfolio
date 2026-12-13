@@ -2,6 +2,7 @@
   "name": "Cyberdesk",
   "status": "active",
   "description": "Self learning computer use agent for developers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

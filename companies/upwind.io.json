@@ -2,6 +2,7 @@
   "name": "Upwind",
   "status": "active",
   "description": "Upwind Security provides cybersecurity solutions to protect organizations from digital threats and vulnerabilities.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "salesforce-ventures",

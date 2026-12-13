@@ -2,6 +2,7 @@
   "name": "Glass Health",
   "status": "active",
   "description": "AI-Powered Clinical Decision Support & Ambient Scribing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

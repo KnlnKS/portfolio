@@ -1,7 +1,8 @@
 {
   "name": "Particle",
   "status": "active",
-  "description": "At Particle, we’re reimagining your daily intake of news to help you understand more, faster.",
+  "description": "Particle is AI-powered news that helps you understand more, faster.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

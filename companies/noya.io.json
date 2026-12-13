@@ -2,6 +2,7 @@
   "name": "Noya Software",
   "status": "active",
   "description": "Product design tool that lets everyone design like a designer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

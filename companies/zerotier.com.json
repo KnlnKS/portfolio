@@ -1,6 +1,7 @@
 {
   "name": "ZeroTier, Inc.",
-  "description": "ZeroTier provides a software-defined networking solution that enables users to create private networks connecting any number of devices worldwide.",
+  "description": "Next-generation connectivity and cybersecurity. ZeroTier One connects any device, anywhere. ZeroTier Quantum delivers post-quantum, CNSA 2.0-aligned networks.",
+  "describedBy": "zerotier.com",
   "investors": [
     "battery-ventures"
   ],

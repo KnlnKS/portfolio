@@ -1,7 +1,8 @@
 {
   "name": "Pano AI",
   "status": "active",
-  "description": "Pano AI (Pano) is the leader in early wildfire detection and intelligence, providing government, utilities, insurers, and private landowners with advanced tools and up-to-the-minute intelligence to quickly mitigate…",
+  "description": "Improve wildfire & bushfire response with Pano's early detection & intelligence system. Equip first responders with data for faster, safer coordinated action.",
+  "describedBy": "pano.ai",
   "investors": [
     "salesforce-ventures"
   ],

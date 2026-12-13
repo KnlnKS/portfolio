@@ -2,6 +2,7 @@
   "name": "UserTesting",
   "status": "acquired",
   "description": "On-demand customer insight platform for developers",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

@@ -2,6 +2,7 @@
   "name": "Leon & George",
   "status": "active",
   "description": "Buying and owning indoor potted plants made easy.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

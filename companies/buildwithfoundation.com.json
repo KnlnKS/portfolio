@@ -1,7 +1,8 @@
 {
   "name": "Foundation",
   "status": "active",
-  "description": "Shopify for Homebuilders",
+  "description": "The Foundation buyer experience platform helps homebuilders sell more homes, more efficiently, to happier customers.",
+  "describedBy": "buildwithfoundation.com",
   "investors": [
     "y-combinator"
   ],

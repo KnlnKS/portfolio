@@ -2,6 +2,7 @@
   "name": "ChipAgents",
   "status": "active",
   "description": "ChipAgents is building AI tools to streamline the design, debugging, and verification of RTL (Register Transfer Level) code for chip developers.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

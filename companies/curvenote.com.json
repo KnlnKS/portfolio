@@ -2,6 +2,7 @@
   "name": "Curvenote",
   "status": "active",
   "description": "The scientific content management system for R&D teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

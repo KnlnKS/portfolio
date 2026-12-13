@@ -2,6 +2,7 @@
   "name": "Rev",
   "status": "active",
   "description": "Rev is a voice platform for precise transcription, secure recording, and tailored summaries.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Rogo",
   "status": "active",
-  "description": "Rogo is the AI operating system for finance. With a suite of agents purpose-built for Wall Street, it’s trained to understand how bankers and investors actually work: from sourcing, diligence and modeling, to turning…",
+  "description": "AI built for the most ambitious firms in finance",
+  "describedBy": "general-catalyst",
   "investors": [
     "sequoia",
     "khosla-ventures",

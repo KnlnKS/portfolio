@@ -2,6 +2,7 @@
   "name": "MyFitnessPal",
   "status": "acquired",
   "description": "Health and wellness tracking app",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "kleiner-perkins"

@@ -2,6 +2,7 @@
   "name": "Rome AI",
   "status": "active",
   "description": "AI lab in San Francisco",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

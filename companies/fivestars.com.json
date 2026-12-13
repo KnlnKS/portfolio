@@ -1,7 +1,8 @@
 {
   "name": "FiveStars",
   "status": "acquired",
-  "description": "FiveStars provides the simplest, most powerful way for local businesses to increase customer loyalty.",
+  "description": "FiveStars’ mission is to help businesses and communities thrive by turning every transaction into a relationship.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "lightspeed",
     "menlo-ventures",

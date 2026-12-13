@@ -2,6 +2,7 @@
   "name": "Auricle",
   "status": "active",
   "description": "Neurostimulation implant to restore hearing & speech understanding",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

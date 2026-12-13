@@ -1,7 +1,8 @@
 {
   "name": "Morpho",
   "status": "active",
-  "description": "Morpho is a decentralized protocol enabling the lending and borrowing of digital assets. The protocol serves as a secure, efficient, and flexible base layer for users and applications.",
+  "description": "Decentralized lending protocol on Ethereum",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "ribbit-capital",

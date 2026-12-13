@@ -2,6 +2,7 @@
   "name": "lvl5",
   "status": "acquired",
   "description": "HD maps for self-driving cars.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

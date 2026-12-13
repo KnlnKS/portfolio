@@ -2,6 +2,7 @@
   "name": "BeGo",
   "status": "active",
   "description": "BeGo Connects cargo shippers with truck suppliers in Mexico and US",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

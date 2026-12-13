@@ -2,6 +2,7 @@
   "name": "Agency Tool Company",
   "status": "active",
   "description": "Reliable infrastructure to build, deploy and manage real-world robots.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

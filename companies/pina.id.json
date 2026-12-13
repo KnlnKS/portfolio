@@ -2,6 +2,7 @@
   "name": "PINA",
   "status": "active",
   "description": "WealthFront of Indonesia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

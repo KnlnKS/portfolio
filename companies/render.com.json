@@ -1,7 +1,8 @@
 {
   "name": "Render",
   "status": "active",
-  "description": "Render helps software teams like Base44 and OpenAI ship products fast and at any scale.",
+  "description": "Render provides a unified cloud for developers and teams to host all their applications, databases, and websites.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "bessemer",

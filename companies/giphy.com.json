@@ -1,7 +1,8 @@
 {
   "name": "Giphy",
   "status": "acquired",
-  "description": "Giphy is building the world’s largest animated GIF search engine and redefining how people search, discover, and share GIFs.",
+  "description": "The first and largest GIF search engine making expression a little more moving",
+  "describedBy": "ivp",
   "investors": [
     "lightspeed",
     "gv",

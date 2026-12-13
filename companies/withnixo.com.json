@@ -2,6 +2,7 @@
   "name": "Nixo",
   "status": "active",
   "description": "Make every FDE on your team capable of moving any account forward.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

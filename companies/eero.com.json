@@ -2,6 +2,7 @@
   "name": "eero",
   "status": "acquired",
   "description": "eero is a whole home WiFi system, delivering fast, reliable WiFi to every room via a mesh system that’s flexible enough for any layout.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "redpoint",

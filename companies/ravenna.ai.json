@@ -1,6 +1,7 @@
 {
   "name": "Ravenna",
-  "description": "Ravenna offers an AI-driven internal help desk platform designed for IT and operations teams.",
+  "description": "Ravenna is the AI-native ITSM that resolves IT, HR and ops requests inside Slack and Teams, from access requests to onboarding, without new headcount.",
+  "describedBy": "ravenna.ai",
   "investors": [
     "khosla-ventures"
   ],

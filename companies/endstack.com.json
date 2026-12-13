@@ -2,6 +2,7 @@
   "name": "Endstack",
   "status": "active",
   "description": "The complete, collaborative workspace for humans and agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Gate Bio",
   "status": "active",
   "description": "Developing \"molecular gates\", a novel class of small molecules that block protein translocation and secretion",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "gv"

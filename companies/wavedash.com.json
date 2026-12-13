@@ -2,6 +2,7 @@
   "name": "Wavedash",
   "status": "active",
   "description": "Play the latest games in your browser with no downloads",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

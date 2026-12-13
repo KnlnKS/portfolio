@@ -1,7 +1,8 @@
 {
   "name": "Athos",
   "status": "active",
-  "description": "Athos is creating cool fitness gear that really does have a benefit with new athletic apparel embedded with EMG technology that is usually reserved for science labs and doctor’s offices.",
+  "description": "Athos is creating cool fitness gear that really does have a benefit with new athletic apparel embedded with EMG technology that is usually reserved for science labs and doctor’s offices. Each item of clothing currently includes 12 different trackers that provide real-time feedback during workouts, sending information via Bluetooth directly to your mobile device. The clothing can monitor how hard your muscles are working, your heart rate, and even your breathing level.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

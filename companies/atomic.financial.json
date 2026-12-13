@@ -2,6 +2,7 @@
   "name": "Atomic",
   "status": "active",
   "description": "Payroll connectivity and infrastructure.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Untether AI",
   "status": "acquired",
+  "description": "Untether AI designs energy-efficient semiconductor technology purpose-built for high-performance AI inference, from the data center to the edge.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

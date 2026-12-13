@@ -2,6 +2,7 @@
   "name": "Bryter",
   "status": "active",
   "description": "No-code building platform automating expert knowledge",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Quinn",
   "status": "active",
   "description": "Your biopharma team, from molecule design to portfolio strategy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

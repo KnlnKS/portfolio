@@ -2,6 +2,7 @@
   "name": "Captain",
   "status": "active",
   "description": "Agent Infra for File Search",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

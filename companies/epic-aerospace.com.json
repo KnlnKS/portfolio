@@ -2,6 +2,7 @@
   "name": "EPIC AEROSPACE",
   "status": "active",
   "description": "Last-mile delivery for satellites.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

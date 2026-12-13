@@ -1,7 +1,8 @@
 {
   "name": "OpenReserve",
   "status": "active",
-  "description": "Openreserve is building a blockchain-based bank and capital markets platform for institutions, designed to connect deposits, payments, financing, and tokenized assets.",
+  "description": "Openreserve is a national bank in organization. OCC conditional approval received September 2, 2026. Final OCC approval is pending.",
+  "describedBy": "openreserve.ai",
   "investors": [
     "a16z"
   ],

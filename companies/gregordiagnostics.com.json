@@ -1,6 +1,7 @@
 {
   "name": "Gregor Diagnostics",
   "description": "Gregor Diagnostics is a molecular diagnostics company developing a revolutionary new screening test for prostate cancer.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

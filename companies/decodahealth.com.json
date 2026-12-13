@@ -2,6 +2,7 @@
   "name": "Decoda Health",
   "status": "active",
   "description": "The all-in-one EMR built for med spas and elective care",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

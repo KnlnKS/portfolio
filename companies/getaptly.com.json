@@ -2,6 +2,7 @@
   "name": "Aptly",
   "status": "active",
   "description": "CRM and Workflow Management for Property Teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

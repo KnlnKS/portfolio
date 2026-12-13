@@ -2,6 +2,7 @@
   "name": "Lantern",
   "status": "inactive",
   "description": "Postgres vector database extension to build AI applications",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

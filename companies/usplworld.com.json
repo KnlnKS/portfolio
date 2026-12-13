@@ -2,6 +2,7 @@
   "name": "USPL Wrogn",
   "status": "active",
   "description": "Marketplace for celebrity endorsed apparel and accessories",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

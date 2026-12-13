@@ -2,6 +2,7 @@
   "name": "Kick",
   "status": "active",
   "description": "Accounting software that does the work with you.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "felicis"

@@ -1,7 +1,8 @@
 {
   "name": "NG.CASH",
   "status": "active",
-  "description": "NG.CASH is the leading finance app for the Generation Z in Brazil. It allows the New Generation to manage their own money with autonomy and safety.",
+  "description": "Conta digital com cartão Mastercard também para menores de idade: faça PIX, compre com seu cartão e guarde todo mês no cofrinho. Confira já!",
+  "describedBy": "ng.cash",
   "investors": [
     "a16z"
   ],

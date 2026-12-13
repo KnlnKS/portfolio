@@ -2,6 +2,7 @@
   "name": "Qumranet",
   "status": "acquired",
   "description": "Virtual infrastructure platform.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

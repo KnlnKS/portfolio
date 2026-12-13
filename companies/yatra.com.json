@@ -2,6 +2,7 @@
   "name": "Yatra",
   "status": "acquired",
   "description": "Online travel services company for the India market.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

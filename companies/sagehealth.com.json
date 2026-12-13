@@ -2,6 +2,7 @@
   "name": "Sage",
   "status": "active",
   "description": "Reinventing care for older adults and the caregivers who care for them",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

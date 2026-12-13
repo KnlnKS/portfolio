@@ -2,6 +2,7 @@
   "name": "GoodCourse",
   "status": "inactive",
   "description": "The TikTok style corporate training platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Armis",
   "status": "acquired",
-  "description": "Armis is the first agentless, enterprise-class security platform for unmanaged and IoT devices. With Armis, companies can adopt new connected devices without fear of comprise.",
+  "description": "Securing every IT, OT, IoT, cloud and Edge asset.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "sequoia",
     "insight-partners",

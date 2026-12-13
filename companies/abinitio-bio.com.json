@@ -2,6 +2,7 @@
   "name": "AbInitio Bio",
   "status": "active",
   "description": "The Intelligence layer for Drug Manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Taito.ai",
   "description": "AI-powered performance enablement platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

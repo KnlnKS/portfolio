@@ -1,7 +1,8 @@
 {
   "name": "Pulppo",
   "status": "acquired",
-  "description": "Shopify for Real Estate Agents in LATAM",
+  "description": "En Pulppo agrupamos a las mejores inmobiliarias y asesores para potenciar y profesionalizar sus servicios.",
+  "describedBy": "pulppo.com",
   "investors": [
     "y-combinator"
   ]

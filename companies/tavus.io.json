@@ -1,7 +1,8 @@
 {
   "name": "Tavus",
   "status": "active",
-  "description": "Tavus is a research lab pioneering human computing. Their real-time human simulation models let machines see, hear, respond, and even look real, enabling meaningful face-to-face conversations with people.",
+  "description": "AI humans that see, hear, remember, and act across text, voice, and face-to-face",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "sequoia",
     "y-combinator",

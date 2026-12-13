@@ -2,6 +2,7 @@
   "name": "OpenUnit",
   "status": "active",
   "description": "Software for managing self-storage facilities.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

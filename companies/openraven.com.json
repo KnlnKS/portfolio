@@ -1,6 +1,7 @@
 {
   "name": "Open Raven",
-  "description": "Open Raven is a leader in automated multi-cloud data security.",
+  "description": "Open Raven is a leader in automated multi-cloud data security. The Open Raven Data Security Platform works at cloud scale, is fully customizable, and enables organizations to gain 360-degree visibility into their cloud data so they can prevent attacks and data loss, eliminate unnecessary costs and risks, and streamline compliance.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

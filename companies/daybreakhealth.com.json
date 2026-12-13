@@ -1,7 +1,8 @@
 {
   "name": "Daybreak",
   "status": "active",
-  "description": "Daybreak partners with youth, families, and schools to create personalized, easily accessible, and affordable mental health programs.",
+  "description": "Daybreak partners with districts and schools to provide personalized mental health support to help students reach their full potential.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "lightspeed",
     "y-combinator",

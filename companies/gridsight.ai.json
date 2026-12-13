@@ -1,7 +1,8 @@
 {
   "name": "Gridsight",
   "status": "active",
-  "description": "Gridsight provides grid capacity management software for electricity utilities.",
+  "description": "Unlock hosting capacity. Accelerate flexible interconnection. Orchestrate DER at scale.",
+  "describedBy": "gridsight.ai",
   "investors": [
     "insight-partners"
   ],

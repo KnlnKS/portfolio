@@ -2,6 +2,7 @@
   "name": "Bikanta",
   "status": "inactive",
   "description": "Nano-diamonds for cancer detection",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,5 +1,7 @@
 {
   "name": "Newfront",
+  "description": "We built a better brokerage.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

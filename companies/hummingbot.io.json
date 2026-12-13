@@ -1,6 +1,7 @@
 {
   "name": "hummingbot.io",
-  "description": "CoinAlpha, founded in 2017, is a leading FinTech company delivering institutional-grade market making and liquidity solutions for token issuers and exchanges worldwide.",
+  "description": "CoinAlpha, founded in 2017, is a leading FinTech company delivering institutional-grade market making and liquidity solutions for token issuers and exchanges worldwide. As the creators of Hummingbot, the premier open-source platform for building market-making and arbitrage bots, we empower crypto projects of all sizes with non-custodial, transparent, and high-performance trading strategies across centralized and decentralized exchanges. Our proprietary technology, including advanced exchange connectors and algorithmic trading tools, ensures superior connectivity and tailored liquidity provision. CoinAlpha also operates Hummingbot Miner, a pioneering liquidity mining platform that rewards users for enhancing market health on major exchanges like Algorand, Solana, and AscendEX. Our team, with decades of experience from Goldman Sachs, JP Morgan, Apple, and Nitro, has raised $13.6M from top investors, including Initialized Capital and Bain Capital Ventures. Discover how we drive sustainable token liquidity at www.coinalpha.com or www.hummingbot.io.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

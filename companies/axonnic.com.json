@@ -2,6 +2,7 @@
   "name": "Axonnic",
   "status": "active",
   "description": "Capturing Human Skill",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

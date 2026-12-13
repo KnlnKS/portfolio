@@ -2,6 +2,7 @@
   "name": "CareMessage",
   "status": "active",
   "description": "Patient engagement for low-income populations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "MarketBrief",
   "status": "inactive",
   "description": "Generate stories from SEC filings.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

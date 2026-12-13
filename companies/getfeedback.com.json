@@ -2,6 +2,7 @@
   "name": "GetFeedback",
   "status": "acquired",
   "description": "GetFeedback helps companies understand and improve customer experience by making it easy to create beautiful, branded surveys.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ]

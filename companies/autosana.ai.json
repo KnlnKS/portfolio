@@ -2,6 +2,7 @@
   "name": "Autosana",
   "status": "active",
   "description": "AI infra to ship mobile apps at scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

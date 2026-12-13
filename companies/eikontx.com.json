@@ -1,7 +1,8 @@
 {
   "name": "Eikon",
   "status": "public",
-  "description": "Operator of a drug discovery and development platform intended to offer a novel treatment for life-threatening diseases.",
+  "description": "Eikon Therapeutics is pioneering a new method of drug discovery based on tracking and measuring the movement of individual proteins in living cells.",
+  "describedBy": "lux-capital",
   "investors": [
     "general-catalyst",
     "lux-capital"

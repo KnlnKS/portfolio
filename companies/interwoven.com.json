@@ -2,6 +2,7 @@
   "name": "Interwoven",
   "status": "public",
   "description": "NASDAQ: IWOV",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

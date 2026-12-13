@@ -1,7 +1,8 @@
 {
   "name": "LaunchNotes",
   "status": "active",
-  "description": "LaunchNotes is the personalized, automated, and secure way to connect their teams and users to their product development lifecycle.",
+  "description": "LaunchNotes is the release notes tool built for modern enterprise teams: draft with AI, publish through MCP-connected agents, and keep every team aligned.",
+  "describedBy": "launchnotes.com",
   "investors": [
     "insight-partners"
   ],

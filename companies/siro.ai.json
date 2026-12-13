@@ -1,5 +1,7 @@
 {
   "name": "Siro",
+  "description": "Siro is building an AI coach for Field Sales.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "ActivTrak",
   "status": "active",
   "description": "Workforce analytics and productivity management software.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ],

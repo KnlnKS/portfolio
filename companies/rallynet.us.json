@@ -1,6 +1,7 @@
 {
   "name": "Rally Networks",
-  "description": "Rally Networks is a United States-based telecommunications company providing fiber-optic internet, broadband connectivity, telephone services, and managed Wi-Fi solutions to residential and business customers.",
+  "description": "Rally Networks is a United States-based telecommunications company providing fiber-optic internet, broadband connectivity, telephone services, and managed Wi-Fi solutions to residential and business customers. The company serves rural and underserved communities across Oregon, Washington, Idaho, Missouri, Oklahoma, and Arkansas. With historical roots in locally owned telephone businesses dating back more than a century, Rally Networks focuses on expanding regional broadband infrastructure, delivering reliable high-speed internet access, and supporting economic development in smaller communities. Its services help households and businesses access essential digital communications, cloud-based applications, entertainment, and modern connectivity solutions.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Shift",
   "status": "active",
-  "description": "Shift Technology delivers AI-native decision automation and optimization solutions built specifically for the global insurance industry.",
+  "description": "Shift Technology delivers the only AI-native fraud detection and claims automation solutions built specifically for the global insurance industry.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "bessemer",

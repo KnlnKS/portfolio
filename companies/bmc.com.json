@@ -2,6 +2,7 @@
   "name": "BMC Software",
   "status": "acquired",
   "description": "Providing multinational information technology services and consulting to help organizations reinvent and run their businesses.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "insight-partners",
     "bain-capital-ventures"

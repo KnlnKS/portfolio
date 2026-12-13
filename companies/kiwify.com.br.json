@@ -2,6 +2,7 @@
   "name": "Kiwify",
   "status": "active",
   "description": "Create & sell online courses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

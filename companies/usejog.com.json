@@ -2,6 +2,7 @@
   "name": "Jog",
   "status": "active",
   "description": "Jog is a faster, cheaper, and more reliable way to run CI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

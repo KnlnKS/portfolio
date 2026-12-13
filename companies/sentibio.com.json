@@ -1,7 +1,8 @@
 {
   "name": "Senti Biosciences",
   "status": "public",
-  "description": "Led by pioneers in synthetic biology and computation, Senti is pioneering new technology platforms to design synthetic gene circuits for adaptive cell and gene therapies.",
+  "description": "Senti Biosciences is a Bay Area biotech company focused on outsmarting complex diseases with more intelligent medicines.",
+  "describedBy": "lux-capital",
   "investors": [
     "menlo-ventures",
     "lux-capital",

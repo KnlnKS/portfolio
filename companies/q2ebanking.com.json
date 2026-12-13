@@ -1,6 +1,8 @@
 {
   "name": "Q2ebanking",
   "status": "public",
+  "description": "Q2ebanking provides a single platform approach to strategically enable highly secure online, voice and mobile access to banking services.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

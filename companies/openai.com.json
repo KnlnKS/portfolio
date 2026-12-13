@@ -1,7 +1,8 @@
 {
   "name": "OpenAI",
   "status": "active",
-  "description": "OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity.",
+  "description": "OpenAI is an AI research and deployment company.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "a16z",

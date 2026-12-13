@@ -1,7 +1,8 @@
 {
   "name": "Heroku",
   "status": "acquired",
-  "description": "Enabling developers to build and run applications in the cloud.",
+  "description": "Heroku is a multi-language cloud application platform that enables developers to deploy, scale, and manage their applications.",
+  "describedBy": "redpoint",
   "investors": [
     "y-combinator",
     "redpoint"

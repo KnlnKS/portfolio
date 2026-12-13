@@ -2,6 +2,7 @@
   "name": "Reown (WalletConnect)",
   "status": "active",
   "description": "Onchain UX infrastructure for wallet-to-dapp connections.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

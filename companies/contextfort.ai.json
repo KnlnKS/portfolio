@@ -2,6 +2,7 @@
   "name": "ContextFort",
   "status": "active",
   "description": "Visibility and Controls for Browser Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

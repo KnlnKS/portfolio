@@ -1,7 +1,8 @@
 {
   "name": "DryMerge",
   "status": "active",
-  "description": "AI that updates your CRM for you",
+  "description": "AI agents that constantly monitor your email, calendar, and calls to keep your CRM updated with every detail.",
+  "describedBy": "drymerge.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Deskimo",
   "status": "active",
   "description": "Workspaces on demand, paid by the minute.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Common Sense",
   "description": "AI for local government",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

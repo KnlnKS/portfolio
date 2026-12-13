@@ -2,6 +2,7 @@
   "name": "DreamWorld",
   "status": "active",
   "description": "DreamWorld is a next-gen Minecraft with generative AI building",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

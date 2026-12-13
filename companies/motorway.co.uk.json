@@ -1,6 +1,7 @@
 {
   "name": "Motorway",
-  "description": "Used car marketplace that enables consumers to quickly list and sell their used cars from the comfort of their home",
+  "description": "The UK's fastest-growing marketplace for privately-owned used cars and vans",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "iconiq"

@@ -2,6 +2,7 @@
   "name": "XebiaLabs",
   "status": "acquired",
   "description": "Enterprise devops and application release automation",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

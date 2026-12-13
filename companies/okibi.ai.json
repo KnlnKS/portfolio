@@ -2,6 +2,7 @@
   "name": "Okibi",
   "status": "active",
   "description": "Turns products into CLIs and agents into customers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

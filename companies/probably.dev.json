@@ -1,6 +1,8 @@
 {
   "name": "Probably",
   "status": "active",
+  "description": "A secure, local app for accurate data analysis using natural language. Add data, ask questions, get accurate answers with zero hallucination",
+  "describedBy": "probably.dev",
   "investors": [
     "a16z"
   ],

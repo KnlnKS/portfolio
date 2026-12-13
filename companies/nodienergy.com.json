@@ -2,6 +2,7 @@
   "name": "NODI Energy",
   "status": "active",
   "description": "Unlocking grid capacity for data centers in months, not years",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

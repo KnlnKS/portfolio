@@ -2,6 +2,7 @@
   "name": "Teleborder",
   "status": "inactive",
   "description": "Dashboard for companies to manage immigration for their employees.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

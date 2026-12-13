@@ -2,6 +2,7 @@
   "name": "Lunatic",
   "status": "inactive",
   "description": "Operating System for server-side apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

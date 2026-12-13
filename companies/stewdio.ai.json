@@ -1,7 +1,8 @@
 {
   "name": "Stewdio",
   "status": "active",
-  "description": "All-in-one AI creative platform",
+  "description": "Stewdio is a new way to make motion graphics. Prompt animations, then refine them with studio-level control.",
+  "describedBy": "stewdio.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Gamebytes",
   "status": "active",
   "description": "Chat game universe",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

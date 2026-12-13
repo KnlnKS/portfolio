@@ -2,6 +2,7 @@
   "name": "GovDash",
   "status": "active",
   "description": "AI platform to win and run government contracts",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Paraglide",
   "status": "active",
   "description": "Paraglide is agentic AI for accounts receivable.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

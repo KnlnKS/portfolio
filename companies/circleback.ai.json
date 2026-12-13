@@ -2,6 +2,7 @@
   "name": "Circleback",
   "status": "active",
   "description": "AI-powered meeting notes and automations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Mailwarm",
   "status": "active",
   "description": "Prevents your emails from landing in spam.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

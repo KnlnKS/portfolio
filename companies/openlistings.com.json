@@ -2,6 +2,7 @@
   "name": "Open Listings",
   "status": "acquired",
   "description": "A better way to buy a home",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

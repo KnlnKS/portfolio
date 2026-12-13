@@ -2,6 +2,7 @@
   "name": "Forus Health",
   "status": "active",
   "description": "AI-powered eye care and retinal imaging solution provider",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

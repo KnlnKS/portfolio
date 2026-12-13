@@ -2,6 +2,7 @@
   "name": "Vitable Health",
   "status": "active",
   "description": "Affordable care via ICHRA and primary care with visits, meds, labs…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

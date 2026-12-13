@@ -1,6 +1,7 @@
 {
   "name": "Teserac",
-  "description": "Teserac is an AI-native observability and agentic platform purpose-built for mission-critical power systems.",
+  "description": "Teserac is an AI-native observability and agentic platform purpose-built for mission-critical power systems. We enable infrastructure owners and operators to monitor, analyze, automate, and proactively manage power operations with real-time visibility to ensure safety, reliability, and uptime. Teserac vertically integrates high-fidelity telemetry, system-level observability, and mission-specific AI agents to accelerate detection, shorten response times, and strengthen operational resilience. As power infrastructure becomes more complex, trustworthy real-time data and deep observability are foundational to safety and reliability. Teserac delivers that foundation with AI-native systems designed for the demands of modern mission-critical environments, such as AI data centers, where rapidly scaling workloads raise the bar for power reliability.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

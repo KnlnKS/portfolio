@@ -2,6 +2,7 @@
   "name": "Sohar Health",
   "status": "acquired",
   "description": "AI-powered insurance verification to boost patient conversion.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

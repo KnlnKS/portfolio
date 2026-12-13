@@ -2,6 +2,7 @@
   "name": "MarketForce",
   "status": "active",
   "description": "The SuperApp for neighbourhood merchants in Africa.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

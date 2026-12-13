@@ -1,7 +1,8 @@
 {
   "name": "North One",
   "status": "active",
-  "description": "North One developed a banking app that focuses on delivering powerfully simple financial tools to businesses across America. North One's app is available on iOS, Android, and desktop.",
+  "description": "Relay (Relay Financial), is an all-in-one business banking and money management platform helping businesses understand what they're earning, spending & saving.",
+  "describedBy": "northone.com",
   "investors": [
     "battery-ventures",
     "redpoint"

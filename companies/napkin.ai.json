@@ -1,7 +1,8 @@
 {
   "name": "Napkin.AI",
   "status": "active",
-  "description": "Visual AI for business storytelling",
+  "description": "Just paste your text, and Napkin AI instantly turns it into flowcharts, mind maps, infographics, diagrams, data charts & slides. No design skills needed.",
+  "describedBy": "napkin.ai",
   "investors": [
     "accel"
   ],

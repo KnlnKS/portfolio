@@ -2,6 +2,7 @@
   "name": "Symbolica AI",
   "status": "active",
   "description": "Symbolica AI operates as a research-focused company.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

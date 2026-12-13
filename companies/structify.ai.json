@@ -1,6 +1,7 @@
 {
   "name": "Structify",
   "description": "Delivering human-quality data on demand with Structify's API",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "8vc"

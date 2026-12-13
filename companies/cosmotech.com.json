@@ -1,7 +1,8 @@
 {
   "name": "Cosmo Tech",
   "status": "active",
-  "description": "Cosmo Tech is a global technology company that helps the C-suite make optimal business decisions. The company was founded in 2010 by Michel Morvan and Hugues de Bantel.",
+  "description": "Cosmo Tech provides AI-Simulation Technology to solve the most complex industrial problems and lead enterprise decision making.",
+  "describedBy": "cosmotech.com",
   "investors": [
     "insight-partners"
   ],

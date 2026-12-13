@@ -1,6 +1,7 @@
 {
   "name": "Naboo",
-  "description": "Naboo.app is an AI-powered platform that simplifies corporate event planning across the UK and Europe, handling everything from intimate 5-person meetings to large-scale offsites with 500+ participants.",
+  "description": "Naboo.app is an AI-powered platform that simplifies corporate event planning across the UK and Europe, handling everything from intimate 5-person meetings to large-scale offsites with 500+ participants. Their turn-key solution combines the personalized service of an agency with the speed and intelligence of modern technology — covering venues, catering, activities, and transport in a single invoice. With transparent pricing, instant AI-generated pre-quotes, and a dedicated events expert for every project, Naboo removes the friction from organizing offsites, retreats, team-building, and more.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

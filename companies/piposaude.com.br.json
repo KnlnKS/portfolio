@@ -1,6 +1,7 @@
 {
   "name": "Pipo Saúde",
   "description": "We are a platform that sells and manages healthcare benefits (from your healthcare plan to your fitness benefit).",
+  "describedBy": "thrive-capital",
   "investors": [
     "thrive-capital"
   ],

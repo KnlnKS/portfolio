@@ -2,6 +2,7 @@
   "name": "Quetzal",
   "status": "active",
   "description": "Simple, LLM-first translation and internationalization for software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

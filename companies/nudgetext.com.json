@@ -1,7 +1,8 @@
 {
   "name": "The Nudge",
   "status": "active",
-  "description": "Founded in 2018, The Nudge is a platform of digital lifestyle advisors for millennials. These memberships text you everything you need to do things like get fit, travel more, or go on more dates.",
+  "description": "Founded in 2018, The Nudge is a platform of digital lifestyle advisors for millennials. These memberships text you everything you need to do things like get fit, travel more, or go on more dates. They’re like having a full-time planner friend in your pocket.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

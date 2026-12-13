@@ -2,6 +2,7 @@
   "name": "Zip Phone",
   "status": "acquired",
   "description": "Whatsapp for voice",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

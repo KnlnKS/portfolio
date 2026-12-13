@@ -2,6 +2,7 @@
   "name": "BrainKey",
   "status": "active",
   "description": "Brain Longevity",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

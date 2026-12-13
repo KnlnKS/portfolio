@@ -2,6 +2,7 @@
   "name": "Ninite",
   "status": "active",
   "description": "Simple third-party app patching and deployment for Windows.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

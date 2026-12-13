@@ -2,6 +2,7 @@
   "name": "Heptabase",
   "status": "active",
   "description": "An AI visual knowledge base to understand and create knowledge.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

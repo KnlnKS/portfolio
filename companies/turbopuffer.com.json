@@ -1,6 +1,7 @@
 {
   "name": "Turbopuffer",
-  "description": "Turbopuffer offers a serverless vector database built on top of object storage, providing significant cost savings and scalability.",
+  "description": "vector and full-text search built on object storage: fast, 10x cheaper, and extremely scalable",
+  "describedBy": "turbopuffer.com",
   "investors": [
     "thrive-capital"
   ],

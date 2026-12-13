@@ -2,6 +2,7 @@
   "name": "Skeps",
   "status": "active",
   "description": "POS financing solutions provider for merchants and lenders",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

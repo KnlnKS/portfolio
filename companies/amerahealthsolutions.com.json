@@ -2,6 +2,7 @@
   "name": "Amera",
   "status": "active",
   "description": "Automating claims processing workflows for health insurance payers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

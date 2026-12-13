@@ -2,6 +2,7 @@
   "name": "Zeal",
   "status": "active",
   "description": "Modern payroll for modern work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

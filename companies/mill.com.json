@@ -1,6 +1,7 @@
 {
   "name": "Mill",
-  "description": "Mill makes it easy to keep food out of landfills with innovative food recycling solutions for homes, workplaces, and cities.",
+  "description": "Mill is the smartest device in your kitchen. Mill turns would-be food waste into resources for the Earth. Keep filling it for weeks.",
+  "describedBy": "mill.com",
   "investors": [
     "gv"
   ],

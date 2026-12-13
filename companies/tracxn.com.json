@@ -2,6 +2,7 @@
   "name": "Tracxn",
   "status": "public",
   "description": "Startup market research and data provider",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Ballerine",
   "status": "active",
   "description": "Agentic Intelligence Layer for Merchant Risk Decisions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "xPay",
   "status": "active",
   "description": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Jupe",
   "status": "inactive",
-  "description": "Just add land",
+  "description": "Jupe is a purpose-built hospitality company offering modular units and optional services to turn land into boutique destinations.",
+  "describedBy": "jupe.com",
   "investors": [
     "y-combinator"
   ]

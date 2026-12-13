@@ -2,6 +2,7 @@
   "name": "Anto Biosciences",
   "status": "active",
   "description": "A Foundation Model for Microbial Communities.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

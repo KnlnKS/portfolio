@@ -2,6 +2,7 @@
   "name": "Novoflow",
   "status": "active",
   "description": "Computer-using agents for healthcare operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

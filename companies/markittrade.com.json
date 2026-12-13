@@ -1,7 +1,8 @@
 {
   "name": "MarkIt",
   "status": "active",
-  "description": "Workspaces for multi-market compliance",
+  "description": "Review labels, ingredients, and claims for supported markets, with product information, regulatory findings, and draft label copy organized per SKU.",
+  "describedBy": "markittrade.com",
   "investors": [
     "y-combinator"
   ],

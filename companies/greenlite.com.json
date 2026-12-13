@@ -1,7 +1,8 @@
 {
   "name": "GreenLite",
   "status": "active",
-  "description": "GreenLite is revolutionizing development in America by streamlining the collaboration between developers, builders, and local regulatory authorities.",
+  "description": "Simplified construction permitting helping developers, architects, and contractors open projects faster and with less risk.",
+  "describedBy": "craft-ventures",
   "investors": [
     "insight-partners",
     "craft-ventures"

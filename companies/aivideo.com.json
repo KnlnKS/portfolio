@@ -2,6 +2,7 @@
   "name": "AIVideo.com",
   "status": "active",
   "description": "Superhuman video production as a service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

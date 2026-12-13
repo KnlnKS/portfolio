@@ -2,6 +2,7 @@
   "name": "Nextview",
   "status": "active",
   "description": "Nextview is a Design-Led Salesforce Consulting firm that fuels and accelerates the digital transformation of ambitious companies throughout Europe.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

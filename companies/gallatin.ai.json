@@ -1,6 +1,7 @@
 {
   "name": "Gallatin AI",
-  "description": "Gallatin is building a logistics platform based on the needs and constraints of today's defense industry.",
+  "description": "Gallatin is building a logistics platform based on the needs and constraints of today's defense industry. Gallatin's platform creates actionable insights across the tactical, operational, and strategic levels providing integrated capabilities for first, middle, and last mile solutions where they're needed most.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

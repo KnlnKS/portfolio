@@ -1,7 +1,8 @@
 {
   "name": "Coda",
   "status": "acquired",
-  "description": "Coda creates online documents and the utility of applications into a single new canvas.",
+  "description": "Coda is an all-in-one platform that blends the flexibility of docs, structure of spreadsheets, power of applications, and intelligence of AI.",
+  "describedBy": "coda.io",
   "investors": [
     "khosla-ventures",
     "general-catalyst",

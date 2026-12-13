@@ -2,6 +2,7 @@
   "name": "Blackbird.xyz",
   "status": "active",
   "description": "Blackbird is the loyalty company that rewards people who love restaurants.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "union-square-ventures"

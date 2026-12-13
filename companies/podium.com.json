@@ -1,7 +1,8 @@
 {
   "name": "Podium",
   "status": "active",
-  "description": "Get more leads. Make more money.",
+  "description": "AI to attract, manage, and convert leads",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel",

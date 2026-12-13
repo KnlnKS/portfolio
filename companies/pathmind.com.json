@@ -1,7 +1,8 @@
 {
   "name": "Pathmind",
   "status": "inactive",
-  "description": "Pathmind helps industrial engineers and simulation modelers achieve…",
+  "description": "A wiki for artificial intelligence, machine learning, and deep learning.",
+  "describedBy": "pathmind.com",
   "investors": [
     "y-combinator"
   ]

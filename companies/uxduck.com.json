@@ -2,6 +2,7 @@
   "name": "UXDuck",
   "status": "active",
   "description": "Build better drones. Run better missions.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

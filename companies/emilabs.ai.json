@@ -1,7 +1,8 @@
 {
   "name": "Emi Labs",
   "status": "active",
-  "description": "At Emi, we are on a mission to increase Frontline Workers’ access to professional opportunities. This is a population that accounts for over 70% of the world’s workforce.",
+  "description": "Helping great teams hire better frontline workers, faster.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

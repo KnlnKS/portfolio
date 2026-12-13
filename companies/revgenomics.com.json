@@ -2,6 +2,7 @@
   "name": "Rev Genomics",
   "status": "active",
   "description": "Rev is a biotechnology company creating better plants.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

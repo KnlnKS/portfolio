@@ -1,7 +1,8 @@
 {
   "name": "Visual One",
   "status": "inactive",
-  "description": "AI for security cameras",
+  "description": "Hello Friend — built on Replit. Update this description to reflect the app.",
+  "describedBy": "visualone.tech",
   "investors": [
     "y-combinator"
   ]

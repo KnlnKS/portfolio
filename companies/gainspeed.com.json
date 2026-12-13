@@ -1,7 +1,8 @@
 {
   "name": "Gainspeed",
   "status": "acquired",
-  "description": "Gainspeed is redefining how cable networks are built. The company's Virtual CCAP solution enables cable operators to meet skyrocketing capacity requirements, respond to changing market demands, and rapidly deploy new…",
+  "description": "Gainspeed is redefining how cable networks are built. The company's Virtual CCAP solution enables cable operators to meet skyrocketing capacity requirements, respond to changing market demands, and rapidly deploy new services all while cost-effectively migrating their networks to a software-driven, all-IP architecture.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

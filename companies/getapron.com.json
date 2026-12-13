@@ -2,6 +2,7 @@
   "name": "Apron",
   "status": "active",
   "description": "AI-powered financial operating system for small businesses.",
+  "describedBy": "bessemer",
   "investors": [
     "index-ventures",
     "bessemer"

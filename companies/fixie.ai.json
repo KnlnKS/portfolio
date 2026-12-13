@@ -1,6 +1,7 @@
 {
   "name": "Fixie",
   "description": "Fixie is the automation platform for Large Language Models (LLMs).",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

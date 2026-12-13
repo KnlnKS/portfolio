@@ -2,6 +2,7 @@
   "name": "Alrighty",
   "status": "active",
   "description": "The smart inbox that only shows you what matters.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

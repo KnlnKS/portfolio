@@ -2,6 +2,7 @@
   "name": "Tella",
   "status": "active",
   "description": "The all-in-one screen recorder.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

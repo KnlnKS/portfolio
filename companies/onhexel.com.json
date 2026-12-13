@@ -2,6 +2,7 @@
   "name": "Hexel",
   "status": "inactive",
   "description": "Create a cryptocurrency for your community.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

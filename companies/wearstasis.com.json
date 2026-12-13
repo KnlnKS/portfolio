@@ -2,6 +2,7 @@
   "name": "STASIS",
   "status": "active",
   "description": "Smart glasses reading the brain via eye movements",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

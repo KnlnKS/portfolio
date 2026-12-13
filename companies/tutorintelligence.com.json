@@ -1,7 +1,8 @@
 {
   "name": "Tutor Intelligence",
   "status": "active",
-  "description": "Tutor Intelligence develops AI-powered robots for factories and warehouses, automating palletizing, case picking, and order fulfillment within existing facilities.",
+  "description": "Tutor builds generally capable robots and puts them to work in days",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "union-square-ventures"

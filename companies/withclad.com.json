@@ -2,6 +2,7 @@
   "name": "Clad",
   "status": "active",
   "description": "Billing and project management for utility construction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Apex",
-  "description": "Apex is a Security Platform for generative AI and LLMs that helps companies remediate AI risks from any source. Apex provides a robust foundation for companies to safely boost their business with AI.",
+  "description": "Apex is a leading AI security platform designed to empower organizations to adapt to the AI era.",
+  "describedBy": "index-ventures",
   "investors": [
     "sequoia",
     "index-ventures"

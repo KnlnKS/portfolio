@@ -1,7 +1,8 @@
 {
   "name": "idemeum",
   "status": "active",
-  "description": "AI-powered Application Control",
+  "description": "AI agents that fix employee IT issues on laptops and in the cloud, automate routine IT workflows, and remove admin rights with Endpoint Control.",
+  "describedBy": "idemeum.com",
   "investors": [
     "y-combinator"
   ],

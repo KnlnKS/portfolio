@@ -1,7 +1,8 @@
 {
   "name": "Drafted",
   "status": "active",
-  "description": "Design your home instantly with AI",
+  "description": "Design floor plans and exterior renders with AI from an idea, an existing plan, or your lot. Compare layouts and share a project PDF.",
+  "describedBy": "drafted.ai",
   "investors": [
     "y-combinator"
   ],

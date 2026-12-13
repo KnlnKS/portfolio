@@ -2,6 +2,7 @@
   "name": "Mogara",
   "status": "inactive",
   "description": "Automatic software R&D capitalization",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

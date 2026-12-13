@@ -2,6 +2,7 @@
   "name": "Impossible Foods",
   "status": "active",
   "description": "Burgers, chicken nuggets and pork all from plants",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "coatue",

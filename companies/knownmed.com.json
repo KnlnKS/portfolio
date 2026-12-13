@@ -2,6 +2,7 @@
   "name": "Known Medicine",
   "status": "acquired",
   "description": "Combining 3D cell culture & AI to translate drugs to clinical success",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

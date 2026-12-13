@@ -1,7 +1,8 @@
 {
   "name": "Braintrust",
   "status": "active",
-  "description": "Ship quality AI at scale.",
+  "description": "Braintrust is the AI observability platform for building quality AI products.",
+  "describedBy": "iconiq",
   "investors": [
     "a16z",
     "greylock",

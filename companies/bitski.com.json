@@ -1,7 +1,8 @@
 {
   "name": "Bitski",
   "status": "active",
-  "description": "Bitski is a developer-focused blockchain wallet infrastructure provider that allows creators, brands, and platforms to easily create, sell, and purchase NFTs.",
+  "description": "Bitski is a developer-focused blockchain wallet infrastructure provider that allows creators, brands, and platforms to easily create, sell, and purchase NFTs. The company connects communities, creators, and brands through ownable digital content. Bitski aims to allow mainstream brands and celebrities to bypass the crypto complexity of earlymarketplaces.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

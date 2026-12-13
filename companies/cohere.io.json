@@ -2,6 +2,7 @@
   "name": "Cohere",
   "status": "acquired",
   "description": "Support automation that's actually intelligent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

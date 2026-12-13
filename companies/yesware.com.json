@@ -1,6 +1,8 @@
 {
   "name": "Yesware",
   "status": "acquired",
+  "description": "Yesware is an all-in-one toolkit that gives teams everything they need to prospect, schedule meetings and follow up – right from their inbox.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "gv"

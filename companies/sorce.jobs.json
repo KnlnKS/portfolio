@@ -2,6 +2,7 @@
   "name": "Sorce",
   "status": "active",
   "description": "Tinder for jobs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Anomali",
   "status": "active",
-  "description": "Anomali delivers the leading AI-Powered Security and IT Operations Platform. Only Anomali integrates ETL, SIEM, Next-Gen SIEM, XDR, UEBA, SOAR, and TIP into one powerful platform.",
+  "description": "A threat intelligence platform that identifies cyber threats and facilitates trusted threat sharing",
+  "describedBy": "ivp",
   "investors": [
     "general-catalyst",
     "gv",

@@ -2,6 +2,7 @@
   "name": "Clearing",
   "status": "active",
   "description": "Clearing is a digital healthcare platform built to serve the more than 50M chronic pain sufferers in the United States.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

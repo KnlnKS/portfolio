@@ -1,6 +1,8 @@
 {
   "name": "OZON.ru",
   "status": "public",
+  "description": "Russia’s leading digital retailer, Ozon.ru covers bases from entertainment to software and fashion to logistics. With 50% of Russians now online, the company is growing fast across its divisions which include Sapato, O-Courier and Ozon.travel.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

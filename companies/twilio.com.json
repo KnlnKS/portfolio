@@ -1,7 +1,8 @@
 {
   "name": "Twilio",
   "status": "public",
-  "description": "Twilio enables phones, VoIP and messaging to be embedded into web, desktop and mobile software.",
+  "description": "Twilio is a cloud communications platform that lets developers easily add messaging, voice, and video into web and mobile applications.",
+  "describedBy": "redpoint",
   "investors": [
     "founders-fund",
     "bessemer",

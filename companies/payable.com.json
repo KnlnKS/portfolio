@@ -2,6 +2,7 @@
   "name": "Payable",
   "status": "acquired",
   "description": "Simple payments and tax compliance for your contract workforce.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

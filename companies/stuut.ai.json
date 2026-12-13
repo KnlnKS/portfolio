@@ -1,7 +1,8 @@
 {
   "name": "Stuut",
   "status": "active",
-  "description": "Stuut provides an AI platform that automates accounts receivable work for companies. The company offers an AI-based automation platform specialized in accounts receivable (AR) management.",
+  "description": "Stuut automates your entire order-to-cash process. AI agents that actually do the work, with a 40% average increase in cash flow. Live in weeks, not months.",
+  "describedBy": "stuut.ai",
   "investors": [
     "a16z",
     "khosla-ventures",

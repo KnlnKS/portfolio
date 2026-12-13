@@ -2,6 +2,7 @@
   "name": "AirMyne",
   "status": "active",
   "description": "Building systems to remove carbon dioxide from air at industrial scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

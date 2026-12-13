@@ -1,7 +1,8 @@
 {
   "name": "hyperexponential",
   "status": "active",
-  "description": "Hyperexponential develops software for pricing, underwriting, and risk analysis in the commercial property and casualty insurance industry.",
+  "description": "hyperexponential is a pricing decision-intelligence platform for property-casualty insurers and reinsurers.",
+  "describedBy": "battery-ventures",
   "investors": [
     "a16z",
     "battery-ventures"

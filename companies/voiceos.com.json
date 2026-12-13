@@ -2,6 +2,7 @@
   "name": "VoiceOS",
   "status": "active",
   "description": "Say it and it's done. Voice is the new OS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

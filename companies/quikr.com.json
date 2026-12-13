@@ -2,6 +2,7 @@
   "name": "Quikr",
   "status": "active",
   "description": "Online classifieds platform in India.",
+  "describedBy": "norwest",
   "investors": [
     "coatue",
     "norwest"

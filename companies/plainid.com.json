@@ -1,7 +1,8 @@
 {
   "name": "PlainID",
   "status": "active",
-  "description": "PlainID offers an advanced Authorization Platform, a policy-based access control solution that simplifies authorization to one point of decision, one point of control, and one point of view across cloud, mobile, and…",
+  "description": "Secure AI agents, APIs, data, and apps with PlainID’s runtime authorization platform. Centralize policies and enforce least-privilege access at scale.",
+  "describedBy": "plainid.com",
   "investors": [
     "insight-partners"
   ],

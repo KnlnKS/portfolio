@@ -2,6 +2,7 @@
   "name": "Preseen",
   "status": "active",
   "description": "The AI forecasting company for global macro events.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "south-park-commons"

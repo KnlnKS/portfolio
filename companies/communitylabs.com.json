@@ -2,6 +2,7 @@
   "name": "Community Labs",
   "status": "active",
   "description": "Community Labs is a native software development company and venture studio focused on accelerating developer tools, use cases, and adoption of Arweave.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

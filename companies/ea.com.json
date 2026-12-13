@@ -1,7 +1,8 @@
 {
   "name": "Electronic Arts",
   "status": "public",
-  "description": "Electronic Arts was a pioneer of the early home computer games industry.",
+  "description": "We exist to inspire the world through Play. Electronic Arts is a leading publisher of games on Console, PC and Mobile.",
+  "describedBy": "ea.com",
   "investors": [
     "sequoia",
     "kleiner-perkins"

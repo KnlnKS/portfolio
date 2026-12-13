@@ -2,6 +2,7 @@
   "name": "Darwin Robotics",
   "status": "active",
   "description": "Robot technicians for AI infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

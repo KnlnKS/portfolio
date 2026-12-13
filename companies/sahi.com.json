@@ -2,6 +2,7 @@
   "name": "Sahi",
   "status": "active",
   "description": "Mobile trading platform for Indian stock and option traders",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

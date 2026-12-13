@@ -2,6 +2,7 @@
   "name": "Coiled",
   "status": "active",
   "description": "Coiled supercharges the Python tools data scientists already use for scale and performance.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

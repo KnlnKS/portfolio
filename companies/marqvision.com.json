@@ -1,7 +1,8 @@
 {
   "name": "MarqVision",
   "status": "active",
-  "description": "From counterfeits and pirated content to fraudulent sites and unauthorized sellers, MarqVision provides end-to-end brand control across 1,500+ platforms in 118+ countries.",
+  "description": "IP operating software for brands and content companies",
+  "describedBy": "y-combinator",
   "investors": [
     "salesforce-ventures",
     "y-combinator"

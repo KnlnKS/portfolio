@@ -1,7 +1,8 @@
 {
   "name": "Proof Holdings",
   "status": "active",
-  "description": "At PROOF, we’re focused on creating unique experiences for collectors to connect with artists and to own and champion their art. Art is more than a floor price—it’s humanity’s handprint on the world.",
+  "description": "Learn more about the community-centric web3 products being built to celebrate art, connect collectors, and activate creative entrepreneurship.",
+  "describedBy": "proof.xyz",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "GrayPass",
   "status": "active",
   "description": "Stop AI agents from taking unauthorized actions inside user accounts.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

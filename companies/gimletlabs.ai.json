@@ -1,7 +1,8 @@
 {
   "name": "Gimlet Labs",
   "status": "active",
-  "description": "Builds a multisilicon inference cloud that routes AI workloads across heterogeneous hardware, helping frontier labs and other large-scale inference users improve speed, throughput, and power efficiency.",
+  "description": "Gimlet Labs is an applied research lab focused on building high performance AI systems.",
+  "describedBy": "gimletlabs.ai",
   "investors": [
     "a16z",
     "menlo-ventures",

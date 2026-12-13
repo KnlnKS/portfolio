@@ -1,6 +1,7 @@
 {
   "name": "Strive Health",
   "description": "Strive delivers compassionate kidney care the way it should be done.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

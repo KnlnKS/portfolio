@@ -1,6 +1,7 @@
 {
   "name": "Walnut",
-  "description": "Walnut helps SaaS companies simplify the sales process for their buyers by showcasing the value of their products in engaging, personalized, and interactive product demos.",
+  "description": "Walnut helps SaaS companies simplify the sales process for their buyers by showcasing the value of their products in engaging, personalized, and interactive product demos. The demo phase is one of the most crucial steps in any B2B company sales process. But it comes with many challenges: It requires a huge amount of time and resources to build a demo environment, demo insights are still considered a blind spot, and prospects have to sit through a boring, generic experience that does not convert. That’s where Walnut’s interactive demo platform is a game-changer: Customize everything: Personalize your demo from A-to-Z and eliminate the dependency on other teams. Increase consistency: Create tailored and consistent storylines for each of your audiences’ demos. Collect valuable insights: Collect data to learn about your team’s and prospect’s demo usage. Save time and resources: Create it once. Use it as many times as you want. Save valuable resources. Close the loop: Plug into SalesForce, HubSpot, and other leading CRM's to sync the entire process. Avoid Murphy’s Law bugs: Demo your product with peace of mind. Zero downtime. Zero loading time issue. Increase your conversion rate today with Walnut, like Adobe, Dell, NetApp, and hundreds of more leading tech companies!",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

@@ -2,6 +2,7 @@
   "name": "Casey",
   "status": "active",
   "description": "Casey is an AI-native commercial insurance brokerage",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

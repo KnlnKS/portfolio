@@ -2,6 +2,7 @@
   "name": "Pyxai",
   "status": "active",
   "description": "An assessment tool that evaluates people to predict future success",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

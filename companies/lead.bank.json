@@ -1,7 +1,8 @@
 {
   "name": "Lead Bank",
   "status": "active",
-  "description": "Unbundled programmable banking",
+  "description": "Programmable financial services at the speed of fintech.",
+  "describedBy": "iconiq",
   "investors": [
     "khosla-ventures",
     "ribbit-capital",

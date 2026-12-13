@@ -1,7 +1,8 @@
 {
   "name": "Zoom",
   "status": "public",
-  "description": "Zoom provides cloud video conferencing, online meetings, group messaging and a software-defined conference room on one easy-to-use platform.",
+  "description": "Video platform that powers all communication needs, including meetings, chat, phone, webinars, and online events",
+  "describedBy": "iconiq",
   "investors": [
     "sequoia",
     "salesforce-ventures",

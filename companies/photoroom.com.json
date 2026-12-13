@@ -2,6 +2,7 @@
   "name": "Photoroom",
   "status": "active",
   "description": "Power commerce photography with generative AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

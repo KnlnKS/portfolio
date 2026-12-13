@@ -2,6 +2,7 @@
   "name": "Onyx Security",
   "status": "active",
   "description": "Onyx is a cybersecurity company building an enterprise control plane for AI agents.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "conviction"

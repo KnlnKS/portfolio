@@ -2,6 +2,7 @@
   "name": "Hotelogix",
   "status": "active",
   "description": "Cloud-based software for hospitality businesses",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

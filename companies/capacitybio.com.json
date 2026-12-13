@@ -1,6 +1,7 @@
 {
   "name": "Capacity Bio",
-  "description": "Capacity Bio is a therapeutics company that is focused on mitophagy.",
+  "description": "Mitochondria-focused biotechnology company developing novel mitophagy modulators",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

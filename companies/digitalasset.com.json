@@ -1,7 +1,8 @@
 {
   "name": "Digital Asset Holdings",
   "status": "acquired",
-  "description": "Digital Asset builds blockchain technology that helps financial institutions tokenize assets and connect applications on Canton, a public blockchain with configurable privacy.",
+  "description": "Use Digital Asset (DA) to put Canton to work. As the creators of Canton Network, DA is trusted by market leaders to help bring their onchain ambitions to life.",
+  "describedBy": "digitalasset.com",
   "investors": [
     "a16z",
     "salesforce-ventures"

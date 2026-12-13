@@ -2,6 +2,7 @@
   "name": "Venta AI",
   "status": "active",
   "description": "The compliant AI colleague for sales teams in Europe",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

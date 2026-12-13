@@ -1,7 +1,8 @@
 {
   "name": "Teleo",
   "status": "acquired",
-  "description": "Supervised Autonomous Heavy Equipment",
+  "description": "Teleo is revolutionizing material moving industries by turning heavy equipment into supervised autonomous machines.",
+  "describedBy": "teleo.ai",
   "investors": [
     "y-combinator"
   ]

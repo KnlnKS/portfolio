@@ -2,6 +2,7 @@
   "name": "Parabolic",
   "status": "inactive",
   "description": "AI assistant for customer support",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

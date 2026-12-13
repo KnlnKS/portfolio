@@ -2,6 +2,7 @@
   "name": "Virgio",
   "status": "active",
   "description": "D2C fashion brand",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Tolemi",
   "status": "active",
   "description": "Data integration & insights for state and local governments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

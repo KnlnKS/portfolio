@@ -2,6 +2,7 @@
   "name": "Brickwise",
   "status": "active",
   "description": "AI property manager for landlords and estate agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

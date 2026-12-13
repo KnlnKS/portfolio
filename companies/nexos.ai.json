@@ -1,5 +1,7 @@
 {
   "name": "nexos.ai",
+  "description": "nexos.ai is a cutting-edge AI infrastructure company providing a centralized platform for enterprises to seamlessly integrate and manage multiple AI models.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

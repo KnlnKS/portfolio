@@ -2,6 +2,7 @@
   "name": "Parsewise",
   "status": "active",
   "description": "Multi-document processing for your risk teams, AI agents, pipelines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

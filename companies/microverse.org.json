@@ -1,7 +1,8 @@
 {
   "name": "Microverse",
   "status": "active",
-  "description": "Microverse is an online school for remote software developers. Microverse's mission is to educate and connect 1 million people with remote opportunities by 2030.",
+  "description": "Training and connecting untapped talent with global opportunities",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

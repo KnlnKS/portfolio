@@ -2,6 +2,7 @@
   "name": "Traversal",
   "status": "active",
   "description": "Traversal is an AI SRE agent that troubleshoots, resolves and prevents production incidents—so engineers can ship features, not fixes.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "battery-ventures",

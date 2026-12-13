@@ -1,6 +1,7 @@
 {
   "name": "Tally",
-  "description": "Tally is a consumer tech company pioneering full-service financial automation.",
+  "description": "Tally is a consumer tech company pioneering full-service financial automation. Founded in 2015, we built the first automated debt manager to help people overcome credit card debt and put billions of dollars back in people’s pockets. Tally’s vision is to automate people’s entire financial lives, so they can stress less about money and do more of what they love.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

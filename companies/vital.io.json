@@ -1,6 +1,7 @@
 {
   "name": "Vital",
-  "description": "Vital guides patients during & after an ER or hospital stay. Advanced AI predicts wait times, explains test results, and increases follow-up & medication adherence.",
+  "description": "Transform patient care with Vital's AI technology. Trusted by 100+ hospitals to improve satisfaction, reduce wait times, and boost HCAHPS scores.",
+  "describedBy": "vital.io",
   "investors": [
     "threshold-ventures",
     "first-round"

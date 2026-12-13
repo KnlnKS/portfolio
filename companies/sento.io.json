@@ -1,5 +1,7 @@
 {
   "name": "sento",
+  "description": "sento.io develops a modular API-based software platform with which business-to-business processes along global supply chains can be fully automated. Where today fax, email, and outdated integration technologies are often still used, sento.io enables a fully automated exchange of business-critical documents between all relevant IT systems. All via a single, cloud-based software interface. Where previously weeks-long integration projects were necessary, connections can be realized with just a few clicks.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

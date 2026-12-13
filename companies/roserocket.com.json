@@ -1,7 +1,8 @@
 {
   "name": "Rose Rocket",
   "status": "active",
-  "description": "Rose Rocket is ERP software for trucking companies.",
+  "description": "Rose Rocket’s TMS is a system of record that trucking and logistics companies use to manage their business, from quote to cash.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "y-combinator",
     "scale-venture-partners"

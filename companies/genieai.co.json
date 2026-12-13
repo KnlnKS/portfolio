@@ -1,6 +1,7 @@
 {
   "name": "Genie AI",
-  "description": "Genie AI has developed an artificial intelligence platform called SuperDrafter® that empowers lawyers to draft contracts using the entire knowledge of the firm.",
+  "description": "Genie builds legal specialist agents on demand for each task, writes their tools, and drafts, reviews, redlines and negotiates in your own Word files.",
+  "describedBy": "genieai.co",
   "investors": [
     "khosla-ventures",
     "gv"

@@ -2,6 +2,7 @@
   "name": "Path",
   "status": "inactive",
   "description": "Financial advisors for Gen-Z",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

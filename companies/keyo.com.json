@@ -1,7 +1,8 @@
 {
   "name": "Keyo",
   "status": "acquired",
-  "description": "Renting a home can be a painful process, one that hasn’t changed much in the last 50 years. The hunt is fragmented, tedious, and often includes high fees.",
+  "description": "Renting a home can be a painful process, one that hasn’t changed much in the last 50 years. The hunt is fragmented, tedious, and often includes high fees. Rent payments can attribute up to 35% of your income yet paying on time typically gets you nothing in return. We aim to change this by building a rental experience that is rewarding for renters, landlords, and local communities.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ]

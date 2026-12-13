@@ -2,6 +2,7 @@
   "name": "VanGo",
   "status": "inactive",
   "description": "Uber for Kids",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

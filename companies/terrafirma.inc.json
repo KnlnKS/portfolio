@@ -2,6 +2,7 @@
   "name": "TerraFirma",
   "status": "active",
   "description": "Scaling semi-autonomous heavy machinery robotics",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "felicis",

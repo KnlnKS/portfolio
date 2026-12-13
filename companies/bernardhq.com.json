@@ -2,6 +2,7 @@
   "name": "Bernard",
   "status": "active",
   "description": "AI employees that run home appliance repair companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

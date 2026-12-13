@@ -1,6 +1,7 @@
 {
   "name": "Mammoth Biosciences",
-  "description": "Mammoth Biosciences is harnessing the diversity of nature to power the next-generation of CRISPR products.",
+  "description": "Mammoth Biosciences is harnessing the diversity of nature to power the next-generation of CRISPR products. Through the discovery and development of novel CRISPR systems, the company is enabling the full potential of its platform to improve lives by reading and writing the code of life. Mammoth aims to democratize disease detection with an easy and affordable point-of-care test that allows real-time and simultaneous detection of multiple conditions. By leveraging its internal research and development and exclusive licensing to Cas12, Cas13, Cas14, and CasΦ, Mammoth can provide enhanced diagnostics and genome editing for life science research, healthcare, agriculture, biodefense and more. Based in San Francisco, Mammoth Biosciences is co-founded by CRISPR pioneer Jennifer Doudna and principal founders Trevor Martin, Janice Chen, and Lucas Harrington.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

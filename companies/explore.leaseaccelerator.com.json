@@ -1,6 +1,8 @@
 {
   "name": "LeaseAccelerator",
   "status": "active",
+  "description": "LeaseAccelerator automates & centralizes lease management for more accurate & compliant financial reporting & administration. See its capabilities here.",
+  "describedBy": "explore.leaseaccelerator.com",
   "investors": [
     "insight-partners"
   ],

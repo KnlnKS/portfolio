@@ -1,6 +1,7 @@
 {
   "name": "WochIt",
   "description": "Wochit is the video creation platform that empowers newsrooms, media companies and brands to expand audience engagement through the power of social video.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -2,6 +2,7 @@
   "name": "Hyperbeam",
   "status": "active",
   "description": "API for shared embeddable web browsers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Clever Care",
   "status": "active",
-  "description": "Clever Care delivers a culturally sensitive approach to your overall care. Our healthcare solutions offer our members better access to the services they need in the language they understand.",
+  "description": "A culturally attuned Medicare Advantage health plan on a mission to empower members to take an active role in achieving better health.",
+  "describedBy": "norwest",
   "investors": [
     "gv",
     "norwest"

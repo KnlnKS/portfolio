@@ -2,6 +2,7 @@
   "name": "TrueNorth",
   "status": "inactive",
   "description": "TrueNorth gives truckers a single place to manage their business.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

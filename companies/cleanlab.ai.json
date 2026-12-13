@@ -2,6 +2,7 @@
   "name": "Cleanlab",
   "status": "acquired",
   "description": "Cleanlab provides no-code, automated data curation for LLMs and the modern AI stack.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "bain-capital-ventures"

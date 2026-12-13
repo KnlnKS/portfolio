@@ -2,6 +2,7 @@
   "name": "Kashin",
   "status": "active",
   "description": "Credit for the emerging economy in Latam",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

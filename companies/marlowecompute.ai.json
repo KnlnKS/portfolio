@@ -2,6 +2,7 @@
   "name": "Marlowe",
   "status": "active",
   "description": "Vertically integrated cloud infrastructure for AI inference workloads",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

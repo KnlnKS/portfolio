@@ -1,7 +1,8 @@
 {
   "name": "Stytch",
   "status": "active",
-  "description": "Stytch improves security and user experience with passwordless authentication. Stytch is building the developer platform for authentication to enable teams to easily build experiences that delight their users.",
+  "description": "User infrastructure for modern applications. Stytch's APIs make it simple to seamlessly onboard, authenticate, and engage users.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "coatue",

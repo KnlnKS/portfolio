@@ -1,7 +1,8 @@
 {
   "name": "Landing.ai",
   "status": "active",
-  "description": "LandingAI is on a mission to make the world’s documents computable.",
+  "description": "AI document extraction that turns PDFs, scans and forms into structured data, with every value traced to its place on the page. Start free.",
+  "describedBy": "landing.ai",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Hungryroot",
   "status": "active",
-  "description": "Hungryroot is your personal grocer, powered by AI and the belief that food deeply impacts your daily life.",
+  "description": "Good-for-you groceries, simple recipes, recommended just for you. Take the quiz today.",
+  "describedBy": "hungryroot.com",
   "investors": [
     "lightspeed"
   ],

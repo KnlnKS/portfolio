@@ -2,6 +2,7 @@
   "name": "Novaflow",
   "status": "active",
   "description": "The AI data analyst for biology labs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Skymerse",
   "status": "active",
-  "description": "Autopilot for Flight Operations",
+  "description": "Skymerse automates flight planning and OCC operations. Automated platform processing NOTAMs, weather, and aeronautical data for airlines.",
+  "describedBy": "skymerse.com",
   "investors": [
     "y-combinator"
   ],

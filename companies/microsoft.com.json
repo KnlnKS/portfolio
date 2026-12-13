@@ -1,6 +1,7 @@
 {
   "name": "Visio",
   "description": "Danger provides the software platform and hardware behind T-Mobile’s Sidekick phone.",
+  "describedBy": "redpoint",
   "investors": [
     "kleiner-perkins",
     "redpoint"

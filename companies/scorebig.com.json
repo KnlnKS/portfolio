@@ -2,6 +2,7 @@
   "name": "ScoreBig (TicketNetwork)",
   "status": "acquired",
   "description": "Allowing consumers to purchase last-minute tickets to sold-out events.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ]

@@ -2,6 +2,7 @@
   "name": "Rain",
   "status": "active",
   "description": "The crypto exchange for the Middle East.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

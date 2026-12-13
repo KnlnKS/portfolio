@@ -1,6 +1,7 @@
 {
   "name": "Synchron",
   "description": "Brain Computer Interface to treat paralysis and more",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

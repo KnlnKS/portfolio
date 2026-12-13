@@ -1,7 +1,8 @@
 {
   "name": "Orbital Insight",
   "status": "acquired",
-  "description": "Through a technique called deep learning, Orbital Insight harnesses and analyzes satellite imagery, creating opportunities for innovation in just about every sector, from agricultural development to deforestation policy.",
+  "description": "Orbital Insight analyzes satellite and other remote aerial imagery to extract valuable information.",
+  "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "lux-capital",

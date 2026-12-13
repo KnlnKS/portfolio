@@ -2,6 +2,7 @@
   "name": "EliseAI",
   "status": "active",
   "description": "EliseAI provides artificial intelligence–powered automation and conversational services designed for housing and healthcare organizations.",
+  "describedBy": "bessemer",
   "investors": [
     "a16z",
     "bessemer",

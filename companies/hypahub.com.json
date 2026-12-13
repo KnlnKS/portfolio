@@ -2,6 +2,7 @@
   "name": "HypaHub",
   "status": "acquired",
   "description": "A Cloud-Based Bioinformatics and AI Platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "DraftWise",
   "status": "active",
-  "description": "Contract and negotiation AI built for lawyers",
+  "description": "DraftWise is on a mission to transform the legal industry by harnessing the power of AI.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator"

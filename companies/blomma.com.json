@@ -2,6 +2,7 @@
   "name": "Blomma",
   "status": "active",
   "description": "AI-powered career coach with a mission to make great career coaching accessible to everyone",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

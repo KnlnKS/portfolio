@@ -2,6 +2,7 @@
   "name": "Merit Systems",
   "status": "active",
   "description": "Merit aims to solve the \"attribution problem\" in software development.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

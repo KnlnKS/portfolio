@@ -1,6 +1,7 @@
 {
   "name": "Echo AI",
   "description": "The first generative AI-native Conversation Intelligence platform",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

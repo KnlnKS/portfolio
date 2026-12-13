@@ -1,6 +1,7 @@
 {
   "name": "Forest2market, Inc.",
-  "description": "Forest2Market provides market price data, supply chain expertise, and other decision support services to participants in the forest, wood products, and bioenergy industries.",
+  "description": "Forest2Market provides market price data, supply chain expertise, and other decision support services to participants in the forest, wood products, and bioenergy industries. Forest2Market is the leading source of information and analytics for forest product and biomass resource procurement, feedstock price indexes, chain of custody documentation, and other supply chain management issues.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

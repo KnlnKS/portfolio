@@ -1,6 +1,7 @@
 {
   "name": "Pydantic",
   "description": "Pydantic is an AI agent framework and LLM observability solution.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

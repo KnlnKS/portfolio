@@ -1,6 +1,8 @@
 {
   "name": "Namespace",
   "status": "active",
+  "description": "The development platform for the agentic software engineering era",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

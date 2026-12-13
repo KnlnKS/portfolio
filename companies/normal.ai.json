@@ -2,6 +2,7 @@
   "name": "Normal",
   "status": "active",
   "description": "Applied research lab for hardware design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

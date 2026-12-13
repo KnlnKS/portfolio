@@ -1,7 +1,8 @@
 {
   "name": "Tilt",
   "status": "acquired",
-  "description": "Tilt helps consumers access cash and credit by looking at real-time income and spending, not just credit scores, to see their potential.",
+  "description": "Kickstarter for group purchases, Tilt allows users to pool funds for objectives in a simple, social, and frictionless way online.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z"

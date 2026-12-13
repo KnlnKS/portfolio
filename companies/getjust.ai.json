@@ -1,7 +1,8 @@
 {
   "name": "JustAI",
   "status": "active",
-  "description": "Agentic Marketing Platform",
+  "description": "JustAI is a full-stack AI marketing platform. Plan, create, test, deliver and measure lifecycle marketing, with revenue at the center.",
+  "describedBy": "getjust.ai",
   "investors": [
     "y-combinator"
   ],

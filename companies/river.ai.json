@@ -2,6 +2,7 @@
   "name": "River AI",
   "status": "active",
   "description": "Creating personal AI owned and shaped by each individual.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Arist",
   "status": "active",
-  "description": "Deliver effective learning at scale",
+  "description": "Arist’s agents talk with your people, look at your data, and help you understand what’s blocking excellence and what to do next, all in under 72 hours.",
+  "describedBy": "arist.co",
   "investors": [
     "y-combinator",
     "craft-ventures"

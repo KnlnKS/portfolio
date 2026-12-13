@@ -1,6 +1,7 @@
 {
   "name": "Bluepha",
-  "description": "Bluepha is a biomanufacturing and material innovation company providing breakthrough products with competitive differentiation.",
+  "description": "Bluepha is a biomanufacturing and material innovation company providing breakthrough products with competitive differentiation. We are using an array of cutting-edge technologies including synthetic biology, data science and automation, to constantly deliver values for Fortune 500 companies with over $1 billion worth of products meeting innovative demands in consumer goods, healthcare, agriculture, electronics and more. By working across boundaries to create materials of the future, Bluepha brings substantial and sustainable solutions for current and future generations. At Bluepha, we create life for the future.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

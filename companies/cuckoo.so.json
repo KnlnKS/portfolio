@@ -2,6 +2,7 @@
   "name": "Cuckoo Labs",
   "status": "active",
   "description": "Real-time AI translator for global sales and marketing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Melio",
   "status": "acquired",
-  "description": "Melio is a fintech company that delivers a digital accounts payable and receivable platform tailored for small and medium-sized businesses.",
+  "description": "Melio simplifies accounts payable and receivable processes for small businesses.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "bessemer",

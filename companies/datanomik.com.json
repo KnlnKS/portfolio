@@ -2,6 +2,7 @@
   "name": "Datanomik",
   "status": "active",
   "description": "Datanomik simplifies financial data access across Latin America offering a multi-bank cash management solution.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

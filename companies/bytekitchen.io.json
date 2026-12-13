@@ -2,6 +2,7 @@
   "name": "Byte Kitchen",
   "status": "acquired",
   "description": "Increasing restaurant profitability through our AI Operating System",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

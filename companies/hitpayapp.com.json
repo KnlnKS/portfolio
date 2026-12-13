@@ -2,6 +2,7 @@
   "name": "HitPay",
   "status": "active",
   "description": "Full-stack payments infrastructure for growing APAC businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

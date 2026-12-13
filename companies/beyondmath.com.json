@@ -1,7 +1,8 @@
 {
   "name": "Beyond Math",
   "status": "active",
-  "description": "BeyondMath develops an AI-driven simulation platform that enables engineering teams to evaluate and optimize complex physical designs without relying on traditional supercomputing or physical prototypes.",
+  "description": "Transform engineering workflows with BeyondMath's foundational physics AI. Run AI-powered physics simulations 1,000x faster for real-time design optimization.",
+  "describedBy": "beyondmath.com",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "BrightInsight",
   "status": "active",
-  "description": "BrightInsight is the patient persistence solution for the world’s top pharma and biotech companies.",
+  "description": "AI-driven personalization, first-party patient insights and a regulated foundation. BrightInsight helps biopharma turn treatment starts into persistence.",
+  "describedBy": "brightinsight.com",
   "investors": [
     "insight-partners",
     "general-catalyst"

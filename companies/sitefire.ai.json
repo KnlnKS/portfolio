@@ -2,6 +2,7 @@
   "name": "Sitefire",
   "status": "active",
   "description": "Marketing suite for the agentic web",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

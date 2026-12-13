@@ -2,6 +2,7 @@
   "name": "Acyclic Labs",
   "status": "active",
   "description": "Benchmarks, RL envs and infra for scaling agent swarms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

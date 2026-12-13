@@ -2,6 +2,7 @@
   "name": "Phare Health",
   "status": "active",
   "description": "Phare Health transforms the back office of healthcare, making it more efficient, accurate, and resilient.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

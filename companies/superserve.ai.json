@@ -2,6 +2,7 @@
   "name": "Superserve",
   "status": "active",
   "description": "Virtual machines for long-horizon agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

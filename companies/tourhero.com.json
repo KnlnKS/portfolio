@@ -1,7 +1,8 @@
 {
   "name": "Tourhero",
   "status": "active",
-  "description": "TourHero is a social travel platform whose purpose is to bring us closer as humans, one journey at a time.",
+  "description": "A social travel platform that enables you to travel with with like-minded individuals. Fully customizable trips with your vibe and your crew.",
+  "describedBy": "tourhero.com",
   "investors": [
     "lightspeed"
   ],

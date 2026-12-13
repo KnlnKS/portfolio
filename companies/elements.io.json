@@ -1,7 +1,8 @@
 {
   "name": "Elements",
   "status": "acquired",
-  "description": "Mexico-US consumer wallet",
+  "description": "Elements is a payments orchestration platform for merchants and developers.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

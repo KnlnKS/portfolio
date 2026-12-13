@@ -2,6 +2,7 @@
   "name": "Ambience Healthcare",
   "status": "active",
   "description": "Autonomous, real-time AI medical scribe and clinical workflow platform",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "kleiner-perkins"

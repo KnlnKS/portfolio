@@ -1,7 +1,8 @@
 {
   "name": "Coram",
   "status": "active",
-  "description": "Coram AI develops a video intelligence platform to provide businesses with insights into daily operations.",
+  "description": "Coram AI provides modern, AI-driven software for video security, boosting workplace safety and efficiency.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "8vc"

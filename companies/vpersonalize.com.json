@@ -1,6 +1,7 @@
 {
   "name": "Vpersonalize Inc",
-  "description": "MyWear® from vPersonalize is the only integrated platform to let you launch your own line of apparel or accessories, designed, produced, and delivered to order under your label, with no upfront costs or minimum order…",
+  "description": "Complete print-on-demand platform featuring 3D Kit Builder, web2print, PMS color management, automated size grading, print ready patterns & Team Roster",
+  "describedBy": "vpersonalize.com",
   "investors": [
     "accel"
   ],

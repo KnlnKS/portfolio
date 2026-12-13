@@ -1,7 +1,8 @@
 {
   "name": "Uniform",
   "status": "active",
-  "description": "Uniform is the world’s first vendor-agnostic composable DXP, built for today’s performance and scalability demands.",
+  "description": "Uniform helps digital teams create, personalize, and optimize AI-ready experiences for humans and agents—faster, with less complexity.",
+  "describedBy": "uniform.dev",
   "investors": [
     "insight-partners"
   ],

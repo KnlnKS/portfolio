@@ -2,6 +2,7 @@
   "name": "Unifa",
   "status": "active",
   "description": "Unifa supports early childcare facilities/pre-schools to manage and digitize their business through software and IoT devices.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "SmartPath",
   "status": "active",
-  "description": "Financial wellness for the middle class",
+  "description": "SmartPath partners with financial institutions and employers nationwide to offer their clients and employees best-in-class financial education.",
+  "describedBy": "joinsmartpath.com",
   "investors": [
     "y-combinator"
   ],

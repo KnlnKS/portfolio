@@ -2,6 +2,7 @@
   "name": "BlackBuck",
   "status": "public",
   "description": "India-based digital trucking platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

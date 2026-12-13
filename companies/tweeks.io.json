@@ -2,6 +2,7 @@
   "name": "Tweeks.io",
   "status": "active",
   "description": "Lovable for Chrome Plugins",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "BHRD",
   "status": "inactive",
   "description": "BHRD (\"Be Heard\") helps public companies communicate with investors.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

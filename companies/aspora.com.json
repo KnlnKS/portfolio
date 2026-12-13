@@ -1,7 +1,8 @@
 {
   "name": "Aspora",
   "status": "active",
-  "description": "Aspora is building full stack banking for diaspora populations starting with the Indian diaspora. They enable non-resident Indians to move money seamlessly across borders at the lowest costs.",
+  "description": "Single account to manage money across the world",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator",

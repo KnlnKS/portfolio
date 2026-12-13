@@ -1,6 +1,7 @@
 {
   "name": "deeploi",
   "description": "Deeploi is building Europe's #1 IT Operating System, solving the daily IT struggle of employees at SMEs.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

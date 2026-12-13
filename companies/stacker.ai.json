@@ -1,7 +1,8 @@
 {
   "name": "Stacker",
   "status": "active",
-  "description": "Stacker is a no-code software creation platform that develops an application to help developers build software.",
+  "description": "AI-native application platform for building internal tools, CRMs, and dashboards",
+  "describedBy": "stacker.ai",
   "investors": [
     "a16z"
   ],

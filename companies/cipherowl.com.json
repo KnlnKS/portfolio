@@ -1,7 +1,8 @@
 {
   "name": "CipherOwl",
   "status": "active",
-  "description": "CipherOwl is a next-generation, AI-powered onchain intelligence platform revolutionizing regulatory compliance and risk analysis for institutional use cases.",
+  "description": "CipherOwl is a next-generation, AI-powered onchain intelligence platform revolutionizing regulatory compliance and risk analysis for institutional use cases. Leveraging advanced machine learning and data-driven algorithms, CipherOwl automates transaction monitoring and predictive risk assessment, enhancing compliance effectiveness and operational efficiency. Backed by prominent U.S. institutional investors—including General Catalyst, Coinbase Ventures, Road Capital, OKX Ventures, and Sancus—the CipherOwl team consists of experts who built Coinbase’s onchain data infrastructure and compliance platform, with experience from top technology and blockchain companies such as Coinbase, Amazon, Microsoft, Twitter, and Chainalysis. This positions CipherOwl uniquely to drive innovation in digital asset compliance.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

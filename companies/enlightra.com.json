@@ -2,6 +2,7 @@
   "name": "Enlightra",
   "status": "active",
   "description": "Multicolor lasers for ultrafast data transmission",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

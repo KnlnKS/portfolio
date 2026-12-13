@@ -2,6 +2,7 @@
   "name": "vlt",
   "status": "active",
   "description": "A next-gen, open source, package manager, registry & more",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

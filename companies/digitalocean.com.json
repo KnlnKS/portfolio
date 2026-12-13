@@ -2,6 +2,7 @@
   "name": "DigitalOcean",
   "status": "public",
   "description": "Digital Ocean provides wi-fi, web, and backup services.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Vorflux",
   "status": "active",
-  "description": "A cloud-based AI coding agent for teams",
+  "description": "24x7 coworkers that live in Slack. Give AutoBots ongoing responsibilities while you set direction and do the creative work.",
+  "describedBy": "vorflux.ai",
   "investors": [
     "y-combinator"
   ],

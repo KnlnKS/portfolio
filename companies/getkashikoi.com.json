@@ -2,6 +2,7 @@
   "name": "Kashikoi",
   "status": "active",
   "description": "Simulation Engine for Benchmarking AI Products",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

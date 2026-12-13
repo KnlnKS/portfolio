@@ -2,6 +2,7 @@
   "name": "Manufact",
   "status": "active",
   "description": "Cloud infrastructure for MCP servers and Claude / ChatGPT plugins.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

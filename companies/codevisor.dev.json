@@ -2,6 +2,7 @@
   "name": "Codevisor",
   "status": "active",
   "description": "The fastest native app for agentic engineering.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

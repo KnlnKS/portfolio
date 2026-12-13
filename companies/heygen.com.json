@@ -1,6 +1,7 @@
 {
   "name": "HeyGen",
-  "description": "HeyGen creates AI-generated videos from text, images, or audio, featuring avatars, voiceovers, and translations. It offers hyper-realistic avatars, text-based video editing, and automated multilingual dubbing.",
+  "description": "Be your best self, every time. Create clear, confident AI videos with your Personal Avatar—your face and voice, without filming every video. Try it free.",
+  "describedBy": "heygen.com",
   "investors": [
     "conviction",
     "thrive-capital",

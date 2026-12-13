@@ -2,6 +2,7 @@
   "name": "bigbasket",
   "status": "active",
   "description": "bigbasket is India's largest online grocery store.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

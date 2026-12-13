@@ -2,6 +2,7 @@
   "name": "Trellis",
   "status": "active",
   "description": "Agents that run short-term rental operations end-to-end",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

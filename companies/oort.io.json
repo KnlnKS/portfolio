@@ -1,6 +1,7 @@
 {
   "name": "Oort",
   "description": "SaaS platform for deploying network security at the campus edge without the need for physical hardware",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

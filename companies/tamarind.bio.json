@@ -2,6 +2,7 @@
   "name": "Tamarind Bio",
   "status": "active",
   "description": "AI Inference Platform for Drug Discovery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

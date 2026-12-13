@@ -1,6 +1,7 @@
 {
   "name": "nChroma Bio",
-  "description": "nChroma Bio is a pioneering biotechnology company redefining the future of in vivo targeted genetic medicine to treat a wide array of diseases and bring cures to patients.",
+  "description": "nChroma Bio is a pioneering biotechnology company redefining the future of in vivo targeted genetic medicine to treat a wide array of diseases and bring cures to patients. The company’s integrated product engine tackles significant limitations of existing genetic medicine approaches by enabling safe, precise and specific in vivo delivery. nChroma’s near clinical-stage development candidate, CRMA-1001, is a liver-targeted therapy in development as a potential functional cure for chronic hepatitis B and hepatitis D that leverages the power of epigenetics, nature's innate mechanism for gene regulation. Guided by a world-class team at the forefront of genetic medicine, founded by renowned pioneers in the field, and supported by top-tier investors, the company is uniquely positioned to deliver groundbreaking therapies with programmable tissue specificity, unlocking highly potent, durable and targeted gene regulation for the liver and beyond.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

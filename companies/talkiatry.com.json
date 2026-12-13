@@ -2,6 +2,7 @@
   "name": "Talkiatry",
   "status": "active",
   "description": "Largest national, virtual, in-network psychiatry practice",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

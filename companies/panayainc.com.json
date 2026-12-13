@@ -1,6 +1,8 @@
 {
   "name": "Panaya",
   "status": "acquired",
+  "description": "Panaya provides software tools that save SAP customers up to 50% of their software upgrade and maintenance costs, while minimizing risks and proving clear ROI.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

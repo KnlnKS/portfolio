@@ -1,6 +1,7 @@
 {
   "name": "InCountry",
-  "description": "InCountry AgentCloak powers data protection at the nexus of AI, identity, and sovereignty.",
+  "description": "Secure sensitive data across borders and AI applications with InCountry. Enforce data residency, data minimization, identity protection, and Sovereign AI.",
+  "describedBy": "incountry.com",
   "investors": [
     "felicis"
   ],

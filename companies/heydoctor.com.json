@@ -2,6 +2,7 @@
   "name": "HeyDoctor",
   "status": "acquired",
   "description": "HeyDoctor provides online primary care (like refilling birth control,…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

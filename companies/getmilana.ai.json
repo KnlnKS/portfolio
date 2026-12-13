@@ -1,6 +1,7 @@
 {
   "name": "Milana",
-  "description": "An AI engineer for your product",
+  "description": "The AI product engineer that understands your users, finds what to fix, and ships improvements automatically.",
+  "describedBy": "getmilana.ai",
   "investors": [
     "south-park-commons"
   ],

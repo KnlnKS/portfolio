@@ -2,6 +2,7 @@
   "name": "Stably AI (Orca)",
   "status": "active",
   "description": "We make Orca, MIT open source terminal-based agent orchestrator",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

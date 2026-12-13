@@ -2,6 +2,7 @@
   "name": "Avent",
   "status": "active",
   "description": "AI agents for industrial commerce",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

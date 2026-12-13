@@ -2,6 +2,7 @@
   "name": "Per Vices",
   "status": "active",
   "description": "Building Mission Critical Software Defined Radio products.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

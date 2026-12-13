@@ -1,6 +1,7 @@
 {
   "name": "Alta",
-  "description": "Alta is a personal style companion that simplifies the daily decision of what to wear, offering stress-free outfit suggestions based on your preferences and daily activities.",
+  "description": "Alta builds the next generation of personal shopping and styling powered by AI.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

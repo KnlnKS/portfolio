@@ -1,6 +1,7 @@
 {
   "name": "Jones",
-  "description": "Jones is a software company that helps real estate and construction firms to make smart decisions about insurance so they can boost efficiency and mitigate insurance claims.",
+  "description": "Automate COI collection, verification, and renewals for real estate and construction. Reduce risk, speed onboarding, and stay audit-ready with Jones.",
+  "describedBy": "getjones.com",
   "investors": [
     "khosla-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Xona",
   "description": "Building a low-earth-orbit satellite network to provide a more accurate, secure alternative to GPS.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

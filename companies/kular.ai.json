@@ -2,6 +2,7 @@
   "name": "Kular",
   "status": "active",
   "description": "AI Lead Generator",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

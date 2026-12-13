@@ -1,6 +1,7 @@
 {
   "name": "Fable",
-  "description": "Fable is a social platform built for people who enjoy books and stories.",
+  "description": "Fable is a social platform built for people who enjoy books and stories. It allows users to discover books, organize personal reading lists, set reading goals, and track progress through features such as daily streaks and reading statistics. The platform also supports online book clubs, community discussions, posts, and spoiler-free conversations. Users can connect with other readers who share similar interests and explore different genres and reading communities. Fable also provides personalized summaries and insights based on a user’s reading activity.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

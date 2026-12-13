@@ -1,7 +1,8 @@
 {
   "name": "Prisma",
   "status": "active",
-  "description": "Prisma makes working with databases easy. Prisma Postgres, is a fast, fully managed database solution built on bare-metal and unikernels that offers instant scaling, whether you’re going from zero, or handling a spike,…",
+  "description": "Prisma is building the data layer for modern applications.",
+  "describedBy": "amplify-partners",
   "investors": [
     "kleiner-perkins",
     "amplify-partners"

@@ -2,6 +2,7 @@
   "name": "Distro",
   "status": "active",
   "description": "The AI co-pilot for sales reps at industrial wholesale distributors.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

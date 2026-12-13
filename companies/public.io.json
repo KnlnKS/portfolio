@@ -1,6 +1,7 @@
 {
   "name": "Public",
   "description": "Public is a venture capital firm that supports technology startups aiming to work more deeply with the UK’s public services.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

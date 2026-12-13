@@ -2,6 +2,7 @@
   "name": "Pyrls",
   "status": "active",
   "description": "Modern medical reference app for healthcare providers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

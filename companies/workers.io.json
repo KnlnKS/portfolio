@@ -2,6 +2,7 @@
   "name": "Workers IO",
   "status": "active",
   "description": "Simulation environments for verifying mission-critical software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

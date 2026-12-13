@@ -2,6 +2,7 @@
   "name": "GiveAway",
   "status": "active",
   "description": "Community driven marketplace for used things",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

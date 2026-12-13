@@ -1,6 +1,7 @@
 {
   "name": "LightStep",
   "description": "Lightstep enables teams to detect and resolve regressions quickly, regardless of system scale or complexity.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

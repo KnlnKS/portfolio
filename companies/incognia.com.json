@@ -2,6 +2,7 @@
   "name": "Incognia",
   "status": "active",
   "description": "A fraud prevention platform for mobile-first consumer businesses.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

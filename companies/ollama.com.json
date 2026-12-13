@@ -2,6 +2,7 @@
   "name": "Ollama",
   "status": "active",
   "description": "Get up and running with large language models.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "DoNotPay",
   "status": "active",
   "description": "DoNotPay is an online robot lawyer that allows anyone to automatically claim asylum in the U.S, U.K, and Canada for free.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "coatue",

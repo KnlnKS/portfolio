@@ -2,6 +2,7 @@
   "name": "Manychat",
   "status": "active",
   "description": "Manychat helps businesses do marketing, sales and support through Facebook Messenger.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

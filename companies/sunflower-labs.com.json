@@ -1,6 +1,7 @@
 {
   "name": "Sunflower Labs",
-  "description": "Sunflower Labs developed the world’s first fully autonomous, AI-powered drone security system.",
+  "description": "Fully autonomous AI-powered drone security with thermal imaging and real-time threat detection for commercial, industrial, and residential properties.",
+  "describedBy": "sunflower-labs.com",
   "investors": [
     "sequoia"
   ],

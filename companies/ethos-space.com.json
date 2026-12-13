@@ -2,6 +2,7 @@
   "name": "Ethos Space Resources",
   "status": "active",
   "description": "We make silicon on the Moon, to power everything in space.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Easyplan",
   "status": "inactive",
   "description": "An AI-driven investment app for beginner investors in India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Aaru",
   "status": "active",
-  "description": "Rethinking the science of prediction",
+  "description": "Aaru creates simulation software that recreates the world using a multi-agent approach.",
+  "describedBy": "redpoint",
   "investors": [
     "general-catalyst",
     "felicis",

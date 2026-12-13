@@ -1,7 +1,8 @@
 {
   "name": "Replo",
   "status": "active",
-  "description": "Sell anything",
+  "description": "Build a website for any business from a link, an ad or an idea, then see what sells with A/B tests and heatmaps. Join 100,000+ businesses.",
+  "describedBy": "replo.app",
   "investors": [
     "y-combinator"
   ],

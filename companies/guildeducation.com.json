@@ -2,6 +2,7 @@
   "name": "Guild",
   "status": "active",
   "description": "Guild Education's lifelong learning platform offers classes, programs, and degrees for working adults.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "bessemer",

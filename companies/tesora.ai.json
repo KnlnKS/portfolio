@@ -2,6 +2,7 @@
   "name": "Tesora",
   "status": "active",
   "description": "Frontier AI for Actuaries",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Zola",
   "status": "active",
-  "description": "Founded in 2013, Zola is the premier all-in-one wedding registry.",
+  "description": "Plan your wedding with Zola: build a free website, create your registry, shop invitations, and find your venue. Every planning tool you need, all in one place.",
+  "describedBy": "zola.com",
   "investors": [
     "lightspeed"
   ],

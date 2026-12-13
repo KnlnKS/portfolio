@@ -1,7 +1,8 @@
 {
   "name": "Elysium",
   "status": "active",
-  "description": "Elysium Health offers health products built with science, such as dietary supplements and anti-aging drugs. It seeks to solve challenges in health with science to help people live healthier and longer lives.",
+  "description": "Elysium Health offers health products built with science, such as dietary supplements and anti-aging drugs. It seeks to solve challenges in health with science to help people live healthier and longer lives. It works directly with the scientists, clinicians, and health professionals around the world to identify and develop the natural compounds. Its product is a proprietary formulation of two ingredients designed to support long-term well-being at the cellular level.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

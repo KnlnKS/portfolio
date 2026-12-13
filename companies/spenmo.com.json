@@ -1,7 +1,8 @@
 {
   "name": "Spenmo",
   "status": "acquired",
-  "description": "Spenmo is an expense management platform that empowers smarter financial decisions by helping finance teams manage company expense policies, prevent unauthorized spending with a robust budget management and approval…",
+  "description": "Unlimited cards. Automated local payments. Cheapest overseas transfers. All your payables in 1 dashboard. If you would like to save 200 hours of payments processing time and $1,000 of bank charges every month, try Spenmo.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

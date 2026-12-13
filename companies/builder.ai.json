@@ -1,7 +1,8 @@
 {
   "name": "Builder.ai",
   "status": "active",
-  "description": "Builder.ai is an AI-powered software designed to help build and operate software projects.",
+  "description": "Builder.ai® is an AI-powered low-code/no-code app development platform that allows customers to order apps for every business and entrepreneur. The AI-powered assembly line fuses together Lego-like reusable features, using Building Blocks™ automation to reduce human effort, leveraging a verified network of experts to vastly extend development capabilities, and producing apps at almost zero failure rate that are multitudes cheaper and faster than traditional software development.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Fours",
   "status": "active",
   "description": "Infrastructure for indirect revenue channels",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "threshold-ventures"

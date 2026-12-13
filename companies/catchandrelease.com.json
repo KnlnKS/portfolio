@@ -2,6 +2,7 @@
   "name": "Catch&Release",
   "status": "active",
   "description": "Content licensing for brands and creators",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

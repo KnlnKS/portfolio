@@ -2,6 +2,7 @@
   "name": "Emdash",
   "status": "active",
   "description": "One app for all your coding agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

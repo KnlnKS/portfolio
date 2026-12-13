@@ -1,7 +1,8 @@
 {
   "name": "Run the World",
   "status": "active",
-  "description": "Run The World is a digital platform that enables people to collaborate with and learn from others.",
+  "description": "Run The World is a digital platform that enables people to collaborate with and learn from others. Run The World will help people build their event through simple plug and play templates, enabling them to create an engaging online event for their attendees.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

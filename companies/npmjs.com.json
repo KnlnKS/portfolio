@@ -2,6 +2,7 @@
   "name": "npm",
   "status": "acquired",
   "description": "npm is the package manager for the JavaScript programming language. In March 2020, npm was acquired by GitHub.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

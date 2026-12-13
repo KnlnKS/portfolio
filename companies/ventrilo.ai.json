@@ -1,7 +1,8 @@
 {
   "name": "Ventrilo",
   "status": "active",
-  "description": "Ventrilo is a browser-native AI assistant that streamlines productivity by connecting context across all open tabs to automate complex tasks.",
+  "description": "Ventrilo is the browser agent that connects your tabs, remembers what matters, and gets the work done.",
+  "describedBy": "ventrilo.ai",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Route 92 Medical",
   "status": "active",
   "description": "Advancing neurovascular intervention.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

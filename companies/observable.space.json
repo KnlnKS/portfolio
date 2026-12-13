@@ -1,6 +1,7 @@
 {
   "name": "Observable Space",
-  "description": "Observable Space is a company that develops software-defined telescopes.",
+  "description": "Observable Space is a company that develops software-defined telescopes. It offers OurSky software, a developer platform that allows users to connect and control powerful telescopes remotely, and builds mounts and enclosures designed for a wide range of missions. The company was formed due to the merger of PlaneWave Instruments and OurSky.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Pulley",
   "status": "active",
-  "description": "Pulley helps founders and finance teams manage their equity and cap…",
+  "description": "Pulley helps companies manage their cap tables. Use Pulley to issue employee & investor equity and maintain accurate ownership records as your company scales.",
+  "describedBy": "pulley.com",
   "investors": [
     "y-combinator",
     "8vc"

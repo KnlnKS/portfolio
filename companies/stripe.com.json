@@ -1,7 +1,8 @@
 {
   "name": "Stripe",
   "status": "active",
-  "description": "Stripe is building an economic infrastructure for the internet.",
+  "description": "Stripe is a developer-oriented commerce company helping small and large companies accept web and mobile payments.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "a16z",

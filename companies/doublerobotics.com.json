@@ -2,6 +2,7 @@
   "name": "Double Robotics",
   "status": "active",
   "description": "Telepresence robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

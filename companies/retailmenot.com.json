@@ -2,6 +2,7 @@
   "name": "RetailMeNot",
   "status": "acquired",
   "description": "The world's leading marketplace for online coupons and deals.",
+  "describedBy": "norwest",
   "investors": [
     "gv",
     "norwest"

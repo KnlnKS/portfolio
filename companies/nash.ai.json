@@ -1,7 +1,8 @@
 {
   "name": "Nash",
   "status": "active",
-  "description": "Nash is a delivery orchestration platform that enables businesses to organize and manage their delivery. Nash enables businesses to reliably deliver.",
+  "description": "Nash is the digital logistics infrastructure for commerce",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

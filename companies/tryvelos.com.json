@@ -2,6 +2,7 @@
   "name": "Velos",
   "status": "active",
   "description": "AI BPO for Specialty Insurance MGAs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

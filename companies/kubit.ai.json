@@ -1,7 +1,8 @@
 {
   "name": "Kubit AI, Inc.",
   "status": "active",
-  "description": "Kubit is an innovator in the product analytics industry that provides a revolutionary no-code solution to self-service analytics.",
+  "description": "Kubit labels every agent span, groups runs by execution path and joins them to what users did next, in Databricks, Snowflake, BigQuery or ClickHouse.",
+  "describedBy": "kubit.ai",
   "investors": [
     "insight-partners"
   ],

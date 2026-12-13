@@ -1,6 +1,8 @@
 {
   "name": "Avalara",
   "status": "public",
+  "description": "Avalara helps thousands of customers stay focused on their success by providing a fast, easy way to manage indirect taxes that is as accurate and affordable for small and mid-size businesses as it is for large corporations.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Infinity",
   "status": "active",
   "description": "Business banking for cross-border SMBs & Startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

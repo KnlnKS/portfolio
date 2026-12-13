@@ -2,6 +2,7 @@
   "name": "DemocracyOS",
   "status": "active",
   "description": "Online space for deliberation, policy making and democratic…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

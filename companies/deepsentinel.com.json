@@ -1,6 +1,7 @@
 {
   "name": "Deep Sentinel",
   "description": "Deep Sentinel has built a residential security system that leverages visual image analysis and artificial intelligence to protect your home.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Avec",
   "description": "Avec prioritizes your inbox and shows your important emails one by one, learning your preferences over time. Swipe to mark them done or save for later.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

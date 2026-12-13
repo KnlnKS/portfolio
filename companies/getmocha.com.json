@@ -2,6 +2,7 @@
   "name": "Mocha",
   "status": "acquired",
   "description": "Build and publish web apps in minutes. No coding required.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Incorta",
   "status": "active",
-  "description": "Incorta is the first and only open data delivery platform that enables real-time analysis of live, detailed data across all systems of record—without the need for complex ETL processes.",
+  "description": "Incorta is the governed data and AI platform for the enterprise. Connect live, detailed data across all systems to build trusted AI solutions and agents.",
+  "describedBy": "incorta.com",
   "investors": [
     "gv",
     "kleiner-perkins"

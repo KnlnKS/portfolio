@@ -2,6 +2,7 @@
   "name": "Theorem",
   "status": "active",
   "description": "Program verification so even your systems engineers can vibecode",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

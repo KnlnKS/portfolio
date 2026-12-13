@@ -2,6 +2,7 @@
   "name": "Geostar",
   "status": "active",
   "description": "Geostar drives inbound for companies through search.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

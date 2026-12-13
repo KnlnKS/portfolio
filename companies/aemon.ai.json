@@ -2,6 +2,7 @@
   "name": "Aemon",
   "status": "active",
   "description": "The Forward-Deployed AI Research Engineer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

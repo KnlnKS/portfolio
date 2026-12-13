@@ -2,6 +2,7 @@
   "name": "Counterpart",
   "status": "active",
   "description": "Insurance experts with AI driven underwriting and claims technology",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

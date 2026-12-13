@@ -2,6 +2,7 @@
   "name": "ecton",
   "status": "active",
   "description": "Ecton is a patient payment platform for hospitals and healthcare organizations.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

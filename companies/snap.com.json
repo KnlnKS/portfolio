@@ -1,7 +1,8 @@
 {
   "name": "Snap",
   "status": "public",
-  "description": "Snapchat is the fastest way to share a moment with friends. The mobile app, allows users to not only share photos with friends but also control how long they can view their message, making it easier to share photos…",
+  "description": "Snap Inc. is the parent company of Snapchat, a multimedia messaging app.",
+  "describedBy": "general-catalyst",
   "investors": [
     "lightspeed",
     "general-catalyst",

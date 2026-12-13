@@ -1,7 +1,8 @@
 {
   "name": "Globalfair",
   "status": "active",
-  "description": "GlobalFair operates a cross-border B2B managed marketplace focused on construction materials.",
+  "description": "We offer top quality building materials at best rates. We offer cut-to-size products and have a robust technology led supply chain.",
+  "describedBy": "myglobalfair.com",
   "investors": [
     "lightspeed"
   ],

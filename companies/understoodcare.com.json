@@ -2,6 +2,7 @@
   "name": "Understood Care",
   "status": "active",
   "description": "Healthcare personal assistants for Medicare patients.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

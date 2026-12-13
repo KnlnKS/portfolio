@@ -2,6 +2,7 @@
   "name": "Perspectives Health",
   "status": "active",
   "description": "AI to run behavioral health programs better",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

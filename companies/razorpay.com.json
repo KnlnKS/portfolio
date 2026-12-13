@@ -1,7 +1,8 @@
 {
   "name": "Razorpay",
   "status": "active",
-  "description": "Razorpay is India’s first full-stack financial solutions company. They are on a mission to enhance the payment experience of over 300 million end consumers.",
+  "description": "India's only full-stack financial solutions company for businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "ribbit-capital",

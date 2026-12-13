@@ -1,7 +1,8 @@
 {
   "name": "Lime",
   "status": "public",
-  "description": "We are proud to be launching LimeBike to revolutionize urban mobility, empowering people with more efficient, affordable, and sustainable transportation options.",
+  "description": "A transportation company that makes micromobility affordable and accessible",
+  "describedBy": "ivp",
   "investors": [
     "a16z",
     "bain-capital-ventures",

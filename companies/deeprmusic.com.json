@@ -1,7 +1,8 @@
 {
   "name": "Deepr",
   "status": "active",
-  "description": "Austin Webster grew up in Memphis and has a design background with over 15 years of practical experience in the fields of industrial design and product/software development, working with teams to deliver products to…",
+  "description": "Deepr is a free iPhone app that shows who wrote, produced and played on any song, traces its samples, and turns any credits into a playlist. Powered by Shazam.",
+  "describedBy": "deeprmusic.com",
   "investors": [
     "a16z"
   ],

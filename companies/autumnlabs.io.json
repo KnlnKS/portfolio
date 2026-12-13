@@ -2,6 +2,7 @@
   "name": "Autumn Labs",
   "status": "active",
   "description": "Datadog for industrial robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

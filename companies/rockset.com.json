@@ -2,6 +2,7 @@
   "name": "Rockset",
   "status": "acquired",
   "description": "Search and analytics for the AI era.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

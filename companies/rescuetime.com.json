@@ -2,6 +2,7 @@
   "name": "RescueTime",
   "status": "active",
   "description": "Take Back Control of your Time",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

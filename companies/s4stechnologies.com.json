@@ -2,6 +2,7 @@
   "name": "S4S Technologies",
   "status": "active",
   "description": "Food processing platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

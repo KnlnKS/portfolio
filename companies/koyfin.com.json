@@ -1,6 +1,7 @@
 {
   "name": "Koyfin",
-  "description": "Koyfin is building sophisticated and user-friendly investment research tools available at a fraction of the cost of existing premium tools.",
+  "description": "Koyfin is building sophisticated and user-friendly investment research tools available at a fraction of the cost of existing premium tools. The company's platform guides investors to gain intelligence and insights into a company, create macro trends through dashboards, and assess bulk data sets using data visualization dashboards, enabling investors to make informed and insight-driven decisions prior to making investments. Koyfin was established in 2016 and is based in New York, USA.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

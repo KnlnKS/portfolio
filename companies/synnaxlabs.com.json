@@ -2,6 +2,7 @@
   "name": "Synnax",
   "status": "active",
   "description": "Unified Hardware Control and Data Processing Software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

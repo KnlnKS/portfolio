@@ -1,7 +1,8 @@
 {
   "name": "Lyft",
   "status": "public",
-  "description": "Lyft designs, markets, and operates a mobile application that matches drivers with passengers who request rides, and also allows payment through the app.",
+  "description": "Lyft’s friendly, affordable peer-to-peer ridesharing model is transforming modern transportation.",
+  "describedBy": "founders-fund",
   "investors": [
     "a16z",
     "founders-fund",

@@ -1,7 +1,8 @@
 {
   "name": "Fibmold",
   "status": "active",
-  "description": "Eco-friendly packaging products",
+  "description": "Fibmold Packaging manufactures eco-friendly, molded fiber packaging products that mimic the functionality of rigid plastics.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

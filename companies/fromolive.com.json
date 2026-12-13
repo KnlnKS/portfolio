@@ -1,7 +1,8 @@
 {
   "name": "Olive",
   "status": "inactive",
-  "description": "Build internal tools with AI",
+  "description": "Generate powerful tools and dashboards connected to your databases or third-party integrations in minutes.",
+  "describedBy": "fromolive.com",
   "investors": [
     "y-combinator"
   ]

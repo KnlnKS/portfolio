@@ -1,7 +1,8 @@
 {
   "name": "Axelrod",
   "status": "active",
-  "description": "Hotels that run themselves",
+  "description": "Axelrod Labs builds self-improving environments for human life in a post-scarcity world.",
+  "describedBy": "axelrodlabs.com",
   "investors": [
     "y-combinator"
   ],

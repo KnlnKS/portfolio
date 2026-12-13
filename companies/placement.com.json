@@ -1,6 +1,8 @@
 {
   "name": "Placement",
   "status": "active",
+  "description": "Placement has joined Exec. Existing customers can log in to continue working with their coach.",
+  "describedBy": "placement.com",
   "investors": [
     "coatue"
   ],

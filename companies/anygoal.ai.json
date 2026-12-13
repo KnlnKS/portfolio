@@ -1,6 +1,7 @@
 {
   "name": "inCloud",
   "description": "InCloud is a Salesforce registered partner in Wexford, PA. CRM customization, application development, and cloud computing consultants are available in the Pittsburgh area.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

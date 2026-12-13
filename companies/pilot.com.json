@@ -1,6 +1,7 @@
 {
   "name": "Pilot",
-  "description": "Pilot is the largest provider of bookkeeping, tax preparation and CFO services for startups and small businesses.",
+  "description": "Pilot is the largest provider of bookkeeping, tax preparation and CFO services for startups and small businesses. It combines intelligent software with world-class accountants to deliver quality books at an affordable price. Pilot automates the mundane work that’s not worth users’ valuable time.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "index-ventures",

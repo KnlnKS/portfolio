@@ -2,6 +2,7 @@
   "name": "OlaClick",
   "status": "active",
   "description": "Restaurant Solution (E-commerce via WhatsApp + POS + CRM/Marketing)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

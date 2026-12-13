@@ -2,6 +2,7 @@
   "name": "GetSupp",
   "status": "active",
   "description": "GetSupp is an AI-based marketplace that allows users to learn, discover, and buy nutrition supplements.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

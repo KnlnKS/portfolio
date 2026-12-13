@@ -2,6 +2,7 @@
   "name": "Farmstead",
   "status": "inactive",
   "description": "An AI-powered digital grocer that delivers in under 60 mins.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

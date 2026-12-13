@@ -2,6 +2,7 @@
   "name": "Filadd",
   "status": "active",
   "description": "We help students in Latin America graduate from College.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

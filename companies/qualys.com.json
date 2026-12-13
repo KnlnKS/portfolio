@@ -2,6 +2,7 @@
   "name": "Qualys",
   "status": "public",
   "description": "Qualys is a provider of cloud security and compliance solutions. Qualys went public (NASDAQ: QLYS) in September 2012.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

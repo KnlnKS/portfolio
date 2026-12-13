@@ -2,6 +2,7 @@
   "name": "Pronto",
   "status": "active",
   "description": "Ride-sharing for second-tier cities in Latin America.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

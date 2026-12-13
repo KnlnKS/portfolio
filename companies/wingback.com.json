@@ -2,6 +2,7 @@
   "name": "Wingback",
   "status": "inactive",
   "description": "Wingback provides tools and APIs for SaaS pricing and packaging.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

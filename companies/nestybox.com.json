@@ -2,6 +2,7 @@
   "name": "Nestybox",
   "status": "acquired",
   "description": "Enables Linux containers to act as super fast & efficient VMs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

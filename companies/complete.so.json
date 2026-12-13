@@ -1,7 +1,8 @@
 {
   "name": "Complete",
   "status": "active",
-  "description": "The complete way to do compensation",
+  "description": "Complete helps companies design, manage, and communicate compensation with clarity—from offers and leveling to planning and total rewards.",
+  "describedBy": "complete.so",
   "investors": [
     "y-combinator",
     "accel"

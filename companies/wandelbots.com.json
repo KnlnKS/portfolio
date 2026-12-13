@@ -1,7 +1,8 @@
 {
   "name": "Wandelbots",
   "status": "active",
-  "description": "Wandelbots is a robotic software company based in Dresden, Germany.",
+  "description": "No-Code-Robotics Platform enables companies to program, operate and manage their robots in the easiest possible way.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

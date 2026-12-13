@@ -2,6 +2,7 @@
   "name": "Quicknode",
   "status": "active",
   "description": "Infrastructure and tools to build and scale blockchain applications.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

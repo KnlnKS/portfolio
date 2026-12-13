@@ -2,6 +2,7 @@
   "name": "TareBio",
   "status": "active",
   "description": "Vaccines for any cancer or infection in weeks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

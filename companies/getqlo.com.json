@@ -2,6 +2,7 @@
   "name": "Qlo",
   "status": "active",
   "description": "Legora for commercial insurance carriers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

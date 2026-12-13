@@ -2,6 +2,7 @@
   "name": "Biblo",
   "status": "active",
   "description": "Your personal AI fitness coach, over iMessage.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

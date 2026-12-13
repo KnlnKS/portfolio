@@ -1,7 +1,8 @@
 {
   "name": "Foursquare",
   "status": "active",
-  "description": "Foursquare is a location based social network that incorporates gaming elements. Foursquare is a location technology platform offering business solutions and consumer products through a deep understanding of location.",
+  "description": "Foursquare is a technology company that uses location intelligence to build meaningful consumer experiences and business solutions.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "union-square-ventures"

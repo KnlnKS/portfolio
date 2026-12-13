@@ -2,6 +2,7 @@
   "name": "Mystic",
   "status": "inactive",
   "description": "Low latency API to run and deploy ML models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

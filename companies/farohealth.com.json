@@ -1,7 +1,8 @@
 {
   "name": "Faro",
   "status": "active",
-  "description": "Clinical protocols are scientific decisions wrapped in administrative burden.",
+  "description": "The AI Platform for Clinical Development",
+  "describedBy": "farohealth.com",
   "investors": [
     "general-catalyst"
   ],

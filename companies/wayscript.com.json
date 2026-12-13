@@ -1,6 +1,7 @@
 {
   "name": "WayScript",
-  "description": "WayScript is a software company that offers a visual programming platform that helps build software tools, workflow automation, and data sets.",
+  "description": "WayScript is a software company that offers a visual programming platform that helps build software tools, workflow automation, and data sets. Its platform enables developers to write code in a web-based, drag-and-drop scripting environment and run their code through a workflow builder that displays the output in real-time. It aims to build a product that developers could easily access and can also support programming languages like Python and integrates with more than 40 services, such as Slack, Zendesk, and Twitter. The company was founded in Mineola, New York, in 2018 by developers Orshan and Lane Eden.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

@@ -2,6 +2,7 @@
   "name": "Bop.fm",
   "status": "acquired",
   "description": "Canonical permalinks for songs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

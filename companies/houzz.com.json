@@ -1,7 +1,8 @@
 {
   "name": "Houzz",
   "status": "active",
-  "description": "Houzz is a marketplace for homeowners and home professionals. It’s where homeowners get ideas for their projects, buy products from vendors, and find the help they need to bring their vision to life.",
+  "description": "Online platform connecting homeowners with designers, contractors, and home improvement products.",
+  "describedBy": "craft-ventures",
   "investors": [
     "sequoia",
     "craft-ventures",

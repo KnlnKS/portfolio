@@ -1,6 +1,7 @@
 {
   "name": "Syremis Therapeutics",
-  "description": "Syremis Therapeutics is a clinical-stage biopharmaceutical company developing novel medicines to make a profound impact on the treatment of mental health.",
+  "description": "Syremis Therapeutics is a clinical-stage biopharmaceutical company developing novel medicines to make a profound impact on the treatment of mental health. The company’s neuropsychiatric pipeline is rooted in emerging and clinically validated mechanisms, including muscarinic M1/M4 agonism and next-generation NMDA antagonism.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

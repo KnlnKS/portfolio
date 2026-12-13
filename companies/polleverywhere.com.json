@@ -2,6 +2,7 @@
   "name": "Poll Everywhere",
   "status": "active",
   "description": "Interactive meetings and presentations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

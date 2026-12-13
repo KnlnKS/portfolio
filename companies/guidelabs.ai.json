@@ -2,6 +2,7 @@
   "name": "Guide Labs",
   "status": "active",
   "description": "Frontier models and agents you can learn from, audit, and steer.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

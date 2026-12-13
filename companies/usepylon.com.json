@@ -1,7 +1,8 @@
 {
   "name": "Pylon",
   "status": "active",
-  "description": "Pylon is the only agentic support platform, purpose-built for B2B companies.",
+  "description": "The Agentic Support Platform purpose-built for B2B.",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "general-catalyst",

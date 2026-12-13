@@ -2,6 +2,7 @@
   "name": "Flott HQ",
   "status": "active",
   "description": "AI-native operating system for vehicle fleet management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

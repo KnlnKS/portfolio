@@ -1,7 +1,8 @@
 {
   "name": "Deliveroo",
   "status": "acquired",
-  "description": "Deliveroo is a multinational online food delivery company that connects consumers, restaurants, and riders through a hyperlocal three-sided marketplace.",
+  "description": "Deliveroo delivers top quality food from premium local restaurants to homes and offices.",
+  "describedBy": "index-ventures",
   "investors": [
     "general-catalyst",
     "index-ventures",

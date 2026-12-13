@@ -2,6 +2,7 @@
   "name": "RF Micro Devices",
   "status": "public",
   "description": "RF integrated circuits for wireless broadband and cable communications.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

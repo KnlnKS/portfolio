@@ -1,7 +1,8 @@
 {
   "name": "Million",
   "status": "active",
-  "description": "Tools for agent verification",
+  "description": "Million is a research lab that evaluates models on their ability to create.",
+  "describedBy": "million.dev",
   "investors": [
     "y-combinator"
   ],

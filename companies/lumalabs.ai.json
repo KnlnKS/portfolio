@@ -1,7 +1,8 @@
 {
   "name": "Luma AI",
   "status": "active",
-  "description": "Luma AI is building multimodal intelligence that can generate, understand, and operate in the physical world.",
+  "description": "Luma AI is enables everyone to capture and experience the world in 3D.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "general-catalyst",

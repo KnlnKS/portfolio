@@ -1,7 +1,8 @@
 {
   "name": "Athelas",
   "status": "acquired",
-  "description": "Athelas develops technology to monitor chronically ill patients in their homes.",
+  "description": "Extensible, Integrated Technology that Simplifies Health Systems",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

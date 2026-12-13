@@ -1,7 +1,8 @@
 {
   "name": "Shipper",
   "status": "active",
-  "description": "Shipper is a fulfillment and shipping gateway in Indonesia with the mission of enabling transporting goods with one click across the region.",
+  "description": "Southeast Asia’s e-commerce logistics and enablement platform",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

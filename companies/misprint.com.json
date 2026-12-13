@@ -2,6 +2,7 @@
   "name": "Misprint",
   "status": "active",
   "description": "Misprint is building Robinhood for Pokemon cards",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

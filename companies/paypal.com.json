@@ -2,6 +2,7 @@
   "name": "PayPal",
   "status": "acquired",
   "description": "For more than 20 years, PayPal has remained at the forefront of the digital payment revolution, growing into a two-sided network that connects merchants and consumers in more than 200 markets worldwide.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ]

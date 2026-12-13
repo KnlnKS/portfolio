@@ -1,6 +1,7 @@
 {
   "name": "Noble Machines",
   "description": "General-purpose robots for industry",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

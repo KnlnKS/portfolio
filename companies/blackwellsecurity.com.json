@@ -1,6 +1,7 @@
 {
   "name": "Blackwell Security, Inc.",
-  "description": "Blackwell Security offers managed security operations for healthcare organizations to deliver complete protection and rapid response.",
+  "description": "Blackwell Security offers managed security operations for healthcare organizations to deliver complete protection and rapid response. The company aids in enhancing an organization’s cybersecurity maturity by providing specialized guidance to streamline and bolster its security practices, address gaps in its cyber compliance posture, and proactively facilitate improvements across its program.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

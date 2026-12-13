@@ -2,6 +2,7 @@
   "name": "Pathrise",
   "status": "inactive",
   "description": "YC for your career",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

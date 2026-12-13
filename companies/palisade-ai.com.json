@@ -2,6 +2,7 @@
   "name": "Palisade",
   "status": "active",
   "description": "AI that finds and fixes OS-level vulnerabilities across device fleets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

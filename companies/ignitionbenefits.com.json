@@ -2,6 +2,7 @@
   "name": "Ignition Benefits",
   "status": "active",
   "description": "The AI-Native Benefits Brokerage",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

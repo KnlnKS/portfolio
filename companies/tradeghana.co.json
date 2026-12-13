@@ -2,6 +2,7 @@
   "name": "Trade",
   "status": "inactive",
   "description": "We're building Africa's Commodity Exchange.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

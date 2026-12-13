@@ -1,7 +1,8 @@
 {
   "name": "Indian Energy Exchange (IEX)",
   "status": "public",
-  "description": "The Indian Energy Exchange provides an automated trading platform for the physical delivery of electricity, renewable energy, and certificates, utilizing advanced trading technology.",
+  "description": "Indian Energy Exchange (IEX) is an India-based automated platform for the physical delivery of electricity. Indian Energy Exchange became a publically listed company on the National Stock Exchange (NSE: IEX) and the Bombay Stock Exchange (BSE: IEX) in October 2017.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer"

@@ -1,7 +1,8 @@
 {
   "name": "Nexus",
   "status": "active",
-  "description": "Nexus is a no-code platform that allows non-technical business teams to build and deploy production-ready AI agents quickly.",
+  "description": "We help non-technical teams build AI agents without engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

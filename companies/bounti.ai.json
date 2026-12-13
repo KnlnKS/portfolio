@@ -1,6 +1,7 @@
 {
   "name": "Bounti",
-  "description": "Bounti builds AI agents for real estate. Our flagship product, B.Claw (also written BountiClaw), is an AI assistant for real estate agents — it connects to Gmail, Google Calendar, your CRM (Follow Up Boss, kvCORE /…",
+  "description": "Stop using AI. Start running on it. B.Claw is the AI agent real estate agents run their business on: inbox, calendar, CMAs, follow-up, listings, marketing. You approve every action. Free trial, no card, whatever brokerage you're at.",
+  "describedBy": "bounti.ai",
   "investors": [
     "gv"
   ],

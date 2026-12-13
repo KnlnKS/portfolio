@@ -1,5 +1,7 @@
 {
   "name": "Stitch",
+  "description": "Online, in-person payments and payouts for South African businesses on one platform. 99.995% uptime, real-time fraud prevention and simple reconciliation.",
+  "describedBy": "stitch.money",
   "investors": [
     "ribbit-capital"
   ],

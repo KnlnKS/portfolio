@@ -1,7 +1,8 @@
 {
   "name": "Autobahn Therapeutics",
   "status": "active",
-  "description": "Autobahn Therapeutics is a biotechnology company developing a portfolio of neuropsychiatric and neuroimmunologic clinical candidates leveraging its brain-targeting chemistry platform.",
+  "description": "Autobahn aims to improve life health for people affected by CNS disorders by driving the regenerative power of the human body.",
+  "describedBy": "autobahntx.com",
   "investors": [
     "insight-partners"
   ],

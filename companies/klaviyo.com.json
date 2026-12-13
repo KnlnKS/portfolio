@@ -2,6 +2,7 @@
   "name": "Klaviyo",
   "status": "public",
   "description": "Intelligent marketing automation powered by customer data",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

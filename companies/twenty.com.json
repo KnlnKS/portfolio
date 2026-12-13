@@ -1,7 +1,8 @@
 {
   "name": "Twenty",
   "status": "active",
-  "description": "Open Source CRM",
+  "description": "The #1 Open Source CRM for modern teams. Modular, scalable, and built to fit your business.",
+  "describedBy": "twenty.com",
   "investors": [
     "y-combinator"
   ],

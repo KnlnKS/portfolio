@@ -1,7 +1,8 @@
 {
   "name": "ApnaMart",
   "status": "active",
-  "description": "Asset light retail chain",
+  "description": "ApnaMart is a shop and online retail store.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

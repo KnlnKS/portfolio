@@ -1,6 +1,8 @@
 {
   "name": "Bazaarvoice",
   "status": "public",
+  "description": "Bazaarvoice helps source, display, and amplify UGC. Turn authentic reviews, ratings, and photos into sales across websites, retail channels, and AI search.",
+  "describedBy": "bazaarvoice.com",
   "investors": [
     "battery-ventures"
   ],

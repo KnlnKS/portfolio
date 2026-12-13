@@ -2,6 +2,7 @@
   "name": "Brite",
   "status": "active",
   "description": "Software that helps employees pick their employee benefits.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

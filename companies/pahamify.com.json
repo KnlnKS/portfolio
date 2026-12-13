@@ -2,6 +2,7 @@
   "name": "Pahamify",
   "status": "active",
   "description": "College entrance test preparation App for students in Indonesia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Leafy Lab",
   "description": "Accelerating product development in chip design and manufacturing",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

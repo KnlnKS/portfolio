@@ -1,7 +1,8 @@
 {
   "name": "Finrep",
   "status": "active",
-  "description": "AI-copilot in financial reporting",
+  "description": "Finrep is the AI platform for financial reporting: research, benchmark, draft and file SEC disclosures with EDGAR-native citations and audit-ready traceability.",
+  "describedBy": "finrep.ai",
   "investors": [
     "accel"
   ],

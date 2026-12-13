@@ -2,6 +2,7 @@
   "name": "CoreCare",
   "status": "active",
   "description": "Helping healthcare providers reduce administrative costs using AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

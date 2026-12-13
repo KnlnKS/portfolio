@@ -2,6 +2,7 @@
   "name": "Orbital Operations",
   "status": "active",
   "description": "High Thrust Space Vehicles for Satellite Defense",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

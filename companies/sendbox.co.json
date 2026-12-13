@@ -2,6 +2,7 @@
   "name": "Sendbox",
   "status": "active",
   "description": "Fulfillment by Amazon for African merchants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

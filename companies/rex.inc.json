@@ -2,6 +2,7 @@
   "name": "Rex",
   "status": "active",
   "description": "AI operations partner for enterprise order-to-cash",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

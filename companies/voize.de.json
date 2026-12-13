@@ -2,6 +2,7 @@
   "name": "voize",
   "status": "active",
   "description": "We build the AI companion for nurses, to create time for care.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

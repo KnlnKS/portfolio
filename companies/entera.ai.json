@@ -1,6 +1,7 @@
 {
   "name": "Entera Holdings",
-  "description": "Entera is a venture-backed real estate technology company operating the leading SaaS + Services platform for real estate investors to ideate, transact, and operate single-family homes.",
+  "description": "Entera is the AI-powered SaaS and Services platform helping single-family real estate investors buy, sell, and operate homes at scale.",
+  "describedBy": "entera.ai",
   "investors": [
     "craft-ventures"
   ],

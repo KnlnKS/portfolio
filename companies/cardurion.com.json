@@ -1,6 +1,7 @@
 {
   "name": "Cardurion Pharmaceuticals",
-  "description": "Development-stage biopharma company focused on cardiovascular drugs",
+  "description": "Transforming the treatment of cardiovascular disease and heart failure",
+  "describedBy": "cardurion.com",
   "investors": [
     "gv"
   ],

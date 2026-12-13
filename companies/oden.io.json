@@ -1,6 +1,7 @@
 {
   "name": "Oden Technologies",
-  "description": "Oden Technologies creates data capture and analytics platforms that can monitor and optimize production in real-time from any device.",
+  "description": "Oden Technologies creates data capture and analytics platforms that can monitor and optimize production in real-time from any device. The company's platform integrates wireless industrial Internet of Things and proprietary cloud-based analytics into a single, easy platform, allowing clients to digitize production and constantly improve through clear data and actionable insights.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

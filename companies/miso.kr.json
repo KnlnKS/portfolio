@@ -2,6 +2,7 @@
   "name": "Miso",
   "status": "active",
   "description": "We make booking services as easy as buying products online.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

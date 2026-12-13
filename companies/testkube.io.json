@@ -1,7 +1,8 @@
 {
   "name": "Kubeshop",
   "status": "active",
-  "description": "Testkube is a Kubernetes-native testing framework for testers and developers. It automates the execution of existing testing tools within Kubernetes environments, providing a platform to define, run, and analyze tests.",
+  "description": "Testkube is the testing platform that orchestrates any automated test, works with any CI/CD tool, and runs inside your own cloud-native infrastructure.",
+  "describedBy": "testkube.io",
   "investors": [
     "insight-partners"
   ],

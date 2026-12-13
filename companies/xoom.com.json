@@ -1,7 +1,8 @@
 {
   "name": "Xoom",
   "status": "acquired",
-  "description": "Xoom is a global money transfer service that lets people send money quickly and cheaply from any web-enabled device.",
+  "description": "International money transfer service owned by PayPal.",
+  "describedBy": "craft-ventures",
   "investors": [
     "sequoia",
     "craft-ventures"

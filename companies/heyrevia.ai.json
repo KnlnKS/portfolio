@@ -2,6 +2,7 @@
   "name": "Hey Revia",
   "status": "acquired",
   "description": "Voice AI to automate complex phone calls for healthcare providers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

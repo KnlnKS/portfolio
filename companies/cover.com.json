@@ -1,7 +1,8 @@
 {
   "name": "Cover",
   "status": "inactive",
-  "description": "Cover is an Android and iOS mobile application that allows its users to insure anything by taking a picture of what they need to insure.",
+  "description": "The mobile-first insurance platform that makes insurance easy.",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

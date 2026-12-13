@@ -2,6 +2,7 @@
   "name": "Mind Candy, Moshi",
   "status": "active",
   "description": "Sleep and wellness app for children",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

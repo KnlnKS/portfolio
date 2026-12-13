@@ -1,6 +1,7 @@
 {
   "name": "Attuned Intelligence",
-  "description": "Attuned Intelligence ensures no patient call goes unanswered. Our AI Voice Agent delivers warm, multilingual conversations, safely triaging needs with real-time oversight.",
+  "description": "Attuned Intelligence is a healthcare AI business that specializes in modernizing hospital and health system call centers using AI voice assistants.",
+  "describedBy": "radical-ventures",
   "investors": [
     "threshold-ventures",
     "radical-ventures"

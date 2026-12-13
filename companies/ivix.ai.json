@@ -1,7 +1,8 @@
 {
   "name": "IVIX",
   "status": "active",
-  "description": "IVIX delivers an AI-driven platform that transforms publicly available data into structured insights for identifying hidden business activity and financial noncompliance.",
+  "description": "Detect financial crime and close the tax gap in the digital age with IVIX.",
+  "describedBy": "ivix.ai",
   "investors": [
     "insight-partners"
   ],

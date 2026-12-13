@@ -2,6 +2,7 @@
   "name": "Mammoth Media",
   "status": "acquired",
   "description": "The world's only mobile-first media company.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

@@ -2,6 +2,7 @@
   "name": "Finary",
   "status": "inactive",
   "description": "Discord for investing.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

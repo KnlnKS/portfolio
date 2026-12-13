@@ -2,6 +2,7 @@
   "name": "Elevate (formerly Bloom)",
   "status": "active",
   "description": "US based USD accounts for non-US residents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

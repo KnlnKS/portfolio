@@ -2,6 +2,7 @@
   "name": "Roofr",
   "status": "active",
   "description": "Sales software for roofers. Aerial measurements + proposals in seconds",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

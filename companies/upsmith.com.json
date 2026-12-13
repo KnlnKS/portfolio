@@ -1,7 +1,8 @@
 {
   "name": "UpSmith",
   "status": "active",
-  "description": "UpSmith is a technology venture on a mission to solve the skilled worker crisis.",
+  "description": "UpSmith is a technology venture on a mission to solve the skilled worker crisis. They identify workforce needs among employers, then deploy technology to source, screen, train, and deploy technicians to fill gaps in these high purpose career opportunities.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

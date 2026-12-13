@@ -2,6 +2,7 @@
   "name": "Odin Robotics",
   "status": "active",
   "description": "Automating existing factories with robots that reprogram themselves.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

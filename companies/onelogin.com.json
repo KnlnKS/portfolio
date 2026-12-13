@@ -1,6 +1,7 @@
 {
   "name": "OneLogin",
-  "description": "Single sign-on and access management",
+  "description": "Secure your workforce, customers, and partner data with our modern IAM platform at a price that works with your budget.",
+  "describedBy": "onelogin.com",
   "investors": [
     "kleiner-perkins"
   ],

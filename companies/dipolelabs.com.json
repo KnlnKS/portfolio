@@ -2,6 +2,7 @@
   "name": "Dipole Labs",
   "status": "active",
   "description": "AI-controlled optical switching for AI clusters",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

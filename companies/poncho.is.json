@@ -2,6 +2,7 @@
   "name": "Poncho",
   "status": "acquired",
   "description": "Poncho brings you the weather and a smile every morning, with native content for the messaging layer.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

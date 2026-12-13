@@ -1,6 +1,7 @@
 {
   "name": "Antiva Biosciences",
-  "description": "Antiva Biosciences, Inc. is a clinical stage biopharmaceutical company developing novel, topical therapeutics for the treatment of diseases caused by HPV infection.",
+  "description": "Antiva is developing novel topical therapies to treat pre-cancerous lesions caused by HPV.",
+  "describedBy": "antivabio.com",
   "investors": [
     "gv"
   ],

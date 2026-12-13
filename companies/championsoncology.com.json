@@ -1,7 +1,8 @@
 {
   "name": "Champions Oncology",
   "status": "active",
-  "description": "Champions Oncology was founded by some of the world’s most renowned specialists in the field of cancer diagnosis, treatment, and research.",
+  "description": "Champions Oncology is engaged in the development of advanced technology solutions and services to personalize the development and use of oncology drugs.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

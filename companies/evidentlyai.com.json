@@ -2,6 +2,7 @@
   "name": "Evidently AI",
   "status": "inactive",
   "description": "Open-source monitoring for machine learning models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

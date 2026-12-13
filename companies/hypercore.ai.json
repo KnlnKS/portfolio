@@ -1,7 +1,8 @@
 {
   "name": "Hypercore",
   "status": "active",
-  "description": "Hypercore provides a cloud-based loan management platform that supports lenders in handling loan portfolios from origination through repayment.",
+  "description": "Loan management software for private lenders",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "y-combinator"

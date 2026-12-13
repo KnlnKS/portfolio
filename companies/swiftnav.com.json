@@ -1,6 +1,7 @@
 {
   "name": "Swift Navigation",
-  "description": "Swift Navigation is a global technology company pioneering reliable, affordable high-accuracy satellite positioning to unlock autonomy and automation at scale.",
+  "description": "Precise GNSS solutions for autonomy, robotics, GIS & fleets. Unlock centimeter-level accuracy for navigation, mapping & tracking worldwide.",
+  "describedBy": "swiftnav.com",
   "investors": [
     "felicis",
     "first-round"

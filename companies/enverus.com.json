@@ -1,5 +1,7 @@
 {
   "name": "Enverus",
+  "description": "Enverus is the leading data, software, and insights company focused on the energy industry. Through its SaaS platform, Enverus provides innovative technologies and predictive/prescriptive analytics, empowering customers to navigate the future. Enverus’ solutions deliver value across upstream, midstream and downstream sectors, enabling the industry to be more collaborative, efficient and competitive. With more than 1,000 employees across the globe, the Company’s solutions are sold to more than 5,000 customers across 50 countries. Enverus is a portfolio company of Genstar Capital and Insight Partners and brings together the technology of Drillinginfo, PLS, 1Derrick, MineralSoft, Midland Map Co., MarketView, DataGenic Group, PRT, Oildex, Cortex, Red Dog Systems and RigData as one company. Creating the future of energy together.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

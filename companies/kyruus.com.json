@@ -1,7 +1,8 @@
 {
   "name": "Kyruus",
   "status": "acquired",
-  "description": "Kyruus is the leader in provider search and scheduling for healthcare organizations, dedicated to a vision to make healthcare work better for everyone by connecting people to the care they need.",
+  "description": "Kyruus leverages the enormous amounts of public and private data in the healthcare industry to better align and optimize physician management.",
+  "describedBy": "lux-capital",
   "investors": [
     "salesforce-ventures",
     "lux-capital"

@@ -2,6 +2,7 @@
   "name": "Truewind",
   "status": "active",
   "description": "AI-Powered Accounting",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Stellon Labs",
   "status": "active",
   "description": "Building tiny frontier AI models that run on edge devices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

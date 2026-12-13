@@ -2,6 +2,7 @@
   "name": "SpotAngels",
   "status": "active",
   "description": "Waze for parking",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

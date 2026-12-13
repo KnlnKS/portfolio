@@ -1,6 +1,7 @@
 {
   "name": "Freight Waves",
-  "description": "FreightWaves is the leading FreightIntel provider, offering current digital intelligence and context to the freight community on a central platform.FreightWaves'​ SaaS product, SONAR, is the leading freight market…",
+  "description": "FreightWaves is the leading FreightIntel provider, offering current digital intelligence and context to the freight community on a central platform.FreightWaves' SaaS product, SONAR, is the leading freight market analytics tool and dashboard, aggregating billions of data points from hundreds of sources to provide the fastest data in the transportation and logistics sector. The platform is mode agnostic and has time-series and geo-based data from all modes of freight, including truck, rail, ocean, air, and warehouse.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

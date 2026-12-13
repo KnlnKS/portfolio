@@ -1,7 +1,8 @@
 {
   "name": "Claim Health",
   "status": "active",
-  "description": "AI Revenue Platform for Post-Acute Care",
+  "description": "The Care Continuity Platform for Home-Based Care.",
+  "describedBy": "claimhealth.com",
   "investors": [
     "y-combinator"
   ],

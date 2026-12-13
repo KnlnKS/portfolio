@@ -2,6 +2,7 @@
   "name": "Counsel Health",
   "status": "acquired",
   "description": "Doctor-supervised medical AI in your pocket",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "gv"

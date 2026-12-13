@@ -2,6 +2,7 @@
   "name": "Ostrom",
   "status": "active",
   "description": "An energy company structurally aligned to help its customers manage their energy consumption.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

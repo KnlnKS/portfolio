@@ -1,6 +1,7 @@
 {
   "name": "Clora",
-  "description": "Clora is an intelligent platform that matches life science companies with flexible, on-demand expertise.",
+  "description": "Clora is the AI-powered talent marketplace for life sciences - on-demand access to 15,000+ vetted biotech and pharma consultants across 300+ specialties.",
+  "describedBy": "clora.com",
   "investors": [
     "felicis"
   ],

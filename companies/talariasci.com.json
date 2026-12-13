@@ -2,6 +2,7 @@
   "name": "Talaria Scientific",
   "status": "active",
   "description": "Talaria Scientific is building a multi-agent harness for computational science research to accelerate the flywheel of scientific discovery.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

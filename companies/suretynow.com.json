@@ -2,6 +2,7 @@
   "name": "SuretyNow",
   "status": "active",
   "description": "AI-enabled Surety Bond Broker",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

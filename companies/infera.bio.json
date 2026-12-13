@@ -2,6 +2,7 @@
   "name": "Infera",
   "status": "active",
   "description": "Control lab instruments with natural language.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

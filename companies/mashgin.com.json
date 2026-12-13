@@ -1,7 +1,8 @@
 {
   "name": "Mashgin",
   "status": "active",
-  "description": "Self-Checkout using Computer Vision.",
+  "description": "Powering billions of transactions for thousands of retailers, we're the only patented 3D AI checkout. Just place items and our AI does the rest in 0.5 seconds.",
+  "describedBy": "mashgin.com",
   "investors": [
     "y-combinator"
   ],

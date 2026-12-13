@@ -1,6 +1,7 @@
 {
   "name": "Gigi",
-  "description": "Gigi is rebuilding the social graph for the AI era: an agent that lives across your inbox, calendar, real network, and socials.",
+  "description": "Gigi is the agent that knows who you know and who you should meet.",
+  "describedBy": "gigi.co",
   "investors": [
     "khosla-ventures"
   ],

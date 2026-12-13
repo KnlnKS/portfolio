@@ -1,6 +1,7 @@
 {
   "name": "Opencare",
-  "description": "Opencare is focused on connecting patients to exceptional dental care, which means only recommending the top 10% of dentists in the city.",
+  "description": "Find the right dentist near you and get the care you deserve. ✓ See reviews, detailed profiles and book your appointment online today with Opencare!",
+  "describedBy": "opencare.com",
   "investors": [
     "8vc"
   ],

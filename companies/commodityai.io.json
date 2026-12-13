@@ -2,6 +2,7 @@
   "name": "CommodityAI",
   "status": "active",
   "description": "The AI operating system for commodity operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

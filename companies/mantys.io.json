@@ -2,6 +2,7 @@
   "name": "Mantys",
   "status": "active",
   "description": "AI agents for healthcare and insurance operations in GCC",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Explorium",
   "status": "active",
-  "description": "Explorium offers a new breed of data science platform, fueled by Automated Data and Feature Discovery.",
+  "description": "The B2B data foundation for AI agents. Access go-to-market data and infrastructure built to power context-aware AI products and strategies.",
+  "describedBy": "explorium.ai",
   "investors": [
     "insight-partners"
   ],

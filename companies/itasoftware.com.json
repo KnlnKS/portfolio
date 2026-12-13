@@ -1,6 +1,8 @@
 {
   "name": "ITA Software",
   "status": "acquired",
+  "description": "ITA Software by Google, located in Cambridge, Massachusetts, USA, develops software for the travel and airline industry.",
+  "describedBy": "itasoftware.com",
   "investors": [
     "battery-ventures",
     "general-catalyst"

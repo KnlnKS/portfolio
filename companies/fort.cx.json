@@ -2,6 +2,7 @@
   "name": "Fort",
   "status": "active",
   "description": "Strength Tracking Wearable",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

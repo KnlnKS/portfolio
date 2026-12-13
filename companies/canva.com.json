@@ -1,7 +1,8 @@
 {
   "name": "Canva",
   "status": "active",
-  "description": "Canva is a graphic design software solutions provider that helps users design presentations, social media graphics, and more with various layouts, images, photo filters, icons, shapes, and fonts.",
+  "description": "Canva is an online graphic design platform on a mission to simplify the process of graphic design for photographers, illustrators, and designers globally.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "bessemer",

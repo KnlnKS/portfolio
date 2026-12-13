@@ -2,6 +2,7 @@
   "name": "Forescout",
   "status": "public",
   "description": "cybersecurity",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

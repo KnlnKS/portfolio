@@ -2,6 +2,7 @@
   "name": "Terapify",
   "status": "active",
   "description": "Online therapy platform for the Spanish-speaking market",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Lever",
   "status": "acquired",
-  "description": "Talent Acquisition Suite that combines ATS + Talent CRM",
+  "description": "Lever is a modern web-app that enables you to hire the best people more easily by introducing a new way to track applicants.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator",

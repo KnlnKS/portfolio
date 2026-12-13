@@ -2,6 +2,7 @@
   "name": "ValueMate",
   "status": "active",
   "description": "Valuemate automates real estate appraisals with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

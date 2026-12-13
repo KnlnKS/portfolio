@@ -2,6 +2,7 @@
   "name": "Allotrope Medical",
   "status": "acquired",
   "description": "Advancing surgical precision through safe electrical stimulation.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

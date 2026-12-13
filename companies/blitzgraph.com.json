@@ -2,6 +2,7 @@
   "name": "Blitz",
   "status": "active",
   "description": "Idea in, app out: build full apps from the AI agent you already use",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

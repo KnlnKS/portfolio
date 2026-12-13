@@ -2,6 +2,7 @@
   "name": "Squid",
   "status": "active",
   "description": "AI agents for power grid planning 🦑",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

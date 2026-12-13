@@ -1,6 +1,7 @@
 {
   "name": "Rangeview",
-  "description": "Rangeview is rebuilding the industrial backbone of American energy and defense.",
+  "description": "Rangeview is rebuilding the industrial backbone of American energy and defense. Today, they operate foundries turning sand and superalloy ingots into critical turbine blades on machines Rangeview designs and builds itself, from robotic melters to automated printers. Every pour is captured as data, feeding a software-defined production system that learns from each part.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

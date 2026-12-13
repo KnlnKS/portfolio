@@ -2,6 +2,7 @@
   "name": "Patientdesk.ai",
   "status": "active",
   "description": "AI front & back office agent for dental practices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

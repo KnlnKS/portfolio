@@ -2,6 +2,7 @@
   "name": "Greywing",
   "status": "active",
   "description": "AI for maritime crew change, airfare tracking, and port intelligence",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

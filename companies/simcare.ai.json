@@ -2,6 +2,7 @@
   "name": "SimCare",
   "status": "active",
   "description": "AI avatars to scale healthcare training.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

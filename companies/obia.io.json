@@ -2,6 +2,7 @@
   "name": "Obia",
   "status": "active",
   "description": "AI-native commercial real estate brokerage",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

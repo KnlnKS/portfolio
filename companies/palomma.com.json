@@ -2,6 +2,7 @@
   "name": "Palomma",
   "status": "active",
   "description": "AI & financial services for real estate in LatAm, starting by rent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

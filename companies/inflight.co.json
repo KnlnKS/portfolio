@@ -1,6 +1,7 @@
 {
   "name": "Inflight",
   "description": "Quality product feedback, in hours",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

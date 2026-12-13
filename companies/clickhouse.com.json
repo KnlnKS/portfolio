@@ -1,7 +1,8 @@
 {
   "name": "ClickHouse",
   "status": "active",
-  "description": "ClickHouse is an open-source, column-oriented OLAP database management system that allows users to generate analytical reports using SQL queries in real-time.",
+  "description": "ClickHouse is an open-source, high performance columnar OLAP database management system for real-time analytics using SQL.",
+  "describedBy": "redpoint",
   "investors": [
     "lightspeed",
     "khosla-ventures",

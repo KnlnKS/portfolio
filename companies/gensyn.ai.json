@@ -1,7 +1,8 @@
 {
   "name": "Gensyn",
   "status": "active",
-  "description": "Gensyn, the Network for Machine Intelligence, is an open infrastructure layer for AI.",
+  "description": "Gensyn AI is a machine learning research and production lab. Our mission is to build machines that predict the future.",
+  "describedBy": "gensyn.ai",
   "investors": [
     "a16z"
   ],

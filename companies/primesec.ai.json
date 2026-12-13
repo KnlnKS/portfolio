@@ -1,6 +1,8 @@
 {
   "name": "Prime Security",
   "status": "active",
+  "description": "Bringing automated product security reviews to every software release",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

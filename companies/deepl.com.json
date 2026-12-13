@@ -2,6 +2,7 @@
   "name": "DeepL",
   "status": "active",
   "description": "DeepL is a translation platform that offers artificial intelligence systems for different languages and communication.",
+  "describedBy": "bessemer",
   "investors": [
     "index-ventures",
     "bessemer",

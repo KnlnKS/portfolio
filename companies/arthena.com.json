@@ -2,6 +2,7 @@
   "name": "Arthena",
   "status": "acquired",
   "description": "Quantitative Investment in Art Assets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

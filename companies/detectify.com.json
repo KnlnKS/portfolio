@@ -1,7 +1,8 @@
 {
   "name": "Detectify",
   "status": "active",
-  "description": "Detectify sets a new standard for advanced application security testing, challenging traditional Dynamic Application Security Testing (DAST) by providing evolving coverage of each and every exposed asset across the…",
+  "description": "Find what's exposed and fix what matters, before attackers do. Real-world hacker research at machine speed. Trusted by 2,100+ teams.",
+  "describedBy": "detectify.com",
   "investors": [
     "insight-partners"
   ],

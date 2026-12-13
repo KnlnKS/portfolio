@@ -1,7 +1,8 @@
 {
   "name": "Tolmo",
   "status": "active",
-  "description": "Tolmo is the AI security platform that secures every layer of cloud…",
+  "description": "Next-gen app security platform for modern developers",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

@@ -1,6 +1,7 @@
 {
   "name": "Conexiom",
   "description": "Supply chain document automation software for distributors and manufacturers’ order-to-cash and procure-to-pay processes",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

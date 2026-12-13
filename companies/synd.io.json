@@ -2,6 +2,7 @@
   "name": "Syndio",
   "status": "active",
   "description": "Syndio is an HR Analytics company focused on promoting fairness in the workplace.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

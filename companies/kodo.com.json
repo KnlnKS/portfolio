@@ -2,6 +2,7 @@
   "name": "Kodo",
   "status": "active",
   "description": "Corporate card & spend management platform for Indian startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

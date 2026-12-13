@@ -1,6 +1,7 @@
 {
   "name": "Rapid Robotics",
-  "description": "With a focus on end-of-line robotic solutions for packing, palletizing, kitting, and more across industries, Rapid Robotics' proprietary real-time motion control systems are powered by generative AI and 3D vision.",
+  "description": "With a focus on end-of-line robotic solutions for packing, palletizing, kitting, and more across industries, Rapid Robotics' proprietary real-time motion control systems are powered by generative AI and 3D vision. Intuitive, intelligent solutions deliver the adaptability, reliability, and scale you need for modern manufacturing. Configurable robotic deployments are engineered to be set up quickly and exceed operating requirements from day one. Flexible leasing options provide almost immediate ROI, and our RAAS business model gives you instant, on-going support you can rely on.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

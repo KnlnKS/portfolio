@@ -2,6 +2,7 @@
   "name": "Dime",
   "status": "active",
   "description": "Dime automates administrative busywork at healthcare clinics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

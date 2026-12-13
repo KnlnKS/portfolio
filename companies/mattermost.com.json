@@ -1,7 +1,8 @@
 {
   "name": "Mattermost",
   "status": "active",
-  "description": "Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.",
+  "description": "Secure Collaboration for Technical Teams",
+  "describedBy": "y-combinator",
   "investors": [
     "battery-ventures",
     "y-combinator",

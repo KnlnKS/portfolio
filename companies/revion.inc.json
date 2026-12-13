@@ -1,7 +1,8 @@
 {
   "name": "Revion",
   "status": "active",
-  "description": "Intelligence for Automotive Operations",
+  "description": "Revion offers voice AI software that converts technician speech into structured repair orders, inspections, and time logs for dealerships.",
+  "describedBy": "8vc",
   "investors": [
     "y-combinator",
     "8vc"

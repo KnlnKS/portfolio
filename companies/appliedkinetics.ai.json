@@ -2,6 +2,7 @@
   "name": "Applied Kinetics",
   "status": "active",
   "description": "AI-native manufacturing for data centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

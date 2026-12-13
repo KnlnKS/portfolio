@@ -2,6 +2,7 @@
   "name": "SafeButler",
   "status": "active",
   "description": "Your chief servant for shopping insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

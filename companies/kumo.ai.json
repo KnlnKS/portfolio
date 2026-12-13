@@ -1,7 +1,8 @@
 {
   "name": "Kumo",
   "status": "acquired",
-  "description": "Kumo is a SaaS AI platform for the modern data stack that allows businesses to make faster, simpler, and smarter predictions.",
+  "description": "Understand how the Structured Data Models Client turns related tables and a predictive query into a Kumo Relational request sent to a NIM.",
+  "describedBy": "kumo.ai",
   "investors": [
     "sequoia"
   ]

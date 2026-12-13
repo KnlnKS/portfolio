@@ -1,7 +1,8 @@
 {
   "name": "Somos Internet",
   "status": "active",
-  "description": "Internet for the urban developing world.",
+  "description": "Home internet for urban communities in Colombia",
+  "describedBy": "union-square-ventures",
   "investors": [
     "ribbit-capital",
     "y-combinator",

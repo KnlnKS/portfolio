@@ -1,7 +1,8 @@
 {
   "name": "Vercore",
   "status": "active",
-  "description": "Vercore is a Germany-based industrial technology group specializing in data analytics, connected machinery, industrial Internet of Things (IIoT), telematics, and intelligent operational software.",
+  "description": "Vercore builds infrastructure to connect mobile machines with humans, the cloud, and each other.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

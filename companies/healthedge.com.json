@@ -1,6 +1,8 @@
 {
   "name": "HealthEdge",
   "status": "active",
+  "description": "Power your digital healthcare transformation with an ecosystem of healthcare SaaS that manages all your complex needs.",
+  "describedBy": "healthedge.com",
   "investors": [
     "coatue"
   ],

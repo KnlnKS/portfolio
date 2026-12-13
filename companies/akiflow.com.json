@@ -2,6 +2,7 @@
   "name": "Akiflow",
   "status": "active",
   "description": "All your tasks and calendars into an AI-powered productivity app",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

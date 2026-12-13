@@ -1,5 +1,7 @@
 {
   "name": "QuEra",
+  "description": "QuEra builds fault-tolerant quantum computers from neutral atoms, on Amazon Braket from 2028 and inside HPC centers, grounded in peer-reviewed research.",
+  "describedBy": "quera.com",
   "investors": [
     "nventures"
   ],

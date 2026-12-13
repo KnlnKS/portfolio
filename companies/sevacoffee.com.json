@@ -2,6 +2,7 @@
   "name": "Seva Coffee",
   "status": "inactive",
   "description": "We're changing the world of coffee, one personalized cup at a time.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Primordiant",
   "status": "active",
   "description": "Autonomous labs run by AI and robot scientists, available as an API.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

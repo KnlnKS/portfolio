@@ -2,6 +2,7 @@
   "name": "Greptile",
   "status": "active",
   "description": "Greptile is an AI code reviewer that combines static analysis, SCA, and AI agents to efficiently catch security flaws before merge.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "y-combinator"

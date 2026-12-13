@@ -2,6 +2,7 @@
   "name": "Juno College of Technology",
   "status": "active",
   "description": "Juno is the university of the future.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

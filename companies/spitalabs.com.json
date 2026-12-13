@@ -2,6 +2,7 @@
   "name": "SPITA Labs",
   "status": "active",
   "description": "Networking for power and data in robots and servers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Manicule",
   "status": "active",
   "description": "AgentRel — Devrel For Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

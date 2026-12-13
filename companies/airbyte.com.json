@@ -1,7 +1,8 @@
 {
   "name": "Airbyte",
   "status": "active",
-  "description": "Airbyte is the modern open-source ELT standard that replicates data from the long tail of APIs, databases & files to data warehouses, lakes and other destinations.",
+  "description": "The open standard in data connectivity for AI and analytics.",
+  "describedBy": "y-combinator",
   "investors": [
     "salesforce-ventures",
     "y-combinator",

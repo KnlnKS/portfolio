@@ -1,6 +1,7 @@
 {
   "name": "Tend",
-  "description": "At Tend, we do dental differently. Tend is rewriting the playbook of modern dentistry by building a company around the patient and the provider.",
+  "description": "Tend is the first dentist you'll actually look forward to.",
+  "describedBy": "redpoint",
   "investors": [
     "gv",
     "redpoint"

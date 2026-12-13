@@ -1,7 +1,8 @@
 {
   "name": "Dagster",
   "status": "acquired",
-  "description": "Dagster is a data orchestration platform for the development, production and observation of data assets.",
+  "description": "Dagster empowers every organization to build a productive and scalable data platform. Now part of Prefect.",
+  "describedBy": "amplify-partners",
   "investors": [
     "sequoia",
     "index-ventures",

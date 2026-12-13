@@ -1,7 +1,8 @@
 {
   "name": "Teambridge",
   "status": "active",
-  "description": "Teambridge is the only AI-native contingent workforce management platform that is purpose-built for the complexities of managing hourly, contract, and frontline teams.",
+  "description": "Connect scheduling, time tracking, onboarding, communication, and workforce workflows for hourly teams. Explore Teambridge for your industry.",
+  "describedBy": "teambridge.com",
   "investors": [
     "general-catalyst"
   ],

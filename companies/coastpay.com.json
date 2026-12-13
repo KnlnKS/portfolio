@@ -1,7 +1,8 @@
 {
   "name": "Coast",
   "status": "active",
-  "description": "Coast is a developer of a card payment platform designed to make fleet and gasoline payments easier for truck drivers.",
+  "description": "A fleet fuel and gas card plus expense management solution that helps fleets control and track employee spending on fuel and other expenses.",
+  "describedBy": "iconiq",
   "investors": [
     "insight-partners",
     "accel",

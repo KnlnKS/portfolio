@@ -2,6 +2,7 @@
   "name": "Uberduck",
   "status": "inactive",
   "description": "Fast, professional content creation with AI audio, image, and video.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

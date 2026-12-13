@@ -1,7 +1,8 @@
 {
   "name": "Harvey",
   "status": "active",
-  "description": "Harvey is a generative AI company backed by Sequoia and OpenAI.",
+  "description": "Domain-specific AI for legal and professional services.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sequoia",
     "a16z",

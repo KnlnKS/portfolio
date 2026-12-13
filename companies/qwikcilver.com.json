@@ -2,6 +2,7 @@
   "name": "QwikCilver",
   "status": "acquired",
   "description": "Stored value card-based solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

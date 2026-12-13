@@ -1,6 +1,7 @@
 {
   "name": "The Graph",
-  "description": "The query layer for blockchains",
+  "description": "The Graph is an indexing protocol for organizing blockchain data and making it easily accessible with GraphQL.",
+  "describedBy": "thegraph.com",
   "investors": [
     "south-park-commons"
   ],

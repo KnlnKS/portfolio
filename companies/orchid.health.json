@@ -2,6 +2,7 @@
   "name": "Orchid",
   "status": "active",
   "description": "AI-powered EHR for independent mental health professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

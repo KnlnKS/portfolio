@@ -2,6 +2,7 @@
   "name": "20n",
   "status": "inactive",
   "description": "Using AI to predict biochemistry for manufacturing and therapeutics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

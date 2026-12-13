@@ -2,6 +2,7 @@
   "name": "Finto",
   "status": "active",
   "description": "AI accounting for enterprise finance teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

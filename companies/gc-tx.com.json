@@ -2,6 +2,7 @@
   "name": "GC Therapeutics",
   "status": "active",
   "description": "Platform for rapid, reproducible iPSC differentiation to create scalable, best-in-class allogeneic cell therapies",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Well",
   "status": "active",
+  "description": "Better health. More personal. Well is the first engagement platform to deliver a daily health partner fit to your modern life. So much for one-size-fits-all. Well is personal. %",
+  "describedBy": "well.co",
   "investors": [
     "general-catalyst"
   ],

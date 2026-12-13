@@ -2,6 +2,7 @@
   "name": "Vortexify",
   "status": "active",
   "description": "Build full-stack applications for business operations with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

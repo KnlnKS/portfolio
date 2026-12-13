@@ -2,6 +2,7 @@
   "name": "Exec",
   "status": "acquired",
   "description": "Exec is a house cleaning service that users can book from their…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

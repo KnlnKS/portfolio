@@ -1,7 +1,8 @@
 {
   "name": "RocketSDR",
   "status": "active",
-  "description": "AI Native Sales Outreach Platform",
+  "description": "Deploy AI agents that find perfect prospects, engage authentically, and book meetings while you focus on closing deals.",
+  "describedBy": "rocketsdr.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Luminary",
   "status": "active",
   "description": "The single OS to run an AI-native startup",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

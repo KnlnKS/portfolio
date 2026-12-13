@@ -1,7 +1,8 @@
 {
   "name": "Vendr",
   "status": "acquired",
-  "description": "The AI negotiation agent to help you save money on SaaS.",
+  "description": "SaaS buying platform that helps companies negotiate and manage their software contracts.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "craft-ventures"

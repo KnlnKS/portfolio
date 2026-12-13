@@ -2,6 +2,7 @@
   "name": "burnt",
   "status": "active",
   "description": "Agentic Operating System for Food Supply Chain",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

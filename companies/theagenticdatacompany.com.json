@@ -1,7 +1,8 @@
 {
   "name": "The Agentic Data Co.",
   "status": "active",
-  "description": "Training data for speech models",
+  "description": "Conversational data at frontier scale for the labs training the next era of speech models.",
+  "describedBy": "theagenticdatacompany.com",
   "investors": [
     "y-combinator"
   ],

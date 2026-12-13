@@ -2,6 +2,7 @@
   "name": "Wealor",
   "status": "active",
   "description": "AI-native platform for wealth managers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

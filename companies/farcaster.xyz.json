@@ -1,7 +1,8 @@
 {
   "name": "Merkle Manufactory, Inc.",
   "status": "active",
-  "description": "Farcaster is building a protocol for decentralized social media applications. Farcaster is a social network that helps coders, fitness enthusiasts, and meme makers find people based on their interests.",
+  "description": "Farcaster is a sufficiently decentralized social network and protocol",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "ribbit-capital",

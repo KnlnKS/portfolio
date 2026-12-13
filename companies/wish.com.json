@@ -2,6 +2,7 @@
   "name": "Wish",
   "status": "public",
   "description": "Wish is a platform for discovering, collecting, and sharing products with friends.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "8vc",

@@ -2,6 +2,7 @@
   "name": "Emidat",
   "status": "active",
   "description": "Emidat builds climate intelligence for the construction industry.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

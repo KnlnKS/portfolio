@@ -1,7 +1,8 @@
 {
   "name": "House Rx",
   "status": "active",
-  "description": "House Rx is a health technology platform focused on improving affordability and patient access to specialty medications.",
+  "description": "House Rx is a platform that manages specialty medication.",
+  "describedBy": "bessemer",
   "investors": [
     "khosla-ventures",
     "bessemer",

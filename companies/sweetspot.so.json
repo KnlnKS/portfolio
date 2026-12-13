@@ -1,7 +1,8 @@
 {
   "name": "Sweetspot",
   "status": "acquired",
-  "description": "AI for Government Contracting.",
+  "description": "Sweetspot is the AI software for government contractors. Find opportunities, manage pipeline, and draft winning proposals in one platform.",
+  "describedBy": "sweetspot.so",
   "investors": [
     "y-combinator"
   ]

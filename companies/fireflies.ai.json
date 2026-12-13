@@ -1,6 +1,7 @@
 {
   "name": "Fireflies.ai",
-  "description": "Fireflies.ai develops an AI-powered solution for recording and transcribing meetings. It captures conversations and generates searchable notes.",
+  "description": "Meet Fred, the Fireflies AI teammate. Fred records, transcribes and summarizes meetings, catches you up on email and answers your questions in Slack.",
+  "describedBy": "fireflies.ai",
   "investors": [
     "khosla-ventures"
   ],

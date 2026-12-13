@@ -1,7 +1,8 @@
 {
   "name": "Bland AI",
   "status": "active",
-  "description": "The enterprise platform for AI phone calls",
+  "description": "The horizontal platform for ultra-realistic AI phone calls",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "y-combinator",
     "scale-venture-partners"

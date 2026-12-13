@@ -1,7 +1,8 @@
 {
   "name": "Allego",
   "status": "active",
-  "description": "Allego is the leading provider of modern revenue enablement software.",
+  "description": "Allego's leading AI powered sales enablement platform combines sales training, coaching, content management, and digital selling",
+  "describedBy": "allego.com",
   "investors": [
     "general-catalyst"
   ],

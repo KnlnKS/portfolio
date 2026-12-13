@@ -1,7 +1,8 @@
 {
   "name": "AGI Deployment Company",
   "status": "active",
-  "description": "Diffusing AI into healthcare",
+  "description": "We rebuild the companies that are most critical to our economy and hardest to displace around artificial general intelligence.",
+  "describedBy": "agideploy.co",
   "investors": [
     "y-combinator"
   ],

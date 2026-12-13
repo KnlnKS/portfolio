@@ -2,6 +2,7 @@
   "name": "SigNoz",
   "status": "active",
   "description": "Open source alternative to DataDog",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

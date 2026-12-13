@@ -2,6 +2,7 @@
   "name": "Aer",
   "status": "acquired",
   "description": "Compound compliance: the central hub for meeting SEC obligations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

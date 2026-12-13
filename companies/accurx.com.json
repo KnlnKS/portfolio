@@ -1,6 +1,7 @@
 {
   "name": "AccuRx",
-  "description": "Accurx is where conversations happen with and about patients. Through one easy-to-use platform, we help everyone involved in a patient’s care to communicate and collaborate.",
+  "description": "Accurx is where conversations happen with and about patients. Through one easy-to-use platform, we help everyone involved in a patient’s care to communicate and collaborate. Whether you’re a patient or a healthcare professional, Accurx lets you connect seamlessly with the people you need to. You can use Accurx to send SMS messages and medical surveys, provide appointment reminders and referrals, hold video consultations, and manage virtual wards, outpatient clinics, and follow-up pathways. Accurx is used by 98% of GP practices and in 50% of NHS trusts.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

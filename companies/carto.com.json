@@ -1,7 +1,8 @@
 {
   "name": "CARTO",
   "status": "active",
-  "description": "Carto is a platform that turns spatial data into an efficient delivery route, better behavioral marketing, and strategic store placements.",
+  "description": "CARTO is the Agentic GIS Platform. Go beyond traditional GIS. Scalable spatial analysis for all teams with your spatial data never leaving your cloud ecosystem.",
+  "describedBy": "carto.com",
   "investors": [
     "insight-partners",
     "salesforce-ventures",

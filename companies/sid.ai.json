@@ -1,7 +1,8 @@
 {
   "name": "SID",
   "status": "active",
-  "description": "AI research center for retrieval",
+  "description": "SID trains retrieval models that are more accurate, cheaper, and faster.",
+  "describedBy": "sid.ai",
   "investors": [
     "y-combinator"
   ],

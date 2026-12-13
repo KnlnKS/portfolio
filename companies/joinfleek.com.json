@@ -2,6 +2,7 @@
   "name": "Fleek",
   "status": "active",
   "description": "Fleek is building a marketplace that makes it as easy as possible to buy, sell, and discover vintage wholesale.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

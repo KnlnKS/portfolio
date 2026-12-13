@@ -2,6 +2,7 @@
   "name": "MediSage",
   "status": "active",
   "description": "Medisage is an India-based online community of doctors empowering healthcare practitioners with first-hand medical information.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Synder",
   "status": "active",
   "description": "Financial data your AI can actually trust",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

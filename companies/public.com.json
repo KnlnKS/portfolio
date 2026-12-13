@@ -2,6 +2,7 @@
   "name": "Public",
   "status": "active",
   "description": "Investing platform for stocks, funds, and crypto",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Qumulo",
   "status": "active",
-  "description": "Modern enterprises have to manage exponentially-growing exabyte-scale data stores comprised mostly of unstructured data.",
+  "description": "Store, manage, and simplify all your unstructured data and hybrid workflows in one platform, anywhere - at the edge, in the core, or in any cloud.",
+  "describedBy": "qumulo.com",
   "investors": [
     "kleiner-perkins"
   ],

@@ -2,6 +2,7 @@
   "name": "Packlink",
   "status": "acquired",
   "description": "Cost-effective package delivery services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

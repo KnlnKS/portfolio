@@ -2,6 +2,7 @@
   "name": "Turnstone",
   "status": "active",
   "description": "The best model-agnostic Grokbot alternative",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

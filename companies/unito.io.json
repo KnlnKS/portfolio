@@ -2,6 +2,7 @@
   "name": "Unito",
   "status": "active",
   "description": "Unito provides detailed, two-way, live task and project syncing between tools, making teams more efficient.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

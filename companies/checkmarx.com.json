@@ -1,7 +1,8 @@
 {
   "name": "Checkmarx",
   "status": "active",
-  "description": "Checkmarx is trusted by enterprises worldwide to secure their application development from code to cloud.",
+  "description": "Checkmarx is the Enterprise Application Security provider, offering the industry leading cloud-native platform, that builds DevSecTrust – Checkmarx OneTM.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

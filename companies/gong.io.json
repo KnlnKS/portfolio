@@ -1,7 +1,8 @@
 {
   "name": "Gong",
   "status": "active",
-  "description": "Gong helps revenue teams realize their full potential by sharing customer insights.",
+  "description": "Revenue intelligence technology for sales teams.",
+  "describedBy": "norwest",
   "investors": [
     "sequoia",
     "index-ventures",

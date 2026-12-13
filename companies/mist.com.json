@@ -1,7 +1,8 @@
 {
   "name": "Mist",
   "status": "acquired",
-  "description": "Mobile user experiences at scale enabled by next generation of intelligent wireless network that leverage micro services & machine learning",
+  "description": "Self-learning wireless networks using AI.",
+  "describedBy": "norwest",
   "investors": [
     "lightspeed",
     "gv",

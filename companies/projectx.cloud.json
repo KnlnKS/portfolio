@@ -2,6 +2,7 @@
   "name": "ProjectX",
   "status": "active",
   "description": "Agent native workspace for heavy parallel workflows on the web",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

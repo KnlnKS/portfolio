@@ -2,6 +2,7 @@
   "name": "Fictiv",
   "status": "acquired",
   "description": "Simplifies sourcing for custom manufacturing",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

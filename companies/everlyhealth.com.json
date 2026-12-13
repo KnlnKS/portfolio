@@ -1,6 +1,7 @@
 {
   "name": "Everly Health",
   "description": "Everly Health believes Americans deserve access to affordable, at-home lab tests.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

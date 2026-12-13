@@ -1,7 +1,8 @@
 {
   "name": "Catalant",
   "status": "active",
-  "description": "Catalant is a software company that provides global enterprises with software solutions to access business expertise on demand.",
+  "description": "Access to independent consultants, subject-matter experts, consulting teams, program and project managers.",
+  "describedBy": "catalant.com",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Brain Co.",
   "status": "active",
   "description": "Bringing AI to the world's most important institutions",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

@@ -2,6 +2,7 @@
   "name": "Kyo",
   "status": "active",
   "description": "Provider of Applied Behavioral Analysis (ABA) services for children w/ autism spectrum disorder (ASD).",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

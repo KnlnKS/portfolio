@@ -1,6 +1,8 @@
 {
   "name": "Vote.org",
   "status": "active",
+  "description": "Register to vote. Check your registration status. Get your absentee ballot. Fast, free, easy, secure, nonpartisan.",
+  "describedBy": "vote.org",
   "investors": [
     "y-combinator"
   ],

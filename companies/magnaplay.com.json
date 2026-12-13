@@ -2,6 +2,7 @@
   "name": "MagnaPlay",
   "status": "active",
   "description": "AI-powered game translation.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

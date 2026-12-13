@@ -1,6 +1,7 @@
 {
   "name": "Onera",
   "description": "Inventory optimization technology",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

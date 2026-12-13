@@ -1,7 +1,8 @@
 {
   "name": "UserGems",
   "status": "active",
-  "description": "The AI Command Center for outbound and ABM",
+  "description": "Sales intelligence tool that tracks job changes and warm contacts to surface pipeline opportunities.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "craft-ventures"

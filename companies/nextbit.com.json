@@ -2,6 +2,7 @@
   "name": "Nextbit",
   "status": "acquired",
   "description": "Unlocked Android phone with unlimited space",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

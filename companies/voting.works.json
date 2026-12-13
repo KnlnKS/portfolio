@@ -2,6 +2,7 @@
   "name": "VotingWorks",
   "status": "active",
   "description": "Non-profit building open-source voting machines for US elections.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

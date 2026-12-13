@@ -1,6 +1,7 @@
 {
   "name": "OpenTeams",
-  "description": "OpenTeams helps enterprises own their AI instead of renting it from vendors.",
+  "description": "AI is learning how your business works. Make sure you’re the one who keeps what it learns.",
+  "describedBy": "openteams.com",
   "investors": [
     "8vc"
   ],

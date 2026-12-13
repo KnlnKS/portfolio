@@ -2,6 +2,7 @@
   "name": "Caire Health",
   "status": "active",
   "description": "Semi-Autonomous Diagnostics for Emergent Care",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

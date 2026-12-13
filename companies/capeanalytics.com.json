@@ -2,6 +2,7 @@
   "name": "Cape Analytics",
   "status": "acquired",
   "description": "Cape Analytics leverages geospatial imagery, computer vision, and machine learning to increase understanding of our earth and built environment.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "8vc"

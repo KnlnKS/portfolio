@@ -1,6 +1,7 @@
 {
   "name": "Formulary Financial",
-  "description": "Formulary Financial designs tools that enhance financial decision-making, streamline workflows, and optimize portfolio oversight for institutional clients.",
+  "description": "Formulary Financial designs tools that enhance financial decision-making, streamline workflows, and optimize portfolio oversight for institutional clients. Its technology applies machine learning to improve the accuracy and efficiency of financial processes while maintaining compliance with industry standards.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

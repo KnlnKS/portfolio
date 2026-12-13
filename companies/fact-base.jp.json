@@ -1,7 +1,8 @@
 {
   "name": "Fact Base Inc.",
   "status": "active",
-  "description": "FactBase specializes in DX's promotion of small and medium-sized enterprises that can support Japan's manufacturing.",
+  "description": "FactBase specializes in DX's promotion of small and medium-sized enterprises that can support japan's manufacturing.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

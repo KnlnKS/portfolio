@@ -2,6 +2,7 @@
   "name": "Shriram City",
   "status": "active",
   "description": "Shriram City is a financial company that accepts deposits and offers small-business, vehicle, home, and retail loans. Shriram City became a public company on the National Stock Exchange in 2005 (NSE: SHRIRAMCIT).",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

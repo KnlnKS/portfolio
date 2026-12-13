@@ -2,6 +2,7 @@
   "name": "Reify Health",
   "status": "active",
   "description": "Cloud-based software that accelerates patient enrollment in clinical trials, resulting in the development of life-saving therapies",
+  "describedBy": "iconiq",
   "investors": [
     "battery-ventures",
     "coatue",

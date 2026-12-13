@@ -1,7 +1,8 @@
 {
   "name": "Cerby",
   "status": "active",
-  "description": "Cerby is a cybersecurity company focused on helping enterprises harness Shadow IT.",
+  "description": "Cerby controls access for all agents and apps, even ones with no API. It reaches what no other tool can and kills access the moment it should.",
+  "describedBy": "cerby.com",
   "investors": [
     "salesforce-ventures"
   ],

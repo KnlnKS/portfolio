@@ -2,6 +2,7 @@
   "name": "Finary.com",
   "status": "active",
   "description": "The new wealth manager for Europe",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

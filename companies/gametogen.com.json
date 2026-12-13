@@ -1,6 +1,7 @@
 {
   "name": "Gameto",
-  "description": "Gameto is a biotechnology company developing cell-based therapies and reproductive health technologies for women.",
+  "description": "Gameto is a biotechnology company whose mission is to redefine female reproductive health by developing therapies that improve lives.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "lux-capital"

@@ -2,6 +2,7 @@
   "name": "Vinco",
   "status": "active",
   "description": "Retaining employees in LatAm via education",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

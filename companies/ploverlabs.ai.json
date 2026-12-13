@@ -2,6 +2,7 @@
   "name": "Plover Labs",
   "status": "active",
   "description": "Enable enterprises to ship agent code without human review",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

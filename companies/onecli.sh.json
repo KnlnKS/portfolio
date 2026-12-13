@@ -1,7 +1,8 @@
 {
   "name": "OneCLI",
   "status": "active",
-  "description": "The vault for AI agents.",
+  "description": "OneCLI is the credential vault and gateway for sandboxed AI agents. Each agent gets the access its job needs and never sees a secret.",
+  "describedBy": "onecli.sh",
   "investors": [
     "y-combinator"
   ],

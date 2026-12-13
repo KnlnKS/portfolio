@@ -2,6 +2,7 @@
   "name": "FamilyLeaf",
   "status": "acquired",
   "description": "Help families stay in touch",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

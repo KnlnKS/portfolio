@@ -1,7 +1,8 @@
 {
   "name": "Oro Labs",
   "status": "active",
-  "description": "Smart procurement workflows",
+  "description": "Orchestrating end-to-end procurement across teams, systems, and processes.",
+  "describedBy": "norwest",
   "investors": [
     "felicis",
     "norwest"

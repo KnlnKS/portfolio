@@ -2,6 +2,7 @@
   "name": "Vorelios",
   "status": "active",
   "description": "AI that can engineer anything in the physical world",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Chef",
   "status": "active",
+  "description": "Chef is web-scale, IT automation company that delivers a model for automating IT infrastructure and applications, enabling clients to drive self-reliance across their development and operations teams.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

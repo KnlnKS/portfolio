@@ -2,6 +2,7 @@
   "name": "LYST",
   "status": "active",
   "description": "Global fashion search platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

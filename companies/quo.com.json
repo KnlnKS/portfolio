@@ -1,7 +1,8 @@
 {
   "name": "Quo",
   "status": "active",
-  "description": "Quo (formerly OpenPhone) is the collaborative phone system trusted by teams at over 90k businesses. It brings your customer calls, texts, and contacts into an intuitive, Al-powered app that works across all your devices.",
+  "description": "The shared business phone and inbox that gives your team one place for every call, text, and customer",
+  "describedBy": "craft-ventures",
   "investors": [
     "general-catalyst",
     "y-combinator",

@@ -2,6 +2,7 @@
   "name": "renderlet",
   "status": "active",
   "description": "Build interactive applications that run anywhere",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "H1",
   "status": "active",
   "description": "H1's health data platform supports the end-to-end therapeutic development process of medical companies and healthcare systems.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "general-catalyst",

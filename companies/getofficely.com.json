@@ -2,6 +2,7 @@
   "name": "Officely",
   "status": "active",
   "description": "Office management software for hybrid workspaces",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

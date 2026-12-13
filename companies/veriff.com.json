@@ -1,7 +1,8 @@
 {
   "name": "Veriff",
   "status": "active",
-  "description": "Veriff is a global AI-native identity platform building trust online",
+  "description": "AI-powered Identity Verification platform",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel",

@@ -1,7 +1,8 @@
 {
   "name": "Perceptual Labs",
   "status": "active",
-  "description": "Weight-space programming neolab",
+  "description": "Perceptual Labs builds models that can understand and edit their own weights.",
+  "describedBy": "perceptuallabs.com",
   "investors": [
     "y-combinator"
   ],

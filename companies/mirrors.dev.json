@@ -2,6 +2,7 @@
   "name": "Mirrors",
   "status": "active",
   "description": "Real-time steering for production AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

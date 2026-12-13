@@ -1,7 +1,8 @@
 {
   "name": "Capitolis",
   "status": "active",
-  "description": "Capitolis reimagines how capital markets operate by making banks and their balance sheets more efficient—yielding higher return of equity (ROE), unlocking capital constraints, and enabling greater access to diversified…",
+  "description": "Capitolis is a pioneering technology provider for the global capital markets.",
+  "describedBy": "index-ventures",
   "investors": [
     "a16z",
     "index-ventures"

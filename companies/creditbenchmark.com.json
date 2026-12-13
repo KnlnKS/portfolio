@@ -1,5 +1,7 @@
 {
   "name": "Credit Benchmark",
+  "description": "Credit Benchmark consensus data delivers forward-looking credit analytics to enhance risk management, portfolio monitoring, and regulatory compliance.",
+  "describedBy": "creditbenchmark.com",
   "investors": [
     "index-ventures"
   ],

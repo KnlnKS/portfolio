@@ -1,6 +1,7 @@
 {
   "name": "People Data Labs",
   "description": "API that provides developers with structured data on people and companies.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures",
     "8vc"

@@ -2,6 +2,7 @@
   "name": "OpenScale",
   "status": "active",
   "description": "The cheapest, fastest way to run open models and agent sandboxes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

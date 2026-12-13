@@ -1,7 +1,8 @@
 {
   "name": "Greether",
   "status": "active",
-  "description": "Greether is reimagining the future of travel by building the world’s first global platform that helps women explore confidently—anywhere.",
+  "description": "Greether is reimagining the future of travel by building the world’s first global platform that helps women explore confidently—anywhere. We connect female travelers with verified local women in over 100 countries, transforming how women experience new destinations through personalized, safer, and deeply local adventures. Backed by a global movement, Greether is creating the infrastructure for a safer, more inclusive travel economy—powered by women, for women.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

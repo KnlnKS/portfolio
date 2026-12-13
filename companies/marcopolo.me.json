@@ -1,7 +1,8 @@
 {
   "name": "Marco Polo",
   "status": "active",
-  "description": "Marco Polo is a video communication application designed to help foster closeness between friends and family.",
+  "description": "Marco Polo's purpose is to help people feel close. It's a way to stay in touch with people who matter most to you. Unlike social media, there is no wasted time, no social comparisons and no likes!",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

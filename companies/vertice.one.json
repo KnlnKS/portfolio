@@ -2,6 +2,7 @@
   "name": "Vertice",
   "status": "active",
   "description": "Vertice is a SaaS purchasing platform that helps companies save on annual software expenditure.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

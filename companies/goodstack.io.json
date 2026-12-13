@@ -2,6 +2,7 @@
   "name": "Percent",
   "status": "active",
   "description": "Goodstack is a SaaS and FinTech platform for managing charitable donations.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

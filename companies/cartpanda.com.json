@@ -2,6 +2,7 @@
   "name": "Cartpanda",
   "status": "active",
   "description": "Global online sales platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

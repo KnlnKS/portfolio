@@ -2,6 +2,7 @@
   "name": "Levro",
   "status": "active",
   "description": "Multicurrency account & international payments for businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

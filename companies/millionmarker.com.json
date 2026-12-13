@@ -1,7 +1,8 @@
 {
   "name": "Million Marker",
   "status": "active",
-  "description": "23andMe for environmental exposures",
+  "description": "Million Marker reveals your exposure to fertility-disrupting toxins so you can make changes to improve your chances of conceiving.",
+  "describedBy": "millionmarker.com",
   "investors": [
     "y-combinator"
   ],

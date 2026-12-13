@@ -1,7 +1,8 @@
 {
   "name": "Deepnote",
   "status": "active",
-  "description": "A better data science notebook.",
+  "description": "Deepnote is a new kind of data science notebook. Jupyter-compatible with real-time collaboration and running in the cloud.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator",

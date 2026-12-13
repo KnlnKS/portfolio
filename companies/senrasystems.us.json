@@ -1,7 +1,8 @@
 {
   "name": "Senra Systems",
   "status": "active",
-  "description": "Senra Systems is an operator of a wire harness manufacturing platform intended to transform traditional manufacturing into a modern, efficient process.",
+  "description": "Senra uses proprietary technology to build high-quality wire harnesses that unite design, data, and production and eliminate production bottlenecks",
+  "describedBy": "senrasystems.us",
   "investors": [
     "a16z",
     "general-catalyst",

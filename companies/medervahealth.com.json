@@ -1,7 +1,8 @@
 {
   "name": "Mederva",
   "status": "active",
-  "description": "Longevity for the 99%.",
+  "description": "Mederva is a behavioral health program focused on preventive care.",
+  "describedBy": "medervahealth.com",
   "investors": [
     "y-combinator"
   ],

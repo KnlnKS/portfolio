@@ -2,6 +2,7 @@
   "name": "Resourcely",
   "status": "acquired",
   "description": "Resourcely helps developers easily provision and manage cloud infrastructure in a way that is safe, secure, and meets all of your company's policies.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

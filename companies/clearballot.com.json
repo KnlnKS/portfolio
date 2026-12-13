@@ -2,6 +2,7 @@
   "name": "Clear Ballot",
   "status": "active",
   "description": "Clear Ballot is revolutionizing the GovTech space with a modern voting system.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

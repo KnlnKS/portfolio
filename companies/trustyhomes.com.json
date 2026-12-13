@@ -1,7 +1,8 @@
 {
   "name": "Trusty",
   "status": "active",
-  "description": "Limitless Real Estate",
+  "description": "Join the agent-to-agent network privately matching qualified buyers with homeowners open to selling.",
+  "describedBy": "trustyhomes.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "TigerConnect",
   "status": "active",
   "description": "Clinical communications solutions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

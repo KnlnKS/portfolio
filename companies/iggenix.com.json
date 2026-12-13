@@ -1,6 +1,7 @@
 {
   "name": "IgGenix",
-  "description": "IgGenix is a biotechnology company that directly addresses food and other severe allergies by re-engineering key antibodies involved in the allergic cascade.",
+  "description": "IgGenix is a biotechnology company that directly addresses food and other severe allergies by re-engineering key antibodies involved in the allergic cascade. IgGenix isolates and transforms allergen-specific IgE antibodies into IgG antibodies that are designed to alleviate and possibly prevent the allergic cascade.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

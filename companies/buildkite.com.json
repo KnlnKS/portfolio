@@ -2,6 +2,7 @@
   "name": "Buildkite",
   "status": "active",
   "description": "Buildkite helps you ship your software faster and more reliably, with testing and deployment tools that work for all of your software projects – whether you build mobile apps, backend applications, or custom hardware.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "CHIP Professionals",
   "status": "active",
-  "description": "Dana Wilson is a northern New Jersey native and a graduate of an HBCU with vast financial services experience.",
+  "description": "Find Black, Hispanic and multicultural financial advisors, CFPs and estate attorneys for first-gen wealth builders and women. Free 3-min quiz to get matched.",
+  "describedBy": "chipprofessionals.com",
   "investors": [
     "a16z"
   ],

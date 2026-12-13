@@ -2,6 +2,7 @@
   "name": "AirCaps AI",
   "status": "active",
   "description": "Voice AI that hears what other models miss.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

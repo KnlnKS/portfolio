@@ -1,7 +1,8 @@
 {
   "name": "Loop Health",
   "status": "active",
-  "description": "By using data, technology, and high-quality medical expertise, we aim to deliver an empathetic, people-centric healthcare experience that helps people live longer.",
+  "description": "Loop offers returns management software for e-commerce businesses.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator"

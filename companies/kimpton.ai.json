@@ -2,6 +2,7 @@
   "name": "Kimpton",
   "status": "active",
   "description": "Live Evaluation Arenas for Financial Work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

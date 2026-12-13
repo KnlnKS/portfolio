@@ -2,6 +2,7 @@
   "name": "Tupelo",
   "status": "active",
   "description": "Marketplace for small business M&A",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

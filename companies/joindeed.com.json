@@ -2,6 +2,7 @@
   "name": "Deed",
   "status": "acquired",
   "description": "Making it easy for employees to donate and volunteer with good causes.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

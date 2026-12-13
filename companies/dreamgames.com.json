@@ -1,7 +1,8 @@
 {
   "name": "Dream Games",
   "status": "active",
-  "description": "A next-generation mobile gaming company and the developer of Royal Match",
+  "description": "Dream Games is a mobile casual puzzle studio based in Istanbul.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "ivp"

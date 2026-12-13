@@ -1,7 +1,8 @@
 {
   "name": "Lansweeper",
   "status": "active",
-  "description": "Managing IT has never been a bigger challenge. Hardware, software, and users can be anywhere at any time, making IT environments extremely dynamic and often complex.",
+  "description": "Lansweeper is an IT asset management software provider helping businesses better understand, manage and protect their IT devices and network. Lansweeper helps customers minimize risks and optimize their IT assets by providing actionable insight into their IT infrastructure at all times, offering trustworthy, valuable, and accurate insights about the state of users, devices, and software. Since its launch in 2004, Lansweeper has been developing a software platform that scans and inventories all types of IT devices, installed software and active users on a network - allowing organizations to centrally manage their IT.The Lansweeper platform currently discovers and monitors around 100 million connected devices from 25,000+ customers, including Mercedes, FC Barcelona, Michelin, Sony, Carlsberg, Nestlé, IBM, Maersk and Samsung to governments, banks, NGOs, and universities, driven by its 150+ strong teams in Belgium, Spain, Italy, Ireland, UK and the USA.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

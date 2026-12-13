@@ -2,6 +2,7 @@
   "name": "Awtomic",
   "status": "active",
   "description": "Dollar Shave Club as a platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

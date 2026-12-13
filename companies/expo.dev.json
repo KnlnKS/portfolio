@@ -2,6 +2,7 @@
   "name": "Expo",
   "status": "active",
   "description": "The fastest way to build and run apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "south-park-commons"

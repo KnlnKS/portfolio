@@ -1,7 +1,8 @@
 {
   "name": "Tanium",
   "status": "active",
-  "description": "Tanium Inc. provides systems management solutions to Fortune 500 customers.",
+  "description": "The company that has redefined security and systems management",
+  "describedBy": "ivp",
   "investors": [
     "a16z",
     "salesforce-ventures",

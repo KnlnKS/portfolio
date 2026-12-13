@@ -2,6 +2,7 @@
   "name": "Blank Bio",
   "status": "active",
   "description": "RNA intelligence for precision medicine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

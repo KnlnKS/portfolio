@@ -1,7 +1,8 @@
 {
   "name": "Theseus",
   "status": "active",
-  "description": "GPS Denied Navigation for Drones",
+  "description": "The world’s first Micro VPS for GPS-denied missions.",
+  "describedBy": "theseus.us",
   "investors": [
     "y-combinator",
     "first-round"

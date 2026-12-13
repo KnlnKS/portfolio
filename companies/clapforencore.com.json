@@ -1,6 +1,8 @@
 {
   "name": "Encore",
   "status": "active",
+  "description": "An interactive live music app.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

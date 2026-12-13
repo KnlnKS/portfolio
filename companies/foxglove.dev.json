@@ -1,7 +1,8 @@
 {
   "name": "Foxglove",
   "status": "active",
-  "description": "Foxglove is an observability, visualization and data management software platform for robotics.",
+  "description": "Foxglove is a visualization and debugging platform designed to accelerate robotics development.",
+  "describedBy": "amplify-partners",
   "investors": [
     "bessemer",
     "amplify-partners"

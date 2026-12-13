@@ -1,7 +1,8 @@
 {
   "name": "Discord",
   "status": "active",
-  "description": "Discord operates as a voice, video, and text communication service to talk and hang out with friends and communities.",
+  "description": "Discord is a voice, video and text communication service used by over a hundred million people to hang out and talk with their friends and communities.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "index-ventures",

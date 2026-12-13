@@ -1,5 +1,7 @@
 {
   "name": "Good Driver",
+  "description": "Good Driver Club (GDC) helps good drivers keep more of their money. A membership-based alternative to collision and comprehensive coverage, Good Driver Club is not insurance.",
+  "describedBy": "gooddriver.ai",
   "investors": [
     "ribbit-capital"
   ],

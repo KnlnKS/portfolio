@@ -1,6 +1,7 @@
 {
   "name": "Ravan",
   "description": "Raven is available to verified agencies and investigative teams. Book a demo to see it run on your own imagery.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

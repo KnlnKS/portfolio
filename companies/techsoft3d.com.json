@@ -1,7 +1,8 @@
 {
   "name": "Tech Soft 3D",
   "status": "active",
-  "description": "Tech Soft 3D is the leading global provider of development tools that help software teams deliver successful applications, as well as the creator of the 3D format that is part of the PDF standard.",
+  "description": "Tech Soft 3D is a global provider of development tools that help software teams deliver successful applications.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

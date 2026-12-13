@@ -1,7 +1,8 @@
 {
   "name": "Lytro",
   "status": "acquired",
-  "description": "Lytro is the imaging startup that began as a ground-breaking camera company for consumers.",
+  "description": "The Raytrix Light Field Technology provides 3D capture and high resolution with different one shot cameras. 3D camera | Light field camera",
+  "describedBy": "lytro.com",
   "investors": [
     "a16z"
   ]

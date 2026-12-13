@@ -2,6 +2,7 @@
   "name": "Radial",
   "status": "active",
   "description": "Building the future for Interventional Psychiatry.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

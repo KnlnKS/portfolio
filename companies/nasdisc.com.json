@@ -2,6 +2,7 @@
   "name": "Nasdisc",
   "status": "acquired",
   "description": "A marketplace for vinyl, cassettes and cds",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

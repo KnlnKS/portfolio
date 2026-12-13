@@ -2,6 +2,7 @@
   "name": "RiskAngle",
   "status": "inactive",
   "description": "AI medical summaries in minutes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

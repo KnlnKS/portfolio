@@ -1,6 +1,7 @@
 {
   "name": "Partiful",
-  "description": "We're a small team of people helping the world socialize more. Want to join the party? Follow our LinkedIn page to view our newest roles, or visit https://partiful.com/careers.",
+  "description": "Plan events in seconds with fun, free event pages. Invite guests with a link, track RSVPs, send Text Blasts, and sell tickets.",
+  "describedBy": "partiful.com",
   "investors": [
     "gv",
     "bond"

@@ -1,6 +1,7 @@
 {
   "name": "VenomicsAI",
   "description": "From nature’s deadliest secrets to humanity’s next medicines",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

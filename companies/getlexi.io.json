@@ -2,6 +2,7 @@
   "name": "Lexi",
   "status": "active",
   "description": "AI Operating System for Legal Teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

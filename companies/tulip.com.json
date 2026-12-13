@@ -1,7 +1,8 @@
 {
   "name": "Tulip",
   "status": "active",
-  "description": "Tulip provides a suite of cloud-based solutions that let retailers overcome industry challenges and set a new standard for omnichannel commerce.",
+  "description": "Tulip is the #1 clienteling solution for omnichannel retail. Drive world-class customer experiences, increase customer loyalty, and boost sales.",
+  "describedBy": "tulip.com",
   "investors": [
     "salesforce-ventures",
     "kleiner-perkins"

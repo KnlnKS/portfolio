@@ -2,6 +2,7 @@
   "name": "Sentra",
   "status": "active",
   "description": "Sentra is a cybersecurity platform that enables cloud-driven organizations to regain control and secure their data.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "zeev-ventures"

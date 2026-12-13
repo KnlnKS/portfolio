@@ -1,7 +1,8 @@
 {
   "name": "Slash",
   "status": "active",
-  "description": "Business banking for specialized verticals",
+  "description": "Banking, corporate cards, stablecoin payments – available globally.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "menlo-ventures",

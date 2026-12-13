@@ -2,6 +2,7 @@
   "name": "AVO",
   "status": "inactive",
   "description": "Online convenience store for residential and office buildings",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "y-combinator"

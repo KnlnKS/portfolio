@@ -2,6 +2,7 @@
   "name": "Armilla AI",
   "status": "active",
   "description": "Liability insurance for generative AI and AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

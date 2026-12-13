@@ -2,6 +2,7 @@
   "name": "Datacurve",
   "status": "active",
   "description": "Frontier coding data for training and evaluating LLMs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

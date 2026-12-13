@@ -2,6 +2,7 @@
   "name": "Stipop",
   "status": "active",
   "description": "Monetization platform for character creators",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

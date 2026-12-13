@@ -2,6 +2,7 @@
   "name": "PayCrunch",
   "status": "active",
   "description": "Credit Card for college students based on UPI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

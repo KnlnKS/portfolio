@@ -2,6 +2,7 @@
   "name": "HUBUC",
   "status": "acquired",
   "description": "Global Card Issuing and Payment Processing Engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

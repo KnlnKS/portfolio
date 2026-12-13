@@ -1,7 +1,8 @@
 {
   "name": "Axel Travel",
   "status": "active",
-  "description": "AI agent that saves you money on travel",
+  "description": "Axel books flights and hotels at rates you won't find anywhere else. Free to use; customers save $428 a year on average. Optional membership from $10/month.",
+  "describedBy": "helloaxel.com",
   "investors": [
     "y-combinator"
   ],

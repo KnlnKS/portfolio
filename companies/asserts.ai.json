@@ -1,7 +1,8 @@
 {
   "name": "Asserts",
   "status": "acquired",
-  "description": "Asserts is an Observability intelligence platform that transforms your Prometheus metrics into root cause insights by adding a layer of intelligence to your native Prometheus ecosystem.",
+  "description": "Asserts contextualizes your observability data into actionable root cause insights aligned to your SLOs.",
+  "describedBy": "asserts.ai",
   "investors": [
     "a16z"
   ]

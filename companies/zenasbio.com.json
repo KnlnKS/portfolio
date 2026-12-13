@@ -2,6 +2,7 @@
   "name": "Zenas BioPharma",
   "status": "active",
   "description": "A biopharmaceutical company developing inflammation and immunology-directed therapies.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

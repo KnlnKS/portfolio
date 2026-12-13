@@ -2,6 +2,7 @@
   "name": "HistoWiz",
   "status": "active",
   "description": "Accelerating Histopathology for Cancer Research",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

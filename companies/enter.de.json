@@ -1,6 +1,8 @@
 {
   "name": "Enter",
   "status": "active",
+  "description": "Wärmepumpe & PV vergleichen und passgenau planen: individuelle Gebäudeanalyse, maximale Förderung und Installation durch geprüfte Fachbetriebe.",
+  "describedBy": "enter.de",
   "investors": [
     "coatue"
   ],

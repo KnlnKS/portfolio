@@ -1,7 +1,8 @@
 {
   "name": "Decohere",
   "status": "active",
-  "description": "Real-time generative AI",
+  "description": "Create videos, images, art, and more for free with Decohere AI. Instant creativity with the world's fastest AI generator.",
+  "describedBy": "decohere.ai",
   "investors": [
     "y-combinator"
   ],

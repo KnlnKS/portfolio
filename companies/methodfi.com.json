@@ -1,7 +1,8 @@
 {
   "name": "Method",
   "status": "active",
-  "description": "Method Financial empowers real-time data and payment access for consumer liabilities.",
+  "description": "Financial connectivity API for consumer liabilities",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

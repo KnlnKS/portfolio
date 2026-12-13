@@ -2,6 +2,7 @@
   "name": "Fintelite",
   "status": "active",
   "description": "Intelligent Process Automation for Lending.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

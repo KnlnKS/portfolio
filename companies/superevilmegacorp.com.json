@@ -1,7 +1,8 @@
 {
   "name": "Super Evil MegaCorp",
   "status": "active",
-  "description": "Super Evil Megacorp is a multi-award winning creator of category-defining multiplayer experiences for the touchscreen generation, committed to building the very best shared gameplay moments through deep technical and…",
+  "description": "Super Evil Megacorp is an award-winning independent game studio building shared gaming experiences that push creative and technical boundaries.",
+  "describedBy": "superevilmegacorp.com",
   "investors": [
     "a16z",
     "general-catalyst",

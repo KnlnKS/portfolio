@@ -2,6 +2,7 @@
   "name": "Clearest Health",
   "status": "active",
   "description": "AI revenue recovery for underpaid healthcare claims.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

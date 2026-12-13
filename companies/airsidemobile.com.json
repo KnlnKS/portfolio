@@ -1,6 +1,7 @@
 {
   "name": "Airside",
   "description": "Eliminating tedious ID verification processes.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "8vc"

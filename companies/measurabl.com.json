@@ -1,7 +1,8 @@
 {
   "name": "Measurabl",
   "status": "active",
-  "description": "Measurabl is the world’s most widely adopted ESG (environmental, social, governance) data management solution for commercial real estate.",
+  "description": "Measurabl offers comprehensive ESG solutions, empowering businesses with data-driven insights for sustainability & compliance. Learn More",
+  "describedBy": "measurabl.com",
   "investors": [
     "salesforce-ventures"
   ],

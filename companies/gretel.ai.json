@@ -2,6 +2,7 @@
   "name": "Gretel",
   "status": "acquired",
   "description": "Create safe, shareable data.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

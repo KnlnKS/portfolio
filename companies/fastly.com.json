@@ -1,7 +1,8 @@
 {
   "name": "Fastly",
   "status": "public",
-  "description": "Content delivery network platform that provides developers with the tools they need to build the most groundbreaking apps",
+  "description": "Fastly is the world’s fastest global edge cloud network to develop, deliver, and secure digital experiences.",
+  "describedBy": "amplify-partners",
   "investors": [
     "iconiq",
     "amplify-partners"

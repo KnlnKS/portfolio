@@ -2,6 +2,7 @@
   "name": "Defense Unicorns",
   "status": "active",
   "description": "Continuous software delivery for national security missions.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ],

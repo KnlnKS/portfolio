@@ -2,6 +2,7 @@
   "name": "Ancana",
   "status": "active",
   "description": "Marketplace for vacation home co-ownership, fully managed",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

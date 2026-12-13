@@ -1,7 +1,8 @@
 {
   "name": "Revolution Medicines",
   "status": "public",
-  "description": "We are Revolutionaries – passionate in our singular pursuit of discovering, developing and delivering innovative, targeted medicines for patients living with cancer.",
+  "description": "At Revolution Medicines our mission is to revolutionize treatment for patients with RAS-addicted cancers through targeted medicines.",
+  "describedBy": "revmed.com",
   "investors": [
     "gv"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "The Melt",
   "description": "The Melt is a California-based fast-casual restaurant chain.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

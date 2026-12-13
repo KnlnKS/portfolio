@@ -2,6 +2,7 @@
   "name": "EnvKey",
   "status": "inactive",
   "description": "End-to-end encrypted configuration and secrets management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

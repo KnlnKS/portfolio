@@ -2,6 +2,7 @@
   "name": "RiskRecon",
   "status": "acquired",
   "description": "Third-party cyber risk solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

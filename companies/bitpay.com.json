@@ -1,6 +1,7 @@
 {
   "name": "BitPay",
   "description": "BitPay provides enterprise-grade Bitcoin payment solutions for businesses and organizations.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "index-ventures",

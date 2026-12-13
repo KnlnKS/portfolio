@@ -2,6 +2,7 @@
   "name": "Perfios",
   "status": "active",
   "description": "Perfios is an India-based data aggregation and analytics platform for financial services companies.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

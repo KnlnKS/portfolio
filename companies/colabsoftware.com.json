@@ -1,7 +1,8 @@
 {
   "name": "CoLab Software",
   "status": "active",
-  "description": "CoLab is a Design Engagement System that helps engineering teams make better technical decisions, faster.",
+  "description": "Run AI-powered design reviews, capture expert feedback, and turn engineering knowledge into faster decisions.",
+  "describedBy": "colabsoftware.com",
   "investors": [
     "insight-partners",
     "y-combinator"

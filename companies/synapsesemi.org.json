@@ -2,6 +2,7 @@
   "name": "Synapse Semiconductor",
   "status": "active",
   "description": "New semiconductors that merge compute and vision",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

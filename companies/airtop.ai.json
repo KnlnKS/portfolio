@@ -1,6 +1,7 @@
 {
   "name": "Airtop",
-  "description": "Airtop (fka Switchboard) provides intelligent browser automation for AI agents, enabling seamless web interaction with any site, even those requiring complex authentication processes.",
+  "description": "Airtop (fka Switchboard) provides intelligent browser automation for AI agents, enabling seamless web interaction with any site, even those requiring complex authentication processes. Airtop simplifies the development and deployment of AI-powered agents, making it an essential tool for AI-driven projects that require dynamic web interaction.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

@@ -2,6 +2,7 @@
   "name": "Portea",
   "status": "active",
   "description": "In-home healthcare services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

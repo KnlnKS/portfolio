@@ -2,6 +2,7 @@
   "name": "Wren",
   "status": "active",
   "description": "Wren is a monthly subscription to offset your carbon footprint.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

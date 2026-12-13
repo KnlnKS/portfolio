@@ -2,6 +2,7 @@
   "name": "Measured",
   "status": "active",
   "description": "Telemedicine platform for chronic conditions like obesity",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

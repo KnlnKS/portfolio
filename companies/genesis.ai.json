@@ -1,6 +1,7 @@
 {
   "name": "Genesis",
-  "description": "Building robots that work like people",
+  "description": "Genesis AI operates as a physical AI lab and full-stack robotics company.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

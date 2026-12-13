@@ -1,6 +1,7 @@
 {
   "name": "Vim",
-  "description": "Vim is reimagining how healthcare technology works, starting where it matters most: the point of care.",
+  "description": "Agentic AI for the healthcare enterprise. Vim connects the systems, data and teams you already have and puts AI agents to work across them on one platform.",
+  "describedBy": "getvim.com",
   "investors": [
     "sequoia"
   ],

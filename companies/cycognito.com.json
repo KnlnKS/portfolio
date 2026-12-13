@@ -1,7 +1,8 @@
 {
   "name": "CyCognito",
   "status": "active",
-  "description": "CyCognito was founded by veterans of national intelligence agencies who understand how attackers exploit blind spots that legacy approaches help create, and who recognized the need for a radical new approach to risk…",
+  "description": "Next-generation security risk assessment platform",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

@@ -1,7 +1,8 @@
 {
   "name": "6thSense",
   "status": "active",
-  "description": "Nervous System for Physical AI",
+  "description": "6thSense builds touch-aware capture hardware for robot learning: Skin, a 464-channel wearable tactile sensor, and Eye2 Pro, an egocentric stereo camera.",
+  "describedBy": "6thsense.dev",
   "investors": [
     "y-combinator"
   ],

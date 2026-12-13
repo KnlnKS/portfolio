@@ -1,7 +1,8 @@
 {
   "name": "Superfuel AI",
   "status": "active",
-  "description": "AI agent for Amazon sellers",
+  "description": "Superfuel finds what's holding back your ASINs' sales and profit, and fixes it across ads, listing, images, price and more, inside your rules.",
+  "describedBy": "superfuel.io",
   "investors": [
     "accel"
   ],

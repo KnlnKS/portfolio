@@ -1,7 +1,8 @@
 {
   "name": "Icarus",
   "status": "active",
-  "description": "Stratospheric birds for defense",
+  "description": "ICARUS SKYLINK — a vision for persistent stratospheric networks.",
+  "describedBy": "icarus.one",
   "investors": [
     "y-combinator"
   ],

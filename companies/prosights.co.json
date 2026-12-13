@@ -2,6 +2,7 @@
   "name": "ProSights",
   "status": "active",
   "description": "Data services for finance and operations at PE-backed companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Synthesia",
   "status": "active",
-  "description": "AI synthetic video platform",
+  "description": "Official Synthesia site. The AI video platform trusted by 90%+ of the Fortune 100 to communicate, train, and upskill teams in 140+ languages.",
+  "describedBy": "synthesia.io",
   "investors": [
     "accel",
     "gv",

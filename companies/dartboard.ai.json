@@ -2,6 +2,7 @@
   "name": "Dartboard",
   "status": "active",
   "description": "AI transformation for industrial and service businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "horizontal.",
   "status": "active",
   "description": "AI agents that run autonomous factory operations end-to-end.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

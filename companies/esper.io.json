@@ -1,7 +1,8 @@
 {
   "name": "esper",
   "status": "active",
-  "description": "Esper specializes in Android device deployment and application management platforms for enterprises. It was co-founded in the year 2018 by U.S.-based industry veterans Yadhu Gopalan and Shiv Sundar.",
+  "description": "Esper offers a DevOps SaaS platform for intelligent edge devices. As the industry’s leading solution for Android DevOps, Esper is on a mission to let software teams ship without worrying about the hardware -- even for enterprise fleets as large as 100,000+ devices.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "insight-partners",
     "scale-venture-partners"

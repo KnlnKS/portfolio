@@ -2,6 +2,7 @@
   "name": "Jinba",
   "status": "active",
   "description": "Automate enterprise workflows through chat",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

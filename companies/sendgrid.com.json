@@ -1,7 +1,8 @@
 {
   "name": "SendGrid",
   "status": "acquired",
-  "description": "SendGrid is a proven, cloud-based customer communication platform that drives engagement and business growth. In 2017, SendGrid went public (NYSE: SEND) and was then acquired by Twilio (NYSE: TWLO) in 2018.",
+  "description": "Creating the unquestioned platform of choice for anyone looking to transform customer engagement.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bessemer",
     "bain-capital-ventures"

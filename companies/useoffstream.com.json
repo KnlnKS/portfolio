@@ -1,7 +1,8 @@
 {
   "name": "Offstream",
   "status": "active",
-  "description": "Vanta for carbon compliance",
+  "description": "Offstream manages feasibility, LCA, MRV, and carbon credit certification for carbon removal developers. Trusted by 50+ projects and backed by YC.",
+  "describedBy": "useoffstream.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Lydia",
   "status": "active",
-  "description": "Peer-to-peer payment platform",
+  "description": "Sumeria provides digital banking services, online accounts, interest features, and secure transactions for personal finance.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

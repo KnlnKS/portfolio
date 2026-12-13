@@ -2,6 +2,7 @@
   "name": "Consensys",
   "status": "active",
   "description": "Ethereum software company behind MetaMask, Infura and Linea.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

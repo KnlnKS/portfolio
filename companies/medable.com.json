@@ -1,7 +1,8 @@
 {
   "name": "Medable",
   "status": "active",
-  "description": "Medable is on a mission to get effective therapies to patients faster by transforming clinical drug development with disruptive technologies.",
+  "description": "Getting effective therapies to patients faster by transforming clinical drug development with disruptive technologies.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "obvious-ventures",
     "sapphire-ventures"

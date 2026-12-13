@@ -2,6 +2,7 @@
   "name": "Goodcover",
   "status": "active",
   "description": "Digital Co-op Renters Insurance = half the price, better coverage.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

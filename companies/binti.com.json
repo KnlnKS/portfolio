@@ -1,6 +1,7 @@
 {
   "name": "Binti",
-  "description": "Binti is the leading software platform transforming child welfare through a modern, modular CCWIS built to advance permanency, safety, and well-being.",
+  "description": "Binti builds software for child welfare agencies, from caregiver licensing and family finding to service referrals and AI tools that support caseworkers.",
+  "describedBy": "binti.com",
   "investors": [
     "first-round"
   ],

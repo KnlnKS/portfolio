@@ -1,6 +1,7 @@
 {
   "name": "Camino",
-  "description": "Camino, a Silicon Valley-based technology company, is partnering with cities to rethink the permitting and development processes.",
+  "description": "Building permitting and licensing software designed to be user-friendly. Made for government agencies in North America.",
+  "describedBy": "camino.ai",
   "investors": [
     "8vc"
   ],

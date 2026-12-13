@@ -1,7 +1,8 @@
 {
   "name": "Demodesk",
   "status": "active",
-  "description": "AI-powered sales coaching",
+  "description": "Record every sales call, update your CRM, coach reps, and draft follow-ups automatically. GDPR-native, built in Germany. Start free.",
+  "describedBy": "demodesk.com",
   "investors": [
     "y-combinator"
   ],

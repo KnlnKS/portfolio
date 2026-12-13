@@ -2,6 +2,7 @@
   "name": "Atrium",
   "status": "inactive",
   "description": "Modern law firm for startups powered by proprietary technology",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

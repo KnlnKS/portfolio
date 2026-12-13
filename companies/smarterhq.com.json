@@ -1,6 +1,8 @@
 {
   "name": "SmarterHQ",
   "status": "acquired",
+  "description": "SmarterHQ is a multi-channel behavioral marketing platform, empowering B2C marketers to personalize individual customer interactions in real-time.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Cube",
   "status": "active",
-  "description": "Cube is the first spreadsheet-native FP&A platform that helps strategic finance teams build multi-scenario plans, track performance, and drive business decisions using the spreadsheets they've come to rely on.",
+  "description": "Cube is the AI-powered financial intelligence platform that supercharges FP&A teams where they work best—across spreadsheets, browsers, chats, and beyond.",
+  "describedBy": "cubesoftware.com",
   "investors": [
     "battery-ventures"
   ],

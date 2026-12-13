@@ -1,7 +1,8 @@
 {
   "name": "Tristero",
   "status": "active",
-  "description": "Tristero develops dark-pool technology to make trading environments more transparent.",
+  "description": "Tristero develops dark-pool technology to make trading environments more transparent. They provide buyers and sellers with the ability to perform enormous trades discreetly that are hidden from the market and have no impact on market pricing by employing zero-knowledge cryptography.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

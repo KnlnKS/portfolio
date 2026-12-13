@@ -2,6 +2,7 @@
   "name": "Shift Health",
   "status": "active",
   "description": "Turn manual healthcare process into automated workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

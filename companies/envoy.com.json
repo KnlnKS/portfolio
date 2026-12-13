@@ -1,7 +1,8 @@
 {
   "name": "Envoy",
   "status": "active",
-  "description": "Envoy is transforming modern workplaces for flexible work to bring people together so they can connect, collaborate, and thrive.",
+  "description": "Trusted visitor management, workplace management, and emergency management to help your company run a better and safer workplace.",
+  "describedBy": "envoy.com",
   "investors": [
     "a16z",
     "menlo-ventures"

@@ -2,6 +2,7 @@
   "name": "Smule",
   "status": "active",
   "description": "Smule develops music-making apps that connect people.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

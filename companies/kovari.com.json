@@ -1,6 +1,7 @@
 {
   "name": "Kovari",
   "description": "Kovari Industries is a venture-backed company that builds intelligent machines that take on essential, high-impact work.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

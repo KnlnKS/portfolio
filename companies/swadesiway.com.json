@@ -2,6 +2,7 @@
   "name": "Swadesi Way",
   "status": "active",
   "description": "Healthy organic food that creates a positive impact",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

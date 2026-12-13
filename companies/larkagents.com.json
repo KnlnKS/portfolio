@@ -2,6 +2,7 @@
   "name": "Lark",
   "status": "active",
   "description": "AI native operating system for distributors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Amplify MD",
   "status": "active",
   "description": "Telemedicine platform connecting medical institutions with specialists.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

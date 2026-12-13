@@ -1,7 +1,8 @@
 {
   "name": "Wiz",
   "status": "acquired",
-  "description": "Wiz is a cloud infrastructure security platform that lets organizations quickly identify and remove the most pressing risks in AWS, Azure, GCP and Kubernetes.",
+  "description": "Wiz is a cybersecurity company that allows companies to find security issues in public cloud infrastructure.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

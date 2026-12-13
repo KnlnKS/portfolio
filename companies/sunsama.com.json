@@ -2,6 +2,7 @@
   "name": "Sunsama",
   "status": "active",
   "description": "Daily planner for busy professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Bilanc",
   "status": "active",
-  "description": "AI-Powered Engineering Productivity",
+  "description": "Bilanc analyses every pull request with AI to measure engineering productivity, track AI tool ROI, and surface bottlenecks.",
+  "describedBy": "bilanc.co",
   "investors": [
     "y-combinator"
   ],

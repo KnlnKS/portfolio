@@ -1,7 +1,8 @@
 {
   "name": "Elementor",
   "status": "active",
-  "description": "Elementor is a notable website builder platform on WordPress.",
+  "description": "Elementor's free website builder makes it easy for web creators. Build a website or online store- no coding required. Start creating now!",
+  "describedBy": "elementor.com",
   "investors": [
     "lightspeed"
   ],

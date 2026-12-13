@@ -2,6 +2,7 @@
   "name": "Innovium",
   "status": "acquired",
   "description": "Next generation infrastructure solutions.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

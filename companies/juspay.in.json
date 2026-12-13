@@ -2,6 +2,7 @@
   "name": "Juspay",
   "status": "active",
   "description": "Digital payment solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Chirply",
   "status": "inactive",
   "description": "Crowdsourced design marketplace for paper goods.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Lockitron",
   "status": "acquired",
   "description": "Lockitron makes electronic locks you can control locally from your…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

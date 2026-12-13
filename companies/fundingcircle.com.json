@@ -1,7 +1,8 @@
 {
   "name": "Funding Circle",
   "status": "public",
-  "description": "Small business financing",
+  "description": "Funding Circle is a marketplace for small business loans.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "ribbit-capital",
     "index-ventures",

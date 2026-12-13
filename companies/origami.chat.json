@@ -2,6 +2,7 @@
   "name": "Origami",
   "status": "active",
   "description": "Enter your domain & Origami gets you customers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

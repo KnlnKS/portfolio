@@ -1,6 +1,7 @@
 {
   "name": "LendUp",
-  "description": "LendUp’s mission is to provide anyone with a path to better financial health.",
+  "description": "LendUp is a borrower-first loan-matching service that does more than connect you with a lender — we explain costs, highlight risks, and show alternatives before you borrow.",
+  "describedBy": "lendup.com",
   "investors": [
     "gv"
   ],

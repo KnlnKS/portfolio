@@ -1,7 +1,8 @@
 {
   "name": "US Health Partners, LLC",
   "status": "active",
-  "description": "US Health Partners (USHP) is a national network of clinicians dedicated to advancing cardiovascular care and delivering best-in-class patient outcomes.",
+  "description": "We are a national network of clinicians dedicated to advancing the field of cardiovascular care and delivering best-in-class patient outcomes.",
+  "describedBy": "ushphealth.com",
   "investors": [
     "bessemer"
   ],

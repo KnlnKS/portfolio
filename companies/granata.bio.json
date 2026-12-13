@@ -1,6 +1,7 @@
 {
   "name": "Granata Bio",
-  "description": "Granata Bio is a biopharma company working to shape the future of reproductive health by reimagining what’s possible to help build families.",
+  "description": "Granata Bio is a biopharma company focused on women's health and infertility. Our mission and focus is to create access for fertility patients by introducing new therapeutic solutions.",
+  "describedBy": "granata.bio",
   "investors": [
     "gv"
   ],

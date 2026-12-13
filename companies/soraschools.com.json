@@ -1,7 +1,8 @@
 {
   "name": "Sora",
   "status": "active",
-  "description": "Sora is a private online middle and high school. Sora’s world-class faculty leads one-of-a-kind live classes, transforming today's students into tomorrow’s changemakers.",
+  "description": "Sora is a new, virtual high school that’s on a mission to build — from the ground up — the gold standard in online education.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "general-catalyst",
     "union-square-ventures"

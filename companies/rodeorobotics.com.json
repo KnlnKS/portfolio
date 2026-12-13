@@ -2,6 +2,7 @@
   "name": "Rodeo Robotics",
   "status": "active",
   "description": "Robots for vehicle maintenance.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

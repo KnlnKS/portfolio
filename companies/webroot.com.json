@@ -2,6 +2,7 @@
   "name": "Webroot",
   "status": "acquired",
   "description": "cybersecurity and security intelligence services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

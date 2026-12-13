@@ -2,6 +2,7 @@
   "name": "The Ankler",
   "status": "active",
   "description": "Subscription entertainment news",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

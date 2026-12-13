@@ -2,6 +2,7 @@
   "name": "Attivo Networks (SentinelOne)",
   "status": "acquired",
   "description": "Guarding against identify compromise, privilege escalation and lateral movement attacks using Identity Threat Detection and Response and cyber deception solutions.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ]

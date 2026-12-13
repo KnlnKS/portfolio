@@ -2,6 +2,7 @@
   "name": "PillarPlus",
   "status": "inactive",
   "description": "Software to automatically create construction blueprints",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

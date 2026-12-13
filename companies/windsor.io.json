@@ -2,6 +2,7 @@
   "name": "Windsor",
   "status": "acquired",
   "description": "AI Powered Personalized Videos",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

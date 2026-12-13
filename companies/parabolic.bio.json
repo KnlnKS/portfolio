@@ -2,6 +2,7 @@
   "name": "Parabolic Bio",
   "status": "active",
   "description": "Solving autoimmune diseases with AI, starting with type 1 diabetes.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

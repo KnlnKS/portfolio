@@ -2,6 +2,7 @@
   "name": "Isomorphic Labs",
   "status": "active",
   "description": "Isomorphic Labs is combining frontier AI with rigorous science to solve all disease.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "a16z",

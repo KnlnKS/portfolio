@@ -1,6 +1,7 @@
 {
   "name": "UFORCE",
   "description": "UFORCE is a defense technology company that builds combat-proven, uncrewed systems for sea, land, and air, and the software that runs them as one.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

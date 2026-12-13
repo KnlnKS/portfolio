@@ -1,6 +1,8 @@
 {
   "name": "Vero Software",
   "status": "acquired",
+  "description": "Vero Software designs, develops and distributes CAD/CAM/CAE software for aiding the design and manufacturing process in specific sectors of the industry with a knowledge-driven focus on mold and die.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

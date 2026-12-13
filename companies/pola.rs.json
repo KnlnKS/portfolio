@@ -2,6 +2,7 @@
   "name": "Polars",
   "status": "active",
   "description": "Building a lightning-fast DataFrame library for Rust and Python.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "accel"

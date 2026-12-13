@@ -2,6 +2,7 @@
   "name": "Archil",
   "status": "active",
   "description": "The high-performance file system that connects AI to data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "felicis"

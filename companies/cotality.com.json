@@ -1,7 +1,8 @@
 {
   "name": "Cotality",
   "status": "active",
-  "description": "Cotality offers data-driven insights and analytics for real estate professionals to support informed decision-making.",
+  "description": "CoreLogic provides financial and property information, analytics and services for businesses and the government.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "norwest"

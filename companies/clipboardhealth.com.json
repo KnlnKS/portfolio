@@ -1,7 +1,8 @@
 {
   "name": "Clipboard Health",
   "status": "active",
-  "description": "Clipboard Health is an app-based talent marketplace that matches healthcare professionals with open shifts at healthcare facilities near them.",
+  "description": "An online marketplace matching healthcare professionals to open shifts at healthcare facilities",
+  "describedBy": "ivp",
   "investors": [
     "sequoia",
     "y-combinator",

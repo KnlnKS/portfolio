@@ -2,6 +2,7 @@
   "name": "Jitter",
   "status": "active",
   "description": "Fast and simple animation tool on the web 💫",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

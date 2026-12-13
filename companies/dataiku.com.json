@@ -1,7 +1,8 @@
 {
   "name": "Dataiku",
   "status": "active",
-  "description": "Dataiku is a centralized data platform that moves businesses along their data journey from analytics at scale to enterprise AI.",
+  "description": "AI and machine learning platform, supporting agility in organizations’ data efforts via collaborative, elastic, and responsible AI, all at enterprise scale",
+  "describedBy": "iconiq",
   "investors": [
     "insight-partners",
     "battery-ventures",

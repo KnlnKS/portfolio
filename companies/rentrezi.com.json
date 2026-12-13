@@ -2,6 +2,7 @@
   "name": "REZI",
   "status": "active",
   "description": "Rent Better",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

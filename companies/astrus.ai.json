@@ -1,6 +1,7 @@
 {
   "name": "Astrus",
-  "description": "AI to automate microchip design.",
+  "description": "Join Astrus to improve global computation by building AI-powered tools for chip designers.",
+  "describedBy": "astrus.ai",
   "investors": [
     "khosla-ventures"
   ],

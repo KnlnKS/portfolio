@@ -1,7 +1,8 @@
 {
   "name": "Variant Bio",
   "status": "active",
-  "description": "Variant Bio is leveraging the power of human genetic diversity to discover new therapeutics.",
+  "description": "Variant Bio is using the enormous power of human genetic diversity to discover a new generation of therapeutics.",
+  "describedBy": "lux-capital",
   "investors": [
     "general-catalyst",
     "lux-capital"

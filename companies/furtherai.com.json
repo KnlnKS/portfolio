@@ -1,7 +1,8 @@
 {
   "name": "FurtherAI",
   "status": "active",
-  "description": "AI Workforce for the Insurance Industry",
+  "description": "The AI platform for commercial insurance underwriting, claims and policy operations. 95% data accuracy, 30x faster quotes, live at 5 of the top 10 carriers.",
+  "describedBy": "furtherai.com",
   "investors": [
     "a16z",
     "y-combinator",

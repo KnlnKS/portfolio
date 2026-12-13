@@ -2,6 +2,7 @@
   "name": "AiSDR",
   "status": "active",
   "description": "AI that finds the right buyers and books sales meetings",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

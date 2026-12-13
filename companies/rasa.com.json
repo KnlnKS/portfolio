@@ -1,7 +1,8 @@
 {
   "name": "Rasa",
   "status": "active",
-  "description": "Rasa is the leading Conversational AI Platform for building, improving, and scaling enterprise-grade text and voice-based AI Assistants.",
+  "description": "Rasa is the agent building platform for AI product teams. Build, test, and ship voice and chat agents your customers talk to, on infrastructure you own.",
+  "describedBy": "rasa.com",
   "investors": [
     "a16z",
     "accel"

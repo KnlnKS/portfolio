@@ -2,6 +2,7 @@
   "name": "Newfront Insurance",
   "status": "acquired",
   "description": "Newfront is a modern insurance brokerage that leverages technology to vastly simplify the buying process for clients and the selling process for brokers.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator"

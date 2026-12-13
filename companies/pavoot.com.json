@@ -1,7 +1,8 @@
 {
   "name": "Pavoot",
   "status": "active",
-  "description": "AI Event Manager for in-person events",
+  "description": "Pavoot tags your event photos by face, sponsor logo and place, sorts them into folders and shares galleries with press, sponsors and guests.",
+  "describedBy": "pavoot.com",
   "investors": [
     "y-combinator"
   ],

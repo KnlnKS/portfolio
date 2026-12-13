@@ -1,7 +1,8 @@
 {
   "name": "Stairwell",
   "status": "active",
-  "description": "Stairwell is turning security inside out by leaving the world of passive alerts behind and looking inward at a company’s data.",
+  "description": "Cybersecurity threat detection and response",
+  "describedBy": "accel",
   "investors": [
     "sequoia",
     "accel"

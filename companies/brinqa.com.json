@@ -1,7 +1,8 @@
 {
   "name": "Brinqa",
   "status": "active",
-  "description": "Brinqa is a cybersecurity company that offers a comprehensive risk management and remediation platform trusted by industry experts.",
+  "description": "Brinqa delivers agentic exposure intelligence that unifies cyber risk data, clarifies ownership, and helps enterprises focus on what matters most.",
+  "describedBy": "brinqa.com",
   "investors": [
     "insight-partners"
   ],

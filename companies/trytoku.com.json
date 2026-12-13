@@ -2,6 +2,7 @@
   "name": "Toku",
   "status": "active",
   "description": "Account Receivables Platform for Latin American Enterprises",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

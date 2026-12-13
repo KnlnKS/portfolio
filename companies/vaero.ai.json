@@ -2,6 +2,7 @@
   "name": "Vaero",
   "status": "active",
   "description": "AI for Human Writing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

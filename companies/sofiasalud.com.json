@@ -1,5 +1,7 @@
 {
   "name": "Sofia",
+  "description": "Somos el seguro de salud más completo para tus empleados, tu familia y para ti. Conoce nuestros planes, cotiza 100% en línea y contrata de inmediato.",
+  "describedBy": "sofiasalud.com",
   "investors": [
     "ribbit-capital",
     "index-ventures"

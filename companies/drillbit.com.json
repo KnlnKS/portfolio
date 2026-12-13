@@ -1,7 +1,8 @@
 {
   "name": "Drillbit",
   "status": "active",
-  "description": "Drillbit is an AI back office support CRM platform that provides business management solutions.",
+  "description": "Automating Office Work for Residential Contractors.",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

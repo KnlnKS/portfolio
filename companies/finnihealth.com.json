@@ -1,7 +1,8 @@
 {
   "name": "Finni Health",
   "status": "active",
-  "description": "Finni enables passionate ABA providers to start and grow their own in-network practices. We empower providers to go independent in as little as 30 days and offer a complete full-stack solution to run their practice.",
+  "description": "Empowering Autism Care Providers to Go Independent",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

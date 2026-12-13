@@ -2,6 +2,7 @@
   "name": "Monto",
   "status": "active",
   "description": "Salary on-demand platform for Latin America",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

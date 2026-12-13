@@ -2,6 +2,7 @@
   "name": "Alkali",
   "status": "active",
   "description": "The smarter way to estimate steel.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

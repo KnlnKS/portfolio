@@ -1,6 +1,7 @@
 {
   "name": "Planted Solar",
-  "description": "Planted is redefining ground-mount solar deployment by simplifying every step, from planning to power.",
+  "description": "Planted deploys power in months, not years. Software, high-density arrays, and field robots unlock more land and cut project costs.",
+  "describedBy": "plantedsolar.com",
   "investors": [
     "khosla-ventures"
   ],

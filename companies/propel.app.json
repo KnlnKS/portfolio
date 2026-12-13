@@ -2,6 +2,7 @@
   "name": "Propel",
   "status": "active",
   "description": "Propel provides a mobile app designed to help users manage their benefits and money. Propel builds software dedicated to helping low-income Americans improve their financial health.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "salesforce-ventures",

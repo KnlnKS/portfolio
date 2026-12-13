@@ -2,6 +2,7 @@
   "name": "Nodus Compute",
   "status": "active",
   "description": "Maximize the AI you get from your Infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

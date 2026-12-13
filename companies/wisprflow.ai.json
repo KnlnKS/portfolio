@@ -1,6 +1,7 @@
 {
   "name": "Wispr Flow",
   "description": "Wispr Flow is an immersive voice keyboard that provides effortless voice dictation for every application with AI commands and auto-edits.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "8vc"

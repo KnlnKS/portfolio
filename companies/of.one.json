@@ -2,6 +2,7 @@
   "name": "OfOne",
   "status": "acquired",
   "description": "AI-powered order taker for restaurant drive-thrus",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

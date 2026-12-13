@@ -1,7 +1,8 @@
 {
   "name": "Cumulus Labs",
   "status": "active",
-  "description": "GPU cloud with SOTA inference SLAs",
+  "description": "GPU orchestration, model inference, and an agent platform. Adopt Paladin, Ion, or Talos independently, or connect the full Cumulus stack.",
+  "describedBy": "cumuluslabs.io",
   "investors": [
     "y-combinator"
   ],

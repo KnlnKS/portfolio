@@ -2,6 +2,7 @@
   "name": "Zopa",
   "status": "active",
   "description": "Zopa offers peer-to-peer loans with low rates, flexible terms, and no early repayment fees.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

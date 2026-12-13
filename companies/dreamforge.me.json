@@ -2,6 +2,7 @@
   "name": "Dreamforge",
   "status": "inactive",
   "description": "Simple 3d modeling software for 3d printers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "sudocode",
   "status": "active",
   "description": "orchestrate your coding agents with sudocode",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

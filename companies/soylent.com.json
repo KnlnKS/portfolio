@@ -1,7 +1,8 @@
 {
   "name": "Soylent",
   "status": "acquired",
-  "description": "Soylent is a pioneer in food tech, producing delicious, functional foods, w/ complete nutrition that are good for the body & the planet.",
+  "description": "Soylent products turn a full meal into a one-step process with everything the body needs to thrive. Complete nutrition science-backed and sustainable.",
+  "describedBy": "soylent.com",
   "investors": [
     "a16z",
     "y-combinator",

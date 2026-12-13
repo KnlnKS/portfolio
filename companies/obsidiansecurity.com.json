@@ -1,7 +1,8 @@
 {
   "name": "Obsidian Security",
   "status": "active",
-  "description": "Obsidian aggregates, normalizes, and enriches user activity, access, and privilege data across SaaS applications to help organizations identify potential account compromise, data leakage, or insider threats.",
+  "description": "The only comprehensive platform for SaaS security",
+  "describedBy": "ivp",
   "investors": [
     "menlo-ventures",
     "greylock",

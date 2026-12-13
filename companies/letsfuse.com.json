@@ -2,6 +2,7 @@
   "name": "Fuse",
   "status": "inactive",
   "description": "Unified API for financial data aggregators.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Makelog",
   "status": "active",
   "description": "Communication platform for product teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Zocdoc",
-  "description": "Instantly book a doctor right for you",
+  "description": "Online marketplace for finding doctors and booking medical appointments.",
+  "describedBy": "craft-ventures",
   "investors": [
     "khosla-ventures",
     "founders-fund",

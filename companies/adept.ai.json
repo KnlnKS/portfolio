@@ -1,7 +1,8 @@
 {
   "name": "Adept AI",
   "status": "acquired",
-  "description": "Adept AI is a research and product AI lab that automates software processes for developers.",
+  "description": "Useful general intelligence.",
+  "describedBy": "greylock",
   "investors": [
     "general-catalyst",
     "greylock"

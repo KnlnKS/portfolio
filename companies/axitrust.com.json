@@ -1,7 +1,8 @@
 {
   "name": "axiTrust",
   "status": "active",
-  "description": "AxiTrust is a FinTech startup that provides digital surety and risk management solutions to secure financial transactions.",
+  "description": "axiTrust helps insurers issue surety bonds faster & helps MSMEs, contractors replace bank guarantees with collateral-free alternatives across India. Book demo.",
+  "describedBy": "axitrust.com",
   "investors": [
     "general-catalyst"
   ],

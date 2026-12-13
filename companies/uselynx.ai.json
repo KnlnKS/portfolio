@@ -2,6 +2,7 @@
   "name": "Lynx",
   "status": "inactive",
   "description": "AI platform for investigating and resolving engineering incidents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

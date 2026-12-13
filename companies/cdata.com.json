@@ -2,6 +2,7 @@
   "name": "Cdata",
   "status": "active",
   "description": "Leading provider of data access and connectivity solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

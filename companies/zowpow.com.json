@@ -2,6 +2,7 @@
   "name": "ZowPow",
   "status": "inactive",
   "description": "Wireless toy game controllers for mobile games.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

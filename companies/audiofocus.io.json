@@ -2,6 +2,7 @@
   "name": "AudioFocus",
   "status": "inactive",
   "description": "Hearing aids that work in noisy places, like restaurants, using ML.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

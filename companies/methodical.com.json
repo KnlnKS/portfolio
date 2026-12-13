@@ -1,7 +1,8 @@
 {
   "name": "Methodical Games",
   "status": "active",
-  "description": "Methodical Games is a newly formed studio built around a fundamental set of ideals; a lean talented team, direct cross-discipline collaboration, quick iteration, and developer-driven processes.",
+  "description": "Methodical Games is a newly formed studio built around a fundamental set of ideals; a lean talented team, direct cross-discipline collaboration, quick iteration, and developer-driven processes. Our goal is to foster a haven for developers to push the bounds of their craft and collaborate directly with other creative minds. As our name suggests, we pride ourselves on a detail oriented approach to game development with a focus on meticulously crafted gameplay. You might even call it an obsession.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

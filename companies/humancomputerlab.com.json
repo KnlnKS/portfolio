@@ -1,6 +1,7 @@
 {
   "name": "Human Computer Lab",
-  "description": "Robot characters for homes",
+  "description": "Human-computer interface research and experimentation lab.",
+  "describedBy": "humancomputerlab.com",
   "investors": [
     "south-park-commons"
   ],

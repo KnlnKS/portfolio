@@ -2,6 +2,7 @@
   "name": "Galileo AI",
   "status": "acquired",
   "description": "Prompts into polished interfaces",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Spade",
   "status": "active",
-  "description": "Spade is building the next generation of card transaction infrastructure. Their API provides granular merchant, category, and location details for card transactions in real-time.",
+  "description": "Spade is the data and AI platform for modern finance.",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

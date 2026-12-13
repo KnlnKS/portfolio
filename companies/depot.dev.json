@@ -2,6 +2,7 @@
   "name": "Depot",
   "status": "active",
   "description": "Software delivery built for machine scale.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "felicis"

@@ -1,7 +1,8 @@
 {
   "name": "Melty",
   "status": "active",
-  "description": "Programmable games for RL and Evals",
+  "description": "Find mashups of your games and play them in one click. Share your own.",
+  "describedBy": "melty.gg",
   "investors": [
     "y-combinator"
   ],

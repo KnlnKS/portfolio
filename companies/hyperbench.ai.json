@@ -2,6 +2,7 @@
   "name": "HyperBench",
   "status": "active",
   "description": "AI agents for hardware/software co-development",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

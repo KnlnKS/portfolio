@@ -2,6 +2,7 @@
   "name": "Quickcard",
   "status": "inactive",
   "description": "Dynamic sales materials that shape-shift based on the customers needs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

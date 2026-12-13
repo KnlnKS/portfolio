@@ -2,6 +2,7 @@
   "name": "Spindle Technologies",
   "status": "acquired",
   "description": "Low code, no code data exploration tool",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

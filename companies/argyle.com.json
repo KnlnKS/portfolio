@@ -1,6 +1,7 @@
 {
   "name": "Argyle",
   "description": "Transforming employment verification using consumer-permissioned income data.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "CarSignal",
   "status": "active",
   "description": "The AI Operating System for Auto Shops.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

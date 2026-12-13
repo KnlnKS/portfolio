@@ -2,6 +2,7 @@
   "name": "Plek AI",
   "status": "active",
   "description": "The AI company brain for PE value creation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

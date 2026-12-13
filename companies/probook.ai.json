@@ -1,7 +1,8 @@
 {
   "name": "Probook",
   "status": "active",
-  "description": "Probook is the AI operating system for home services. Built around dispatch and by people from the trades, Probook unifies intake, data cleaning, chat and outbound.",
+  "description": "Probook provides AI-based dispatching software for home services businesses, including plumbing, electrical, and HVAC operations.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z"

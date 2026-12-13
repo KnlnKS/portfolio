@@ -1,6 +1,8 @@
 {
   "name": "SafetyWeb",
   "status": "acquired",
+  "description": "SafetyWeb simplifies online safety by helping parents guard their children’s online safety, identity and reputation.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

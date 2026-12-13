@@ -1,6 +1,7 @@
 {
   "name": "Butterbase",
   "description": "Platform for AI-native services firms",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "BreezeBio",
-  "description": "BreezeBio is a genetic medicines company pioneering precision-delivered therapies for autoimmune disease and oncology.",
+  "description": "Built by leaders at the forefront of genetic medicine.",
+  "describedBy": "breezebio.com",
   "investors": [
     "sequoia"
   ],

@@ -2,6 +2,7 @@
   "name": "Moonfish",
   "status": "active",
   "description": "Personalized flight-tracking",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

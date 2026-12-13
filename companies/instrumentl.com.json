@@ -2,6 +2,7 @@
   "name": "Instrumentl",
   "status": "active",
   "description": "Instrumentl automates grant discovery and management for nonprofits.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

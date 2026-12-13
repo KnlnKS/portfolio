@@ -1,7 +1,8 @@
 {
   "name": "KRY | LIVI",
   "status": "active",
-  "description": "Digital healthcare provider in Europe",
+  "description": "Kry kan hjälpa dig med dina symptom dygnet runt via mobilen. Behöver du en fysisk undersökning får du snabbt en tid på en av våra vårdcentraler.",
+  "describedBy": "kry.se",
   "investors": [
     "index-ventures",
     "accel"

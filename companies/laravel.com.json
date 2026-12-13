@@ -1,6 +1,7 @@
 {
   "name": "Laravel",
   "description": "Open-source PHP framework for developing web applications",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

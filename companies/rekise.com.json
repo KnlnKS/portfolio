@@ -1,6 +1,7 @@
 {
   "name": "Rekise Marine",
-  "description": "Rekise Marine develops autonomous robotic systems and infrastructure for maritime operations.",
+  "description": "Rekise Marine develops autonomous robotic systems and infrastructure for maritime operations. The company designs and integrates unmanned surface and underwater vessels, combining vessel engineering, systems integration, and proprietary autonomy software to support maritime, naval, survey, and exploration activities. Its offerings include autonomous platforms for surface and subsea missions, along with software that enables navigation, control, and mission management across different vessel types. Rekise Marine also works on sustainable maritime infrastructure and collaborates with shipbuilding and marine industry stakeholders to develop robotic solutions for ocean-based operations and resource utilization.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

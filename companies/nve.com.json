@@ -2,6 +2,7 @@
   "name": "NVE Corporation",
   "status": "public",
   "description": "Semiconductors with magnetic sensing.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

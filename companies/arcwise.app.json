@@ -1,6 +1,7 @@
 {
   "name": "Arcwise",
-  "description": "Arcwise is a platform for analytical but non-technical business users to build, publish, and maintain data and ML applications, all from their spreadsheet.",
+  "description": "Arcwise is the low-code platform for data apps that brings the power of Python, SQL & ML to everyone.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Tera AI",
   "status": "active",
-  "description": "Spatial reasoning for robots",
+  "description": "Superhuman spatial reasoning for autonomy.",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

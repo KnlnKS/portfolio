@@ -1,7 +1,8 @@
 {
   "name": "Ladder",
   "status": "active",
-  "description": "Ladder is life insurance built to be instant, simple, and smart.",
+  "description": "Ladder combines the power of innovative technology with world-class financial and insurance expertise to make it easy for anyone to access life insurance.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "8vc"

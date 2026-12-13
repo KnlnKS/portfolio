@@ -1,7 +1,8 @@
 {
   "name": "Learnvest",
   "status": "acquired",
-  "description": "Personal financial planning services‍",
+  "description": "LearnVest educates and empowers you to reach your goals, one money decision at a time.",
+  "describedBy": "learnvest.com",
   "investors": [
     "accel"
   ]

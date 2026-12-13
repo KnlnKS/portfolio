@@ -2,6 +2,7 @@
   "name": "HappiLabs",
   "status": "acquired",
   "description": "Virtual Lab Managers for scientists and biotech, research Labs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

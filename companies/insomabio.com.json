@@ -1,7 +1,8 @@
 {
   "name": "inSoma Bio",
   "status": "active",
-  "description": "Helping Plastic Surgeons Rebuild Fat",
+  "description": "At inSoma Bio we borrow nature’s own designs to develop unique products for reconstructive plastic surgery.",
+  "describedBy": "insomabio.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Citymapper",
+  "description": "The ultimate transport app - iPhone / Android / Web",
+  "describedBy": "citymapper.com",
   "investors": [
     "index-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Players' Lounge",
   "status": "active",
   "description": "Win money betting on yourself playing AAA video games",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

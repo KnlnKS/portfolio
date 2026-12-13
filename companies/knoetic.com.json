@@ -1,7 +1,8 @@
 {
   "name": "Knoetic",
   "status": "active",
-  "description": "Knoetic is no-code people analytics platform that provides a unified view of organizational performance metrics (employee retention, recruiting pipelines, pay equity, DEI, engagement, etc).",
+  "description": "CPOHQ is the #1 platform for 3,000+ Chief People Officers: a private CPO community, an AI Chief of Staff, and AI agents for the people function.",
+  "describedBy": "knoetic.com",
   "investors": [
     "menlo-ventures",
     "accel"

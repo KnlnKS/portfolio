@@ -1,7 +1,8 @@
 {
   "name": "Blockdaemon",
   "status": "active",
-  "description": "Blockdaemon is the leading independent blockchain node infrastructure to stake, scale, and deploy nodes with institutional-grade security and monitoring.",
+  "description": "A leading independent blockchain node infrastructure.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "salesforce-ventures",
     "sapphire-ventures"

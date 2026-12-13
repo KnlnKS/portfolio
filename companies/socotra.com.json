@@ -1,7 +1,8 @@
 {
   "name": "Socotra",
   "status": "active",
-  "description": "Socotra is a technology platform that builds a modern cloud-based platform for technology-driven insurers.",
+  "description": "Socotra is the enterprise core insurance platform helping carriers modernize policy, billing & underwriting and launch new products faster with lower TCO.",
+  "describedBy": "socotra.com",
   "investors": [
     "insight-partners",
     "8vc"

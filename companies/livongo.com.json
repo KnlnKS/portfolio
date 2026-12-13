@@ -1,7 +1,8 @@
 {
   "name": "Livongo",
   "status": "acquired",
-  "description": "Empowers people with chronic conditions to live better and healthier lives.",
+  "description": "Livongo provides digital health solutions to manage chronic conditions like diabetes, hypertension, and behavioral health.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "kleiner-perkins",

@@ -1,7 +1,8 @@
 {
   "name": "WarpStream",
   "status": "acquired",
-  "description": "Cloud-native data streaming infrastructure.",
+  "description": "WarpStream, now part of Confluent, is a Kafka compatible data streaming platform built directly on top of S3.",
+  "describedBy": "amplify-partners",
   "investors": [
     "greylock",
     "amplify-partners"

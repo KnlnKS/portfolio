@@ -1,7 +1,8 @@
 {
   "name": "Anaconda",
   "status": "active",
-  "description": "Anaconda helps organizations simplify, safeguard, and accelerate AI with open source at scale.",
+  "description": "Anaconda is the trusted foundation for AI-native development. Secure, orchestrate, and accelerate data and AI at scale, from first experiment to production.",
+  "describedBy": "anaconda.com",
   "investors": [
     "insight-partners"
   ],

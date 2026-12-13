@@ -2,6 +2,7 @@
   "name": "Leaner Technologies",
   "status": "active",
   "description": "Leaner Technologies provides cloud-based software for cost reduction analysis.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Yotpo",
   "status": "active",
   "description": "Yotpo is a commerce marketing cloud offering businesses customer reviews, visual marketing, loyalty, and referrals.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

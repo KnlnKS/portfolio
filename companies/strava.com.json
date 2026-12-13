@@ -1,6 +1,7 @@
 {
   "name": "Strava",
-  "description": "Strava is the world’s social network for athletes, tracking cycling, running and more for smarter training, constant improvement and endless exploring.",
+  "description": "Strava connects millions of runners, cyclists, hikers, walkers and other active people through the sports they love – all on our mobile app and website.",
+  "describedBy": "strava.com",
   "investors": [
     "sequoia"
   ],

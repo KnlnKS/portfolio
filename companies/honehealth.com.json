@@ -1,7 +1,8 @@
 {
   "name": "Hone Health",
   "status": "active",
-  "description": "Hone Health is the modern men's health platform that offers personalized care with data-driven insights, licensed physician consultations, medications, and more.",
+  "description": "Hone Health is a telehealth clinic that helps people improve healthspan through advanced biomarker testing, clinician-guided care, and personalized protocols.",
+  "describedBy": "honehealth.com",
   "investors": [
     "general-catalyst"
   ],

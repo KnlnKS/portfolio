@@ -1,7 +1,8 @@
 {
   "name": "Inevitable Tech",
   "status": "inactive",
-  "description": "To make food a renewable resource, for everyone",
+  "description": "Inevitable Tech invents and builds advanced growing systems using AI, plant science and automation",
+  "describedBy": "amplify-partners",
   "investors": [
     "y-combinator",
     "amplify-partners"

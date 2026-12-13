@@ -1,6 +1,7 @@
 {
   "name": "Lys",
   "description": "Building the humanistic path to the merge.",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

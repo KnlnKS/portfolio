@@ -1,7 +1,8 @@
 {
   "name": "Belvedir",
   "status": "active",
-  "description": "Autonomous AI Model Training",
+  "description": "Make models like it's nothing. The custom model factory for cheaper, better, faster AI.",
+  "describedBy": "belvedir.ai",
   "investors": [
     "y-combinator"
   ],

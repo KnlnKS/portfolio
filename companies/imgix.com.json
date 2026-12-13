@@ -2,6 +2,7 @@
   "name": "Imgix",
   "status": "active",
   "description": "The platform for your visual media.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

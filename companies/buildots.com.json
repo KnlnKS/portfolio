@@ -1,7 +1,8 @@
 {
   "name": "Buildots",
   "status": "active",
-  "description": "Buildots is an AI powered process management and site monitoring solution for the construction industry.",
+  "description": "Buildots is the construction intelligence platform that gives you verified data and predictive insights to power efficient workflows.",
+  "describedBy": "buildots.com",
   "investors": [
     "lightspeed"
   ],

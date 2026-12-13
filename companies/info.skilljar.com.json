@@ -1,6 +1,8 @@
 {
   "name": "Skilljar",
   "status": "active",
+  "description": "Skilljar delivers an innovative training platform which enables businesses to provide scalable and effective Customer Education. The enterprise-grade solution is used by hundreds of companies to accelerate customer onboarding and product adoption by enabling multimedia course creation, an intuitive and mobile-responsive learning environment, and automated CRM data integrations. Founded in 2013, Skilljar is based in Seattle and backed by top-tier venture capital firms Insight Partners, Mayfield, Trilogy Equity Partners, and Shasta Ventures.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

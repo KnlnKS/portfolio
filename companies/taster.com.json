@@ -1,7 +1,8 @@
 {
   "name": "Taster",
   "status": "active",
-  "description": "Taster is a food incubator redefining quick-service food for the 21st century.",
+  "description": "Taster is a unique collection of online restaurants dedicated to bringing you the best of street food, wherever you are.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

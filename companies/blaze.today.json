@@ -1,7 +1,8 @@
 {
   "name": "Text Blaze",
   "status": "active",
-  "description": "Slash commands anywhere",
+  "description": "Text Blaze saves you hours of work by eliminating repetitive work with customizable snippets and dynamic templates that work on any app or website.",
+  "describedBy": "blaze.today",
   "investors": [
     "y-combinator"
   ],

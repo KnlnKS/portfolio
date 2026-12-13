@@ -1,6 +1,7 @@
 {
   "name": "Continua",
-  "description": "We've brought the power of LLMs to group chat. The AI revolution has brought the world incredibly useful tools.",
+  "description": "Continua builds Spolos — personal AI, organizations, and living software — and Wheelie, a development OS for coding agents.",
+  "describedBy": "continua.ai",
   "investors": [
     "gv"
   ],

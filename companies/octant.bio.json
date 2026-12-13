@@ -2,6 +2,7 @@
   "name": "Octant Bio",
   "status": "active",
   "description": "Small molecule correctors for protein misfolding, enabled by a synthetic biology, high throughput chemistry + AI platform",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "lux-capital",

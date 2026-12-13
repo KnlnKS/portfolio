@@ -1,7 +1,8 @@
 {
   "name": "VerAI",
   "status": "active",
-  "description": "VerAI Discoveries is an AI-driven mineral asset portfolio company that uses AI and machine learning to identify concealed mineral deposits.",
+  "description": "VerAI Discoveries (VerAI) is an AI-driven mineral asset company that leverages its proprietary AI Discovery Platform to systematically identify and build an asset portfolio of high-probability locations of concealed mineral deposits. The company owns a rapidly growing portfolio of over sixty mineral projects and multiple royalties across North America and South America. By focusing on underexplored covered terrain within prime mining jurisdictions, VerAI dramatically increases the probability of discovering substantial deposits while mitigating economic risk. The company partners with leading industry investors and explorers to develop its global asset portfolio of base and precious metals targets, unlocking value and contributing to the global supply of critical minerals.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

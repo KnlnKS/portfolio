@@ -1,7 +1,8 @@
 {
   "name": "Alloy",
   "status": "active",
-  "description": "Alloy solves the identity risk problem for companies that offer financial products.",
+  "description": "Platform for identity verification used to detect fraud",
+  "describedBy": "felicis",
   "investors": [
     "lightspeed",
     "bessemer",

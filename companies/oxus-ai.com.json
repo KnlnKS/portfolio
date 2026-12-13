@@ -2,6 +2,7 @@
   "name": "Oxus",
   "status": "active",
   "description": "AI-powered automation for internal audit workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

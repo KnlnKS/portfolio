@@ -1,5 +1,7 @@
 {
   "name": "Cowboy",
+  "description": "A new electric bike for urban riders.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

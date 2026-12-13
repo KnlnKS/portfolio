@@ -2,6 +2,7 @@
   "name": "Maia",
   "status": "active",
   "description": "AI relationship app that keeps couples together",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

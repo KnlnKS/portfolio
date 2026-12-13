@@ -2,6 +2,7 @@
   "name": "Elythea",
   "status": "active",
   "description": "ML to predict and prevent pregnancy complications",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

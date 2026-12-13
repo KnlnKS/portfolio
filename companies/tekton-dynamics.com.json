@@ -2,6 +2,7 @@
   "name": "Tekton Dynamics",
   "status": "active",
   "description": "AI control layer for welding robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

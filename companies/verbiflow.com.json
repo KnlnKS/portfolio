@@ -2,6 +2,7 @@
   "name": "Verbiflow",
   "status": "active",
   "description": "Outbound Sequencing Infrastructure for Startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

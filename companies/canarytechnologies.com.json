@@ -1,7 +1,8 @@
 {
   "name": "Canary Technologies",
   "status": "active",
-  "description": "Canary Technologies develops software solutions for the hospitality industry, focusing on improving operational efficiency and enhancing guest interactions.",
+  "description": "Canary's AI-powered hotel management system improves the guest experience, streamlines operations and boosts revenue. Trusted by 20,000+ hotels worldwide.",
+  "describedBy": "canarytechnologies.com",
   "investors": [
     "insight-partners",
     "y-combinator"

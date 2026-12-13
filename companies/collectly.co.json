@@ -2,6 +2,7 @@
   "name": "Collectly",
   "status": "active",
   "description": "We help healthcare orgs collect more money faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "sapphire-ventures"

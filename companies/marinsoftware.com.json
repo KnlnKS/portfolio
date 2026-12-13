@@ -2,6 +2,7 @@
   "name": "Marin Software",
   "status": "public",
   "description": "Provides enterprise marketing software for advertisers.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "OpenComp",
-  "description": "OpenComp empowers high-growth companies to confidently make the best business decisions with compensation intelligence.",
+  "description": "OpenComp empowers high-growth companies to confidently make the best business decisions with compensation intelligence. More than 2,000 companies use OpenComp to attract and empower top talent in fair, consistent ways, including Calm, DataRobot, Discord, DrChrono, Figma, Medium, Mosaic, Mux, and Reddit. Founded in 2021 by Thanh Nguyen and Nancy Connery, Salesforce’s founding HR team, OpenComp has raised $24 million in venture capital from J.P. Morgan, TIME Ventures (the investment fund for Marc Benioff), 8VC, and more. OpenComp is available for free for organizations up to 50 employees, with tiered pricing and services for other organizations based on size and needs.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

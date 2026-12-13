@@ -1,7 +1,8 @@
 {
   "name": "Uplimit",
   "status": "acquired",
-  "description": "Uplimit is pioneering a new approach to scaling effective enterprise education.",
+  "description": "Define learning objectives this morning. Ship your first program this afternoon. Know if it's working by Friday.",
+  "describedBy": "uplimit.com",
   "investors": [
     "salesforce-ventures",
     "greylock"

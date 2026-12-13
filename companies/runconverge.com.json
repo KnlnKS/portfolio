@@ -1,7 +1,8 @@
 {
   "name": "Converge",
   "status": "active",
-  "description": "AI-native growth platform for DTC",
+  "description": "The AI-native growth platform for DTC. Agentic media buying powered by industry-leading attribution and server-side tracking.",
+  "describedBy": "runconverge.com",
   "investors": [
     "y-combinator"
   ],

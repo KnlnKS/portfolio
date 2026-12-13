@@ -2,6 +2,7 @@
   "name": "Justo",
   "status": "active",
   "description": "Helps restaurants take online orders directly from customers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

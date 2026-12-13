@@ -2,6 +2,7 @@
   "name": "Baud",
   "status": "active",
   "description": "AI chips purpose-built for media and world models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

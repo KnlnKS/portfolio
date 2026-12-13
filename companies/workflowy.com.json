@@ -1,7 +1,8 @@
 {
   "name": "WorkFlowy",
   "status": "active",
-  "description": "WorkFlowy is a better way to manage information. It provides a simple…",
+  "description": "If you have a crazy job or an ambitious project, we will be your trusty sidekick. Workflowy is a simpler way to stay organized.",
+  "describedBy": "workflowy.com",
   "investors": [
     "y-combinator"
   ],

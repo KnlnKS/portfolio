@@ -1,6 +1,7 @@
 {
   "name": "Aurum Systems",
   "description": "UxV infrastructure for modern defense, powering autonomy, data, and real-time decisions.",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

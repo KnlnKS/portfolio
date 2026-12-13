@@ -2,6 +2,7 @@
   "name": "HumanLayer",
   "status": "acquired",
   "description": "The multiplayer control plane for your software factory",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

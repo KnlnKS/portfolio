@@ -1,7 +1,8 @@
 {
   "name": "Oscar",
   "status": "public",
-  "description": "Health insurance built on a full-stack tech platform",
+  "description": "Oscar is fixing and humanizing healthcare through the use of technology, design, and data.",
+  "describedBy": "founders-fund",
   "investors": [
     "khosla-ventures",
     "founders-fund",

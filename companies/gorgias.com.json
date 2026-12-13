@@ -2,6 +2,7 @@
   "name": "Gorgias",
   "status": "active",
   "description": "Gorgias is the #1 rated helpdesk for ecommerce merchants.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners",
     "sapphire-ventures"

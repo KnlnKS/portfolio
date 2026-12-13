@@ -2,6 +2,7 @@
   "name": "Pluggy",
   "status": "active",
   "description": "Plaid for Brazil: we allow developers to access users' financial data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

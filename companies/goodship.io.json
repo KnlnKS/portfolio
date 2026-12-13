@@ -2,6 +2,7 @@
   "name": "GoodShip",
   "status": "active",
   "description": "Goodship is a freight spend analytics and procurement platform for enterprise shippers.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

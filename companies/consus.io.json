@@ -2,6 +2,7 @@
   "name": "Consus",
   "status": "active",
   "description": "The fastest and cheapest way to use AI with ITAR or CUI data.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

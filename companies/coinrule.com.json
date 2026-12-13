@@ -2,6 +2,7 @@
   "name": "Coinrule",
   "status": "active",
   "description": "Multi-Asset Agentic AI Investing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

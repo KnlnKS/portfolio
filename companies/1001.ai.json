@@ -1,7 +1,8 @@
 {
   "name": "1001 AI",
   "status": "active",
-  "description": "1001 AI is a deep-tech artificial intelligence startup that develops AI infrastructure and decision-automation platforms for large-scale industries.",
+  "description": "1001 AI is a deep-tech artificial intelligence startup that develops AI infrastructure and decision-automation platforms for large-scale industries. The company focuses on using AI to help organizations analyze operational data, automate complex decisions, and improve efficiency in critical sectors such as Aviation, Logistics, Construction, and Energy.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

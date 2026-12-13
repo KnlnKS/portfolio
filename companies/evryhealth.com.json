@@ -2,6 +2,7 @@
   "name": "Evry Health",
   "status": "acquired",
   "description": "Better health insurance for mid-size companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

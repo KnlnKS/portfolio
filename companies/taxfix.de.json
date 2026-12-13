@@ -1,5 +1,7 @@
 {
   "name": "Taxfix",
+  "description": "The digital tax app that reduces the painful and time consuming process of filing a tax return to a matter of minutes.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

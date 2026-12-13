@@ -1,5 +1,7 @@
 {
   "name": "Levit",
+  "description": "레브잇 채용 홈페이지입니다.",
+  "describedBy": "team.alwayz.co",
   "investors": [
     "bond"
   ],

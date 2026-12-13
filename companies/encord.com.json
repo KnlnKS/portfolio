@@ -2,6 +2,7 @@
   "name": "Encord",
   "status": "active",
   "description": "The data layer for physical AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

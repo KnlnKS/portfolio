@@ -1,7 +1,8 @@
 {
   "name": "Hyperfine Research",
   "status": "public",
-  "description": "The Swoop® system brings MR brain imaging within reach. Our mission is to revolutionize patient care globally through transformational, accessible, clinically relevant diagnostic imaging and data solutions.",
+  "description": "The Hyperfine, Inc. Swoop® Portable MR Imaging® system brings brain imaging to the patient at the point of care.",
+  "describedBy": "hyperfinemri.com",
   "investors": [
     "gv"
   ],

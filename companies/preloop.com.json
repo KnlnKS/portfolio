@@ -2,6 +2,7 @@
   "name": "Preloop",
   "status": "inactive",
   "description": "Translate your experimental scripts into production ML services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

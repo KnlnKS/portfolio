@@ -2,6 +2,7 @@
   "name": "Talos",
   "status": "active",
   "description": "Predictive maintenance for critical grid infrastructure.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

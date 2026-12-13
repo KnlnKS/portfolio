@@ -1,7 +1,8 @@
 {
   "name": "Canal",
   "status": "active",
-  "description": "Canal is a distributed commerce platform that facilitates the retail or purchase of any product online.",
+  "description": "Canal is a distributed commerce platform that facilitates the retail or purchase of any product online. Canal is engaged in building a curated network of brands that are ready to unlock novel revenue streams wherein it reaches consumers at the point of purchase intent while shopping instead of post-purchase.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "coatue"

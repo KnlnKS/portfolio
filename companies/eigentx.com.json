@@ -1,5 +1,7 @@
 {
   "name": "Eigen Therapeutics",
+  "description": "Eigen is a biotechnology company developing therapies that make cancer easier to find and eliminate. Eigen is focused on the development of “priming” therapies, therapies that help targeted therapies reach their full potential by addressing cancer heterogeneity, making cancer cells more vulnerable and/or making healthy cells more resilient to treatment.",
+  "describedBy": "eigentx.com",
   "investors": [
     "first-round"
   ],

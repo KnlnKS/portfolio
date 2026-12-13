@@ -1,7 +1,8 @@
 {
   "name": "Comfy Deploy",
   "status": "active",
-  "description": "ComfyUI for everyone on your team",
+  "description": "Run ComfyUI in the cloud on H100 and A100 GPUs. Share workflows with your team, turn them into simple apps, and deploy production ComfyUI APIs in one click.",
+  "describedBy": "comfydeploy.com",
   "investors": [
     "y-combinator"
   ],

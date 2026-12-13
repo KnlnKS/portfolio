@@ -1,6 +1,7 @@
 {
   "name": "Paid",
   "description": "Paid is an all-in-one, drop-in Revenue Engine for AI Agents that handles pricing, subscriptions, margins, billing, and renewals with just a few lines of code.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "lightspeed"

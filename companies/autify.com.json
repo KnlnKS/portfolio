@@ -1,7 +1,8 @@
 {
   "name": "Autify",
   "status": "active",
-  "description": "Autify makes it easy for anyone to automate web application verification without writing any program code. The release cycle of web applications has a direct impact on the strengths of businesses.",
+  "description": "Autify makes it easy for anyone to automate web application verification without writing any program code. The release cycle of web applications has a direct impact on the strengths of businesses. Autify allows businesses to accelerate release cycles, as well as perform quality control tasks. As a solution for labor shortage, high maintenance cost, and",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

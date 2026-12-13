@@ -2,6 +2,7 @@
   "name": "Convexia",
   "status": "active",
   "description": "The world's first AI-maximalist pharma company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Easebuzz",
   "status": "active",
   "description": "Easebuzz is a vertical software with payments at its core. It helps businesses across industries process digital payments seamlessly and efficiently.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "FabHotels",
   "description": "FabHotels provides its clients with a budget hotel chain in India. It partners with smaller hotels for providing standardized services to budget travelers.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

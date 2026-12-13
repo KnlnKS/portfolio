@@ -2,6 +2,7 @@
   "name": "Rune",
   "status": "active",
   "description": "Talk & play multiplayer games with your friends!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

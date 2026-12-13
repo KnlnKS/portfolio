@@ -1,7 +1,8 @@
 {
   "name": "Ashby",
   "status": "active",
-  "description": "All-in-one recruiting platform that empowers hiring excellence in…",
+  "description": "Ashby’s all-in-one recruiting software consolidates your ATS, Analytics, Scheduling, and CRM",
+  "describedBy": "ashbyhq.com",
   "investors": [
     "y-combinator",
     "8vc"

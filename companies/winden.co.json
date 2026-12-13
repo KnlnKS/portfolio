@@ -2,6 +2,7 @@
   "name": "Winden",
   "status": "active",
   "description": "Banking for the internet economy",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

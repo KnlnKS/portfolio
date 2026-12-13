@@ -1,7 +1,8 @@
 {
   "name": "Gen.G",
   "status": "active",
-  "description": "Established in 2017, Gen.G is the leading esports organization connecting the U.S. and Asia.",
+  "description": "Gen.G is a global esports organization, offering the premier esports experience for fans, players, and brand partners.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

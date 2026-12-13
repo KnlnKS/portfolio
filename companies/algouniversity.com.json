@@ -2,6 +2,7 @@
   "name": "AlgoUniversity",
   "status": "active",
   "description": "Building Job driven Virtual Tech University for India 🇮🇳",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "IdeaFlow",
-  "description": "IdeaFlow is a startup from MIT that came out of research working to extend the human mind into the computer.",
+  "description": "IdeaFlow is a startup from MIT that came out of research working to extend the human mind into the computer. Its core product is a shared brain for organizations, a human-AI hybrid Web platform that enables teams of analysts to collaboratively create, visualize, and analyze networks of information, both manually and by integrating previously stagnant data sources. The company was founded in 2015 and is headquartered in Palo Alto, California.",
+  "describedBy": "8vc",
   "investors": [
     "8vc",
     "first-round"

@@ -2,6 +2,7 @@
   "name": "Algorand",
   "status": "public",
   "description": "Algorand is a scalable, secure and decentralized digital currency and transactions platform.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

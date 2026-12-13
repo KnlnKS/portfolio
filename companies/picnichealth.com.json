@@ -1,7 +1,8 @@
 {
   "name": "PicnicHealth",
   "status": "active",
-  "description": "See your entire health history—at a glance. Contribute to medical research—anonymously and securely.",
+  "description": "PicnicHealth unites clinical expertise, deep patient connections, and cutting-edge technology to empower health.",
+  "describedBy": "amplify-partners",
   "investors": [
     "lux-capital",
     "felicis",

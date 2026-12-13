@@ -2,6 +2,7 @@
   "name": "Shor",
   "status": "active",
   "description": "International payroll, built for founders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

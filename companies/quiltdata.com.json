@@ -2,6 +2,7 @@
   "name": "Quilt Data",
   "status": "active",
   "description": "Quilt manages data like code so that companies can experiment faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

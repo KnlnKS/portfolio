@@ -2,6 +2,7 @@
   "name": "Splash Inc.",
   "status": "active",
   "description": "Autonomous patrol-boats for National Security",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

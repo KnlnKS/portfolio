@@ -1,6 +1,7 @@
 {
   "name": "Cube.js",
   "description": "Making data accessible and consistent across every application with API-first business intelligence for data engineers and app developers.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

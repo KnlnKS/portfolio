@@ -2,6 +2,7 @@
   "name": "Myria",
   "status": "active",
   "description": "A marketplace of luxury services for the ultra-wealthy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

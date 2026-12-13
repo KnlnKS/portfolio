@@ -1,7 +1,8 @@
 {
   "name": "Materialize",
   "status": "active",
-  "description": "Materialize aims to simplify how businesses work with streaming data.",
+  "description": "Materialize is a reactive database that delivers incremental view updates and helps developers build with streaming data using standard SQL.",
+  "describedBy": "redpoint",
   "investors": [
     "lightspeed",
     "8vc",

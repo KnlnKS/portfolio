@@ -1,7 +1,8 @@
 {
   "name": "Kinter",
   "status": "active",
-  "description": "A new kind of power for finance teams",
+  "description": "AI bookkeepers that execute audit-ready work directly in your ERP. Digital accountants handle prep and execution so your team focuses on review.",
+  "describedBy": "kinter.ai",
   "investors": [
     "a16z",
     "y-combinator"

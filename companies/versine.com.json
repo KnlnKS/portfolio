@@ -2,6 +2,7 @@
   "name": "Versine",
   "status": "active",
   "description": "The agent-first consumer bank.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

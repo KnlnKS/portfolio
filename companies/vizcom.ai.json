@@ -1,6 +1,7 @@
 {
   "name": "Vizcom",
-  "description": "Vizcom is an AI-powered creative tool designed for industrial designers and artists.",
+  "description": "Deploying AI to transform the future of industrial product visualization and design at the speed of thought.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "radical-ventures"

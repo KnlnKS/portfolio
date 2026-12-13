@@ -1,7 +1,8 @@
 {
   "name": "Plus One Robotics",
   "status": "active",
-  "description": "Plus One Robotics develops a parcel-handling robotics platform for logistics applications.",
+  "description": "Plus One Robotics is a provider of advanced AI vision software and solutions for parcel handling that accelerate shipping for some of the world’s largest logistics providers. Plus One’s unique human-in-the-loop system called “Yonder” allows employees to supervise multiple robots at once, enabling 24/7 operations with greater speed and fewer errors.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

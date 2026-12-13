@@ -1,6 +1,7 @@
 {
   "name": "Character.AI",
-  "description": "Powered by the company's own foundational LLM, Character.AI is a platform that gives consumers access to their own deeply personalized, superintelligent AI dialogue companions that help them live their best lives.",
+  "description": "Character.ai is a neural language model chatbot web application that can generate human-like text responses and participate in contextual conversation.",
+  "describedBy": "lightspeed",
   "investors": [
     "a16z",
     "lightspeed"

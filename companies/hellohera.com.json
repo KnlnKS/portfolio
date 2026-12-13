@@ -1,7 +1,8 @@
 {
   "name": "Hera",
   "status": "active",
-  "description": "Managing senior care beyond the doctor's office",
+  "description": "Personalized software solution for elder care management",
+  "describedBy": "accel",
   "investors": [
     "bain-capital-ventures",
     "accel"

@@ -1,5 +1,7 @@
 {
   "name": "Tintri",
+  "description": "Tintri builds smart storage that sees, learns and adapts, enabling IT organizations to focus on virtualized applications and business services instead of managing storage infrastructure. Tintri application-aware storage eliminates planning and complex troubleshooting by providing VM-level visibility, control, insight and agility. Tintri powers hundreds of thousands of virtual machines running business critical databases, enterprise apps, desktops and mobile apps, and private cloud deployments. Tintri helps global enterprises such as AMD, F5 Networks, GE, NEC, NTT, MillerCoors and Time Warner maximize their virtualization and cloud investments.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

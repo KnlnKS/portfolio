@@ -2,6 +2,7 @@
   "name": "Algofi",
   "status": "inactive",
   "description": "Building the new financial system",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "FitHub",
   "status": "active",
-  "description": "The one-stop shop for healthy products",
+  "description": "Evoluciona tus hábitos saludables con fithub, aquí encontraras una gran variedad de productos que te ayudaran a llevar una alimentación más saludable.",
+  "describedBy": "fithub.com.co",
   "investors": [
     "y-combinator"
   ],

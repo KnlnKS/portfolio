@@ -2,6 +2,7 @@
   "name": "Code Four",
   "status": "active",
   "description": "Modernizing the police workflow.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

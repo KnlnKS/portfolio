@@ -1,7 +1,8 @@
 {
   "name": "Vinted",
   "status": "active",
-  "description": "Vinted's mission is to make second-hand the first choice, and we're looking for people who want to help us get there.",
+  "description": "One community, thousands of brands, and a whole lot of second-hand style. Ready to get started? Here’s how it works.",
+  "describedBy": "vinted.com",
   "investors": [
     "lightspeed",
     "insight-partners"

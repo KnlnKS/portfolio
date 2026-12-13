@@ -1,7 +1,8 @@
 {
   "name": "CoinTracker",
   "status": "active",
-  "description": "The leading crypto portfolio & tax optimization tool. Enabling everyone in the world to use crypto with peace of mind.",
+  "description": "Cryptocurrency portfolio tracking and tax reporting tool",
+  "describedBy": "accel",
   "investors": [
     "general-catalyst",
     "y-combinator",

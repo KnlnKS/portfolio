@@ -1,7 +1,8 @@
 {
   "name": "TopKey",
   "status": "active",
-  "description": "Topkey saves vacation rental property managers time and money with a financial operating system that eliminates the hassle of monthly reporting.",
+  "description": "Fintech and software platform for property managers",
+  "describedBy": "felicis",
   "investors": [
     "a16z",
     "y-combinator",

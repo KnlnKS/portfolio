@@ -1,6 +1,7 @@
 {
   "name": "Winworker GMBH by Craftview",
-  "description": "WinWorker GmbH is a Germany-based software company providing enterprise resource planning and business management solutions for skilled trades, construction contractors, and specialty service businesses.",
+  "description": "Mit der WinWorker Software fürs Handwerk organisieren Handwerksbetriebe aller Gewerke Büro & Baustellen. Jetzt loslegen.",
+  "describedBy": "winworker.de",
   "investors": [
     "battery-ventures"
   ],

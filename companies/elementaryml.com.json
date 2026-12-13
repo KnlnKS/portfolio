@@ -1,6 +1,7 @@
 {
   "name": "Elementary",
-  "description": "Elementary helps Fortune 500 manufacturers automate inspection, increase production yield, and achieve measurable ROI in less than 6 months.",
+  "description": "Automate quality control and eliminate defects with Elementary’s AI vision system. Trusted by Fortune 500 manufacturers to inspect 1B+ parts per year.",
+  "describedBy": "elementaryml.com",
   "investors": [
     "threshold-ventures"
   ],

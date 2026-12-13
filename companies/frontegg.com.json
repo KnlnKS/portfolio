@@ -1,7 +1,8 @@
 {
   "name": "Frontegg",
   "status": "active",
-  "description": "Frontegg is a user management platform, designed for the Product-Led Growth (PLG) era. Frontegg provides blazing-fast integration of a powerful user infrastructure, designed to handle modern application use cases.",
+  "description": "Frontegg is customer identity and access management (CIAM) for B2B SaaS: login, SSO, SCIM, multi-tenancy and a customer admin portal. Free up to 7,500 MAU.",
+  "describedBy": "frontegg.com",
   "investors": [
     "insight-partners"
   ],

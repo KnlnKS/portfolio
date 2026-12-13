@@ -2,6 +2,7 @@
   "name": "Gauss",
   "status": "active",
   "description": "AI agent that helps consumers lower the cost of debt automatically",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

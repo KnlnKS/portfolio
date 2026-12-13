@@ -1,7 +1,8 @@
 {
   "name": "Shippeo",
   "status": "active",
-  "description": "Shippeo helps Supply Chains leverage transportation to deliver exceptional customer service.",
+  "description": "Shippeo helps major shippers and logistics service providers leverage transportation to deliver exceptional customer service and achieve operational excellence.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

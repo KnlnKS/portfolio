@@ -2,6 +2,7 @@
   "name": "Binocs",
   "status": "active",
   "description": "AI-powered Due Diligence & Strategic Advisory",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

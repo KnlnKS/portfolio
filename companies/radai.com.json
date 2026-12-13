@@ -1,6 +1,7 @@
 {
   "name": "Rad AI",
-  "description": "AI radiology workflow automation tool",
+  "description": "Modern radiology AI for reporting, impressions and follow-up. Reduce cognitive burden, improve report quality and help radiologists work faster.",
+  "describedBy": "radai.com",
   "investors": [
     "khosla-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Eco",
   "status": "active",
-  "description": "Eco enables any onchain action to be a simple, one-click stablesend.",
+  "description": "Developers and enterprises use Eco to move stablecoins onchain with more control, executing within their own rules, workflows, and goals.",
+  "describedBy": "eco.com",
   "investors": [
     "a16z",
     "lightspeed"

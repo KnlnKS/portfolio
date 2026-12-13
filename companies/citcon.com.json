@@ -2,6 +2,7 @@
   "name": "Citcon",
   "status": "active",
   "description": "A global merchant payments provider delivering integrated payment solutions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

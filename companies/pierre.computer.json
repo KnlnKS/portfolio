@@ -2,6 +2,7 @@
   "name": "Pierre",
   "status": "acquired",
   "description": "Pierre Computer Company is a software company that produces low level, composable product infrastructure for machine work.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "y-combinator"

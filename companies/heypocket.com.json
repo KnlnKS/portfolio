@@ -1,7 +1,8 @@
 {
   "name": "Pocket",
   "status": "active",
-  "description": "Take Notes in the Real World",
+  "description": "A community for local handmade crafts, markets, and fashion.",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

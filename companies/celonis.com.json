@@ -1,7 +1,8 @@
 {
   "name": "Celonis",
   "status": "active",
-  "description": "Process mining software",
+  "description": "Celonis provides an Execution Management System to help companies optimize their business processes.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

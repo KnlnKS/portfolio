@@ -2,6 +2,7 @@
   "name": "Cloudglue",
   "status": "active",
   "description": "The video context layer for AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

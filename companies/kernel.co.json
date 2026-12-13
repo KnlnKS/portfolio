@@ -2,6 +2,7 @@
   "name": "Kernel",
   "status": "active",
   "description": "Startup consultancy with a focus on ML, DeepTech.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

@@ -2,6 +2,7 @@
   "name": "Alkira",
   "status": "acquired",
   "description": "Alkira equips its users with the first on-demand, multi-cloud network. Akira’s solution allows customers to build and deploy global secure cloud networks in minutes.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "gv",

@@ -2,6 +2,7 @@
   "name": "Welcome",
   "status": "inactive",
   "description": "Create jaw dropping virtual events",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "kleiner-perkins"

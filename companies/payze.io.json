@@ -2,6 +2,7 @@
   "name": "PAYZE",
   "status": "inactive",
   "description": "Stripe for former Soviet Union countries",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

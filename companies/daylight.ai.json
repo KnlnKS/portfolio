@@ -1,6 +1,7 @@
 {
   "name": "Daylight",
-  "description": "Combining agentic AI and human expertise to deliver autonomous, real-time MDR",
+  "description": "Managed Agentic Security Services that combine autonomous AI agents with human threat hunters.",
+  "describedBy": "craft-ventures",
   "investors": [
     "bain-capital-ventures",
     "craft-ventures"

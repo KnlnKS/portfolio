@@ -2,6 +2,7 @@
   "name": "SciTok",
   "status": "active",
   "description": "Platform for scientists to share their research via videos",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

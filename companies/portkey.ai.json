@@ -1,6 +1,7 @@
 {
   "name": "Portkey",
-  "description": "Portkey.ai allows businesses to monitor their language model operations, connect multiple large language models, and manage prompts all together effectively, consequently enabling developers to accelerate their building…",
+  "description": "Democratize and productionize Gen AI across your entire org with Portkey's suite of AI gateway, observability, guardrails, and prompt management modules.",
+  "describedBy": "portkey.ai",
   "investors": [
     "lightspeed"
   ],

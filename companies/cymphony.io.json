@@ -1,6 +1,7 @@
 {
   "name": "Cymphony",
-  "description": "Cymphony is the AI security solution for the new workforce. As AI agents and NHIs join the workforce, obscurity stops being a defense—and identity and data security collapse into a single workforce access control…",
+  "description": "AI can expose years of sensitive data in seconds. Roll out enterprise AI without missing a beat.",
+  "describedBy": "cymphony.io",
   "investors": [
     "sequoia"
   ],

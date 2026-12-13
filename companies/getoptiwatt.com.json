@@ -1,6 +1,7 @@
 {
   "name": "Optiwatt",
   "description": "Optiwatt is a home energy management app that connects with electric vehicles, smart thermostats, solar, and batteries to optimize energy usage.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

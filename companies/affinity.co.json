@@ -1,6 +1,7 @@
 {
   "name": "Affinity",
   "description": "Affinity is a relationship intelligence platform enabling teams to leverage their networks to close the next big deal.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "8vc"

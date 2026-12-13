@@ -1,6 +1,7 @@
 {
   "name": "CloudKitchens",
-  "description": "CloudKitchens is a real estate company that provides smart kitchens for delivery-only restaurants.",
+  "description": "CloudKitchens is a real estate company that provides smart kitchens for delivery-only restaurants. They provide infrastructure and software that enables food operators to open delivery-only locations with minimal capital expenditure and time.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

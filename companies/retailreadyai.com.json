@@ -2,6 +2,7 @@
   "name": "RetailReady",
   "status": "active",
   "description": "An AI-powered supply chain compliance engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

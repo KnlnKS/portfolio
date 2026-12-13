@@ -2,6 +2,7 @@
   "name": "Atalanta",
   "status": "active",
   "description": "Mathematical AI company whose vision is to bring provably correct decision-making to the world's most important missions",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

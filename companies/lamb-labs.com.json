@@ -2,6 +2,7 @@
   "name": "Lamb Labs",
   "status": "active",
   "description": "Lightning fast chips with hardcoded AI models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

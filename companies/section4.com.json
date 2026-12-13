@@ -2,6 +2,7 @@
   "name": "Section",
   "status": "active",
   "description": "Section4 is democratizing business education through innovative and engaging 2-3 week sprints.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

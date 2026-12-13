@@ -1,5 +1,7 @@
 {
   "name": "Shoreline Software",
+  "description": "Shoreline makes it easy for operators to create automated remediations for well-known issues. You define the behavior for a single host, and Shoreline scales it out across your fleet, dealing with network faults, propagating configs, handling failures, and auditing execution.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

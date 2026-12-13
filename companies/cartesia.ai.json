@@ -1,7 +1,8 @@
 {
   "name": "Cartesia",
   "status": "active",
-  "description": "Cartesia is on a mission to build the next generation of AI: ubiquitous, interactive intelligence that runs wherever you are.",
+  "description": "Real-time multimodal intelligence for every device.",
+  "describedBy": "index-ventures",
   "investors": [
     "lightspeed",
     "general-catalyst",

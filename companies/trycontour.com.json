@@ -2,6 +2,7 @@
   "name": "Contour",
   "status": "active",
   "description": "AI voice agents for healthcare operational calls",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

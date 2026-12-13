@@ -2,6 +2,7 @@
   "name": "TeamOut",
   "status": "active",
   "description": "Online marketplace for team retreat venues",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

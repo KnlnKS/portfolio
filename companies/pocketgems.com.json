@@ -1,6 +1,7 @@
 {
   "name": "Pocket Gems",
   "description": "Pocket Gems makes graphically rich mobile games and fun new genres of mobile entertainment.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

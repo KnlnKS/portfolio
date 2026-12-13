@@ -2,6 +2,7 @@
   "name": "Skypher",
   "status": "active",
   "description": "AI agent for Compliance Questionnaires Automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

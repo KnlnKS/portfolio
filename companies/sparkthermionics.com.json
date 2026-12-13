@@ -1,5 +1,7 @@
 {
   "name": "Spark Thermionics",
+  "description": "Spark Thermionics is developing a power plant on a chip fueled by thermionic energy conversion",
+  "describedBy": "sparkthermionics.com",
   "investors": [
     "first-round"
   ],

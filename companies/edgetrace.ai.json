@@ -2,6 +2,7 @@
   "name": "EdgeTrace",
   "status": "inactive",
   "description": "Describe It. Find It. Act On It.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Lastline",
   "description": "Lastline provides innovative AI-powered network security products that detect and defeat advanced cyber attacks attempting to enter and operating within your network.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

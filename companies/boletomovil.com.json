@@ -2,6 +2,7 @@
   "name": "Livement",
   "status": "active",
   "description": "Livement makes selling tickets for events easy and safe for organizers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Mesh",
   "status": "active",
   "description": "Performance management platform that fits the way you work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

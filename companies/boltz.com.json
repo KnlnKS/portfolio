@@ -1,7 +1,8 @@
 {
   "name": "Boltz",
   "status": "active",
-  "description": "Software and infrastructure to make frontier biomolecular AI accessible to more scientists",
+  "description": "Boltz's open foundation models advance the frontier of AI in biology through open science and make them universally accessible to every scientist.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "amplify-partners"

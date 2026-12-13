@@ -1,7 +1,8 @@
 {
   "name": "Commure",
   "status": "active",
-  "description": "Commure (FKA Athelas) is an AI-powered operating system for healthcare providers that connects data and workflows while boosting clinical and financial performance.",
+  "description": "Commure is building a common architecture for tomorrow’s health ecosystem.",
+  "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "general-catalyst",

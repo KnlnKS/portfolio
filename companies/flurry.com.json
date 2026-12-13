@@ -2,6 +2,7 @@
   "name": "Flurry",
   "status": "acquired",
   "description": "Flurry is a suite of tools and services for mobile application developers.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

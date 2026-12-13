@@ -1,7 +1,8 @@
 {
   "name": "Opentrons",
   "status": "active",
-  "description": "Robots for biologists",
+  "description": "We make robots for biologists.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

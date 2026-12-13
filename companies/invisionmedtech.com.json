@@ -2,6 +2,7 @@
   "name": "InVision Medical Technology",
   "status": "active",
   "description": "AI Diagnosis of Heart Disease",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

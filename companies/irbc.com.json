@@ -2,6 +2,7 @@
   "name": "IRBC",
   "status": "active",
   "description": "AI-native financial institution for global businesses + agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

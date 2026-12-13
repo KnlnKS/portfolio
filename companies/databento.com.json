@@ -1,6 +1,7 @@
 {
   "name": "Databento",
   "description": "Databento provides real-time and historical market data APIs. Access data for equities, futures, options, and more with one integration.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

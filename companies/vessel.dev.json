@@ -2,6 +2,7 @@
   "name": "Vessel",
   "status": "inactive",
   "description": "Developer-first, native integration platform for GTM tools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

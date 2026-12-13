@@ -2,6 +2,7 @@
   "name": "Char",
   "status": "active",
   "description": "The AI notepad & personal command center for Mac",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

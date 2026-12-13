@@ -2,6 +2,7 @@
   "name": "Mason",
   "status": "active",
   "description": "Commerce engine for sellers around the world",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

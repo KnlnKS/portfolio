@@ -2,6 +2,7 @@
   "name": "doola",
   "status": "active",
   "description": "Business-in-a-Box™ for LLCs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "NetworkOcean",
   "status": "active",
-  "description": "We build floating solar data centers",
+  "description": "New power and compute, online in months.",
+  "describedBy": "networkocean.com",
   "investors": [
     "y-combinator"
   ],

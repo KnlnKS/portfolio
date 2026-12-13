@@ -2,6 +2,7 @@
   "name": "Vera Health",
   "status": "active",
   "description": "Medical search engine built to reason like a clinician.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

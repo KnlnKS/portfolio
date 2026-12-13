@@ -2,6 +2,7 @@
   "name": "Bluejay",
   "status": "active",
   "description": "Test, monitor, and improve your voice and chat AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

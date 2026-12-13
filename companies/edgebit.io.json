@@ -1,7 +1,8 @@
 {
   "name": "EdgeBit",
   "status": "acquired",
-  "description": "Autofix your software dependencies",
+  "description": "EdgeBit secures your software supply chain by focusing on code that is actually running. This simplifies vulnerability management as it cuts through noise.",
+  "describedBy": "edgebit.io",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Hilstart",
   "status": "active",
-  "description": "Autonomous Hardware Testing",
+  "description": "Autonomous agents validate your real electronics hardware, grounded in your design context, bound by limits you define. Tracer, fixtures and harnesses included.",
+  "describedBy": "hilstart.io",
   "investors": [
     "y-combinator"
   ],

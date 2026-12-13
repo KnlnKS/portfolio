@@ -1,7 +1,8 @@
 {
   "name": "Espresso Systems",
   "status": "active",
-  "description": "Espresso Systems provides fast, reliable transaction confirmations for L2 crypto chains. Its network supports open, permissionless and composable services with decentralized sequencing and low-cost data availability.",
+  "description": "Espresso is the coordination layer for chains to create value for their users – and capture that value for their ecosystems.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

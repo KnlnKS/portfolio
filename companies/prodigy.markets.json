@@ -2,6 +2,7 @@
   "name": "Prodigy Research",
   "status": "active",
   "description": "Training the world's best AI model for quantitative finance.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

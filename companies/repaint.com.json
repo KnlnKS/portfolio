@@ -2,6 +2,7 @@
   "name": "Repaint",
   "status": "active",
   "description": "Redesign your website by chatting with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

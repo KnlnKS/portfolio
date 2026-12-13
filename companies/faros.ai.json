@@ -1,7 +1,8 @@
 {
   "name": "Faros.ai",
   "status": "active",
-  "description": "Faros AI is an operational data platform that brings all engineering data in one place to give engineering leaders a single-pane view of their entire software development lifecycle.Faros integrates all your engineering…",
+  "description": "Stop token waste and start outcome maxxing. Trace AI coding spend to shipped tasks, optimize models on your codebase, and govern your software factory.",
+  "describedBy": "faros.ai",
   "investors": [
     "salesforce-ventures"
   ],

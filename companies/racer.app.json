@@ -2,6 +2,7 @@
   "name": "Racer",
   "status": "inactive",
   "description": "15-minute food delivery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

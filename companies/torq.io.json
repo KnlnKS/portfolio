@@ -1,7 +1,8 @@
 {
   "name": "Torq",
   "status": "active",
-  "description": "Torq provides an AI-driven security hyperautomation platform that enables organizations to automate detection, investigation, prioritization, and response to cybersecurity threats without extensive manual intervention.",
+  "description": "Torq's no-code automation modernizes how security & operations teams work with easy workflow building, limitless integrations and numerous pre-built templates.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "bessemer"

@@ -1,7 +1,8 @@
 {
   "name": "Zynga",
   "status": "public",
-  "description": "Zynga Inc. (Zynga) is the provider of social game services. The Company develops , market and operates online social games as live services played over the Internet and on social networking sites and mobile platforms.",
+  "description": "Zynga is a game studio for online and mobile social games.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "kleiner-perkins",

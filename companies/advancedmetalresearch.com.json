@@ -2,6 +2,7 @@
   "name": "Advanced Metal Research",
   "status": "active",
   "description": "Machine intelligence for American Welding",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

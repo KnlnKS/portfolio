@@ -1,6 +1,7 @@
 {
   "name": "SendCutSend",
-  "description": "Founded in 2018 by software engineers frustrated by the inaccessibility of commercial manufacturing, SendCutSend set out to solve a hardware problem with software logic.",
+  "description": "Online sheet metal fabrication service. Get custom parts delivered in just a few days. Upload STEP or DXF files for instant pricing!",
+  "describedBy": "sendcutsend.com",
   "investors": [
     "sequoia"
   ],

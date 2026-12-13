@@ -1,7 +1,8 @@
 {
   "name": "Prisma Photonics",
   "status": "active",
-  "description": "Prisma Photonics keeps critical large-scale infrastructures running by providing optical fiber sensing solutions.",
+  "description": "Prisma Photonics helps keep the most critical large-scale infrastructure up & running with a quantum leap in utility monitoring.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Drivezy",
   "status": "inactive",
-  "description": "India's largest vehicle sharing platform, turning people's vehicles…",
+  "description": "P2P marketplace for car/bike rentals in India",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

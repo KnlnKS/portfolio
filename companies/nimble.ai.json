@@ -2,6 +2,7 @@
   "name": "Nimble Robotics",
   "status": "active",
   "description": "Autonomous 3PL fulfillment service for eCommerce",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

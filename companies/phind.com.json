@@ -2,6 +2,7 @@
   "name": "Phind",
   "status": "inactive",
   "description": "AI search engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Graphcore",
-  "description": "At Graphcore, we’re building the future of AI compute. We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure…",
+  "description": "Graphcore has built a new type of processor for machine intelligence to accelerate machine learning and AI applications for a world of intelligent machines",
+  "describedBy": "graphcore.ai",
   "investors": [
     "sequoia"
   ],

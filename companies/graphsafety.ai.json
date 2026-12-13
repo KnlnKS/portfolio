@@ -2,6 +2,7 @@
   "name": "Graph Safety",
   "status": "active",
   "description": "Graph uses context-aware AI and intelligent automation to deliver a comprehensive, end-to-end pharmacovigilance solution globally",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

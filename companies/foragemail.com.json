@@ -2,6 +2,7 @@
   "name": "Forage Mail",
   "status": "inactive",
   "description": "AI that solves email overwhelm. Not another mail app.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

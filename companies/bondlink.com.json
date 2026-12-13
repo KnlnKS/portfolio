@@ -1,6 +1,8 @@
 {
   "name": "BondLink",
   "status": "active",
+  "description": "BondLink is an investor relations and disclosure platform for municipal bond issuers, facilitating regulatory compliance and communication with investors.",
+  "describedBy": "bondlink.com",
   "investors": [
     "coatue"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Oratomic",
   "status": "active",
-  "description": "Fault-tolerant quantum computers",
+  "description": "Building the world's first fault-tolerant quantum computers.",
+  "describedBy": "index-ventures",
   "investors": [
     "khosla-ventures",
     "general-catalyst",

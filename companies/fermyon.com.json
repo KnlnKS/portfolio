@@ -1,7 +1,8 @@
 {
   "name": "fermyon",
   "status": "acquired",
-  "description": "Fermyon Technologies is a software development company building the next wave of cloud compute, powered by WebAssembly.",
+  "description": "Fermyon, now part of Akamai, created the first cloud-native WebAssembly PaaS that lets developers build better microservices faster.",
+  "describedBy": "amplify-partners",
   "investors": [
     "insight-partners",
     "amplify-partners"

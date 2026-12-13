@@ -2,6 +2,7 @@
   "name": "Qlik",
   "status": "acquired",
   "description": "Data analytics and business intelligence platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

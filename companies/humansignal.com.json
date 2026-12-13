@@ -1,6 +1,7 @@
 {
   "name": "HumanSignal",
   "description": "HumanSignal powers internal data labeling operations to achieve the most competitive and differentiated ML/AI models at scale.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

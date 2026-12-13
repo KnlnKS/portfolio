@@ -2,6 +2,7 @@
   "name": "Five Star Business Finance",
   "status": "public",
   "description": "Non-banking finance company in India.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

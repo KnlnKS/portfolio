@@ -2,6 +2,7 @@
   "name": "fluke",
   "status": "active",
   "description": "fluke is a full-digital mobile operator in Brazil",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

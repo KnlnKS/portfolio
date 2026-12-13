@@ -2,6 +2,7 @@
   "name": "Finova Capital",
   "status": "active",
   "description": "MSME-focused NBFC providing business loans to micro-entrepreneurs and semi-skilled professionals.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

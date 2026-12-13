@@ -2,6 +2,7 @@
   "name": "Power2SME",
   "status": "active",
   "description": "B2B marketplace for SMEs",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Piazza",
   "status": "active",
-  "description": "Piazza is a social learning platform connecting students, instructors and employers.",
+  "description": "Piazza is the predominant social learning platform connecting students, instructors and employers.",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "khosla-ventures",

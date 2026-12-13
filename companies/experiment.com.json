@@ -2,6 +2,7 @@
   "name": "Experiment",
   "status": "active",
   "description": "crowdfunding platform for science",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

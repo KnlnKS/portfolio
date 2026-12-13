@@ -1,7 +1,8 @@
 {
   "name": "FireMon",
   "status": "active",
-  "description": "FireMon is an enterprise security management company that allows its users to continuously analyze, visualize, and improve their existing network security infrastructure and firewall management.",
+  "description": "Founder of network security policy management and the control plane for policy across firewalls, cloud, and microsegmentation. Trusted by 1,800+ organizations.",
+  "describedBy": "firemon.com",
   "investors": [
     "insight-partners"
   ],

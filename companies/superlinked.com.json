@@ -1,5 +1,7 @@
 {
   "name": "Superlinked",
+  "description": "Superlinked is a compute and data engineering framework for turning data into vector embeddings.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

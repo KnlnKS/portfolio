@@ -2,6 +2,7 @@
   "name": "Deeptune",
   "status": "active",
   "description": "Training gyms for AI agents.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

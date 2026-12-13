@@ -1,6 +1,7 @@
 {
   "name": "Abby Care",
   "description": "Abby Care trains family members to become paid caregivers for loved ones with disabilities or special needs. It provides training and community support to deliver better care at lower cost.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "khosla-ventures",

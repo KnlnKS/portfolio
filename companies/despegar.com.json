@@ -2,6 +2,7 @@
   "name": "Despegar",
   "status": "public",
   "description": "Despegar is the leading travel technology company in Latin America.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "insight-partners",

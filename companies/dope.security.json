@@ -1,6 +1,7 @@
 {
   "name": "dope.security",
-  "description": "We’re streamlining cybersecurity. No stopovers. No outages. No re-routed traffic. Our Fly-Direct Secure Web Gateway and LLM-powered CASB Neural ensure a direct, invisible internet experience.",
+  "description": "The next-gen Secure Web Gateway: on-device proxy with local SSL inspection, AI DLP monitoring, and SSE capabilities for secure direct internet access.",
+  "describedBy": "dope.security",
   "investors": [
     "gv"
   ],

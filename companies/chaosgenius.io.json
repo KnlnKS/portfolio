@@ -2,6 +2,7 @@
   "name": "Chaos Genius",
   "status": "acquired",
   "description": "DataOps Observability Platform for Snowflake",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

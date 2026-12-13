@@ -2,6 +2,7 @@
   "name": "Shipmates",
   "status": "active",
   "description": "Shipping platform for online merchants in the Philippines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

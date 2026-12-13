@@ -1,7 +1,8 @@
 {
   "name": "Handl",
   "status": "active",
-  "description": "Handl converts documents (invoices, income stabs, custom forms, etc.)…",
+  "description": "AI-powered data extraction from documents + human-in-the-loop",
+  "describedBy": "handl.ai",
   "investors": [
     "y-combinator"
   ],

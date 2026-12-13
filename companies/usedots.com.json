@@ -2,6 +2,7 @@
   "name": "Dots 💸",
   "status": "active",
   "description": "Developer friendly drop in payouts infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

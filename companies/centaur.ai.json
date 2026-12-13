@@ -2,6 +2,7 @@
   "name": "Centaur",
   "status": "active",
   "description": "We Create Superior Data By Making Annotation Competitive",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "accel"

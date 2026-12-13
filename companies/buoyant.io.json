@@ -1,6 +1,7 @@
 {
   "name": "Buoyant",
-  "description": "Buoyant brings security, reliability, and efficiency to modern, cloud-native enterprise.",
+  "description": "Self-hosted AI inference and enterprise service mesh for Kubernetes, from the creators of Linkerd. Run models and services on infrastructure you control.",
+  "describedBy": "buoyant.io",
   "investors": [
     "gv"
   ],

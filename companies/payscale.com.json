@@ -1,7 +1,8 @@
 {
   "name": "PayScale",
   "status": "acquired",
-  "description": "Acquired by Warburg Pincus (2014)",
+  "description": "As the industry leader in compensation data and technology, PayScale helps organizations #getpayright. PayScale is the only technology solution for managing compensation that provides multiple streams of fresh, transparently curated, and validated salary data. Combined with modeling engines that learn continuously and generate recommendations and insight, PayScale empowers HR to price jobs and adjust compensation to reflect near real-time changes in the market — all on one trusted data platform. With PayScale’s Adaptive Compensation Advantage, teams operate with efficiency, focused on outcomes rather than manual data management.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "sapphire-ventures"

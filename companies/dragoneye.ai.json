@@ -2,6 +2,7 @@
   "name": "Dragoneye",
   "status": "active",
   "description": "Custom video detection models in less than 5 minutes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

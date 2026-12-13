@@ -2,6 +2,7 @@
   "name": "True3D",
   "status": "active",
   "description": "Building the next generation of visual media",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

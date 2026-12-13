@@ -2,6 +2,7 @@
   "name": "Pulse",
   "status": "active",
   "description": "AI infrastructure for enterprise documents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

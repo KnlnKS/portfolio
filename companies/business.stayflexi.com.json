@@ -2,6 +2,7 @@
   "name": "Stayflexi",
   "status": "active",
   "description": "Operating System for Hotels and Vacation Rentals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

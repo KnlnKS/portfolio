@@ -1,6 +1,7 @@
 {
   "name": "Mechanical Orchard",
-  "description": "Mechanical Orchard is an AI-native technology company that de-risks the process of bringing old but critical computer systems up to date.",
+  "description": "Imogen rewrites mainframe systems into modern, cloud-ready code and verifies every step against real production behavior, so nothing breaks.",
+  "describedBy": "mechanical-orchard.com",
   "investors": [
     "gv"
   ],

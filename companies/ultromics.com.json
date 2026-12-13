@@ -1,6 +1,7 @@
 {
   "name": "Ultromics",
-  "description": "Ultromics pioneers precision heart failure detection. Our groundbreaking platform, EchoGo®, is revolutionizing the diagnosis of heart failure using artificial intelligence and cardiac ultrasound.",
+  "description": "Discover how Ultromics’ FDA-cleared AI helps identify HFpEF and cardiac amyloidosis from echocardiography. Speak to an Ultromics expert to learn more.",
+  "describedBy": "ultromics.com",
   "investors": [
     "gv"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Ardent",
   "status": "active",
-  "description": "Database sandboxes for Agents",
+  "description": "Create copies of any Postgres database in under 6 seconds. Let coding agents test, clean, and migrate data on isolated branches with zero risk to production.",
+  "describedBy": "tryardent.com",
   "investors": [
     "y-combinator"
   ],

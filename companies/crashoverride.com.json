@@ -2,6 +2,7 @@
   "name": "Crash Override",
   "status": "active",
   "description": "A cybersecurity company that is building a runtime security product aimed at open source packages.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "gv"

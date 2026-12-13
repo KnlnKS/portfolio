@@ -2,6 +2,7 @@
   "name": "Apolink",
   "status": "active",
   "description": "24/7 satellite connectivity in low Earth orbit",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

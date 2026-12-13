@@ -2,6 +2,7 @@
   "name": "Medplum",
   "status": "active",
   "description": "API first electronic health record (EHR) that is open source",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

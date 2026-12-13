@@ -1,7 +1,8 @@
 {
   "name": "Arena",
   "status": "active",
-  "description": "Created by researchers from UC Berkeley, Arena (formerly LMArena) is a community-powered platform for understanding AI performance in the real world.",
+  "description": "The gold-standard AI evaluation platform",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "a16z",
     "lightspeed",

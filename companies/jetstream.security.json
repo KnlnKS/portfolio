@@ -1,6 +1,7 @@
 {
   "name": "JetStream",
   "description": "JetStream opens the AI black box to enable trust in AI.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "BeReal",
   "status": "acquired",
-  "description": "BeReal is building the first social network where people spontaneously share their real life. No filters. No followers. Just friends, sharing with each other.",
+  "description": "BeReal is a social networking app that encourages users to share authentic, unfiltered photos of their everyday lives with friend",
+  "describedBy": "accel",
   "investors": [
     "a16z",
     "insight-partners",

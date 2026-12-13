@@ -1,6 +1,8 @@
 {
   "name": "Cask",
   "status": "acquired",
+  "description": "Founded by developers for developers, Cask is an open-source software company bringing virtualization to Hadoop data and apps.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "TasteMade",
   "description": "Tastemade is a modern media company inspiring the taste of a generation. The company creates award-winning video programming in Food, Home and Travel, which appears on all major digital, mobile and streaming platforms.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

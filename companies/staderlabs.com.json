@@ -2,6 +2,7 @@
   "name": "Stader",
   "status": "active",
   "description": "Liquid staking platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

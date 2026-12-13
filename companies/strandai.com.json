@@ -2,6 +2,7 @@
   "name": "Strand AI",
   "status": "active",
   "description": "Multimodal foundation models to predict uncollected patient biology",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

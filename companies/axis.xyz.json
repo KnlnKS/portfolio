@@ -2,6 +2,7 @@
   "name": "Axis",
   "status": "active",
   "description": "Knowledge base for corporate affairs teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

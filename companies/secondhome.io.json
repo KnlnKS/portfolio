@@ -1,5 +1,7 @@
 {
   "name": "Second Home",
+  "description": "Second Home is a creative workspace and cultural venue, bringing together diverse industries, disciplines and types of social businesses.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

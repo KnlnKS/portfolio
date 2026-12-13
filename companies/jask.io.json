@@ -1,6 +1,8 @@
 {
   "name": "Jask",
   "status": "acquired",
+  "description": "Sumo Logic provides best-in-class cloud monitoring, log management, SIEM tools, and real-time insights for web and SaaS based apps.",
+  "describedBy": "jask.io",
   "investors": [
     "battery-ventures"
   ]

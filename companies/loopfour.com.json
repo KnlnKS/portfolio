@@ -2,6 +2,7 @@
   "name": "loopfour",
   "status": "active",
   "description": "Workflow automation, without AI hallucinations.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

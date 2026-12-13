@@ -1,6 +1,7 @@
 {
   "name": "Equivariant Systems",
   "description": "Multi-physics modeling for semiconductors",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

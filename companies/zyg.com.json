@@ -1,7 +1,8 @@
 {
   "name": "ZyG",
   "status": "active",
-  "description": "ZyG is revolutionizing eCommerce with is agentic Growth Engine, an AI-driven end-to-end platform aimed at assisting early-stage startups as they scale their DTC businesses.",
+  "description": "ZyG’s agentic operating system powers an end-to-end service that builds and scales DTC businesses.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer",

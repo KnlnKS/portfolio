@@ -1,5 +1,7 @@
 {
   "name": "Chemix",
+  "description": "Chemix uses AI to design and optimize next-generation battery chemistries, accelerating material discovery for electric vehicles and the energy transition.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

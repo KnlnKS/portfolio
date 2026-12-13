@@ -2,6 +2,7 @@
   "name": "Dinesafe",
   "status": "active",
   "description": "We crowdsource food safety reports & detect and prevent outbreaks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

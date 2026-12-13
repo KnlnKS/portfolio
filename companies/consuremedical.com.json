@@ -2,6 +2,7 @@
   "name": "Consure Medical",
   "status": "active",
   "description": "Manufacturer of healthcare equipment for latent clinical needs",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

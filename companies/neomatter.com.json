@@ -2,6 +2,7 @@
   "name": "Neomatter",
   "status": "active",
   "description": "An AI legal department for every company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

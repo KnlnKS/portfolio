@@ -2,6 +2,7 @@
   "name": "Treeverse",
   "status": "active",
   "description": "Delivering modern data engineering.",
+  "describedBy": "norwest",
   "investors": [
     "zeev-ventures",
     "norwest"

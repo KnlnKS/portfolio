@@ -2,6 +2,7 @@
   "name": "Airwork",
   "status": "active",
   "description": "On-demand labour that's actually good",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

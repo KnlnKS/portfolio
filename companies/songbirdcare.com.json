@@ -1,6 +1,7 @@
 {
   "name": "Songbird Therapy",
-  "description": "Songbird Therapy is a modern provider of in-home and digital children's autism care, transforming care with thoughtful technology.",
+  "description": "Songbird Therapy is a modern provider of in-home and digital children's autism care, transforming care with thoughtful technology. Backed by leaders in Silicon Valley and digital health like Kleiner Perkins, we're building a world where every child with autism can access world-class care, uniquely tailored to them.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

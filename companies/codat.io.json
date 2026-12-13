@@ -1,5 +1,7 @@
 {
   "name": "Codat",
+  "description": "Codat is the platform for business data. Through our single API, we provide real-time connectivity to the financial software used by small businesses globally.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

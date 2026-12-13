@@ -1,6 +1,7 @@
 {
   "name": "Steno",
-  "description": "Steno offers exceptional court reporting services combined with best-in-class technology and deferred payment options. Steno was built by tech and legal experts who saw a need for a better experience.",
+  "description": "Built by tech and legal experts, Steno provides a revolutionary approach to court reporting and litigation services.",
+  "describedBy": "steno.com",
   "investors": [
     "first-round"
   ],

@@ -2,6 +2,7 @@
   "name": "Sequence Bio",
   "status": "active",
   "description": "Discovering the true signals of disease to power life-changing drugs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

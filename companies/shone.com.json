@@ -2,6 +2,7 @@
   "name": "Shone",
   "status": "inactive",
   "description": "Shone makes existing cargo ships autonomous through retrofit.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

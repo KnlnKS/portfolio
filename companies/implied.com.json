@@ -1,6 +1,7 @@
 {
   "name": "Implied",
   "description": "AI research for public markets",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

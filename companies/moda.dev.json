@@ -2,6 +2,7 @@
   "name": "Moda",
   "status": "active",
   "description": "Your agents should never make the same mistake twice.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

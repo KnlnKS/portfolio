@@ -2,6 +2,7 @@
   "name": "Breez Security",
   "status": "acquired",
   "description": "Identity threat detection in real time",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ]

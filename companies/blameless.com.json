@@ -1,7 +1,8 @@
 {
   "name": "Blameless",
   "status": "acquired",
-  "description": "Blameless offers a complete site reliability engineering (SRE) platform that brings together AI-driven incident resolution, blameless postmortems, SLOs/Error Budgets, and reliability insights reports and dashboards,…",
+  "description": "End-to-end site reliability engineering",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

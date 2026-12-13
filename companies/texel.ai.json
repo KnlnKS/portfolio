@@ -2,6 +2,7 @@
   "name": "Texel.ai",
   "status": "active",
   "description": "Run AI pipelines 10x faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

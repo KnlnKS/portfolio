@@ -2,6 +2,7 @@
   "name": "Fintoc",
   "status": "active",
   "description": "Account-to-Account payments in Mexico and Chile.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

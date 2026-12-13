@@ -1,6 +1,7 @@
 {
   "name": "iTAC Software",
   "description": "Provides Internet-enabled information and communication technologies for the manufacturing industry.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ],

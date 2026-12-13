@@ -1,6 +1,7 @@
 {
   "name": "Discourse",
-  "description": "Discourse is a powerful community platform that enhances online communication by combining the power of long-form discussion with real-time chat.",
+  "description": "Discourse is the customizable, scalable community platform powering more than 22,000 communities that create knowledge through conversation.",
+  "describedBy": "discourse.org",
   "investors": [
     "first-round"
   ],

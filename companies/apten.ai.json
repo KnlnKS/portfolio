@@ -2,6 +2,7 @@
   "name": "Apten",
   "status": "active",
   "description": "Omnichannel AI agents that engage leads across SMS, voice, and email",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

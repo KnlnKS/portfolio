@@ -2,6 +2,7 @@
   "name": "Adside.ai",
   "status": "active",
   "description": "Ads agency on Meta, Google, LinkedIn, etc. ran by a swarm of agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

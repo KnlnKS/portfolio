@@ -2,6 +2,7 @@
   "name": "Simility",
   "status": "acquired",
   "description": "Fraud detection and protection for companies",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

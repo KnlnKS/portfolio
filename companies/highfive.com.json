@@ -2,6 +2,7 @@
   "name": "Highfive",
   "status": "acquired",
   "description": "Highfive is a pioneer video conferencing device and cloud service designed for your entire company.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "gv"

@@ -1,6 +1,7 @@
 {
   "name": "Durable",
   "description": "Build a business in one app",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

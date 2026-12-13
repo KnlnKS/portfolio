@@ -2,6 +2,7 @@
   "name": "UNISON",
   "status": "active",
   "description": "Live between worlds, in UNISON, using the headset we're building!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

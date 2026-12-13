@@ -2,6 +2,7 @@
   "name": "Metapacket",
   "status": "inactive",
   "description": "Metapacket is the first selective web gateway that stops malware by…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

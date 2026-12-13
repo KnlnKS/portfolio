@@ -2,6 +2,7 @@
   "name": "Harbera",
   "status": "active",
   "description": "AI Healthcare Provider Credentialing Software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

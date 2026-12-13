@@ -1,7 +1,8 @@
 {
   "name": "Truv",
   "status": "active",
-  "description": "Truv is the industry-leading consumer-permissioned data platform with unmatched coverage, compliance, and data quality.",
+  "description": "Build faster operating workflows with an income verification API powered by consumer-permissioned payroll, employment, and banking data.",
+  "describedBy": "truv.com",
   "investors": [
     "kleiner-perkins"
   ],

@@ -2,6 +2,7 @@
   "name": "RapidCanvas",
   "status": "active",
   "description": "No-code AutoAI platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

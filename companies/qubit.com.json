@@ -2,6 +2,7 @@
   "name": "QuBit",
   "status": "acquired",
   "description": "AI-powered personalization platform",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "sapphire-ventures"

@@ -1,7 +1,8 @@
 {
   "name": "Collibra",
   "status": "active",
-  "description": "Collibra delivers an end-to-end Data Intelligence platform to accelerate digital business transformation.",
+  "description": "Collibra is the trusted data authority that provides data stewardship, data governance and data management for the enterprise business user.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "battery-ventures",

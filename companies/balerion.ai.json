@@ -1,7 +1,8 @@
 {
   "name": "Balerion",
   "status": "active",
-  "description": "AI agents for lending",
+  "description": "Balerion AI automates mortgage loan manufacturing and pre-underwriting across 900+ document types, conventional & Non-QM guidelines, and LOS workflows.",
+  "describedBy": "balerion.ai",
   "investors": [
     "kleiner-perkins"
   ],

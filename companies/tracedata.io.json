@@ -2,6 +2,7 @@
   "name": "Trace Data",
   "status": "active",
   "description": "Data monitoring and security platform",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "kleiner-perkins"

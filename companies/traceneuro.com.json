@@ -1,6 +1,7 @@
 {
   "name": "Trace Neuroscience",
-  "description": "Launched in 2024, Trace Neuroscience is a biopharmaceutical company on a mission to expand the promise of genomic medicine for people living with neurodegenerative diseases.",
+  "description": "Launched in 2024, Trace Neuroscience is a biopharmaceutical company on a mission to expand the promise of genomic medicine for people living with neurodegenerative diseases. With an initial focus on ALS, the company is developing novel therapies to restore UNC13A protein function to re-establish healthy communication between nerves and muscle cells.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

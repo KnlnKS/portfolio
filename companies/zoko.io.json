@@ -1,7 +1,8 @@
 {
   "name": "ZOKO",
   "status": "active",
-  "description": "Better Business on WhatsApp",
+  "description": "Zoko is the all-in-one WhatsApp platform for Shopify brands - run sales, marketing, and support from one number. Trusted by 3,000+ merchants in 84 countries.",
+  "describedBy": "zoko.io",
   "investors": [
     "y-combinator"
   ],

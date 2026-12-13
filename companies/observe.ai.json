@@ -2,6 +2,7 @@
   "name": "Observe.AI",
   "status": "active",
   "description": "Observe.AI transforms customer service experiences and improves agent performance by helping businesses analyze 100% of calls and streamline quality assurance workflows.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "y-combinator",

@@ -2,6 +2,7 @@
   "name": "depthfirst",
   "status": "active",
   "description": "AI security platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

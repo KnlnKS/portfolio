@@ -1,5 +1,7 @@
 {
   "name": "JustPark",
+  "description": "Find parking, wherever and whenever you need it, online or via the JustPark app. Reserve a space at over 45,000 locations. Trusted by 10 million drivers.",
+  "describedBy": "justpark.com",
   "investors": [
     "index-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Soldo",
   "status": "active",
-  "description": "Soldo is a multi-user expense account that helps companies to manage the entire business expense cycle.",
+  "description": "Multi-user expense account management platform",
+  "describedBy": "accel",
   "investors": [
     "battery-ventures",
     "accel"

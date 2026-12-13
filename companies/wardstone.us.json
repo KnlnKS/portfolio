@@ -1,7 +1,8 @@
 {
   "name": "Wardstone",
   "status": "active",
-  "description": "The Modular Interceptor Platform",
+  "description": "We design, build, and deploy modular interceptors to kinetically counter air-breathing and ballistic missiles.",
+  "describedBy": "wardstone.us",
   "investors": [
     "y-combinator"
   ],

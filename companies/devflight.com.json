@@ -2,6 +2,7 @@
   "name": "DevFlight",
   "status": "inactive",
   "description": "Managed equipment data pipelines for manufacturers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

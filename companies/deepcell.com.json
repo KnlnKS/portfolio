@@ -2,6 +2,7 @@
   "name": "Deepcell",
   "status": "active",
   "description": "Integrated platform for imaging, AI-powered analysis and enrichment of living cells",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

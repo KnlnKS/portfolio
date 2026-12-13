@@ -2,6 +2,7 @@
   "name": "Askdata",
   "status": "acquired",
   "description": "Frictionless Data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

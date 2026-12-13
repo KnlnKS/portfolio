@@ -2,6 +2,7 @@
   "name": "Truss",
   "status": "active",
   "description": "Truss is a banking and payments network for blue-collar trades.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

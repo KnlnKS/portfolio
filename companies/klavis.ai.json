@@ -2,6 +2,7 @@
   "name": "Klavis AI",
   "status": "active",
   "description": "RL environments and training data for frontier AI labs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

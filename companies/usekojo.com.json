@@ -1,7 +1,8 @@
 {
   "name": "Kojo",
   "status": "active",
-  "description": "Kojo provides a cloud-based software solution for the construction industry that manages the procurement, tracking, receipt, and payment of materials.",
+  "description": "Kojo is a materials procurement platform for trade and self-perform general contractors. By connecting office teams, field crews, the warehouse and vendors on one all-inclusive procurement platform, contractors control their procurement process from takeoff to closeout, saving on material costs, reducing waste and increasing productivity.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "8vc"

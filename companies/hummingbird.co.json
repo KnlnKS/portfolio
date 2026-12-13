@@ -1,7 +1,8 @@
 {
   "name": "Hummingbird",
   "status": "active",
-  "description": "Hummingbird is a platform for managing Anti-Money Laundering (AML) operations. Compliance professionals use Hummingbird to collect case information, conduct investigations, and report on unusual or suspicious behaviors.",
+  "description": "Hummingbird enables compliance and risk professionals to fight financial crime with a case management platform that automates much of their work.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

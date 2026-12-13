@@ -1,7 +1,8 @@
 {
   "name": "Expanso",
   "status": "active",
-  "description": "Expanso, building upon their open-source Bacalhau Project, offers a platform for efficient and secure computation.",
+  "description": "Filter noise and enforce data policies before telemetry hits Snowflake or Splunk. Expanso runs pipelines on your own nodes, where the data is created.",
+  "describedBy": "expanso.io",
   "investors": [
     "general-catalyst"
   ],

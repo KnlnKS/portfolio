@@ -2,6 +2,7 @@
   "name": "Tap to Learn",
   "status": "inactive",
   "description": "Games For Education",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

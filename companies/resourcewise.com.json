@@ -2,6 +2,7 @@
   "name": "ResourceWise",
   "status": "active",
   "description": "ResourceWise provides data, analytics, and insights to the forest products, pulp & paper, and chemicals industries.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Rapidfolio",
   "status": "active",
   "description": "AI-native back-office for banks and fintechs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

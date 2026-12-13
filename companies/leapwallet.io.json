@@ -1,7 +1,8 @@
 {
   "name": "Leap",
   "status": "active",
-  "description": "Web3 wallet",
+  "description": "Leap Wallet is a non-custodial Terra wallet offering access to dApps, staking, DeFi, NFTs, and more on one platform.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Clarium",
   "status": "active",
-  "description": "Clarium is transforming healthcare by empowering providers with an AI-powered platform with intelligent workflow automation and actionable insights.",
+  "description": "The intelligence layer for healthcare supply chain",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

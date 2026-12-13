@@ -2,6 +2,7 @@
   "name": "Skysheet",
   "status": "inactive",
   "description": "Browser-based spreadsheet.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

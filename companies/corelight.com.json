@@ -1,7 +1,8 @@
 {
   "name": "Corelight",
   "status": "active",
-  "description": "Corelight offers network traffic analysis solutions for cybersecurity. It helps security professionals to understand network traffic and to detect and stop cyberattacks.",
+  "description": "Network traffic analysis solutions for cybersecurity",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "general-catalyst",

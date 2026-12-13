@@ -1,7 +1,8 @@
 {
   "name": "Solugen",
   "status": "active",
-  "description": "Decarbonizing the chemicals industry.",
+  "description": "Solugen turns American feedstocks into critical materials our energy systems and warfighters depend on.",
+  "describedBy": "solugen.com",
   "investors": [
     "y-combinator"
   ],

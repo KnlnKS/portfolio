@@ -2,6 +2,7 @@
   "name": "Realm",
   "status": "acquired",
   "description": "Better data structures = no DB.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

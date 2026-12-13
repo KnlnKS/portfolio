@@ -2,6 +2,7 @@
   "name": "Cartography Biosciences",
   "status": "active",
   "description": "Precision immunotherapies designed against the safest, most effective oncology targets",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "8vc"

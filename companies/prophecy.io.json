@@ -1,7 +1,8 @@
 {
   "name": "Prophecy.io",
   "status": "active",
-  "description": "Prophecy is a self-service data transformation platform that enables data users to build pipelines with a visual or low-code interface.",
+  "description": "Prophecy is an AI data preparation and analysis tool that works in ChatGPT, Claude, and Microsoft Copilot. Prep, analyze, and report on enterprise data.",
+  "describedBy": "prophecy.io",
   "investors": [
     "insight-partners"
   ],

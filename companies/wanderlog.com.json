@@ -2,6 +2,7 @@
   "name": "Wanderlog",
   "status": "active",
   "description": "Travel planner for researching, organizing, and mapping your trip",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

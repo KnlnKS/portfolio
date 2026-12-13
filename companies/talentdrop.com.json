@@ -2,6 +2,7 @@
   "name": "Talentdrop",
   "status": "inactive",
   "description": "Your personal hiring page.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

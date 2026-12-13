@@ -1,6 +1,7 @@
 {
   "name": "Northspyre",
-  "description": "Northspyre provides a project delivery solution for real estate teams.",
+  "description": "Northspyre helps development teams manage projects with clarity and control. Get real-time data, predictive insights, and tools to scale.",
+  "describedBy": "northspyre.com",
   "investors": [
     "craft-ventures"
   ],

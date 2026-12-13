@@ -2,6 +2,7 @@
   "name": "Jinko",
   "status": "active",
   "description": "Travel Search & Booking Infrastructure for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

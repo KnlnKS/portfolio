@@ -1,6 +1,7 @@
 {
   "name": "R2 Semiconductor",
-  "description": "R2 Semiconductor, Inc. is a fabless Semiconductor Company led by experienced industry veterans. R2 Semiconductor is working on a new class of power management technology that will revolutionize the industry.",
+  "description": "R2 Semiconductor, Inc. is a fabless Semiconductor Company led by experienced industry veterans. R2 Semiconductor is working on a new class of power management technology that will revolutionize the industry. The Company is based in Palo Alto, California.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

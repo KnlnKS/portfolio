@@ -1,6 +1,7 @@
 {
   "name": "SignUp Software",
-  "description": "SignUp Software is an independent software vendor. They have built a solid reputation on the Microsoft Dynamics expertise showcased by their accounts payable and invoice processing automation solutions.",
+  "description": "SignUp Software offers comprehensive accounts payable software that streamlines processes for finance operations teams within Microsoft Dynamics 365.",
+  "describedBy": "signupsoftware.com",
   "investors": [
     "insight-partners"
   ],

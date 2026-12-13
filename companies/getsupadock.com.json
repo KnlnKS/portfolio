@@ -2,6 +2,7 @@
   "name": "Supadock",
   "status": "active",
   "description": "Making logistics facilities run themselves",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Virtualmin",
   "status": "active",
+  "description": "Powerful and flexible web hosting control panel for Linux and BSD systems",
+  "describedBy": "virtualmin.com",
   "investors": [
     "y-combinator"
   ],

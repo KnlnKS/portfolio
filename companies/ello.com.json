@@ -1,7 +1,8 @@
 {
   "name": "Ello",
   "status": "active",
-  "description": "Building a 1:1 teacher was one of the original dreams of AI. It’s finally possible.",
+  "description": "Building the world's first 1:1 AI teacher.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

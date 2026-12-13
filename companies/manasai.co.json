@@ -1,6 +1,7 @@
 {
   "name": "Manas AI",
-  "description": "Manas AI uses proprietary AI, generative computational chemistry, and best-in-class biology to reduce the time and expense of traditional medicinal development while also revolutionizing cancer and rare illness…",
+  "description": "Manas AI uses proprietary AI, generative computational chemistry, and best-in-class biology to reduce the time and expense of traditional medicinal development while also revolutionizing cancer and rare illness treatments.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Overlap",
   "status": "active",
   "description": "Multimodal AI agents for video",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

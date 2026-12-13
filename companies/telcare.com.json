@@ -2,6 +2,7 @@
   "name": "Telcare",
   "status": "acquired",
   "description": "Cellular-enabled blood glucose meter.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

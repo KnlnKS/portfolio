@@ -1,7 +1,8 @@
 {
   "name": "Extra by BuildForever",
   "status": "active",
-  "description": "Your life's new inbox",
+  "description": "BuildForever is a software company building products that feel personal, magical and deeply human. Starting with extra.email.",
+  "describedBy": "buildforever.com",
   "investors": [
     "felicis"
   ],

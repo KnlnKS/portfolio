@@ -1,7 +1,8 @@
 {
   "name": "Fireworks AI",
   "status": "active",
-  "description": "Fireworks AI is a high-performance inference platform for developers and enterprises to run open-source LLMs and image models or to fine-tune and deploy their own.",
+  "description": "Fireworks is a global AI inference cloud and infrastructure platform that enables teams to build, tune, and scale highly optimized generative AI applications.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "lightspeed",

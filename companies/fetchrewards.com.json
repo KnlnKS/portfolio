@@ -1,6 +1,7 @@
 {
   "name": "Fetch Rewards",
   "description": "Mobile shopping platform that rewards shoppers with savings on everyday purchases by simply scanning a receipt",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

@@ -2,6 +2,7 @@
   "name": "Supercell",
   "status": "acquired",
   "description": "Mobile and tablet video game development",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "ivp"

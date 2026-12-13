@@ -1,7 +1,8 @@
 {
   "name": "FiftyThree",
   "status": "acquired",
-  "description": "FiftyThree is a provider of collaborative presentation tool used to build the essential tools for future creators.",
+  "description": "FiftyThree is a provider of collaborative presentation tool used to build the essential tools for future creators. It also offers a productivity app for getting ideas down, and a collaboration app for teams to gather, organize, and share their ideas that help creators make their ideas better.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

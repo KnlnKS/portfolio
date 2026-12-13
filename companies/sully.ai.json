@@ -2,6 +2,7 @@
   "name": "Sully",
   "status": "active",
   "description": "Autonomous team of AI agents that runs the entire hospital operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

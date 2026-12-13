@@ -2,6 +2,7 @@
   "name": "Retym",
   "status": "active",
   "description": "Semiconductors for AI infrastructure",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "PaletteHQ",
   "status": "active",
-  "description": "Manage sales commissions and sales performance",
+  "description": "Creating and maintaining efficient compensation plans built for growth.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

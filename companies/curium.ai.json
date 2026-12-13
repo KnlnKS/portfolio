@@ -1,6 +1,8 @@
 {
   "name": "Curium",
   "status": "active",
+  "description": "Find out what AI says about your brand.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

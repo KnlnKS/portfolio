@@ -1,6 +1,7 @@
 {
   "name": "Chorus.ai",
   "description": "Chorus provides a simple, scalable solution to capture and analyze all customer calls, meetings, and emails to create visibility, drive process and behavior changes, and deliver bottom line impact.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -2,6 +2,7 @@
   "name": "Dynamic Labs, Inc.",
   "status": "active",
   "description": "Dynamic is multi-chain wallet-based authentication and authorization platform.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

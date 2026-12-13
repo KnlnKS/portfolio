@@ -2,6 +2,7 @@
   "name": "Playground",
   "status": "inactive",
   "description": "Make graphics like a Pro without being one",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

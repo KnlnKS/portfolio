@@ -1,7 +1,8 @@
 {
   "name": "Oxipital AI",
   "status": "active",
-  "description": "Oxipital AI is a leader in AI-enabled machine vision technologies for robotic process automation and product inspection in critical industries such as food processing, agriculture, and consumer goods production.",
+  "description": "Oxipital AI (formerly Soft Robotics) opens new markets to automation through the application and commercialization of its proprietary soft robotics technology.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

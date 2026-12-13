@@ -1,7 +1,8 @@
 {
   "name": "Infer",
   "status": "active",
-  "description": "Operating system for insurance agencies",
+  "description": "AI agents for insurance agencies and carriers. Infer handles the conversation, then finishes the work in your systems.",
+  "describedBy": "infer.so",
   "investors": [
     "y-combinator"
   ],

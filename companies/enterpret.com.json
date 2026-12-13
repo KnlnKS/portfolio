@@ -2,6 +2,7 @@
   "name": "Enterpret",
   "status": "active",
   "description": "Customer intelligence platform",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

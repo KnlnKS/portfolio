@@ -1,6 +1,7 @@
 {
   "name": "Ondat",
   "description": "Automated deployment and failover of storage for databases",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Nozomi Networks",
   "description": "Nozomi Networks provides operational visibility and industrial cyber security to major industrial clients worldwide.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

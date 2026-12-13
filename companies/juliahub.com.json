@@ -1,6 +1,7 @@
 {
   "name": "JuliaHub",
   "description": "JuliaHub is an AI-powered platform that transforms how engineers simulate, model, and deploy complex physical systems.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Andson Biotech",
   "status": "active",
   "description": "Empowering Mass Spec for Biotech and Beyond",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

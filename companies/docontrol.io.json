@@ -2,6 +2,7 @@
   "name": "DoControl",
   "status": "active",
   "description": "DoControl gives organizations the automated, self-service tools they need for SaaS applications data access monitoring, orchestration, and remediation.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

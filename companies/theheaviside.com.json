@@ -2,6 +2,7 @@
   "name": "Heaviside Industries",
   "status": "active",
   "description": "Heaviside Industries builds precise, affordable, and autonomous drones across air, land, and sea for U.S. and allied special operations and conventional forces.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "felicis"

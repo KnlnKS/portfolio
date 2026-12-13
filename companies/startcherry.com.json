@@ -2,6 +2,7 @@
   "name": "Cherry",
   "status": "inactive",
   "description": "Cherry lets employees choose their own workplace perks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

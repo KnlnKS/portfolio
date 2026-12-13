@@ -2,6 +2,7 @@
   "name": "Dryft",
   "status": "active",
   "description": "Dryft is a software company that specializes in Artificial Intelligence in optimizing manufacturing operations.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

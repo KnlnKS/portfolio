@@ -2,6 +2,7 @@
   "name": "Asterline",
   "status": "active",
   "description": "Autonomous AI research for prediction markets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

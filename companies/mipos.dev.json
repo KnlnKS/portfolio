@@ -2,6 +2,7 @@
   "name": "Mipos.dev",
   "status": "inactive",
   "description": "Api that let you connect all the restaurant tech services in Latam",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

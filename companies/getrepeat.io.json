@@ -1,6 +1,8 @@
 {
   "name": "Repeat",
   "status": "acquired",
+  "description": "Repeat is a SaaS platform enabling consumer packaged goods (CPG) brands to turn one-time buyers into repeat customers.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

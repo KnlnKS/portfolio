@@ -2,6 +2,7 @@
   "name": "Snaptrude",
   "status": "active",
   "description": "Automated 3D design software for architects",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

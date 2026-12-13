@@ -1,6 +1,8 @@
 {
   "name": "SolarBridge Technologies",
   "status": "acquired",
+  "description": "SolarBridge Technologies, a developer of module-integrated microinverters for the solar industry, working to accelerate the adoption of solar energy.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

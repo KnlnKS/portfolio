@@ -2,6 +2,7 @@
   "name": "Riften",
   "status": "active",
   "description": "Earned intelligence. An independent research lab.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

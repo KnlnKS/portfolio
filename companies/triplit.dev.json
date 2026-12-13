@@ -2,6 +2,7 @@
   "name": "Triplit",
   "status": "inactive",
   "description": "The best database for app developers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

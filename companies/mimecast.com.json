@@ -1,5 +1,7 @@
 {
   "name": "Mimecast",
+  "description": "Email and collaboration security, data protection, AI security, behavior management and data governance. Five solutions, one Mimecast platform.",
+  "describedBy": "mimecast.com",
   "investors": [
     "insight-partners"
   ],

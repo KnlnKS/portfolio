@@ -2,6 +2,7 @@
   "name": "Quadrant Health",
   "status": "active",
   "description": "Analyzing EHR and messaging data to predict disease before it occurs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

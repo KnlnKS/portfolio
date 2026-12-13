@@ -1,6 +1,7 @@
 {
   "name": "It's Good",
-  "description": "We're reinventing how we save and share our most favorite places to eat and drink. We believe a restaurant rec from 1 trusted friend is more valuable than recs from 10,000 strangers.",
+  "description": "We're reinventing how we save and share our most favorite places to eat and drink.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

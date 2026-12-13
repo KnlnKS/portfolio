@@ -1,6 +1,7 @@
 {
   "name": "General Magic",
-  "description": "We’re the fastest way for insurers to deploy AI-native interfaces across their product stack.",
+  "description": "General Magic rebuilds the operating layer of insurance with AI agents that handle the full brokerage workflow — customer conversations, underwriting, and compliance. The platform integrates directly into existing broker management systems, cutting quote times from 30 minutes to under three.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

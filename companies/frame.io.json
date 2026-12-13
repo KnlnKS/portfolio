@@ -1,7 +1,8 @@
 {
   "name": "Frame.io",
   "status": "acquired",
-  "description": "Video review and collaboration software",
+  "description": "Frame.io centralizes all of your files, feedback, and people on one secure platform, so you can deliver exceptional creative faster.",
+  "describedBy": "frame.io",
   "investors": [
     "insight-partners",
     "accel"

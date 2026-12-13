@@ -1,7 +1,8 @@
 {
   "name": "Swarm Aero",
   "status": "active",
-  "description": "Swarm Aero is an aerospace and defense company that develops large-scale unmanned aerial vehicle (UAV) swarms to operate in coordinated drone swarms for defense, logistics, and sensing missions.",
+  "description": "Swarm empowers small teams to mobilize thousands of uncrewed vehicles in communications-limited, contested environments.",
+  "describedBy": "swarm.aero",
   "investors": [
     "khosla-ventures",
     "coatue"

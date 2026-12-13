@@ -1,7 +1,8 @@
 {
   "name": "Legora",
   "status": "active",
-  "description": "Legora is building the world’s first truly collaborative AI for legal professionals: a workspace for boundless collaboration between lawyer ingenuity and machine intelligence.",
+  "description": "Legora is an AI legal tech business focused on automating corporate law workstreams.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "menlo-ventures",

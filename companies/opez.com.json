@@ -2,6 +2,7 @@
   "name": "Opez",
   "status": "inactive",
   "description": "Yelp for service pros.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

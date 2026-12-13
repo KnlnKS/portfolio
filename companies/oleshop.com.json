@@ -2,6 +2,7 @@
   "name": "Ole",
   "status": "inactive",
   "description": "Fashion shopping with delivery and return on demand",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

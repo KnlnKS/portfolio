@@ -1,7 +1,8 @@
 {
   "name": "Amperity",
   "status": "active",
-  "description": "Amperity’s mission is to help people use data to serve the customer.",
+  "description": "Amperity resolves messy customer data into one trusted view, so enterprise brands can recognize every customer and act in real time.",
+  "describedBy": "amperity.com",
   "investors": [
     "general-catalyst"
   ],

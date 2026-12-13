@@ -1,7 +1,8 @@
 {
   "name": "Hugging Face",
   "status": "acquired",
-  "description": "Hugging Face is a community-based repository for open-source ML technology.",
+  "description": "Hugging Face is on a mission to advance and democratize Natural Language Processing.",
+  "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "salesforce-ventures",

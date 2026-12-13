@@ -1,7 +1,8 @@
 {
   "name": "Observo AI",
   "status": "acquired",
-  "description": "Observo AI builds AI-native data pipelines to solve the most pressing observability and security challenges for enterprises in the AI era.",
+  "description": "AI Data Pipeline for Security and DevOps",
+  "describedBy": "felicis",
   "investors": [
     "lightspeed",
     "felicis"

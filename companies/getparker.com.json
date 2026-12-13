@@ -2,6 +2,7 @@
   "name": "Parker",
   "status": "inactive",
   "description": "Parker is a digital bank.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

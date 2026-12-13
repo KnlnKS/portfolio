@@ -2,6 +2,7 @@
   "name": "Zarna",
   "status": "active",
   "description": "AI Associates for Middle-Market Private Equity",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Quince",
   "status": "active",
-  "description": "Quince is an e-commerce retailer that sells apparel, accessories, jewelry, home goods, and personal care products through an online platform.",
+  "description": "Quince's mission is simple: create an item of equal or greater quality than the leading luxury brands at a much lower price.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "8vc",

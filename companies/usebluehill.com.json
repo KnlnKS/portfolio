@@ -2,6 +2,7 @@
   "name": "BlueHill Payments",
   "status": "active",
   "description": "Client management, communication, and projects in one platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

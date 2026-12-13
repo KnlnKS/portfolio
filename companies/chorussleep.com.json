@@ -2,6 +2,7 @@
   "name": "Chorus Sleep",
   "status": "active",
   "description": "Mobile app and coaching program that helps employees sleep better",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Xendit",
   "status": "active",
-  "description": "Xendit is a Southeast Asian fintech company that provides payment infrastructure across Indonesia and the Philippines.",
+  "description": "Provides payment infrastructure for Southeast Asia",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "y-combinator",

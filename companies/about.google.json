@@ -1,6 +1,7 @@
 {
   "name": "Google",
-  "description": "Organizing the world's information",
+  "description": "Learn more about Google. Explore our innovative AI products and services, and how we're using technology to help improve lives around the world.",
+  "describedBy": "about.google",
   "investors": [
     "kleiner-perkins"
   ],

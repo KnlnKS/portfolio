@@ -2,6 +2,7 @@
   "name": "Yoneda Labs",
   "status": "active",
   "description": "Foundation Model for Chemical Manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

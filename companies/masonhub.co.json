@@ -1,7 +1,8 @@
 {
   "name": "MasonHub",
   "status": "active",
-  "description": "We built MasonHub to help brands conquer fulfillment’s biggest challenges.",
+  "description": "MasonHub is a 3PL fulfillment, warehousing, and technology provider for expanding e-commerce brands in the apparel, beauty, and wellness space.",
+  "describedBy": "masonhub.co",
   "investors": [
     "salesforce-ventures"
   ],

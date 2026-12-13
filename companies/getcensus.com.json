@@ -2,6 +2,7 @@
   "name": "Census",
   "status": "acquired",
   "description": "Census takes models and insights from data warehouses to help go-to-market teams streamline their workflows.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "a16z",

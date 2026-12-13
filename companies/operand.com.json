@@ -1,7 +1,8 @@
 {
   "name": "Operand",
   "status": "active",
-  "description": "AI consultant for retailers",
+  "description": "Operand Inc. deploys frontier AI systems that set strategy for businesses.",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

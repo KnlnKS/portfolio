@@ -2,6 +2,7 @@
   "name": "Elessar",
   "status": "active",
   "description": "AI-powered engineering productivity tools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "OpenDataSoft",
   "status": "active",
-  "description": "At Opendatasoft, we are convinced that organizations will create value from their data only if they share it. Opendatasoft offers market-leading data sharing solutions that redefine enterprise data management.",
+  "description": "At Opendatasoft, we are convinced that organizations will create value from their data only if they share it. Opendatasoft offers market-leading data sharing solutions that redefine enterprise data management. Our solution offers a one-stop hub of organized data and tools to access, visualize, analyze, and share it",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

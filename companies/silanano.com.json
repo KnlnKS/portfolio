@@ -2,6 +2,7 @@
   "name": "Sila Nanotechnologies",
   "status": "active",
   "description": "Sila Nanotechnologies manufactures advanced battery materials to accelerate the electric car revolution.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "8vc",

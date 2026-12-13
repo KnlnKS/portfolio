@@ -1,7 +1,8 @@
 {
   "name": "Fossa",
   "status": "active",
-  "description": "Modernizing open-source management and security.",
+  "description": "Open-source license compliance, security management, and software bill of materials (SBOM) solutions.",
+  "describedBy": "norwest",
   "investors": [
     "bain-capital-ventures",
     "norwest"

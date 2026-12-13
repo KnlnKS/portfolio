@@ -2,6 +2,7 @@
   "name": "Fig",
   "status": "acquired",
   "description": "Fig adds visual apps, shortcuts, and autocomplete to your terminal.",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

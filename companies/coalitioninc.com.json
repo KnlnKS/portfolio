@@ -1,7 +1,8 @@
 {
   "name": "Coalition",
   "status": "active",
-  "description": "Comprehensive cyber insurance and security",
+  "description": "Cybersecurity and insurance to keep your business safe.",
+  "describedBy": "index-ventures",
   "investors": [
     "ribbit-capital",
     "index-ventures",

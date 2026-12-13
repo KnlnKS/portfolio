@@ -2,6 +2,7 @@
   "name": "Raptor Maps",
   "status": "active",
   "description": "Raptor Maps builds software to manage the solar PV lifecycle.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

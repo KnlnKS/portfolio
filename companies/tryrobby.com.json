@@ -2,6 +2,7 @@
   "name": "Robby",
   "status": "active",
   "description": "AI agents that grow revenue for home services businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

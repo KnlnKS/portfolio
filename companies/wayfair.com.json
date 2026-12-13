@@ -1,7 +1,8 @@
 {
   "name": "Wayfair",
   "status": "public",
-  "description": "Online retailer of home products for bedroom, living room, kitchen and dining, home entertainment, bathroom, and more",
+  "description": "Wayfair offers the largest catalog of home items anywhere, crossing all styles and budgets, and covering 5,000 brands of furniture, lighting, cookware and more.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "iconiq"

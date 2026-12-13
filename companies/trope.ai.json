@@ -2,6 +2,7 @@
   "name": "Trope",
   "status": "active",
   "description": "AI FDE that deploys custom AI agents into ERPs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

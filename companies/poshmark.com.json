@@ -2,6 +2,7 @@
   "name": "Poshmark",
   "status": "acquired",
   "description": "Poshmark is a social commerce marketplace where people can buy and sell new or used clothing, shoes, accessories, and home goods.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ]

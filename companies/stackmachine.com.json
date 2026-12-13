@@ -1,7 +1,8 @@
 {
   "name": "StackMachine",
   "status": "inactive",
-  "description": "Instant sandboxed server environments",
+  "description": "One API key gives your agent hosting, storage, databases, email, and cron. Deploy sites, store files, query data, send emails, and schedule jobs.",
+  "describedBy": "stackmachine.com",
   "investors": [
     "y-combinator"
   ]

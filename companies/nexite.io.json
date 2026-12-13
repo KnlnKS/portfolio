@@ -1,7 +1,8 @@
 {
   "name": "Nexite",
   "status": "active",
-  "description": "Nexite is the AI platform redefining how physical retail performance is understood and managed.",
+  "description": "Nexite brings merchandise to life. Passive products are transformed into active digital communicators, delivering retailers a continuous stream of real-time data.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

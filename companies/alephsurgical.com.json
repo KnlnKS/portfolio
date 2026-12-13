@@ -2,6 +2,7 @@
   "name": "Aleph Surgical",
   "status": "active",
   "description": "Building autonomous surgical robots, bringing frontier embodied AI into the operating room",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

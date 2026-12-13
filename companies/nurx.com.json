@@ -2,6 +2,7 @@
   "name": "NURX",
   "status": "acquired",
   "description": "Medicine or testing kit, prescribed online and delivered to your door.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "kleiner-perkins"

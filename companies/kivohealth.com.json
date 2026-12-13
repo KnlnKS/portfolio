@@ -2,6 +2,7 @@
   "name": "Kivo Health",
   "status": "active",
   "description": "AI-powered care for seniors with chronic disease",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Resilire",
   "status": "active",
-  "description": "Resilire is an AI-powered supply chain risk management platform for manufacturers, mapping supplier networks down to Tier 2 and beyond while monitoring real-time risk events such as natural disasters and geopolitical…",
+  "description": "Resilire is an AI-powered supply chain risk management platform for manufacturers, mapping supplier networks down to Tier 2 and beyond while monitoring real-time risk events such as natural disasters and geopolitical risks. It also centralizes compliance reporting and is positioned as a first-mover AI-native platform in Japan’s manufacturing sector.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

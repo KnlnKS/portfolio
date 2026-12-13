@@ -1,7 +1,8 @@
 {
   "name": "Sylvera, Ltd.",
   "status": "active",
-  "description": "Sylvera is a carbon data provider whose aim is to incentivize real-world climate action. They develop machine learning-based tools to track the performance of carbon offsets.",
+  "description": "Sylvera, Ltd. provides independent, accurate, regular and affordable monitoring of carbon offsets",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "index-ventures",

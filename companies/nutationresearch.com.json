@@ -2,6 +2,7 @@
   "name": "Nutation Research",
   "status": "active",
   "description": "Embodied super-intelligence that learns and behaves like humans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

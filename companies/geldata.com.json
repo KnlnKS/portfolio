@@ -1,7 +1,8 @@
 {
   "name": "Gel Data",
   "status": "acquired",
-  "description": "Open-source graph-relational database",
+  "description": "Gel is an open-source database designed to address ergonomic limitations of SQL and relational modeling, without sacrificing type safety or performance.",
+  "describedBy": "geldata.com",
   "investors": [
     "accel"
   ],

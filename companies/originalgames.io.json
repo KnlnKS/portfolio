@@ -1,6 +1,8 @@
 {
   "name": "Original Games",
   "status": "active",
+  "description": "Building the next casual hit games",
+  "describedBy": "originalgames.io",
   "investors": [
     "a16z"
   ],

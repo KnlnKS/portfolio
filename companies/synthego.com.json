@@ -1,6 +1,7 @@
 {
   "name": "Synthego",
-  "description": "Synthego is a genome engineering company that enables the acceleration of life science research and development in the pursuit of improved human health.",
+  "description": "High-quality, scalable solutions for CRISPR research, molecular biology and diagnostic workflows.",
+  "describedBy": "synthego.com",
   "investors": [
     "menlo-ventures",
     "8vc"

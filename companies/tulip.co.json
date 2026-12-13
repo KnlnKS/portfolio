@@ -1,7 +1,8 @@
 {
   "name": "Tulip Interfaces",
   "status": "active",
-  "description": "Tulip Interfaces is a manufacturing technology company that develops a frontline operations platform designed to help manufacturers digitize, connect, and continuously improve production processes.",
+  "description": "Tulip is a composable, AI-native platform manufacturers use to build and connect solutions to improve production tracking, quality, traceability, and more.",
+  "describedBy": "tulip.co",
   "investors": [
     "insight-partners"
   ],

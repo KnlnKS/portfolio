@@ -2,6 +2,7 @@
   "name": "Rovr",
   "status": "inactive",
   "description": "AI FDE Engine that runs your engineering workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

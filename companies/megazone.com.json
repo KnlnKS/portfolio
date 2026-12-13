@@ -2,6 +2,7 @@
   "name": "Megazone Cloud",
   "status": "active",
   "description": "Megazone Cloud delivers advanced, integrated cloud environment with global cloud solution partners.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

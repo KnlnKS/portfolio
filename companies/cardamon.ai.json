@@ -2,6 +2,7 @@
   "name": "Cardamon",
   "status": "active",
   "description": "AI compliance co-pilot for regulated financial businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

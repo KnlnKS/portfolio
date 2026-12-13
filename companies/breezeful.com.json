@@ -2,6 +2,7 @@
   "name": "Breezeful",
   "status": "active",
   "description": "An online mortgage broker. Get the best mortgage, fast.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

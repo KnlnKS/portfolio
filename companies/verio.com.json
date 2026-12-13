@@ -2,6 +2,7 @@
   "name": "Verio",
   "status": "acquired",
   "description": "National provider of Internet services.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

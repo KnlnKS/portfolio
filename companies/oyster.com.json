@@ -2,6 +2,7 @@
   "name": "Oyster.com (TripAdvisor)",
   "status": "acquired",
   "description": "Aggregating the world's most professional and comprehensive hotel reviews and thousands of undoctored hotel photos.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ]

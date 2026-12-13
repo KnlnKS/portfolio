@@ -2,6 +2,7 @@
   "name": "Zopper",
   "status": "active",
   "description": "Zopper offers an embedded insurance API suite.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

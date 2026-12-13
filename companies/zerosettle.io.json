@@ -2,6 +2,7 @@
   "name": "ZeroSettle",
   "status": "active",
   "description": "iMessage API for businesses and AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

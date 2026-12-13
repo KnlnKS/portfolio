@@ -2,6 +2,7 @@
   "name": "Noded AI",
   "status": "active",
   "description": "AI-based notetaking and knowledge productivity application.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

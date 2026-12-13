@@ -2,6 +2,7 @@
   "name": "Mother Computer Inc.",
   "status": "active",
   "description": "Mother Computer develops local AI hardware and software systems for running open-source artificial intelligence models on-device.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

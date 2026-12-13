@@ -2,6 +2,7 @@
   "name": "Duckbill",
   "status": "active",
   "description": "Duckbill provides personal assistant service.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

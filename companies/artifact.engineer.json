@@ -2,6 +2,7 @@
   "name": "Artifact",
   "status": "active",
   "description": "Electrical System and Wire Harness Design Software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

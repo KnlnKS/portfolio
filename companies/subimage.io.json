@@ -2,6 +2,7 @@
   "name": "Subimage",
   "status": "active",
   "description": "The Open-Core Security Graph",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

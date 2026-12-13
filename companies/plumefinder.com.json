@@ -2,6 +2,7 @@
   "name": "Plume",
   "status": "active",
   "description": "Renewable infrastructure deployment at scale.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

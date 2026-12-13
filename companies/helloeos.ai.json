@@ -1,7 +1,8 @@
 {
   "name": "Eos AI",
   "status": "active",
-  "description": "Autonomous OS for healthcare",
+  "description": "Eos builds and runs operational and revenue-cycle workflows inside the systems your healthcare organization already uses.",
+  "describedBy": "helloeos.ai",
   "investors": [
     "y-combinator"
   ],

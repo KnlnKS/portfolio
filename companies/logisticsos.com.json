@@ -2,6 +2,7 @@
   "name": "LogisticsOS",
   "status": "active",
   "description": "World's fastest and most optimal route optimization engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

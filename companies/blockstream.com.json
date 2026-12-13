@@ -1,6 +1,7 @@
 {
   "name": "Blockstream",
-  "description": "Blockstream is a blockchain technology supplier that has remained at the forefront of cryptography and distributed system research.",
+  "description": "Blockstream provides full-stack, bitcoin-focused solutions that empower enterprises, individuals, and developers to adopt bitcoin with confidence.",
+  "describedBy": "blockstream.com",
   "investors": [
     "khosla-ventures"
   ],

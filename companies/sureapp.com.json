@@ -1,6 +1,7 @@
 {
   "name": "Sure",
   "description": "Sure is an embedded insurance technology company that powers API-based digital insurance programs for global brands and insurance carriers.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

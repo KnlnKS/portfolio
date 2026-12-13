@@ -1,7 +1,8 @@
 {
   "name": "reddit",
   "status": "acquired",
-  "description": "Reddit is the internet’s leading source of interest-based content. Subreddits devoted to every imaginable topic form a network of highly-specific, community curated information.",
+  "description": "Reddit is an online platform that enables users to submit links, create content, and have discussions about the topics of their interest.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

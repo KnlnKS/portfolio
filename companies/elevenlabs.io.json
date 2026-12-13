@@ -1,7 +1,8 @@
 {
   "name": "ElevenLabs",
   "status": "active",
-  "description": "ElevenLabs is a Voice AI research and deployment company making content universally accessible in any language and voice.",
+  "description": "Pioneering research in Text to Speech, AI Voice Generator, and more",
+  "describedBy": "iconiq",
   "investors": [
     "sequoia",
     "a16z",

@@ -2,6 +2,7 @@
   "name": "Agency",
   "status": "acquired",
   "description": "Agency is an AI agent for customer success teams.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "menlo-ventures",

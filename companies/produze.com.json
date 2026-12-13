@@ -1,6 +1,7 @@
 {
   "name": "Produze",
   "description": "Produze enables agricultural farmers to sell directly to worldwide merchants, providing them with consistent quality and reasonable pricing.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Urban Machine",
   "description": "Robotics Startup - Robots that Reclaim Wood Waste for Reuse as Premium Lumber",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

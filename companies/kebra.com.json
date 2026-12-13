@@ -1,7 +1,8 @@
 {
   "name": "Kebra",
   "status": "active",
-  "description": "AI For The Skilled Workforce",
+  "description": "AI agents that document every job, recover warranty revenue, and run your back office.",
+  "describedBy": "kebra.com",
   "investors": [
     "y-combinator"
   ],

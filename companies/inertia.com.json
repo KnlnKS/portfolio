@@ -2,6 +2,7 @@
   "name": "Inertia",
   "status": "active",
   "description": "Inertia is a commercial fusion energy company.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "gv",

@@ -1,7 +1,8 @@
 {
   "name": "Acko",
   "status": "active",
-  "description": "ACKO is a significant D2C digitally-native insurer in India, offering products across auto, health, and embedded insurance.",
+  "description": "Buy Car, Bike, Health, Term & Travel Insurance online on ACKO. Zero commission, cashless claims, and more. Trusted by Millions",
+  "describedBy": "acko.com",
   "investors": [
     "lightspeed",
     "accel"

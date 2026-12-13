@@ -1,7 +1,8 @@
 {
   "name": "Rillet",
   "status": "active",
-  "description": "Rillet is the AI-native ERP made to tailor fit the workflows of accountants and a full replacement for legacy ERPs.",
+  "description": "Rebuilding the general ledger as the place where financial professionals and AI agents run finance together",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "sequoia",
     "a16z",

@@ -2,6 +2,7 @@
   "name": "Huscarl",
   "status": "active",
   "description": "Autonomous AI actuary for corporate insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

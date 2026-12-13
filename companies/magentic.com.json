@@ -1,7 +1,8 @@
 {
   "name": "Magentic",
   "status": "active",
-  "description": "Magentic is building the AI Agent Platform for the world’s supply chains. It helps global manufacturers and infrastructure operators hunt down and deliver cost savings opportunities with AI teammates called “Mages.”",
+  "description": "Helping global manufacturers hunt down and deliver savings opportunities with AI digital workers called “Mages”",
+  "describedBy": "felicis",
   "investors": [
     "sequoia",
     "felicis"

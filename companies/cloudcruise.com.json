@@ -2,6 +2,7 @@
   "name": "CloudCruise",
   "status": "active",
   "description": "The developer platform for fast and reliable browser agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Flovision",
   "status": "active",
+  "description": "FloVision puts computer vision on beef, pork and poultry lines to recover yield, catch foreign material and hold every cut to spec — proven on one line first.",
+  "describedBy": "flovisionsolutions.com",
   "investors": [
     "insight-partners"
   ],

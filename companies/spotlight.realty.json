@@ -1,7 +1,8 @@
 {
   "name": "Spotlight Realty",
   "status": "active",
-  "description": "AI powered brokerage reducing residential rental commissions in NYC…",
+  "description": "Luxury real estate services powered by AI",
+  "describedBy": "spotlight.realty",
   "investors": [
     "y-combinator"
   ],

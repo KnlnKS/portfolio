@@ -1,7 +1,8 @@
 {
   "name": "Vita Mojo",
   "status": "active",
-  "description": "Order management platform for restaurants.",
+  "description": "Vita Mojo is a digital ordering and back-of-house solutions for restaurant, pubs and cafés.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Weaveworks",
   "status": "active",
   "description": "Tool for the connecting and management of containers and microservices",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv"

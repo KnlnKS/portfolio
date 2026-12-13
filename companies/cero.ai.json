@@ -2,6 +2,7 @@
   "name": "Cero",
   "status": "active",
   "description": "Automated communication between hospitals and patients in Latam",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Shoptiques",
   "status": "active",
   "description": "Shoptiques.com lets you shop the world's best local boutiques online.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Merlin AI",
   "status": "active",
-  "description": "AI powered ERP for Construction",
+  "description": "Operational intelligence for the built world. The orchestration layer for real-world production.",
+  "describedBy": "merlinai.co",
   "investors": [
     "y-combinator"
   ],

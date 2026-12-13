@@ -2,6 +2,7 @@
   "name": "Cerebrium",
   "status": "acquired",
   "description": "Serverless Infrastructure Platform for AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Ankr Health",
   "status": "active",
   "description": "Virtualizing brick-mortar infrastructures of clinics w/ generative AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

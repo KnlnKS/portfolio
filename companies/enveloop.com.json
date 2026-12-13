@@ -2,6 +2,7 @@
   "name": "Enveloop",
   "status": "inactive",
   "description": "Design and send messages from your app with a simple API.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

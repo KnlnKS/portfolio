@@ -2,6 +2,7 @@
   "name": "Vibe",
   "status": "active",
   "description": "Making everyone a software engineer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Argovox",
   "status": "inactive",
   "description": "Voice AI agents for patient billing and collections",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

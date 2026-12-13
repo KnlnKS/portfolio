@@ -1,7 +1,8 @@
 {
   "name": "Ro",
   "status": "active",
-  "description": "Ro distributes prescriptive and over-the-counter medical products addressing weight management, sexual wellness, fertility, hair restoration, dermatology, and general health needs.",
+  "description": "Direct-to-patient telehealth, prescriptions, and pharmacy",
+  "describedBy": "union-square-ventures",
   "investors": [
     "general-catalyst",
     "union-square-ventures"

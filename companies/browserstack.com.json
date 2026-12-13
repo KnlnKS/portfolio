@@ -1,7 +1,8 @@
 {
   "name": "BrowserStack",
   "status": "active",
-  "description": "BrowserStack is a software testing platform that runs more than two million tests per day across 15 global data centers.",
+  "description": "BrowserStack is the world’s leading software testing platform powering over two million tests every day across 15 global data centers. We help Microsoft, Twitter, Barclays, Expedia, and over 50,000 customers deliver quality software at speed by moving testing to our Cloud. Our platform provides instant access to 2,000+ real mobile devices and browsers on a highly reliable cloud platform that effortlessly scales as testing needs grow. With BrowserStack, Dev and QA teams can move fast while delivering an amazing experience for every customer.Founded in 2011, BrowserStack is a privately held company with offices in Dublin, San Francisco, New York, and Mumbai.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "accel",

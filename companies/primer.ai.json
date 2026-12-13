@@ -1,7 +1,8 @@
 {
   "name": "Primer",
   "status": "active",
-  "description": "Primer builds machines that read and write.",
+  "description": "Primer lets organizations quickly explore and utilize the world's exponentially growing sources of text-based information.",
+  "describedBy": "amplify-partners",
   "investors": [
     "lux-capital",
     "amplify-partners"

@@ -1,7 +1,8 @@
 {
   "name": "Valence",
   "status": "active",
-  "description": "Valence develops and provides an AI coach named Nadia for employee development and performance support.",
+  "description": "Valence is an AI platform that offers personalized leadership coaching and feedback to enhance skills and cohesion.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

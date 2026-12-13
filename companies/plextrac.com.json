@@ -1,7 +1,8 @@
 {
   "name": "PlexTrac, LLC",
   "status": "active",
-  "description": "PlexTrac is building a software platform that helps companies track the results from security assessments such as penetration testing and the progress the companies are making toward fixing those vulnerabilities,…",
+  "description": "Automate penetration test reporting with AI and implement risk-based vulnerability management across your consolidated security data",
+  "describedBy": "plextrac.com",
   "investors": [
     "insight-partners"
   ],

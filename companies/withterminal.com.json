@@ -1,7 +1,8 @@
 {
   "name": "Terminal",
   "status": "active",
-  "description": "Terminal provides telematics data infrastructure for the commercial fleet industry.",
+  "description": "Terminal provides a universal API and data infrastructure for telematics data applications in insurance, commercial trucking, and logistics.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "y-combinator"

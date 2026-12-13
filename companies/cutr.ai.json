@@ -2,6 +2,7 @@
   "name": "CUTR",
   "status": "active",
   "description": "The marketplace for wood manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

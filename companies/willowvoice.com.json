@@ -2,6 +2,7 @@
   "name": "Willow",
   "status": "active",
   "description": "The voice interface replacing your keyboard",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Personal Capital",
   "status": "acquired",
   "description": "Bringing people and tech together to improve everyone’s financial lives",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Caseflood.ai",
   "status": "active",
-  "description": "How elite law firms do intake",
+  "description": "Turn more leads into signed cases. Your team on the calls, Caseflood behind them.",
+  "describedBy": "caseflood.ai",
   "investors": [
     "y-combinator"
   ],

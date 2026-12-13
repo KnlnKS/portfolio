@@ -2,6 +2,7 @@
   "name": "Mindori",
   "status": "inactive",
   "description": "Mindori builds white-label voice search for e-commerce apps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

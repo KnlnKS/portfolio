@@ -1,7 +1,8 @@
 {
   "name": "Binaris",
   "status": "acquired",
-  "description": "Binaris is a high performance serverless platform that brings development agility to demanding and emerging applications.",
+  "description": "Binaris is a high performance serverless platform that brings development agility to demanding and emerging applications. Binaris is focused on high speed function invocation, enabling developers to compose functions together in a microservice architecture, while maintaining predictable response times in the milliseconds. Binaris’ SaaS platform leverages its performance to extend serverless to demanding applications like online gaming, bidding and trading systems, as well as to emerging applications like augmented reality, virtual reality, autonomous fleet control and cognitive computing.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

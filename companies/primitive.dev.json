@@ -2,6 +2,7 @@
   "name": "primitive",
   "status": "active",
   "description": "communication for agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

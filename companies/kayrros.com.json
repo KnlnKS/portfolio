@@ -1,5 +1,7 @@
 {
   "name": "Kayrros",
+  "description": "Kayrros satellite-based technology independently measures the footprint of human activity on the environment at a global level",
+  "describedBy": "kayrros.com",
   "investors": [
     "index-ventures"
   ],

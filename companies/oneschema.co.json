@@ -1,7 +1,8 @@
 {
   "name": "OneSchema",
   "status": "active",
-  "description": "OneSchema provides AI agents for data operations that automate data prep, driving efficiency and improving client project margins.",
+  "description": "An AI cowork built for massive datasets and sensitive data. Combine lakehouse scale, spreadsheet control, and reusable team skills in OneSchema.",
+  "describedBy": "oneschema.co",
   "investors": [
     "general-catalyst",
     "y-combinator"

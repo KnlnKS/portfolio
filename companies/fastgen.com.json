@@ -2,6 +2,7 @@
   "name": "Fastgen",
   "status": "active",
   "description": "Webflow for the Backend",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

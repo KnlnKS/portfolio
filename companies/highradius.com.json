@@ -1,6 +1,7 @@
 {
   "name": "HighRadius",
   "description": "Cloud-based autonomous software for the Office of the CFO, transforming the order to cash, treasury, and record to report processes",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

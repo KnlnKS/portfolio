@@ -1,7 +1,8 @@
 {
   "name": "Black Forest Labs",
   "status": "active",
-  "description": "We’re the team behind Latent Diffusion, Stable Diffusion, and FLUX—foundational technologies that changed how the world creates images and video.",
+  "description": "Leading frontier AI research lab, continuously building the most advanced technology that shapes the visual understanding of the world.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "a16z",
     "general-catalyst",

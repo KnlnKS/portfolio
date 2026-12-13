@@ -2,6 +2,7 @@
   "name": "Columnar",
   "status": "active",
   "description": "Columnar is a SaaS company that offers fast universal data connectivity services for the AI era.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

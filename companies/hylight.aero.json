@@ -2,6 +2,7 @@
   "name": "HyLight",
   "status": "active",
   "description": "Unmanned airships for inspecting our critical assets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

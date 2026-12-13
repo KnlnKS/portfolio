@@ -1,5 +1,7 @@
 {
   "name": "Granulate",
+  "description": "Led by Asaf Ezra and Tal Saiag, Granulate is a real-time continuous optimization company that delivers reduced compute costs, faster response time and better throughput, without any code changes required. Unlike existing products, Granulate’s patent-pending next-generation solution provides agnostic deep infrastructure and workload optimization for robust performance and cost improvements.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

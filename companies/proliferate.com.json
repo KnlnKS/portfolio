@@ -2,6 +2,7 @@
   "name": "Proliferate",
   "status": "active",
   "description": "Do your life's work with agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

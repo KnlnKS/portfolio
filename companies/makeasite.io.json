@@ -2,6 +2,7 @@
   "name": "Makeasite",
   "status": "active",
   "description": "Create sites with just a prompt",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

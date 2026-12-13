@@ -2,6 +2,7 @@
   "name": "Corsa",
   "status": "active",
   "description": "The compliance and risk OS for modern financial institutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

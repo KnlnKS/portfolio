@@ -1,7 +1,8 @@
 {
   "name": "GetCrux",
   "status": "active",
-  "description": "AI Creative Strategist",
+  "description": "A self-improving system for performance creatives. GetCrux connects ad data, competitor insight and your brand kit to go from insight to creative in minutes.",
+  "describedBy": "getcrux.ai",
   "investors": [
     "y-combinator"
   ],

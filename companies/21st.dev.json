@@ -2,6 +2,7 @@
   "name": "21st",
   "status": "active",
   "description": "Inspiration layer for software.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

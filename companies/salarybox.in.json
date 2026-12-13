@@ -1,7 +1,8 @@
 {
   "name": "SalaryBox",
   "status": "active",
-  "description": "Gusto for India",
+  "description": "Manage employee attendance and streamline payroll processes with SalaryBox, the leading software solution designed for small, medium and large businesses.",
+  "describedBy": "salarybox.in",
   "investors": [
     "y-combinator"
   ],

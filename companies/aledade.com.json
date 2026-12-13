@@ -1,7 +1,8 @@
 {
   "name": "Aledade",
   "status": "active",
-  "description": "Aledade offers a new model of primary care that keeps physicians right where they want to be: building strong, impactful relationships with their patients.",
+  "description": "Partnering with independent practices, health centers, and clinics to build and lead accountable care",
+  "describedBy": "ivp",
   "investors": [
     "lightspeed",
     "gv",

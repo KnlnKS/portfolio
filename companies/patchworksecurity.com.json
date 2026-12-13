@@ -2,6 +2,7 @@
   "name": "Patchwork Security",
   "status": "inactive",
   "description": "Security patch notifications for servers. Build it, deploy it, and…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

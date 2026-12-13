@@ -2,6 +2,7 @@
   "name": "Nine Fives",
   "status": "active",
   "description": "RF test equipment for next-gen spacecraft, drones, and cellphones",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

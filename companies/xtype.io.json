@@ -2,6 +2,7 @@
   "name": "xtype",
   "status": "active",
   "description": "The governance platform integrated with ServiceNow, enhancing compliance and control for financial services, healthcare, and manufacturing.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

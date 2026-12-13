@@ -2,6 +2,7 @@
   "name": "Infinera",
   "status": "public",
   "description": "Open optical networking solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

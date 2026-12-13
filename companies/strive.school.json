@@ -2,6 +2,7 @@
   "name": "Strive School",
   "status": "acquired",
   "description": "Training the next generation of software engineers in Europe 🇪🇺",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

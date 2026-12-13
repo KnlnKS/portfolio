@@ -1,7 +1,8 @@
 {
   "name": "Inventa",
   "status": "active",
-  "description": "Inventa is a wholesale marketplace that connects suppliers and retailers in search of new business opportunities.",
+  "description": "B2B marketplace that connects brands & retailers in Latam.",
+  "describedBy": "greylock",
   "investors": [
     "a16z",
     "greylock"

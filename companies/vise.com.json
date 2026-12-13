@@ -1,6 +1,7 @@
 {
   "name": "Vise",
-  "description": "Vise automates investment management with AI. Its full-stack platform spans the entire lifecycle of the advisor-client relationship, from customizing and managing client portfolios to providing ongoing intelligence.",
+  "description": "Build smarter portfolios, harvest more losses, and run your practice from one platform. SEC-registered. 333K+ accounts, $165B+ platform assets.",
+  "describedBy": "vise.com",
   "investors": [
     "sequoia",
     "bond"

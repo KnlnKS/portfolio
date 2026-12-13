@@ -1,7 +1,8 @@
 {
   "name": "Hlabs",
   "status": "active",
-  "description": "US-Made Parts for Robots",
+  "description": "Boards, actuators and motors that already work together. Designed and built in the US.",
+  "describedBy": "hlaboratories.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Ionworks",
   "status": "active",
   "description": "Simulation software used by leading battery and automotive companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

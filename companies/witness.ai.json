@@ -1,6 +1,7 @@
 {
   "name": "Witness AI",
-  "description": "Witness AI is a groundbreaking technology startup that is poised to revolutionize the expert witness search industry.",
+  "description": "WitnessAI is the AI security and governance platform with network visibility, intent-based controls & runtime defense to secure every employee, model, application & agent.",
+  "describedBy": "witness.ai",
   "investors": [
     "gv"
   ],

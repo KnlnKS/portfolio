@@ -2,6 +2,7 @@
   "name": "Blue Onion",
   "status": "active",
   "description": "Financial data layer for AI-powered finance and accounting",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

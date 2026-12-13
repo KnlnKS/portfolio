@@ -1,7 +1,8 @@
 {
   "name": "Dreambase",
   "status": "active",
-  "description": "AI-native analytics for Supabase",
+  "description": "Upgrade your Supabase with AI-powered product analytics reports, database assessments, and content management apps!",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

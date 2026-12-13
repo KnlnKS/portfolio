@@ -2,6 +2,7 @@
   "name": "QikPod",
   "status": "active",
   "description": "Last mile logistics for India's eCommerce industry",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

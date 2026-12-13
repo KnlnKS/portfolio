@@ -1,5 +1,7 @@
 {
   "name": "Argent",
+  "description": "The most simple and secure smart wallet for crypto.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

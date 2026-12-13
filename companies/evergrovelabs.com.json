@@ -2,6 +2,7 @@
   "name": "Evergrove",
   "status": "active",
   "description": "Instant healthcare for all, starting with work comp",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

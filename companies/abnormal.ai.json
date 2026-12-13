@@ -1,7 +1,8 @@
 {
   "name": "Abnormal AI",
   "status": "active",
-  "description": "Abnormal AI is the leading AI-native human behavior security platform, leveraging machine learning to stop sophisticated inbound attacks and detect compromised accounts across email and connected applications.",
+  "description": "The behavior platform for protecting humans.",
+  "describedBy": "greylock",
   "investors": [
     "insight-partners",
     "menlo-ventures",

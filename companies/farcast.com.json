@@ -2,6 +2,7 @@
   "name": "Farcast",
   "status": "active",
   "description": "We build advanced satcom user terminals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

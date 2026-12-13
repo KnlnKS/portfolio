@@ -2,6 +2,7 @@
   "name": "Nuntius Therapeutics",
   "status": "active",
   "description": "Cell-specific genetic medicines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

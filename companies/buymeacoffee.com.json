@@ -2,6 +2,7 @@
   "name": "Buy Me a Coffee",
   "status": "active",
   "description": "Helping creators monetize",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

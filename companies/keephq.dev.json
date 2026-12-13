@@ -1,7 +1,8 @@
 {
   "name": "Keep",
   "status": "acquired",
-  "description": "The open-source AIOps platform",
+  "description": "The open-source AIOps (AI for IT operations) and alert management platform.",
+  "describedBy": "keephq.dev",
   "investors": [
     "y-combinator"
   ]

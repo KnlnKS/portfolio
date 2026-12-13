@@ -2,6 +2,7 @@
   "name": "Liva AI",
   "status": "active",
   "description": "Building socially intelligent AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

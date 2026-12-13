@@ -2,6 +2,7 @@
   "name": "Integuru",
   "status": "active",
   "description": "Generate fast, reliable APIs for any platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

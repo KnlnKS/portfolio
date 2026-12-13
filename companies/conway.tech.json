@@ -2,6 +2,7 @@
   "name": "Conway",
   "status": "active",
   "description": "Conway is an AI research lab developing models, inference engines, and personal AI products that run directly on users’ devices.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Unstructured",
-  "description": "Unstructured transforms organizations’ complex, unstructured data like PDFs, PPTX, HTML files, and more into formats compatible with LLMs so employees can chat with their internal data.",
+  "description": "Transforming natural language data from raw to machine learning-ready.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "menlo-ventures",
     "bain-capital-ventures",

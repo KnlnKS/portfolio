@@ -1,5 +1,7 @@
 {
   "name": "Wealthfront",
+  "description": "Wealthfront makes building wealth easy. Earn 3.80% APY on your uninvested cash and invest in expert-built, automated portfolios of stocks, bonds, and ETFs.",
+  "describedBy": "wealthfront.com",
   "investors": [
     "ribbit-capital",
     "index-ventures"

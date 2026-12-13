@@ -1,7 +1,8 @@
 {
   "name": "Fuse Energy",
   "status": "active",
-  "description": "Consumer renewable energy platform",
+  "description": "Fuse Energy is building the future of energy with cheaper tariffs, better service, and greener goals. Switch to Fuse Energy today",
+  "describedBy": "fuseenergy.com",
   "investors": [
     "ribbit-capital",
     "accel"

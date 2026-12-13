@@ -1,6 +1,8 @@
 {
   "name": "Guardicore",
   "status": "acquired",
+  "description": "GuardiCore provides network security solutions for the modern data center that are designed to detect and neutralize advanced persistent threats (APTs), malware propagation and insider attacks.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

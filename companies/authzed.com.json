@@ -1,7 +1,8 @@
 {
   "name": "AuthZed",
   "status": "active",
-  "description": "AuthZed is a company focused on providing solutions for building fine-grained authorization services.",
+  "description": "Authzed is a database for application permissions.",
+  "describedBy": "amplify-partners",
   "investors": [
     "general-catalyst",
     "y-combinator",

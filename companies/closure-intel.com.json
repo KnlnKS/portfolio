@@ -2,6 +2,7 @@
   "name": "Closure",
   "status": "active",
   "description": "We help law enforcement solve crime",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

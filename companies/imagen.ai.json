@@ -1,6 +1,7 @@
 {
   "name": "Imagen",
-  "description": "Making High-Quality Healthcare Accessible To Everyone We are creating a new standard in primary care, using front line diagnostic testing and first-of-its-kind AI to bring world-class diagnostic care into every doctor’s…",
+  "description": "AI-enabled subspecialist radiology for health systems. 99.5% service adherence, <1% addendum rate, 98% retention. Improve turnaround and diagnostic quality.",
+  "describedBy": "imagen.ai",
   "investors": [
     "gv",
     "threshold-ventures"

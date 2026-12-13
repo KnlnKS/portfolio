@@ -1,6 +1,7 @@
 {
   "name": "Simplismart",
   "description": "Infrastructure management platform for AI models",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

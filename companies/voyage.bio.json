@@ -2,6 +2,7 @@
   "name": "Voyage Biomedical",
   "status": "acquired",
   "description": "Using cooling to end brain damage during stroke.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Modern Life",
-  "description": "Modern Life is an AI-powered life insurance brokerage helping everyone protect what matters most.",
+  "description": "Modern Life is an AI-powered life insurance brokerage helping everyone protect what matters most. Our platform empowers today’s advisors with advanced technology to help them serve their clients faster, more easily, and more confidently. We have raised $35M led by Thrive Capital, New York Life, and Northwestern Mutual.",
+  "describedBy": "thrive-capital",
   "investors": [
     "thrive-capital"
   ],

@@ -2,6 +2,7 @@
   "name": "Medumo",
   "status": "acquired",
   "description": "We manage patient instructions for hospitals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

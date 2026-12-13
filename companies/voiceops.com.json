@@ -1,7 +1,8 @@
 {
   "name": "Voiceops",
   "status": "active",
-  "description": "We help B2C companies learn from every customer interaction",
+  "description": "Turning data into measurable outcomes for call center coaching.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "y-combinator",
     "bain-capital-ventures",

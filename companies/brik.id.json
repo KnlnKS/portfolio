@@ -2,6 +2,7 @@
   "name": "Brik",
   "status": "active",
   "description": "Green building materials platform enabling direct-to-contractor sales",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

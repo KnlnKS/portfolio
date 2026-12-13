@@ -1,7 +1,8 @@
 {
   "name": "UBITS",
   "status": "active",
-  "description": "Learning Hub for companies in Latam",
+  "description": "Recluta, entrena y desarrolla tu equipo desde una plataforma única impulsada por inteligencia artificial. Toma mejores decisiones con datos reales de tu gente.",
+  "describedBy": "ubits.com",
   "investors": [
     "y-combinator"
   ],

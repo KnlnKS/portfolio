@@ -2,6 +2,7 @@
   "name": "Chariot",
   "status": "active",
   "description": "A payment network connecting nonprofits to the $326B in DAFs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

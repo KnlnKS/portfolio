@@ -2,6 +2,7 @@
   "name": "Meitre",
   "status": "active",
   "description": "Meitre is an online reservations, guest, and revenue management platform for the world's top restaurants.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

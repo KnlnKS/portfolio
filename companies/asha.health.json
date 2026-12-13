@@ -2,6 +2,7 @@
   "name": "Asha Health",
   "status": "active",
   "description": "We help medical practices become AI-native",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

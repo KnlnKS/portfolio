@@ -1,6 +1,7 @@
 {
   "name": "Butter Payments",
-  "description": "Helping the world’s greatest subscription companies recover millions of dollars in revenue lost to failed payments.",
+  "description": "Helping the world’s greatest subscription companies recover millions of dollars in revenue lost to failed payments. Butter leverages patent-pending ML models to analyze dozens of variables and deeply understand the real-time state for any given payment, which then allows us to optimize for authorization rate The result? 5% of top-line ARR growth. Clients include Fabletics, The Athletic, Dialpad, Dr. Squatch, Athena Club, Savage X Fenty, Found, Wyze Labs, airSlate, Tonal, JustFab, Hairstory, Eucalyptus, UrbanSitter, Simple, Bloom, Perlego, MuseScore, KitUp, Speechify and more.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

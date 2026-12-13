@@ -2,6 +2,7 @@
   "name": "Lux Foods",
   "status": "active",
   "description": "Crops engineered for premium fruit, grown without sunlight.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

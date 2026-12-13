@@ -1,7 +1,8 @@
 {
   "name": "InspectMind AI",
   "status": "active",
-  "description": "AI that catches costly errors in construction plans before they're…",
+  "description": "AI plan check for construction drawings, specs, and codes. Catch coordination issues before permit or the field. Free check on up to 10 drawing pages.",
+  "describedBy": "inspectmind.ai",
   "investors": [
     "y-combinator"
   ],

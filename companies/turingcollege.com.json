@@ -2,6 +2,7 @@
   "name": "Turing College",
   "status": "active",
   "description": "AI-driven online tech school for busy professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

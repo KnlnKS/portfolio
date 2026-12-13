@@ -2,6 +2,7 @@
   "name": "OneSignal",
   "status": "active",
   "description": "Engage customers through personalized omni-channel messaging",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

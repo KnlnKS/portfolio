@@ -2,6 +2,7 @@
   "name": "Epinoma",
   "status": "active",
   "description": "We engineer proteins that control the operating system of biology.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

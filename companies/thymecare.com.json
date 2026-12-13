@@ -2,6 +2,7 @@
   "name": "Thyme Care",
   "status": "active",
   "description": "Value-based care navigation and management for cancer patients",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

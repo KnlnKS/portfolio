@@ -2,6 +2,7 @@
   "name": "Hippocratic AI",
   "status": "active",
   "description": "Safety-focused LLM for healthcare “super staffing”",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "general-catalyst",

@@ -1,7 +1,8 @@
 {
   "name": "Maybern",
   "status": "active",
-  "description": "Maybern is a fintech company that focuses on transforming fund operations for private capital markets.",
+  "description": "Maybern is modernizing private market fund management as the performance book of record for fund CFOs.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

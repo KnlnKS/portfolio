@@ -2,6 +2,7 @@
   "name": "atopile",
   "status": "active",
   "description": "We make tools to design electronics circuit boards with code",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

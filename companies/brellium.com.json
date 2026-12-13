@@ -1,6 +1,7 @@
 {
   "name": "Brellium",
   "description": "Brellium automates chart review with AI so clinical teams can ensure every patient visit meets their payor and clinical quality standards.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "first-round"

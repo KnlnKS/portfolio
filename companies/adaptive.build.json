@@ -1,7 +1,8 @@
 {
   "name": "Adaptive",
   "status": "active",
-  "description": "Adaptive is an automated financial management platform for the construction industry.",
+  "description": "AI agents handle job costing, AP, billing, and WIP for construction companies. Works with QuickBooks, Foundation, and Sage. No ERP migration needed.",
+  "describedBy": "adaptive.build",
   "investors": [
     "a16z"
   ],

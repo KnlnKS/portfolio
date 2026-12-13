@@ -1,7 +1,8 @@
 {
   "name": "Disclo",
   "status": "active",
-  "description": "Disclo is a HIPAA compliant platform enabling employers to collect, verify, and manage employee health disclosures and accommodation requests.",
+  "description": "Powering end-to-end accommodations management and AI-assisted medical certifications for FMLA, ADA, and state leave requests.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "general-catalyst",
     "y-combinator",

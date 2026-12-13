@@ -1,7 +1,8 @@
 {
   "name": "Tigris Data",
   "status": "acquired",
-  "description": "Tigris develops a globally distributed cloud object storage platform designed for software development, artificial intelligence, and machine learning workloads.",
+  "description": "Tigris is S3-compatible object storage for any cloud. Put your data in one place, run your compute anywhere, and pay nothing to move it out.",
+  "describedBy": "tigrisdata.com",
   "investors": [
     "a16z",
     "general-catalyst",

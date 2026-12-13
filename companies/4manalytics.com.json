@@ -1,7 +1,8 @@
 {
   "name": "4M Analytics",
   "status": "active",
-  "description": "4M ANALYTICS is a subsurface-infrastructure geo-data company.",
+  "description": "4M ANALYTICS is a subsurface-infrastructure geo-data company",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

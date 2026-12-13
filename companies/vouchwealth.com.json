@@ -2,6 +2,7 @@
   "name": "Vouch",
   "status": "active",
   "description": "Personal wealth manager for 100M+ Indian professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

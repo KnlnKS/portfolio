@@ -2,6 +2,7 @@
   "name": "Corgi",
   "status": "active",
   "description": "Corgi is building an AI financial infrastructure company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

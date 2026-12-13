@@ -2,6 +2,7 @@
   "name": "Hone",
   "status": "active",
   "description": "Hone develops and operates a platform for live online leadership and management training.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

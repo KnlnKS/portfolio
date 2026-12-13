@@ -2,6 +2,7 @@
   "name": "Stark Bank",
   "status": "active",
   "description": "Challenger bank for enterprises",
+  "describedBy": "y-combinator",
   "investors": [
     "ribbit-capital",
     "y-combinator"

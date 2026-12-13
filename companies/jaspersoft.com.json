@@ -1,7 +1,8 @@
 {
   "name": "Jaspersoft",
   "status": "acquired",
-  "description": "Acquired by TIBCO (2014)",
+  "description": "Enterprise reporting platform for delivering pixel perfect reports. Build custom reports and dashboards in minutes.",
+  "describedBy": "jaspersoft.com",
   "investors": [
     "sapphire-ventures"
   ]

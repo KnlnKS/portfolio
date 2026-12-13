@@ -1,6 +1,7 @@
 {
   "name": "Soba Studios",
-  "description": "Soba is an online multiplayer open world and gaming platform with no-code game-making tools.",
+  "description": "Soba is an online multiplayer open world and gaming platform with no-code game-making tools. We believe in a world where making games and building experiences is available for everyone, on every platform, not only to professionals using complex tools on PCs; and where the economics are fair and support creators. Soba is founded by successful repeat entrepreneurs and funded by top VCs.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

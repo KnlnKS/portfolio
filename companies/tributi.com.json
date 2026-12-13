@@ -2,6 +2,7 @@
   "name": "Tributi",
   "status": "active",
   "description": "Tax filing automation for individuals in Latam.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Meeno",
-  "description": "Meeno’s mission is to help people master the skill of social connection. Its mobile app harnesses AI to enhance all relationships: from friends to romance, from family to work.",
+  "description": "Warm up for real conversations on a 3-minute call with an AI voice, then get a score out of 100 with notes on four skills. For adults 18 and over.",
+  "describedBy": "meeno.com",
   "investors": [
     "sequoia"
   ],

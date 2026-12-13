@@ -1,7 +1,8 @@
 {
   "name": "Bromium",
   "status": "acquired",
-  "description": "A new desktop virtualization solution that runs on existing devices by creating micro-VMs; every time the user initiates a new transaction, they create a thin in-memory clone of a VM state; everything is isolated in its…",
+  "description": "HP Wolf Security delivers unique endpoint security and protection to your organization and devices from cyberattacks no matter where, when or how you work.",
+  "describedBy": "bromium.com",
   "investors": [
     "a16z",
     "lightspeed"

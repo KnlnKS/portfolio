@@ -2,6 +2,7 @@
   "name": "Deep Rooted",
   "status": "active",
   "description": "Demand-backed supply chain for perishables",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

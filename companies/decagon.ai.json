@@ -1,7 +1,8 @@
 {
   "name": "Decagon",
   "status": "active",
-  "description": "Automating customer support with AI agents that resolve issues accurately and transparently.",
+  "description": "The conversational AI platform to build, optimize, and scale AI agents.",
+  "describedBy": "index-ventures",
   "investors": [
     "a16z",
     "ribbit-capital",

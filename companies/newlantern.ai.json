@@ -2,6 +2,7 @@
   "name": "New Lantern",
   "status": "active",
   "description": "New Lantern accelerates radiology with cloud- and AI-powered medical image analysis.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "bessemer"

@@ -2,6 +2,7 @@
   "name": "OpenPipe",
   "status": "acquired",
   "description": "Turn expensive prompts into cheap fine-tuned models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

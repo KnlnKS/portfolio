@@ -2,6 +2,7 @@
   "name": "Toucan",
   "status": "active",
   "description": "Carbon credit market infrastructure for tokenized offsets",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

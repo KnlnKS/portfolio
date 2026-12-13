@@ -1,6 +1,7 @@
 {
   "name": "OpenFin",
   "description": "Powering financial desktops with the same app distribution, security and interoperability capabilities as iOS and Android.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

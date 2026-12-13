@@ -1,6 +1,7 @@
 {
   "name": "MULTI·ON",
-  "description": "MultiOn is a technology and design group developing AI agents that complete tasks online from start to finish. These agents use websites and services to perform various tasks based on simple inputs.",
+  "description": "AGI, Inc. builds AGI-0, a small action model, and an agent that sees the screen and acts across any app on Android. No APIs or integrations, private by design.",
+  "describedBy": "multion.ai",
   "investors": [
     "general-catalyst"
   ],

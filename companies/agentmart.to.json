@@ -1,7 +1,8 @@
 {
   "name": "Agentmart",
   "status": "active",
-  "description": "AI agent marketplace",
+  "description": "Use ready-made AI agents, built by experts. Start with 5,000 free credits.",
+  "describedBy": "agentmart.to",
   "investors": [
     "y-combinator"
   ],

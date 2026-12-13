@@ -2,6 +2,7 @@
   "name": "Arva AI",
   "status": "active",
   "description": "AI for critical banking operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

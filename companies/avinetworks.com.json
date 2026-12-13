@@ -1,7 +1,8 @@
 {
   "name": "AVI Networks",
   "status": "acquired",
-  "description": "Avi Networks delivers Multi-Cloud Application Services including a Software Load Balancer, Intelligent Web Application Firewall (iWAF) and Universal Service Mesh.",
+  "description": "AVI Networks offers a software solution that maximizes application delivery of enterprise and cloud-based applications.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "lightspeed",
     "menlo-ventures",

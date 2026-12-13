@@ -1,7 +1,8 @@
 {
   "name": "Restream",
   "status": "active",
-  "description": "Restream is a multi-streaming solution that allows producers to analyze and interact with their viewers across platforms. Using the platform, users can stream live video to any live stream service.",
+  "description": "Leading multiplatform live streaming service.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "insight-partners",
     "sapphire-ventures"

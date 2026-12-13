@@ -2,6 +2,7 @@
   "name": "Vori",
   "status": "active",
   "description": "Vori is a modern operating system for supermarkets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "south-park-commons",

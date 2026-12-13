@@ -2,6 +2,7 @@
   "name": "Nullstone",
   "status": "active",
   "description": "An easier way to deploy and manage cloud apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

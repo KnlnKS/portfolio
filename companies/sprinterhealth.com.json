@@ -2,6 +2,7 @@
   "name": "Sprinter Health",
   "status": "active",
   "description": "National home-based care provider and operating system",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "general-catalyst",

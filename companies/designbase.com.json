@@ -2,6 +2,7 @@
   "name": "Designbase",
   "status": "active",
   "description": "Design and build great interfaces",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

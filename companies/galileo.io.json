@@ -1,6 +1,7 @@
 {
   "name": "Galileo",
-  "description": "Galileo pairs technology with thoughtful clinical design to make the highest quality healthcare affordable to everyone.",
+  "description": "Galileo Health provides users with 24/7 mobile access to medical care and expertise.",
+  "describedBy": "redpoint",
   "investors": [
     "lux-capital",
     "obvious-ventures",

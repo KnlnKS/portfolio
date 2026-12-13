@@ -2,6 +2,7 @@
   "name": "sieve",
   "status": "active",
   "description": "AI + human review to solve data cleaning - accessible via API or Excel",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

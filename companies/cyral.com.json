@@ -1,6 +1,7 @@
 {
   "name": "Cyral",
   "description": "Cyral is the first cloud-native Security as Code solution to protect the modern data layer.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

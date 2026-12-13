@@ -1,7 +1,8 @@
 {
   "name": "Clutch",
   "status": "active",
-  "description": "Clutch is an innovative Universal Non-Human Identity Security Platform, built for the enterprise.",
+  "description": "Secure every Non-Human Identity, AI agent, and secret with Clutch. Gain visibility, governance, and zero trust enforcement across your entire environment.",
+  "describedBy": "clutch.security",
   "investors": [
     "lightspeed"
   ],

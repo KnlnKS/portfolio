@@ -1,7 +1,8 @@
 {
   "name": "Augment",
   "status": "active",
-  "description": "Augment Inc. emerged from stealth in 2024 to bring AI coding assistance innovations to developers and software teams.",
+  "description": "Your engineers have agents. Your organization doesn't. Cosmos is the platform that closes the gap.",
+  "describedBy": "augmentcode.com",
   "investors": [
     "lightspeed",
     "index-ventures"

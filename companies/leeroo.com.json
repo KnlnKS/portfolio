@@ -2,6 +2,7 @@
   "name": "Leeroo",
   "status": "active",
   "description": "AI Building AI For Enterprise",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

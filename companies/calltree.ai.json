@@ -2,6 +2,7 @@
   "name": "Calltree",
   "status": "active",
   "description": "Enterprise-grade AI support reps for call centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

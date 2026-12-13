@@ -2,6 +2,7 @@
   "name": "simsim",
   "status": "acquired",
   "description": "Social commerce app",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

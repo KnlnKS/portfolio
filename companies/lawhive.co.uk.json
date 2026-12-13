@@ -1,6 +1,7 @@
 {
   "name": "Lawhive",
-  "description": "Lawhive is an AI-native consumer law firm transforming how legal services are delivered.",
+  "description": "Lawhive provides local UK solicitors for half the cost of a law firm. Connect with licensed solicitors online. Use any computer or smartphone.",
+  "describedBy": "lawhive.co.uk",
   "investors": [
     "gv"
   ],

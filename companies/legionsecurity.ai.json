@@ -1,7 +1,8 @@
 {
   "name": "Legion Security",
   "status": "active",
-  "description": "Autonomous SOC",
+  "description": "Legion presents an AI SOC companion browser extension that enables scalable automation using in-house knowledge.",
+  "describedBy": "accel",
   "investors": [
     "coatue",
     "accel"

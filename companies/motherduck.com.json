@@ -1,7 +1,8 @@
 {
   "name": "Motherduck",
   "status": "active",
-  "description": "Data Infrastructure and Analytics for data big and small. Serverless Data Analytics with DuckDB.",
+  "description": "MotherDuck is a builder of a serverless, easy to use data analytics platform based on open source database DuckDB.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "battery-ventures",

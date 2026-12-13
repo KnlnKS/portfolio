@@ -2,6 +2,7 @@
   "name": "General Proximity",
   "status": "active",
   "description": "The next generation of induced-proximity medicines.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "felicis"

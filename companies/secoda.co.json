@@ -1,7 +1,8 @@
 {
   "name": "Secoda",
   "status": "acquired",
-  "description": "Secoda is the AI layer for your Analytics",
+  "description": "AI-powered data catalog that helps teams find and understand their company's data.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "craft-ventures"

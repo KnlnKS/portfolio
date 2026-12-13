@@ -2,6 +2,7 @@
   "name": "TalkBin",
   "status": "acquired",
   "description": "Consumer to business messaging.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

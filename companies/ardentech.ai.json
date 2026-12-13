@@ -2,6 +2,7 @@
   "name": "Arden",
   "status": "active",
   "description": "AI operating system for factories",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

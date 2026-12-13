@@ -2,6 +2,7 @@
   "name": "Soraban",
   "status": "active",
   "description": "AI tax workflow platform for accounting firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

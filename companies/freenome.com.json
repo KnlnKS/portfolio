@@ -2,6 +2,7 @@
   "name": "Freenome",
   "status": "public",
   "description": "AI-powered multiomic liquid biopsies for early cancer detection",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "gv"

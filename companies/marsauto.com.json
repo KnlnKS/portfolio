@@ -2,6 +2,7 @@
   "name": "Mars Auto",
   "status": "active",
   "description": "Autonomous trucks to fully automate long-haul freight shipping",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

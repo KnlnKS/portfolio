@@ -2,6 +2,7 @@
   "name": "Fuse",
   "status": "active",
   "description": "AI-powered workflow automation for US healthcare providers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

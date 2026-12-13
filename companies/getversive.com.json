@@ -1,7 +1,8 @@
 {
   "name": "Versive",
   "status": "active",
-  "description": "AI-first user research platform",
+  "description": "AI interviews, surveys, usability tests, and synthetic users, all in one platform.",
+  "describedBy": "getversive.com",
   "investors": [
     "y-combinator"
   ],

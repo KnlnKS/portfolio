@@ -2,6 +2,7 @@
   "name": "Rindler",
   "status": "active",
   "description": "Scaling up coding agents shouldn't mean losing track of them.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

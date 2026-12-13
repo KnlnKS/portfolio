@@ -1,6 +1,7 @@
 {
   "name": "Harmonic",
   "description": "Startup database and discovery engine to find, analyze, and track private companies.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Shield AI",
   "status": "active",
-  "description": "Shield AI's mission is to protect service members and innocent civilians with artificially intelligent systems.",
+  "description": "Shield is a defense-tech company building the world's best AI pilots and next-generation aircraft.",
+  "describedBy": "shield.ai",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Ivella",
   "status": "inactive",
   "description": "Banking and savings products designed for couples",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

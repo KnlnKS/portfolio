@@ -1,7 +1,8 @@
 {
   "name": "Toka",
   "status": "active",
-  "description": "Toka is a cyber capacity-building company that helps design, build, and manage a tailored ecosystem of cyber capabilities and software products for governmental, law enforcement, and security agencies.",
+  "description": "Toka empowers trusted governments with breakthrough intelligence and defense technologies, strengthening national security, resilience and impact.",
+  "describedBy": "tokagroup.com",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Trim",
   "status": "active",
   "description": "A foundation model for physics.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

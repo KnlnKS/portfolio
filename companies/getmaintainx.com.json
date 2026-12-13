@@ -2,6 +2,7 @@
   "name": "MaintainX",
   "status": "acquired",
   "description": "MaintainX is a work order and procedure digitization platform designed to empower frontline workers with mobile-first digitized workflow.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "bain-capital-ventures"

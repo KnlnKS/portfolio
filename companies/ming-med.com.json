@@ -1,6 +1,7 @@
 {
   "name": "MingMed",
-  "description": "Guangzhou Yinming Biomedical Technology Co., Ltd. is a platform-based enterprise guided by First-in-Class pharmaceutical innovation.",
+  "description": "Guangzhou Yinming Biomedical Technology Co., Ltd. is a platform-based enterprise guided by First-in-Class pharmaceutical innovation. Yinming Bio has a research and development team composed of many top scientists and experts and a scientific committee composed of scientists with global influence.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

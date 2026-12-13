@@ -2,6 +2,7 @@
   "name": "Eden Care",
   "status": "active",
   "description": "Claims infrastructure for African health insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

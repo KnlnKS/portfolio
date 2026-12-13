@@ -1,6 +1,7 @@
 {
   "name": "p0",
-  "description": "p0 leverages AI to help software teams surface critical security issues in software before their code is deployed to production.",
+  "description": "p0 leverages AI to help software teams surface critical security issues in software before their code is deployed to production. Through connecting with Git code repositories, p0 can identify a variety of software issues, using Generative AI to go further in identifying bugs than other tools can.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

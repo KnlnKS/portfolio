@@ -2,6 +2,7 @@
   "name": "Minefold",
   "status": "inactive",
   "description": "Simple multiplayer game servers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

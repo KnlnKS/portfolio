@@ -2,6 +2,7 @@
   "name": "Raphe mPhibr",
   "status": "active",
   "description": "Raphe mPhibr is an aviation and aerospace component manufacturer that designs and manufactures comprehensive solutions.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

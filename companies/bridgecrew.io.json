@@ -1,6 +1,8 @@
 {
   "name": "Bridgecrew",
   "status": "acquired",
+  "description": "Bridgecrew develops and delivers security as code, so anyone, anywhere can deploy the defenses needed to protect their cloud infrastructure. Bridgecrew's goal is to make cloud security simpler and more accessible.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

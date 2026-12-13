@@ -1,6 +1,7 @@
 {
   "name": "Crogl",
-  "description": "Crogl is a fully autonomous and completely private AI SOC analyst, working on security alerts and threat hunts using the tools your analysts use. No coding, playbooks, or schema normalization required.",
+  "description": "Crogl deploys autonomous AI agents that investigate every alert, hunt every advisory, and document every action: using your tools, your data, your environment.",
+  "describedBy": "crogl.com",
   "investors": [
     "menlo-ventures"
   ],

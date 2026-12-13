@@ -2,6 +2,7 @@
   "name": "Levo",
   "status": "inactive",
   "description": "Treasury management platform for SMBs to optimize idle cash in Latam",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

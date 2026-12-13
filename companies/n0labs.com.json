@@ -2,6 +2,7 @@
   "name": "Null Labs",
   "status": "active",
   "description": "End-to-end Simulation for Defense Autonomy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

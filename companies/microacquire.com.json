@@ -2,6 +2,7 @@
   "name": "Acquire.com (fka MicroAcquire)",
   "status": "active",
   "description": "MicroAcquire is a platform that connects startup buyers and sellers anonymously.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

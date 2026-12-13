@@ -2,6 +2,7 @@
   "name": "Oklo",
   "status": "public",
   "description": "Emission free, always on power from advanced fission power plants.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

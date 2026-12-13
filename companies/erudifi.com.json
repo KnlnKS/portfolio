@@ -2,6 +2,7 @@
   "name": "ErudiFi",
   "status": "active",
   "description": "Digital financial services for students in Southeast Asia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

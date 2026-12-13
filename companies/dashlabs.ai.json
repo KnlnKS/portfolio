@@ -2,6 +2,7 @@
   "name": "Dashlabs.ai",
   "status": "active",
   "description": "Software for medical laboratories and clinics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

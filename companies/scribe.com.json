@@ -1,7 +1,8 @@
 {
   "name": "Scribe",
   "status": "active",
-  "description": "Scribe is a Workflow AI platform that captures how work gets done, creates step-by-step documentation, and identifies the biggest opportunities to improve across your organization.",
+  "description": "Scribe instantly captures how your business actually works, giving your teams & AI agents the context they need to do their best work.",
+  "describedBy": "amplify-partners",
   "investors": [
     "redpoint",
     "amplify-partners"

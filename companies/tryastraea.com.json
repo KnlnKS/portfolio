@@ -2,6 +2,7 @@
   "name": "Astraea",
   "status": "active",
   "description": "AI Operating System for Clinical Development",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

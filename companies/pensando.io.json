@@ -1,7 +1,8 @@
 {
   "name": "Pensando",
   "status": "acquired",
-  "description": "Pensando has developed a pioneering secure, programmable, edge-accelerated platform to address the requirements of next-generation cloud infrastructure.",
+  "description": "Pensando has developed a pioneering secure, programmable, edge-accelerated platform to address the requirements of next-generation cloud infrastructure. Built around a custom, fully-programmable processor optimized to execute a software stack delivering cloud, compute, networking, storage and security services along with central policy management, Pensando delivers substantial improvements in productivity, performance and scale when compared to current architectures.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "gv"

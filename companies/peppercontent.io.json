@@ -1,7 +1,8 @@
 {
   "name": "Pepper Content",
   "status": "active",
-  "description": "Pepper Content is an AI-driven platform for marketing departments at enterprises to drive high ROI on content marketing initiatives.",
+  "description": "Pepper Content is the one-stop platform that handles everything from content ideation to delivery.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer"

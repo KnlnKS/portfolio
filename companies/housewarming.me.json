@@ -1,7 +1,8 @@
 {
   "name": "Housewarming",
   "status": "inactive",
-  "description": "Share casual moments with the people you care about",
+  "description": "Algorithm-free social media for real moments with close friends",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

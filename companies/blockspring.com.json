@@ -1,7 +1,8 @@
 {
   "name": "Blockspring",
   "status": "acquired",
-  "description": "Blockspring connects the tools you use everyday to web services.",
+  "description": "Automate data collection for spreadsheets and productivity tools.",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

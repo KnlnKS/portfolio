@@ -1,7 +1,8 @@
 {
   "name": "Kaizen",
   "status": "active",
-  "description": "Automate anything on the web.",
+  "description": "Kaizen automates healthcare revenue cycle work end to end: intake, eligibility, prior authorization, enrollment and claims.",
+  "describedBy": "kaizenautomation.com",
   "investors": [
     "y-combinator"
   ],

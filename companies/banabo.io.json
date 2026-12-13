@@ -1,7 +1,8 @@
 {
   "name": "Banabo",
   "status": "active",
-  "description": "ML Marketing Infrastructure",
+  "description": "Run content programs. See what's actually working.",
+  "describedBy": "banabo.io",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Maven",
   "status": "active",
   "description": "Payments for Conversational Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

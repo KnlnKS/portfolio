@@ -2,6 +2,7 @@
   "name": "Reservoir",
   "status": "active",
   "description": "Token trading infrastructure across all chains",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Crew",
   "status": "acquired",
   "description": "The leading digital workplace for frontline teams.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

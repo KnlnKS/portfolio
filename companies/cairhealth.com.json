@@ -1,7 +1,8 @@
 {
   "name": "Cair Health",
   "status": "active",
-  "description": "AI Agents for Healthcare RCM",
+  "description": "Use AI to process claims lightning fast — our agents specialize in claims submission, denials follow-up, coding, payer phone calls, and more!",
+  "describedBy": "cairhealth.com",
   "investors": [
     "y-combinator"
   ],

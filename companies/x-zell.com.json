@@ -2,6 +2,7 @@
   "name": "X-Zell",
   "status": "active",
   "description": "Same-day cancer diagnosis from minimally invasive samples",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

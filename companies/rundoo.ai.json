@@ -1,7 +1,8 @@
 {
   "name": "Rundoo",
   "status": "active",
-  "description": "Rundoo provides an AI-first system of record for independent supply stores, supporting the operations of vital small businesses that serve communities across the U.S. and Canada.",
+  "description": "Rundoo is an AI-native ERP and POS built for retail supply stores.",
+  "describedBy": "battery-ventures",
   "investors": [
     "bessemer",
     "battery-ventures"

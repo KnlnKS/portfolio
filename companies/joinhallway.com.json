@@ -1,6 +1,7 @@
 {
   "name": "Hallway",
-  "description": "Avatars are virtual reflections of our true selves, allowing people to choose how they present themselves to the world.",
+  "description": "Hallway browses, clicks, and uses real websites like a person — from the web, HTTP API, MCP, email, or text.",
+  "describedBy": "joinhallway.com",
   "investors": [
     "sequoia"
   ],

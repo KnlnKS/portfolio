@@ -1,7 +1,8 @@
 {
   "name": "Materials Zone",
   "status": "active",
-  "description": "Materials Zone has developed a materials discovery platform that funnels R&D and production data into an interoperable and structured database, enabling users to efficiently collaborate, manage work processes, achieve…",
+  "description": "Accelerate R&D with AI-powered Materials Informatics solutions. Optimize workflows, gain insights, and innovate faster. Learn more today",
+  "describedBy": "materials.zone",
   "investors": [
     "insight-partners"
   ],

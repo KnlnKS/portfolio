@@ -2,6 +2,7 @@
   "name": "Meticulous",
   "status": "active",
   "description": "Automated e2e screenshot testing without writing or maintaining tests",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "coatue"

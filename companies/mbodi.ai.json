@@ -2,6 +2,7 @@
   "name": "Mbodi AI",
   "status": "active",
   "description": "Industrial Robots that Learn and Operate Like Humans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

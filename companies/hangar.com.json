@@ -1,6 +1,7 @@
 {
   "name": "Hangar Technology",
-  "description": "Hangar is building an automated platform for drones to deliver fast, professional aerial data across industry.",
+  "description": "Hangar is building an automated platform for drones to deliver fast, professional aerial data across industry. Using a proprietary autonomous flight engine deeply integrated with the world’s top-selling drones, Hangar allows a worldwide network of pilots to safely and professionally acquire data. This data is processed and analyzed using proprietary and market-leading technology to deliver actionable results to their clients.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

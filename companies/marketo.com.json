@@ -1,6 +1,8 @@
 {
   "name": "Marketo",
   "status": "acquired",
+  "description": "Marketo provides engagement marketing software and solutions designed to help marketers develop long-term relationships with their customers - from acquisition to advocacy. Marketo is built for marketers, by marketers and is setting the innovation agenda for marketing technology.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

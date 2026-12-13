@@ -1,6 +1,7 @@
 {
   "name": "Holloway",
-  "description": "Practical guides, built for the web",
+  "description": "Holloway publishes modern, practical non-fiction and timeless classics online.",
+  "describedBy": "holloway.com",
   "investors": [
     "south-park-commons"
   ],

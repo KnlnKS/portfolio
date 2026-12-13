@@ -2,6 +2,7 @@
   "name": "Armorer Labs",
   "status": "active",
   "description": "AI agent security for regulated industries",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

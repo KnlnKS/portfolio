@@ -2,6 +2,7 @@
   "name": "Trigo",
   "status": "acquired",
   "description": "Rent verification API for landlords and lenders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

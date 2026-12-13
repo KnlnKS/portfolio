@@ -1,7 +1,8 @@
 {
   "name": "Carousel Technologies",
   "status": "active",
-  "description": "AI Assistant for Excel",
+  "description": "Carousel is an AI assistant for Excel that builds spreadsheets & models in minutes, not hours.",
+  "describedBy": "usecarousel.com",
   "investors": [
     "y-combinator"
   ],

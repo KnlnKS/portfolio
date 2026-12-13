@@ -1,7 +1,8 @@
 {
   "name": "Slack",
   "status": "acquired",
-  "description": "Slack is a real-time messaging, archiving and search tool for modern teams.",
+  "description": "Enterprise software platform for business communication",
+  "describedBy": "accel",
   "investors": [
     "a16z",
     "craft-ventures",

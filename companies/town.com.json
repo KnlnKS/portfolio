@@ -1,7 +1,8 @@
 {
   "name": "Town",
   "status": "active",
-  "description": "Town is an AI assistant for getting work done. It connects to the tools its users already work in — Gmail, Google Calendar, Slack, Notion, Drive, Linear, HubSpot, Salesforce, and 30+ others — and executes work…",
+  "description": "Town is a personal AI assistant that manages your inbox, schedules your meetings, and handles the busywork—working quietly in the background for you.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures",

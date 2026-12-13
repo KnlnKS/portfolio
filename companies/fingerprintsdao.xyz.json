@@ -1,7 +1,8 @@
 {
   "name": "FingerprintsDAO",
   "status": "active",
-  "description": "FingerprintsDAO collects art, commissions new works, and supports projects by artists. They collect seminal smart contract-based artworks showcasing of the blockchain for artistic expression.",
+  "description": "Fingerprints: the home of blockchain art.",
+  "describedBy": "fingerprintsdao.xyz",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "OpenBiome",
   "status": "active",
   "description": "A nonprofit stool bank enabling access to fecal transplants.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

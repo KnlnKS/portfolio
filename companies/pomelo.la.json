@@ -1,7 +1,8 @@
 {
   "name": "Pomelo",
   "status": "active",
-  "description": "Pomelo provides a cloud-native financial technology platform that enables businesses to issue, process, and manage payment cards and related services through modular APIs and infrastructure.",
+  "description": "Tecnología para emisión, procesamiento y gestión de tarjetas de crédito, débito y prepago en América Latina.",
+  "describedBy": "pomelo.la",
   "investors": [
     "insight-partners",
     "index-ventures"

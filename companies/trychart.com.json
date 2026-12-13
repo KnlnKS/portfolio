@@ -2,6 +2,7 @@
   "name": "Chart",
   "status": "active",
   "description": "Realtime Access to Verified Tax Records",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

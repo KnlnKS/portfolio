@@ -2,6 +2,7 @@
   "name": "Strawberry",
   "status": "active",
   "description": "Strawberry is an agentic browser with built-in, personalized AI companions.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

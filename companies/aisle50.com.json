@@ -2,6 +2,7 @@
   "name": "Aisle50",
   "status": "acquired",
   "description": "Grocery deals.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

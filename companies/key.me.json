@@ -1,7 +1,8 @@
 {
   "name": "KeyMe Locksmiths",
   "status": "active",
-  "description": "KeyMe Locksmiths is a leading provider of local locksmith services and key copy kiosks across 50 states and the District of Columbia.",
+  "description": "Get fast, reliable locksmith services and smart key duplication nationwide with 24/7 support and convenient kiosk locations. Find a kiosk or get help now.",
+  "describedBy": "key.me",
   "investors": [
     "battery-ventures"
   ],

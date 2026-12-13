@@ -1,7 +1,8 @@
 {
   "name": "Rubbrband",
   "status": "active",
-  "description": "A new kind of creative company.",
+  "description": "Rubbrband is a creative company based in San Francisco. We make commercials in new ways, for modern audiences.",
+  "describedBy": "rubbrband.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Axiometrix Solutions",
   "status": "active",
-  "description": "Axiometrix Solutions is an R&D company that provides advanced research, production, and manufacturing tests for various industries.",
+  "description": "Axiometrix is a measurement-focused business group comprised of Audio Precision, GRAS Sound & Vibration and imc Test & Measurement.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

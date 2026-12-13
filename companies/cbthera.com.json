@@ -2,6 +2,7 @@
   "name": "CB Therapeutics",
   "status": "active",
   "description": "Fermentation-derived natural products to solve health problems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

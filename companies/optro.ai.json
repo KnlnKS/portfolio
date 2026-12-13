@@ -1,6 +1,8 @@
 {
   "name": "Optro",
   "status": "acquired",
+  "description": "Optro is the GRC Intelligence Platform - a trusted system of record powering an intelligent system of action that transforms risk into opportunity.",
+  "describedBy": "optro.ai",
   "investors": [
     "battery-ventures"
   ]

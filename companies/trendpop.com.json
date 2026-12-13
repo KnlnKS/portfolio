@@ -2,6 +2,7 @@
   "name": "Trendpop",
   "status": "acquired",
   "description": "Discover trends as they happen",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

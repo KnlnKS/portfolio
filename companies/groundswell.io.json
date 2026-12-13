@@ -1,7 +1,8 @@
 {
   "name": "Groundswell",
   "status": "active",
-  "description": "Distribute funds 99% faster with Groundswell’s all-in-one social impact platform. Manage employee giving, volunteering, grantmaking, and assistance programs effortlessly—while slashing admin time.",
+  "description": "Groundswell is an all-in-one CSR and corporate social impact platform for employee giving, matching, volunteering, grants, and employee assistance programs.",
+  "describedBy": "groundswell.io",
   "investors": [
     "gv",
     "felicis"

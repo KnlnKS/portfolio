@@ -1,7 +1,8 @@
 {
   "name": "Papaya Global",
   "status": "active",
-  "description": "Papaya Global is a SaaS fintech company providing global payroll technology and the only one with an embedded payments platform designed for the workforce needs of global enterprises.",
+  "description": "Papaya is the AI-first operating system for a borderless global workforce.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "insight-partners",
     "bessemer",

@@ -2,6 +2,7 @@
   "name": "Minoan",
   "status": "active",
   "description": "Platform powering native shoppable experiences",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

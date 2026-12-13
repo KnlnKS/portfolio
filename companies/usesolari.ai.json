@@ -2,6 +2,7 @@
   "name": "Solari AI",
   "status": "active",
   "description": "Gives non-technical team members agents that work right out of the box",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

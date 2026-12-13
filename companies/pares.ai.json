@@ -1,7 +1,8 @@
 {
   "name": "PARES AI",
   "status": "active",
-  "description": "AI-native real estate services firm",
+  "description": "The Real Estate Operating System for brokers, investors, and property managers.",
+  "describedBy": "pares.ai",
   "investors": [
     "y-combinator"
   ],

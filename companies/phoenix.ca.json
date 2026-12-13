@@ -1,7 +1,8 @@
 {
   "name": "Phoenix",
   "status": "active",
-  "description": "Canada's digital health clinic for men",
+  "description": "Phoenix connects Canadian men with licensed healthcare providers for ED, hair loss, skincare and weight loss treatment online. Free, discreet delivery.",
+  "describedBy": "phoenix.ca",
   "investors": [
     "y-combinator"
   ],

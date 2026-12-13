@@ -1,7 +1,8 @@
 {
   "name": "Ruckus Networks",
   "status": "public",
-  "description": "Ruckus Networks builds award-winning routing and switching products to deliver information quickly and reliably. It is a pioneer in the wireless infrastructure market for high bandwidth applications and services.",
+  "description": "Ruckus Networks builds award-winning routing and switching products to deliver information quickly and reliably. It is a pioneer in the wireless infrastructure market for high bandwidth applications and services. Ruckus Networks is now part of CommScope.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Captify",
   "description": "Building captions for real life, delivered through smart glasses",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "GC AI",
   "status": "active",
+  "description": "AI that gets legal, draft, review, and analyze legal documents in seconds. Purpose-built for in-house legal teams.",
+  "describedBy": "gc.ai",
   "investors": [
     "scale-venture-partners"
   ],

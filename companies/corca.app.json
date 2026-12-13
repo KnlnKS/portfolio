@@ -1,5 +1,7 @@
 {
   "name": "Corca Research",
+  "description": "Corca is an intuitive and flexible tool for working with math",
+  "describedBy": "corca.app",
   "investors": [
     "nventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Grow Therapy",
-  "description": "Grow is the mental health platform for personal and professional growth, built to enable progress, connecting clients, providers, and businesses through clinical expertise, always-on tools, and deep insights.",
+  "description": "Online therapy that takes your insurance so you can get the mental health care you need without the added stress. Easy to schedule. In-person available.",
+  "describedBy": "growtherapy.com",
   "investors": [
     "sequoia",
     "menlo-ventures"

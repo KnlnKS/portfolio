@@ -2,6 +2,7 @@
   "name": "Tipjoy",
   "status": "inactive",
   "description": "social micropayments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

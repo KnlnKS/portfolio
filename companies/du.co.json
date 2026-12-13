@@ -1,5 +1,7 @@
 {
   "name": "Duco",
+  "description": "Duco provides self-service data engineering in the cloud. We empower users to normalize, validate and reconcile any type of data on demand. New clients are live in 24 hours, with results in 7 days and tangible business value in 30 days. Our customers include international banks, brokers, exchanges, asset managers, hedge funds, administrators, service providers and corporates. Headquartered in London, with offices in New York and Luxembourg, Duco serves clients throughout Europe, North America, Africa, Asia, and Australasia.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

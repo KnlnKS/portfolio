@@ -1,6 +1,7 @@
 {
   "name": "Lazarus Energy Systems",
-  "description": "Lazarus Energy Systems, The energy infrastructure powering the modern economy runs on machines designed in the 1800s, built by manufacturers who stopped innovating decades ago. Lazarus Energy Systems is changing that.",
+  "description": "Lazarus Energy is developing a 5 MW power module with our novel sCO₂ power block under the hood.",
+  "describedBy": "lazarus.energy",
   "investors": [
     "8vc"
   ],

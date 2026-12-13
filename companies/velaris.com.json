@@ -1,7 +1,8 @@
 {
   "name": "Velaris",
   "status": "active",
-  "description": "Velaris is a Netherlands-based global laboratory automation and analytical instrumentation group providing scientific equipment, sample preparation technologies, chromatography systems, elemental analyzers, robotics,…",
+  "description": "Velaris is a portfolio of complementary laboratory instrumentation and sample preparation technologies serving a wide range of applications including environmental testing, food, flavors & fragrances, industrial and energy.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

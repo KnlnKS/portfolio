@@ -1,7 +1,8 @@
 {
   "name": "Sail Research",
   "status": "active",
-  "description": "Sail builds the most efficient inference service in the world, designed for AI agents that run autonomously over hours and days. This efficiency comes from full-stack engineering, from silicon to APIs.",
+  "description": "Infrastructure for abundant intelligence",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "sequoia",
     "kleiner-perkins",

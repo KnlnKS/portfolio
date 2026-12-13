@@ -2,6 +2,7 @@
   "name": "Civitai",
   "status": "active",
   "description": "Civitai is a social platform for sharing, creating and generating with fine-tuned AI image models.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Epic!",
   "status": "acquired",
-  "description": "Epic! is the leading digital library for kids 12 and under, where they can explore their interests and learn with instant, unlimited access to 40,000 high-quality ebooks, audiobooks, learning videos, and quizzes.",
+  "description": "Epic is a digital media brand for kids, nurturing a love of reading and learning in children everywhere.",
+  "describedBy": "battery-ventures",
   "investors": [
     "menlo-ventures",
     "battery-ventures"

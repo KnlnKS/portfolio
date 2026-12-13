@@ -1,6 +1,7 @@
 {
   "name": "Timber Technologies",
-  "description": "Timber Technologies manufactures engineered wood products for post-frame builders, such as glulam beams and columns.",
+  "description": "Timber Technologies manufactures engineered wood products for post-frame builders, such as glulam beams and columns. Their products include treated and untreated columns for sidewalls and end walls in post-frame buildings, glue-laminated headers and beams, and architectural grade beams for high-end commercial structures. They produce Titan timbers, which are used for the construction of pole barns and similar freestanding structures.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

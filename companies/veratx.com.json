@@ -1,7 +1,8 @@
 {
   "name": "Vera Therapeutics",
   "status": "public",
-  "description": "Vera Therapeutics, Inc. is a commercial-stage biotechnology company focused on developing treatments for serious immunological diseases to improve patients’ lives.",
+  "description": "Vera Therapeutics is pursuing truth in science to transform medicine in autoimmune diseases, starting with the kidney. Explore our science, patient focus, and career opportunities.",
+  "describedBy": "veratx.com",
   "investors": [
     "gv",
     "kleiner-perkins"

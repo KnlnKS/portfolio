@@ -1,7 +1,8 @@
 {
   "name": "Lua Global Inc",
   "status": "active",
-  "description": "The mid-market agent platform",
+  "description": "Describe the work. Lua builds a team of AI agents that does it, checks it and asks you before anything important goes out. Free to start.",
+  "describedBy": "heylua.ai",
   "investors": [
     "y-combinator"
   ],

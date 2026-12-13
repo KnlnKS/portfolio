@@ -2,6 +2,7 @@
   "name": "inBuild",
   "status": "active",
   "description": "Workflow Automation for Construction Finance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

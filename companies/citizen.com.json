@@ -1,6 +1,7 @@
 {
   "name": "Citizen",
-  "description": "Citizen is a personal safety app and mobile protection service.",
+  "description": "Citizen is on a mission to build safer communities through transparency.",
+  "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "lux-capital",

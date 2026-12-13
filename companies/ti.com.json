@@ -1,6 +1,7 @@
 {
   "name": "Texas Instruments",
-  "description": "We are a global semiconductor company that designs, manufactures and sells analog and embedded processing chips for markets such as industrial, automotive, personal electronics, enterprise systems and communications…",
+  "description": "Texas Instruments helps engineers and innovators build smarter, safer, and more efficient systems with semiconductor products across automotive, industrial,",
+  "describedBy": "ti.com",
   "investors": [
     "lightspeed"
   ],

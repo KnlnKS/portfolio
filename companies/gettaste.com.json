@@ -2,6 +2,7 @@
   "name": "Taste",
   "status": "inactive",
   "description": "Online marketplace for dinners shipped from great restaurants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

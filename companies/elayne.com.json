@@ -2,6 +2,7 @@
   "name": "Elayne",
   "status": "active",
   "description": "Estate settlement, from verified discovery to distribution",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

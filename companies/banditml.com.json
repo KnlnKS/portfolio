@@ -2,6 +2,7 @@
   "name": "Bandit ML",
   "status": "acquired",
   "description": "Bandit ML builds machine learning tools for e-commerce companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

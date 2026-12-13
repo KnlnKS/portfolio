@@ -1,6 +1,7 @@
 {
   "name": "Veo Robotics",
   "description": "Veo Robotics makes standard industrial robots responsive to humans so they can work safely side-by-side.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

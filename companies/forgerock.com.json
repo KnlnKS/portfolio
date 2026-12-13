@@ -2,6 +2,7 @@
   "name": "ForgeRock",
   "status": "acquired",
   "description": "Digital identity management",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

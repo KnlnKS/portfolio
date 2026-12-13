@@ -2,6 +2,7 @@
   "name": "Basedash",
   "status": "active",
   "description": "The AI-native business intelligence platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

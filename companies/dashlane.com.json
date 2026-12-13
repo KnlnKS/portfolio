@@ -1,7 +1,8 @@
 {
   "name": "Dashlane",
   "status": "active",
-  "description": "Dashlane secures users’ digital identity across a wide range of platforms and devices.",
+  "description": "Dashlane is a consumer password management application and secure digital wallet.",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "bessemer",

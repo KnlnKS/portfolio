@@ -2,6 +2,7 @@
   "name": "Teclada",
   "status": "active",
   "description": "Remote Shell Access in the Browser",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

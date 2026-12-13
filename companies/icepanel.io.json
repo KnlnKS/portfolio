@@ -2,6 +2,7 @@
   "name": "IcePanel",
   "status": "active",
   "description": "Design and explain complex software architecture.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

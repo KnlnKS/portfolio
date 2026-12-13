@@ -2,6 +2,7 @@
   "name": "Kakehashi",
   "status": "active",
   "description": "Connecting Japanese medical care to the future.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

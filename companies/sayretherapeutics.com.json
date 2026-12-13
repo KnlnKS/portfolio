@@ -2,6 +2,7 @@
   "name": "Sayre Therapeutics",
   "status": "active",
   "description": "End-to-end oncology & immunology solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

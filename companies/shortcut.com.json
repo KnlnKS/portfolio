@@ -1,7 +1,8 @@
 {
   "name": "Shortcut",
   "status": "active",
-  "description": "Shortcut builds the best project management tools for modern software teams.",
+  "description": "The collaborative home for modern software teams.",
+  "describedBy": "greylock",
   "investors": [
     "battery-ventures",
     "greylock"

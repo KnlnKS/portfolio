@@ -2,6 +2,7 @@
   "name": "Craze",
   "status": "active",
   "description": "The AI video platform where creatives make something people watch",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

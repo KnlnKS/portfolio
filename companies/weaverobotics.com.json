@@ -1,7 +1,8 @@
 {
   "name": "Weave Robotics",
   "status": "active",
-  "description": "Practical and delightful home robots",
+  "description": "Weave builds practical and delightful home robots. Isaac 0, our stationary laundry folding robot is shipping today.",
+  "describedBy": "weaverobotics.com",
   "investors": [
     "y-combinator"
   ],

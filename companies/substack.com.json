@@ -1,7 +1,8 @@
 {
   "name": "Substack",
   "status": "active",
-  "description": "Substack is a subscription network based on writing, podcasting, community, and other forms of culture-making.",
+  "description": "Substack is the app for independent voices: a free newsletter, video, and podcast hosting platform with paid subscriptions built in.",
+  "describedBy": "substack.com",
   "investors": [
     "a16z",
     "general-catalyst",

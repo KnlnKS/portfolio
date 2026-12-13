@@ -2,6 +2,7 @@
   "name": "Hipcamp",
   "status": "active",
   "description": "Hipcamp unlocks access to private land for camping and outdoor recreation. It is a mission-driven marketplace where people can list, discover, and book campsites and accommodations on private and public land.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "bond"

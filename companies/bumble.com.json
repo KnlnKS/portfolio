@@ -1,7 +1,8 @@
 {
   "name": "Bumble",
   "status": "public",
-  "description": "Bumble is the first app to bring dating, friend-finding, and career-building into a single social networking platform. Bumble went public in February 2021 (NASDAQ: BMBL).",
+  "description": "App for dating, friend-finding, and career building",
+  "describedBy": "accel",
   "investors": [
     "bessemer",
     "accel"

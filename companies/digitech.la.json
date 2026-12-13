@@ -2,6 +2,7 @@
   "name": "digi",
   "status": "active",
   "description": "Enabling banks have a fintech-style loan origination process",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

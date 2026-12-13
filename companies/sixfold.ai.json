@@ -1,7 +1,8 @@
 {
   "name": "Sixfold AI",
   "status": "active",
-  "description": "Sixfold is the underwriting AI for insurers - built to handle submissions at scale so underwriters can focus on building more profitable portfolios.",
+  "description": "AI underwriting solution for P&C and life & health insurers. Automate underwriting decisions, risk assessment, and submission review with autonomous AI agents.",
+  "describedBy": "sixfold.ai",
   "investors": [
     "bessemer",
     "salesforce-ventures",

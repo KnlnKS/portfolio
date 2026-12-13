@@ -1,6 +1,7 @@
 {
   "name": "Unreal Labs",
   "description": "Unreal Labs is an AI agent infrastructure company building an open-source coding agent along with the harness, cloud runtime and inference layers it runs on.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

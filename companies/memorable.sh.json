@@ -2,6 +2,7 @@
   "name": "Memorable",
   "status": "active",
   "description": "reducing agent reasoning into a graph search problem",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

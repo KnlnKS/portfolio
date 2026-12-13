@@ -1,7 +1,8 @@
 {
   "name": "Cloaked",
   "status": "active",
-  "description": "Cloaked offers People-First, everyday privacy solutions. We enable people to generate virtual identities to protect their personal privacy.",
+  "description": "Cloaked is a consumer-first privacy company that enables individuals to safely share personal data by creating unlimited, unique identities in real time.",
+  "describedBy": "lux-capital",
   "investors": [
     "khosla-ventures",
     "general-catalyst",

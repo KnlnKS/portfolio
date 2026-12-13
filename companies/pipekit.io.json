@@ -2,6 +2,7 @@
   "name": "Pipekit",
   "status": "active",
   "description": "Pipekit scales data & AI pipelines for enterprises",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

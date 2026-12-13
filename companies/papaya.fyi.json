@@ -2,6 +2,7 @@
   "name": "Papaya",
   "status": "active",
   "description": "Continuously improve the quality of your AI agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

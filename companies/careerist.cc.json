@@ -2,6 +2,7 @@
   "name": "Careerist",
   "status": "active",
   "description": "Learning platform for job seekers with job applications automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Mini Exhibitions",
   "status": "inactive",
   "description": "Virtual events for remote teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

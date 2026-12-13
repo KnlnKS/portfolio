@@ -1,7 +1,8 @@
 {
   "name": "LAUNCH",
   "status": "active",
-  "description": "LAUNCH Nordic brings together industry leaders and innovators to identify and scale sustainable innovations in materials.",
+  "description": "LAUNCH Nordic brings together industry leaders and innovators to identify and scale sustainable innovations in materials. LAUNCH Nordic was created in collaboration with LAUNCH, a strategic partnership between NIKE, NASA, the U.S. Agency for International Development (USAID), and the U.S. Department of State. The core partners of LAUNCH Nordic are Nordic-based companies IKEA, Novozymes, and Kvadrat, as well as the Global Green Growth Forum, the Danish EPA, the Fund for Green Business Development, the city of Copenhagen, and Vinnova.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

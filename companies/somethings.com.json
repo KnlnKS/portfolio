@@ -1,7 +1,8 @@
 {
   "name": "SOMETHINGS",
   "status": "active",
-  "description": "Somethings provides a digital peer mentorship platform that connects teenagers and young adults with Certified Peer Specialists for social and emotional support.",
+  "description": "Somethings connects teens with a Certified Peer Specialist Mentor who provide a safe, trustworthy space to feel their best and combat loneliness.",
+  "describedBy": "somethings.com",
   "investors": [
     "general-catalyst"
   ],

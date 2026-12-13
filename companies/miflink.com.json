@@ -2,6 +2,7 @@
   "name": "Flink",
   "status": "acquired",
   "description": "Digital neobank and brokerage for Latin America",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

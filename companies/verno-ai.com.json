@@ -2,6 +2,7 @@
   "name": "Verno",
   "status": "active",
   "description": "AI that executes engineering for chip fabs, energy, and power plants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

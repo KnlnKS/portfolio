@@ -2,6 +2,7 @@
   "name": "Central Blue",
   "status": "active",
   "description": "The power grid for space: we build power-beaming satellites.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

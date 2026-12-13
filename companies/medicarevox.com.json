@@ -2,6 +2,7 @@
   "name": "Medicare Vox (fka Fair Square)",
   "status": "active",
   "description": "Building an AI Health Insurance Agent.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

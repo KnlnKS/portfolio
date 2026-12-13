@@ -2,6 +2,7 @@
   "name": "Diapers.com",
   "status": "acquired",
   "description": "eCommerce store for all things baby",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

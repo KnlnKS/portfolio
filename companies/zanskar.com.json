@@ -1,7 +1,8 @@
 {
   "name": "Zanskar",
   "status": "active",
-  "description": "Zanskar is a tech-enabled geothermal exploration and development company using industry-leading research, large-scale data collection, and AI to unlock geothermal’s full potential.",
+  "description": "AI platform to accelerate the discovery and development of geothermal energy resources",
+  "describedBy": "union-square-ventures",
   "investors": [
     "obvious-ventures",
     "union-square-ventures"

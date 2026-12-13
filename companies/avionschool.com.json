@@ -2,6 +2,7 @@
   "name": "Avion School",
   "status": "inactive",
   "description": "We teach Filipinos to become remote software engineers globally.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

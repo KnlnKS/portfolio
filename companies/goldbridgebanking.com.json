@@ -1,7 +1,8 @@
 {
   "name": "Goldbridge",
   "status": "active",
-  "description": "Ramp for Real Estate",
+  "description": "Goldbridge - The Spend Intelligence Platform for Real Estate",
+  "describedBy": "goldbridgebanking.com",
   "investors": [
     "y-combinator"
   ],

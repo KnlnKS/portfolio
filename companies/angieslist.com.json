@@ -1,6 +1,8 @@
 {
   "name": "Angie’s List",
   "status": "public",
+  "description": "Angie’s List is where thousands of consumers share their ratings and reviews on local service providers in more than 330 different categories.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

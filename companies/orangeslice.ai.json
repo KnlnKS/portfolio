@@ -1,7 +1,8 @@
 {
   "name": "Orange Slice",
   "status": "active",
-  "description": "Agentic sales enrichment spreadsheet",
+  "description": "GTM infrastructure for you and your agents. Find the right companies and people, enrich them with sourced data, and reach them. Pay only for what we find.",
+  "describedBy": "orangeslice.ai",
   "investors": [
     "y-combinator"
   ],

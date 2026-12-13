@@ -1,6 +1,7 @@
 {
   "name": "Owner",
   "description": "Owner.com offers the all-in-one solution for restaurants to manage their online presence.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -2,6 +2,7 @@
   "name": "bitdrift",
   "status": "active",
   "description": "bitdrift is a mobile-first, next-generation observability platform.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

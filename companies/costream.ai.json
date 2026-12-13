@@ -2,6 +2,7 @@
   "name": "Costream",
   "status": "active",
   "description": "Indexing human dialogue through digital products",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

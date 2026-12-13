@@ -1,7 +1,8 @@
 {
   "name": "Valon",
   "status": "active",
-  "description": "Valon Mortgage is a Fannie Mae and Freddie Mac approved, tech-enabled residential mortgage servicer.",
+  "description": "The AI-native operating system for mortgage servicing. Building a better foundation for the American Dream.",
+  "describedBy": "valon.ai",
   "investors": [
     "a16z",
     "ribbit-capital"

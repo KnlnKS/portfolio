@@ -1,7 +1,8 @@
 {
   "name": "PowerUs",
   "status": "active",
-  "description": "PowerUs is a digital career platform for technically skilled blue-collar workers to empower them in their careers and help them find better jobs.",
+  "description": "LinkedIn for skilled blue-collar workers",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

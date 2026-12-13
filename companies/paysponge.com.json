@@ -2,6 +2,7 @@
   "name": "Sponge",
   "status": "active",
   "description": "Financial infrastructure for the agent economy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

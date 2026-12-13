@@ -1,7 +1,8 @@
 {
   "name": "Viraj Aero",
   "status": "active",
-  "description": "Gas turbines for data-centers",
+  "description": "Viraj Aero develops aircraft engines and closed-loop steam-injection technology to improve efficiency and reduce emissions in aviation and power generation.",
+  "describedBy": "viraj-aero.com",
   "investors": [
     "y-combinator"
   ],

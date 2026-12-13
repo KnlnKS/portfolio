@@ -2,6 +2,7 @@
   "name": "Space Runners",
   "status": "active",
   "description": "Metaverse fashion brand",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

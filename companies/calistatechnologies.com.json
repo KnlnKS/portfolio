@@ -1,7 +1,8 @@
 {
   "name": "Calista Technologies",
   "status": "acquired",
-  "description": "Calista software improves the user experience of 3-D and multimedia delivery for Microsoft multimedia applications, virtualized desktop deployments, and server-hosted virtualized desktops or applications using Windows…",
+  "description": "Calista software improves the user experience of 3-D and multimedia delivery for Microsoft multimedia applications, virtualized desktop deployments, and server-hosted virtualized desktops or applications using Windows Server Terminal Services. It was acquired by Microsoft in 2008.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

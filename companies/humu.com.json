@@ -2,6 +2,7 @@
   "name": "Humu",
   "status": "active",
   "description": "Behavioral change software that combines science and machine learning to help people grow",
+  "describedBy": "ivp",
   "investors": [
     "index-ventures",
     "ivp"

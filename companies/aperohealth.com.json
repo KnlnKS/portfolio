@@ -1,7 +1,8 @@
 {
   "name": "Apero Health",
   "status": "active",
-  "description": "Modern medical billing",
+  "description": "The operating system for medical practices",
+  "describedBy": "south-park-commons",
   "investors": [
     "y-combinator",
     "south-park-commons"

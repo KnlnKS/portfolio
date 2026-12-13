@@ -2,6 +2,7 @@
   "name": "Membo",
   "status": "inactive",
   "description": "Groceries fresher than a farmer’s market, delivered to you (EU)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

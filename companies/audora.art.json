@@ -1,7 +1,8 @@
 {
   "name": "Audora",
   "status": "active",
-  "description": "eBooks with AI for anime & fanfic",
+  "description": "Audiobooks performed by a cast designed for each book. Listen free for the first 30 minutes.",
+  "describedBy": "audora.art",
   "investors": [
     "y-combinator"
   ],

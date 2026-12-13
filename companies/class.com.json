@@ -1,7 +1,8 @@
 {
   "name": "Class",
   "status": "active",
-  "description": "Class provides Class for Zoom, which integrates the Class software on the Zoom Meetings platform to help teachers take attendance, hand out assignments, give a quiz or test, grade work, proctor exams, or talk one-on-one…",
+  "description": "Class provides Class for Zoom, which integrates the Class software on the Zoom Meetings platform to help teachers take attendance, hand out assignments, give a quiz or test, grade work, proctor exams, or talk one-on-one with a student.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

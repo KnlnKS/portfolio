@@ -2,6 +2,7 @@
   "name": "Spur",
   "status": "active",
   "description": "Spur is the validation infrastructure enterprises use to ship at the…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

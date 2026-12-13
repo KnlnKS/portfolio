@@ -1,7 +1,8 @@
 {
   "name": "Adyen",
   "status": "public",
-  "description": "Financial technology platform",
+  "description": "End-to-end global payments platform that integrates gateway, risk management, processing, acquiring, and settlement of payments",
+  "describedBy": "iconiq",
   "investors": [
     "index-ventures",
     "felicis",

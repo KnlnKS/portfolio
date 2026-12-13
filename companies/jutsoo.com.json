@@ -2,6 +2,7 @@
   "name": "Jutsoo",
   "status": "active",
   "description": "All your corporate bank accounts connected under one platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

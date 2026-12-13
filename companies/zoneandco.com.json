@@ -1,7 +1,8 @@
 {
   "name": "Zone & Company",
   "status": "active",
-  "description": "Zone & Company provides NETSUITE ERP/CRM sales, implementation, administration, and customization services throughout the United States.",
+  "description": "Eliminate financial friction with the Zone. Native to NetSuite and flexible by design, our modular solutions help you scale without painful integrations.",
+  "describedBy": "zoneandco.com",
   "investors": [
     "insight-partners"
   ],

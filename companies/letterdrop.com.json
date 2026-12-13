@@ -2,6 +2,7 @@
   "name": "Letterdrop",
   "status": "active",
   "description": "Get into the competitive deals you can't see",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

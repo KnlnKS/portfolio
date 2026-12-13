@@ -1,7 +1,8 @@
 {
   "name": "Gremlin",
   "status": "active",
-  "description": "Gremlin empowers engineering organizations to harden system reliability by proactively testing resilience at scale.",
+  "description": "Gremlin is the leading Chaos Engineering platform helping companies improve resilience and reduce downtime",
+  "describedBy": "amplify-partners",
   "investors": [
     "index-ventures",
     "redpoint",

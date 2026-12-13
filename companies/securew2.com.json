@@ -1,7 +1,8 @@
 {
   "name": "SecureW2",
   "status": "active",
-  "description": "SecureW2 is the leader in cloud-native PKI and RADIUS passwordless authentication, securing human, machine, and AI identities with continuous trust.",
+  "description": "SecureW2 provides next-generation passwordless network security for enterprises, education, healthcare, service providers and small businesses around the globe.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

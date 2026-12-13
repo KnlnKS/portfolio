@@ -2,6 +2,7 @@
   "name": "Pylon",
   "status": "active",
   "description": "Infrastructure management software for water & electricity companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

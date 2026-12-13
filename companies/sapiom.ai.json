@@ -2,6 +2,7 @@
   "name": "Sapiom",
   "status": "active",
   "description": "Enterprise financial automation platform for autonomous AI agents",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

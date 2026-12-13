@@ -1,6 +1,8 @@
 {
   "name": "Fonoa",
   "status": "active",
+  "description": "Automating taxes for the internet economy",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "coatue"

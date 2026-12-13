@@ -1,6 +1,8 @@
 {
   "name": "Meld",
   "status": "active",
+  "description": "Meld offers a comprehensive fintech platform, providing seamless integration of financial services to empower your business. Driving access to stablecoins and digital assets globally.",
+  "describedBy": "meld.io",
   "investors": [
     "coatue"
   ],

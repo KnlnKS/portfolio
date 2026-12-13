@@ -1,11 +1,10 @@
 {
   "name": "Hearsay",
-  "status": "active",
-  "description": "The Hearsay Client Engagement Platform empowers over 200,000 advisors and agents to authentically and intelligently grow business relationships by proactively guiding and capturing the last mile of digital…",
+  "description": "The Hearsay Client Engagement Platform empowers over 200,000 advisors and agents to authentically and intelligently grow business relationships by proactively guiding and capturing the last mile of digital communications.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "why": "Yext agreed to buy Hearsay Systems in June 2024 and completed it on 1 August 2024, and the domain now forwards to yext.com."

@@ -2,6 +2,7 @@
   "name": "Noyo",
   "status": "active",
   "description": "The first operating system for employee benefits, transforming how enrollment data is managed, exchanged, and used across the entire ecosystem.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

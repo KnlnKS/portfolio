@@ -1,6 +1,7 @@
 {
   "name": "Wine Access",
   "description": "Access to the world's most extraordinary wines, direct from the source.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

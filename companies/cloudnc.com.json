@@ -1,6 +1,7 @@
 {
   "name": "CloudNC",
-  "description": "CloudNC develops advanced software that enables factories to autonomously manufacture precision parts.",
+  "description": "CAM Assist integrates with your CAM software to generate machining strategies and toolpaths using AI. Estimate cycle times and program parts faster.",
+  "describedBy": "cloudnc.com",
   "investors": [
     "atomico"
   ],

@@ -2,6 +2,7 @@
   "name": "traceroot",
   "status": "active",
   "description": "The open-source platform that continuously improves your ai agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

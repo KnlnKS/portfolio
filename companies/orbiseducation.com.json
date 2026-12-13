@@ -2,6 +2,7 @@
   "name": "Orbis Education",
   "status": "acquired",
   "description": "Orbis Education creates, markets, and manages collaborative nursing education solutions that alleviate nursing shortages for hospitals and healthcare systems.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

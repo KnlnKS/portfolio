@@ -2,6 +2,7 @@
   "name": "Pashi",
   "status": "inactive",
   "description": "Pashi builds software to operate and optimize production lines.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

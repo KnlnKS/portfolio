@@ -1,7 +1,8 @@
 {
   "name": "SoundCloud",
   "status": "active",
-  "description": "The leading audio platform connecting users to the world’s largest community of music and audio creators",
+  "description": "SoundCloud an online platform for sharing audio.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "ivp",
     "union-square-ventures"

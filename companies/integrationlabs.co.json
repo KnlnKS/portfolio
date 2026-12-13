@@ -2,6 +2,7 @@
   "name": "Integration Labs",
   "status": "inactive",
   "description": "The Unified API for Business Financial Data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "NanoCorp",
   "status": "active",
   "description": "Autonomous Companies Run by AI Working While You Sleep.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

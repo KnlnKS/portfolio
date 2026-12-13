@@ -2,6 +2,7 @@
   "name": "Kinro",
   "status": "active",
   "description": "Autonomous insurance brokerage for small businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

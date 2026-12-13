@@ -1,6 +1,7 @@
 {
   "name": "Carrick Therapeutics",
-  "description": "Carrick Therapeutics is pioneering a portfolio of unique, first in class, cancer treatments that target driver mechanisms of the most aggressive forms of cancer, and which will be tailored to an individual patient’s…",
+  "description": "Carrick Therapeutics is pioneering a portfolio of unique, first in class, cancer treatments that target driver mechanisms of the most aggressive forms of cancer, and which will be tailored to an individual patient’s tumour. Targeting the molecular pathways that drive the most aggressive and resistant forms of cancer will transform the way that cancer is treated and have a major impact on the lives of cancer patients. By linking a network of clinicians and scientists in internationally leading research institutes and hospitals, Carrick will streamline the introduction of these ground-breaking cancer therapies into the clinic, thus serving cancer patients around the world.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

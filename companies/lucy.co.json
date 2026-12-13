@@ -1,7 +1,8 @@
 {
   "name": "Lucy Goods, Inc",
   "status": "active",
-  "description": "Lucy’s mission is to reduce tobacco-related harm to zero. We provide…",
+  "description": "Lucy makes nicotine gum and tobacco-free nicotine pouches in 2mg to 12mg strengths, in flavors like Mint, Mango and Espresso. For adults 21 and over.",
+  "describedBy": "lucy.co",
   "investors": [
     "y-combinator"
   ],

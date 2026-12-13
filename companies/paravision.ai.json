@@ -1,6 +1,7 @@
 {
   "name": "Paravision",
-  "description": "Paravision is a core Identity AI technology provider delivering top-tier accuracy, fairness, and performance.",
+  "description": "Paravision is a core Identity AI technology provider delivering top-tier accuracy, fairness, and performance. Its AI products, including face recognition, liveness detection, deepfake detection, and age estimation, power identity workflows for enterprises and government agencies. Paravision consistently ranks among the top global performers in industry benchmarks, including NIST’s Face Recognition Technology Evaluations and DHS Biometric Tests. Its technology enables identity, access, and fraud prevention systems at a global scale. Trusted by leaders across travel, payments, digital identity, hospitality, security, and health identity sectors, the company combines benchmark-leading performance with ethically built, modular AI infrastructure for high-accuracy identity verification and authentication.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "felicis"

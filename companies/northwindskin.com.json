@@ -2,6 +2,7 @@
   "name": "Northwind",
   "status": "inactive",
   "description": "Tele-dermatology for chronic skin conditions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

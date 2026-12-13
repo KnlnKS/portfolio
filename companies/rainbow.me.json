@@ -2,6 +2,7 @@
   "name": "Rainbow",
   "status": "active",
   "description": "Open-source, design centric software for interacting with blockchains",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

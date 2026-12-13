@@ -2,6 +2,7 @@
   "name": "Watto AI",
   "status": "acquired",
   "description": "AI-powered McKinsey-quality reports in seconds",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

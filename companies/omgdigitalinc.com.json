@@ -2,6 +2,7 @@
   "name": "OMG Digital",
   "status": "active",
   "description": "Content discovery platform for Africa",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

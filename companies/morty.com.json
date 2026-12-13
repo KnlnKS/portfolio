@@ -1,6 +1,7 @@
 {
   "name": "Morty",
-  "description": "Morty is an online mortgage marketplace. Their platform instantly matches the rates and products available in the market, enabling home buyers to get access to the vast array of lenders and products to choose from and…",
+  "description": "Morty is an online mortgage marketplace. Their platform instantly matches the rates and products available in the market, enabling home buyers to get access to the vast array of lenders and products to choose from and save money in payments and closing costs.",
+  "describedBy": "thrive-capital",
   "investors": [
     "thrive-capital"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "AppZen",
   "status": "active",
-  "description": "AppZen is the first artificial intelligence solution for business process automation.",
+  "description": "AppZen builds AI Agents for accounts payable and expense management. Purpose-built for finance, trained on $50B+ in enterprise spend, fully auditable.",
+  "describedBy": "appzen.com",
   "investors": [
     "lightspeed",
     "coatue",

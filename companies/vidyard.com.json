@@ -2,6 +2,7 @@
   "name": "Vidyard",
   "status": "active",
   "description": "Vidyard is an online video platform for businesses that increases leads, accelerates pipelines, and delights customers.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "salesforce-ventures",

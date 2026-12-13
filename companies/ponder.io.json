@@ -1,7 +1,8 @@
 {
   "name": "Ponder",
   "status": "acquired",
-  "description": "Ponder provides enterprise-ready tools for rapid, flexible experimentation with data at scale. Ponder empowers data teams to get insights faster with tools they know and love.",
+  "description": "Ponder’s mission is to make data teams more productive. They empower data practitioners to get insights faster with tools they already know and love.",
+  "describedBy": "8vc",
   "investors": [
     "lightspeed",
     "8vc"

@@ -2,6 +2,7 @@
   "name": "Instana",
   "status": "acquired",
   "description": "Automatic performance management for dynamic applications",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

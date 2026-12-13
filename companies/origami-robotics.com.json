@@ -2,6 +2,7 @@
   "name": "Origami Robotics",
   "status": "active",
   "description": "Manipulate Anything Robot",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

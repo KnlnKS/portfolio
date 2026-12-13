@@ -1,7 +1,8 @@
 {
   "name": "Scrimba",
   "status": "active",
-  "description": "We turn people into hireable devs for 1% of the price of code…",
+  "description": "Scrimba is an interactive way to learn to code and become a hireable frontend, fullstack, or AI developer with hands-on courses, projects, and practice.",
+  "describedBy": "scrimba.com",
   "investors": [
     "y-combinator"
   ],

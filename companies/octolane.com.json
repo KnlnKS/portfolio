@@ -1,7 +1,8 @@
 {
   "name": "Octolane AI",
   "status": "active",
-  "description": "Revenue Superintelligence",
+  "description": "Octolane is the self-driving AI CRM for teams and agents. It finds deals, updates your pipeline and drafts follow-ups. Supports API and MCP.",
+  "describedBy": "octolane.com",
   "investors": [
     "y-combinator"
   ],

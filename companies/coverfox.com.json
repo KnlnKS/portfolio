@@ -2,6 +2,7 @@
   "name": "Coverfox",
   "status": "active",
   "description": "Online insurance brokering",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

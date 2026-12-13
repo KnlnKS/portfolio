@@ -1,7 +1,8 @@
 {
   "name": "OneShop",
   "status": "inactive",
-  "description": "List on multiple resale marketplaces",
+  "description": "Sell on more sites than you could alone. One simple app with every tool you need to level up. Designed for online sellers, just like you.",
+  "describedBy": "oneshop.com",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "CompUp",
   "status": "active",
   "description": "Building a compensation graph to help companies optimise people spend",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

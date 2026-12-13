@@ -2,6 +2,7 @@
   "name": "PingPong",
   "status": "acquired",
   "description": "Video messaging app for remote teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

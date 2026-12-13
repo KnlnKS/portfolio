@@ -1,6 +1,7 @@
 {
   "name": "Koala Health",
   "description": "Koala is a modern pet healthcare provider with a mail order pharmacy offering for pet medications.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "first-round"

@@ -2,6 +2,7 @@
   "name": "NALA",
   "status": "active",
   "description": "NALA is a cross-border payments platform.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator"

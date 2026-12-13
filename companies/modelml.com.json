@@ -1,7 +1,8 @@
 {
   "name": "Model ML",
   "status": "active",
-  "description": "The AI for Financial Services.",
+  "description": "Model ML is your Finance Agent wherever you are, whenever you need it. Trusted by the world's leading financial institutions.",
+  "describedBy": "modelml.com",
   "investors": [
     "y-combinator"
   ],

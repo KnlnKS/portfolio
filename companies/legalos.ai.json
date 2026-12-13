@@ -1,7 +1,8 @@
 {
   "name": "LegalOS",
   "status": "active",
-  "description": "The AI-Native Immigration Law Firm",
+  "description": "LegalOS pairs immigration attorneys with AI-powered workflows to help founders, engineers and executives get work visas and green cards filed faster.",
+  "describedBy": "legalos.ai",
   "investors": [
     "y-combinator"
   ],

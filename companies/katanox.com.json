@@ -1,6 +1,7 @@
 {
   "name": "katanox",
-  "description": "We are the growth engine of travel, providing financial infrastructure for the hospitality industry.",
+  "description": "We are the growth engine of travel, providing financial infrastructure for the hospitality industry. Accommodation suppliers and buyers can manage payments, reconciliation, direct contracting, and connectivity on one platform. Katanox simplifies and integrates all aspects of hospitality business operations from payouts to distribution to eliminate tech fragmentation and data silos. The result is greater efficiency, higher net profits, improved customer experience, and increased brand value.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

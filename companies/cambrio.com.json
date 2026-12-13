@@ -1,6 +1,8 @@
 {
   "name": "CAMBRIO",
   "status": "acquired",
+  "description": "CAMBRIO designs, develops, and delivers CAD/CAM software with a proven track record of productivity gains. The broad application of their products serve a multitude of manufacturing industries such as automotive, electronic, medical, white goods and aerospace.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

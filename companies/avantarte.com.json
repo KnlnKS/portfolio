@@ -2,6 +2,7 @@
   "name": "Avant Arte",
   "status": "active",
   "description": "Avant Arte is a digital platform for collectors, artists, and gallerists to connect.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

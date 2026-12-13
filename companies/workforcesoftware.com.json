@@ -1,5 +1,7 @@
 {
   "name": "WorkForce Software",
+  "description": "A cloud-based workforce management software with capabilities to manage time, attendance, scheduling, absence and employee communications globally.",
+  "describedBy": "workforcesoftware.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Etleap",
   "status": "active",
   "description": "Etleap is an ETL solution for creating perfect data pipelines.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

@@ -1,7 +1,8 @@
 {
   "name": "Lightberry",
   "status": "active",
-  "description": "Robots with soul",
+  "description": "Meet Lumi, the world's most interactive robot.",
+  "describedBy": "lightberry.com",
   "investors": [
     "y-combinator"
   ],

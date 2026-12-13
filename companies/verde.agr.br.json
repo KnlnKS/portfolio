@@ -2,6 +2,7 @@
   "name": "Verde",
   "status": "inactive",
   "description": "Digital lending platform for Brazilian farmers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

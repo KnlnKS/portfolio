@@ -1,5 +1,7 @@
 {
   "name": "HelloFresh",
+  "description": "HelloFresh Meal Kits | One free item per box with active subscription. Free meals applied as discount on first box, new subscribers only, varies by plan.",
+  "describedBy": "hellofresh.com",
   "investors": [
     "insight-partners"
   ],

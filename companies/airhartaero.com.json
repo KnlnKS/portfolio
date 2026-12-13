@@ -2,6 +2,7 @@
   "name": "Airhart Aeronautics",
   "status": "active",
   "description": "Airplanes anyone can fly",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

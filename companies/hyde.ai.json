@@ -1,7 +1,8 @@
 {
   "name": "Hyde",
   "status": "active",
-  "description": "Hyde is the integrated post-training and inference platform. We partner with enterprises to package deep institutional knowledge into owned specialist AI that executes like their best operators.",
+  "description": "Partnering with enterprises to turn their data and expertise into reasoning engines.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "bain-capital-ventures"

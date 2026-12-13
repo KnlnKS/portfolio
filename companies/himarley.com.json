@@ -1,6 +1,7 @@
 {
   "name": "Hi Marley",
-  "description": "AI enabled texting solution that provides seamless communication between insurance providers and carriers",
+  "description": "The trusted communication platform for P&C insurance.",
+  "describedBy": "himarley.com",
   "investors": [
     "bain-capital-ventures"
   ],

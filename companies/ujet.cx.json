@@ -1,7 +1,8 @@
 {
   "name": "UJET",
   "status": "active",
-  "description": "UJET is the Experience Center: a cloud-native platform that replaces the fragmented contact center stack.",
+  "description": "Empowering support organizations with automated contact center processes.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "gv",
     "kleiner-perkins",

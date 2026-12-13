@@ -2,6 +2,7 @@
   "name": "LeanMarket",
   "status": "inactive",
   "description": "Mobile advertising",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

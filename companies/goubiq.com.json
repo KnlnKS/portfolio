@@ -2,6 +2,7 @@
   "name": "Ubiq",
   "status": "inactive",
   "description": "Screen-sharing for enterprise conference rooms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

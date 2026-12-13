@@ -1,7 +1,8 @@
 {
   "name": "Torus",
   "status": "active",
-  "description": "Superintelligence for Infrastructure",
+  "description": "Torus drafts complete engineering packages with EPC and AEC teams: drawings and calculations, 9.7x faster per engineer hour, approved by your engineers.",
+  "describedBy": "usetorus.com",
   "investors": [
     "y-combinator"
   ],

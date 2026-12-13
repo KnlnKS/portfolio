@@ -2,6 +2,7 @@
   "name": "Alara",
   "status": "active",
   "description": "Procurement Platform for Dental Offices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

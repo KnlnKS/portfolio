@@ -1,7 +1,8 @@
 {
   "name": "Hawkeye 360",
   "status": "active",
-  "description": "HawkEye 360 is a commercial company capable of detecting, geolocating, and characterizing various RF signals using its satellite constellation in low Earth orbit.",
+  "description": "HawkEye 360 is a Radio Frequency (RF) data analytics company. We operate a first-of-its-kind commercial satellite constellation to identify, process and geolocate a broad set of RF signals.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

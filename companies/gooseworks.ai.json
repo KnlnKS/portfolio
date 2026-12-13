@@ -1,7 +1,8 @@
 {
   "name": "Gooseworks",
   "status": "active",
-  "description": "Self-Improving Marketing Harness",
+  "description": "Goose reads your ads, store and email, finds what to fix and where you can sell more, and does the work.",
+  "describedBy": "gooseworks.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Nessie",
   "status": "active",
   "description": "Shared context across ChatGPT, Claude, Codex, Cursor and more",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

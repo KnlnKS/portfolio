@@ -2,6 +2,7 @@
   "name": "Cashboard",
   "status": "active",
   "description": "Inventing the solo CFO.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Blue Origin",
   "status": "active",
   "description": "Aviation and Aerospace Component Manufacturer",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

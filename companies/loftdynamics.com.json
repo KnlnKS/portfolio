@@ -1,6 +1,7 @@
 {
   "name": "Loft Dynamics",
   "description": "Maker of compact, full-motion VR flight simulators used to train pilots.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

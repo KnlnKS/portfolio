@@ -1,7 +1,8 @@
 {
   "name": "Agora",
   "status": "active",
-  "description": "This is Agora, the real-estate investment management software company, not a conventional real estate brokerage.",
+  "description": "Agora offers a platform that enhances the efficiency of real estate investment management for partners, syndicators, and firms.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

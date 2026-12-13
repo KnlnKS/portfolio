@@ -1,6 +1,8 @@
 {
   "name": "Industrial Safety Technologies (IST)",
   "status": "acquired",
+  "description": "Industrial Safety Technologies (IST) is a platform made up of a group of companies strongly committed to developing the newest innovations in industrial safety solutions.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

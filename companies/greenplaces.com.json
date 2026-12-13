@@ -2,6 +2,7 @@
   "name": "GreenPlaces",
   "status": "active",
   "description": "Software platform providing full visibility into carbon emissions",
+  "describedBy": "felicis",
   "investors": [
     "felicis",
     "redpoint"

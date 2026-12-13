@@ -1,6 +1,7 @@
 {
   "name": "Monolith AI",
-  "description": "Monolith AI is a software company that uses machine learning and data science to help engineers improve the product development process.",
+  "description": "Use Monolith AI software to build self-learning models to predict design performance, test less, learn more, and develop better quality products faster.",
+  "describedBy": "monolithai.com",
   "investors": [
     "insight-partners"
   ],

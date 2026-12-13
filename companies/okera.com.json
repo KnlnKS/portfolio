@@ -2,6 +2,7 @@
   "name": "Okera",
   "status": "acquired",
   "description": "Okera enables the management of data access and governance at scale for today’s modern heterogeneous data environments. Okera was acquired by Databricks in May 2023.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

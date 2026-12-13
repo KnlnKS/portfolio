@@ -1,5 +1,7 @@
 {
   "name": "Loctax",
+  "description": "Loctax is the first collaborative tax governance platform for global in-house tax teams",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

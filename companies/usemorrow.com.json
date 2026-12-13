@@ -1,6 +1,7 @@
 {
   "name": "Morrow",
   "description": "Morrow is a financial services firm that provides financial advice and consulting to individuals and businesses.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

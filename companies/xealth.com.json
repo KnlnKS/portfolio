@@ -1,6 +1,7 @@
 {
   "name": "Xealth",
-  "description": "Xealth is the ultimate orchestration layer for digital health, connecting the EHR, digital tools, patient data, and care teams into one coordinated ecosystem.",
+  "description": "Connect your digital health vendors so doctors can order, deliver and monitor care from a single digital health integration platform.",
+  "describedBy": "xealth.com",
   "investors": [
     "threshold-ventures"
   ],

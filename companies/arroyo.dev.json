@@ -2,6 +2,7 @@
   "name": "Arroyo",
   "status": "acquired",
   "description": "Cloud-native stream processing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

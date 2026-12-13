@@ -2,6 +2,7 @@
   "name": "Zensors",
   "status": "active",
   "description": "AI to understand and automates the physical world",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

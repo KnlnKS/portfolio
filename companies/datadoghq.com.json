@@ -1,7 +1,8 @@
 {
   "name": "Datadog",
   "status": "public",
-  "description": "Essential monitoring and security platform for cloud applications",
+  "description": "Datadog is the monitoring and security platform for cloud applications.",
+  "describedBy": "amplify-partners",
   "investors": [
     "index-ventures",
     "iconiq",

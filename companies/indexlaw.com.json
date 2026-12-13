@@ -1,7 +1,8 @@
 {
   "name": "Index Law",
   "status": "active",
-  "description": "Your company's AI lawyer",
+  "description": "Index is the full-stack AI research lab behind Mike-1.",
+  "describedBy": "indexlaw.com",
   "investors": [
     "y-combinator"
   ],

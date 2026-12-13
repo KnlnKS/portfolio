@@ -2,6 +2,7 @@
   "name": "Axiom.ai",
   "status": "active",
   "description": "No-code Browser RPA",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

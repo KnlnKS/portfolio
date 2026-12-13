@@ -1,6 +1,7 @@
 {
   "name": "Container xChange",
-  "description": "xChange is a neutral online platform for one-way container moves, enabling users to (a) use 3rd party ocean containers for their freight and (b) supply their containers to others in order to save on empty repo costs.",
+  "description": "xChange is a neutral online platform for one-way container moves, enabling users to (a) use 3rd party ocean containers for their freight and (b) supply their containers to others in order to save on empty repo costs. In doing that, we are not a broker but a fully neutral online platform, putting participants in direct contact with the users and suppliers. We not only add value by opening up a vast network of partners but also by streamlining processes, replacing manual work, and simplifying contractual relations. Key functionalities for users of xChange include: ↣ Global transparency of container needs & requirements ↣ Automated identification of possible transactions ↣ End-to-end online process support ↣ Intuitive graphic interface with search & filters ↣ Online data management and logging ↣ Integrated reporting",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

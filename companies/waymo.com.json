@@ -1,7 +1,8 @@
 {
   "name": "Waymo",
   "status": "active",
-  "description": "Waymo is on a mission to be the world’s most trusted driver. Making it safer, more accessible, and more sustainable to get around — without the need for anyone in the driver’s seat.",
+  "description": "Waymo is an autonomous driving technology company with a mission to make it safe and easy for people and things to get where they’re going.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

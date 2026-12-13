@@ -2,6 +2,7 @@
   "name": "Mandolin",
   "status": "active",
   "description": "The leading AI automation platform for specialty drug access.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Teleport",
   "status": "active",
-  "description": "The Teleport Infrastructure Identity Platform modernizes identity, access, and policy for infrastructure, for both human and non-human identities, improving engineering velocity and resiliency of critical infrastructure…",
+  "description": "Teleport unifies human, machine, and AI identities with strong identity implementation to speed up engineering, improve resiliency, and secure AI in production.",
+  "describedBy": "goteleport.com",
   "investors": [
     "insight-partners",
     "bessemer",

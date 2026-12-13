@@ -1,6 +1,8 @@
 {
   "name": "DataBahn",
   "status": "active",
+  "description": "DataBahn’s agentic data control plane gives security, IT, and AI teams clean telemetry: move it anywhere, detect threats in-stream, search it in place.",
+  "describedBy": "databahn.ai",
   "investors": [
     "insight-partners"
   ],

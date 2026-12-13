@@ -2,6 +2,7 @@
   "name": "Unbound",
   "status": "active",
   "description": "Use AI tools without fear of data leakage",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

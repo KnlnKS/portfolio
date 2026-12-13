@@ -1,7 +1,8 @@
 {
   "name": "Glow",
   "status": "active",
-  "description": "Glow tracks when a women is most likely to get pregnant by analyzing an array of information, and it helps couples manage their pregnancy efforts through daily activities, recommended tips, and personalized information.",
+  "description": "Glow tracks when a women is most likely to get pregnant by analyzing an array of information, and it helps couples manage their pregnancy efforts through daily activities, recommended tips, and personalized information. Glow is available in iTunes App Store.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "8vc"

@@ -2,6 +2,7 @@
   "name": "Padlet",
   "status": "active",
   "description": "Papyrus → Parchment → Paper → Padlet",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

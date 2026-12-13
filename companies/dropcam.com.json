@@ -1,7 +1,8 @@
 {
   "name": "Dropcam",
   "status": "acquired",
-  "description": "Wireless video camera and cloud recording service‍",
+  "description": "Wireless video camera and cloud recording service",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "kleiner-perkins"

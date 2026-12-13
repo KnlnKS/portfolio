@@ -1,7 +1,8 @@
 {
   "name": "Moveworks",
   "status": "acquired",
-  "description": "Moveworks is a cloud-based AI platform, purpose-built for large enterprises, that solves one, big, frustrating problem: Resolving employees' IT support issues.",
+  "description": "AI platform designed to solve employees' support issues, from IT tickets to HR requests to policy questions",
+  "describedBy": "iconiq",
   "investors": [
     "lightspeed",
     "bain-capital-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Magic",
   "status": "active",
-  "description": "Magic is training frontier models to build an AI software engineer that feels like a co-worker. Its goal is to automate AI research and code generation to solve safe AGI.",
+  "description": "Magic is building a true AI colleague for software engineering.",
+  "describedBy": "amplify-partners",
   "investors": [
     "sequoia",
     "amplify-partners"

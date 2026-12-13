@@ -2,6 +2,7 @@
   "name": "Sherloq",
   "status": "active",
   "description": "One place for all your queries, directly on your SQL editor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

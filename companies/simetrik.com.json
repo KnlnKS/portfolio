@@ -2,6 +2,7 @@
   "name": "Simetrik",
   "status": "active",
   "description": "No code enterprise SaaS for financial control automation.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

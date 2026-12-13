@@ -1,6 +1,7 @@
 {
   "name": "Polly",
-  "description": "Polly develops a mortgage capital markets technology platform for lenders and financial institutions. It provides product and pricing engines, loan trading solutions, data analytics, and workflow automation.",
+  "description": "Polly is a software platform transforming mortgage capital markets through workflow automation, optimizing execution, and actionable data analytics.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "khosla-ventures",
     "menlo-ventures",

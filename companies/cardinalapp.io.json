@@ -2,6 +2,7 @@
   "name": "Cardinal",
   "status": "acquired",
   "description": "Your AI product backlog",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Yhat",
   "status": "acquired",
   "description": "End-to-end data science lifecycle management platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Caladh",
   "status": "active",
   "description": "Anti-drone defense for the maritime domain",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

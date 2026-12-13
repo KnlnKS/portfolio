@@ -2,6 +2,7 @@
   "name": "Token Transit",
   "status": "active",
   "description": "Complete fare payment platform for public transportation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

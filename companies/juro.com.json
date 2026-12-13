@@ -2,6 +2,7 @@
   "name": "Juro",
   "status": "active",
   "description": "Juro is a contract collaboration platform, helping businesses agree faster and gain more visibility into contract data.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

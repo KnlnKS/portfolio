@@ -2,6 +2,7 @@
   "name": "Diligent",
   "status": "active",
   "description": "AI agents for fintech risk and compliance operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

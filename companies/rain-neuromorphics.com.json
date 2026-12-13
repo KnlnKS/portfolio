@@ -2,6 +2,7 @@
   "name": "Rain Neuromorphics",
   "status": "acquired",
   "description": "We build artificial intelligence processors inspired by the brain.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

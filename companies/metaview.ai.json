@@ -1,7 +1,8 @@
 {
   "name": "Metaview",
   "status": "active",
-  "description": "Metaview is an AI company focused on recruiting. We build AI agents that help world-class companies hire with radically more speed and precision.",
+  "description": "Use Metaview's AI agents to source candidates, review applications, run screening calls, capture interview notes, and track hiring data in one workspace.",
+  "describedBy": "metaview.ai",
   "investors": [
     "insight-partners",
     "gv"

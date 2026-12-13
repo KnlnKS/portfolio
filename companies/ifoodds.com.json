@@ -1,7 +1,8 @@
 {
   "name": "iFood Decision Sciences",
   "status": "active",
-  "description": "iFoodDS provides connected, real-time traceability, quality, and food safety solutions for suppliers, processors, distributors, grocery retailers, and foodservice operators, making it easier to deliver wholesome, fresh,…",
+  "description": "iFoodDS offers a comprehensive food supply chain platform for safety, traceability and quality management. iFoodDS enables participants across the global food supply chain – growers, packers, shippers, processors, distributors, foodservice and grocery retailers – to optimize the safety, quality and value of their offerings with real-time visibility and the confidence they are supporting industry best practices.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

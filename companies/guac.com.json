@@ -2,6 +2,7 @@
   "name": "Guac",
   "status": "active",
   "description": "AI-powered forecasting & replenishment for grocery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Foreword",
   "status": "inactive",
   "description": "A marketplace for live, online workshops for professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

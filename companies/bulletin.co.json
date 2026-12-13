@@ -2,6 +2,7 @@
   "name": "Bulletin",
   "status": "acquired",
   "description": "Helping retailers discover and shop the best brands on the planet",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

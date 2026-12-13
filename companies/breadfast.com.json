@@ -2,6 +2,7 @@
   "name": "Breadfast",
   "status": "active",
   "description": "Household needs, from bread to everything.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

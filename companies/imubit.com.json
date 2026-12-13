@@ -1,7 +1,8 @@
 {
   "name": "Imubit",
   "status": "active",
-  "description": "Imubit specializes in enhancing profitability at hydrocarbon processing plants through its advanced deep learning process control technology, which optimizes operations while ensuring energy efficiency and…",
+  "description": "Imubit is the leading provider of AI process optimization for refiners and chemical operators. The Imubit Closed-loop Neural Network Platform executes the plants’ money-making operational strategies continuously and consistently. Imubit’s platform interconnects various process units while aligning planning and economics, process engineering, process control and operations around the highest valued opportunities for closed loop optimization.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "zeev-ventures"

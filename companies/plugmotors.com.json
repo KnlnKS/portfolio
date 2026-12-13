@@ -1,6 +1,7 @@
 {
   "name": "Plug",
-  "description": "Plug an online auction platform tailored for the wholesale market of used electric vehicles, incorporating detailed evaluations of battery health, software features, and charging capabilities to ensure transparent…",
+  "description": "Enter your VIN or plate and get a real cash offer in minutes. No fees, free nationwide pickup, and secure payment. 1,500+ EV owners trust Plug.",
+  "describedBy": "plugmotors.com",
   "investors": [
     "lightspeed"
   ],

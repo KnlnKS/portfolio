@@ -1,7 +1,8 @@
 {
   "name": "HABIT Labs",
   "status": "active",
-  "description": "Accelerating world models.",
+  "description": "HABIT builds autonomous research agents that accelerate frontier world models.",
+  "describedBy": "habit.inc",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "MedArrive",
   "status": "active",
-  "description": "Since our founding, MedArrive has been at the forefront of bringing healthcare services into patients' homes through a fully integrated care management platform.",
+  "description": "Streamline care transitions with MedArrive's operational intelligence platform. Reduce length of stay, optimize workflows, and scale care at home.",
+  "describedBy": "medarrive.com",
   "investors": [
     "kleiner-perkins"
   ],

@@ -2,6 +2,7 @@
   "name": "SAMMY Labs",
   "status": "active",
   "description": "Computational Law",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

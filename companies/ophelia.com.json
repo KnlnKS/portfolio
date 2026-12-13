@@ -2,6 +2,7 @@
   "name": "Ophelia",
   "status": "active",
   "description": "Ophelia is reinventing drug rehab by making evidence-based treatment private, affordable, and accessible via telemedicine.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "general-catalyst",

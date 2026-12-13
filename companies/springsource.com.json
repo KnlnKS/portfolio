@@ -2,6 +2,7 @@
   "name": "SpringSource",
   "status": "acquired",
   "description": "Java application framework",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

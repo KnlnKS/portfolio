@@ -2,6 +2,7 @@
   "name": "Ample Computer",
   "status": "active",
   "description": "The one-stop cloud built for agents to deploy ambitious web apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Quantum Formatics",
-  "description": "Quantum Formatics focuses on engineering superconductors that balance performance with manufacturability, mechanical durability, and cost considerations.",
+  "description": "Quantum Formatics focuses on engineering superconductors that balance performance with manufacturability, mechanical durability, and cost considerations. Its technology targets operation at intermediate temperatures to reduce reliance on complex cryogenic systems while maintaining strong magnetic field capabilities. The materials are intended for use in applications such as medical imaging, energy systems, power transmission, and advanced transportation infrastructure.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

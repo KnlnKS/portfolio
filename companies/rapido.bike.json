@@ -2,6 +2,7 @@
   "name": "Rapido",
   "status": "active",
   "description": "Ride hailing platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

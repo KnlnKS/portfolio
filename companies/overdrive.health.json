@@ -2,6 +2,7 @@
   "name": "Overdrive Health",
   "status": "active",
   "description": "AI-Native Medical Billing Services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

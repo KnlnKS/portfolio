@@ -2,6 +2,7 @@
   "name": "CircuitLab",
   "status": "active",
   "description": "Online circuit simulator and electronic schematic editor.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

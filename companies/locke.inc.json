@@ -1,7 +1,8 @@
 {
   "name": "Locke",
   "status": "active",
-  "description": "The First AI Government Affairs Firm.",
+  "description": "Locke is the first AI-native government affairs firm.",
+  "describedBy": "locke.inc",
   "investors": [
     "y-combinator"
   ],

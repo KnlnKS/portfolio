@@ -2,6 +2,7 @@
   "name": "Craftsvilla",
   "status": "active",
   "description": "Craftsvilla is a notable online marketplace for ethnic apparel and products in India.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

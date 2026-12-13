@@ -2,6 +2,7 @@
   "name": "Obento Health",
   "status": "active",
   "description": "CRM Co-Pilot for Medtech Sales",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

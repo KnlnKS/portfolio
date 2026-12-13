@@ -1,7 +1,8 @@
 {
   "name": "Satellite Bio",
   "status": "active",
-  "description": "Satellite Bio is on a quest to create a better way to take on some of humankind’s most elusive diseases.",
+  "description": "Satellite Bio is on a quest to create a better way to take on some of humankind’s most elusive diseases. It’s an audacious journey, and it’s led us to an entirely new category of regenerative medicine: Tissue Therapeutics. Tissue Therapeutics represents a revolutionary approach to using bioengineered tissues to assist organs affected by disease, and it lies at the heart of a future pipeline of cell-based treatments designed to tackle a broad range of severe, life-threatening conditions.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -2,6 +2,7 @@
   "name": "CAPSULE",
   "status": "inactive",
   "description": "Buy anything you find on social media",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

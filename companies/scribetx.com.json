@@ -2,6 +2,7 @@
   "name": "Scribe Therapeutics",
   "status": "public",
   "description": "Portfolio of genetic medicines for cardiometabolic disease using proprietary, engineered gene editing and epigenetic silencing platforms",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "menlo-ventures"

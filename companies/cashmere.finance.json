@@ -2,6 +2,7 @@
   "name": "Cashmere",
   "status": "inactive",
   "description": "Crypto wallet for web3 startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

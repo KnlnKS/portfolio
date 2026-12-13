@@ -2,6 +2,7 @@
   "name": "Pigeon",
   "status": "active",
   "description": "AI-powered document automation: collect, review, extract, and sync.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

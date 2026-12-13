@@ -1,7 +1,8 @@
 {
   "name": "Chariot Defense",
   "status": "active",
-  "description": "Chariot Defense is developing the sophisticated hardware and software framework to address the military's most pressing problem: the distribution, control, and transformation of energy into power on the contemporary…",
+  "description": "Power Infrastructure for the Modern Battlefield.",
+  "describedBy": "chariotdefense.com",
   "investors": [
     "a16z",
     "general-catalyst"

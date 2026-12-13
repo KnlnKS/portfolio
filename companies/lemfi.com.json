@@ -2,6 +2,7 @@
   "name": "LemFi",
   "status": "active",
   "description": "Fair, simple and accessible financial services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

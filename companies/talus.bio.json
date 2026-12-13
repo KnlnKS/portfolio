@@ -2,6 +2,7 @@
   "name": "Talus Bio",
   "status": "active",
   "description": "Discovering drugs that target the DNA regulome",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

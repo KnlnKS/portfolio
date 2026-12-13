@@ -2,6 +2,7 @@
   "name": "Varos",
   "status": "active",
   "description": "AI Business Analysts to gather requirements and optimize processes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

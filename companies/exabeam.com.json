@@ -1,7 +1,8 @@
 {
   "name": "Exabeam",
   "status": "active",
-  "description": "Exabeam provides security intelligence and management solutions to help organizations of any size protect their most valuable information.",
+  "description": "Security analytics technology to help enterprises detect modern cyber threats.",
+  "describedBy": "norwest",
   "investors": [
     "lightspeed",
     "norwest",

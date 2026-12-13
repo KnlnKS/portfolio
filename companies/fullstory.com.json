@@ -1,7 +1,8 @@
 {
   "name": "FullStory",
   "status": "active",
-  "description": "FullStory is a customer experience data app that captures customer experience data in one powerful and easy-to-use platform.",
+  "description": "Fullstory automatically captures every user interaction, giving teams and AI agents the context to spot problems and fix friction before it compounds.",
+  "describedBy": "fullstory.com",
   "investors": [
     "salesforce-ventures",
     "gv",

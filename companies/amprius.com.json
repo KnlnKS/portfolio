@@ -1,6 +1,8 @@
 {
   "name": "Amprius",
   "status": "active",
+  "description": "Amprius makes silicon anode lithium-ion cells for aviation, robotics and e-mobility, with MWh-scale manufacturing in Fremont.",
+  "describedBy": "amprius.com",
   "investors": [
     "kleiner-perkins"
   ],

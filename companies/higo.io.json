@@ -2,6 +2,7 @@
   "name": "Higo",
   "status": "active",
   "description": "B2B payments in Latin America",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

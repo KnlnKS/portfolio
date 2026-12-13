@@ -1,7 +1,8 @@
 {
   "name": "R2",
   "status": "acquired",
-  "description": "R2 enables platforms to seamlessly offer finance to their SMB buyers and sellers in Latin America. R2 partners with well-known companies, such as Rappi and Clip, to power their capital arms.",
+  "description": "Embed financing into your platform without building it. R2 handles KYC, risk, and funding for merchants across Mexico, Brazil, Chile, Colombia, and Peru.",
+  "describedBy": "r2.co",
   "investors": [
     "general-catalyst",
     "y-combinator"

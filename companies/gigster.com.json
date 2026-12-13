@@ -1,7 +1,8 @@
 {
   "name": "Gigster",
   "status": "acquired",
-  "description": "Build and manage distributed teams",
+  "description": "Gigster connects businesses with top-tier talent for custom software development, AI advancements & digital experiences. Get started with on-demand experts.",
+  "describedBy": "gigster.com",
   "investors": [
     "y-combinator",
     "redpoint"

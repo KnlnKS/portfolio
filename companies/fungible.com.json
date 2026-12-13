@@ -1,6 +1,8 @@
 {
   "name": "Fungible",
   "status": "acquired",
+  "description": "Fungible is a data center infrastructure company that is building a full-stack solution that will revolutionize the economics, security and reliability of cloud data centers.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

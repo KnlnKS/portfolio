@@ -2,6 +2,7 @@
   "name": "The Robot Learning Company",
   "status": "active",
   "description": "Tools for the next era of physical automation.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

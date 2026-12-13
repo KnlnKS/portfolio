@@ -1,5 +1,7 @@
 {
   "name": "OverDrive",
+  "description": "Thousands of libraries & schools offer free digital content thru OverDrive's suite of products/services. Learn more about Libby, Kanopy, Sora & TeachingBooks.",
+  "describedBy": "overdrive.com",
   "investors": [
     "insight-partners"
   ],

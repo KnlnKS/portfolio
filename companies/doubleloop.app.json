@@ -2,6 +2,7 @@
   "name": "DoubleLoop",
   "status": "acquired",
   "description": "Connect your work to outcomes",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ]

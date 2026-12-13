@@ -1,7 +1,8 @@
 {
   "name": "TuneIn",
   "status": "active",
-  "description": "TuneIn, the world’s leading live audio service, brings together live radio, sports, news, music, podcasts, and audiobooks from around the globe.",
+  "description": "The most popular way to listen to real radio from around the world",
+  "describedBy": "ivp",
   "investors": [
     "gv",
     "ivp"

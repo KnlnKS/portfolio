@@ -2,6 +2,7 @@
   "name": "Prayas Analytics",
   "status": "inactive",
   "description": "A/B testing for brick-and-mortar stores.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

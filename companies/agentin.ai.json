@@ -1,7 +1,8 @@
 {
   "name": "Agentin AI",
   "status": "active",
-  "description": "Foundational model research",
+  "description": "We are training foundational models and conducting research.",
+  "describedBy": "agentin.ai",
   "investors": [
     "y-combinator"
   ],

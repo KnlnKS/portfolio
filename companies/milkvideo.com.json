@@ -2,6 +2,7 @@
   "name": "Milk Video",
   "status": "inactive",
   "description": "Create video testimonials with a link",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

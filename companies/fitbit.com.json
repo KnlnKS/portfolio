@@ -2,6 +2,7 @@
   "name": "Fitbit",
   "status": "public",
   "description": "Helping people lead healthier, more active lives by empowering them with data, inspiration and guidance.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ],

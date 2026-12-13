@@ -2,6 +2,7 @@
   "name": "Compt",
   "status": "active",
   "description": "Compt is an benefit platform that enables companies to offer individualized perks to each employee while remaining tax compliant.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "battery-ventures"

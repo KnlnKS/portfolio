@@ -1,6 +1,8 @@
 {
   "name": "ChoiceVendor",
   "status": "acquired",
+  "description": "ChoiceVendor is a software company focused on information transparency for small- and medium-sized businesses.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -2,6 +2,7 @@
   "name": "Jams",
   "status": "acquired",
   "description": "Create conversational videos together",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ]

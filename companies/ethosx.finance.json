@@ -2,6 +2,7 @@
   "name": "EthosX",
   "status": "active",
   "description": "The protocol for derivatives on blockchains",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

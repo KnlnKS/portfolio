@@ -2,6 +2,7 @@
   "name": "Disco",
   "status": "acquired",
   "description": "Decentralized identity and verifiable credentials",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

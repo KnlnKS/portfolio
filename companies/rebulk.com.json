@@ -2,6 +2,7 @@
   "name": "Rebulk",
   "status": "active",
   "description": "AI-native software for managing rail and bulk operations.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

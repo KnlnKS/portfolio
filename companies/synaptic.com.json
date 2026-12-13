@@ -1,6 +1,7 @@
 {
   "name": "Synaptic",
-  "description": "Synaptic helps investors get company insights from a wide spectrum of alternative data on a single no-code platform.",
+  "description": "Synaptic helps investors get company insights from a wide spectrum of alternative data on a single no-code platform. We unify data from proprietary and custom sources with a rich analytics toolkit, enabling more efficient ways to complete and complement the research workflow—from sourcing and tracking to due diligence of companies and sectors. We work with top Venture Capital firms, Private Equity firms, and Hedge Funds across the globe. Alternative datasets include app, marketing, employee, product reviews, gaming, search trends, funding, public markets, company firmographics, and more.",
+  "describedBy": "8vc",
   "investors": [
     "ribbit-capital",
     "8vc"

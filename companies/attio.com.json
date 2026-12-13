@@ -1,6 +1,7 @@
 {
   "name": "Attio",
-  "description": "Attio is the agentic CRM that meets you where you work, compounds every customer signal into context, then acts on it across your pipeline to let you move at unmatched speed and scale.",
+  "description": "Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.",
+  "describedBy": "redpoint",
   "investors": [
     "gv",
     "redpoint"

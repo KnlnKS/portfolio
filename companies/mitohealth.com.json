@@ -2,6 +2,7 @@
   "name": "Mito Health",
   "status": "active",
   "description": "At-cost preventive health: Labs, Scans, Genetics, Supplements and Rx",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

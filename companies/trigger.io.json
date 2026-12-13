@@ -2,6 +2,7 @@
   "name": "Trigger",
   "status": "inactive",
   "description": "Better PhoneGap.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

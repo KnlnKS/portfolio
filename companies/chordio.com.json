@@ -2,6 +2,7 @@
   "name": "Chordio",
   "status": "active",
   "description": "Claude Code design workspace built for product teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

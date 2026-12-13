@@ -2,6 +2,7 @@
   "name": "Punchcard",
   "status": "active",
   "description": "Agentive assurance system for auditors, risk consultants, and clients.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

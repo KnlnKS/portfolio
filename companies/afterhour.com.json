@@ -1,7 +1,8 @@
 {
   "name": "AfterHour",
   "status": "active",
-  "description": "We’re a social stock market app built for everyday traders that want to find their edge in the market. Our users put their money where their mouth is by proving their live position in any callout they make.",
+  "description": "We’re a social stock market app built for everyday traders that want to find their edge in the market. Our users put their money where their mouth is by proving their live position in any callout they make. With over $200M in connected brokerages, we’ve become the go-to for traders to exchange their best ideas with each other. As a retail trader, how do you distinguish signal from noise? We designed AfterHour to take the best bits of Fintwit/X, subreddits, and Discord trading servers. We took it a step further by letting you see which traders actually have skin in the game. We have users with portfolios from $1,000 all the way to $78M - it makes no difference. There’s an opportunity to find people just like you to follow, learn from, and ultimately make it easier to succeed in the stock market.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

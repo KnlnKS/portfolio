@@ -1,7 +1,8 @@
 {
   "name": "Datafold",
   "status": "active",
-  "description": "Automating manual and repetitive data engineering tasks with AI",
+  "description": "Datafold builds tools for automating analytical data quality management.",
+  "describedBy": "amplify-partners",
   "investors": [
     "y-combinator",
     "amplify-partners"

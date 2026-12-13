@@ -2,6 +2,7 @@
   "name": "Dreeze",
   "status": "active",
   "description": "Dreeze is a backup orchestration company focused on cloud-native application recovery.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "norwest"

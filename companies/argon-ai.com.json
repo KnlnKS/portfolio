@@ -1,7 +1,8 @@
 {
   "name": "Argon AI, Inc.",
   "status": "active",
-  "description": "AI for Pharma Intelligence",
+  "description": "AI powered insights for Pharma, Biotech, and Life Sciences",
+  "describedBy": "argon-ai.com",
   "investors": [
     "y-combinator"
   ],

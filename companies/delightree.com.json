@@ -1,7 +1,8 @@
 {
   "name": "Delightree",
   "status": "active",
-  "description": "Workflow app for franchise businesses",
+  "description": "Delightree replaces scattered tools with one system franchisees actually use to launch locations, train teams, manage daily work, and get answers.",
+  "describedBy": "delightree.com",
   "investors": [
     "accel"
   ],

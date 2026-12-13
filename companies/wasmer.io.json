@@ -1,7 +1,8 @@
 {
   "name": "Wasmer",
   "status": "active",
-  "description": "The Operating System for Edge Computing",
+  "description": "Run your apps in lightweight WebAssembly sandboxes: locally or on our cloud. Deploy and scale apps and AI agents on Wasmer Edge. Start for free.",
+  "describedBy": "wasmer.io",
   "investors": [
     "y-combinator"
   ],

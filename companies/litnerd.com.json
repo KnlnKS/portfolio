@@ -2,6 +2,7 @@
   "name": "Litnerd",
   "status": "active",
   "description": "Reading + Writing Club App for Kids",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

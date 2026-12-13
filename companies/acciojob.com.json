@@ -2,6 +2,7 @@
   "name": "AccioJob",
   "status": "active",
   "description": "Offline-first tech skilling and placement for India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

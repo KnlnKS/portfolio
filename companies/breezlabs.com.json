@@ -2,6 +2,7 @@
   "name": "Breez Labs",
   "status": "active",
   "description": "Helping Companies Deploy Email Agents in High Trust Domains",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Airweave",
   "status": "active",
-  "description": "Airweave transforms content into searchable knowledge bases for agents to search user apps by connecting productivity tools and databases.",
+  "description": "The open-source context retrieval layer for agents",
+  "describedBy": "y-combinator",
   "investors": [
     "lux-capital",
     "y-combinator"

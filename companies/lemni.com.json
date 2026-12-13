@@ -1,6 +1,7 @@
 {
   "name": "Lemni",
-  "description": "Lemni is a plug-and-play environment for custom AI agents that deliver personal customer interactions at scale. Its no-code interface enables teams to set up and deploy agents in minutes.",
+  "description": "Lemni is a plug-and-play environment for custom AI agents that deliver personal customer interactions at scale. Its no-code interface enables teams to set up and deploy agents in minutes. Lemni provides the tools, guardrails and business intelligence they need to deliver exceptional customer experiences.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

@@ -2,6 +2,7 @@
   "name": "Cisterna Biologics",
   "status": "active",
   "description": "High quality mRNA for therapeutic application",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

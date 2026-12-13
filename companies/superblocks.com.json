@@ -2,6 +2,7 @@
   "name": "Superblocks",
   "status": "active",
   "description": "Programmable IDE for developers to build internal software",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

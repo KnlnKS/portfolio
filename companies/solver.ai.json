@@ -1,6 +1,8 @@
 {
   "name": "Solver",
   "status": "acquired",
+  "description": "Automatically craft and manage on-brand marketing content and campaigns for your business with Solver AI.",
+  "describedBy": "solver.ai",
   "investors": [
     "radical-ventures"
   ]

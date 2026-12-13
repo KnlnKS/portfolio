@@ -1,6 +1,7 @@
 {
   "name": "BitSight",
   "description": "BitSight Technologies is transforming how companies manage information security risk with objective, evidence-based security ratings.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "testRigor",
   "status": "active",
   "description": "Executable specifications in English for test automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

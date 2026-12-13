@@ -1,6 +1,8 @@
 {
   "name": "Mesh",
   "status": "acquired",
+  "description": "Mesh is a beautiful rolodex and CRM for iPhone, Mac, Windows, and web, built automatically to help you manage your personal and professional relationships.",
+  "describedBy": "me.sh",
   "investors": [
     "general-catalyst"
   ]

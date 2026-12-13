@@ -2,6 +2,7 @@
   "name": "Lynda.com",
   "status": "acquired",
   "description": "Online learning platform of video courses for individuals and organizations",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

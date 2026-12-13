@@ -2,6 +2,7 @@
   "name": "Amber",
   "status": "active",
   "description": "RNA writing (trans-splicing) for correction of genetic diseases",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

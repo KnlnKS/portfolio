@@ -2,6 +2,7 @@
   "name": "Foodology",
   "status": "active",
   "description": "Foodology is a cloud kitchen and virtual restaurant company that specializes in creating brands from scratch and scaling them.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

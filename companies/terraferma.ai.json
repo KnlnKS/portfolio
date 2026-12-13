@@ -1,7 +1,8 @@
 {
   "name": "Terraferma",
   "status": "active",
-  "description": "We make proteins.",
+  "description": "Terraferma is an AI-driven biomanufacturing company, making quality proteins accessible for all.",
+  "describedBy": "terraferma.ai",
   "investors": [
     "y-combinator"
   ],

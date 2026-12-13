@@ -2,6 +2,7 @@
   "name": "Station",
   "status": "acquired",
   "description": "Infrastructure to onboard and reward web3 contributors.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

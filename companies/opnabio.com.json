@@ -1,6 +1,7 @@
 {
   "name": "Opna Bio",
   "description": "Opna Bio a clinical-stage biopharmaceutical company focused on the discovery and development of novel oncology therapeutics.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

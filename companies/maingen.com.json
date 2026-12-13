@@ -2,6 +2,7 @@
   "name": "Maingen",
   "status": "active",
   "description": "Simulating Agents Running Industrial Companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

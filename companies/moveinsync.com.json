@@ -2,6 +2,7 @@
   "name": "MoveInSync",
   "status": "active",
   "description": "A SaaS solution that enables organizations to establish hybrid workplaces and employees' safe return-to-office.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

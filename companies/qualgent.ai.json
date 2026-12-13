@@ -2,6 +2,7 @@
   "name": "QualGent",
   "status": "active",
   "description": "AI Mobile App Quality Assurance Tester",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

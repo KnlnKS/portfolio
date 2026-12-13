@@ -1,6 +1,7 @@
 {
   "name": "WithCoverage",
-  "description": "WithCoverage replaces traditional insurance brokers with a new category of risk management.",
+  "description": "Developer of a risk management platform intended to provide insurance services for consumer brands. The company is currently operating in Stealth Mode.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "sequoia",
     "khosla-ventures",

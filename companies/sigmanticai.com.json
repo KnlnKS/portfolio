@@ -1,7 +1,8 @@
 {
   "name": "SigmanticAI",
   "status": "active",
-  "description": "The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…",
+  "description": "SigmanticAI is the AI teammate for chip design, accelerating every stage from RTL generation to verification and silicon. Zero data retention.",
+  "describedBy": "sigmanticai.com",
   "investors": [
     "y-combinator"
   ],

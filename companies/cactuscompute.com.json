@@ -2,6 +2,7 @@
   "name": "Cactus Compute",
   "status": "active",
   "description": "Automation Foundation Models For Tiny Devices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

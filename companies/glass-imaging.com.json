@@ -1,7 +1,8 @@
 {
   "name": "GLASS",
   "status": "acquired",
-  "description": "Traditional cameras rely on an imaging lens which typically consists of several lens elements and a light sensitive sensor. Cameras have been built like this since 1816.",
+  "description": "Glass Imaging is revolutionizing mobile photography by delivering DSLR-quality imaging to smartphones through its advanced AI-driven technology. Founded by former Apple engineers behind the iPhone’s Portrait Mode, Glass Imaging combines custom optics with a Neural Image Signal Processor (Neural ISP) to correct lens aberrations and sensor imperfections, extracting the full potential of compact camera hardware. Their GlassAI software provides sharper and more detailed photos even in challenging lighting conditions.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "gv"

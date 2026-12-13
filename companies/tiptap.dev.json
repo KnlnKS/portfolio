@@ -2,6 +2,7 @@
   "name": "Tiptap",
   "status": "active",
   "description": "The open-source document editor for humans and AI agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

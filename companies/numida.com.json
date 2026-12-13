@@ -2,6 +2,7 @@
   "name": "Numida",
   "status": "active",
   "description": "Working capital for African micro businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

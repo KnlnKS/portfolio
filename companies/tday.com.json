@@ -2,6 +2,7 @@
   "name": "tday.com",
   "status": "active",
   "description": "AI-recorded Screen Studio style editable demos",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Praxis",
   "status": "active",
   "description": "Praxis agents run law firm operations, from first inquiry to billing.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

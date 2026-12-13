@@ -2,6 +2,7 @@
   "name": "Waypoint Transit",
   "status": "active",
   "description": "We automate urban planning so cities can build cheaper and faster.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

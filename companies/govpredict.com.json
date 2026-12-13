@@ -2,6 +2,7 @@
   "name": "GovPredict",
   "status": "acquired",
   "description": "The system of record for government affairs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "KUDO",
-  "description": "“Wouldn’t life be easier if video conferencing platforms had a button that let every participant speak and listen in whatever language they want?” Enter KUDO, the team bringing effortless multilingual communication to…",
+  "description": "Human or AI-powered live speech translation in 200 languages. Integrates to any meeting or event platform—remote, hybrid, or in-person.",
+  "describedBy": "kudo.ai",
   "investors": [
     "felicis"
   ],

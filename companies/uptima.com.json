@@ -2,6 +2,7 @@
   "name": "Uptima",
   "status": "active",
   "description": "Uptima helps companies optimize the sales and service revenue lifecycle.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

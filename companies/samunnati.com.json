@@ -2,6 +2,7 @@
   "name": "Samunnati",
   "status": "active",
   "description": "Microfinance solutions for agricultural enterprises",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

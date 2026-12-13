@@ -2,6 +2,7 @@
   "name": "MyGlamm",
   "status": "active",
   "description": "Direct-to-consumer beauty brand marketplace",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

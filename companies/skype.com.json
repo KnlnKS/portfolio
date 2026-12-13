@@ -2,6 +2,7 @@
   "name": "Skype",
   "status": "acquired",
   "description": "Skype provides a telecommunications platform that offers free video chat and voice calls to internet-connected devices.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "bessemer"

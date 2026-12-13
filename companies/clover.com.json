@@ -2,6 +2,7 @@
   "name": "Clover Network",
   "status": "acquired",
   "description": "Clover is a payment network built from the ground up for mobile devices, aiming to radically improve the speed and security of online mobile transactions.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

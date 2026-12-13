@@ -2,6 +2,7 @@
   "name": "Geosite",
   "status": "acquired",
   "description": "Geosite is an enterprise SaaS platform for spatial data.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

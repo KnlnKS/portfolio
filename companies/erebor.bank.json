@@ -1,7 +1,8 @@
 {
   "name": "Erebor Bank",
   "status": "active",
-  "description": "Erebor Bank provides deposit accounts and lending for technology businesses, including companies working in artificial intelligence, defense, manufacturing, and digital assets.",
+  "description": "Erebor is a purpose-built bank for the innovation economy",
+  "describedBy": "lux-capital",
   "investors": [
     "a16z",
     "lux-capital"

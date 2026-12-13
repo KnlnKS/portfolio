@@ -2,6 +2,7 @@
   "name": "Traceloop",
   "status": "acquired",
   "description": "Know what your LLM is doing — and why it’s failing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

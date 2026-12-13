@@ -2,6 +2,7 @@
   "name": "Alinea",
   "status": "active",
   "description": "Automated investing for the next generation 💸",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

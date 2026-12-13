@@ -2,6 +2,7 @@
   "name": "Entytle",
   "status": "acquired",
   "description": "Single source of truth for Installed Base data",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

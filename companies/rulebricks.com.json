@@ -2,6 +2,7 @@
   "name": "Rulebricks",
   "status": "active",
   "description": "Add powerful decision-making capabilities to any automated workflow.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

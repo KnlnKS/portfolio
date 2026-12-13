@@ -1,6 +1,7 @@
 {
   "name": "CUE Labs",
-  "description": "CUE Labs, the company behind the CUE open-source project, builds a Configuration Control Plane that turns configuration from a source of risk into a source of reliability.",
+  "description": "CUE Labs, the company behind the CUE open-source project, builds a Configuration Control Plane that turns configuration from a source of risk into a source of reliability. It enables teams and organizations to understand, audit and validate all data, from build-time configurations to runtime payloads, to prevent outages and ensure compliance.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

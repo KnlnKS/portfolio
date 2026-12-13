@@ -2,6 +2,7 @@
   "name": "ResistanceBio",
   "status": "inactive",
   "description": "We solve drug resistance for cancer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

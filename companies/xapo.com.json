@@ -2,6 +2,7 @@
   "name": "Xapo",
   "status": "acquired",
   "description": "International private bank giving access to US Dollars and Bitcoin.",
+  "describedBy": "greylock",
   "investors": [
     "ribbit-capital",
     "greylock"

@@ -1,7 +1,8 @@
 {
   "name": "ACV Auctions",
   "status": "public",
-  "description": "ACV Auctions provides a mobile app and web platform that allows car dealers to quickly buy and sell wholesale vehicles through live auctions. ACV went public in March 2021 (NASDAQ: ACVA).",
+  "description": "ACV Auctions’ mission is to be the most trusted source for dealers to purchase wholesale vehicles.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bessemer",
     "bain-capital-ventures"

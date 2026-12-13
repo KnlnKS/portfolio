@@ -2,6 +2,7 @@
   "name": "Olark",
   "status": "active",
   "description": "Olark gives you an AI agent that works your marketing funnel 24/7",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "LinkLane",
   "status": "active",
   "description": "AI-powered freight brokerage. Quote, book, and track loads in seconds.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

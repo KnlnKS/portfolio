@@ -1,6 +1,7 @@
 {
   "name": "Invisible AI",
-  "description": "Invisible AI is a next-generation computer vision company that offers a no-code, edge-based visual intelligence platform to improve quality, productivity, and safety in manufacturing industries.",
+  "description": "Invisible AI is a visual intelligence platform that works with operators to ensure manufacturing processes are done correctly every time.",
+  "describedBy": "invisible.ai",
   "investors": [
     "8vc"
   ],

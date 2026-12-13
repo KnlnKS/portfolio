@@ -1,7 +1,8 @@
 {
   "name": "PhaseV",
   "status": "active",
-  "description": "PhaseV offers AI-driven solutions that enhance clinical development for biopharma sponsors and Contract Research Organizations (CROs).",
+  "description": "vertical AI/ML platform to optimise & analyse the clinical development process",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

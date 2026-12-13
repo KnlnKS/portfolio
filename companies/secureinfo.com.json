@@ -1,5 +1,7 @@
 {
   "name": "SecureInfo Corporation",
+  "description": "SecureInfo Corporation is a market-proven provider of Information Assurance (IA) solutions, enabling Federal organizations to understand, document and mitigate information security risk; assure information systems are secure; reduce security costs and achieve and demonstrate compliance with NIST, DIACAP and FISMA requirements. Since the company's inception, SecureInfo has specialized in delivering unmatched customer service, deep domain expertise and proven IA solutions. Named as the US Air Force Information Assurance Organization of the Year and Federal Computer Week's Top 10 Companies to Watch, among many other awards and recognitions, SecureInfo has an unbeatable reputation for quality, commitment and results. Customers include U.S. Air Force, U.S. Army, the Department of Homeland Security, U.S. Treasury and NASA among many others.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

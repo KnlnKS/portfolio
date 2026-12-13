@@ -1,7 +1,8 @@
 {
   "name": "Bunting Labs",
   "status": "active",
-  "description": "AI Models for GIS",
+  "description": "Automatically georectify, vectorize, and extract metadata from map PDFs like plan sets, as-builts, and subsurface utility maps.",
+  "describedBy": "buntinglabs.com",
   "investors": [
     "y-combinator"
   ],

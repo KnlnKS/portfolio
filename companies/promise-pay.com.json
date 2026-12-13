@@ -2,6 +2,7 @@
   "name": "Promise",
   "status": "active",
   "description": "Better payment systems for governments and the communities they serve.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc",

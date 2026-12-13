@@ -2,6 +2,7 @@
   "name": "Airgoods",
   "status": "active",
   "description": "The modern distributor for grocers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

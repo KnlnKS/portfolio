@@ -1,7 +1,8 @@
 {
   "name": "Shofo",
   "status": "active",
-  "description": "The World's Largest Video Library",
+  "description": "Proprietary multimodal training data for labs. Explore computer use, talking head, speech and audio, video games, and expert work.",
+  "describedBy": "shofo.ai",
   "investors": [
     "y-combinator"
   ],

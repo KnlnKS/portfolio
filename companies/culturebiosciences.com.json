@@ -1,7 +1,8 @@
 {
   "name": "Culture Biosciences",
   "status": "active",
-  "description": "We grow cells for biotech companies.",
+  "description": "Accelerate bioprocessing with our bioprocessing services (Nexxys), cloud-connected bioreactor software (Console), and mobile laboratory bioreactors (Stratyx).",
+  "describedBy": "culturebiosciences.com",
   "investors": [
     "y-combinator"
   ],

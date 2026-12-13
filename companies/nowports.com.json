@@ -2,6 +2,7 @@
   "name": "Nowports",
   "status": "active",
   "description": "The core engine of supply chain in LATAM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

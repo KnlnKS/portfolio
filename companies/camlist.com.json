@@ -2,6 +2,7 @@
   "name": "Camlist",
   "status": "active",
   "description": "The super app for pets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

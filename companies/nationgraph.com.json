@@ -1,6 +1,7 @@
 {
   "name": "NationGraph",
   "description": "NationGraph is an AI-driven sales intelligence platform built to transform how organizations uncover and win public-sector business.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

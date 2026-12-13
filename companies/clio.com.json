@@ -2,6 +2,7 @@
   "name": "Clio",
   "status": "active",
   "description": "Clio is a suite of web-based tools that helps law firms in practice management and client collaboration.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

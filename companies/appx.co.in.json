@@ -2,6 +2,7 @@
   "name": "AppX",
   "status": "active",
   "description": "AppX helps social media creators launch their own mobile apps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Beek",
   "status": "inactive",
-  "description": "We believe that every person has the potential to be a super-hero, and they just need great stories that inspire them to begin unleashing their super powers.",
+  "description": "Leading audio subscription platform for Spanish content and creators",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator",

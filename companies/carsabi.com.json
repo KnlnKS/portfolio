@@ -2,6 +2,7 @@
   "name": "Carsabi",
   "status": "inactive",
   "description": "Carsabi is the search engine for used cars",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

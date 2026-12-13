@@ -1,7 +1,8 @@
 {
   "name": "Myxt",
   "status": "active",
-  "description": "Music mangement platform",
+  "description": "Stream on Myxt. Control your music. Help fans. Make money.",
+  "describedBy": "myxt.com",
   "investors": [
     "accel"
   ],

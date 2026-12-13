@@ -1,6 +1,7 @@
 {
   "name": "Sonos",
   "description": "Sonos is a sound experience company pioneering multiroom wireless audio.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

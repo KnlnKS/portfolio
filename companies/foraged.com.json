@@ -1,7 +1,8 @@
 {
   "name": "Foraged",
   "status": "active",
-  "description": "Foraged empowers independent food producers to grow their businesses nearby and faraway - giving you access to the rarest foods never before available.",
+  "description": "Foraged is the Specialty Foods Marketplace. Get hard-to-find ingredients directly from foragers, farmers, and artisans. Only at Foraged.",
+  "describedBy": "foraged.com",
   "investors": [
     "bessemer"
   ],

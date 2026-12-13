@@ -2,6 +2,7 @@
   "name": "Frigade",
   "status": "active",
   "description": "AI-powered product assistance for modern software teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

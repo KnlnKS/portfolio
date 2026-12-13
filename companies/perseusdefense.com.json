@@ -2,6 +2,7 @@
   "name": "Perseus Defense",
   "status": "active",
   "description": "America's Golden Dome for Drones",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

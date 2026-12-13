@@ -1,7 +1,8 @@
 {
   "name": "Norm Ai",
   "status": "active",
-  "description": "Agentic law",
+  "description": "A legal engineering platform that uses AI agents to automate regulatory compliance.",
+  "describedBy": "craft-ventures",
   "investors": [
     "khosla-ventures",
     "bain-capital-ventures",

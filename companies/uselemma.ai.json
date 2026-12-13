@@ -2,6 +2,7 @@
   "name": "Lemma",
   "status": "active",
   "description": "Production Monitoring for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

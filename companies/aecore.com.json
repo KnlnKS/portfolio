@@ -2,6 +2,7 @@
   "name": "Aecore",
   "status": "active",
   "description": "Vertically integrated commercial construction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

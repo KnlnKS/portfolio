@@ -1,7 +1,8 @@
 {
   "name": "Assort Health",
   "status": "active",
-  "description": "Since its launch in 2023, Assort Health now handles millions of inbound calls on behalf of its customers without the need for human intervention.",
+  "description": "Assort Health’s voice AI agents work with healthcare providers to automate patient communication, including scheduling, insurance verification, and triage.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "lightspeed",
     "menlo-ventures",

@@ -1,6 +1,7 @@
 {
   "name": "RelationalAI",
   "description": "RelationalAI is a next-generation database system for intelligent data applications based on relational knowledge graphs.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

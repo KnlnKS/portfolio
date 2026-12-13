@@ -2,6 +2,7 @@
   "name": "GigFinesse",
   "status": "active",
   "description": "GigFinesse is an online platform that streamlines talent booking for artists and venues.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Bluebirds",
   "status": "acquired",
   "description": "Automate outbound with signals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

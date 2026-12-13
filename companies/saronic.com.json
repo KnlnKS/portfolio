@@ -2,6 +2,7 @@
   "name": "Saronic",
   "status": "active",
   "description": "Saronic provides naval and maritime forces with intelligent Autonomous Surface Vessels at scale, revolutionizing the future of naval warfare.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "lightspeed",

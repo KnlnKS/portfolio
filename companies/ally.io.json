@@ -2,6 +2,7 @@
   "name": "Ally",
   "status": "acquired",
   "description": "Goal-planning and execution management software for teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

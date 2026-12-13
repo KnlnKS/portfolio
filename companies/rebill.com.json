@@ -2,6 +2,7 @@
   "name": "Rebill",
   "status": "active",
   "description": "Financial infrastructure for the Americas",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

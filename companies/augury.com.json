@@ -1,7 +1,8 @@
 {
   "name": "Augury",
   "status": "active",
-  "description": "Augury develops AI-driven solutions for monitoring machine health and process efficiency in industrial operations.",
+  "description": "Predictive maintenance and agentic AI for manufacturing, grounded in a contextgraph of your plant data. Prevent failures and keep production running.",
+  "describedBy": "augury.com",
   "investors": [
     "insight-partners",
     "first-round"

@@ -1,7 +1,8 @@
 {
   "name": "Kiteworks",
   "status": "active",
-  "description": "Kiteworks is a cybersecurity company that provides secure communication and file-sharing solutions for businesses and organizations.",
+  "description": "Kiteworks governs sensitive data access, use, and sharing — with built-in compliance for employees and AI agents alike. One control plane for every workflow.",
+  "describedBy": "kiteworks.com",
   "investors": [
     "insight-partners"
   ],

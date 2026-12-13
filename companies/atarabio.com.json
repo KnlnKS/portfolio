@@ -1,5 +1,7 @@
 {
   "name": "Atara Bio",
+  "description": "Atara Biotherapeutics is a leading off-the-shelf, allogeneic T-cell immunotherapy company developing novel treatments for patients with cancer, autoimmune, and viral diseases.",
+  "describedBy": "atarabio.com",
   "investors": [
     "kleiner-perkins"
   ],

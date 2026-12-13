@@ -2,6 +2,7 @@
   "name": "Hemlock",
   "status": "active",
   "description": "Force data collected at scale for training physical AI models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

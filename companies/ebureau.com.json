@@ -1,6 +1,7 @@
 {
   "name": "eBureau",
   "description": "eBureau offers real-time lead evaluation services.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

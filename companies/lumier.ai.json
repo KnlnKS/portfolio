@@ -1,7 +1,8 @@
 {
   "name": "Lumier",
   "status": "active",
-  "description": "Fully Agentic Video Studio",
+  "description": "Create ads, content and stories that feel studio made. In minutes.",
+  "describedBy": "lumier.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Zendrive",
-  "description": "At Zendrive, our mission is simple yet profound: to make roads safer through data and analytics.",
+  "description": "At Zendrive, our mission is simple yet profound: to make roads safer through data and analytics. Every journey begins with a commitment to safety, and we are proud to empower drivers, insurers, and businesses with tools that promote safer habits and reduce risk. Our team combines deep expertise in data science, mobility, and customer experience to deliver solutions that truly make an impact. By transforming everyday smartphone data into actionable insights, we help organizations – from small businesses to global enterprises – build safer, smarter mobility ecosystems. At Zendrive, we are driven by our mission and inspired by the people we serve. Together, we are not just solving problems but creating meaningful change: one driver, one journey, one road at a time.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

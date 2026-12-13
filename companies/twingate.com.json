@@ -1,6 +1,7 @@
 {
   "name": "Twingate",
-  "description": "Twingate provides a simple, modern approach to securing online work. Twingate enables organizations to rapidly implement a modern zero trust network that is more secure and maintainable than VPNs.",
+  "description": "Identity-based access for users, services, and AI agents that deploys in minutes, scales to every resource, and finally lets you retire your VPN.",
+  "describedBy": "twingate.com",
   "investors": [
     "8vc",
     "bond"

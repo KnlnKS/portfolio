@@ -2,6 +2,7 @@
   "name": "Trexo Robotics",
   "status": "active",
   "description": "Exoskeletons to help people walk, starting with children",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

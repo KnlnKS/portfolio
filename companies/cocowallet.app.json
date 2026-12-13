@@ -2,6 +2,7 @@
   "name": "Coco Wallet",
   "status": "active",
   "description": "Your global dollar account powered by stablecoins",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

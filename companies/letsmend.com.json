@@ -1,7 +1,8 @@
 {
   "name": "Mend",
   "status": "active",
-  "description": "Mend is a company that is reinventing the way people mend broken hearts. The Mend iOS app is a self-care app for heartbreak, available in the App Store.",
+  "description": "Support for the journey inward. Now mending: burnout and breakups.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

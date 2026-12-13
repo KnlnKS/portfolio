@@ -2,6 +2,7 @@
   "name": "Koo",
   "status": "active",
   "description": "Indian microblogging and social networking service",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

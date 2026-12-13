@@ -2,6 +2,7 @@
   "name": "Aurelian",
   "status": "active",
   "description": "Automating non-emergency calls for 911 centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

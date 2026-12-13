@@ -2,6 +2,7 @@
   "name": "Sazabi",
   "status": "active",
   "description": "AI-native observability and security platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

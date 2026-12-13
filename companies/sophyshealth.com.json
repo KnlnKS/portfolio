@@ -2,6 +2,7 @@
   "name": "Sophys",
   "status": "active",
   "description": "AI Agents for Healthcare Intake",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

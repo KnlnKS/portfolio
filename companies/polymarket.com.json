@@ -2,6 +2,7 @@
   "name": "Polymarket",
   "status": "active",
   "description": "Polymarket is the world’s largest prediction market. On Polymarket, traders predict the outcome of future events and earn when they are right.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "general-catalyst"

@@ -2,6 +2,7 @@
   "name": "Treinta",
   "status": "active",
   "description": "Software and AI tools for SMBs in the US and Latin America",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

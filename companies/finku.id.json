@@ -2,6 +2,7 @@
   "name": "Finku",
   "status": "active",
   "description": "AI powered personal finance app for Indonesia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

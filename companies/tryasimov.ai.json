@@ -2,6 +2,7 @@
   "name": "Asimov",
   "status": "active",
   "description": "Real-world human movement data for humanoid robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

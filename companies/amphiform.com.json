@@ -1,7 +1,8 @@
 {
   "name": "Amphiform",
   "status": "active",
-  "description": "Redefining the future of energy, one atom at a time. Energy is the bottleneck on every other ambition humanity has: to decarbonise, to compute, to explore.",
+  "description": "Redefining the future of energy, one atom at a time.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

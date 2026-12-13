@@ -2,6 +2,7 @@
   "name": "DroneDeploy",
   "status": "acquired",
   "description": "DroneDeploy is the leading cloud software platform for commercial drones, and is making the power of aerial data accessible and productive for everyone.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "scale-venture-partners"

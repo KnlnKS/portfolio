@@ -2,6 +2,7 @@
   "name": "Parature",
   "status": "acquired",
   "description": "Cloud-based customer service software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

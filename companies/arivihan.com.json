@@ -1,7 +1,8 @@
 {
   "name": "Arivihan",
   "status": "active",
-  "description": "AI-powered learning platform",
+  "description": "Arivihan is an automated virtual learning environment that puts a personal tutor right in each student's pocket.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

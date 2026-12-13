@@ -2,6 +2,7 @@
   "name": "BuildScience",
   "status": "active",
   "description": "The operating system for commercial buildings.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

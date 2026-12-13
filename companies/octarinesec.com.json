@@ -2,6 +2,7 @@
   "name": "Octarine",
   "status": "acquired",
   "description": "Multi-cluster network security platform for Kubernetes applications",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

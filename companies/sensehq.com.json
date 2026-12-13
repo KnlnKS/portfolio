@@ -2,6 +2,7 @@
   "name": "Sense",
   "status": "active",
   "description": "Engagement platform for staffing industry",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv"

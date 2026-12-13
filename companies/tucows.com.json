@@ -2,6 +2,7 @@
   "name": "Tucows",
   "status": "public",
   "description": "Tucows creates simple, powerful services that unlock the power of the Internet.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

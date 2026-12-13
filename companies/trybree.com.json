@@ -2,6 +2,7 @@
   "name": "Bree",
   "status": "active",
   "description": "Chime for Canada, starting with cash advances",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

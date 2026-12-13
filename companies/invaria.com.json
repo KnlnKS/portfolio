@@ -2,6 +2,7 @@
   "name": "Invaria",
   "status": "inactive",
   "description": "The next generation logging and observability platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

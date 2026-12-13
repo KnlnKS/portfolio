@@ -1,6 +1,7 @@
 {
   "name": "Ownwell",
-  "description": "Ownwell helps property owners reduce the costs of owning real estate. Our proprietary software automatically identifies property owners that are overpaying on real estate expenses.",
+  "description": "Ownwell combines technology and local expertise to help real estate owners save money on property taxes.",
+  "describedBy": "ownwell.com",
   "investors": [
     "first-round"
   ],

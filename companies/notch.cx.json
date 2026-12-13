@@ -1,6 +1,7 @@
 {
   "name": "Notch",
-  "description": "Notch is offering an advanced, automated customer support system powered by generative AI.",
+  "description": "Deploy AI agents for insurance and finance with built-in governance. Automate claims, customer support, and operations with compliant, scalable AI.",
+  "describedBy": "notch.cx",
   "investors": [
     "lightspeed"
   ],

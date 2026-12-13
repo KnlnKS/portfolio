@@ -2,6 +2,7 @@
   "name": "Pearl Health",
   "status": "active",
   "description": "AI-native, risk-bearing platform to help providers succeed in Medicare VBC programs",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

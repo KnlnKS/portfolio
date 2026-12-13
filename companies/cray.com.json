@@ -2,6 +2,7 @@
   "name": "Cray Research",
   "status": "public",
   "description": "Supercomputing solutions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

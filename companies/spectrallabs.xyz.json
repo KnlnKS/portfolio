@@ -2,6 +2,7 @@
   "name": "Spectral",
   "status": "active",
   "description": "Spectral Labs is building the Onchain Agent Economy for Web3. Try Syntax today at https://syntax.spectrallabs.xyz/.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Sulekha",
   "status": "active",
   "description": "Online community and networking hub.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

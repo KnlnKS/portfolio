@@ -2,6 +2,7 @@
   "name": "Compra Rápida",
   "status": "active",
   "description": "One-click checkout and AI sales assistant for LatAm.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

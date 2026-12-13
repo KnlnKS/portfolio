@@ -2,6 +2,7 @@
   "name": "Parse",
   "status": "active",
   "description": "Build an API to interact with any website.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

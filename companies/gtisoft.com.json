@@ -1,7 +1,8 @@
 {
   "name": "Gamma Technologies",
   "status": "active",
-  "description": "Gamma Technologies is a company that designs simulation software to model thermal, mechanical, electrical, and other forms of physics.",
+  "description": "Global leader and innovator in integrated multi-physics system simulation software",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

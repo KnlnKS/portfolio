@@ -1,6 +1,8 @@
 {
   "name": "Quantive",
   "status": "active",
+  "description": "Quantive enables your enterprise to orchestrate strategy and deliver business results with OKRs - at scale.",
+  "describedBy": "index-ventures",
   "investors": [
     "insight-partners",
     "index-ventures"

@@ -2,6 +2,7 @@
   "name": "CrowdAnalytix",
   "status": "active",
   "description": "AI/ML platform for retailers, distributors, and manufacturers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

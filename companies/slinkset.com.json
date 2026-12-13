@@ -2,6 +2,7 @@
   "name": "Slinkset",
   "status": "inactive",
   "description": "Votable lists",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Fabric",
   "status": "active",
   "description": "Fabric is a headless commerce platform providing the freedom to enrich customer experiences for the modern business.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint",
     "norwest"

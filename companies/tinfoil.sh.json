@@ -2,6 +2,7 @@
   "name": "Tinfoil",
   "status": "active",
   "description": "Encrypted AI with verifiable privacy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

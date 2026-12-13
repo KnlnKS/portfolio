@@ -1,7 +1,8 @@
 {
   "name": "Supersonik",
   "status": "active",
-  "description": "AI powered demos on demand.",
+  "description": "Supersonik’s AI product experts understand, operate, and explain real software live for buyers, users, and employees.",
+  "describedBy": "supersonik.ai",
   "investors": [
     "a16z"
   ],

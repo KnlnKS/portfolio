@@ -1,7 +1,8 @@
 {
   "name": "Bitwarden",
   "status": "active",
-  "description": "Bitwarden is an open-source password management solution for individuals, teams, and business organizations. It enables users to store, share, and sync sensitive data.",
+  "description": "Open source password management solutions for individuals, teams, and business organizations.",
+  "describedBy": "redpoint",
   "investors": [
     "battery-ventures",
     "redpoint"

@@ -1,7 +1,8 @@
 {
   "name": "Dex",
   "status": "active",
-  "description": "Dex is a personal CRM that reminds you to keep in touch with the…",
+  "description": "Dex is a personal CRM that brings your relationships into one place with reminders, notes, timelines, and thoughtful follow-up workflows.",
+  "describedBy": "getdex.com",
   "investors": [
     "y-combinator"
   ],

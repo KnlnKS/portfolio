@@ -2,6 +2,7 @@
   "name": "Xfactor.io",
   "status": "active",
   "description": "Automation to solve go-to-market complexity",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

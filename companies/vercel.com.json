@@ -1,7 +1,8 @@
 {
   "name": "Vercel",
   "status": "active",
-  "description": "Agentic infrastructure",
+  "description": "Frontend cloud provider for developer experience and infrastructure",
+  "describedBy": "accel",
   "investors": [
     "khosla-ventures",
     "general-catalyst",

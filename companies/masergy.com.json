@@ -1,7 +1,8 @@
 {
   "name": "Masergy",
   "status": "acquired",
-  "description": "Masergy provides managed, secure virtualized network services to enterprises that have complex needs across multiple locations.",
+  "description": "Masergy provides managed, secure virtualized network services to enterprises that have complex needs across multiple locations. It’s integrated network and software solutions enable our customers to seamlessly deploy and manage IT applications such as video, voice and data, on a global basis. The company was acquired by Arby Partners in April 2011.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

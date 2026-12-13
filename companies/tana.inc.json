@@ -1,7 +1,8 @@
 {
   "name": "Tana",
   "status": "active",
-  "description": "Developer of an online work platform designed to reinvent how humans, teams, and computers work together.",
+  "description": "On a mission to reinvent how humans, teams, and computers work together.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

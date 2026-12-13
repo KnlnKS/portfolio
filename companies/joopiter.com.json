@@ -1,7 +1,8 @@
 {
   "name": "Joopiter",
   "status": "active",
-  "description": "Joopiter is a global digital-first auction house and content platform founded by Pharrell Williams. We are building a space for today’s collectors, curators, and creators.",
+  "description": "Bid in curated auctions and shop rare sneakers, art, memorabilia and collectibles on JOOPITER.",
+  "describedBy": "joopiter.com",
   "investors": [
     "lightspeed"
   ],

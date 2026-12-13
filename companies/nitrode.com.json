@@ -2,6 +2,7 @@
   "name": "Nitrode",
   "status": "active",
   "description": "Frontier AI research to advance game development",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

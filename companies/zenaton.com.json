@@ -1,7 +1,8 @@
 {
   "name": "Zenaton",
   "status": "active",
-  "description": "Workflow builder for developers",
+  "description": "Zenaton provides a SaaS technology to orchestrate your background tasks and create world-class business processes.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

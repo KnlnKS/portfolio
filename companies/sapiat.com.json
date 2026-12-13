@@ -1,6 +1,7 @@
 {
   "name": "SAPIAT",
   "description": "SAPIAT is a technology platform for short to long term scenario simulations of capital markets and investor decisions.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

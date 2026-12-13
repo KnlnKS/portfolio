@@ -2,6 +2,7 @@
   "name": "Zaraz",
   "status": "acquired",
   "description": "A third-party manager, built for speed.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

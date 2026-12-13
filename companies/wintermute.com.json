@@ -1,7 +1,8 @@
 {
   "name": "Wintermute",
   "status": "active",
-  "description": "Wintermute is a notable liquidity provider for digital assets.",
+  "description": "A leading algorithmic trading firm, focused on harnessing the chaos of digital assets into liquid and efficient markets.",
+  "describedBy": "wintermute.com",
   "investors": [
     "lightspeed"
   ],

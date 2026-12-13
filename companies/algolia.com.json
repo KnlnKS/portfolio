@@ -1,7 +1,8 @@
 {
   "name": "Algolia",
   "status": "active",
-  "description": "Algolia helps businesses build and optimize the search and discovery experience resulting in significantly enhanced online engagement, increased conversion rates, and enriched lifetime value that generates profitable…",
+  "description": "A developer-friendly and enterprise-grade search API.",
+  "describedBy": "y-combinator",
   "investors": [
     "salesforce-ventures",
     "y-combinator",

@@ -2,6 +2,7 @@
   "name": "Sandbox Banking",
   "status": "acquired",
   "description": "Low-code integration platform for banking",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

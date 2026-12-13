@@ -1,7 +1,8 @@
 {
   "name": "Raindrop",
   "status": "active",
-  "description": "Monitor your AI app the right way. AI engineers use Raindrop to get alerts about hidden issues and successes in their AI products.",
+  "description": "Trace agent runs, detect issues in production, and test fixes with evals and simulations before you ship.",
+  "describedBy": "raindrop.ai",
   "investors": [
     "lightspeed",
     "y-combinator"

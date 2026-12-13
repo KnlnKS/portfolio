@@ -1,7 +1,8 @@
 {
   "name": "UpKeep",
   "status": "acquired",
-  "description": "UpKeep is the mobile-first CMMS/Enterprise Asset Management System helping maintenance teams deliver reliability for their facility.",
+  "description": "Mobile-first software for maintenance teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "battery-ventures",

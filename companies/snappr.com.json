@@ -2,6 +2,7 @@
   "name": "Snappr",
   "status": "active",
   "description": "Snappr is the one-stop-shop for visual content creation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

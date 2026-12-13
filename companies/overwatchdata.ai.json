@@ -2,6 +2,7 @@
   "name": "Overwatch",
   "status": "active",
   "description": "Enterprise software for enterprise risk and cyber fraud intelligence",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

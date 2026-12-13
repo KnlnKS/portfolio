@@ -1,7 +1,8 @@
 {
   "name": "MemVerge",
   "status": "active",
-  "description": "MemVerge is building a pioneering Memory-Converged Infrastructure optimized for Storage Class Memory (SCM).",
+  "description": "MemVerge builds memory-centric AI infrastructure: MemoryBox for personal AI memory, Memory Machine AI for GPU orchestration, and Memory Machine X for CXL.",
+  "describedBy": "memverge.com",
   "investors": [
     "lightspeed"
   ],

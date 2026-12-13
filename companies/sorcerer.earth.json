@@ -2,6 +2,7 @@
   "name": "Sorcerer",
   "status": "active",
   "description": "Building a nervous system for the atmosphere",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

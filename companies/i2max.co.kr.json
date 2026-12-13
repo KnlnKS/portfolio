@@ -2,6 +2,7 @@
   "name": "i2Max",
   "status": "active",
   "description": "i2Max provides professional cloud consulting services in Korea.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

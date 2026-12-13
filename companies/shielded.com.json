@@ -2,6 +2,7 @@
   "name": "Shielded",
   "status": "active",
   "description": "We help Fortune 500 companies hedge their supply chain risk",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

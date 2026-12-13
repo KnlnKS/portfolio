@@ -1,7 +1,8 @@
 {
   "name": "Sarvam",
   "status": "active",
-  "description": "Sarvam is an innovative Indian startup focused on crafting a comprehensive \"full-stack\" for Generative AI model tailored to meet the needs of the Indian market.",
+  "description": "Building the full-stack for Generative AI in India",
+  "describedBy": "khosla-ventures",
   "investors": [
     "lightspeed",
     "khosla-ventures",

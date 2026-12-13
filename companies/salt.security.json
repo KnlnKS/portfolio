@@ -1,7 +1,8 @@
 {
   "name": "Salt Security",
   "status": "active",
-  "description": "Salt Security protects the APIs that form the core of every modern application.",
+  "description": "Protects organizations from getting breached through their APIs.",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator"

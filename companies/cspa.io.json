@@ -2,6 +2,7 @@
   "name": "CSPA",
   "status": "acquired",
   "description": "The Computer Science Proficiency Assessment (CSPA™) is a…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

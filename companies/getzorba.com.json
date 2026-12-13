@@ -2,6 +2,7 @@
   "name": "Zorba",
   "status": "active",
   "description": "AI copilot for real-estate sales teams, powered by proprietary data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

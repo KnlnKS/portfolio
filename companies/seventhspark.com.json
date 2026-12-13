@@ -1,7 +1,8 @@
 {
   "name": "Seventh Spark",
   "status": "acquired",
-  "description": "The Seventh Spark Company is redefining church and faith-based community through a proprietary mobile platform that is powered by social engagement, curated content, and interactive live experiences.",
+  "description": "The Seventh Spark Company is redefining church and faith-based community through a proprietary mobile platform that is powered by social engagement, curated content, and interactive live experiences. Seventh Spark creates dynamic, customizable mobile applications that enable their partners to grow and engage with their community anytime and anywhere.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

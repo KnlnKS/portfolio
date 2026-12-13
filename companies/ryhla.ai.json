@@ -2,6 +2,7 @@
   "name": "Ryhla",
   "status": "active",
   "description": "The Waze of the power grid for data centers and energy projects",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

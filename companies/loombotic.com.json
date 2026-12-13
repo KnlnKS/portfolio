@@ -2,6 +2,7 @@
   "name": "Loombotic",
   "status": "active",
   "description": "Automating Wire Harness Manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

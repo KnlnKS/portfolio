@@ -2,6 +2,7 @@
   "name": "Slidely AI",
   "status": "active",
   "description": "AI for professional PowerPoint presentations, available in PowerPoint",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

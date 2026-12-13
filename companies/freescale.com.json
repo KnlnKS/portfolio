@@ -1,6 +1,8 @@
 {
   "name": "Freescale",
   "status": "public",
+  "description": "NXP is a global semiconductor company creating solutions that enable secure connections for a smarter world.",
+  "describedBy": "freescale.com",
   "investors": [
     "battery-ventures"
   ],

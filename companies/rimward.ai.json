@@ -2,6 +2,7 @@
   "name": "Rimward",
   "status": "active",
   "description": "Solar farm security software for existing cameras",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

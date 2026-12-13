@@ -1,6 +1,7 @@
 {
   "name": "BigBrain",
   "description": "Play games. Win money. Become the next BigBrain!",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

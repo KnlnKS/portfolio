@@ -1,7 +1,8 @@
 {
   "name": "Roblox",
   "status": "public",
-  "description": "Roblox is a global platform where people come together in real time to connect, create, and express themselves through immersive, interactive shared experiences.",
+  "description": "Roblox is the largest social platform for play that allows kids to imagine, create, and play together in immersive 3D worlds.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "first-round",

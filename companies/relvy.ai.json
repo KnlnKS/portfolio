@@ -2,6 +2,7 @@
   "name": "Relvy AI",
   "status": "active",
   "description": "AI powered debugging notebooks for incident response",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Lithic",
   "status": "active",
   "description": "Designed for developers, Lithic makes it simple to create payment cards to enable and control spending.",
+  "describedBy": "bessemer",
   "investors": [
     "index-ventures",
     "bessemer"

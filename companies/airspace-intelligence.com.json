@@ -1,7 +1,8 @@
 {
   "name": "ASI",
   "status": "active",
-  "description": "ASI is the frontier AI company orchestrating critical infrastructure and national security.",
+  "description": "Building AI-powered decision intelligence for critical infrastructure",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "craft-ventures"

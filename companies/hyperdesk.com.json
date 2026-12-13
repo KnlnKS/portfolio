@@ -1,7 +1,8 @@
 {
   "name": "Hyperdesk",
   "status": "active",
-  "description": "The ATS for humans and agents.",
+  "description": "Hyperdesk is the recruiting operating system for startups: ATS, sourcing, CRM and scheduling, with agents built in. Your team stays in charge.",
+  "describedBy": "hyperdesk.com",
   "investors": [
     "y-combinator"
   ],

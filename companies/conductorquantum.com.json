@@ -2,6 +2,7 @@
   "name": "Conductor Quantum",
   "status": "active",
   "description": "AI that operates quantum computers for scientific discovery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Patchwork",
   "status": "inactive",
   "description": "Your team’s AI powered communication tool",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

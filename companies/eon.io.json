@@ -1,7 +1,8 @@
 {
   "name": "Eon",
   "status": "active",
-  "description": "Eon transforms your cloud backups into an accessible, useful asset. Use Eon to back up your entire cloud environment with automatic mapping and classification, so you only store what you need. Nothing more, nothing less.",
+  "description": "Eon autonomously protects, understands, & activates your data so you can recover from ransomware or rogue AI agents in minutes & power AI across your business.",
+  "describedBy": "eon.io",
   "investors": [
     "sequoia",
     "lightspeed",

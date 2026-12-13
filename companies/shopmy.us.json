@@ -1,7 +1,8 @@
 {
   "name": "ShopMy",
   "status": "active",
-  "description": "ShopMy unites brands, creators, and consumers through an intuitive, all-in-one platform that transforms trusted recommendations into powerful performance marketing, redefining how influence drives commerce.",
+  "description": "ShopMy is a platform that enables creators to curate digital shops for their product recommendations and monetize them through affiliate links.",
+  "describedBy": "bessemer",
   "investors": [
     "menlo-ventures",
     "bessemer",

@@ -1,7 +1,8 @@
 {
   "name": "Good Eggs",
   "status": "acquired",
-  "description": "Delivering California’s best groceries and meals. Good Eggs brings you peak-quality food that’s local, organic, and sourced with integrity from producers whose names we know and stories we share.",
+  "description": "We connect you to local farmers and foodmakers. You shop for exactly what you want, and we deliver it all to your door.",
+  "describedBy": "index-ventures",
   "investors": [
     "sequoia",
     "index-ventures",

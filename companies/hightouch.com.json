@@ -1,7 +1,8 @@
 {
   "name": "Hightouch",
   "status": "active",
-  "description": "The AI harness for marketing",
+  "description": "Hightouch is the Agentic Marketing Platform that marketing teams use to turn customer data into AI-driven campaigns.",
+  "describedBy": "amplify-partners",
   "investors": [
     "y-combinator",
     "bain-capital-ventures",

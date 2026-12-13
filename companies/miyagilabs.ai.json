@@ -2,6 +2,7 @@
   "name": "Miyagi Labs",
   "status": "active",
   "description": "AI tutors for exam prep",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Tandem",
   "status": "active",
-  "description": "AI-native office leasing broker",
+  "description": "Browse and rent office space in NYC, SF and Boston. Verified listings, better matches, fewer tours. Backed by Y Combinator.",
+  "describedBy": "tandemspace.com",
   "investors": [
     "y-combinator"
   ],

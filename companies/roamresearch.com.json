@@ -1,6 +1,7 @@
 {
   "name": "Roam Research",
-  "description": "Roam Research is a tool that offers services for notetaking and graph databases. Roam Research believes that writing is a tool for thinking.",
+  "description": "Roam Research is a tool that offers services for notetaking and graph databases. Roam Research believes that writing is a tool for thinking. If we can build a tool for helping people write and organize their ideas more effectively, we can help them have better thoughts and solve otherwise intractable problems. The company was founded in 2017 and is based in San Francisco, California, United States.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

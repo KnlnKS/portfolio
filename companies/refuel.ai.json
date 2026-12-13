@@ -2,6 +2,7 @@
   "name": "Refuel",
   "status": "active",
   "description": "Refuel.AI focuses on infrastructure and tooling for teams building ML applications on top of unstructured data.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

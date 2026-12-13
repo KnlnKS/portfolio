@@ -2,6 +2,7 @@
   "name": "Carma",
   "status": "active",
   "description": "The agentic workspace that runs construction operations for profit",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

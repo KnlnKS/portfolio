@@ -2,6 +2,7 @@
   "name": "Lucible",
   "status": "active",
   "description": "Combined checking and investment account",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

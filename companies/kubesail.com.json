@@ -1,7 +1,8 @@
 {
   "name": "KubeSail",
   "status": "inactive",
-  "description": "The Self-Hosting Company",
+  "description": "KubeSail is shutting down. A farewell from the team.",
+  "describedBy": "kubesail.com",
   "investors": [
     "y-combinator"
   ]

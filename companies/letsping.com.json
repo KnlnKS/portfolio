@@ -2,6 +2,7 @@
   "name": "Ping",
   "status": "active",
   "description": "The global neo-bank for contractors and freelancers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "treble.ai",
   "status": "active",
   "description": "We help companies scale marketing campaigns through WhatsApp",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

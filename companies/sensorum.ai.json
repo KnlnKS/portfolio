@@ -1,6 +1,7 @@
 {
   "name": "Sensorum Health",
-  "description": "Sensorum Health is a tech-enabled healthcare services platform that supports seniors, providers, and caregivers.",
+  "description": "Sensorum Health is a tech-enabled healthcare services platform that supports seniors, providers, and caregivers. We prevent avoidable trips to the emergency room through early identification of acute health decline combined with timely clinical interventions.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

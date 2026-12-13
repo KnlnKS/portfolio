@@ -2,6 +2,7 @@
   "name": "Orikata Bio PBC",
   "status": "active",
   "description": "A multiplayer discovery workspace for human and agentic scientists",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

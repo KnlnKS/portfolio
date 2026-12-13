@@ -1,7 +1,8 @@
 {
   "name": "Skild AI",
   "status": "active",
-  "description": "Skild AI is building a scalable AI foundation model for robotics to unlock intelligence in the embodied, physical world.",
+  "description": "Skild is building general purpose artificial intelligence grounded in the physical world.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "lightspeed",

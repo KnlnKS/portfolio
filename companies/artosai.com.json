@@ -2,6 +2,7 @@
   "name": "Artos",
   "status": "active",
   "description": "Authoring documents for life sciences in minutes, not months.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

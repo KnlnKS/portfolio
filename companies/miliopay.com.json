@@ -2,6 +2,7 @@
   "name": "Milio",
   "status": "active",
   "description": "B2B-2C real-time account to account payments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

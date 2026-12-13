@@ -2,6 +2,7 @@
   "name": "Ribbon Health",
   "status": "acquired",
   "description": "Provider data API platform to power better healthcare decisions",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "general-catalyst",

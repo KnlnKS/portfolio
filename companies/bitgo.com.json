@@ -1,7 +1,8 @@
 {
   "name": "BitGo",
   "status": "public",
-  "description": "BitGo (NYSE: BTGO) is the digital asset infrastructure company providing the foundation for the digital asset economy.",
+  "description": "BitGo enables clients to navigate the complex landscape of digital assets with a connected, compliant, and secure suite of solutions.",
+  "describedBy": "redpoint",
   "investors": [
     "bain-capital-ventures",
     "craft-ventures",

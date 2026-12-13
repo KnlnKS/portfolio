@@ -2,6 +2,7 @@
   "name": "PiinPoint",
   "status": "active",
   "description": "PiinPoint helps businesses find the best locations for growth",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

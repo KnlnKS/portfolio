@@ -2,6 +2,7 @@
   "name": "Turntable.fm",
   "status": "active",
   "description": "Social music listening rooms on the web.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

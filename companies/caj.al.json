@@ -2,6 +2,7 @@
   "name": "Cajal",
   "status": "active",
   "description": "Scaling formal verification to accelerate scientific discovery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

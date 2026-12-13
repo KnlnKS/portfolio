@@ -1,7 +1,8 @@
 {
   "name": "Xertica",
   "status": "active",
-  "description": "Xertica is the leading Cloud Consulting company in Latin America, enabling the digital transformation of over 4,000 firms in Mexico, Colombia, Peru, Argentina, and Ecuador.",
+  "description": "Xertica.ai ayuda a personas y organizaciones de Latinoamérica a activar sus AI Superpowers con soluciones de IA y cloud.",
+  "describedBy": "xertica.com",
   "investors": [
     "salesforce-ventures"
   ],

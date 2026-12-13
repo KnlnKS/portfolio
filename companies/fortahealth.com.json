@@ -1,7 +1,8 @@
 {
   "name": "Forta",
   "status": "active",
-  "description": "Forta provides healthcare services. They also provide Applied Behavior Analysis therapy services through online training programs. They offer AI-driven programs and Applied Behavior Analysis therapy for children.",
+  "description": "Virtual and In-Home ABA therapy for children with autism. No travel. Work with BCBAs and RBTs. Insurance in 47 states; Medicaid in 19 states.",
+  "describedBy": "fortahealth.com",
   "investors": [
     "insight-partners"
   ],

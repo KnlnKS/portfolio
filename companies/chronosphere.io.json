@@ -2,6 +2,7 @@
   "name": "Chronosphere",
   "status": "acquired",
   "description": "Chronosphere empowers customers to reduce data complexity and volume, optimize costs, and remediate issues faster.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "greylock",

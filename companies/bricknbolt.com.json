@@ -2,6 +2,7 @@
   "name": "Brick&Bolt",
   "status": "active",
   "description": "Marketplace providing construction services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

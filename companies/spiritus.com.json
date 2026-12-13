@@ -1,6 +1,7 @@
 {
   "name": "Spiritus",
-  "description": "Spiritus is a climate tech company developing direct-air-capture technology.",
+  "description": "Spiritus delivers on-site CO2 for enhanced oil recovery, unlocking the 70B barrels left in U.S. wells. No pipelines, no domes.",
+  "describedBy": "spiritus.com",
   "investors": [
     "khosla-ventures"
   ],

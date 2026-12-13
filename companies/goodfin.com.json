@@ -2,6 +2,7 @@
   "name": "goodfin",
   "status": "active",
   "description": "Building the next generation of wealth",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Planbase",
   "status": "active",
-  "description": "AI workforce management for healthcare",
+  "description": "Streamline your healthcare workforce with Planbase's AI-powered scheduling, credentialing, and payment solutions. Generative AI that adapts to your workflows.",
+  "describedBy": "joinplanbase.com",
   "investors": [
     "y-combinator"
   ],

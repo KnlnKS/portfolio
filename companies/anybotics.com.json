@@ -2,6 +2,7 @@
   "name": "ANYbotics",
   "status": "active",
   "description": "ANYbotics is an end-to-end robotic solution automating industrial inspections for more reliable data.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

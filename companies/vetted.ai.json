@@ -1,6 +1,7 @@
 {
   "name": "Vetted",
-  "description": "Vetted is an AI-powered product search engine that helps consumers discover the best products and prices effortlessly. Vetted automates and improves the shopping process.",
+  "description": "Vetted (formerly Lustre) is an award-winning product search engine on a mission to transform shopping into the most simple and trustworthy experience possible.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "index-ventures"

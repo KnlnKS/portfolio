@@ -2,6 +2,7 @@
   "name": "Expedock",
   "status": "active",
   "description": "Expedock is an AI-based outsourcing services provider for logistics and freight providers.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "bain-capital-ventures"

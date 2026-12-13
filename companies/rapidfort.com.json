@@ -2,6 +2,7 @@
   "name": "RapidFort",
   "status": "active",
   "description": "Faster, more secure deployments",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

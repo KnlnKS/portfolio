@@ -2,6 +2,7 @@
   "name": "Talkable",
   "status": "active",
   "description": "Online store referrals.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

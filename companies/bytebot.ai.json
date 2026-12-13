@@ -2,6 +2,7 @@
   "name": "Bytebot",
   "status": "acquired",
   "description": "Bytebot is the open source container for AI desktop agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

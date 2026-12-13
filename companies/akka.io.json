@@ -1,6 +1,7 @@
 {
   "name": "Akka",
   "description": "Runtime and toolset for building applications",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

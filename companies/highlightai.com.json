@@ -1,7 +1,8 @@
 {
   "name": "Highlight",
   "status": "active",
-  "description": "Highlight captures meeting content, screen context, and communication data to generate summaries, action items, and searchable insights.",
+  "description": "Highlight is AI that captures what matters across your meetings, screen, and tools, then drafts the follow-ups where your work happens. Free to start.",
+  "describedBy": "highlightai.com",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

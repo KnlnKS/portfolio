@@ -1,6 +1,7 @@
 {
   "name": "Spara",
-  "description": "Spara provides a GTM AI Agent Platform that automates engagement, qualification, and conversion of leads through chat, email, and voice channels.",
+  "description": "Spara builds and deploys conversational AI agents across chat, email, and voice that qualify leads, engage prospects, and drive sales pipeline.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

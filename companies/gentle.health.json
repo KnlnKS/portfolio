@@ -2,6 +2,7 @@
   "name": "Gentle Health",
   "status": "active",
   "description": "The healthcare you want without the hassle",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

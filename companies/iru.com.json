@@ -1,7 +1,8 @@
 {
   "name": "Iru",
   "status": "active",
-  "description": "Iru is the AI-powered security & IT platform used by the world’s fastest-growing companies to secure their users, apps, and devices.",
+  "description": "Secure users, apps, and devices with an AI-powered platform",
+  "describedBy": "felicis",
   "investors": [
     "general-catalyst",
     "felicis",

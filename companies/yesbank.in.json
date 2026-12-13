@@ -2,6 +2,7 @@
   "name": "Yes Bank",
   "status": "public",
   "description": "Private sector bank in India.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Vitrus",
   "description": "Making robot development as programmable as software",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

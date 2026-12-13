@@ -1,7 +1,8 @@
 {
   "name": "Jellyfish",
   "status": "active",
-  "description": "Jellyfish is an engineering management platform that helps leaders align engineering work with business strategy by connecting delivery metrics to business outcomes.",
+  "description": "Jellyfish is the intelligence platform for AI-Integrated engineering, helping R&D teams understand impact, adopt best practices, and make smarter decisions.",
+  "describedBy": "jellyfish.co",
   "investors": [
     "insight-partners",
     "accel"

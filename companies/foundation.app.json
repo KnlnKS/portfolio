@@ -1,7 +1,8 @@
 {
   "name": "Foundation",
   "status": "active",
-  "description": "Foundation Labs is a developer of a blockchain-based art marketplace used for creators, curators, and tastemakers.",
+  "description": "Foundation Labs is a developer of a blockchain-based art marketplace used for creators, curators, and tastemakers. Foundation Labs is a developer of a blockchain-based art marketplace used for creators, curators, and tastemakers. It uses the power of the internet and crypto to bring totally new revenue streams and forms of ownership to art, design, and any creative output that allows the artists on the platform to issue tokens backed by their creations and the people who then purchase the tokens may then either redeem these tokens or trade them like any regular digital asset on an exchange.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Dataminr",
   "status": "active",
   "description": "A real-time information discovery company",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

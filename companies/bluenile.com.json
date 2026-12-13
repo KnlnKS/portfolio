@@ -1,7 +1,8 @@
 {
   "name": "Blue Nile",
   "status": "public",
-  "description": "Founded in 1999, Blue Nile has grown to become a significant online retailer of certified diamonds and fine jewelry. IPO, 2004.",
+  "description": "Blue Nile is a pioneering online retailer of diamonds and fine jewelry. Blue Nile went public in 2004 (NASDAQ:NILE).",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer"

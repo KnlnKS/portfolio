@@ -1,7 +1,8 @@
 {
   "name": "Numerify",
   "status": "acquired",
-  "description": "Numerify is a provider of IT business analytics applications that harness the power of the cloud to rapidly provide business insights to IT leaders.",
+  "description": "Numerify is a provider of IT business analytics applications that harness the power of the cloud to rapidly provide business insights to IT leaders. The Numerify360 cloud-native platform delivers system-of-record analytics for organizations to effectively manage their business with numbers they can trust. Founded in 2012 by industry veterans from Oracle, Microstrategy, and Hyperion, and headquartered in Cupertino, CA.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

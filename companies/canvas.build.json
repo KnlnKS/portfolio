@@ -2,6 +2,7 @@
   "name": "Canvas",
   "status": "acquired",
   "description": "Canvas is a construction robotics company that uses machine learning to install drywall at construction sites.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "obvious-ventures"

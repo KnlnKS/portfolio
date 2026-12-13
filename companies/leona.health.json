@@ -2,6 +2,7 @@
   "name": "Leona Health",
   "status": "active",
   "description": "AI-native operating system for healthcare in Latin America",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "general-catalyst",

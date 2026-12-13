@@ -1,7 +1,8 @@
 {
   "name": "Veeam Software",
   "status": "active",
-  "description": "Veeam Software is an information technology company that specializes in backup, disaster recovery, and data management solutions for cloud, virtual, and physical environments.",
+  "description": "See risk everywhere, protect and move data securely, stay compliant, and scale AI safely with Veeam, the Data & AI Trust Company.",
+  "describedBy": "veeam.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Dripos",
   "status": "active",
   "description": "The only piece of software a coffee shop needs to operate.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

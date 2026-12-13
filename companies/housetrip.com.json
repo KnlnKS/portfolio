@@ -2,6 +2,7 @@
   "name": "HouseTrip",
   "status": "active",
   "description": "Marketplace for vacation rental properties",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

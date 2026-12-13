@@ -2,6 +2,7 @@
   "name": "SideKit",
   "status": "active",
   "description": "Consumer app studio.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

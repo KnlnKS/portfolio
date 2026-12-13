@@ -1,5 +1,7 @@
 {
   "name": "SmartSheet",
+  "description": "Smartsheet is the Execution Hub where people and AI get work done together, with the governance and visibility enterprises need.",
+  "describedBy": "smartsheet.com",
   "investors": [
     "insight-partners"
   ],

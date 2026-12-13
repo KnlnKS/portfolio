@@ -2,6 +2,7 @@
   "name": "Trip.com",
   "status": "acquired",
   "description": "Trip.com is an online travel agency making travel easier for everyone.",
+  "describedBy": "redpoint",
   "investors": [
     "battery-ventures",
     "redpoint"

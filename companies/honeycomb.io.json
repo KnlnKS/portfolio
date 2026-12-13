@@ -1,7 +1,8 @@
 {
   "name": "Honeycomb.io",
   "status": "active",
-  "description": "Honeycomb provides full-stack observability for modern engineering teams to understand, debug, and improve production systems.",
+  "description": "Honeycomb is the observability platform built for AI-era software. Fast queries, unified telemetry, and LLM observability. Used by Slack, Intercom, and Dropbox.",
+  "describedBy": "honeycomb.io",
   "investors": [
     "insight-partners",
     "scale-venture-partners"

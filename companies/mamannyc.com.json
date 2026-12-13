@@ -2,6 +2,7 @@
   "name": "Maman",
   "status": "active",
   "description": "A French-inspired bakery and café brand offering artisanal pastries, coffee, and a seasonal menu of fresh breakfast, brunch, and lunch options.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

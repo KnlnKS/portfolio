@@ -2,6 +2,7 @@
   "name": "LeanData",
   "status": "active",
   "description": "A suite of Salesforce-native products for marketing, sales and revenue operations.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ],

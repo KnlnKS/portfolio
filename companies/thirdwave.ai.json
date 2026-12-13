@@ -1,7 +1,8 @@
 {
   "name": "Third Wave Automation",
   "status": "active",
-  "description": "Advanced autonomous forklifts.",
+  "description": "Third Wave Automation builds shared-autonomy forklifts and ArmadaFMS fleet software that boost warehouse throughput, safety, and uptime.",
+  "describedBy": "thirdwave.ai",
   "investors": [
     "norwest"
   ],

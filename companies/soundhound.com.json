@@ -2,6 +2,7 @@
   "name": "SoundHound",
   "status": "public",
   "description": "Voice-enabled AI and conversational intelligence technologies",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

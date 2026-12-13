@@ -1,7 +1,8 @@
 {
   "name": "Vitally",
   "status": "active",
-  "description": "Vitally is a customer engagement platform for B2B SaaS companies to drive a world-class customer experience and eliminate churn.",
+  "description": "Vitally is a customer engagement platform for B2B SaaS companies to drive a world-class customer experience and eliminate churn. Vitally's easy-to-use platform integrates all customer data and provides a 360-degree view into the metrics that matter most to you, allowing clients to set up health scores and notifications, and create automation playbooks.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

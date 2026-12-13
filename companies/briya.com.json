@@ -1,7 +1,8 @@
 {
   "name": "Briya",
   "status": "active",
-  "description": "The fastest and most reliable route to accessing data from your data sources with a simple query.",
+  "description": "Briya AIRE scientific AI environment for clinical and RWD research. Turn any data into defensible evidence with AI that works step by step with researchers.",
+  "describedBy": "briya.com",
   "investors": [
     "insight-partners"
   ],

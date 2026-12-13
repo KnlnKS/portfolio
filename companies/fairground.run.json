@@ -1,6 +1,7 @@
 {
   "name": "Fairground",
-  "description": "Find your next best customer",
+  "description": "Fairground gives you SMB owner mobile numbers and live buying signals, and books qualified meetings with local business owners for your team.",
+  "describedBy": "fairground.run",
   "investors": [
     "south-park-commons"
   ],

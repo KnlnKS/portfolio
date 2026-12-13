@@ -2,6 +2,7 @@
   "name": "AgentJam",
   "status": "active",
   "description": "The Internet of AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

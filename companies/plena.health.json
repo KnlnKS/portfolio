@@ -2,6 +2,7 @@
   "name": "Plena Health",
   "status": "active",
   "description": "Plena is the AI operating system for specialty medical practices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

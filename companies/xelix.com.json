@@ -1,7 +1,8 @@
 {
   "name": "Xelix",
   "status": "active",
-  "description": "Xelix utilizes advanced AI technology to automate and enhance the accounts payable process by analyzing invoices, statements, and vendor data.",
+  "description": "AI software that bolts onto your ERP and Accounts Payable systems to enhance controls, drive cost savings and automate manual tasks with agentic workflows.",
+  "describedBy": "xelix.com",
   "investors": [
     "insight-partners"
   ],

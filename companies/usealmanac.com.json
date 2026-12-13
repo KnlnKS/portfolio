@@ -2,6 +2,7 @@
   "name": "Almanac",
   "status": "active",
   "description": "Organizing company knowledge",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

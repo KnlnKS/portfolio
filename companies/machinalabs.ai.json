@@ -1,5 +1,7 @@
 {
   "name": "Machina Labs",
+  "description": "Machina builds intelligent, software-defined factories that deliver complex metal structures for aerospace, defense, and advanced mobility programs",
+  "describedBy": "machinalabs.ai",
   "investors": [
     "nventures"
   ],

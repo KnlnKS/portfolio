@@ -2,6 +2,7 @@
   "name": "Mecha Health",
   "status": "active",
   "description": "Foundation models to automate x-ray analysis for radiologists",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

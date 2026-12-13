@@ -2,6 +2,7 @@
   "name": "Litify",
   "status": "active",
   "description": "Litify is the leading end-to-end legal operating platform built on Salesforce.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Byte",
   "status": "inactive",
   "description": "On-demand food delivery from dark kitchens in Pakistan.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

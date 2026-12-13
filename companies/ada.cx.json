@@ -2,6 +2,7 @@
   "name": "Ada Support",
   "status": "active",
   "description": "AI-powered customer service automation",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

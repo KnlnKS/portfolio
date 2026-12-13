@@ -2,6 +2,7 @@
   "name": "Smack",
   "status": "active",
   "description": "The Frontier AI Lab for National Security",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

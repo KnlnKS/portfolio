@@ -2,6 +2,7 @@
   "name": "Humoniq",
   "status": "active",
   "description": "Airline customer service, fully automated.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

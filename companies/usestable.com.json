@@ -2,6 +2,7 @@
   "name": "Stable",
   "status": "active",
   "description": "A virtual address + mailbox for business",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

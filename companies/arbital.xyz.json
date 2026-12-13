@@ -2,6 +2,7 @@
   "name": "Arbital",
   "status": "active",
   "description": "The social trading app for stocks, memes, and perps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

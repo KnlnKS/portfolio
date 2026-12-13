@@ -2,6 +2,7 @@
   "name": "Café",
   "status": "active",
   "description": "Your Workplace Engagement Hub",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

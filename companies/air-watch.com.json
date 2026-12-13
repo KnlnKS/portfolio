@@ -1,6 +1,7 @@
 {
   "name": "AirWatch",
-  "description": "VMware Workspace ONE, an integrated platform powered by VMware AirWatch Unified Endpoint Management technology, empowers the digital workspace by combining a consumer-simple experience with enterprise-class security.",
+  "description": "AirWatch was a pioneer in mobile device management (MDM), enabling enterprises to securely manage mobile devices, apps, and content. As enterprise mobility evolved, AirWatch needed to expand beyond MDM into a comprehensive mobility management and content platform while optimizing its go-to-market (GTM) strategy for scalable growth.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "accel"

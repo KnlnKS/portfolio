@@ -1,6 +1,7 @@
 {
   "name": "Integral",
   "description": "Cloud-based workflow management and advanced execution platform for foreign exchange market",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

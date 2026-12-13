@@ -2,6 +2,7 @@
   "name": "malibou",
   "status": "active",
   "description": "the first all-in-one payroll and HR software for French SMBs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

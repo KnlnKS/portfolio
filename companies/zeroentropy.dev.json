@@ -2,6 +2,7 @@
   "name": "ZeroEntropy",
   "status": "acquired",
   "description": "Artificial Specialized Intelligence",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

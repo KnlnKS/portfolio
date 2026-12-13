@@ -1,7 +1,8 @@
 {
   "name": "PropTiger",
   "status": "active",
-  "description": "India-based real estate advisor",
+  "description": "India's best property portal to buy property in India. Get deals on new launch properties in India on PropTiger.com, a complete property website.",
+  "describedBy": "proptiger.com",
   "investors": [
     "accel"
   ],

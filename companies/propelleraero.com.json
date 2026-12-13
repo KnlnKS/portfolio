@@ -2,6 +2,7 @@
   "name": "Propeller Aero",
   "status": "active",
   "description": "3D drone mapping and analytics for worksites",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

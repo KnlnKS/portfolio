@@ -2,6 +2,7 @@
   "name": "KupiVIP",
   "status": "acquired",
   "description": "Discounted fashion retailer of luxury goods",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

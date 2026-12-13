@@ -1,7 +1,8 @@
 {
   "name": "OM1",
   "status": "active",
-  "description": "OM1 (formerly Better Outcomes) is a digital health company focused on solving the problem of determining and understanding the true results of healthcare.",
+  "description": "OM1 uses AI and real-world data to help life sciences and providers predict outcomes, accelerate research, and improve patient care.",
+  "describedBy": "om1.com",
   "investors": [
     "general-catalyst",
     "scale-venture-partners"

@@ -2,6 +2,7 @@
   "name": "WayUp",
   "status": "acquired",
   "description": "Marketplace for employers to recruit college students and recent grads",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

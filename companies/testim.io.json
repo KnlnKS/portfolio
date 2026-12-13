@@ -1,7 +1,8 @@
 {
   "name": "Testim.io",
   "status": "acquired",
-  "description": "Testim.io is a San Francisco and Tel Aviv based company that uses machine learning for the authoring, execution and maintenance of automated tests.",
+  "description": "Testim is an automated testing platform for fast authoring of AI-powered stable tests and tools to help you scale quality. Free account.",
+  "describedBy": "testim.io",
   "investors": [
     "lightspeed"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Ceres",
-  "description": "Ceres builds AI inference chips that compute with light instead of electricity, avoiding the resistive losses that limit electronic processors.",
+  "description": "Ceres builds photonic chips that accelerate AI workloads with unprecedented speed and energy efficiency.",
+  "describedBy": "ceres.cc",
   "investors": [
     "sequoia"
   ],

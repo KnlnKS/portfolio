@@ -1,7 +1,8 @@
 {
   "name": "Letter",
   "status": "active",
-  "description": "Websites for agents",
+  "description": "Letter lets AI agents ask your website directly, answers with evidence from your own data, and ships every other change as a pull request.",
+  "describedBy": "letter.dev",
   "investors": [
     "y-combinator"
   ],

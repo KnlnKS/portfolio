@@ -1,5 +1,7 @@
 {
   "name": "Raisin",
+  "description": "Choose your location to open an account with Raisin and benefit from top term deposits, savings accounts & investment products!",
+  "describedBy": "raisin.com",
   "investors": [
     "ribbit-capital",
     "index-ventures"

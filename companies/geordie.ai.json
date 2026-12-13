@@ -1,7 +1,8 @@
 {
   "name": "Geordie",
   "status": "active",
-  "description": "Geordie AI provides a platform focused on the governance, visibility, and security of AI agents used within enterprise environments.",
+  "description": "Geordie helps you understand, secure and control your agentic operations, with a continuous view of how each agent works to reduce risk and improve outcomes.",
+  "describedBy": "geordie.ai",
   "investors": [
     "general-catalyst"
   ],

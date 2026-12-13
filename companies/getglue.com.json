@@ -2,6 +2,7 @@
   "name": "GetGlue",
   "status": "acquired",
   "description": "GetGlue is a social network for entertainment.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

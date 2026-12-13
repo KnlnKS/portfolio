@@ -2,6 +2,7 @@
   "name": "Vayyar",
   "status": "active",
   "description": "Vayyar develops 3D imaging sensors, opening the world to a new generation of safe, mobile and low cost imaging devices.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "battery-ventures"

@@ -2,6 +2,7 @@
   "name": "Dayra",
   "status": "active",
   "description": "Data-driven embedded Financial Services for Gig Workers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

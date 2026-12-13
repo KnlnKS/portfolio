@@ -2,6 +2,7 @@
   "name": "Duo Security",
   "status": "acquired",
   "description": "Duo Security helps defend organizations against data breaches by making security easy and effective.",
+  "describedBy": "redpoint",
   "investors": [
     "gv",
     "redpoint"

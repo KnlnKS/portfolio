@@ -2,6 +2,7 @@
   "name": "Endurance Energy",
   "status": "active",
   "description": "Subsea geothermal power",
+  "describedBy": "felicis",
   "investors": [
     "felicis",
     "first-round"

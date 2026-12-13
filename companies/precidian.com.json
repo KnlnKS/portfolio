@@ -1,6 +1,8 @@
 {
   "name": "Precidian Investments",
   "status": "acquired",
+  "description": "Precidian Investments creates innovative financial products, specializing in exchange-traded fund (ETF) and mutual fund development and associated trading and pricing technologies.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

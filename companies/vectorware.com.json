@@ -1,5 +1,7 @@
 {
   "name": "VectorWare",
+  "description": "We are building the first GPU-native software company, making GPU software feel ordinary.",
+  "describedBy": "vectorware.com",
   "investors": [
     "nventures"
   ],

@@ -2,6 +2,7 @@
   "name": "AveryIQ",
   "status": "active",
   "description": "Automating the busy work for real estate agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

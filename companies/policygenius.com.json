@@ -2,6 +2,7 @@
   "name": "Policygenius",
   "status": "acquired",
   "description": "Insurance without the insurance agent.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

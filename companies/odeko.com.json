@@ -2,6 +2,7 @@
   "name": "Odeko",
   "status": "active",
   "description": "Our operations software makes it easier to run--and grow--your cafe",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

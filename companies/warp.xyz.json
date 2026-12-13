@@ -2,6 +2,7 @@
   "name": "Warp Sciences",
   "status": "active",
   "description": "Warp Sciences is building the infrastructure for faster drug discovery with automated labs that design, run, and learn from experiments.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "ivp"

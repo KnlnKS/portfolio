@@ -2,6 +2,7 @@
   "name": "Valence",
   "status": "inactive",
   "description": "Unified prediction markets trading platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

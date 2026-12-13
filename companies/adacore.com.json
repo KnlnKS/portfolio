@@ -1,7 +1,8 @@
 {
   "name": "AdaCore",
   "status": "active",
-  "description": "AdaCore is the provider of commercial software solutions for Ada, a state-of-the-art programming language designed for large, long-lived applications where safety, security, and reliability are critical.",
+  "description": "AdaCore creates software development tools for safety- and security-critical systems.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

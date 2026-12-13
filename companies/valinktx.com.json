@@ -2,6 +2,7 @@
   "name": "Valink Therapeutics",
   "status": "active",
   "description": "Discovering bispecific antibody drug-conjugates (BsADC) against cancer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

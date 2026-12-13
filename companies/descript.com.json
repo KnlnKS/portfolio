@@ -2,6 +2,7 @@
   "name": "Descript",
   "status": "active",
   "description": "All-in-one audio & video editing, as easy as a doc.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "redpoint"

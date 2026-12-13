@@ -1,6 +1,8 @@
 {
   "name": "FlexCompute",
   "status": "active",
+  "description": "Flexcompute builds Physics Twins: AI agents and validated, GPU-native solvers working with engineers designing aircraft, vehicles, chips, and photonics.",
+  "describedBy": "flexcompute.com",
   "investors": [
     "coatue"
   ],

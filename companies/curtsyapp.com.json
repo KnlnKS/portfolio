@@ -1,7 +1,8 @@
 {
   "name": "Curtsy",
   "status": "active",
-  "description": "Curtsy is a sustainable clothing resale app.",
+  "description": "Say 'peace out' to being bored of your clothes.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator"

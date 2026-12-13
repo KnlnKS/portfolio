@@ -1,7 +1,8 @@
 {
   "name": "Sleuth",
   "status": "active",
-  "description": "Sleuth is an engineering productivity platform that integrates with a team’s existing tools to provide insight into key metrics and offer automation to speed up the software development process.",
+  "description": "Accurate and actionable DORA metrics tracker for improving engineering efficiency",
+  "describedBy": "felicis",
   "investors": [
     "menlo-ventures",
     "felicis"

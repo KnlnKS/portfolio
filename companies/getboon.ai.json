@@ -1,6 +1,7 @@
 {
   "name": "Boon",
   "description": "Boon is an AI workflow platform for commercial fleets.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

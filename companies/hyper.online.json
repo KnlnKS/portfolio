@@ -2,6 +2,7 @@
   "name": "Hyper Online",
   "status": "inactive",
   "description": "Social avatar platform for VTubers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,5 +1,7 @@
 {
   "name": "DeepScribe",
+  "description": "Take care of your patients. Our AI-based scribe technology will take care of your documentation.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

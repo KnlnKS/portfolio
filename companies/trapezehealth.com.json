@@ -2,6 +2,7 @@
   "name": "Trapeze",
   "status": "active",
   "description": "AI-native Zocdoc",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "eeye digital",
+  "description": "eEye Digital Security is the leading developer of endpoint security and vulnerability management software solutions, as well as the industry's foremost contributor to security research and education. eEye's award-winning software products provide a complete vulnerability management solution that addresses the full lifecycle of security threats: before, during and after attacks. eEye's customers, Citigroup and US Department of Defense, represent the largest deployments of vulnerability assessment and prevention technology in the private and public sector. eEye protects the networks and digital assets of more than 8,500 corporate and government deployments worldwide, including EDS, Avon, Continental Airlines, Dow Jones, Prudential, University of Miami, Viacom, Vodafone, Warner Music and Wyeth.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

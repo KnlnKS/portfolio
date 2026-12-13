@@ -2,6 +2,7 @@
   "name": "SourceDay",
   "status": "active",
   "description": "Provider of supply chain software that integrates with your ERP to automate direct spend PO changes.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Knak",
   "status": "active",
-  "description": "Knak is an email and landing page creation platform used by some of the world's largest companies.",
+  "description": "Knak is the Agentic Production Layer for enterprise marketing, where AI-forward teams produce on-brand emails, landing pages, and campaigns at scale.",
+  "describedBy": "knak.com",
   "investors": [
     "insight-partners"
   ],

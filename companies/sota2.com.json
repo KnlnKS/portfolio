@@ -2,6 +2,7 @@
   "name": "Sota2",
   "status": "active",
   "description": "Help business find and discover AI solutions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

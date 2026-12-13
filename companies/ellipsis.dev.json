@@ -2,6 +2,7 @@
   "name": "Ellipsis",
   "status": "active",
   "description": "Model Agnostic Managed Agent Platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

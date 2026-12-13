@@ -1,7 +1,8 @@
 {
   "name": "Reprompt",
   "status": "active",
-  "description": "AI Agents for Location",
+  "description": "Verify business identity using deep research at global scale. KYB, risk screening, and location verification powered by AI agents.",
+  "describedBy": "repromptai.com",
   "investors": [
     "y-combinator"
   ],

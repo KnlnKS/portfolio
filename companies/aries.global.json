@@ -1,6 +1,8 @@
 {
   "name": "Aries",
   "status": "active",
+  "description": "Frontier technology to empower the businesses the world runs on",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

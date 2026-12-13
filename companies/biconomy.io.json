@@ -1,6 +1,7 @@
 {
   "name": "Biconomy",
-  "description": "Biconomy is a Web3 infrastructure platform that simplifies blockchain interaction by removing onboarding complexities and enabling seamless multi-chain workflows.",
+  "description": "Biconomy is the universal execution layer for Web3. Composable orchestration, gas sponsorship, cross-chain transactions, and smart sessions for AI agents.",
+  "describedBy": "biconomy.io",
   "investors": [
     "bain-capital-ventures"
   ],

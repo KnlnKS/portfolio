@@ -1,7 +1,8 @@
 {
   "name": "SkyLink",
   "status": "acquired",
-  "description": "Travel Management Meets AI",
+  "description": "Hi! I'm SkyLink, your Firm-approved AI-powered travel booking tool.",
+  "describedBy": "tryskylink.com",
   "investors": [
     "y-combinator"
   ]

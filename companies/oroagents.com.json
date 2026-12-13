@@ -2,6 +2,7 @@
   "name": "ORO AI",
   "status": "active",
   "description": "Simulations where AI learns to run businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

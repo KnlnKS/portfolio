@@ -2,6 +2,7 @@
   "name": "Cairns Health",
   "status": "active",
   "description": "Your voice. Your health. We care.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

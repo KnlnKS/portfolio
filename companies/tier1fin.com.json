@@ -1,11 +1,10 @@
 {
   "name": "Alessa Inc.",
-  "status": "active",
   "description": "Tier1 Financial Solutions is a leading provider of client relationship management, KYC & AML compliance, and fraud prevention solutions.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "why": "The site is now branded SS&C Tier1, a sell-side CRM platform, so Tier1 Financial Solutions is part of SS&C."

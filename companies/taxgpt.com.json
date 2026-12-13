@@ -2,6 +2,7 @@
   "name": "TaxGPT",
   "status": "active",
   "description": "AI tax assistant for professionals and businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

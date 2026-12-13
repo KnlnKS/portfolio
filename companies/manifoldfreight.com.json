@@ -2,6 +2,7 @@
   "name": "Manifold Freight",
   "status": "active",
   "description": "Aggregating Spot Freight Opportunities for Carriers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

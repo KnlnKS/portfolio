@@ -2,6 +2,7 @@
   "name": "Blissway",
   "status": "active",
   "description": "The tolling industry’s prime tech infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

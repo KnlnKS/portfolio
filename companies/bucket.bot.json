@@ -2,6 +2,7 @@
   "name": "Bucket Robotics",
   "status": "active",
   "description": "Defect detection for manufacturing built from CAD and synthetic data.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

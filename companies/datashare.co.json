@@ -2,6 +2,7 @@
   "name": "DataShare",
   "status": "active",
   "description": "Embed charts, dashboards and exports in your app",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

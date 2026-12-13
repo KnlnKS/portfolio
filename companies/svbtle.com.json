@@ -2,6 +2,7 @@
   "name": "Svbtle",
   "status": "active",
   "description": "A publishing platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "ChemPilot.ai",
   "status": "active",
   "description": "Discover novel defense related materials/molecules.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

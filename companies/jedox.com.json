@@ -1,7 +1,8 @@
 {
   "name": "Jedox",
   "status": "active",
-  "description": "Jedox takes planning, analysis, and reporting to the next level.",
+  "description": "Jedox simplifies planning, analysis, and reporting with one unified and cloud-based software suite. Jedox empowers decision makers and business users across all departments and helps them work smarter, streamline business collaboration, and make insight-based decisions with confidence. Over 2,500 organizations in 140 countries use Jedox for real-time planning on the web, the cloud, and on any device. Jedox is an award-winning FP&A and Enterprise Performance Management solutions provider, available worldwide with offices in four continents and over 250 certified business partners.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

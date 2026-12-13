@@ -2,6 +2,7 @@
   "name": "Zoa Research",
   "status": "active",
   "description": "Powerful quantitative forecasting models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

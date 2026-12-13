@@ -2,6 +2,7 @@
   "name": "RetroFix",
   "status": "active",
   "description": "Automate any workflow using plain english",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Alsym Energy",
   "status": "active",
-  "description": "Alsym Energy develops high-performance, non-flammable, low-cost sodium-ion batteries purpose-built for energy storage.",
+  "description": "Alsym Energy develops safer, more affordable, and environmentally friendly batteries.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "thrive-capital"

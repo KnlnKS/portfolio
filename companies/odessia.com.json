@@ -1,7 +1,8 @@
 {
   "name": "Odessia",
   "status": "acquired",
-  "description": "Odessia makes it effortless to book better trips. A simple conversation turns into optimized transportation, handpicked places to stay, and a full personalized itinerary.",
+  "description": "Odessia makes it effortless to book better trips. A simple conversation turns into optimized transportation, handpicked places to stay, and a full personalized itinerary. Everything is price shopped and bookable instantly. It’s never been faster and easier to put together great trips — the hardest part is now figuring out where to go next.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ]

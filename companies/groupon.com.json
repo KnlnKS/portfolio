@@ -1,7 +1,8 @@
 {
   "name": "Groupon, Inc.",
   "status": "public",
-  "description": "Groupon is a deal-of-the-day website that offers discounted gift certificates usable at local or national companies.",
+  "description": "Groupon is a deal-of-the-day website that offers discounted gift certificates usable at local or national companies. It is known as an online e-commerce platform that provides its users with the ability to purchase any product. Groupon offers consumers a vast marketplace of deals all over the world. Its users have the ability to discover various products on the web or on mobile with Groupon Local; enjoy vacations with Groupon Getaways; and find a curated selection of electronics, fashion, home furnishings, and more with Groupon Goods.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "battery-ventures",

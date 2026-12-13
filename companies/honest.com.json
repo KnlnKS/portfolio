@@ -1,7 +1,8 @@
 {
   "name": "The Honest Company",
   "status": "public",
-  "description": "Launched in January 2012, The Honest Company offers an eco-friendly line of family essentials (diapers and wipes, bath and body care, and household cleaners) through a monthly subscription service at Honest.com.",
+  "description": "E-commerce platform focused on sustainable consumer products",
+  "describedBy": "iconiq",
   "investors": [
     "lightspeed",
     "general-catalyst",

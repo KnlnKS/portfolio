@@ -2,6 +2,7 @@
   "name": "Tornyol",
   "status": "active",
   "description": "We build micro-drones that kill mosquitoes.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

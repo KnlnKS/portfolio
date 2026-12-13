@@ -2,6 +2,7 @@
   "name": "Suborbital",
   "status": "acquired",
   "description": "Suborbital creates web services in an entirely new way, taking advantage of cloud native WebAssembly's capabilities.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ]

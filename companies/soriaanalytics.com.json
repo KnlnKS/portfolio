@@ -2,6 +2,7 @@
   "name": "Soria",
   "status": "active",
   "description": "AI Financial Research Terminal built for Healthcare (and beyond)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

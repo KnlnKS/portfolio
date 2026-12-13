@@ -2,6 +2,7 @@
   "name": "Vedantu",
   "status": "active",
   "description": "Edtech platform offering online and offline tutoring",
+  "describedBy": "accel",
   "investors": [
     "coatue",
     "accel"

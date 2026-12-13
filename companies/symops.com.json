@@ -2,6 +2,7 @@
   "name": "Sym",
   "status": "active",
   "description": "Sym is an intelligent approvals-as-code platform for developers.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

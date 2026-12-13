@@ -1,7 +1,8 @@
 {
   "name": "OneChronos",
   "status": "active",
-  "description": "OneChronos is a Smart Market, which is a technical name for marketplaces that use mathematical optimization to match counterparties.",
+  "description": "The Smart Market Powering The Future",
+  "describedBy": "y-combinator",
   "investors": [
     "battery-ventures",
     "y-combinator"

@@ -1,7 +1,8 @@
 {
   "name": "Jump - Advisor AI",
   "status": "active",
-  "description": "Trusted by enterprise and loved by advisors, Jump is the leading AI operating system for wealth managers and financial advisors.",
+  "description": "Jump is an AI tool for wealth managers and financial advisors that automates notetaking, compliance, CRM updates, and more.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures"

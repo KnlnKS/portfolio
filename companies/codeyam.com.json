@@ -1,6 +1,7 @@
 {
   "name": "CodeYam",
   "description": "Simulate before you ship",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

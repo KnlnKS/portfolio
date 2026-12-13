@@ -1,6 +1,7 @@
 {
   "name": "SyntheX",
-  "description": "SyntheX expands the druggable proteome using synthetic biology-driven drug discovery platforms. The platforms rely on empirical intracellular selection to discover protein interaction modulators.",
+  "description": "SyntheX expands the druggable proteome using synthetic biology-driven drug discovery platforms. The platforms rely on empirical intracellular selection to discover protein interaction modulators. These can discover compounds that disrupt a specific protein-protein interaction (PPI), or achieve the inverse, and bring an E3 ubiquitin ligase and a neosubstrate of interest together to achieve functional protein degradation. In addition to external discovery collaborations, the platforms have generated an internal oncology pipeline focused on unique mechanisms of action around genetically validated targets.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

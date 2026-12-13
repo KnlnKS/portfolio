@@ -2,6 +2,7 @@
   "name": "Berry Health",
   "status": "active",
   "description": "Berry Health is a consumer health startup that offers remote diagnosis and treatment for chronic medical conditions.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

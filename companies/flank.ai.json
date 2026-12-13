@@ -1,7 +1,8 @@
 {
   "name": "Flank",
   "status": "active",
-  "description": "Flank is pioneering autonomous AI agents to transform enterprise legal, compliance, and security operations.",
+  "description": "Flank is a Berlin-based company building autonomous agents to transform enterprise legal operations. Designed as the legal team's first line of defense, Flank autonomously reviews, drafts, and red-lines key documents while answering legal and compliance questions. Built on its own proprietary agentic framework and engine, Flank delivers autonomous, embedded, and invisible intelligence. Trusted by leading enterprises and backed by Insight Partners and Gradient Ventures.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

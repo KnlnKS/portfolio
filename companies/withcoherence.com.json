@@ -1,6 +1,7 @@
 {
   "name": "Coherence",
   "description": "Synthetic ground truth data for AI applications. Generate realistic datasets for testing and developing your LLM workflow.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

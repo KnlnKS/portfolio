@@ -1,7 +1,8 @@
 {
   "name": "Dagger",
   "status": "active",
-  "description": "Develop your CI/CD pipelines as code and run them anywhere",
+  "description": "Dagger lets platform teams build modern AI-powered software factories.",
+  "describedBy": "redpoint",
   "investors": [
     "y-combinator",
     "redpoint"

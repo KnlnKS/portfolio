@@ -1,6 +1,7 @@
 {
   "name": "Security Scorecard",
-  "description": "Security Scorecard is the global leader in cybersecurity rankings.",
+  "description": "Protect your supply chain and manage third-party cyber risk with SecurityScorecard. Trusted by 25,000+ organizations for continuous vendor monitoring and TPRM.",
+  "describedBy": "securityscorecard.com",
   "investors": [
     "sequoia",
     "gv"

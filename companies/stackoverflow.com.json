@@ -1,5 +1,7 @@
 {
   "name": "Stack Overflow",
+  "description": "Stack Overflow empowers the world to develop technology faster through shared knowledge. More than 100 million people visit Stack Overflow every month making it one of the 50 most-visited websites in the world.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

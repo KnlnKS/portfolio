@@ -2,6 +2,7 @@
   "name": "Pactima",
   "status": "acquired",
   "description": "Live video signing for real-time agreements",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

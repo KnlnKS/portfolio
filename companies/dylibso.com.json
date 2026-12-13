@@ -2,6 +2,7 @@
   "name": "Dylibso",
   "status": "active",
   "description": "Making WebAssembly everyone's favorite binary format",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

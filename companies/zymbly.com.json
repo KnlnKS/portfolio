@@ -1,7 +1,8 @@
 {
   "name": "Zymbly",
   "status": "active",
-  "description": "The decision-support layer for aviation ops teams to know what to do…",
+  "description": "Source cheaper parts. Troubleshoot faster. Make better operational decisions.",
+  "describedBy": "zymbly.com",
   "investors": [
     "y-combinator"
   ],

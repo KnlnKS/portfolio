@@ -2,6 +2,7 @@
   "name": "Pure",
   "status": "active",
   "description": "Pure is a marketplace for buying and selling precious metals and rare coins, with live bids and offers, item authentication, and insured shipping.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

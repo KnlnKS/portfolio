@@ -1,7 +1,8 @@
 {
   "name": "Runta",
   "status": "active",
-  "description": "Runta is a systems software company rebuilding compute for AI agents with secure, efficient, fully stateful computer environments that can run locally or in the cloud.",
+  "description": "Runta cuts what agents waste, bounds what they can reach, and records everything they did.",
+  "describedBy": "runta.com",
   "investors": [
     "a16z"
   ],

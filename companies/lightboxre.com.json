@@ -1,7 +1,8 @@
 {
   "name": "Lightbox",
   "status": "active",
-  "description": "LightBox is a market-leading decision platform that provides an optimized workflow, integration of critical data, and the use of GIS location intelligence to support successful decision making across Real Estate…",
+  "description": "LightBox is a provider of due diligence, risk management, location intelligence and workflow solutions that enable decision making for brokers, banks and lenders, appraisal firms, and environmental consulting and engineering firms.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

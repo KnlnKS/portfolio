@@ -2,6 +2,7 @@
   "name": "Penciled",
   "status": "active",
   "description": "AI front office assistant for physical therapy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

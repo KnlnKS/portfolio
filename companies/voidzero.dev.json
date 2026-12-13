@@ -1,7 +1,8 @@
 {
   "name": "VoidZero",
   "status": "acquired",
-  "description": "Next Generation Frontend Tooling",
+  "description": "Voidzero is a software development company that offers an open-source toolchain for JavaScript.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

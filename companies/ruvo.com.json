@@ -1,7 +1,8 @@
 {
   "name": "Ruvo",
   "status": "active",
-  "description": "The Global Dollar App for Brazil",
+  "description": "Move, spend and manage your money between Brazil and the world. Fees from 0.3%, no IOF, in minutes and all in one app.",
+  "describedBy": "ruvo.com",
   "investors": [
     "y-combinator"
   ],

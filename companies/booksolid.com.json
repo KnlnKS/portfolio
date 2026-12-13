@@ -2,6 +2,7 @@
   "name": "BookSolid",
   "status": "inactive",
   "description": "BookSolid is the opentable for tour operators.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

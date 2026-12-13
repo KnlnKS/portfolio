@@ -2,6 +2,7 @@
   "name": "Perl Street",
   "status": "active",
   "description": "Financing the next-generation of infrastructure projects",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

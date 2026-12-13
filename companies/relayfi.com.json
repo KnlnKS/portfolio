@@ -1,7 +1,8 @@
 {
   "name": "Relay",
   "status": "active",
-  "description": "Relay is an all-in-one, collaborative business banking and money management platform that helps small businesses and their teams take control of their cash flow and get crystal clear on what they’re earning, spending,…",
+  "description": "Improving online banking and money management to put small businesses in complete control of their cash flow.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "general-catalyst",
     "bain-capital-ventures"

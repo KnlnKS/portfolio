@@ -2,6 +2,7 @@
   "name": "Floot",
   "status": "active",
   "description": "The app platform inside Claude and ChatGPT.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

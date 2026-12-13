@@ -1,7 +1,8 @@
 {
   "name": "Thunder Compute",
   "status": "active",
-  "description": "The GPU cloud for agents",
+  "description": "CPU and GPU sandboxes for AI agents and persistent GPU instances for developers. A100 and H100 GPUs with per-second and per-minute billing.",
+  "describedBy": "thundercompute.com",
   "investors": [
     "y-combinator"
   ],

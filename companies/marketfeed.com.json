@@ -2,6 +2,7 @@
   "name": "marketfeed",
   "status": "active",
   "description": "Helping Indians make better financial decisions.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

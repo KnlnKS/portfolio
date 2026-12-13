@@ -2,6 +2,7 @@
   "name": "Event Horizon Labs",
   "status": "active",
   "description": "AI research lab automating all of investing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

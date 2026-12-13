@@ -2,6 +2,7 @@
   "name": "Unifold",
   "status": "active",
   "description": "Multi-chain deposit and payment infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

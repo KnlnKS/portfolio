@@ -2,6 +2,7 @@
   "name": "Forever Labs",
   "status": "active",
   "description": "We bank your stem cells to help you live healthier, longer.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "MedCrypt",
   "status": "active",
-  "description": "MedCrypt gives medical device vendors cybersecurity features in a few…",
+  "description": "Medical device cybersecurity for FDA submissions: Medcrypt finds gaps and former FDA reviewers check before you file. 100% FDA approval rate guaranteed.",
+  "describedBy": "medcrypt.co",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "SeedFi",
   "status": "acquired",
-  "description": "SeedFi is a financial health startup that provides financial products to underserved Americans. SeedFi is building a new generation of financial products for the 100MM Americans living paycheck to paycheck.",
+  "description": "SeedFi is a financial health startup that provides financial products to underserved Americans. SeedFi is building a new generation of financial products for the 100MM Americans living paycheck to paycheck. Their customers include the most vulnerable members of society and their products have a tangible impact on their financial health, providing lower-cost access to capital and the opportunity to build credit and start saving.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

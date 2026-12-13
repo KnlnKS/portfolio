@@ -2,6 +2,7 @@
   "name": "Artifact",
   "status": "inactive",
   "description": "Personal podcasts with the people in your life",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

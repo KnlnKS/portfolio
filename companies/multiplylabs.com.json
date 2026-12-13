@@ -2,6 +2,7 @@
   "name": "Multiply Labs",
   "status": "active",
   "description": "Multiply Labs develops robotic systems that manufacture individualized drugs at industrial scale.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "y-combinator"

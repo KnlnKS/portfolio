@@ -1,7 +1,8 @@
 {
   "name": "Leapsome",
   "status": "active",
-  "description": "Leapsome is the only HR platform with AI that raises your talent density, built on the deepest people data foundation in HR.",
+  "description": "Leapsome is the best HRIS for lean HR teams. Employee records, absence, time tracking and payroll, with AI agents on the admin and performance built in.",
+  "describedBy": "leapsome.com",
   "investors": [
     "insight-partners"
   ],

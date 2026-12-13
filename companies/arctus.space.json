@@ -1,6 +1,7 @@
 {
   "name": "Arctus Aerospace",
   "description": "High-altitude drones for earth observation",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

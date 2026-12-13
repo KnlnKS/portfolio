@@ -1,7 +1,8 @@
 {
   "name": "Grab",
   "status": "public",
-  "description": "Grab is a widely used O2O mobile platform in Southeast Asia, providing the everyday services that matter most to consumers. Commute, eat, deliver shopping - and pay with one e-wallet.",
+  "description": "Grab is Southeast Asia’s leading superapp. It provides everyday services like Deliveries, Mobility, Financial Services, and More.",
+  "describedBy": "grab.com",
   "investors": [
     "lightspeed",
     "coatue"

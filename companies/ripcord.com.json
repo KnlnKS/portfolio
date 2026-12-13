@@ -1,6 +1,7 @@
 {
   "name": "Ripcord",
-  "description": "Ripcord is on a mission to take the world paperless, turning paper records trapped in warehouses into meaningful data using advanced robotics and computer vision.",
+  "description": "Turn documents into actionable data with AI-powered document digitization, intelligent data extraction, and cloud-based content management from Ripcord.",
+  "describedBy": "ripcord.com",
   "investors": [
     "lux-capital",
     "gv",

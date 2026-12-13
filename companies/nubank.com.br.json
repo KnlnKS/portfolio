@@ -1,6 +1,7 @@
 {
   "name": "Nubank",
-  "description": "Nubank is the leading financial technology company in Latin America and the largest independent neobank worldwide, with more than 20 million clients.",
+  "description": "Nubank is challenging the status quo to create a new generation of financial services in Latin America.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "founders-fund",

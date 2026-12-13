@@ -2,6 +2,7 @@
   "name": "Fever",
   "status": "active",
   "description": "Event discovery and ticket purchasing platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

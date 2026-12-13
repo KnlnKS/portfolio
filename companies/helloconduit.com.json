@@ -2,6 +2,7 @@
   "name": "Conduit",
   "status": "active",
   "description": "The operating system for shipping and receiving.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Thread AI",
   "status": "active",
-  "description": "Thread AI makes infrastructure simple for enterprises and can drive adoption and innovation in AI.",
+  "description": "Building the next phase of critical AI infrastructure.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "scale-venture-partners"

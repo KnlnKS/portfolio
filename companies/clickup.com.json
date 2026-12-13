@@ -2,6 +2,7 @@
   "name": "ClickUp",
   "status": "active",
   "description": "ClickUp is one app to replace them all: the modern bundle of productivity and collaboration applications, all delivered in a single, unified platform.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "lightspeed",

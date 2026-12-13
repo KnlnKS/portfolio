@@ -2,6 +2,7 @@
   "name": "CasaOne",
   "status": "active",
   "description": "Online furniture, decor, and home goods destination",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

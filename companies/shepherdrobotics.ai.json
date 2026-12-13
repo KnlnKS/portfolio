@@ -2,6 +2,7 @@
   "name": "Shepherd Robotics",
   "status": "active",
   "description": "Robots for high skilled labor powering AI infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "RowFlow",
   "status": "active",
   "description": "Replacing forms with AI conversations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

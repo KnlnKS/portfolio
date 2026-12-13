@@ -1,7 +1,8 @@
 {
   "name": "ReadMe",
   "status": "active",
-  "description": "Beautiful, personalized, interactive developer hubs",
+  "description": "Personalized, interactive developer hubs",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

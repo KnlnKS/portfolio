@@ -2,6 +2,7 @@
   "name": "Linewise",
   "status": "active",
   "description": "Industrial data layer for physical RSI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

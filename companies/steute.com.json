@@ -1,7 +1,8 @@
 {
   "name": "steute Technologies",
   "status": "active",
-  "description": "steute Technologies is a Germany-based global industrial technology group specializing in the development and manufacturing of advanced switching devices, sensors, safety controls, wireless networks, and intelligent…",
+  "description": "steute Technologies is a global manufacturer of switches, sensors and other products that enable increased automation and safety in the medical and industrial sectors.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

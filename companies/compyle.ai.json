@@ -2,6 +2,7 @@
   "name": "Compyle",
   "status": "active",
   "description": "The coding agent that actually collaborates with you",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "AskMyClass, now Soundkins",
   "status": "active",
   "description": "Audio learning assistant for teachers and students.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Nirva",
-  "description": "Nirva is an AI wearable — worn as a necklace or bracelet — designed to listen only to your voice throughout the day and turn it into a life journal, coach, and companion.",
+  "description": "Wearable necklace that auto-journals daily life and surfaces emotional and environmental insights.",
+  "describedBy": "south-park-commons",
   "investors": [
     "lightspeed",
     "south-park-commons"

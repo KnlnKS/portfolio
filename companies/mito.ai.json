@@ -1,6 +1,7 @@
 {
   "name": "Mito AI",
-  "description": "MITO is the AI-native platform for filmmaking. It combines a next-generation film studio with an intelligent creative suite built for directors, brands and teams.",
+  "description": "The agentic video platform. Make every element once, and Director and its agents make every shot. Start for free.",
+  "describedBy": "mito.ai",
   "investors": [
     "lightspeed"
   ],

@@ -2,6 +2,7 @@
   "name": "Ordo Labs",
   "status": "active",
   "description": "Regulated lab software, rebuilt around AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

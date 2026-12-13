@@ -2,6 +2,7 @@
   "name": "Safer Management",
   "status": "active",
   "description": "Student Attendance tracking for Public Schools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

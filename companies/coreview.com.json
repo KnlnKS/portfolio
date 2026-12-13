@@ -1,7 +1,8 @@
 {
   "name": "CoreView",
   "status": "active",
-  "description": "CoreView is a provider of a Microsoft 365 management platform for IT teams.",
+  "description": "CoreView provides enterprises and Microsoft partners the ability to manage, control and obtain valuable information across all aspects of their Microsoft Office 365 investment. This information allows organizations to improve security, achieve compliance, optimize licensing, and deliver operational improvements. Our mission is to help customers maximize their ROI in any cloud productivity suites.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

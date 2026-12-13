@@ -1,7 +1,8 @@
 {
   "name": "Filigran",
   "status": "active",
-  "description": "Filigran offers a suite of open-source cybersecurity tools under its eXtended Threat Management (XTM) portfolio, focused on threat intelligence, breach and attack simulation, and cyber risk oversight.",
+  "description": "Filigran, a cybertech created in 2022, designs and develops an eXtended Threat Management (XTM) suite.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "accel"

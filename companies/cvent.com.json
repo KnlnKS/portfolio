@@ -1,5 +1,7 @@
 {
   "name": "Cvent",
+  "description": "Cvent provides software to planners for event management, marketing and attendee engagement, and also helps hotels win business through our sourcing platforms.",
+  "describedBy": "cvent.com",
   "investors": [
     "insight-partners"
   ],

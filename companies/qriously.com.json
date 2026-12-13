@@ -2,6 +2,7 @@
   "name": "Qriously",
   "status": "acquired",
   "description": "Real-time mobile market research",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

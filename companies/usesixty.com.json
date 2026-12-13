@@ -2,6 +2,7 @@
   "name": "Sixty",
   "status": "inactive",
   "description": "On demand web app help",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

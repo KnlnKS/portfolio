@@ -2,6 +2,7 @@
   "name": "Parrot",
   "status": "active",
   "description": "Agentic operating system for auto repair shops",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

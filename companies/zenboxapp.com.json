@@ -2,6 +2,7 @@
   "name": "Zenbox",
   "status": "inactive",
   "description": "Brings dozens of SaaS's (Mailchimp, Stripe, Shopify, Salesforce,…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

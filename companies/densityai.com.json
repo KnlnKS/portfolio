@@ -1,6 +1,7 @@
 {
   "name": "Density AI",
   "description": "The fastest inference for frontier models",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

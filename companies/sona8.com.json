@@ -2,6 +2,7 @@
   "name": "Sona8",
   "status": "active",
   "description": "AI context layer: interviews employees to map and automate workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

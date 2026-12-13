@@ -1,6 +1,7 @@
 {
   "name": "Cooper",
-  "description": "Cooper is the AI coworker for insurance, built for retail agencies, wholesale brokers, MGAs, insurers, and claims TPAs.",
+  "description": "Cooper is the AI coworker for insurance, built for retail agencies, wholesale brokers, MGAs, insurers, and claims TPAs. From intake to renewal, and from first notice of loss to resolution - Cooper handles the manual work that slows teams down. It reads documents, completes applications, navigates carrier portals and claims systems, compares options, and takes action inside the tools teams already use. Cooper adapts to how each organization works, helping insurance professionals spend less time moving information between systems and more time applying judgment, building relationships, and growing the business.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

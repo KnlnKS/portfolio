@@ -1,7 +1,8 @@
 {
   "name": "Simantic",
   "status": "active",
-  "description": "Firmware simulation for AI agents",
+  "description": "Run, test, and debug compiled firmware without a board. Pyrite runs on your workstation or CI runner for supported MCUs and connected devices.",
+  "describedBy": "simantic.com",
   "investors": [
     "y-combinator"
   ],

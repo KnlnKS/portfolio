@@ -1,7 +1,8 @@
 {
   "name": "Plushcare",
   "status": "acquired",
-  "description": "Plushcare is a virtual primary care platform designed to connect doctors with patients.",
+  "description": "Online doctors available for primary or urgent care and online therapy. Affordable, convenient telehealth visits available 24/7. Most major plans accepted.",
+  "describedBy": "plushcare.com",
   "investors": [
     "lightspeed"
   ]

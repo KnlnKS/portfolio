@@ -1,6 +1,7 @@
 {
   "name": "Catch",
-  "description": "Catch helps merchants and their customers save by cutting out the credit card companies. By paying directly by bank, customers save merchants on payment processing fees.",
+  "description": "Earn store credit by helping merchants save on credit card fees.",
+  "describedBy": "index-ventures",
   "investors": [
     "sequoia",
     "index-ventures"

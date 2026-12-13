@@ -1,7 +1,8 @@
 {
   "name": "Inari",
   "status": "acquired",
-  "description": "Your junior AI product manager",
+  "description": "Transform customer feedback into your next best product idea",
+  "describedBy": "useinari.com",
   "investors": [
     "y-combinator"
   ]

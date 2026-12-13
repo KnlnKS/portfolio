@@ -2,6 +2,7 @@
   "name": "Apoxy",
   "status": "active",
   "description": "Simpler and cheaper multi-cloud and cross-platform deployments.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

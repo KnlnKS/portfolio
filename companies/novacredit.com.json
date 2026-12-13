@@ -1,7 +1,8 @@
 {
   "name": "Nova Credit",
   "status": "active",
-  "description": "Nova Credit is a credit infrastructure and analytics company that enables businesses to grow responsibly through alternative credit data.",
+  "description": "Your gateway to international credit bureaus.",
+  "describedBy": "index-ventures",
   "investors": [
     "general-catalyst",
     "index-ventures",

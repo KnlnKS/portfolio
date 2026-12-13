@@ -2,6 +2,7 @@
   "name": "Locent",
   "status": "inactive",
   "description": "Locent is an automated messaging platform for companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

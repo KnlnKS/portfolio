@@ -2,6 +2,7 @@
   "name": "RTCanary",
   "status": "inactive",
   "description": "We are a monitoring and analytics plugin for all video chat platforms.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Rippl",
   "status": "acquired",
-  "description": "Rippl Care is a mental health company committed to assisting seniors who suffer from dementia and other neurocognitive disorders.",
+  "description": "Rippl Care is a mental health company committed to assisting seniors who suffer from dementia and other neurocognitive disorders. The company is leveraging a value-based approach, disruptive technology, and a relentless focus on empowering and enabling its clinicians. Rippl Care was founded in 2021 and is based in Seattle, Washington.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "gv"

@@ -1,7 +1,8 @@
 {
   "name": "OpenGov",
   "status": "acquired",
-  "description": "OpenGov is the leader in AI and ERP solutions for local and state governments in the U.S.",
+  "description": "OpenGov is the leader in AI and ERP solutions for local and state governments in the U.S. More than 2,000 cities, counties, state agencies, and special districts rely on the OpenGov Public Service Platform to operate efficiently, adapt to change, and strengthen public trust. OpenGov's platform spans asset management, permitting, tax collection, financials, budgeting, procurement, and open data. Driven by a mission to power more effective and accountable government, OpenGov envisions a future of high-performance government for every community.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "8vc"

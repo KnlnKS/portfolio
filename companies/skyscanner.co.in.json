@@ -1,6 +1,7 @@
 {
   "name": "Skyscanner",
-  "description": "Trip by Skyscanner is an Internet-based company that offers a platform for comparing and booking flights from various airlines and online travel agents.",
+  "description": "Compare cheap flight booking from all major airlines and online travel agents, and find the cheapest air tickets to your favourite destinations.",
+  "describedBy": "skyscanner.co.in",
   "investors": [
     "accel"
   ],

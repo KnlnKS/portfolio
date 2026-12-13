@@ -1,7 +1,8 @@
 {
   "name": "Teller Finance",
   "status": "active",
-  "description": "Teller Finance is a decentralized, non-custodial liquidity pool, where users can participate as liquidity providers, by depositing assets, and borrowers, by connecting their bank accounts or staking their Fortune Teller…",
+  "description": "Teller is a non-custodial lending book that facilitates DeFi loans on Ethereum and Polygon.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "JumpWire",
   "status": "acquired",
   "description": "Dynamic access controls for all data and databases",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

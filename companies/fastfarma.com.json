@@ -2,6 +2,7 @@
   "name": "FastFarma",
   "status": "inactive",
   "description": "Digital pharmacy for Latam, that saves you money and time.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

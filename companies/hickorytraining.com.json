@@ -2,6 +2,7 @@
   "name": "Hickory",
   "status": "inactive",
   "description": "Hickory turns your employees into experts.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

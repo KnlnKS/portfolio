@@ -1,7 +1,8 @@
 {
   "name": "Pipedrive",
   "status": "acquired",
-  "description": "Founded in 2010, Pipedrive is the global sales-first CRM and intelligent revenue platform for small businesses.",
+  "description": "Pipedrive is a CRM platform designed to help SMBs sell more. Pipedrive was acquired by Vista Equity Partners in 2020.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

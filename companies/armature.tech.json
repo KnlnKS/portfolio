@@ -2,6 +2,7 @@
   "name": "Armature",
   "status": "active",
   "description": "We get your product picked by coding agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Studio",
   "status": "active",
   "description": "Accurately simulate market response at scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

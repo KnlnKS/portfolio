@@ -1,7 +1,8 @@
 {
   "name": "iCracked",
   "status": "acquired",
-  "description": "iCracked is the world’s largest and most efficient on-demand repair service for smartphones and tablets.",
+  "description": "iCracked is the world’s largest and most efficient on-demand repair service for smartphones and tablets. Powering a network of more than 5,000 certified iTechs located across the country, these local technicians can be dispatched with the click of a button to respond to on-demand (and on-site) repair and requests.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

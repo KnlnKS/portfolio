@@ -2,6 +2,7 @@
   "name": "Cosmic",
   "status": "active",
   "description": "Cosmic is an AI-powered headless CMS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

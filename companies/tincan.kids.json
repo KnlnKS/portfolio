@@ -2,6 +2,7 @@
   "name": "Tin Can",
   "status": "active",
   "description": "The landline reinvented for friends.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

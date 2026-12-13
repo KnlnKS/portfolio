@@ -1,6 +1,7 @@
 {
   "name": "Eureka",
   "description": "Telehealth for physician creators",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Ripple Foods",
-  "description": "Ripple Foods specializes in making non-dairy milk with just as much protein as milk and half the sugar. Ripple has 8x the protein of almond milk and half the sugar of dairy milk.",
+  "description": "Ripple Foods offers a nutritious & delicious milk alternative that is 100% dairy-free, vegan, nut-, lactose- & gluten-free. Discover more about Ripple milk!",
+  "describedBy": "ripplefoods.com",
   "investors": [
     "khosla-ventures",
     "gv"

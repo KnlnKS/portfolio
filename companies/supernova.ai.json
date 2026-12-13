@@ -1,6 +1,7 @@
 {
   "name": "Supernova",
   "description": "Supernova (fka Canvas) is a collaborative data exploration tool that helps modern business teams make decisions without SQL.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

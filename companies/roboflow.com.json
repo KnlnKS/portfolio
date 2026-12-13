@@ -1,7 +1,8 @@
 {
   "name": "Roboflow",
   "status": "active",
-  "description": "🖼️ Give your software the sense of sight.",
+  "description": "Computer vision platform that helps developers label data, train models, and deploy them.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "craft-ventures",

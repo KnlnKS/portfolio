@@ -2,6 +2,7 @@
   "name": "Redspread",
   "status": "acquired",
   "description": "Version control for software environments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

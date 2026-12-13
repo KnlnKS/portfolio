@@ -2,6 +2,7 @@
   "name": "VOIQ",
   "status": "inactive",
   "description": "Conversational AI VoiceBots for Business",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

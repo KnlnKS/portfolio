@@ -2,6 +2,7 @@
   "name": "Lexter.ai",
   "status": "active",
   "description": "LLM for Legal in Brazil",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

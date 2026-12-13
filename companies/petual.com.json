@@ -2,6 +2,7 @@
   "name": "Petual",
   "status": "active",
   "description": "Petual's AI agents deliver audit testing results from any dataset in minutes, with better than human precision.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "iconiq",

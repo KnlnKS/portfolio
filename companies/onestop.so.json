@@ -2,6 +2,7 @@
   "name": "OneStop",
   "status": "active",
   "description": "The local social network: what's going on a few blocks from you.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

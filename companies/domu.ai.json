@@ -2,6 +2,7 @@
   "name": "Domu Technology Inc.",
   "status": "active",
   "description": "AI Agents for collections",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

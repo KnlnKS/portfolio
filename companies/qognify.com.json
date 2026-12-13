@@ -1,5 +1,7 @@
 {
   "name": "Qognify",
+  "description": "Coda advanced physical security software empowers enterprise organizations to detect, command, control and collaborate.",
+  "describedBy": "qognify.com",
   "investors": [
     "battery-ventures"
   ],

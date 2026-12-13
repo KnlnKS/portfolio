@@ -1,7 +1,8 @@
 {
   "name": "Emancro",
   "status": "active",
-  "description": "Emancro’s mission is to build general-purpose hospital logistics robots that perform a wide variety of tasks such as organizing and distributing medication and medical supplies within hospitals.",
+  "description": "Emancro is building robotic system that will initially address dire labor shortages in hospitals’ pharmacies.",
+  "describedBy": "amplify-partners",
   "investors": [
     "khosla-ventures",
     "amplify-partners"

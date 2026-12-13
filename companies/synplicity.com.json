@@ -2,6 +2,7 @@
   "name": "Synplicity",
   "status": "acquired",
   "description": "Logic synthesis software for FPGA and ASIC design.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

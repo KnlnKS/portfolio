@@ -1,7 +1,8 @@
 {
   "name": "HillStar",
   "status": "active",
-  "description": "HillStar helps utilities buy power.",
+  "description": "HillStar helps utilities and energy companies significantly reduce the time needed to procure billions from a multi year process down to less than 30 days.",
+  "describedBy": "hillstar.ai",
   "investors": [
     "y-combinator"
   ],

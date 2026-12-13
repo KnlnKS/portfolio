@@ -1,6 +1,7 @@
 {
   "name": "Spartan Radar",
-  "description": "Spartan’s proprietary software algorithms leverage machine learning and edge-processing to provide high-resolution sensing that mimics the human ability of instantly shifting focus to safely respond to obstacles.",
+  "description": "Spartan’s proprietary software algorithms leverage machine learning and edge-processing to provide high-resolution sensing that mimics the human ability of instantly shifting focus to safely respond to obstacles. Spartan works with existing ADAS sensors to increase resolution, response time, and range. Our software increases sensing performance at an affordable cost with low computational overhead. Signal processing expertise built over decades of commercializing aerospace and automotive technologies.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Remind",
-  "description": "Remind is a communication platform that reaches students and families where they are. We believe that relationships drive success in education, and we’re building a platform that supports learning wherever it happens.",
+  "description": "Remind is a communication platform for teachers and for organizations outside of K-12 schools and districts, including youth organizations, sports programs, and nonprofits. K-12 schools and districts are served by ParentSquare.",
+  "describedBy": "remind.com",
   "investors": [
     "kleiner-perkins",
     "first-round"

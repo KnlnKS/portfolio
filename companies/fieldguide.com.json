@@ -2,6 +2,7 @@
   "name": "Fieldguide",
   "status": "active",
   "description": "Fieldguide is an AI-powered engagement platform for Assurance and Advisory firms.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator",

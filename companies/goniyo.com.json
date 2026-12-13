@@ -2,6 +2,7 @@
   "name": "Niyo",
   "status": "active",
   "description": "Smart banking solutions provider offering zero forex cards, international transfers and travel services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

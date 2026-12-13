@@ -1,7 +1,8 @@
 {
   "name": "OneTrust",
   "status": "active",
-  "description": "OneTrust builds the Trust Intelligence Platform – connecting privacy, GRC, ethics, and ESG teams, data, and processes – so companies big and small can collaborate seamlessly and put trust at the center of their…",
+  "description": "OneTrust helps companies manage privacy, consent, and AI governance while automating compliance and reducing risk to build trust and drive innovation.",
+  "describedBy": "onetrust.com",
   "investors": [
     "insight-partners",
     "coatue"

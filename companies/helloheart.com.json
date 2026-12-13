@@ -1,7 +1,8 @@
 {
   "name": "Hello Heart",
   "status": "active",
-  "description": "Hello Heart is a best-in-class solution that empowers people to understand and improve their heart health - the #1 cost factor for employers. The program is clinically based and targets people with high blood pressure.",
+  "description": "An AI company on a mission to make heart attacks a thing of the past",
+  "describedBy": "ivp",
   "investors": [
     "khosla-ventures",
     "ivp"

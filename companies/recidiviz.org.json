@@ -2,6 +2,7 @@
   "name": "Recidiviz",
   "status": "active",
   "description": "Helping create a smaller, fairer, safer justice system",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

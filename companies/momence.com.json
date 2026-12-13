@@ -2,6 +2,7 @@
   "name": "Momence",
   "status": "acquired",
   "description": "Scheduling and payments for experiences",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

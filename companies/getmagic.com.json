@@ -2,6 +2,7 @@
   "name": "Magic",
   "status": "active",
   "description": "Extremely talented assistants for busy people",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

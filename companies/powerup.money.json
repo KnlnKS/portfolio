@@ -1,7 +1,8 @@
 {
   "name": "Powerup Money",
   "status": "active",
-  "description": "Next-gen wealthtech platform",
+  "description": "Select, review, and rebalance your mutual funds with expert advice & 20 years of data. PowerUp Money helps you keep your portfolio in top form.",
+  "describedBy": "powerup.money",
   "investors": [
     "accel"
   ],

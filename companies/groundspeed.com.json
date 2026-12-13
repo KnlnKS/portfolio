@@ -1,5 +1,7 @@
 {
   "name": "Groundspeed",
+  "description": "Groundspeed Analytics is a leading provider of SaaS-delivered submission and placement technology to the commercial P&C industry. By accessing Groundspeed's API, the company's enterprise data pipeline solution, insurance carriers and brokers are able to automate the ingestion and enrichment of information held in unstructured submission documents. Groundspeed's comprehensive solutions are available via API.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "dbt Labs",
   "status": "active",
-  "description": "dbt uses integrated analytics to help data teams work like software engineers to ship data faster.",
+  "description": "Data transformation platform that enables teams to create and disseminate organizational knowledge",
+  "describedBy": "iconiq",
   "investors": [
     "sequoia",
     "coatue",

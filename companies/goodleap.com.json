@@ -1,5 +1,7 @@
 {
   "name": "Good Leap",
+  "description": "GoodLeap is a tech company delivering best-in-class financing and software products for sustainable solutions.",
+  "describedBy": "goodleap.com",
   "investors": [
     "ribbit-capital"
   ],

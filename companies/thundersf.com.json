@@ -2,6 +2,7 @@
   "name": "Thunder",
   "status": "active",
   "description": "Thunder was founded to solve a massive market need – helping customers make the most of their Salesforce investment",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

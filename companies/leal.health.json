@@ -1,7 +1,8 @@
 {
   "name": "Leal Health",
   "status": "active",
-  "description": "Leal Health, formerly known as Trialjectory, is a patient-first, AI-powered treatment decision support platform dedicated to improving cancer care.",
+  "description": "Trialjectory is an AI based trial matching platform that uses self reported clinical information to facilitate clinical trial search, matching and enrollment by cancer patients and their physicians.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

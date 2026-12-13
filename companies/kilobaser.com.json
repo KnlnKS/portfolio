@@ -2,6 +2,7 @@
   "name": "Kilobaser",
   "status": "active",
   "description": "Desktop DNA Printer. The Nespresso Machine for DNA.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

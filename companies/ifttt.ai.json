@@ -1,7 +1,8 @@
 {
   "name": "IFTTT",
   "status": "active",
-  "description": "IFTTT (aka IF This Then That) automates your business and home so that you can save time and get more done. Over 25 million individuals have used IFTTT to automate workflows that save multiple hours out of a typical day.",
+  "description": "Tell IFTTT what to automate and AI builds it for you. Connect Google, Slack, Discord and 1,000+ more apps — no code needed. Start free.",
+  "describedBy": "ifttt.ai",
   "investors": [
     "a16z",
     "norwest"

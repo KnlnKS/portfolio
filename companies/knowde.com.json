@@ -1,7 +1,8 @@
 {
   "name": "Knowde",
   "status": "active",
-  "description": "Knowde is the marketplace for chemicals, polymers and ingredients. For the first time, users can search, filter, sample and quote from every major producer, all on one site.",
+  "description": "Purpose-built for the chemical industry, Knowde software organizes your data with AI, master data management, custom storefronts, & our central marketplace.",
+  "describedBy": "knowde.com",
   "investors": [
     "sequoia",
     "8vc",

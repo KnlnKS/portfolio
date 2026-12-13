@@ -2,6 +2,7 @@
   "name": "CoCrafter",
   "status": "active",
   "description": "B2B construction marketplace to match contractors and subcontractors.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

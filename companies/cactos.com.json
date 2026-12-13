@@ -2,6 +2,7 @@
   "name": "Cactos",
   "status": "active",
   "description": "Cactos deploys industrial scale battery storage systems.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

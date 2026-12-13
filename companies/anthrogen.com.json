@@ -2,6 +2,7 @@
   "name": "Anthrogen",
   "status": "active",
   "description": "We work on generalizable tools for the next era of biotech.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

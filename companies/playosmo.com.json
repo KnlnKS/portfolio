@@ -2,6 +2,7 @@
   "name": "Osmo",
   "status": "acquired",
   "description": "Interactive educational games for tablet",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

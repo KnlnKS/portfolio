@@ -1,7 +1,8 @@
 {
   "name": "Nomi",
   "status": "active",
-  "description": "Realtime Sales Copilot",
+  "description": "Nomi is the real-time AI sales copilot that guides reps during live calls. Get instant battle cards, objection handling, and coaching when you need it.",
+  "describedBy": "nomi.so",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Quotient Labs",
   "status": "active",
   "description": "Use Claude Code at 47% less cost in one line of installation.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Massdriver",
   "status": "active",
   "description": "Platform orchestrator for governed infrastructure change",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

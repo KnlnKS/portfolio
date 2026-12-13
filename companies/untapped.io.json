@@ -1,6 +1,7 @@
 {
   "name": "Untapped",
-  "description": "Build diverse teams with an all-in-one platform optimized for early talent recruiting. Untapped is on a mission to make the world more equitable by broadening access to transformative careers.",
+  "description": "Untapped is a recruiting platform used by top tech companies to find top candidates. Apply in one click to 40,000+ tech and finance jobs. Get matched with companies.",
+  "describedBy": "untapped.io",
   "investors": [
     "sequoia"
   ],

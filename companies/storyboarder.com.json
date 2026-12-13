@@ -2,6 +2,7 @@
   "name": "Storyboarder",
   "status": "active",
   "description": "Tool and platform to create and sell webcomics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

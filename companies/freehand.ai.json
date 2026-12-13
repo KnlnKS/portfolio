@@ -1,7 +1,8 @@
 {
   "name": "Freehand",
   "status": "active",
-  "description": "Invoices don’t need more software. They need to get done. Freehand runs invoice operations with autonomous ai teams that read, decide, and pay—across supply chain, procurement, and finance. No copilots. No workflows.",
+  "description": "Freehand is an agentic AI platform purpose-built for supply chain and logistics teams to automate audit, procurement, planning, payments, and more.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

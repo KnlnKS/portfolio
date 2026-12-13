@@ -1,7 +1,8 @@
 {
   "name": "Duetto",
   "status": "acquired",
-  "description": "Cloud, SAAS, and revenue management systems for hospitality",
+  "description": "Duetto Research provides hotel executives with cutting-edge solutions to optimize demand, maximize rate, and minimize cost.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "accel"

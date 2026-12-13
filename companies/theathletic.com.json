@@ -2,6 +2,7 @@
   "name": "The Athletic",
   "status": "acquired",
   "description": "The Athletic is a direct-to-consumer subscription service serving sports fans in North America.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "y-combinator"

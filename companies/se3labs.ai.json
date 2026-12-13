@@ -2,6 +2,7 @@
   "name": "SE3 Labs",
   "status": "active",
   "description": "Real-World RL Environments for Physical AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

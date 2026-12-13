@@ -2,6 +2,7 @@
   "name": "Spline",
   "status": "active",
   "description": "Design and collaborate in multiple dimensions.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

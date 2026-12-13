@@ -2,6 +2,7 @@
   "name": "Jovian",
   "status": "active",
   "description": "Online University for Tech Professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

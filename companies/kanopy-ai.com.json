@@ -2,6 +2,7 @@
   "name": "Kanopy",
   "status": "active",
   "description": "Computer vision operating layer for physical infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

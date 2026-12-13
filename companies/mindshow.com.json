@@ -1,6 +1,7 @@
 {
   "name": "Mindshow",
-  "description": "Mindshow is revolutionizing animation production by turning complex, multi-step pipelines into an intuitive real-time process.",
+  "description": "Mindshow is revolutionizing animation production by turning complex, multi-step pipelines into an intuitive real-time process. Our enterprise platform enables global entertainment brands and studios to create premium animated content in a fraction of traditional production time—all without sacrificing creative control or brand integrity. Our proprietary technology merges real-time rendering tools with advanced voice integration, virtual studio controls, motion capture, and asset management into a single software platform–instantly accessible through premium virtual production environments. Mattel, ESPN, Netflix, Pepsi, and Original Pictures are among the mega-brands and studios who trust Mindshow to scale creative content across platforms and audiences. Backed by 40+ industry experts spanning technology, gaming, VFX, animation, and media, Mindshow brings dynamic expertise to every aspect of modern animation production. From our Los Angeles headquarters, we partner with entertainment and consumer brands, and studios, to unlock new possibilities in real-time animation and empower creative teams to unleash their full creative potential.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],

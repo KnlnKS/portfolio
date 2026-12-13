@@ -1,7 +1,8 @@
 {
   "name": "Exclaimer",
   "status": "active",
-  "description": "Exclaimer is the global leader in email signature management for Microsoft 365 and Google Workspace.",
+  "description": "Deploy on-brand, compliant email signatures across your whole organization. Trusted by 80k+ businesses.",
+  "describedBy": "exclaimer.com",
   "investors": [
     "insight-partners"
   ],

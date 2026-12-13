@@ -2,6 +2,7 @@
   "name": "SureWaves",
   "status": "active",
   "description": "Advertising aggregator for the cable and satellite TV industries",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

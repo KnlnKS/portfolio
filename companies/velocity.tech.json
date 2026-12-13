@@ -1,6 +1,8 @@
 {
   "name": "Velocity",
   "status": "active",
+  "description": "Velocity empowers developers to streamline and accelerate product delivery with the full autonomy to spin up fully isolated production-like environments on-demand, in the same easy way they are creating new Git branches. Founded in late 2020, Velocity recently came out of stealth mode into beta and is already working with various global and smaller customers.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

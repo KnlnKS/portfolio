@@ -1,7 +1,8 @@
 {
   "name": "Ekho Labs",
   "status": "active",
-  "description": "World Model for Freight",
+  "description": "Managed inventory planning and replenishment with a real person backed by AI agents working around the clock.",
+  "describedBy": "ekholabs.com",
   "investors": [
     "y-combinator"
   ],

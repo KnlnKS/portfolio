@@ -1,7 +1,8 @@
 {
   "name": "Fundamental",
   "status": "active",
-  "description": "Fundamental has built a Large Tabular Model (LTM), doing for structured data what Claude does for natural language.",
+  "description": "Fundamental is an AI research company that focuses on overcoming the fundamental challenges of machine learning in large-scale tabular systems.",
+  "describedBy": "battery-ventures",
   "investors": [
     "salesforce-ventures",
     "battery-ventures"

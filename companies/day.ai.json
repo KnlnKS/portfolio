@@ -1,6 +1,7 @@
 {
   "name": "Day.ai",
-  "description": "Day.ai is an AI-native CRM that brings the voice of the customer into every decision. Its product combines a meeting assistant, CRM and knowledge base into a single unified solution.",
+  "description": "Day AI provides the context graph and agent control plane to quickly and securely upgrade your company brain.",
+  "describedBy": "day.ai",
   "investors": [
     "sequoia"
   ],

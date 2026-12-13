@@ -2,6 +2,7 @@
   "name": "Aleph Lab",
   "status": "active",
   "description": "AI language buddy in the games kids love",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "GuruHotel",
   "status": "active",
   "description": "AI-native direct booking infrastructure for global hospitality",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

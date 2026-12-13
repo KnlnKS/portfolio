@@ -1,6 +1,7 @@
 {
   "name": "Chkk",
-  "description": "Chkk is a Kubernetes Availability Platform that identifies and prioritizes availability risks before they cause incidents, tracks artifacts and assets across the fleet, and creates pre-verified upgrade plans to…",
+  "description": "Agentic Lifecycle Management for 100s of Cloud Native OSS Projects like Istio, Keycloak, Consul, Cilium, and many more.",
+  "describedBy": "chkk.io",
   "investors": [
     "sequoia"
   ],

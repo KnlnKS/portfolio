@@ -2,6 +2,7 @@
   "name": "BuyPower",
   "status": "active",
   "description": "Modern bill payment platform for African businesses and consumers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

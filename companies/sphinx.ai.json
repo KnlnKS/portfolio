@@ -1,6 +1,7 @@
 {
   "name": "Sphinx",
-  "description": "Sphinx is AI that thinks in statistics and patterns — not just language or code.",
+  "description": "Sphinx is AI that thinks in statistics and patterns — not just language or code. Our copilots work with data professionals to transform raw information into actionable insight: refining forecasts, optimizing operations, and powering applications from supply chains to sabermetrics.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

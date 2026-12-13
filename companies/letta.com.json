@@ -2,6 +2,7 @@
   "name": "Letta",
   "status": "active",
   "description": "Build AI with memory",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

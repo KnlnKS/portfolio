@@ -1,7 +1,8 @@
 {
   "name": "OpenSea",
   "status": "active",
-  "description": "By providing the link between the consumer layer and the infrastructure layer of the digital goods economy, OpenSea provides a one-stop shop for discovering, buying, and selling any non-fungible digital assets.",
+  "description": "OpenSea, exchange everything — token trading and NFT marketplace. Welcome to the best place to discover, trade, and create onchain.",
+  "describedBy": "opensea.io",
   "investors": [
     "a16z",
     "y-combinator",

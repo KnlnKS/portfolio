@@ -1,7 +1,8 @@
 {
   "name": "Arista",
   "status": "public",
-  "description": "Software-driven cloud networking solutions.",
+  "description": "Arista Networks delivers software driven cloud networking solutions for large datacenter storage and computing environments.",
+  "describedBy": "redpoint",
   "investors": [
     "greylock",
     "accel",

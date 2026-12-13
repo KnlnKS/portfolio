@@ -1,7 +1,8 @@
 {
   "name": "Forte Labs, Inc.",
   "status": "active",
-  "description": "Headquartered in San Francisco, Forte is developing blockchain technology platforms and products built for the games industry.",
+  "description": "Forte Rules Engine is the premier on-chain compliance solution for blockchain projects.",
+  "describedBy": "forte.io",
   "investors": [
     "a16z",
     "battery-ventures"

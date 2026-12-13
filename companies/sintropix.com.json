@@ -2,6 +2,7 @@
   "name": "Sintropix",
   "status": "active",
   "description": "AI-native ERP that closes your books and files your taxes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

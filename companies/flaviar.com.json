@@ -2,6 +2,7 @@
   "name": "Flaviar",
   "status": "active",
   "description": "Try-at-home service for fine spirits",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

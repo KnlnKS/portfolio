@@ -1,7 +1,8 @@
 {
   "name": "cubic",
   "status": "acquired",
-  "description": "AI-powered code review platform",
+  "description": "AI code review designed to catch bugs in the most complex codebases. #1 on every independent benchmark. Try cubic free.",
+  "describedBy": "cubic.dev",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Runlayer",
   "status": "active",
-  "description": "Runlayer provides an AI enablement and control platform that helps companies deploy, manage, and secure AI agents across their organizations.",
+  "description": "All-in-one platform for secure and observable enterprise AI",
+  "describedBy": "felicis",
   "investors": [
     "khosla-ventures",
     "felicis",

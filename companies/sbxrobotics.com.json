@@ -2,6 +2,7 @@
   "name": "SBX Robotics",
   "status": "inactive",
   "description": "Synthetic data for better vision.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

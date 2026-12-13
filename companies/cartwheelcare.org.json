@@ -2,6 +2,7 @@
   "name": "Cartwheel",
   "status": "active",
   "description": "Cartwheel is a tech-enabled provider for youth mental health services, helping schools and families tackle the student mental health crisis.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "general-catalyst"

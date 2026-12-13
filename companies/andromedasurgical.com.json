@@ -1,7 +1,8 @@
 {
   "name": "Andromeda Surgical",
   "status": "active",
-  "description": "Autonomous surgical robots",
+  "description": "Empowering surgeons with autonomous precision",
+  "describedBy": "andromedasurgical.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Dremio",
   "status": "acquired",
-  "description": "Dremio is the SQL Lakehouse Platform company, enabling companies to leverage open data architectures.",
+  "description": "Dremio empowers business users to curate all the data they need, from any data source.",
+  "describedBy": "redpoint",
   "investors": [
     "lightspeed",
     "insight-partners",

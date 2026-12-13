@@ -1,6 +1,7 @@
 {
   "name": "Vurb",
   "description": "Vurb is a local app helping consumers find local things to do and letting them save their ideas.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

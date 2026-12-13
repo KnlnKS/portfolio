@@ -1,6 +1,7 @@
 {
   "name": "Neurotrack",
-  "description": "Neurotrack is a digital health company on a mission to transform the diagnosis and management of Alzheimer's and other dementias.",
+  "description": "See why health systems choose our clinically validated, FDA class II device for digital cognitive screening in primary care, virtual care, and care at home.",
+  "describedBy": "neurotrack.com",
   "investors": [
     "khosla-ventures"
   ],

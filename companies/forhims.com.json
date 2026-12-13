@@ -1,7 +1,8 @@
 {
   "name": "Hims",
   "status": "public",
-  "description": "Hims and hers offers a modern approach to health and wellness. Their mission is to eliminate stigmas and make it easier for people to access care and treatment for the conditions that impact their daily lives.",
+  "description": "hims is on a mission to eliminate stigmas and make it easier for people to access care and treatment for the conditions that impact their daily lives.",
+  "describedBy": "redpoint",
   "investors": [
     "8vc",
     "redpoint",

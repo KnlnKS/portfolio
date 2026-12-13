@@ -2,6 +2,7 @@
   "name": "CareSwift",
   "status": "active",
   "description": "AI scribe for Ambulance Reports",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

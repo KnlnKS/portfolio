@@ -1,6 +1,7 @@
 {
   "name": "rabbit",
-  "description": "Rabbit Inc. is a technology company developing consumer electronics driven by novel, simple, and intuitive interactive paradigms.",
+  "description": "Rabbit Inc. is a technology company developing consumer electronics driven by novel, simple, and intuitive interactive paradigms. Rabbit is the creator of the Large Action Model (LAM), a new type of foundation model for human actions on computer applications, and Rabbit OS, a personalized operating system through a natural language interface. Rabbit's first product, Rabbit R1, is an affordable companion device designed in collaboration with Teenage Engineering.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

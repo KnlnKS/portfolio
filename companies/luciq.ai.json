@@ -1,7 +1,8 @@
 {
   "name": "Luciq",
   "status": "active",
-  "description": "Luciq is the first Agentic Mobile Observability Platform, purpose-built to help enterprise teams deliver flawless app experiences at scale.",
+  "description": "Mobile app testing services for developers",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "y-combinator",

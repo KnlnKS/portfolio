@@ -2,6 +2,7 @@
   "name": "MochaCare",
   "status": "active",
   "description": "Agentic Management Service for Care Organizations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

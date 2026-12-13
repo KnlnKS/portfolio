@@ -1,5 +1,7 @@
 {
   "name": "Newegg",
+  "description": "Newegg.com is an online eCommerce company that sells over 25,000 computer hardware and software, consumer electronics, and communications products to a loyal customer base of do-it-yourselfers, hard core gamers, students, small to medium-sized businesses, IT professionals, resellers, and consumers that desire a comprehensive digital lifestyle. At Newegg.com, consumers can find the latest technology parts and products, along with product information, pictures, how-tos, customer product reviews, and opportunities to interact with other members of the technology and game enthusiast community. Founded in 2001, Newegg.com generates over $1.5 billion in annual sales, has more than 8 million registered customers and employs over 1,200 people across the globe.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

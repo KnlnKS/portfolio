@@ -1,7 +1,8 @@
 {
   "name": "Kosmix",
   "status": "acquired",
-  "description": "Kosmix was developed founded in 2005 by Venky Harinarayan and Anand Rajaraman to let users explore the Web by topic, presenting a dashboard of relevant videos, photos, news, commentary, opinion, communities and links to…",
+  "description": "Kosmix scours the Web to automatically generate home pages for any topic",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

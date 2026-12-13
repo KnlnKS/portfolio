@@ -2,6 +2,7 @@
   "name": "AutoSitu",
   "status": "active",
   "description": "The AI operating system for the built world",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

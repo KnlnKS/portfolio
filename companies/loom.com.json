@@ -1,7 +1,8 @@
 {
   "name": "Loom",
   "status": "acquired",
-  "description": "Loom is a workplace collaboration tool focused on video. It delivers an effective way to communicate in the workplace with quick, instantly shareable videos that get the message across. Loom is now part of Atlassian.",
+  "description": "Loom is a video communication platform for asynchronous work. The tool makes it easy to record videos of your screen and camera and instantly share them.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

@@ -1,7 +1,8 @@
 {
   "name": "Tlon",
   "status": "active",
-  "description": "Urbit is a clean-slate reimplementation of the whole system software stack.",
+  "description": "Building Urbit, the computer designed to last forever",
+  "describedBy": "urbit.org",
   "investors": [
     "a16z"
   ],

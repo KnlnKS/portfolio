@@ -2,6 +2,7 @@
   "name": "Enerjazz",
   "status": "active",
   "description": "Making electric vehicle batteries affordable",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

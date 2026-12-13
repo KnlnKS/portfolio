@@ -2,6 +2,7 @@
   "name": "K-Scale Labs",
   "status": "inactive",
   "description": "Open-source humanoid robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

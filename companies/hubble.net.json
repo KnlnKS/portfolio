@@ -2,6 +2,7 @@
   "name": "Hubble",
   "status": "acquired",
   "description": "Asset intelligence platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

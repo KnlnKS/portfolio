@@ -2,6 +2,7 @@
   "name": "Mastra",
   "status": "active",
   "description": "The Javascript framework for building AI agents, from the Gatsby devs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

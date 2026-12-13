@@ -2,6 +2,7 @@
   "name": "DataGrail",
   "status": "active",
   "description": "Privacy compliance and regulation platform",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

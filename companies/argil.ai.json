@@ -2,6 +2,7 @@
   "name": "Argil",
   "status": "active",
   "description": "The video generation engine for the creator economy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

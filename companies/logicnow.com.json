@@ -1,5 +1,7 @@
 {
   "name": "LogicNow Limited",
+  "description": "LOGICnow is the global market leader in the delivery of integrated cloud-based IT Service Management solutions to Managed Service Providers and end user businesses. LOGICnow's products, which include the MAXfocus product range for MSPs, MAX Backup and ControlNow, deliver highly accessible and scalable SaaS technologies under a subscription model. As the world's most widely-trusted managed service provider & IT support platform, MAXfocus has a decade of technology expertise, the backing of a 12,000-strong community and the industry vision to define and deliver the future of the MSP market. MAX Backup is one of the leading brands in Hybrid Cloud Backup, Disaster Recovery Software and cloud storage for MSPs, large enterprises, telecommunication and hosting providers. ControlNow is an IT management solution for thousands of Corporations and is winning market share from traditional on-premises competitors as companies' IT becomes more complex and fragmented and the need for management in the cloud increases.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

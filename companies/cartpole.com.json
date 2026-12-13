@@ -2,6 +2,7 @@
   "name": "Cartpole",
   "status": "active",
   "description": "Building reinforcement learning environments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "AIR",
-  "description": "AIR is the context firewall for AI agents. It sits between agents and the outside world, analyzing and filtering every input entering an agent's context—skills, plugins, MCP servers and sub-agents, plus websites and…",
+  "description": "AIR is the context firewall for AI agents. It sits between agents and the outside world, analyzing and filtering every input entering an agent's context—skills, plugins, MCP servers and sub-agents, plus websites and internal data—and blocking malicious instructions, untrusted data and compromised tools before they influence decisions or actions.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

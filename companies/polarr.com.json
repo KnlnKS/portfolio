@@ -1,6 +1,7 @@
 {
   "name": "Polarr",
-  "description": "Polarr develops AI technology for photography, video and other creative use cases to provide developers tools and resources to create world-class applications that enable and inspire everyone to make beautiful creations.",
+  "description": "Web and mobile photo and video filters and editing tools",
+  "describedBy": "polarr.com",
   "investors": [
     "threshold-ventures"
   ],

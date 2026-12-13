@@ -2,6 +2,7 @@
   "name": "Chamber",
   "status": "active",
   "description": "The AIOps Agent for ML Teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

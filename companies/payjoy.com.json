@@ -1,7 +1,8 @@
 {
   "name": "PayJoy",
   "status": "active",
-  "description": "Consumer finance for the next billion.",
+  "description": "Payjoy is consumer finance for the next billion",
+  "describedBy": "union-square-ventures",
   "investors": [
     "greylock",
     "union-square-ventures"

@@ -2,6 +2,7 @@
   "name": "tpaga",
   "status": "active",
   "description": "First financial Superapp of Latin America",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Arcade",
   "status": "active",
   "description": "Platform for interactive content creation",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

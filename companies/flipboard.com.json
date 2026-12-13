@@ -1,6 +1,8 @@
 {
   "name": "Flipboard",
   "status": "active",
+  "description": "One place for all the stories you care about. Join the Flipboard community to discover and share what inspires you.",
+  "describedBy": "flipboard.com",
   "investors": [
     "insight-partners",
     "index-ventures",

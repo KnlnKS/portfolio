@@ -2,6 +2,7 @@
   "name": "Blee",
   "status": "active",
   "description": "Smart, fast, and collaborative compliance reviews",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

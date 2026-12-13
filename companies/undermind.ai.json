@@ -1,7 +1,8 @@
 {
   "name": "Undermind",
   "status": "active",
-  "description": "An AI agent for scientific research",
+  "description": "Undermind finds the papers others miss, reading full texts and figures, citing every source. Build command of your field with a living library as you research.",
+  "describedBy": "undermind.ai",
   "investors": [
     "y-combinator"
   ],

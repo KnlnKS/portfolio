@@ -2,6 +2,7 @@
   "name": "Linear",
   "status": "active",
   "description": "Linear helps developers streamline software projects, sprints, tasks and bug tracking without hampering progress.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "index-ventures",

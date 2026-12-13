@@ -1,6 +1,7 @@
 {
   "name": "Zededa",
   "description": "Zededa makes edge computing possible at scale.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Earnest",
   "status": "acquired",
+  "description": "Earnest is a technology company using data science, smarter design, and exceptional service to rebuild financial services. Founded in 2013 on the belief that financially responsible people deserve better options and access to credit, Earnest's lending products are built for a new generation seeking to reach life's milestones.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

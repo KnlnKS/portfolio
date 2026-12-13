@@ -2,6 +2,7 @@
   "name": "Metalcraft",
   "status": "active",
   "description": "Teaching frontier models experimental science",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Axle Energy",
   "status": "active",
-  "description": "API for trading home energy flexibly",
+  "description": "Axle's software dynamically gives flexibility to the electricity grid and adjusts energy usage to when it is cheapest and greenest.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

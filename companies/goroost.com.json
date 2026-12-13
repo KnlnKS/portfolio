@@ -2,6 +2,7 @@
   "name": "Roost",
   "status": "inactive",
   "description": "Web push notifications.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

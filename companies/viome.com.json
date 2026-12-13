@@ -1,6 +1,7 @@
 {
   "name": "Viome",
-  "description": "Viome is a provider of comprehensive health insights designed to help people track their microbiome health, mitochondrial health, cellular health, and biological age.",
+  "description": "Viome is a provider of comprehensive health insights designed to help people track their microbiome health, mitochondrial health, cellular health, and biological age. The company's insights help users to make suitable lifestyle and nutrition choices for them, enabling users to assess their internal ecosystem with simple personalized recommendations. Viome was established on October 1, 2016, by Naveen Jain in Bellevue, Washington.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

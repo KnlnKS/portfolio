@@ -1,6 +1,7 @@
 {
   "name": "W4 Games",
   "description": "W4 Games is building the next-generation of open-source gaming software based on the popular Godot Engine",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

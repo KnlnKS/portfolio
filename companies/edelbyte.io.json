@@ -1,6 +1,7 @@
 {
   "name": "Edelbyte",
-  "description": "Edelbyte is the unified data platform for any data challenge, from search and analytics to AI applications, with an architecture designed from the ground up to make real-time performance practical and cost-efficient at…",
+  "description": "Edelbyte is a unified data platform for building real-time applications, AI, and analytics on any amount of data.",
+  "describedBy": "edelbyte.io",
   "investors": [
     "sequoia"
   ],

@@ -2,6 +2,7 @@
   "name": "Skyscrape",
   "status": "active",
   "description": "Skyscrape makes temperature-responsive insulation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

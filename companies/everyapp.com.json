@@ -2,6 +2,7 @@
   "name": "EveryApp",
   "status": "active",
   "description": "Every app you need to run a business. 100% open source.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

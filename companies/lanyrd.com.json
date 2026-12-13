@@ -1,7 +1,8 @@
 {
   "name": "Lanyrd",
   "status": "acquired",
-  "description": "IMDB of conferences.",
+  "description": "Eventbrite - Discover the Best Local Events & Things to Do",
+  "describedBy": "lanyrd.com",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Flowcarbon",
   "status": "active",
   "description": "Flow Carbon uses blockchain technology to put carbon offset credits on-chain, accelerating the scalability of climate change solutions",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "general-catalyst"

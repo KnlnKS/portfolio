@@ -2,6 +2,7 @@
   "name": "Endla",
   "status": "active",
   "description": "Software that increases the value of oil & gas wells",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

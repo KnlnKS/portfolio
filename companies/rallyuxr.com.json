@@ -2,6 +2,7 @@
   "name": "Rally",
   "status": "active",
   "description": "Agentic User Research Infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

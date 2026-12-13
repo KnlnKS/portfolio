@@ -2,6 +2,7 @@
   "name": "PrimaryIO",
   "status": "active",
   "description": "Hybrid cloud data management for increased application performance",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Skuid",
   "description": "No-code cloud platform for front-end rapid application development",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

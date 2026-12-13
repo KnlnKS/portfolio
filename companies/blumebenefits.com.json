@@ -2,6 +2,7 @@
   "name": "Blume Benefits",
   "status": "inactive",
   "description": "The AI copilot for health insurance brokers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

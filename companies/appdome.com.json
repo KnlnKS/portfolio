@@ -1,6 +1,7 @@
 {
   "name": "Appdome",
   "description": "Appdome is a no-code security and fraud prevention platform for native and non-native Android and iOS apps.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

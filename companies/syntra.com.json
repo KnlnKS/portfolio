@@ -2,6 +2,7 @@
   "name": "Syntra",
   "status": "active",
   "description": "Faster healthcare payments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

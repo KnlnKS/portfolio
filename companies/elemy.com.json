@@ -1,7 +1,8 @@
 {
   "name": "Elemy",
   "status": "active",
-  "description": "Elemy is a B2B2C platform for pediatric behavioral care, including pediatric autism.",
+  "description": "Nationwide provider of childhood mental and behavioral healthcare",
+  "describedBy": "felicis",
   "investors": [
     "general-catalyst",
     "8vc",

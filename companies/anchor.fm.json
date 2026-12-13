@@ -2,6 +2,7 @@
   "name": "Anchor FM",
   "status": "acquired",
   "description": "Podcast recording, producing, and hosting app for amateurs and pros",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv"

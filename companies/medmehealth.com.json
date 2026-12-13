@@ -2,6 +2,7 @@
   "name": "MedMe Health",
   "status": "active",
   "description": "Software for pharmacies to move beyond dispensing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

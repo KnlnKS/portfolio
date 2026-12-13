@@ -1,7 +1,8 @@
 {
   "name": "Baseten",
   "status": "active",
-  "description": "Baseten provides a platform for training, deploying, and serving Artificial Intelligence models in production environments.",
+  "description": "Baseten is a platform for training, deploying, and serving AI models in a performant, scalable, and cost-efficient manner.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "south-park-commons",

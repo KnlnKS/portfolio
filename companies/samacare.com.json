@@ -1,6 +1,7 @@
 {
   "name": "SamaCare",
-  "description": "Prior authorization, simplified",
+  "description": "SamaCare helps you spend less time with prior authorizations and more time with patients - at no cost for medical practices.",
+  "describedBy": "samacare.com",
   "investors": [
     "south-park-commons"
   ],

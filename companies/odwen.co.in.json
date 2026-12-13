@@ -2,6 +2,7 @@
   "name": "ODWEN",
   "status": "active",
   "description": "AirBnB for Small Warehouses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

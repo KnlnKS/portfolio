@@ -1,7 +1,8 @@
 {
   "name": "FamPay",
   "status": "active",
-  "description": "India’s first neobank for teenagers",
+  "description": "Lightning fast UPI payments with bank & wallet. Get your own UPI ID and card, and pay anywhere with FamApp. Trusted by 2 Cr+ users. Open for ages 11+",
+  "describedBy": "fampay.in",
   "investors": [
     "y-combinator"
   ],

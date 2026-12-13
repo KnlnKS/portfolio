@@ -1,7 +1,8 @@
 {
   "name": "Edviro",
   "status": "active",
-  "description": "AI That Operates Energy Infrastructure",
+  "description": "Edviro flags building problems, drafts work orders for your team to approve, and verifies the fix. Used in 130+ buildings.",
+  "describedBy": "edviroenergy.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Dorsia",
+  "description": "A members-only platform with access to coveted reservations at the most in-demand restaurants and events in cities around the globe.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

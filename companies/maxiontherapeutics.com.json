@@ -2,6 +2,7 @@
   "name": "Maxion Therapeutics",
   "status": "active",
   "description": "Maxion Therapeutics helps in learning transformative therapies. It uses this technology to deliver long-acting, safe, and effective medications against previously inaccessible targets.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "NAKAD",
   "status": "active",
   "description": "AR/AP reconciliationservice provider",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

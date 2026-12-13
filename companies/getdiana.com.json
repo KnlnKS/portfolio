@@ -2,6 +2,7 @@
   "name": "Diana",
   "status": "active",
   "description": "Give Your Employee An Employee",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

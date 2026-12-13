@@ -1,6 +1,7 @@
 {
   "name": "Mindscribe",
   "description": "Smarter conversations, by design",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

@@ -2,6 +2,7 @@
   "name": "VOYGR",
   "status": "active",
   "description": "The real-world intelligence and action layer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

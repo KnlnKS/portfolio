@@ -2,6 +2,7 @@
   "name": "Edlyft",
   "status": "inactive",
   "description": "Helps enterprises train college CS students on essential job skills",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Kern Systems",
   "status": "active",
   "description": "Using DNA to store data.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "ClearCare",
   "status": "acquired",
   "description": "ClearCare is a cloud-based home care software provider. In 2017, ClearCare was acquired by WellSky.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "battery-ventures"

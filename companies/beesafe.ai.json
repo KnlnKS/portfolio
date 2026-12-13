@@ -2,6 +2,7 @@
   "name": "BeeSafe AI",
   "status": "active",
   "description": "Frontier AI Defenses for Social Engineering Attacks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

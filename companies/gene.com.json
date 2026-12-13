@@ -1,6 +1,7 @@
 {
   "name": "Genentech",
   "description": "Pioneering medical breakthroughs with biotechnology",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

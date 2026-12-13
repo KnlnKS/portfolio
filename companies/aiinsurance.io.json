@@ -2,6 +2,7 @@
   "name": "AI Insurance",
   "status": "active",
   "description": "AI Insurance is the platform that runs insurance companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

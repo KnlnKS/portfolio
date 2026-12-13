@@ -2,6 +2,7 @@
   "name": "Continual",
   "status": "active",
   "description": "Continual helps you build an AI copilot for your application or business.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

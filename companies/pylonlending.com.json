@@ -1,6 +1,7 @@
 {
   "name": "Pylon",
   "description": "Providing AI-native customer support for B2B companies.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

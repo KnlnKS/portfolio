@@ -2,6 +2,7 @@
   "name": "Orum.io",
   "status": "active",
   "description": "Predictive modeling and faster payment rails to allow for a more seamless payment experience",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "accel"

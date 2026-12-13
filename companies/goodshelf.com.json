@@ -2,6 +2,7 @@
   "name": "Goodshelf",
   "status": "active",
   "description": "The online retailer for AI shopping agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

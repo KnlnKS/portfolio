@@ -2,6 +2,7 @@
   "name": "Hume AI",
   "status": "active",
   "description": "APIs, ML models, and globally diverse data to align science and technology with human well-being.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

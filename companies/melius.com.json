@@ -2,6 +2,7 @@
   "name": "Melius",
   "status": "active",
   "description": "The creative harness for agents. Be the tastemaker as your agents build your generative workflows.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

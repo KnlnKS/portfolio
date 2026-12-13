@@ -2,6 +2,7 @@
   "name": "Madrone",
   "status": "active",
   "description": "Hyper-efficient coolers for data centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

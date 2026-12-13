@@ -1,5 +1,7 @@
 {
   "name": "Prodigy Finance",
+  "description": "Prodigy Finance is a lending platform that provides postgraduate loans to international students from 150 countries attending the world’s top universities, who would otherwise have no alternative access to finance.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

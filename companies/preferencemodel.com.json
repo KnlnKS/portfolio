@@ -2,6 +2,7 @@
   "name": "Preference Model",
   "status": "active",
   "description": "Preference Model builds reinforcement learning environments that help frontier AI labs train models to perform machine learning research and engineering.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "south-park-commons"

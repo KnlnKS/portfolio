@@ -2,6 +2,7 @@
   "name": "Dune",
   "status": "active",
   "description": "Analytics by and for the crypto community.",
+  "describedBy": "redpoint",
   "investors": [
     "coatue",
     "redpoint",

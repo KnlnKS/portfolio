@@ -1,7 +1,8 @@
 {
   "name": "CareRev",
   "status": "acquired",
-  "description": "Seamlessly connecting healthcare facilities and professionals through…",
+  "description": "Hospital workforce management software built by nurses. Forecast demand, optimize staffing, and connect with trusted clinicians through CareRev.",
+  "describedBy": "carerev.com",
   "investors": [
     "y-combinator"
   ]

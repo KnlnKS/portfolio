@@ -1,7 +1,8 @@
 {
   "name": "Forter",
   "status": "active",
-  "description": "Forter delivers AI decisions built for the commerce moments that matter.",
+  "description": "The leading real-time fraud prevention platform for e-commerce companies.",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "bessemer",

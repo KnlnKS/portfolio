@@ -1,7 +1,8 @@
 {
   "name": "Formation",
   "status": "active",
-  "description": "Formation is a remote fellowship for ambitious software engineers looking to land the next step in their career.",
+  "description": "Formation is a remote fellowship for ambitious software engineers looking to land the next step in their career. Fellows work directly with senior engineers from companies like Google, Uber, Oracle and more to build features and debug production issues in real consumer facing applications. They learn the computer sciencefundamentals they need to think like a software engineer and solve the world's most challenging problems. Our unparalleled outcomes are a result of our relentless focus on engineering principles and building a community of the best engineers in the industry. Our fellows regularly get hired at companies like Facebook, Google, LinkedIn, etc.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Ardis AI",
   "status": "inactive",
   "description": "Transform your text data into a searchable knowledge graph",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "CellChorus",
   "status": "active",
   "description": "The dynamic single-cell analysis company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

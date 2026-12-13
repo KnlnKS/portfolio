@@ -2,6 +2,7 @@
   "name": "Thndr",
   "status": "active",
   "description": "Investment platform for MENA individuals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

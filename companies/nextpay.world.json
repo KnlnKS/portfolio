@@ -2,6 +2,7 @@
   "name": "NextPay",
   "status": "active",
   "description": "The digital bank for small businesses in the Philippines.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

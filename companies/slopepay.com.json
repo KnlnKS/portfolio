@@ -1,7 +1,8 @@
 {
   "name": "Slope",
   "status": "active",
-  "description": "The B2B Payments Platform",
+  "description": "Slope handles the lending, underwriting, debt collection, and fully pay out to you immediately once the product or service ships.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

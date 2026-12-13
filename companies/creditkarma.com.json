@@ -2,6 +2,7 @@
   "name": "Credit Karma",
   "status": "acquired",
   "description": "Credit Karma is a personal finance company focused on helping everyone make financial progress.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "ribbit-capital",

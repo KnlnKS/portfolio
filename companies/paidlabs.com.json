@@ -2,6 +2,7 @@
   "name": "Paid",
   "status": "inactive",
   "description": "Autopilot for Accounts Receivable",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Railway",
   "description": "Railway is the cloud that takes the complexity out of shipping software.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Schematik",
-  "description": "Schematik is one of the first generative AI platforms for hardware design.",
+  "description": "Describe what you want to build and get code, wiring diagrams, and step-by-step hardware instructions in minutes.",
+  "describedBy": "schematik.io",
   "investors": [
     "lightspeed"
   ],

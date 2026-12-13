@@ -1,6 +1,7 @@
 {
   "name": "Parallel Learning",
-  "description": "Parallel is an all-in-one digital platform that provides comprehensive psychological evaluations and support services for students with learning and thinking differences.",
+  "description": "Parallel partners with K-12 districts to deliver virtual evaluations, speech therapy, counseling and specialized instruction through licensed providers.",
+  "describedBy": "parallellearning.com",
   "investors": [
     "obvious-ventures"
   ],

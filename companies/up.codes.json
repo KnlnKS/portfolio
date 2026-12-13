@@ -2,6 +2,7 @@
   "name": "UpCodes",
   "status": "active",
   "description": "AI platform for unifying codes, assemblies, products, and specs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

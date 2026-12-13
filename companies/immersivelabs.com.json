@@ -1,7 +1,8 @@
 {
   "name": "Immersive Labs",
   "status": "active",
-  "description": "With unmatched industry experience and cutting-edge expertise from the brightest minds in cybersecurity, Immersive is uniquely positioned to future-proof your organization against any cyber challenge.",
+  "description": "Immersive One is the platform for continuous cyber resilience. Run realistic drills, close skill gaps, benchmark performance, and be ready for any threat.",
+  "describedBy": "immersivelabs.com",
   "investors": [
     "insight-partners",
     "menlo-ventures"

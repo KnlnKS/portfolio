@@ -1,7 +1,8 @@
 {
   "name": "Teamshares",
   "status": "active",
-  "description": "Teamshares is an employee ownership platform for small businesses, driven by proprietary software, education, and financial products.",
+  "description": "A fintech platform that's making employee ownership the future of small business",
+  "describedBy": "union-square-ventures",
   "investors": [
     "khosla-ventures",
     "union-square-ventures"

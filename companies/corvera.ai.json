@@ -2,6 +2,7 @@
   "name": "Corvera",
   "status": "active",
   "description": "The AI sales agent for CPG brands",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

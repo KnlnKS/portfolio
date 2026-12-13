@@ -2,6 +2,7 @@
   "name": "deepsilicon",
   "status": "inactive",
   "description": "Software and hardware to run neural networks faster and cheaper",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

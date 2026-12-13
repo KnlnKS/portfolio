@@ -1,7 +1,8 @@
 {
   "name": "Swipe",
   "status": "active",
-  "description": "Super AI Accountant for SMBs",
+  "description": "Swipe is simple, fast GST billing software for Indian SMEs. Manage invoices, quotations, purchase orders, payments and inventory in one place. Start free.",
+  "describedBy": "getswipe.in",
   "investors": [
     "y-combinator"
   ],

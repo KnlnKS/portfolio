@@ -2,6 +2,7 @@
   "name": "Meson",
   "status": "inactive",
   "description": "Meson is a stablecoin swap protocol among blockchains and Layer 2s",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

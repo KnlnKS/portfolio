@@ -2,6 +2,7 @@
   "name": "Glif",
   "status": "active",
   "description": "Creative AI agent platform for generative media",
+  "describedBy": "union-square-ventures",
   "investors": [
     "a16z",
     "union-square-ventures"

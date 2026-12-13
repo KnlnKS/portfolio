@@ -1,6 +1,8 @@
 {
   "name": "Rogue Wave Software",
   "status": "acquired",
+  "description": "Rogue Wave Software provides reusable software components and services to professional developers for enterprise-class, high-performance application development. Rogue Wave Software was previously a division of Quovadx, and was established as a stand-alone company following Battery's take-private of Quovadx [NASDAQ: QVDX].",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

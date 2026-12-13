@@ -2,6 +2,7 @@
   "name": "Superpowered AI",
   "status": "inactive",
   "description": "API for Retrieval Augmented Generation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

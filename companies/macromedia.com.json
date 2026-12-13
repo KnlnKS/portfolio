@@ -2,6 +2,7 @@
   "name": "Macromedia",
   "status": "public",
   "description": "American graphics, multimedia, and web development software company",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "kleiner-perkins"

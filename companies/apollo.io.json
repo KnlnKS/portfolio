@@ -1,7 +1,8 @@
 {
   "name": "Apollo",
   "status": "active",
-  "description": "Apollo is an end-to-end AI sales platform to help companies grow their business. Its integrated GTM suite builds pipeline, enriches data and assists with sales calls.",
+  "description": "Helping sales teams find their ideal buyers and convert them into customers.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "sequoia",
     "y-combinator",

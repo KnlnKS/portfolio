@@ -1,6 +1,7 @@
 {
   "name": "Theo AI",
   "description": "An AI engineer for IT",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

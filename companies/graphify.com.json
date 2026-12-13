@@ -2,6 +2,7 @@
   "name": "Graphify Labs",
   "status": "active",
   "description": "Shared Context of Codebase for Agents and Developers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

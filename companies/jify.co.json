@@ -1,7 +1,8 @@
 {
   "name": "Jify",
   "status": "acquired",
-  "description": "Financial management tool",
+  "description": "Jify is building employee financial wellness via earned salary access and better money management tools.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

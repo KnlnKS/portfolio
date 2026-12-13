@@ -2,6 +2,7 @@
   "name": "Restocks",
   "status": "inactive",
   "description": "Buy sneakers and streetwear here",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

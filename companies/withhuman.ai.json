@@ -1,7 +1,8 @@
 {
   "name": "withHuman",
   "status": "active",
-  "description": "The Approval Layer for AI Agents",
+  "description": "withHuman lets you put your most consequential AI agent actions behind human approvals, so your agents can do real work.",
+  "describedBy": "withhuman.ai",
   "investors": [
     "y-combinator"
   ],

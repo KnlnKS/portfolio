@@ -1,7 +1,8 @@
 {
   "name": "Upsolve",
   "status": "active",
-  "description": "Helping low-income Americans overcome debt and rebuild credit at…",
+  "description": "Upsolve is America's #1 bankruptcy nonprofit. Our free tool helps you file for bankruptcy. See if you qualify, and get a fresh financial start.",
+  "describedBy": "upsolve.org",
   "investors": [
     "y-combinator"
   ],

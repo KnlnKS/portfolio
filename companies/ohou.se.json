@@ -1,5 +1,7 @@
 {
   "name": "Ohouse",
+  "description": "발견부터 쇼핑, 시공까지. 집의 변화가 필요한 모든 순간",
+  "describedBy": "ohou.se",
   "investors": [
     "bond"
   ],

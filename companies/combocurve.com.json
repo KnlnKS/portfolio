@@ -2,6 +2,7 @@
   "name": "ComboCurve",
   "status": "active",
   "description": "ComboCurve is a cloud-based energy analytics and operating platform.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "Uniswap",
   "status": "public",
   "description": "The Uniswap Protocol is a decentralized trading and automated market-making protocol on Ethereum.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "ribbit-capital",

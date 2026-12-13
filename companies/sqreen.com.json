@@ -2,6 +2,7 @@
   "name": "Sqreen",
   "status": "acquired",
   "description": "Sqreen is the application security platform for the modern enterprise",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "greylock"

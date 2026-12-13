@@ -2,6 +2,7 @@
   "name": "AptDeco",
   "status": "active",
   "description": "AptDeco is the easiest way to buy and sell used furniture",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Fibraweb",
   "status": "active",
-  "description": "Fibraweb S.p.A. is an Italian telecommunications company headquartered in Perugia, specializing in dedicated fiber-optic connectivity and digital infrastructure services for businesses and public-sector organizations.",
+  "description": "Fibraweb Spa is a national telecommunications operator focused on the creation of a fiber optic access network for companies.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

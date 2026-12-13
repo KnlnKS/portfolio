@@ -1,7 +1,8 @@
 {
   "name": "Otter",
   "status": "active",
-  "description": "Otter connects parents who need childcare with stay-at-home parents who can watch their kids.",
+  "description": "Otter matches parents who need care with trusted sitters in their community, on-demand.",
+  "describedBy": "withotter.com",
   "investors": [
     "sequoia",
     "a16z"

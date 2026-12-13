@@ -2,6 +2,7 @@
   "name": "Ferry Health",
   "status": "active",
   "description": "An AI-powered navigator for every patient.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "index-ventures"

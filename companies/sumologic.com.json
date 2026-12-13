@@ -1,7 +1,8 @@
 {
   "name": "Sumo Logic",
   "status": "acquired",
-  "description": "Sumo Logic brings together data to put the power of machine data and analytics in everyone’s hands. It enables universal access and leverages cloud economics from a single cloud-native continuous intelligence platform.",
+  "description": "The industry’s leading, secure, and purpose-built cloud-based machine data analytics service",
+  "describedBy": "ivp",
   "investors": [
     "sequoia",
     "battery-ventures",

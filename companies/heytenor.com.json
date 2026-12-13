@@ -2,6 +2,7 @@
   "name": "Tenor",
   "status": "active",
   "description": "Infrastructure for building and scaling AI-native businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

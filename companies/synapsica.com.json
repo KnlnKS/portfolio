@@ -2,6 +2,7 @@
   "name": "Synapsica Healthcare",
   "status": "inactive",
   "description": "AI-enabled automation of diagnostic radiology workflow and reporting.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

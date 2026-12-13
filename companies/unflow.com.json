@@ -2,6 +2,7 @@
   "name": "Unflow",
   "status": "inactive",
   "description": "The next generation CMS built for mobile apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

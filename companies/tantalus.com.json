@@ -1,6 +1,7 @@
 {
   "name": "Tantalus",
   "description": "Tantalus Systems provides smart grid solutions for advanced metering, demand response, and conservation for electric and water utilities.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

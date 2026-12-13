@@ -2,6 +2,7 @@
   "name": "PopSQL",
   "status": "acquired",
   "description": "SQL editor for teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

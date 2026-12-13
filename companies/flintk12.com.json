@@ -2,6 +2,7 @@
   "name": "Flint",
   "status": "active",
   "description": "Personalized learning built for schools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

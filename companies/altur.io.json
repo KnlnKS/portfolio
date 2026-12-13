@@ -2,6 +2,7 @@
   "name": "Altur",
   "status": "active",
   "description": "Voice AI Agents for Debt Collection",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

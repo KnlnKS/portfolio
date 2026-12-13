@@ -1,7 +1,8 @@
 {
   "name": "Bridgetown Research",
   "status": "active",
-  "description": "Bridgetown Research builds AI agents for decision research. Its voice agents and web crawlers find and clean data, while its analyses agents produce repeatable, auditable, and reliable analyses.",
+  "description": "Research firm delivering custom insights for data-driven decisions and growth",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

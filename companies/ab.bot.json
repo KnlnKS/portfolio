@@ -2,6 +2,7 @@
   "name": "Abbot",
   "status": "inactive",
   "description": "Your Customer Success Co-Pilot",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

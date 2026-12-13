@@ -1,7 +1,8 @@
 {
   "name": "Netlify",
   "status": "active",
-  "description": "Netlify is enabling a new de-coupled web architecture via unique infrastructure that provides consolidated workflows for developers and business a like.",
+  "description": "Netlify is an all-in-one platform for automating modern web projects at global scale—without servers, devops, or costly infrastructure.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures",

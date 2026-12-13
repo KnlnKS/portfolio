@@ -2,6 +2,7 @@
   "name": "Pandora",
   "status": "acquired",
   "description": "Internet music and radio discovery service.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

@@ -2,6 +2,7 @@
   "name": "Bizongo",
   "status": "active",
   "description": "Online business-to-business marketplace for packaging products",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

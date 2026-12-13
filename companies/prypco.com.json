@@ -1,7 +1,8 @@
 {
   "name": "PRYPCO",
   "status": "active",
-  "description": "PRYPCO is a real estate technology company. It operates a digital platform that combines multiple services related to real estate, including property buying and selling, mortgage assistance, fractional property…",
+  "description": "PRYPCO is the UAE platform to invest in Dubai: fractional real estate from AED 500, tokenized property and gold, plus mortgages, Golden Visa and Wills.",
+  "describedBy": "prypco.com",
   "investors": [
     "general-catalyst"
   ],

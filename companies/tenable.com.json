@@ -1,7 +1,8 @@
 {
   "name": "Tenable",
   "status": "public",
-  "description": "Cybersecurity risk monitoring",
+  "description": "The leader in exposure management and AI security, Tenable cybersecurity solutions reduce cyber risk across IT, OT, cloud, identity & hybrid attack surfaces.",
+  "describedBy": "tenable.com",
   "investors": [
     "insight-partners",
     "accel"

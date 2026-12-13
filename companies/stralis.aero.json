@@ -2,6 +2,7 @@
   "name": "Stralis Aircraft",
   "status": "active",
   "description": "Emission free hydrogen electric aircraft",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

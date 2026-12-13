@@ -1,6 +1,7 @@
 {
   "name": "Suki",
-  "description": "Suki delivers ambient clinical intelligence that powers documentation, revenue cycle, and clinical reasoning.",
+  "description": "Suki's Ambient Clinical Intelligence platform automates clinical documentation, reducing burnout and giving clinicians more time with their patients.",
+  "describedBy": "suki.ai",
   "investors": [
     "first-round"
   ],

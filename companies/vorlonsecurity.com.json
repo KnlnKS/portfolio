@@ -2,6 +2,7 @@
   "name": "Vorlon",
   "status": "active",
   "description": "Third-party API security",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

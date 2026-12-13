@@ -2,6 +2,7 @@
   "name": "Relace",
   "status": "active",
   "description": "Highly specialized auxiliary coding models designed to make AI codegen products faster and more reliable.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

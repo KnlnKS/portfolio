@@ -2,6 +2,7 @@
   "name": "Quippy",
   "status": "active",
   "description": "Helps build social skills through daily practice",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

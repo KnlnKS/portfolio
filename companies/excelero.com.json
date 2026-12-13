@@ -1,6 +1,8 @@
 {
   "name": "Excelero",
   "status": "acquired",
+  "description": "Excelero enables customers to build reliable, cost-effective, high-performance storage architectures for IO-intensive workloads such as artificial intelligence, machine learning, high performance computing and analytics.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

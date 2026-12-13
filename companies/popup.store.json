@@ -2,6 +2,7 @@
   "name": "PopUp",
   "status": "active",
   "description": "No-code eCommerce store builder",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

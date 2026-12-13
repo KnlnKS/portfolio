@@ -1,7 +1,8 @@
 {
   "name": "Signal AI",
   "status": "active",
-  "description": "Signal AI offers an external intelligence platform that ingests data from media, social, regulatory, and broadcast sources and converts it into structured insights.",
+  "description": "Signal AI’s global risk and reputation intelligence platform uses AI to identify overlooked and emerging corporate risks, ranging from regulatory to cyber to supply chain, to help companies preemptively monitor, measure, and manage their organization's reputation and risk exposure.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

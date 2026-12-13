@@ -2,6 +2,7 @@
   "name": "Q Bio, Inc.",
   "status": "active",
   "description": "High-resolution imaging enabling the physical exam of the future",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "khosla-ventures"

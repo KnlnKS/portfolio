@@ -2,6 +2,7 @@
   "name": "Voyager",
   "status": "active",
   "description": "Open harness for video and other creative work.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

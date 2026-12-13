@@ -1,7 +1,8 @@
 {
   "name": "Replicated",
   "status": "active",
-  "description": "Replicated is a container-based platform for deploying cloud native applications inside customers'​ environments.",
+  "description": "Replicated is a container-based platform for deploying cloud native applications inside customers' environments.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

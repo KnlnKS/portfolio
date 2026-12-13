@@ -1,6 +1,8 @@
 {
   "name": "Nice",
   "status": "active",
+  "description": "nice APP 是围绕球鞋、潮牌与时尚生活构建的社区与交易平台。平台拥有专业的鉴定中心，让交易更有保障，nice收录了从80年代至今的超过20万款经典、限量和热门的球鞋和潮牌好货，用户可以在nice上交易这些潮流好货，还能实时了解商品价格走势，让交易价格更透明。",
+  "describedBy": "oneniceapp.com",
   "investors": [
     "coatue"
   ],

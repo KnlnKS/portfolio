@@ -2,6 +2,7 @@
   "name": "Furmacy",
   "status": "acquired",
   "description": "Digital e-prescribing software for veterinarians.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

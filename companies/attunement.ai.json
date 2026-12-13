@@ -1,7 +1,8 @@
 {
   "name": "Attunement",
   "status": "active",
-  "description": "Attunement turns fragmented behavioral health records into structured…",
+  "description": "Attunement prepares medical cases. A 3,000-page file arrives structured and source-traced, under 15 minutes to review-ready.",
+  "describedBy": "attunement.ai",
   "investors": [
     "y-combinator"
   ],

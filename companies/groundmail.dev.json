@@ -2,6 +2,7 @@
   "name": "Groundmail",
   "status": "active",
   "description": "Email for your app and your agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

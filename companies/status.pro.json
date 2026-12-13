@@ -1,6 +1,7 @@
 {
   "name": "StatusPRO",
-  "description": "StatusPRO is an entertainment and sports technology company that combines emerging technologies and AI to create first-person sports experiences and products that are making sports easier to watch, play, and learn.",
+  "description": "StatusPRO is an entertainment and sports technology company that combines emerging technologies and AI to create first-person sports experiences and products that are making sports easier to watch, play, and learn. As a Google Ventures-backed company, StatusPRO is recognized as one of the Most Innovative Companies in Sports by Fast Company and has created the top-selling VR Sports game in Meta History, NFL PRO ERA.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

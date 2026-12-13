@@ -2,6 +2,7 @@
   "name": "The Supplant Company",
   "status": "inactive",
   "description": "A brand-new blend of sugars – made from plant fiber!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "coatue"

@@ -1,7 +1,8 @@
 {
   "name": "Runware",
   "status": "active",
-  "description": "Runware provides an API platform that enables developers and businesses to integrate generative artificial intelligence for media creation and transformation.",
+  "description": "One API for 400K+ AI models, plus serverless GPUs and reserved GPU capacity, all on modular data centers we design, build and run to cost less.",
+  "describedBy": "runware.ai",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Aptos",
   "status": "active",
   "description": "Aptos is a Web3 startup that builds a scalable layer 1 blockchain.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

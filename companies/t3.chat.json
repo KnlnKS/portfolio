@@ -2,6 +2,7 @@
   "name": "T3 Chat",
   "status": "active",
   "description": "The best AI chat you've ever used",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Odo",
   "status": "active",
   "description": "Your email assistant because you deserve a better morning",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

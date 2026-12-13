@@ -1,6 +1,7 @@
 {
   "name": "FastAPI Labs",
   "description": "FastAPI Labs helps developers build apps and APIs with open source and cloud-based tools.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

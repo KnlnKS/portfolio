@@ -2,6 +2,7 @@
   "name": "Plexe",
   "status": "active",
   "description": "Open-source agents to build predictive ML models from a prompt",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

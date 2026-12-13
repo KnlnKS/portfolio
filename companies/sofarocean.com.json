@@ -1,7 +1,8 @@
 {
   "name": "Sofar Ocean",
   "status": "active",
-  "description": "Sofar Ocean is a build-accessible ocean sensing and exploration tool for ocean enthusiasts, industry, and conservation.",
+  "description": "Ocean sensing and data platform for industry and conservation.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "craft-ventures",
     "union-square-ventures"

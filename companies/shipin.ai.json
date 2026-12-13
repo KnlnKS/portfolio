@@ -1,6 +1,8 @@
 {
   "name": "Shipin",
   "status": "active",
+  "description": "ShipIn's FleetVision platform gives ship operators real-time AI-powered visibility across every vessel. Improve safety, reduce risk, and protect your fleet from shore.",
+  "describedBy": "shipin.ai",
   "investors": [
     "zeev-ventures"
   ],

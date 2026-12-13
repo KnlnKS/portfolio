@@ -1,7 +1,8 @@
 {
   "name": "Airbnb",
   "status": "public",
-  "description": "Airbnb brought consumers into the sharing economy with its revolutionary peer-to-peer travel marketplace. Today the company connects people around the world with its unique homes and unforgettable experiences.",
+  "description": "Airbnb is an online community marketplace for people to list, discover, and book accommodations through mobile phones or the internet.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

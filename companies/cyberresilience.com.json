@@ -1,7 +1,8 @@
 {
   "name": "Resilience",
   "status": "active",
-  "description": "At Resilience, we’re creating a new category that integrates cybersecurity, cyber insurance, and cyber risk management.",
+  "description": "At Resilience, we’re creating a new category that integrates cybersecurity, cyber insurance, and cyber risk management. Founded by experts from across the highest tiers of the US military and intelligence communities – and built by prominent leaders and innovators from the insurance, technology, and cybersecurity industries – our integrated cyber risk solutions connect risk quantification software, cybersecurity experts, and A+ rated cyber insurance, all purpose-built for middle and large organizations. Driven by our strong core values, we’re on a mission to make the world cyber resilient to material losses by helping organizations stay ahead of cyber crime. Resilience is proud to be backed by leading technology investment firms, including General Catalyst, Lightspeed Venture Partners, Intact Ventures, Founders Fund, CRV, and Shield Capital.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

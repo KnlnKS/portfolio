@@ -1,7 +1,8 @@
 {
   "name": "Nory",
   "status": "active",
-  "description": "AI-driven restaurant operating system",
+  "description": "Nory is the all-in-one AI restaurant management system. Reduce food waste by 50%, cut labour costs by 20%, and save 100+ admin hours/month. Book a demo today.",
+  "describedBy": "nory.ai",
   "investors": [
     "accel"
   ],

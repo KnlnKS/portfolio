@@ -2,6 +2,7 @@
   "name": "Sage Care",
   "status": "active",
   "description": "Automating home care agency operations with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

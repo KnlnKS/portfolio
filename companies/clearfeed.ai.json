@@ -1,6 +1,7 @@
 {
   "name": "ClearFeed",
-  "description": "Clearfeed is a platform that uses Artificial Intelligence to help service desks on Slack.",
+  "description": "Unify support across Slack, Teams, WhatsApp, email, web chat, and support portal. Automate resolution with ClearFeed AI agents.",
+  "describedBy": "clearfeed.ai",
   "investors": [
     "8vc"
   ],

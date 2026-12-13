@@ -1,7 +1,8 @@
 {
   "name": "Apex Space",
   "status": "active",
-  "description": "Apex manufactures satellite buses, which are the core component of spacecraft.",
+  "description": "Mass-manufacturing productized satellite platforms to accelerate deployment of critical, next-generation constellations.",
+  "describedBy": "apexspace.com",
   "investors": [
     "a16z",
     "8vc"

@@ -1,6 +1,7 @@
 {
   "name": "AXION",
-  "description": "A brain interface without surgery",
+  "description": "Axion Click is a neural headband that turns brain signals and eye movements into seamless digital interactions. With zero effort. And no surgery.",
+  "describedBy": "axion.sh",
   "investors": [
     "south-park-commons"
   ],

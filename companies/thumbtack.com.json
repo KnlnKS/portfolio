@@ -1,6 +1,7 @@
 {
   "name": "Thumbtack",
-  "description": "Thumbtack helps people care for their homes from top to bottom, whether it’s a minor repair or a major remodel.",
+  "description": "Find local pros, compare prices and book home services in a few simple steps. Thumbtack makes caring for your home easier.",
+  "describedBy": "thumbtack.com",
   "investors": [
     "sequoia"
   ],

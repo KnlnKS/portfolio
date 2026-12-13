@@ -2,6 +2,7 @@
   "name": "Playment",
   "status": "acquired",
   "description": "Mechanical Turk for enterprises.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

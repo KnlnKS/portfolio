@@ -2,6 +2,7 @@
   "name": "MantleBio",
   "status": "inactive",
   "description": "Transform scientific data into discoveries",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

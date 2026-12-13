@@ -1,7 +1,8 @@
 {
   "name": "Flowbo",
   "status": "inactive",
-  "description": "Pipe for online businesses",
+  "description": "Flowbo provides fast frictionless funding to unlock content creators' success",
+  "describedBy": "flowbo.co",
   "investors": [
     "y-combinator"
   ]

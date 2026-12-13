@@ -2,6 +2,7 @@
   "name": "Harbor",
   "status": "active",
   "description": "AI-native CRO for clinical trial operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

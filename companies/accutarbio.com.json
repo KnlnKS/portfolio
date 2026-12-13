@@ -1,6 +1,8 @@
 {
   "name": "Accutar Biotech",
   "status": "active",
+  "description": "Accutar combines computational drug design and wet lab validation to accelerate drug discovery. Explore our pipeline, AI solutions, research and news.",
+  "describedBy": "accutarbio.com",
   "investors": [
     "coatue"
   ],

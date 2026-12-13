@@ -1,6 +1,7 @@
 {
   "name": "Play",
   "description": "The first native iOS design tool built for creating mobile products. Design, prototype, and collaborate directly from your phone.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

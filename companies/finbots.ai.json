@@ -2,6 +2,7 @@
   "name": "Finbots.AI",
   "status": "active",
   "description": "AI-enabled banking platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

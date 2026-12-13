@@ -1,7 +1,8 @@
 {
   "name": "Pyn",
   "status": "active",
-  "description": "Pyn is a human resources company that improves employee communications using marketing techniques, such as personalization, scheduling, and automated triggering.",
+  "description": "Pyn is a human resources company that improves employee communications using marketing techniques, such as personalization, scheduling, and automated triggering. It specializes in the fields of employee engagement, human, employment, and training.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "accel"

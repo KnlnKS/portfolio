@@ -2,6 +2,7 @@
   "name": "Opzi",
   "status": "inactive",
   "description": "Q&A for businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

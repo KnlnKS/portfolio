@@ -2,6 +2,7 @@
   "name": "Avora",
   "status": "active",
   "description": "Agents for dental operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

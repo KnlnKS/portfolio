@@ -2,6 +2,7 @@
   "name": "Akute Health",
   "status": "active",
   "description": "The medical record & infrastructure stack for digital health companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

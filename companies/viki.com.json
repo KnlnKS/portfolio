@@ -1,7 +1,8 @@
 {
   "name": "Viki",
   "status": "acquired",
-  "description": "ViKi, a play on video and wiki, is an international video site for the best of world TV series and movies, translated in 100+ languages by a community of avid fans.",
+  "description": "Stream FREE Asian Dramas & Movies with English subtitles: Korean, Chinese, Japanese Dramas & more. From romance to action, find it on Viki!",
+  "describedBy": "viki.com",
   "investors": [
     "a16z"
   ]

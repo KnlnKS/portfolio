@@ -1,6 +1,7 @@
 {
   "name": "Healx",
-  "description": "Healx is a rare disease biotechnology company that uses generative AI for drug discovery.",
+  "description": "Building the world’s first AI-native rare disease pharma. End to end.",
+  "describedBy": "healx.ai",
   "investors": [
     "atomico"
   ],

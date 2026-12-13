@@ -2,6 +2,7 @@
   "name": "Wand Solar",
   "status": "inactive",
   "description": "We enable landlords to generate income from solar panels.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

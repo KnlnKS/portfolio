@@ -1,7 +1,8 @@
 {
   "name": "Markt Pilot",
   "status": "active",
-  "description": "Markt Pilot reimagines parts pricing with market intelligence for OEMs, boosting revenue and loyalty.",
+  "description": "MARKT-PILOT: Pricing Performance for Machine Manufacturers. Keep every price current, controlled and proven.",
+  "describedBy": "markt-pilot.com",
   "investors": [
     "insight-partners"
   ],

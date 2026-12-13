@@ -1,6 +1,7 @@
 {
   "name": "Pharmacy1st Health",
-  "description": "We are building a rural health system anchored in community pharmacies as the front door to exceptional primary care.",
+  "description": "Pharmacy1st Health is on a mission to make every pharmacy the front door to exceptional primary care.",
+  "describedBy": "pharmacy1st.health",
   "investors": [
     "general-catalyst"
   ],

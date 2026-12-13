@@ -1,6 +1,8 @@
 {
   "name": "1WorldSync",
   "status": "acquired",
+  "description": "The 1WorldSync Product Information Cloud platform is designed for organizations to exchange authentic and enriched product information and digital content, creating a mission critical foundation for connected commerce.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

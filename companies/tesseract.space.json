@@ -2,6 +2,7 @@
   "name": "Tesseract",
   "status": "active",
   "description": "Tesseract builds better thrusters for modern satellites",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

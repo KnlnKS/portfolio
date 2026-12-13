@@ -2,6 +2,7 @@
   "name": "Dayflow",
   "status": "active",
   "description": "Generate a detailed log of everything you've worked on, automatically.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

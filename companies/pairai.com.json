@@ -2,6 +2,7 @@
   "name": "Pair AI",
   "status": "active",
   "description": "Reimagining education with short form video and AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

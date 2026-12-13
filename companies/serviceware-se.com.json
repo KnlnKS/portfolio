@@ -2,6 +2,7 @@
   "name": "Serviceware",
   "status": "public",
   "description": "Web-based solutions for enterprise service and support.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

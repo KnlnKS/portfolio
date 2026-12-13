@@ -2,6 +2,7 @@
   "name": "Apply Design",
   "status": "active",
   "description": "Helping realtors showcase the full potential of their properties",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

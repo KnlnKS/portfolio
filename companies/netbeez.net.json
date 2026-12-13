@@ -2,6 +2,7 @@
   "name": "NetBeez",
   "status": "active",
   "description": "Network monitoring from the end-user perspective",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

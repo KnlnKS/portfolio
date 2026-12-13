@@ -1,7 +1,8 @@
 {
   "name": "Pinata",
   "status": "active",
-  "description": "Autonomous file storage.",
+  "description": "Easily manage your IPFS files to upload, serve, and index files across the IPFS network.",
+  "describedBy": "pinata.cloud",
   "investors": [
     "greylock"
   ],

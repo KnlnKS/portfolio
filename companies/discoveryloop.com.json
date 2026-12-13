@@ -1,7 +1,8 @@
 {
   "name": "Discovery Loop",
   "status": "active",
-  "description": "Developer of artificial intelligence systems designed to automate experimental loops in science and engineering.",
+  "description": "Discovery Loop is building AI systems that automate the experimental loops of science and engineering. Continuous Exploration.",
+  "describedBy": "discoveryloop.com",
   "investors": [
     "radical-ventures",
     "kleiner-perkins"

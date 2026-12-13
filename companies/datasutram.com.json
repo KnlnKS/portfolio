@@ -1,6 +1,7 @@
 {
   "name": "Data Sutram",
   "description": "Data Sutram is an AI platform providing intel on business and consumer using data from 250+ sources.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

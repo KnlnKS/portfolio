@@ -2,6 +2,7 @@
   "name": "Wasp",
   "status": "active",
   "description": "Configuration language for building enterprise web apps 10x faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Siglo",
   "status": "active",
-  "description": "Home Internet for urban Latin America",
+  "description": "Internet Prepago de 25 a 60 Megas sin contratos, plazo forzoso ni letra chiquita. Recarga desde $110 MXN y navega sin límites. Disponible ya en Nezahualcóyotl!",
+  "describedBy": "siglo.com",
   "investors": [
     "y-combinator"
   ],

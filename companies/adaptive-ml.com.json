@@ -1,5 +1,7 @@
 {
   "name": "Adaptive ML",
+  "description": "Adaptive ML builds key GenAI infrastructure to enable companies to perpetually improve their models.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

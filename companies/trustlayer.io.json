@@ -1,6 +1,7 @@
 {
   "name": "TrustLayer",
   "description": "Automates verification of insurance certificates and vendor compliance for businesses.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

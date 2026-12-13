@@ -2,6 +2,7 @@
   "name": "Whip",
   "status": "active",
   "description": "A social feed for interactive AI Creations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

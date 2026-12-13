@@ -2,6 +2,7 @@
   "name": "Aquarium Learning",
   "status": "acquired",
   "description": "We help ML teams improve their models by improving their datasets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Blitzllama",
   "status": "acquired",
   "description": "A platform to collect and analyze in-product user feedback",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

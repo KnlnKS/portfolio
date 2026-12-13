@@ -1,6 +1,7 @@
 {
   "name": "TruSignal",
   "description": "TruSignal uses AI-powered predictive scoring to make big data actionable for a people-based approach to martech.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

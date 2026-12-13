@@ -2,6 +2,7 @@
   "name": "Contrario",
   "status": "active",
   "description": "AI hiring platform powered by expert recruiters",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

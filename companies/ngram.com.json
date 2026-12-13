@@ -1,5 +1,7 @@
 {
   "name": "nGram",
+  "description": "Create, edit, and host product demos, explainers, and interactive tours from docs or recordings. AI video studio with chat and timeline editing. Free to start.",
+  "describedBy": "ngram.com",
   "investors": [
     "first-round"
   ],

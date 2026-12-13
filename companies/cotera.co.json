@@ -2,6 +2,7 @@
   "name": "Cotera",
   "status": "active",
   "description": "The fastest way to build an AI agent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

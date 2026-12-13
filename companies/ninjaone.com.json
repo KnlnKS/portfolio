@@ -1,7 +1,8 @@
 {
   "name": "NinjaOne",
   "status": "active",
-  "description": "NinjaOne is a unified IT operations platform that delivers endpoint management, autonomous patching, backup and remote access in a single console to improve efficiency, increase resilience and reduce spend.",
+  "description": "The NinjaOne Platform was built to help IT and MSP teams efficiently manage, patch, and support all endpoints",
+  "describedBy": "iconiq",
   "investors": [
     "sequoia",
     "coatue",

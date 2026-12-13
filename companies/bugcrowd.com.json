@@ -1,7 +1,8 @@
 {
   "name": "Bugcrowd",
   "status": "active",
-  "description": "Bugcrowd is a crowdsourced security company that safeguards organizations' assets from sophisticated threat actors before they can strike by uniting our customers with trusted hackers via our AI-powered platform to take…",
+  "description": "Bugcrowd teams with elite security researchers to reduce risk & improve security ROI through our bug bounty, pen testing, & vulnerability disclosure programs.",
+  "describedBy": "bugcrowd.com",
   "investors": [
     "general-catalyst",
     "salesforce-ventures"

@@ -1,6 +1,7 @@
 {
   "name": "VSFG",
-  "description": "VSFG is Hong Kong’s first Securities and Futures Commission (“SFC”) approved virtual asset manager, and within this space launched Hong Kong's first SFC-regulated Bitcoin Tracker fund, followed by a cryptocurrency hedge…",
+  "description": "VSFG is Hong Kong’s first Securities and Futures Commission (“SFC”) approved virtual asset manager, and within this space launched Hong Kong's first SFC-regulated Bitcoin Tracker fund, followed by a cryptocurrency hedge fund. We are dedicated to supporting Hong Kong as an international virtual asset centre, while we aim to integrate traditional wealth management with the future of finance for family offices and institutions. By combining Web3 and blockchain technologies to financial services under a regulatory landscape, we have formed a dedicated team and new business called IDA to spearhead Hong Kong’s efforts in developing Finance 2.0 globally.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

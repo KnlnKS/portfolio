@@ -1,7 +1,8 @@
 {
   "name": "Blend",
   "status": "public",
-  "description": "Blend is a Silicon Valley technology company transforming the multi-trillion dollar home mortgage industry.",
+  "description": "Blend makes the process of getting a loan or opening a deposit account simpler, faster, and more secure, helping financial services firms build customer relationships that last a lifetime.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

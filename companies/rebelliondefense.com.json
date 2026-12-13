@@ -1,7 +1,8 @@
 {
   "name": "Rebellion Defense",
   "status": "active",
-  "description": "Rebellion Defense turns data into a decision advantage, developing advanced software to stay ahead of national security threats.",
+  "description": "Technology built to sense, predict, and defy any threat to critical infrastructure.",
+  "describedBy": "rebelliondefense.com",
   "investors": [
     "insight-partners",
     "8vc",

@@ -1,6 +1,7 @@
 {
   "name": "www.getfibr.co",
   "description": "Fibr transforms your URLs into intelligent, adaptive web experience agents. Each page senses intent, makes decisions, and reshapes itself in real time for whoever arrives",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

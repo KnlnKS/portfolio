@@ -2,6 +2,7 @@
   "name": "Appbrew",
   "status": "active",
   "description": "Online mobile app building platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

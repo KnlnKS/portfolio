@@ -2,6 +2,7 @@
   "name": "Grade",
   "status": "active",
   "description": "The AI agent for affiliate and creator programs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

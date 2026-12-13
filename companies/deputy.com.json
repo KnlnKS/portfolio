@@ -2,6 +2,7 @@
   "name": "Deputy",
   "status": "active",
   "description": "A workforce management software solution",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

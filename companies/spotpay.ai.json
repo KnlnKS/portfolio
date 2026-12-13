@@ -1,7 +1,8 @@
 {
   "name": "SpotPay",
   "status": "active",
-  "description": "Stablecoin Global Bank Account",
+  "description": "Send and recieve funds locally and internatinoally. Spend anywhere with the SpotPay Calypso Card. One powerful digital wallet.",
+  "describedBy": "spotpay.ai",
   "investors": [
     "y-combinator"
   ],

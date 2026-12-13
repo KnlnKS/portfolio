@@ -1,7 +1,8 @@
 {
   "name": "Thunkable",
   "status": "active",
-  "description": "Thunkable is a no-code platform where anyone--from students to startups to enterprise teams--can build powerful, native mobile apps.",
+  "description": "Thunkable is the no-code platform to build powerful native mobile apps",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

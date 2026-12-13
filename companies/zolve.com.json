@@ -1,7 +1,8 @@
 {
   "name": "Zolve",
   "status": "active",
-  "description": "Zolve is a global neo-banking startup that provides banking and financial services to individuals with financial identities / transactions in multiple international geographies.",
+  "description": "Get a US bank account and credit card before you land in the US. Build credit, send money internationally, and manage your finances seamlessly.",
+  "describedBy": "zolve.com",
   "investors": [
     "lightspeed",
     "accel"

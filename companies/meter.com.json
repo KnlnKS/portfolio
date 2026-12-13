@@ -1,7 +1,8 @@
 {
   "name": "Meter",
   "status": "active",
-  "description": "Meter’s full-stack approach to internet infrastructure combines hardware, software, and operations so that any company can easily set up and run a modern network.",
+  "description": "Meter’s full-stack approach to internet infrastructure combines hardware, software, and operations so that any company can easily set up and run a modern network. The goal is to make secure enterprise-grade networks more accessible, and to help innovative organizations get and stay online seamlessly. Our ambition is to turn Meter’s infrastructure into a turnkey utility––when a company moves into any commercial space, the internet and WiFi just works.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "general-catalyst"

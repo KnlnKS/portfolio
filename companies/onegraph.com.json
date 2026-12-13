@@ -2,6 +2,7 @@
   "name": "OneGraph",
   "status": "acquired",
   "description": "GraphQL API to connect all of the internet's APIs. Join us at Netlify!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

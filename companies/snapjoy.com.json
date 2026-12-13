@@ -2,6 +2,7 @@
   "name": "Snapjoy",
   "status": "inactive",
   "description": "Photo library.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

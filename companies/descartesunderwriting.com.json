@@ -1,7 +1,8 @@
 {
   "name": "Descartes Underwriting",
   "status": "active",
-  "description": "The climate is changing and new risks are emerging, yet the insurance industry is neither structured nor prepared to meet the evolving challenges clients face.",
+  "description": "Descartes is a global corporate insurance specialist working exclusively with brokers to protect their corporate and public sector clients against climate, cyber and other emerging risks. At the forefront of AI and data analysis, Descartes utilizes cutting-edge technology combined with data from world-class research institutions to model, assess and manage risks.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

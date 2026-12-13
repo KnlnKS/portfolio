@@ -2,6 +2,7 @@
   "name": "Agent Relay",
   "status": "active",
   "description": "Slack for your team's agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

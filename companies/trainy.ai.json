@@ -2,6 +2,7 @@
   "name": "Trainy",
   "status": "active",
   "description": "Infrastructure for managing GPU clusters for training/serving.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

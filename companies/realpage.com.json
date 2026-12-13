@@ -1,6 +1,8 @@
 {
   "name": "RealPage",
   "status": "public",
+  "description": "Realpage connects property management software, analytics and AI to help real estate owners and operators improve property and portfolio performance.",
+  "describedBy": "realpage.com",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Ummeed Housing",
   "status": "active",
   "description": "Affordable housing finance company providing home and business loans.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

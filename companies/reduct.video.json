@@ -1,7 +1,8 @@
 {
   "name": "Reduct Video",
   "status": "active",
-  "description": "Edit video like a document",
+  "description": "Edit hours of video — in minutes, not days.",
+  "describedBy": "greylock",
   "investors": [
     "south-park-commons",
     "greylock"

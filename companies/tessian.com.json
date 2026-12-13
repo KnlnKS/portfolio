@@ -2,6 +2,7 @@
   "name": "Tessian",
   "status": "acquired",
   "description": "Cloud email security company",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

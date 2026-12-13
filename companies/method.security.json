@@ -1,7 +1,8 @@
 {
   "name": "Method Security",
   "status": "active",
-  "description": "Method Security is a developer of an AI security platform designed to protect enterprise AI applications, models, and agentic workflows.",
+  "description": "Delivering cyber resilience and deterrence to the U.S. Government and critical enterprises.",
+  "describedBy": "method.security",
   "investors": [
     "a16z",
     "general-catalyst",

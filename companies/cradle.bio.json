@@ -2,6 +2,7 @@
   "name": "Cradle",
   "status": "active",
   "description": "Protein engineering without the guesswork",
+  "describedBy": "ivp",
   "investors": [
     "index-ventures",
     "ivp"

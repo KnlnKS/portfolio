@@ -1,7 +1,8 @@
 {
   "name": "PermitFlow",
   "status": "active",
-  "description": "Construction's AI Platform",
+  "description": "AI for construction documentation and compliance",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel",

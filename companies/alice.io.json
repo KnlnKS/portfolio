@@ -2,6 +2,7 @@
   "name": "Alice",
   "status": "active",
   "description": "A trust, safety, and security company built for the GenAI era.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

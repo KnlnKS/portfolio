@@ -2,6 +2,7 @@
   "name": "Terra API",
   "status": "active",
   "description": "API for developers and AIs to access health data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

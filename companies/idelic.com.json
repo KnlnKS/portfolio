@@ -1,6 +1,7 @@
 {
   "name": "Idelic",
   "description": "Allows fleets to identify their riskiest drivers and manage their performance improvement.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

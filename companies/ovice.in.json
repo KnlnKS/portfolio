@@ -2,6 +2,7 @@
   "name": "oVice",
   "status": "active",
   "description": "OVICE is a virtual space based on voice chat.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

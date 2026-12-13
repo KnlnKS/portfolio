@@ -1,6 +1,7 @@
 {
   "name": "Vamana AI",
-  "description": "Video infrastructure, reimagined",
+  "description": "We build and optimize video models and workflows, and the stack that runs them.",
+  "describedBy": "vamana.ai",
   "investors": [
     "south-park-commons"
   ],

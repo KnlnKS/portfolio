@@ -1,7 +1,8 @@
 {
   "name": "Instacart",
   "status": "public",
-  "description": "Instacart is building the best way for people around the world to shop for groceries and get them delivered instantly.",
+  "description": "Instacart provides grocery delivery and pick-up services from local stores.",
+  "describedBy": "general-catalyst",
   "investors": [
     "sequoia",
     "a16z",

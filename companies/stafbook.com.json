@@ -2,6 +2,7 @@
   "name": "StafBook",
   "status": "active",
   "description": "Rippling for Southeast Asia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

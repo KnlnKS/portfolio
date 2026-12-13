@@ -2,6 +2,7 @@
   "name": "Noah",
   "status": "active",
   "description": "Noah is a modern finance company helping homeowners tap into their home value to meet their financial goals without incurring new monthly payments or interest.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

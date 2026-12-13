@@ -1,7 +1,8 @@
 {
   "name": "Material Security",
   "status": "active",
-  "description": "Organizations of all shapes and sizes trust Material to provide visibility, defense-in-depth, and security infrastructure for Microsoft 365 and Google Workspace.",
+  "description": "Material Security develops data-driven security software to protect an organization's users and data.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "south-park-commons",

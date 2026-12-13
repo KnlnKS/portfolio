@@ -1,7 +1,8 @@
 {
   "name": "Rubrik",
   "status": "public",
-  "description": "Rubrik is a cybersecurity company, with a mission to secure the world’s data.",
+  "description": "A cybersecurity company with a mission to secure the world's data",
+  "describedBy": "ivp",
   "investors": [
     "lightspeed",
     "khosla-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Chargebee",
   "status": "active",
-  "description": "Chargebee develops software for managing subscription billing, invoicing, payments, and revenue operations. Its platform supports recurring, usage-based, tiered, hybrid, and other pricing models.",
+  "description": "Subscription revenue management solution",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel",

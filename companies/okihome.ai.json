@@ -2,6 +2,7 @@
   "name": "Oki",
   "status": "active",
   "description": "The memory computer for your digital life.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

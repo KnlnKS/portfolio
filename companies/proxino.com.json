@@ -2,6 +2,7 @@
   "name": "Proxino",
   "status": "inactive",
   "description": "Javascript proxy.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

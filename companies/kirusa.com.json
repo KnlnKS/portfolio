@@ -2,6 +2,7 @@
   "name": "Kirusa",
   "status": "active",
   "description": "SMS and voice-based communication solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Meragi",
   "status": "active",
   "description": "Wedding planning and management platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Coefficient",
   "status": "active",
-  "description": "Coefficient is a software company that turns spreadsheets into an operating system for business teams with real-time data connectivity, automation, and workflows.",
+  "description": "Coefficient is a no-code solution that allows business teams to work with real-time data directly from their spreadsheets.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

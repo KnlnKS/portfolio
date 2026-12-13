@@ -2,6 +2,7 @@
   "name": "Read Bean",
   "status": "active",
   "description": "Learn language with real-world content, at your level",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

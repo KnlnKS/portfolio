@@ -1,5 +1,7 @@
 {
   "name": "Diem",
+  "description": "A simple global payment system and financial infrastructure that empowers billions of people.",
+  "describedBy": "diem.com",
   "investors": [
     "ribbit-capital"
   ],

@@ -2,6 +2,7 @@
   "name": "Gojiberry AI",
   "status": "active",
   "description": "AI Go-To-Market agents for B2B teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

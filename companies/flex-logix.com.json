@@ -1,6 +1,7 @@
 {
   "name": "Flex Logix",
   "description": "Flex Logix is developing configurable semiconductor IP cores that are smaller, faster, and consume less power than conventional, field-programmable gate arrays (FPGAs).",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

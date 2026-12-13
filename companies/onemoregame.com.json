@@ -1,7 +1,8 @@
 {
   "name": "One More Game",
   "status": "active",
-  "description": "One More Game is a Seattle-area game studio developing online games for mobile, tablet and PC (Windows/Mac/Linux). Our team has made games with billions of hours played.",
+  "description": "Fully-remote independent game studio. Come on, let's play one more game!",
+  "describedBy": "onemoregame.com",
   "investors": [
     "a16z",
     "lightspeed"

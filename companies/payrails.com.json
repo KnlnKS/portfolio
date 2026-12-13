@@ -1,7 +1,8 @@
 {
   "name": "Payrails",
   "status": "active",
-  "description": "Headquartered in Berlin, Payrails is a payment OS for global platforms and marketplaces to accept, store, and payout funds anywhere in the world.",
+  "description": "Payrails is the AI-native operating system for payment orchestration, tokenization, chargebacks, and automated reconciliation, with 100+ integrations.",
+  "describedBy": "payrails.com",
   "investors": [
     "a16z",
     "general-catalyst"

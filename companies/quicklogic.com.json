@@ -2,6 +2,7 @@
   "name": "QuickLogic",
   "status": "public",
   "description": "QuickLogic is the leading provider of open reconfigurable computing solutions based on 100% open source software and hardware.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

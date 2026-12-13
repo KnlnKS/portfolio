@@ -2,6 +2,7 @@
   "name": "Indifi",
   "status": "active",
   "description": "Online lending marketplace for small businesses",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

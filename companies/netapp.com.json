@@ -1,7 +1,8 @@
 {
   "name": "NetApp",
   "status": "public",
-  "description": "NetApp is a cloud storage and network data management company. It specializes in storage efficiency and makes information management easier.",
+  "description": "NetApp is a cloud storage and network data management company. It specializes in storage efficiency and makes information management easier. NetApp connects users’ cloud to on-prem, maximizes security and optimizes application performance.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

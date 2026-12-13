@@ -1,7 +1,8 @@
 {
   "name": "Marketing Evolution",
   "status": "active",
-  "description": "Marketing Evolution is an AI-powered marketing analytics and optimization platform. It provides the Mevo AI platform, enabling marketers to unify fragmented marketing data into a single source of truth.",
+  "description": "Transform your marketing data into a compounding asset, giving every model and agent the context of your business.",
+  "describedBy": "marketingevolution.com",
   "investors": [
     "insight-partners"
   ],

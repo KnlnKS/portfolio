@@ -1,7 +1,8 @@
 {
   "name": "Veza",
   "status": "acquired",
-  "description": "Data security platform",
+  "description": "Empowering organizations to understand who can and should take what action, on what data.",
+  "describedBy": "norwest",
   "investors": [
     "bain-capital-ventures",
     "accel",

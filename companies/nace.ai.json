@@ -1,7 +1,8 @@
 {
   "name": "Nace.AI",
   "status": "active",
-  "description": "Nace AI develops enterprise artificial intelligence systems that automate complex professional workflows by generating task-specific AI models and coordinating multiple specialized agents within a unified platform.",
+  "description": "Nace AI develops enterprise artificial intelligence systems that automate complex professional workflows by generating task-specific AI models and coordinating multiple specialized agents within a unified platform. The company’s core technology, known as a MetaModel, converts enterprise policies, procedures, and data into small, customized language models that are designed to execute tasks with higher precision and alignment to business requirements. Its platform orchestrates more than a hundred AI agents that can process large volumes of structured and unstructured data, including financial records, legal documents, and operational datasets, to produce structured outputs such as reports, audits, and compliance analyses. These agents operate autonomously across workflows, while human experts provide final validation to ensure accuracy and adherence to professional standards.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

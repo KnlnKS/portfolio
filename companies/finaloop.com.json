@@ -1,7 +1,8 @@
 {
   "name": "Finaloop",
   "status": "active",
-  "description": "Finaloop is a hyper-growth, tech-enabled accounting startup providing e-commerce and DTC (Direct-to-Consumer) companies with comprehensive financial solutions.",
+  "description": "The leading automated e-commerce bookkeeping platform providing flawless, tax-ready financials and actionable insights 24/7",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

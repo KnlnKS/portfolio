@@ -1,5 +1,7 @@
 {
   "name": "Cache",
+  "description": "A modern platform for diversifying concentrated stock positions. Utilize exchange funds, deploy tax-aware long/short strategies, and borrow against your stock.",
+  "describedBy": "usecache.com",
   "investors": [
     "first-round"
   ],

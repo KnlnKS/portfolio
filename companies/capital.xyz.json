@@ -1,7 +1,8 @@
 {
   "name": "Capital.xyz",
   "status": "acquired",
-  "description": "Fundraising platform for startups with vision to create a vertical OS. Capital is a financial technology company that offers software to founders to raise, hold, spend, and send funds.",
+  "description": "Raise, hold, spend, and send funds — all in one place.",
+  "describedBy": "capital.xyz",
   "investors": [
     "a16z"
   ]

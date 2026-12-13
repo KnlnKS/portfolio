@@ -1,7 +1,8 @@
 {
   "name": "Brocade",
   "status": "public",
-  "description": "Brocade is a notable provider of comprehensive network solutions that help organizations transition smoothly to a virtualized world where applications and information reside anywhere.",
+  "description": "Fiber channel fabric solutions for storage area networks.",
+  "describedBy": "norwest",
   "investors": [
     "lightspeed",
     "norwest"

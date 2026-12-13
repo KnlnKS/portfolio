@@ -2,6 +2,7 @@
   "name": "Blackpoint",
   "status": "active",
   "description": "Cybersecurity threat hunting, detection, and response technology",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

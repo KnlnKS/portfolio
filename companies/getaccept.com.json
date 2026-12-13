@@ -2,6 +2,7 @@
   "name": "GetAccept",
   "status": "active",
   "description": "The best remote selling platform with video, live chat, proposal design, document tracking, and e-signatures in one place.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator"

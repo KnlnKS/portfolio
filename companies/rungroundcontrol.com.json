@@ -2,6 +2,7 @@
   "name": "GroundControl",
   "status": "active",
   "description": "Vertical AI for highly-regulated manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

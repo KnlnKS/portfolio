@@ -1,7 +1,8 @@
 {
   "name": "Earli",
   "status": "active",
-  "description": "Programmable genetic constructs expressed only in cancer cells for targeted tumor killing",
+  "description": "Earli’s mission is to make cancer a benign experience, by catching and curing it early.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "khosla-ventures",

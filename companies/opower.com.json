@@ -1,7 +1,8 @@
 {
   "name": "OPOWER",
   "status": "acquired",
-  "description": "Cloud-based customer engagement and energy efficiency solutions for utilities‍",
+  "description": "Cloud-based customer engagement and energy efficiency solutions for utilities",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

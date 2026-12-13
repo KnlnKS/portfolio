@@ -1,7 +1,8 @@
 {
   "name": "Pollinate",
   "status": "active",
-  "description": "Pollinate is a software business focused on reinventing merchant acquiring for banks around the world.",
+  "description": "Founded in 2017, Pollinate is a global business headquartered in London. It works with leading banks around the world, including NatWest Group (powering Tyl by NatWest) and National Australia Bank, offering a modern, cloud-based toolkit for SMEs. Agnostic to underlying infrastructure, the platform takes data feeds from any bank and third-party systems. It gives merchants a single place to understand, manage and grow their business, and is built with bank-grade privacy and security at its heart.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

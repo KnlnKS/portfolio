@@ -2,6 +2,7 @@
   "name": "Glide",
   "status": "active",
   "description": "Glide turns spreadsheets into beautiful, intelligent apps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

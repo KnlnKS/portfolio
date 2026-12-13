@@ -2,6 +2,7 @@
   "name": "Strac",
   "status": "active",
   "description": "Data Discovery, DLP, DSPM for SaaS, Cloud, Gen AI & Endpoints",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

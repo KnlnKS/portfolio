@@ -1,6 +1,7 @@
 {
   "name": "Nebulock",
   "description": "Providing the first autonomous threat hunting platform.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

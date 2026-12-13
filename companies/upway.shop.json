@@ -1,6 +1,7 @@
 {
   "name": "Upway",
-  "description": "Upway is the first marketplace devoted to the second-hand purchase, reconditioning and resale of electric bikes under warranty.",
+  "description": "Choisissez un vélo électrique, garanti 1 an et livré chez vous. Jusqu'à 60% moins chers que le neuf et reconditionnés par des professionnels .",
+  "describedBy": "upway.shop",
   "investors": [
     "sequoia"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "SupportLogic",
   "status": "active",
-  "description": "SupportLogic is the leader in Support Experience (SX) management and post-sales Customer Experience (CX) observability.",
+  "description": "Enterprise AI infrastructure and autonomous agents to predict escalations, detect sentiment, automate case routing and coaching.",
+  "describedBy": "supportlogic.com",
   "investors": [
     "general-catalyst"
   ],

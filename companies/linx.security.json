@@ -1,7 +1,8 @@
 {
   "name": "Linx",
   "status": "active",
-  "description": "Linx Security provides an AI-powered platform for identity security, governance, and administration.",
+  "description": "Linx is the modern Identity Security solution for modern enterprises",
+  "describedBy": "index-ventures",
   "investors": [
     "insight-partners",
     "index-ventures"

@@ -2,6 +2,7 @@
   "name": "LemonLime",
   "status": "active",
   "description": "Fully automated growth for small business",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

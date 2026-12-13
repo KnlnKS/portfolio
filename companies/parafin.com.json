@@ -1,6 +1,7 @@
 {
   "name": "Parafin",
   "description": "Parafin provides ready-to-launch financial products that help merchants grow. We first partnered for their Series C in 2024.",
+  "describedBy": "redpoint",
   "investors": [
     "ribbit-capital",
     "redpoint"

@@ -1,6 +1,7 @@
 {
   "name": "Even Healthcare",
-  "description": "Even Healthcare provides integrated healthcare services that combine online medical consultations, preventive care, wellness support, and health insurance options.",
+  "description": "Plans starting at ₹300 a month for up to Rs. 1 crore worth of surgeries, hospitalisations, OPD, doctor consultations, full-body check-ups and diagnostics.",
+  "describedBy": "even.in",
   "investors": [
     "khosla-ventures",
     "8vc"

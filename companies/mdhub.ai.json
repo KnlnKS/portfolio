@@ -2,6 +2,7 @@
   "name": "mdhub",
   "status": "active",
   "description": "AI-native operating system for behavioral health clinics.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

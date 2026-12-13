@@ -2,6 +2,7 @@
   "name": "InnaMed",
   "status": "inactive",
   "description": "At-home blood testing: measure + analyze + enhance.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

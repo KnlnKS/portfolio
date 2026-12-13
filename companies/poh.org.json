@@ -2,6 +2,7 @@
   "name": "Proof of Human",
   "status": "active",
   "description": "continuous human verification without CAPTCHAs or user friction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

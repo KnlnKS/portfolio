@@ -1,7 +1,8 @@
 {
   "name": "Niche",
   "status": "active",
-  "description": "Niche helps you discover the schools, companies, and neighborhoods that are right for you.",
+  "description": "Finding the right school shouldn't be hard. From K-12 to college to grad school, we make it easy to discover and connect with the best ones for you.",
+  "describedBy": "niche.com",
   "investors": [
     "salesforce-ventures"
   ],

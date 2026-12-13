@@ -1,7 +1,8 @@
 {
   "name": "GEn1E Lifesciences",
   "status": "active",
-  "description": "GEn1E Lifesciences is a clinical-stage, multi-target company with a unique AI platform. They develop novel, next-generation, immunomodulatory therapies for rare and inflammatory diseases with no effective treatments.",
+  "description": "AI platform accelerating therapies for rare & inflammatory diseases.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

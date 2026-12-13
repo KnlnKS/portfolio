@@ -2,6 +2,7 @@
   "name": "Consensus",
   "status": "active",
   "description": "Consensus responsibly uses AI to help you conduct research faster.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

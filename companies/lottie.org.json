@@ -1,7 +1,8 @@
 {
   "name": "Lottie",
   "status": "active",
-  "description": "Lottie is to empower care seekers and to lead the global transformation to modern and sustainable care.",
+  "description": "Lottie connects families with elderly care homes through a user-friendly platform.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "accel"

@@ -2,6 +2,7 @@
   "name": "Democracy Earth",
   "status": "active",
   "description": "Censorship resistant democracies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Confetti",
   "status": "active",
   "description": "Build hardware projects using plain-English prompts",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Instalily",
   "status": "active",
-  "description": "InstaLILY develops artificial intelligence software that helps organizations automate complex sales, service, and operational workflows.",
+  "description": "An autonomous AI system that grows your revenue, built for companies that sell across branches, territories, and the field.",
+  "describedBy": "instalily.ai",
   "investors": [
     "insight-partners"
   ],

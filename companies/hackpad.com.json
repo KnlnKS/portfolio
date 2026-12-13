@@ -2,6 +2,7 @@
   "name": "HackPad",
   "status": "acquired",
   "description": "A realtime wiki for getting things done.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

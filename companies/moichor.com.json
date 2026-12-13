@@ -2,6 +2,7 @@
   "name": "Moichor",
   "status": "active",
   "description": "AI Powered Animal Diagnostics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

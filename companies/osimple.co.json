@@ -2,6 +2,7 @@
   "name": "OSIMple",
   "status": "inactive",
   "description": "Software for inspectors to automate their paper workflow.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

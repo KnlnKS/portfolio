@@ -2,6 +2,7 @@
   "name": "TensorTest",
   "status": "active",
   "description": "AI training data, evals, and RL environments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

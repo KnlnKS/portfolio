@@ -1,7 +1,8 @@
 {
   "name": "Prosper AI",
   "status": "active",
-  "description": "AI-native patient access layer for healthcare, replacing the phone-heavy front-office with autonomous agents that schedule, verify, and financially clear every appointment before care is delivered",
+  "description": "AI Phone Agents for Healthcare Operations",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

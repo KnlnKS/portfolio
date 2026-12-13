@@ -1,7 +1,8 @@
 {
   "name": "Poly",
   "status": "active",
-  "description": "Intelligent Personal Cloud Storage",
+  "description": "Generate 3D design assets in seconds with AI",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

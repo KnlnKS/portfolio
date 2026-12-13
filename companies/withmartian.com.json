@@ -2,6 +2,7 @@
   "name": "Martian",
   "status": "active",
   "description": "Martian automatically routes every prompt to the best LLM.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

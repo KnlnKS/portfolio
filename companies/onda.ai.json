@@ -1,6 +1,7 @@
 {
   "name": "Onda AI",
   "description": "Onda AI provides client assessment and underwriting processes and rapid access to cyberinsurance.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

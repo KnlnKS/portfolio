@@ -2,6 +2,7 @@
   "name": "Riverbank",
   "status": "active",
   "description": "Infrastructure Cartography",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

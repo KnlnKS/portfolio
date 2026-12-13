@@ -1,7 +1,8 @@
 {
   "name": "CarbonChain",
   "status": "active",
-  "description": "We help companies automate the accounting of their carbon emissions",
+  "description": "CarbonChain automates your supply chain carbon accounting.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

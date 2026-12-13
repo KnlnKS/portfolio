@@ -2,6 +2,7 @@
   "name": "Orca Bio",
   "status": "active",
   "description": "Orca Bio is transforming allogeneic cell therapy for patients with blood cancer, genetic diseases and autoimmune disorders.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "8vc",

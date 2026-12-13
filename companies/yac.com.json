@@ -2,6 +2,7 @@
   "name": "Yac",
   "status": "active",
   "description": "Yac facilitates asynchronous communication for remote teams using voice messaging.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

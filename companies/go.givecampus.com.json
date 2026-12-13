@@ -2,6 +2,7 @@
   "name": "GiveCampus",
   "status": "active",
   "description": "The fundraising platform for schools.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

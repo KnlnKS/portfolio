@@ -2,6 +2,7 @@
   "name": "HeroUI",
   "status": "active",
   "description": "The UI framework for AI agents and developers to build beautiful apps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

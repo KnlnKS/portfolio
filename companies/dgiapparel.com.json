@@ -2,6 +2,7 @@
   "name": "DGI Apparel",
   "status": "inactive",
   "description": "Expedia for ordering blank apparel",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

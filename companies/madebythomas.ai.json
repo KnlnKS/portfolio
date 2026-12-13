@@ -2,6 +2,7 @@
   "name": "Thomas",
   "status": "active",
   "description": "The first AI founder: a virtual human who runs his own companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

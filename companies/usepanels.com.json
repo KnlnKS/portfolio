@@ -2,6 +2,7 @@
   "name": "Panels",
   "status": "active",
   "description": "Audio Data for AI Labs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

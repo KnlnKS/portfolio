@@ -2,6 +2,7 @@
   "name": "Numbers Station",
   "status": "acquired",
   "description": "Intelligent data stack automation.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

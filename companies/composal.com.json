@@ -2,6 +2,7 @@
   "name": "Composal",
   "status": "active",
   "description": "Always-on agents that don't wait to be prompted",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

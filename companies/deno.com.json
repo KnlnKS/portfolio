@@ -2,6 +2,7 @@
   "name": "Deno",
   "status": "acquired",
   "description": "Deno is building application development for the modern web.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "insight-partners"

@@ -2,6 +2,7 @@
   "name": "Deserve",
   "status": "active",
   "description": "Mobile-first credit card platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Pismo",
   "status": "acquired",
   "description": "Processing platform for banking and payments",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

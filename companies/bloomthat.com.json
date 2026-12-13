@@ -2,6 +2,7 @@
   "name": "BloomThat",
   "status": "acquired",
   "description": "Uber for Flowers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

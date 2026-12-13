@@ -1,7 +1,8 @@
 {
   "name": "HIRO Industries",
   "status": "active",
-  "description": "We’re building an American robotics platform, starting with Origin,…",
+  "description": "HIRO is building an American robotics platform, starting with Origin: a dual-arm robot for researchers and deployment teams.",
+  "describedBy": "hiroindustries.com",
   "investors": [
     "y-combinator"
   ],

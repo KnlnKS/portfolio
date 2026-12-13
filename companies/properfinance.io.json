@@ -2,6 +2,7 @@
   "name": "Proper",
   "status": "acquired",
   "description": "Reconciliation and financial operations platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "redpoint"

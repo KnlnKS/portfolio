@@ -2,6 +2,7 @@
   "name": "CrowdVolt",
   "status": "active",
   "description": "The integration layer for live events infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

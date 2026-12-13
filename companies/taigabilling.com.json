@@ -2,6 +2,7 @@
   "name": "Taiga",
   "status": "active",
   "description": "Autonomous medical billing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

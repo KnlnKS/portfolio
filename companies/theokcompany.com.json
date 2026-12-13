@@ -1,7 +1,8 @@
 {
   "name": "The Ok Company",
   "status": "acquired",
-  "description": "The OK Company is a Los Angeles-based media and technology startup whose mission is to help families be OK with exactly where they are right now.",
+  "description": "The OK Company is a Los Angeles-based media and technology startup whose mission is to help families be OK with exactly where they are right now. The company's first product, OK Play, is a first-of-its-kind app that sparks creation, conversation, and connection between parents and their children. Through fun activities that are interactive and encourage social and emotional growth, OK Play helps families establish a daily practice of bonding and sharing together.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Eventbrite",
   "status": "public",
-  "description": "Eventbrite is a global self-service ticketing platform for live experiences. From music festivals and marathons to conferences and fundraisers, anyone can use the platform to discover enriching events.",
+  "description": "Online platform for creating, promoting, and selling tickets to events.",
+  "describedBy": "craft-ventures",
   "investors": [
     "sequoia",
     "craft-ventures"

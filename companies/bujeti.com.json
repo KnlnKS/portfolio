@@ -2,6 +2,7 @@
   "name": "Bujeti",
   "status": "active",
   "description": "The Finance Control Centre for African Businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

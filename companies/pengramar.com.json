@@ -2,6 +2,7 @@
   "name": "Pengram",
   "status": "inactive",
   "description": "Indoor navigation through augmented reality on your phone.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

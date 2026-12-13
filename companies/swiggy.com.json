@@ -1,7 +1,8 @@
 {
   "name": "Swiggy",
   "status": "public",
-  "description": "Swiggy is an India-based food ordering and delivery company that provides food service solutions for restaurants. Swiggy became a publicly listed company on the National Stock Exchange (NSE: SWIGGY) in November 2024.",
+  "description": "Fast, efficient restaurant delivery service.",
+  "describedBy": "norwest",
   "investors": [
     "bessemer",
     "coatue",

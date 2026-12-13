@@ -2,6 +2,7 @@
   "name": "Elodin",
   "status": "active",
   "description": "Unified flight software and hardware for the mission of tomorrow",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

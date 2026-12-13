@@ -2,6 +2,7 @@
   "name": "Concord Materials",
   "status": "active",
   "description": "Automating procurement and finance for construction companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Bread",
   "status": "acquired",
   "description": "Bread is a tech-forward financial services company that provides simple, personalized payment, lending, and saving solutions.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ]

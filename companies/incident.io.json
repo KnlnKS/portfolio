@@ -1,7 +1,8 @@
 {
   "name": "Incident.io",
   "status": "active",
-  "description": "Incident.io is a Slack-integrated incident management tool used to announce, manage, and resolve all incidents in a single channel.",
+  "description": "The best way for your whole organisation to respond, review and learn from incidents.",
+  "describedBy": "index-ventures",
   "investors": [
     "insight-partners",
     "index-ventures"

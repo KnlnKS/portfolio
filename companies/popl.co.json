@@ -2,6 +2,7 @@
   "name": "Popl",
   "status": "active",
   "description": "Your AI GTM platform for In-Person Events",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

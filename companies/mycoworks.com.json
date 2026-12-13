@@ -1,6 +1,7 @@
 {
   "name": "MycoWorks",
-  "description": "MycoWorks is a biotech company that provides non-plastic and non-animal materials to the market. Their mycelium products provide natural alternatives to plastic foams, textiles, and leather.",
+  "description": "MycoWorks is a biotech company that provides non-plastic and non-animal materials to the market. Their mycelium products provide natural alternatives to plastic foams, textiles, and leather. Their products are made from bio-materials using fungal mycelium to create energy-efficient and biodegradable alternatives to plastic foams, synthetic textiles, engineered woods, and leather for use in aerospace, automobiles, apparel, and architectural interiors.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

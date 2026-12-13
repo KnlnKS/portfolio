@@ -2,6 +2,7 @@
   "name": "Panora",
   "status": "active",
   "description": "Turning messy inboxes into ERP-Ready Data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

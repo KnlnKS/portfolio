@@ -1,7 +1,8 @@
 {
   "name": "Engines",
   "status": "inactive",
-  "description": "Setup any repo with one command",
+  "description": "We containerize your repo so AI agents can run it.",
+  "describedBy": "engines.dev",
   "investors": [
     "y-combinator"
   ]

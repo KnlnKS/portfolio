@@ -1,6 +1,7 @@
 {
   "name": "Push Security",
-  "description": "Push Security is the most advanced security tool in the browser, delivering real-time detection and response where today’s work (and attacks) actually happen.",
+  "description": "Push Security delivers real-time in-browser threat detection, visibility, and control, empowering teams to stop attacks and secure critical browser activity.",
+  "describedBy": "redpoint",
   "investors": [
     "gv",
     "redpoint"

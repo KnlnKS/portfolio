@@ -1,6 +1,7 @@
 {
   "name": "Vic.ai",
   "description": "AI-based autonomous invoice processing and workflow automation platform",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

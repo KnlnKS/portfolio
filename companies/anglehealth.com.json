@@ -2,6 +2,7 @@
   "name": "Angle Health",
   "status": "active",
   "description": "Health Insurance for Startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

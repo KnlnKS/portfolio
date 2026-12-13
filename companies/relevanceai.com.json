@@ -1,7 +1,8 @@
 {
   "name": "Relevance AI",
   "status": "active",
-  "description": "Relevance AI is a platform for building custom AI agents, aiding companies in automating repetitive reasoning tasks efficiently.",
+  "description": "Relevance AI provides an AI agent operating system that helps companies automate repetitive reasoning tasks.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

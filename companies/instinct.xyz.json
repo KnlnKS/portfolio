@@ -2,6 +2,7 @@
   "name": "Instinct",
   "status": "active",
   "description": "Trade with superhuman instinct",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Telmai",
   "status": "active",
   "description": "Automated data observability and quality for Data Lake",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

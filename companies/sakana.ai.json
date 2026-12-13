@@ -1,7 +1,8 @@
 {
   "name": "Sakana",
   "status": "active",
-  "description": "Building a native AI foundational model for Japan",
+  "description": "Sakana AI is a Tokyo-based R&D company on a quest to build a new kind of foundation model based on nature-inspired intelligence.",
+  "describedBy": "lux-capital",
   "investors": [
     "khosla-ventures",
     "salesforce-ventures",

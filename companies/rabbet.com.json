@@ -2,6 +2,7 @@
   "name": "Rabbet",
   "status": "active",
   "description": "The financial foundation for every real estate development decision",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

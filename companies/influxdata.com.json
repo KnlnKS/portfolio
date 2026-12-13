@@ -1,7 +1,8 @@
 {
   "name": "InfluxData",
   "status": "active",
-  "description": "InfluxData is the creator of InfluxDB, an open-source time series database and platform.",
+  "description": "Platform for analyzing metrics and events for DevOps and IoT applications.",
+  "describedBy": "norwest",
   "investors": [
     "battery-ventures",
     "y-combinator",

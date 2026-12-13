@@ -1,7 +1,8 @@
 {
   "name": "Parallel",
   "status": "active",
-  "description": "Parallel is an institutional-grade lending protocol for proof-of-stake blockchains. Parallel offers cross-chain money markets, leveraged staking, and zero collateral loans across blockchains.",
+  "description": "After several years of building decentralized finance infrastructure, we’re now exploring a new frontier.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "lightspeed"

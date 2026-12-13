@@ -1,7 +1,8 @@
 {
   "name": "Notable",
   "status": "active",
-  "description": "Artificial intelligence automating and structuring every physician-patient interaction.",
+  "description": "Intelligent automation company for healthcare that automates workflows across the care continuum for patients, providers, and staff",
+  "describedBy": "iconiq",
   "investors": [
     "greylock",
     "8vc",

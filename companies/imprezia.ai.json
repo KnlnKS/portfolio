@@ -1,7 +1,8 @@
 {
   "name": "Imprezia",
   "status": "active",
-  "description": "The World's First AI Ad Network.",
+  "description": "The world's first AI-native ad network. Turn every AI conversation into revenue with one SDK.",
+  "describedBy": "imprezia.ai",
   "investors": [
     "y-combinator"
   ],

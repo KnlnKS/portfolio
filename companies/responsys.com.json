@@ -1,7 +1,8 @@
 {
   "name": "Responsys",
   "status": "acquired",
-  "description": "Cross-channel marketing automation service",
+  "description": "Responsys is a cloud software and services company helping brands to manage their digital relationships across email, mobile and the web.",
+  "describedBy": "redpoint",
   "investors": [
     "accel",
     "redpoint"

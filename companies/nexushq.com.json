@@ -2,6 +2,7 @@
   "name": "Nexus",
   "status": "inactive",
   "description": "Nexus offers a unified checking and investment account.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

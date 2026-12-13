@@ -2,6 +2,7 @@
   "name": "MasterClass",
   "status": "active",
   "description": "The premiere online education platform streaming affordable, engaging, and inspirational classes taught by world-renowned instructors",
+  "describedBy": "ivp",
   "investors": [
     "ivp",
     "atomico"

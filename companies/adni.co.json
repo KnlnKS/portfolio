@@ -2,6 +2,7 @@
   "name": "Adni",
   "status": "active",
   "description": "The career network for healthcare workers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

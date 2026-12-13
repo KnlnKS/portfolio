@@ -2,6 +2,7 @@
   "name": "Ultra",
   "status": "active",
   "description": "Practical, general-purpose robots for repetitive industrial tasks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

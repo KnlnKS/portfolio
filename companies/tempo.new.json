@@ -2,6 +2,7 @@
   "name": "Tempo",
   "status": "active",
   "description": "The only canvas that works directly with production code",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

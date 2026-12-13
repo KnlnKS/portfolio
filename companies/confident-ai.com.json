@@ -2,6 +2,7 @@
   "name": "Confident AI",
   "status": "active",
   "description": "Production Monitoring & Evals for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

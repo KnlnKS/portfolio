@@ -2,6 +2,7 @@
   "name": "Attack Capital",
   "status": "active",
   "description": "Access the start-up asset class with vetted private companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

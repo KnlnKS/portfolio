@@ -1,6 +1,7 @@
 {
   "name": "NSE, India",
   "description": "India’s largest electronic stock exchange.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

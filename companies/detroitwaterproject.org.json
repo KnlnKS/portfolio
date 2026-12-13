@@ -1,7 +1,8 @@
 {
   "name": "The Human Utility",
   "status": "active",
-  "description": "The Human Utility seeks to eliminate water service disconnections for…",
+  "description": "You can help families avoid water shutoffs with a donation.",
+  "describedBy": "detroitwaterproject.org",
   "investors": [
     "y-combinator"
   ],

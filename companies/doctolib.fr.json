@@ -2,6 +2,7 @@
   "name": "Doctolib",
   "status": "active",
   "description": "Digital health platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

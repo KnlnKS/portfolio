@@ -1,6 +1,7 @@
 {
   "name": "Loti",
-  "description": "Loti AI protects major celebrities, public figures, and corporate IP from online threats, specializing in deepfake and impersonation detection.",
+  "description": "Protect your digital identity in real-time. Loti AI stops AI impersonation, deepfakes, and fraud before they can spread or cause damage.",
+  "describedBy": "goloti.com",
   "investors": [
     "khosla-ventures"
   ],

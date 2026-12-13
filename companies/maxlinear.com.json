@@ -1,6 +1,8 @@
 {
   "name": "MaxLinear",
   "status": "public",
+  "description": "MaxLinear, Inc. is a fabless IC company focusing on highly-integrated analog products that incorporate proprietary mixed-signal and radio frequency signal processing techniques in CMOS.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "superglue",
   "status": "active",
   "description": "AI agents that run ERP implementations for consultants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

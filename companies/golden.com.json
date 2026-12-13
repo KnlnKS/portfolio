@@ -1,7 +1,8 @@
 {
   "name": "Golden",
   "status": "acquired",
-  "description": "Golden is on a mission to map and generate human knowledge in order to accelerate discovery and education.",
+  "description": "Golden is on a mission to map and generate human knowledge in order to accelerate discovery and education. We are using machine intelligence to build the world's first self-constructing knowledge database, and by doing so we will make it easier to explore and contribute to public and private knowledge.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Reserv",
   "description": "Building the claims experience of the future using complex data ingestion and automated coverage decisioning.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "8vc"

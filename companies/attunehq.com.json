@@ -1,7 +1,8 @@
 {
   "name": "Attune",
   "status": "active",
-  "description": "Faster builds, zero effort.",
+  "description": "Attune is an applied AI company reimagining how people buy, sell, and rent homes.",
+  "describedBy": "attunehq.com",
   "investors": [
     "y-combinator"
   ],

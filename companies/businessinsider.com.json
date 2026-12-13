@@ -2,6 +2,7 @@
   "name": "Business Insider",
   "status": "acquired",
   "description": "A leading digital news provider focused on Wall Street, Technology and other business verticals",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ]

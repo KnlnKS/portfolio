@@ -2,6 +2,7 @@
   "name": "Getcho",
   "status": "active",
   "description": "Same day delivery and shipping for stores, brands and 3PLs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

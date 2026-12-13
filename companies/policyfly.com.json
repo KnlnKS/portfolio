@@ -1,7 +1,8 @@
 {
   "name": "PolicyFly",
   "status": "active",
-  "description": "Modernizing Specialty Insurance",
+  "description": "Increase submissions, improve underwriting results and automate your back office with PolicyFly",
+  "describedBy": "policyfly.com",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

@@ -1,7 +1,8 @@
 {
   "name": "Ora",
   "status": "active",
-  "description": "Ora is an AI research lab building the agentic web.",
+  "description": "Ora builds web infrastructure that makes websites readable, reliable, and actionable for AI agents.",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "index-ventures",

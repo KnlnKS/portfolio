@@ -1,7 +1,8 @@
 {
   "name": "OneLocal",
   "status": "active",
-  "description": "OneLocal is a CRM for local businesses.",
+  "description": "OneLocal helps local businesses win more calls and book more jobs with marketing that runs itself. Book a free demo today.",
+  "describedBy": "onelocal.com",
   "investors": [
     "y-combinator"
   ],

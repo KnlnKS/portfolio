@@ -2,6 +2,7 @@
   "name": "Inth",
   "status": "active",
   "description": "Privacy and consent infrastructure that ships with your code",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

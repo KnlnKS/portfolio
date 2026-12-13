@@ -1,7 +1,8 @@
 {
   "name": "Incredibuild",
   "status": "active",
-  "description": "Incredibuild develops an acceleration platform for development processes - compilations, CI/CD builds, testing, and more.",
+  "description": "Experience faster build speeds and increased productivity with Incredibuild's distributed processing. Accelerate your development cycles today.",
+  "describedBy": "incredibuild.com",
   "investors": [
     "insight-partners"
   ],

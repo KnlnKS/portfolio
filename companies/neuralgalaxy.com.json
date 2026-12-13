@@ -1,6 +1,7 @@
 {
   "name": "Neural Galaxy",
-  "description": "Neural Galaxy is a brain science company that originated at Harvard Medical School and MIT. Neural Galaxy's mission is to help solve brain diseases and achieve greater intelligence.",
+  "description": "Neural Galaxy is a brain science company that originated at Harvard Medical School and MIT. Neural Galaxy's mission is to help solve brain diseases and achieve greater intelligence. Focusing on the global perspective, based on breakthrough brain science research results, using new software and hardware technologies, Neural Galaxy helps humans to deeply understand our brain, understand high-level intelligence, and solve the huge challenge facing human society, which is brain disease.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

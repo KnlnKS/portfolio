@@ -2,6 +2,7 @@
   "name": "Shasta Health",
   "status": "active",
   "description": "Helping rehab practices book more patients",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

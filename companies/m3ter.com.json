@@ -1,7 +1,8 @@
 {
   "name": "M3ter",
   "status": "active",
-  "description": "M3ter powers every type of usage-based, outcome-based, and hybrid pricing for companies at all stages of growth.",
+  "description": "m³ter is the metering and pricing engine for SaaS companies - making it easy to intelligently deploy and manage usage-based pricing.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "insight-partners",
     "union-square-ventures"

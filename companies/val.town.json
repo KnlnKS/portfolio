@@ -1,7 +1,8 @@
 {
   "name": "Val Town",
   "status": "active",
-  "description": "The social JavaScript notebook for APIs",
+  "description": "Val Town is a collaborative platform for writing, deploying, and running JavaScript and TypeScript code in the cloud.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

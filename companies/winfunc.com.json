@@ -2,6 +2,7 @@
   "name": "winfunc",
   "status": "active",
   "description": "ai-native security engineering for mission critical codebases",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

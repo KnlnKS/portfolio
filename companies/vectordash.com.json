@@ -2,6 +2,7 @@
   "name": "Vectordash",
   "status": "inactive",
   "description": "Play high-end PC games on your laptop by streaming them.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

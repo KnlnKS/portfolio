@@ -2,6 +2,7 @@
   "name": "Intacct",
   "status": "acquired",
   "description": "Intacct provides financial management services. Intacct was acquired by the Sage Group in July 2017.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "battery-ventures"

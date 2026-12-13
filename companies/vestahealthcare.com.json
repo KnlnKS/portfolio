@@ -1,6 +1,7 @@
 {
   "name": "Vesta Healthcare",
   "description": "Vesta Healthcare connects caregivers to care delivery to improve health outcomes.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

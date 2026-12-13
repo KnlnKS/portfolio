@@ -2,6 +2,7 @@
   "name": "Prelim",
   "status": "active",
   "description": "Build better banking",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

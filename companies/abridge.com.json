@@ -1,7 +1,8 @@
 {
   "name": "Abridge",
   "status": "active",
-  "description": "Enterprise-grade AI for clinical conversations",
+  "description": "Abridge is the leading generative AI company for clinical documentation.",
+  "describedBy": "redpoint",
   "investors": [
     "a16z",
     "lightspeed",

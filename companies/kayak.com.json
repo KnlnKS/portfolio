@@ -1,7 +1,8 @@
 {
   "name": "KAYAK",
   "status": "acquired",
-  "description": "By consolidating search functions for hundreds of travel companies, KAYAK became a one-stop shop for plane tickets, hotels, cars and travel packages.",
+  "description": "Kayak is a travel search engine for finding flights, hotels, and rental cars.",
+  "describedBy": "general-catalyst",
   "investors": [
     "sequoia",
     "general-catalyst",

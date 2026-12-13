@@ -2,6 +2,7 @@
   "name": "Risotto",
   "status": "active",
   "description": "Risotto auto-solves IT support requests using AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

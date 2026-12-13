@@ -2,6 +2,7 @@
   "name": "Titus",
   "status": "active",
   "description": "Titus (fka Aalto) created the Closing Line of Credit to enable seller’s to access their home’s equity to prepare their home for the market.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "a16z"

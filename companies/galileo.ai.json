@@ -2,6 +2,7 @@
   "name": "Galileo",
   "status": "acquired",
   "description": "Galileo.ai is the leading agent observability platform.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ]

@@ -2,6 +2,7 @@
   "name": "Bizzy AI",
   "status": "active",
   "description": "Bizzy works 24/7 so you never miss a lead.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

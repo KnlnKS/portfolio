@@ -2,6 +2,7 @@
   "name": "Redouble AI",
   "status": "active",
   "description": "Java-native multi-agentic AI operating system for enterprise",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

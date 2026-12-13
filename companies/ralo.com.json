@@ -1,7 +1,8 @@
 {
   "name": "Ralo",
   "status": "active",
-  "description": "AI-Native Mortgage Broker",
+  "description": "Compare mortgage rates, review total costs more clearly, and explore mortgage education with Ralo.",
+  "describedBy": "ralo.com",
   "investors": [
     "y-combinator"
   ],

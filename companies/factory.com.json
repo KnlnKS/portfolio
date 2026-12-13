@@ -1,7 +1,8 @@
 {
   "name": "Factory",
   "status": "active",
-  "description": "Factory is bringing autonomy to software engineering. Factory’s Droids robustly, reliably, and autonomously solve engineering tasks, like code review, documentation, testing, debugging, coding, and project management.",
+  "description": "Factory brings autonomy to software engineering with Droids that automate coding, testing, and deployment for startups and enterprises.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "khosla-ventures",

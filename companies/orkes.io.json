@@ -1,7 +1,8 @@
 {
   "name": "Orkes",
   "status": "active",
-  "description": "Orkes provides a cloud-based platform for orchestrating workflows across microservices, APIs, and distributed systems, enabling developers to manage complex application processes and integrations.",
+  "description": "Orkes Conductor is a durable execution platform for workflow orchestration and AI agent orchestration: durable workflows across AI agents, services, and people.",
+  "describedBy": "orkes.io",
   "investors": [
     "battery-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Fingerprint",
   "description": "Fingerprint empowers developers to solve online fraud.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

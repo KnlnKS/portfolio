@@ -2,6 +2,7 @@
   "name": "ISSEN",
   "status": "active",
   "description": "AI realtime voice companion for language learning",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

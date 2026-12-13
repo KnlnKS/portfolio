@@ -2,6 +2,7 @@
   "name": "Hickory & Company",
   "status": "active",
   "description": "AI workspace for bank financial crime and compliance teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

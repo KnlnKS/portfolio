@@ -2,6 +2,7 @@
   "name": "Rune",
   "status": "active",
   "description": "Mass-produced data centers using cheap stranded renewable energy",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

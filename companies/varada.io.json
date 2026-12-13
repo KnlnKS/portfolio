@@ -1,7 +1,8 @@
 {
   "name": "Varada",
   "status": "acquired",
-  "description": "Varada offers a big data infrastructure solution for fast analytics on thousands of dimensions.",
+  "description": "Varada offers a big data infrastructure solution for fast analytics on thousands of dimensions. Based on Varada’s Inline Indexing™ technology, we enable large and complex datasets to optimally serve analytics users and apps by making filtering, joining and aggregating data extremely fast on every dimension of any data source.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

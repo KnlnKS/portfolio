@@ -1,7 +1,8 @@
 {
   "name": "Wizard",
   "status": "active",
-  "description": "AI-driven mobile shopping",
+  "description": "Wizard operates a commerce technology startup to transform e-commerce with conversational AI. The company was founded in 2021 and is headquartered in New York.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

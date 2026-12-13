@@ -1,7 +1,8 @@
 {
   "name": "Kredi",
   "status": "active",
-  "description": "Rocket Mortgage for LatAm.",
+  "description": "Obtén tu crédito hipotecario en línea llenando nuestra solicitud en minutos. Obtén una aprobación mucho más rápido que con el banco.",
+  "describedBy": "kredi.mx",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Backstory",
   "status": "active",
-  "description": "People.ai is the leading AI data platform for go-to-market teams, powering trillions in pipeline and revenue for the world's top enterprises.",
+  "description": "Revenue operations and intelligence platform that helps drive better sales productivity",
+  "describedBy": "iconiq",
   "investors": [
     "a16z",
     "lightspeed",

@@ -1,7 +1,8 @@
 {
   "name": "Teachmint",
   "status": "active",
-  "description": "Teachmint is an Edtech SaaS company providing mobile-first, video-first, learning management system that enables ease of content delivery, student engagement, test evaluation, business management and other business…",
+  "description": "Teachmint is an Edtech SaaS company providing mobile-first, video-first, learning management system that enables ease of content delivery, student engagement, test evaluation, business management and other business workflow tools for teachers and administrators across schools and coaching institutes.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

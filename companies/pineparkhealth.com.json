@@ -2,6 +2,7 @@
   "name": "Pine Park Health",
   "status": "active",
   "description": "We provide primary care in senior living communities.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

@@ -1,6 +1,7 @@
 {
   "name": "Parasail",
-  "description": "Parasail is the first AI Deployment Network built for the new era of open and scalable AI.",
+  "description": "Parasail is the inference cloud for AI-native startups. Run any open model with production reliability, flexible scaling, and per-token pricing.",
+  "describedBy": "parasail.io",
   "investors": [
     "threshold-ventures"
   ],

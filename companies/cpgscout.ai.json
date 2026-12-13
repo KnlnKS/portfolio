@@ -1,7 +1,8 @@
 {
   "name": "Scout",
   "status": "active",
-  "description": "AI insights for consumer products",
+  "description": "AI that runs CPG and retail workflows: forecasting, replenishment, ordering, and promotions, plus consulting that ships working software on your data.",
+  "describedBy": "cpgscout.ai",
   "investors": [
     "y-combinator"
   ],

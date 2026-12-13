@@ -1,7 +1,8 @@
 {
   "name": "ServiceTitan",
   "status": "public",
-  "description": "We’re building the operating system for the trades, a critical industry that’s been underserved by technology for far too long.",
+  "description": "ServiceTitan provides a mobile, cloud-based management platform for home services businesses. ServiceTitan went public in December 2024 (NASDAQ: TTAN).",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "index-ventures",

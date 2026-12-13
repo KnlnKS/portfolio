@@ -2,6 +2,7 @@
   "name": "Axiom",
   "status": "active",
   "description": "Trade memecoins, perpetuals, and earn yield.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

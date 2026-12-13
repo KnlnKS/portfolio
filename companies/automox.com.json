@@ -1,7 +1,8 @@
 {
   "name": "Automox",
   "status": "active",
-  "description": "Automox automates patching, configuration, and security operations across Windows, macOS, and Linux devices.",
+  "description": "Automox is the easiest-to-use, most-recommended, and most efficient cloud-native solution for endpoint management. Delivered as a modern cloud service with cross-platform support, Automox consolidates IT operations into a single console that offers the visibility, insights, and control organizations need to manage their highly distributed environments. Automox enables businesses to take infinite action across their IT operations at a scale and efficiency that's only possible with a cloud-native solution.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

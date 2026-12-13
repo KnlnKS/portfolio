@@ -1,5 +1,7 @@
 {
   "name": "TriTech",
+  "description": "TriTech provides public safety software for city, county, state, and federal customers. Its software routes police, fire, and ambulance requests from 911 calls to responders and records information associated with these events. TriTech’s software suite includes computer-aided dispatch, records management, jail management, field-based reporting, patient care reporting, and ambulance billing. The Company has over 2,700 installations, including 71 of the top 100 U.S. municipalities and 7 international jurisdictions. TriTech is headquartered in San Diego, California and has more than 350 employees.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

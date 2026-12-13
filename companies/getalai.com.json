@@ -2,6 +2,7 @@
   "name": "Alai",
   "status": "active",
   "description": "Create high quality presentations quickly using AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

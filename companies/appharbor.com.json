@@ -2,6 +2,7 @@
   "name": "AppHarbor",
   "status": "inactive",
   "description": ".NET Cloud Platform as a Service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

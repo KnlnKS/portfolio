@@ -1,7 +1,8 @@
 {
   "name": "Magic Eden",
   "status": "active",
-  "description": "Magic Eden is the leading destination for NFT discovery, expression, and ownership across digital cultures.",
+  "description": "Home to the next generation of digital creators.",
+  "describedBy": "greylock",
   "investors": [
     "sequoia",
     "lightspeed",

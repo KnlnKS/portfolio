@@ -1,6 +1,7 @@
 {
   "name": "EchoMark",
   "description": "Invisible document watermarking that tracks and identifies the source of internal leaks.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

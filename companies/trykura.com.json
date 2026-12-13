@@ -2,6 +2,7 @@
   "name": "Kura AI",
   "status": "active",
   "description": "New State of the Art for Browser Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

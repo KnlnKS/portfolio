@@ -1,7 +1,8 @@
 {
   "name": "ORTEC",
   "status": "active",
-  "description": "ORTEC is one of the world’s leaders in optimization software and analytics solutions. They make your business more efficient, more predictable, and more effective. Turning complex challenges into easy-to-use solutions.",
+  "description": "ORTEC software uses AI to optimize supply chain planning and workforce management. Boost reliability and focus on what matters. Discover how it works now!",
+  "describedBy": "ortec.com",
   "investors": [
     "battery-ventures"
   ],

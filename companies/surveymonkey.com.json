@@ -1,7 +1,8 @@
 {
   "name": "SurveyMonkey",
   "status": "public",
-  "description": "The world’s leading survey software.",
+  "description": "Creating survey software to help people turn their curiosity into action.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "salesforce-ventures",
     "bain-capital-ventures"

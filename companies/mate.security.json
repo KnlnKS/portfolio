@@ -2,6 +2,7 @@
   "name": "Mate Security",
   "status": "active",
   "description": "Mate provides an AI-powered SOC solution that learns from an organization’s best analysts and builds contextual data.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

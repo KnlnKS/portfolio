@@ -2,6 +2,7 @@
   "name": "Jeevy Fabrication",
   "status": "active",
   "description": "AI Driven EPC - Weld Fabrication Contractor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

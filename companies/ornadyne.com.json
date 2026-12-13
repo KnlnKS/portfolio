@@ -2,6 +2,7 @@
   "name": "Ornadyne",
   "status": "active",
   "description": "We're building robot birds for surveillance.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

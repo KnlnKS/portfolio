@@ -1,7 +1,8 @@
 {
   "name": "PayCargo, LLC",
   "status": "active",
-  "description": "PayCargo is a commercial payments solution for the Ocean, Air, Trucking, and Rail industries.",
+  "description": "PayCargo is the number one financial platform for moving money and vital remittance information between Payers and Vendors.PayCargo's online solution allows you to move cargo quicker and reduce payment costs more than any other platform available. Our patented technology effortlessly registers your company so that you can immediately start making payments to your freight Vendors.We have over 4,000 Vendors in our network including major ocean carriers, air cargo providers, and hundreds of terminals and CFS stations. Over 1,000 of these Vendors release the cargo within an hour after receiving the \"Payment Approval\" alert from PayCargo. All other Vendors release cargo no later than the next morning.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

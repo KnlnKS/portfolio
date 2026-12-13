@@ -1,7 +1,8 @@
 {
   "name": "ICON",
   "status": "active",
-  "description": "ICON Technology, Inc. (\"ICON\") is a growth-stage, privately held construction technology company.",
+  "description": "ICON designs and builds architecture for humanity while creating technology to help builders work better, faster, and at lower cost. Discover more!",
+  "describedBy": "iconbuild.com",
   "investors": [
     "8vc",
     "bond",

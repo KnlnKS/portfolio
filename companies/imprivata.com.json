@@ -2,6 +2,7 @@
   "name": "Imprivata",
   "status": "public",
   "description": "Providing healthcare organizations globally with a security and identity platform.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "general-catalyst",
     "sapphire-ventures"

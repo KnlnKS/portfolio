@@ -2,6 +2,7 @@
   "name": "Proof Trading",
   "status": "active",
   "description": "Institutional equities broker-dealer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

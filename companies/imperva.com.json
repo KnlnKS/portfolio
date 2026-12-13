@@ -2,6 +2,7 @@
   "name": "Imperva",
   "status": "public",
   "description": "security efficacy and operational efficiency",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

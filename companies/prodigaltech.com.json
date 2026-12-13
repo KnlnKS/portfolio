@@ -2,6 +2,7 @@
   "name": "Prodigal",
   "status": "active",
   "description": "Prodigal gives lenders and collections agencies insights from customer interactions using advanced conversational AI.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "y-combinator",

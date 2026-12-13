@@ -1,7 +1,8 @@
 {
   "name": "Coverforce",
   "status": "active",
-  "description": "CoverForce is an API platform that enables users to quote, pay, and bind commercial insurance for property and casualty needs.",
+  "description": "CoverForce is a leading marketplace for quote-and-bind API connections in commercial insurance, offering a trusted and secure platform for carriers, agencies, and wholesalers. With over 20 of the largest insurance wholesalers and networks in America, CoverForce enables faster underwriting, instant quotes, and one-click policy binding.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

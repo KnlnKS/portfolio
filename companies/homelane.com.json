@@ -2,6 +2,7 @@
   "name": "HomeLane",
   "status": "active",
   "description": "Home interior personalization and design",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

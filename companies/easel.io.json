@@ -2,6 +2,7 @@
   "name": "Easel",
   "status": "acquired",
   "description": "Easel is a visual design tool built for the web. Since the web is…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Moonshine",
   "status": "active",
   "description": "The platform for automated hiring and workforce decisions.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

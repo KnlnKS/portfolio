@@ -1,7 +1,8 @@
 {
   "name": "Higlobe",
   "status": "active",
-  "description": "Higlobe is an international payment platform for overseas freelancers, contractors, and independent workers with U.S. business clients.",
+  "description": "Higlobe provides global payments without transaction fees.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

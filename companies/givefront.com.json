@@ -2,6 +2,7 @@
   "name": "Givefront",
   "status": "active",
   "description": "Nonprofit Financial Management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

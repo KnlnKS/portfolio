@@ -2,6 +2,7 @@
   "name": "Craftwork",
   "status": "active",
   "description": "Digital-native home painting franchise",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

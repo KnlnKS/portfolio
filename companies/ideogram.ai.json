@@ -2,6 +2,7 @@
   "name": "Ideogram",
   "status": "active",
   "description": "Ideogram is an artificial intelligence startup that provides generative text-to-image technology.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "index-ventures",

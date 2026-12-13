@@ -1,7 +1,8 @@
 {
   "name": "eHealth",
   "status": "public",
-  "description": "eHealth, Inc. is the parent company of eHealthInsurance, a notable online source of health insurance for individuals, families and small businesses.",
+  "description": "eHealth, Inc. is the parent company of eHealthInsurance, a notable online source of health insurance for individuals, families and small businesses. eHealthInsurance offers thousands of individual, family and small business health plans underwritten by more than 180 accomplished health insurance companies and has helped insure over 2 million Americans as of 2012. Through its wholly-owned subsidiary, PlanPrescriber, and eHealthTechnology, eHealth is also a significant marketer of Medicare insurance products and health insurance exchange technology. Completed an IPO in 2006.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

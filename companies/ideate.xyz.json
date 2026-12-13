@@ -2,6 +2,7 @@
   "name": "ideate.xyz",
   "status": "active",
   "description": "ideate.xyz is an AI-powered 3D art suite on the web",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

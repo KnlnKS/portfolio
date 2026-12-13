@@ -2,6 +2,7 @@
   "name": "Upstart",
   "status": "public",
   "description": "Improving access to affordable credit with AI",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "gv",

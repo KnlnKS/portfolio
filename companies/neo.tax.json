@@ -1,6 +1,7 @@
 {
   "name": "Neo",
   "description": "Neo applies cutting-edge machine learning to streamline SMB accounting and unlock scientific innovation.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "gv"

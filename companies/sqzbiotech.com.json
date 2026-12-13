@@ -1,6 +1,7 @@
 {
   "name": "SQZ Biotech",
   "description": "SQZ Biotechnologies is a clinical-stage biotechnology company, develops cell therapies for patients with cancer, autoimmune, infectious diseases, and other serious conditions.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

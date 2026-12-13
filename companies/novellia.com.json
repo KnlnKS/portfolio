@@ -1,6 +1,7 @@
 {
   "name": "Novellia",
-  "description": "Novellia is a patient data and healthcare technology company that develops a platform for collecting, organizing, and unifying personal medical information across multiple healthcare providers.",
+  "description": "Novellia is a patient data and healthcare technology company that develops a platform for collecting, organizing, and unifying personal medical information across multiple healthcare providers. The company provides a digital system that consolidates medical records, lab results, prescriptions, and treatment history into a single user-accessible profile. Its platform allows individuals to upload records manually and connect external patient portals, creating a centralized view of longitudinal health data. The company builds tools designed to help users track symptoms, medications, and health events over time, enabling a structured view of personal health journeys. It also supports data organization features that help users prepare for medical appointments by keeping relevant information in one place. The platform is designed to reduce fragmentation in healthcare information spread across hospitals, clinics, and diagnostic centers. Novellia also operates a data infrastructure layer that aggregates patient-permissioned health records for research purposes. This system enables the transformation of de-identified and aggregated data into insights used in medical research and treatment development. The company collaborates with healthcare and life sciences organizations to support real-world evidence generation and clinical research initiatives.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

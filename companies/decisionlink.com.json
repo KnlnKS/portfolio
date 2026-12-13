@@ -2,6 +2,7 @@
   "name": "DecisionLink",
   "status": "acquired",
   "description": "Customer Value Management (CVM) platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

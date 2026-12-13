@@ -1,7 +1,8 @@
 {
   "name": "Royal",
   "status": "active",
-  "description": "Royal is a developer of an NFT-based music platform used to allow buy ownership in songs.",
+  "description": "Royal is a developer of an NFT-based music platform used to allow buy ownership in songs. It also allows artists to create their music and convert it to non-fungible tokens (NFT) and sell them by using limited digital assets (LDA) technology that enables fans to invest in artists and earn royalties alongside them.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

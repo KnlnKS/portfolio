@@ -2,6 +2,7 @@
   "name": "Certus AI",
   "status": "active",
   "description": "Replacing the restaurant phone line with Voice AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

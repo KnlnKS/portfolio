@@ -2,6 +2,7 @@
   "name": "Transbnk",
   "status": "active",
   "description": "TransBnk is building the common operating system for a corporate banking landscape underserved by tech solutions.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

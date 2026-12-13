@@ -1,7 +1,8 @@
 {
   "name": "Julius",
   "status": "active",
-  "description": "Build and analyze things with AI",
+  "description": "Julius AI develops a platform that analyzes data with computational AI. It enables users to analyze datasets, create visualizations, solve math, and much more.",
+  "describedBy": "8vc",
   "investors": [
     "y-combinator",
     "8vc"

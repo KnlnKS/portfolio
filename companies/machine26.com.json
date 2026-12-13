@@ -1,7 +1,8 @@
 {
   "name": "Machine26",
   "status": "active",
-  "description": "Marketplace for construction machines",
+  "description": "Re-selling tool for used equipment. Integrate your own buyer network & achieve the best market price. Simple, efficient and secure.",
+  "describedBy": "machine26.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "EffiGov",
   "status": "active",
   "description": "AI Phone Agents for Local Government",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

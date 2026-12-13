@@ -1,6 +1,7 @@
 {
   "name": "Spreadshirt",
   "description": "Marketplace for consumer-generated content",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

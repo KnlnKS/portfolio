@@ -2,6 +2,7 @@
   "name": "Gauge",
   "status": "active",
   "description": "Gauge helps you get recommended and implemented by AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

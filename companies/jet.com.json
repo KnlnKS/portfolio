@@ -2,6 +2,7 @@
   "name": "Jet",
   "status": "acquired",
   "description": "E-commerce platform connecting shoppers to retailers",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv",

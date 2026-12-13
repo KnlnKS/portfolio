@@ -2,6 +2,7 @@
   "name": "Helonic",
   "status": "active",
   "description": "Automatic Construction Drawing Clash Detection",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

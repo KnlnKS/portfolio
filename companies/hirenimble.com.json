@@ -2,6 +2,7 @@
   "name": "Nimble",
   "status": "active",
   "description": "Data-driven teacher hiring",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

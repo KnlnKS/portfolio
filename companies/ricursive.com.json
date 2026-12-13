@@ -1,7 +1,8 @@
 {
   "name": "Ricursive Intelligence",
   "status": "active",
-  "description": "Ricursive builds the AI stack that designs, verifies and closes silicon, so models and chips co-evolve in a tight loop.",
+  "description": "A frontier AI lab enabling a recursive self-improvement loop between AI and the chips that fuel it.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "lightspeed",

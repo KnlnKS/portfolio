@@ -1,7 +1,8 @@
 {
   "name": "Crossbeam",
   "status": "active",
-  "description": "Crossbeam is a partner ecosystem that helps companies build more valuable partnerships.",
+  "description": "Crossbeam is a collaborative data platform that helps companies build more valuable partnerships.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "a16z",
     "salesforce-ventures",

@@ -2,6 +2,7 @@
   "name": "Gather",
   "status": "acquired",
   "description": "Project management software for People Operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

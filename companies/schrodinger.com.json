@@ -1,6 +1,8 @@
 {
   "name": "Schrödinger",
   "status": "public",
+  "description": "Schrödinger is the scientific leader in developing state-of-the-art chemical simulation software for use in pharmaceutical, biotechnology, and materials research.",
+  "describedBy": "schrodinger.com",
   "investors": [
     "gv"
   ],

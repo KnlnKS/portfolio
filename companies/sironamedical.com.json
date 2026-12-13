@@ -1,6 +1,7 @@
 {
   "name": "Sirona",
-  "description": "Sirona Medical Inc. is addressing the needs of today’s radiology practices with a novel cloud-native platform that unifies radiology IT applications – worklist, viewer, reporter, and AI – onto a single, streamlined…",
+  "description": "Radiologists get more done with Sirona. Reporting, viewing, PACS, worklist, and AI unified in one cloud-native platform — the Radiology Operating System.",
+  "describedBy": "sironamedical.com",
   "investors": [
     "8vc"
   ],

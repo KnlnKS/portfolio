@@ -2,6 +2,7 @@
   "name": "ArriVent",
   "status": "public",
   "description": "ArriVent is a biopharmaceutical company developing pharmaceutical products to cure presently untreatable cancer.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

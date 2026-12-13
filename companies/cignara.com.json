@@ -2,6 +2,7 @@
   "name": "Cignara",
   "status": "active",
   "description": "AI Customer Support for Fortune 500-scale enterprises",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

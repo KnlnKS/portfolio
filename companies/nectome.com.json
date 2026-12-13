@@ -2,6 +2,7 @@
   "name": "Nectome",
   "status": "active",
   "description": "Human whole body end-of-life preservation for later revival.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

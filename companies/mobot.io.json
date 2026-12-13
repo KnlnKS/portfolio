@@ -2,6 +2,7 @@
   "name": "Mobot",
   "status": "active",
   "description": "Mobot is a QA-as-a-service platform using actual mechanical robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

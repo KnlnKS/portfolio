@@ -2,6 +2,7 @@
   "name": "Boom Supersonic",
   "status": "active",
   "description": "Boom Supersonic is redefining commercial flight by bringing supersonic flight to the skies with the world’s fastest airliner.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator",

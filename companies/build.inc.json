@@ -1,5 +1,7 @@
 {
   "name": "Build",
+  "description": "Build is an AI-native infrastructure company helping governments, developers and institutional investors deliver complex projects faster.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Waterwheel Materials",
   "description": "Low-cost, build-anywhere nitrogen fertilizer",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

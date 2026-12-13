@@ -2,6 +2,7 @@
   "name": "Thorntale",
   "status": "inactive",
   "description": "The world's best presentation editor, powered by AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

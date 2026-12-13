@@ -1,7 +1,8 @@
 {
   "name": "GoFundMe",
   "status": "active",
-  "description": "The world's #1 fundraising site for personal causes and life events.",
+  "description": "Online crowdfunding platform that allows individuals, businesses, charities, and organizations to raise money and lend support for specific causes",
+  "describedBy": "iconiq",
   "investors": [
     "greylock",
     "accel",

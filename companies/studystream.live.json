@@ -2,6 +2,7 @@
   "name": "StudyStream",
   "status": "active",
   "description": "24/7 video platform & online community for students to study together",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

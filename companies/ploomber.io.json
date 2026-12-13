@@ -2,6 +2,7 @@
   "name": "Ploomber",
   "status": "inactive",
   "description": "Heroku for AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

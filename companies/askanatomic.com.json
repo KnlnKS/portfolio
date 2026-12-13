@@ -2,6 +2,7 @@
   "name": "Anatomic",
   "status": "active",
   "description": "Real-world healthcare data for medical AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

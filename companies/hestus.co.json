@@ -1,7 +1,8 @@
 {
   "name": "Hestus",
   "status": "active",
-  "description": "An AI-powered CAD software",
+  "description": "Hestus is an AI for Mechanical Engineering. The company is building \"Mechanical Intelligence\": a foundation model for physical design that understands geometry, physics, and the constraints of manufacturing.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "y-combinator"

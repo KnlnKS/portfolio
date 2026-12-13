@@ -2,6 +2,7 @@
   "name": "FireHydrant",
   "status": "acquired",
   "description": "FireHydrant builds tools that modern operations teams are using to respond to complex problems in their globally distributed applications.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "salesforce-ventures"

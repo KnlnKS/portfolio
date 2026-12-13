@@ -1,7 +1,8 @@
 {
   "name": "SonderMind",
   "status": "active",
-  "description": "SonderMind is a mental health care provider that offers both online and in-person therapy and psychiatric services.",
+  "description": "SonderMind offers professional therapy covered by insurance. Browse our therapists and psychiatry providers, match with the right fit, and book today.",
+  "describedBy": "sondermind.com",
   "investors": [
     "general-catalyst"
   ],

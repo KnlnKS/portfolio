@@ -2,6 +2,7 @@
   "name": "Greo",
   "status": "inactive",
   "description": "Greo is a mobile video app for conversations about current events.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Polly",
   "status": "active",
   "description": "Polly is an engagement app purpose-built for Slack, Microsoft Teams, and Zoom.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

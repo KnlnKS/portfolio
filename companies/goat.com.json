@@ -1,7 +1,8 @@
 {
   "name": "GOAT",
   "status": "active",
-  "description": "Online sneaker-selling platform",
+  "description": "GOAT is a premium marketplace for buying and selling authentic sneakers. Founded in 2015 to bring trust and safety to sneaker reselling, the platform now offers the largest selection of sneakers ranging from general releases to rare exclusives.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "accel",

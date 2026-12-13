@@ -2,6 +2,7 @@
   "name": "Zomentum",
   "status": "active",
   "description": "Revenue platform for partners and partner programs",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

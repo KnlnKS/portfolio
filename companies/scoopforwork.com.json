@@ -1,5 +1,7 @@
 {
   "name": "Scoop",
+  "description": "Scoop is the fastest way to plan your next great office day. With Scoop, employees get more out of going in, with easily scheduled in-office days and invites. For HR and workplace leaders, Scoop provides insights on work location trends, office usage, and additional workplace solutions to get the most out of hybrid work.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

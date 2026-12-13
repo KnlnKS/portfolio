@@ -1,7 +1,8 @@
 {
   "name": "Surface Labs",
   "status": "active",
-  "description": "We deploy agent teams that run critical business operations on your…",
+  "description": "Surface combines AI agents, buyer intelligence, and campaign execution so revenue teams can launch faster, convert more demand, and grow pipeline.",
+  "describedBy": "withsurface.com",
   "investors": [
     "y-combinator"
   ],

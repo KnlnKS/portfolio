@@ -2,6 +2,7 @@
   "name": "Florin",
   "status": "active",
   "description": "Florin is an AI-native insurance company that runs autonomously",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

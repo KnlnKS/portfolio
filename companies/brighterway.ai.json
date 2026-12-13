@@ -2,6 +2,7 @@
   "name": "Brighterway",
   "status": "active",
   "description": "AI-native claims software and administration for casualty claims",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

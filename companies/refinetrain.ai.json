@@ -2,6 +2,7 @@
   "name": "RefineTrain AI",
   "status": "active",
   "description": "AI agents rewriting & optimising your internal documentation for LLMs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

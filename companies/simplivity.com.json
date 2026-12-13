@@ -2,6 +2,7 @@
   "name": "SimpliVity",
   "status": "acquired",
   "description": "AI for infrastructure",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "kleiner-perkins"

@@ -2,6 +2,7 @@
   "name": "QuotaBook",
   "status": "active",
   "description": "Equity management platform for startups and investors.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

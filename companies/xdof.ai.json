@@ -2,6 +2,7 @@
   "name": "XDOF",
   "status": "active",
   "description": "XDOF provides robotics companies and research labs with training data, hardware, and software infrastructure to develop and evaluate general-purpose robots.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "8vc",

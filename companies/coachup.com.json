@@ -1,7 +1,8 @@
 {
   "name": "CoachUp",
   "status": "active",
-  "description": "CoachUp is a website that connects athletes with private coaches. It provides thousands of vetted private coaches across the country, in everything from basketball, soccer, and football to fitness, yoga, and dance.",
+  "description": "Find Local Coaches for Individualized Training Sessions & Group Lessons to Improve Your Confidence and Athletic Skills!",
+  "describedBy": "coachup.com",
   "investors": [
     "general-catalyst"
   ],

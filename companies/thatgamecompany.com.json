@@ -1,7 +1,8 @@
 {
   "name": "thatgamecompany",
   "status": "active",
-  "description": "thatgamecompany designs and develops artistically crafted, broadly accessible video games that push the boundaries of interactive entertainment.",
+  "description": "thatgamecompany is a game studio dedicated to creating timeless interactive entertainment that inspires human connection worldwide. Critically acclaimed games Journey, Flower and flOw.",
+  "describedBy": "thatgamecompany.com",
   "investors": [
     "sequoia",
     "kleiner-perkins"

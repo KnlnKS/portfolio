@@ -1,7 +1,8 @@
 {
   "name": "Liberate",
   "status": "active",
-  "description": "Liberate Innovations is a technology company focused on developing AI-powered software solutions for the insurance industry.",
+  "description": "Liberate Inc provides AI-powered voice automation for insurance carriers and agencies, handling sales, service and claims calls 24/7.",
+  "describedBy": "redpoint",
   "investors": [
     "battery-ventures",
     "redpoint"

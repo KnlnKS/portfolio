@@ -2,6 +2,7 @@
   "name": "NanoNets",
   "status": "active",
   "description": "Automatic Data Extraction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "accel"

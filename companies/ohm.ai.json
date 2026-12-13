@@ -2,6 +2,7 @@
   "name": "Ohm",
   "status": "active",
   "description": "Ohm helps engineering teams accelerate hardware development & testing.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

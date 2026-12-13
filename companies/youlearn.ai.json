@@ -2,6 +2,7 @@
   "name": "YouLearn",
   "status": "active",
   "description": "AI tutor for each student.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "ApolloShield",
   "status": "active",
-  "description": "ApolloShield is a system that detects unwanted drones and drives them…",
+  "description": "ApolloShield builds RF C-UAS systems for low-altitude airspace security. Detect, locate, and block unauthorized drones with RF sensors and jammers.",
+  "describedBy": "apolloshield.com",
   "investors": [
     "y-combinator"
   ],

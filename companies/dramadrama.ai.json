@@ -2,6 +2,7 @@
   "name": "Drama Drama",
   "status": "active",
   "description": "Monetization platform for AI characters and dramas",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Entocycle",
   "status": "active",
   "description": "Automated factory to produce insect protein for farm animals.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

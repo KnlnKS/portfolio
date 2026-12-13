@@ -2,6 +2,7 @@
   "name": "Dukesell",
   "status": "active",
   "description": "Duke makes every ecommerce merchant agent-ready",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

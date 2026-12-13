@@ -2,6 +2,7 @@
   "name": "Waterplan",
   "status": "active",
   "description": "Water risk mitigation for industrial sites",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

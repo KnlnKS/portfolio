@@ -1,7 +1,8 @@
 {
   "name": "Talkdesk",
   "status": "active",
-  "description": "Talkdesk is a global customer experience leader for customer-obsessed companies. Our contact center solution provides a better way for businesses and customers to engage with one another.",
+  "description": "Talkdesk is the leader in Customer Experience Automation (CXA), using AI and real-time data to automate customer journeys, reduce costs, and improve outcomes.",
+  "describedBy": "talkdesk.com",
   "investors": [
     "salesforce-ventures",
     "threshold-ventures"

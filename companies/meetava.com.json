@@ -2,6 +2,7 @@
   "name": "Ava",
   "status": "active",
   "description": "Credit building app for everyone.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

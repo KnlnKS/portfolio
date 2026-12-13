@@ -2,6 +2,7 @@
   "name": "Trellus",
   "status": "active",
   "description": "Power and parallel dialing with AI coaching, inside your CRM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

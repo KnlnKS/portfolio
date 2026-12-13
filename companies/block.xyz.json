@@ -1,7 +1,8 @@
 {
   "name": "Block",
   "status": "public",
-  "description": "Block is Square, Cash App, Spiral, TIDAL, TBD, and other foundational teams. It is one company built from many blocks, all united by the same purpose of economic empowerment.",
+  "description": "A full point of sale with tools for every part of running a business.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sequoia",
     "khosla-ventures",

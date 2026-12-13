@@ -2,6 +2,7 @@
   "name": "The Good Food Institute",
   "status": "active",
   "description": "Building a world where alternative proteins are no longer alternative.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

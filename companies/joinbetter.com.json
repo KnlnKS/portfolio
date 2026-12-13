@@ -1,7 +1,8 @@
 {
   "name": "Better Health",
   "status": "active",
-  "description": "Better Health is a support and supplies platform built on peer-to-peer connection. The supported chronic conditions include ostomy, chronic wounds, diabetes, chronic retention, and incontinence.",
+  "description": "Home Medical Supplies Shipped Right to Your Doorstep",
+  "describedBy": "joinbetter.com",
   "investors": [
     "general-catalyst",
     "8vc"

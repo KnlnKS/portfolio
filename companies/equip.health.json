@@ -1,7 +1,8 @@
 {
   "name": "Equip Health",
   "status": "active",
-  "description": "Equip is a virtual program helping families recover from eating disorders at home with comprehensive, gold-standard care created by experts in the field and people in recovery.",
+  "description": "Virtual, evidence-based eating disorder treatment for all diagnoses.",
+  "describedBy": "equip.health",
   "investors": [
     "general-catalyst"
   ],

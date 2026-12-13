@@ -1,6 +1,7 @@
 {
   "name": "RallyBoard",
-  "description": "Peer learning for associations",
+  "description": "RallyBoard software helps associations launch peer learning cohorts to drive member engagement and professional development.",
+  "describedBy": "rallyboard.com",
   "investors": [
     "south-park-commons"
   ],

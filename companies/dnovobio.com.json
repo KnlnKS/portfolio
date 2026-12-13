@@ -1,7 +1,8 @@
 {
   "name": "dNovo",
   "status": "inactive",
-  "description": "The cure for hair loss.",
+  "description": "At dNovo, we regenerate hair stem cells.",
+  "describedBy": "dnovobio.com",
   "investors": [
     "y-combinator"
   ]

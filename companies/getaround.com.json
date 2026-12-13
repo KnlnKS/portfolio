@@ -2,6 +2,7 @@
   "name": "Getaround",
   "status": "public",
   "description": "Mobile peer-to-peer car sharing marketplace that enables individuals to rent cars to a community of trusted drivers by the hour, day, or week.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "accel"

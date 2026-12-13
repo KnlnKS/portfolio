@@ -2,6 +2,7 @@
   "name": "Ethos",
   "status": "active",
   "description": "AI-powered human readiness for mission outcomes.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

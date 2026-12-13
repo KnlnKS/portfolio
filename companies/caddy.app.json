@@ -2,6 +2,7 @@
   "name": "Caddy",
   "status": "active",
   "description": "Your Personal AI for everyday work. Lives in your texts.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Vernius Systems, Inc.",
   "status": "active",
-  "description": "Mass-deployable radars for air defense",
+  "description": "Vernius builds low-cost active radar seekers for counter-UAS, letting any interceptor detect Shahed-class targets beyond visual range in all weather.",
+  "describedBy": "vernius.systems",
   "investors": [
     "y-combinator"
   ],

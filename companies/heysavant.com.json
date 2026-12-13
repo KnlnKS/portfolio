@@ -2,6 +2,7 @@
   "name": "Savant",
   "status": "active",
   "description": "Company brain every AI-native enterprise runs on",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

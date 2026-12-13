@@ -1,7 +1,8 @@
 {
   "name": "Samsara",
   "status": "public",
-  "description": "Samsara is the pioneer of the Connected Operations™ Cloud, a system of record that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and…",
+  "description": "Samsara provides IoT solutions for fleet management, industrial operations, and workplace safety.",
+  "describedBy": "general-catalyst",
   "investors": [
     "a16z",
     "general-catalyst"

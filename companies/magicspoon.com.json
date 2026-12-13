@@ -1,7 +1,8 @@
 {
   "name": "Magic Spoon",
   "status": "active",
-  "description": "Magic Spoon is reimagining your favorite breakfast cereal into a low-carb, high-protein, guilt-free daily indulgence. Launched in April 2019, Magic Spoon offers nostalgic flavors nodding to the childhood classics.",
+  "description": "Magic Spoon is high-protein, keto-friendly, gluten-free cereal with 0g of sugar. Available in Cocoa, Frosted, Blueberry, Peanut Butter and Cinnamon.",
+  "describedBy": "magicspoon.com",
   "investors": [
     "lightspeed"
   ],

@@ -2,6 +2,7 @@
   "name": "Labric",
   "status": "active",
   "description": "The data layer for scientific research",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

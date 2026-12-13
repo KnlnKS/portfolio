@@ -1,7 +1,8 @@
 {
   "name": "Raft",
   "status": "active",
-  "description": "Raft is an intelligent freight platform that works with TMSs to orchestrate, automate and streamline data processing, transactions, approvals, and workflows across the shipment lifecycle, improving communications and…",
+  "description": "Raft's AI agents automate customs, audit, accounts payable, quotes and bookings for freight forwarders and customs brokers. 20M+ tasks completed.",
+  "describedBy": "raft.ai",
   "investors": [
     "bessemer"
   ],

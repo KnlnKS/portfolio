@@ -2,6 +2,7 @@
   "name": "Lucent",
   "status": "active",
   "description": "AI that automatically improves products from user behavior",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

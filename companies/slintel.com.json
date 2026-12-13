@@ -2,6 +2,7 @@
   "name": "Slintel",
   "status": "acquired",
   "description": "Lead intelligence and sales enablement support",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

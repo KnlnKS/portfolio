@@ -1,6 +1,7 @@
 {
   "name": "Caspida",
   "description": "Caspida is focused on hidden threat detection using advanced machine learning.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -2,6 +2,7 @@
   "name": "Hellobill",
   "status": "inactive",
   "description": "Hellobill aggregates all your business bills, automatically, every…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

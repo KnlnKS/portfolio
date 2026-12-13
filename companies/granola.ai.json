@@ -1,7 +1,8 @@
 {
   "name": "Granola",
   "status": "active",
-  "description": "Granola is using LLMs to build smarter, more humane work tools that automate busywork and free you up to think bigger. Our bold vision is to build the context-aware workspace of the future.",
+  "description": "The AI notepad for people in back-to-back meetings",
+  "describedBy": "index-ventures",
   "investors": [
     "lightspeed",
     "index-ventures",

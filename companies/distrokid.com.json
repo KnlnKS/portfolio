@@ -1,7 +1,8 @@
 {
   "name": "Distrokid",
   "status": "active",
-  "description": "DistroKid is a SaaS-based musical platform for musicians, managers, and record labels. It publishes music in a range of stores and streaming applications, with the option to upload unlimited albums and songs.",
+  "description": "Founded in 2013, DistroKid distributes 30-40% of all new music in the world. They have built their business on providing musicians, managers and record labels with online tools and services that are innovative, easy-to-use, and affordable. More than 2 million artists rely on DistroKid, including hobbyists, up-and-coming musicians, top influencers, and international stars. DistroKid's expanding array of services include music distribution, monetization, metadata customization, storage, and promotion. DistroKid's skilled staff, coupled with a largely automated backend, has enabled DistroKid to process more than 25 million songs, while simultaneously providing fast, personal & friendly customer service to artists of every size.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "SplashLearn",
   "status": "active",
   "description": "e-Learning platform offering game-based curriculum",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

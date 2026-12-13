@@ -2,6 +2,7 @@
   "name": "TellFi",
   "status": "inactive",
   "description": "Google Voice for business.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

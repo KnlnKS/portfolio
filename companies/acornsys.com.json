@@ -1,5 +1,7 @@
 {
   "name": "acorn systems",
+  "description": "Acorn's time-driven activity-based costing platform reveals the true cost to serve each customer, product and region, with what-if scenarios.",
+  "describedBy": "acornsys.com",
   "investors": [
     "insight-partners"
   ],

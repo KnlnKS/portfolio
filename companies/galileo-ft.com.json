@@ -2,6 +2,7 @@
   "name": "Galileo",
   "status": "acquired",
   "description": "Payment processing solutions platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -2,6 +2,7 @@
   "name": "Kevin.",
   "status": "active",
   "description": "Open banking payments platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

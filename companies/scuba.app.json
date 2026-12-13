@@ -2,6 +2,7 @@
   "name": "Scuba",
   "status": "active",
   "description": "AI-powered cross-platform document research tool",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "ivp"

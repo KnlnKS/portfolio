@@ -1,7 +1,8 @@
 {
   "name": "Kastle",
   "status": "active",
-  "description": "AI FTE for regulated finance",
+  "description": "One platform that keeps originations, fulfillment, and servicing moving 24/7, built for regulated work and connected to the systems you already use.",
+  "describedBy": "kastle.ai",
   "investors": [
     "insight-partners",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Kitemaker",
   "status": "acquired",
   "description": "A faster and more collaborative alternative to Jira for remote teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

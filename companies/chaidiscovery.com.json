@@ -1,7 +1,8 @@
 {
   "name": "Chai Discovery",
   "status": "active",
-  "description": "Chai Discovery is building a world where new medicines are not found through trial and error, but designed with the precision, speed and scale of modern engineering.",
+  "description": "Chai Discovery builds AI models that predict and reprogram the interactions between biochemical molecules to accelerate life-changing therapeutics.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "menlo-ventures",

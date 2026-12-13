@@ -2,6 +2,7 @@
   "name": "Dreach",
   "status": "active",
   "description": "Match your candidates to companies about to hire",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

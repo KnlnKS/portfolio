@@ -1,7 +1,8 @@
 {
   "name": "Regie",
   "status": "active",
-  "description": "Regie.ai develops an AI-powered sales engagement platform that automates outbound prospecting and enhances workflow efficiency.",
+  "description": "Find buyers from your website, enrich emails and phones, research why-now signals and dial up to five lines at once. Free built-in CRM on every plan.",
+  "describedBy": "regie.ai",
   "investors": [
     "khosla-ventures",
     "south-park-commons",

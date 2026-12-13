@@ -1,7 +1,8 @@
 {
   "name": "Signadot",
   "status": "active",
-  "description": "The verification platform for software factories",
+  "description": "Signadot lets you spin up sandboxes in Kubernetes to test every change safely in an end-to-end environment.",
+  "describedBy": "redpoint",
   "investors": [
     "y-combinator",
     "redpoint"

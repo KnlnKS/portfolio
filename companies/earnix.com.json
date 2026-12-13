@@ -1,7 +1,8 @@
 {
   "name": "Earnix",
   "status": "active",
-  "description": "Earnix is a software platform for pricing analytics and optimization used by insurance and retail banking organizations.",
+  "description": "Price smarter, underwrite faster, and engage customers better with Earnix AIOS - the AI orchestration system built for insurance growth and governance.",
+  "describedBy": "earnix.com",
   "investors": [
     "insight-partners"
   ],

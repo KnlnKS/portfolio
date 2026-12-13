@@ -1,6 +1,7 @@
 {
   "name": "Zycada",
   "description": "Dynamic traffic routing for improving performance of mobile applications",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

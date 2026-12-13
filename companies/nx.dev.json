@@ -2,6 +2,7 @@
   "name": "NX",
   "status": "active",
   "description": "an open source build system to manage Javascript monorepos.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "Buttercoin",
   "status": "inactive",
   "description": "Bitcoin Marketplace",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

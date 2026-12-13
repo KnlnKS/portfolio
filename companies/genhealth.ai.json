@@ -1,6 +1,7 @@
 {
   "name": "GenHealth.ai",
   "description": "Generative AI for healthcare operations — intake, eligibility, prior auth, and more.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

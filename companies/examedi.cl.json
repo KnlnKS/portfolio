@@ -2,6 +2,7 @@
   "name": "Examedi",
   "status": "active",
   "description": "Uber for Healthcare in Latinamerica",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

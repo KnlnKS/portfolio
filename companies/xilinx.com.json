@@ -1,6 +1,7 @@
 {
   "name": "Xilinx",
   "description": "Programmable silicon",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

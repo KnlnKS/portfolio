@@ -1,6 +1,7 @@
 {
   "name": "DexCare",
   "description": "DexCare routes patients to care across fragmented systems, helping you fill capacity, reduce waits, and grow without adding resources.",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

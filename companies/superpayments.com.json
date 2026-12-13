@@ -1,7 +1,8 @@
 {
   "name": "Super Payments",
   "status": "active",
-  "description": "Closed loop payments system",
+  "description": "0% Pay Later fees | 0% Card processing fees (incl. Apple & Google Pay) | 0% Open Banking fees -- only with Super Payments",
+  "describedBy": "superpayments.com",
   "investors": [
     "accel",
     "union-square-ventures"

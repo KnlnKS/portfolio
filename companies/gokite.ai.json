@@ -1,6 +1,7 @@
 {
   "name": "Kite",
-  "description": "Kite AI is building the base layer for the agentic internet: an open, decentralized infrastructure where autonomous agents can operate with interoperability and verifiability.",
+  "description": "An agnetic payment infrastructure empowering autonomous agents can operate with trust, governance, and native stablecoin settlement",
+  "describedBy": "gokite.ai",
   "investors": [
     "general-catalyst"
   ],

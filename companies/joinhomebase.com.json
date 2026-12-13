@@ -1,6 +1,7 @@
 {
   "name": "Homebase",
-  "description": "Homebase is a software application that provides tools for employee scheduling, time tracking, communication, and task management.",
+  "description": "Improving how businesses manages teams: time clocks, scheduling, payroll and HR all in one.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "khosla-ventures",
     "bain-capital-ventures"

@@ -1,6 +1,7 @@
 {
   "name": "Li Industries",
-  "description": "Li Industries is a start-up company focusing on developing the next generation of lithium-ion battery recycling technologies.",
+  "description": "Li Industries is a start-up company focusing on developing the next generation of lithium-ion battery recycling technologies. Li Industries focuses on recycling lithium-ion batteries from electric vehicles, consumer electronics, and other energy storage systems. The company specializes in recovering valuable materials such as lithium, cobalt, nickel, and other essential metals used in battery production. By efficiently extracting these resources, Li Industries helps reduce environmental waste and supports the creation of new batteries from recycled components, contributing to a more sustainable battery supply chain.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

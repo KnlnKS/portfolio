@@ -2,6 +2,7 @@
   "name": "EdotEnv",
   "status": "active",
   "description": "Building quant finance environments and services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

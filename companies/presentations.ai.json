@@ -1,7 +1,8 @@
 {
   "name": "Presentations.ai",
   "status": "active",
-  "description": "AI presentation automation software",
+  "description": "Presentations.AI is the world's first AI presentation platform that lets anyone create impactful slides faster than ever before.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

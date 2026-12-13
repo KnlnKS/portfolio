@@ -1,7 +1,7 @@
 {
   "name": "Vsee",
-  "status": "active",
-  "description": "VSee is your one-stop shop for designing, building, and hosting a complete online telehealth platform that makes doctor video consultations simple for both patients and providers.VSee’s simple, secure video chat was…",
+  "description": "VSee is the only Telemedicine Solution used by NASA astronauts on the Space Station, also serving Walmart, Walgreens, MDLIVE, McKesson, DaVita, and more.",
+  "describedBy": "vsee.com",
   "investors": [
     "salesforce-ventures"
   ],

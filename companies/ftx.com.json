@@ -1,6 +1,7 @@
 {
   "name": "FTX",
   "description": "FTX.COM is a cryptocurrency exchange. It offers derivatives, options and volatility products, tokenized stocks, prediction markets, leveraged tokens and an OTC desk.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

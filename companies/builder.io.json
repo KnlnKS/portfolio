@@ -1,7 +1,8 @@
 {
   "name": "Builder.io",
   "status": "active",
-  "description": "Headless no-code platform.",
+  "description": "One codebase for engineers, designers, PMs, and marketers. Everyone works from one source of truth, on brand and in code, with no handoffs to clean up.",
+  "describedBy": "builder.io",
   "investors": [
     "greylock"
   ],

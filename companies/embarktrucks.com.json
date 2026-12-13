@@ -2,6 +2,7 @@
   "name": "Embark Trucks",
   "status": "public",
   "description": "Self-driving semi trucks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

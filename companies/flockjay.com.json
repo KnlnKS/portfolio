@@ -1,7 +1,8 @@
 {
   "name": "Flockjay",
   "status": "active",
-  "description": "Flockjay trains and certifies elite, diverse sales reps, and places them at top companies. They derisk the sales hiring process by providing 200+ hours of expert-led coaching and practice.",
+  "description": "AI-driven learning, content, and coaching for sales teams",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

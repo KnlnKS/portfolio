@@ -1,6 +1,8 @@
 {
   "name": "Skupos",
   "status": "active",
+  "description": "Skupos records billions of transactions every year for forward-thinking retailers, distributors, and brands around the country. Our software unlocks efficiencies by collecting data at the point of sale in real time to provide a foundation for data-driven decisions in each segment of the convenience retail industry. Skupos works with over 7,000 retail locations across all 50 states.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

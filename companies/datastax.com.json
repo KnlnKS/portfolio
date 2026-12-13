@@ -1,7 +1,8 @@
 {
   "name": "DataStax",
   "status": "acquired",
-  "description": "DataStax is the real-time data company for building production Generative AI applications.",
+  "description": "Providing an AI Platform as a Service that makes it possible for developers to build GenAI applications that match the scale of their ambition.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "scale-venture-partners",

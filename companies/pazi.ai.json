@@ -2,6 +2,7 @@
   "name": "Pazi",
   "status": "active",
   "description": "Platform where autonomous companies are built",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

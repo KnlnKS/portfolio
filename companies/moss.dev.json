@@ -2,6 +2,7 @@
   "name": "Moss",
   "status": "active",
   "description": "Real-time semantic search for Conversational AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

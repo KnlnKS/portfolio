@@ -2,6 +2,7 @@
   "name": "Boxes.dev",
   "status": "active",
   "description": "Team development environments for coding with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

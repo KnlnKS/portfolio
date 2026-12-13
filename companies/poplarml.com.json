@@ -2,6 +2,7 @@
   "name": "PoplarML",
   "status": "active",
   "description": "Deploy Machine Learning Models with One Command",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Revise Robotics",
   "status": "active",
   "description": "Automating refurbishment of $1T in consumer electronics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

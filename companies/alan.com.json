@@ -1,6 +1,8 @@
 {
   "name": "Alan",
   "status": "active",
+  "description": "Alan enables everyone to take action on their physical and mental health, combining the best of prevention and insurance.",
+  "describedBy": "alan.com",
   "investors": [
     "ribbit-capital",
     "index-ventures",

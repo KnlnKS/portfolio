@@ -2,6 +2,7 @@
   "name": "Jamble",
   "status": "active",
   "description": "Live shopping for collectibles in Brazil",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

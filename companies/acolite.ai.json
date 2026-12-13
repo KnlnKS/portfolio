@@ -2,6 +2,7 @@
   "name": "Acolite",
   "status": "active",
   "description": "AI Native Commercial Insurance Broker",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

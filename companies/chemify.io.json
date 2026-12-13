@@ -1,7 +1,8 @@
 {
   "name": "Chemify Limited",
   "status": "active",
-  "description": "Chemify creates and applies digital chemistry infrastructure that turns chemical code into physical molecules and supports design, discovery, and synthesis workflows.",
+  "description": "Chemify is reimagining the discovery and synthesis of novel molecules for medicines and advanced materials by turning digital code into physical compounds through Chemputation—its fusion of robotics and AI. Headquartered in Glasgow, Scotland, the company was founded by Lee Cronin to digitalize chemistry at global scale for the benefit of humanity. Learn more at Chemify.io and follow @ChemifyX on X/Twitter.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "8vc"

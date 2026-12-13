@@ -2,6 +2,7 @@
   "name": "Portal Software",
   "status": "public",
   "description": "Telecommunications billing and customer management software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

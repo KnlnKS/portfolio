@@ -1,7 +1,8 @@
 {
   "name": "Minerva",
   "status": "active",
-  "description": "AI native financial institution",
+  "description": "An AI native financial institution. We're making financial services fast and affordable for all, starting with accounting.",
+  "describedBy": "joinminerva.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Memberstack",
   "status": "active",
   "description": "Build a custom SaaS or membership site with Webflow or Wordpress",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "D-ID",
   "status": "active",
   "description": "Enable creators and developers to generate realistic AI personas",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Canos",
   "status": "active",
   "description": "AI-powered blood test to detect cancer in dogs (and cats soon).",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

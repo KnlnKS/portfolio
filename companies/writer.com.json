@@ -1,7 +1,8 @@
 {
   "name": "Writer",
   "status": "active",
-  "description": "Writer is a full-stack generative AI platform that helps businesses use large language models to generate writing and content that can be used across different departments, including Operations, Products, Sales, Human…",
+  "description": "WRITER is the AI platform that turns market signals and enterprise intelligence into new ways to grow revenue.",
+  "describedBy": "writer.com",
   "investors": [
     "insight-partners",
     "iconiq",

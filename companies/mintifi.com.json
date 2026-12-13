@@ -2,6 +2,7 @@
   "name": "Mintifi",
   "status": "active",
   "description": "Supply chain financing platform focused on offering BNPL solutions for SMEs.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

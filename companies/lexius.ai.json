@@ -1,7 +1,8 @@
 {
   "name": "Lexius",
   "status": "active",
-  "description": "AI for Corporate Security Cameras",
+  "description": "Lexius detects what walks out the door unpaid. Checkout loss prevention for grocery and convenience.",
+  "describedBy": "lexius.ai",
   "investors": [
     "y-combinator"
   ],

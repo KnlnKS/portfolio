@@ -2,6 +2,7 @@
   "name": "Rilla",
   "status": "active",
   "description": "Rilla is an AI coaching platform for in-person sales.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "gv"

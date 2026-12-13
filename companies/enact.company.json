@@ -2,6 +2,7 @@
   "name": "Enact",
   "status": "active",
   "description": "Real-world RL environments for robotics models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

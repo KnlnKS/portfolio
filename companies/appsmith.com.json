@@ -1,7 +1,8 @@
 {
   "name": "Appsmith Software Pvt,. Ltd.",
   "status": "active",
-  "description": "Appsmith provides open-source low-code software that helps developers build custom internal and CRUD (Create, Read, Update, and Delete) type applications quickly.",
+  "description": "Stop grappling with data, scouring for the perfect React library, and coding everything from scratch. Build custom software 10X faster with Appsmith.",
+  "describedBy": "appsmith.com",
   "investors": [
     "insight-partners",
     "accel"

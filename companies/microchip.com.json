@@ -2,6 +2,7 @@
   "name": "Microchip Technology",
   "status": "public",
   "description": "Microchip Technology is a leading provider of smart, connected and secure embedded control and processing solutions.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

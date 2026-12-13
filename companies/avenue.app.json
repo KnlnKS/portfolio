@@ -2,6 +2,7 @@
   "name": "Avenue",
   "status": "acquired",
   "description": "Avenue is a developer of a database platform designed to set up alerts and processes for business operation teams.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "y-combinator",

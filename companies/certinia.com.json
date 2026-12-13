@@ -1,7 +1,7 @@
 {
   "name": "Certinia",
-  "status": "active",
-  "description": "Certinia is the leading global provider of AI-powered Professional Services Automation (PSA), unifying sales, delivery, finance, and customer success on a single record to act with certainty across the entire services…",
+  "description": "Certinia is the leading global provider of AI-powered Professional Services Automation (PSA), unifying sales, delivery, finance, and customer success on a single record to act with certainty across the entire services journey. Veda, Certinia’s AI engine for services operations, combines specialist agents and intelligent actions grounded in decades of institutional knowledge to shift services organizations",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

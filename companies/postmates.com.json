@@ -2,6 +2,7 @@
   "name": "Postmates",
   "status": "acquired",
   "description": "Postmates is transforming the way goods move around cities by enabling anyone to have anything delivered on-demand.",
+  "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
     "craft-ventures"

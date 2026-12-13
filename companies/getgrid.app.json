@@ -1,6 +1,7 @@
 {
   "name": "Grid",
-  "description": "Grid is a first-of-its-kind online tax filing and advisory service that removes the hassle and complexity of doing your taxes.",
+  "description": "Need extra cash? Grid has you covered. Get an Advance between paychecks or access your tax refund early with PayBoost.",
+  "describedBy": "getgrid.app",
   "investors": [
     "obvious-ventures"
   ],

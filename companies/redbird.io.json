@@ -1,7 +1,8 @@
 {
   "name": "Redbird",
   "status": "active",
-  "description": "AI-powered Analytics Platform",
+  "description": "Redbird amplifies business teams with AI to automate their analytics, operations, and reporting work.",
+  "describedBy": "redbird.io",
   "investors": [
     "y-combinator"
   ],

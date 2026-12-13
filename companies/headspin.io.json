@@ -1,6 +1,7 @@
 {
   "name": "HeadSpin",
-  "description": "HeadSpin's data science-driven platform assists businesses in identifying and resolving issues that affect user experience, enhancing app performance, and boosting user engagement.",
+  "description": "Digital Experience AI Platform combining cloud-hosted and on-prem global device infrastructure, test automation, and ML-driven performance and quality of experience analytics for mobile, web, audio, and video",
+  "describedBy": "iconiq",
   "investors": [
     "gv",
     "iconiq"

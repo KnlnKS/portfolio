@@ -1,7 +1,8 @@
 {
   "name": "n8n",
   "status": "active",
-  "description": "n8n is a free open node-based workflow automation tool. It can be self-hosted, easily extended and used with third-party web applications or custom in-house tools to automate repetitive tasks.",
+  "description": "Workflow automation for technical people",
+  "describedBy": "felicis",
   "investors": [
     "sequoia",
     "accel",

@@ -2,6 +2,7 @@
   "name": "Elimentary",
   "status": "active",
   "description": "Agents that run fund operations for private credit",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Rocket",
   "status": "active",
-  "description": "AI tool for app and website development",
+  "description": "You describe the problem. Rocket researches the market, recommends what to build, generates production-ready code, and tracks your competitors. One system.",
+  "describedBy": "rocket.new",
   "investors": [
     "accel"
   ],

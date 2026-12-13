@@ -2,6 +2,7 @@
   "name": "Acalvio",
   "status": "active",
   "description": "Enterprise-scale cyber deception technology",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv"

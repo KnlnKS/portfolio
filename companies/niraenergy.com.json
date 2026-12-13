@@ -2,6 +2,7 @@
   "name": "Nira Energy",
   "status": "active",
   "description": "Software to find the best sites for renewables on the electrical grid",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

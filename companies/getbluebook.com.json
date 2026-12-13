@@ -2,6 +2,7 @@
   "name": "Bluebook",
   "status": "active",
   "description": "AI for accounting",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

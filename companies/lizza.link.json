@@ -2,6 +2,7 @@
   "name": "Lizza",
   "status": "active",
   "description": "AI-assitant for managing creator-brand partnerships",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Seabound",
   "status": "active",
   "description": "Carbon capture equipment for ships",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

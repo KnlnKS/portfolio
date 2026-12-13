@@ -2,6 +2,7 @@
   "name": "Remy AI",
   "status": "active",
   "description": "Automating dexterous tasks in warehouses with AI-powered robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

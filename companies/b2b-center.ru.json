@@ -1,5 +1,7 @@
 {
   "name": "B2B-Center",
+  "description": "B2B-Center is the largest e-marketplace for corporate procurement in Russia. B2B-Center enables its business clients to list and sell, or find and procure, products and services, and thus extend sales channels for suppliers while improving efficiency in supply chain management. Daily trading volumes on B2B-Center are between USD $100-900 million with average transaction sizes of approximately USD $390,000. Today, B2B-Center holds the top position by amount and volume of tenders that are held by private and government companies with approximately 280,000 clients overall participating in the marketplace.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Kippt",
   "status": "inactive",
   "description": "Kippt is a social bookmarking service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

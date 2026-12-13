@@ -2,6 +2,7 @@
   "name": "Stacksync",
   "status": "active",
   "description": "Real-time and two-way sync between CRMs and Databases",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

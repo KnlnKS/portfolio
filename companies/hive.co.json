@@ -2,6 +2,7 @@
   "name": "Hive",
   "status": "active",
   "description": "Marketing automation for event promoters (email, sms, ads, CRM)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

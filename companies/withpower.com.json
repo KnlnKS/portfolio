@@ -1,6 +1,7 @@
 {
   "name": "Power",
-  "description": "Find the right clinical trial",
+  "description": "Discover cutting-edge therapies by enrolling in clinical trials. Power helps patients everywhere take control of their care.",
+  "describedBy": "withpower.com",
   "investors": [
     "south-park-commons"
   ],

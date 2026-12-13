@@ -2,6 +2,7 @@
   "name": "Flowbot",
   "status": "active",
   "description": "A natural language-driven programming assistant.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

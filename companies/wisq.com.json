@@ -2,6 +2,7 @@
   "name": "Wisq",
   "status": "active",
   "description": "An agentic HR platform that automates HR service delivery, operations and processes.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

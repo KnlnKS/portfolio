@@ -2,6 +2,7 @@
   "name": "Hedgehog",
   "status": "inactive",
   "description": "Cryptocurrency Robo-adviser. Buy. Balance. Relax.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

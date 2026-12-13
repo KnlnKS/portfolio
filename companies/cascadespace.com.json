@@ -2,6 +2,7 @@
   "name": "Cascade Space",
   "status": "active",
   "description": "Commercial alternative to the Deep Space Network",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

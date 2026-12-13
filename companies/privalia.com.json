@@ -1,5 +1,7 @@
 {
   "name": "Privalia",
+  "description": "Welcome to Privalia! Shop the sale with items up to 70% off.",
+  "describedBy": "privalia.com",
   "investors": [
     "insight-partners"
   ],

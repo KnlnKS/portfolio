@@ -2,6 +2,7 @@
   "name": "Invert",
   "status": "active",
   "description": "Data analytics software for biomanufacturing.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Freshworks",
   "status": "public",
   "description": "Cloud-native customer engagement solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Midplane",
   "status": "active",
   "description": "Every AI agent gets trusted answers from your databases.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

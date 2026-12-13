@@ -2,6 +2,7 @@
   "name": "Netdata",
   "status": "active",
   "description": "Netdata provides open-source, distributed, real-time, performance and health monitoring for systems and applications.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "bain-capital-ventures"

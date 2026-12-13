@@ -1,6 +1,7 @@
 {
   "name": "Split Pay",
-  "description": "Split your largest bills",
+  "description": "Split your bills into two. Less stress, better timing.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "thrive-capital"

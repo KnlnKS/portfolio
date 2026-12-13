@@ -1,6 +1,7 @@
 {
   "name": "Subskribe",
-  "description": "Transform the quote-to-revenue lifecycle with AI-native subscription management that unifies your entire revenue workflow—combining quoting, billing, and revenue recognition to unlock revenue at scale.",
+  "description": "Subskribe is the adaptive CPQ, billing, and revenue platform for modern SaaS companies. Totally unified. Zero reconciliation, from quote to revenue.",
+  "describedBy": "subskribe.com",
   "investors": [
     "8vc"
   ],

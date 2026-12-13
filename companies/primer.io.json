@@ -1,7 +1,8 @@
 {
   "name": "Primer",
   "status": "active",
-  "description": "Open payments infrastructure",
+  "description": "Payments automation platform offering merchants the underlying infrastructure they need to optimize their payments stack and enable better buying experiences",
+  "describedBy": "iconiq",
   "investors": [
     "accel",
     "iconiq"

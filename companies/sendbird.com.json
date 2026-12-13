@@ -1,7 +1,8 @@
 {
   "name": "Sendbird",
   "status": "active",
-  "description": "The AI agent that doesn’t just support, it delights.",
+  "description": "Fully managed chat and messaging infrastructure for mobile apps and websites",
+  "describedBy": "iconiq",
   "investors": [
     "y-combinator",
     "iconiq"

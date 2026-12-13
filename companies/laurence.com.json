@@ -2,6 +2,7 @@
   "name": "Laurence",
   "status": "active",
   "description": "The frontier operating system for marketers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

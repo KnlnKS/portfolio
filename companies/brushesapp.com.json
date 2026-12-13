@@ -2,6 +2,7 @@
   "name": "Brushes",
   "status": "inactive",
   "description": "iPad drawing software.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

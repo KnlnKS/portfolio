@@ -2,6 +2,7 @@
   "name": "Theorem",
   "status": "acquired",
   "description": "The mission of Theorem is to make credit safe and available. We use…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "bardeen",
   "status": "active",
-  "description": "Bardeen is a no-code workflow automation tool that helps users to do productive businesses using technology for automating their workflow.",
+  "description": "Source leads with our agentic web scraper, qualify them with AI and reach them with contact enrichment.",
+  "describedBy": "bardeen.ai",
   "investors": [
     "insight-partners"
   ],

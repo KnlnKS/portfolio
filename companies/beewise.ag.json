@@ -1,7 +1,8 @@
 {
   "name": "Beewise",
   "status": "active",
-  "description": "Beewise offers robotic beehives that operate with minimal human intervention by utilizing AI-powered precision robotics.",
+  "description": "Beewise helps beekeepers protect bees from extreme weather, disease, and chemicals. In turn, stronger bees provide superior pollination to growers.",
+  "describedBy": "beewise.ag",
   "investors": [
     "insight-partners"
   ],

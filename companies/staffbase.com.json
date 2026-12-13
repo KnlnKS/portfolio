@@ -1,7 +1,8 @@
 {
   "name": "Staffbase",
   "status": "active",
-  "description": "Staffbase Communications Cloud is a mobile-first platform that helps companies develop, deliver, and measure internal communications.",
+  "description": "Staffbase is the world's first communication-centered employee experience platform. It enables employers to securely reach their people —whether they’re in an office, on the factory floor, or out on the road and creates a front door and single place to go for employees to access information and services around their job.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

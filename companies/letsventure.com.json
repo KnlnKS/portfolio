@@ -2,6 +2,7 @@
   "name": "LetsVenture",
   "status": "active",
   "description": "Angel investing and startup fundraising platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

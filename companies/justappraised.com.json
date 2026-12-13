@@ -2,6 +2,7 @@
   "name": "Just Appraised",
   "status": "active",
   "description": "Just Appraised makes software for local governments.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

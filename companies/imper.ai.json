@@ -1,7 +1,8 @@
 {
   "name": "Imper.ai",
   "status": "active",
-  "description": "Imper.ai prevents AI-driven impersonation and social engineering attacks at the first point of contact.",
+  "description": "Gen-AI-proof, low-friction identity verification for every worker, across hiring, onboarding, help desk recovery and ongoing work.",
+  "describedBy": "imper.ai",
   "investors": [
     "battery-ventures",
     "redpoint"

@@ -2,6 +2,7 @@
   "name": "Observa",
   "status": "inactive",
   "description": "Catch accidental database exposures before the bad guys",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

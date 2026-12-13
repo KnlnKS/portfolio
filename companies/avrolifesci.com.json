@@ -1,7 +1,8 @@
 {
   "name": "Avro Life Science",
   "status": "active",
-  "description": "Skin patches for generic drug delivery.",
+  "description": "A clinical stage biotech redefining the skin’s potential as a target for novel first-in-class Therapies.",
+  "describedBy": "avrolifesci.com",
   "investors": [
     "y-combinator"
   ],

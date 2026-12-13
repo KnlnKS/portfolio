@@ -1,7 +1,8 @@
 {
   "name": "Charm Industrial",
   "status": "active",
-  "description": "Charm Industrial has developed a novel pathway for carbon sequestration: putting oil back underground in the form of bio-oil.",
+  "description": "Charm Industrial focuses on carbon removal and bio-oil production from biomass.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "thrive-capital"

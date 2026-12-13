@@ -1,6 +1,7 @@
 {
   "name": "Meltano",
-  "description": "Meltano is the declarative code-first data integration engine -- open source and easily programmable. Say goodbye to writing, maintaining, and scaling your own API integrations.",
+  "description": "Meltano is the open-source, vendor-neutral platform for getting data into your warehouse and beyond, powering analytics and AI. Pipelines you own, in code you control, from day one.",
+  "describedBy": "meltano.com",
   "investors": [
     "gv"
   ],

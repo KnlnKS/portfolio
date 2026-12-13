@@ -2,6 +2,7 @@
   "name": "Facilio",
   "status": "active",
   "description": "Cloud-driven management software for ops, management, and sustainability",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

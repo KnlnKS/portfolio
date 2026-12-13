@@ -1,6 +1,7 @@
 {
   "name": "Judgment Labs",
-  "description": "Judgment Labs is building the continuous-improvement stack for AI agents.",
+  "description": "Surface recurring failures, search agent behavior, and test fixes offline. Judgment is the data and evaluation layer for long-horizon agents.",
+  "describedBy": "judgmentlabs.ai",
   "investors": [
     "lightspeed"
   ],

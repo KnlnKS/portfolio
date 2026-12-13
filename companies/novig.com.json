@@ -1,7 +1,8 @@
 {
   "name": "Novig",
   "status": "active",
-  "description": "America's #1 Sports Trading App",
+  "description": "Novig is a sports trading app for true fans: trade outcomes peer-to-peer, no house edge, better prices than sportsbook odds. CFTC-regulated. Live nationwide.",
+  "describedBy": "novig.com",
   "investors": [
     "y-combinator"
   ],

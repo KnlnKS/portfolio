@@ -1,7 +1,8 @@
 {
   "name": "Smallstep",
   "status": "active",
-  "description": "Turning security best practices into a toolkit that empowers any developer or operator to properly secure their infrastructure.",
+  "description": "End-to-end encryption across infrastructure",
+  "describedBy": "accel",
   "investors": [
     "bain-capital-ventures",
     "accel"

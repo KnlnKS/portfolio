@@ -2,6 +2,7 @@
   "name": "Tandem",
   "status": "inactive",
   "description": "Tandem is a virtual office for remote and distributed teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Coval",
   "status": "active",
-  "description": "Coval accelerates AI agent development with automated testing for chat, voice, and other objective-oriented systems.",
+  "description": "Coval is a voice AI evaluation and testing platform that helps teams simulate, monitor, and improve AI voice agents before and after launch.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator",

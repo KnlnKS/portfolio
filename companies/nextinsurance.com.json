@@ -1,7 +1,8 @@
 {
   "name": "NEXT Insurance",
   "status": "acquired",
-  "description": "Ergo NEXT Insurance provides digital insurance solutions tailored for small businesses and self-employed professionals.",
+  "description": "Next Insurance is an online-based insurance company for entrepreneurs and small businesses.",
+  "describedBy": "redpoint",
   "investors": [
     "ribbit-capital",
     "battery-ventures",

@@ -2,6 +2,7 @@
   "name": "Bluecrew",
   "status": "acquired",
   "description": "Bluecrew is a web based staffing agency.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

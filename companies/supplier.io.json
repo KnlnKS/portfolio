@@ -2,6 +2,7 @@
   "name": "supplier.io",
   "status": "active",
   "description": "Provider of supplier and sourcing intelligence.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

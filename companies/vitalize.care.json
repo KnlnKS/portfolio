@@ -1,7 +1,8 @@
 {
   "name": "Vitalize",
   "status": "active",
-  "description": "Transforming how health systems optimize labor",
+  "description": "An AI-powered healthcare operations platform transforming how health systems manage staffing, scheduling, flow, and capacity.",
+  "describedBy": "norwest",
   "investors": [
     "y-combinator",
     "norwest"

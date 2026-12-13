@@ -2,6 +2,7 @@
   "name": "Hush",
   "status": "active",
   "description": "Discussion community for employees",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

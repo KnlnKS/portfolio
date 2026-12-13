@@ -2,6 +2,7 @@
   "name": "Forum",
   "status": "active",
   "description": "The first exchange to trade on attention.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

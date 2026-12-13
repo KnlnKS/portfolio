@@ -2,6 +2,7 @@
   "name": "Beeper",
   "status": "acquired",
   "description": "One chat app to rule them all",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

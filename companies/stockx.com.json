@@ -1,7 +1,8 @@
 {
   "name": "StockX",
   "status": "active",
-  "description": "StockX operates a live bid/ask marketplace for buying and selling limited edition and high demand sneakers.",
+  "description": "StockX is an authentication marketplace focused on the resale sneaker and streetwear categories, matching buyers and sellers of new “dead-stock” goods and authenticating these products.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "gv"

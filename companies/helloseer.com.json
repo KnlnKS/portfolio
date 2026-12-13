@@ -2,6 +2,7 @@
   "name": "Seer",
   "status": "active",
   "description": "Sell beyond the store.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

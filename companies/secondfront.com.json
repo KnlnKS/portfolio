@@ -1,7 +1,8 @@
 {
   "name": "Second Front",
   "status": "active",
-  "description": "Second Front Systems (2F) is a venture-backed public-benefit software company that accelerates secure delivery of commercial and SaaS applications to government and regulated environments, simplifying compliance and…",
+  "description": "Second Front provides a development, security and operations platform for companies selling software into the United States Department of Defense.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "8vc"

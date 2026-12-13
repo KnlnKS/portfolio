@@ -1,7 +1,8 @@
 {
   "name": "Khoj",
   "status": "active",
-  "description": "AI for humans",
+  "description": "Khoj is an applied artificial intelligence company building safe, useful AI software for humans.",
+  "describedBy": "khoj.dev",
   "investors": [
     "y-combinator"
   ],

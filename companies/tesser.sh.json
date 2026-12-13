@@ -1,7 +1,8 @@
 {
   "name": "Tesser",
   "status": "active",
-  "description": "Disposable cloud VMs for development",
+  "description": "Run multiple worktrees in parallel by offloading dev servers and other heavy workloads to isolated cloud machines.",
+  "describedBy": "tesser.sh",
   "investors": [
     "y-combinator"
   ],

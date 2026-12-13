@@ -1,7 +1,8 @@
 {
   "name": "ClassDojo",
   "status": "active",
-  "description": "ClassDojo is a school communication platform that teachers, students, and families use to build close-knit communities.",
+  "description": "ClassDojo connects teachers with students and parents to share feedback and classroom moments.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator",

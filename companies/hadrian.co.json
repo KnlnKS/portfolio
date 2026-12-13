@@ -1,7 +1,8 @@
 {
   "name": "Hadrian",
   "status": "active",
-  "description": "Hadrian is a machine-parts startup that manufactures precision components for cutting-edge technology companies.",
+  "description": "Hadrian is reindustrializing America by building highly automated factories that supercharge both American workers and the defense industrial base.",
+  "describedBy": "founders-fund",
   "investors": [
     "a16z",
     "founders-fund",

@@ -1,7 +1,8 @@
 {
   "name": "Plivo",
   "status": "active",
-  "description": "Plivo is a cloud communication platform that offers a simple, fast, and scalable way for companies to modernize their business communications.",
+  "description": "From no-code builders for teams to flexible APIs for developers, deploy voice agents that actually sound human.",
+  "describedBy": "plivo.com",
   "investors": [
     "battery-ventures",
     "y-combinator"

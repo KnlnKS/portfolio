@@ -2,6 +2,7 @@
   "name": "LedgerUp",
   "status": "active",
   "description": "AI agents for manual Accounts Receivable",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

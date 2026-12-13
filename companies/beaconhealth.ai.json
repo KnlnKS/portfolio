@@ -2,6 +2,7 @@
   "name": "Beacon Health",
   "status": "active",
   "description": "AI Employees for Primary Care",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

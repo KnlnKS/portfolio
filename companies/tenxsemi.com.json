@@ -1,6 +1,7 @@
 {
   "name": "TenX Semi",
   "description": "Superhuman chip design",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

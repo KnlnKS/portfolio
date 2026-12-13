@@ -1,6 +1,7 @@
 {
   "name": "Junior AI",
-  "description": "Voice intelligence for dealmakers",
+  "description": "Junior records your calls and meetings with no meeting bot needed, turns them into answers you can trust, and gives compliance full control.",
+  "describedBy": "junior.ai",
   "investors": [
     "south-park-commons"
   ],

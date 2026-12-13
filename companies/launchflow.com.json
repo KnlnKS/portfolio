@@ -2,6 +2,7 @@
   "name": "LaunchFlow",
   "status": "active",
   "description": "Collaborative workspace for internal tools and agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

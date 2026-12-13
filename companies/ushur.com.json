@@ -1,6 +1,7 @@
 {
   "name": "Ushur",
-  "description": "Ushur delivers the world’s first AI-powered Customer Experience Automation™ platform that has been purpose-built, from the ground up, to intelligently automate entire customer journeys, end to end.",
+  "description": "AI agents that resolve customer requests end to end across voice, SMS, email, and web. Built for healthcare, insurance, financial services, and public sector.",
+  "describedBy": "ushur.com",
   "investors": [
     "8vc"
   ],

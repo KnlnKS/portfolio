@@ -1,6 +1,7 @@
 {
   "name": "Two",
   "description": "Two is a pure-B2B online payment method. It was founded to make bcommerce purchases as frictionless for business buyers as ecommerce is for retail.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

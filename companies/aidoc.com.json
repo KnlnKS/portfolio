@@ -1,7 +1,8 @@
 {
   "name": "Aidoc",
   "status": "active",
-  "description": "Aidoc provides a clinical AI platform, aiOS, which unifies systems, teams, and data to improve healthcare workflows.",
+  "description": "Aidoc is a pioneering force in Clinical AI, empowering healthcare teams to optimize patient treatment and improve clinical outcomes and economic value. Built on Aidoc's proprietary aiOS™, our solutions analyze and aggregate medical data to help care teams operationalize the unexpected while maintaining a patient-first focus. With 20+ FDA-cleared solutions and adoption in over 1,500 hospitals worldwide, Aidoc leads the industry in providing real-time decision support for physicians.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "nventures"

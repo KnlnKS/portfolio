@@ -1,7 +1,8 @@
 {
   "name": "Papa",
   "status": "active",
-  "description": "One-stop-shop for flexible family care",
+  "description": "Stay independent at home with friendly companion care. Papa Pals are here to assist with household help, errands, rides, and more.",
+  "describedBy": "papa.com",
   "investors": [
     "y-combinator"
   ],

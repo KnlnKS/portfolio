@@ -1,7 +1,8 @@
 {
   "name": "Casetext",
   "status": "acquired",
-  "description": "We make the world's laws free and understandable.",
+  "description": "Casetext is a collaborative information-sharing network for lawyers and legal experts",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "8vc",

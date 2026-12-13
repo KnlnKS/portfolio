@@ -1,7 +1,8 @@
 {
   "name": "Seeq",
   "status": "active",
-  "description": "Seeq is founded on the premise that companies need better solutions for quickly and easily deriving business insight from their industrial process data.",
+  "description": "Make better decisions faster with Seeq’s industrial analytics software that combines advanced AI with human expertise to deliver measurable results.",
+  "describedBy": "seeq.com",
   "investors": [
     "insight-partners"
   ],

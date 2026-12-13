@@ -1,7 +1,8 @@
 {
   "name": "DriveWealth",
   "status": "active",
-  "description": "DriveWealth is a global fintech leader that enables over 100 partners to offer fractional equity trading, providing users worldwide with easy access to the markets.",
+  "description": "DriveWealth's award-winning APIs power modern investing for 150+ fintechs, brokers, and advisors worldwide, making it easy to launch new products fast.",
+  "describedBy": "drivewealth.com",
   "investors": [
     "insight-partners",
     "accel"

@@ -1,7 +1,8 @@
 {
   "name": "Finom",
   "status": "active",
-  "description": "Finom is a financial platform that provides business accounts, international payments, currency exchange, corporate cards, and expense management for businesses.",
+  "description": "Finom offers digital financial services for freelancers and small businesses.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

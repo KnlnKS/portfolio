@@ -2,6 +2,7 @@
   "name": "Atmos",
   "status": "inactive",
   "description": "The entire homebuilding process, all online",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

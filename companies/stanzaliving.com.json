@@ -2,6 +2,7 @@
   "name": "Stanza Living",
   "status": "active",
   "description": "India-based co-living network for students and working professionals",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Downlink",
   "status": "active",
   "description": "Make your LLMs 3x faster.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

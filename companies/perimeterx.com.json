@@ -1,11 +1,10 @@
 {
   "name": "PerimeterX",
-  "status": "active",
-  "description": "PerimeterX is a provider of scalable, behavior-based threat protection technology for the web, cloud, and mobile.",
+  "description": "PerimeterX is a provider of scalable, behavior-based threat protection technology for the web, cloud, and mobile. By analyzing the behavior of humans, applications, and networks, PerimeterX catches in real-time automated attacks with unparalleled accuracy. Its security service PerimeterX Bot Defender accurately protects commerce, media, andenterprise websites from all types of automated or non-human attacks, at",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-12",
   "override": {
     "fallback": "acquired",
     "why": "PerimeterX merged into HUMAN Security in 2022, and the domain forwards to HUMAN's docs."

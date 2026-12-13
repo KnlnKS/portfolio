@@ -1,6 +1,7 @@
 {
   "name": "Andera",
-  "description": "Andera is building the AI-native platform to automate internal audit.",
+  "description": "Building the AI-native platform to automate internal audit",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "lightspeed",
     "bain-capital-ventures"

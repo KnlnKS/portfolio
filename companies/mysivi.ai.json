@@ -2,6 +2,7 @@
   "name": "MySivi",
   "status": "active",
   "description": "MySivi - AI English Speaking Practice App",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

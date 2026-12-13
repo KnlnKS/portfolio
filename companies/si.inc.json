@@ -1,6 +1,7 @@
 {
   "name": "Standard Intelligence",
   "description": "Standard Intelligence is building aligned AGI through scaling raw video.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

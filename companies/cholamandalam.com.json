@@ -2,6 +2,7 @@
   "name": "Cholamandalam Finance",
   "status": "public",
   "description": "Financial services provider in India.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

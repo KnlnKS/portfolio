@@ -1,7 +1,8 @@
 {
   "name": "Viam",
   "status": "active",
-  "description": "Viam is a robotics company that aims to build products that help people's daily lives.",
+  "description": "Viam allows you to build robots like you build software",
+  "describedBy": "union-square-ventures",
   "investors": [
     "battery-ventures",
     "union-square-ventures"

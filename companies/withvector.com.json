@@ -1,6 +1,7 @@
 {
   "name": "Vector",
-  "description": "Vector, the mobile-first workflow and transportation management platform for shippers, logistics brokers, and carriers.",
+  "description": "Vector, the mobile-first workflow and transportation management platform for shippers, logistics brokers, and carriers. Vector's LoadDocs product helps one reduce operational friction and increase productivity by streamlining workflows with electronic forms and best-in-class document capture.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

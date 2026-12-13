@@ -1,6 +1,7 @@
 {
   "name": "Peerspace",
-  "description": "Peerspace is the leading marketplace for hourly venue rentals for meetings, productions, and events.",
+  "description": "Peerspace is the leading marketplace for hourly venue rentals for meetings, productions, and events. The company opens doors to the most inspiring spaces around the world, from lofts and mansions to storefronts and studios. Peerspace welcomes guests to over 45,000 spaces where they can bring their creative ideas to life, and empowers hosts to earn additional income simply by opening their doors.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

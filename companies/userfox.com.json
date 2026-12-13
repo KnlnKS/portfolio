@@ -2,6 +2,7 @@
   "name": "Userfox",
   "status": "inactive",
   "description": "User retention as a service. Drip email",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

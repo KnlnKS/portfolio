@@ -1,6 +1,7 @@
 {
   "name": "Tamr",
-  "description": "As the only AI-native master data management (MDM) solution, Tamr delivers the trusted data you need to power your generative AI initiatives.",
+  "description": "Tamr's real-time AI-native MDM platform unifies, cleans, and enriches records to power AI initiatives, decision-making, and operations with trustworthy data.",
+  "describedBy": "tamr.com",
   "investors": [
     "gv"
   ],

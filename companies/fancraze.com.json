@@ -1,7 +1,8 @@
 {
   "name": "FanCraze",
   "status": "active",
-  "description": "Faze App is a Cricket NFT platform where fans can collect, use, play, and interact with cricket through NFTs.",
+  "description": "Combining NFTs, gaming, utilities, and real world experiences to create a platform for fans to collect, use, play, and interact.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "coatue"

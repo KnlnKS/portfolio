@@ -1,7 +1,8 @@
 {
   "name": "Airbase",
   "status": "acquired",
-  "description": "Airbase is a spend management platform for small and midsize companies.",
+  "description": "Bringing three disparate products—AP, corporate cards and reimbursements—into one system.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "menlo-ventures",
     "bain-capital-ventures",

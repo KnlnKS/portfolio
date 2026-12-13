@@ -2,6 +2,7 @@
   "name": "UrbanKisaan",
   "status": "active",
   "description": "Foundation models and autonomous chambers for plant biology",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

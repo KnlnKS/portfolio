@@ -2,6 +2,7 @@
   "name": "Bravi",
   "status": "active",
   "description": "AI operating system for home improvement manufacturers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

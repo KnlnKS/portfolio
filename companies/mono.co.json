@@ -1,7 +1,8 @@
 {
   "name": "Mono",
   "status": "acquired",
-  "description": "Plaid for Africa, but better.",
+  "description": "Mono helps businesses link their customers accounts for financial data, bank payments and identity verification across Africa.",
+  "describedBy": "mono.co",
   "investors": [
     "y-combinator"
   ]

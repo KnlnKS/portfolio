@@ -1,7 +1,8 @@
 {
   "name": "Cellanome",
   "status": "active",
-  "description": "Cellanome engages in cutting-edge synthetic biology and informatics methods through its multi-omics platform.",
+  "description": "Cellanome is an integrative multi-omics platform that measures biology in an unprecedented resolution and scale using proprietary technology. It engages in cutting-edge synthetic biology and informatics methods.",
+  "describedBy": "8vc",
   "investors": [
     "general-catalyst",
     "8vc"

@@ -1,7 +1,8 @@
 {
   "name": "You.com",
   "status": "active",
-  "description": "You.com is an AI-powered search and productivity platform that combines conversational search, large language models, and integrated apps to deliver contextual, personalized answers.",
+  "description": "AI-ready web search APIs, delivering advanced search capabilities to power your next product.",
+  "describedBy": "norwest",
   "investors": [
     "radical-ventures",
     "norwest"

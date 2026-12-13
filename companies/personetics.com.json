@@ -1,7 +1,8 @@
 {
   "name": "Personetics",
   "status": "active",
-  "description": "Personetics is the global leader in financial-data-driven personalization and customer engagement for financial services and the company behind the industry’s first Self-Driving Finance™ platform.",
+  "description": "Personetics’ predictive banking solutionsare transforming the way digital channels are being used – delivering highly-personalized, timely and relevant experiences to the consumer. Its breakthrough technology leverages customer data and crowd sourcing analytics to create a real-time, robust customer view that can accurately predict customer intent and offer personalized services and recommendations.",
+  "describedBy": "lightspeed",
   "investors": [
     "sequoia",
     "lightspeed"

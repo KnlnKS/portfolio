@@ -2,6 +2,7 @@
   "name": "Avito",
   "status": "acquired",
   "description": "Online platform for free classified advertisements in Russia",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "The Antifraud Company",
-  "description": "The Antifraud Company plans to investigate and publicize corporate fraud in critical government programs.",
+  "description": "Investigative journalists, industry experts, and AI engineers exposing corporate fraud and filing whistleblower claims.",
+  "describedBy": "antifraudcompany.com",
   "investors": [
     "khosla-ventures"
   ],

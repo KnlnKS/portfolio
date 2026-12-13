@@ -2,6 +2,7 @@
   "name": "Jerry",
   "status": "active",
   "description": "Jerry is building the AI agent to manage all your physical assets.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

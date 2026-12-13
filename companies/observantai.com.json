@@ -2,6 +2,7 @@
   "name": "Observant AI",
   "status": "active",
   "description": "iPhone-based driver monitoring for commercial fleets.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

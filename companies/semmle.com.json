@@ -2,6 +2,7 @@
   "name": "Semmle",
   "status": "acquired",
   "description": "Code analysis platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

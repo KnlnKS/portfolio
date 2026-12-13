@@ -1,7 +1,8 @@
 {
   "name": "Allset",
   "status": "acquired",
-  "description": "Allset is a marketplace connecting restaurants and local diners. It provides restaurants with online ordering and contactless dining solutions with no high fees.",
+  "description": "Allset is a marketplace connecting restaurants and local diners. It provides restaurants with online ordering and contactless dining solutions with no high fees. Customers use Allset for fast and easy pickup, discovery of local eats and coffee shops, and saving money. For local companies, we have Allset for Teams to provide employees with company-paid meals at restaurants.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

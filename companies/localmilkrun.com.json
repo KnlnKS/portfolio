@@ -1,7 +1,8 @@
 {
   "name": "MilkRun",
   "status": "inactive",
-  "description": "Get Food From Farmers, Delivered.",
+  "description": "Get fresh food from farms, delivered weekly. MilkRun brings local farm fresh produce, milk, eggs, coffee and more to your door. Get started today!",
+  "describedBy": "localmilkrun.com",
   "investors": [
     "y-combinator"
   ]

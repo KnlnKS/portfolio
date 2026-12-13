@@ -1,6 +1,8 @@
 {
   "name": "Patreon",
   "status": "active",
+  "description": "Build a community, share exclusive work, and turn your passion into a thriving business with Patreon. Get started today!",
+  "describedBy": "patreon.com",
   "investors": [
     "index-ventures",
     "coatue"

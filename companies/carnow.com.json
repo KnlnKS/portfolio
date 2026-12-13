@@ -1,7 +1,8 @@
 {
   "name": "CarNow",
   "status": "active",
-  "description": "CarNow provides a real-time retail and real-time messaging platform. Their real-time retail platform allows them to engage with consumers at every touchpoint throughout the online-to-in-store car buying journey.",
+  "description": "CarNow is a next-generation digital communication platform built on a unique software architecture that provides the foundation for digital retailing in the Automotive industry, and fundamentally enhances the interaction between customers and dealers.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Grain",
   "description": "An AI-powered API platform that embeds FX hedging and optimization into B2B payments and marketplaces.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Freestyle",
   "status": "active",
   "description": "The most powerful sandboxes for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Folk",
   "status": "active",
-  "description": "CRM for building real relationships",
+  "description": "One platform for your entire sales motion. Prospect, engage, and close deals with the only AI CRM your team needs. Trusted by 5,000+ companies.",
+  "describedBy": "folk.app",
   "investors": [
     "accel"
   ],

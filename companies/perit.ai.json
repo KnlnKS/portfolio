@@ -2,6 +2,7 @@
   "name": "Perit.AI",
   "status": "active",
   "description": "Expert-collected voice and RL training data for frontier AI labs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

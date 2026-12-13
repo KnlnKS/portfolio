@@ -2,6 +2,7 @@
   "name": "PerShop",
   "status": "inactive",
   "description": "Your personal clothing store!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

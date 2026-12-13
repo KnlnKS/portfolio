@@ -2,6 +2,7 @@
   "name": "Kable",
   "status": "inactive",
   "description": "Usage-based billing for API companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

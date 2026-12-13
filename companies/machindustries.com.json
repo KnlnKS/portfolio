@@ -1,6 +1,7 @@
 {
   "name": "Mach Industries",
-  "description": "Mach Industries is building a defense company for the post-unmanned world.",
+  "description": "Mach Industries builds low-cost aerospace and defense systems at scale to deter war and advance prosperity.",
+  "describedBy": "machindustries.com",
   "investors": [
     "sequoia",
     "khosla-ventures",

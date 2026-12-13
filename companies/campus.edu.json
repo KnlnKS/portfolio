@@ -1,7 +1,8 @@
 {
   "name": "Campus",
   "status": "active",
-  "description": "Campus is an accredited online two-year college that provides online learning services.",
+  "description": "Campus is an online college with professors who also teach at top universities. Explore our online programs. Elite education for all.",
+  "describedBy": "campus.edu",
   "investors": [
     "general-catalyst",
     "8vc"

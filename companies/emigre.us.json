@@ -2,6 +2,7 @@
   "name": "Emigre",
   "status": "inactive",
   "description": "Banking in India for Indian expats (NRIs)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

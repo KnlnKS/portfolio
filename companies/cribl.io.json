@@ -1,7 +1,8 @@
 {
   "name": "Cribl",
   "status": "active",
-  "description": "Founded by three ex-Splunkers on a mission to get the most out of machine data, Cribl helps customers easily sift through data to find the nuggets they need.",
+  "description": "Cribl is an observability pipeline company that provides administrators control over their data in motion.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "greylock",

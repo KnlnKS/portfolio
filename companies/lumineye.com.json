@@ -2,6 +2,7 @@
   "name": "Lumineye",
   "status": "inactive",
   "description": "X-ray Vision for First Responders",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

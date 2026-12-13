@@ -1,7 +1,8 @@
 {
   "name": "Tennr",
   "status": "active",
-  "description": "Tennr reads documents from incoming faxes passing through healthcare practices and automates essential tasks like scheduling and qualifying patient visits.",
+  "description": "Tennr takes healthcare providers from fax to first visit, faster.",
+  "describedBy": "iconiq",
   "investors": [
     "a16z",
     "lightspeed",

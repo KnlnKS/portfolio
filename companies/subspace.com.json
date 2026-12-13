@@ -1,6 +1,7 @@
 {
   "name": "Subspace",
-  "description": "Subspace provides network optimization, video, apps, network security, and video game solutions. They allow applications to route traffic on the paths.",
+  "description": "Subspace provides network optimization, video, apps, network security, and video game solutions. They allow applications to route traffic on the paths. They operate and scale Networking-as-a-Service for voice and video applications, multiplayer online games, fintech solutions, transportation apps, and internet applications in between configuration changes.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

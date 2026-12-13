@@ -1,7 +1,8 @@
 {
   "name": "Rox",
   "status": "active",
-  "description": "Rox helps businesses secure and grow revenue. The best enterprise teams get better with Rox agent swarms aggregating and analyzing data, and delivering actionable next steps for each account.",
+  "description": "The Rox agent generates pipeline, qualifies leads, books meetings, manages deals, and expands accounts — all on autopilot. Built for the Global 2000.",
+  "describedBy": "rox.com",
   "investors": [
     "sequoia",
     "general-catalyst",

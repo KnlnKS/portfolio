@@ -1,7 +1,8 @@
 {
   "name": "Health Catalyst",
   "status": "public",
-  "description": "Health Catalyst is a leading provider of data and analytics technology and services to healthcare organizations, committed to being the catalyst for massive, measurable, data-informed healthcare improvement.",
+  "description": "Data warehousing + analytics = better health outcomes.",
+  "describedBy": "norwest",
   "investors": [
     "sequoia",
     "norwest"

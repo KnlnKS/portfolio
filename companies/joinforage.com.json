@@ -2,6 +2,7 @@
   "name": "Forage",
   "status": "active",
   "description": "Payments powering people",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

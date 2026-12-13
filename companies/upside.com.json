@@ -1,7 +1,8 @@
 {
   "name": "Upside",
   "status": "active",
-  "description": "Upside (formerly GetUpside) is a U.S.-based marketplace for in-person purchases at gas stations, grocery stores, and restaurants.",
+  "description": "Upside is a retail technology platform that helps users earn cash back at gas stations, grocery stores, and restaurants.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "bessemer"

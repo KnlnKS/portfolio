@@ -2,6 +2,7 @@
   "name": "WhiteLab Genomics",
   "status": "active",
   "description": "Unleash the potential of genomic medicine using AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Zip Security",
   "status": "active",
-  "description": "Zip Security delivers an AI-driven cybersecurity and compliance platform that automates cloud-based identity management, device management, and endpoint threat detection.",
+  "description": "Zip automates cloud-based identity management, device management, and endpoint threat detection making securing a company and acing compliance audits a breeze.",
+  "describedBy": "zipsec.com",
   "investors": [
     "general-catalyst"
   ],

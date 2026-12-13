@@ -2,6 +2,7 @@
   "name": "Topological",
   "status": "active",
   "description": "Physics-based foundation models for CAD optimization.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Village Labs",
   "status": "active",
   "description": "Helping America's businesses become employee owned",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

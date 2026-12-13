@@ -1,7 +1,8 @@
 {
   "name": "Lab0",
   "status": "active",
-  "description": "Agent harness for ERP implementations",
+  "description": "Lab0 AI agents help consultants draft requirements, configure systems and run tests on Oracle, SAP, Dynamics 365, ServiceNow and Salesforce projects.",
+  "describedBy": "lab0.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Coral Genomics",
   "status": "acquired",
   "description": "New clinical tests for managing autoimmune treatments.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

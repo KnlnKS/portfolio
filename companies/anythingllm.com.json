@@ -2,6 +2,7 @@
   "name": "AnythingLLM",
   "status": "active",
   "description": "The open-source AI platform enterprises run on their own hardware",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

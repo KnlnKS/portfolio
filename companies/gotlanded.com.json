@@ -2,6 +2,7 @@
   "name": "Landed",
   "status": "active",
   "description": "Generative AI for frontline worker hiring",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

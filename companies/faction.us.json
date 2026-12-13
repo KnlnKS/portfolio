@@ -2,6 +2,7 @@
   "name": "Faction",
   "status": "inactive",
   "description": "Driverless electric vehicles at a fraction of the cost of a car.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

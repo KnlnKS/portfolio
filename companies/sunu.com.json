@@ -2,6 +2,7 @@
   "name": "Sunu",
   "status": "inactive",
   "description": "Audio and Haptics AR interface equipping blind users with super powers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

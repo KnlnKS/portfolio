@@ -1,6 +1,7 @@
 {
   "name": "Corveris",
   "description": "Modern infrastructure for crime reporting",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

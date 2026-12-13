@@ -2,6 +2,7 @@
   "name": "Scripbox",
   "status": "active",
   "description": "Full-stack digital wealth manager",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

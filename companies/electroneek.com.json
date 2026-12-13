@@ -2,6 +2,7 @@
   "name": "ElectroNeek",
   "status": "active",
   "description": "Robotic Process Automation and Document Processing Platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

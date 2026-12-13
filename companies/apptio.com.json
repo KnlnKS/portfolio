@@ -1,7 +1,8 @@
 {
   "name": "Apptio",
   "status": "public",
-  "description": "Apptio's on-demand IT Cost Transparency software is a comprehensive IT Financial Management solution, providing IT and Finance managers the insight, analytics and reporting to optimize the ROI of IT, improve IT…",
+  "description": "Apptio's on-demand IT Cost Transparency software is a comprehensive IT Financial Management solution, providing IT and Finance managers the insight, analytics and reporting to optimize the ROI of IT, improve IT operational performance and better communicate the value of IT to business leaders and executives.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

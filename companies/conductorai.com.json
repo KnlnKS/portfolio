@@ -1,7 +1,8 @@
 {
   "name": "ConductorAI",
   "status": "active",
-  "description": "ConductorAI builds AI software that helps government agencies and enterprises review documents, apply complex policies, and accelerate compliance and approval workflows.",
+  "description": "ConductorAI helps the Government identify people, policies, and approvals needed within their own agencies to get things done.",
+  "describedBy": "lux-capital",
   "investors": [
     "a16z",
     "lux-capital"

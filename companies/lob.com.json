@@ -1,7 +1,8 @@
 {
   "name": "Lob",
   "status": "active",
-  "description": "Lob is the only automation platform that transforms direct mail into…",
+  "description": "Automate and personalize direct mail at scale while our nationwide print network speeds delivery, controls postage costs, and keeps every send compliant.",
+  "describedBy": "lob.com",
   "investors": [
     "y-combinator",
     "first-round"

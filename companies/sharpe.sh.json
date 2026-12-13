@@ -2,6 +2,7 @@
   "name": "Sharpe",
   "status": "active",
   "description": "Agents for quantitative research and financial data science.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

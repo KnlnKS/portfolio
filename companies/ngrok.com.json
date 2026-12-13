@@ -1,7 +1,8 @@
 {
   "name": "Ngrok",
   "status": "active",
-  "description": "ngrok is simplified, API-first ingress-as-a-service. More than 5 million developers at companies like Zendesk, Copado, and Veritas trust ngrok to get their apps online faster and keep security happy.",
+  "description": "ngrok is developer infrastructure that routes and secures traffic to your apps, APIs, and AI models, wherever they run. Start on localhost, ship to prod.",
+  "describedBy": "ngrok.com",
   "investors": [
     "lightspeed",
     "coatue"

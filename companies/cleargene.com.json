@@ -2,6 +2,7 @@
   "name": "Clear Gene",
   "status": "active",
   "description": "Our tests help eradicate cancer by telling doctors whether they got…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "RunRL",
   "status": "active",
   "description": "Reinforcement learning as a service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

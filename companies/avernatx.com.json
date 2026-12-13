@@ -1,7 +1,8 @@
 {
   "name": "Averna Therapeutics",
   "status": "active",
-  "description": "Avenna Therapeutics (AvernaTx) is a biotechnology company developing targeted small-molecule therapies for neurodegenerative diseases, including Alzheimer’s.",
+  "description": "Averna Therapeutics is creating the last, great missing tool required to break through the most persistent barriers in genetic medicine.",
+  "describedBy": "avernatx.com",
   "investors": [
     "insight-partners"
   ],

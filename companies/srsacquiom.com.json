@@ -2,6 +2,7 @@
   "name": "SRS Acquiom",
   "status": "acquired",
   "description": "Provider of technology-enabled solutions to facilitate private market M&A transactions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

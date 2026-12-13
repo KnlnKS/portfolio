@@ -2,6 +2,7 @@
   "name": "IronPlanet",
   "status": "acquired",
   "description": "Online marketplace for selling and buying used equipment",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "kleiner-perkins"

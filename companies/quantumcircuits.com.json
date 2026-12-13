@@ -1,6 +1,7 @@
 {
   "name": "Quantum Circuits",
-  "description": "Quantum Circuits is reimagining the full stack of quantum computation to offer a scalable platform that tackles the world’s most challenging problems in everything from pharma and finance to machine learning and AI.",
+  "description": "Accelerating the path to fault-tolerant quantum computing with powerful dual-rail qubits with built-in error detection.",
+  "describedBy": "quantumcircuits.com",
   "investors": [
     "sequoia"
   ],

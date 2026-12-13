@@ -1,7 +1,8 @@
 {
   "name": "Auctor",
   "status": "active",
-  "description": "Auctor is the AI-native system of action for the entire software implementation lifecycle.",
+  "description": "The agentic operating system for modern system integrators.",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator"

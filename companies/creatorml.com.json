@@ -2,6 +2,7 @@
   "name": "CreatorML",
   "status": "inactive",
   "description": "Foundation Model for Human Attention",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Volaren",
   "status": "active",
-  "description": "Personal agent for retail investors",
+  "description": "Your personal portfolio manager. An always-on agent that gives you financial advice and invests for you.",
+  "describedBy": "volaren.com",
   "investors": [
     "y-combinator"
   ],

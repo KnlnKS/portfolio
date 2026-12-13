@@ -1,7 +1,8 @@
 {
   "name": "RemNote",
   "status": "active",
-  "description": "RemNote develops a knowledge management platform to enable effective and efficient learning for researchers and professionals.",
+  "description": "Upload PDFs, videos, or notes and instantly generate AI flashcards, quizzes, summaries, and explanations. Study smarter with RemNote.",
+  "describedBy": "remnote.com",
   "investors": [
     "general-catalyst"
   ],

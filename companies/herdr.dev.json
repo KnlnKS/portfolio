@@ -2,6 +2,7 @@
   "name": "herdr",
   "status": "active",
   "description": "building the open agent runtime",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Nauto",
   "status": "active",
   "description": "Self driving made simple.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

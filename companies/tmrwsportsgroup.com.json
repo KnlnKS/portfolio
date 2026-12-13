@@ -2,6 +2,7 @@
   "name": "TMRW Sports",
   "status": "active",
   "description": "TMRW Sports focuses on building progressive approaches in sports, media, and technology.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

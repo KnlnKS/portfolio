@@ -1,5 +1,7 @@
 {
   "name": "Silverfin",
+  "description": "Silverfin is a real-time connected accounting platform that unifies businesses’ financial data, reporting and communication.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

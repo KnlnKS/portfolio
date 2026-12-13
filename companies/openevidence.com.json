@@ -1,7 +1,8 @@
 {
   "name": "OpenEvidence",
   "status": "active",
-  "description": "OpenEvidence is an AI copilot for doctors that helps them make high stakes decisions at the point of care. Its mission is to organize and expand the world’s collective medical knowledge.",
+  "description": "OpenEvidence is an AI copilot for doctors that helps them make high-stakes decisions at the point of care.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "a16z",

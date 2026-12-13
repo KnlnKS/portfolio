@@ -1,6 +1,7 @@
 {
   "name": "Teladoc Health",
   "description": "Teladoc Health is a virtual health provider with a telehealth platform delivering 24-hour, on-demand healthcare via mobile devices, the Internet, video, and phone.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "kleiner-perkins"

@@ -1,7 +1,8 @@
 {
   "name": "Airmeet",
   "status": "active",
-  "description": "Online, interactive event-hosting platform",
+  "description": "Airmeet is the all-in-one platform to host immersive events and build real connections, online.",
+  "describedBy": "redpoint",
   "investors": [
     "accel",
     "redpoint"

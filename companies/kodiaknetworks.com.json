@@ -1,6 +1,7 @@
 {
   "name": "Kodiak Networks",
   "description": "Kodiak Networks provides wireless operators with mobile solutions that promote community-based communication.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

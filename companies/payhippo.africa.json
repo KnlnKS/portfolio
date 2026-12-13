@@ -2,6 +2,7 @@
   "name": "Payhippo",
   "status": "active",
   "description": "Loans to Nigeria's SMEs in under 3 hours",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

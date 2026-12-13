@@ -2,6 +2,7 @@
   "name": "Permit.io",
   "status": "active",
   "description": "Permit.io empowers developers to bake in permissions and access control into any product in minutes and takes away the pain of constantly rebuilding them.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

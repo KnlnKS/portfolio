@@ -2,6 +2,7 @@
   "name": "Clear",
   "status": "active",
   "description": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Vibe Robotics",
   "status": "active",
   "description": "Robotics workforce for hotels",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Libra Robotics",
   "status": "active",
   "description": "Robot Deployment Engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

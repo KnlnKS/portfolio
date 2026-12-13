@@ -1,6 +1,7 @@
 {
   "name": "Metarch",
   "description": "AI that learns and acts continually",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

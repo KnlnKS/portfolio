@@ -2,6 +2,7 @@
   "name": "Wondering",
   "status": "active",
   "description": "Duolingo for learning anything",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

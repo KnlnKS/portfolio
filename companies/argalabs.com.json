@@ -1,7 +1,8 @@
 {
   "name": "Arga Labs",
   "status": "active",
-  "description": "Sandboxes to test your agents and app against the real world.",
+  "description": "Real world sandboxes for testing and training AI agents.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator"

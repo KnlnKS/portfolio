@@ -2,6 +2,7 @@
   "name": "Cogoport",
   "status": "active",
   "description": "Tech and data-driven freight rate discovery and management",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

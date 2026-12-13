@@ -1,5 +1,7 @@
 {
   "name": "Nearpod",
+  "description": "Create active learning experiences students can’t wait to be a part of.",
+  "describedBy": "nearpod.com",
   "investors": [
     "insight-partners"
   ],

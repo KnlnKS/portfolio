@@ -2,6 +2,7 @@
   "name": "Taxdoo",
   "status": "active",
   "description": "Automated financial compliance software for online retail",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

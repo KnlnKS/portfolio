@@ -2,6 +2,7 @@
   "name": "Sentient OS",
   "status": "active",
   "description": "The personal agent with zero inference cost.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

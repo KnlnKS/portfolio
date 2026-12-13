@@ -1,7 +1,8 @@
 {
   "name": "Protocol Labs",
   "status": "public",
-  "description": "Protocol Labs is an open-source research, development, and deployment laboratory. Our projects include IPFS, Filecoin, libp2p, and many more. We aim to make human existence orders of magnitude better through technology.",
+  "description": "Protocol Labs is a research, development, and deployment lab for network protocols",
+  "describedBy": "union-square-ventures",
   "investors": [
     "sequoia",
     "a16z",

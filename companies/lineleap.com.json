@@ -2,6 +2,7 @@
   "name": "LineLeap",
   "status": "active",
   "description": "LineLeap gets customers to the fun, faster.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Knock",
   "description": "Developer infrastructure for sending in-app, email, push, and SMS notifications.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Ironclad",
   "status": "active",
-  "description": "Ironclad is a contract lifecycle management platform that enables collaboration and negotiation while maintaining compliance.",
+  "description": "Ironclad is a software platform that takes legal teams to the next level.",
+  "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "salesforce-ventures",

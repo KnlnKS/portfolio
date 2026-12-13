@@ -2,6 +2,7 @@
   "name": "MedXT",
   "status": "acquired",
   "description": "Radiology in the cloud. X-rays, CAT scans, MRI's, and…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

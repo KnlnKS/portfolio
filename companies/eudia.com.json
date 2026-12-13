@@ -1,7 +1,8 @@
 {
   "name": "Eudia",
   "status": "active",
-  "description": "Eudia offers an augmented intelligence platform designed to enhance the efficiency of legal teams.",
+  "description": "Eudia's AI platform transforms institutional knowledge, deep research, and the expertise of your best legal operators into an engine for business growth.",
+  "describedBy": "eudia.com",
   "investors": [
     "general-catalyst"
   ],

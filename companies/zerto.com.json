@@ -2,6 +2,7 @@
   "name": "Zerto",
   "status": "acquired",
   "description": "The world’s leading provider of disaster recovery software for virtualized and cloud environments",
+  "describedBy": "ivp",
   "investors": [
     "battery-ventures",
     "ivp"

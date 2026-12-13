@@ -2,6 +2,7 @@
   "name": "Firezone",
   "status": "active",
   "description": "Reach any device, network, or SaaS app without opening firewall ports",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

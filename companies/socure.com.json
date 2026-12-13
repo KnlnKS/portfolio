@@ -1,7 +1,8 @@
 {
   "name": "Socure",
   "status": "active",
-  "description": "Delivering the most accurate fraud detection and identity verification in real time using graph-defined identity verification.",
+  "description": "Digital identity verification and fraud solutions",
+  "describedBy": "accel",
   "investors": [
     "bain-capital-ventures",
     "accel",

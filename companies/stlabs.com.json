@@ -1,6 +1,7 @@
 {
   "name": "Standard Template Labs",
   "description": "A context-aware, AI-native platform for enterprise service management.",
+  "describedBy": "iconiq",
   "investors": [
     "iconiq"
   ],

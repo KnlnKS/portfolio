@@ -1,7 +1,8 @@
 {
   "name": "Inhabit",
   "status": "active",
-  "description": "Inhabit IQ is a computer service company that specializes in providing software as a service platform for the real estate industry.",
+  "description": "Inhabit is a global PropTech software provider serving the residential housing and the short-term/vacation property management industries.",
+  "describedBy": "inhabit.com",
   "investors": [
     "insight-partners"
   ],

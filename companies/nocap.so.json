@@ -1,7 +1,8 @@
 {
   "name": "No Cap",
   "status": "acquired",
-  "description": "AI startup investor, No Cap",
+  "description": "Audos is the platform and publishing house for everyday entrepreneurs starting AI-native companies.",
+  "describedBy": "nocap.so",
   "investors": [
     "y-combinator"
   ]

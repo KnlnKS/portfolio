@@ -1,7 +1,8 @@
 {
   "name": "wisetack",
   "status": "active",
-  "description": "Wisetack helps in-person businesses offer financing to consumers. Through its suite of APIs, Wisetack embeds financing options into software platforms that businesses are already using in their day-to-day operations.",
+  "description": "Buy Now, Pay Later for in-person services.",
+  "describedBy": "greylock",
   "investors": [
     "insight-partners",
     "bain-capital-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Genesis",
   "status": "active",
-  "description": "Genesis Global enables financial markets organizations to innovate at speed through a software application development platform, prepackaged solutions, and deep expertise in capital markets and financial services.",
+  "description": "The world's leading financial institutions \"buy-to-build\" with Genesis to power application development in weeks, not years.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "salesforce-ventures",

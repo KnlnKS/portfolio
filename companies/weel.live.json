@@ -2,6 +2,7 @@
   "name": "Weel",
   "status": "active",
   "description": "GPS & dashcam smartphone app",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

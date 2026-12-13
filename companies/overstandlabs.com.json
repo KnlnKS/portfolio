@@ -2,6 +2,7 @@
   "name": "Overstand Labs",
   "status": "active",
   "description": "Navigate any set of data - no matter how large - in minutes.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Phoenix Hydrogen",
   "status": "inactive",
   "description": "First commodity marketplace for hydrogen.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

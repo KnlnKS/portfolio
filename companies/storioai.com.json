@@ -2,6 +2,7 @@
   "name": "HeartByte",
   "status": "active",
   "description": "GenAI Interactive story. Creator write fictions 10x faster.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

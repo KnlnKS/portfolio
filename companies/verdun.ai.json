@@ -2,6 +2,7 @@
   "name": "Verdun",
   "status": "active",
   "description": "The world's most advanced security monitoring service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

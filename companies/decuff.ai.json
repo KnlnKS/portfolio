@@ -2,6 +2,7 @@
   "name": "decuff",
   "status": "active",
   "description": "Uncensored AI models, served at scale with zero data retention.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

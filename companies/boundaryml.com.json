@@ -1,7 +1,8 @@
 {
   "name": "Boundary",
   "status": "active",
-  "description": "The programming language for AI",
+  "description": "BAML is one toolchain from the compiler to production. Build, test, trace, query, and alert on your code with tools that all read the same types.",
+  "describedBy": "boundaryml.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Diligent",
   "status": "active",
-  "description": "Diligent is a leading provider of governance, risk management, and compliance software solutions.",
+  "description": "The AI leader in governance, risk and compliance (GRC) SaaS solutions.",
+  "describedBy": "norwest",
   "investors": [
     "insight-partners",
     "norwest"

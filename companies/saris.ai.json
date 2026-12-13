@@ -1,6 +1,7 @@
 {
   "name": "Saris",
-  "description": "Saris AI is an artificial intelligence company that builds agent-based workflow automation systems for financial institutions, particularly banks and credit unions.",
+  "description": "Saris automates document review, data validation, and QC inside your LOS and core. AI agents for banks and credit unions. Human-approved, full audit trail.",
+  "describedBy": "saris.ai",
   "investors": [
     "8vc"
   ],

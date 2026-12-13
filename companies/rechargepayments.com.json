@@ -1,6 +1,7 @@
 {
   "name": "ReCharge",
-  "description": "Helping merchants launch and scale their subscription business.",
+  "description": "Subscription management and payments platform for e-commerce merchants that enables them to easily add subscription offerings to their business",
+  "describedBy": "iconiq",
   "investors": [
     "bain-capital-ventures",
     "iconiq"

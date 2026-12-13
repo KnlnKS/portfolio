@@ -1,6 +1,7 @@
 {
   "name": "100 Thieves",
   "description": "100 Thieves is a lifestyle brand for gamers. It fields esports teams, hosts live events and produces themed apparel.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

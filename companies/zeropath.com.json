@@ -2,6 +2,7 @@
   "name": "ZeroPath",
   "status": "active",
   "description": "Automatically find and fix your software vulnerabilities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

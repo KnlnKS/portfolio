@@ -1,7 +1,8 @@
 {
   "name": "Ulysses",
   "status": "active",
-  "description": "Ulysses is building low-cost, autonomous subsea platforms designed for scalable manufacturing and deployment.",
+  "description": "Ulysses is building low-cost, autonomous subsea platforms designed for scalable manufacturing and deployment. Its unmanned underwater vehicles combine high onboard compute with flexible payloads to enable autonomous sensing and intervention at a fraction of the cost of traditional systems.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

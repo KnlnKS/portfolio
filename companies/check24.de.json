@@ -1,7 +1,8 @@
 {
   "name": "Check24",
   "status": "active",
-  "description": "German price comparing platform",
+  "description": "CHECK24 - Das Vergleichsportal: Sparen Sie mit den Vergleichsrechnern für Versicherungen, Kredite, Energie, Internet, Reisen, Flüge und mehr.",
+  "describedBy": "check24.de",
   "investors": [
     "accel"
   ],

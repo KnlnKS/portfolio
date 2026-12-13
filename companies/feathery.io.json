@@ -1,6 +1,7 @@
 {
   "name": "Feathery",
-  "description": "Low code software allowing software product teams to build and integrate forms",
+  "description": "Feathery is a powerful, developer-friendly form builder for product teams.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "bain-capital-ventures"

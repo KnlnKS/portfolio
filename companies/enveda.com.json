@@ -1,6 +1,7 @@
 {
   "name": "Enveda",
-  "description": "Enveda discovers medicines by studying the chemistry of nature and translating natural compounds into potential therapeutic candidates.",
+  "description": "Enveda exists to give hope to millions of people around the world by accelerating the discovery of better medicines.",
+  "describedBy": "enveda.com",
   "investors": [
     "lux-capital"
   ],

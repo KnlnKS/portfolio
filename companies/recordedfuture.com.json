@@ -1,6 +1,8 @@
 {
   "name": "Recorded Future",
   "status": "acquired",
+  "description": "Get real-time, actionable cyber threat intelligence with Recorded Future. Mitigate cyber risks, prioritize threats, and proactively secure your organization.",
+  "describedBy": "recordedfuture.com",
   "investors": [
     "insight-partners",
     "gv"

@@ -2,6 +2,7 @@
   "name": "Lantern",
   "status": "inactive",
   "description": "User behavior monitoring for modern product teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

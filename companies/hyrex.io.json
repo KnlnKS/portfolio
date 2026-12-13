@@ -2,6 +2,7 @@
   "name": "Hyrex",
   "status": "active",
   "description": "The COLD Task Framework",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

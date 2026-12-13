@@ -1,7 +1,8 @@
 {
   "name": "HackerRank",
   "status": "active",
-  "description": "HackerRank provides a platform that helps companies to evaluate technical skills and create opportunities.",
+  "description": "Change the world to value skills over pedigree",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

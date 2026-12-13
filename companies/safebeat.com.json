@@ -2,6 +2,7 @@
   "name": "SafeBeat",
   "status": "active",
   "description": "First ECG AI to go beyond diagnostics and recommend treatment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

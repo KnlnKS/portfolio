@@ -2,6 +2,7 @@
   "name": "Gallop",
   "status": "active",
   "description": "Gallop allows developers to easily access NFT data, analytics, and insights.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

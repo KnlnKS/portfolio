@@ -2,6 +2,7 @@
   "name": "Particularity",
   "status": "active",
   "description": "The intelligence layer and system of action for government agencies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

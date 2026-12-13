@@ -1,7 +1,8 @@
 {
   "name": "FundersClub",
   "status": "active",
-  "description": "Online VC",
+  "description": "FundersClub is an online venture capital firm that focuses on Seed and early stage investments",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis",

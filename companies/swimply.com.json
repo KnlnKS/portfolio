@@ -2,6 +2,7 @@
   "name": "Swimply",
   "status": "active",
   "description": "Online peer-to-peer marketplace that allows hourly rentals of pools, courts, entire homes, and many other amenities.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "K2 Space",
   "status": "active",
-  "description": "K2 Space develops innovative satellite buses, supporting space missions with efficient design and performance across various orbits.",
+  "description": "K2 is building the largest and highest-power satellites ever flown, unlocking performance levels previously out of reach across every orbit.",
+  "describedBy": "redpoint",
   "investors": [
     "lightspeed",
     "iconiq",

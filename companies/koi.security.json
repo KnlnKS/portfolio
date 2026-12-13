@@ -1,7 +1,8 @@
 {
   "name": "Koi",
   "status": "acquired",
-  "description": "Palo Alto Networks, the global cybersecurity leader, is shaping the cloud-centric future with technology that is transforming the way people and organizations operate.",
+  "description": "Koi gives security teams full visibility and control over extensions, packages, apps, and models—detect risks, enforce policy, and protect endpoints.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -2,6 +2,7 @@
   "name": "Blinka",
   "status": "active",
   "description": "Banking for US companies operating globally",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

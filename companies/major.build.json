@@ -1,7 +1,8 @@
 {
   "name": "Major",
   "status": "active",
-  "description": "Infrastructure for Enterprise AI",
+  "description": "Deploy, audit and collaborate on the apps and workflows your team builds with AI.",
+  "describedBy": "major.build",
   "investors": [
     "felicis"
   ],

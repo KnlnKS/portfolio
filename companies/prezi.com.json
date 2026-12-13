@@ -2,6 +2,7 @@
   "name": "Prezi",
   "status": "active",
   "description": "Dynamic presentation software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

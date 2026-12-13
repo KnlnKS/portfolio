@@ -2,6 +2,7 @@
   "name": "TransAstra Corporation",
   "status": "active",
   "description": "Orbital logistics: Unleashing space industry, from Earth to asteroids",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

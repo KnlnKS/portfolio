@@ -1,6 +1,8 @@
 {
   "name": "Monte Rosa Therapeutics",
   "status": "public",
+  "description": "Pioneering Therapies for Cancer and Beyond – Our drug discovery platform is tailored to promote specific protein ubiquitination and subsequent proteasomal degradation of disease-causing, undruggable proteins, in essence leading to pharmacological protein knockout with high efficiency and accuracy.",
+  "describedBy": "monterosatx.com",
   "investors": [
     "gv"
   ],

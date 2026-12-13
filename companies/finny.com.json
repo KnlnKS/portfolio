@@ -2,6 +2,7 @@
   "name": "FINNY AI",
   "status": "active",
   "description": "The organic growth engine for financial advisors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Langdock",
   "status": "active",
-  "description": "The Platform for AI Adoption",
+  "description": "Langdock gives every team secure access to leading AI models, agents, workflows and integrations in one platform. ISO 27001 certified and GDPR compliant.",
+  "describedBy": "langdock.com",
   "investors": [
     "general-catalyst",
     "y-combinator"

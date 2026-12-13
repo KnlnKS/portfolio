@@ -2,6 +2,7 @@
   "name": "Pharos",
   "status": "active",
   "description": "Helping hospitals identify and prevent avoidable harm using AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "felicis"

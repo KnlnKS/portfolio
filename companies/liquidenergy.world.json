@@ -2,6 +2,7 @@
   "name": "Liquid Energy",
   "status": "active",
   "description": "Self contained solar-powered AI inference modules: the NanoDC",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

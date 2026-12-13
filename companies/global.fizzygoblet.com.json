@@ -2,6 +2,7 @@
   "name": "Fizzy Goblet",
   "status": "active",
   "description": "Omnichannel marketplace for women accessories",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

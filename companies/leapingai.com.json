@@ -2,6 +2,7 @@
   "name": "Leaping AI",
   "status": "active",
   "description": "AI voice and texting agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

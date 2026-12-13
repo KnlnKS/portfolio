@@ -1,6 +1,8 @@
 {
   "name": "Rezonant",
   "status": "active",
+  "description": "Rezonant captures product intent and carries it all the way through tasks, agents, and shipped code.",
+  "describedBy": "rezonant.app",
   "investors": [
     "general-catalyst"
   ],

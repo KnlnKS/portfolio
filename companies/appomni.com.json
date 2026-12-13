@@ -1,7 +1,8 @@
 {
   "name": "AppOmni",
   "status": "active",
-  "description": "AppOmni is a leading provider of SaaS Security Management software.",
+  "description": "Gain complete SaaS visibility, strong posture, and agentic AI governance with AppOmni, the leading SSPM and AISPM platform for enterprises.",
+  "describedBy": "appomni.com",
   "investors": [
     "salesforce-ventures",
     "scale-venture-partners"

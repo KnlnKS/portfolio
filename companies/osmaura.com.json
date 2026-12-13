@@ -2,6 +2,7 @@
   "name": "Osmaura",
   "status": "active",
   "description": "AI-native client acquisition & care for corporate law firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

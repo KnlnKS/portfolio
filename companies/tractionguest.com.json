@@ -1,6 +1,7 @@
 {
   "name": "Traction Guest",
   "description": "Traction Guest ensures safety and security for employees, contractors and essential visitors – through its Workforce Security Platform",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

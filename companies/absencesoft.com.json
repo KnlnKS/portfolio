@@ -2,6 +2,7 @@
   "name": "AbsenceSoft",
   "status": "acquired",
   "description": "Provider of leave management software.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

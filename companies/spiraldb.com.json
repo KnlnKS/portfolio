@@ -1,7 +1,8 @@
 {
   "name": "Spiral",
   "status": "active",
-  "description": "Spiral is building multimodal warehousing that works with the tools you love.",
+  "description": "Spiral is the multimodal data platform for frontier AI. Every modality, machine-scale throughput.",
+  "describedBy": "amplify-partners",
   "investors": [
     "general-catalyst",
     "amplify-partners"

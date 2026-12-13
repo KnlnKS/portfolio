@@ -1,7 +1,8 @@
 {
   "name": "Tonic",
   "status": "active",
-  "description": "Tonic.ai transforms data for software and AI developers to get them the usable data they need to build applications and train AI models effectively.",
+  "description": "Tonic.ai makes sensitive data safe to share without losing its value for AI training, data licensing, and realistic test data at AI speed.",
+  "describedBy": "tonic.ai",
   "investors": [
     "insight-partners"
   ],

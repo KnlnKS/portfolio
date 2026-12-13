@@ -2,6 +2,7 @@
   "name": "Ascenix",
   "status": "active",
   "description": "Agents to autonomously run senior homes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

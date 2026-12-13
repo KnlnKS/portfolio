@@ -1,7 +1,8 @@
 {
   "name": "Raycast",
   "status": "active",
-  "description": "Speed up non-coding tasks for engineering teams",
+  "description": "Productivity tool for developers to speed up non-coding tasks",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "coatue",

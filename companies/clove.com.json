@@ -2,6 +2,7 @@
   "name": "Clove",
   "status": "active",
   "description": "Wealth management for the next generation",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

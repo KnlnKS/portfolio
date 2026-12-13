@@ -2,6 +2,7 @@
   "name": "Clarity",
   "status": "acquired",
   "description": "Clarity is an AI cybersecurity company that's fighting AI-based misinformation and deepfakes.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

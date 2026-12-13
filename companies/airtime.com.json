@@ -1,6 +1,7 @@
 {
   "name": "Airtime",
-  "description": "Airtime (FKA mmhmm) is a new and better way to create clear, compelling video communications.",
+  "description": "Airtime helps teams record, present, and share over video. No matter how you use video, our tools help you be your best every time the camera’s on.",
+  "describedBy": "gv",
   "investors": [
     "sequoia",
     "gv"

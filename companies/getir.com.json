@@ -1,6 +1,7 @@
 {
   "name": "Getir",
-  "description": "Getir revolutionizes last-mile delivery with its grocery delivery proposition. Getir delivers a selection of 1,500 everyday items wherever its customers wish within minutes, seven days a week, day and night.",
+  "description": "Getir revolutionizes last-mile delivery with its grocery delivery proposition. Getir delivers a selection of 1,500 everyday items wherever its customers wish within minutes, seven days a week, day and night. Getir, which launched in London in January 2021, also owns sub-brands GetirFood, GetirMore and GetirWater.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

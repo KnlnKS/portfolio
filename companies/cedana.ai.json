@@ -2,6 +2,7 @@
   "name": "Cedana",
   "status": "active",
   "description": "Fast, reliable, reproducible AI with GPU live migration",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

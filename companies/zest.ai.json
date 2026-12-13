@@ -1,7 +1,8 @@
 {
   "name": "Zest AI",
   "status": "active",
-  "description": "Zest AI develops big data underwriting technologies to give lenders a better understanding of risk, and by extension, offer their products and services to more people at lower prices.",
+  "description": "Modernize every stage of lending with Zest AI. Explore AI-driven credit underwriting, fraud detection, and lending intelligence built for better outcomes.",
+  "describedBy": "zest.ai",
   "investors": [
     "lightspeed",
     "insight-partners"

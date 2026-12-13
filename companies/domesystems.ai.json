@@ -1,7 +1,8 @@
 {
   "name": "Dome Systems",
   "status": "active",
-  "description": "Dome Systems builds agent-native infrastructure.",
+  "description": "Dome Systems builds the system of control between AI agents and enterprise tools.",
+  "describedBy": "redpoint",
   "investors": [
     "bessemer",
     "redpoint"

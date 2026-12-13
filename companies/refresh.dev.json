@@ -2,6 +2,7 @@
   "name": "Refresh",
   "status": "active",
   "description": "Training gyms for computer use and software engineering work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

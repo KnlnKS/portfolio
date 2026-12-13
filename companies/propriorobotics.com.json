@@ -2,6 +2,7 @@
   "name": "Proprio Robotics",
   "status": "active",
   "description": "Robots to maintain and assemble data centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Anagram",
   "status": "active",
-  "description": "Anagram offers AI-driven phishing simulations and interactive, personalized training that engages and educates staff members, going beyond conventional techniques like antiquated movies and quizzes to give a…",
+  "description": "Anagram replaces video-and-quiz training with short, interactive puzzles, plus secure code training, AI phishing simulations and a real-time AI coach.",
+  "describedBy": "anagramsecurity.com",
   "investors": [
     "general-catalyst"
   ],

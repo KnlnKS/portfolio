@@ -2,6 +2,7 @@
   "name": "Cova",
   "status": "active",
   "description": "Financial infrastructure for family caregiving",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

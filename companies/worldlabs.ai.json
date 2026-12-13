@@ -1,6 +1,8 @@
 {
   "name": "World Labs",
   "status": "acquired",
+  "description": "World Labs is a spatial intelligence company, building frontier models that can perceive, generate, and interact with the 3D world.",
+  "describedBy": "worldlabs.ai",
   "investors": [
     "a16z",
     "nventures",

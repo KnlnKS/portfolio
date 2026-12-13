@@ -1,7 +1,8 @@
 {
   "name": "Autograph.io",
   "status": "active",
-  "description": "Co-founded by Tom Brady and headquartered in Los Angeles, Autograph is an NFT platform that brings together the most iconic brands and legendary names in sports, entertainment and culture to create unique digital…",
+  "description": "Bespoke digital collectibles from the world’s most iconic figures in sports and entertainment.",
+  "describedBy": "autograph.io",
   "investors": [
     "a16z",
     "lightspeed",

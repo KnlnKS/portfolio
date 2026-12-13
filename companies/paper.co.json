@@ -1,7 +1,8 @@
 {
   "name": "Paper",
   "status": "active",
-  "description": "Paper is an Educational Support System (ESS) that provides personalized tutoring accessible to every student. It improves student achievement and teacher effectiveness with the leading Educational Support System.",
+  "description": "The leading software provider of 24/7 high dosage tutoring",
+  "describedBy": "ivp",
   "investors": [
     "salesforce-ventures",
     "ivp",

@@ -2,6 +2,7 @@
   "name": "Fam",
   "status": "inactive",
   "description": "Video calling social network to talk with friends and make new friends",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

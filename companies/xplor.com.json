@@ -1,6 +1,8 @@
 {
   "name": "Xplor Technologies",
   "status": "acquired",
+  "description": "Xplor Technologies provides software, embedded payments and AI-powered solutions to the fitness & health, golf & club, recreation and home services segments, helping organizations simplify their operations and elevate customer and member experiences.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

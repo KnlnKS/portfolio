@@ -1,6 +1,8 @@
 {
   "name": "Demandware",
   "status": "acquired",
+  "description": "Demandware offers cloud-based e-commerce solutions for retailers.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ]

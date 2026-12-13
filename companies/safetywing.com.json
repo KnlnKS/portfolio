@@ -1,7 +1,8 @@
 {
   "name": "SafetyWing",
   "status": "active",
-  "description": "Health insurance for remote teams",
+  "description": "Health and insurance products for remote companies and remote workers worldwide, as a replacement for national welfare systems.",
+  "describedBy": "safetywing.com",
   "investors": [
     "y-combinator"
   ],

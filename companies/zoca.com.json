@@ -1,7 +1,8 @@
 {
   "name": "Zoca",
   "status": "active",
-  "description": "AI powered marketing team",
+  "description": "Zoca operates as an AI-powered marketing team. Zoca uses AI to convert leads and turn them into loyal customers.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -2,6 +2,7 @@
   "name": "Amperos",
   "status": "active",
   "description": "Amperos is a multi-agent platform for processing medical claims.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

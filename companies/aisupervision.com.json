@@ -2,6 +2,7 @@
   "name": "AiSupervision",
   "status": "inactive",
   "description": "The operating system for factory production lines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

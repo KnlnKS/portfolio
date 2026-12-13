@@ -2,6 +2,7 @@
   "name": "Reach",
   "status": "active",
   "description": "Long range, wireless energy distribution that scales",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

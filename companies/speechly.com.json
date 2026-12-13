@@ -2,6 +2,7 @@
   "name": "Speechly",
   "status": "acquired",
   "description": "Natural Language Understanding API for Speech that runs on device",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

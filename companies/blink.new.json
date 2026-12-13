@@ -1,7 +1,8 @@
 {
   "name": "Blink",
   "status": "active",
-  "description": "Build fully functional apps with AI.",
+  "description": "Build and host studio-quality business websites with AI — custom domain, hosting, and SEO included. The same prompt ships full-stack web and mobile apps.",
+  "describedBy": "blink.new",
   "investors": [
     "y-combinator"
   ],

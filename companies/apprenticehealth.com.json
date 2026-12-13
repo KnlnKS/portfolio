@@ -2,6 +2,7 @@
   "name": "Apprentice Health",
   "status": "active",
   "description": "We deploy sensors and software that increase hospital efficiency.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

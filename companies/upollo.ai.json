@@ -1,5 +1,7 @@
 {
   "name": "Upollo",
+  "description": "Find and convert repeat trialers, account sharers & more",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

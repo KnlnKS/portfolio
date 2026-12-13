@@ -2,6 +2,7 @@
   "name": "Halluminate",
   "status": "active",
   "description": "Data and RL environments to automate knowledge work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

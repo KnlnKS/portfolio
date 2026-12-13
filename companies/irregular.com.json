@@ -1,6 +1,7 @@
 {
   "name": "Irregular",
-  "description": "Irregular is a frontier security lab protecting increasingly capable and sophisticated AI systems.",
+  "description": "Irregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "thrive-capital",

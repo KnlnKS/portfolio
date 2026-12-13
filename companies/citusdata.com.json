@@ -2,6 +2,7 @@
   "name": "Citus Data",
   "status": "acquired",
   "description": "Real-time. Big data. PostgreSQL",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

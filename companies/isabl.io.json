@@ -2,6 +2,7 @@
   "name": "Isabl",
   "status": "acquired",
   "description": "Cancer tests based on whole genome and transcriptome data.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

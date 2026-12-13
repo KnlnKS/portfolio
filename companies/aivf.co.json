@@ -1,7 +1,8 @@
 {
   "name": "AiVF",
   "status": "active",
-  "description": "AIVF is an artificial intelligence support platform for IVF treatments. It enables customized treatments and data-driven decision-making tools for clinicians in various junctures of IVF treatment.",
+  "description": "AIVF is a rapidly growing reproductive technology company transforming the fertility journey.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

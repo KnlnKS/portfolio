@@ -2,6 +2,7 @@
   "name": "Myntra",
   "status": "acquired",
   "description": "Indian e-commerce platform for fashion",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

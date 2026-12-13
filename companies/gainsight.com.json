@@ -1,7 +1,8 @@
 {
   "name": "Gainsight",
   "status": "acquired",
-  "description": "Gainsight helps businesses grow faster by reducing churn, increasing upsell, and driving customer advocacy.",
+  "description": "Powering customer-led, product-led and community-led growth strategies.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "lightspeed",
     "insight-partners",

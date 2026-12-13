@@ -2,6 +2,7 @@
   "name": "F4 Industries",
   "status": "active",
   "description": "The GD&T Analysis Platform for Engineering Drawings",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

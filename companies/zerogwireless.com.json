@@ -1,6 +1,8 @@
 {
   "name": "ZeroG Wireless",
   "status": "acquired",
+  "description": "ZeroG is a fabless semiconductor company focused on creating a world of connected devices.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

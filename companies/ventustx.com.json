@@ -2,6 +2,7 @@
   "name": "Ventus Therapeutics",
   "status": "active",
   "description": "Structural bio platform to discover small molecules against hard-to-drug, highly validated innate immunity targets",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "gv"

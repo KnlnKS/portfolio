@@ -1,6 +1,8 @@
 {
   "name": "1stdibs",
   "status": "public",
+  "description": "The most beautiful things on earth. Shop antique furniture, fine jewelry, vintage fashion and art from top sellers around the world. Global shipping available.",
+  "describedBy": "1stdibs.com",
   "investors": [
     "insight-partners",
     "index-ventures"

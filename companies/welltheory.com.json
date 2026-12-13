@@ -1,7 +1,8 @@
 {
   "name": "WellTheory",
   "status": "active",
-  "description": "Autoimmune disease is one of the fastest-growing and most costly categories in healthcare today. It impacts over 50 million Americans and costs the system more than $160 billion annually.",
+  "description": "Digital health platform for autoimmune conditions",
+  "describedBy": "accel",
   "investors": [
     "general-catalyst",
     "accel"

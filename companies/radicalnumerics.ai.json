@@ -1,6 +1,7 @@
 {
   "name": "Radical Numerics",
-  "description": "Radical Numerics is an AI research lab building general biological intelligence.",
+  "description": "Radical Numerics is an AI research lab building general biological intelligence. Its founding team created the field of generative genomics, producing Evo and Evo 2, the first AI models capable of both reading and writing DNA at scale, and the largest fully open-source AI project across any domain. The company holds a dual mandate: to advance biological design for human health and to build biodefenses to protect it. Radical Numerics is building the next generation of models designed to reason across every dimension of biology at once, opening paths toward cancer diagnostics, drug target identification, and biosecurity.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

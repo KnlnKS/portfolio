@@ -1,7 +1,8 @@
 {
   "name": "Thunes",
   "status": "active",
-  "description": "Thunes provides a global payments infrastructure that enables businesses and financial institutions to move money internationally.",
+  "description": "Thunes is a cross-border payment network for a seamless transfer of funds between payment systems.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

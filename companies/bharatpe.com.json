@@ -1,7 +1,8 @@
 {
   "name": "BharatPe",
   "status": "active",
-  "description": "BharatPe is an Indian fintech company that primarily focuses on providing financial services to small and medium-sized merchants.",
+  "description": "BharatPe offers instant personal loans, merchant loans, credit line on UPI, QR payments, and POS solutions. Trusted by 1 crore+ merchants across India.",
+  "describedBy": "bharatpe.com",
   "investors": [
     "insight-partners",
     "ribbit-capital",

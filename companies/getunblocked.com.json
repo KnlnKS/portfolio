@@ -1,7 +1,8 @@
 {
   "name": "Unblocked",
   "status": "active",
-  "description": "Unblocked is a context engine that gives AI coding agents the organizational knowledge behind your codebase: the decisions, discussions, and history scattered across GitHub, Slack, Jira, and Confluence.",
+  "description": "Unblocked helps answer questions software development teams have about their applications.",
+  "describedBy": "amplify-partners",
   "investors": [
     "radical-ventures",
     "first-round",

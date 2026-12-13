@@ -2,6 +2,7 @@
   "name": "Wright Electric",
   "status": "active",
   "description": "Boeing for electric planes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

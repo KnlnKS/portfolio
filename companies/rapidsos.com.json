@@ -1,7 +1,8 @@
 {
   "name": "RapidSOS",
   "status": "active",
-  "description": "RapidSOS is the leading public safety AI company that unlocks mission-critical intelligence for first responders and enterprise security teams – enabling faster, smarter, and more accurate emergency response.",
+  "description": "As the leading public safety AI company, RapidSOS unlocks mission-critical intelligence for first responders and security teams.",
+  "describedBy": "rapidsos.com",
   "investors": [
     "insight-partners"
   ],

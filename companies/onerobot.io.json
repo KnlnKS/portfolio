@@ -2,6 +2,7 @@
   "name": "One Robot",
   "status": "active",
   "description": "World models for robot evals and training.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "accel"

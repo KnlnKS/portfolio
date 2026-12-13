@@ -2,6 +2,7 @@
   "name": "Z1",
   "status": "active",
   "description": "Digital bank for teenagers in LatAm connected to prepaid card",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

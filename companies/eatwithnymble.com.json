@@ -2,6 +2,7 @@
   "name": "Posha",
   "status": "active",
   "description": "Intelligent kitchen robot",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

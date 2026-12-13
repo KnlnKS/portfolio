@@ -1,6 +1,7 @@
 {
   "name": "Oula",
-  "description": "Oula is redesigning maternity care from the ground up. Their modern maternity center combines the best of obstetrics and midwifery care to deliver a more evidence-based and personalized pregnancy experience.",
+  "description": "Oula delivers comprehensive maternity care from midwives & OBGYNs, including prenatal care, hospital birth, postpartum care, & gynecology.",
+  "describedBy": "oulahealth.com",
   "investors": [
     "8vc",
     "gv"

@@ -1,7 +1,8 @@
 {
   "name": "Graphite",
   "status": "acquired",
-  "description": "Graphite is an open-source CLI and a code review dashboard built for engineers who want to write and review smaller pull requests, stay unblocked, and ship faster.",
+  "description": "Graphite is an AI-powered developer productivity platform that helps developers create, review, and merge smaller code changes, stay unblocked, and ship faster.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures",

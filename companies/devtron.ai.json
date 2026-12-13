@@ -1,7 +1,8 @@
 {
   "name": "Devtron",
   "status": "active",
-  "description": "Devtron is an open-source DevOps platform purpose-built for Kubernetes, and it provides CI, CD, security, debugging, and cost optimization via an intuitive UI.",
+  "description": "Simplify Kubernetes operations with Devtron, the AI for DevOps platform that unifies application, infrastructure, and cost management with smart pipelines.",
+  "describedBy": "devtron.ai",
   "investors": [
     "insight-partners"
   ],

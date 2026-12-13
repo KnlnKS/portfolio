@@ -2,6 +2,7 @@
   "name": "Enso",
   "status": "active",
   "description": "Self-Service Data Prep and Blend Built for Data Teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

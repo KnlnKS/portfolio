@@ -2,6 +2,7 @@
   "name": "Studist",
   "status": "active",
   "description": "Studist develops and provides a manual creation and sharing platform Teachme Biz.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

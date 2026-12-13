@@ -2,6 +2,7 @@
   "name": "Crouton",
   "status": "active",
   "description": "The living map of your organization",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

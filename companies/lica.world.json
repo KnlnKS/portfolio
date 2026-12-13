@@ -1,7 +1,8 @@
 {
   "name": "Lica",
   "status": "active",
-  "description": "Training AI as a design partner",
+  "description": "Lica World is an AI program that develops educational and product films from screenshots and screen recordings.",
+  "describedBy": "accel",
   "investors": [
     "south-park-commons",
     "accel"

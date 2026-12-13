@@ -1,7 +1,8 @@
 {
   "name": "Roofstock (Mynd)",
   "status": "active",
-  "description": "Mynd is the leading tech-enabled property management company in the US. The company’s mission is to make renting and owning real estate simple for everyone.",
+  "description": "From acquisition to exit, Roofstock gives investors one place to run residential portfolios with clarity, control, and confidence.",
+  "describedBy": "mynd.co",
   "investors": [
     "lightspeed"
   ],

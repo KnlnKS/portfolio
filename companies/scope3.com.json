@@ -1,6 +1,7 @@
 {
   "name": "Scope3",
   "description": "Scope3 is the source of truth for supply chain emissions data.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures",
     "gv"

@@ -2,6 +2,7 @@
   "name": "Away",
   "status": "active",
   "description": "Travel and lifestyle brand offering high-quality luggage",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

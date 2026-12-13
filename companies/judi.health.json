@@ -1,7 +1,8 @@
 {
   "name": "Judi Health",
   "status": "active",
-  "description": "Judi Health is a health technology company providing a comprehensive suite of solutions for employers and health plans, including: ‍- Capital Rx: a public benefit corporation delivering full-service pharmacy benefit…",
+  "description": "Judi Health is a health technology company providing a comprehensive suite of solutions for employers and health plans, including: - Capital Rx: a public benefit corporation delivering full-service pharmacy benefit management (PBM) solutions to self-insured employers - Judi Health™: full-service health benefit management for employers, TPAs, and health plans - Judi®: a single, scalable SaaS solution that health plans can utilize to manage all their claim workflows Through these solutions, Judi Health is executing on its mission to give our country the infrastructure it needs for the healthcare we deserve.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "accel"

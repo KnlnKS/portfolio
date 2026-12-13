@@ -1,5 +1,7 @@
 {
   "name": "Boost Media",
+  "description": "Boost Media is a creative optimization platform for marketers managing search, social, video or display advertising.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

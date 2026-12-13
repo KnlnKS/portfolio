@@ -2,6 +2,7 @@
   "name": "Panoptive",
   "status": "active",
   "description": "Agent systems for clinical development work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

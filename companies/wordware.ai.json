@@ -2,6 +2,7 @@
   "name": "Wordware",
   "status": "active",
   "description": "No-code platform for AI apps",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

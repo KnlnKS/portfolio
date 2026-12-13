@@ -2,6 +2,7 @@
   "name": "Parrot Software 🦜",
   "status": "active",
   "description": "The operating system for restaurants in LatAm.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

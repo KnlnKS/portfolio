@@ -2,6 +2,7 @@
   "name": "CareerTu",
   "status": "inactive",
   "description": "Online school for Chinese to learn in-demand digital skills",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "isoquant",
   "status": "active",
   "description": "Neolab serving the fastest inference for consumer AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

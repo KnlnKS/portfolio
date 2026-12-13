@@ -1,5 +1,7 @@
 {
   "name": "Ethena Labs",
+  "description": "Ethena is a synthetic dollar protocol built on crypto rails, issuing USDe - a fully backed, dollar-denominated digital asset - alongside sUSDe, the protocol's autonomously and permissionlessly created globally accessible savings asset.",
+  "describedBy": "ethena.fi",
   "investors": [
     "ribbit-capital"
   ],

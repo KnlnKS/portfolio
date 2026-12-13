@@ -1,6 +1,7 @@
 {
   "name": "Harmony",
-  "description": "Harmony is an AI-first enterprise service management platform that gives every employee an always-on expert for every service request, inside the tools they already use.",
+  "description": "Harmony's AI agents resolve IT and HR requests inside Slack and Teams, learn from every interaction, and keep your service desk and system of record current.",
+  "describedBy": "harmony.io",
   "investors": [
     "lightspeed"
   ],

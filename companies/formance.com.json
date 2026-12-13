@@ -2,6 +2,7 @@
   "name": "Formance",
   "status": "active",
   "description": "Open Source Infrastructure for the Financial Internet",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

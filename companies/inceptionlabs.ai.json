@@ -2,6 +2,7 @@
   "name": "Inception Labs",
   "status": "active",
   "description": "Inception’s breakthrough diffusion-based approach to language generation enables the world’s fastest, most efficient AI models with best-in-class quality.",
+  "describedBy": "amplify-partners",
   "investors": [
     "nventures",
     "amplify-partners"

@@ -1,6 +1,7 @@
 {
   "name": "Squint",
-  "description": "Squint is a platform that connects the digital and physical worlds using cameras, sensors, and user data to present contextual information at the right time and place.",
+  "description": "Squint is the leading Manufacturing Intelligence platform that helps the world’s most advanced companies lower downtime and improve quality at scale.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "menlo-ventures"

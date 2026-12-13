@@ -1,7 +1,8 @@
 {
   "name": "StarkWare",
   "status": "active",
-  "description": "StarkWare brings scalability and privacy to blockchains with zero-knowledge STARK proofs. It is a permissionless, decentralized ZK-Rollup operating as an L2 network over Ethereum.",
+  "description": "StarkWare Industries uses STARK technology to develop a foolproof stack in generating and verifying proofs of computational integrity.",
+  "describedBy": "atomico",
   "investors": [
     "sequoia",
     "coatue",

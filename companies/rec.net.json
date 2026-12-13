@@ -1,5 +1,7 @@
 {
   "name": "Rec Room",
+  "description": "Rec Room is a virtual social club where you create and play games with friends.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

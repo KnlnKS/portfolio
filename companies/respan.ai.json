@@ -2,6 +2,7 @@
   "name": "Respan",
   "status": "active",
   "description": "Real-time foundation models and gateway infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

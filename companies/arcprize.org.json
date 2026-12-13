@@ -2,6 +2,7 @@
   "name": "ARC Prize Foundation",
   "status": "active",
   "description": "AI benchmarks that measure general intelligence and inspire new ideas",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

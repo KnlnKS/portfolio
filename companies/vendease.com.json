@@ -2,6 +2,7 @@
   "name": "Vendease",
   "status": "active",
   "description": "Where restaurants in Africa buy food supplies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

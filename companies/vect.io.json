@@ -1,6 +1,7 @@
 {
   "name": "Vect",
   "description": "Vect is a platform that lets users create data-rich panels without needing to code. These panels can be for internal teams or external customers.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

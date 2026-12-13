@@ -2,6 +2,7 @@
   "name": "LotusPay",
   "status": "acquired",
   "description": "Recurring payments solution for businesses in India.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

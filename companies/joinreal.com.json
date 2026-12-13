@@ -1,6 +1,8 @@
 {
   "name": "Real",
   "status": "active",
+  "description": "Real is a technology-powered real estate brokerage in 21 U.S. states and the District of Columbia. Real is on a mission to make agents' lives better, creating financial opportunities for agents through higher commission splits, best-in-class technology, revenue sharing and equity incentives.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

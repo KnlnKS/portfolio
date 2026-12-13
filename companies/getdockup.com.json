@@ -2,6 +2,7 @@
   "name": "Dockup",
   "status": "active",
   "description": "On demand ephemeral environments to run manual and automated tests.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

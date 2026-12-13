@@ -1,7 +1,8 @@
 {
   "name": "Verifiable",
   "status": "active",
-  "description": "API for healthcare compliance",
+  "description": "Healthcare credentialing and provider data management platform.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "craft-ventures"

@@ -1,7 +1,8 @@
 {
   "name": "Chaos Labs",
   "status": "active",
-  "description": "Chaos Labs is an innovative automated, on-chain economic security system enabling crypto protocols to optimize risk management and capital efficiency while protecting user funds.",
+  "description": "Chaos Labs is an applied AI research lab advancing autonomous intelligence through cybersecurity, alignment, and inference. Proven at trillion-dollar scale.",
+  "describedBy": "chaoslabs.xyz",
   "investors": [
     "lightspeed"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Seriforge",
   "status": "acquired",
-  "description": "Seriforge automates carbon fiber fabrication for mass production, cutting manufacturing costs by up to 90%. Carbon fiber is the lightest, strongest material available.",
+  "description": "Seriforge automates carbon fiber fabrication for mass production, cutting manufacturing costs by up to 90%. Carbon fiber is the lightest, strongest material available. However, most carbon fiber parts are made by hand, which is expensive and slow. Seriforge's automated production lines integrate patented hardware and robotics with advanced software design tools to mass produce carbon fiber parts. Seriforge is poised to revolutionize this $36B/year market with parts that are dramatically cheaper, easier to produce, and scalable to mass production. Seriforge was acquired by Zume.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ]

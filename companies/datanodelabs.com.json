@@ -2,6 +2,7 @@
   "name": "DataNode",
   "status": "active",
   "description": "Quantitative models for physical markets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

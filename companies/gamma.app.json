@@ -1,7 +1,8 @@
 {
   "name": "Gamma.app",
   "status": "active",
-  "description": "AI design partner for presenting ideas beautifully",
+  "description": "AI-powered presentations, websites, documents and more",
+  "describedBy": "ivp",
   "investors": [
     "a16z",
     "south-park-commons",

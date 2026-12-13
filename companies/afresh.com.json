@@ -1,7 +1,8 @@
 {
   "name": "Afresh Technologies",
   "status": "active",
-  "description": "Afresh is an AI-powered platform founded in 2017 and headquartered in the San Francisco Bay Area, focused on transforming fresh-food operations for grocery retailers.",
+  "description": "Afresh is the AI platform for grocery retail. We help retailers reduce shrink, improve in-stock rates, and run smarter operations from the store to the DC.",
+  "describedBy": "afresh.com",
   "investors": [
     "insight-partners"
   ],

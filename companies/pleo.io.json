@@ -2,6 +2,7 @@
   "name": "Pleo",
   "status": "active",
   "description": "Improving company spending across expense reports, out-of-pocket expenses and company cards.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "coatue",

@@ -1,6 +1,7 @@
 {
   "name": "Frontier Health",
-  "description": "Delivering superhuman co-workers to supercharge your healthcare workforce.",
+  "description": "Delivering superhuman co-workers to supercharge your healthcare workforce. A first-in-kind ai co-worker designed to eliminate the challenges of care coordination today and make super-humans of our care coordinators, creating a scalable, resilient and productive healthcare workforce for the future.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

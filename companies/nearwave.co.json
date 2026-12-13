@@ -2,6 +2,7 @@
   "name": "NearWave",
   "status": "active",
   "description": "Helping physicians select the right therapy for breast cancer patients",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

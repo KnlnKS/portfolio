@@ -1,7 +1,8 @@
 {
   "name": "Tact.ai",
   "status": "active",
-  "description": "Tact.ai is on a mission to help life science organizations nurture meaningful customer engagement through our human-friendly software.",
+  "description": "Tact.ai is on a mission to make enterprise software more human-friendly.",
+  "describedBy": "redpoint",
   "investors": [
     "salesforce-ventures",
     "accel",

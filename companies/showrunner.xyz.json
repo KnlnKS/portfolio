@@ -2,6 +2,7 @@
   "name": "Showrunner",
   "status": "active",
   "description": "AI-generated animated TV shows from text prompts",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

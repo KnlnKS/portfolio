@@ -2,6 +2,7 @@
   "name": "Polytomic",
   "status": "active",
   "description": "No-code data syncing between your systems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

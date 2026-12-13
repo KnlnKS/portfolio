@@ -1,5 +1,7 @@
 {
   "name": "deepfactor",
+  "description": "Deepfactor is a developer security platform that enables engineering teams to quickly discover and resolve security vulnerabilities, supply chain risks, and compliance violations early in development and testing. Requiring zero code changes, agents, or privileged kernel code, Deepfactor is purpose-built to observe every thread and process of cloud native applications. This enables developers to seamlessly observe running workloads to identify, prioritize, and remediate insecure code and vulnerabilities.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

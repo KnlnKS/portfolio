@@ -2,6 +2,7 @@
   "name": "Aspen RxHealth",
   "status": "active",
   "description": "Aspen RxHealth is the leader in next-generation clinical pharmacy services, intelligently matching pharmacists with patients.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

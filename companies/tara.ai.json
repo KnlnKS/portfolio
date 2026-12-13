@@ -2,6 +2,7 @@
   "name": "Tara AI",
   "status": "active",
   "description": "Meet Tara AI, your new engineering efficiency co-pilot.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

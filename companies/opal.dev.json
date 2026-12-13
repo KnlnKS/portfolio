@@ -1,7 +1,8 @@
 {
   "name": "Opal Security",
   "status": "active",
-  "description": "Opal Security is a modern, data-centric identity security platform. Opal Security helps organizations reduce access sprawl, manage identity attack surfaces, and enforce policies that are secure by default.",
+  "description": "AI-native access governance for every identity.",
+  "describedBy": "greylock",
   "investors": [
     "battery-ventures",
     "greylock"

@@ -1,6 +1,7 @@
 {
   "name": "Auditdata",
-  "description": "Auditdata enables hearing care professionals, clinics, and hospitals to dispense the best care for their patients through data-driven software, hardware, and services that improve operational efficiency and enrich the…",
+  "description": "Auditdata Manage is audiology practice management software for multi-location clinics. Unify workflows, scheduling, claims, and reporting. HIPAA/NOAH/ISO.",
+  "describedBy": "auditdata.com",
   "investors": [
     "insight-partners"
   ],

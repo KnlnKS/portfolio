@@ -1,7 +1,8 @@
 {
   "name": "Glean",
   "status": "active",
-  "description": "Glean is the work assistant with intuition. It brings all your company’s knowledge together, so you can search for exactly what you need and discover the things you should know.",
+  "description": "The AI-powered work assistant. Across all your company’s data.",
+  "describedBy": "iconiq",
   "investors": [
     "sequoia",
     "lightspeed",

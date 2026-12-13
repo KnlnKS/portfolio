@@ -1,7 +1,8 @@
 {
   "name": "nCino",
   "status": "public",
-  "description": "NCino offers a cloud-based bank operating system created by bankers for bankers.",
+  "description": "nCino is the worldwide leader in cloud banking. nCino went public in July 2020 (NASDAQ: NCNO).",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer",

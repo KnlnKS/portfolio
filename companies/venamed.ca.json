@@ -1,7 +1,8 @@
 {
   "name": "Vena Medical",
   "status": "active",
-  "description": "Vena Medical is providing physicians with the world's smallest camera…",
+  "description": "Vena Medical is providing physicians with the world's smallest camera capable of going inside veins and arteries",
+  "describedBy": "venamed.ca",
   "investors": [
     "y-combinator"
   ],

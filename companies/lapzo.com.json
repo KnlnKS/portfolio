@@ -2,6 +2,7 @@
   "name": "lapzo",
   "status": "active",
   "description": "Lattice for Latam with personalized learning and development",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

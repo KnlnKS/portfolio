@@ -2,6 +2,7 @@
   "name": "Meta",
   "status": "inactive",
   "description": "Augmented reality glasses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

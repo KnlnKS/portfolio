@@ -1,7 +1,8 @@
 {
   "name": "GetYourGuide",
   "status": "active",
-  "description": "GetYourGuide operates an online platform for booking tours, attractions, and activities worldwide. It offers tourist services online via the Internet and mobile applications.",
+  "description": "GetYourGuide, an online travel agency, collects and categorizes all the world’s things to do so you research less and do more.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

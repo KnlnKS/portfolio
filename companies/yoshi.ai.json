@@ -1,5 +1,7 @@
 {
   "name": "Yoshi",
+  "description": "The account that banks, invests, and advises for you. Banking, investing, and advice in one account, with an agent that’s always on your side.",
+  "describedBy": "yoshi.ai",
   "investors": [
     "ribbit-capital"
   ],

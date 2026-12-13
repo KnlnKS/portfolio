@@ -2,6 +2,7 @@
   "name": "Paytient",
   "status": "active",
   "description": "Employer-sponsored payment platform for employees' medical expenses",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

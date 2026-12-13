@@ -2,6 +2,7 @@
   "name": "Happenstance",
   "status": "active",
   "description": "People search powered by AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

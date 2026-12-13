@@ -1,7 +1,8 @@
 {
   "name": "Coder",
   "status": "active",
-  "description": "Coder provides open-source tools and an enterprise platform that makes it easier to configure, secure, and scale development environments.",
+  "description": "Coder is moving software development to the cloud, enabling secure developer velocity, from anywhere, on any device, using the tools of your choice.",
+  "describedBy": "redpoint",
   "investors": [
     "bessemer",
     "redpoint"

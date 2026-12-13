@@ -2,6 +2,7 @@
   "name": "Zuora",
   "status": "public",
   "description": "On-demand subscription commerce and billing solutions.",
+  "describedBy": "greylock",
   "investors": [
     "greylock",
     "redpoint"

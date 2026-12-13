@@ -2,6 +2,7 @@
   "name": "Oddpool",
   "status": "inactive",
   "description": "Institutional infrastructure for prediction markets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

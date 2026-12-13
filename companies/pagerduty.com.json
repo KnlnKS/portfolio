@@ -2,6 +2,7 @@
   "name": "PagerDuty",
   "status": "public",
   "description": "PagerDuty is an operations performance platform delivering visibility and actionable intelligence across the entire incident lifecycle.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "bessemer",

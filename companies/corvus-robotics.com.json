@@ -2,6 +2,7 @@
   "name": "Corvus Robotics",
   "status": "active",
   "description": "Autonomous drones to help warehouses scan inventory.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "atSpoke",
   "status": "acquired",
   "description": "Workplace service desk ticketing system",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

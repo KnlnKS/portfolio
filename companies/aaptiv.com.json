@@ -1,5 +1,7 @@
 {
   "name": "Aaptiv",
+  "description": "Enrollment in an Xponential Fitness brand (Club Pilates, StretchLab, Pure Barre, YogaSix, Rumble, and CycleBar) includes access to one designated home",
+  "describedBy": "aaptiv.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Before Health",
   "status": "active",
   "description": "Building the last wearable.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

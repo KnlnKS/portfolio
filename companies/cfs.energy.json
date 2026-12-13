@@ -1,7 +1,8 @@
 {
   "name": "Commonwealth Fusion Systems (CFS)",
   "status": "active",
-  "description": "Limitless clean fusion energy",
+  "description": "The world's largest and leading commercial fusion energy company",
+  "describedBy": "cfs.energy",
   "investors": [
     "khosla-ventures",
     "coatue",

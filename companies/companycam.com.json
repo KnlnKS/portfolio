@@ -1,7 +1,8 @@
 {
   "name": "CompanyCam",
   "status": "active",
-  "description": "CompanyCam is a visual-first job site documentation app designed for contractors, built by contractors to solve photo organization challenges on construction projects.",
+  "description": "CompanyCam is a photo solution that gives you a fully organized photo feed for your business. Now you can see and manage your jobs from anywhere.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

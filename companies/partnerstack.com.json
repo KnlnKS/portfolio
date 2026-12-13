@@ -2,6 +2,7 @@
   "name": "PartnerStack",
   "status": "acquired",
   "description": "PartnerStack is a full stack solution for partnerships.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

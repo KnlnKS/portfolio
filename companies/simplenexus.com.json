@@ -1,5 +1,7 @@
 {
   "name": "SimpleNexus",
+  "description": "SimpleNexus, LLC is a digital mortgage solution provider, enabling lenders to originate and process loans from anywhere. The platform connects loan officers to their borrowers and realtors to easily communicate and exchange data in a single location throughout the entire loan life cycle. Loan officers can manage their loan pipeline, order credit, run pricing, and send pre-approvals— all on the go. The app can easily be shared with borrowers and realtors, giving them the modern mortgage tools they want and need.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

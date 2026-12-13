@@ -1,6 +1,7 @@
 {
   "name": "Tonita",
   "description": "An AI personal shopper for fashion",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

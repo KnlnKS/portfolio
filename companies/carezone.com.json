@@ -1,7 +1,8 @@
 {
   "name": "CareZone",
   "status": "acquired",
-  "description": "CareZone is the provider of America’s #1 mobile health application. CareZone’s apps are used by millions of consumers managing chronic health conditions.",
+  "description": "CareZone makes it easy to manage multiple medications and organize health information from your smartphone.",
+  "describedBy": "carezone.com",
   "investors": [
     "obvious-ventures"
   ]

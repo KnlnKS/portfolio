@@ -1,7 +1,8 @@
 {
   "name": "Unusual",
   "status": "active",
-  "description": "Win your AI audience",
+  "description": "Unusual is a research-driven consultancy that helps companies build a lasting program to win AI recommendations.",
+  "describedBy": "unusual.ai",
   "investors": [
     "y-combinator"
   ],

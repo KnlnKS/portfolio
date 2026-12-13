@@ -1,7 +1,8 @@
 {
   "name": "Sysdig",
   "status": "active",
-  "description": "In the cloud, every second counts. Attacks move at warp speed, and security teams must protect the business without slowing it down.",
+  "description": "Cloud security powered by runtime insights",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "bain-capital-ventures",

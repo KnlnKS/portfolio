@@ -2,6 +2,7 @@
   "name": "Mercura",
   "status": "active",
   "description": "AI quote & order processing for technical distributors & manufacturers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Third Arc Bio",
   "status": "active",
   "description": "Clinical-stage multispecific antibody engineering platform for best-in-class oncology and immunology therapies",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

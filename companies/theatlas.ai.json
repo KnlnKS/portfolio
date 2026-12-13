@@ -2,6 +2,7 @@
   "name": "Atlas",
   "status": "active",
   "description": "AI-enabled tools and systems for accounting firms",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

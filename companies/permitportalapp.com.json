@@ -2,6 +2,7 @@
   "name": "PermitPortal",
   "status": "active",
   "description": "AI Operating System for Pre-construction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

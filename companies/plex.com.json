@@ -2,6 +2,7 @@
   "name": "Plex Systems",
   "status": "acquired",
   "description": "Cloud-native smart manufacturing solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

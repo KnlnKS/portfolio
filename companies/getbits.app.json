@@ -2,6 +2,7 @@
   "name": "Bits",
   "status": "active",
   "description": "Bits is a credit card designed to help people build credit",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

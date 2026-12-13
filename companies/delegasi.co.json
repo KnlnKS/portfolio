@@ -2,6 +2,7 @@
   "name": "Delegasi",
   "status": "inactive",
   "description": "Automated accounting service for small businesses in Indonesia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

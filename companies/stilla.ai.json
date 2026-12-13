@@ -1,7 +1,8 @@
 {
   "name": "Stilla",
   "status": "acquired",
-  "description": "Stilla is an AI-powered productivity platform that transforms how product development teams coordinate work by automating organizational alignment through workflow and AI agent orchestration.",
+  "description": "Stilla connects to your tools and turns your chats & conversations into done work. Just mention @Stilla to get it done. Ads, code, reports and much more.",
+  "describedBy": "stilla.ai",
   "investors": [
     "general-catalyst"
   ]

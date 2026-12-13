@@ -2,6 +2,7 @@
   "name": "Mesmer",
   "status": "active",
   "description": "We build software factories for engineering teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

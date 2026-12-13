@@ -1,7 +1,8 @@
 {
   "name": "Venice",
   "status": "active",
-  "description": "Venice is the adaptive privileged access platform for the AI era.",
+  "description": "The adaptive privileged access management (PAM) platform for the AI era.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "ivp"

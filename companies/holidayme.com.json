@@ -1,6 +1,7 @@
 {
   "name": "Holidayme",
-  "description": "HolidayMe is a travel technology and leisure travel platform that provides digital solutions for airlines, tourism boards, travel agencies, DMCs, and online travel businesses.",
+  "description": "HolidayMe is a travel technology and leisure travel platform that provides digital solutions for airlines, tourism boards, travel agencies, DMCs, and online travel businesses. Founded in 2013–2014 under Traveazy DMCC, the company focuses on helping travel businesses build scalable booking platforms, manage global travel inventory, and create customized travel experiences.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

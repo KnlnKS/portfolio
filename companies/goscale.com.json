@@ -2,6 +2,7 @@
   "name": "GoScale",
   "status": "inactive",
   "description": "Dynamical Scaling Virtual Machines as a Service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

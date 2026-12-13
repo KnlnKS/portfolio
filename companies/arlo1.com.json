@@ -2,6 +2,7 @@
   "name": "Arlo Industries",
   "status": "active",
   "description": "Track drones and missiles without radars - Accurate, Passive, Scalable",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

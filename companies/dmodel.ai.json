@@ -2,6 +2,7 @@
   "name": "d_model",
   "status": "active",
   "description": "Look inside the model",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "PeerDB",
   "status": "acquired",
   "description": "Fast, native ETL for Postgres 🐘 🚀",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

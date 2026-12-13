@@ -1,7 +1,8 @@
 {
   "name": "BlueJeans Network",
   "status": "acquired",
-  "description": "Cloud-based video communication platform",
+  "description": "BlueJeans Network is a video communications platform which enables more effective collaboration at work, at home and on the road.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "accel"

@@ -2,6 +2,7 @@
   "name": "Cypress.io",
   "status": "active",
   "description": "Cypress.io enables front-end testing for anything that runs in the browser.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "battery-ventures",

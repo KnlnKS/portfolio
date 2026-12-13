@@ -2,6 +2,7 @@
   "name": "Hebbian Robotics",
   "status": "active",
   "description": "Foundational infrastructure for Physical AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

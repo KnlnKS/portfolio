@@ -2,6 +2,7 @@
   "name": "Compresr",
   "status": "active",
   "description": "LLM context compression for better accuracy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

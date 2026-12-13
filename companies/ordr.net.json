@@ -1,7 +1,8 @@
 {
   "name": "Ordr",
   "status": "active",
-  "description": "Ordr makes it easy to secure every connected device, from traditional IT devices to newer and more vulnerable IoT, IoMT, and OT.",
+  "description": "Know every connected device, test every policy and stop lateral movement on the network you already own. No agents, no new enforcement hardware.",
+  "describedBy": "ordr.net",
   "investors": [
     "battery-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "TRIANA Biomedicines",
   "status": "active",
-  "description": "TRIANA Biomedicines is a venture-backed biopharmaceutical company leading a transformative approach to discover and develop novel therapeutics to treat diseases.",
+  "description": "TRIANA Biomedicines is an emerging leader in the “molecular glue degrader” field with several potential best-in-class therapies for precision oncology.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "bessemer"

@@ -2,6 +2,7 @@
   "name": "Insurf",
   "status": "active",
   "description": "The AI-Native Decision Layer for Health Insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

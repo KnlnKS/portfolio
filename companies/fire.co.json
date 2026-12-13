@@ -2,6 +2,7 @@
   "name": "Fire Wallet",
   "status": "active",
   "description": "Fire Wallet is an end-to-end encrypted payments platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

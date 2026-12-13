@@ -1,7 +1,8 @@
 {
   "name": "Tecton",
   "status": "acquired",
-  "description": "Tecton’s enterprise-ready feature store makes world-class machine learning accessible to every company. Its store helps ML teams serve great features quickly, reliably and at scale.",
+  "description": "Tecton is making world-class machine learning accessible to every company.",
+  "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "a16z",

@@ -2,6 +2,7 @@
   "name": "Blair",
   "status": "inactive",
   "description": "Financing education through Income Share Agreements",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

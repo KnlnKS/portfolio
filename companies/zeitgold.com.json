@@ -1,6 +1,8 @@
 {
   "name": "Zeitgold",
   "status": "acquired",
+  "description": "Zeitgold frees small businesses from paperwork. By combining experts and artificial intelligence, the company offers an end-to-end solution for managing the financials of cafés, restaurants, small retailers, and craftsmen.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

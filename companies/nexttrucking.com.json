@@ -1,6 +1,7 @@
 {
   "name": "Next Trucking",
   "description": "Shippers, carriers, and dispatchers make the world go 'round. NEXT helps you move more cargo, faster.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

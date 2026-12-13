@@ -2,6 +2,7 @@
   "name": "Chai Shots",
   "status": "active",
   "description": "Chai Shots is a short-video streaming platform with episodes under two minutes, available in several Indian languages.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

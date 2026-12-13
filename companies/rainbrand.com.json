@@ -2,6 +2,7 @@
   "name": "Rainbrand",
   "status": "active",
   "description": "Brand infrastructure for teams and their agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

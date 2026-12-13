@@ -2,6 +2,7 @@
   "name": "MealPal",
   "status": "active",
   "description": "MealPal offers a subscription service that makes lunch pickup from restaurants convenient and affordable.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "bessemer"

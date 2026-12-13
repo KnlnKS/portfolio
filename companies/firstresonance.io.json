@@ -1,6 +1,7 @@
 {
   "name": "First Resonance",
   "description": "Manufacturing operations software for hardware companies that build physical products.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Graphide",
   "status": "active",
   "description": "Test runners 10x faster than GitHub, built for agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

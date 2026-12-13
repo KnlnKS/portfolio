@@ -1,7 +1,8 @@
 {
   "name": "Personio",
   "status": "active",
-  "description": "Personio is the holistic HR software for small and medium-sized companies with up to 2,000 employees.",
+  "description": "Personio is the HR operating system that lets HR managers store, process, and manage all employee data through one holistic solution.",
+  "describedBy": "index-ventures",
   "investors": [
     "lightspeed",
     "index-ventures",

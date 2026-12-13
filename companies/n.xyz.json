@@ -2,6 +2,7 @@
   "name": "nxyz",
   "status": "acquired",
   "description": "nxyz indexes the blockchain and provides performant, real-time, flexible blockchain data APIs for web3 developers.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ]

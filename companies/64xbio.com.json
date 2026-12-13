@@ -1,7 +1,8 @@
 {
   "name": "64x Bio",
   "status": "active",
-  "description": "Enabling next generation medicines. A comprehensive platform and…",
+  "description": "A comprehensive platform and product suite for advanced therapeutics.",
+  "describedBy": "first-round",
   "investors": [
     "y-combinator",
     "first-round"

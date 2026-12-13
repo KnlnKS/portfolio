@@ -2,6 +2,7 @@
   "name": "SafetyKit",
   "status": "active",
   "description": "AI agents for risk, compliance, and safety",
+  "describedBy": "y-combinator",
   "investors": [
     "ribbit-capital",
     "y-combinator",

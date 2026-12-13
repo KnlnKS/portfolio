@@ -1,7 +1,8 @@
 {
   "name": "CeresAI",
   "status": "active",
-  "description": "Ceres AI is a SaaS-based aerial spectral imagery and analytics company that serves farmers and agribusinesses.",
+  "description": "Ceres is building AI for Agricultural Intelligence. Ceres is the world's most advanced data analytics platform for agriculture.",
+  "describedBy": "ceres.ai",
   "investors": [
     "insight-partners"
   ],

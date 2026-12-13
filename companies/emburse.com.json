@@ -1,7 +1,8 @@
 {
   "name": "Emburse",
   "status": "acquired",
-  "description": "Expense management and AP automation.",
+  "description": "Empowering business travelers, finance professionals and CFOs to eliminate manual, time-consuming tasks so they can focus on what matters most.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

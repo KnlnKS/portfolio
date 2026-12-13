@@ -1,5 +1,7 @@
 {
   "name": "Trivago",
+  "description": "trivago is Europe’s largest hotel meta-search destination, where visitors can easily find the best deal by comparing prices from over 500,000 hotels and over 100 booking sites worldwide. After simply choosing a destination and travel dates, users are exposed to an abundance of great hotel deals and are able to filter their research by hotel star rating, distance (i.e., from the city center), price and hotel facililties. By filtering by rating, users are able to view 28 million integrated user reviews to help them find their ideal hotel. Founded in 2004, trivago is based in Dusseldorf, Germany.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

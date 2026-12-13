@@ -1,7 +1,8 @@
 {
   "name": "JFrog",
   "status": "public",
-  "description": "Empowers developers to code high-quality applications.",
+  "description": "Empowering IT professionals to code high-quality applications that securely flow to end-users with zero downtime.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures",

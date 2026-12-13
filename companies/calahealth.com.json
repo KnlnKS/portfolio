@@ -1,6 +1,7 @@
 {
   "name": "Cala Health",
   "description": "Cala Health is developing novel therapies based on recent neuroscience discoveries from Stanford University.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "gv"

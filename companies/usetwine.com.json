@@ -2,6 +2,7 @@
   "name": "Twine",
   "status": "active",
   "description": "The AI sales workspace for service businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

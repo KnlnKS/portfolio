@@ -2,6 +2,7 @@
   "name": "Venwiz",
   "status": "active",
   "description": "B2B platform for manufacturers and skilled service vendors",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

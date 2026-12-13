@@ -1,7 +1,8 @@
 {
   "name": "Nayya",
   "status": "active",
-  "description": "Insurance benefits experience and management platform.",
+  "description": "Benefits experience and healthcare management platform that helps individuals choose and use their benefits",
+  "describedBy": "iconiq",
   "investors": [
     "felicis",
     "iconiq"

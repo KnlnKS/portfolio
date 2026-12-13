@@ -1,7 +1,8 @@
 {
   "name": "Rheaply",
   "status": "active",
-  "description": "Rheaply provides procurement management software to buy, sell, trade, donate, and rent resources.",
+  "description": "Rheaply provides procurement management software to buy, sell, trade, donate, and rent resources. Its platform develops the exchange technology for researchers to share their ideas and surplus resources with colleagues to reduce time, costs, as well as environmental waste that enable clients to help lower procurement and storage costs and reducewaste.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

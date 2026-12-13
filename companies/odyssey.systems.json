@@ -1,6 +1,7 @@
 {
   "name": "Odyssey",
   "description": "Odyssey is an AI lab pioneering world models: causal, multimodal systems that learn to simulate and interact with the world.",
+  "describedBy": "odyssey.systems",
   "investors": [
     "gv",
     "nventures"

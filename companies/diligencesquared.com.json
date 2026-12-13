@@ -2,6 +2,7 @@
   "name": "DiligenceSquared",
   "status": "active",
   "description": "AI-powered market due diligence for investment decisions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

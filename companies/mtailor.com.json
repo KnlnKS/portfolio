@@ -2,6 +2,7 @@
   "name": "MTailor",
   "status": "active",
   "description": "MTailor is an iPad or iPhone service for men to capture their shirt size dimensions and have tailor-made shirts made and delivered.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "y-combinator"

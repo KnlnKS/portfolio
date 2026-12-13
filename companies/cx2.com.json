@@ -1,7 +1,8 @@
 {
   "name": "CX2",
   "status": "active",
-  "description": "The future of warfare will be fought and won in the electromagnetic spectrum. In battlefields dominated by remotely-operated, unmanned systems, connectivity and control are as critical as firepower.",
+  "description": "CX2 focused on achieving spectrum control for electromagnetic warfare for the U.S. and its allies.",
+  "describedBy": "8vc",
   "investors": [
     "a16z",
     "8vc"

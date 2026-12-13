@@ -1,7 +1,8 @@
 {
   "name": "RightNow",
   "status": "active",
-  "description": "Automated GPU kernel tuning and hosting for any AI model",
+  "description": "GPU kernel optimization for any Hugging Face model",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

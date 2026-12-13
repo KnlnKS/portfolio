@@ -1,6 +1,8 @@
 {
   "name": "Guidewire",
   "status": "public",
+  "description": "Guidewire is a global provider of technology solutions to property and casualty insurance and workers' compensation insurers. Guidewire delivers proven software to run core insurance operations, including billing, underwriting, policy administration, and claim management.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "PocketSuite",
   "status": "active",
   "description": "All-In-One Business Operating System by PocketSuite",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

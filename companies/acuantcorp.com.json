@@ -1,5 +1,7 @@
 {
   "name": "Acuant",
+  "description": "Acuant, formerly known as Card Scanning Solutions Inc., has been a leading provider of identity solutions for more than 15 years. The Acuant solutions empower businesses to capture customer identity data using any device including tablets and mobile phones. With their patented technologies, unstructured customer data is then validated, authenticated, that can then be integrated into 3rd party applications. This is done through a technology-driven process that automates intake, increases accuracy, and adds value to partner applications. With Acuant solutions, companies are able to optimize customer data management and to foster stronger customer relationships. Additional information on the identity solutions offered by Acuant can be found at www.acuantcorp.com.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

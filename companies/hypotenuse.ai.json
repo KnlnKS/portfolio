@@ -2,6 +2,7 @@
   "name": "Hypotenuse AI",
   "status": "active",
   "description": "AI-native Operating System for Enterprise Ecommerce Companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

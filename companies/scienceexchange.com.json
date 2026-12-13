@@ -1,7 +1,8 @@
 {
   "name": "Science Exchange",
   "status": "acquired",
-  "description": "Powering scientific outsourcing",
+  "description": "Science Exchange is an online marketplace for scientific services.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "index-ventures",
     "y-combinator",

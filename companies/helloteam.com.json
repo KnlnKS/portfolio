@@ -1,6 +1,7 @@
 {
   "name": "HelloTeam",
   "description": "Organizational development & employee engagement platform",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

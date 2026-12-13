@@ -2,6 +2,7 @@
   "name": "Fermat",
   "status": "active",
   "description": "Creating highly-personalized shopping experiences optimized for conversion without a dev team.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "greylock"

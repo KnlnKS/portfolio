@@ -1,7 +1,8 @@
 {
   "name": "Robinhood",
   "status": "public",
-  "description": "Robinhood is democratizing finance for all by allowing anyone to invest in stocks, ETFs, options and cryptocurrencies commission-free.",
+  "description": "Robinhood offers commission-free investing and tools to help shape your financial future.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

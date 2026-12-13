@@ -1,7 +1,8 @@
 {
   "name": "Kong",
   "status": "active",
-  "description": "Kong Inc., a leading developer of API and AI connectivity technologies, is building the connectivity layer for AI.",
+  "description": "Software and managed services that connect APIs and microservices natively across and within clouds.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "a16z",
     "index-ventures",

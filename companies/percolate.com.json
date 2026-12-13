@@ -1,7 +1,8 @@
 {
   "name": "Percolate",
   "status": "acquired",
-  "description": "Percolate is The System of Record for Marketing. Percolate provides a powerful, intuitive software platform to manage all marketing in one place.",
+  "description": "Percolate is The System of Record for Marketing. Percolate provides a powerful, intuitive software platform to manage all marketing in one place. From campaign planning, content creation and global brand management to multi-channel audience acquisition and analytics, Percolate unites a brand’s employees, partners, systems, ideas and data so they can deliver more inspired communications to customers all over the world.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

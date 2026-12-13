@@ -1,7 +1,8 @@
 {
   "name": "Anglera",
   "status": "acquired",
-  "description": "AI-Powered Product Data Enrichment",
+  "description": "Anglera automatically enriches product data for retailers and distributors. Transform messy data into a structured catalog optimized for discovery.",
+  "describedBy": "anglera.com",
   "investors": [
     "y-combinator"
   ]

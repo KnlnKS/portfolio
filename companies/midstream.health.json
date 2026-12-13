@@ -2,6 +2,7 @@
   "name": "Midstream Health",
   "status": "active",
   "description": "AI-powered, real-time financial action platform for health systems",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

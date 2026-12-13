@@ -1,7 +1,8 @@
 {
   "name": "Singular",
   "status": "active",
-  "description": "Singular is a marketing intelligence platform that unifies marketing analytics, giving marketers actionable insights from previously siloed data.",
+  "description": "Unify your marketing data, measure true ROI, and unlock actionable insights with Singular’s AI-powered attribution and analytics platform",
+  "describedBy": "singular.net",
   "investors": [
     "general-catalyst",
     "norwest"

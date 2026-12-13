@@ -1,7 +1,8 @@
 {
   "name": "poolside",
   "status": "active",
-  "description": "Using AI to help software developers work more efficiently.",
+  "description": "Poolside aims to unlock humanity’s potential by pursuing AGI for software creation.",
+  "describedBy": "redpoint",
   "investors": [
     "bain-capital-ventures",
     "felicis",

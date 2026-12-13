@@ -2,6 +2,7 @@
   "name": "Equipt Health",
   "status": "active",
   "description": "Home medical equipment, prescribed online and delivered.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Kurios",
   "status": "inactive",
   "description": "Cohort-based online courses for professionals in Latin America",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

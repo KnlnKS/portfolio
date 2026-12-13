@@ -1,7 +1,8 @@
 {
   "name": "Avarra",
   "status": "active",
-  "description": "Avarra is an enterprise avatar and AI-simulation company headquartered in San Mateo, CA.",
+  "description": "Avarra is an AI avatar platform that turns your team’s expertise into avatars who train teams, support deals, and help customers.",
+  "describedBy": "avarra.ai",
   "investors": [
     "lightspeed"
   ],

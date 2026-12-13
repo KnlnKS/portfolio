@@ -2,6 +2,7 @@
   "name": "Fazeshift",
   "status": "active",
   "description": "AI agent for Accounts Receivable",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

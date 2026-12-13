@@ -2,6 +2,7 @@
   "name": "AutoPallet Robotics",
   "status": "active",
   "description": "We make robots that move boxes in warehouses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Tiyaro",
   "status": "active",
   "description": "Tiyaro is making AI accessible to any developer building an application.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

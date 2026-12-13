@@ -2,6 +2,7 @@
   "name": "RedBack Networks",
   "status": "public",
   "description": "Broadband networking equipment",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

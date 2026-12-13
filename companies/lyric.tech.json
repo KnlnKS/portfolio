@@ -1,7 +1,8 @@
 {
   "name": "Lyric",
   "status": "active",
-  "description": "Lyric provides data-driven solutions to optimize supply chain operations, utilizing algorithms and advanced analytics to improve inventory management, transportation logistics, and overall efficiency for organizations…",
+  "description": "Lyric is the AI-native decision intelligence platform where enterprises model, plan, and operate supply chains on one system, trusted by global brands.",
+  "describedBy": "lyric.tech",
   "investors": [
     "insight-partners"
   ],

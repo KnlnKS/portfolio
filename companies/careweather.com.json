@@ -2,6 +2,7 @@
   "name": "Care Weather",
   "status": "active",
   "description": "The highest-accuracy global weather data from low-cost flat satellites",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

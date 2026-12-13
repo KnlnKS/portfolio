@@ -2,6 +2,7 @@
   "name": "Invertix",
   "status": "active",
   "description": "AI agents that build and run power plants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

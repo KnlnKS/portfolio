@@ -1,7 +1,8 @@
 {
   "name": "Demandbase",
   "status": "active",
-  "description": "Demandbase specializes in account-based marketing offering AI-enabled ABM platform.",
+  "description": "ABM software for mid-market & enterprise B2B companies.",
+  "describedBy": "norwest",
   "investors": [
     "salesforce-ventures",
     "scale-venture-partners",

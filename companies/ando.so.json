@@ -1,7 +1,8 @@
 {
   "name": "Ando",
   "status": "active",
-  "description": "Business messaging platform for collaboration between people and AI agents",
+  "description": "Ando is a team messaging platform for the new generation. Work moves faster when humans and agents share the channel.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "accel"

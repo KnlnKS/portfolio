@@ -2,6 +2,7 @@
   "name": "Toss",
   "status": "active",
   "description": "Viva Republica, through its mobile app Toss, provides the simplest P2P mobile payments platform in Korea.",
+  "describedBy": "bessemer",
   "investors": [
     "ribbit-capital",
     "bessemer",

@@ -1,7 +1,8 @@
 {
   "name": "Yellowbrick Data",
   "status": "active",
-  "description": "Yellowbrick is an enterprise data warehouse solution that maximizes the data management capabilities of even the largest enterprise clients while slashing costs.",
+  "description": "The innovation leader in modern data warehousing for large-scale enterprises",
+  "describedBy": "ivp",
   "investors": [
     "menlo-ventures",
     "gv",

@@ -2,6 +2,7 @@
   "name": "Mono",
   "status": "active",
   "description": "Embedded finance infrastructure for LatAm enterprises.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

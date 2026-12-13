@@ -2,6 +2,7 @@
   "name": "Cedalio",
   "status": "active",
   "description": "AI agents that automate AP, procurement, and finance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Vocality Health",
   "status": "active",
   "description": "Voice AI for medical language translation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

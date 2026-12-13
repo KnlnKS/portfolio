@@ -2,6 +2,7 @@
   "name": "Onsite Dental",
   "status": "active",
   "description": "Bringing comprehensive dentistry directly to organizations and universities.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

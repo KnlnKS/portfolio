@@ -1,6 +1,8 @@
 {
   "name": "Vndly",
   "status": "acquired",
+  "description": "VNDLY is a next-generation vendor management SaaS platform designed for procurement executives, talent acquisition teams, suppliers and managed service providers (MSPs) to collaborate on the corporation's contingent workforce needs.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures"

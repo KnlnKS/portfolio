@@ -1,7 +1,8 @@
 {
   "name": "Grammarly",
   "status": "active",
-  "description": "Superhuman delivers an AI-powered productivity platform designed to assist with writing, collaboration, email management, and task automation.",
+  "description": "An AI-powered communication assistant that helps users make their writing more impactful",
+  "describedBy": "ivp",
   "investors": [
     "general-catalyst",
     "ivp"

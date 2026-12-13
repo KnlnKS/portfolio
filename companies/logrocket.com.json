@@ -1,7 +1,8 @@
 {
   "name": "LogRocket",
   "status": "active",
-  "description": "LogRocket helps product teams develop better experiences for users by recording videos of user sessions with logs and network data. It identifies UX problems and reveals the root cause of every bug.",
+  "description": "LogRocket helps you understand problems affecting your users, so that you can get back to building great software.",
+  "describedBy": "logrocket.com",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Verdex",
   "status": "active",
   "description": "AI Verification for Insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

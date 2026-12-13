@@ -2,6 +2,7 @@
   "name": "Beyond Aero",
   "status": "active",
   "description": "First electric business aircraft designed for hydrogen propulsion",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

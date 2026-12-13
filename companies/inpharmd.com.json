@@ -2,6 +2,7 @@
   "name": "InpharmD",
   "status": "active",
   "description": "We provide a curated, evidence- based answer to any clinical question.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

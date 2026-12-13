@@ -1,6 +1,7 @@
 {
   "name": "System2",
   "description": "System2 is a fitness coaching infrastructure company for personal trainers and influencers.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "south-park-commons"

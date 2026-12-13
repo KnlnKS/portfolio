@@ -2,6 +2,7 @@
   "name": "Beau",
   "status": "active",
   "description": "Workflows for repetitive customer-facing tasks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Women Who Code",
   "status": "active",
   "description": "WWCode is a non profit that empowering diverse women to excel in tech.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Konfer",
-  "description": "Konfer specializes in AI Governance, Risk, and Compliance (GRC) solutions, focusing on facilitating confident AI adoption within enterprises.",
+  "description": "Konfer specializes in AI Governance, Risk, and Compliance (GRC) solutions, focusing on facilitating confident AI adoption within enterprises. The company's flagship product, Konfer Confidence™, is a real-time assessment tool that evaluates and reports on the compliance of systems against various regulatory frameworks. Built on the NIST Responsible AI Framework, Konfer's offerings enable GRC teams to structure governance processes around 10 pre-defined factors, allowing for a topic-based approach to GRC. This approach helps customize governance processes to meet specific needs. Konfer's AI GRC product is designed to map, measure, and manage AI assets in compliance with standards such as NIST AI RMF and EU AI, ensuring that enterprises can operationalize trust through transparency, fairness, robustness, security, and performance in their AI applications.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

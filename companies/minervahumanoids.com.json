@@ -1,6 +1,8 @@
 {
   "name": "Minerva Humanoids",
   "status": "active",
+  "description": "Saving human lives in the most dangerous jobs on the planet.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

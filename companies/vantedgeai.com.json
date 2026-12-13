@@ -2,6 +2,7 @@
   "name": "VantedgeAI",
   "status": "active",
   "description": "FundOS — AI operations for fund managers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

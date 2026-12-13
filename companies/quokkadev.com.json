@@ -2,6 +2,7 @@
   "name": "Quokka Sports",
   "status": "public",
   "description": "Sports content and data visualization platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

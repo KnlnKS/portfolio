@@ -2,6 +2,7 @@
   "name": "Apurata",
   "status": "active",
   "description": "Point of sale financing for Latin America's middle class.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

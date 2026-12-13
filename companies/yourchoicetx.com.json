@@ -1,7 +1,8 @@
 {
   "name": "YourChoice Therapeutics",
   "status": "active",
-  "description": "YourChoice therapeutics is revolutionizing the contraceptive market…",
+  "description": "YourChoice Therapeutics is developing the first oral hormone-free male contraceptive",
+  "describedBy": "yourchoicetx.com",
   "investors": [
     "y-combinator",
     "8vc"

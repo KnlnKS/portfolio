@@ -2,6 +2,7 @@
   "name": "Scott AI",
   "status": "active",
   "description": "The planning layer for teams that build with coding agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

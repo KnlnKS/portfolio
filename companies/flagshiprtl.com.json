@@ -1,7 +1,8 @@
 {
   "name": "FlagshipRTL",
   "status": "active",
-  "description": "Flagship develops a SaaS data science solution that brings predictive machine-learning intelligence to retail.",
+  "description": "Flagship is AI-powered inventory optimization software built for modern retail. Automate planning, and prevent stock outs at scale.",
+  "describedBy": "flagshiprtl.com",
   "investors": [
     "insight-partners"
   ],

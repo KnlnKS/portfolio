@@ -1,6 +1,7 @@
 {
   "name": "Honeycomb Labs",
-  "description": "Our app empowers families to share the logistics of parenting across dense, trusted communities. We build these communities through tools that increase the social time families spend together in real life.",
+  "description": "Our app empowers families to share the logistics of parenting across dense, trusted communities. We build these communities through tools that increase the social time families spend together in real life. We then provide collaborative parenting software (e.g. carpooling, kid drops, activity and summer camp planning, food sharing) to these networks so that parents can share the load of parenting.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

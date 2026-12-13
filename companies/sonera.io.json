@@ -2,6 +2,7 @@
   "name": "Sonera",
   "status": "active",
   "description": "Sonera is developing high-performance neural sensing technology for human-machine interfaces.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

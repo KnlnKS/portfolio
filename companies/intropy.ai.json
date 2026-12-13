@@ -2,6 +2,7 @@
   "name": "Intropy",
   "status": "active",
   "description": "Intropy AI offers AI tools that automate sales coaching, lead generation, pricing, and ERP tasks for parts businesses.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

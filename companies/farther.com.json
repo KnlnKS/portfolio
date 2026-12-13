@@ -1,7 +1,8 @@
 {
   "name": "Farther",
   "status": "active",
-  "description": "Farther is a rapidly growing RIA that combines expert advisors with cutting-edge technology - delivering a comprehensive, tailored wealth management experience.",
+  "description": "Farther is a comprehensive wealth management platform for ensuring consumers' prosperity now, and far into the future.",
+  "describedBy": "bessemer",
   "investors": [
     "lightspeed",
     "khosla-ventures",

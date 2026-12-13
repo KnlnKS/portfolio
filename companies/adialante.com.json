@@ -1,7 +1,8 @@
 {
   "name": "Adialante",
   "status": "active",
-  "description": "Cancer screening without barriers",
+  "description": "Compact, mobile, diagnostic-grade MRI delivered to your clinic for a flat per-scan fee — starting with pre-biopsy prostate imaging for urology practices.",
+  "describedBy": "adialante.com",
   "investors": [
     "y-combinator"
   ],

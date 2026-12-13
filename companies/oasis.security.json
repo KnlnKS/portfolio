@@ -1,7 +1,8 @@
 {
   "name": "Oasis Security",
   "status": "acquired",
-  "description": "Oasis Security is the first enterprise platform for non-human identity management.",
+  "description": "Lifecycle management and security for non-human identities",
+  "describedBy": "accel",
   "investors": [
     "sequoia",
     "craft-ventures",

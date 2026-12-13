@@ -1,6 +1,7 @@
 {
   "name": "Alhena",
   "description": "Agentic AI for online stores",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

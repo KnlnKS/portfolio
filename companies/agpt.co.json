@@ -1,6 +1,7 @@
 {
   "name": "AutoGPT",
   "description": "AutoGPT is a platform to build and deploy autonomous AI agents that break goals into tasks, integrate tools and workflows, and act continuously.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

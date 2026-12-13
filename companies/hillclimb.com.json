@@ -2,6 +2,7 @@
   "name": "hillclimb",
   "status": "active",
   "description": "Training Data for Recursive Self-Improvement",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

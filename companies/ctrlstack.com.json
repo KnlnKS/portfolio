@@ -1,6 +1,7 @@
 {
   "name": "QueryPal",
   "description": "QueryPal, formerly CtrlStack, transforms your support operations by slashing ticket response times.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

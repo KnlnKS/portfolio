@@ -1,6 +1,7 @@
 {
   "name": "Lightbend",
   "description": "Enabling developers to easily build the most demanding, data-centric, globally distributed apps.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

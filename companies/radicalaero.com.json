@@ -2,6 +2,7 @@
   "name": "Radical",
   "status": "active",
   "description": "Building persistent, high-performance infrastructure in the sky",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

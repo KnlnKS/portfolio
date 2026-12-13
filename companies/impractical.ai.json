@@ -2,6 +2,7 @@
   "name": "Impractical",
   "status": "active",
   "description": "Your autonomous motion designer that turns every feature into a…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

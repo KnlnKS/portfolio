@@ -1,7 +1,8 @@
 {
   "name": "CORE",
   "status": "active",
-  "description": "Your AI butler that understands you really well and proactively acts…",
+  "description": "Your personal AI OS. Open the apps, see what CORE does — memory, toolkit, tasks.",
+  "describedBy": "getcore.me",
   "investors": [
     "y-combinator"
   ],

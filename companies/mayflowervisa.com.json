@@ -2,6 +2,7 @@
   "name": "Mayflower",
   "status": "active",
   "description": "AI plug-in that automates HR immigration screening and compliance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

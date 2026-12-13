@@ -2,6 +2,7 @@
   "name": "JupiterOne",
   "status": "active",
   "description": "Strengthening the foundation of security programs as the first software cloud-native security platform built on a graph data model.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "sapphire-ventures"

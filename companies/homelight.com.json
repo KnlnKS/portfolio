@@ -2,6 +2,7 @@
   "name": "HomeLight",
   "status": "active",
   "description": "HomeLight is a marketplace for connecting home sellers with the best real estate agents.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "gv",

@@ -1,5 +1,7 @@
 {
   "name": "Samaya",
+  "description": "Samaya brings your firm’s knowledge, public disclosures, and licensed data into financial research. Ask questions, follow the evidence, and delegate work to research agents.",
+  "describedBy": "samaya.ai",
   "investors": [
     "nventures"
   ],

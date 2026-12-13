@@ -1,7 +1,8 @@
 {
   "name": "HUMAN",
   "status": "active",
-  "description": "HUMAN is a cybersecurity company that safeguards 1,200+ brands from digital attacks including bots, fraud, and account abuse.",
+  "description": "HUMAN Security safeguards enterprises and internet platforms from sophisticated bot attacks, fraud, and account abuse.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

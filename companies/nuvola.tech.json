@@ -1,7 +1,8 @@
 {
   "name": "Nuvola",
   "status": "active",
-  "description": "Nuvola is transforming battery manufacturing, making EV batteries…",
+  "description": "SafeCoat DDS by Nuvola sprays a porous polymer separator directly onto electrodes for safer, scalable lithium-ion and next-gen battery manufacturing.",
+  "describedBy": "nuvola.tech",
   "investors": [
     "y-combinator"
   ],

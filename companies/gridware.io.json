@@ -1,7 +1,8 @@
 {
   "name": "Gridware",
   "status": "active",
-  "description": "Gridware provides wireless realtime instrumentation for utilities managing the power grid. Its system allows utilities to detect faults, expedite outage repairs and manage the long-term health of their assets.",
+  "description": "Protecting the grid today, preparing the grid for tomorrow",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator"

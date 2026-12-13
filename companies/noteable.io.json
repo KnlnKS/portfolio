@@ -1,6 +1,7 @@
 {
   "name": "Noteable",
   "description": "Collaborative notebook that increases communication between data analytics and data teams",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

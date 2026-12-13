@@ -2,6 +2,7 @@
   "name": "assistant-ui",
   "status": "active",
   "description": "Open Source React.js Library for AI Chat",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

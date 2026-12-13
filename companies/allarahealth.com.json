@@ -1,6 +1,7 @@
 {
   "name": "Allara",
-  "description": "Allara is the first collaborative care platform for women with chronic health conditions creating a new way for women to get the care they need. Get started today www.allarahealth.com",
+  "description": "Allara is a telehealth care program treating those who experience complex and chronic hormonal, metabolic, and gynecological conditions.",
+  "describedBy": "allarahealth.com",
   "investors": [
     "index-ventures",
     "gv"

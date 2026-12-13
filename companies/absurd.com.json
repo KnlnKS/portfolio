@@ -1,7 +1,8 @@
 {
   "name": "Absurd",
   "status": "active",
-  "description": "The production canvas for AI film teams",
+  "description": "An online canvas for filmmakers working with AI. Generate, organize and arrange everything in one place.",
+  "describedBy": "absurd.com",
   "investors": [
     "y-combinator"
   ],

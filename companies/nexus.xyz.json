@@ -1,7 +1,8 @@
 {
   "name": "Nexus",
   "status": "active",
-  "description": "Founded at Stanford University in 2022, Nexus is a scientific effort enabling large-scale verifiable computing, powered by zero-knowledge proofs.",
+  "description": "Nexus is an R&D lab focused on frontier computation.",
+  "describedBy": "nexus.xyz",
   "investors": [
     "lightspeed"
   ],

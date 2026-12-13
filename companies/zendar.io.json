@@ -1,7 +1,8 @@
 {
   "name": "Zendar",
   "status": "active",
-  "description": "Zendar develops AI-powered imaging radar technology for autonomous vehicles and robotics.",
+  "description": "Multi-Mission Enterprise Robots. Zendar installs, operates and maintains the robots and shuttles that run your site’s rounds, deliveries and trips.",
+  "describedBy": "zendar.io",
   "investors": [
     "khosla-ventures",
     "y-combinator"

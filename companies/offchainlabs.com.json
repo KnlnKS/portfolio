@@ -1,7 +1,8 @@
 {
   "name": "Offchain Labs",
   "status": "active",
-  "description": "Building Arbitrum for Secure Ethereum Dapps. Experience economical efficiency of the blockchain without limits.",
+  "description": "Offchain Labs is the leading provider of scaling solutions for Ethereum. Arbitrum One is the next generation Layer 2 for Ethereum dApps.",
+  "describedBy": "redpoint",
   "investors": [
     "lightspeed",
     "redpoint"

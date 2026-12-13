@@ -1,7 +1,8 @@
 {
   "name": "Pave",
   "status": "active",
-  "description": "Pave analyzes Google Analytics + marketing data and sends you reports…",
+  "description": "PaveAI automatically turns analytics data into clear, actionable insights and reports.",
+  "describedBy": "paveai.com",
   "investors": [
     "y-combinator"
   ],

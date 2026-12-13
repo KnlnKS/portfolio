@@ -2,6 +2,7 @@
   "name": "Mercoa",
   "status": "active",
   "description": "AI Agent for Billpay platforms to pay invoices with virtual cards",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Lucira Health",
   "status": "public",
   "description": "Next generation infectious disease test kits",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

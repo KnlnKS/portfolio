@@ -2,6 +2,7 @@
   "name": "Standard Cyborg",
   "status": "inactive",
   "description": "Buid, test and deploy perception applications",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

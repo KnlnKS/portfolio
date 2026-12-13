@@ -2,6 +2,7 @@
   "name": "CleverTap",
   "status": "active",
   "description": "Mobile engagement and analytics platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

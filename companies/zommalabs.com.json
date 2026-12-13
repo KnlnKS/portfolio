@@ -2,6 +2,7 @@
   "name": "Zomma",
   "status": "active",
   "description": "Backtested AI Agents for Financial Services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

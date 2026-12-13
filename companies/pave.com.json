@@ -1,7 +1,8 @@
 {
   "name": "Pave",
   "status": "active",
-  "description": "Pave is the only end-to-end compensation management platform that helps companies benchmark, plan, and communicate compensation.",
+  "description": "Pave is a suite of real-time compensation tools to help companies plan and communicate compensation.",
+  "describedBy": "bessemer",
   "investors": [
     "a16z",
     "index-ventures",

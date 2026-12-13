@@ -1,6 +1,7 @@
 {
   "name": "RexEdge",
   "description": "Power & Cooling Systems for Critical Infrastructure",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

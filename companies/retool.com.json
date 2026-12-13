@@ -1,7 +1,8 @@
 {
   "name": "Retool",
   "status": "active",
-  "description": "Retool is the fastest way to build internal applications. Instead of coding from scratch, Retool equips developers with the building blocks they need to make the basics and code the rest.",
+  "description": "Build, deploy, and manage internal tools with Retool's unified engine. Connect to any database, API, or LLM. Leverage AI throughout your business.",
+  "describedBy": "retool.com",
   "investors": [
     "sequoia",
     "y-combinator",

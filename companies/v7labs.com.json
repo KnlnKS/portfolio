@@ -1,6 +1,7 @@
 {
   "name": "V7",
-  "description": "V7 is a powerful AI training data platform that enables you to annotate images, videos, documents, and medical imaging files.",
+  "description": "V7 automates data labeling and training-data workflows with AI, helping machine-learning teams build models dramatically faster.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

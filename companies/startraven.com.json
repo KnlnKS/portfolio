@@ -2,6 +2,7 @@
   "name": "Raven",
   "status": "active",
   "description": "AI Assistants for Manufacturing Operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

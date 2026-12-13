@@ -2,6 +2,7 @@
   "name": "VetRec",
   "status": "active",
   "description": "AI Scribe for veterinarians. Saving time and improving patient care.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

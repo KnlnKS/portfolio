@@ -2,6 +2,7 @@
   "name": "HyperProbe",
   "status": "active",
   "description": "AI engineer that debugs and fixes production incidents in realtime",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

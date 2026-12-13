@@ -2,6 +2,7 @@
   "name": "Mindee",
   "status": "active",
   "description": "AI Document Understanding API",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

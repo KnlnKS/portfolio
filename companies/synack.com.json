@@ -1,7 +1,8 @@
 {
   "name": "Synack",
   "status": "acquired",
-  "description": "Synack is the leader in human-led and agentic AI-powered Penetration Testing as a Service (PTaaS), transforming offensive security to help organizations proactively reduce risk, stay compliant and defend against…",
+  "description": "Synack combines AI-powered penetration testing with elite human researchers to deliver continuous pentesting at scale on a modern PTaaS platform.",
+  "describedBy": "synack.com",
   "investors": [
     "gv",
     "kleiner-perkins"

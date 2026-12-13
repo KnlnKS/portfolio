@@ -2,6 +2,7 @@
   "name": "ClickPe",
   "status": "active",
   "description": "Finance on a Click",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

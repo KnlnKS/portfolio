@@ -2,6 +2,7 @@
   "name": "Archera",
   "status": "active",
   "description": "Archera is a cloud resource automation platform that enables organizations to operate dynamically in the cloud.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

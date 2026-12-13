@@ -2,6 +2,7 @@
   "name": "Pickle",
   "status": "active",
   "description": "The personal AI agent network for Asia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

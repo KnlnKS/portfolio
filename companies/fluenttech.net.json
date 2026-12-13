@@ -1,7 +1,8 @@
 {
   "name": "Fluent Trade Technologies",
   "status": "active",
-  "description": "Established in 2009, Fluent Trade Technologies is the world's fastest financial technology provider, offering a comprehensive, turn-key solution for automated trading systems and brokers.",
+  "description": "Fluent Trade Technologies is a trading technology platform for FX capital markets and adjacent asset classes.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

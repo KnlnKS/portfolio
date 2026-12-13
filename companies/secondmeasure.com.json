@@ -2,6 +2,7 @@
   "name": "Second Measure",
   "status": "acquired",
   "description": "Second Measure analyzes billions of credit card transactions to answer real-time questions about consumer behavior.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator",

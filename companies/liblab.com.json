@@ -1,6 +1,7 @@
 {
   "name": "Liblab",
-  "description": "LibLab provides SDK-as-a-service for companies who want to have SDKs for their APIs. It generates and maintains client libraries like SDKs in multiple languages using best practices.",
+  "description": "Established in 2022 by Sagiv Ofek, LibLab is a remote-first developer-tools company that automates the development, production, and maintenance of SDKs. LibLab has an open-source engine that generates SDKs from any API in any language. In addition, the company provides a suite of products that automate, and support the production and maintenance of SDKs - security monitoring, developer portals, analytics, and more. The company is in a private beta.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

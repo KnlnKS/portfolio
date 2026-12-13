@@ -2,6 +2,7 @@
   "name": "Coulomb AI",
   "status": "active",
   "description": "Battery Observability Platform for Electric Vehicles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

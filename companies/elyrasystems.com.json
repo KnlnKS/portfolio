@@ -2,6 +2,7 @@
   "name": "Elyra",
   "status": "active",
   "description": "AI Reservation System for Restaurants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

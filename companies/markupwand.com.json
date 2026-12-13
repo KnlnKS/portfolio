@@ -2,6 +2,7 @@
   "name": "Markupwand",
   "status": "inactive",
   "description": "Convert Design files to working websites automagically",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

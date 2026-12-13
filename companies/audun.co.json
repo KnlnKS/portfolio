@@ -1,7 +1,8 @@
 {
   "name": "Audun",
   "status": "active",
-  "description": "AI-native debt collection company",
+  "description": "Audun automates the follow-up of unpaid invoices, from the first reminder to a payment plan. See how it works for your business.",
+  "describedBy": "audun.co",
   "investors": [
     "y-combinator"
   ],

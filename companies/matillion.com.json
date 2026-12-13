@@ -1,7 +1,8 @@
 {
   "name": "Matillion",
   "status": "active",
-  "description": "Matillion makes the world’s data useful with an easy-to-use, cloud-native data integration platform.",
+  "description": "Matillion is a data transformation solution for cloud data warehouses, which provides an instant-on experience to get you up and running in just a few clicks.",
+  "describedBy": "battery-ventures",
   "investors": [
     "lightspeed",
     "battery-ventures",

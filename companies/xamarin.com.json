@@ -1,5 +1,7 @@
 {
   "name": "Xamarin",
+  "description": "Xamarin is the new standard for enterprise mobile development. No other platform enables businesses to reach 2.6 billion iOS, Android, Mac, and Windows devices with fully native apps from a single, shared code base. Xamarin is used by more than 100 Fortune 500 companies to accelerate the creation of mission-critical consumer and enterprise apps. Xamarin’s global customer base in 150 countries includes Dow Jones, Bosch, McKesson, Halliburton, Blue Cross Blue Shield, Cognizant, GitHub, Rdio, and WebMD. Xamarin is a Visionary in Gartner’s 2013 Magic Quadrant report for Mobile Application Development Platforms.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

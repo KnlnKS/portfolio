@@ -1,7 +1,8 @@
 {
   "name": "GoCardless",
   "status": "acquired",
-  "description": "GoCardless is on a mission to take the pain out of getting paid for businesses with recurring revenue.Our recurring payments platform integrates with the applications businesses use every day, giving businesses more…",
+  "description": "Recurring payment collection platform for businesses",
+  "describedBy": "accel",
   "investors": [
     "salesforce-ventures",
     "y-combinator",

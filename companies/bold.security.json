@@ -2,6 +2,7 @@
   "name": "Bold Security",
   "status": "active",
   "description": "Bold Security is a next-gen, AI-first Data Loss Prevention (DLP) solution that uses an AI-powered agent to provide full endpoint visibility and protection.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

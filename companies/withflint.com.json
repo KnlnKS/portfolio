@@ -1,7 +1,8 @@
 {
   "name": "Flint",
   "status": "active",
-  "description": "Securing Nurses for Your Future",
+  "description": "Find healthcare jobs with green card sponsorship. Flint is a recruiting company that helps you land a sponsored job and gain permanent stability in the US.",
+  "describedBy": "withflint.com",
   "investors": [
     "y-combinator"
   ],

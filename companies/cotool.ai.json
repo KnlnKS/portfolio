@@ -2,6 +2,7 @@
   "name": "Cotool",
   "status": "active",
   "description": "Security operations optimized for agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

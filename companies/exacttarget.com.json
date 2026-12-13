@@ -1,6 +1,8 @@
 {
   "name": "Exact Target",
   "status": "acquired",
+  "description": "ExactTarget is a global provider of email marketing and cross-channel interactive marketing software-as-a-service solutions that empower organizations of all sizes to communicate with their customers through email, mobile, social media and websites.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures"

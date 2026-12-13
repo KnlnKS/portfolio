@@ -2,6 +2,7 @@
   "name": "TargetSpot",
   "status": "acquired",
   "description": "Targetspot is an internet audio advertising network.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

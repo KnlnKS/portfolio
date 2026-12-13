@@ -2,6 +2,7 @@
   "name": "Chime",
   "status": "public",
   "description": "Chime helps members avoid bank fees, save money automatically, and lead healthier financial lives.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "coatue",

@@ -1,7 +1,8 @@
 {
   "name": "Mixpanel",
   "status": "active",
-  "description": "Mixpanel is helping the world learn from its data by offering event analytics everyone can use. Mixpanel helps companies measure what matters, make decisions fast, and build better products through data.",
+  "description": "Mixpanel is event analytics for builders that need answers.",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

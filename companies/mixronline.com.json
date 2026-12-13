@@ -2,6 +2,7 @@
   "name": "Mixr",
   "status": "inactive",
   "description": "Team building through online game tournaments.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

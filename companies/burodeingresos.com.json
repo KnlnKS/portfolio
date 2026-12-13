@@ -2,6 +2,7 @@
   "name": "Buró de Ingresos",
   "status": "active",
   "description": "The Work Number for LatAm",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

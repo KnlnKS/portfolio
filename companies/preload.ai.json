@@ -2,6 +2,7 @@
   "name": "Preload",
   "status": "active",
   "description": "The physical intelligence layer for surgery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

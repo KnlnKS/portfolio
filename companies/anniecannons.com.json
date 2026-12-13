@@ -1,7 +1,8 @@
 {
   "name": "AnnieCannons",
   "status": "active",
-  "description": "Connecting Survivors to Careers in Tech",
+  "description": "AnnieCannons trains, prepares, and connects individuals who have experienced human trafficking to sustainable careers in tech",
+  "describedBy": "anniecannons.com",
   "investors": [
     "y-combinator"
   ],

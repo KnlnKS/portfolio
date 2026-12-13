@@ -2,6 +2,7 @@
   "name": "Weilos",
   "status": "acquired",
   "description": "Weight loss coaching.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

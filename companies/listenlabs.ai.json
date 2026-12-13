@@ -1,7 +1,8 @@
 {
   "name": "Listen Labs",
   "status": "acquired",
-  "description": "Listen Labs is an autonomous researcher that talks to thousands of customers to find out what they want and why.",
+  "description": "Customer research conducted, analyzed, and summarized by AI.",
+  "describedBy": "listenlabs.ai",
   "investors": [
     "sequoia",
     "ribbit-capital",

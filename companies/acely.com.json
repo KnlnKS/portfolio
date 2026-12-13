@@ -2,6 +2,7 @@
   "name": "Acely",
   "status": "active",
   "description": "Every student's AI coach for college readiness",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

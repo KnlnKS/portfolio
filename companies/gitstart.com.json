@@ -1,7 +1,8 @@
 {
   "name": "GitStart",
   "status": "active",
-  "description": "Pull Requests as a Service",
+  "description": "GitStart is a ticket to PR platform enabling elastic engineering capacity for companies that want to accelerate their software development",
+  "describedBy": "gitstart.com",
   "investors": [
     "y-combinator"
   ],

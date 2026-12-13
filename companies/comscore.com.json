@@ -2,6 +2,7 @@
   "name": "Comscore",
   "status": "public",
   "description": "Media Measurement",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

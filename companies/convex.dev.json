@@ -1,7 +1,8 @@
 {
   "name": "Convex",
   "status": "active",
-  "description": "Convex is a serverless infrastructure company that has built the global state management platform for web developers. Convex makes it dead-simple to store your app's shared state and sync it everywhere.",
+  "description": "All gas, no breakages. Convex is the reactive backend platform that keeps up with you and your agents.",
+  "describedBy": "convex.dev",
   "investors": [
     "a16z"
   ],

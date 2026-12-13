@@ -1,6 +1,8 @@
 {
   "name": "Caris Life Sciences",
   "status": "active",
+  "description": "Caris fulfills the promise of precision oncology through advanced laboratory testing, including tumor profiling and blood-based cancer diagnostics.",
+  "describedBy": "carislifesciences.com",
   "investors": [
     "coatue"
   ],

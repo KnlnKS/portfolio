@@ -2,6 +2,7 @@
   "name": "StrideQ",
   "status": "active",
   "description": "Automated phone ordering system for restaurants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

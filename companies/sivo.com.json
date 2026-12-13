@@ -2,6 +2,7 @@
   "name": "Sivo",
   "status": "active",
   "description": "Debt as a service for companies to lend money to their users at scale.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

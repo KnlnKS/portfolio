@@ -2,6 +2,7 @@
   "name": "Pomerado",
   "status": "active",
   "description": "Turn any website into a deterministic API for your agents, in minutes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

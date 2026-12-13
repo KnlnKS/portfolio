@@ -2,6 +2,7 @@
   "name": "HOAi",
   "status": "acquired",
   "description": "AI agent for community management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

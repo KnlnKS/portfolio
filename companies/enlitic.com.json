@@ -2,6 +2,7 @@
   "name": "Enlitic",
   "status": "active",
   "description": "Enlitic builds AI deep learning products to streamline radiologists' workflows and improve healthcare diagnosis.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

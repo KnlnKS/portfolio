@@ -2,6 +2,7 @@
   "name": "Hesper AI",
   "status": "active",
   "description": "AI agents for Insurance Claims Investigation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

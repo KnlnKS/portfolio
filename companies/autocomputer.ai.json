@@ -2,6 +2,7 @@
   "name": "AutoComputer",
   "status": "acquired",
   "description": "Forward Deployed Research",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

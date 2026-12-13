@@ -1,5 +1,7 @@
 {
   "name": "eVestment Alliance",
+  "description": "eVestment is a global provider of institutional investment data intelligence and analytic solutions. eVestment delivers extensive data through robust, user-friendly products, with an unparalleled commitment to client service. eVestment was named the “Most Influential Database” by FundFire, ranked first in the top 10 list of \"Must Be In\" databases by Money Management Letter and iisearches, and selected for the Inc. 5000 list for the fifth consecutive year. eVestment was founded in 2000 and is headquartered in Atlanta with offices in New York, London, Sydney and Hong Kong and regional sales offices in Boston, Seattle, Raleigh, Chicago and Toronto.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

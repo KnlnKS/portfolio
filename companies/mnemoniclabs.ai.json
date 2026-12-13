@@ -2,6 +2,7 @@
   "name": "Mnemonic Labs",
   "status": "active",
   "description": "Neolab building an AI-Native Jane Street",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "DUST Identity",
-  "description": "DUST — the Diamond Unclonable Security Tag — is a leading technology that utilizes nanodiamonds to create an unclonable identity layer on any object.",
+  "description": "DUST — the Diamond Unclonable Security Tag — is a leading technology that utilizes nanodiamonds to create an unclonable identity layer on any object. An optical scanner and cloud-based infrastructure provide an interface to the object identity and provenance. DUST ensures that trusted data and verifiable products are used and traced across their full lifecycle.",
+  "describedBy": "8vc",
   "investors": [
     "8vc",
     "kleiner-perkins"

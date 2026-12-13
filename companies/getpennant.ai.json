@@ -2,6 +2,7 @@
   "name": "Pennant",
   "status": "active",
   "description": "The World Model for Corporate Governance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

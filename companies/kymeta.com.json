@@ -1,6 +1,7 @@
 {
   "name": "Kymeta",
   "description": "Kymeta is commercializing a metamaterials-based satellite antenna. Kymeta simplifies the connection between mobile users and high-capacity communications satellites.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

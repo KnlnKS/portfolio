@@ -1,6 +1,7 @@
 {
   "name": "Safara",
-  "description": "Safara is a hotel booking app that provides you with trusted recommendations, saves you money, and reduces your climate footprint.",
+  "description": "Log in to Safara. Book hotels, earn up to 10x back, and enjoy curated luxury stays.",
+  "describedBy": "safara.com",
   "investors": [
     "sequoia"
   ],

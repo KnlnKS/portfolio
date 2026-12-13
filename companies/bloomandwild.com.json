@@ -1,7 +1,8 @@
 {
   "name": "Bloom & Wild",
   "status": "active",
-  "description": "Bloom & Wild, a letterbox flower delivery company, takes an online approach to the traditional business of ordering and delivering flowers.",
+  "description": "Bloom & Wild uses technology, AI, supply chain and product innovation to make sending and receiving flowers the joy it should be for both the sender and the recipient.",
+  "describedBy": "index-ventures",
   "investors": [
     "general-catalyst",
     "index-ventures"

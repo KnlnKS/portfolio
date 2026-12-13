@@ -2,6 +2,7 @@
   "name": "Opsera",
   "status": "active",
   "description": "Continuous orchestration of DevOps tools, pipelines, and insights",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

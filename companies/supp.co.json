@@ -2,6 +2,7 @@
   "name": "Supp",
   "status": "active",
   "description": "Supplement tracking and optimization platform.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

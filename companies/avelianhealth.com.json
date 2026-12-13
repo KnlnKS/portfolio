@@ -2,6 +2,7 @@
   "name": "Avelian Health",
   "status": "active",
   "description": "We audit medical claims for self-insured employers and health plans.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

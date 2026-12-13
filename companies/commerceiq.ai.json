@@ -1,7 +1,8 @@
 {
   "name": "CommerceIQ",
   "status": "active",
-  "description": "CommerceIQ specializes in Ecommerce Channel Optimization (ECO), leveraging machine learning, analytics, and automation to enhance e-commerce operations across supply chain, marketing, and sales.",
+  "description": "From Amazon to Walmart, optimize your media & content to drive incremental sales with AllyAI, the Retail OS from CommerceIQ",
+  "describedBy": "commerceiq.ai",
   "investors": [
     "insight-partners"
   ],

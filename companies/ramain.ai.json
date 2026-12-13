@@ -1,7 +1,8 @@
 {
   "name": "RamAIn",
   "status": "active",
-  "description": "Ramain automates desktop tasks by using AI agents to interact with applications, read screens, and execute workflows across software.",
+  "description": "Automate any UI task with natural language.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator"

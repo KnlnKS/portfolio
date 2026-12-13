@@ -2,6 +2,7 @@
   "name": "Lendflow",
   "status": "active",
   "description": "Embedded lending infrastructure for software companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

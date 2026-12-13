@@ -2,6 +2,7 @@
   "name": "Hatcheri Foods",
   "status": "active",
   "description": "Incubator-accelerator that partners with food-focused companies.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

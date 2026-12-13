@@ -2,6 +2,7 @@
   "name": "Poseidon",
   "status": "active",
   "description": "Poseidon is a full-stack decentralized data layer built for AI training workflows.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

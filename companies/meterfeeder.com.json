@@ -2,6 +2,7 @@
   "name": "Meter Feeder",
   "status": "active",
   "description": "Helping fleets find and pay parking tickets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

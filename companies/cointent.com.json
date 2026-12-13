@@ -2,6 +2,7 @@
   "name": "CoinTent",
   "status": "inactive",
   "description": "Recover revenue lost to ad blockers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

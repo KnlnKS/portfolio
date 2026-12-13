@@ -1,6 +1,7 @@
 {
   "name": "Adyton",
-  "description": "Experience the brilliance of getting the basics right with AOK. The Adyton Operations Kit is secure mobile software for mission-critical work.",
+  "description": "Digitizing communications, personnel, and materiel management, giving command ground-truth data from garrison to battlespace",
+  "describedBy": "adyton.io",
   "investors": [
     "khosla-ventures"
   ],

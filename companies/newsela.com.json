@@ -1,7 +1,8 @@
 {
   "name": "Newsela",
   "status": "active",
-  "description": "Newsela is a fast-growing education technology startup with a single ambitious goal: Meaningful classroom learning for every student.",
+  "description": "Content Aligned To National & State Standard, Flexible To Support Relevant Curriculum. Find the Perfect Piece Of Content For Lessons. Go beyond the book.",
+  "describedBy": "newsela.com",
   "investors": [
     "kleiner-perkins"
   ],

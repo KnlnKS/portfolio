@@ -2,6 +2,7 @@
   "name": "Auxmoney",
   "status": "active",
   "description": "Auxmoney is Germany's largest platform for consumer peer-to-peer lending.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "index-ventures",
     "union-square-ventures"

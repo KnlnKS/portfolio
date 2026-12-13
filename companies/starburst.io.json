@@ -1,7 +1,8 @@
 {
   "name": "Starburst",
   "status": "active",
-  "description": "Starburst offers a full-featured data lake analytics platform, built on open source Trino.",
+  "description": "Starburst is the Analytics Engine for All Your Data. The fastest, most efficient query engine for your data warehouse, data lake, or data mesh.",
+  "describedBy": "index-ventures",
   "investors": [
     "a16z",
     "index-ventures",

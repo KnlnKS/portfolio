@@ -2,6 +2,7 @@
   "name": "MaverickX",
   "status": "active",
   "description": "Engineering the future of chemistry for natural resource extraction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

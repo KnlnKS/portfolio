@@ -1,6 +1,8 @@
 {
   "name": "Reveal",
   "status": "active",
+  "description": "Reavel is a platform for Partnership, Marketing, and Sales teams to generate revenue through their ecosystem",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

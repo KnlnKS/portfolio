@@ -1,5 +1,7 @@
 {
   "name": "Primary Data",
+  "description": "Primary Data is developing dynamic global-data-mobility solutions that improve enterprise efficiency and agility by aligning applications, servers, and storage systems through data virtualization.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

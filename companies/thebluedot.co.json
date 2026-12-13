@@ -2,6 +2,7 @@
   "name": "Bluedot",
   "status": "active",
   "description": "Bluedot is a single payment platform for EV drivers and fleets.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

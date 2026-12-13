@@ -1,5 +1,7 @@
 {
   "name": "The Bot Company",
+  "description": "The Robot Relations Department of The Bot Company",
+  "describedBy": "bot.co",
   "investors": [
     "bond"
   ],

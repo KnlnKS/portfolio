@@ -2,6 +2,7 @@
   "name": "BeeBettor",
   "status": "active",
   "description": "Robinhood for sports prediction markets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

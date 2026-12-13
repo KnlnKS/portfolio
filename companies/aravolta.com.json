@@ -2,6 +2,7 @@
   "name": "Aravolta",
   "status": "active",
   "description": "Software to monitor, control, and optimize data centers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

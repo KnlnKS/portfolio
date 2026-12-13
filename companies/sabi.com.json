@@ -1,6 +1,7 @@
 {
   "name": "Sabi",
-  "description": "Non-invasive brain computer interface",
+  "description": "The first neural interface that transforms your thoughts into text. No typing. No voice. Just Think.",
+  "describedBy": "sabi.com",
   "investors": [
     "khosla-ventures"
   ],

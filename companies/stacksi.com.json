@@ -2,6 +2,7 @@
   "name": "Stacksi",
   "status": "acquired",
   "description": "Automated Answers to Security Questionnaires",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

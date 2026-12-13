@@ -2,6 +2,7 @@
   "name": "Sage AI",
   "status": "active",
   "description": "Your self-generating, self-maintaining code knowledge base.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

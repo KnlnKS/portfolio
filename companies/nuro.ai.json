@@ -1,7 +1,8 @@
 {
   "name": "Nuro",
   "status": "active",
-  "description": "Nuro is a self-driving technology company on a mission to improve everyday life with autonomy.",
+  "description": "A universal autonomy platform for all roads and all rides.",
+  "describedBy": "greylock",
   "investors": [
     "bain-capital-ventures",
     "greylock"

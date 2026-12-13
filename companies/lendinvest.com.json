@@ -1,6 +1,7 @@
 {
   "name": "LendInvest",
-  "description": "LendInvest operates an online marketplace for property lending and investing.",
+  "description": "LendInvest operates an online marketplace for property lending and investing. Its online marketplace platform lets everyday investors access various types of asset classes and underwrites and pre-funds various investments. LendInvest also offers short-term property finance, such as bridge loans, development loans, and buy-to-let loans. Christian Faes and Ian Thomas founded it in 2008, with its headquarters in London in the United Kingdom.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

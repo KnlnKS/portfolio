@@ -2,6 +2,7 @@
   "name": "Abacus",
   "status": "acquired",
   "description": "Making expense reports obsolete",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

@@ -1,7 +1,8 @@
 {
   "name": "Rapid",
   "status": "active",
-  "description": "Developers in enterprises and startups building software connect to multiple APIs and systems.",
+  "description": "Developers in enterprises and startups building software connect to multiple APIs and systems. Each of these APIs has a different set of standard and a different update process - making the connection to those APIs difficult. RapidAPI is a unified hub that lets developers easily connect and leverage those APIs. Used by over 10,000 companies including eBay, SAP and more, RapidAPI helps developers connect software together.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "SOMATIC",
   "status": "active",
   "description": "Bathroom cleaning robots for office buildings.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

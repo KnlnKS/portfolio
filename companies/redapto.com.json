@@ -1,7 +1,8 @@
 {
   "name": "Redapto",
   "status": "active",
-  "description": "Intelligence that moves the world",
+  "description": "Redapto is the agentic AI platform for critical operations across manufacturing, logistics, energy, aerospace, and defense.",
+  "describedBy": "redapto.com",
   "investors": [
     "y-combinator"
   ],

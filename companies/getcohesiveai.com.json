@@ -2,6 +2,7 @@
   "name": "Cohesive",
   "status": "active",
   "description": "The agentic CRM for blue-collar services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Pixate",
   "status": "acquired",
   "description": "Pixate is a new platform for mobile interaction design. With it, you can create sophisticated interactive native prototypes without code.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

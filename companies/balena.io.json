@@ -1,6 +1,7 @@
 {
   "name": "balena",
-  "description": "Balena is a complete set of tools for building, deploying, and managing fleets of connected Linux devices.",
+  "description": "Deploy, update and manage fleets of Linux edge and IoT devices at scale. Balena gives you OTA updates, remote access and container-based deployment.",
+  "describedBy": "balena.io",
   "investors": [
     "threshold-ventures"
   ],

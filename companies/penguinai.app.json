@@ -2,6 +2,7 @@
   "name": "Penguin AI",
   "status": "inactive",
   "description": "AI Sales Rep for Website Intent Signals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

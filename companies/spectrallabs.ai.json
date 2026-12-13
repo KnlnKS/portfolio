@@ -1,6 +1,7 @@
 {
   "name": "Spectral Labs",
-  "description": "Developer of a generative artificial intelligence technology designed to improve productivity for 3D professionals.",
+  "description": "Automate engineering workflows with editable CAD, or build on Quartz geometry execution infrastructure for your products and model-training systems.",
+  "describedBy": "spectrallabs.ai",
   "investors": [
     "khosla-ventures"
   ],

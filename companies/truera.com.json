@@ -1,7 +1,8 @@
 {
   "name": "TruEra",
   "status": "acquired",
-  "description": "TruEra provides AI quality management software solutions that address performance, explainability, and fairness across the full ML model lifecycle, from development to live use.",
+  "description": "Analyze machine learning. Improve model quality. Build trust.",
+  "describedBy": "greylock",
   "investors": [
     "menlo-ventures",
     "greylock"

@@ -2,6 +2,7 @@
   "name": "Party",
   "status": "active",
   "description": "Secure multiplayer workspace for teams building with agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

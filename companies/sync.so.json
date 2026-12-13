@@ -2,6 +2,7 @@
   "name": "sync.",
   "status": "active",
   "description": "AI lipsync tool for video content creators",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

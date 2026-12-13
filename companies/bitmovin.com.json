@@ -2,6 +2,7 @@
   "name": "Bitmovin",
   "status": "active",
   "description": "Powers OTT online video providers with video developer tools.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "atomico"

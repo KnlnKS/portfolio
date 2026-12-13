@@ -1,6 +1,7 @@
 {
   "name": "Lambda Surgical",
   "description": "Physical intelligence for surgery",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

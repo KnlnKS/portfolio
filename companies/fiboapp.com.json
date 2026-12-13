@@ -2,6 +2,7 @@
   "name": "Fibo",
   "status": "inactive",
   "description": "SaaS calendar and messaging for SMBs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

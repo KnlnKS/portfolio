@@ -1,7 +1,8 @@
 {
   "name": "Transfez",
   "status": "active",
-  "description": "Brex for small businesses in Indonesia",
+  "description": "Jack helps businesses manage payments, disbursements, and international transfers with ease.",
+  "describedBy": "itsjack.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Sequence",
   "status": "acquired",
-  "description": "Sequence is an integrated billing and pricing solution for B2B scaleups who want to automate their billing, launch usage-based pricing and accelerate finance teams with a source of truth on customer, billing and revenue…",
+  "description": "Sequence is an integrated billing and pricing solution for B2B scaleups who want to automate their billing, launch usage-based pricing and accelerate finance teams with a source of truth on customer, billing and revenue data. By plugging into your CRM and accounting suite, Sequence streamlines the quote to cash process.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "salesforce-ventures"

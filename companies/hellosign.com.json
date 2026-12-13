@@ -2,6 +2,7 @@
   "name": "HelloSign",
   "status": "acquired",
   "description": "eSignature software for small and mid-market businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

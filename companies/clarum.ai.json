@@ -2,6 +2,7 @@
   "name": "Clarum",
   "status": "active",
   "description": "AI agents for private market diligence, monitoring, and reporting",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Multiverse",
   "status": "active",
-  "description": "Multiverse is building an outstanding alternative to university, college and corporate training through professional apprenticeships.",
+  "description": "Multiverse provides professional apprenticeship programs in tech and business skills.",
+  "describedBy": "general-catalyst",
   "investors": [
     "lightspeed",
     "general-catalyst",

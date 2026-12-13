@@ -2,6 +2,7 @@
   "name": "Miru",
   "status": "active",
   "description": "Config Management for Robotics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

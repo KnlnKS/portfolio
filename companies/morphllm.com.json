@@ -2,6 +2,7 @@
   "name": "Morph",
   "status": "active",
   "description": "Fast Models Optimized for Coding Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Credgenics",
   "status": "active",
   "description": "Debt recovery and legal automation",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

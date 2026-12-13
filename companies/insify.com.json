@@ -1,7 +1,8 @@
 {
   "name": "Insify",
   "status": "active",
-  "description": "Small business insurance",
+  "description": "Online business insurance for freelancers and small businesses. Choose your country to see Insify's insurance there.",
+  "describedBy": "insify.com",
   "investors": [
     "accel"
   ],

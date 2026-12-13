@@ -2,6 +2,7 @@
   "name": "Grocalo",
   "status": "active",
   "description": "AI brain for creators that runs their social content",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

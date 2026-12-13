@@ -2,6 +2,7 @@
   "name": "Pearson Labs",
   "status": "active",
   "description": "AI agents to automate corporate transactions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

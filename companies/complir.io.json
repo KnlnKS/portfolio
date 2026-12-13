@@ -1,7 +1,8 @@
 {
   "name": "Complir",
   "status": "active",
-  "description": "Vanta for physical products",
+  "description": "The AI infrastructure for product compliance.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator"

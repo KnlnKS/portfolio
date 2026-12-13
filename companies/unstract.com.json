@@ -1,7 +1,8 @@
 {
   "name": "Unstract",
   "status": "acquired",
-  "description": "Unstract is a no-code LLM platform that lets you automate even the most complex workflows involving unstructured data, saving you time, money, and human headaches.",
+  "description": "Unstract is a no-code LLM platform that lets you automate even the most complex workflows involving unstructured data, saving you time, money, and human headaches. Boost efficiency, eliminate errors, and unlock new possibilities with the power of AI. Unleash Unstract, and free your team to focus on what matters.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

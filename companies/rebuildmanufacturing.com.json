@@ -1,7 +1,8 @@
 {
   "name": "Re:Build",
   "status": "active",
-  "description": "Re:Build is an industrial manufacturing company that integrates advanced technologies with traditional manufacturing processes.",
+  "description": "Re:Build is a family of industrial businesses combining cutting-edge technology, operational excellence, and strategic M&A to build America's next-generation industrial company and revitalize the U.S. manufacturing base.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

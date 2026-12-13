@@ -1,7 +1,8 @@
 {
   "name": "Fleetzero",
   "status": "active",
-  "description": "Making all ships robots.",
+  "description": "Fleetzero builds autonomy-ready cargo and support ships in American factories, moving freight for up to half the cost. See the fleet and reserve a vessel.",
+  "describedBy": "fleetzero.com",
   "investors": [
     "y-combinator",
     "obvious-ventures"

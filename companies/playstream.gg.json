@@ -2,6 +2,7 @@
   "name": "Playstream",
   "status": "active",
   "description": "Playstream is a streaming tool that focuses on viewer engagement and provides a solution for all content creators.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "Casco",
   "status": "active",
   "description": "Autonomous security testing for web apps, APIs, cloud, and AI systems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

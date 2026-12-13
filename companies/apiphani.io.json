@@ -1,7 +1,8 @@
 {
   "name": "Apiphani",
   "status": "active",
-  "description": "Apiphani provides API management and integration solutions that help organizations design, manage, and monitor APIs.",
+  "description": "Apiphani, a technology-enabled professional and managed services provider, is reimagining the way organizations manage their mission-critical workloads. Apiphani helps unlock the hidden and under-utilized capabilities of customers' existing software investments, reduces technical debt, and deploys and supports high-performance, highly resilient application estates that serve as the foundation for digital transformation and innovation. One of the fastest-growing privately held companies in the U.S., apiphani is at the vanguard of the movement to hyper-automate IT operations. Apiphani's luumen product suite, enabled by their AI-based Deep Automation™ technology, automates many of the common tasks associated with managing a complex IT environment, freeing people to focus on more value-additive work. To learn more, visit apiphani.io.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

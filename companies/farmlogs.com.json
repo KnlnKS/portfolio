@@ -2,6 +2,7 @@
   "name": "FarmLogs",
   "status": "acquired",
   "description": "Software that helps farmers operate more profitable businesses.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

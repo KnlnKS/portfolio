@@ -2,6 +2,7 @@
   "name": "ACLU",
   "status": "active",
   "description": "Defender of rights and liberties",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Returnly",
   "status": "acquired",
   "description": "Returns and exchanges platform for online retailers.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ]

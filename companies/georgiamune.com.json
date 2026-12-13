@@ -1,7 +1,8 @@
 {
   "name": "Georgiamune",
   "status": "active",
-  "description": "Georgiamune is an immunotherapy company focused on oncology breakthroughs.",
+  "description": "Regulating signaling pathways to restore immune homeostasis to fight cancer and autoimmune diseases.",
+  "describedBy": "georgiamune.com",
   "investors": [
     "general-catalyst"
   ],

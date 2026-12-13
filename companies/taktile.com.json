@@ -1,7 +1,8 @@
 {
   "name": "Taktile",
   "status": "active",
-  "description": "Taktile is the Agentic Decision Platform for banking and insurance.",
+  "description": "Machine learning for the financial services industry.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "y-combinator"

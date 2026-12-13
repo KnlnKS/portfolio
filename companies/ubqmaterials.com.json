@@ -1,7 +1,8 @@
 {
   "name": "UBQ Materials",
   "status": "active",
-  "description": "UBQ Materials transforms mixed household waste into a composite material that replaces oil-based plastics. This innovative process diverts waste from landfills and reduces greenhouse gas emissions.",
+  "description": "The material scientists and engineers at UBQ have invented a revolutionary way of converting waste products, specifically the fraction of the waste stream that is sent to landfills into UBQTM, a patented, reusable, versatile and moldable material.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

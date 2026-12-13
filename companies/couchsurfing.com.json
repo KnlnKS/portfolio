@@ -1,7 +1,8 @@
 {
   "name": "Couchsurfing",
   "status": "active",
-  "description": "Couchsurfing began in 2004 as a small passion project by founders Casey Fenton, Daniel Hoffer, Sebastian Le Tuan, and Leonardo Bassani da Silveira.",
+  "description": "Connect with locals worldwide. Find places to stay, meet new people, find local events, and experience travel through real connections.",
+  "describedBy": "couchsurfing.com",
   "investors": [
     "general-catalyst"
   ],

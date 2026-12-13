@@ -1,7 +1,8 @@
 {
   "name": "Gilgamesh Pharmaceuticals",
   "status": "active",
-  "description": "Gilgamesh Pharmaceuticals, a Clinical stage biotechnology company…",
+  "description": "A clinical-stage neuroscience biotech developing innovative new chemical entities that transform the treatment paradigm of psychiatric disease.",
+  "describedBy": "gilgameshpharmaceutical.com",
   "investors": [
     "y-combinator"
   ],

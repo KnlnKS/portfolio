@@ -2,6 +2,7 @@
   "name": "Erinys",
   "status": "active",
   "description": "We help lawyers start and scale AI-native law firms.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

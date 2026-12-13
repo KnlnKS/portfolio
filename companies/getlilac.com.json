@@ -2,6 +2,7 @@
   "name": "Lilac",
   "status": "active",
   "description": "Lilac helps neoclouds operate quality GPUs at scale.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

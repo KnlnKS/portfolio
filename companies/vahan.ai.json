@@ -1,7 +1,8 @@
 {
   "name": "Vahan.ai",
   "status": "active",
-  "description": "Vahan's AI-driven virtual assistant helps field sales teams and frontliners do better work at scale. A web-based dashboard allows employers to track usage data that can be used for business intelligence.",
+  "description": "AI recruiter for India's massive blue-collar workforce",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

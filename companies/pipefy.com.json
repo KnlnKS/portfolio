@@ -1,7 +1,8 @@
 {
   "name": "Pipefy",
   "status": "active",
-  "description": "Pipefy is the no-code workflow management software that increases team productivity, centralizes data, and standardizes processes for teams like Finance, HR, Customer Service, and more so those requesting services,…",
+  "description": "Automate workflows with Pipefy's AI Agents. Cut manual work, boost efficiency, and keep every process on track. Start today.",
+  "describedBy": "pipefy.com",
   "investors": [
     "insight-partners"
   ],

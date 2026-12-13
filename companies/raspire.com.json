@@ -2,6 +2,7 @@
   "name": "RASPIRE",
   "status": "active",
   "description": "Autonomous Runtime Security",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

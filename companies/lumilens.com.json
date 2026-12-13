@@ -1,6 +1,7 @@
 {
   "name": "Lumilens",
   "description": "Providing next-gen photonic interconnects for massively scaling AI compute infrastructure.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "redpoint"

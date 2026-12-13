@@ -2,6 +2,7 @@
   "name": "Datree",
   "status": "inactive",
   "description": "Datree prevents Kubernetes misconfigurations from reaching production",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

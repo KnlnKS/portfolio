@@ -2,6 +2,7 @@
   "name": "AOA Dx",
   "status": "active",
   "description": "Blood Test for Early Detection of Ovarian Cancer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

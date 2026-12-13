@@ -1,7 +1,8 @@
 {
   "name": "Matterport",
   "status": "acquired",
-  "description": "Matterport, the world's most powerful all-in-one 3D data platform, lets you turn a space into an accurate and immersive digital twin. The company listed publicly [NASDAQ: MTTR] in 2021.",
+  "description": "3D cameras and virtual tour software platform",
+  "describedBy": "felicis",
   "investors": [
     "lux-capital",
     "y-combinator",

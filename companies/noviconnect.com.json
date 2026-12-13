@@ -1,7 +1,8 @@
 {
   "name": "Novi",
   "status": "active",
-  "description": "Turning product data into authority, visibility, and conversion in AI retail.",
+  "description": "A procurement solution for the 21st century",
+  "describedBy": "felicis",
   "investors": [
     "greylock",
     "felicis"

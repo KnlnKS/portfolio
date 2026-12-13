@@ -2,6 +2,7 @@
   "name": "Vesence",
   "status": "active",
   "description": "The Agent-Native Computer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

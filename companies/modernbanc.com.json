@@ -2,6 +2,7 @@
   "name": "Modernbanc",
   "status": "active",
   "description": "Accounting software that works for you",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

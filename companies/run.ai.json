@@ -1,5 +1,7 @@
 {
   "name": "run.ai",
+  "description": "Run:AI helps companies execute on their AI initiatives quickly, while keeping budgets under control, by virtualizing and orchestrating AI compute resources in order to pool, share and allocate resources efficiently. Consolidating computational workloads yields greater server utilization, lowering TCO and speeding delivery of AI initiatives. Data science teams have automatic access to as many resources as they need and can utilize compute resources across sites – whether on premises or in the cloud. The Run:AI platform is built on top of Kubernetes, enabling simple integration with existing IT and data science workflows.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

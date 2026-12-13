@@ -1,7 +1,8 @@
 {
   "name": "Shef",
   "status": "active",
-  "description": "Shef is a homemade food marketplace that helps local cooks to make a meaningful income from home by selling authentic, homemade dishes to their neighbors.",
+  "description": "Marketplace that lets people buy homemade meals from local home cooks.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "y-combinator",

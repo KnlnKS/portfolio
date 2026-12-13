@@ -1,7 +1,8 @@
 {
   "name": "Argument Computer Corporation",
   "status": "active",
-  "description": "Accelerate verifiable computing",
+  "description": "Argument builds ix: zero-knowledge proof-carrying code for Lean 4.",
+  "describedBy": "argument.xyz",
   "investors": [
     "y-combinator"
   ],

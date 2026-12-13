@@ -2,6 +2,7 @@
   "name": "Zego",
   "status": "active",
   "description": "Zego is a motor insurance provider serving consumers and the self-employed, with a mission to make good drivers better drivers.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

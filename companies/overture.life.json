@@ -1,6 +1,7 @@
 {
   "name": "Overture Life",
   "description": "An embryology lab in a box making IVF more accesible",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "gv",

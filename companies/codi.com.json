@@ -1,7 +1,8 @@
 {
   "name": "Codi",
   "status": "active",
-  "description": "The commercial real estate industry is stuck in the past. Companies are shifting towards workplace flexibility, and long-term leases with an antiquated search process don’t fit their needs.",
+  "description": "The commercial real estate industry is stuck in the past. Companies are shifting towards workplace flexibility, and long-term leases with an antiquated search process don’t fit their needs. Codi is solving this problem with private offices built for the way people work today. With easy move-ins, turnkey spaces, and no long-term leases, every company can find a space where their team can thrive.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "coatue"

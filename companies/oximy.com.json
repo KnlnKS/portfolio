@@ -2,6 +2,7 @@
   "name": "Oximy",
   "status": "active",
   "description": "Take command of the AI your company already runs on.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

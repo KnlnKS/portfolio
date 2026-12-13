@@ -1,6 +1,7 @@
 {
   "name": "Synex",
-  "description": "Synex Medical develops non-invasive blood testing technology. This portable device will allow users to monitor metabolite concentrations without having to penetrate skin.",
+  "description": "Synex Medical develops non-invasive monitoring that uses magnetic resonance to measure metabolites like glucose without needles, enabling real-time, preventive metabolic health tracking.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ],

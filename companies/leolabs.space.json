@@ -1,7 +1,8 @@
 {
   "name": "Leo Labs",
   "status": "active",
-  "description": "LeoLabs is an aerospace company that supplies and provides low Earth orbit mapping and space situational awareness services.",
+  "description": "LeoLabs delivers the Orbital Intelligence operators need to detect, track, characterize, and respond to threats in space.",
+  "describedBy": "leolabs.space",
   "investors": [
     "insight-partners"
   ],

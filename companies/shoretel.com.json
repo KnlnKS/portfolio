@@ -2,6 +2,7 @@
   "name": "ShoreTel",
   "status": "public",
   "description": "IP telephony solutions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

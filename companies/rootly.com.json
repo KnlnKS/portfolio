@@ -1,7 +1,8 @@
 {
   "name": "Rootly",
   "status": "active",
-  "description": "AI-native on-call and incident response carefully crafted to help…",
+  "description": "The all-in-one AI incident management platform for fast-moving engineering teams to detect, manage, resolve, and learn from incidents faster.",
+  "describedBy": "rootly.com",
   "investors": [
     "y-combinator"
   ],

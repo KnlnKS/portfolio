@@ -1,6 +1,7 @@
 {
   "name": "Bravado",
   "description": "Bravado is the community platform exclusively for sales professionals offering online tools and events that help members amplify their voices, build their personal brands, connect with other sales professionals.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

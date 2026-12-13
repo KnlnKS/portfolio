@@ -1,6 +1,8 @@
 {
   "name": "M1",
   "status": "active",
+  "description": "Welcome to M1, where long-term wealth-builders invest, save, and borrow with built-in fiduciary advice from M1 Advisor.",
+  "describedBy": "m1.com",
   "investors": [
     "coatue"
   ],

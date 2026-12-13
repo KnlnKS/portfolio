@@ -2,6 +2,7 @@
   "name": "Templarbit",
   "status": "acquired",
   "description": "Protecting applications from malicious activity",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

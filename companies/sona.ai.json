@@ -1,7 +1,8 @@
 {
   "name": "Sona",
   "status": "active",
-  "description": "Workforce management platform",
+  "description": "Sona helps large organisations improve efficiency and performance by raising the quality of workforce decisions across every location.",
+  "describedBy": "sona.ai",
   "investors": [
     "felicis"
   ],

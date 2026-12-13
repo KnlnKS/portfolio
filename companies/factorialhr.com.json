@@ -1,7 +1,8 @@
 {
   "name": "Factorial",
   "status": "active",
-  "description": "Factorial provides business management and human resources software that helps organizations manage employee data, time tracking, payroll processes, recruitment, performance management, expenses, and workforce…",
+  "description": "Factorial offers HR software solutions for small and medium-sized businesses.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "atomico"

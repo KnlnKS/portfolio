@@ -1,7 +1,8 @@
 {
   "name": "RedBrick AI",
   "status": "active",
-  "description": "Rapid medical data annotation",
+  "description": "RedBrick AI is the foundation for radiology AI teams to build and scale their ground truth.",
+  "describedBy": "redbrickai.com",
   "investors": [
     "y-combinator"
   ],

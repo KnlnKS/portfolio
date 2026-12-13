@@ -2,6 +2,7 @@
   "name": "100ms",
   "status": "active",
   "description": "AI agents to automate administrative workflows for healthcare",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

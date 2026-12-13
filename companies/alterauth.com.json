@@ -2,6 +2,7 @@
   "name": "Alter",
   "status": "active",
   "description": "Privileged Access Management for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

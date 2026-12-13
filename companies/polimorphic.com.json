@@ -1,7 +1,8 @@
 {
   "name": "Polimorphic",
   "status": "active",
-  "description": "Polimorphic is an AI-powered government technology platform that helps local and federal governments automate citizen services.",
+  "description": "AI platform for local government: voice agents, chatbots, workflows & CRM. Faster service, fewer calls, 24/7 multilingual support for cities & counties.",
+  "describedBy": "polimorphic.com",
   "investors": [
     "general-catalyst"
   ],

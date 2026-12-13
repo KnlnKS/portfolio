@@ -1,7 +1,8 @@
 {
   "name": "Root",
   "status": "active",
-  "description": "Root provides AI-driven vulnerability remediation for open-source software, containers, and dependencies.",
+  "description": "Aikido creates CVE-free container images at an unprecedented pace, enabling you to fix vulnerabilities for all projects without risking any breakage.",
+  "describedBy": "root.io",
   "investors": [
     "insight-partners"
   ],

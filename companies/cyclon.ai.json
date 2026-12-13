@@ -1,7 +1,8 @@
 {
   "name": "Cyclon",
   "status": "active",
-  "description": "a phone where AI is the interface",
+  "description": "Cyclon is an AI phone with an OS that adapts to you. Build your own apps, connect your tools, and ask your phone to get things done. Backed by Y Combinator.",
+  "describedBy": "cyclon.ai",
   "investors": [
     "y-combinator"
   ],

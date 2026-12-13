@@ -2,6 +2,7 @@
   "name": "Avail",
   "status": "active",
   "description": "Avail digitizes physical presence in medical procedures through innovative technology.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "8vc",

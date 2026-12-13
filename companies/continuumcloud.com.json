@@ -1,7 +1,8 @@
 {
   "name": "ContinuumCloud",
   "status": "active",
-  "description": "ContinuumCloud represents a cloud-based software solution that is designed to meet the needs of the health and human services industry.",
+  "description": "ContinuumCloud offers a spectrum of cloud-based EHR, HCM, and Patient Engagement solutions intentionally designed for behavioral health organizations.",
+  "describedBy": "continuumcloud.com",
   "investors": [
     "battery-ventures"
   ],

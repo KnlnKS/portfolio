@@ -2,6 +2,7 @@
   "name": "Tivara",
   "status": "inactive",
   "description": "The AI workforce for medical groups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

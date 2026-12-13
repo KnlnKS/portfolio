@@ -1,7 +1,8 @@
 {
   "name": "Devicie",
   "status": "active",
-  "description": "Devicie develops end-user device management solutions that enable IT teams to deploy, control, and maintain their entire device fleet securely at scale.",
+  "description": "Devicie enables IT teams to deploy, control and maintain their entire device fleet securely, permanently and at scale.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

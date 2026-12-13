@@ -1,6 +1,7 @@
 {
   "name": "Epana Bio",
   "description": "Precision therapies for autoimmune disease",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

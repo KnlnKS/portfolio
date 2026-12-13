@@ -2,6 +2,7 @@
   "name": "OddsView",
   "status": "inactive",
   "description": "The Bloomberg Terminal of Sports Betting",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

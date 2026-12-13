@@ -2,6 +2,7 @@
   "name": "Formula Insight",
   "status": "active",
   "description": "Help Institutional Investors manage, track & query their Excel models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

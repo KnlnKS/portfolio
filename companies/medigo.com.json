@@ -2,6 +2,7 @@
   "name": "Medigo",
   "status": "active",
   "description": "Third-party administration services for international healthcare",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

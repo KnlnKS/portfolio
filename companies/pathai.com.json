@@ -1,7 +1,8 @@
 {
   "name": "PathAI",
   "status": "active",
-  "description": "PathAI develops artificial intelligence software and digital pathology systems used in diagnostic workflows, clinical research, and drug development.",
+  "description": "PathAI's mission is to improve patient outcomes with AI-powered pathology. Their platform promises substantial improvements to the accuracy of diagnosis and the efficacy of treatment of diseases like cancer, leveraging modern approaches in machine learning.",
+  "describedBy": "8vc",
   "investors": [
     "general-catalyst",
     "8vc"

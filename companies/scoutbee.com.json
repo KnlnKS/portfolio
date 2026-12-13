@@ -1,6 +1,7 @@
 {
   "name": "scoutbee",
-  "description": "Scoutbee’s mission is to help the right purchasers and the right suppliers connect, anywhere in the world. Scoutbee delivers procurement teams a smarter supplier discovery suite.",
+  "description": "Connecting Suppliers with Procurement Teams",
+  "describedBy": "scoutbee.com",
   "investors": [
     "atomico"
   ],

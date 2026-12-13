@@ -1,7 +1,8 @@
 {
   "name": "Cadence",
   "status": "active",
-  "description": "Cadence is a healthcare technology company that provides remote patient care and chronic disease management services for health systems and providers.",
+  "description": "Cadence is a healthcare technology company that provides remote patient care and chronic disease management services for health systems and providers. It operates a clinical AI-driven platform that monitors patients at home and supports ongoing treatment for conditions such as Hypertension, Diabetes, and Heart Failure through connected devices, data tracking, and clinician-led care workflows. The company’s model centers on continuous monitoring of patient vitals like blood pressure, weight, symptoms, and medication adherence, with data flowing into a clinical intelligence system that flags risks and supports early intervention.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "coatue",

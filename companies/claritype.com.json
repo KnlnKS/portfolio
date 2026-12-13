@@ -1,6 +1,7 @@
 {
   "name": "Claritype",
   "description": "Claritype specializes in offering an AI-enabled semantic layer for data lakes, enhancing the underlying data infrastructure.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

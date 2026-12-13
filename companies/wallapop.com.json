@@ -2,6 +2,7 @@
   "name": "Wallapop",
   "status": "active",
   "description": "Local mobile marketplace for secondhand goods",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

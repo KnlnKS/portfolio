@@ -1,6 +1,7 @@
 {
   "name": "Assemble Labs",
   "description": "AssembleAI runs your hardware lab.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "AdRoll",
   "status": "active",
   "description": "Marking platform for e-commerce businesses",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

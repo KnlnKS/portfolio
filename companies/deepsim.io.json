@@ -1,7 +1,8 @@
 {
   "name": "Deepsim",
   "status": "active",
-  "description": "DeepSim develops electronic design automation technology to accelerate chip design and verification.",
+  "description": "An AI physics simulator for AI chip design",
+  "describedBy": "y-combinator",
   "investors": [
     "lux-capital",
     "y-combinator"

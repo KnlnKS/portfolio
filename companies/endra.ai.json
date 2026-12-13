@@ -2,6 +2,7 @@
   "name": "Endra",
   "status": "active",
   "description": "Endra is building an AI-native automation platform for mechanical, electrical, and plumbing (MEP) engineering.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Veho Tech",
   "status": "active",
-  "description": "Veho provides technology-enabled parcel delivery and logistics services for eCommerce brands.",
+  "description": "Power your e-commerce growth with trusted last-mile delivery. Veho offers reliable parcel shipping and a better customer experience at scale.",
+  "describedBy": "shipveho.com",
   "investors": [
     "general-catalyst"
   ],

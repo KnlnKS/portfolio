@@ -1,7 +1,8 @@
 {
   "name": "beautiful.ai",
   "status": "active",
-  "description": "The Beautiful.ai team has spent decades working on presentations—writing them, designing them, and building software to make them.",
+  "description": "The AI presentation platform built for enterprise teams. Beautiful.ai keeps every deck on-brand and ready to share across the whole company.",
+  "describedBy": "beautiful.ai",
   "investors": [
     "general-catalyst",
     "first-round"

@@ -1,7 +1,8 @@
 {
   "name": "Bridgit",
   "status": "active",
-  "description": "Bridgit’s mission is simple – to help the construction industry maximize profits by taking a people-first approach.",
+  "description": "Bridgit is a leading provider of construction resource management software, helping construction teams optimize workforce planning and project delivery.",
+  "describedBy": "gobridgit.com",
   "investors": [
     "salesforce-ventures"
   ],

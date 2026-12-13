@@ -2,6 +2,7 @@
   "name": "Pinnacle",
   "status": "active",
   "description": "API & SDK for RCS (the next-generation of texting)",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

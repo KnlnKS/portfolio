@@ -2,6 +2,7 @@
   "name": "FRVR",
   "status": "active",
   "description": "Ecosystem that connects players to games",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

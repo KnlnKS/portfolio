@@ -1,6 +1,7 @@
 {
   "name": "Cadel AI",
-  "description": "The autonomous accounting stack",
+  "description": "An agent-native finance operation across accounting, tax, treasury and audit. Useful outcomes delivered quickly, with each project building your finance brain.",
+  "describedBy": "cadel.ai",
   "investors": [
     "south-park-commons"
   ],

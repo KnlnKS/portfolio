@@ -1,7 +1,8 @@
 {
   "name": "Numerade",
   "status": "active",
-  "description": "Numerade is singularly focused on creating exceptional video and interactive content experiences for education, making the knowledge and skills of world-class educators widely accessible and affordable to student…",
+  "description": "Numerade is singularly focused on creating exceptional video and interactive content experiences for education, making the knowledge and skills of world-class educators widely accessible and affordable to student audiences of all backgrounds. Numerade's mission is to close the educational opportunity gap by unlocking and democratizing access to extraordinary educators and the content they have to offer.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

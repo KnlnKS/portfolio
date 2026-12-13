@@ -2,6 +2,7 @@
   "name": "o11",
   "status": "active",
   "description": "OpenRouter wallet for paid goods and services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

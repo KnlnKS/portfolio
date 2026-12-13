@@ -1,6 +1,7 @@
 {
   "name": "Convogo",
   "description": "Leadership insight, automatically",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

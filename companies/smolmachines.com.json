@@ -2,6 +2,7 @@
   "name": "smol machines",
   "status": "active",
   "description": "Ship software faster with portable, self contained virtual machines.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

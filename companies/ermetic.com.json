@@ -2,6 +2,7 @@
   "name": "Ermetic",
   "status": "acquired",
   "description": "Exposure management platform to understand and reduce cyber risk",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "norwest"

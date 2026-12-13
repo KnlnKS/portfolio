@@ -2,6 +2,7 @@
   "name": "Lapse",
   "status": "active",
   "description": "A photo-sharing app for friends, not followers.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

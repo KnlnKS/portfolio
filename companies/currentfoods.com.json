@@ -2,6 +2,7 @@
   "name": "Current Foods",
   "status": "acquired",
   "description": "Impossible foods of seafood.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "iLabService",
   "status": "active",
   "description": "AIoT monitoring, workflow, and evidence systems for regulated labs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

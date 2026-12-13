@@ -2,6 +2,7 @@
   "name": "Talyn Air",
   "status": "acquired",
   "description": "Long range, battery electric vertical take-off and landing aircraft.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

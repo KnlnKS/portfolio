@@ -1,7 +1,8 @@
 {
   "name": "Performance Lab",
   "status": "active",
-  "description": "Pear Labs (formerly known as Performance Lab) is a pioneer of adaptive health and fitness coaching technology for athletes and users of all levels. It created the ARDA Coaching Engine.",
+  "description": "AI software for manufacturing operations",
+  "describedBy": "accel",
   "investors": [
     "khosla-ventures",
     "accel",

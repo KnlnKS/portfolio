@@ -1,7 +1,8 @@
 {
   "name": "Justworks",
   "status": "active",
-  "description": "Building a one-stop shop for HR tools, payroll and compliance to remove the busyness from growing a business.",
+  "description": "Justworks is an online platform that handles the payroll and payments procedure, benefits facilities, and compliance issues of its users.",
+  "describedBy": "redpoint",
   "investors": [
     "index-ventures",
     "bain-capital-ventures",

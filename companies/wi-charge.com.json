@@ -1,7 +1,8 @@
 {
   "name": "Wi-Charge",
   "status": "active",
-  "description": "Wi-Charge is the leading company in long-range wireless power to consumer and commercial devices, designed to enable automatic charging of smart mobile devices, digital displays, and a wide range of other electronics.",
+  "description": "Wi-Charge delivers long-range wireless power using safe infrared light. Powering smart locks, displays, and IoT devices from 30+ feet. CES Innovation Award winner.",
+  "describedBy": "wi-charge.com",
   "investors": [
     "lightspeed"
   ],

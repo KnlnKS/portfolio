@@ -1,7 +1,8 @@
 {
   "name": "Lookout",
   "status": "active",
-  "description": "Lookout, Inc. is the endpoint to cloud security company purpose-built for the intersection of enterprise and personal data.",
+  "description": "As smart-phones go global and tablets overtake PCs, Lookout harnesses the power of millions of users across 400 networks in 170 countries to be at the cutting edge of cross-platform, cloud-connected device security for the post-desktop era.",
+  "describedBy": "index-ventures",
   "investors": [
     "a16z",
     "khosla-ventures",

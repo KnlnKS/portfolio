@@ -1,7 +1,8 @@
 {
   "name": "Nobl9",
   "status": "active",
-  "description": "Nobl9, the software reliability platform startup, is in the noble pursuit of reliable software.",
+  "description": "Nobl9 Reliability Center is powerful service level management software. Manage SLAs, define and monitor SLOs, track latency, and manage service levels.",
+  "describedBy": "nobl9.com",
   "investors": [
     "battery-ventures"
   ],

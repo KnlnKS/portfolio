@@ -2,6 +2,7 @@
   "name": "Yondu",
   "status": "active",
   "description": "General Purpose Robotics for Logistics Automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

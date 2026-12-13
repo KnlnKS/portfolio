@@ -2,6 +2,7 @@
   "name": "Query Vary",
   "status": "active",
   "description": "No-Code LLM Application / Workflow Builder",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

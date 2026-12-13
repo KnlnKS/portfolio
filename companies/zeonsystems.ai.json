@@ -2,6 +2,7 @@
   "name": "Zeon Systems",
   "status": "active",
   "description": "AI-powered robotics for scientific lab automation.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

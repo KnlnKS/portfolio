@@ -1,5 +1,7 @@
 {
   "name": "Verily Health",
+  "description": "Learn how Verily's AI-native data platform unifies complex health data with robust governance, accelerating research and care to deliver real-world impact for precision health.",
+  "describedBy": "verily.com",
   "investors": [
     "nventures"
   ],

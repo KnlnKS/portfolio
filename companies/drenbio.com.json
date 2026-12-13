@@ -1,7 +1,8 @@
 {
   "name": "Dren Bio",
   "status": "active",
-  "description": "Dren Bio is a privately held, biopharmaceutical company focused on developing therapeutic antibodies for the treatment of cancer, autoimmune and other serious diseases.",
+  "description": "Redefining treatment possibilities for patients with cancer and other serious diseases",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "8vc"

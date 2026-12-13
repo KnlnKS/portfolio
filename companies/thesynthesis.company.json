@@ -2,6 +2,7 @@
   "name": "The Synthesis Company",
   "status": "active",
   "description": "100x faster scientific evidence synthesis",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

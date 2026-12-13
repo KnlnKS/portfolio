@@ -1,6 +1,7 @@
 {
   "name": "Peregrine",
-  "description": "Peregrine creates software that helps organizations integrate and analyze large and complex data stores to create intelligence and inform enterprise decision making.",
+  "description": "Data integration platform that unifies records for public safety and government agencies.",
+  "describedBy": "craft-ventures",
   "investors": [
     "sequoia",
     "menlo-ventures",

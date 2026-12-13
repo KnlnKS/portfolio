@@ -2,6 +2,7 @@
   "name": "Healthplix",
   "status": "active",
   "description": "Healthplix is India's largest EMR — it's the only software used by specialists and doctors when they're seeing patients.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

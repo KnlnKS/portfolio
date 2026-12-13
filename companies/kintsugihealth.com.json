@@ -1,6 +1,7 @@
 {
   "name": "Kintsugi",
-  "description": "Kintsugi is developing novel voice biomarker software to detect signs of depression and anxiety from short clips of free form speech.",
+  "description": "Kintsugi is developing smarter mental healthcare infrastructure using voice biomarkers to streamline access to care. Awarded multiple distinctions for novel AI technology through the National Science Foundation, Kintsugi detects signs of clinical depression and anxiety from short clips of free-form speech, closing mental health care gaps across risk-bearing health systems, saving time and lives.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

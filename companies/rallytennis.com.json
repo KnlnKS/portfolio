@@ -2,6 +2,7 @@
   "name": "Rally Tennis",
   "status": "inactive",
   "description": "Join tennis league and play competitively with people nearby",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

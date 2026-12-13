@@ -2,6 +2,7 @@
   "name": "Keiki",
   "status": "active",
   "description": "Put your products on iMessage",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

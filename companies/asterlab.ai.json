@@ -2,6 +2,7 @@
   "name": "Aster",
   "status": "active",
   "description": "Automating open-ended research.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

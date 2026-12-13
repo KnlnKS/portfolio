@@ -2,6 +2,7 @@
   "name": "KACE",
   "status": "acquired",
   "description": "Systems management appliances.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

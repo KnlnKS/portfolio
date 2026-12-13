@@ -1,7 +1,8 @@
 {
   "name": "Spiff",
   "status": "acquired",
-  "description": "Spiff is a new class of software that creates trust across the organization by delivering real-time automation of complex commission processes.",
+  "description": "Spiff automates and optimizes commissions plans (goodbye Excel spreadsheets) and motivates commissioned reps. Our goal is to solve the headache of running commissions for the finance team, reduce friction between finance and sales, and increase sales performance.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

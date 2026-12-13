@@ -1,7 +1,8 @@
 {
   "name": "Zolvo",
   "status": "active",
-  "description": "AI for Commercial Lending",
+  "description": "Reduce delinquency without increasing your costs.",
+  "describedBy": "zolvo.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Rally",
   "status": "active",
   "description": "Financial OS for Modern Fleets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

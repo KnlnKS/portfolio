@@ -2,6 +2,7 @@
   "name": "Focal",
   "status": "acquired",
   "description": "AI video creation tool for TV shows and movies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

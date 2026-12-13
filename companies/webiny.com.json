@@ -2,6 +2,7 @@
   "name": "Webiny",
   "status": "active",
   "description": "Open-source framework for building serverless applications",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

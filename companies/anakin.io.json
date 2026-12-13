@@ -2,6 +2,7 @@
   "name": "Anakin",
   "status": "active",
   "description": "One API to get clean data from any website for your AI agents at scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

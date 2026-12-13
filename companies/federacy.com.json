@@ -2,6 +2,7 @@
   "name": "Federacy",
   "status": "inactive",
   "description": "Penetration testing and bug bounty platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

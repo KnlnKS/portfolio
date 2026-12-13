@@ -2,6 +2,7 @@
   "name": "Unsiloed AI",
   "status": "active",
   "description": "API for parsing multimodal unstructured data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "felicis"

@@ -1,7 +1,8 @@
 {
   "name": "MEQ Solutions",
   "status": "active",
-  "description": "mEq Solutions is a leading IT consulting organization for various IT solutions. We provide solutions for Oracle Apps, CRM, BI, and custom development on Java / Microsoft Technologies.",
+  "description": "MEQ Solutions provides objective evaluation of red meat quality and yield. The company focuses on measuring how meat performs across the supply chain, from live animal to carcase to consumer.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

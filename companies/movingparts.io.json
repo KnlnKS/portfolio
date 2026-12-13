@@ -1,7 +1,8 @@
 {
   "name": "Moving Parts",
   "status": "inactive",
-  "description": "Delightful components for iOS.",
+  "description": "Native interface components for building mobile experiences that perform.",
+  "describedBy": "movingparts.io",
   "investors": [
     "y-combinator"
   ]

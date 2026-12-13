@@ -1,6 +1,8 @@
 {
   "name": "Insitu",
   "status": "acquired",
+  "description": "Insitu has been a pioneer and leading provider in the small tactical unmanned aircraft vehicles (UAV) industry since 1994.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

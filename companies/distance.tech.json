@@ -1,6 +1,7 @@
 {
   "name": "Distance",
   "description": "At Distance Technologies, we have created the world’s first glasses-free mixed reality solution. This fundamentally changes how people see and interact with the world around them.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

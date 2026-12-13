@@ -2,6 +2,7 @@
   "name": "Hundred",
   "status": "active",
   "description": "Replacing human visual inspection for precision hardware parts",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

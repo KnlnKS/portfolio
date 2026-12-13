@@ -2,6 +2,7 @@
   "name": "Cashew Labs",
   "status": "active",
   "description": "Recursive self improving harnesses and models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Rivet",
   "status": "active",
   "description": "Explore dozens of design directions with your agent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

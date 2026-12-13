@@ -1,7 +1,8 @@
 {
   "name": "Applied Compute",
   "status": "active",
-  "description": "Applied Compute builds Specific Intelligence for enterprises, unlocking the knowledge inside a company to train custom models and deploy an in-house agent workforce.",
+  "description": "Custom enterprise AI agents trained on your data",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "lux-capital",
     "kleiner-perkins"

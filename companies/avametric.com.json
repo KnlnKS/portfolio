@@ -2,6 +2,7 @@
   "name": "Avametric",
   "status": "acquired",
   "description": "Simulate clothes on your body.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Fluxx",
   "status": "acquired",
   "description": "Fluxx is a cloud platform that provides innovative grants management software solutions for funders and doers.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "felicis"

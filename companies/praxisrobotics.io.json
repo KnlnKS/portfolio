@@ -2,6 +2,7 @@
   "name": "Praxis Robotics",
   "status": "active",
   "description": "Turns real businesses into robotics data vendors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

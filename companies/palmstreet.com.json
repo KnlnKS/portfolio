@@ -1,7 +1,8 @@
 {
   "name": "Palmstreet",
   "status": "active",
-  "description": "Palmstreet is the #1 live shopping app for rare plants, handmade crafts, & unique goods.",
+  "description": "Live-shopping app selling rare plants, ceramics, and other collectibles.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "craft-ventures"

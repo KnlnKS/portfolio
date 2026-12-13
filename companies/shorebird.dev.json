@@ -1,7 +1,8 @@
 {
   "name": "Shorebird",
   "status": "active",
-  "description": "Full-stack, managed Flutter company",
+  "description": "Shorebird delivers over-the-air code push updates for Flutter, enabling instant Dart code fixes and rollbacks without store resubmissions.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

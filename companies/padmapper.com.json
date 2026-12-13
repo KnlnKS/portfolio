@@ -2,6 +2,7 @@
   "name": "PadMapper",
   "status": "acquired",
   "description": "Map-based apartment search.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

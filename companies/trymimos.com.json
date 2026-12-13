@@ -2,6 +2,7 @@
   "name": "Mimos",
   "status": "active",
   "description": "The growth OS for plaintiff-side law firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Rows",
   "status": "active",
   "description": "Spreadsheet tool designed for team collaboration",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

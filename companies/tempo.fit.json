@@ -1,7 +1,8 @@
 {
   "name": "Tempo",
   "status": "active",
-  "description": "Tempo designs and develops a home fitness platform with personal guidance to help users in their training sessions. It features live elite trainers who can help users when they make mistakes.",
+  "description": "Live home fitness training powered by computer vision.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "general-catalyst",

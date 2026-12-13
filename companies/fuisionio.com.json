@@ -1,7 +1,8 @@
 {
   "name": "Fusion-IO",
   "status": "public",
-  "description": "Fusion-io is the pioneer of a new storage memory platform that significantly improves the processing capabilities within a datacenter by relocating active data from centralizedstorage to the server where it is processed.",
+  "description": "Fusion-io is the pioneer of a new storage memory platform that significantly improves the processing capabilities within a datacenter by relocating active data from centralizedstorage to the server where it is processed. Fusion’s integrated solutions significantly increase datacenter efficiency and offer enterprise grade performance, reliability, availability and manageability.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

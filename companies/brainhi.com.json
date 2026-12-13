@@ -2,6 +2,7 @@
   "name": "BrainHi",
   "status": "active",
   "description": "Automated receptionist that answers missed calls for local businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

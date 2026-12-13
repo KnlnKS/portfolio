@@ -1,6 +1,7 @@
 {
   "name": "Castlight Health",
   "description": "Simplifying the complexities of healthcare",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

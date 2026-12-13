@@ -1,6 +1,7 @@
 {
   "name": "Covenant",
-  "description": "Covenant is a global defense company headquartered in Washington, D.C., building long-range precision strike weapons for the United States and its allies.",
+  "description": "Covenant is a global defense company headquartered in Washington, D.C., building long-range precision strike weapons for the United States and its allies. Its flagship weapon system, Anthem, combines heavy payload and long range at a fraction of the cost of comparable legacy systems, with production volumes designed to meet the demands of prolonged conflict. Designed as an end-to-end weapon system that is simple to store, transport, and field, Anthem is produced in the United States, Germany, and Israel.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

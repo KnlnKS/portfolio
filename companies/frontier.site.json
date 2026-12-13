@@ -2,6 +2,7 @@
   "name": "Frontier Computing",
   "status": "active",
   "description": "Frontier grows scalable biological brains as an ML training substrate",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

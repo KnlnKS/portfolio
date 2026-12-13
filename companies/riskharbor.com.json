@@ -1,6 +1,7 @@
 {
   "name": "Risk Harbor",
   "description": "Risk Management marketplace for decentralized finance",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

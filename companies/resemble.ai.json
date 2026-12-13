@@ -1,6 +1,7 @@
 {
   "name": "Resemble AI",
-  "description": "Resemble AI creates custom voices using proprietary deep-learning models that can produce realistic speech synthesis. It allows users to transform their voice into the target voice with real-time speech-to-speech.",
+  "description": "Resemble AI creates custom voices using proprietary deep-learning models that can produce realistic speech synthesis. It allows users to transform their voice into the target voice with real-time speech-to-speech. Granular control over every inflection and intonation.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

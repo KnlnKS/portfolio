@@ -2,6 +2,7 @@
   "name": "Asimov",
   "status": "active",
   "description": "An integrated suite of cells, genes, and software to power advanced genetic design and biomanufacturing",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

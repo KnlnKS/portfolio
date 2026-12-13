@@ -1,6 +1,7 @@
 {
   "name": "Veem",
-  "description": "Trusted by more than 1M businesses in over 100 countries, Veem is the market leader in automating accounts payables and receivables for businesses.",
+  "description": "Trusted by more than 1M businesses in over 100 countries, Veem is the market leader in automating accounts payables and receivables for businesses. Started with the intention of making business payments as simple as sending an email, Veem has revolutionized the way businesses pay and get paid around the world by empowering business owners, accountants, and finance professionals to take control of their payment processes. Veem levels the playing field by providing enterprise-level payment tools to small businesses. Designed with data security and privacy in mind, Veem adheres to strict compliance, privacy and data protection practices. Services for senders in the US are delivered by Veem Payments Inc. under state money transmission licenses. Money movement services are brought to you by Veem Payments Inc., licensed as Money Transmitter by the New York State Department of Financial Services. See www.veem.com/licenses",
+  "describedBy": "gv",
   "investors": [
     "gv",
     "kleiner-perkins"

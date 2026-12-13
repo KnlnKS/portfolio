@@ -2,6 +2,7 @@
   "name": "Rulebase",
   "status": "active",
   "description": "AI customer operations for regulated industries.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

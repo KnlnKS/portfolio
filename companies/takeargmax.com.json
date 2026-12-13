@@ -2,6 +2,7 @@
   "name": "Argmax",
   "status": "active",
   "description": "Argmax enables AI developers to seamlessly deploy and run state-of-the-art models and commercial-scale inference workloads directly on user devices.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "general-catalyst",
     "salesforce-ventures"

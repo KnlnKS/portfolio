@@ -1,7 +1,8 @@
 {
   "name": "Coastal Cloud",
   "status": "acquired",
-  "description": "Coastal Cloud is the only platinum Salesforce consulting partner headquartered in Florida.",
+  "description": "Coastal is the consultancy that makes you successful using Salesforce, Snowflake, data, & AI—with a #1 customer ranking to back it up.",
+  "describedBy": "coastalcloud.us",
   "investors": [
     "salesforce-ventures"
   ]

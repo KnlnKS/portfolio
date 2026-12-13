@@ -2,6 +2,7 @@
   "name": "DriveNets",
   "status": "active",
   "description": "DriveNets is a software-based networking solution for AI data centers.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "battery-ventures"

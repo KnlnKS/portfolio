@@ -2,6 +2,7 @@
   "name": "Popular Pays",
   "status": "acquired",
   "description": "Software for collaborating with content creators and influencers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

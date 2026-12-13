@@ -1,7 +1,8 @@
 {
   "name": "Sensi",
   "status": "active",
-  "description": "Clanz Technologies offers an audio-based system designed to support security in human interactions. The system works by connecting to devices that record audio.",
+  "description": "Sensi.AI is the most trusted 24/7 care intelligence agent on the planet using audio technology with highest level of precision. Sensi's technology drives significant growth and efficiency for home care businesses, by providing a 360-degree understanding of a senior's physical, emotional, and cognitive needs. Sensi supports over 80% of the largest home care networks across 41 states in the United States.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "zeev-ventures"

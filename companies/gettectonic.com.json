@@ -1,7 +1,8 @@
 {
   "name": "Tectonic",
   "status": "active",
-  "description": "Tectonic is the premier global big data analytics, marketing automation, customer relationship management, and cloud consulting services provider headquartered in Denver.",
+  "description": "Use data and cloud technologies to create your tectonic technology shift - Tectonic is the premier Salesforce cloud consulting services provider.",
+  "describedBy": "gettectonic.com",
   "investors": [
     "salesforce-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Deasy Labs",
   "status": "acquired",
   "description": "Metadata for GenAI workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

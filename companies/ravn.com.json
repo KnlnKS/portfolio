@@ -2,6 +2,7 @@
   "name": "Ravn",
   "status": "active",
   "description": "Ravn is building a heads-up display for soldiers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

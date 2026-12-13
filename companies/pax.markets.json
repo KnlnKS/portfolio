@@ -2,6 +2,7 @@
   "name": "PAX Markets",
   "status": "active",
   "description": "Co-located trading facility and matching engine on one chip.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

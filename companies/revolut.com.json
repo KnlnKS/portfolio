@@ -2,6 +2,7 @@
   "name": "Revolut",
   "status": "active",
   "description": "Building the world’s first truly global bank.",
+  "describedBy": "greylock",
   "investors": [
     "a16z",
     "ribbit-capital",

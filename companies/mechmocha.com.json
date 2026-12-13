@@ -2,6 +2,7 @@
   "name": "Mech Mocha",
   "status": "acquired",
   "description": "Indian multi-player gaming platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

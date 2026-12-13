@@ -2,6 +2,7 @@
   "name": "Dealer Dot Com",
   "status": "acquired",
   "description": "Dealership marketing and operations management solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

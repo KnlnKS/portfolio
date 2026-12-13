@@ -1,6 +1,8 @@
 {
   "name": "Mirelo AI",
   "status": "active",
+  "description": "Upload your video and let AI generate custom sound effects & music in seconds.",
+  "describedBy": "mirelo.ai",
   "investors": [
     "a16z",
     "index-ventures"

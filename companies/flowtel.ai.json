@@ -2,6 +2,7 @@
   "name": "Flowtel",
   "status": "active",
   "description": "The AI Voice agents for hotels",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

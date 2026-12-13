@@ -2,6 +2,7 @@
   "name": "Hackermeter",
   "status": "acquired",
   "description": "Replacing resume screening with code challenges.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "TradeX",
   "status": "active",
   "description": "Prediction Market exchange for Asian market",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

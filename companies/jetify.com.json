@@ -1,7 +1,8 @@
 {
   "name": "Jetify",
   "status": "acquired",
-  "description": "Formerly jetpack.io. Transforming the way engineers write scalable backends on the cloud.",
+  "description": "Jetify TestPilot is an AI agent that automatically creates, maintains and executes resilient end-to-end tests without human intervention.",
+  "describedBy": "jetify.com",
   "investors": [
     "coatue",
     "gv"

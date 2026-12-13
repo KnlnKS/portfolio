@@ -1,7 +1,8 @@
 {
   "name": "True Link Financial",
   "status": "active",
-  "description": "True Link is a diversified financial services firm dedicated to protecting and increasing our customers' independence and quality of life.",
+  "description": "Financial Services for Financial Caregivers.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

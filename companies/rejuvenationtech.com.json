@@ -1,7 +1,8 @@
 {
   "name": "Rejuvenation Technologies",
   "status": "active",
-  "description": "Rejuvenation Technologies is a biotechnology company that developed nucleoside-modified TERT mRNA to safely and rapidly extend telomeres. The company is headquartered in Mountain View, California.",
+  "description": "mRNA therapeutics to extend healthspan entering clinical trials",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

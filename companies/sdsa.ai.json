@@ -1,5 +1,7 @@
 {
   "name": "/dev/agents",
+  "description": "/dev/agents",
+  "describedBy": "sdsa.ai",
   "investors": [
     "index-ventures"
   ],

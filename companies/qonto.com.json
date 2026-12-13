@@ -1,7 +1,8 @@
 {
   "name": "Qonto",
   "status": "active",
-  "description": "Qonto is an online bank that provides financial tools for small and medium-sized businesses and freelancers.",
+  "description": "A business account - and much more. ✓ Invoicing ✓ Bookkeeping ✓ Expense management ✓ Financing | 7/7 customer support",
+  "describedBy": "qonto.com",
   "investors": [
     "insight-partners"
   ],

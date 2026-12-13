@@ -1,7 +1,8 @@
 {
   "name": "Unbabel",
   "status": "acquired",
-  "description": "AI-powered Language Operations platform",
+  "description": "Unbabel’s Language Operations Platform gives businesses the ability to thrive across cultures and geographies by eliminating language barriers.",
+  "describedBy": "unbabel.com",
   "investors": [
     "y-combinator",
     "gv",

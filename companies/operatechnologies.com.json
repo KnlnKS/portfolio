@@ -2,6 +2,7 @@
   "name": "OpEra",
   "status": "active",
   "description": "Algorithmifying Daily Operational Decisions for the Physical Economy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

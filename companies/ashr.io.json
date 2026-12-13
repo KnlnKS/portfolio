@@ -2,6 +2,7 @@
   "name": "Ashr",
   "status": "active",
   "description": "Ashr is the Coding Agent for Machine Learning",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

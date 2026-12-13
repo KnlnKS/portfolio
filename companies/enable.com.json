@@ -1,7 +1,8 @@
 {
   "name": "Enable",
   "status": "active",
-  "description": "Enable helps manufacturers, distributors, and retailers turn rebates into a strategic growth engine.",
+  "description": "Enable is a collaborative B2B rebate management platform that makes it easy to manage and scale rebate programs.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "lightspeed",
     "insight-partners",

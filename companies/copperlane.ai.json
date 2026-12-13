@@ -2,6 +2,7 @@
   "name": "Copperlane",
   "status": "active",
   "description": "Agentic Mortgage Origination",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

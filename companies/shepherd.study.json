@@ -2,6 +2,7 @@
   "name": "Shepherd",
   "status": "active",
   "description": "Every student's personalized learning assistant",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

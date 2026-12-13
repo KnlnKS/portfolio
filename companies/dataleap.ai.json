@@ -2,6 +2,7 @@
   "name": "Dataleap",
   "status": "active",
   "description": "Build agentic systems that run your business",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

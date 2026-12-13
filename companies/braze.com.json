@@ -1,7 +1,8 @@
 {
   "name": "Braze",
   "status": "public",
-  "description": "Braze provides a customer engagement platform that helps businesses create personalized, cross-channel marketing campaigns through email, mobile messaging, SMS, and other communication channels.",
+  "description": "Comprehensive customer engagement platform that powers customer-centric interactions between consumers and brands",
+  "describedBy": "iconiq",
   "investors": [
     "battery-ventures",
     "iconiq",

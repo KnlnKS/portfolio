@@ -1,6 +1,8 @@
 {
   "name": "Embedly",
   "status": "acquired",
+  "description": "Embedly delivers the ultra-fast, easy to use products and tools for richer sites and apps.",
+  "describedBy": "embed.ly",
   "investors": [
     "y-combinator"
   ]

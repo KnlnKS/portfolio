@@ -1,7 +1,8 @@
 {
   "name": "A Place for Mom",
   "status": "acquired",
-  "description": "A Place for Mom provides free, dedicated senior care guidance for caregivers and their families.",
+  "description": "A Place for Mom, Inc. (APFM) is the nation's largest senior-living referral service providing resources and personalized assistance in finding senior living services.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures"

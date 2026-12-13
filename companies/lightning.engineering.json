@@ -1,6 +1,7 @@
 {
   "name": "Lightning Labs",
   "description": "Infrastructure for Bitcoin's Lightning Network, enabling fast, low-cost payments.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

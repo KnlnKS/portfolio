@@ -2,6 +2,7 @@
   "name": "Yammer",
   "status": "acquired",
   "description": "The first Enterprise Social Network, for internal company communication and collaboration.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures",
     "kleiner-perkins"

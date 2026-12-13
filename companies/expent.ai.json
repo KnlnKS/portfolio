@@ -2,6 +2,7 @@
   "name": "Expent Inc",
   "status": "active",
   "description": "Procure the right software 5x faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

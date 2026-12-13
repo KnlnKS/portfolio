@@ -1,7 +1,8 @@
 {
   "name": "Moonfare",
   "status": "active",
-  "description": "Moonfare is a technology-enabled platform allowing individuals to invest in top-tier private market investment opportunities at low minimums and fees.",
+  "description": "Moonfare is a technology platform that enables individuals and their advisors to invest in top-tier private equity funds, subject to eligibility.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

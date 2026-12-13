@@ -2,6 +2,7 @@
   "name": "SolveAI",
   "status": "active",
   "description": "Enterprise software platform for building applications through natural language",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "gv"

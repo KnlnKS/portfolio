@@ -1,7 +1,8 @@
 {
   "name": "Whatnot",
   "status": "active",
-  "description": "Whatnot is the largest live shopping platform in North America, the U.K. and Europe. It brings people together through live, interactive shows where anyone can buy, sell, and connect over the things they love.",
+  "description": "Whatnot is a livestreaming shopping platform for collectors to buy and sell things like rare Pokémon cards and Funko Pops.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "a16z",

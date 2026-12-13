@@ -1,6 +1,8 @@
 {
   "name": "CentML",
   "status": "acquired",
+  "description": "CentML optimizes AI model performance and reduces compute costs for machine learning workloads. The company was acquired by Nvidia in 2025.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ]

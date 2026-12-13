@@ -2,6 +2,7 @@
   "name": "Affogato AI",
   "status": "active",
   "description": "AI studio for videos, ads and avatars, in your browser or your agent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

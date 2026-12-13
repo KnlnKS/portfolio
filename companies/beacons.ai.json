@@ -1,7 +1,8 @@
 {
   "name": "Beacons",
   "status": "active",
-  "description": "Beacons is a link-in-bio website builder for creators. The company’s mobile website builder offers extensive customization options and supports multi-SKU creators through donations, e-commerce, affiliate marketing, and…",
+  "description": "An AI-powered, all-in-one business platform for content creators",
+  "describedBy": "y-combinator",
   "investors": [
     "a16z",
     "y-combinator"

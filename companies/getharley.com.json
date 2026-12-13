@@ -1,5 +1,7 @@
 {
   "name": "GetHarley",
+  "description": "Book with some of the best practitioners and dermatologists who will assess your skin and offer personalised regimens and treatments. Book a consultation today.",
+  "describedBy": "getharley.com",
   "investors": [
     "index-ventures"
   ],

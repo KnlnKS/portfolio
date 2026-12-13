@@ -1,6 +1,7 @@
 {
   "name": "Catalyst",
-  "description": "Catalyst is the intent layer for all of finance. Catalyst turns ideas, theses or commands into a live strategy across any asset or instrument—from prediction markets and yield to tokens, stocks, commodities and private…",
+  "description": "Tell Catalyst what you believe. Catalyst researches your idea, builds a trading strategy, monitors events, and executes trades autonomously.",
+  "describedBy": "catalyst.app",
   "investors": [
     "sequoia"
   ],

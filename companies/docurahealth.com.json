@@ -1,7 +1,8 @@
 {
   "name": "Docura Health",
   "status": "active",
-  "description": "AI-Native Med-Legal Firm",
+  "description": "From intake to settlement, Docura helps claims teams manage repetitive administrative tasks and helps evaluating physicians prepare defensible reports.",
+  "describedBy": "docurahealth.com",
   "investors": [
     "y-combinator"
   ],

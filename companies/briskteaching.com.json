@@ -2,6 +2,7 @@
   "name": "Brisk Teaching",
   "status": "active",
   "description": "Brisk Teaching provides AI-powered tools for educators to enhance teaching with digital resources.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "south-park-commons"

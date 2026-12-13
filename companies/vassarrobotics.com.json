@@ -2,6 +2,7 @@
   "name": "Vassar Robotics",
   "status": "active",
   "description": "Gearless robot joints for better embodied AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

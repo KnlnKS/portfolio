@@ -1,7 +1,8 @@
 {
   "name": "Sisense",
   "status": "active",
-  "description": "Sisense is a software company that enables non-technical users to join and analyze large data sets.",
+  "description": "Sisense simplifies business analytics for complex data by providing a complete solution for preparing, analyzing and visualizing big data.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer",

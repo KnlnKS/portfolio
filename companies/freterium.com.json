@@ -2,6 +2,7 @@
   "name": "Freterium",
   "status": "active",
   "description": "Real-Time Collaborative Transport Management Platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

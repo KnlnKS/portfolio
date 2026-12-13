@@ -2,6 +2,7 @@
   "name": "Zentail",
   "status": "active",
   "description": "We're making ecommerce simple connecting brands with sales channels",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

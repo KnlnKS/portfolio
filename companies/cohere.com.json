@@ -1,7 +1,8 @@
 {
   "name": "Cohere",
   "status": "active",
-  "description": "Cohere provides unprecedented access to affordable, easy-to-deploy large language models.",
+  "description": "Build incredible products with world-class language AI",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "salesforce-ventures",

@@ -1,5 +1,7 @@
 {
   "name": "Cord",
+  "description": "Make your product multiplayer",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

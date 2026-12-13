@@ -1,7 +1,8 @@
 {
   "name": "Higharc",
   "status": "active",
-  "description": "Higharc is the all-in-one web platform that simplifies, connects, and improves each step of design, construction, and sales for home building.",
+  "description": "Higharc is reinventing how new homes are designed and architected.",
+  "describedBy": "lux-capital",
   "investors": [
     "insight-partners",
     "lux-capital"

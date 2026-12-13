@@ -1,7 +1,8 @@
 {
   "name": "Universe",
   "status": "inactive",
-  "description": "Universe is a mobile app that provides electric internet to build sites, shops, and portfolios. They also provide a payment block that allows them to sell products and accept payments online.",
+  "description": "Design and build any kind of website. On your iPhone or iPad.",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator",

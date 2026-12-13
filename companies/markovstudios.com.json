@@ -2,6 +2,7 @@
   "name": "Markov",
   "status": "active",
   "description": "The data lab for engineering and computer-use AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

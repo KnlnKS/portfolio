@@ -2,6 +2,7 @@
   "name": "Eden Robotics",
   "status": "active",
   "description": "Autonomous services for humanity.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

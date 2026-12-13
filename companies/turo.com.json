@@ -1,6 +1,7 @@
 {
   "name": "Turo",
-  "description": "Turo is reinventing rental to unlock independence for all, with hundreds of thousands of vehicles listed by a vast network of local hosts across the United States, Canada, United Kingdom, France, and Australia.",
+  "description": "Turo is reinventing rental to unlock independence for all, with hundreds of thousands of vehicles listed by a vast network of local hosts across the United States, Canada, United Kingdom, France, and Australia. By removing the hassles and rigidity of the traditional rental experience, Turo lets customers choose the exact vehicle they want, pick it up where they want, and keep it for as long as they need. Turo has raised $450M+ from top-tier investors, including Kleiner Perkins, Canaan Partners, August Capital, GV, Shasta Ventures, Sumitomo Corporation, and IAC. With a talented, dedicated team, Turo is changing the way people think about travel. Discover Turo at turo.com, the App Store, and Google Play, and check out our blog, Field Notes, at blog.turo.com.",
+  "describedBy": "gv",
   "investors": [
     "gv",
     "kleiner-perkins"

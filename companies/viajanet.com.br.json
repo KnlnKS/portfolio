@@ -1,6 +1,7 @@
 {
   "name": "Viajanet",
   "description": "ViajaNet is an online travel agency offering flights, hotels, cruises and vacation packages to its consumers.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

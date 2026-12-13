@@ -1,6 +1,7 @@
 {
   "name": "Synop",
-  "description": "Synop is building software to make it extremely simple for commercial fleets to electrify and operationalize EV's across their portfolio.",
+  "description": "Synop is building software to make it extremely simple for commercial fleets to electrify and operationalize EV's across their portfolio. Our software is reducing emissions from fleets delivering last mile goods, school buses transporting kids and Class - 8 semi's hauling goods to and from warehouses. We provide tools that take the guesswork out of charging and energy management and enable fleet operators to focus on what's most important to them, keeping their vehicles on the road and delivering the goods we as consumers rely on everyday.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

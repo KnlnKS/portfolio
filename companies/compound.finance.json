@@ -1,7 +1,8 @@
 {
   "name": "Compound",
   "status": "active",
-  "description": "We're blockchain enthusiasts working together in San Francisco, California with a mission to make Ethereum assets more efficient and productive.",
+  "description": "The global market for capital. Connecting suppliers and borrowers through secure and transparent lending markets.",
+  "describedBy": "compound.finance",
   "investors": [
     "a16z",
     "south-park-commons"

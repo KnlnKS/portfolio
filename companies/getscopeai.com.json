@@ -1,7 +1,8 @@
 {
   "name": "ScopeAI",
   "status": "acquired",
-  "description": "Automatically extract valuable insights from customer service…",
+  "description": "Monitor bugs and feature requests from customer conversations using NLP",
+  "describedBy": "getscopeai.com",
   "investors": [
     "y-combinator"
   ]

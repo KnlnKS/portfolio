@@ -1,5 +1,7 @@
 {
   "name": "Cartrawler",
+  "description": "CarTrawler powers car rental partnerships worldwide. We connect airlines, hotel groups and online travel brands in real time to over 1,000 car rental agents at 30,000 locations in 174 different countries.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

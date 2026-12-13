@@ -2,6 +2,7 @@
   "name": "Seal",
   "status": "active",
   "description": "All-in-one workspace for companies making regulated products",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

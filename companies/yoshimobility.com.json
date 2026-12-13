@@ -2,6 +2,7 @@
   "name": "Yoshi Mobility",
   "status": "active",
   "description": "Making car ownership and management frictionless.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

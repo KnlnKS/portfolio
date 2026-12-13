@@ -2,6 +2,7 @@
   "name": "SyntheticFi",
   "status": "active",
   "description": "Financing platform for anyone with a brokerage account",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

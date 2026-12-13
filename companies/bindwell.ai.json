@@ -1,6 +1,8 @@
 {
   "name": "Bindwell",
   "status": "active",
+  "description": "Building better pesticides using AI.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

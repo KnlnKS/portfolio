@@ -1,7 +1,8 @@
 {
   "name": "Omnea",
   "status": "active",
-  "description": "Omnea offers a procurement orchestration platform that streamlines source-to-pay workflows.",
+  "description": "AI-powered procurement orchestration and supplier risk management platform",
+  "describedBy": "accel",
   "investors": [
     "khosla-ventures",
     "insight-partners",

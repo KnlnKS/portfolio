@@ -2,6 +2,7 @@
   "name": "RentFlow",
   "status": "active",
   "description": "The AI infrastructure for cash-flow-aligned business rent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

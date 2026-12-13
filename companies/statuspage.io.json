@@ -2,6 +2,7 @@
   "name": "StatusPage",
   "status": "acquired",
   "description": "The best way to communicate with users around downtime.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

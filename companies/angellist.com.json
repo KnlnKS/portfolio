@@ -1,6 +1,7 @@
 {
   "name": "AngelList",
-  "description": "AngelList builds the infrastructure where capital, creativity, and hard work come together to accelerate the rate of innovation.",
+  "description": "How GPs manage their funds, investors invest in startups, and capital moves between them.",
+  "describedBy": "angellist.com",
   "investors": [
     "gv"
   ],

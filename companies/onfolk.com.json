@@ -2,6 +2,7 @@
   "name": "Onfolk",
   "status": "acquired",
   "description": "Gusto for the UK",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

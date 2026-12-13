@@ -1,7 +1,8 @@
 {
   "name": "Ontra",
   "status": "active",
-  "description": "Ontra provides solutions for automating legal workflows, focusing on contract management, fund compliance, and entity management.",
+  "description": "Ontra provides AI-native legal and compliance services for private markets. Purpose-built AI and private markets experts deliver finished work.",
+  "describedBy": "ontra.ai",
   "investors": [
     "battery-ventures"
   ],

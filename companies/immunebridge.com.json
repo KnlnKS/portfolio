@@ -1,7 +1,8 @@
 {
   "name": "ImmuneBridge",
   "status": "active",
-  "description": "ImmuneBridge is building a world where high-quality cell therapies can be rapidly designed and easily manufactured at commercial scale and ultralow cost.",
+  "description": "A biotechnology company using nature’s innate intelligence to fight cancer",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

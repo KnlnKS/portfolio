@@ -2,6 +2,7 @@
   "name": "Sample",
   "status": "acquired",
   "description": "Flexible systems for clinical reasoning.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

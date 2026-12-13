@@ -2,6 +2,7 @@
   "name": "Ananya Health",
   "status": "active",
   "description": "Portable cryoablation to prevent cervical cancer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

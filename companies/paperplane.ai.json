@@ -2,6 +2,7 @@
   "name": "Paperplane",
   "status": "inactive",
   "description": "Credit risk management platform for builders' merchants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

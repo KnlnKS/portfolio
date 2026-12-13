@@ -1,6 +1,7 @@
 {
   "name": "Addepar",
   "description": "Wealth management for financial advisors and family offices.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures",
     "8vc"

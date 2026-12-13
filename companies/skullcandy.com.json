@@ -1,6 +1,8 @@
 {
   "name": "Skullcandy",
   "status": "public",
+  "description": "Skullcandy designs and constructs premium headphones, ear-buds, speaker docs, audio accessories and other audio-enabled lifestyle products.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

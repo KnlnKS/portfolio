@@ -2,6 +2,7 @@
   "name": "Keynua",
   "status": "active",
   "description": "E-signatures with identity verification for Latin America",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

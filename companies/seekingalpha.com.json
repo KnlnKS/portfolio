@@ -1,6 +1,7 @@
 {
   "name": "SeekingAlpha",
   "description": "Investing community powered by crowdsourcing",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

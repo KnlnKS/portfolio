@@ -2,6 +2,7 @@
   "name": "Grai",
   "status": "inactive",
   "description": "Open source version control for metadata",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

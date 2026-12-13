@@ -2,6 +2,7 @@
   "name": "SetPoint Medical",
   "status": "active",
   "description": "Commercial-stage medical technology company dedicated to improving care for people living with chronic autoimmune diseases.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

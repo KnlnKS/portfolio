@@ -2,6 +2,7 @@
   "name": "First Club",
   "status": "active",
   "description": "Quick delivery platform for high quality products",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

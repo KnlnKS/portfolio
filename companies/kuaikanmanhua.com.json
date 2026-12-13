@@ -1,6 +1,8 @@
 {
   "name": "Kuaikan Comics",
   "status": "active",
+  "description": "快看漫画是引领行业的新生代漫画阅读平台和兴趣社区。它为用户提供优质原创漫画内容，营造良好的二次元社区氛围，成为年轻一代的潮流文化阵地。",
+  "describedBy": "kuaikanmanhua.com",
   "investors": [
     "coatue"
   ],

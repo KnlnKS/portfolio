@@ -1,5 +1,7 @@
 {
   "name": "Adzuna",
+  "description": "Adzuna is a search engine for job ads used by over 10 million visitors per month that aims to list every job, everywhere.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

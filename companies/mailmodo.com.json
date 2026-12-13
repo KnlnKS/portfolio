@@ -2,6 +2,7 @@
   "name": "Mailmodo",
   "status": "acquired",
   "description": "No-code email marketing platform to send forms & widgets within emails",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "ConstructVR",
   "status": "inactive",
   "description": "The simplest way to test, manage, and deploy VR/AR apps at scale.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

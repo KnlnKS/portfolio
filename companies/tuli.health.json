@@ -2,6 +2,7 @@
   "name": "Tuli Health",
   "status": "active",
   "description": "Transforming pharmacies in the UK into diagnostic centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

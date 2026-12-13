@@ -2,6 +2,7 @@
   "name": "Janeen",
   "status": "active",
   "description": "Prior auths and benefits investigation for infusion clinics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Bitrig",
   "status": "active",
   "description": "Build and ship native Swift apps with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

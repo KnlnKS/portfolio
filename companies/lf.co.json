@@ -1,7 +1,8 @@
 {
   "name": "LightForce Orthodontics",
   "status": "active",
-  "description": "What is the future of orthodontics? We believe that the future is what happens When medicine, art, and technology converge. The patient is at the center of every decision, So the standard is raised to personalized care.",
+  "description": "LightForce delivers 3D printed patient-specific braces. Generated from a digital orthodontic treatment plan. Made for one. Born from light.",
+  "describedBy": "lf.co",
   "investors": [
     "kleiner-perkins"
   ],

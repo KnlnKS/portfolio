@@ -2,6 +2,7 @@
   "name": "Stypi",
   "status": "acquired",
   "description": "Realtime collaborative coding",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

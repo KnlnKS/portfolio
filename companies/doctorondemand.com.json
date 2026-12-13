@@ -1,6 +1,7 @@
 {
   "name": "Doctor On Demand",
-  "description": "Doctor On Demand is a nationwide practice delivering virtual primary care, behavioral health, everyday & urgent care, and chronic condition management & prevention as part of Included Health's integrated offering for…",
+  "description": "Doctor On Demand is a nationwide practice delivering virtual primary care, behavioral health, everyday & urgent care, and chronic condition management & prevention as part of Included Health's integrated offering for leading health plans and employers. At Included Health, we’re on a mission to raise the standard of healthcare for everyone. We break down barriers to provide high-quality care for every person in every community — no matter where they are in their health journey or what type of care they need, from acute to chronic, behavioral to physical. We offer our members care guidance, advocacy, and access to personalized virtual and in-person care for everyday and urgent care, primary care, behavioral health, and specialty care. It’s all included.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

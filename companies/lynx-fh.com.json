@@ -1,6 +1,7 @@
 {
   "name": "Lynx",
-  "description": "Lynx is an API-connected healthcare payments, banking, and e-commerce platform that enables companies to embed customizable health-fintech solutions into their customer experience to improve affordability, drive health…",
+  "description": "Lynx is an API-connected healthcare payments, banking, and e-commerce platform that enables companies to embed customizable health-fintech solutions into their customer experience to improve affordability, drive health engagement, and enhance financial security.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

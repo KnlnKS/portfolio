@@ -1,7 +1,8 @@
 {
   "name": "Facet",
   "status": "active",
-  "description": "Collaborative AI image generator",
+  "description": "Facet is a computer software company that provides artists and engineers, aiming to redefine and humanize the creative process.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

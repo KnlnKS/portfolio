@@ -1,7 +1,8 @@
 {
   "name": "Ent",
   "status": "active",
-  "description": "Ent is the intent-aware workspace security platform for securing human and AI-driven work.",
+  "description": "Intent-aware endpoint platform for securing human and AI-driven work",
+  "describedBy": "felicis",
   "investors": [
     "sequoia",
     "felicis"

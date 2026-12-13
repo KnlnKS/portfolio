@@ -1,7 +1,8 @@
 {
   "name": "Naïve",
   "status": "active",
-  "description": "Autonomous Company Infrastructure",
+  "description": "Infrastructure that lets agents autonomously operate companies. Pick a company template, deploy it, and watch an agent team run it.",
+  "describedBy": "usenaive.ai",
   "investors": [
     "y-combinator"
   ],

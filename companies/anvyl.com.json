@@ -1,6 +1,7 @@
 {
   "name": "Anvyl",
   "description": "Anvyl empowers supply chain teams with real-time visibility, automation, and collaboration, to save time and money.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint",
     "first-round"

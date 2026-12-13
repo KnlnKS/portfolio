@@ -2,6 +2,7 @@
   "name": "Reble",
   "status": "inactive",
   "description": "P2P Music Sharing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

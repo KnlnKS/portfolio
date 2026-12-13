@@ -1,7 +1,8 @@
 {
   "name": "OpenWeb",
   "status": "active",
-  "description": "OpenWeb is a social engagement platform for people to elevate an open exchange of ideas across communities online.",
+  "description": "OpenWeb (formerly Spot.IM) is on a mission to democratize and improve conversations online. The platform utilizes AI and machine learning to incentivize healthy dialogue, decrease toxicity, and create thriving, engaged communities. OpenWeb works with more than 700 top-tier publishers and hosts 100 million active users each month.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

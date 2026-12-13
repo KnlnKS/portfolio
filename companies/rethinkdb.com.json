@@ -2,6 +2,7 @@
   "name": "RethinkDB",
   "status": "acquired",
   "description": "The open source database for the realtime web.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

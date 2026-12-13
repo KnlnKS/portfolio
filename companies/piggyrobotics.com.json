@@ -2,6 +2,7 @@
   "name": "Piggy Robotics",
   "status": "active",
   "description": "Humanoid robots that do your chores for the price of an iPhone!",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

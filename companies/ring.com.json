@@ -1,7 +1,8 @@
 {
   "name": "Ring",
   "status": "acquired",
-  "description": "Outdoor home security",
+  "description": "Protect your home & watch over what's important from your phone with video doorbells, home security cameras, alarm systems, smart lighting & more.",
+  "describedBy": "ring.com",
   "investors": [
     "felicis",
     "kleiner-perkins"

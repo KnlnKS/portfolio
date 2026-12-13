@@ -1,6 +1,7 @@
 {
   "name": "ConcertoCare",
-  "description": "Offering three distinct in-home care models, ConcertoCare is reshaping healthcare delivery with a human-first, tech-enabled approach.",
+  "description": "Welcome to ConcertoCare. We provide personalized healthcare services that bring compassionate, high-quality care directly to patients at home and virtually.",
+  "describedBy": "concertocare.com",
   "investors": [
     "obvious-ventures"
   ],

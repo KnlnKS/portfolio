@@ -1,6 +1,7 @@
 {
   "name": "Tribes",
-  "description": "An AI assistant for your data",
+  "description": "Tribes Inc. builds Zipbox, disposable cloud computers for AI coding agents.",
+  "describedBy": "tribes.xyz",
   "investors": [
     "south-park-commons"
   ],

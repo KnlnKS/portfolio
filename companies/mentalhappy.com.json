@@ -2,6 +2,7 @@
   "name": "MentalHappy",
   "status": "active",
   "description": "Group-Therapy Platform for Providers and Health Systems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

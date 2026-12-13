@@ -2,6 +2,7 @@
   "name": "Astrix",
   "status": "acquired",
   "description": "Astrix is the leader in non-human identity (NHI) security.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "bessemer"

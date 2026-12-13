@@ -1,7 +1,8 @@
 {
   "name": "Radius",
   "status": "active",
-  "description": "The super-app for work",
+  "description": "Radius is a free macOS browser for coding agents. Run Claude Code, Codex, and Cursor in parallel across worktrees — agents, terminals, and diffs all in tabs.",
+  "describedBy": "radius.computer",
   "investors": [
     "y-combinator"
   ],

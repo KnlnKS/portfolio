@@ -2,6 +2,7 @@
   "name": "YapStone",
   "status": "active",
   "description": "Online and mobile payment solutions for marketplaces",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

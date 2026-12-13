@@ -2,6 +2,7 @@
   "name": "Vox Media",
   "status": "active",
   "description": "Digital media company",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

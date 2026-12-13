@@ -2,6 +2,7 @@
   "name": "Mason",
   "status": "active",
   "description": "Mason is the fastest way to take smart devices from idea to end user",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "coatue"

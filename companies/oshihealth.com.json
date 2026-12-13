@@ -2,6 +2,7 @@
   "name": "Oshi Health",
   "status": "active",
   "description": "Oshi Health is a gastrointestinal care management application designed to diagnose and treat gastrointestinal or digestive conditions.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

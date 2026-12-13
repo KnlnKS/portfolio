@@ -2,6 +2,7 @@
   "name": "PlusIdentity",
   "status": "active",
   "description": "Password manager for startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

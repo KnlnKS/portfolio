@@ -2,6 +2,7 @@
   "name": "ClaimGlide",
   "status": "active",
   "description": "AI automated prior-auths for private medical practices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

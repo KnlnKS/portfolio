@@ -2,6 +2,7 @@
   "name": "Duffl",
   "status": "inactive",
   "description": "10-minute delivery service for college students.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

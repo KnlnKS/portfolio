@@ -1,7 +1,8 @@
 {
   "name": "Decisional AI",
   "status": "active",
-  "description": "AI Agents for the Trades",
+  "description": "Automate back-office operations with AI agents built for commercial contractors. Decisional agents work across your existing software and processes.",
+  "describedBy": "decisional.com",
   "investors": [
     "y-combinator"
   ],

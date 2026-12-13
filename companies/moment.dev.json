@@ -1,6 +1,7 @@
 {
   "name": "Moment",
-  "description": "Moment is a UI toolkit that helps you quickly build interactive docs and runbooks, service catalogs, and internal ops tools.",
+  "description": "Run your entire business out of a Markdown file.",
+  "describedBy": "moment.dev",
   "investors": [
     "insight-partners"
   ],

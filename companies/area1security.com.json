@@ -1,6 +1,7 @@
 {
   "name": "Area 1 Security",
-  "description": "Cloudflare Area 1 is a cloud-native email security service that identifies and blocks attacks before they hit user inboxes, enabling more effective protection against spear phishing, Business Email Compromise (BEC), and…",
+  "description": "Cloudflare Area 1 is a cloud-native email security service that identifies and blocks attacks before they hit user inboxes, enabling more effective protection against spear phishing, Business Email Compromise (BEC), and other advanced threats that evade existing defenses. Area 1 is part of the Cloudflare Zero Trust platform. Acquired by Cloudflare in April 2022",
+  "describedBy": "first-round",
   "investors": [
     "kleiner-perkins",
     "first-round"

@@ -1,6 +1,7 @@
 {
   "name": "Ketryx",
-  "description": "Ketryx is an AI-powered compliance platform designed to help teams release safer products faster.",
+  "description": "Ketryx is a regulated development platform that enables teams to design, develop, test, and deploy safer products faster.",
+  "describedBy": "ketryx.com",
   "investors": [
     "lightspeed"
   ],

@@ -2,6 +2,7 @@
   "name": "Pinch",
   "status": "active",
   "description": "AI Voice Translation for live conversations or media",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

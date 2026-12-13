@@ -2,6 +2,7 @@
   "name": "Inkbox",
   "status": "active",
   "description": "Give agents a computer with their own email, phone, iMsg, and WhatsApp",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

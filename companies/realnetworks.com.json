@@ -2,6 +2,7 @@
   "name": "RealNetworks",
   "status": "public",
   "description": "Streaming media and digital services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

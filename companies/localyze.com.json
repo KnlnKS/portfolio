@@ -1,7 +1,8 @@
 {
   "name": "Localyze",
   "status": "acquired",
-  "description": "Localyze offers a software solution for relocation management.",
+  "description": "Global mobility platform for companies and employees",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Forerunner",
   "status": "active",
   "description": "Quick-turn bent tube shop for aerospace, energy, industrials",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

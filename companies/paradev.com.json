@@ -1,7 +1,8 @@
 {
   "name": "Paradev (formerly Superset)",
   "status": "active",
-  "description": "Run an army of coding agents",
+  "description": "Paradev (formerly Superset): The open-source workspace for running Claude Code, Codex, and any agent in parallel on separate branches, locally or in the cloud.",
+  "describedBy": "paradev.com",
   "investors": [
     "y-combinator",
     "union-square-ventures"

@@ -2,6 +2,7 @@
   "name": "rex.fit",
   "status": "active",
   "description": "Automating nutrition tracking.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

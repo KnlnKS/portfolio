@@ -1,7 +1,8 @@
 {
   "name": "TrueVault",
   "status": "active",
-  "description": "We make Privacy Software for SMBs.",
+  "description": "TrueVault is the privacy compliance management platform built for ecommerce, helping lean teams manage consent, cookies, and data requests all in one place.",
+  "describedBy": "truevault.com",
   "investors": [
     "y-combinator"
   ],

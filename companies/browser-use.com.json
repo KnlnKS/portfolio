@@ -1,7 +1,8 @@
 {
   "name": "Browser Use",
   "status": "active",
-  "description": "Agents that use the browser.",
+  "description": "Making websites accessible for AI agents",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

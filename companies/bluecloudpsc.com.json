@@ -1,7 +1,8 @@
 {
   "name": "Blue Cloud",
   "status": "acquired",
-  "description": "Pediatric dental surgery centers.",
+  "description": "Blue Cloud Pediatric Surgery Centers specialize in pediatric dentistry and oral surgery under general anesthesia for pediatric and special needs patients.",
+  "describedBy": "bluecloudpsc.com",
   "investors": [
     "norwest"
   ]

@@ -2,6 +2,7 @@
   "name": "Cenote",
   "status": "active",
   "description": "AI agents for conversational commerce",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

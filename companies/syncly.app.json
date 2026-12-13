@@ -1,7 +1,8 @@
 {
   "name": "Syncly",
   "status": "active",
-  "description": "Social listening for the video era",
+  "description": "Syncly Social is AI social listening across TikTok, Instagram, YouTube, Reddit, X, and Facebook. It also reads what people say and show inside short-form video.",
+  "describedBy": "syncly.app",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Cylake",
   "status": "active",
-  "description": "Cylake is building a complete, AI-native, data-driven cybersecurity platform for the world’s largest and most regulated institutions.",
+  "description": "AI-native, data-driven cybersecurity platform for highly-regulated industries.",
+  "describedBy": "greylock",
   "investors": [
     "lightspeed",
     "greylock",

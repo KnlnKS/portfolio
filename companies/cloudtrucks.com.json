@@ -1,6 +1,7 @@
 {
   "name": "CloudTrucks",
-  "description": "CloudTrucks develops a virtual trucking carrier application designed to reduce operating costs for truck drivers.",
+  "description": "Cloudtrucks helps trucking owner-operators and small fleets source and instantly book loads, get paid faster, and streamline back office operations.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "khosla-ventures",
     "menlo-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Beauty Pie",
   "status": "active",
-  "description": "Beauty Pie is a beauty buyers' club that gives members access to high-quality beauty and wellness products at transparent factory-cost prices directly from third-party suppliers in premium skincare, makeup, haircare,…",
+  "description": "Beauty Pie is the first luxury beauty product buyers’ club.",
+  "describedBy": "index-ventures",
   "investors": [
     "insight-partners",
     "general-catalyst",

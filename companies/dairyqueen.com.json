@@ -2,6 +2,7 @@
   "name": "Dairy Queen",
   "status": "acquired",
   "description": "International chain of soft serve and fast food.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

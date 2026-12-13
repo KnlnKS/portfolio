@@ -2,6 +2,7 @@
   "name": "Beanstalk",
   "status": "active",
   "description": "Great tasting produce, farmed around the corner",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

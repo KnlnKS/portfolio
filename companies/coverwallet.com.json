@@ -2,6 +2,7 @@
   "name": "CoverWallet",
   "status": "acquired",
   "description": "CoverWallet is commercial insurance for small business",
+  "describedBy": "union-square-ventures",
   "investors": [
     "kleiner-perkins",
     "union-square-ventures"

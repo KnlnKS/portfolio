@@ -1,7 +1,8 @@
 {
   "name": "Fay",
   "status": "active",
-  "description": "Fay Nutrition connects individuals with dietitians and nutritionists who accept insurance, making professional dietary support more accessible.",
+  "description": "Fay Nutrition connects individuals with dietitians and nutritionists who accept insurance, making professional dietary support more accessible. The company focuses on providing affordable nutritional services and shares insights on lifestyle changes related to nutrition through their social media platforms.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

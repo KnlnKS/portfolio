@@ -1,7 +1,8 @@
 {
   "name": "Blockchain",
   "status": "active",
-  "description": "Founded in 2011, Blockchain is a notable software provider for digital currency and distributed ledger technology and provides the world’s popular digital wallet, which over time has amassed a large customer base across…",
+  "description": "Founded in 2011, Blockchain is a notable software provider for digital currency and distributed ledger technology and provides the world’s popular digital wallet, which over time has amassed a large customer base across numerous countries. Through the use of new technology, Blockchain is revolutionizing the $14T financial services industry to build a more open, accessible, and fair financial future.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "gv"

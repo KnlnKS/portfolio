@@ -1,6 +1,8 @@
 {
   "name": "Entelo",
   "status": "acquired",
+  "description": "Entelo allows recruiters to search for the best software engineers and designers across the social web.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

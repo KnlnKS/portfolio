@@ -2,6 +2,7 @@
   "name": "antimattr",
   "status": "active",
   "description": "voice-first hardware interface for human-agent interaction",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Moovit",
   "status": "acquired",
-  "description": "Moovit is a Mobility as a Service (MaaS) solutions provider and creator of the popular urban mobility app.",
+  "description": "Moovit is a Mobility as a Service (MaaS) solutions provider and creator of the popular urban mobility app. In 2020, Moovit was acquired by Intel to join forces with Mobileye and accelerate the adoption of autonomous transportation. Moovit’s urban mobility app has guided more than 1.5 billion users in more than 3,500 across 112 countries in getting around town, using any mode of transport. For governments, cities, and transit agencies, Moovit offers AI-powered MaaS solutions covering planning, operations, and optimization with proven value in reducing congestion, growing ridership, and increasing efficiency.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ]

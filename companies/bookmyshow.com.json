@@ -1,7 +1,8 @@
 {
   "name": "Book My Show",
   "status": "active",
-  "description": "Indian online ticketing service",
+  "description": "Stay tuned for all official updates and announcements.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

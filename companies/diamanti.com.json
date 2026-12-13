@@ -1,6 +1,7 @@
 {
   "name": "Diamanti",
-  "description": "Diamanti provides software solutions that solve the challenges of container-based hybrid clouds with the best enterprise-optimized platform for managing Kubernetes at any scale.",
+  "description": "Run applications, databases, virtual machines, containers, and AI with Diamanti FusionX on one enterprise platform across the infrastructure you choose.",
+  "describedBy": "diamanti.com",
   "investors": [
     "threshold-ventures"
   ],

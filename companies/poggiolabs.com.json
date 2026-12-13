@@ -1,7 +1,8 @@
 {
   "name": "Poggio Labs",
   "status": "active",
-  "description": "AI for Enterprise Sales",
+  "description": "Poggio Labs develops customer data applications. It was founded in 2021 and is headquartered in San Francisco, California.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

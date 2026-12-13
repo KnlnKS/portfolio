@@ -1,7 +1,8 @@
 {
   "name": "Runway",
   "status": "active",
-  "description": "Runway is an applied AI research company shaping the next era of art, entertainment and human creativity.",
+  "description": "Runway is a next generation video editing solution powered by machine learning.",
+  "describedBy": "amplify-partners",
   "investors": [
     "salesforce-ventures",
     "lux-capital",

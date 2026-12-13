@@ -1,7 +1,8 @@
 {
   "name": "Fever",
   "status": "active",
-  "description": "Fever Energy is an energy flexibility platform that lets utilities and energy retailers aggregate home batteries, EVs, solar, and heat pumps into their own virtual power plant and trade that flexibility in balancing…",
+  "description": "Fever is a powertech company building an API-centric platform for virtual power plants.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

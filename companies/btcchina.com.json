@@ -1,6 +1,7 @@
 {
   "name": "BTC China",
-  "description": "Established on June 9, 2011, BTC China is the very first Bitcoin trading platform in China, and also the longest-running digital asset exchange in the world.",
+  "description": "Established on June 9, 2011, BTC China is the very first Bitcoin trading platform in China, and also the longest-running digital asset exchange in the world. At one time, BTC China covered 80% of the global market volume. As the inaugurator and enlightener of digital asset indusrty in the Orient，BTC China covers five business module nowadays: Digital Asset Exchange, BlockChain project Incubation, Investment services, BlockChain Institute and Digital Asset management.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -2,6 +2,7 @@
   "name": "Screenleap",
   "status": "active",
   "description": "One-click screen sharing with installation-free viewing on all devices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Contentful",
   "status": "acquired",
-  "description": "Contentful offers automated translation, audience segmentation, and performance analytics to assist marketing and product teams with campaign deployment.",
+  "description": "Contentful, the content platform for digital-first business, helps 30% of the Fortune 500 and thousands of brands around the world create and manage digital experiences for their customers across any channel. It enables greater speed and scale than traditional CMS solutions. Contentful unifies content in a single hub, structures it for use in any digital",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "general-catalyst",
     "salesforce-ventures",

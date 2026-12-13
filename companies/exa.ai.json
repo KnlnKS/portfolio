@@ -1,7 +1,8 @@
 {
   "name": "Exa",
   "status": "active",
-  "description": "Exa is an AI-native search infrastructure company that provides developers with APIs for web search, crawling, content extraction, answer generation, and deep research.",
+  "description": "Exa is a search engine built for AI agents that crawls and indexes the web, integrates proprietary data, and operates a data marketplace.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "lightspeed",

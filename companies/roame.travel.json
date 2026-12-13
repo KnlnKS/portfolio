@@ -2,6 +2,7 @@
   "name": "Roame",
   "status": "active",
   "description": "Flight search engine using credit card points and miles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

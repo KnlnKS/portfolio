@@ -2,6 +2,7 @@
   "name": "Level Frames",
   "status": "active",
   "description": "Software eats custom framing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

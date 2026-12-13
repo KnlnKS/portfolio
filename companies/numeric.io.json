@@ -2,6 +2,7 @@
   "name": "Numeric",
   "status": "active",
   "description": "Numeric is an AI accounting automation platform, built to take manual work off accountants’ plates so they can focus on what's impactful.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "8vc",

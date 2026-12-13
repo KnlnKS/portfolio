@@ -1,7 +1,8 @@
 {
   "name": "Coba",
   "status": "active",
-  "description": "Dual Currency Accounts For LatAm",
+  "description": "Coba delivers cross-border payments, b2b international payments, and financial infrastructure services for businesses moving money across the Americas.",
+  "describedBy": "coba.ai",
   "investors": [
     "y-combinator"
   ],

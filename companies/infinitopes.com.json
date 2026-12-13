@@ -2,6 +2,7 @@
   "name": "Infinitopes",
   "status": "active",
   "description": "Infinitopes’s AI/ML pipeline allows them to accurately discover the most effective tumor antigens, which they deliver in off-the-shelf vaccines aimed at preventing cancer recurrence.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

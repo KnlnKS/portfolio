@@ -2,6 +2,7 @@
   "name": "Middleware",
   "status": "active",
   "description": "AI-based full stack observability platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

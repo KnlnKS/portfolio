@@ -2,6 +2,7 @@
   "name": "Corgi Labs",
   "status": "active",
   "description": "AI to increase payment acceptance and reduce fraud for businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

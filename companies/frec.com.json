@@ -2,6 +2,7 @@
   "name": "Frec",
   "status": "active",
   "description": "Better and smarter ways to manage your money.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

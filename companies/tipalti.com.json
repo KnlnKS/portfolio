@@ -1,6 +1,8 @@
 {
   "name": "Tipalti",
   "status": "active",
+  "description": "Tipalti powers global finance operations for mid-market businesses with trusted AI that scales with their ambitions and keeps teams in control.",
+  "describedBy": "tipalti.com",
   "investors": [
     "zeev-ventures"
   ],

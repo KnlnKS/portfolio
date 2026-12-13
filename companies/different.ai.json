@@ -1,6 +1,8 @@
 {
   "name": "Different",
   "status": "active",
+  "description": "The AI marketing system for lean B2B teams with big ambitions.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

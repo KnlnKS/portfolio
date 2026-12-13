@@ -2,6 +2,7 @@
   "name": "Quanta",
   "status": "active",
   "description": "Next-gen enterprise resource planning software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

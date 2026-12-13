@@ -1,6 +1,8 @@
 {
   "name": "Lotus Health AI",
   "status": "active",
+  "description": "Lotus AI gives you personalized care powered by licensed doctors, your health records, and leading medical intelligence.",
+  "describedBy": "lotus.ai",
   "investors": [
     "kleiner-perkins"
   ],

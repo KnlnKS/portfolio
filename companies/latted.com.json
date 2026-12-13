@@ -1,7 +1,8 @@
 {
   "name": "Latted",
   "status": "active",
-  "description": "Automated Content Engine",
+  "description": "Create, edit, approve, publish, and improve organic videos and paid ad creative with one AI content engine. Start with $10 free credit and no card.",
+  "describedBy": "latted.com",
   "investors": [
     "y-combinator"
   ],

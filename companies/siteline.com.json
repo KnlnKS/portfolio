@@ -1,6 +1,7 @@
 {
   "name": "Siteline",
   "description": "Siteline is a billing platform designed to increase efficiency and control in construction payment management through a collaborative subcontractor invoicing and payment software system.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "south-park-commons",

@@ -2,6 +2,7 @@
   "name": "Dawn Industries",
   "status": "active",
   "description": "Making Robots Easy to Deploy in Factories Today",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

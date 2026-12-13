@@ -1,7 +1,8 @@
 {
   "name": "Muddy",
   "status": "inactive",
-  "description": "The multiplayer browser that knows you",
+  "description": "Stop fumbling through tabs and drowning in chat. Muddy is a new kind of browser. It's applications, messaging, and intelligence for ambitious teams.",
+  "describedBy": "feelmuddy.com",
   "investors": [
     "y-combinator"
   ]

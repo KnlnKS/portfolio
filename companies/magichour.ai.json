@@ -2,6 +2,7 @@
   "name": "Magic Hour",
   "status": "active",
   "description": "AI media creation platform for creators and developers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

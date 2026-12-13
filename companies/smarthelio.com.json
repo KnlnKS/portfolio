@@ -2,6 +2,7 @@
   "name": "SmartHelio",
   "status": "active",
   "description": "Software to prevent downtime in a solar plant",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

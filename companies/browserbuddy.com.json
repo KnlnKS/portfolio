@@ -2,6 +2,7 @@
   "name": "Browser Buddy",
   "status": "acquired",
   "description": "A recommendation system for the Internet",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

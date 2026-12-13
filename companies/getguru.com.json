@@ -1,7 +1,8 @@
 {
   "name": "Guru",
   "status": "active",
-  "description": "Knowledge management software",
+  "description": "Stop running your business on confidently wrong AI. Guru structures, governs, and continuously improves your knowledge, so every AI answer can be trusted.",
+  "describedBy": "getguru.com",
   "investors": [
     "accel",
     "thrive-capital"

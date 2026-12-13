@@ -1,6 +1,7 @@
 {
   "name": "STARK",
-  "description": "STARK was founded in 2024 in response to critical operational demands from Ukraine.",
+  "description": "STARK is a European defence-tech company delivering software-driven unmanned systems across multiple domains to strengthen European security and sovereignty.",
+  "describedBy": "stark-defence.com",
   "investors": [
     "sequoia"
   ],

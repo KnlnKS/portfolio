@@ -1,7 +1,8 @@
 {
   "name": "Shivalik Small Finance Bank",
   "status": "active",
-  "description": "Shivalik Small Finance Bank leverages cutting-edge technology to provide comprehensive retail banking services dedicated to driving financial inclusion and empowering communities.",
+  "description": "Technology-driven financial services for individuals and businesses",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

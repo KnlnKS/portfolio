@@ -1,7 +1,8 @@
 {
   "name": "PayRange",
   "status": "acquired",
-  "description": "Everyday payments made easy. PayRange was founded in 2013 by Paresh Patel, a serial entrepreneur and veteran of the automated retail industry.",
+  "description": "PayRange offers end-to-end technology solutions to enable seamless cashless payment, identity verification, and connected solutions for unattended retail.",
+  "describedBy": "payrange.com",
   "investors": [
     "gv"
   ]

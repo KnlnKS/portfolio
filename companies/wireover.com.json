@@ -2,6 +2,7 @@
   "name": "WireOver",
   "status": "inactive",
   "description": "Really secure file sending for big files.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

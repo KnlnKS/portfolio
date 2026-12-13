@@ -2,6 +2,7 @@
   "name": "Insight",
   "status": "acquired",
   "description": "The first extensible browser for iOS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

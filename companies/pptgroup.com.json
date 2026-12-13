@@ -2,6 +2,7 @@
   "name": "PPT Group",
   "status": "acquired",
   "description": "PPT is a group of brands expert in the design and production of testing instrumentation and quality control technologies.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

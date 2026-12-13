@@ -1,7 +1,8 @@
 {
   "name": "Samos Insurance",
   "status": "active",
-  "description": "Accidental Death Insurance for Surgery",
+  "description": "Affordable, straightforward insurance for your peace of mind - whether you're preparing for surgery or childbirth.",
+  "describedBy": "samos.insure",
   "investors": [
     "y-combinator"
   ],

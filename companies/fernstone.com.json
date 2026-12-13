@@ -1,7 +1,8 @@
 {
   "name": "Fernstone",
   "status": "active",
-  "description": "AI-native insurance brokerage.",
+  "description": "Fernstone works with businesses to get insurance for what they need",
+  "describedBy": "fernstone.com",
   "investors": [
     "y-combinator"
   ],

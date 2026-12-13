@@ -2,6 +2,7 @@
   "name": "Bayworks",
   "status": "active",
   "description": "Intelligence that keeps America’s vehicles running",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Outship",
   "status": "active",
   "description": "Hire amazing engineers by seeing how they use AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Everpure",
   "status": "public",
-  "description": "Enterprise flash storage and data management.",
+  "description": "Pure Storage is an all-flash enterprise storage company that enables broad deployment of flash in data centers.",
+  "describedBy": "redpoint",
   "investors": [
     "greylock",
     "redpoint",

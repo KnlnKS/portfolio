@@ -2,6 +2,7 @@
   "name": "Westgate",
   "status": "active",
   "description": "Westgate Supply is an ai-native industrial distributor.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

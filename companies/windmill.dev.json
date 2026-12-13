@@ -2,6 +2,7 @@
   "name": "Windmill",
   "status": "active",
   "description": "Open-source platform to turn scripts into internal apps & workflows",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

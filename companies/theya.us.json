@@ -2,6 +2,7 @@
   "name": "Theya",
   "status": "active",
   "description": "The world's simplest Bitcoin self-custody solution",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

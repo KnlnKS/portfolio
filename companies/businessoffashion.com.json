@@ -1,5 +1,7 @@
 {
   "name": "The Business of Fashion",
+  "description": "Fashion’s answer to The Economist, The Business of Fashion is a one-stop resource and insiders’ guide for fashion creatives, executives and entrepreneurs in over 200 countries.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

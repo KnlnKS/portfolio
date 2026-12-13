@@ -1,6 +1,7 @@
 {
   "name": "New Generation",
   "description": "Turn your store into an AI storefront",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

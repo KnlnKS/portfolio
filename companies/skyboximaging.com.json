@@ -2,6 +2,7 @@
   "name": "Skybox Imaging",
   "status": "acquired",
   "description": "Provider of satellite imagery and information products.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ]

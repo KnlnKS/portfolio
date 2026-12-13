@@ -2,6 +2,7 @@
   "name": "Solace",
   "status": "active",
   "description": "Solace connects Medicare patients with certified healthcare advocates who help patients navigate their complex care journeys.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "craft-ventures",

@@ -2,6 +2,7 @@
   "name": "Included Health",
   "status": "active",
   "description": "Healthcare outcomes management platform.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

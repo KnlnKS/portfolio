@@ -1,7 +1,8 @@
 {
   "name": "Affirm",
   "status": "public",
-  "description": "Affirm is a next-generation consumer finance company providing shoppers with instant point-of-sale financing for online purchases.",
+  "description": "Affirm is a data-driven consumer lending company based in San Francisco that offers near-real time, point-of-sale lending for online and offline merchants.",
+  "describedBy": "battery-ventures",
   "investors": [
     "a16z",
     "lightspeed",

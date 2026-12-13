@@ -1,7 +1,8 @@
 {
   "name": "Hedgehog",
   "status": "active",
-  "description": "Building robotic mushroom farms",
+  "description": "Hedgehog is unleashing fungi as our next major food source, beginning with delicious, nutritious, and sustainable mushrooms for all.",
+  "describedBy": "hedgehogfoods.com",
   "investors": [
     "y-combinator"
   ],

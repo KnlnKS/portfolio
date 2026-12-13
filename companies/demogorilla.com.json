@@ -2,6 +2,7 @@
   "name": "Demo Gorilla",
   "status": "inactive",
   "description": "Make all your live SaaS demos impactful: close more ARR faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

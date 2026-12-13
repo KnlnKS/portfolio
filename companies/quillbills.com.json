@@ -2,6 +2,7 @@
   "name": "Quill Bills",
   "status": "active",
   "description": "AI-Powered Medical Billing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Hemut",
   "status": "active",
   "description": "AI-powered operating system for trucking companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

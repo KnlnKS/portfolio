@@ -2,6 +2,7 @@
   "name": "Novelcare",
   "status": "active",
   "description": "Empowering every doctor and every patient to participate in research",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

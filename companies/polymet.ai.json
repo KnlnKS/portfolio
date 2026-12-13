@@ -2,6 +2,7 @@
   "name": "Polymet",
   "status": "active",
   "description": "AI Product Designer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

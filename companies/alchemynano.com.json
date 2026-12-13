@@ -2,6 +2,7 @@
   "name": "Alchemy",
   "status": "active",
   "description": "Nanotechnology-enabled coatings for automotive and defence sectors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

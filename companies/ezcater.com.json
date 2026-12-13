@@ -1,7 +1,8 @@
 {
   "name": "ezcater",
   "status": "active",
-  "description": "ezCater is the world’s largest online catering marketplace. ezCater’s online ordering, on-time ratings and reviews, and award-winning customer service help businesspeople from organizations of all sizes and industries…",
+  "description": "Get office catering from restaurants near you. Check out menus, reviews, and on-time delivery ratings.",
+  "describedBy": "ezcater.com",
   "investors": [
     "lightspeed",
     "insight-partners",

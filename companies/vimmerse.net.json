@@ -1,7 +1,8 @@
 {
   "name": "Vimmerse",
   "status": "active",
-  "description": "Bring your photos to life with Vimmerse",
+  "description": "Create and deploy AI video workflows at scale. Design, activate, and deploy photobooth activations, marketing content, and stories with Vimmerse.",
+  "describedBy": "vimmerse.net",
   "investors": [
     "y-combinator"
   ],

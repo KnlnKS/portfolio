@@ -1,6 +1,7 @@
 {
   "name": "gogobot",
-  "description": "Trip's mission is to help people discover great places to stay, eat, and play that are perfect for them. 19 Tribes (Family Travelers, Foodies, LGBT, etc.) help Trip members get personalized recommendations.",
+  "description": "Trip's mission is to help people discover great places to stay, eat, and play that are perfect for them. 19 Tribes (Family Travelers, Foodies, LGBT, etc.) help Trip members get personalized recommendations. The Company was formerly known as Gogobot.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

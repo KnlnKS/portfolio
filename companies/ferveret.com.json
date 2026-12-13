@@ -2,6 +2,7 @@
   "name": "Ferveret",
   "status": "active",
   "description": "Nuclear-inspired cooling that turns wasted power into more AI compute",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

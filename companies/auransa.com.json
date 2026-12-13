@@ -1,6 +1,7 @@
 {
   "name": "Auransa",
   "description": "Auransa is a computational pharmaceutical company.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

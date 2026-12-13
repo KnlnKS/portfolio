@@ -2,6 +2,7 @@
   "name": "Kivo",
   "status": "inactive",
   "description": "Git for Documents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

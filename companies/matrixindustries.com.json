@@ -1,6 +1,7 @@
 {
   "name": "Matrix Industries",
-  "description": "Matrix Industries is an information technology company that specializes in the manufacturing and distribution of smartwatches.",
+  "description": "Matrix Industries is an information technology company that specializes in the manufacturing and distribution of smartwatches. It measures calories burned, activity level, and sleep using their advanced thermoelectric technology.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

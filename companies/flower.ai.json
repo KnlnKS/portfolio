@@ -1,7 +1,8 @@
 {
   "name": "Flower",
   "status": "active",
-  "description": "Train AI on distributed data",
+  "description": "Flower is a full-stack AI neolab with a mission to advance collaborative superintelligence by building open-source frontier models, agents, and infrastructure.",
+  "describedBy": "flower.ai",
   "investors": [
     "y-combinator",
     "felicis"

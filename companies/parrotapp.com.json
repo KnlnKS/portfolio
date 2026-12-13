@@ -2,6 +2,7 @@
   "name": "Parrot",
   "status": "active",
   "description": "TikTok for language learning",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

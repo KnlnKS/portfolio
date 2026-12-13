@@ -2,6 +2,7 @@
   "name": "EON",
   "status": "active",
   "description": "EON is building a satellite network that uses laser communications to give enterprises dedicated, high-capacity data connections between locations on Earth.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "general-catalyst"

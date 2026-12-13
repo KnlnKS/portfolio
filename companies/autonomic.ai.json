@@ -2,6 +2,7 @@
   "name": "Autonomic",
   "status": "acquired",
   "description": "Cloud platform that powers connected-vehicle data and mobility services.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ]

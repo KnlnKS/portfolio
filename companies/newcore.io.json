@@ -1,5 +1,7 @@
 {
   "name": "NewCore",
+  "description": "The identity platform purpose-built to secure humans and AI agents — not retrofitted to support them.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

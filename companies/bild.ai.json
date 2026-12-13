@@ -1,7 +1,8 @@
 {
   "name": "Bild AI",
   "status": "active",
-  "description": "Bild AI utilizes artificial intelligence to interpret construction blueprints and extract essential material and cost information for builders.",
+  "description": "AI estimating & detailing for Division 8 doors, frames & hardware",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

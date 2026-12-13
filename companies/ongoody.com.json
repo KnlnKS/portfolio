@@ -1,5 +1,7 @@
 {
   "name": "Goody",
+  "description": "Send a gift as easily as a text.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

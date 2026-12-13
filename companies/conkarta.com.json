@@ -2,6 +2,7 @@
   "name": "Karta",
   "status": "active",
   "description": "A U.S.-issued credit card designed for global travelers with a 24/7 AI concierge service.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

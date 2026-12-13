@@ -2,6 +2,7 @@
   "name": "Ramen VR",
   "status": "active",
   "description": "Ramen VR is transforming game development with advanced XR + AI tools.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

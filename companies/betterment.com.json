@@ -2,6 +2,7 @@
   "name": "Betterment",
   "status": "active",
   "description": "Betterment is a financial robo-advisor dedicated to helping people reach their investment goals.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "bessemer"

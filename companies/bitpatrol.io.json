@@ -2,6 +2,7 @@
   "name": "BitPatrol",
   "status": "acquired",
   "description": "AI-powered code security",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

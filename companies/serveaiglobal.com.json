@@ -1,7 +1,8 @@
 {
   "name": "Serve AI",
   "status": "active",
-  "description": "AI for Field Service Enterprises",
+  "description": "The People & AI Platform for Pest Control.",
+  "describedBy": "serveaiglobal.com",
   "investors": [
     "y-combinator"
   ],

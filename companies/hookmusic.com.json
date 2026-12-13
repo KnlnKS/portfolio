@@ -1,6 +1,7 @@
 {
   "name": "Hook",
-  "description": "Developer of a music technology platform intended to offer a way music is expressed on social media.",
+  "description": "Create, connect and discover through the music you love.",
+  "describedBy": "hookmusic.com",
   "investors": [
     "khosla-ventures"
   ],

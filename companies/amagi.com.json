@@ -1,7 +1,8 @@
 {
   "name": "Amagi",
   "status": "active",
-  "description": "Targeted advertising and cloud-based broadcast solution",
+  "description": "An agentic industry cloud platform for unified broadcast, streaming, and monetization.",
+  "describedBy": "norwest",
   "investors": [
     "accel",
     "norwest"

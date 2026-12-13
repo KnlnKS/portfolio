@@ -2,6 +2,7 @@
   "name": "Craft Coffee",
   "status": "acquired",
   "description": "Better coffee for less money",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

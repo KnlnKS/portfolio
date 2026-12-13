@@ -2,6 +2,7 @@
   "name": "Tenderly",
   "status": "active",
   "description": "Development platform for Ethereum smart contracts",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

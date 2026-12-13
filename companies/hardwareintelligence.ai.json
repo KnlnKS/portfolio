@@ -2,6 +2,7 @@
   "name": "hardware intelligence",
   "status": "active",
   "description": "make sense of silicon",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

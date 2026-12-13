@@ -2,6 +2,7 @@
   "name": "Spring in Africa",
   "status": "active",
   "description": "Investing in innovation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

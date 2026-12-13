@@ -1,7 +1,8 @@
 {
   "name": "Fifth Door",
   "status": "active",
-  "description": "Create and play games with AI",
+  "description": "AI-native gaming platform for custom turn-based games",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

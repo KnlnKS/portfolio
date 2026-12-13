@@ -2,6 +2,7 @@
   "name": "Retail Solutions",
   "status": "acquired",
   "description": "Retail Solutions is a software firm providing SaaS products for data management, business intelligence, and point of sale applications.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

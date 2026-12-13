@@ -1,7 +1,8 @@
 {
   "name": "MD Ally",
   "status": "active",
-  "description": "MD Ally develops a telehealth emergency care platform to offer ease of access between public safety practitioners and providers.",
+  "description": "MD Ally allows dispatchers and first responders to connect non-emergent calls to telehealth, in-network resources, social services & more in real-time.",
+  "describedBy": "mdally.com",
   "investors": [
     "general-catalyst"
   ],

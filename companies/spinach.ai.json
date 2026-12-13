@@ -2,6 +2,7 @@
   "name": "Spinach AI",
   "status": "active",
   "description": "The System of Record for Conversation Data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

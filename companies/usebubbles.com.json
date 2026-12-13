@@ -1,6 +1,7 @@
 {
   "name": "Bubbles",
-  "description": "Bubbles is a collaboration tool that lets you tag anything on screen and invite teammates to discuss in context. Get excited by organic growth and viral loops, and less so by paid advertising.",
+  "description": "Instant replay for your screen and calls. Go back up to 2 hours, clip the moment that mattered, or save the whole meeting with AI notes.",
+  "describedBy": "usebubbles.com",
   "investors": [
     "khosla-ventures",
     "bain-capital-ventures"

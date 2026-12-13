@@ -1,6 +1,8 @@
 {
   "name": "CrediFi",
   "status": "acquired",
+  "description": "CrediFi is intensely focused on the needs of the commercial real-estate finance markets, including transparency, data and analytics intended to provide a holistic view of real estate investment opportunities.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

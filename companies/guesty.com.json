@@ -2,6 +2,7 @@
   "name": "Guesty",
   "status": "active",
   "description": "The management platform for the short term rental industry.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

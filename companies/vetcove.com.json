@@ -2,6 +2,7 @@
   "name": "Vetcove",
   "status": "active",
   "description": "Powering the animal health supply chain.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "thrive-capital"

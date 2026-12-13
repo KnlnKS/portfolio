@@ -2,6 +2,7 @@
   "name": "Junction",
   "status": "active",
   "description": "API for at-home health data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Avalanche",
   "status": "inactive",
   "description": "Referral program SDK for startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

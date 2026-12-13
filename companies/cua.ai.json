@@ -2,6 +2,7 @@
   "name": "Cua",
   "status": "active",
   "description": "Give every agent a cloud desktop",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

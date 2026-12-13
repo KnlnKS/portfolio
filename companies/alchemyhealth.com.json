@@ -2,6 +2,7 @@
   "name": "Alchemy Health",
   "status": "active",
   "description": "Pharmacy enablement platform for independent clinics",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

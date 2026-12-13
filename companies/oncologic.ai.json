@@ -1,6 +1,7 @@
 {
   "name": "Oncologic",
   "description": ".",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

@@ -2,6 +2,7 @@
   "name": "Hadrius",
   "status": "active",
   "description": "Automating Securities Compliance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

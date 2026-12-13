@@ -1,6 +1,7 @@
 {
   "name": "Quoherent",
   "description": "Quoherent develops a portable quantum computer processor using qubits made from topological insulators.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

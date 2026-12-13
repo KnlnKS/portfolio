@@ -2,6 +2,7 @@
   "name": "Cashify",
   "status": "active",
   "description": "Cashify is an e-commerce platform for reselling used electronic gadgets.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

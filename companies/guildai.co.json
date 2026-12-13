@@ -2,6 +2,7 @@
   "name": "GUILD",
   "status": "active",
   "description": "Making Defense Manufacturing Faster and Cheaper",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

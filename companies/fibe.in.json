@@ -2,6 +2,7 @@
   "name": "Fibe",
   "status": "active",
   "description": "Cash lending platform.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

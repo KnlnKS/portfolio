@@ -1,6 +1,7 @@
 {
   "name": "SpringPath",
   "description": "Springpath is hyperconvergence software that turns standard servers of choice into a single pool of compute and storage resources.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

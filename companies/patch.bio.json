@@ -2,6 +2,7 @@
   "name": "Patch Biosciences",
   "status": "acquired",
   "description": "Machine-designed sequences for safer, more effective gene therapy",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

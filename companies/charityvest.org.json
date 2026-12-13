@@ -2,6 +2,7 @@
   "name": "Charityvest",
   "status": "acquired",
   "description": "A premier charitable giving account, for everyone.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

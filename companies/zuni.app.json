@@ -2,6 +2,7 @@
   "name": "Zuni",
   "status": "inactive",
   "description": "AI agents for high-value professional work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

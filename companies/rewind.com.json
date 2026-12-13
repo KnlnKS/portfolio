@@ -1,7 +1,8 @@
 {
   "name": "Rewind",
   "status": "active",
-  "description": "Rewind develops an automatic data backup platform designed to protect business data. Their backup data facilitates automatic updates, restores lost data, and eliminates technical skills.",
+  "description": "Rewind protects businesses by backing up their SaaS data.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer"

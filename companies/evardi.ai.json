@@ -2,6 +2,7 @@
   "name": "Evardi",
   "status": "active",
   "description": "Automating outage engineering for the electric grid",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

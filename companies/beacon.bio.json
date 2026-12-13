@@ -1,7 +1,8 @@
 {
   "name": "Beacon",
   "status": "active",
-  "description": "Beacon Biosignals is a neurotechnology company focused on bringing precision neuroscience into clinical trials and treatments for brain- and sleep-related disorders.",
+  "description": "Building the future of brain health with AI-driven neurotechnology.",
+  "describedBy": "beacon.bio",
   "investors": [
     "general-catalyst",
     "gv"

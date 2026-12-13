@@ -1,7 +1,8 @@
 {
   "name": "Flex",
   "status": "active",
-  "description": "Flex is a growth-stage, NYC headquartered FinTech company that is creating the best rent payment experience. It’s hard to believe that it’s 2026 and paying rent on time is expensive, inflexible, and difficult.",
+  "description": "Flex splits your rent, mortgage, car payment and everyday bills into 2 payments on dates you choose. One app, every bill. Paid on time and in full.",
+  "describedBy": "getflex.com",
   "investors": [
     "lightspeed",
     "coatue"

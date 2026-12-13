@@ -2,6 +2,7 @@
   "name": "Poetic",
   "status": "active",
   "description": "A new way to delegate work to computers.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

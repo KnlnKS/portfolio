@@ -1,7 +1,8 @@
 {
   "name": "Elite",
   "status": "active",
-  "description": "Healthcare AI",
+  "description": "Elite builds AI that runs the work behind America’s critical industries, starting with healthcare: voice agents that answer every patient call. Backed by YC.",
+  "describedBy": "elitehq.ai",
   "investors": [
     "y-combinator"
   ],

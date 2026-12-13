@@ -1,7 +1,8 @@
 {
   "name": "ChampionEffect",
   "status": "active",
-  "description": "An AI coach for every employee!",
+  "description": "ChampionEffect teaches AI fluency by improving the real work your team is doing today.",
+  "describedBy": "championeffect.com",
   "investors": [
     "y-combinator"
   ],

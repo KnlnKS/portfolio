@@ -2,6 +2,7 @@
   "name": "Masterpiece",
   "status": "active",
   "description": "Working capital for data companies training frontier AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

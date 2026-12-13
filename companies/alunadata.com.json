@@ -2,6 +2,7 @@
   "name": "Aluna",
   "status": "active",
   "description": "Data for biomedical AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

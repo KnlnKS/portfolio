@@ -1,6 +1,7 @@
 {
   "name": "Trellis Company",
   "description": "An alternative financing solution for retirees through sale-leaseback programs.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

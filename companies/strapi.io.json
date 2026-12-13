@@ -1,7 +1,8 @@
 {
   "name": "Strapi",
   "status": "active",
-  "description": "Open-source software platform",
+  "description": "Strapi is the leading open-source headless CMS.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "accel"

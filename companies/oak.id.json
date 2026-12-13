@@ -1,7 +1,8 @@
 {
   "name": "Oak",
   "status": "active",
-  "description": "identity operating system",
+  "description": "Oak is the identity operating system born complete: one AI-native platform that discovers, understands, and governs every human, machine, and AI agent identity.",
+  "describedBy": "oak.id",
   "investors": [
     "accel"
   ],

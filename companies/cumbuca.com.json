@@ -1,7 +1,8 @@
 {
   "name": "Cumbuca",
   "status": "active",
-  "description": "Cumbuca is an infratech bank for developers to build financial products with direct Central Bank connectivity.",
+  "description": "Bare-metal access to Brazil's Open Finance and Pix systems",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

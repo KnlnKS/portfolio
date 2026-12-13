@@ -2,6 +2,7 @@
   "name": "Melso",
   "status": "active",
   "description": "Self-driving accounting, tax and payroll",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "ByteAsk",
   "status": "active",
   "description": "Software factory for high-performance C, C++ and CUDA",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

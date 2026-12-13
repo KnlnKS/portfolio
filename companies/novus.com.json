@@ -2,6 +2,7 @@
   "name": "Novus",
   "status": "acquired",
   "description": "Building a portfolio analytics platform where asset owners and asset managers interact with their investments and with one another.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "index-ventures",
     "bain-capital-ventures"

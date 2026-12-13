@@ -1,6 +1,8 @@
 {
   "name": "EthonAI",
   "status": "active",
+  "description": "EthonAI builds causal AI to help manufacturers to gain unprecedented insights into their processes",
+  "describedBy": "index-ventures",
   "investors": [
     "general-catalyst",
     "index-ventures"

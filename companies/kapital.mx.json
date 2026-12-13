@@ -1,7 +1,8 @@
 {
   "name": "Kapital Bank",
   "status": "active",
-  "description": "Empowering businesses to grow.",
+  "description": "Solicita crédito empresarial o tarjeta de crédito, abre tu cuenta de inversión, haz transferencias internacionales y opera divisas en Kapital.",
+  "describedBy": "kapital.mx",
   "investors": [
     "y-combinator"
   ],

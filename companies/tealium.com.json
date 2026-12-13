@@ -1,7 +1,8 @@
 {
   "name": "Tealium",
   "status": "active",
-  "description": "Tealium is a provider of customer data orchestration tools aimed to address challenges in online search, analytics, marketing, and segment targeting.",
+  "description": "Tealium powers the new era of real-time customer engagement and marketing, enabling global businesses to unlock their customer data and create more meaningful, relevant customer experiences.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

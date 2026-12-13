@@ -2,6 +2,7 @@
   "name": "Theo",
   "status": "active",
   "description": "AI agent that gets small businesses found on Google and ChatGPT",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

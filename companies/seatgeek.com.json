@@ -2,6 +2,7 @@
   "name": "SeatGeek",
   "status": "active",
   "description": "Mobile-focused ticketing platform for events",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

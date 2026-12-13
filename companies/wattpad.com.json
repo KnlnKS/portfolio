@@ -2,6 +2,7 @@
   "name": "Wattpad",
   "status": "acquired",
   "description": "Wattpad is a global multiplatform entertainment company for original stories",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

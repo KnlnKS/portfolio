@@ -2,6 +2,7 @@
   "name": "Serinus Biosciences",
   "status": "active",
   "description": "Combinations therapy by rational design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

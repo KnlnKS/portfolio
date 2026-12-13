@@ -2,6 +2,7 @@
   "name": "Safely Finance",
   "status": "inactive",
   "description": "BNPL for moving and renting.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

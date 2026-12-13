@@ -2,6 +2,7 @@
   "name": "Routant",
   "status": "active",
   "description": "Last mile deployment and connectivity for Agents as a Service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

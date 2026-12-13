@@ -1,7 +1,8 @@
 {
   "name": "TetraScience",
   "status": "active",
-  "description": "TetraScience is the Scientific Data and AI Company building Tetra OS, the operating system for scientific intelligence.",
+  "description": "The only R&D data cloud for life sciences",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "y-combinator",

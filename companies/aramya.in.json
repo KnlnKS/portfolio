@@ -2,6 +2,7 @@
   "name": "Aramya",
   "status": "active",
   "description": "House of fashion brands powered by a tech-enabled supply chain — starting with women’s ethnic wear",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

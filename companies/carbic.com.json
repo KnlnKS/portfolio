@@ -2,6 +2,7 @@
   "name": "Carbic",
   "status": "active",
   "description": "using ultrasonics + ml to analyze fluid behavior at infrastructure…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

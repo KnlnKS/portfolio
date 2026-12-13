@@ -2,6 +2,7 @@
   "name": "HeyClicky",
   "status": "active",
   "description": "The simplest interface in the world to talk AI models + spawn agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

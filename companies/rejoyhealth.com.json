@@ -2,6 +2,7 @@
   "name": "Rejoy Health",
   "status": "active",
   "description": "AI workers that book, scribe, code, interpret, and answer clinicians",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

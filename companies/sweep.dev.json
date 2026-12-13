@@ -2,6 +2,7 @@
   "name": "Sweep",
   "status": "active",
   "description": "The best AI coding assistant for JetBrains",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Pepper",
   "status": "active",
-  "description": "The eCommerce platform for food distributors.",
+  "description": "The eCommerce Platform for Food Distributors",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "greylock",

@@ -2,6 +2,7 @@
   "name": "Button",
   "status": "active",
   "description": "Button is the mobile commerce platform that powers mobile business growth for brands and publishers, while offering consumers more enjoyable experiences.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint",
     "norwest"

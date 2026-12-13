@@ -2,6 +2,7 @@
   "name": "Sytex",
   "status": "active",
   "description": "Project management platform for Field Infrastructure.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

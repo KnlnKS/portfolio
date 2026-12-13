@@ -2,6 +2,7 @@
   "name": "Seed",
   "status": "acquired",
   "description": "Mobile banking for small business.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

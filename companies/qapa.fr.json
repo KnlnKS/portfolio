@@ -1,5 +1,7 @@
 {
   "name": "Qapa",
+  "description": "Qapa is a job matching marketplace that connects job seekers and recruiters with a matching algorithm.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Pond5",
   "status": "acquired",
   "description": "Content marketplace for filmmakers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

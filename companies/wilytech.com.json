@@ -1,7 +1,8 @@
 {
   "name": "Wily Technology",
   "status": "acquired",
-  "description": "Enterprise application management solutions‍",
+  "description": "Enterprise application management solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

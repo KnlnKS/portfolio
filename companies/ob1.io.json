@@ -2,6 +2,7 @@
   "name": "OB1 Company",
   "status": "inactive",
   "description": "Decentralized peer-to-peer marketplace (OpenBazaar).",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

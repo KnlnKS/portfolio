@@ -1,6 +1,7 @@
 {
   "name": "Recursive Superintelligence",
-  "description": "AI that improves AI",
+  "description": "Recursive self-improving superintelligence to automate knowledge discovery.",
+  "describedBy": "recursive.com",
   "investors": [
     "south-park-commons",
     "gv"

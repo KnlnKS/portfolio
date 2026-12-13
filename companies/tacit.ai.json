@@ -1,7 +1,8 @@
 {
   "name": "Tacit",
   "status": "active",
-  "description": "We are an early-stage, stealth tech startup based in San Francisco, developing innovative hardware that rethinks human-computer interaction.",
+  "description": "The world’s first headphones with silent speech.",
+  "describedBy": "greylock",
   "investors": [
     "khosla-ventures",
     "general-catalyst",

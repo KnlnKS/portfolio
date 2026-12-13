@@ -2,6 +2,7 @@
   "name": "FlexDesk",
   "status": "active",
   "description": "AI Agents for corporate real estate teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

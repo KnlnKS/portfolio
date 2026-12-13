@@ -1,7 +1,8 @@
 {
   "name": "Penny",
   "status": "acquired",
-  "description": "Penny makes keeping track of your finances as easy as having a…",
+  "description": "Meet Penny, your personal finance coach. Spend smarter, save more, live happier.",
+  "describedBy": "pennyapp.io",
   "investors": [
     "y-combinator"
   ]

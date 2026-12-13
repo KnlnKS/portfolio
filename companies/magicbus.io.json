@@ -2,6 +2,7 @@
   "name": "MagicBus",
   "status": "active",
   "description": "We make vanpool simple.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

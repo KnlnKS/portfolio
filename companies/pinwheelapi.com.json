@@ -1,7 +1,8 @@
 {
   "name": "Pinwheel",
   "status": "active",
-  "description": "Pinwheel helps banks win primacy with user-centric solutions that deepen relationships and grow lifetime value.",
+  "description": "The leading direct deposit and bill switching API. Pinwheel powers deposit primacy and account activation for the world's top banks, credit unions, and fintechs.",
+  "describedBy": "pinwheelapi.com",
   "investors": [
     "coatue",
     "first-round"

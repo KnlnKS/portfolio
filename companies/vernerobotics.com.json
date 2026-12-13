@@ -2,6 +2,7 @@
   "name": "Verne Robotics",
   "status": "active",
   "description": "AI models that teach robots new skills in hours",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

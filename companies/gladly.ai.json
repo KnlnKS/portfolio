@@ -2,6 +2,7 @@
   "name": "Gladly",
   "status": "active",
   "description": "Reinventing customer service for the 21st century.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

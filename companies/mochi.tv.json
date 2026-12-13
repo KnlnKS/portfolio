@@ -1,7 +1,8 @@
 {
   "name": "Mochi",
   "status": "active",
-  "description": "Watch and create anime",
+  "description": "1 minute anime, new drops daily — watch free on iOS and Android.",
+  "describedBy": "mochi.tv",
   "investors": [
     "y-combinator"
   ],

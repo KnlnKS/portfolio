@@ -2,6 +2,7 @@
   "name": "Zaplar",
   "status": "active",
   "description": "Agentic Hotel Operating System",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

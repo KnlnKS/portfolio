@@ -1,7 +1,8 @@
 {
   "name": "CertifyOS",
   "status": "active",
-  "description": "CertifyOS is a first-of-its-kind provider intelligence platform, powered by API integrations and hundreds of verified data points.",
+  "description": "CertifyOS is a first-of-its-kind provider intelligence platform, powered by API integrations and hundreds of verified data points. CertifyOS is laying the critical data infrastructure, making provider data easily accessible for the U.S. healthcare system.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

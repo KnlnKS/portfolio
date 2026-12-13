@@ -2,6 +2,7 @@
   "name": "AgileMD",
   "status": "active",
   "description": "Predictive analytics and clinical pathways for hospitals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Sesame",
   "status": "active",
-  "description": "Sesame is an award-winning company that offers Americans quality, convenient health care at half the typical price.",
+  "description": "Book same-day care with board-certified providers, specialists, labs & more - at half the price. No waiting rooms. No surprise bills. No insurance needed.",
+  "describedBy": "sesamecare.com",
   "investors": [
     "general-catalyst",
     "gv"

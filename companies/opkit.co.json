@@ -2,6 +2,7 @@
   "name": "Opkit",
   "status": "inactive",
   "description": "AI phone calls for the US healthcare industry",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

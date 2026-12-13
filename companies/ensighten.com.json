@@ -1,5 +1,7 @@
 {
   "name": "Ensighten",
+  "description": "Ensighten, the leader in enterprise data and tag management, boosts marketing agility and eases privacy compliance with the industry's first Agile Marketing Platform (AMP), built to meet the needs of enterprise marketing organizations. With Ensighten AMP, businesses rapidly execute any marketing initiative, achieve one-to-one marketing and deliver great user experiences. Ensighten's proprietary data and tag delivery network and patented technology give organizations unmatched ability to deploy any vendor tag on any platform or device, using unlimited deployment conditions, while accelerating page performance. Marketers use Ensighten AMP to collect, own and use their onsite, offsite and offline data. Ensighten AMP processes tag requests from 30,000 Web domains across 150 countries, representing more than $30 billion in ecommerce for top brands that include Brooks Brothers, Capital One, E-Trade, Microsoft, monster.com, Sony Electronics, Staples, Symantec, T-Mobile, United Airlines and Walmart.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Indeed",
   "status": "acquired",
   "description": "Indeed is a vertical search engine for jobs.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

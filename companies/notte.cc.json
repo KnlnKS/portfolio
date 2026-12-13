@@ -2,6 +2,7 @@
   "name": "Notte",
   "status": "active",
   "description": "Browser infra for AI agents: sessions, auth, proxies, payments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

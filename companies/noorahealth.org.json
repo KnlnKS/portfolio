@@ -2,6 +2,7 @@
   "name": "Noora Health",
   "status": "active",
   "description": "Training patients and their families with health skills",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

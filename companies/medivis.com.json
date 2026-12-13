@@ -1,6 +1,7 @@
 {
   "name": "MEDIVIS",
-  "description": "Medivis manufactures Software as a Medical Device (SaMD) for augmented reality surgical navigation. The company was founded in 2016 and is headquartered in the Flatiron District of New York City.",
+  "description": "Your next navigation system, built for you. FDA-cleared navigation for cranial and thoracolumbar spine surgery. Any scanner. Any implant. Any room.",
+  "describedBy": "medivis.com",
   "investors": [
     "thrive-capital"
   ],

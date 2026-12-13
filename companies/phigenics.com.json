@@ -1,7 +1,8 @@
 {
   "name": "Phigenics",
   "status": "active",
-  "description": "Phigenics is a water management company that meets the increasingly complex needs of facility owners and managers to improve overall water safety while reducing operational water, chemical, energy, and capital costs.",
+  "description": "Phigenics is a tech-enabled services provider that offers an end-to-end water management solution to help facilities prevent waterborne pathogen outbreaks.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

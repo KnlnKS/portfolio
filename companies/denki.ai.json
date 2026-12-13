@@ -2,6 +2,7 @@
   "name": "Denki",
   "status": "active",
   "description": "The full-stack AI financial audit firm",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

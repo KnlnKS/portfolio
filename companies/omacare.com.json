@@ -2,6 +2,7 @@
   "name": "Oma Care",
   "status": "active",
   "description": "Get paid for taking care of your parents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

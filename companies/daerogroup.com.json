@@ -1,6 +1,7 @@
 {
   "name": "DAERO",
-  "description": "DAERO is an AI suite for construction managers and builders, enabling data capture and coordination directly from the field.",
+  "description": "Keep construction crews, tasks, photos, and field updates connected with ZeroPunch by DAERO. Coordinate work from the jobsite to the office.",
+  "describedBy": "daerogroup.com",
   "investors": [
     "threshold-ventures"
   ],

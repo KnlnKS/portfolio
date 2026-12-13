@@ -1,6 +1,7 @@
 {
   "name": "Orca Security",
-  "description": "Cloud workload security software platform that delivers deeper security visibility into Amazon Web Services, Microsoft Azure, and Google Cloud Platform",
+  "description": "Orca Security is a cloud security platform that gives CSOs full-stack visibility across their entire cloud environment through an elegant approach.",
+  "describedBy": "redpoint",
   "investors": [
     "iconiq",
     "redpoint"

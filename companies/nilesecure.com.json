@@ -1,6 +1,7 @@
 {
   "name": "Nile",
-  "description": "Nile is the first to guarantee secure connectivity. Co-Founders John Chambers and Pankaj Patel with a team of powerful engineers reimagined the enterprise network to be delivered entirely as-a-Service (aaS) including…",
+  "description": "Nile delivers secure Network-as-a-Service with built-in Zero Trust, autonomous operations, and guaranteed performance for campus and branch networks.",
+  "describedBy": "nilesecure.com",
   "investors": [
     "8vc"
   ],

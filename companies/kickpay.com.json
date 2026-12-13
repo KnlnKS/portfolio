@@ -2,6 +2,7 @@
   "name": "Kickpay",
   "status": "inactive",
   "description": "A platform to finance inventory for e-commerce companies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

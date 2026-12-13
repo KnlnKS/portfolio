@@ -2,6 +2,7 @@
   "name": "GrepData",
   "status": "acquired",
   "description": "Big Data Analytics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

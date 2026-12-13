@@ -1,6 +1,7 @@
 {
   "name": "LucidLink",
-  "description": "On-demand cloud object storage optimazation software",
+  "description": "Access and edit large files instantly from the cloud. Stream data on demand, collaborate in real time and keep every project secure.",
+  "describedBy": "lucidlink.com",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "ConnecTeam",
   "status": "active",
-  "description": "Connecteam is a multi-functional and unique workforce management mobile solution for companies that manage on-the-go teams. The company was founded in 2014 and is headquartered in Tel Aviv, Israel.",
+  "description": "One simple app built for frontline teams to move beyond scattered tools. Easily schedule, track time, communicate, and more with full clarity and control.",
+  "describedBy": "connecteam.com",
   "investors": [
     "insight-partners"
   ],

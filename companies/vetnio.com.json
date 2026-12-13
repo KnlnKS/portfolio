@@ -2,6 +2,7 @@
   "name": "Vetnio",
   "status": "active",
   "description": "AI Copilot that automates admin work for veterinary professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

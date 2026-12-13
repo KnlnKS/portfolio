@@ -2,6 +2,7 @@
   "name": "Solomon",
   "status": "active",
   "description": "Solomon is an AI platform for tax professionals, automating the preparation of complex returns for CPAs and wealth managers.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

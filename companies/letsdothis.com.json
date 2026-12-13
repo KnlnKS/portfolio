@@ -2,6 +2,7 @@
   "name": "Let's Do This",
   "status": "active",
   "description": "The online company that gets everyone offline",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

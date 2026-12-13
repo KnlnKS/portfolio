@@ -2,6 +2,7 @@
   "name": "cocreate",
   "status": "active",
   "description": "video production software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

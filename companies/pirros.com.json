@@ -2,6 +2,7 @@
   "name": "Pirros",
   "status": "active",
   "description": "AI Platform for Architects and Engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

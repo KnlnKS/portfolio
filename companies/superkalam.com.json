@@ -1,7 +1,8 @@
 {
   "name": "SuperKalam",
   "status": "active",
-  "description": "AI-Powered Super Mentor for Test Prep",
+  "description": "Get structured UPSC preparation with SuperKalam: 60-sec Mains answer evaluation, Prelims PYQs & MCQs, NCERT-based GS learning, and daily Current Affairs.",
+  "describedBy": "superkalam.com",
   "investors": [
     "y-combinator"
   ],

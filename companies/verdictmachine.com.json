@@ -2,6 +2,7 @@
   "name": "Verdict Machine",
   "status": "active",
   "description": "AI cybersecurity for financial institutions' digital assets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

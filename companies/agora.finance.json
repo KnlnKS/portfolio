@@ -1,7 +1,8 @@
 {
   "name": "Agora",
   "status": "active",
-  "description": "Agora operates as a digital dollar and an asset platform for businesses, fintechs, and trading firms.",
+  "description": "Modern money and banking for global business. Hold, move, and earn with Agora. Powered by Agora USD (AUSD), a fully reserved, institutional-grade stablecoin.",
+  "describedBy": "agora.finance",
   "investors": [
     "general-catalyst"
   ],

@@ -2,6 +2,7 @@
   "name": "May Mobility",
   "status": "active",
   "description": "Transforming cities and rural areas through AV transit and technology",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "SF Tensor",
   "status": "active",
   "description": "Infrastructure for AI labs to focus on research.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

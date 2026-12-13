@@ -2,6 +2,7 @@
   "name": "Hiro",
   "status": "active",
   "description": "Agents that handle security work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

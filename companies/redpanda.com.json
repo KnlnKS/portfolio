@@ -1,7 +1,8 @@
 {
   "name": "Redpanda",
   "status": "active",
-  "description": "Redpanda is building the modern streaming data platform for developers.",
+  "description": "Redpanda powers an Agentic Data Plane and Data Streaming platform for real-time performance, AI innovation, and simplified operations.",
+  "describedBy": "redpanda.com",
   "investors": [
     "lightspeed",
     "gv"

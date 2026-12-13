@@ -2,6 +2,7 @@
   "name": "CTERA",
   "status": "active",
   "description": "CTERA is a storage service platform for enterprises and cloud providers.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

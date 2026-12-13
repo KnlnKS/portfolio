@@ -2,6 +2,7 @@
   "name": "Orchestra Bio",
   "status": "acquired",
   "description": "SaaS platform for biotech R&D planning, program management, and operations",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "8vc"

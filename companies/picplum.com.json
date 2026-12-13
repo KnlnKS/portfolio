@@ -1,6 +1,8 @@
 {
   "name": "Picplum",
   "status": "inactive",
+  "description": "The best photo guides and ideas from the photography and design worlds.",
+  "describedBy": "picplum.com",
   "investors": [
     "y-combinator"
   ]

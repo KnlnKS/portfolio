@@ -1,7 +1,8 @@
 {
   "name": "Codecov",
   "status": "acquired",
-  "description": "Testing newly released code is essential for building successful products and new features.",
+  "description": "Code coverage reporting platform",
+  "describedBy": "accel",
   "investors": [
     "bain-capital-ventures",
     "accel"

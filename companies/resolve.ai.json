@@ -1,7 +1,8 @@
 {
   "name": "ResolveAI",
   "status": "active",
-  "description": "ResolveAI’s multi-agent system operates across code, infrastructure, and telemetry to triage alerts, investigate incidents, and help with production debugging.",
+  "description": "Goes on-call on your behalf and autonomously resolves incidents",
+  "describedBy": "resolve.ai",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

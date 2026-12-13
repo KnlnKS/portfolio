@@ -2,6 +2,7 @@
   "name": "Reditus Space",
   "status": "active",
   "description": "Reusable Satellites",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

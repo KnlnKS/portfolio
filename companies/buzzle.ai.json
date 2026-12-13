@@ -2,6 +2,7 @@
   "name": "Buzzle",
   "status": "inactive",
   "description": "Automatic voice-of-customer trends & metrics from sales conversations.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

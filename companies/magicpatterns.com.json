@@ -2,6 +2,7 @@
   "name": "Magic Patterns",
   "status": "active",
   "description": "The design layer of your software facotry.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

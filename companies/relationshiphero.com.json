@@ -2,6 +2,7 @@
   "name": "Relationship Hero",
   "status": "active",
   "description": "Dating & relationship coaching sessions for individuals and couples",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

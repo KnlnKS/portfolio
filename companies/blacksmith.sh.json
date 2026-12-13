@@ -1,7 +1,8 @@
 {
   "name": "Blacksmith",
   "status": "active",
-  "description": "Blacksmith is building the CI cloud.",
+  "description": "The fastest way to run your GitHub Actions",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator",

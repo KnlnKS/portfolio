@@ -1,7 +1,8 @@
 {
   "name": "Tractian",
   "status": "active",
-  "description": "Tractian develops industrial monitoring hardware and software that help businesses manage equipment health, maintenance activities, and production performance.",
+  "description": "Tractian offers predictive maintenance solutions using IoT sensors and AI analytics.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator",

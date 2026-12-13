@@ -1,6 +1,7 @@
 {
   "name": "Sanity.io",
-  "description": "Sanity is the intelligent content backend for companies building AI content operations at scale. Structured content that feeds models, powers agents, and runs workflows, not just websites.",
+  "description": "Unified content platform that enables teams to build exceptional digital experiences",
+  "describedBy": "iconiq",
   "investors": [
     "threshold-ventures",
     "iconiq"

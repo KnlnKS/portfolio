@@ -2,6 +2,7 @@
   "name": "Kaiten",
   "status": "active",
   "description": "Find culinary products and experiences from great makers everywhere",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

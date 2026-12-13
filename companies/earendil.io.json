@@ -2,6 +2,7 @@
   "name": "Earendil Robotics",
   "status": "active",
   "description": "Drone swarm defence at a small-unit level",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

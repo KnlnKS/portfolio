@@ -1,5 +1,7 @@
 {
   "name": "Dash",
+  "description": "Dash is building an accessible, modern, and unified alternative payment network for African consumers. Dash users can send/spend & receive money (regardless of currency), pay for goods/services (online or offline), save, and invest, all in a single app",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

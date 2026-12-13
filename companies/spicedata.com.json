@@ -2,6 +2,7 @@
   "name": "Spice Data",
   "status": "active",
   "description": "Restaurant Data for the Enterprise",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "ROSS Intelligence",
   "status": "inactive",
   "description": "ROSS is an AI-powered legal research platform that can read and…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

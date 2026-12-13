@@ -2,6 +2,7 @@
   "name": "Memo",
   "status": "inactive",
   "description": "Memo is modern communication that helps you get your focus back",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

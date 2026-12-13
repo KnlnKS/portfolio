@@ -1,7 +1,8 @@
 {
   "name": "Borqs",
   "status": "public",
-  "description": "End-to-end Android software company for building differentiated mobile devices",
+  "description": "Open source mobile application software.",
+  "describedBy": "norwest",
   "investors": [
     "accel",
     "norwest"

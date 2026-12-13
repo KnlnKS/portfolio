@@ -1,7 +1,8 @@
 {
   "name": "beU delivery",
   "status": "active",
-  "description": "Food delivery service in Africa",
+  "description": "We deliver convenience to your door. Order food, groceries, medicine and parcels across Addis Ababa in as fast as 59 minutes.",
+  "describedBy": "beudelivery.com",
   "investors": [
     "y-combinator"
   ],

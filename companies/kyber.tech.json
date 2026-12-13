@@ -1,6 +1,7 @@
 {
   "name": "Kyber",
-  "description": "Kyber is building the real-time infrastructure that makes machines feel local.",
+  "description": "Kyber is real-time infrastructure for machine control. Robots, drones, vehicles. Remote desktops. Immersive environments.",
+  "describedBy": "kyber.tech",
   "investors": [
     "lightspeed"
   ],

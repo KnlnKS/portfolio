@@ -1,7 +1,8 @@
 {
   "name": "CaptivateIQ",
   "status": "active",
-  "description": "CaptivateIQ helps enterprise companies make their sales commissions transparent. With CaptivateIQ, businesses can design and measure incentive plans so their teams feel more connected and motivated to work together.",
+  "description": "CaptivateIQ empowers customer-facing teams with clarity into their compensation plans so people can work smarter.",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "bessemer",

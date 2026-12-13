@@ -1,7 +1,8 @@
 {
   "name": "Reflection AI",
   "status": "active",
-  "description": "Reflection is a research lab making intelligence open and accessible for developers, enterprises, governments, and sovereign entities to use, customize, and build on.",
+  "description": "Make intelligence open and accessible to all",
+  "describedBy": "reflection.ai",
   "investors": [
     "sequoia",
     "lightspeed",

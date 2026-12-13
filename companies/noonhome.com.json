@@ -1,6 +1,7 @@
 {
   "name": "Noon Home",
-  "description": "Noon Home is a new home automation startup that creates the Noon Smart Lighting System and other products for the home.",
+  "description": "Noon Home is a new home automation startup that creates the Noon Smart Lighting System and other products for the home. The Noon Smart Lighting System transforms spaces with professional-quality layered lighting with one-touch control. Working with the existing lights and fixtures, Noon creates lighting scenes that are unique to each mood and activity experience at home.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

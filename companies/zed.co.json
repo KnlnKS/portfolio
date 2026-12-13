@@ -2,6 +2,7 @@
   "name": "Zed",
   "status": "active",
   "description": "Neobank offering credit cards in Southeast Asia",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

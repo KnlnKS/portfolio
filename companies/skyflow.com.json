@@ -1,7 +1,8 @@
 {
   "name": "Skyflow",
   "status": "active",
-  "description": "Skyflow provides a Data Privacy Vault platform designed to help businesses securely manage and protect sensitive customer data, such as Personally Identifiable Information (PII), payment information, and healthcare data.",
+  "description": "The runtime AI data control platform for enterprises. Skyflow sanitizes data on ingest, protects it at runtime, and enforces policy so you can ship AI safely.",
+  "describedBy": "skyflow.com",
   "investors": [
     "khosla-ventures",
     "insight-partners"

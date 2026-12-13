@@ -1,7 +1,8 @@
 {
   "name": "Mandl",
   "status": "active",
-  "description": "Mandl is an AI company advancing economic ambition and abundance by rebuilding the engine of commercial insurance from the inside out.",
+  "description": "Mandl is an AI company rebuilding the engine of commercial insurance through Nirvana, Vega, and Cooper. Backed by General Catalyst, Lightspeed, and Valor.",
+  "describedBy": "mandl.ai",
   "investors": [
     "lightspeed",
     "general-catalyst"

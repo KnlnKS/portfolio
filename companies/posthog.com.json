@@ -2,6 +2,7 @@
   "name": "PostHog",
   "status": "active",
   "description": "The single platform to analyze, test, observe, and deploy new features",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

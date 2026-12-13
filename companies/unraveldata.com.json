@@ -1,6 +1,7 @@
 {
   "name": "Unravel",
-  "description": "Unravel Data automates and simplifies Big Data operations (DataOps) with a full-stack performance intelligence platform that accelerates application performance, optimizes multi-tenant resource usage, and provides…",
+  "description": "Unravel Data automates and simplifies Big Data operations (DataOps) with a full-stack performance intelligence platform that accelerates application performance, optimizes multi-tenant resource usage, and provides operations intelligence—all from a single location.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Rote",
   "status": "active",
   "description": "AI-native insurance department for auto body shops",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "BIK",
   "status": "active",
-  "description": "Agentic AI CRM for ecommerce",
+  "description": "BIK is an all-in-one marketing automation platform that delivers better ROI for eCommerce brands.",
+  "describedBy": "bik.ai",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Lumafield",
   "status": "active",
   "description": "Lumafield’s X-ray computed tomography platform gives you a deep view inside objects to see features that have never been visible until now.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "kleiner-perkins",

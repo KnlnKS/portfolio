@@ -1,7 +1,8 @@
 {
   "name": "Soren",
   "status": "active",
-  "description": "The AI Transformation Company",
+  "description": "Soren AI is an AI transformation partner for traditional businesses. Our engineers embed with your team to put AI into production in weeks, then stay on.",
+  "describedBy": "soren-ai.com",
   "investors": [
     "y-combinator"
   ],

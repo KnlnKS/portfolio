@@ -1,7 +1,8 @@
 {
   "name": "Enzo Biochem",
   "status": "active",
-  "description": "Enzo Biochem is a biotechnology company specializing in the research, development, manufacturing, and marketing of diagnostic and research products that utilize genetic engineering, biotechnology, and molecular biology.",
+  "description": "Enzo Biochem is a research reagents company providing life-science technologies for research, drug discovery, drug development and diagnostic solutions.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

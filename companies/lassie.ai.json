@@ -1,7 +1,8 @@
 {
   "name": "Lassie",
   "status": "active",
-  "description": "Lassie helps small businesses run themselves. Starting with doctors' offices, building AI agents that handle busywork and complete the workflows that keep practices moving every day.",
+  "description": "Lassie automates your admin — enrollments, payment posting, EFT reconciliation — so your team can focus on patients.",
+  "describedBy": "lassie.ai",
   "investors": [
     "a16z"
   ],

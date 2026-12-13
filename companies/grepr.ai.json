@@ -1,6 +1,8 @@
 {
   "name": "Grepr",
   "status": "active",
+  "description": "Grepr helps engineering teams reduce observability costs, automate telemetry management, and keep full visibility without replacing their existing observability stack.",
+  "describedBy": "grepr.ai",
   "investors": [
     "a16z"
   ],

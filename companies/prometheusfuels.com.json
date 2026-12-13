@@ -2,6 +2,7 @@
   "name": "Prometheus",
   "status": "active",
   "description": "We use solar and wind power to make zero net carbon electrofuels",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

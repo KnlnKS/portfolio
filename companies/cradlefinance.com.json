@@ -2,6 +2,7 @@
   "name": "Cradle",
   "status": "active",
   "description": "B2B payments network in India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

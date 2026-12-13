@@ -2,6 +2,7 @@
   "name": "Dioxus Labs",
   "status": "acquired",
   "description": "Web, Desktop, and Mobile apps with one codebase in Rust",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

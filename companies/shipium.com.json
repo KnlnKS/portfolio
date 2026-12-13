@@ -1,7 +1,8 @@
 {
   "name": "Shipium",
   "status": "active",
-  "description": "We built Shipium to provide the modern logistics operator with the tech needed to make fast shipping the cornerstone of business and a great shopping experience.",
+  "description": "Shipium helps modern operators take control of complex supply chains with a platform that optimizes and automates end-to-end workflows at scale.",
+  "describedBy": "shipium.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Prescience, Inc.",
   "status": "active",
   "description": "Superintelligent health insurance that keeps employees healthy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

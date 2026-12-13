@@ -2,6 +2,7 @@
   "name": "Samora AI",
   "status": "active",
   "description": "Multilingual voice agents that outperform humans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

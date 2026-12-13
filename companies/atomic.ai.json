@@ -2,6 +2,7 @@
   "name": "Atomic AI",
   "status": "active",
   "description": "AI-driven RNA drug discovery, with atomic precision.",
+  "describedBy": "greylock",
   "investors": [
     "greylock",
     "8vc"

@@ -2,6 +2,7 @@
   "name": "BioDelivera",
   "status": "active",
   "description": "Programmable drug delivery precisely targets only diseased cells",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

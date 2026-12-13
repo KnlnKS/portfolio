@@ -1,6 +1,8 @@
 {
   "name": "Ribbon",
   "status": "acquired",
+  "description": "Ribbon AI interviews every candidate by voice, email, and SMS — 1M+ interviews run and 60% faster time-to-hire. Only meet qualified candidates.",
+  "describedBy": "ribbon.ai",
   "investors": [
     "radical-ventures"
   ]

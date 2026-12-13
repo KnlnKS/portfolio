@@ -2,6 +2,7 @@
   "name": "HireSweet",
   "status": "active",
   "description": "A talent acquisition software built for data-driven recruiting teams.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

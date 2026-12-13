@@ -2,6 +2,7 @@
   "name": "Innate",
   "status": "active",
   "description": "Personal AI Robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

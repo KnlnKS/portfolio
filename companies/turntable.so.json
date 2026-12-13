@@ -2,6 +2,7 @@
   "name": "Turntable",
   "status": "inactive",
   "description": "AI-native operating system for analytics teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

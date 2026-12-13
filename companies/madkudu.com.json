@@ -1,6 +1,7 @@
 {
   "name": "MadKudu",
-  "description": "MadKudu is an AI Sales copilot that makes prospecting easy — right where your sellers already work (Gong, Salesforce, Outreach…).",
+  "description": "MadKudu is an AI Sales copilot that makes prospecting easy — right where your sellers already work (Gong, Salesforce, Outreach…). It automates the tedious tasks of researching accounts, finding new contacts, building lists and writing messages. By automating the research of your internal data and combining with external signals, MadKudu delivers all the insights sellers need to take action, all in one place.",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

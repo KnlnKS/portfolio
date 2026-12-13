@@ -2,6 +2,7 @@
   "name": "Executor",
   "status": "active",
   "description": "The open source tool gateway",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

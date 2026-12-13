@@ -2,6 +2,7 @@
   "name": "Digi-Prex",
   "status": "active",
   "description": "Subscription pharmacy for patients with chronic diseases",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

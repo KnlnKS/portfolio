@@ -1,7 +1,8 @@
 {
   "name": "Cobalt Robotics",
   "status": "active",
-  "description": "At Cobalt, we’re on a mission to elevate the work that people do by training machines to do boring tasks better. We believe that one human aspect that can never be replaced is judgment.",
+  "description": "Cobalt AI compares camera, access control, edge device and company policy data for real-time response to security threats, reducing unwanted alarm noise by up to 95%.",
+  "describedBy": "cobaltrobotics.com",
   "investors": [
     "sequoia",
     "coatue"

@@ -1,7 +1,8 @@
 {
   "name": "Disqus",
   "status": "acquired",
-  "description": "Add comments to your website.",
+  "description": "Disqus builds interconnected communities around online comment discussion.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

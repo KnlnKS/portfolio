@@ -2,6 +2,7 @@
   "name": "Dovetail",
   "status": "active",
   "description": "Cloud-based user research and customer feedback software",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "felicis"

@@ -2,6 +2,7 @@
   "name": "SwiftSku",
   "status": "active",
   "description": "Management and analytics software for convenience stores",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

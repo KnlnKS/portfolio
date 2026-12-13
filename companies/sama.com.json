@@ -1,7 +1,8 @@
 {
   "name": "Sama",
   "status": "active",
-  "description": "Sama provides high-quality training data that powers AI technology.",
+  "description": "Sama specializes in Generative AI & Computer Vision Data Annotation to enhance model accuracy. Discover how our solutions support your AI projects.",
+  "describedBy": "sama.com",
   "investors": [
     "salesforce-ventures"
   ],

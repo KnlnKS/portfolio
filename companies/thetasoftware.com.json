@@ -2,6 +2,7 @@
   "name": "Theta",
   "status": "active",
   "description": "Specialized AI for Every Job",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

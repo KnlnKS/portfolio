@@ -1,7 +1,8 @@
 {
   "name": "Robust Intelligence",
   "status": "acquired",
-  "description": "Robust Intelligence, now a part of Cisco, builds products that integrate seamlessly into the AI-development life cycle to ensure robustness and reliability.",
+  "description": "Robust Intelligence, now a part of Cisco, builds products that integrate seamlessly into the AI-development life cycle to ensure robustness and reliability. Founded by academics at Harvard in 2019, Robust Intelligence’s platform eliminates the risks inherent in AI systems.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ]

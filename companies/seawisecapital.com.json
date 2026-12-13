@@ -2,6 +2,7 @@
   "name": "Seawise Capital",
   "status": "acquired",
   "description": "Trade finance company for Indian exporters",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

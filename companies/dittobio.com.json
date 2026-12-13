@@ -2,6 +2,7 @@
   "name": "Ditto Biosciences",
   "status": "active",
   "description": "Evolutionary intelligence for autoimmune disease",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

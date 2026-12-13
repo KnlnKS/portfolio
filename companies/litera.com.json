@@ -1,6 +1,7 @@
 {
   "name": "Litera",
-  "description": "Litera is a provider of software for law firms and document-intensive organizations across the globe, helping them satisfy the demands of clients.",
+  "description": "Litera is a provider of software for law firms and document-intensive organizations across the globe, helping them satisfy the demands of clients. Its document drafting products help users to create, proofread, compare, clean, and distribute high-quality content quickly and securely, from any device, while its transaction management platform converts the manual, tedious process of managing transactions by creating a secure, collaborative workspace and automating the entire signature process.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Zania",
-  "description": "Zania is an agentic AI platform for enterprise GRC. It helps security, risk, and compliance teams execute critical workflows with greater speed, consistency, and accuracy.",
+  "description": "Zania helps GRC teams collect evidence, assess controls and vendors, and follow up on findings with AI agents and human review.",
+  "describedBy": "zania.ai",
   "investors": [
     "menlo-ventures"
   ],

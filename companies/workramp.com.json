@@ -1,7 +1,8 @@
 {
   "name": "Workramp",
   "status": "acquired",
-  "description": "Workramp is a developer of an all-in-one learning platform designed to revolutionize the way businesses educate their employees and customers with a unified platform for internal and external training.",
+  "description": "Discover how Learn:Up's learning management system streamlines training with efficient AI role plays and coaching solutions.",
+  "describedBy": "workramp.com",
   "investors": [
     "salesforce-ventures",
     "y-combinator"

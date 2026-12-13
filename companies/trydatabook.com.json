@@ -2,6 +2,7 @@
   "name": "Databook",
   "status": "active",
   "description": "Databook is a customer intelligence platform that to drives enterprise sales performance at scale.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "salesforce-ventures",

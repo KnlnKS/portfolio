@@ -2,6 +2,7 @@
   "name": "Ordinary Seafood",
   "status": "inactive",
   "description": "We are doing for seafood what Impossible did for meat",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

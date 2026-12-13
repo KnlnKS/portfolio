@@ -2,6 +2,7 @@
   "name": "Auth0",
   "status": "acquired",
   "description": "Auth0 operates a cloud based identity platform for developers. Auth0 was acquired by Okta for $6.5 billion in 2021.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "salesforce-ventures",

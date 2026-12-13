@@ -1,7 +1,8 @@
 {
   "name": "Vial",
   "status": "active",
-  "description": "Vial is a biotech company that provides advanced programs for clinics to conduct lower-cost trials. They specialize in computationally designed therapeutics and leverage technology to automate clinical trials.",
+  "description": "Next generation pharma company powered by computationally designed therapeutics and automated trials",
+  "describedBy": "vial.com",
   "investors": [
     "general-catalyst"
   ],

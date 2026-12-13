@@ -2,6 +2,7 @@
   "name": "Kanda",
   "status": "active",
   "description": "Affirm for general contractors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

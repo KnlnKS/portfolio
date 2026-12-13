@@ -2,6 +2,7 @@
   "name": "VIDA & Co.",
   "status": "acquired",
   "description": "Platform for unique products produced on-demand at mass-scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

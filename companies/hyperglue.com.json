@@ -2,6 +2,7 @@
   "name": "HyperGlue",
   "status": "acquired",
   "description": "Business intelligence on text",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

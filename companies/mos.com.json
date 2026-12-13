@@ -1,7 +1,8 @@
 {
   "name": "Mos",
   "status": "acquired",
-  "description": "Mos is an app that gives college students access to the largest pool of financial aid and scholarships in America.",
+  "description": "Mos is on a mission to make college more affordable.",
+  "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "lux-capital"

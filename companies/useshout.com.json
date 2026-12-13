@@ -2,6 +2,7 @@
   "name": "Shout",
   "status": "inactive",
   "description": "Real-Time Classifieds",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

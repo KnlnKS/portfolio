@@ -2,6 +2,7 @@
   "name": "Draftaid",
   "status": "active",
   "description": "Go from 3D models to CAD drawings using AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

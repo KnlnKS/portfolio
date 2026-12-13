@@ -2,6 +2,7 @@
   "name": "Rove",
   "status": "active",
   "description": "Earn airline miles on hotels and everyday spend.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

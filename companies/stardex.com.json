@@ -2,6 +2,7 @@
   "name": "Stardex",
   "status": "active",
   "description": "AI native ATS + CRM for executive search firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

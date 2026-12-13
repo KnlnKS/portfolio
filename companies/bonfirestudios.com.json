@@ -1,7 +1,8 @@
 {
   "name": "Bonfire Studios",
   "status": "active",
-  "description": "Bonfire Studios is an independent game studio located in sunny Irvine, California.",
+  "description": "At Bonfire, our purpose is to craft games that weave pulse-pounding thrill with the warmth of belonging.",
+  "describedBy": "bonfirestudios.com",
   "investors": [
     "a16z"
   ],

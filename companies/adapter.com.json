@@ -1,6 +1,7 @@
 {
   "name": "Adapter",
-  "description": "We stand at the dawn of a new era, one where AI can transform how we live, build, and decide. Yet for most people and teams, that power stays just out of reach. Our mission is to close that gap.",
+  "description": "Give your model, agent, or app a mind. Connect your data and Adapter builds a living understanding of your world, with every answer cited to its source.",
+  "describedBy": "adapter.com",
   "investors": [
     "gv"
   ],

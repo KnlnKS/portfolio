@@ -2,6 +2,7 @@
   "name": "Calendly",
   "status": "active",
   "description": "Automated scheduling software designed to remove friction and make the process of finding time easy",
+  "describedBy": "iconiq",
   "investors": [
     "coatue",
     "iconiq"

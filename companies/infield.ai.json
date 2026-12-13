@@ -2,6 +2,7 @@
   "name": "Infield",
   "status": "active",
   "description": "Safer, faster dependency upgrades",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

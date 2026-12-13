@@ -2,6 +2,7 @@
   "name": "Inceptive",
   "status": "active",
   "description": "Foundation models for molecule design, customized for partners to enable novel, broadly accessible medicines",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "obvious-ventures"

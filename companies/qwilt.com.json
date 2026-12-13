@@ -1,7 +1,8 @@
 {
   "name": "Qwilt",
   "status": "active",
-  "description": "Software solutions for content delivery",
+  "description": "We have a better way to deliver content. Qwilt offers unmatched delivery quality, scalability, and economics for your media and applications.",
+  "describedBy": "qwilt.com",
   "investors": [
     "accel"
   ],

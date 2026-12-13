@@ -2,6 +2,7 @@
   "name": "RATLOG",
   "status": "active",
   "description": "Reusable heavy-lift rockets with $3.8B in reservations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

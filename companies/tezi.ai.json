@@ -1,6 +1,7 @@
 {
   "name": "Tezi",
   "description": "The autonomous AI recruiter",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

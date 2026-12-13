@@ -1,7 +1,8 @@
 {
   "name": "FlyFin",
   "status": "active",
-  "description": "AI and CPA tax filing service",
+  "description": "Maximize your self-employment tax deductions with A.I. File 1099 state and federal tax returns with expert CPAs. Trusted by 100K+ freelancers.",
+  "describedBy": "flyfin.tax",
   "investors": [
     "accel"
   ],

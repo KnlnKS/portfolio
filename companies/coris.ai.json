@@ -1,7 +1,8 @@
 {
   "name": "Coris",
   "status": "active",
-  "description": "Coris is fostering greater trust between SMBs and software companies. Unstructured SMB data is growing exponentially, but this information is not being standardized and utilized appropriately.",
+  "description": "AI-powered merchant risk platform for payments. Gain real-time visibility, detect fraud, and make faster risk decisions across the lifecycle.",
+  "describedBy": "coris.ai",
   "investors": [
     "lux-capital",
     "y-combinator"

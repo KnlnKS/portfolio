@@ -2,6 +2,7 @@
   "name": "NaturAll Club",
   "status": "active",
   "description": "Frozen beauty products.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Tinker",
   "status": "inactive",
   "description": "Digital Currency Market Making",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

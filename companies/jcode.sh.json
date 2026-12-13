@@ -1,7 +1,8 @@
 {
   "name": "Jcode",
   "status": "active",
-  "description": "High performance coding agents",
+  "description": "jcode is an open-source AI coding agent for your terminal, written in Rust. Run agent swarms and background tasks with low memory use. Install with one command.",
+  "describedBy": "jcode.sh",
   "investors": [
     "y-combinator"
   ],

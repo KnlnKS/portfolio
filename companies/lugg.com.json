@@ -2,6 +2,7 @@
   "name": "Lugg",
   "status": "active",
   "description": "Lugg is an on-demand moving and storage company.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "y-combinator"

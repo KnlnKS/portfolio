@@ -1,6 +1,7 @@
 {
   "name": "Straiker",
-  "description": "Straiker is an AI-native security company building what it calls the first platform purpose-built to protect enterprise AI applications and autonomous agents.",
+  "description": "Securing AI applications and AI usage",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "lightspeed",
     "bain-capital-ventures"

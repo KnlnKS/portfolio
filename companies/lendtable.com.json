@@ -2,6 +2,7 @@
   "name": "Lendtable",
   "status": "active",
   "description": "We give employees cash advances for their 401k match and ESPP",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

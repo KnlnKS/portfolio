@@ -2,6 +2,7 @@
   "name": "Apigee",
   "status": "acquired",
   "description": "A comprehensive, fully managed API management and gateway platform that helps enterprises build, secure, manage, and scale APIs across any environment.",
+  "describedBy": "norwest",
   "investors": [
     "norwest",
     "sapphire-ventures"

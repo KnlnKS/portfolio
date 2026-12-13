@@ -1,7 +1,8 @@
 {
   "name": "Mujin",
   "status": "active",
-  "description": "Mujin develops intelligent robotics systems that enable industrial robots to perform complex tasks with speed, reliability, and flexibility.",
+  "description": "Mujin builds intelligent robotics software for factories and warehouses. MujinOS enables no-code palletizing, depalletizing, picking and fleet automation.",
+  "describedBy": "mujin-corp.com",
   "investors": [
     "salesforce-ventures"
   ],

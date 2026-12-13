@@ -1,7 +1,8 @@
 {
   "name": "SmartRecruiters",
   "status": "acquired",
-  "description": "Provides an AI-powered talent acquisition and recruiting platform that helps businesses manage the hiring process, including candidate sourcing, applicant tracking, screening, interview scheduling, and onboarding.",
+  "description": "Enterprise-grade AI hiring platform designed for HR and recruiting talent. SmartRecruiters all-in-one solution, so you can track applicants and hire easily.",
+  "describedBy": "smartrecruiters.com",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

@@ -1,6 +1,7 @@
 {
   "name": "Fimio",
   "description": "Fimio is bringing trust to the trustless web.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

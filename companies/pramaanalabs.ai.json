@@ -1,7 +1,8 @@
 {
   "name": "Pramaana Labs",
   "status": "active",
-  "description": "Pramaana Labs is an AI company developing technology that makes AI outputs verifiable through formal logic and mathematical proofs.",
+  "description": "AI verification layer",
+  "describedBy": "accel",
   "investors": [
     "khosla-ventures",
     "accel"

@@ -2,6 +2,7 @@
   "name": "Fortify",
   "status": "active",
   "description": "High-performance 3D printers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

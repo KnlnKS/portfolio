@@ -1,7 +1,8 @@
 {
   "name": "Riverbed Technology",
   "status": "public",
-  "description": "Riverbed delivers performance for the globally connected enterprise.",
+  "description": "Application performance infrastructure solutions",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

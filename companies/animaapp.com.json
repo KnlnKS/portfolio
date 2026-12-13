@@ -2,6 +2,7 @@
   "name": "Anima App",
   "status": "active",
   "description": "Anima - Design Agent | AgentGrid.io - Shared drive for humans & agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

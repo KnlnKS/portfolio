@@ -2,6 +2,7 @@
   "name": "VetPronto",
   "status": "inactive",
   "description": "On demand veterinary house calls.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

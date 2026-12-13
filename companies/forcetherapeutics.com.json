@@ -1,7 +1,8 @@
 {
   "name": "Force Therapeutics",
   "status": "active",
-  "description": "Force Therapeutics was founded in 2010 to transform the delivery of injury rehabilitation through best in class, web and mobile applications.",
+  "description": "Force Therapeutics, a leader in episode-based digital care delivery, is working with top health systems to deliver more effective and efficient care to patients through digital navigation, virtual rehabilitation, outcomes collection and analytics. Force has been validated in more than 20 research studies by leading academic medical systems throughout the country.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

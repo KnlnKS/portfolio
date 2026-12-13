@@ -2,6 +2,7 @@
   "name": "Welcome",
   "status": "acquired",
   "description": "AI-powered travel planning platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

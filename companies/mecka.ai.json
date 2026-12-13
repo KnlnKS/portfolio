@@ -1,6 +1,7 @@
 {
   "name": "Mecka",
-  "description": "Mecka is the data and deployment layer for physical AI. By designing hardware and sensors that digitize the physical world, operationalizing large scale global partnerships across businesses and users, and training…",
+  "description": "Mecka AI is the robotics data and infrastructure company powering the next generation of physical AI.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

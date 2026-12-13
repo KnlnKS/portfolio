@@ -1,6 +1,7 @@
 {
   "name": "Confident Security",
   "description": "Verifiably private AI inference",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

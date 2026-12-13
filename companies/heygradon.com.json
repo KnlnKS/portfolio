@@ -2,6 +2,7 @@
   "name": "Gradon",
   "status": "active",
   "description": "Legora for AEC (Architecture, Engineering, & Construction) firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

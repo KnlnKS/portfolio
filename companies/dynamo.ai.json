@@ -1,7 +1,8 @@
 {
   "name": "Dynamo AI",
   "status": "active",
-  "description": "Compliant-Ready AI for the Enterprise",
+  "description": "Continuous evals, runtime control and compliance for every AI model, agent and harness, built on frontier research in AI safety.",
+  "describedBy": "dynamo.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "SingleHop",
   "status": "acquired",
+  "description": "Build the perfect IT infrastructure with our global performance private cloud, bare metal servers, centralized storage, and networking solutions.",
+  "describedBy": "singlehop.com",
   "investors": [
     "battery-ventures"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Latent Health",
   "status": "active",
-  "description": "Clinical AI that gets life-changing medicine to the people who need it",
+  "description": "Scaling medication access with clinical AI",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "y-combinator",

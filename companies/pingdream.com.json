@@ -1,7 +1,8 @@
 {
   "name": "Dream",
   "status": "active",
-  "description": "Using VLMs to Catch Damage",
+  "description": "Intelligent cameras that detect damage as it happens and create a clear, automatic visual record of every change.",
+  "describedBy": "pingdream.com",
   "investors": [
     "y-combinator"
   ],

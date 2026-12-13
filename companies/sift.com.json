@@ -1,7 +1,8 @@
 {
   "name": "Sift",
   "status": "active",
-  "description": "Sift is helping people trust the internet and empowering online business across the world. Sift believes trust and safety are fundamental to every online interaction.",
+  "description": "Machine learning fraud detection for digital businesses",
+  "describedBy": "union-square-ventures",
   "investors": [
     "insight-partners",
     "y-combinator",

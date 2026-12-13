@@ -1,7 +1,8 @@
 {
   "name": "Density",
   "status": "active",
-  "description": "Density builds sensors and software that help companies understand how their spaces get used.",
+  "description": "Density shows you how people use your space and helps you get more out of every square foot.",
+  "describedBy": "density.io",
   "investors": [
     "kleiner-perkins"
   ],

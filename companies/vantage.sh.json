@@ -1,7 +1,8 @@
 {
   "name": "Vantage",
   "status": "active",
-  "description": "Vantage is a service that helps businesses manage and optimize their cloud infrastructure costs.",
+  "description": "Vantage is a self-service cloud cost platform that gives developers the tools they need to analyze, report on and optimize AWS, Azure, and GCP costs.",
+  "describedBy": "vantage.sh",
   "investors": [
     "a16z",
     "scale-venture-partners"

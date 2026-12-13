@@ -1,7 +1,8 @@
 {
   "name": "Side",
   "status": "active",
-  "description": "Side transforms agents, teams, and independent brokerages into businesses and boutique brands.",
+  "description": "Vertical SaaS platform that enables real estate agents and independent brokerages to create and grow their own boutique brands and businesses",
+  "describedBy": "iconiq",
   "investors": [
     "8vc",
     "coatue",

@@ -1,6 +1,8 @@
 {
   "name": "Xpeng",
   "status": "active",
+  "description": "XPENG's electric vehicles designed for performance, safety, and sustainability. Explore our range of smart EVs, advanced technology, and commitment to a greener future.",
+  "describedBy": "xpeng.com",
   "investors": [
     "coatue"
   ],

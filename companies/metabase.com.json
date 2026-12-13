@@ -1,7 +1,8 @@
 {
   "name": "Metabase",
   "status": "active",
-  "description": "Metabase is an open-source analytics and business intelligence application that allows users to create dashboards or emails. The company was founded in 2014 and is based in San Francisco, California, United States.",
+  "description": "Metabase grounds every answer in your semantic layer — your metrics and business logic — so you can inspect the query behind it.",
+  "describedBy": "metabase.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "TravelPlus",
   "status": "active",
   "description": "Hotels-focused corporate travel management platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Eleanor Health",
   "status": "active",
-  "description": "Eleanor Health is the first addiction and mental health services provider designed to deliver long-term patient recovery outcomes and modeled on value-based care delivery and payments.",
+  "description": "Start online addiction treatment today. Confidential virtual care including MAT, therapy, and peer support for drug and alcohol recovery.",
+  "describedBy": "eleanorhealth.com",
   "investors": [
     "general-catalyst"
   ],

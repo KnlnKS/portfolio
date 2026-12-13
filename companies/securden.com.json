@@ -2,6 +2,7 @@
   "name": "Securden",
   "status": "active",
   "description": "Next-gen privileged access governance",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

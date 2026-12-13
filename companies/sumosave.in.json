@@ -1,6 +1,7 @@
 {
   "name": "Sumosave",
-  "description": "Sumosave is building an omnichannel value retailer, specifically solving for middle India, which is largely under served so far.",
+  "description": "Sumosave is building an omnichannel value retailer, specifically solving for middle India, which is largely under served so far. The demographic and buying behaviour in these geos is very different and Sumosave is serving customers who spend a large percentage of their monthly expenses on grocery and are therefore deeply value seeking.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

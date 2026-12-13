@@ -1,7 +1,8 @@
 {
   "name": "Cifrato",
   "status": "active",
-  "description": "AI Accountant for Accounting Firms",
+  "description": "Agents that process invoices, reconcile, and keep you compliant. Designed to run the finance function of every company, everywhere.",
+  "describedBy": "cifrato.ai",
   "investors": [
     "y-combinator"
   ],

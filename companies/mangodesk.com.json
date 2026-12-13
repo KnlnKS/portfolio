@@ -1,7 +1,8 @@
 {
   "name": "MangoDesk",
   "status": "active",
-  "description": "Long-horizon RL environments",
+  "description": "MangoDesk — Accelerate custom evals and post-training data creation.",
+  "describedBy": "mangodesk.com",
   "investors": [
     "y-combinator"
   ],

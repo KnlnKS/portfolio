@@ -1,5 +1,7 @@
 {
   "name": "duvo.ai",
+  "description": "Duvo is the AI that maps your real operations, optimizes them, and runs the better version every day.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

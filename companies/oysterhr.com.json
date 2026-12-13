@@ -1,7 +1,8 @@
 {
   "name": "Oyster",
   "status": "active",
-  "description": "Oyster is on a mission to create a more equal world by making it possible for companies everywhere to hire people anywhere.",
+  "description": "Hire, pay, and manage teams globally with Oyster. Streamline payroll, ensure compliance, and simplify HR in +180 countries—all on one platform.",
+  "describedBy": "oysterhr.com",
   "investors": [
     "salesforce-ventures"
   ],

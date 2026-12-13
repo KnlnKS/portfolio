@@ -1,7 +1,8 @@
 {
   "name": "Typeface",
   "status": "active",
-  "description": "Typeface is the generative AI application to supercharge personalized content creation for businesses.",
+  "description": "Typeface is an enterprise-grade generative AI app to create engaging, personalized content faster and easier than ever before.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "lightspeed",
     "menlo-ventures",

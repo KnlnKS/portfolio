@@ -1,7 +1,8 @@
 {
   "name": "Material Bank",
   "status": "active",
-  "description": "Material Bank is a marketplace for design professionals and brands in the architecture and design industry, providing a way to discover and sample materials.",
+  "description": "Creating the world's first marketplace for architectural, design and construction materials.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "general-catalyst",
     "bain-capital-ventures",

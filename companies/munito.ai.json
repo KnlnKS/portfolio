@@ -2,6 +2,7 @@
   "name": "Munito AI",
   "status": "active",
   "description": "Open-model AI cloud for Europe, private by default.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

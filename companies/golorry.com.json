@@ -2,6 +2,7 @@
   "name": "GoLorry",
   "status": "active",
   "description": "Mobile marketplace for inter-city trucking in India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

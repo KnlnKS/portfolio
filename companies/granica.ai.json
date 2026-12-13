@@ -1,6 +1,7 @@
 {
   "name": "Granica",
-  "description": "Granica is an AI research and infrastructure company building reliable and steerable representations for enterprise structured data. The rarest thing in enterprise AI is durable access plus trust.",
+  "description": "Granica reduces the cost of enterprise AI across data storage, data processing, and agent compute. Everything runs inside your perimeter, and you keep the intelligence your data builds.",
+  "describedBy": "granica.ai",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Daily Harvest",
   "status": "active",
-  "description": "Founded in 2015, Daily Harvest offers a solution to the challenge of eating nutrient-rich, unprocessed meals while leading a busy life.",
+  "description": "Your daily nourishment routine, simplified. A health food delivery service built on protein, smoothies, oat bowls, elixirs, and boosters. No subscription needed",
+  "describedBy": "daily-harvest.com",
   "investors": [
     "lightspeed"
   ],

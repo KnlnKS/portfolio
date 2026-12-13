@@ -1,7 +1,8 @@
 {
   "name": "Mistral",
   "status": "active",
-  "description": "Mistral is on a mission to push AI forward, to serve the open community and their enterprise customers.",
+  "description": "Mistral is developing best in class generative AI models.",
+  "describedBy": "redpoint",
   "investors": [
     "a16z",
     "lightspeed",

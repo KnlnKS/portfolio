@@ -2,6 +2,7 @@
   "name": "Unlayer",
   "status": "active",
   "description": "AI-powered content creation infrastructure for apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

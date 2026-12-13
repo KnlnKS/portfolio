@@ -2,6 +2,7 @@
   "name": "Goosebump",
   "status": "inactive",
   "description": "Find the best electronic music events in a single message.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

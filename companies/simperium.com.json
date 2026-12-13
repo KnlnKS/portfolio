@@ -1,7 +1,8 @@
 {
   "name": "Simperium",
   "status": "acquired",
-  "description": "Simplenote (simplenote.com) and the Simperium platform for syncing…",
+  "description": "Simperium is a cross-platform data sync service.",
+  "describedBy": "simperium.com",
   "investors": [
     "y-combinator"
   ]

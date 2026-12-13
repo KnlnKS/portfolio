@@ -1,7 +1,8 @@
 {
   "name": "Arc",
   "status": "active",
-  "description": "Arc is developing the next generation of watercraft, starting with electric sport boats. Founded in 2021 in Los Angeles, CA, we're pushing the industry forward on an ambitious timeline.",
+  "description": "Arc is electrifying the world of boating, starting with high-performance watersport boats.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures"

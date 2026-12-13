@@ -2,6 +2,7 @@
   "name": "Keye",
   "status": "active",
   "description": "The Smartest Private Equity Investor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

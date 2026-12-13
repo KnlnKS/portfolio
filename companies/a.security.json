@@ -1,6 +1,7 @@
 {
   "name": "A Security",
-  "description": "A Security is the autonomous offensive security and remediation platform built for organizations where failure is not an option.",
+  "description": "Continuously test, exploit, and remediate real attack paths with autonomous cybersecurity testing built to keep pace with weaponized AI.",
+  "describedBy": "a.security",
   "investors": [
     "lightspeed"
   ],

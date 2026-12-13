@@ -1,7 +1,8 @@
 {
   "name": "Andesite",
   "status": "active",
-  "description": "Andesite AI focuses on improving the capabilities and efficiencies of cyber defense teams.",
+  "description": "We enable cybersecurity teams to automate and accelerate investigations, connect data silos, and decrease time to investigate and respond.",
+  "describedBy": "andesite.ai",
   "investors": [
     "general-catalyst"
   ],

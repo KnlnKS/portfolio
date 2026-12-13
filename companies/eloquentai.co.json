@@ -1,7 +1,8 @@
 {
   "name": "Eloquent AI",
   "status": "active",
-  "description": "AI Operators for financial services, from the front office to the…",
+  "description": "AI customer service for banks, credit unions, insurers and fintechs. AI Operators answer customers on chat and email, then finish the work in your systems.",
+  "describedBy": "eloquentai.co",
   "investors": [
     "y-combinator"
   ],

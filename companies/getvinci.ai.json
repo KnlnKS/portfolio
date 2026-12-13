@@ -1,6 +1,7 @@
 {
   "name": "Vinci",
   "description": "AI hardware design",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Voltic",
   "status": "active",
   "description": "Electric cargo ships",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

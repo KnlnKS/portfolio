@@ -1,6 +1,7 @@
 {
   "name": "Arbor",
-  "description": "Arbor is a digital energy platform that helps renters and homeowners save on home energy costs and live more sustainably.",
+  "description": "Arbor is an app that lowers what you pay for electricity, so you can have more energy for what matters.",
+  "describedBy": "joinarbor.com",
   "investors": [
     "obvious-ventures",
     "first-round"

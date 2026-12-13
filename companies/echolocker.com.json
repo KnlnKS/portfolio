@@ -2,6 +2,7 @@
   "name": "Echo Locker",
   "status": "acquired",
   "description": "Android lock screen",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

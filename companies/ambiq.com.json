@@ -1,6 +1,7 @@
 {
   "name": "Ambiq Micro",
-  "description": "Ambiq® was founded in 2010 on the simple yet powerful notion that extremely low-power semiconductors are the key to the future of electronics.",
+  "description": "Ambiq – Ambient Intelligence. Ambiq is the industry leader in ultra-low power semiconductor platforms and solutions for battery-powered edge AI devices.",
+  "describedBy": "ambiq.com",
   "investors": [
     "kleiner-perkins"
   ],

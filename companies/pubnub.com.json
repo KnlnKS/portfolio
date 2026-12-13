@@ -1,7 +1,8 @@
 {
   "name": "PubNub",
   "status": "active",
-  "description": "PubNub is a secure global Data Stream Network (DSN) and easy-to-use API that enables our customers to connect, scale, and manage real-time applications and IoT devices.",
+  "description": "A secure global Data Stream Network (DSN) and easy-to-use API.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "scale-venture-partners",
     "sapphire-ventures"

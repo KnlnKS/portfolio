@@ -1,7 +1,8 @@
 {
   "name": "Kustomer",
   "status": "active",
-  "description": "Kustomer is the omnichannel SaaS CRM platform reimagining enterprise customer service to deliver standout experiences.",
+  "description": "Kustomer is the customer service CRM platform helping contact centers and businesses reimagine service and support in today’s customer-first world.",
+  "describedBy": "redpoint",
   "investors": [
     "battery-ventures",
     "coatue",

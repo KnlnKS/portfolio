@@ -2,6 +2,7 @@
   "name": "Lotus",
   "status": "inactive",
   "description": "Open-Core Pricing and Billing Engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

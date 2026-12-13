@@ -1,6 +1,7 @@
 {
   "name": "Allen Control Systems",
   "description": "Autonomous precision weapon systems designed to counter drones.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

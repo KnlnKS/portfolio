@@ -2,6 +2,7 @@
   "name": "Telegram",
   "status": "active",
   "description": "Telegram Open Network is a blockchain network developed by Telegram.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

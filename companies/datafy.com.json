@@ -2,6 +2,7 @@
   "name": "Datafy",
   "status": "active",
   "description": "Datafy is developing an autonomous storage admin for managing public cloud storage.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

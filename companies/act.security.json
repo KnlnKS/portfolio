@@ -1,6 +1,7 @@
 {
   "name": "Act Security",
   "description": "Act Security helps organizations configure safe and effective infrastructure access guardrails for their cloud applications, without disrupting production.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

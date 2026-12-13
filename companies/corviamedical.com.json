@@ -1,7 +1,8 @@
 {
   "name": "Corvia",
   "status": "active",
-  "description": "Corvia Medical is a medical device company that focuses on developing structural heart devices for the treatment of heart failure.",
+  "description": "The Corvia® Atrial Shunt is designed to reduce symptoms associated with heart failure (HF), reduce HF hospitalizations, and improve quality of life.",
+  "describedBy": "corviamedical.com",
   "investors": [
     "general-catalyst"
   ],

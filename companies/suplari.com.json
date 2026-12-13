@@ -2,6 +2,7 @@
   "name": "Suplari",
   "status": "acquired",
   "description": "Suplari, acquired by Microsoft, provides supplier spend insights that enable companies to proactively manage supplier spend.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ]

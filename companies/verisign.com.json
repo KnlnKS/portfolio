@@ -2,6 +2,7 @@
   "name": "VeriSign",
   "status": "public",
   "description": "VeriSign is a leader in domain names and internet security. The company went public in 1998 (NASDAQ:VRSN).",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "kleiner-perkins"

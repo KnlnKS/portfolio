@@ -1,7 +1,8 @@
 {
   "name": "Narrative Science",
   "status": "acquired",
-  "description": "Acquired by Salesforce (2021)",
+  "description": "Narrative Science focuses on advanced natural language generation for the enterprise. Narrative Science excels where data visualizations fall short: its patented technology adds value by identifying relevant data points and relaying them through professional, conversational language that people can immediately comprehend, trust and act on.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "sapphire-ventures"

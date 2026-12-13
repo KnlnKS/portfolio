@@ -2,6 +2,7 @@
   "name": "Dropbox",
   "status": "public",
   "description": "Dropbox is a collaboration and storage platform transforming the way people and teams work together.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "salesforce-ventures",

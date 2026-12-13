@@ -1,7 +1,8 @@
 {
   "name": "Interos",
   "status": "active",
-  "description": "interos.ai is the standard for supply chain risk intelligence.",
+  "description": "Uncover and rank supply chain risks, so you can address them before they become CEO-level problems.",
+  "describedBy": "interos.ai",
   "investors": [
     "kleiner-perkins"
   ],

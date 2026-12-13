@@ -1,6 +1,7 @@
 {
   "name": "Cloud.com",
   "description": "Cloud.com develops an open source cloud orchestration software product for the implementation of cloud computing environments.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

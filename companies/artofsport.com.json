@@ -1,7 +1,8 @@
 {
   "name": "Art of Sport",
   "status": "active",
-  "description": "Art of Sport develops high performance body care products for athletes.",
+  "description": "Art of Sport develops high performance body care products for athletes. Formulated from the ground up by leading skincare scientists and tested by the world's top athletes, Art of Sport's formulas combine powerful botanicals without the unnecessary chemicals to help athletes feel confident, stay fresh and perform at their peak.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

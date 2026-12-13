@@ -2,6 +2,7 @@
   "name": "Duckie",
   "status": "active",
   "description": "Build AI Support Agents in Minutes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

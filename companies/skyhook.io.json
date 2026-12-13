@@ -2,6 +2,7 @@
   "name": "Skyhook",
   "status": "active",
   "description": "Radar: the missing Kubernetes interface for humans and agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

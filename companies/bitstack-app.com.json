@@ -2,6 +2,7 @@
   "name": "Bitstack",
   "status": "active",
   "description": "All things money, with better money",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

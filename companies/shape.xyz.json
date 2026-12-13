@@ -2,6 +2,7 @@
   "name": "Shape",
   "status": "active",
   "description": "Get data insights without writing SQL",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

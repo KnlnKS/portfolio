@@ -1,7 +1,8 @@
 {
   "name": "Moonvalley",
   "status": "acquired",
-  "description": "Moonvalley builds cinematic videos with AI where generative image will be created with capable video and image foundational models. Moonvalley was acquired by Reka in June 2026.",
+  "description": "Building the next generation AI creative studio",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "bessemer",

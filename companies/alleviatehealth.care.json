@@ -2,6 +2,7 @@
   "name": "Alleviate Health",
   "status": "active",
   "description": "Conversational AI for clinical trial recruitment",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

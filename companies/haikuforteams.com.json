@@ -2,6 +2,7 @@
   "name": "Haiku",
   "status": "inactive",
   "description": "Collaboration tools for software companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

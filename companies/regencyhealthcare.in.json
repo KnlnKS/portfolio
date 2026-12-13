@@ -2,6 +2,7 @@
   "name": "Regency Health",
   "status": "active",
   "description": "Provides specialized tertiary medical care services.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

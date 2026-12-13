@@ -2,6 +2,7 @@
   "name": "Careforce",
   "status": "active",
   "description": "AI Workers for Healthcare Orgs to Find, Call & Schedule More Patients.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

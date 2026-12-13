@@ -1,7 +1,8 @@
 {
   "name": "Betty Labs",
   "status": "acquired",
-  "description": "Betty Labs is shaping what it means to be a sports fan in the 2020s.",
+  "description": "Betty Labs is shaping what it means to be a sports fan in the 2020s. From purpose-built, sports-centered social media platforms to interactive companion experiences for live games, we’re changing the way we watch and discuss sports. Our latest product, Locker Room, is an audio-first sports talk platform that lets fans react to breaking news in real time, debate with friends, and listen live to their favorite insiders.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

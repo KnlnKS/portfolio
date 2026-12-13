@@ -1,6 +1,7 @@
 {
   "name": "Vitara Biomedical",
-  "description": "Neonatal platform for preterm infants",
+  "description": "Vitara is a biomedical technology company reinventing the standard of care for extremely premature newborns",
+  "describedBy": "vitara.com",
   "investors": [
     "khosla-ventures",
     "gv"

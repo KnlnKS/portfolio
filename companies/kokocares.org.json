@@ -2,6 +2,7 @@
   "name": "Koko",
   "status": "active",
   "description": "Making mental health accessible to everyone.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

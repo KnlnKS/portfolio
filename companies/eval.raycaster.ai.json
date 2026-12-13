@@ -2,6 +2,7 @@
   "name": "Raycaster",
   "status": "active",
   "description": "Agentic AI for knowledge work",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

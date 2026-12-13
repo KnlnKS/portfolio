@@ -2,6 +2,7 @@
   "name": "Healthtech 1",
   "status": "active",
   "description": "Navigating patients to the right place, first time.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

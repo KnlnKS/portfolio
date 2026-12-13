@@ -2,6 +2,7 @@
   "name": "Atomic Industries",
   "status": "active",
   "description": "Software orchestrated mass production of plastics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

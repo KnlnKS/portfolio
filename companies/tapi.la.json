@@ -1,7 +1,8 @@
 {
   "name": "Tapi",
   "status": "active",
-  "description": "Tapi is a Latin American paytech founded in 2022 by Argentine entrepreneurs. The company currently operates in Argentina, Mexico, Chile, Colombia, and Peru.",
+  "description": "Tapi is a Latin American paytech founded in 2022 by Argentine entrepreneurs. The company currently operates in Argentina, Mexico, Chile, Colombia, and Peru. Tapi's innovative infrastructure quickly made it the largest payment network in the region, offering banks and fintechs the ability to process recurring service payments, cash in and out, airtime top-ups, and access gift cards of different categories through a single integration and within just a few weeks, in a simple, agile, secure, and scalable manner.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Qwiet",
   "description": "Analyzing software applications from an attacker's viewpoint to bring DevOps and Security together.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

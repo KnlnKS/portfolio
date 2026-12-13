@@ -1,7 +1,8 @@
 {
   "name": "Unfurl",
   "status": "inactive",
-  "description": "A virtual food hall that delivers",
+  "description": "Hello World — built on Replit. Update this description to reflect the app.",
+  "describedBy": "unfurlcuisine.com",
   "investors": [
     "y-combinator"
   ]

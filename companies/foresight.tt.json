@@ -2,6 +2,7 @@
   "name": "Foresight",
   "status": "active",
   "description": "Consumer simulations for CPG market research",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

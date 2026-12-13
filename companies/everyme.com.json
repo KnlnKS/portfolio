@@ -2,6 +2,7 @@
   "name": "Everyme",
   "status": "inactive",
   "description": "The #1 private social network",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

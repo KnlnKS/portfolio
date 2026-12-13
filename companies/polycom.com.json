@@ -1,7 +1,8 @@
 {
   "name": "Polycom",
   "status": "public",
-  "description": "Unified communications platform",
+  "description": "Endpoint voice and video communication solutions.",
+  "describedBy": "norwest",
   "investors": [
     "accel",
     "norwest"

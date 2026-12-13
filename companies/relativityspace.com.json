@@ -1,7 +1,8 @@
 {
   "name": "Relativity Space",
   "status": "active",
-  "description": "Relativity Space is an aerospace company developing Terran R, a reusable medium-to-heavy lift rocket to deliver reliable, consistent, and scalable access to space.",
+  "description": "The first autonomous platform to build the future of humanity in space.",
+  "describedBy": "lux-capital",
   "investors": [
     "general-catalyst",
     "lux-capital",

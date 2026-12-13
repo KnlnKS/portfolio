@@ -1,6 +1,7 @@
 {
   "name": "Noosh",
   "description": "Marketing services platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

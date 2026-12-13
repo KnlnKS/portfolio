@@ -1,5 +1,7 @@
 {
   "name": "Divvy",
+  "description": "Automate expense management and reporting with BILL Spend & Expense (formerly Divvy), an expense management software that manages your spending.",
+  "describedBy": "getdivvy.com",
   "investors": [
     "insight-partners"
   ],

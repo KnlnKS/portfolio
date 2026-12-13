@@ -2,6 +2,7 @@
   "name": "Lapel",
   "status": "active",
   "description": "Infrastructure to power every customer interaction.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

@@ -2,6 +2,7 @@
   "name": "Fingerprint for Success",
   "status": "active",
   "description": "Fingerprint for Success is a professional and personal development platform for individuals and teams to make amazing things happen at work and in life.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

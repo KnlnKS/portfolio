@@ -2,6 +2,7 @@
   "name": "Genius",
   "status": "acquired",
   "description": "Genius is the world’s biggest collection of song lyrics and musical knowledge",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "Bridge",
   "status": "acquired",
   "description": "Bridge, now a part of Stripe, is building critical infrastructure to support stablecoin payments enabling companies to move money at internet speed.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "ribbit-capital"

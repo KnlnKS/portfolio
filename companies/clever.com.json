@@ -1,7 +1,8 @@
 {
   "name": "Clever",
   "status": "acquired",
-  "description": "Clever simplifies educational technology for teachers and students. Its platform puts every application in one place, charging app developers, not schools, for the service.",
+  "description": "The platform that powers technology in the classroom.",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "y-combinator",

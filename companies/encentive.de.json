@@ -1,7 +1,8 @@
 {
   "name": "encentive",
   "status": "active",
-  "description": "We provide an energy demand management platform that connects energy providers with energy demanding appliances.",
+  "description": "Senken Sie vollautomatisch die Energiekosten und CO₂ Ihres Unternehmens durch die KI-basierte Energiemanagement-Plattform von encentive.",
+  "describedBy": "encentive.de",
   "investors": [
     "general-catalyst"
   ],

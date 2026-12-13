@@ -1,7 +1,8 @@
 {
   "name": "1Balance",
   "status": "active",
-  "description": "Subscription-based herbal supplements",
+  "description": "Herbal teas and tisanes with organic whole herbs to support and promote your daily health and wellness goals",
+  "describedBy": "1balance.com",
   "investors": [
     "accel"
   ],

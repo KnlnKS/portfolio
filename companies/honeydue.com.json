@@ -2,6 +2,7 @@
   "name": "Honeydue",
   "status": "acquired",
   "description": "The simplest way for couples to manage money, together",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

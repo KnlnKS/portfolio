@@ -2,6 +2,7 @@
   "name": "Klook",
   "status": "active",
   "description": "Klook is a travel and leisure booking platform designed to connect travelers with experiences and attractions.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "PayMongo",
   "status": "active",
   "description": "Modern online payments for the Philippines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

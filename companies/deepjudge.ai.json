@@ -2,6 +2,7 @@
   "name": "DeepJudge",
   "status": "active",
   "description": "Precision AI Search for legal teams",
+  "describedBy": "felicis",
   "investors": [
     "coatue",
     "felicis"

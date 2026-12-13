@@ -1,7 +1,8 @@
 {
   "name": "Activeloop",
   "status": "active",
-  "description": "Database for AI",
+  "description": "Activeloop is the company behind Deeplake, the GPU database for agents. Explore Deeplake at deeplake.ai.",
+  "describedBy": "activeloop.ai",
   "investors": [
     "y-combinator"
   ],

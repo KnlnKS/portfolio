@@ -2,6 +2,7 @@
   "name": "Granza Bio",
   "status": "active",
   "description": "Building programmable therapeutics for the immune system",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "felicis"

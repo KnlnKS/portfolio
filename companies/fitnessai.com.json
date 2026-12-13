@@ -2,6 +2,7 @@
   "name": "FitnessAI",
   "status": "acquired",
   "description": "App offering AI powered workout plans with anytime access to coaches",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

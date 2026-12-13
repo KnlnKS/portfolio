@@ -1,6 +1,7 @@
 {
   "name": "Dux",
   "description": "Dux is closing the gap between attack speed and defense capability.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Aspen Neuroscience",
   "status": "public",
-  "description": "Aspen is developing induced-pluripotent stem cells (iPSCs) to address diseases with high unmet medical need, beginning with autologous neuron replacement for Parkinson’s disease (PD) and extending across the brain and…",
+  "description": "Aspen is developing induced-pluripotent stem cells (iPSCs) to address diseases with high unmet medical need, beginning with autologous neuron replacement for Parkinson’s disease (PD) and extending across the brain and affected organs.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

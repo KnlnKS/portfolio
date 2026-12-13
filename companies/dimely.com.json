@@ -2,6 +2,7 @@
   "name": "Dimely",
   "status": "active",
   "description": "AI-Powered Spreadsheet for Billing Automation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

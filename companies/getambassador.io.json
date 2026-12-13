@@ -1,7 +1,8 @@
 {
   "name": "Ambassador Labs",
   "status": "active",
-  "description": "Ambassador provides cloud-native API management and networking solutions for Kubernetes and microservices-based applications.",
+  "description": "Gravitee Edge Stack + Gravitee streamline multi-gateway API management with unified visibility, governance, and a single developer portal for all your APIs",
+  "describedBy": "getambassador.io",
   "investors": [
     "insight-partners"
   ],

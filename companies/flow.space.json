@@ -2,6 +2,7 @@
   "name": "Flowspace",
   "status": "active",
   "description": "The operating system powering ecommerce fulfillment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

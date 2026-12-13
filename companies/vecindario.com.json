@@ -2,6 +2,7 @@
   "name": "Vecindario",
   "status": "inactive",
   "description": "We make it easier for real estate to sell properties and mortgages.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

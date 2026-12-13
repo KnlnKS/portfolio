@@ -2,6 +2,7 @@
   "name": "Cheddar",
   "status": "inactive",
   "description": "The Best Mobile Checking Account",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

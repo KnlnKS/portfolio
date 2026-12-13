@@ -1,7 +1,8 @@
 {
   "name": "Coffee",
   "status": "active",
-  "description": "AI-first CRM.",
+  "description": "Coffee's AI agent automates CRM data entry, contact enrichment, and pipeline tracking for sales teams. Get good data in, good data out. Try free.",
+  "describedBy": "coffee.ai",
   "investors": [
     "greylock"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Enigma",
+  "description": "The Physical AI company building the AI layer for intelligent robots.",
+  "describedBy": "index-ventures",
   "investors": [
     "ribbit-capital",
     "index-ventures",

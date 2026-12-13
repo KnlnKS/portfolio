@@ -1,7 +1,8 @@
 {
   "name": "Fiddler",
   "status": "active",
-  "description": "Fiddler is a pioneering company to help enterprises build and operationalize Trustable AI by unlocking the AI black box with the Fiddler Explainable AI Engine.",
+  "description": "Fiddler is a breakthrough AI platform with explainability at its heart.",
+  "describedBy": "lux-capital",
   "investors": [
     "lightspeed",
     "insight-partners",

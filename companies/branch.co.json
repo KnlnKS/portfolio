@@ -1,7 +1,8 @@
 {
   "name": "Branch.co",
   "status": "active",
-  "description": "Branch delivers world-class financial services to the mobile generation.",
+  "description": "Branch delivers world-class financial services to the mobile generation. The spread of smartphones presents an incredible opportunity for the world's emerging middle class to access banking options and achieve financial flexibility. We are revolutionizing banking in Kenya, and will soon expand to other regions. Led by the founder and former CEO of Kiva.org, our team has unmatched experience in financial technology and emerging markets. Since our launch in April 2015, we've disbursed almost 100,000 individual loans and are growing rapidly. Our success has led to investments from Silicon Valley's leading VCs.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "8vc"

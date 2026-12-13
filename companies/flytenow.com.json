@@ -2,6 +2,7 @@
   "name": "Flytenow",
   "status": "inactive",
   "description": "Ride sharing for small planes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

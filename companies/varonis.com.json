@@ -1,7 +1,8 @@
 {
   "name": "Varonis Systems",
   "status": "public",
-  "description": "Actionable data governance solutions",
+  "description": "Varonis connects data, AI, and threat detection into one complete security platform that allows companies to keep innovating, without increasing risk.",
+  "describedBy": "varonis.com",
   "investors": [
     "accel"
   ],

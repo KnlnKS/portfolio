@@ -2,6 +2,7 @@
   "name": "CodeViz",
   "status": "active",
   "description": "One living model of your software architecture",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "XTraffic",
   "status": "active",
   "description": "Technology for cities to automate and manage their traffic lights.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

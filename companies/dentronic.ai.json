@@ -1,6 +1,7 @@
 {
   "name": "Dentronic",
   "description": "AI-powered robotic assistants for dental clinics",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

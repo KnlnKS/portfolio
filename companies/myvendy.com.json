@@ -1,7 +1,8 @@
 {
   "name": "Vendy",
   "status": "active",
-  "description": "Vendy is a marketplace on WhatsApp",
+  "description": "Agentic Payments Infrastructure for Social Platforms. Making payment as simple as a chat for your customers.",
+  "describedBy": "myvendy.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Luminai",
   "status": "active",
-  "description": "Luminai operates a software platform that automates repetitive workflows for large businesses.",
+  "description": "Luminai is the AI platform for Health System Operations.",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator",

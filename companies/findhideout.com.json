@@ -2,6 +2,7 @@
   "name": "Hideout",
   "status": "inactive",
   "description": "A portfolio of delivery-only restaurant brands",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Monumint",
   "status": "active",
   "description": "Conversational AI purpose-built for financial services",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Ginkgo Bioworks",
   "status": "public",
-  "description": "Our mission is to make biology easier to engineer.",
+  "description": "Developer of biological engineering products and custom microbes",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

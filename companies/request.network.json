@@ -2,6 +2,7 @@
   "name": "Request Network",
   "status": "active",
   "description": "Request is a payment request technology & an ecosystem of apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

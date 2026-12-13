@@ -1,7 +1,8 @@
 {
   "name": "Theator",
   "status": "active",
-  "description": "Theator is a surgical intelligence platform that combines artificial intelligence and computer vision to improve surgeon performance.",
+  "description": "Theator. The Intelligence Layer for Surgery. All minimally invasive procedures are already visualized. We turn that video into intelligence.",
+  "describedBy": "theator.io",
   "investors": [
     "insight-partners"
   ],

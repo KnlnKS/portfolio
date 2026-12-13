@@ -1,7 +1,8 @@
 {
   "name": "Micora",
   "status": "active",
-  "description": "Terrestrial scale energy developer",
+  "description": "MW-scale power in weeks without specialized labor.",
+  "describedBy": "micora.com",
   "investors": [
     "y-combinator"
   ],

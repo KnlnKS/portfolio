@@ -1,6 +1,7 @@
 {
   "name": "Solo.io",
-  "description": "Solo.io develops open-source and enterprise software that helps enterprises adopt and operate innovative cloud-native technologies like microservices, serverless and service mesh.",
+  "description": "Solo.io builds agentgateway, the gateway for API and AI agent traffic, plus Istio Ambient service mesh, kagent, and agentregistry for production AI.",
+  "describedBy": "solo.io",
   "investors": [
     "redpoint"
   ],

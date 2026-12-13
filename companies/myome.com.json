@@ -1,6 +1,7 @@
 {
   "name": "MyOme",
   "description": "MyOme is a clinical whole genome analysis platform company helping families understand their risk for inherited diseases.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

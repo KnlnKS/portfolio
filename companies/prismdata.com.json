@@ -1,6 +1,7 @@
 {
   "name": "Prism Data",
-  "description": "Prism Data provides essential open banking infrastructure and cash flow analytics powering the next generation of credit scores.",
+  "description": "Prism Data is a cash flow underwriting infrastructure and analytics platform helping lenders expand approvals, lower losses, and more.",
+  "describedBy": "prismdata.com",
   "investors": [
     "obvious-ventures"
   ],

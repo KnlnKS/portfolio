@@ -1,6 +1,7 @@
 {
   "name": "Multiplier",
-  "description": "Multiplier is a technology company that acquires and transforms high-stakes service businesses.",
+  "description": "Multiplier is a technology company that acquires and transforms boutique service businesses.",
+  "describedBy": "multiplierholdings.com",
   "investors": [
     "lightspeed",
     "ribbit-capital"

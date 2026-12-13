@@ -1,7 +1,8 @@
 {
   "name": "Reejig",
   "status": "active",
-  "description": "Reejig is an award-winning workforce intelligence platform that uses the world’s first independently audited Ethical AI to unlock complete visibility of the skills and potential in your workforce.",
+  "description": "The Work Operating System for AI-powered work. See how work runs, build AI workflows, orchestrate agents, and drive adoption at enterprise scale. Book a demo.",
+  "describedBy": "reejig.com",
   "investors": [
     "salesforce-ventures"
   ],

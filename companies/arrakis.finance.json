@@ -1,6 +1,7 @@
 {
   "name": "Arrakis Finance",
-  "description": "Developer of a decentralized market-making platform designed to help businesses bootstrap liquidity for tokens.",
+  "description": "Arrakis runs automated, non-custodial market making for 100+ token issuers across Uniswap V4, Aerodrome, PancakeSwap, Velodrome and Solana. Own your liquidity.",
+  "describedBy": "arrakis.finance",
   "investors": [
     "accel"
   ],

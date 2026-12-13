@@ -1,7 +1,8 @@
 {
   "name": "Optoscale",
   "status": "active",
-  "description": "OptoScale sells real-time monitoring equipment for fish farms. OptoScale engages in precision aquaculture, helping fish farmers unlock unprecedented productivity and sustainability gains.",
+  "description": "OptoScale er verdensledende på presise vektmålinger for fiskeoppdrett og leverer i tillegg løsninger for overvåking av fiskehelse og automatisk lusetelling",
+  "describedBy": "optoscale.no",
   "investors": [
     "insight-partners"
   ],

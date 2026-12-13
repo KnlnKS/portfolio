@@ -1,6 +1,7 @@
 {
   "name": "Circadia Health",
-  "description": "Circadia improves clinical outcomes by using an FDA-approved truly contactless patient monitoring system to detect problems early.",
+  "description": "FDA-cleared contactless monitoring that predicts patient decline and cuts readmissions ~30% in skilled nursing and post-acute care. See a demo.",
+  "describedBy": "circadia.health",
   "investors": [
     "khosla-ventures"
   ],

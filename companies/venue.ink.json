@@ -2,6 +2,7 @@
   "name": "Venue.ink",
   "status": "active",
   "description": "Software for tattoo artists and studios",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

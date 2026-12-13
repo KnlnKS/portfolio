@@ -2,6 +2,7 @@
   "name": "FlexWash",
   "status": "active",
   "description": "The operating system for the car wash industry.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

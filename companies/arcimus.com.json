@@ -2,6 +2,7 @@
   "name": "Arcimus",
   "status": "active",
   "description": "A stream of engineering candidates who ship.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Motif Analytics",
   "status": "active",
   "description": "Motif Analytics is an analytics product tailored to answer complex business questions through analyzing event sequences.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

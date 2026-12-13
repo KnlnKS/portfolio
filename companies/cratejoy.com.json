@@ -2,6 +2,7 @@
   "name": "Cratejoy",
   "status": "active",
   "description": "Cratejoy is the platform for subscriptions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

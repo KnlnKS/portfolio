@@ -2,6 +2,7 @@
   "name": "Archangel Health",
   "status": "active",
   "description": "Infra to make AI safe enough to practice medicine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

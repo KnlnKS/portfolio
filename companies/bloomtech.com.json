@@ -2,6 +2,7 @@
   "name": "Bloom Institute of Technology",
   "status": "active",
   "description": "The online coding school that invests in you.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv"

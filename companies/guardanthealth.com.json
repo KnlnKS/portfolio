@@ -1,7 +1,8 @@
 {
   "name": "Guardant Health",
   "status": "public",
-  "description": "Guardant Health is a leading oncology company focused on conquering cancer worldwide.",
+  "description": "Transforming cancer care through blood tests",
+  "describedBy": "khosla-ventures",
   "investors": [
     "sequoia",
     "lightspeed",

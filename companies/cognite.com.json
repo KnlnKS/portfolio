@@ -2,6 +2,7 @@
   "name": "Cognite",
   "status": "active",
   "description": "Global industrial platform enabling digital transformation of heavy-asset industries",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

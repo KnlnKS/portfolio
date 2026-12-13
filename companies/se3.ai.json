@@ -2,6 +2,7 @@
   "name": "SE3",
   "status": "active",
   "description": "Spatial intelligence for autonomous systems",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

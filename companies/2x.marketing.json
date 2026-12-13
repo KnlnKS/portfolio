@@ -1,7 +1,8 @@
 {
   "name": "2X",
   "status": "active",
-  "description": "2X is a B2B-focused Marketing as a Service (MaaS) firm that offers campaigns, strategy consulting, tech analysis, and creative services.",
+  "description": "2X embeds a human-agentic GTM engine, with expert teams and AI working as one to turn go-to-market priorities into action. Growth. Orchestrated.",
+  "describedBy": "2x.marketing",
   "investors": [
     "insight-partners"
   ],

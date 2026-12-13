@@ -2,6 +2,7 @@
   "name": "Frontline Wildfire Defense",
   "status": "active",
   "description": "The first fully integrated wildfire defense system to stop the leading cause of home loss in wildfires: ember-driven ignition.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

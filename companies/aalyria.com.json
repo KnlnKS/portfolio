@@ -1,7 +1,8 @@
 {
   "name": "Aalyria",
   "status": "active",
-  "description": "Aalyria develops network orchestration software and optical communication technologies for space and terrestrial connectivity.",
+  "description": "Aalyria enables commercial and government customers to operate resilient, high-throughput networks in motion.",
+  "describedBy": "aalyria.com",
   "investors": [
     "battery-ventures"
   ],

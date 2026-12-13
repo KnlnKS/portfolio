@@ -1,7 +1,8 @@
 {
   "name": "Highway9",
   "status": "active",
-  "description": "Founded by veteran cloud and networking innovators, Highway 9 Networks has developed a unique cloud-based approach to enterprise mobile networking that addresses both everywhere, always-on mobile coverage and AI’s…",
+  "description": "Highway 9 delivers AI wireless infrastructure for enterprise AI workloads, private mobile networks, and in-building cellular coverage.",
+  "describedBy": "highway9.com",
   "investors": [
     "general-catalyst"
   ],

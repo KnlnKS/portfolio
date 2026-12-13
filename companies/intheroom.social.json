@@ -2,6 +2,7 @@
   "name": "In The Room",
   "status": "active",
   "description": "Connect with people around you—IRL",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

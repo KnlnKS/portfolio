@@ -1,7 +1,8 @@
 {
   "name": "Yuno",
   "status": "active",
-  "description": "Yuno is a global payment orchestration platform that streamlines payments, financial services, and fraud management through a single integration.",
+  "description": "AI agents powering financial infrastructure for merchants, banks, and wallets.",
+  "describedBy": "y.uno",
   "investors": [
     "a16z"
   ],

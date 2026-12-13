@@ -2,6 +2,7 @@
   "name": "FleetWorks",
   "status": "active",
   "description": "AI enabled marketplace matching trucks with jobs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

@@ -1,7 +1,8 @@
 {
   "name": "OpenMeter",
   "status": "acquired",
-  "description": "Usage Metering, AI & API Monetization",
+  "description": "Ship usage-based billing with OpenMeter by Kong: real-time AI and API metering, entitlements, and flexible pricing. Open source or managed on Konnect.",
+  "describedBy": "openmeter.io",
   "investors": [
     "y-combinator"
   ]

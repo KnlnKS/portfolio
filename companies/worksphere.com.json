@@ -2,6 +2,7 @@
   "name": "Worksphere",
   "status": "acquired",
   "description": "Manage your hybrid workplace",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

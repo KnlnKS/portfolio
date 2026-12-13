@@ -2,6 +2,7 @@
   "name": "Triply",
   "status": "active",
   "description": "AI can plan the trip. Triply is the infra that books and pays for it.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

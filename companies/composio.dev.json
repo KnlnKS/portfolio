@@ -1,6 +1,7 @@
 {
   "name": "Composio",
   "description": "Composio is the fastest way to enable your AI agents to take real-world actions — without dealing with individual API integrations, authentication flows, or complex tool formatting.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

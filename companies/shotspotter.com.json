@@ -2,6 +2,7 @@
   "name": "ShotSpotter",
   "status": "public",
   "description": "Gunfire detection and location technology.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

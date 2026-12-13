@@ -2,6 +2,7 @@
   "name": "Aqueduct",
   "status": "active",
   "description": "Create, edit, and share procedural material graphs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

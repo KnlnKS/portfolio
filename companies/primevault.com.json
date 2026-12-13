@@ -2,6 +2,7 @@
   "name": "PrimeVault",
   "status": "active",
   "description": "Infrastructure powering stablecoin and digital finance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

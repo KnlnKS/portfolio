@@ -1,7 +1,8 @@
 {
   "name": "Armada",
   "status": "active",
-  "description": "Armada is on a mission to redefine boundaries with the world's first full stack edge computing platform.",
+  "description": "Edge computing and connectivity platform",
+  "describedBy": "felicis",
   "investors": [
     "lux-capital",
     "felicis"

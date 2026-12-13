@@ -2,6 +2,7 @@
   "name": "General Astronautics",
   "status": "active",
   "description": "Superintelligent space Robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

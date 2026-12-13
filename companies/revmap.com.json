@@ -1,6 +1,7 @@
 {
   "name": "RevMap",
-  "description": "The product sales feedback loop is broken in most companies, for cultural and operational reasons.",
+  "description": "The product sales feedback loop is broken in most companies, for cultural and operational reasons. RevMap bridges product and sales teams so companies can build better products, speed up product market fit and sell more efficiently. By unlocking valuable insights from sales, RevMap powers the best product and roadmap decisions, based on actionable customer and market feedback. We gamify and capture collaboration in Slack and other workflows, make product and roadmap insights easily discoverable for sales teams, and help companies reward product teams for their contribution to sales success.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

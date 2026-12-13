@@ -2,6 +2,7 @@
   "name": "Lunavo",
   "status": "active",
   "description": "Lunavo is the AI assistant for carriers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

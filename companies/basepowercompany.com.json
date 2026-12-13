@@ -1,7 +1,8 @@
 {
   "name": "Base Power",
   "status": "active",
-  "description": "Base is the modern power company built for the electric era. We are building a reliable and affordable home energy service — powered by distributed batteries.",
+  "description": "Base is building the future of American power. Base is deploying a nationwide network of distributed batteries that strengthens critical infrastructure and saves Americans money.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "a16z",
     "lightspeed",

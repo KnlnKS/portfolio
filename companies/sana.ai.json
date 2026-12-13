@@ -2,6 +2,7 @@
   "name": "Sana",
   "status": "acquired",
   "description": "Sana is an AI-powered learning platform that empowers organizations to find, share, and harness the knowledge they need to achieve their missions.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ]

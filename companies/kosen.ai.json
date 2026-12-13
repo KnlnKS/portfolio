@@ -1,6 +1,8 @@
 {
   "name": "Kosen Labs",
   "status": "active",
+  "description": "Kosen.ai is for sale on Spaceship. Secure checkout and quick transfer. See all purchase options. No hidden fees.",
+  "describedBy": "kosen.ai",
   "investors": [
     "a16z"
   ],

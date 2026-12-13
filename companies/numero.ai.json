@@ -2,6 +2,7 @@
   "name": "Numero",
   "status": "active",
   "description": "Modern fundraising software for political campaigns and nonprofits.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

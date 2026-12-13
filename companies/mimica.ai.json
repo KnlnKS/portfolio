@@ -1,6 +1,7 @@
 {
   "name": "Mimica Automation",
-  "description": "Mimica captures your work and learns to automate your most repetitive tasks. Its research and tech are backed by Entrepreneur First, Europe's most successful accelerator and seed fund.",
+  "description": "Mimica analyzes how your team really works, maps every process end-to-end, and builds AI agents to run it. Production-ready in weeks, not months.",
+  "describedBy": "mimica.ai",
   "investors": [
     "khosla-ventures"
   ],

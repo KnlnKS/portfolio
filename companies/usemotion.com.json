@@ -1,6 +1,8 @@
 {
   "name": "Motion",
   "status": "active",
+  "description": "An agentic productivity suite for SMBs, redefining the productivity suite to include the labor itself",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "TwentyTwo",
   "status": "active",
-  "description": "AI infrastructure for biosecurity",
+  "description": "Securing the future of biotechnology through intelligent screening and responsible innovation.",
+  "describedBy": "twentytwo.bio",
   "investors": [
     "y-combinator"
   ],

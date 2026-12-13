@@ -1,7 +1,8 @@
 {
   "name": "Smartling",
   "status": "acquired",
-  "description": "Language translation and content localization software to enable companies to connect with their customers around the world",
+  "description": "Smartling enables you to automate, manage, and professionally translate content so that you can do more with less.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "iconiq",

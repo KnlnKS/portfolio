@@ -1,7 +1,8 @@
 {
   "name": "All Turtles",
   "status": "active",
-  "description": "All Turtles makes products first, companies later. We partner with founding teams to solve everyday problems with practical AI.",
+  "description": "All Turtles partners with companies to solve real-world problems. We build great products, memorable brands, and scalable businesses.",
+  "describedBy": "all-turtles.com",
   "investors": [
     "salesforce-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "RentHop",
   "status": "active",
   "description": "Apartment rental marketplace",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Nidus",
   "status": "active",
   "description": "AI robotics lab for American manufacturing",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

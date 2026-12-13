@@ -1,7 +1,8 @@
 {
   "name": "Goodfire",
   "status": "active",
-  "description": "Goodfire’s mission is to advance humanity's understanding of AI by examining the inner workings of advanced AI models (or “AI Interpretability”).",
+  "description": "Goodfire is an AI interpretability research lab focused on understanding and intentionally designing advanced AI systems.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "lightspeed",
     "menlo-ventures",

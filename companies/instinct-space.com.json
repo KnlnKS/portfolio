@@ -2,6 +2,7 @@
   "name": "Instinct Space",
   "status": "active",
   "description": "Building lunar landers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

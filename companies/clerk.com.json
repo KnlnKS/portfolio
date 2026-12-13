@@ -1,7 +1,8 @@
 {
   "name": "Clerk",
   "status": "active",
-  "description": "Clerk develops a software application to provide a sign-up and sign-in page for any website and profile management.",
+  "description": "Clerk provides developer tools for authentication, user management, and session management.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures",

@@ -1,7 +1,8 @@
 {
   "name": "Cosine",
   "status": "active",
-  "description": "Fully Agentic SWE",
+  "description": "Cosine trains AI models and specialised coding agents for regulated organisations that need frontier capability within secure environments.",
+  "describedBy": "cosine.sh",
   "investors": [
     "y-combinator"
   ],

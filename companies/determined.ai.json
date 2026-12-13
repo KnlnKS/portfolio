@@ -2,6 +2,7 @@
   "name": "Determined AI",
   "status": "acquired",
   "description": "Determined, acquired by HPE, is an open source deep learning training platform that makes building models fast and easy.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ]

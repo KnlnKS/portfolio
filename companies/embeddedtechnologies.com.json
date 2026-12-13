@@ -1,6 +1,7 @@
 {
   "name": "Embedded Technologies",
   "description": "Brokerage infrastructure software vendor and licensed clearing broker",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

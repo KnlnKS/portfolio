@@ -1,6 +1,8 @@
 {
   "name": "TradeKing",
   "status": "acquired",
+  "description": "TradeKing Group, Inc. consists of companies that provide online brokerage services, social communities for investors, investor education and more.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

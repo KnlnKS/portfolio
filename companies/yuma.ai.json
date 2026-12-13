@@ -1,7 +1,8 @@
 {
   "name": "Yuma AI",
   "status": "active",
-  "description": "The AI Support Agent for Ecommerce",
+  "description": "Yuma's AI agents resolve up to 89% of ecommerce support tickets inside your helpdesk, plus live chat, social DMs, voice and sales, for 140+ brands.",
+  "describedBy": "yuma.ai",
   "investors": [
     "y-combinator"
   ],

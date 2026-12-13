@@ -1,15 +1,12 @@
 {
   "name": "ConductorOne",
-  "status": "active",
+  "status": "acquired",
   "description": "Cloud permission management and governance",
+  "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "felicis"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "c1"
-  },
-  "searched": "2026-12-13",
   "override": {
     "aliases": [
       "conductorone.com"

@@ -1,7 +1,8 @@
 {
   "name": "PlayVS",
   "status": "active",
-  "description": "PlayVS is an operator of an eSports platform used to organize competitions in eSports on behalf of high schools.",
+  "description": "PlayVS is an amateur esports platform. It provides a single community where players come together to compete, fans gather to spectate and coaches manage their programs. Through strategic partnerships with the NFHS and top game publishers, PlayVS has become the backbone of high school esports, powering league play and state championships across the nation.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "coatue"

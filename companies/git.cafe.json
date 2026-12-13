@@ -2,6 +2,7 @@
   "name": "GitCafe",
   "status": "active",
   "description": "The Git forge for the next hundred billion commits",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

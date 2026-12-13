@@ -1,7 +1,8 @@
 {
   "name": "Promethium",
   "status": "active",
-  "description": "Promethium is an augmented data management provider with the first AI-powered solution that combines Natural Language Processing (NLP) with automated data prep to deliver true self-service analytics.",
+  "description": "Promethium is enabling enterprises to better control and leverage their data without compromising on variety, volume, or speed.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

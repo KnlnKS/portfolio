@@ -2,6 +2,7 @@
   "name": "Roam",
   "status": "active",
   "description": "The all-in-one Cloud HQ for distributed teams",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

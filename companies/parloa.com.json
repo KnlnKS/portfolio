@@ -1,7 +1,8 @@
 {
   "name": "Parloa",
   "status": "active",
-  "description": "Parloa is an AI Agent Management Platform that supports contact centers in automating and enhancing customer interactions.",
+  "description": "Parloa is the AI agent management platform for enterprise CX. Build, test, and scale voice and chat AI agents that turn conversations into loyalty.",
+  "describedBy": "parloa.com",
   "investors": [
     "general-catalyst"
   ],

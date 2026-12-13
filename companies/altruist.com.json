@@ -1,7 +1,8 @@
 {
   "name": "Altruist",
   "status": "acquired",
-  "description": "Altruist combines account opening, trading, billing, reporting, and rebalancing into a single software suite.",
+  "description": "Altruist combines a self-clearing brokerage with software for account opening, trading, reporting, and billing.",
+  "describedBy": "iconiq",
   "investors": [
     "insight-partners",
     "salesforce-ventures",

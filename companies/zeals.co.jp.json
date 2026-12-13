@@ -2,6 +2,7 @@
   "name": "Zeals",
   "status": "active",
   "description": "Zeals offers a conversational commerce platform for enterprises to create, deploy and manage chatbots using major messaging apps.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

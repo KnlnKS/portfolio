@@ -1,7 +1,8 @@
 {
   "name": "Flint",
   "status": "active",
-  "description": "Native, generative AI for marketers",
+  "description": "Flint publishes high-converting, on-brand, GEO-ranked landing pages weeks ahead of time and without rebuilds.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

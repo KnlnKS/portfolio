@@ -1,7 +1,8 @@
 {
   "name": "Paperspace",
   "status": "acquired",
-  "description": "Paperspace is a cloud platform for building and scaling AI…",
+  "description": "Accelerate AI training, power complex simulations, and render faster with NVIDIA H100 GPUs on Paperspace. Easy setup, cost-effective cloud compute.",
+  "describedBy": "paperspace.com",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,8 @@
 {
   "name": "Mendix",
   "status": "acquired",
+  "description": "Mendix is a cloud platform that drives digital innovation, enabling business and IT to rapidly turn ideas into applications.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -2,6 +2,7 @@
   "name": "Basement",
   "status": "inactive",
   "description": "The social network for your close friends.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

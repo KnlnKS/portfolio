@@ -1,7 +1,8 @@
 {
   "name": "Mitti",
   "status": "active",
-  "description": "Mitti provides a digital platform that helps businesses manage daily operations, workplace safety, quality control, and employee training.",
+  "description": "The operations system that gives your teams the confidence to work safely, meet higher standards, and see what's happening across every site.",
+  "describedBy": "safetyculture.com",
   "investors": [
     "insight-partners",
     "index-ventures"

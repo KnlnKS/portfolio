@@ -1,7 +1,8 @@
 {
   "name": "Manifold",
   "status": "active",
-  "description": "Manifold specializes in developing tools and products for NFT creators and communities. It helps web3 creators have true creative ownership, preserve on-chain provenance, and interoperate with all major NFT marketplaces.",
+  "description": "Manifold builds tools to create, sell, and distribute digital goods on Ethereum.",
+  "describedBy": "manifold.xyz",
   "investors": [
     "a16z"
   ],

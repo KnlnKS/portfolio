@@ -1,6 +1,7 @@
 {
   "name": "OpenSpace",
   "description": "OpenSpace provides next-generation, 360º photo documentation for jobsites, powerful integrations, and the smartest analytics tools in the industry.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "lux-capital"

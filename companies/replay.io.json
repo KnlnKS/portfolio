@@ -1,7 +1,8 @@
 {
   "name": "Replay",
   "status": "active",
-  "description": "Replay is a browser that records all of the contexts needed to fix bugs faster. It enables team members to jump to any point in the execution, add Console logs on the fly, and squash bugs.",
+  "description": "Replay QA autonomously tests every build for bugs, security flaws, and accessibility failures — then files root-caused bug reports your team can act on.",
+  "describedBy": "replay.io",
   "investors": [
     "a16z"
   ],

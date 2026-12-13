@@ -2,6 +2,7 @@
   "name": "Turion Space",
   "status": "active",
   "description": "Moving Things Around in Space, Imaging Space Objects When We're Not",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

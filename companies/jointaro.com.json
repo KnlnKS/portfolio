@@ -2,6 +2,7 @@
   "name": "Taro",
   "status": "acquired",
   "description": "Help high-growth tech companies hire strong engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

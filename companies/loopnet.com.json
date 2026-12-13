@@ -1,6 +1,7 @@
 {
   "name": "LoopNet",
   "description": "LoopNet is an online marketplace for commercial real estate and businesses for sale in the United States.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

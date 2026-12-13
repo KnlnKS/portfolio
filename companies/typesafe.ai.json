@@ -1,7 +1,8 @@
 {
   "name": "TypeSafe AI",
   "status": "active",
-  "description": "TypeSafe makes System One Models for software developers and enterprise teams, returning typed classifications, probabilities and confidence scores for routing, agent control, evaluation, screening and extraction.",
+  "description": "TypeSafe AI develops AI models for automated decision-making in software, helping developers classify, score, and route information through structured outputs with confidence estimates that guide when to act or request human review.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z"

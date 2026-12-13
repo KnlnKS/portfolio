@@ -2,6 +2,7 @@
   "name": "AdMob",
   "status": "acquired",
   "description": "AdMob built a pay-per click marketplace for mobile apps. Now part of Google, AdMob continues to help businesses gain user insights and drive in-app purchases.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "accel"

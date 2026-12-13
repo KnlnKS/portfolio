@@ -2,6 +2,7 @@
   "name": "Hype",
   "status": "active",
   "description": "Trade memecoins",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

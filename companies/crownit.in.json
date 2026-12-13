@@ -2,6 +2,7 @@
   "name": "CrownIT",
   "status": "active",
   "description": "Digital consumer research platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

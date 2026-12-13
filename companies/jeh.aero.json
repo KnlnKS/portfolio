@@ -1,7 +1,8 @@
 {
   "name": "JEH Aerospace",
   "status": "active",
-  "description": "JEH Aerospace is a manufacturing company for the commercial aerospace industry. The company produces aerostructures and aero-engine components from its certified facilities.",
+  "description": "JEH Aerospace is a manufacturing company for the commercial aerospace industry. The company produces aerostructures and aero-engine components from its certified facilities. JEH Aerospace offers services including engineering, machining, sheet metal, and structural assembly.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

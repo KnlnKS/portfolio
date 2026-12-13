@@ -2,6 +2,7 @@
   "name": "Crocodoc",
   "status": "acquired",
   "description": "Embed PDFs, PowerPoints, and other documents into web and mobile apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

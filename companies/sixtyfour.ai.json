@@ -2,6 +2,7 @@
   "name": "Sixtyfour",
   "status": "active",
   "description": "Intelligence Infrastructure on People and Entities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

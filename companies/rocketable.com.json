@@ -2,6 +2,7 @@
   "name": "Rocketable",
   "status": "active",
   "description": "The AI Maximalist Software Holding Company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

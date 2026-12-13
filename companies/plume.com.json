@@ -1,7 +1,8 @@
 {
   "name": "Plume",
   "status": "active",
-  "description": "Plume is a Software-as-a-Service platform for Communications Service Providers (CSPs) that enables the delivery of services for connected homes.",
+  "description": "Plume Console brings the intelligence of Plume’s AI-native platform directly to your teams for measurable impact.",
+  "describedBy": "plume.com",
   "investors": [
     "insight-partners"
   ],

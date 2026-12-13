@@ -1,7 +1,8 @@
 {
   "name": "Choco",
   "status": "active",
-  "description": "Choco develops an ingredient ordering application designed to connect restaurants and suppliers.",
+  "description": "Choco is a mobile ordering platform that directly connects restaurants with food suppliers.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer",

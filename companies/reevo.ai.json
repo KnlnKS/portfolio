@@ -1,7 +1,8 @@
 {
   "name": "Reevoai",
   "status": "active",
-  "description": "Reevo offers an integrated sales platform that supports go-to-market teams through every stage of the revenue process, from prospecting and outreach to deal closing and post-sale management.",
+  "description": "Reevo is the AI-native sales platform for prospecting, outreach, deal management, forecasting, coaching, and CRM powered by the full context of your business.",
+  "describedBy": "reevo.ai",
   "investors": [
     "khosla-ventures",
     "kleiner-perkins"

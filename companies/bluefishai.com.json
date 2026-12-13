@@ -1,7 +1,8 @@
 {
   "name": "Bluefish",
   "status": "active",
-  "description": "Bluefish helps the world’s leading brands manage how they appear in AI tools like ChatGPT and Google Gemini.",
+  "description": "Bluefish is the end-to-end agentic marketing platform helping enterprise brands improve how they are represented and recommended across AI channels.",
+  "describedBy": "bluefishai.com",
   "investors": [
     "salesforce-ventures",
     "threshold-ventures"

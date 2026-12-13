@@ -1,6 +1,8 @@
 {
   "name": "FirstFuel",
   "status": "acquired",
+  "description": "FirstFuel Software is the energy intelligence company that helps utilities rapidly achieve energy efficiency across commercial building portfolios.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

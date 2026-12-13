@@ -2,6 +2,7 @@
   "name": "Antigen",
   "status": "active",
   "description": "Continuous offensive security for the enterprise.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

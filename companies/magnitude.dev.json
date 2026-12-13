@@ -2,6 +2,7 @@
   "name": "Magnitude",
   "status": "active",
   "description": "Run powerful open models on the hardware you already own",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

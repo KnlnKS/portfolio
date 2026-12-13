@@ -2,6 +2,7 @@
   "name": "Termius",
   "status": "active",
   "description": "Termius is an SSH client with team collaboration features",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Take Two",
   "status": "active",
-  "description": "Take-Two Interactive Software is a developer, publisher, and marketer of interactive entertainment for consumers around the globe.",
+  "description": "Take-Two Interactive Software is a leading game publisher, creating games through its labels, Rockstar Games, 2K, and Zynga",
+  "describedBy": "take2games.com",
   "investors": [
     "general-catalyst"
   ],

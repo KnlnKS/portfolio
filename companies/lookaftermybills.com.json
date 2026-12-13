@@ -2,6 +2,7 @@
   "name": "Look After My Bills",
   "status": "acquired",
   "description": "Personal fintech - we optimise your bills, every year, automatically.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

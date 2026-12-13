@@ -1,6 +1,7 @@
 {
   "name": "HumanFirst",
   "description": "HumanFirst is building the operational infrastructure to support decentralized trials and distributed care at home.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

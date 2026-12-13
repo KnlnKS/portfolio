@@ -1,7 +1,8 @@
 {
   "name": "David AI",
   "status": "active",
-  "description": "Data for audio AI",
+  "description": "David AI is an audio data research company bringing AI into the real world through voice, the most important interface to human interaction.",
+  "describedBy": "amplify-partners",
   "investors": [
     "y-combinator",
     "nventures",

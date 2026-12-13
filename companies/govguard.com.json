@@ -2,6 +2,7 @@
   "name": "GovGuard",
   "status": "active",
   "description": "Automating Government Workflows, starting with FOIA",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

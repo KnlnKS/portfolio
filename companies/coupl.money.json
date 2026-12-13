@@ -2,6 +2,7 @@
   "name": "Coupl",
   "status": "active",
   "description": "Banking designed for Indian couples.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

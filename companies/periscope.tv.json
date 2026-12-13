@@ -1,6 +1,8 @@
 {
   "name": "Periscope",
   "status": "acquired",
+  "description": "Explore the world through the eyes of somebody else.",
+  "describedBy": "periscope.tv",
   "investors": [
     "gv"
   ]

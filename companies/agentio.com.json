@@ -1,6 +1,7 @@
 {
   "name": "Agentio",
   "description": "Ad marketplace that connects brands with creators on YouTube and other platforms.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

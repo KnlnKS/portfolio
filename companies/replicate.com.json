@@ -1,7 +1,8 @@
 {
   "name": "Replicate",
   "status": "acquired",
-  "description": "Replicate makes machine learning as easy to use as any other type of software. It has a library of hundreds of open-source models that you can run with a few lines of code.",
+  "description": "Run machine learning models in the cloud",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "a16z",

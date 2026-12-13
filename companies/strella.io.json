@@ -2,6 +2,7 @@
   "name": "Strella",
   "status": "active",
   "description": "Strella is a SaaS solution that allows innovative product teams to run fast, continuous user research using AI.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -2,6 +2,7 @@
   "name": "OpenIntake",
   "status": "active",
   "description": "The AI Front Door For Law Firms",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

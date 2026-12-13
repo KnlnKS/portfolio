@@ -1,7 +1,8 @@
 {
   "name": "Reticular",
   "status": "active",
-  "description": "Scaling Genomic AI for Embryo Selection",
+  "description": "Reticular is a reproductive-genetics company that provides pregnancy-loss genetic screening for people TTC and IVF.",
+  "describedBy": "reticular.com",
   "investors": [
     "y-combinator"
   ],

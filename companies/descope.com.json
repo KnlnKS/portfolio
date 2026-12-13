@@ -1,7 +1,8 @@
 {
   "name": "Descope",
   "status": "active",
-  "description": "Descope helps every developer build secure, frictionless authentication and user journeys for any application.",
+  "description": "Build secure, frictionless identity journeys for your users, business customers, partners, AI agents, and MCP servers with the Descope External IAM Platform.",
+  "describedBy": "descope.com",
   "investors": [
     "lightspeed"
   ],

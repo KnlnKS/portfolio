@@ -1,7 +1,8 @@
 {
   "name": "Eclypsium",
   "status": "active",
-  "description": "Eclypsium’s cloud-based platform provides supply chain security for critical software, firmware and hardware in enterprise infrastructure.",
+  "description": "Eclypsium’s infrastructure assurance platform protects mission critical hardware and detects compromised devices in enterprises and government agencies.",
+  "describedBy": "eclypsium.com",
   "investors": [
     "a16z"
   ],

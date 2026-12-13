@@ -2,6 +2,7 @@
   "name": "CoreOS",
   "status": "acquired",
   "description": "Open source tools of modern distributed systems.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "gv",

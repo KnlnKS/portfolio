@@ -2,6 +2,7 @@
   "name": "Insight Data Science",
   "status": "inactive",
   "description": "Turning PhDs & engineers into data scientists & data engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

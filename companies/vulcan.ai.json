@@ -1,7 +1,8 @@
 {
   "name": "Vulcan Technologies",
   "status": "active",
-  "description": "We build the Al infrastructure that lets governments, enterprises, and policy teams operate at the speed of law. Request an executive briefing to see the platform in your environment.",
+  "description": "Secure frontier AI for government & adjacent knowledge work",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

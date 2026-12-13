@@ -1,6 +1,8 @@
 {
   "name": "ShopX (Flipp)",
   "status": "active",
+  "description": "ShopX is a global group building the retail media platform for physical retail. It reaches 400 million shoppers in 27 markets, partners with thousands of retailers and brands, and employs more than 1,000 people.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Entalpic",
   "status": "active",
-  "description": "AI-driven materials discovery",
+  "description": "Entalpic helps industries use cutting-edge AI research to discover new materials and chemistry, enabling smarter and more sustainable industrial processes.",
+  "describedBy": "entalpic.ai",
   "investors": [
     "felicis"
   ],

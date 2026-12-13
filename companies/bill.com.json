@@ -1,6 +1,7 @@
 {
   "name": "Invoice2go",
   "description": "AI-enabled financial software platform that simplifies, digitizes, and automates complex back office financial operations and cash flow management for small and medium-sized businesses",
+  "describedBy": "iconiq",
   "investors": [
     "ribbit-capital",
     "iconiq"

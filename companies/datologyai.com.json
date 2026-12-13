@@ -1,7 +1,8 @@
 {
   "name": "DatologyAI",
   "status": "active",
-  "description": "DatologyAI is an AI-data curation startup that develops deep learning tools for automatic selection in data training. The company provides tools that help automate much of the creation of datasets.",
+  "description": "DatologyAI builds data curation tools to automatically select the best data on which to train GenAI models.",
+  "describedBy": "amplify-partners",
   "investors": [
     "battery-ventures",
     "bain-capital-ventures",

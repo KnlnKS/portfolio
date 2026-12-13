@@ -2,6 +2,7 @@
   "name": "Godela",
   "status": "active",
   "description": "AI Physics Engine to replace simulations and prototypes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

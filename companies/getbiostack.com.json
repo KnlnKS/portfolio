@@ -2,6 +2,7 @@
   "name": "BioStack Platforms",
   "status": "active",
   "description": "Real world training envs for healthcare AI models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Cruise",
   "status": "acquired",
   "description": "Self-driving cars.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

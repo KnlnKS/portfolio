@@ -1,7 +1,8 @@
 {
   "name": "Jupiter",
   "status": "active",
-  "description": "Jupiter is Shopify for the 30k+ food creators on TikTok and Instagram. Jupiter is a YC company founded out of Stanford. Jupiter helps food creators launch their own grocery powered recipe stores.",
+  "description": "Jupiter runs creator campaigns and Sponsored Ingredients for US food and beverage brands, with every Instacart cart add tracked to the creator.",
+  "describedBy": "jupiter.co",
   "investors": [
     "khosla-ventures",
     "y-combinator"

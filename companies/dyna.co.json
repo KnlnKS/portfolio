@@ -1,7 +1,8 @@
 {
   "name": "Dyna Robotics",
   "status": "active",
-  "description": "DYNA brings embodied AGI to the real world by building high-performance, intelligent robots that scale. We develop a foundation model for robotics that adapts across environments and learns new skills within hours.",
+  "description": "Dyna Robotics builds commercial-grade robots that complete end-to-end workflows in hospitality, logistics, and factory operations. Shift after shift.",
+  "describedBy": "dyna.co",
   "investors": [
     "salesforce-ventures",
     "first-round"

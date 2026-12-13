@@ -1,6 +1,7 @@
 {
   "name": "Deepset",
-  "description": "deepset is the creator of the open-source Haystack AI orchestration framework and the Haystack Enterprise Platform.",
+  "description": "Deploy production AI with full control. Build agents and RAG systems using the Haystack Enterprise Platform, trusted by enterprise, defense, and regulated industries.",
+  "describedBy": "deepset.ai",
   "investors": [
     "gv"
   ],

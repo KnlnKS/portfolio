@@ -2,6 +2,7 @@
   "name": "Macadamia",
   "status": "active",
   "description": "AI Agents for Complex Engineering Projects",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

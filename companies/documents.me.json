@@ -2,6 +2,7 @@
   "name": "Documents.Me",
   "status": "inactive",
   "description": "Client-side encryption for your devices and the cloud.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

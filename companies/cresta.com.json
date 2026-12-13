@@ -1,7 +1,8 @@
 {
   "name": "Cresta",
   "status": "active",
-  "description": "Cresta helps businesses save money, increase revenue and build customer loyalty with the only unified platform for human and AI agents built for enterprise scale.",
+  "description": "Save money, increase revenue, and build customer loyalty with the AI operating system for customer experience.",
+  "describedBy": "cresta.com",
   "investors": [
     "sequoia",
     "a16z",

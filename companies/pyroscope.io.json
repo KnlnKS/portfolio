@@ -2,6 +2,7 @@
   "name": "Pyroscope",
   "status": "acquired",
   "description": "Open source continuous profiling software to debug performance issues",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

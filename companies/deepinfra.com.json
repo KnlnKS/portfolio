@@ -2,6 +2,7 @@
   "name": "DeepInfra",
   "status": "active",
   "description": "Run the top AI models using a simple API, pay per use",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

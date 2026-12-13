@@ -2,6 +2,7 @@
   "name": "Digbi Health",
   "status": "active",
   "description": "Digital health company focused on inflammatory digestive disorders",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

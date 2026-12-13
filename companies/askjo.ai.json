@@ -1,7 +1,8 @@
 {
   "name": "jo",
   "status": "active",
-  "description": "A personal agent for daily life",
+  "description": "Untangle life, family & work with jo as your private AI agent.",
+  "describedBy": "askjo.ai",
   "investors": [
     "y-combinator"
   ],

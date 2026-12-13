@@ -2,6 +2,7 @@
   "name": "Firefly Health",
   "status": "acquired",
   "description": "Alternative health plan (AHP) with integrated primary care",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

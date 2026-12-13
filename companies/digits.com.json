@@ -1,6 +1,7 @@
 {
   "name": "Digits",
-  "description": "Using state-of-the-art machine learning and advanced statistical analysis, Digits converts millions of data points into a living model of your business.",
+  "description": "Digits is AI-native accounting software with 24/7 automated bookkeeping, real-time financials, AI Bill Pay, and invoicing. Free trial.",
+  "describedBy": "digits.com",
   "investors": [
     "gv"
   ],

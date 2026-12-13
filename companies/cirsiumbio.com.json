@@ -1,7 +1,8 @@
 {
   "name": "Cirsium Biosciences",
   "status": "active",
-  "description": "Operator of a research and development biotechnology company intended for the production of gene therapies.",
+  "description": "We are a collective of innovators, researchers, and scientists committed to revolutionizing the gene therapy industry.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

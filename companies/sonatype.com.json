@@ -1,7 +1,8 @@
 {
   "name": "Sonatype",
   "status": "acquired",
-  "description": "Security solutions for developers and dev-ops‍",
+  "description": "Security solutions for developers and dev-ops",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -2,6 +2,7 @@
   "name": "Imagine AI",
   "status": "active",
   "description": "We reverse engineer B2B growth, starting with LinkedIn.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Torpedo Therapeutics",
   "status": "active",
   "description": "High-precision, closed-loop neuromodulation devices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

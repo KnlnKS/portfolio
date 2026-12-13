@@ -2,6 +2,7 @@
   "name": "Inflection",
   "status": "active",
   "description": "An AI studio driven to create a personal intelligence for everyone.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

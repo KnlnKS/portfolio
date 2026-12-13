@@ -2,6 +2,7 @@
   "name": "MOVEdot",
   "status": "active",
   "description": "The Operating System for Agentic Engineering",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

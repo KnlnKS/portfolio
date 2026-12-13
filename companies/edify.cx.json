@@ -1,6 +1,7 @@
 {
   "name": "Edify",
-  "description": "Edify is a one-window, global communications platform with the tools to connect every person, system, and channel inside and outside an organization.",
+  "description": "Edify is a one-window, global communications platform with the tools to connect every person, system, and channel inside and outside an organization. It unites contact center (CCaaS), unified communications (UCaaS), and APIs with every channel, powered by AI, in one cloud-native no-code package. Our mission is to activate the collective power of business users & developers to create experiences employees & customers love.",
+  "describedBy": "first-round",
   "investors": [
     "first-round"
   ],

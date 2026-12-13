@@ -2,6 +2,7 @@
   "name": "CheqUPI",
   "status": "acquired",
   "description": "India's first UPI wallet for foreign nationals and NRIs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

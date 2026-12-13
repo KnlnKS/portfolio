@@ -2,6 +2,7 @@
   "name": "EduPristine",
   "status": "acquired",
   "description": "Classroom and online training for certifications",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Condor",
   "status": "active",
-  "description": "Condor Software develops financial management software for clinical trials in the biopharmaceutical sector.",
+  "description": "Financial intelligence and automation platform for life science",
+  "describedBy": "felicis",
   "investors": [
     "insight-partners",
     "felicis"

@@ -1,6 +1,7 @@
 {
   "name": "Shipwell",
-  "description": "Shipwell gives shippers and their teams the tools to run smart, resilient supply chains.",
+  "description": "Shipwell brings AI into transportation management, helping shippers automate workflows, monitor freight, resolve exceptions, and turn supply chain data into action.",
+  "describedBy": "shipwell.com",
   "investors": [
     "first-round"
   ],

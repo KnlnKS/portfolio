@@ -2,6 +2,7 @@
   "name": "Starling",
   "status": "active",
   "description": "AI enabling digital urine diagnostics in the home",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

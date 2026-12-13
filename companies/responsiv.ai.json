@@ -2,6 +2,7 @@
   "name": "Responsiv",
   "status": "active",
   "description": "AI Assistant for in-house legal teams.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

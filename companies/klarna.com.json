@@ -1,7 +1,8 @@
 {
   "name": "Klarna",
   "status": "public",
-  "description": "Klarna eases the pain of the checkout process by separating purchase from payment. With Klarna, users proceed to checkout while Klarna foots the bill and invoices later.",
+  "description": "One of the leading independent European online payments providers",
+  "describedBy": "ivp",
   "investors": [
     "sequoia",
     "ivp",

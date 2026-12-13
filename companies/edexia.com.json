@@ -2,6 +2,7 @@
   "name": "Edexia",
   "status": "active",
   "description": "AI Teacher Assistant for Grading Essays",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

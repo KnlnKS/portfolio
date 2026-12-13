@@ -2,6 +2,7 @@
   "name": "Ola",
   "status": "active",
   "description": "Ola is an Indian multinational ride-sharing company.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "accel"

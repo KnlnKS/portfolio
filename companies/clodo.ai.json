@@ -1,7 +1,8 @@
 {
   "name": "CLODO",
   "status": "active",
-  "description": "Planet-scale people discovery.",
+  "description": "Find and reach your next customers at the speed of thought.",
+  "describedBy": "clodo.ai",
   "investors": [
     "y-combinator"
   ],

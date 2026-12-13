@@ -1,7 +1,8 @@
 {
   "name": "Arbor Networks",
   "status": "acquired",
-  "description": "Arbor Networks, Inc. is a notable provider of network security and management solutions for next-generation data centers and carrier networks.",
+  "description": "Arbor Networks, Inc. is a notable provider of network security and management solutions for next-generation data centers and carrier networks. Arbor’s unparalleled, privileged relationships with worldwide service and hosting providers provide unequaled perspective on Internet security and traffic trends via ATLAS® a unique collaborative effort with 100+ network operators across the globe sharing traffic information that informs numerous business decisions. Arbor’s solutions help grow and protect our customers’ networks, businesses and brands.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ]

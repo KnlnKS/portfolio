@@ -2,6 +2,7 @@
   "name": "nunu.ai",
   "status": "active",
   "description": "Building the first multimodal agents to play and test games.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

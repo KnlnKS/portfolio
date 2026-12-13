@@ -2,6 +2,7 @@
   "name": "Hotplate",
   "status": "active",
   "description": "Online ordering platform for independent chefs and bakers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

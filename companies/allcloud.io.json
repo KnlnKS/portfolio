@@ -2,6 +2,7 @@
   "name": "AllCloud",
   "status": "active",
   "description": "AllCloud is a global professional services company providing tools for cloud enablement and transformation.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

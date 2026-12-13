@@ -2,6 +2,7 @@
   "name": "Mogura",
   "status": "active",
   "description": "Get your product discovered and chosen by AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

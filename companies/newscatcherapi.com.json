@@ -2,6 +2,7 @@
   "name": "NewsCatcher",
   "status": "active",
   "description": "Turning the web into a structured database of real world events.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

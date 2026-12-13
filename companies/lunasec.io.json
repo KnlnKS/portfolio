@@ -2,6 +2,7 @@
   "name": "LunaSec",
   "status": "inactive",
   "description": "An Open Source dependency security tool that is smarter than the rest",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

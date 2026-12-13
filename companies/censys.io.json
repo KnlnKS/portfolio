@@ -2,6 +2,7 @@
   "name": "Censys",
   "status": "active",
   "description": "Censys is the trusted provider of Internet security data.",
+  "describedBy": "greylock",
   "investors": [
     "greylock",
     "gv"

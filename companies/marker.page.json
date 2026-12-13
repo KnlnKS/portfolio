@@ -1,5 +1,7 @@
 {
   "name": "Marker",
+  "description": "Marker is writing tool for people who believe in writing. Write with us.",
+  "describedBy": "marker.page",
   "investors": [
     "index-ventures"
   ],

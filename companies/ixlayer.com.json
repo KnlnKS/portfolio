@@ -1,7 +1,8 @@
 {
   "name": "IXLayer",
   "status": "active",
-  "description": "Ixlayer is an industry leader in the health-tech ecosystem, providing innovative solutions for enabling health systems, payors, biopharma, and health-focused companies to offer health testing in a virtual environment.",
+  "description": "We’re an enthusiastic team of technical experts, creative problem solvers, and ambitious leaders working together to build impactful health products. We connect key industry players to deliver accessible, affordable and trusted health testing to people everywhere.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "general-catalyst",
     "salesforce-ventures"

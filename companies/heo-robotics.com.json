@@ -2,6 +2,7 @@
   "name": "HEO Robotics",
   "status": "active",
   "description": "We visually monitor space objects for governments and defense",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

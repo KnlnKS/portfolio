@@ -1,7 +1,8 @@
 {
   "name": "Opendoor",
   "status": "public",
-  "description": "Opendoor is an operator of an online real estate marketplace used to streamline the sales process of home buying and selling.",
+  "description": "Online platform that buys homes directly from sellers and resells them, simplifying residential real estate transactions.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "craft-ventures",

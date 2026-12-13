@@ -2,6 +2,7 @@
   "name": "Rhem Labs",
   "status": "active",
   "description": "Robots that care for humans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

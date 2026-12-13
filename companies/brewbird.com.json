@@ -1,6 +1,7 @@
 {
   "name": "Brewbird",
   "description": "Brewbird provides coffee machines and sustainable whole-bean pods for the workplace.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

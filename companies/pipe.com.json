@@ -2,6 +2,7 @@
   "name": "Pipe",
   "status": "active",
   "description": "Pipe provides financial services intended to help cloud service companies grow efficiently by providing non-dilutive funding.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

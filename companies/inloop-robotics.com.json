@@ -2,6 +2,7 @@
   "name": "InLoop Robotics",
   "status": "active",
   "description": "Robotic arms that pick and pack your orders.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

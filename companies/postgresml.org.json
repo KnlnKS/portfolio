@@ -2,6 +2,7 @@
   "name": "PostgresML",
   "status": "active",
   "description": "PostgresML is an open source Postgres based platform for your interactive AI powered applications",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

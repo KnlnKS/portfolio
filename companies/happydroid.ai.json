@@ -1,6 +1,7 @@
 {
   "name": "Happy Droid",
-  "description": "Happy Droid focuses on creating robots capable of observing, learning, and performing tasks that support human activities across various settings.",
+  "description": "Happy Droid focuses on creating robots capable of observing, learning, and performing tasks that support human activities across various settings. Its technology integrates Artificial Intelligence, sensory processing, and adaptive behavior models to enhance human–robot interaction.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

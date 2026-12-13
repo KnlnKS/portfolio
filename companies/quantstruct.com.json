@@ -2,6 +2,7 @@
   "name": "Quantstruct",
   "status": "active",
   "description": "AI documentation engineer – test & autoimprove stale product docs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

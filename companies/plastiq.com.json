@@ -1,6 +1,7 @@
 {
   "name": "Plastiq",
-  "description": "We’re Plastiq, Powered by Priority. We’ve helped tens of thousands of businesses improve cash flow with instant access to working capital, while automating and enabling control over all aspects of accounts payable and…",
+  "description": "Manage your cash flow, automate your payables, and start accepting payments with no fees - all in one place. Plastiq simplifies your payments.",
+  "describedBy": "plastiq.com",
   "investors": [
     "kleiner-perkins"
   ],

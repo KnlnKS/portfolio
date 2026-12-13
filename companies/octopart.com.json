@@ -2,6 +2,7 @@
   "name": "Octopart",
   "status": "acquired",
   "description": "Octopart is a search engine for electronic components",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

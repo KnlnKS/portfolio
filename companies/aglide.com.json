@@ -2,6 +2,7 @@
   "name": "Aglide",
   "status": "active",
   "description": "Connect every disconnected app to your SSO.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

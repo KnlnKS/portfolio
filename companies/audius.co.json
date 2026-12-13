@@ -1,7 +1,8 @@
 {
   "name": "Audius",
   "status": "active",
-  "description": "Audius is an innovative, decentralized, community-owned, and artist controlled music-sharing platform designed to help up-and-coming artists publish their work and connect directly with fans.",
+  "description": "Audius is a music streaming and sharing platform that puts power back into the hands of content creators.",
+  "describedBy": "audius.co",
   "investors": [
     "lightspeed",
     "general-catalyst",

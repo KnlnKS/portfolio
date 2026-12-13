@@ -2,6 +2,7 @@
   "name": "QMC",
   "status": "active",
   "description": "Puerto Rico-based wireless cellular telecommunication tower provider",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

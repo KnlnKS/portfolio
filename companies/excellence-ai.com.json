@@ -2,6 +2,7 @@
   "name": "Excellence Learning",
   "status": "active",
   "description": "AI tutor starting with maths and science",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

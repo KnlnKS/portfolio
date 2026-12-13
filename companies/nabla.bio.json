@@ -1,7 +1,8 @@
 {
   "name": "Nabla Bio",
   "status": "active",
-  "description": "Nabla is an autoreverse platform that enables the rapid discovery of previously unattainable protein variants with supernatural qualities.",
+  "description": "We use AI to design antibodies for intractable diseases",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator",

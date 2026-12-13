@@ -2,6 +2,7 @@
   "name": "Echoes HQ",
   "status": "active",
   "description": "Measure and communicate engineering activity",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

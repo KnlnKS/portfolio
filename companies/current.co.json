@@ -2,6 +2,7 @@
   "name": "Current",
   "status": "active",
   "description": "Current empowers entrepreneurial accounting firms to navigate change and build what’s next.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

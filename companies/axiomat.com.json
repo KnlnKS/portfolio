@@ -2,6 +2,7 @@
   "name": "Axiomat",
   "status": "active",
   "description": "The formal verification layer for enterprise AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

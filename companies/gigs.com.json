@@ -2,6 +2,7 @@
   "name": "Gigs",
   "status": "active",
   "description": "The OS for Embedded Telecom",
+  "describedBy": "y-combinator",
   "investors": [
     "ribbit-capital",
     "y-combinator"

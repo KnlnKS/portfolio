@@ -2,6 +2,7 @@
   "name": "Repovive",
   "status": "active",
   "description": "Scaling formal verification for chips and critical software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

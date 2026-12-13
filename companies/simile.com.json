@@ -1,6 +1,7 @@
 {
   "name": "Simile",
-  "description": "AI-driven simulations that show how and why customers, employees, or populations respond to change.",
+  "description": "A platform for simulating the future with generative agents.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "bain-capital-ventures"

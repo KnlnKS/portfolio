@@ -2,6 +2,7 @@
   "name": "Superwall",
   "status": "active",
   "description": "Subscription infrastructure & paywall experimentation for mobile apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

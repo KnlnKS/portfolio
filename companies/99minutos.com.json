@@ -2,6 +2,7 @@
   "name": "99minutos",
   "status": "active",
   "description": "The smartest supply chain for latin america",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

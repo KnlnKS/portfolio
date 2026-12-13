@@ -2,6 +2,7 @@
   "name": "Lariat Data",
   "status": "inactive",
   "description": "Observability for Data Engineering Teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

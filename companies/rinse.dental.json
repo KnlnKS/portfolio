@@ -2,6 +2,7 @@
   "name": "Rinse",
   "status": "active",
   "description": "We're building the One Medical for dental",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "CareStack",
   "status": "active",
   "description": "Cloud-based dental practice management software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

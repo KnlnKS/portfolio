@@ -1,7 +1,8 @@
 {
   "name": "Plume Health",
   "status": "active",
-  "description": "Plume is a health tech company for the transgender community.",
+  "description": "Explore Plume Clinic for virtual gender-affirming care. Healthcare for the transgender and gender nonconforming community.",
+  "describedBy": "getplume.co",
   "investors": [
     "general-catalyst",
     "craft-ventures"

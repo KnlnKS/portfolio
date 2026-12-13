@@ -2,6 +2,7 @@
   "name": "Heeler",
   "status": "active",
   "description": "Unifying code, runtime, and business context for comprehensive application security.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -2,6 +2,7 @@
   "name": "RevenueBase",
   "status": "active",
   "description": "RevenueBase is a B2B data infrastructure company. It helps sales, marketing, and software teams discover companies, enrich business records, and verify work emails.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

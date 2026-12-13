@@ -1,7 +1,8 @@
 {
   "name": "Legit Security",
   "status": "active",
-  "description": "Legit Security protects software supply chains from attack by automatically discovering and securing the pipelines, infrastructure, code, and people so that businesses can stay safe while releasing software fast.",
+  "description": "Legit Security is the AI-native ASPM platform to detect, fix and prevent AppSec risk from AI-generated code, secrets, and critical vulnerabilities.",
+  "describedBy": "legitsecurity.com",
   "investors": [
     "bessemer"
   ],

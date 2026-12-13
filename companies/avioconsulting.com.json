@@ -1,7 +1,8 @@
 {
   "name": "Avio Consulting",
   "status": "active",
-  "description": "AVIO Consulting provides the formula to accelerate digital evolution and innovation.",
+  "description": "AVIO Consulting provides the formula to accelerate digital evolution and innovation. As a two-time award-winning MuleSoft Partner, we offer thought leadership and proven practices for modern software development as well as a highly productive delivery team focused on enterprise integration with the MuleSoft platform.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

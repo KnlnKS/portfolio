@@ -1,7 +1,8 @@
 {
   "name": "Shelf Engine",
   "status": "acquired",
-  "description": "Shelf Engine is a technology company that uses machine learning and automated ordering tools to help grocery retailers optimize inventory, reduce food waste, and improve profitability.",
+  "description": "Transforms how grocery stores buy highly perishable foods.",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator",

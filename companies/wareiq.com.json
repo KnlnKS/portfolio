@@ -2,6 +2,7 @@
   "name": "WareIQ",
   "status": "active",
   "description": "Amazon-prime like logistics for eCommerce companies in India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

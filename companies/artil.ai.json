@@ -2,6 +2,7 @@
   "name": "Artil",
   "status": "active",
   "description": "Let your agents message teammates and other agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

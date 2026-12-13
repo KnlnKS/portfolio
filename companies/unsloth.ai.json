@@ -1,7 +1,8 @@
 {
   "name": "Unsloth",
   "status": "active",
-  "description": "Unsloth, founded in 2023 by brothers Daniel and Michael Han, is an open-source platform for training, fine-tuning, and running large language models locally, with a mission to make AI more accessible by helping models…",
+  "description": "Open-Source Reinforcement Learning (RL) & Fine-tuning for LLMs.",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

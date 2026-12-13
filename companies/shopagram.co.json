@@ -2,6 +2,7 @@
   "name": "Shopagram",
   "status": "inactive",
   "description": "Next Generation Home Shopping Network",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

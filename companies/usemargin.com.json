@@ -2,6 +2,7 @@
   "name": "Margin",
   "status": "active",
   "description": "POS & operating system that makes liquor stores more money",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

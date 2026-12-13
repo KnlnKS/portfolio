@@ -1,6 +1,7 @@
 {
   "name": "Bluenote",
-  "description": "Bluenote enables life sciences companies to put their documentation on auto-pilot.",
+  "description": "Bluenote enables life sciences companies to put their documentation on auto-pilot. From SOPs and protocols to pre-clinical reports, INDs, NDAs, BLAs, CSRs, PMAs, and more, leading organizations are accelerating submissions by 50–75%, getting to market first, and delivering breakthroughs to patients",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

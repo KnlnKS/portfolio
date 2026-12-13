@@ -1,7 +1,8 @@
 {
   "name": "Within",
   "status": "active",
-  "description": "Company Brain for people and agents to work in harmony.",
+  "description": "The AI platform that helps organizations map, enhance, and automate their business processes and operations",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "y-combinator",
     "scale-venture-partners"

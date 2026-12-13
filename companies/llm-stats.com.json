@@ -2,6 +2,7 @@
   "name": "LLM Stats",
   "status": "active",
   "description": "Independent AI evaluations lab",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

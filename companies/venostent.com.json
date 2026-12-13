@@ -1,7 +1,8 @@
 {
   "name": "VenoStent",
   "status": "active",
-  "description": "Absorbable wrap for blood vessels",
+  "description": "A clinical-stage medical device company developing a novel therapeutic device for improving dialysis patient outcomes.",
+  "describedBy": "norwest",
   "investors": [
     "y-combinator",
     "norwest"

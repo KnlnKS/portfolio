@@ -1,7 +1,8 @@
 {
   "name": "Caretta",
   "status": "active",
-  "description": "Realtime AI for Sales Calls",
+  "description": "Realtime AI for sales calls that helps reps answer hard questions, handle objections, and stay sharp before, during, and after every meeting.",
+  "describedBy": "caretta.so",
   "investors": [
     "y-combinator"
   ],

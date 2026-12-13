@@ -1,7 +1,8 @@
 {
   "name": "ActionIQ",
   "status": "acquired",
-  "description": "ActionIQ helps companies like Verizon Wireless, Michael Kors, Weight Watchers and HBC/Saks 5th Ave leverage 100x more customer data to develop unique, personalized experiences.",
+  "description": "ActionIQ is changing how brands think about customer experience, digital transformation, and customer data.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "amplify-partners"

@@ -1,5 +1,7 @@
 {
   "name": "Eisen",
+  "description": "Eisen is the first escheatment operations solution that proactively manages offboarding for dormant accounts, stale checks, wind downs, and more.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "first-round"

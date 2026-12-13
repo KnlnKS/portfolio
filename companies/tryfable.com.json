@@ -2,6 +2,7 @@
   "name": "Fable",
   "status": "inactive",
   "description": "The command center for product teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

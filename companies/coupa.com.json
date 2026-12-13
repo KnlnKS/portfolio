@@ -1,7 +1,8 @@
 {
   "name": "Coupa",
   "status": "public",
-  "description": "Cloud-based platform for business spend management that offers a fully unified suite of financial applications",
+  "description": "Coupa makes cloud-based, spend-management software and enables businesses everywhere to recognize bottom-line financial success via Value-as-a-Service.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "iconiq"

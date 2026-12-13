@@ -1,7 +1,8 @@
 {
   "name": "MX Technologies",
   "status": "active",
-  "description": "MX is a fintech data company that aims to connect people with their financial data in a way that automates their money experience.",
+  "description": "MX enables financial institutions and fintech companies to gather, enrich, present, and act on data. MX puts a user’s data on center stage, molding it into a cohesive, intelligible and interactive visualization. As a result, users engage more often and more deeply with digital banking products.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

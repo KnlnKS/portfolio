@@ -2,6 +2,7 @@
   "name": "Anon",
   "status": "active",
   "description": "The Integration Platform for the Internet. Empowering developers to build user-permissions integrations for sites without APIs.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

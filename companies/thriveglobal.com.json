@@ -1,7 +1,8 @@
 {
   "name": "Thrive",
   "status": "active",
-  "description": "The well-being platform to beat employee burnout",
+  "description": "A behavior change media and technology company helping individuals, companies and communities improve well-being and performance",
+  "describedBy": "ivp",
   "investors": [
     "kleiner-perkins",
     "ivp"

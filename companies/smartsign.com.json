@@ -2,6 +2,7 @@
   "name": "SmartSign",
   "status": "active",
   "description": "Retailer of a wide range of signs, tags, mats, and labels.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Gradient Labs",
-  "description": "Gradient Labs is a London-based AI startup founded in 2023 by Dimitri Masin, Danai Antoniou, and Neal Lathia.",
+  "description": "Gradient Labs is a London-based AI startup founded in 2023 by Dimitri Masin, Danai Antoniou, and Neal Lathia. The company specializes in conversational AI agents designed to automate manual, repetitive tasks in customer support operations. Their flagship product is Otto, an AI agent that can resolve customer queries, including those requiring actions and access to account data, enabling companies to scale customer experience operations with minimal human intervention.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

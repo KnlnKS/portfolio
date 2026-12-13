@@ -1,7 +1,8 @@
 {
   "name": "Overjet",
   "status": "active",
-  "description": "Overjet is the world-leader in dental ai. Founded by experts from mit and harvard university, overjet builds artificial intelligence that helps dental organizations give patients the highest quality of care.",
+  "description": "Overjet is the #1 dental AI company that supports DSOs, dentists, dental groups, insurance companies and health plans on their quest to improve oral health.",
+  "describedBy": "overjet.com",
   "investors": [
     "insight-partners",
     "general-catalyst"

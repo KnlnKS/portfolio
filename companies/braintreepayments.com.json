@@ -2,6 +2,7 @@
   "name": "Braintree",
   "status": "acquired",
   "description": "Global payment solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

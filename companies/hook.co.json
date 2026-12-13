@@ -1,6 +1,7 @@
 {
   "name": "Hook",
   "description": "Hook is building a new world for Customer Success, powered by AI. AI agents that spot risk, recommend next steps, and handle the busywork. So you can spend time doing what you do best - making your customers successful.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

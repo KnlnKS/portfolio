@@ -1,6 +1,7 @@
 {
   "name": "Trellis",
   "description": "Legal research platform for searching state trial court records.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

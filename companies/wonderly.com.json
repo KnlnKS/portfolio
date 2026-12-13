@@ -2,6 +2,7 @@
   "name": "Wonderly",
   "status": "active",
   "description": "Closed-loop end-to-end AI System that recursively improves on…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

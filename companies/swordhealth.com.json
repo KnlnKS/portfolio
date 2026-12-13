@@ -1,7 +1,8 @@
 {
   "name": "Sword Health",
   "status": "active",
-  "description": "Freeing the world from pain",
+  "description": "Sword Health provides clinical-grade digital physical therapy that outperforms in-person care.",
+  "describedBy": "founders-fund",
   "investors": [
     "khosla-ventures",
     "founders-fund",

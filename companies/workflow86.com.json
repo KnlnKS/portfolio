@@ -2,6 +2,7 @@
   "name": "Workflow86",
   "status": "active",
   "description": "Agentic workflows for complex, long running business operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

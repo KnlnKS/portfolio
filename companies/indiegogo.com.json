@@ -1,7 +1,8 @@
 {
   "name": "Indiegogo",
   "status": "active",
-  "description": "IndieGoGo is a crowdfunding platform that democratizes the way people raise funds for any project such as creative, entrepreneurial, or cause-related.",
+  "description": "The first and largest global crowdfunding platform",
+  "describedBy": "ivp",
   "investors": [
     "insight-partners",
     "kleiner-perkins",

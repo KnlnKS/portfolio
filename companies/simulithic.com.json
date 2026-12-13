@@ -2,6 +2,7 @@
   "name": "Simulithic",
   "status": "active",
   "description": "Simulated users that test every code change on every platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

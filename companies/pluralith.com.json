@@ -2,6 +2,7 @@
   "name": "Pluralith",
   "status": "active",
   "description": "Automated infrastructure compliance and documentation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

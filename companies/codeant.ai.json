@@ -2,6 +2,7 @@
   "name": "CodeAnt AI",
   "status": "active",
   "description": "All-in-one AI security platform: pentesting, code, cloud and network",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

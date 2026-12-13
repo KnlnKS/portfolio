@@ -2,6 +2,7 @@
   "name": "Draft The Record",
   "status": "active",
   "description": "AI For Litigation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Scritch",
   "status": "active",
   "description": "AI operating system for veterinary care",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

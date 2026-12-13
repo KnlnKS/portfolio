@@ -1,7 +1,8 @@
 {
   "name": "Ossus",
   "status": "active",
-  "description": "Intelligence for cultural institutions",
+  "description": "Ossus is the intelligence layer for libraries. One system to catalog, circulate, and understand a whole collection.",
+  "describedBy": "ossus.com",
   "investors": [
     "y-combinator"
   ],

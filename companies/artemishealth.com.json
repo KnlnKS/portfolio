@@ -1,7 +1,8 @@
 {
   "name": "Artemis Health",
   "status": "acquired",
-  "description": "Artemis Health's next-generation data optimization platform enables benefits teams to quantify the impact of their programs, justify new and better programs for their members, and drive their benefits strategy.",
+  "description": "Artemis Health's next-generation data optimization platform enables benefits teams to quantify the impact of their programs, justify new and better programs for their members, and drive their benefits strategy. Artemis Health was acquired by Nomi Health in January 2022.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ]

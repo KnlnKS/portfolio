@@ -2,6 +2,7 @@
   "name": "Sequence Markets",
   "status": "active",
   "description": "Low-latency execution across crypto, prediction, and tokenized assets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

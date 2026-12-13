@@ -1,7 +1,8 @@
 {
   "name": "Traces",
   "status": "active",
-  "description": "Transform your video monitoring with AI",
+  "description": "AI video Analytics. People Search, Video Understanding, Alarm Filtering. Transform your business with computer vision from Traces.",
+  "describedBy": "traces.ai",
   "investors": [
     "y-combinator"
   ],

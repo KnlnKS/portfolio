@@ -2,6 +2,7 @@
   "name": "Aktis Oncology",
   "status": "public",
   "description": "Miniprotein-based alpha radiopharmaceuticals for oncology",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

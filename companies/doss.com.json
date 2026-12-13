@@ -1,6 +1,7 @@
 {
   "name": "DOSS.COM",
-  "description": "Doss provides an Adaptive Resource Platform (ARP) that integrates core business functions such as inventory management, procurement, sales orders and billing, accounting, warehousing, and production planning into a…",
+  "description": "DOSS is the AI-native operations platform for consumer goods: a single source of truth for procurement, inventory, and orders that adapts as you grow.",
+  "describedBy": "doss.com",
   "investors": [
     "general-catalyst"
   ],

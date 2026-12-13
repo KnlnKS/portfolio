@@ -1,7 +1,8 @@
 {
   "name": "Sprinklr",
   "status": "public",
-  "description": "Sprinklr is a provider of enterprise software for Customer Experience Management.",
+  "description": "Sprinklr is a social media management system that helps the world’s largest companies adapt to social.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "iconiq"

@@ -2,6 +2,7 @@
   "name": "flowscope",
   "status": "active",
   "description": "AI implementation firm that maps and automates business processes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

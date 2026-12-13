@@ -1,5 +1,7 @@
 {
   "name": "Artisight",
+  "description": "Artisight is a smart hospital platform using AI-powered ambient intelligence to improve patient safety, reduce clinician burden, and transform care delivery.",
+  "describedBy": "artisight.com",
   "investors": [
     "nventures"
   ],

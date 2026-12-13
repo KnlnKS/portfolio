@@ -2,6 +2,7 @@
   "name": "Gymboree",
   "status": "public",
   "description": "Clothing and accessories for children.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

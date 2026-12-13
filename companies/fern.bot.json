@@ -2,6 +2,7 @@
   "name": "Fern",
   "status": "active",
   "description": "RL environments for robotics companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

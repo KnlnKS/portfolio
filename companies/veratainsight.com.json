@@ -2,6 +2,7 @@
   "name": "Verata",
   "status": "active",
   "description": "Network Intelligence for Investors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

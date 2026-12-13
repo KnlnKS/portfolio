@@ -2,6 +2,7 @@
   "name": "OpsRamp",
   "status": "acquired",
   "description": "Enables IT to control the chaos of managing hybrid IT ops.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ]

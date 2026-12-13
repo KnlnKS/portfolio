@@ -1,7 +1,8 @@
 {
   "name": "Alector",
   "status": "public",
-  "description": "We are a late-stage clinical biotechnology company with a mission to make degenerative brain disorders history.",
+  "description": "Alector is a biopharmaceutical company that develops therapies for the treatment of neurodegeneration diseases.",
+  "describedBy": "alector.com",
   "investors": [
     "gv"
   ],

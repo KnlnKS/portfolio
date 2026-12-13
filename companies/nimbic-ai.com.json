@@ -2,6 +2,7 @@
   "name": "Nimbic AI",
   "status": "active",
   "description": "Automatically write and update internal docs with every code commit.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "100x",
   "status": "active",
-  "description": "Create, Share, and Monetize AI Agents",
+  "description": "Record once, automate forever. 100X Bot transforms screen recordings into powerful automations for hiring, SEO, sales, and marketing teams.",
+  "describedBy": "100x.bot",
   "investors": [
     "y-combinator"
   ],

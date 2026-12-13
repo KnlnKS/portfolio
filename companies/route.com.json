@@ -1,6 +1,7 @@
 {
   "name": "Route",
   "description": "Package tracking and shipping protection app for online shoppers, integrated with ecommerce stores.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

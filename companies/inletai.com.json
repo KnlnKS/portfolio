@@ -2,6 +2,7 @@
   "name": "Inlet",
   "status": "active",
   "description": "AI timekeeping for legal professionals.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

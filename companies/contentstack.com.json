@@ -1,7 +1,8 @@
 {
   "name": "Contentstack",
   "status": "active",
-  "description": "Contentstack – the leading composable digital experience platform (DXP) provider – empowers marketers and developers to deliver digital experiences at the speed of their imagination.",
+  "description": "Contentstack's AXP unites Content Cloud, Data Cloud, and Agent OS to cut operational debt and power hyper-personalized digital experiences.",
+  "describedBy": "contentstack.com",
   "investors": [
     "insight-partners"
   ],

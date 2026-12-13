@@ -2,6 +2,7 @@
   "name": "Dataherald",
   "status": "inactive",
   "description": "Embed NL-to-SQL into your Product 📈",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

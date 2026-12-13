@@ -1,6 +1,7 @@
 {
   "name": "Tivo",
   "description": "TiVo is a digital video recorder that allows users to save TV programs for later viewing based on an electronic TV programming schedule.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

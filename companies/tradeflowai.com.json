@@ -2,6 +2,7 @@
   "name": "TradeFlow",
   "status": "active",
   "description": "AI-powered settlement for financial securities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

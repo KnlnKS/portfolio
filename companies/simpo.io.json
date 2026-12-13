@@ -1,6 +1,7 @@
 {
   "name": "Simpo",
   "description": "Simpo is a zero-configuration onboarding and support platform built for the digital enterprise.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

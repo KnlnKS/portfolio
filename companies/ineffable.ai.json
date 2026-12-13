@@ -1,6 +1,7 @@
 {
   "name": "Ineffable Intelligence",
-  "description": "Ineffable Intelligence is creating a superlearner that discovers all knowledge from its own experience, from elementary motor skills through to profound intellectual breakthroughs.",
+  "description": "Ineffable Intelligence is an AI research company whose mission is to make first contact with superintelligence.",
+  "describedBy": "ineffable.ai",
   "investors": [
     "sequoia",
     "lightspeed",

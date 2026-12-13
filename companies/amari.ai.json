@@ -1,6 +1,7 @@
 {
   "name": "Amari",
-  "description": "Amari AI equips global brokerages with the autonomous entry infrastructure needed to thrive in a volatile trade market.",
+  "description": "Bring together the conversations, operational signals, and business rules that move global trade.",
+  "describedBy": "amari.ai",
   "investors": [
     "first-round"
   ],

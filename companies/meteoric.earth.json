@@ -2,6 +2,7 @@
   "name": "Meteoric",
   "status": "active",
   "description": "Drones that clear clouds over solar farms and weaken hurricanes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

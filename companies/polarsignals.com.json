@@ -1,7 +1,8 @@
 {
   "name": "Polar Signals",
   "status": "acquired",
-  "description": "Our aim at Polar Signals is to allow you to see what's underneath the iceberg. We firmly believe that performance and reliability are key features of any software. Fast software is more enjoyable and productive to use.",
+  "description": "Our aim at Polar Signals is to allow you to see what's underneath the iceberg. We firmly believe that performance and reliability are key features of any software. Fast software is more enjoyable and productive to use. This reflects itself in numerous research findings where users frequently quit sites that are slow and conversion rates are higher the faster a system is. At Polar Signals, it is our mission to allow everyone to build software that is fast, reliable and enjoyable to use.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "gv"

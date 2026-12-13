@@ -1,7 +1,8 @@
 {
   "name": "M2P Fintech",
   "status": "active",
-  "description": "M2P Fintech offers a comprehensive API infrastructure that facilitates banking, payments, and lending services for businesses.",
+  "description": "M2P Fintech was born out of the need to build a highly scalable, secure yet nimble technology stack at the intersection of Mobility, Commerce, and Payments. We are the trusted partner of 500+ banks, fintechs, and businesses around the world. Our vision is to help every business become a fintech.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

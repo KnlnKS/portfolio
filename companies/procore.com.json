@@ -2,6 +2,7 @@
   "name": "Procore",
   "status": "public",
   "description": "Procore provides cloud-based construction management software. Procore (PCOR) went public in May 2021.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "iconiq"

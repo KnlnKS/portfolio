@@ -2,6 +2,7 @@
   "name": "Jenfi",
   "status": "active",
   "description": "Jenfi provides revenue-based financing for digital businesses in Asia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

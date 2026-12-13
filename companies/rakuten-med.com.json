@@ -1,6 +1,7 @@
 {
   "name": "Rakuten Medical",
-  "description": "Rakuten Medical is a biotechnology company developing investigational cancer therapies based on its proprietary Alluminox platform.",
+  "description": "Rakuten Medical is a biotechnology company developing investigational cancer therapies based on its proprietary Alluminox platform. This platform integrates a drug, a device, and other components to deliver photoimmunotherapy, a treatment that combines a light-activated dye with a targeting agent to selectively destroy cancer cells. The company's lead asset, ASP-1929, is an antibody-dye conjugate currently approved in Japan for treating unresectable locally advanced or recurrent head and neck cancer. Rakuten Medical is conducting global clinical trials to evaluate the safety and efficacy of its therapies in combination with other treatments. The company also offers an Expanded Access Program to provide investigational products to patients with serious or life-threatening diseases who lack other treatment options. Rakuten Medical operates in multiple countries and focuses on developing new cancer treatments based on its Alluminox™ platform.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

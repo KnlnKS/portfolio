@@ -1,7 +1,8 @@
 {
   "name": "DomainTools",
   "status": "active",
-  "description": "DomainTools is the global leader for Internet intelligence and the first place security practitioners go when they need to know.",
+  "description": "DomainTools provides DNS-based threat intelligence covering 97% of internet infrastructure. Detect, investigate & block malicious domains. Request a demo.",
+  "describedBy": "domaintools.com",
   "investors": [
     "battery-ventures"
   ],

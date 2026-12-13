@@ -1,7 +1,8 @@
 {
   "name": "Epsilon",
   "status": "active",
-  "description": "AI Search Engine for Academic Research",
+  "description": "Accelerate your research by finding relevant citations, generating summaries, and synthesizing insights.",
+  "describedBy": "epsilon-ai.com",
   "investors": [
     "y-combinator"
   ],

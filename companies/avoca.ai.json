@@ -1,7 +1,8 @@
 {
   "name": "Avoca Ai",
   "status": "active",
-  "description": "Avoca AI is a software company that develops an AI-powered communication platform designed for home service industries such as HVAC, plumbing, and electrical services.",
+  "description": "AI-powered Sales Agent for Service-Based Industries",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator",

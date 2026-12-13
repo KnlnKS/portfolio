@@ -1,7 +1,8 @@
 {
   "name": "Space Ape",
   "status": "acquired",
-  "description": "Mobile gaming",
+  "description": "Visit Supercell.com and find out more about us and our games.",
+  "describedBy": "spaceapegames.com",
   "investors": [
     "accel"
   ]

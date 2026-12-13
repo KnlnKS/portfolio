@@ -2,6 +2,7 @@
   "name": "Echo",
   "status": "inactive",
   "description": "Founder-led sales co-pilot for B2B startups.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

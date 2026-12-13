@@ -2,6 +2,7 @@
   "name": "Whimsical",
   "status": "active",
   "description": "A unified collaboration medium combining docs and whiteboards",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

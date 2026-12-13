@@ -1,7 +1,8 @@
 {
   "name": "Cityblock Health",
   "status": "active",
-  "description": "Cityblock Health is a tech-driven provider for communities with complex needs.",
+  "description": "Cityblock partners with health plans to reach people in neighborhoods that face high poverty rates and accompanying social challenges.",
+  "describedBy": "redpoint",
   "investors": [
     "general-catalyst",
     "8vc",

@@ -2,6 +2,7 @@
   "name": "aSim",
   "status": "active",
   "description": "create and share mini-apps with friends",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Velo3D",
   "status": "public",
-  "description": "Velo3D is a digital manufacturing company using a Sapphire 3D production printer and flow print preparation software to print 3D metals.",
+  "description": "Design, print and produce critical metal parts with Velo3D's advanced laser powder bed fusion technology. Trusted by aerospace, defense, and energy leaders.",
+  "describedBy": "velo3d.com",
   "investors": [
     "khosla-ventures",
     "bessemer"

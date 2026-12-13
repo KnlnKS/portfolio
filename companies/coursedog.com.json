@@ -2,6 +2,7 @@
   "name": "Coursedog",
   "status": "acquired",
   "description": "Higher Ed's Best Friend - integrated academic operations software.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "coatue"

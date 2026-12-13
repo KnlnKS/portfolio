@@ -2,6 +2,7 @@
   "name": "Tabula",
   "status": "active",
   "description": "Autonomous Accounting Software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Mimir",
   "status": "acquired",
   "description": "A platform for STEM courses featuring automated grading, plagiarism…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "Code Ocean",
   "status": "active",
-  "description": "Code Ocean is a cloud-based computational reproducibility platform that provides researchers and developers an easy way to share, discover, and run code published in academic journals and conferences.",
+  "description": "Code Ocean standardizes research workflow and enables computational research creation, organization, and collaboration.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Speko",
   "status": "active",
-  "description": "Complete Voice AI Platform",
+  "description": "Speko is the complete voice AI platform: transcribe, narrate and make calls with the best model for each language, and build, test and monitor voice agents.",
+  "describedBy": "speko.com",
   "investors": [
     "y-combinator"
   ],

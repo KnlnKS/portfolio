@@ -2,6 +2,7 @@
   "name": "Smartcuts",
   "status": "active",
   "description": "Chrome extension to turn clicks & keystrokes into no-code automations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

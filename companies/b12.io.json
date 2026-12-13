@@ -1,7 +1,8 @@
 {
   "name": "B12",
   "status": "active",
-  "description": "B12 offers everything you need to run your business in one place, including your website, SEO, online scheduling, payments, and more.",
+  "description": "Build websites, online stores, and web apps by chatting with AI. Add logins, payments, and bookings just by asking. Start free.",
+  "describedBy": "b12.io",
   "investors": [
     "general-catalyst"
   ],

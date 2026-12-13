@@ -2,6 +2,7 @@
   "name": "ego",
   "status": "active",
   "description": "AI applied research lab building synthetic sapience; human-like AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

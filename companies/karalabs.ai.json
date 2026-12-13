@@ -1,7 +1,8 @@
 {
   "name": "Kara",
   "status": "active",
-  "description": "Making Diamond Semiconductors",
+  "description": "Kara is advancing engineered diamond for advanced computing, thermal, electronic and quantum systems. Discuss the demands of your application.",
+  "describedBy": "karalabs.ai",
   "investors": [
     "y-combinator"
   ],

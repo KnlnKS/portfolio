@@ -2,6 +2,7 @@
   "name": "Booth AI",
   "status": "acquired",
   "description": "Generative AI Photographer for E-Commerce",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

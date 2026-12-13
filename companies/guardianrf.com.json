@@ -2,6 +2,7 @@
   "name": "Guardian RF",
   "status": "active",
   "description": "Drone detection for US defense and national security",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

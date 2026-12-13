@@ -1,6 +1,8 @@
 {
   "name": "OMsignal",
   "status": "active",
+  "description": "Hexoskin Online Store: biometric garments, kits, and accessories that record ECG, breathing, and activity. Order online from Hexoskin.",
+  "describedBy": "omsignal.com",
   "investors": [
     "bessemer"
   ],

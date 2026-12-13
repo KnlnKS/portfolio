@@ -1,6 +1,7 @@
 {
   "name": "YouTrip",
   "description": "YouTrip is a Southeast Asian financial technology company dedicated to creating the next-generation of digital financial services for consumers and businesses.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

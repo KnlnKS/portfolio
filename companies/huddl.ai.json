@@ -1,6 +1,7 @@
 {
   "name": "huddl.ai",
   "description": "Video conferencing tool focused around decision making",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Santé",
   "status": "active",
-  "description": "All-in-one POS for liquor stores",
+  "description": "Santé offers a top POS system for liquor and wine stores, consolidating receiving, e-commerce, and delivery in one platform. Join us!",
+  "describedBy": "santehq.com",
   "investors": [
     "y-combinator"
   ],

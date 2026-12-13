@@ -2,6 +2,7 @@
   "name": "OpenRelay",
   "status": "active",
   "description": "Distributed, hardware-agnostic AI inference",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

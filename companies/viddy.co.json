@@ -1,5 +1,7 @@
 {
   "name": "Viddy",
+  "description": "Viddy is a video creation and life sharing mobile application that makes it easy for consumers to transform raw mobile video into stylized clips with the tap of a finger and then share them with friends, family and the world.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

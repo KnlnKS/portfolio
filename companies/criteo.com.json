@@ -1,7 +1,8 @@
 {
   "name": "Criteo",
   "status": "public",
-  "description": "The world leader in personalized retargeting technology for more than 1200 major online retailers worldwide, driving billions of dollars in post-click sales. Criteo went public in October 2013 (NASDAQ: CRTO).",
+  "description": "The advertising platform for the open Internet.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "bessemer",
     "sapphire-ventures"

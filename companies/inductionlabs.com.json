@@ -1,7 +1,8 @@
 {
   "name": "Induction Labs",
   "status": "active",
-  "description": "Building intellectually curious AI",
+  "description": "We're a research lab building the intelligence that is intrinsically motivated to learn and share, without human tutors.",
+  "describedBy": "inductionlabs.com",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Antinuous",
   "status": "active",
   "description": "Autonomous research agents for R&D and applied science",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

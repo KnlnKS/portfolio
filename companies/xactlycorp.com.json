@@ -1,7 +1,8 @@
 {
   "name": "Xactly",
   "status": "public",
-  "description": "Xactly is a leading global provider of enterprise cloud-based Sales Performance Management solutions for planning and incenting sales organizations, including sales quota and territory planning, incentive compensation…",
+  "description": "Xactly is a leading global provider of enterprise cloud-based Sales Performance Management solutions for planning and incenting sales organizations, including sales quota and territory planning, incentive compensation management, and predictive analytics. Xactly Incent Suite drives sales behaviors to align with company objectives, increasingemployee trust and loyalty with error-free commission payments and on-demand visibility, improving operational",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

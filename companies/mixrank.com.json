@@ -2,6 +2,7 @@
   "name": "MixRank",
   "status": "active",
   "description": "Data products for sales, marketing, finance, recruiting, and more.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

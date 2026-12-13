@@ -2,6 +2,7 @@
   "name": "Keres",
   "status": "active",
   "description": "Kill the drone, keep the jet. Reusable, unmanned, jet fighters.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Inversion Space",
   "status": "active",
   "description": "Turning space into a transportation layer for Earth",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

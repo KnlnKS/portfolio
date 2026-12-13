@@ -1,7 +1,8 @@
 {
   "name": "Stacklok",
   "status": "active",
-  "description": "Securing enterprise AI workflows through open-source MCP infrastructure",
+  "description": "Community-centric software supply chain security",
+  "describedBy": "accel",
   "investors": [
     "bain-capital-ventures",
     "accel"

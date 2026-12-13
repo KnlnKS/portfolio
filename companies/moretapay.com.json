@@ -2,6 +2,7 @@
   "name": "Moreta",
   "status": "active",
   "description": "Payments made easy for international travelers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

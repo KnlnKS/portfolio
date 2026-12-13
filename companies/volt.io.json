@@ -2,6 +2,7 @@
   "name": "Volt",
   "status": "active",
   "description": "Next generation payment network that is global, instant and interoperable - connecting real-time payments everywhere",
+  "describedBy": "ivp",
   "investors": [
     "ivp"
   ],

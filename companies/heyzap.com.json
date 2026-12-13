@@ -1,7 +1,8 @@
 {
   "name": "Heyzap",
   "status": "acquired",
-  "description": "Heyzap (acquired by Fyber for $45m in 2016) is one of the largest…",
+  "description": "Heyzap is a mobile ad network for discovering new mobile apps.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

@@ -1,7 +1,8 @@
 {
   "name": "Loops",
   "status": "active",
-  "description": "Loops is a no-code analytics platform that provides product and data teams with growth opportunities hidden in their data.",
+  "description": "Loops enables product and growth teams to improve their key performance indicators (KPIs) by automatically identifying concrete opportunities from their data.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "scale-venture-partners"
   ],

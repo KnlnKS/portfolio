@@ -1,5 +1,7 @@
 {
   "name": "Gatsby",
+  "description": "Gatsby is a React-based open source framework with performance, scalability and security built-in. Collaborate, build and deploy 1000x faster on Netlify.",
+  "describedBy": "gatsbyjs.com",
   "investors": [
     "index-ventures"
   ],

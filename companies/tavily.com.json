@@ -1,7 +1,8 @@
 {
   "name": "Tavily",
   "status": "active",
-  "description": "Tavily is a search engine for LLMs and RAG that connects AI agents to the real-time web. The company provides a platform that enables AI agents to navigate live web data through a single, developer-friendly search layer.",
+  "description": "Tavily is the real‑time search engine built for AI agents scaling from prototype to production. Get high-quality, fresh, structured web context from one API.",
+  "describedBy": "tavily.com",
   "investors": [
     "insight-partners"
   ],

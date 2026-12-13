@@ -2,6 +2,7 @@
   "name": "Calii",
   "status": "active",
   "description": "Full-stack grocery delivery in LatAm",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Backflip AI",
   "status": "active",
   "description": "3D asset generation",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

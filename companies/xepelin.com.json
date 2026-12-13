@@ -1,6 +1,7 @@
 {
   "name": "Xepelin",
-  "description": "Xepelin is transforming business finance in Latin America with a suite of products that automate financial management and facilitate access to liquidity through a smart account.",
+  "description": "Obtén liquidez, financiamiento y herramientas para gestionar tu empresa desde una sola plataforma. Soluciones financieras diseñadas para pymes mexicanas.",
+  "describedBy": "xepelin.com",
   "investors": [
     "battery-ventures"
   ],

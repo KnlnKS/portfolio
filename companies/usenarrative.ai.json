@@ -2,6 +2,7 @@
   "name": "Narrative",
   "status": "active",
   "description": "AI Video Editor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

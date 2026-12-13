@@ -2,6 +2,7 @@
   "name": "Playfish",
   "status": "acquired",
   "description": "Social gaming platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -1,6 +1,7 @@
 {
   "name": "Chip",
   "description": "Chip is the first mass-market American robot, he just happens to be your car.",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

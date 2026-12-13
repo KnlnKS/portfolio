@@ -2,6 +2,7 @@
   "name": "Hyperbrowser",
   "status": "active",
   "description": "Web infra for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

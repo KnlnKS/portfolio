@@ -1,7 +1,8 @@
 {
   "name": "Salient",
   "status": "active",
-  "description": "AI Servicing for Lenders",
+  "description": "Salient automates collections, servicing, regulatory audit, insurance claims, and dispute resolution for consumer lenders.",
+  "describedBy": "trysalient.com",
   "investors": [
     "a16z",
     "y-combinator"

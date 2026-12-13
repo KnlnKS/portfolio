@@ -1,6 +1,8 @@
 {
   "name": "Brightree",
   "status": "acquired",
+  "description": "Brightree provides cloud-based software to improve clinical and business performance in the post-acute healthcare industry.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

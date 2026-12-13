@@ -2,6 +2,7 @@
   "name": "Daedalus",
   "status": "active",
   "description": "AWS for precision manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

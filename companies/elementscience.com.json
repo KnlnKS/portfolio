@@ -1,6 +1,7 @@
 {
   "name": "Element Science",
-  "description": "Element Science is a San-Francisco based medical device and digital health start-up that develops lifesaving wearable solutions designed to deliver an outstanding experience.",
+  "description": "Element Science is a San-Francisco based medical device and digital health start-up that develops lifesaving wearable solutions designed to deliver an outstanding experience. By putting the patient first, we seek to redefine what lifesaving medical devices can be. Our approach is founded on combining user-centric design, a rigorous approach to medical device development, and the integration and application of data science and machine learning. Our focus is on developing solutions that address leading causes of death and hospitalization due to heart disease. Our first product -- funded by Google Ventures and Third Rock Ventures -- aims to redefine treatment for sudden cardiac death, a disease that claims over 300,000 lives in the US every year. We are a team of dedicated professionals passionate about improving and saving the lives of patients. Our team has a broad set of experiences from successful start-ups like iRhythm to top medical device companies like Boston Scientific, Medtronic, St. Jude and Abbott. Come join our growing team if you are interested in making a real difference in patients' lives and shaping the future of med tech.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

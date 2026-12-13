@@ -1,7 +1,8 @@
 {
   "name": "Spinny",
   "status": "active",
-  "description": "Spinny is a tech-powered new-age used car buying platform enabling trustworthy and hassle-free transactions in used cars. It also brings absolute trust and simplicity to the Indian used car market.",
+  "description": "Used car buying and selling platform",
+  "describedBy": "accel",
   "investors": [
     "general-catalyst",
     "accel"

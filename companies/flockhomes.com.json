@@ -1,7 +1,8 @@
 {
   "name": "Flock Homes",
   "status": "active",
-  "description": "Flock Homes allows individuals to own rental homes through portfolio shares. Flock Homes converts individual rental properties into fully-passive, diversified shares in a pool of houses.",
+  "description": "Exchange your rentals for shares in a diversified real estate fund via a 721 exchange. Defer capital gains taxes, keep the income, retire from landlording.",
+  "describedBy": "flockhomes.com",
   "investors": [
     "a16z"
   ],

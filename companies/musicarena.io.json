@@ -2,6 +2,7 @@
   "name": "MusicArena",
   "status": "active",
   "description": "The crowdsourced benchmark for AI-generated music and music production",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

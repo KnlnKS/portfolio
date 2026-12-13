@@ -1,6 +1,7 @@
 {
   "name": "PrismML",
-  "description": "Producing more intelligence per watt",
+  "description": "PrismML builds 1-bit and ternary Bonsai models that pack advanced reasoning, tool use, and multimodal AI into phones, laptops, and efficient data centers.",
+  "describedBy": "prismml.com",
   "investors": [
     "khosla-ventures"
   ],

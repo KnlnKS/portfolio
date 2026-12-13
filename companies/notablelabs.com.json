@@ -2,6 +2,7 @@
   "name": "Notable Labs",
   "status": "public",
   "description": "Personalized drug discovery for blood cancer.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

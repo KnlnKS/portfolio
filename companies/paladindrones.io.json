@@ -1,7 +1,8 @@
 {
   "name": "Paladin Drones",
   "status": "active",
-  "description": "They have built a simple system to give first responders instant situational awareness.",
+  "description": "Get eyes on scene in under 90 seconds. Paladin delivers real-time aerial intelligence before first responders arrive, improving safety and response.",
+  "describedBy": "paladindrones.io",
   "investors": [
     "khosla-ventures",
     "y-combinator"

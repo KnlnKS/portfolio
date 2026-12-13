@@ -2,6 +2,7 @@
   "name": "Zelos Cloud",
   "status": "active",
   "description": "The Data Platform for Mission‑Critical Systems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

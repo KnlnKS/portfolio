@@ -2,6 +2,7 @@
   "name": "Gutgutgoose",
   "status": "active",
   "description": "We sequence your gut and build the probiotics it’s missing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

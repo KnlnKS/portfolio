@@ -1,7 +1,8 @@
 {
   "name": "Oleria Security",
   "status": "active",
-  "description": "Oleria is the only adaptive and autonomous security solution that helps organizations accelerate at the pace of change, trusting that data is protected.",
+  "description": "Oleria is the AI-first identity governance platform for human identities, NHIs, and AI agents. Find unused access, run access reviews, and cut risk.",
+  "describedBy": "oleria.com",
   "investors": [
     "salesforce-ventures"
   ],

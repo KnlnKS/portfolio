@@ -2,6 +2,7 @@
   "name": "Verge Genomics",
   "status": "active",
   "description": "We use human data and AI to develop better drugs faster.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "threshold-ventures"

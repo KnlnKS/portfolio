@@ -2,6 +2,7 @@
   "name": "Solidroad",
   "status": "active",
   "description": "AI agents for CX teams, starting with training and QA.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

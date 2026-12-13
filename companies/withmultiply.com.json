@@ -1,7 +1,8 @@
 {
   "name": "Multiply",
   "status": "active",
-  "description": "Making homeownership more accessible",
+  "description": "Make homeownership your most valuable benefit.",
+  "describedBy": "withmultiply.com",
   "investors": [
     "kleiner-perkins"
   ],

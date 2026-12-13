@@ -2,6 +2,7 @@
   "name": "Qventus",
   "status": "acquired",
   "description": "Qventus optimizes decisions in hospitals in real time to reduce costs, improve quality and experience.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator",

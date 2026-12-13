@@ -1,7 +1,8 @@
 {
   "name": "Wunderkind",
   "status": "active",
-  "description": "Wunderkind is a performance marketing engine that delivers tailored experiences at scale.",
+  "description": "Wunderkind is a performance-marketing engine that delivers tailored experiences at scale.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

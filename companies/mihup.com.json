@@ -2,6 +2,7 @@
   "name": "Mihup",
   "status": "active",
   "description": "Intelligent voice-to-text mobile assistant",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

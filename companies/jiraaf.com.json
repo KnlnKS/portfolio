@@ -2,6 +2,7 @@
   "name": "Jiraaf",
   "status": "active",
   "description": "Online platform for alternate investment",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

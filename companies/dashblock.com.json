@@ -2,6 +2,7 @@
   "name": "Dashblock",
   "status": "inactive",
   "description": "Turn any website into an API",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

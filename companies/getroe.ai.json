@@ -1,7 +1,8 @@
 {
   "name": "ROE",
   "status": "active",
-  "description": "AI for risk and compliance",
+  "description": "Roe AI's agents investigate fraud, AML, sanctions, and merchant risk cases end to end, cite every finding, and hand your team a decision to approve.",
+  "describedBy": "getroe.ai",
   "investors": [
     "y-combinator"
   ],

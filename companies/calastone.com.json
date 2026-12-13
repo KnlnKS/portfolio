@@ -2,6 +2,7 @@
   "name": "Calastone",
   "status": "acquired",
   "description": "Global transaction network for mutual funds",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

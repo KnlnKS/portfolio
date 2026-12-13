@@ -2,6 +2,7 @@
   "name": "Central",
   "status": "acquired",
   "description": "Payroll, benefits, state compliance & other bullsh*t for startups",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

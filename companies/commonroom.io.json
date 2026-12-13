@@ -1,7 +1,8 @@
 {
   "name": "Common Room",
   "status": "acquired",
-  "description": "Complete pipeline intelligence.",
+  "description": "We identify the buyer first. Outreaching, coaching, forecasting and everything in-between runs on complete buyer intelligence your team trusts and relies on.",
+  "describedBy": "commonroom.io",
   "investors": [
     "index-ventures",
     "greylock"

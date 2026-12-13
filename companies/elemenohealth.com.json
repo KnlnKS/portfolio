@@ -2,6 +2,7 @@
   "name": "Elemeno Health",
   "status": "active",
   "description": "Just-in-time training and communication for frontline healthcare teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

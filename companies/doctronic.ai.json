@@ -1,7 +1,8 @@
 {
   "name": "Doctronic",
   "status": "active",
-  "description": "We believe in empowering you to better understand your health — privately, effectively, and conveniently.",
+  "description": "Your trusted AI doctor.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "lightspeed",
     "union-square-ventures"

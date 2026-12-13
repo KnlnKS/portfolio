@@ -1,6 +1,7 @@
 {
   "name": "Liquid",
   "description": "Liquid is a decentralized trading platform that offers non-custodial crypto trading options.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

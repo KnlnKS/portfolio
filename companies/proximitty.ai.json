@@ -2,6 +2,7 @@
   "name": "Proximitty",
   "status": "active",
   "description": "AI operating system for commercial loans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

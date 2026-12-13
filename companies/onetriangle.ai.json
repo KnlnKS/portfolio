@@ -2,6 +2,7 @@
   "name": "OneTriangle",
   "status": "active",
   "description": "Prefill optimizations for the fastest inference",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

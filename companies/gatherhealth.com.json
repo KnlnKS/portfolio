@@ -1,6 +1,7 @@
 {
   "name": "Gather Health",
-  "description": "Gather Health develops mobile health technology for healthcare providers, patients, and their family members. Our goal is to make it possible for you, your patients, and your family to be healthier in the flow of life.",
+  "description": "Gather Health develops mobile health technology for healthcare providers, patients, and their family members. Our goal is to make it possible for you, your patients, and your family to be healthier in the flow of life. Our current focus is helping patients with chronic disease, specifically Diabetes and Cardiovascular Diseases. Global in perspective and local in action, the company is headquartered in Beijing with operations in Hong Kong, Bangalore, and New York. Learn more at http://www.gatherhealth.com.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

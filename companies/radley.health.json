@@ -2,6 +2,7 @@
   "name": "Radley",
   "status": "active",
   "description": "The AI-native radiology practice",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

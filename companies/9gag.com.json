@@ -1,7 +1,8 @@
 {
   "name": "9gag",
   "status": "active",
-  "description": "Make the world happier.",
+  "description": "Your daily dose of funny memes, GIFs, videos and weird news stories. We deliver hundreds of new memes daily and much more humor anywhere you go.",
+  "describedBy": "9gag.com",
   "investors": [
     "y-combinator",
     "first-round"

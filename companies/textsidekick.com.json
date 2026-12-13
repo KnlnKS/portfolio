@@ -2,6 +2,7 @@
   "name": "Sidekick",
   "status": "active",
   "description": "AI agent that manages manufacturing operations over text",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

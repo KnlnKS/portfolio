@@ -1,7 +1,8 @@
 {
   "name": "Conntour",
   "status": "active",
-  "description": "Conntour enables organizations to query thousands of security cameras using natural language.",
+  "description": "Query mission-critical video",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

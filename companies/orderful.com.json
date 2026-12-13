@@ -1,7 +1,8 @@
 {
   "name": "Orderful",
   "status": "active",
-  "description": "Orderful is a network connecting the world's supply chain. Our SaaS platform enables buyers and sellers to immediately trade supply chain data.",
+  "description": "Orderful is a modern EDI platform for fast compliance, rapid partner onboarding, and real-time issue resolution. Scale EDI without complexity. See how it works.",
+  "describedBy": "orderful.com",
   "investors": [
     "a16z"
   ],

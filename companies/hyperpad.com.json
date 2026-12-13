@@ -2,6 +2,7 @@
   "name": "Hyperpad",
   "status": "active",
   "description": "Create, Share, Play Mobile Games on the iPad.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

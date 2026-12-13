@@ -1,7 +1,8 @@
 {
   "name": "Creator Stack",
   "status": "active",
-  "description": "Cloud creator economy",
+  "description": "CreatorStack empowers you to launch, provide a creative career, and turn your passion into a profitable venture.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

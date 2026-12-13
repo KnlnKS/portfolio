@@ -1,5 +1,7 @@
 {
   "name": "Nomos",
+  "description": "Nomos is a full-stack power company connecting household energy assets to Europe's electricity markets.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

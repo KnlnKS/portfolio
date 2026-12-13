@@ -2,6 +2,7 @@
   "name": "Callin",
   "status": "acquired",
   "description": "The first social podcasting platform.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ]

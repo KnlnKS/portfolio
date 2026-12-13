@@ -1,6 +1,7 @@
 {
   "name": "Zed",
-  "description": "Zed is a next-generation open-source, multiplayer code editor designed for high-performance collaboration with humans and AI.",
+  "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "redpoint"

@@ -1,7 +1,8 @@
 {
   "name": "Nextdoor",
   "status": "public",
-  "description": "Private social network for your neighborhood.",
+  "description": "Nextdoor is where neighborhoods happen — and connections are made. Nextdoor connects neighbors to each other — and to everything nearby.",
+  "describedBy": "redpoint",
   "investors": [
     "insight-partners",
     "greylock",

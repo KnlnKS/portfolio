@@ -1,7 +1,8 @@
 {
   "name": "HYBRD",
   "status": "active",
-  "description": "coaching agents for athletes",
+  "description": "Connect the AI you already use to your real training history, plan, and watch. One paste, about 30 seconds, no install.",
+  "describedBy": "hybrd.com",
   "investors": [
     "y-combinator"
   ],

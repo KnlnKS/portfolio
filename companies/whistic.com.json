@@ -1,6 +1,7 @@
 {
   "name": "Whistic",
-  "description": "Whistic's AI-powered platform gives information security and compliance teams the power to run world-class third-party risk management and customer trust programs with a unified, intuitive experience that streamlines…",
+  "description": "Automate vendor assessments, monitor third-party risk, test security controls, and share trusted evidence with customers using Whistic.",
+  "describedBy": "whistic.com",
   "investors": [
     "battery-ventures"
   ],

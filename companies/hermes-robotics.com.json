@@ -2,6 +2,7 @@
   "name": "Hermes Robotics",
   "status": "active",
   "description": "Autonomous street sweeping as a service by retro-fitting vehicles",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

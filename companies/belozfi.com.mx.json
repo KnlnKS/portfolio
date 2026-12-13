@@ -2,6 +2,7 @@
   "name": "BelozFi",
   "status": "active",
   "description": "Financial health focused micro-lender in Mexico",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

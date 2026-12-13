@@ -2,6 +2,7 @@
   "name": "NebuSec",
   "status": "active",
   "description": "Autonomous AI defense system for cyber attack",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

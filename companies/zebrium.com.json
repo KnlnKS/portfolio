@@ -2,6 +2,7 @@
   "name": "Zebrium",
   "status": "acquired",
   "description": "Machine learning software",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

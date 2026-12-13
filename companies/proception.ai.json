@@ -2,6 +2,7 @@
   "name": "Proception Inc",
   "status": "active",
   "description": "Making humanoids dexterous enough to thread a needle",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

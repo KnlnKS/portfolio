@@ -2,6 +2,7 @@
   "name": "Nextstore",
   "status": "inactive",
   "description": "Mobile optimized storefronts for Shopify",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

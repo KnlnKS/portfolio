@@ -2,6 +2,7 @@
   "name": "Flapping Airplanes",
   "status": "active",
   "description": "Flapping Airplanes is a foundational AI research lab devoted to solving the data efficiency problem.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "index-ventures",

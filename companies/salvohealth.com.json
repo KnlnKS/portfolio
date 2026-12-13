@@ -1,6 +1,7 @@
 {
   "name": "Salvo Health",
-  "description": "Salvo Health enables providers treating chronic GI and metabolic liver conditions to enable their practices and hospital departments to move from episodic appointments to offering continuous \"wraparound care.\" Salvo…",
+  "description": "Salvo Health enables providers treating chronic GI and metabolic liver conditions to enable their practices and hospital departments to move from episodic appointments to offering continuous “wraparound care.”",
+  "describedBy": "salvohealth.com",
   "investors": [
     "threshold-ventures",
     "felicis"

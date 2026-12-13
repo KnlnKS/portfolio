@@ -1,7 +1,8 @@
 {
   "name": "VTS",
   "status": "active",
-  "description": "VTS is a commercial real estate technology company that provides software for leasing, asset management, property management, and tenant engagement.",
+  "description": "VTS is a cloud-based leasing and portfolio management platform that provides brokers and owners with real-time access to everything happening throughout their portfolio. Tailor made to streamline the entire leasing process, the platform enables tracking and analytics across live, active deal flow. Users get their portfolio and team onto a single platform to interact with data, identify trends, highlight opportunities and quickly raise red flags when necessary. Everyone involved becomes faster and smarter from a mobile phone or desktop.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "bessemer"

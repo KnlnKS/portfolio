@@ -2,6 +2,7 @@
   "name": "Superlogical",
   "status": "active",
   "description": "Superlogical is building the multiplexer for all work.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

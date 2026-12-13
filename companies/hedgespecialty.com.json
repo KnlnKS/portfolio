@@ -2,6 +2,7 @@
   "name": "Hedge",
   "status": "active",
   "description": "AI-Native insurance company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

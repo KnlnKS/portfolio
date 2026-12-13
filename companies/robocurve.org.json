@@ -2,6 +2,7 @@
   "name": "Robocurve",
   "status": "active",
   "description": "Evals for robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "HOMLI",
   "status": "active",
-  "description": "Sell your home without brokers",
+  "description": "Not a traditional real estate agency. Sell for more: the most experienced real estate consultants enhanced by the world’s most powerful tech.",
+  "describedBy": "thehomli.com",
   "investors": [
     "y-combinator"
   ],

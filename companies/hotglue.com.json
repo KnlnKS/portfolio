@@ -2,6 +2,7 @@
   "name": "hotglue",
   "status": "active",
   "description": "Native user-facing SaaS integrations for your customers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

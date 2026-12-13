@@ -1,7 +1,8 @@
 {
   "name": "Airtable",
   "status": "acquired",
-  "description": "Airtable is a connected apps platform that enables teams to build workflows that modernize their business processes.",
+  "description": "Easy-to-use online platform for creating and sharing relational databases",
+  "describedBy": "iconiq",
   "investors": [
     "salesforce-ventures",
     "coatue",

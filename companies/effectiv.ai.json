@@ -2,6 +2,7 @@
   "name": "Effectiv",
   "status": "acquired",
   "description": "Fraud detection platform for financial institutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

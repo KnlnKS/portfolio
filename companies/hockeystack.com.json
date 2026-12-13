@@ -1,7 +1,8 @@
 {
   "name": "HockeyStack",
   "status": "active",
-  "description": "HockeyStack allows marketing teams to drive pipeline efficiently and sales teams to close deals faster with modern attribution, unified buyer journeys, and account insights.",
+  "description": "HockeyStack is the command center for B2B revenue teams that provides modern attribution, unified buyer journeys, and account insights.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "bessemer",

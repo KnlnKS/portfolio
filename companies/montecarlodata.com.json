@@ -1,7 +1,8 @@
 {
   "name": "Monte Carlo Data",
   "status": "active",
-  "description": "As businesses increasingly rely on data to drive better decision-making, it’s mission-critical that this data is accurate and reliable.",
+  "description": "Monte Carlo is on a mission to accelerate the world’s adoption of data by reducing data downtime.",
+  "describedBy": "redpoint",
   "investors": [
     "salesforce-ventures",
     "accel",

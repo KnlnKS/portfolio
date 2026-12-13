@@ -1,6 +1,7 @@
 {
   "name": "Dealops",
   "description": "Deal pricing platform for high-growth B2B companies.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Alteryx",
   "status": "public",
-  "description": "Alteryx provides an enterprise analytics and automation platform.",
+  "description": "End-to-end automation of analytics, machine learning, and data science processes",
+  "describedBy": "iconiq",
   "investors": [
     "insight-partners",
     "iconiq",

@@ -2,6 +2,7 @@
   "name": "Toothy AI",
   "status": "active",
   "description": "AI for insurance verification & billing at dental clinics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

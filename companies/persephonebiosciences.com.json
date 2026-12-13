@@ -2,6 +2,7 @@
   "name": "Persephone Biosciences",
   "status": "active",
   "description": "We are using the gut microbiome to end cancer.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

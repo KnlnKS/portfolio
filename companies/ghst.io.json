@@ -2,6 +2,7 @@
   "name": "Ghost",
   "status": "active",
   "description": "Ghost is an AI-native distribution platform for the best brands in the world",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Command E",
   "status": "acquired",
-  "description": "Search all your apps. All your tabs. All in one place. Don’t just save time—strategize how you spend it with Dropbox Dash, your AI-powered universal search tool.",
+  "description": "Command E, now part of Dropbox, is a unified search tool.",
+  "describedBy": "amplify-partners",
   "investors": [
     "bain-capital-ventures",
     "amplify-partners"

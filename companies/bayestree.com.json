@@ -2,6 +2,7 @@
   "name": "Sainapse",
   "status": "active",
   "description": "AI/ML platform for workflow automation",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

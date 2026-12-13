@@ -1,6 +1,7 @@
 {
   "name": "Starfield",
-  "description": "Starfield Food & Science Technology is a domestic plant-based artificial meat brand with its own R&D and manufacturing facilities. It was established in September 2019 in Shenzhen.",
+  "description": "Starfield Food & Science Technology is a domestic plant-based artificial meat brand with its own R&D and manufacturing facilities. It was established in September 2019 in Shenzhen. It is committed to providing people with safe, healthy, and environmentally friendly food produced under scientific guidance, as well as making unrelentingefforts to indirectly eliminate famine and create a sustainable ecological environment, with the long-term goal of creating artificial meat products with indistinguishable facial features.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

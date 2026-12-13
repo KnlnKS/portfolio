@@ -2,6 +2,7 @@
   "name": "Flotype",
   "status": "inactive",
   "description": "Third generation of web apps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

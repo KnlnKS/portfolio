@@ -1,7 +1,8 @@
 {
   "name": "Instant",
   "status": "acquired",
-  "description": "The best backend for AI-coded apps",
+  "description": "We make you and your agent more productive by giving your frontend a real-time database.",
+  "describedBy": "instantdb.com",
   "investors": [
     "y-combinator"
   ]

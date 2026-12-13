@@ -1,7 +1,8 @@
 {
   "name": "Replit",
   "status": "active",
-  "description": "Replit offers AI-assisted cloud-native software development. With millions of pre-fetched package files and a seamless run-to-live experience, Replit enables developers to spin up any kind of development environment to…",
+  "description": "Browser-based coding environment with AI agents that build and deploy apps.",
+  "describedBy": "craft-ventures",
   "investors": [
     "a16z",
     "khosla-ventures",

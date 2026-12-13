@@ -1,6 +1,7 @@
 {
   "name": "Axiom Trust",
-  "description": "Axiom Trust is the regulated infrastructure powering modern wealth.",
+  "description": "Axiom Trust is the regulated infrastructure powering modern wealth. As a vertically integrated trust company and technology platform, we deliver the operational precision required by fiduciaries and private families—providing seamless administration and ultimate peace of mind, without competing for the client relationship.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

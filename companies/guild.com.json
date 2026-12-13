@@ -1,7 +1,8 @@
 {
   "name": "Guild Education",
   "status": "active",
-  "description": "Guild is on a mission to unlock opportunity for America’s workforce. We help workforce leaders attract, build, and deploy talent for critical roles through education and skilling.",
+  "description": "Guild is an education benefits platform that helps employers fill critical roles, improve retention, increase internal mobility, and prove measurable ROI.",
+  "describedBy": "guild.com",
   "investors": [
     "bessemer",
     "felicis"

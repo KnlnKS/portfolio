@@ -1,6 +1,7 @@
 {
   "name": "Qosmic",
   "description": "The optical highway to the cosmos",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

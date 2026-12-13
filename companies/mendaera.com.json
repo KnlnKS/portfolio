@@ -1,6 +1,7 @@
 {
   "name": "Mendaera",
   "description": "Mendaera is a stealth company working at the intersection of health care and technology.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
     "threshold-ventures"

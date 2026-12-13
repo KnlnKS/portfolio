@@ -1,6 +1,7 @@
 {
   "name": "Veeda",
-  "description": "Veeda AI builds multimodal foundation world models that simulate physical reality, creating infinitely scalable environments where embodied agents can learn through interaction.",
+  "description": "Veeda AI builds multimodal foundation world models: scalable simulations of physical reality where embodied agents learn through interaction.",
+  "describedBy": "veeda.ai",
   "investors": [
     "radical-ventures"
   ],

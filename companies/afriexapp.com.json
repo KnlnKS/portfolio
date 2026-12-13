@@ -1,7 +1,8 @@
 {
   "name": "Afriex",
   "status": "active",
-  "description": "Instant, low-fee remittances",
+  "description": "Collect, hold, convert and move money across Africa and the world with Afriex. Global collections, payouts, local accounts and FX for businesses.",
+  "describedBy": "afriexapp.com",
   "investors": [
     "y-combinator"
   ],

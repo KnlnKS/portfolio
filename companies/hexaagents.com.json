@@ -2,6 +2,7 @@
   "name": "Hexa",
   "status": "active",
   "description": "Autonomous operations for industrial distributors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "illoca",
   "status": "active",
   "description": "illoca is building a foundation model to enable a multimodal design copilot for AEC (Architecture, Engineering, and Construction).",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

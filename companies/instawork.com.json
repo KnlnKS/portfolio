@@ -1,7 +1,8 @@
 {
   "name": "Instawork",
   "status": "active",
-  "description": "A flexible work app that connects businesses with hourly workers.",
+  "description": "Staffing app that matches hourly workers with shifts at local businesses.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "greylock",

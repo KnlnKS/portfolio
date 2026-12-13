@@ -1,6 +1,7 @@
 {
   "name": "Resistant AI",
-  "description": "Verify if your documents are real or fraudulent with AI. Resistant AI is the industry-leading document fraud detection system with more than 200M documents analyzed for fraud.",
+  "description": "Resistant AI helps to protect AI systems from targeted manipulation, adversarial machine learning attacks and advanced fraud",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "gv"

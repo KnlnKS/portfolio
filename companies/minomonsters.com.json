@@ -2,6 +2,7 @@
   "name": "Mino Games",
   "status": "active",
   "description": "Mobile games company",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

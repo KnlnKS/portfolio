@@ -2,6 +2,7 @@
   "name": "Treasury Prime",
   "status": "active",
   "description": "Embedded banking software platform and marketplace",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

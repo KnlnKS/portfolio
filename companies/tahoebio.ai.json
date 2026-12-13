@@ -1,7 +1,8 @@
 {
   "name": "Tahoe Therapeutics",
   "status": "active",
-  "description": "Tahoe Therapeutics develops AI-powered tools to simulate human cell responses and guide drug discovery.",
+  "description": "Tahoe maps how chemistry perturbs biology to build a virtual model of the human cell.",
+  "describedBy": "amplify-partners",
   "investors": [
     "general-catalyst",
     "amplify-partners"

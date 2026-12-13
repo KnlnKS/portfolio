@@ -1,6 +1,8 @@
 {
   "name": "MEGA",
   "status": "active",
+  "description": "AI Agents that fully manage your SEO, Ads, and Website, delivering better results for a fraction of the cost.",
+  "describedBy": "gomega.ai",
   "investors": [
     "a16z"
   ],

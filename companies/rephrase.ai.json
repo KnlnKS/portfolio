@@ -1,7 +1,8 @@
 {
   "name": "Rephrase",
   "status": "active",
-  "description": "Rephrase.ai is a generative AI-powered synthetic video creation platform.",
+  "description": "Rephrase sentences, paragraphs, and emails with Rephrase AI. Paste your text, pick a tone, and get a clearer version that keeps your meaning.",
+  "describedBy": "rephrase.ai",
   "investors": [
     "lightspeed"
   ],

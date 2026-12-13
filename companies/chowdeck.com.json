@@ -2,6 +2,7 @@
   "name": "Chowdeck",
   "status": "active",
   "description": "On-demand food delivery for Africa",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

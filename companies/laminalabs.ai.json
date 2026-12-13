@@ -2,6 +2,7 @@
   "name": "Lamina Labs",
   "status": "active",
   "description": "Near-real-time video infrastructure for LLMs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

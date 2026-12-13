@@ -1,7 +1,8 @@
 {
   "name": "Bento",
   "status": "active",
-  "description": "Where creators go to land brand deals.",
+  "description": "Bento is the outreach platform for all types of creators looking to land brand partnerships. Find contacts, send pitches, automate follow-ups & stay organized.",
+  "describedBy": "onbento.com",
   "investors": [
     "y-combinator"
   ],

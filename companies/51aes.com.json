@@ -1,6 +1,7 @@
 {
   "name": "51WORLD",
-  "description": "51WORLD, officially known as Beijing 51WORLD Digital Twin Technology Co., Ltd., is a technology company driven by its vision of “2030 Earth Clone Vision”.",
+  "description": "51Aes数字孪生平台，以全栈国产化的Aes空间智能基座为核心，提供高渲染、全语义、低门槛的空间智能产品与服务。面向城市、工业、水利等领域，构建Physical AI驱动的虚实映射、实时推演、自主优化的孪生闭环，打造自主可控的信创底座，服务全球超千家大中型企业，是领先的空间智能基础设施服务商。",
+  "describedBy": "51aes.com",
   "investors": [
     "lightspeed"
   ],

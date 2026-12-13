@@ -2,6 +2,7 @@
   "name": "Bun",
   "status": "acquired",
   "description": "Bun is an incredibly fast all-in-one JavaScript toolkit",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "kleiner-perkins"

@@ -2,6 +2,7 @@
   "name": "Malachyte",
   "status": "active",
   "description": "Malachyte is an early-stage startup building a custom intelligence layer for enterprises to significantly enhance downstream use of user data.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

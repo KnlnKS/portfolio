@@ -2,6 +2,7 @@
   "name": "FLOWER CO.",
   "status": "active",
   "description": "FLOWER CO. sells weed on the internet.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

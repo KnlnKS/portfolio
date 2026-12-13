@@ -2,6 +2,7 @@
   "name": "Efficient Computation Inc.",
   "status": "active",
   "description": "building principled reinforcement learning environments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

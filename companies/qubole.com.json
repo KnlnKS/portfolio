@@ -1,7 +1,8 @@
 {
   "name": "Qubole",
   "status": "acquired",
-  "description": "Qubole is building the next generation cloud data platform. The company’s approach is to hide the complexity commonly associated with storing and managing data and instead provides a fast, easy path to analysis and…",
+  "description": "Cloud data platform for insights-driven enterprises.",
+  "describedBy": "norwest",
   "investors": [
     "lightspeed",
     "norwest"

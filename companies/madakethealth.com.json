@@ -1,7 +1,8 @@
 {
   "name": "Madaket",
   "status": "active",
-  "description": "At Madaket, we’re all about data. Storing it. Studying it. Sharing it. We’ve taken targeted aim at provider data and the slow, paper-based administrative processes that plague the business of healthcare.",
+  "description": "Madaket automates the manual, error-prone process of enrollment for healthcare providers and payers.",
+  "describedBy": "lux-capital",
   "investors": [
     "salesforce-ventures",
     "lux-capital"

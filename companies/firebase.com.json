@@ -1,7 +1,8 @@
 {
   "name": "Firebase",
   "status": "acquired",
-  "description": "Build and grow iOS, Android, and Web apps.",
+  "description": "Firebase is a scalable real-time backend.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

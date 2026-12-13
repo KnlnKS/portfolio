@@ -2,6 +2,7 @@
   "name": "Oncobox",
   "status": "active",
   "description": "Finding the right cancer drug for each patient.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

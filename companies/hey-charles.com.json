@@ -2,6 +2,7 @@
   "name": "Charles",
   "status": "active",
   "description": "European WhatsApp marketing channel",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

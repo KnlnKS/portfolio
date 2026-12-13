@@ -2,6 +2,7 @@
   "name": "LightTwist",
   "status": "active",
   "description": "Realistic virtual video studio to record and stream from your browser",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

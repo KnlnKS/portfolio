@@ -1,6 +1,7 @@
 {
   "name": "StorSimple",
   "description": "StorSimple is a hybrid storage solution providing storage performance and data protection for enterprise storages.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

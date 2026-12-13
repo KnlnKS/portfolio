@@ -2,6 +2,7 @@
   "name": "Polymath",
   "status": "active",
   "description": "Simulation environments for training & evaluating autonomous agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

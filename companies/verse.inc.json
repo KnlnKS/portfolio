@@ -1,7 +1,8 @@
 {
   "name": "Verse",
   "status": "active",
-  "description": "Verse is an AI-powered, software-only energy management platform that gives Fortune 500 enterprises and hyperscale data centers a centralized hub to both manage their total electricity spend and autonomously dispatch…",
+  "description": "Verse delivers a faster, cheaper path to power that gets your data center online years faster. The energy infrastructure platform for the AI economy.",
+  "describedBy": "verse.inc",
   "investors": [
     "bessemer",
     "coatue",

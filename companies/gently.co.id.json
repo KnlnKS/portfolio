@@ -2,6 +2,7 @@
   "name": "Gently",
   "status": "active",
   "description": "Personal care brand for infants and children",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

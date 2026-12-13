@@ -2,6 +2,7 @@
   "name": "Sameplan",
   "status": "acquired",
   "description": "Customer-facing plans for sales teams and their prospects.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

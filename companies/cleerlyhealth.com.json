@@ -1,7 +1,8 @@
 {
   "name": "Cleerly",
   "status": "active",
-  "description": "Cleerly is a healthcare company whose mission is to create digital care pathways to prevent heart attacks.",
+  "description": "Cleerly is an AI-based digital care platform company that is focused on transforming the way clinicians approach the treatment of heart disease.",
+  "describedBy": "battery-ventures",
   "investors": [
     "insight-partners",
     "battery-ventures"

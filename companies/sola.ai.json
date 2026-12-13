@@ -1,7 +1,8 @@
 {
   "name": "Sola",
   "status": "active",
-  "description": "Copilot for Robotic Process Automation",
+  "description": "Sola builds computer-use AI agents that run end-to-end business processes across any software, with enterprise governance, audit trails and human oversight.",
+  "describedBy": "sola.ai",
   "investors": [
     "a16z",
     "y-combinator",

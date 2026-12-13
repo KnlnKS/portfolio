@@ -1,7 +1,8 @@
 {
   "name": "Front",
   "status": "active",
-  "description": "Front is the AI-powered customer service platform built for collaboration.",
+  "description": "Customer communications hub for building strong relationships",
+  "describedBy": "y-combinator",
   "investors": [
     "sequoia",
     "salesforce-ventures",

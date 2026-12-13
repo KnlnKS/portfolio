@@ -2,6 +2,7 @@
   "name": "GoLinks",
   "status": "active",
   "description": "Intuitive, easy-to-remember short links - powered by AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

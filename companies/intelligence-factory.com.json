@@ -2,6 +2,7 @@
   "name": "Intelligence Factory",
   "status": "active",
   "description": "Human Intelligence for Robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

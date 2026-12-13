@@ -2,6 +2,7 @@
   "name": "Mantis",
   "status": "active",
   "description": "Digital Twins of humans",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

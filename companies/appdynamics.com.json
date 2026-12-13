@@ -1,7 +1,8 @@
 {
   "name": "AppDynamics",
   "status": "acquired",
-  "description": "AppDynamics is a notable provider of application performance management for modern application architectures in both the cloud and the data center.",
+  "description": "A leader in application intelligence for software-defined business",
+  "describedBy": "ivp",
   "investors": [
     "lightspeed",
     "battery-ventures",

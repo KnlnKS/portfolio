@@ -1,7 +1,8 @@
 {
   "name": "Seated",
   "status": "active",
-  "description": "Seated is an app that rewards consumers for dining out, ordering pickup, or getting delivery from local restaurants.",
+  "description": "Get money back when you dine at thousands of restaurants. No coupons, no check-ins. Free to join.",
+  "describedBy": "seatedapp.io",
   "investors": [
     "insight-partners",
     "craft-ventures"

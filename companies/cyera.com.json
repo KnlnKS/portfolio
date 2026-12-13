@@ -1,7 +1,8 @@
 {
   "name": "Cyera",
   "status": "active",
-  "description": "Cyera gives organizations instant Data Reality, taking the guesswork out of cloud data security.",
+  "description": "Cyera automatically discovers and classifies your data, protects it from exposure, and maintains a resilient posture.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "lightspeed",

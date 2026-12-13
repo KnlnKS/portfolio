@@ -1,7 +1,8 @@
 {
   "name": "Luel",
   "status": "active",
-  "description": "Luel is a two-sided marketplace for rights-cleared, multimodal AI training data.",
+  "description": "Turning everyday words and actions into usable training data.",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "general-catalyst",

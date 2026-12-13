@@ -2,6 +2,7 @@
   "name": "Servo7",
   "status": "active",
   "description": "Container unloading robots for warehouses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

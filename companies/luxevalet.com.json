@@ -1,6 +1,8 @@
 {
   "name": "Luxe",
   "status": "acquired",
+  "description": "Easy On Demand Parking and Valet Services with Luxe. Stop wasting time looking for parking spots and use Luxe.",
+  "describedBy": "luxevalet.com",
   "investors": [
     "gv"
   ]

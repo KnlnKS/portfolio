@@ -1,7 +1,8 @@
 {
   "name": "Nuance Labs",
   "status": "active",
-  "description": "Nuance Labs is building a real-time human foundation model that brings social and emotional intelligence to voice, face, and body — what makes interaction human.",
+  "description": "We are building visual conversational AI that feels human.",
+  "describedBy": "nuancelabs.ai",
   "investors": [
     "lightspeed",
     "south-park-commons",

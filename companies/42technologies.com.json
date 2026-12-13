@@ -2,6 +2,7 @@
   "name": "42",
   "status": "active",
   "description": "Analytics stack for omnichannel retailers and brands",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

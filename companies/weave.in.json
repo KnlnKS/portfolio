@@ -2,6 +2,7 @@
   "name": "Weave",
   "status": "inactive",
   "description": "AI-assisted professional networking.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Permitify",
   "status": "active",
   "description": "AI co-pilot for building plan review and building code compliance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

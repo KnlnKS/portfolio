@@ -1,7 +1,8 @@
 {
   "name": "Pintarnya",
   "status": "active",
-  "description": "Pintarnya is Indonesia's largest integrated employment, income, and financial services platform enabling Indonesians to meet their liquidity needs by securing jobs, earning via side tasks, and borrowing money.",
+  "description": "Cari lowongan kerja terbaru di seluruh Indonesia dari perusahaan terpercaya. Temukan peluang karir sesuai minat dan pengalamanmu di Pintarnya.",
+  "describedBy": "pintarnya.com",
   "investors": [
     "general-catalyst"
   ],

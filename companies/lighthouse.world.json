@@ -2,6 +2,7 @@
   "name": "Lighthouse",
   "status": "active",
   "description": "Metaverse search engine",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

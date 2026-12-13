@@ -1,7 +1,8 @@
 {
   "name": "Project Discovery",
   "status": "active",
-  "description": "Project Discovery is an open-source software company that is simplifying security operations for hackers and developers.",
+  "description": "Open sourced penetration testing tools for cybersecurity.",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

@@ -1,7 +1,8 @@
 {
   "name": "Clara Labs",
   "status": "acquired",
-  "description": "Clara is a human-in-the-loop assistant that helps automate repetitive…",
+  "description": "The original AI scheduling assistant. CC Clara, and the meeting gets booked privately, completely, and without you touching the thread again.",
+  "describedBy": "claralabs.com",
   "investors": [
     "y-combinator"
   ]

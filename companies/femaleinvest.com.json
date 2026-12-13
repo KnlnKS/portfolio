@@ -2,6 +2,7 @@
   "name": "Female Invest",
   "status": "active",
   "description": "The world's largest financial education and community app for women",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

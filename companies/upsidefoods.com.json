@@ -2,6 +2,7 @@
   "name": "UPSIDE Foods",
   "status": "active",
   "description": "A pioneer in the cell-based meat industry.",
+  "describedBy": "norwest",
   "investors": [
     "norwest",
     "atomico"

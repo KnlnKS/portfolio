@@ -1,7 +1,8 @@
 {
   "name": "Benchling",
   "status": "active",
-  "description": "Benchling makes biotech research and development faster and more collaborative. Biotechnology has the potential to solve humanity's most pressing challenges, such as disease, renewable energy, clean water, and hunger.",
+  "description": "Benchling is a life sciences R&D cloud platform helping the next generation of scientists make breakthrough discoveries faster than ever before.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "a16z",

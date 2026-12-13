@@ -2,6 +2,7 @@
   "name": "Asher Bio",
   "status": "active",
   "description": "We build better immunotherapies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

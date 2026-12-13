@@ -2,6 +2,7 @@
   "name": "Winc",
   "status": "public",
   "description": "Winc is a subscription wine service. Winc went public in November 2021 (NYSE: WBEV).",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

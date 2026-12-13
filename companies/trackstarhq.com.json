@@ -1,7 +1,8 @@
 {
   "name": "Trackstar",
   "status": "active",
-  "description": "Plaid for supply chain logistics",
+  "description": "One API to connect to 130+ WMS, Cart, and Carrier integrations. Launch integrations in minutes, not months.",
+  "describedBy": "trackstarhq.com",
   "investors": [
     "y-combinator"
   ],

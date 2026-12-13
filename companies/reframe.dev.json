@@ -2,6 +2,7 @@
   "name": "Reframe",
   "status": "inactive",
   "description": "Model and visualize codebase architecture",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

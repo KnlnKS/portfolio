@@ -2,6 +2,7 @@
   "name": "Valar Labs",
   "status": "active",
   "description": "Digital AI diagnostic tests to predict prognosis and therapeutic response in oncology",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "VectorY",
   "status": "active",
-  "description": "VectorY is a fully integrated gene therapy company specializing in the development of novel therapeutics such as vectorized antibodies for both CNS and somatic disorders, with a particular emphasis on muscle diseases.",
+  "description": "VectorY is on a mission to provide patients with neurodegenerative diseases a longer, better life by creating transformative vectorized antibody treatments. Our platform combines the promise of precise therapeutic antibodies with one-time AAV-based delivery to the CNS. Unique in-house expertise in antibodies, AAV vectors, protein degradation, manufacturing and neuroscience drives the rapid development of much needed disease-modifying therapies for neurodegenerative diseases such as ALS and Huntington’s disease.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

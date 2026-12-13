@@ -1,6 +1,7 @@
 {
   "name": "CloudSimple",
   "description": "CloudSimple is a provider of a next-generation cloud-based platform designed to offer cloud infrastructure services.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

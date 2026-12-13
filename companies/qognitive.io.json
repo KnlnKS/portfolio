@@ -1,5 +1,7 @@
 {
   "name": "Qognitive",
+  "description": "Human cognition, AI-powered",
+  "describedBy": "qognitive.io",
   "investors": [
     "ribbit-capital"
   ],

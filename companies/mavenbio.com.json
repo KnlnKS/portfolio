@@ -1,7 +1,8 @@
 {
   "name": "Maven Bio",
   "status": "active",
-  "description": "Live intelligence for biopharma teams.",
+  "description": "Maven Bio brings global live intelligence to biopharma research: cited answers to strategic questions, the changes that matter, and project files kept current.",
+  "describedBy": "mavenbio.com",
   "investors": [
     "y-combinator"
   ],

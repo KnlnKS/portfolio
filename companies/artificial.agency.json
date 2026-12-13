@@ -1,6 +1,7 @@
 {
   "name": "Artificial Agency",
-  "description": "Artificial Agency is an AI firm that is pioneering generative behavior in gaming.",
+  "description": "Virtual Players to test your game, fill a team and help people learn to play.",
+  "describedBy": "artificial.agency",
   "investors": [
     "radical-ventures"
   ],

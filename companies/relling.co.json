@@ -2,6 +2,7 @@
   "name": "Relling",
   "status": "active",
   "description": "deploying the first billion robots for manufacturing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

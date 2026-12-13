@@ -1,7 +1,8 @@
 {
   "name": "Unite Us",
   "status": "active",
-  "description": "Unite Us is an outcome-focused technology company that builds coordinated care networks to connect health and social service providers together.",
+  "description": "Outcome-focused technology platform that builds coordinated care networks connecting health and social service providers",
+  "describedBy": "iconiq",
   "investors": [
     "salesforce-ventures",
     "iconiq"

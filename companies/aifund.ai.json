@@ -2,6 +2,7 @@
   "name": "AI Fund",
   "status": "active",
   "description": "Building transformative AI companies from the ground up.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

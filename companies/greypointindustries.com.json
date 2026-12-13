@@ -2,6 +2,7 @@
   "name": "Greypoint Industries",
   "status": "active",
   "description": "Building drone swarms that hunt hidden enemies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

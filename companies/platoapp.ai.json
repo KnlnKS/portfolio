@@ -1,6 +1,7 @@
 {
   "name": "Plato",
   "description": "Plato operates as a sales intelligence platform for wholesale.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

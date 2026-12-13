@@ -2,6 +2,7 @@
   "name": "Breaker",
   "status": "acquired",
   "description": "A podcast company.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

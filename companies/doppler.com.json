@@ -2,6 +2,7 @@
   "name": "Doppler",
   "status": "acquired",
   "description": "Doppler is a central source of truth for env vars and secrets. It enables sharing of API keys, database urls and certs across users’ team and infra.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "y-combinator",

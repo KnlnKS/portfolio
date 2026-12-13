@@ -1,7 +1,8 @@
 {
   "name": "Finout",
   "status": "active",
-  "description": "Finout is a cloud cost management tool planned to assist companies in controlling and optimizing their cloud costs. It offers services in DevOps, FinOps, SRE, cloud cost management, and cloud cost observability.",
+  "description": "Finout unifies cloud, AI, and SaaS spend in one FinOps platform: prove ROI, optimize costs down to the token level, and eliminate waste automatically",
+  "describedBy": "finout.io",
   "investors": [
     "insight-partners"
   ],

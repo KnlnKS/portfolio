@@ -2,6 +2,7 @@
   "name": "Castled.io",
   "status": "inactive",
   "description": "Customer Engagement software on top of BigQuery/Snowflake",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

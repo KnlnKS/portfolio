@@ -2,6 +2,7 @@
   "name": "Smobi",
   "status": "inactive",
   "description": "Send texts your customers actually want over RCS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

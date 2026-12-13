@@ -1,6 +1,7 @@
 {
   "name": "Graphiant",
-  "description": "Graphiant is network-as-a-service data company delivering a single, unified network solution for AI, Cloud, SaaS, B2B, and Branch networking for tomorrow’s AI leaders in the public sector, telecom, and enterprise space.",
+  "description": "Graphiant is the value-driven NaaS platform for secure AI, cloud and distributed environments. Cut costs by 80% with unified connectivity and security.",
+  "describedBy": "graphiant.com",
   "investors": [
     "sequoia"
   ],

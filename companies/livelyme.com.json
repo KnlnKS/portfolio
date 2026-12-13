@@ -2,6 +2,7 @@
   "name": "Lively, Inc.",
   "status": "active",
   "description": "Modern employee benefits & health savings account (HSA) provider",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Ayr Energy",
   "status": "active",
   "description": "Ayr Energy designs, engineers, manufactures, and supplies power transformers, distribution transformers, switchgear, and circuit breakers.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

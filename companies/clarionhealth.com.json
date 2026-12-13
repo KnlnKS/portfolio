@@ -2,6 +2,7 @@
   "name": "Clarion",
   "status": "active",
   "description": "The AI communication layer for healthcare",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

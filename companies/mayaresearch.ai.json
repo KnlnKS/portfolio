@@ -1,6 +1,7 @@
 {
   "name": "Maya Research",
-  "description": "Models that understand how it's said",
+  "description": "Maya builds voice models that sound native — real-time speech with the accent, rhythm, and emotion of a native speaker.",
+  "describedBy": "mayaresearch.ai",
   "investors": [
     "south-park-commons"
   ],

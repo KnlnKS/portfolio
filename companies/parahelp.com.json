@@ -2,6 +2,7 @@
   "name": "Parahelp",
   "status": "active",
   "description": "Build an AI support agent that securely uses all your tools",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

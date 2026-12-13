@@ -1,7 +1,8 @@
 {
   "name": "Enjoei",
   "status": "active",
-  "description": "Enjoei is a Brazilian company that provides e-commerce web solutions through mobile apps. Enjoei (ENJU3) was listed on the Brazilian Stock Exchange in November 2020.",
+  "description": "A melhor plataforma para você comprar e vender online roupas, sapatos, bolsas e acessórios. Ofertas e promoções com cupons de até 50% no app! Aproveite.",
+  "describedBy": "enjoei.com.br",
   "investors": [
     "bessemer"
   ],

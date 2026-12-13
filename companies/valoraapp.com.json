@@ -1,7 +1,8 @@
 {
   "name": "Valora",
   "status": "active",
-  "description": "Valora is a mobile-first crypto wallet native to the Celo Platform, available on both iOS and Android devices.",
+  "description": "The Valora wallet makes saving, sending and spending crypto as easy as sending a text. Download Valora on the Play or App store today.",
+  "describedBy": "valoraapp.com",
   "investors": [
     "a16z"
   ],

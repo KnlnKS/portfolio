@@ -1,7 +1,8 @@
 {
   "name": "Rosebud Biosciences",
   "status": "active",
-  "description": "Growing micro-organs to find new drugs",
+  "description": "Uncover Cures for Genetic Diseases in Children with Rosebud Biosciences.",
+  "describedBy": "rosebudbiosciences.com",
   "investors": [
     "y-combinator"
   ],

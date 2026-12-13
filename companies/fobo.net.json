@@ -2,6 +2,7 @@
   "name": "Fobo",
   "status": "acquired",
   "description": "Sell to people nearby.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

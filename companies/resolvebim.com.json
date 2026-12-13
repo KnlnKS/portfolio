@@ -2,6 +2,7 @@
   "name": "Resolve",
   "status": "active",
   "description": "Software to accelerate construction by finding issues in 3D BIM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

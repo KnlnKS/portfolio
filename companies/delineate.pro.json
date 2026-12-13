@@ -2,6 +2,7 @@
   "name": "Delineate",
   "status": "active",
   "description": "Agents for Accelerated Clinical Trial Design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

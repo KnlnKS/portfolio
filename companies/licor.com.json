@@ -1,7 +1,8 @@
 {
   "name": "LI-COR",
   "status": "active",
-  "description": "LI-COR Biosciences is an innovator in developing high-quality instrument systems used for plant research, gas analysis, drug discovery, protein research, and small animal imaging.",
+  "description": "LI-COR is a leading environmental technology provider addressing food security, water management, energy reliability, and climate change mitigation.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

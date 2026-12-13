@@ -2,6 +2,7 @@
   "name": "RealtyShares",
   "status": "inactive",
   "description": "Tech-enabled real estate marketplace giving investors access to pre-vetted deals and companies.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

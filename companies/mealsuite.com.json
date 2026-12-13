@@ -1,7 +1,8 @@
 {
   "name": "MealSuite",
   "status": "active",
-  "description": "MealSuite is a fully integrated, end-to-end, dietary, food production, inventory, kitchen management, and point of sale solution.",
+  "description": "MealSuite is an AI-powered dining and foodservice platform for senior living communities, long-term care facilities and acute healthcare providers.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Medmonk",
   "status": "active",
   "description": "A tool for pharmacists to find funding for patients who are unable to…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

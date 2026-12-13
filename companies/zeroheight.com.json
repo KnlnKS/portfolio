@@ -2,6 +2,7 @@
   "name": "zeroheight",
   "status": "active",
   "description": "The design system layer for coding agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

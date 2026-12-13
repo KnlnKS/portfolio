@@ -2,6 +2,7 @@
   "name": "Cofia",
   "status": "active",
   "description": "AI automations that implement themselves",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

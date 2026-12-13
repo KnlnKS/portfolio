@@ -1,7 +1,8 @@
 {
   "name": "Plexistor",
   "status": "acquired",
-  "description": "Plexistor is a pioneer in implementing the new and innovative Software Defined Memory architecture (SDM).",
+  "description": "The world first persistent memory-based distributed storage solution delivering ultra-low latency storage and millions of IOPS using a commodity server.",
+  "describedBy": "plexistor.com",
   "investors": [
     "lightspeed"
   ]

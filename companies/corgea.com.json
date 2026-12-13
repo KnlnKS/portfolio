@@ -2,6 +2,7 @@
   "name": "Corgea",
   "status": "active",
   "description": "Corgea finds, and fixes insecure code and packages autonomously.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

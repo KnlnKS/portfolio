@@ -2,6 +2,7 @@
   "name": "TigerBeetle",
   "status": "active",
   "description": "TigerBeetle is the financial transactions database designed for mission critical safety and performance.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

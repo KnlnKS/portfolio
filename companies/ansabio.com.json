@@ -2,6 +2,7 @@
   "name": "Ansa Biotechnologies",
   "status": "active",
   "description": "Next-generation DNA synthesis using enzymes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

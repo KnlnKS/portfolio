@@ -1,6 +1,7 @@
 {
   "name": "DualEntry",
-  "description": "DualEntry is the first ERP built AI-native from the ground up.",
+  "description": "DualEntry is the AI-native ERP for scaling finance teams. Automate 90% of manual accounting, close in days, and handle 10x more transactions.",
+  "describedBy": "dualentry.com",
   "investors": [
     "lightspeed",
     "khosla-ventures",

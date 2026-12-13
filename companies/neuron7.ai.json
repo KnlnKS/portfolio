@@ -1,7 +1,8 @@
 {
   "name": "Neuron7",
   "status": "active",
-  "description": "Neuron7.ai helps enterprises make accurate service decisions at scale.",
+  "description": "Neuron7 is an AI-powered Service Intelligence to help customer and field service organizations diagnose and resolve issues at scale.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

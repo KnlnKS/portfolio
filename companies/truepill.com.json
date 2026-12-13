@@ -2,6 +2,7 @@
   "name": "Truepill",
   "status": "acquired",
   "description": "API-connected healthcare infrastructure.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

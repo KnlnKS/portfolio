@@ -1,7 +1,8 @@
 {
   "name": "Sauna",
   "status": "active",
-  "description": "AI agents you can rely on",
+  "description": "Sauna researches, follows up and builds apps for you and your team. Get work done with your existing tools, from the web, Slack or iMessage.",
+  "describedBy": "sauna.ai",
   "investors": [
     "y-combinator"
   ],

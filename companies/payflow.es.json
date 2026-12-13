@@ -2,6 +2,7 @@
   "name": "Payflow",
   "status": "active",
   "description": "A mobile app. It allows employees to get paid their salary on-demand.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

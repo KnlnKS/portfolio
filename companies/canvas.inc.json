@@ -2,6 +2,7 @@
   "name": "Canvas",
   "status": "active",
   "description": "Building AI systems that improve from experience.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "GOAT Group",
   "status": "active",
   "description": "Platform for the greatest products from the past, present and future.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "accel"

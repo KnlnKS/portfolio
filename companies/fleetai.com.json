@@ -1,6 +1,7 @@
 {
   "name": "Fleet AI",
-  "description": "Gym Environments for Frontier Agents",
+  "description": "Fleet - AI-powered workflows",
+  "describedBy": "fleetai.com",
   "investors": [
     "bain-capital-ventures"
   ],

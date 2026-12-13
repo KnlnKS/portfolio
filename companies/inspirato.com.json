@@ -2,6 +2,7 @@
   "name": "Inspirato",
   "status": "public",
   "description": "A luxury hospitality company that manages and maintains an exclusive portfolio of vacation homes",
+  "describedBy": "ivp",
   "investors": [
     "ivp",
     "first-round"

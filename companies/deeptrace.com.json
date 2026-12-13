@@ -2,6 +2,7 @@
   "name": "Deeptrace",
   "status": "active",
   "description": "AI agents for on-call",
+  "describedBy": "felicis",
   "investors": [
     "y-combinator",
     "felicis"

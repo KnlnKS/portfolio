@@ -2,6 +2,7 @@
   "name": "Validere",
   "status": "active",
   "description": "A carbon MRV solution for energy and hard-to-abate sectors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "greylock"

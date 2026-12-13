@@ -2,6 +2,7 @@
   "name": "Hudl",
   "status": "active",
   "description": "Video analysis and coaching tools for sports teams",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

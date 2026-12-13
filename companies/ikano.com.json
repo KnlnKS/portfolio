@@ -1,5 +1,7 @@
 {
   "name": "IKANO Communications",
+  "description": "IKANO is a market-leading Full Service Provider (FSP) of Internet networking infrastructure, wholesale dial access, and private-label Internet services. IKANO offers a robust global IP network; application solutions; private-label Internet services, including dial-up, DSL, and high-speed wireless; as well as Web and mail hosting; server-side filtering; branded dynamic portal development; branded customer service and technical support; automated accounting; and Web acceleration. Since its first branded Internet Web site was launched in 1998, IKANO has added more than 250 branded partners. As the official Data Networking Services Provider for the 2002 Olympic and Paralympic Winter Games, IKANO provided the data networking services and support for the 2002 Games.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Beam",
+  "description": "Make part of your spending go to nonprofits you choose, at no extra cost to you.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

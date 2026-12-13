@@ -2,6 +2,7 @@
   "name": "Phase Biolabs",
   "status": "active",
   "description": "We make carbon negative chemicals from CO2 using fermentation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

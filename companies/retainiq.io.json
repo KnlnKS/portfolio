@@ -2,6 +2,7 @@
   "name": "RetainIQ",
   "status": "active",
   "description": "Marketing automation for eCommerce brands",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

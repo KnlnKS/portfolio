@@ -1,6 +1,7 @@
 {
   "name": "Awaken",
   "description": "Crypto taxes, done automatically",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

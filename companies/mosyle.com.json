@@ -1,7 +1,8 @@
 {
   "name": "Mosyle",
   "status": "active",
-  "description": "Mosyle is the only solution that fully integrates five different applications on a single Apple-only platform, allowing businesses and schools to easily and automatically deploy, manage, and protect all Apple devices.",
+  "description": "Mosyle is an Apple MDM (mobile device management) and Apple security provider committed to bringing the best experience to Apple at Work and Apple Education.",
+  "describedBy": "mosyle.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Neosync",
   "status": "acquired",
   "description": "Neosync is an open-source anonymization and synthetic data platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

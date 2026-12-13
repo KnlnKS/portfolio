@@ -1,7 +1,8 @@
 {
   "name": "OzForex",
   "status": "active",
-  "description": "International money transfer service",
+  "description": "The financial platform that does it all. Global payments, corporate cards, spend management, currency solutions and so much more. Reclaim time and save money.",
+  "describedBy": "ofx.com",
   "investors": [
     "accel"
   ],

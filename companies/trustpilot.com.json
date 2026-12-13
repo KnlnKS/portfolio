@@ -1,6 +1,8 @@
 {
   "name": "Trustpilot",
   "status": "public",
+  "description": "Trustpilot is an open community-based platform for sharing real reviews of shopping experiences and connecting online customers with the companies they buy from.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

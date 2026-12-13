@@ -1,7 +1,8 @@
 {
   "name": "Torch",
   "status": "acquired",
-  "description": "We empower leaders to evolve as fast as the world around them through contextual coaching that transforms both individuals and organizations.",
+  "description": "Integrated coaching, software, and feedback.",
+  "describedBy": "norwest",
   "investors": [
     "y-combinator",
     "obvious-ventures",

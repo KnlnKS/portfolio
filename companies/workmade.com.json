@@ -2,6 +2,7 @@
   "name": "Workmade",
   "status": "active",
   "description": "WorkMade is building necessary financial infrastructure for the freelance economy, empowering the new future of work.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

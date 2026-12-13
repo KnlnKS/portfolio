@@ -1,6 +1,7 @@
 {
   "name": "Mirage Security",
   "description": "Defense against AI social engineering",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

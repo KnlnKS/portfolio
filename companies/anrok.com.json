@@ -1,7 +1,8 @@
 {
   "name": "Anrok",
   "status": "active",
-  "description": "Anrok is an end-to-end compliance solution for finance leaders of SaaS businesses.",
+  "description": "Tax engine for the modern internet economy.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sequoia",
     "khosla-ventures",

@@ -2,6 +2,7 @@
   "name": "Brewster",
   "status": "inactive",
   "description": "Brewster is an address book for the twenty-first century.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ]

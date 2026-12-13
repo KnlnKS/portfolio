@@ -1,5 +1,7 @@
 {
   "name": "Vinyl Equity",
+  "description": "The transfer agent for modern public companies.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

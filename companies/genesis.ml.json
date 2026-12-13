@@ -1,7 +1,8 @@
 {
   "name": "Genesis Molecular AI",
   "status": "active",
-  "description": "Foundation models and AI operating system for small molecule drug discovery",
+  "description": "Genesis Molecular AI is pioneering foundation models for molecular AI to unlock a new era of drug design and development.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures",

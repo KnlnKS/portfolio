@@ -1,7 +1,8 @@
 {
   "name": "Column Tax",
   "status": "acquired",
-  "description": "Tax filing, embedded in your app",
+  "description": "Enabling companies to offer personalized, secure income tax product experiences.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "south-park-commons",
     "bain-capital-ventures",

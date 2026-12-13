@@ -1,7 +1,8 @@
 {
   "name": "Feldy",
   "status": "active",
-  "description": "Field-First AI for home services",
+  "description": "Feldy captures the job in the field and turns it into a measurement, estimate, and signed proposal — no site visit, no re-typing, no back-and-forth.",
+  "describedBy": "feldy.ai",
   "investors": [
     "y-combinator"
   ],

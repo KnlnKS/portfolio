@@ -2,6 +2,7 @@
   "name": "Serra",
   "status": "inactive",
   "description": "Your 24/7 AI Sourcer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

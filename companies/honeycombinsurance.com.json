@@ -1,6 +1,8 @@
 {
   "name": "Honeycomb",
   "status": "active",
+  "description": "At Honeycomb Insurance we're simplifying the real estate insurance process, making it easier to find better coverage at a fraction of the cost",
+  "describedBy": "honeycombinsurance.com",
   "investors": [
     "zeev-ventures"
   ],

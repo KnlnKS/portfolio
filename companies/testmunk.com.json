@@ -2,6 +2,7 @@
   "name": "Testmunk",
   "status": "inactive",
   "description": "Automating mobile app testing.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

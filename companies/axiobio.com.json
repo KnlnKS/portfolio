@@ -2,6 +2,7 @@
   "name": "Axio",
   "status": "active",
   "description": "Medtech R&D and manufacturing company",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "P0 Security",
   "status": "active",
-  "description": "We are a team of technologists with deep expertise in cloud-native observability, security and networking.",
+  "description": "P0 Security controls what AI agents, users and machines can do at runtime: identity-aware policy, just-in-time least privilege and a full audit trail.",
+  "describedBy": "p0.dev",
   "investors": [
     "lightspeed"
   ],

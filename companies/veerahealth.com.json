@@ -2,6 +2,7 @@
   "name": "Veera Health",
   "status": "active",
   "description": "We treat women with Polycystic Ovary Syndrome in India",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

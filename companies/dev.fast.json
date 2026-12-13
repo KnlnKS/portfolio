@@ -2,6 +2,7 @@
   "name": "/dev/fast",
   "status": "active",
   "description": "/dev/fast is the AI-native code forge",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

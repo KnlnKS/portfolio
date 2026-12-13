@@ -2,6 +2,7 @@
   "name": "Caribou",
   "status": "active",
   "description": "Transfer pricing software with the experts built in",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

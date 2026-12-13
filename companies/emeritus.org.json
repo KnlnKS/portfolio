@@ -2,6 +2,7 @@
   "name": "Emeritus",
   "status": "active",
   "description": "Global provider of online learning solutions",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

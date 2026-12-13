@@ -1,5 +1,7 @@
 {
   "name": "Crossing Minds",
+  "description": "The e-commerce recommendation engine that’s as unique as your business and customers",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

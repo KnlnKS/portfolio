@@ -1,7 +1,8 @@
 {
   "name": "Sunday Robotics",
   "status": "active",
-  "description": "Shaping the future of helpful robotics.",
+  "description": "Say hello to Memo. Built for busy households, Memo works 24/7 to make your life lighter. Hand off your endless to-do’s, so you can focus on what really matters.",
+  "describedBy": "sunday.ai",
   "investors": [
     "bain-capital-ventures",
     "coatue",

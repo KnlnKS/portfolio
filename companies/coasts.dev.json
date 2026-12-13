@@ -2,6 +2,7 @@
   "name": "Coasts",
   "status": "inactive",
   "description": "Localhost service isolation and orchestration for git worktrees",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

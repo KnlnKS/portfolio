@@ -2,6 +2,7 @@
   "name": "Lark",
   "status": "active",
   "description": "The E2E testing layer for AI-driven development",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

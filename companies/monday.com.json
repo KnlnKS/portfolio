@@ -1,7 +1,8 @@
 {
   "name": "Monday.com",
   "status": "public",
-  "description": "monday.com Work OS is an open platform that democratizes the power of software so organizations can easily build work management tools and software applications to fit their every need.",
+  "description": "A work OS, where teams plan, run, and track projects, processes, and everyday work.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "insight-partners",
     "salesforce-ventures",

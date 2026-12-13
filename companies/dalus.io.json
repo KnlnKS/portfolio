@@ -2,6 +2,7 @@
   "name": "Dalus",
   "status": "active",
   "description": "AI-Powered Hardware System Design Software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

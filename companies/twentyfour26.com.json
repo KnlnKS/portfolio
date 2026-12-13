@@ -2,6 +2,7 @@
   "name": "twentyfour26",
   "status": "active",
   "description": "Autonomous factories in America making machined parts under 24 hours.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

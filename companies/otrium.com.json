@@ -1,5 +1,7 @@
 {
   "name": "Otrium",
+  "description": "Otrium’s mission is to build the world’s leading online outlet, connecting previous collections with fashion-lovers.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
     "bond"

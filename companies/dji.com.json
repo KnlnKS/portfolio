@@ -2,6 +2,7 @@
   "name": "DJI",
   "status": "active",
   "description": "UAV platform with high-performance software, high-resolution imaging and advanced hardware",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "kleiner-perkins"

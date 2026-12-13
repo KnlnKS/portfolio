@@ -2,6 +2,7 @@
   "name": "Q-CTRL",
   "status": "active",
   "description": "Q-CTRL delivers infrastructure software to power the future of quantum computing and sensing with quantum control.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

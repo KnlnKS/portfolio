@@ -2,6 +2,7 @@
   "name": "Barracuda",
   "status": "public",
   "description": "Barracuda provides email protection, application and cloud security, network security and data protection solutions.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Larridin",
   "status": "active",
+  "description": "See what AI costs, what your teams produce with it, and which workflows to automate next. Larridin is the measurement layer for enterprise AI.",
+  "describedBy": "larridin.com",
   "investors": [
     "a16z"
   ],

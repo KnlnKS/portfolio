@@ -2,6 +2,7 @@
   "name": "OYO",
   "status": "active",
   "description": "OYO operates a global technology-enabled network of budget hotels and homes.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

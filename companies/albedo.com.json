@@ -2,6 +2,7 @@
   "name": "Albedo",
   "status": "active",
   "description": "Full-stack VLEO satellite missions",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Darsel",
   "status": "active",
   "description": "Chatbot teaching K12 math in developing countries",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

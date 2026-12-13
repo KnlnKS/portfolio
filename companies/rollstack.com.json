@@ -1,7 +1,8 @@
 {
   "name": "Rollstack",
   "status": "active",
-  "description": "Rollstack automatically generates and updates slide decks and document reports using data from various sources, including Business Intelligence (BI) tools, CRMs, and data warehouses.",
+  "description": "Automate data-driven slide decks and documents with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "insight-partners",
     "y-combinator"

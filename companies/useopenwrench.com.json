@@ -1,7 +1,8 @@
 {
   "name": "OpenWrench",
   "status": "active",
-  "description": "We help retailers and restaurant chains manage repairs and…",
+  "description": "OpenWrench is facility maintenance and management software for chains. Track work orders, vendors, assets, and costs across every location in one place.",
+  "describedBy": "useopenwrench.com",
   "investors": [
     "y-combinator"
   ],

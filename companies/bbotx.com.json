@@ -1,7 +1,8 @@
 {
   "name": "BridgeBio Oncology Therapeutics",
   "status": "public",
-  "description": "Best-in-RAS Transforming the lives of patients with cancers driven by RAS and PI3Kα",
+  "description": "Redefining what’s possible in precision oncology to treat RAS-dependent cancers. Inhibiting Active RAS. Going beyond current approaches.",
+  "describedBy": "bbotx.com",
   "investors": [
     "gv"
   ],

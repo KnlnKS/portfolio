@@ -1,6 +1,7 @@
 {
   "name": "Polygon",
-  "description": "Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain.",
+  "description": "Polygon Open Money Stack adds instant, programmable stablecoin payments to the systems a business already runs, through one API.",
+  "describedBy": "polygon.technology",
   "investors": [
     "lightspeed",
     "union-square-ventures"

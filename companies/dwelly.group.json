@@ -1,6 +1,7 @@
 {
   "name": "Dwelly",
-  "description": "Dwelly is a property technology company that acquires and partners with independent residential lettings agencies.",
+  "description": "Dwelly is a property technology company that acquires and partners with independent residential lettings agencies. The company provides AI-powered software and operational tools to support property management, tenant services, compliance, payments, maintenance, and agency operations. In addition to acquiring agencies, Dwelly integrates technology and operational support to help modernize property management while maintaining existing agency brands and client relationships.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

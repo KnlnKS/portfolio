@@ -2,6 +2,7 @@
   "name": "0x Labs",
   "status": "active",
   "description": "Building trusted Web3 exchange infrastructure.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

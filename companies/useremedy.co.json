@@ -2,6 +2,7 @@
   "name": "Remedy",
   "status": "acquired",
   "description": "AI Agents for Pharmacies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

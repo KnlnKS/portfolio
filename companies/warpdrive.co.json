@@ -2,6 +2,7 @@
   "name": "Warpdrive by Synthetic Minds",
   "status": "inactive",
   "description": "From screen recordings to desktop automations using program synthesis",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

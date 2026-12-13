@@ -1,6 +1,7 @@
 {
   "name": "Ribbon",
   "description": "Residential home discovery and purchasing application",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

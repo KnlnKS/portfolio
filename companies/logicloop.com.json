@@ -2,6 +2,7 @@
   "name": "LogicLoop",
   "status": "acquired",
   "description": "Technology management software for small businesses",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

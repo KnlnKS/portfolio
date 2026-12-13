@@ -1,7 +1,8 @@
 {
   "name": "Mvmnt",
   "status": "active",
-  "description": "MVMNT is a freight technology startup that offers a management platform to reduce supply chain disruption.",
+  "description": "MVMNT is the freight brokerage platform that scales your business to the next level.",
+  "describedBy": "mvmnt.io",
   "investors": [
     "a16z"
   ],

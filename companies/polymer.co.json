@@ -1,6 +1,7 @@
 {
   "name": "Polymer",
   "description": "Polymer is a job board and tracking software dashboard to manage applicants.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

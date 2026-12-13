@@ -1,6 +1,8 @@
 {
   "name": "GreenBytes",
   "status": "acquired",
+  "description": "GreenBytes, Inc. is a provider of cloud-scale IO-Offload solutions that enable organizations to reliably and cost-effectively meet VDI performance requirements using their existing architecture.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "The Essential",
   "status": "active",
-  "description": "E-commerce 2.0",
+  "description": "Same factories that make designer brands. Without the logos or the markups.",
+  "describedBy": "theessential.com",
   "investors": [
     "y-combinator"
   ],

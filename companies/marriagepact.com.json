@@ -1,6 +1,7 @@
 {
   "name": "Marriage Pact",
   "description": "Using an algorithm to find practical relationship backup plans.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

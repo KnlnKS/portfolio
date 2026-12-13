@@ -2,6 +2,7 @@
   "name": "Bistrobot",
   "status": "inactive",
   "description": "We make robots that make sandwiches.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

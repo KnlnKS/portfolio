@@ -1,7 +1,8 @@
 {
   "name": "Pair Team",
   "status": "active",
-  "description": "Building the safety net of the future",
+  "description": "AI-enabled healthcare platform coordinating medical, behavioral, and social care for Medicaid and Medicare patients.",
+  "describedBy": "craft-ventures",
   "investors": [
     "y-combinator",
     "craft-ventures",

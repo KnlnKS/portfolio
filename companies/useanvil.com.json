@@ -1,6 +1,7 @@
 {
   "name": "Anvil",
-  "description": "Anvil automates tedious paperwork through customizable online workflows that gather information, prepare documents, request signatures, and integrate directly with your business software.",
+  "description": "Anvil is the document infrastructure for AI agents – collect data, fill and sign PDFs over API. Now agents can do real work, in the real world.",
+  "describedBy": "useanvil.com",
   "investors": [
     "menlo-ventures"
   ],

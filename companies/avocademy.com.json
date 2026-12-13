@@ -2,6 +2,7 @@
   "name": "Avocademy",
   "status": "active",
   "description": "We teach UX/UI design and then help people get great jobs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

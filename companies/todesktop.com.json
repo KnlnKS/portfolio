@@ -2,6 +2,7 @@
   "name": "ToDesktop",
   "status": "active",
   "description": "All-in-one platform for building & releasing desktop apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

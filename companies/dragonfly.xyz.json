@@ -1,6 +1,7 @@
 {
   "name": "Dragonfly",
-  "description": "We Manage Crypto Asset Hedge Funds",
+  "description": "Dragonfly is a global investment firm. We back researchers and builders reinventing money and markets.",
+  "describedBy": "dragonfly.xyz",
   "investors": [
     "union-square-ventures"
   ],

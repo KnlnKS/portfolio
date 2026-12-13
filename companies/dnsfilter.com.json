@@ -1,7 +1,8 @@
 {
   "name": "DNSFilter",
   "status": "active",
-  "description": "DNSFilter is a developer of a cloud-based filtering DNS platform intended to facilitate intelligent web content filtering.",
+  "description": "The DNS filtering service trusted by 57,000+ organizations. DNSFilter's DNS security software blocks malware, phishing, and unwanted sites in minutes.",
+  "describedBy": "dnsfilter.com",
   "investors": [
     "insight-partners"
   ],

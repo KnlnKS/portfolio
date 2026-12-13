@@ -2,6 +2,7 @@
   "name": "Gait",
   "status": "inactive",
   "description": "Building Dev Infra for AI Software Engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

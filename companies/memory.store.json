@@ -2,6 +2,7 @@
   "name": "Memory Store",
   "status": "active",
   "description": "Company Brain.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

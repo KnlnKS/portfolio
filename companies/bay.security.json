@@ -1,7 +1,8 @@
 {
   "name": "Bay",
   "status": "active",
-  "description": "Bay is an Israel-based cybersecurity company specializing in AI agent security, endpoint protection, and enterprise AI governance.",
+  "description": "Bay is an AI agent security platform that understands organizational context and agent intent to enforce security policies across the enterprise in real time.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

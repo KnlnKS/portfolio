@@ -2,6 +2,7 @@
   "name": "Alma",
   "status": "inactive",
   "description": "Gamified mobile banking app where people can win $1M every Wednesday",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

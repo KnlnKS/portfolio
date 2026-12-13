@@ -1,7 +1,8 @@
 {
   "name": "Fragment",
   "status": "active",
-  "description": "Fragment automates complex, exception-heavy transactional workflows inside large enterprises.",
+  "description": "Resolve source to pay exceptions autonomously.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "8vc"

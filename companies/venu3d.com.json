@@ -2,6 +2,7 @@
   "name": "Venu AI",
   "status": "active",
   "description": "Meet qualified leads in person by automating conference production",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

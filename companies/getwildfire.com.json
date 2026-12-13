@@ -2,6 +2,7 @@
   "name": "Wildfire",
   "status": "acquired",
   "description": "Social news app",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

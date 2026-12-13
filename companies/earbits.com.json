@@ -1,7 +1,8 @@
 {
   "name": "Earbits",
   "status": "acquired",
-  "description": "Google AdWords for music. Allowing bands and labels to bid for…",
+  "description": "Watch streaming video, find interesting podcasts, and discover classic music and new songs from independent artists.",
+  "describedBy": "earbits.com",
   "investors": [
     "y-combinator"
   ]

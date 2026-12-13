@@ -2,6 +2,7 @@
   "name": "Convoy",
   "status": "active",
   "description": "Webhooks Gateway for outgoing and incoming webhooks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Lakera",
-  "description": "Lakera is a real-time GenAI security company. The company is dedicated to ensuring the safe and responsible development and deployment of artificial intelligence technologies.",
+  "description": "The AI-native security platform to accelerate GenAI initiatives—trusted by Fortune 500s, backed by the world’s largest AI red team.",
+  "describedBy": "lakera.ai",
   "investors": [
     "atomico"
   ],

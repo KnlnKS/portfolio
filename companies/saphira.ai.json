@@ -1,7 +1,8 @@
 {
   "name": "Saphira AI",
   "status": "active",
-  "description": "The Enablement Layer for Physical AI",
+  "description": "AI agents for complex physical systems—turning engineering context into failure analysis, requirements, validation evidence, and deployment-ready decisions.",
+  "describedBy": "saphira.ai",
   "investors": [
     "y-combinator"
   ],

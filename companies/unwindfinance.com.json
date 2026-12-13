@@ -1,6 +1,7 @@
 {
   "name": "Unwind Finance",
-  "description": "**🔨 We are transforming insurance risk as an asset class. Join us!** # About Unwind Finance 🏁 Unwind Finance is building cutting-edge, AI-native data and financial infrastructure to revolutionize the trillion dollar…",
+  "description": "We underwrite and manage portfolios of idiosyncratic risk.",
+  "describedBy": "unwindfinance.com",
   "investors": [
     "lightspeed"
   ],

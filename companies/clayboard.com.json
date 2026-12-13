@@ -2,6 +2,7 @@
   "name": "Clayboard",
   "status": "inactive",
   "description": "Create active, collaborative learning experiences",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

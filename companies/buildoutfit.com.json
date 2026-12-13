@@ -2,6 +2,7 @@
   "name": "Outfit",
   "status": "inactive",
   "description": "DIY renovations in a box. Materials, tools, and instructions delivered",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

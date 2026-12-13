@@ -1,6 +1,7 @@
 {
   "name": "LinkedCare",
-  "description": "LinkedCare is a leading digital health platform in Asia, offering a range of diverse products and services including cloud-based electronic health record platform, clinics management system, and supply chain management…",
+  "description": "LinkedCare is a leading digital health platform in Asia, offering a range of diverse products and services including cloud-based electronic health record platform, clinics management system, and supply chain management solutions. Since it establishment in 2015, LinkedCare has grown quickly into the largest solution provider in Chinese dental market, with a rapidly increasingly presence in medical cosmetology and general practice clinics across Asia. The team at LinkedCare are powered by a mission to create best in class healthcare experience not only for patients, but also for doctors, labs, and the entire supply chain. With a smarter, more digitalized and more connected healthcare platform, our customers have significantly improved their operational efficiency as well as patient experience. LinkedCare is headquartered in Shanghai, China, backed by tier one industry investors including Fosun, Matrix Partners and Meituan Dianping.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

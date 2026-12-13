@@ -2,6 +2,7 @@
   "name": "Veria Labs",
   "status": "active",
   "description": "Continuous AI pentesting that finds and fixes vulnerabilities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

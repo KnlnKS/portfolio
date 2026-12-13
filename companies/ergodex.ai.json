@@ -2,6 +2,7 @@
   "name": "Ergodex AI",
   "status": "active",
   "description": "Full-stack AI-native Agentic chip design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

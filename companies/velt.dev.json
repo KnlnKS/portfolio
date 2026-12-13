@@ -2,6 +2,7 @@
   "name": "Velt",
   "status": "active",
   "description": "SDK for adding an agent and human governance layer to your product",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "MOO",
+  "description": "Online printing services to create high-quality business cards, stickers, postcards, and more. Professional custom printing by MOO, the best online print shop.",
+  "describedBy": "moo.com",
   "investors": [
     "index-ventures"
   ],

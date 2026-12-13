@@ -1,7 +1,8 @@
 {
   "name": "Jetapult",
   "status": "active",
-  "description": "Invest & Operate model for game studios",
+  "description": "Jetapult provides long-term finance and full-stack assistance to mobile gaming studios throughout the game development and publishing lifecycle.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

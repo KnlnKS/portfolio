@@ -1,5 +1,7 @@
 {
   "name": "BallerTV",
+  "description": "Featuring live streams, replays, and highlights of top amateur sporting events.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Bonobos",
   "status": "acquired",
-  "description": "Bonobos is a premium, web-driven men’s apparel brand and e-tailer.",
+  "description": "Shop men's clothing with Bonobos. Find the latest in men's fashion with casual and formal clothes options, including dress shirts, pants, and more.",
+  "describedBy": "bonobos.com",
   "investors": [
     "lightspeed",
     "accel",

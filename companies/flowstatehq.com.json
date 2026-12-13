@@ -1,6 +1,7 @@
 {
   "name": "Flowstate",
   "description": "Make every video searchable",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

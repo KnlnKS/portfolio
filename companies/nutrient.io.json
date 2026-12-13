@@ -2,6 +2,7 @@
   "name": "Nutrient",
   "status": "active",
   "description": "A Document Processing and Workflow Automation Platform",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

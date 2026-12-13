@@ -2,6 +2,7 @@
   "name": "Knight Fintech",
   "status": "active",
   "description": "Full-stack banking technology for lending and treasury",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

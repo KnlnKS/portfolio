@@ -1,7 +1,8 @@
 {
   "name": "Xsight Labs",
   "status": "active",
-  "description": "Xsight Labs is an Israeli company that develops technology for accelerating the next-generation, cloud-based, data-intensive workloads such as machine learning by offering new chipset designs that enhance scalability,…",
+  "description": "Xsight Labs is a fabless semiconductor company that enables end-to-end connectivity for the next generation of cloud service providers and hyperscale data center networks.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

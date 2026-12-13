@@ -2,6 +2,7 @@
   "name": "Defer",
   "status": "inactive",
   "description": "Zero infrastructure background processing platform.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

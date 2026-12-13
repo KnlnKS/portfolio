@@ -2,6 +2,7 @@
   "name": "Vendoo",
   "status": "active",
   "description": "We help online sellers manage a sales business on multiple platforms.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

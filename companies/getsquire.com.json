@@ -1,7 +1,8 @@
 {
   "name": "Squire Technologies",
   "status": "active",
-  "description": "Platform to grow your barbershop and maximize profitability.",
+  "description": "One-stop solution for barbershop owners to efficiently operate their businesses, fully integrated with point of sale, inventory management, and payroll systems",
+  "describedBy": "iconiq",
   "investors": [
     "y-combinator",
     "iconiq"

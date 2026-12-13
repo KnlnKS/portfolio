@@ -2,6 +2,7 @@
   "name": "OnDeck",
   "status": "public",
   "description": "A leading online platform for small business lending",
+  "describedBy": "ivp",
   "investors": [
     "gv",
     "ivp",

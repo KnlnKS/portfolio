@@ -2,6 +2,7 @@
   "name": "Trata",
   "status": "active",
   "description": "AI-powered research desk for hedge funds",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

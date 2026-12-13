@@ -1,6 +1,7 @@
 {
   "name": "SchoolAI",
-  "description": "SchoolAI is an AI learning platform for K-12 schools that gives educators something they haven’t had before: a view into how each student approaches learning.",
+  "description": "AI that helps every teacher reach every student. SchoolAI makes personalized learning safe and practical for every classroom.",
+  "describedBy": "schoolai.com",
   "investors": [
     "insight-partners"
   ],

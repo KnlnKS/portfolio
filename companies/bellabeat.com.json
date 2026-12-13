@@ -2,6 +2,7 @@
   "name": "Bellabeat",
   "status": "active",
   "description": "Tech-powered women's wellness.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

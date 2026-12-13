@@ -2,6 +2,7 @@
   "name": "Vitau",
   "status": "active",
   "description": "Subscription pharmacy for patients with chronic diseases in LatAm.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

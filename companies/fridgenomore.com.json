@@ -1,5 +1,7 @@
 {
   "name": "Fridge No More",
+  "description": "Fridge No More is a 15-minute grocery delivery service. With free instant delivery, no minimum order and supermarket prices, large weekly grocery hauls become a relic of the past; that's why the brand is called Fridge No More! Currently offered on iOS and Android. By developing their own proprietary network of \"cloud stores,\" Fridge No More is able to offer grocery delivery at extraordinary speed, within a 1-mile distance of each of their locations. The company has created a data-rich inventory backend that is always improving based on both the customer and the operational needs. Fridge No More solves all of the common pain points of the online grocery, and offers free delivery, no minimums, and no costly or unexpected replacements.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

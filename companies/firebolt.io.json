@@ -2,6 +2,7 @@
   "name": "Firebolt",
   "status": "active",
   "description": "Firebolt is a cloud data warehouse, purpose-built for high-performance analytics.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "zeev-ventures"

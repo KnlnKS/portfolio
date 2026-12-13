@@ -1,7 +1,8 @@
 {
   "name": "Nansen",
   "status": "active",
-  "description": "Nansen is a blockchain analytics platform for crypto professionals and investors. Nansen enriches on-chain data with millions of wallets labels.",
+  "description": "Nansen is a blockchain analytics platform for crypto professionals and investors. Nansen enriches on-chain data with millions of wallets labels. Crypto investors use Nansen to discover opportunities, perform due diligence and defend their portfolios with its real-time dashboards and alerts.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "accel"

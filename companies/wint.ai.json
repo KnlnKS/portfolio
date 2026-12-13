@@ -1,7 +1,8 @@
 {
   "name": "WINT",
   "status": "active",
-  "description": "WINT - Water Intelligence is developing advanced solutions for smart water management and control. The company detects and stops leaks at the source using Artificial Intelligence.",
+  "description": "Wint Water Intelligence mitigates water-related risks via AI & IoT-based leak detection including auto valve shut-off to protect your property",
+  "describedBy": "wint.ai",
   "investors": [
     "insight-partners"
   ],

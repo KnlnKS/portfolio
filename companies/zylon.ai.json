@@ -2,6 +2,7 @@
   "name": "Zylon",
   "status": "active",
   "description": "Private AI collaborators",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

@@ -2,6 +2,7 @@
   "name": "Mango Medical",
   "status": "active",
   "description": "Foundation models for planning orthopedic surgery",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

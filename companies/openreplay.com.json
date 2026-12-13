@@ -2,6 +2,7 @@
   "name": "OpenReplay",
   "status": "active",
   "description": "Open-source, self-hosted, session replay tool for developers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

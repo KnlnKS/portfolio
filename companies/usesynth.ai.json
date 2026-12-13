@@ -2,6 +2,7 @@
   "name": "Synth",
   "status": "active",
   "description": "Prompt and Context Optimization for Coding Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

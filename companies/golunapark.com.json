@@ -1,7 +1,8 @@
 {
   "name": "Luna Park",
   "status": "active",
-  "description": "Our mission is to close the quality gap between online and offline experiences with the people you care about.",
+  "description": "Virtual and live interactive corporate game show platform",
+  "describedBy": "union-square-ventures",
   "investors": [
     "gv",
     "union-square-ventures"

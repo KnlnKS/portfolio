@@ -1,6 +1,8 @@
 {
   "name": "ifplabs",
   "status": "active",
+  "description": "Analytics, test kits and scientific consulting from ISO/IEC 17025 accredited laboratories in Germany & the UK for food, pharma, water and feed.",
+  "describedBy": "ifp-labs.com",
   "investors": [
     "battery-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Nick's",
   "description": "Nicks is a food-tech that offers snacks with no sugar, gluten, and palm oil.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

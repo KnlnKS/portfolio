@@ -2,6 +2,7 @@
   "name": "Talc",
   "status": "active",
   "description": "Event extraction for Medical Researchers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

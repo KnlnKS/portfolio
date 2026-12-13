@@ -1,7 +1,8 @@
 {
   "name": "Chainguard",
   "status": "active",
-  "description": "Chainguard is the safe source for open source. The company’s mission is to make the software supply chain secure by default.",
+  "description": "Chainguard is the safe source for open source.",
+  "describedBy": "redpoint",
   "investors": [
     "sequoia",
     "lightspeed",

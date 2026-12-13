@@ -1,7 +1,8 @@
 {
   "name": "CrewAI",
   "status": "active",
-  "description": "CrewAI is a build and run time engine for enterprises to automate complex backoffice agentic workflows.",
+  "description": "A framework designed to orchestrate multiple AI agents to work together as a collaborative team.",
+  "describedBy": "craft-ventures",
   "investors": [
     "insight-partners",
     "craft-ventures"

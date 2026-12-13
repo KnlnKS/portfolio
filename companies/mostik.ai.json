@@ -1,6 +1,7 @@
 {
   "name": "Mostik",
-  "description": "Mostik is an AI research company. We build bridges that allow models to communicate and cooperate by exchanging the fullness of what they compute with each other as opposed to traditional methods that make them reduce…",
+  "description": "Building the communication layer between AI models.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

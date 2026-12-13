@@ -1,7 +1,8 @@
 {
   "name": "Udemy",
   "status": "public",
-  "description": "Udemy is a global marketplace for teaching and learning, connecting millions of students to the skills they need to succeed.",
+  "description": "World's largest marketplace for online teaching and learning.",
+  "describedBy": "norwest",
   "investors": [
     "insight-partners",
     "norwest"

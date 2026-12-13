@@ -2,6 +2,7 @@
   "name": "Signatur Biosciences",
   "status": "active",
   "description": "Simple tests for complex diseases.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

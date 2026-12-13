@@ -2,6 +2,7 @@
   "name": "Bimaplan",
   "status": "active",
   "description": "Affordable insurance for the next billion Indians",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

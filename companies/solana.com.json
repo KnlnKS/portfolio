@@ -1,7 +1,8 @@
 {
   "name": "Solana",
   "status": "active",
-  "description": "Solana is a crypto startup that builds and develops crypto apps for decentralized apps and marketplaces. The startup was founded in 2018 and is based in San Francisco, California.",
+  "description": "Solana is a decentralized blockchain built to enable scalable, user-friendly apps for the world.",
+  "describedBy": "lightspeed",
   "investors": [
     "a16z",
     "lightspeed",

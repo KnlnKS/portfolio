@@ -1,7 +1,8 @@
 {
   "name": "Tricentis",
   "status": "active",
-  "description": "Tricentis specializes in enterprise test automation credited for reinventing software testing for DevOps and Agile environments.",
+  "description": "Tricentis is the global leader in enterprise continuous testing, widely credited for reinventing software testing for DevOps, cloud, and enterprise applications. The Tricentis AI-based, continuous testing platform provides a new and fundamentally different way to perform software testing. An approach that’s totally automated, fully codeless, and intelligently driven by AI. It addresses both agile development and complex enterprise apps, enabling enterprises to accelerate their digital transformation by dramatically increasing software release speed, reducing costs, and improving software quality. Tricentis has been widely recognized as the leader by all major industry analysts, including being named the leader in Gartner’s Magic Quadrant five years in a row. Tricentis has more than 1,800 customers, including the largest brands in the world, such as Accenture, Coca-Cola, Nationwide Insurance, Allianz, Telstra, McKesson, and Vodafone.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

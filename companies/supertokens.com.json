@@ -2,6 +2,7 @@
   "name": "SuperTokens",
   "status": "active",
   "description": "Open source alternative to Auth0 / AWS Cognito / Firebase Auth",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

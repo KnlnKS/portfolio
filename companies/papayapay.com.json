@@ -1,7 +1,8 @@
 {
   "name": "Papaya",
   "status": "active",
-  "description": "Papaya takes the pain out of paying bills. Its user-friendly app allows consumers to pay bills on mobile and integrates seamlessly with billers’ systems. The result is a better bill payment experience for everyone.",
+  "description": "Papaya Pay is a mobile bill payment application designed to simplify financial transactions.",
+  "describedBy": "bessemer",
   "investors": [
     "sequoia",
     "bessemer",

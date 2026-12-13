@@ -2,6 +2,7 @@
   "name": "Assemble",
   "status": "active",
   "description": "Self-Improving Business Systems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

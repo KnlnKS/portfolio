@@ -2,6 +2,7 @@
   "name": "Palitronica Inc",
   "status": "active",
   "description": "Detect cyber attacks on critical physical infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

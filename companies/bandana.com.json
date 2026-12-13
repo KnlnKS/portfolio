@@ -1,7 +1,8 @@
 {
   "name": "Bandana",
   "status": "active",
-  "description": "Bandana operates as a people-first online job platform.",
+  "description": "Job marketplace for hourly workers that offers transparent, upfront pay.",
+  "describedBy": "craft-ventures",
   "investors": [
     "general-catalyst",
     "craft-ventures"

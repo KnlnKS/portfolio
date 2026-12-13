@@ -1,7 +1,8 @@
 {
   "name": "Limnion",
   "status": "active",
-  "description": "Telemetry storage for the agentic era.",
+  "description": "Limnion builds agent-first observability software designed around open standards. Siglake is our open-source telemetry platform.",
+  "describedBy": "limnion.ai",
   "investors": [
     "y-combinator"
   ],

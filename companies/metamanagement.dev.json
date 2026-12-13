@@ -2,6 +2,7 @@
   "name": "Metamanagement",
   "status": "inactive",
   "description": "We help SaaS companies deploy into their customer's environment.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

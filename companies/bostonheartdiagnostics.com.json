@@ -2,6 +2,7 @@
   "name": "Boston Heart Diagnostics (Eurofins Scientific)",
   "status": "acquired",
   "description": "Redesigning the treatment of cardiovascular disease by providing healthcare providers and their patients with novel, personalized diagnostics and reports.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ]

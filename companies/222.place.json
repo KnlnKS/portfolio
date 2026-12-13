@@ -1,7 +1,8 @@
 {
   "name": "222",
   "status": "active",
-  "description": "222 is a consumer marketplace facilitating chance social experiences at hyperlocal venues.",
+  "description": "the AI social facilitator for offline human to human interactions",
+  "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",
     "y-combinator"

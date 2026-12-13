@@ -2,6 +2,7 @@
   "name": "YourMechanic",
   "status": "acquired",
   "description": "Car Repairs, Reinvented:a. Mechanic comes to your home or work to fix…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

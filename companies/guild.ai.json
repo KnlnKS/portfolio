@@ -1,6 +1,7 @@
 {
   "name": "Guild.ai",
-  "description": "Introducing Guild.ai. Our mission is simple: make building with AI as open and collaborative as open source.",
+  "description": "The control plane for AI agents. Guild lets engineering teams manage, govern, and share every agent in production — with security and observability built in.",
+  "describedBy": "guild.ai",
   "investors": [
     "gv"
   ],

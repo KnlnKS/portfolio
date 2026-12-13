@@ -1,7 +1,8 @@
 {
   "name": "Basis",
   "status": "active",
-  "description": "AI accountant",
+  "description": "AI platform for end-to-end accounting automation",
+  "describedBy": "accel",
   "investors": [
     "khosla-ventures",
     "accel",

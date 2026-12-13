@@ -1,7 +1,8 @@
 {
   "name": "Hopin",
   "status": "active",
-  "description": "Hopin is an all-in-one event platform that offers a community suite of audience engagement tools, including StreamYard, Session, Streamable, \"Project C\", and Hopin Events.",
+  "description": "Hopin offers an all-in-one virtual events platform designed to create captivating online events.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "a16z",
     "salesforce-ventures",

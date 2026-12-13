@@ -1,6 +1,7 @@
 {
   "name": "Horizon3.ai",
   "description": "Autonomous penetration testing platform that continuously finds and verifies security vulnerabilities.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures"
   ],

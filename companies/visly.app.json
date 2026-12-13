@@ -2,6 +2,7 @@
   "name": "Visly",
   "status": "acquired",
   "description": "Build React components visually",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "kleiner-perkins"

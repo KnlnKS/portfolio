@@ -2,6 +2,7 @@
   "name": "The Vibe Company",
   "status": "active",
   "description": "AI-native agency that scales like software, run on our own AI agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Circle",
   "status": "public",
-  "description": "Circle issues USDC and EURC stablecoins and provides financial infrastructure that helps businesses and developers move money globally and build blockchain-based financial applications.",
+  "description": "Circle is a global financial technology firm enabling internet-based payments and financial infrastructure.",
+  "describedBy": "general-catalyst",
   "investors": [
     "a16z",
     "general-catalyst",

@@ -2,6 +2,7 @@
   "name": "Structured AI",
   "status": "active",
   "description": "The AI drawing review platform for architects and engineers.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

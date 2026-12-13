@@ -1,7 +1,8 @@
 {
   "name": "Inworld AI",
   "status": "active",
-  "description": "Inworld Runtime is here: the first AI runtime engineered to scale consumer applications.",
+  "description": "Realtime voice models and LLM inference built for consumer applications. 8x faster time to first token, ~40% lower cost, 99.999% reliability.",
+  "describedBy": "inworld.ai",
   "investors": [
     "lightspeed",
     "kleiner-perkins"

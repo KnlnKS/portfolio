@@ -1,6 +1,7 @@
 {
   "name": "Oumi",
-  "description": "Oumi is a dynamic community of researchers, developers, and institutions united in their mission to make frontier AI more open, collaborative, and accessible.",
+  "description": "Train models and agents. Run inference. Improve continuously. Fully automated, transparent, and under your control.",
+  "describedBy": "oumi.ai",
   "investors": [
     "obvious-ventures"
   ],

@@ -2,6 +2,7 @@
   "name": "Datasaur",
   "status": "active",
   "description": "Datasaur builds private AI/agents for enterprise/government",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Data Driven Bioscience",
   "status": "active",
   "description": "Cancer Diagnosis 10X faster, 10X cheaper",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Earnin",
   "status": "active",
-  "description": "Earnin is the new, faster way to get your paycheck. Unlike traditional, rigid paychecks that only show up every two weeks, Earnin gives you access to your pay as you earn it -- any time, any day, right from your…",
+  "description": "Reimagining the way money moves to empower every person’s potential",
+  "describedBy": "felicis",
   "investors": [
     "a16z",
     "ribbit-capital",

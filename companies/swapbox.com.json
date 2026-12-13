@@ -2,6 +2,7 @@
   "name": "Swapbox",
   "status": "inactive",
   "description": "Stop missing deliveries. Ship to Swapbox and pick up at our kiosks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

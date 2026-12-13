@@ -2,6 +2,7 @@
   "name": "Ultralight",
   "status": "active",
   "description": "Universal, Pure-GPU HTML Renderer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Everlaw",
   "status": "active",
-  "description": "Everlaw is a legal technology company serving 8 of the top 10 class action law firms and over 65% of state Attorneys General.",
+  "description": "Transform your approach to litigation and investigations. Everlaw powers your legal teams and the AI tools they use.",
+  "describedBy": "everlaw.com",
   "investors": [
     "a16z",
     "menlo-ventures"

@@ -1,7 +1,8 @@
 {
   "name": "Ciridae",
   "status": "active",
-  "description": "AI-native transformation firm",
+  "description": "Ciridae builds the AI operating system for industrial companies: agents that do the work inside your rules, built and run by our engineers beside your team.",
+  "describedBy": "ciridae.com",
   "investors": [
     "accel"
   ],

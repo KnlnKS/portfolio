@@ -2,6 +2,7 @@
   "name": "Maquoketa Research",
   "status": "active",
   "description": "Smart glasses copilot for mechanics and pharmaceutical plants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

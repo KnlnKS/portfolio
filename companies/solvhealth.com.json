@@ -2,6 +2,7 @@
   "name": "Solv",
   "status": "active",
   "description": "Convenient health care booking and cost transparency app.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

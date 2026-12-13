@@ -1,7 +1,8 @@
 {
   "name": "Sprig",
   "status": "active",
-  "description": "Sprig is the product development lifecycle research platform and is on a mission to make experiences that matter.",
+  "description": "Continuous in-product user research platform",
+  "describedBy": "accel",
   "investors": [
     "a16z",
     "accel",

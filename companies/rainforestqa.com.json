@@ -2,6 +2,7 @@
   "name": "Rainforest QA",
   "status": "active",
   "description": "Rainforest QA provides modern testing for web and mobile apps.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "y-combinator"

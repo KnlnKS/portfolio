@@ -1,7 +1,8 @@
 {
   "name": "AttackIQ",
   "status": "active",
-  "description": "AttackIQ provides a Breach & Attack Simulation (BAS) platform that enables organizations to test and measure the effectiveness of their security controls.",
+  "description": "AttackIQ offers the first live remote testing platform that continuously challenges your security assumptions.",
+  "describedBy": "index-ventures",
   "investors": [
     "khosla-ventures",
     "index-ventures",

@@ -1,6 +1,7 @@
 {
   "name": "Dash0",
   "description": "The first OpenTelemetry-native observability tool",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

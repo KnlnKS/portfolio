@@ -2,6 +2,7 @@
   "name": "PropelAuth",
   "status": "active",
   "description": "Team-based authentication for B2B SaaS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

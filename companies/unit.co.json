@@ -1,7 +1,8 @@
 {
   "name": "Unit",
   "status": "active",
-  "description": "Unit is the market leader in embedded finance. We offer ready-to-launch solutions — embedded capital, banking, and bill pay — that help tech companies grow their revenue, delight customers, and win their markets.",
+  "description": "Financial infrastructure platform for tech companies",
+  "describedBy": "accel",
   "investors": [
     "insight-partners",
     "accel"

@@ -1,7 +1,8 @@
 {
   "name": "Covera Health",
   "status": "active",
-  "description": "Covera Health is a clinical analytics company that is pioneering quality-based solutions for payers and providers that enable the measurement and delivery of high-quality care.",
+  "description": "Learn about the impact prevalence of radiology misdiagnosis and how Covera Health radiology programs are improving quality radiology for all.",
+  "describedBy": "coverahealth.com",
   "investors": [
     "insight-partners"
   ],

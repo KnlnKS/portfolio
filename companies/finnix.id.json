@@ -2,6 +2,7 @@
   "name": "Finnix",
   "status": "active",
   "description": "Financial technology solutions for Indonesian creative businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

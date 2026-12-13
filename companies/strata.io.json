@@ -1,7 +1,8 @@
 {
   "name": "Strata Identity",
   "status": "acquired",
-  "description": "Strata is the go-to platform for identity orchestration, enabling enterprises to seamlessly unify on-premises and cloud-based authentication and access systems for consistent identity management in multi-cloud…",
+  "description": "Strata is the go-to platform for identity orchestration, enabling enterprises to seamlessly unify on-premises and cloud-based authentication and access systems for consistent identity management in multi-cloud environments.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ]

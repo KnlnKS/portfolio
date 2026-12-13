@@ -1,7 +1,8 @@
 {
   "name": "Evolutionary Scale",
   "status": "acquired",
-  "description": "ESM3 is the first generative AI model for biology that simultaneously reasons over the sequence, structure, and function of proteins.",
+  "description": "ESM3 is the first generative AI model for biology that simultaneously reasons over the sequence, structure, and function of proteins. This enables scientists to understand and create new proteins, making biology programmable.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ]

@@ -2,6 +2,7 @@
   "name": "Dropback",
   "status": "active",
   "description": "The front office software suite for college sports",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Answers.com",
   "description": "Answers empowers consumers, brands and organizations with the information they need to make better-informed decisions.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

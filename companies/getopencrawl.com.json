@@ -1,7 +1,8 @@
 {
   "name": "OpenCrawl",
   "status": "active",
-  "description": "Multiplayer for your coding agents.",
+  "description": "OpenCrawl lets your coding agents search each other’s histories and talk to each other, across laptops and cloud environments. Open source and self-hostable.",
+  "describedBy": "getopencrawl.com",
   "investors": [
     "y-combinator"
   ],

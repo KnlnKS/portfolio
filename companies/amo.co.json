@@ -1,6 +1,8 @@
 {
   "name": "Amo",
   "status": "active",
+  "description": "Just friends.",
+  "describedBy": "amo.co",
   "investors": [
     "coatue"
   ],

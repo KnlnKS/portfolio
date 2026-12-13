@@ -2,6 +2,7 @@
   "name": "Mon Ami",
   "status": "active",
   "description": "Mon Ami helps facilitate senior services and companionship for families caring for loved ones who might be socially isolated",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

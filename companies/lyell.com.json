@@ -1,6 +1,7 @@
 {
   "name": "Lyell Immunopharma",
-  "description": "Lyell is a T cell reprogramming company dedicated to the mastery of T cells to cure patients with solid tumors.",
+  "description": "Learn about Lyell and how we are building an industry-leading clinical-stage pipeline of CAR-T cell product candidates for cancer.",
+  "describedBy": "lyell.com",
   "investors": [
     "8vc"
   ],

@@ -2,6 +2,7 @@
   "name": "Origin",
   "status": "inactive",
   "description": "Keurig for healthy smoothies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

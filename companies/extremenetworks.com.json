@@ -2,6 +2,7 @@
   "name": "Extreme Networks",
   "status": "public",
   "description": "Broadband networking solutions.",
+  "describedBy": "norwest",
   "investors": [
     "kleiner-perkins",
     "norwest"

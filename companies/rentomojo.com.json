@@ -2,6 +2,7 @@
   "name": "RentoMojo",
   "status": "public",
   "description": "Helping people set up their homes for easy and affordable rentals.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "accel"

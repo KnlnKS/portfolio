@@ -2,6 +2,7 @@
   "name": "Bluelearn",
   "status": "active",
   "description": "Bluelearn is one of India's largest student communities that provides a one-stop platform for students to learn new skills, network with peers, and grow as an individual.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Skill-lync",
   "status": "active",
-  "description": "Online engineering college for India. Learn technical skills & get…",
+  "description": "Industry-grade engineering courses in CAE, CFD, EV, embedded systems, civil and data science. IIT-certified programs, real projects, and placement support.",
+  "describedBy": "skill-lync.com",
   "investors": [
     "y-combinator"
   ],

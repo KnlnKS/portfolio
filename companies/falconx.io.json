@@ -1,7 +1,8 @@
 {
   "name": "FalconX",
   "status": "active",
-  "description": "FalconX is a notable all-in-one platform facilitating trading, credit, and clearing for institutions.",
+  "description": "All-in-one cryptocurrency and digital assets financial services platform.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "lightspeed",
     "accel",

@@ -2,6 +2,7 @@
   "name": "Pantore Pay",
   "status": "inactive",
   "description": "Working capital for Brazilian restaurants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

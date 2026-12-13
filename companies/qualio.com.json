@@ -1,6 +1,7 @@
 {
   "name": "Qualio",
   "description": "Qualio is a cloud-based quality management system for life sciences. Their ready-to-use QMS unites teams, processes, and data all in one place so companies can get to market quickly and scale successfully.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

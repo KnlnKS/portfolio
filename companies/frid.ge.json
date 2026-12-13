@@ -2,6 +2,7 @@
   "name": "Fridge",
   "status": "acquired",
   "description": "Disposable social networks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

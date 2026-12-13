@@ -1,7 +1,8 @@
 {
   "name": "Diffbot",
   "status": "active",
-  "description": "Knowledge as a service to power intelligent applications",
+  "description": "Diffbot provides knowledge-as-a-service to power intelligent applications.",
+  "describedBy": "amplify-partners",
   "investors": [
     "felicis",
     "amplify-partners"

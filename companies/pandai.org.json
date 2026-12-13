@@ -2,6 +2,7 @@
   "name": "Pandai",
   "status": "active",
   "description": "Learning app for school students in Southeast Asia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

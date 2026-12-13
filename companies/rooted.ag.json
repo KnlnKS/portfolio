@@ -1,6 +1,7 @@
 {
   "name": "Rooted",
   "description": "Regenerative agriculture, unlocked",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

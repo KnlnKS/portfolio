@@ -1,7 +1,8 @@
 {
   "name": "DrDroid",
   "status": "active",
-  "description": "Your best friend in production.",
+  "description": "Product troubleshooting and debugging platform",
+  "describedBy": "accel",
   "investors": [
     "y-combinator",
     "accel"

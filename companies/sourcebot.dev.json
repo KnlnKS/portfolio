@@ -2,6 +2,7 @@
   "name": "Sourcebot",
   "status": "active",
   "description": "Helping humans and AI agents understand massive codebases",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Fetchr",
   "status": "inactive",
   "description": "The Personal Shopper in Your Pocket",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

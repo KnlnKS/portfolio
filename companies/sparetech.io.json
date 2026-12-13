@@ -1,7 +1,8 @@
 {
   "name": "Sparetech",
   "status": "active",
-  "description": "SPARETECH’s Vertical AI software enables maintenance and procurement teams in manufacturing to reliably reduce spend and optimize inventory by sourcing spare parts inside or outside their production network and stop…",
+  "description": "Built on verified manufacturer data, SPARETECH's AI standardizes material master data, right-sizes inventory, powers network sourcing, and surplus resale.",
+  "describedBy": "sparetech.io",
   "investors": [
     "insight-partners"
   ],

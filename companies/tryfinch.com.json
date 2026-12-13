@@ -2,6 +2,7 @@
   "name": "Finch",
   "status": "active",
   "description": "Finch allows applications to access data and make changes across payroll and HR systems through a single API.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
     "general-catalyst",

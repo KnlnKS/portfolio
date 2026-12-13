@@ -1,7 +1,8 @@
 {
   "name": "Series Entertainment",
   "status": "active",
-  "description": "At Series Entertainment, we are pioneers in the realm of game development. We harness the power of generative AI to transform imaginative ideas into unforgettable gaming experiences.",
+  "description": "At Series Entertainment, we are pioneers in the realm of game development. We harness the power of generative AI to transform imaginative ideas into unforgettable gaming experiences. Our mission is to empower human creativity, blending it with advanced AI to craft immersive franchise games that captivate and inspire players around the globe. At Series Entertainment, we don't just create games; we build worlds where dreams become reality and every player is the hero of their own epic adventure.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

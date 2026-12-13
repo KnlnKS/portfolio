@@ -1,7 +1,8 @@
 {
   "name": "PostEra",
   "status": "active",
-  "description": "PostEra is building an AI-first biotech. We use Proton, our AI…",
+  "description": "PostEra is building an AI-first biotech. We use Proton, our AI platform for medicinal chemistry, to discover and develop new medicines for patients.",
+  "describedBy": "postera.ai",
   "investors": [
     "y-combinator"
   ],

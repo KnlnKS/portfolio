@@ -2,6 +2,7 @@
   "name": "PatientPing",
   "status": "acquired",
   "description": "Care coordination platform that generates real-time notifications when patients transition across sites of care",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "gv"

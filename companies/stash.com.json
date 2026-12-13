@@ -2,6 +2,7 @@
   "name": "Stash",
   "status": "active",
   "description": "Stash is on a mission to provide all Americans with the education, tools and guidance needed to unlock their own financial opportunity.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "coatue",
     "union-square-ventures"

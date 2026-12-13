@@ -1,7 +1,8 @@
 {
   "name": "Aleph",
   "status": "active",
-  "description": "Aleph is a financial software company that provides AI-native financial planning and analysis tools and data management infrastructure.",
+  "description": "Building your one source of truth for financial data.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "khosla-ventures",
     "y-combinator",

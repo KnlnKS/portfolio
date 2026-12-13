@@ -1,6 +1,7 @@
 {
   "name": "Noetica",
   "description": "Noetica AI is a software platform that benchmarks corporate debt and other complex financial documents",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

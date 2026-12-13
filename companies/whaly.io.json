@@ -2,6 +2,7 @@
   "name": "Whaly",
   "status": "active",
   "description": "Whaly is building a self-service analytics platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

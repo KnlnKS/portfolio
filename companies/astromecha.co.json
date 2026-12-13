@@ -2,6 +2,7 @@
   "name": "Astro Mechanica",
   "status": "active",
   "description": "Astro Mechanica has invented a new kind of jet engine.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

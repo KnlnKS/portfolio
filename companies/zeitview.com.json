@@ -1,7 +1,8 @@
 {
   "name": "Zeitview",
   "status": "active",
-  "description": "Inspection software for renewable energy & sustainable infrastructure",
+  "description": "Nationwide drone services for aerial imagery, video, and data.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures"

@@ -1,7 +1,8 @@
 {
   "name": "Kaseya",
   "status": "active",
-  "description": "Kaseya is a leading provider of IT automation software for IT service providers and public and private sector IT organizations.",
+  "description": "Kaseya is a leading global provider of IT management solutions, helping MSPs and IT teams grow smarter through streamlined and simplified IT operations.",
+  "describedBy": "kaseya.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "Hyper",
   "status": "active",
   "description": "Company brain that powers your AI employees",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

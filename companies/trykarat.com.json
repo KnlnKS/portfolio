@@ -1,7 +1,8 @@
 {
   "name": "Karat Financial",
   "status": "active",
-  "description": "Business banking that helps you grow",
+  "description": "Karat is a financial platform that combines banking, credit cards, bookkeeping, invoicing, and payments for growing businesses.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "coatue",

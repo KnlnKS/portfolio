@@ -2,6 +2,7 @@
   "name": "Shaped",
   "status": "acquired",
   "description": "The real-time retrieval engine for search, feeds, and agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

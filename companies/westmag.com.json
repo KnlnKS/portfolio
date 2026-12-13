@@ -1,7 +1,8 @@
 {
   "name": "Westmag",
   "status": "active",
-  "description": "Western Magnetics (Westmag) is building a US manufacturer of drone motor and robot actuators.",
+  "description": "Westmag designs and manufactures drone motors and robot actuators—built and scaled in America to serve the global market.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "a16z",
     "menlo-ventures"

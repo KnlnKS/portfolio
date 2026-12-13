@@ -1,7 +1,8 @@
 {
   "name": "Sabre",
   "status": "public",
-  "description": "Technology solutions for the travel and tourism industry.",
+  "description": "Sabre is a software and technology company that powers the global travel industry.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "norwest"

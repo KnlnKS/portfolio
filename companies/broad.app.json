@@ -2,6 +2,7 @@
   "name": "Broad",
   "status": "active",
   "description": "The multicurrency account and card for Brazilians",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

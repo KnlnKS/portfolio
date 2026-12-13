@@ -1,6 +1,7 @@
 {
   "name": "Sift",
-  "description": "Sift is transforming how modern machines are built and operated. Our platform goes beyond traditional monitoring, enabling automated data review that catches unusual conditions in systems too complex for manual checks.",
+  "description": "Sift is the unified observability platform for mission-critical hardware—ingest, store, and analyze telemetry at scale across aerospace, defense, and robotics.",
+  "describedBy": "siftstack.com",
   "investors": [
     "gv"
   ],

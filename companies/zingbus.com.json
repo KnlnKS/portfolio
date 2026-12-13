@@ -2,6 +2,7 @@
   "name": "zingbus",
   "status": "active",
   "description": "Platform for bus travel across Indian cities",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

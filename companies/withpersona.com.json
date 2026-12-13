@@ -1,7 +1,8 @@
 {
   "name": "Persona",
   "status": "active",
-  "description": "Persona offers trusted identity infrastructure that allows businesses to craft personalized and automated identity experiences so they can better understand and protect users.",
+  "description": "Automate your identity verification process throughout the customer lifecycle — from collecting information to making decisions — all in one place.",
+  "describedBy": "index-ventures",
   "investors": [
     "founders-fund",
     "insight-partners",

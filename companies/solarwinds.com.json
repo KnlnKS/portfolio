@@ -1,5 +1,7 @@
 {
   "name": "SolarWinds",
+  "description": "Simple, powerful, secure hybrid IT observability and IT management software built to accelerate your transformation. Start a free trial today.",
+  "describedBy": "solarwinds.com",
   "investors": [
     "insight-partners"
   ],

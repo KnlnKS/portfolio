@@ -1,7 +1,8 @@
 {
   "name": "Faire",
   "status": "active",
-  "description": "Faire uses data and machine learning to connect entrepreneurs worldwide. Its online wholesale marketplaces level the playing field so small businesses can compete with the retail giants.",
+  "description": "Curated wholesale marketplace that connects more than 100,000 independent retailers with thousands of the world’s best emerging and established brands.",
+  "describedBy": "founders-fund",
   "investors": [
     "sequoia",
     "lightspeed",

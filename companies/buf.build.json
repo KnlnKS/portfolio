@@ -1,6 +1,7 @@
 {
   "name": "Buf",
   "description": "Buf is building tooling for the protobuf ecosystem.",
+  "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
   ],

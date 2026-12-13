@@ -1,6 +1,7 @@
 {
   "name": "Parabola",
-  "description": "Parabola is the spreadsheet alternative where you combine the data running throughout your company and create automated processes.",
+  "description": "Prowork (formerly Parabola) helps finance and operations teams automate and document complex reconciliations, audits, and reports.",
+  "describedBy": "parabola.io",
   "investors": [
     "thrive-capital"
   ],

@@ -2,6 +2,7 @@
   "name": "Model N",
   "status": "public",
   "description": "cloud-based revenue management solutions for high tech and life sciences industries",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

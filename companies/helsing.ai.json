@@ -1,7 +1,8 @@
 {
   "name": "Helsing",
   "status": "active",
-  "description": "Helsing is a defence AI company, focusing on developing software-based capabilities to protect our democracies.",
+  "description": "Helsing develops AI-based defense and security solutions for national defense.",
+  "describedBy": "general-catalyst",
   "investors": [
     "lightspeed",
     "general-catalyst",

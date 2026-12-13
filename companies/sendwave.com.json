@@ -2,6 +2,7 @@
   "name": "Sendwave",
   "status": "acquired",
   "description": "Instant, no fee international remittances.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

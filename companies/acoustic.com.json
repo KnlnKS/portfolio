@@ -1,6 +1,7 @@
 {
   "name": "Tealeaf",
   "description": "Analytics solution that provides the ability to capture and manage each visitor interaction on your website or mobile application.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ],

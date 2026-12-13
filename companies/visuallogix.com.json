@@ -1,6 +1,8 @@
 {
   "name": "VisualLogix",
   "status": "active",
+  "description": "VisualLogix develops mission-critical CAD, simulation, and analytical software used by engineers designing real-world systems.",
+  "describedBy": "visuallogix.com",
   "investors": [
     "insight-partners"
   ],

@@ -2,6 +2,7 @@
   "name": "GreaseBoss",
   "status": "active",
   "description": "GreaseBoss verifes industrial machinery is greased correctly",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

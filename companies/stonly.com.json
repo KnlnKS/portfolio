@@ -2,6 +2,7 @@
   "name": "Stonly",
   "status": "active",
   "description": "Interactive troubleshooting guide producer",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

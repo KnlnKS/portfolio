@@ -2,6 +2,7 @@
   "name": "Ohm",
   "status": "inactive",
   "description": "Never jump start your car again.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,7 +1,8 @@
 {
   "name": "BioRender",
   "status": "active",
-  "description": "'Figma/Canva for scientists’",
+  "description": "Create publication-ready scientific figures in minutes. Trusted by 4M+ researchers, 500K+ journal citations. Start free.",
+  "describedBy": "biorender.com",
   "investors": [
     "y-combinator"
   ],

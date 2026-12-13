@@ -2,6 +2,7 @@
   "name": "Optery",
   "status": "acquired",
   "description": "Opt out software that removes your private info from the internet",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

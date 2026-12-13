@@ -1,7 +1,8 @@
 {
   "name": "UnitQ",
   "status": "active",
-  "description": "AI-enabled quality monitoring platform",
+  "description": "unitQ is one platform that shows what's going wrong for your customers, what it costs, and whether your agents and AI bots are handling it right.",
+  "describedBy": "unitq.com",
   "investors": [
     "accel"
   ],

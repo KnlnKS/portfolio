@@ -2,6 +2,7 @@
   "name": "DeepAware AI (Robotics Center of Silicon Valley)",
   "status": "active",
   "description": "Robots, parts & RL envs & evals - delivered in 48 hrs / pickup in SF.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

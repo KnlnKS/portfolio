@@ -2,6 +2,7 @@
   "name": "Viya",
   "status": "inactive",
   "description": "Mobile first apartment rentals for LatAm",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

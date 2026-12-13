@@ -2,6 +2,7 @@
   "name": "Naviam",
   "status": "active",
   "description": "Global provider of IBM Maximo solutions, offering cloud, mobile, data, and professional services for enterprise asset management.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

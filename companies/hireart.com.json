@@ -2,6 +2,7 @@
   "name": "HireArt",
   "status": "active",
   "description": "Gives businesses everything needed to hire & manage W2 contractors.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

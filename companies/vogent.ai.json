@@ -1,7 +1,8 @@
 {
   "name": "Vogent",
   "status": "acquired",
-  "description": "Build Voice AI Agents",
+  "description": "Vogent is the all-in-one platform to build, test, and deploy AI voice agents.",
+  "describedBy": "vogent.ai",
   "investors": [
     "y-combinator"
   ]

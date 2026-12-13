@@ -1,7 +1,8 @@
 {
   "name": "Remora",
   "status": "active",
-  "description": "Modular carbon capture",
+  "description": "Remora builds modular carbon capture for trains and semi-trucks",
+  "describedBy": "union-square-ventures",
   "investors": [
     "y-combinator",
     "union-square-ventures",

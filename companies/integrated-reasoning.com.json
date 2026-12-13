@@ -2,6 +2,7 @@
   "name": "Integrated Reasoning",
   "status": "active",
   "description": "Faster processors for solving NP-complete problems",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

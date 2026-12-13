@@ -2,6 +2,7 @@
   "name": "Open Actuation",
   "status": "active",
   "description": "Purpose-built, quick-turn robot actuators and drone motors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

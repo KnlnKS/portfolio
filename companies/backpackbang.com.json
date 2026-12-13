@@ -2,6 +2,7 @@
   "name": "Backpack",
   "status": "active",
   "description": "Marketplace to get stuff from overseas",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

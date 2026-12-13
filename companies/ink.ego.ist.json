@@ -2,6 +2,7 @@
   "name": "Egoist Machines",
   "status": "active",
   "description": "Own your AI context. Ink, our first app, makes drafts sound like you",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Rystic",
   "status": "active",
   "description": "Test agents and code changes in high-fidelity simulated environments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

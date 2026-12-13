@@ -2,6 +2,7 @@
   "name": "Recurse Center",
   "status": "active",
   "description": "The retreat where curious programmers recharge and grow",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

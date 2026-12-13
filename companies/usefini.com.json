@@ -1,7 +1,8 @@
 {
   "name": "Fini",
   "status": "active",
-  "description": "Fini AI is Cursor for customer support",
+  "description": "Fini AI resolves 90% of support with 99% accuracy across voice, chat, and email. Live in 14 days.",
+  "describedBy": "usefini.com",
   "investors": [
     "y-combinator"
   ],

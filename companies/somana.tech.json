@@ -1,6 +1,7 @@
 {
   "name": "Somana",
-  "description": "We develop generative robotics technology and physical AI infrastructure for industrial applications.",
+  "description": "Ambient intelligence for the physical world.",
+  "describedBy": "somana.tech",
   "investors": [
     "8vc"
   ],

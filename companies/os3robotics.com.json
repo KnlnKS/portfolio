@@ -2,6 +2,7 @@
   "name": "OS3",
   "status": "active",
   "description": "Affordable, intelligent humanoid robots built to deploy at scale",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

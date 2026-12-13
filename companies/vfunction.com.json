@@ -1,7 +1,8 @@
 {
   "name": "vFunction",
   "status": "active",
-  "description": "VFunction develops an innovative product for businesses to modernize applications and accelerate the transformation of existing Java applications to cloud-native architecture.",
+  "description": "vFunction helps enterprises accelerate application modernization, reduce technical debt, and move to cloud-native apps faster.",
+  "describedBy": "vfunction.com",
   "investors": [
     "khosla-ventures",
     "zeev-ventures"

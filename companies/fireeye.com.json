@@ -1,7 +1,8 @@
 {
   "name": "FireEye",
   "status": "public",
-  "description": "FireEye brought a fresh perspective to network security when it launched in 2004.",
+  "description": "FireEye brought a fresh perspective to network security when it launched in 2004. Today FireEye’s virtual machine-based security platform protects countless Fortune 500 companies and governments worldwide against cyberattacks and malware.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "norwest"

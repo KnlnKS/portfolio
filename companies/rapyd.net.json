@@ -1,7 +1,8 @@
 {
   "name": "Rapyd",
   "status": "active",
-  "description": "Rapyd is a financial technology company that provides infrastructure for global payments and embedded financial services through APIs.",
+  "description": "Accept, send and manage payments to anyone, anywhere. Faster, cheaper and easier with more global payment solutions than anyone else.",
+  "describedBy": "rapyd.net",
   "investors": [
     "general-catalyst",
     "coatue"

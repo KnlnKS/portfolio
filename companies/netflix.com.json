@@ -2,6 +2,7 @@
   "name": "Netflix",
   "status": "public",
   "description": "Netflix is an online platform that enables users to watch TV shows and movies on smart TVs, PCs, Macs, mobiles, tablets, and more.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint",
     "ivp"

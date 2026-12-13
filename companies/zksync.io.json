@@ -2,6 +2,7 @@
   "name": "zkSync",
   "status": "public",
   "description": "Matter Labs(zkSync) solves Ethereum scalability with zero security compromises.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
   ],

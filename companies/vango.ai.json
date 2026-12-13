@@ -2,6 +2,7 @@
   "name": "Vango AI",
   "status": "inactive",
   "description": "Development platform that makes it 10x easier to improve visual models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

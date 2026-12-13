@@ -1,7 +1,8 @@
 {
   "name": "Yugabyte",
   "status": "active",
-  "description": "YugaByte is the company behind YugaByte DB, the open source, distributed SQL database for building global, internet-scale applications.",
+  "description": "Open source, high-performance distributed SQL database.",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "lightspeed",
     "8vc",

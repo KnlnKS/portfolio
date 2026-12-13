@@ -2,6 +2,7 @@
   "name": "LedgerX",
   "status": "acquired",
   "description": "LedgerX intends to create an institutional derivatives exchange for digital currencies.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "gv"

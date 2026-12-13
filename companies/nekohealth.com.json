@@ -1,7 +1,8 @@
 {
   "name": "Neko Health",
   "status": "active",
-  "description": "Our vision is to create a healthcare system that can help people stay healthy through preventive measures and early detection.",
+  "description": "Neko Health focuses on preventive healthcare through advanced scanning technology.",
+  "describedBy": "general-catalyst",
   "investors": [
     "lightspeed",
     "general-catalyst",

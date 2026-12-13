@@ -2,6 +2,7 @@
   "name": "Metofico",
   "status": "active",
   "description": "No Code Data Analysis for Life Science Research",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

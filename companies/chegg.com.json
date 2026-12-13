@@ -1,5 +1,7 @@
 {
   "name": "Chegg.com",
+  "description": "Get step-by-step Textbook Solutions or ask homework questions to get expert answers, plus textbook rentals, writing & citation help, exam prep and more.",
+  "describedBy": "chegg.com",
   "investors": [
     "insight-partners",
     "zeev-ventures",

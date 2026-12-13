@@ -1,7 +1,8 @@
 {
   "name": "Apiiro",
   "status": "active",
-  "description": "Apiiro enables security and development teams to proactively remediate risk before releasing to the cloud.",
+  "description": "Cloud application security platform.",
+  "describedBy": "greylock",
   "investors": [
     "general-catalyst",
     "greylock",

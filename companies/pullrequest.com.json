@@ -1,7 +1,8 @@
 {
   "name": "PullRequest",
   "status": "acquired",
-  "description": "Code review as a service - combining automation with a network of…",
+  "description": "HackerOne Code is a developer-first code security platform, built for teams of all sizes. Thousands of on-demand vetted, expert engineers and backed by AI.",
+  "describedBy": "pullrequest.com",
   "investors": [
     "y-combinator"
   ]

@@ -2,6 +2,7 @@
   "name": "Gamgee",
   "status": "active",
   "description": "Curing cancer. Starting with dogs.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

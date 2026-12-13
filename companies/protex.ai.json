@@ -2,6 +2,7 @@
   "name": "Protex AI",
   "status": "active",
   "description": "Computer vision that makes the industrial workplace, safer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

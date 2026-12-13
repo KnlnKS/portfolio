@@ -1,6 +1,7 @@
 {
   "name": "Crosswise",
   "description": "The Compliance Management System That Builds Itself",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Minerva",
-  "description": "We help brands unlock their first-party consumer data and make acquisition decisions faster, measurably better and with less waste.",
+  "description": "Minerva is the AI marketing platform that unifies your first-party data, enriches it with a 270M-profile consumer graph, and runs agents that launch campaigns.",
+  "describedBy": "minerva.io",
   "investors": [
     "8vc"
   ],

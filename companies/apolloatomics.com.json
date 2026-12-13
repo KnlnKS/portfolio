@@ -2,6 +2,7 @@
   "name": "Apollo Atomics, Inc.",
   "status": "active",
   "description": "We make the most compact nuclear reactors",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

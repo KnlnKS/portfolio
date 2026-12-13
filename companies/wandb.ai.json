@@ -1,7 +1,8 @@
 {
   "name": "Weights & Biases",
   "status": "active",
-  "description": "Weights & Biases offers performance visualization tools for machine learning.",
+  "description": "Weights and Biases's mission is to build tools for Machine Learning practitioners. Weights and Biases software helps Machine Learning teams track their models, datasets and experiments and is used and loved by over 70,000 practitioners. The company is backed by Insight Partners, Coatue Management, Trinity Ventures, Bloomberg Beta as well as notable angel investors Pieter Abbeel, Richard Socher and Nat Friedman.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "coatue"

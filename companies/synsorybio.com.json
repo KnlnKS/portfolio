@@ -2,6 +2,7 @@
   "name": "SynsoryBio",
   "status": "active",
   "description": "\"If-then\" conditional logic for protein drugs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

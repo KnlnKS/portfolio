@@ -2,6 +2,7 @@
   "name": "Pibit.ai",
   "status": "active",
   "description": "The AI Underwriting OS for Commercial, Specialty & E&S insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Atum Works",
   "status": "active",
-  "description": "Gigascale Nanomanufacturing",
+  "description": "Atum Works is a nanomanufacturing firm making a three-dimensional manufacturing platform to get low volume and mass manufacturing.",
+  "describedBy": "thrive-capital",
   "investors": [
     "y-combinator",
     "thrive-capital"

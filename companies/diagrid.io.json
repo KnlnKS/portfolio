@@ -1,7 +1,8 @@
 {
   "name": "Diagrid",
   "status": "active",
-  "description": "Enables enterprises to build reliable, secure distributed systems and AI agents.",
+  "description": "Diagrid helps developers simplify and de-risk distributed systems.",
+  "describedBy": "amplify-partners",
   "investors": [
     "norwest",
     "amplify-partners"

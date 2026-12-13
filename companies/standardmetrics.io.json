@@ -2,6 +2,7 @@
   "name": "Standard Metrics",
   "status": "active",
   "description": "Standard Metrics provides an automated data platform designed to offer portfolio management services and insights to founders and investors.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "8vc"

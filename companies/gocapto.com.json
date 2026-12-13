@@ -2,6 +2,7 @@
   "name": "Capto",
   "status": "active",
   "description": "Build something the government wants",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

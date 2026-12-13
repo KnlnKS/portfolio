@@ -2,6 +2,7 @@
   "name": "Study Edge",
   "status": "acquired",
   "description": "Acquired by Carlyle. Edtech and other technology",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

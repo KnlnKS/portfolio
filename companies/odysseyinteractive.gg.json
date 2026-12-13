@@ -1,7 +1,8 @@
 {
   "name": "Odyssey Interactive",
   "status": "active",
-  "description": "Odyssey Interactive is a Canadian Game Development studio formed around the mantra of building \"Games you Live\".",
+  "description": "Odyssey Interactive is a game studio focused on building free-to-play, cross platform, competitive titles set in bright and hopeful anime inspired IP.",
+  "describedBy": "odysseyinteractive.gg",
   "investors": [
     "a16z"
   ],

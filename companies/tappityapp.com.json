@@ -2,6 +2,7 @@
   "name": "Tappity",
   "status": "active",
   "description": "World's largest library of interactive lessons for kids",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

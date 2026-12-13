@@ -2,6 +2,7 @@
   "name": "Dime",
   "status": "inactive",
   "description": "Instant E2E tests for your website",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

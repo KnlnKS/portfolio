@@ -2,6 +2,7 @@
   "name": "Alloovium",
   "status": "active",
   "description": "The company brain for construction companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "CircleCI",
   "status": "active",
-  "description": "CircleCI is CI/CD built to accelerate code delivery with limitless scale and speed. We help engineering teams validate code autonomously and ship with confidence at AI speed.",
+  "description": "The leading continuous integration and delivery platform for software innovation at scale",
+  "describedBy": "ivp",
   "investors": [
     "threshold-ventures",
     "scale-venture-partners",

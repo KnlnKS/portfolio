@@ -2,6 +2,7 @@
   "name": "Swish",
   "status": "active",
   "description": "Delivering hot, fresh meals within 10 minutes.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures",
     "accel"

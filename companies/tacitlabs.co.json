@@ -1,7 +1,8 @@
 {
   "name": "Tacit Labs",
   "status": "active",
-  "description": "Tacit Labs works with leading AI labs and biopharma companies to challenge the frontier of model capabilities in the life sciences.",
+  "description": "Tacit Labs builds evaluations that test how AI agents make decisions across drug discovery and development, identifying weaknesses and the experimental data needed to improve performance.",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z"

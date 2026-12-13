@@ -1,7 +1,8 @@
 {
   "name": "CircleUp",
   "status": "active",
-  "description": "CircleUp is the investment marketplace for consumer brands. It helping entrepreneurs to thrive by giving them the capital and resources they need, while improving and expanding investment opportunities for all types of…",
+  "description": "CircleUp is a data insights company that uses a unique combination of data and machine learning technology to discover and accelerate the growth of the world's best businesses.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "gv",
     "union-square-ventures"

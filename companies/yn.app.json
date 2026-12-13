@@ -1,7 +1,8 @@
 {
   "name": "Y/n",
   "status": "active",
-  "description": "Play your story",
+  "description": "Y/n - Fanfiction but you're the main character. Play fics, write your own romance novels, or discover 1M+ interactive stories.",
+  "describedBy": "yn.app",
   "investors": [
     "y-combinator"
   ],

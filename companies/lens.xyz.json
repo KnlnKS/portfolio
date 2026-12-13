@@ -1,7 +1,8 @@
 {
   "name": "Lens Protocol",
   "status": "active",
-  "description": "Lens Protocol is a composable and decentralized social network serving the Web3 community.",
+  "description": "New Social Layer for Culture and Communities",
+  "describedBy": "lens.xyz",
   "investors": [
     "general-catalyst"
   ],

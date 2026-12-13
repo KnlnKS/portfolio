@@ -2,6 +2,7 @@
   "name": "Portainer",
   "status": "active",
   "description": "Portainer is a universal container management tool.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

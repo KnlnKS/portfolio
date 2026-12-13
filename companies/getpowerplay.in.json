@@ -2,6 +2,7 @@
   "name": "Powerplay",
   "status": "active",
   "description": "Digitally-native management tools for real estate, construction, and architecture.",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

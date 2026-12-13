@@ -2,6 +2,7 @@
   "name": "Ageospatial",
   "status": "active",
   "description": "Physical intelligence for properties, land and infrastructure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

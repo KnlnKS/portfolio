@@ -1,7 +1,8 @@
 {
   "name": "Vaya",
   "status": "active",
-  "description": "Rank, Log, & Share Places",
+  "description": "Log places you visit, rank your favorites, and discover recommendations from friends. Available on iOS.",
+  "describedBy": "flyvaya.com",
   "investors": [
     "y-combinator"
   ],

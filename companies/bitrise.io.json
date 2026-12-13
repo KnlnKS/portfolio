@@ -1,7 +1,8 @@
 {
   "name": "Bitrise",
   "status": "active",
-  "description": "Bitrise is a platform for mobile app development, enabling tens of thousands of developers to automate integration, testing, and deployment.",
+  "description": "Bitrise helps you automate your daily app development tasks from building through testing to deployment.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "y-combinator"

@@ -2,6 +2,7 @@
   "name": "&AI",
   "status": "active",
   "description": "Collaborative workspace for patent litigators",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "first-round"

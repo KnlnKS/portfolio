@@ -1,7 +1,8 @@
 {
   "name": "BioAge Labs",
   "status": "public",
-  "description": "Extending healthy human lifespan by developing treatments that target the molecular causes of human aging",
+  "description": "BioAge is mapping human aging from the ground up. They're on a mission to develop a pipeline of therapeutic assets that increase healthspan and lifespan.",
+  "describedBy": "redpoint",
   "investors": [
     "a16z",
     "khosla-ventures",

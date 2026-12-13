@@ -1,6 +1,7 @@
 {
   "name": "Prime Meridian",
   "description": "Prime Meridian is an online tax-filing service that helps individuals prepare and file income tax returns.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

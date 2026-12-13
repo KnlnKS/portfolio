@@ -1,7 +1,8 @@
 {
   "name": "REV1",
   "status": "active",
-  "description": "Claude Code for Mechanical Engineers",
+  "description": "AI-powered GD&T automation for mechanical engineers.",
+  "describedBy": "rev1.so",
   "investors": [
     "y-combinator"
   ],

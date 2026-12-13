@@ -2,6 +2,7 @@
   "name": "Openmart",
   "status": "active",
   "description": "Local business data intelligence platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

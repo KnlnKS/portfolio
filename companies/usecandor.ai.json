@@ -2,6 +2,7 @@
   "name": "Candor",
   "status": "active",
   "description": "We help companies win government funding with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

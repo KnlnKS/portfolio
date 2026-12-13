@@ -1,7 +1,8 @@
 {
   "name": "Chainalysis",
   "status": "active",
-  "description": "Blockchain data and analysis",
+  "description": "Chainalysis combines blockchain data and AI to help government agencies, crypto businesses, and financial institutions engage confidently with crypto.",
+  "describedBy": "chainalysis.com",
   "investors": [
     "ribbit-capital",
     "coatue",

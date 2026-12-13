@@ -1,7 +1,8 @@
 {
   "name": "Wingspan",
   "status": "active",
-  "description": "Wingspan is a platform for freelancers to manage income, benefits, and taxes.",
+  "description": "Run onboarding, payments, compliance, and tax filing for 1099 and international contractors and contingent W-2 employees on one Wingspan worker record.",
+  "describedBy": "wingspan.app",
   "investors": [
     "a16z"
   ],

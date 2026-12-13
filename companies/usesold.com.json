@@ -1,6 +1,8 @@
 {
   "name": "Sold",
   "status": "acquired",
+  "description": "The Sold team has joined Dropbox",
+  "describedBy": "usesold.com",
   "investors": [
     "gv"
   ]

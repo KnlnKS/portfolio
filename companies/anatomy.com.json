@@ -1,6 +1,7 @@
 {
   "name": "Anatomy",
-  "description": "Anatomy is building the financial OS for healthcare. A provider’s financial data currently lives in two places, the mail and bank accounts, and those systems sit in separate silos.",
+  "description": "Automate healthcare payments from mailroom to posting. Anatomy deposits checks, converts EOBs to 835s, and matches every deposit to its claim. Book a demo.",
+  "describedBy": "anatomy.com",
   "investors": [
     "lightspeed"
   ],

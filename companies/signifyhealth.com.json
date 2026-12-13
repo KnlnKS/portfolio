@@ -1,6 +1,7 @@
 {
   "name": "Signify Health",
   "description": "Works with physicians to reduce the cost to deliver an episode of care",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

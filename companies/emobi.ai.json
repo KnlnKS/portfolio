@@ -2,6 +2,7 @@
   "name": "Emobi",
   "status": "inactive",
   "description": "A single point integration for secure and automated EV charging.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

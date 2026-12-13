@@ -1,6 +1,7 @@
 {
   "name": "Aspecto",
-  "description": "We are laser-focused on building best-in-class OpenTelemetry and distributed tracing experience.",
+  "description": "We are laser-focused on building best-in-class OpenTelemetry and distributed tracing experience. Aspecto allows developers to troubleshoot performance bottlenecks and errors within their microservices and correlate root causes across traces and logs. OpenTelemetry-native from day one, dev and observability teams use Aspecto as their OpenTelemetry infrastructure. From fully supporting the implementation to the consumption, management, scalability, and visualization of OpenTelemetry data.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

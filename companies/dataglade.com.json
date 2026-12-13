@@ -2,6 +2,7 @@
   "name": "Dataglade",
   "status": "active",
   "description": "The smart way to research stocks.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Career Karma",
-  "description": "Career Karma helps people find their human path in an AI world. Careers today aren't linear, they're built through skill-building, reinvention, and the occasional leap of faith.",
+  "description": "Compare career training programs in tech, trades, and skilled careers. Get matched to programs based on your goals, learning style, and budget.",
+  "describedBy": "careerkarma.com",
   "investors": [
     "gv"
   ],

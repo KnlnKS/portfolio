@@ -2,6 +2,7 @@
   "name": "Auterion",
   "status": "active",
   "description": "The ecosystem of software-defined drones, payloads, and apps within a single easy to use platform.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Compound Eye",
   "description": "Compound Eye Inc develops 3D vision systems for autonomous machines.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

@@ -1,6 +1,7 @@
 {
   "name": "Nomagic",
-  "description": "Nomagic provides smart pick and place robotic solutions for order fulfillment. Their solutions bring efficiency, flexibility, and reliability to e-commerce warehouses.",
+  "description": "Nomagic's Physical AI automate picking, packing, sorting and more for unmatched throughput and reliability in the world's most complex warehouses.",
+  "describedBy": "nomagic.ai",
   "investors": [
     "khosla-ventures"
   ],

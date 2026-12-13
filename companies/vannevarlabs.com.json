@@ -1,7 +1,8 @@
 {
   "name": "Vannevar",
   "status": "active",
-  "description": "Vannevar Labs is a group of technologists and former defense and intelligence officers building computer vision and natural language processing products for some of the country’s most important national security…",
+  "description": "Vannevar builds advanced AI solutions for national security and defense applications.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "felicis"

@@ -1,7 +1,8 @@
 {
   "name": "Formation Bio",
   "status": "active",
-  "description": "Formation Bio is a tech and AI-native pharma company differentiated by radically more efficient drug development.",
+  "description": "Tech-native pharma company acquiring and developing clinical-stage assets via proprietary sourcing, evaluation, and clinical trial infrastructure",
+  "describedBy": "a16z",
   "investors": [
     "sequoia",
     "a16z",

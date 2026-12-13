@@ -2,6 +2,7 @@
   "name": "Weave",
   "status": "active",
   "description": "Weave builds models to observe and route token spend for engineering.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

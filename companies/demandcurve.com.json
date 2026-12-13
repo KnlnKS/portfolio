@@ -2,6 +2,7 @@
   "name": "Demand Curve",
   "status": "active",
   "description": "Learn how to build a scalable growth engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

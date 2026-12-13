@@ -2,6 +2,7 @@
   "name": "Kirana AI",
   "status": "acquired",
   "description": "AI manager for physical stores",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

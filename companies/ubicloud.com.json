@@ -2,6 +2,7 @@
   "name": "Ubicloud",
   "status": "active",
   "description": "Open source alternative to AWS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "ProhostAI",
   "status": "active",
   "description": "AI Property Manager for Airbnb & Short-Term Rental Hosts",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

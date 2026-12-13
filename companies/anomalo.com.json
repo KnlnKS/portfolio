@@ -2,6 +2,7 @@
   "name": "Anomalo",
   "status": "active",
   "description": "Leverages the power of Agentic AI to autonomously monitor, investigate, surface, and report on what matters across your data.",
+  "describedBy": "norwest",
   "investors": [
     "first-round",
     "norwest"

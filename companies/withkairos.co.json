@@ -1,7 +1,8 @@
 {
   "name": "Kairos",
   "status": "active",
-  "description": "Specialized AI for Critical Industries",
+  "description": "The AI deployment layer for critical industries.",
+  "describedBy": "withkairos.co",
   "investors": [
     "y-combinator"
   ],

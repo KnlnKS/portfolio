@@ -2,6 +2,7 @@
   "name": "Burt",
   "status": "active",
   "description": "AI teammates for logistics",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

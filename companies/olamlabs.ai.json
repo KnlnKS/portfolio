@@ -2,6 +2,7 @@
   "name": "Olam Labs",
   "status": "active",
   "description": "Crafting simulations for frontier lab model training",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

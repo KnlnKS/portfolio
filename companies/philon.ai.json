@@ -2,6 +2,7 @@
   "name": "Philon",
   "status": "active",
   "description": "General Purpose Robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

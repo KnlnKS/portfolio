@@ -1,7 +1,8 @@
 {
   "name": "Harmonic",
   "status": "active",
-  "description": "Harmonic is building a state-of-the-art mathematical reasoning engine in pursuit of mathematical superintelligence.",
+  "description": "The artificial intelligence platform leading the development of Mathematical Superintelligence (MSI).",
+  "describedBy": "index-ventures",
   "investors": [
     "sequoia",
     "ribbit-capital",

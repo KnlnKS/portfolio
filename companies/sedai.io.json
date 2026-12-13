@@ -2,6 +2,7 @@
   "name": "Sedai",
   "status": "active",
   "description": "First autonomous cloud management platform.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

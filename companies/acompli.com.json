@@ -1,6 +1,7 @@
 {
   "name": "Acompli",
   "description": "Acompli is a mobile email application which functions as an all-in-one productivity app for iPhone.",
+  "describedBy": "redpoint",
   "investors": [
     "redpoint"
   ],

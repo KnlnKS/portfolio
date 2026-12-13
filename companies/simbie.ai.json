@@ -2,6 +2,7 @@
   "name": "Simbie AI",
   "status": "active",
   "description": "We get patients to their next appointment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

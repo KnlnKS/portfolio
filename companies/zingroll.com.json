@@ -2,6 +2,7 @@
   "name": "Zingroll",
   "status": "active",
   "description": "AI powered entertainment platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

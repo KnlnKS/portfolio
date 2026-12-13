@@ -1,7 +1,8 @@
 {
   "name": "Bentocart",
   "status": "active",
-  "description": "Last-mile delivery for perishables.",
+  "description": "Neon - Eats and Treats, Bay Area wide delivery.",
+  "describedBy": "bentocart.com",
   "investors": [
     "y-combinator"
   ],

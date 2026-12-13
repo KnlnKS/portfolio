@@ -2,6 +2,7 @@
   "name": "Monterey AI",
   "status": "acquired",
   "description": "Turn user feedback to product insights",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

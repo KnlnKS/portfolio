@@ -1,7 +1,8 @@
 {
   "name": "Reforge",
   "status": "acquired",
-  "description": "Reforge helps a company grow through initiatives for product and expansion.",
+  "description": "Reforge connects you with insights from vetted operators that will drive impact for your team.",
+  "describedBy": "reforge.com",
   "investors": [
     "a16z",
     "insight-partners"

@@ -2,6 +2,7 @@
   "name": "Pave Bank",
   "status": "active",
   "description": "Regulated banking platform supporting programmable services",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

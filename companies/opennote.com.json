@@ -2,6 +2,7 @@
   "name": "Opennote",
   "status": "acquired",
   "description": "The notebook that thinks with you.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

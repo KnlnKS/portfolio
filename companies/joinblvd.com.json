@@ -1,5 +1,7 @@
 {
   "name": "Boulevard",
+  "description": "The business management platform powering the next generation of premium salons and spas.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures"
   ],

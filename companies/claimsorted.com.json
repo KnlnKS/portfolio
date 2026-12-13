@@ -2,6 +2,7 @@
   "name": "ClaimSorted",
   "status": "active",
   "description": "Making it easy for insurance companies to process claims",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -2,6 +2,7 @@
   "name": "Webhound",
   "status": "inactive",
   "description": "Long-horizon research agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

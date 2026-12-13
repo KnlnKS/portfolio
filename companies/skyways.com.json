@@ -2,6 +2,7 @@
   "name": "Skyways",
   "status": "active",
   "description": "Creating a new form of air transportation to advance our civilization",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

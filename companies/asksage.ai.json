@@ -2,6 +2,7 @@
   "name": "Ask Sage",
   "status": "acquired",
   "description": "Secure & agnostic generative AI platform for government",
+  "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
   ]

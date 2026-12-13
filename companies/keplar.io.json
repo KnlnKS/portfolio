@@ -1,6 +1,7 @@
 {
   "name": "Keplar",
   "description": "AI-powered customer research at scale",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons",
     "kleiner-perkins"

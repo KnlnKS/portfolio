@@ -2,6 +2,7 @@
   "name": "General Legal",
   "status": "active",
   "description": "Elite AI law firm for high growth companies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Payall",
   "status": "active",
-  "description": "PayAll Payment Systems is a provider of a payment systems platform that offers easier ways to make payments.",
+  "description": "PayAll Payment Systems is a provider of a payment systems platform that offers easier ways to make payments. It also offers features such as wallets, pay in flexibility, pay-out, managed acceptance, virtual mastercard, card acceptance, and communications platform.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -2,6 +2,7 @@
   "name": "YesGraph",
   "status": "acquired",
   "description": "YesGraph recommends exactly who a user should invite to an app. Our…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

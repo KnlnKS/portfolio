@@ -2,6 +2,7 @@
   "name": "KGeN",
   "status": "acquired",
   "description": "AI training data for Robotics and Physical AI",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

@@ -2,6 +2,7 @@
   "name": "Wyndly",
   "status": "acquired",
   "description": "Life's better without allergies",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

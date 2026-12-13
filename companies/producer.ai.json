@@ -2,6 +2,7 @@
   "name": "Producer",
   "status": "acquired",
   "description": "Your personal AI music agent",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ]

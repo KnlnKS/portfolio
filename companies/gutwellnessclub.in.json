@@ -2,6 +2,7 @@
   "name": "Gut Wellness Club",
   "status": "active",
   "description": "AI-based healthcare platform to heal naturally",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

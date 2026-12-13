@@ -2,6 +2,7 @@
   "name": "Bodyport",
   "status": "active",
   "description": "Predicting and preventing heart disease.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

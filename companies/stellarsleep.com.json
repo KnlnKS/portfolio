@@ -2,6 +2,7 @@
   "name": "Stellar Sleep",
   "status": "active",
   "description": "We help people with chronic insomnia sleep better, using psychology.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

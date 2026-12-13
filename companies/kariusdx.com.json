@@ -1,7 +1,8 @@
 {
   "name": "karius",
   "status": "active",
-  "description": "Karius is a life sciences company transforming infectious disease diagnostics with genomics. It began with work on microbial cell-free DNA at Stanford University and was inspired by one child’s story.",
+  "description": "Innovative infectious disease diagnostics powered by microbial DNA and NGS—enabling earlier, broader, and more precise infection detection.",
+  "describedBy": "kariusdx.com",
   "investors": [
     "lightspeed",
     "khosla-ventures",

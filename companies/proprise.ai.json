@@ -2,6 +2,7 @@
   "name": "PropRise",
   "status": "active",
   "description": "The AI platform for CRE investment teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Optimizely",
   "status": "acquired",
-  "description": "Optimizely is a digital experience platform for unlocking digital potential, content, commerce, and optimization. Optimizely develops web content management and digital experience software.",
+  "description": "Equipping teams with the tools and insights to create compelling digital content and optimize it in new ways.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "a16z",
     "insight-partners",

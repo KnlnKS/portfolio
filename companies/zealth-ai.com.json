@@ -2,6 +2,7 @@
   "name": "Zealth",
   "status": "active",
   "description": "Software for remote monitoring of cancer patients",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

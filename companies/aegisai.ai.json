@@ -1,7 +1,8 @@
 {
   "name": "Aegis AI",
   "status": "active",
-  "description": "Aegis AI develops an AI-native email security platform that helps organizations detect and respond to email-based cyber threats.",
+  "description": "Aegis is an AI-native email security platform.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
     "accel"

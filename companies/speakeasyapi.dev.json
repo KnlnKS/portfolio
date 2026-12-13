@@ -1,6 +1,7 @@
 {
   "name": "Speakeasy",
-  "description": "The modern tool chain for your API. Start with an API spec and create and manage polished SDKs, Docs and Agentic Tools.",
+  "description": "The AI control plane for discovering, securing, and governing AI agents, MCP servers, and AI applications across your enterprise.",
+  "describedBy": "speakeasyapi.dev",
   "investors": [
     "gv"
   ],

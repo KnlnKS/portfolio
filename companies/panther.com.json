@@ -1,7 +1,8 @@
 {
   "name": "Panther",
   "status": "active",
-  "description": "Panther centralizes and normalizes a huge amount of security data and identifies malicious behaviors within it. We're on a mission to help security teams prevent breaches at cloud scale.",
+  "description": "Cloud-scale threat detection platform that solves the challenges of security operations at scale",
+  "describedBy": "iconiq",
   "investors": [
     "lightspeed",
     "coatue",

@@ -1,7 +1,8 @@
 {
   "name": "Hiro",
   "status": "public",
-  "description": "Hiro is a core entity within the Stacks Ecosystem, a collection of independent entities, developers, and community members working to create a user-owned internet on Bitcoin.",
+  "description": "Stacks brings apps and smart contracts to Bitcoin.",
+  "describedBy": "union-square-ventures",
   "investors": [
     "lux-capital",
     "union-square-ventures"

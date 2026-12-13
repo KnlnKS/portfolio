@@ -2,6 +2,7 @@
   "name": "Fellow",
   "status": "active",
   "description": "Meeting productivity app for agendas, notes, and action items.",
+  "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures",
     "felicis"

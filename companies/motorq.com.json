@@ -1,7 +1,8 @@
 {
   "name": "Motorq",
   "status": "active",
-  "description": "Motorq is a leading Connected Vehicle Intelligence platform that turns data from connected cars into automated business decisions.",
+  "description": "Motorq provides customers with business intelligence through its cloud-based connected car data and analytics platform.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

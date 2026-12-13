@@ -1,7 +1,8 @@
 {
   "name": "Common Living",
   "status": "acquired",
-  "description": "Common Living is a community-driven residential company that brings community, convenience, and flexibility to housing.",
+  "description": "Social, flexible, community-centric accommodations for shared living.",
+  "describedBy": "norwest",
   "investors": [
     "8vc",
     "norwest"

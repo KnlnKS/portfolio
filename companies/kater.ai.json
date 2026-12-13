@@ -2,6 +2,7 @@
   "name": "kater.ai",
   "status": "active",
   "description": "Deliver complete data analysis from a single question",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

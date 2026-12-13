@@ -1,6 +1,7 @@
 {
   "name": "Conexant",
   "description": "Synaptics acquired Conexant in June 2017, please follow us at @synacorp to learn more about our advancements in audio, voice and imaging solutions.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

@@ -1,7 +1,8 @@
 {
   "name": "Turnitin (iParadigms)",
   "status": "acquired",
-  "description": "Technology to improve student writing.",
+  "description": "Turnitin solutions promote academic integrity, streamline grading and feedback, deter plagiarism, and improve student outcomes.",
+  "describedBy": "turnitin.com",
   "investors": [
     "insight-partners",
     "norwest"

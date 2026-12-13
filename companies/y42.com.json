@@ -1,6 +1,7 @@
 {
   "name": "y42",
-  "description": "Y42 is the first fully managed Modern DataOps Cloud. It is purpose-built to help companies easily design production-ready data pipelines on top of their Google BigQuery or Snowflake cloud data warehouse.",
+  "description": "Y42's Turnkey Data Orchestration Platform gives you a unified space to build, monitor and maintain a robust flow of data to power your business",
+  "describedBy": "y42.com",
   "investors": [
     "insight-partners"
   ],

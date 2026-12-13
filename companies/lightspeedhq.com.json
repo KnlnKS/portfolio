@@ -2,6 +2,7 @@
   "name": "Lightspeed",
   "status": "public",
   "description": "Point-of-sale management software for restaurant and retail",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

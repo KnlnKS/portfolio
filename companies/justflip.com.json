@@ -1,7 +1,8 @@
 {
   "name": "Flip",
   "status": "active",
-  "description": "Launched in 2016, FLIP is an auction-based marketplace that guarantees the sale of limited edition sneakers in 90 minutes.",
+  "description": "Community-driven marketplace for sneakers.",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

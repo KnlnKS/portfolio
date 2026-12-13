@@ -2,6 +2,7 @@
   "name": "Atomarine",
   "status": "active",
   "description": "Floating nuclear powered data centers at sea.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

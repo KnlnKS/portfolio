@@ -1,7 +1,8 @@
 {
   "name": "CRED",
   "status": "active",
-  "description": "CRED is a members-only credit card management and bill payments platform that rewards users every time they pay their credit card bills.",
+  "description": "CRED rewards credit card users for on-time payments with exclusive offers and experiences.",
+  "describedBy": "general-catalyst",
   "investors": [
     "insight-partners",
     "ribbit-capital",

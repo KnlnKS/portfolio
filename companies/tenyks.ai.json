@@ -2,6 +2,7 @@
   "name": "Tenyks",
   "status": "active",
   "description": "The World's Most Versatile Video Answering Engine",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

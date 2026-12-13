@@ -2,6 +2,7 @@
   "name": "Pacific",
   "status": "active",
   "description": "Robotic factories to mass produce data centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],
