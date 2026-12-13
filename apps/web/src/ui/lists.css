@@ -57,8 +57,6 @@
   display: grid;
   gap: 0 var(--space-4);
   align-items: center;
-  content-visibility: auto;
-  contain-intrinsic-size: auto var(--row);
 }
 
 .body > .rows:first-child > .row:first-child {
