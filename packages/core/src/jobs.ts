@@ -9,6 +9,7 @@ import {
   Investor,
   HOURS_PER_DAY,
   epochHour,
+  hoursSince,
   JobFunction,
   LEVELS,
   Level,
@@ -105,13 +106,14 @@ export interface IndexedJob {
   readonly id: number;
   readonly level: Level | null;
   readonly places: readonly Place[];
-  readonly postedAtMillis: number;
+  readonly postedAtMillis: number | null;
   readonly salary: Salary | null;
   readonly title: string;
   readonly workplace: Workplace | null;
 }
 
 const MAX_COMPANIES = 2 ** 16;
+const UNDATED = 0;
 
 export const encodeJobIndex = (input: {
   readonly companies: readonly IndexedCompany[];
@@ -125,7 +127,7 @@ export const encodeJobIndex = (input: {
     );
   }
   const jobs = input.jobs.toSorted(
-    (a, b) => b.postedAtMillis - a.postedAtMillis
+    (a, b) => (b.postedAtMillis ?? -1) - (a.postedAtMillis ?? -1)
   );
   const currencies = dictionary();
   const places = encodePlaces(jobs);
@@ -149,7 +151,9 @@ export const encodeJobIndex = (input: {
     id: Uint32Array.from(jobs, (job) => job.id),
     level: Uint8Array.from(jobs, (job) => code(LEVELS, job.level)),
     location: places.location,
-    posted: Uint32Array.from(jobs, (job) => epochHour(job.postedAtMillis)),
+    posted: Uint32Array.from(jobs, ({ postedAtMillis }) =>
+      postedAtMillis === null ? UNDATED : epochHour(postedAtMillis)
+    ),
     salaryMax: Uint32Array.from(jobs, (job) =>
       Math.round((job.salary?.max ?? 0) / 1000)
     ),
@@ -226,7 +230,7 @@ const rowAt = (
   companySlug: string,
   hour: number
 ): JobRow => ({
-  age: Math.max(0, hour - (index.posted[at] ?? hour)),
+  age: hoursSince(index.posted[at] || null, hour),
   fn: uncode(FUNCTIONS, index.fn[at]),
   key: jobKey(companySlug, index.id[at] ?? 0),
   level: uncode(LEVELS, index.level[at]),
@@ -411,7 +415,7 @@ const scoreFor = (
 
 const matched = (
   index: JobIndex,
-  oldest: number,
+  oldest: number | null,
   checks: readonly Check[],
   facets: ReturnType<typeof facetsOf>
 ) => {
@@ -426,7 +430,7 @@ const matched = (
   let found = 0;
 
   for (let at = 0; at < index.count; at += 1) {
-    if ((index.posted[at] ?? 0) < oldest) {
+    if (oldest !== null && (index.posted[at] || -Infinity) < oldest) {
       break;
     }
     const owner = index.company[at] ?? 0;
@@ -494,7 +498,7 @@ export const searchJobs = (
   const facets = facetsOf(index, query);
   const { hiring, hits, totals } = matched(
     index,
-    query.days > 0 ? hour - query.days * HOURS_PER_DAY : 0,
+    query.days > 0 ? hour - query.days * HOURS_PER_DAY : null,
     checksFor(index, query, words),
     facets
   );

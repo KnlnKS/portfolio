@@ -60,6 +60,14 @@ const flat = (max: number, currency = "USD"): Salary => ({
 });
 
 describe("isPlaceholder", () => {
+  it("dates a posting only by what its board says, and never after now", () => {
+    expect(
+      [undefined, "not a date", "1970-01-01T05:00:00Z", 1e12].map(
+        (postedAt) => normalized({ postedAt }).detail.postedHour
+      )
+    ).toStrictEqual([null, null, 0, 0]);
+  });
+
   it("knows a posting that only stands in for one, and no job named after testing or samples", () => {
     expect(
       ["Sample Job", "test", " Dummy  Posting ", "Placeholder"].map(

@@ -86,15 +86,13 @@ export const normalize = (
   const title = oneLine(posting.title);
   const department = oneLine(posting.department);
   const { currencies, places } = locate(posting.locations);
-  const postedAtMillis = Math.min(
-    now,
-    Option.match(
-      posting.postedAt === undefined
-        ? Option.none()
-        : DateTime.make(posting.postedAt),
-      { onNone: () => now, onSome: DateTime.toEpochMillis }
-    )
-  );
+  const postedAtMillis =
+    posting.postedAt === undefined
+      ? null
+      : Option.match(DateTime.make(posting.postedAt), {
+          onNone: () => null,
+          onSome: (at) => Math.min(now, DateTime.toEpochMillis(at)),
+        });
   const salary = paidThere(
     agreeing(posting.pay.filter(isAYearsPay)),
     currencies
@@ -119,7 +117,7 @@ export const normalize = (
       description: read.description,
       employment: employmentOf(posting.employment),
       location: places.map((place) => place.at(-1)).join(" · "),
-      postedHour: epochHour(postedAtMillis),
+      postedHour: postedAtMillis === null ? null : epochHour(postedAtMillis),
       salary: salary
         ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
         : "",

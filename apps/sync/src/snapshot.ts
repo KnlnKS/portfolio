@@ -137,7 +137,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
         },
         describedBy,
         newestHour: epochHour(
-          Math.max(0, ...jobs.map(({ postedAtMillis }) => postedAtMillis))
+          Math.max(0, ...jobs.map(({ postedAtMillis }) => postedAtMillis ?? 0))
         ),
       })
     );

@@ -13,7 +13,10 @@ export const counted = (value: number, one: string, many = `${one}s`) =>
 export const companyCount = (value: number) =>
   counted(value, "company", "companies");
 
-export const ago = (hours: number) => {
+export const ago = (hours: number | null) => {
+  if (hours === null) {
+    return "Unknown";
+  }
   if (hours < HOURS_PER_DAY) {
     return hours < 1 ? "Just now" : `${counted(hours, "hour")} ago`;
   }

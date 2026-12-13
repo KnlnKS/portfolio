@@ -1,4 +1,4 @@
-import { JobDetail, epochHour } from "@portfolio/core/domain";
+import { JobDetail, epochHour, hoursSince } from "@portfolio/core/domain";
 import { parseJobKey } from "@portfolio/core/ids";
 import { Clock, Effect, Schema } from "effect";
 import { Query } from "effect/ui";
@@ -10,7 +10,7 @@ export class GetJob extends Query.Service<GetJob>()("GetJob", {
   error: DataError,
   staleTime,
   success: Schema.NullOr(
-    Schema.Struct({ ...JobDetail.fields, age: Schema.Int })
+    Schema.Struct({ ...JobDetail.fields, age: Schema.NullOr(Schema.Int) })
   ),
 }) {
   static readonly layer = this.toLayer(
@@ -24,7 +24,7 @@ export class GetJob extends Query.Service<GetJob>()("GetJob", {
             (job, now) =>
               job && {
                 ...job,
-                age: Math.max(0, epochHour(now) - job.postedHour),
+                age: hoursSince(job.postedHour, epochHour(now)),
               }
           )
     )

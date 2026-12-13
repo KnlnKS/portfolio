@@ -93,7 +93,7 @@ const Job = Schema.Struct({
   id: Schema.Literals(IDS),
   level: Schema.NullOr(Level),
   places: upTo(5, between(0, PLACES.length - 1)),
-  postedAtMillis: between(0, 120 * DAY),
+  postedAtMillis: Schema.NullOr(between(DAY, 120 * DAY)),
   salary: Schema.NullOr(
     Schema.Struct({
       currency: Schema.Literals(["USD", "EUR", "JPY"]),
@@ -208,7 +208,8 @@ const matches = (
   const words = [job.title, company.name].map((text) => text.toLowerCase());
   return [
     query.days === 0 ||
-      epochHour(job.postedAtMillis) >= today - query.days * HOURS_PER_DAY,
+      (job.postedAtMillis !== null &&
+        epochHour(job.postedAtMillis) >= today - query.days * HOURS_PER_DAY),
     among(query.workplace, job.workplace),
     among(query.fn, job.fn),
     among(query.level, job.level),
@@ -234,7 +235,10 @@ const locationOf = ({ places }: Listed) =>
   ].join(" · ");
 
 const rowOf = (job: Listed, today: number): JobRow => ({
-  age: Math.max(0, today - epochHour(job.postedAtMillis)),
+  age:
+    job.postedAtMillis === null
+      ? null
+      : Math.max(0, today - epochHour(job.postedAtMillis)),
   fn: job.fn,
   key: jobKey(companyOf(job).slug, job.id),
   level: job.level,
@@ -362,7 +366,7 @@ const expectSearched = (
   );
   const listed = jobs
     .map(titled)
-    .toSorted((a, b) => b.postedAtMillis - a.postedAtMillis);
+    .toSorted((a, b) => (b.postedAtMillis ?? -1) - (a.postedAtMillis ?? -1));
   const menu = index.meta.places.map(({ slug }) => slug);
   expect(searchJobs(index, query, today)).toStrictEqual(
     groupedBy(listed, query, today, menu)

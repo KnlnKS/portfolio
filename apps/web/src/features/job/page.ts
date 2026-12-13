@@ -92,7 +92,9 @@ const JobPageNoDeps = Html.component({
                         job.employment,
                         job.department,
                         job.salary,
-                        `Posted ${ago(job.age).toLowerCase()}`,
+                        job.age === null
+                          ? "Posting date unknown"
+                          : `Posted ${ago(job.age).toLowerCase()}`,
                       ]
                         .filter(Boolean)
                         .join(" · ")
