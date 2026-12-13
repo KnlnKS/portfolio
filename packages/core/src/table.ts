@@ -92,10 +92,6 @@ export const encodeTable = (
       continue;
     }
 
-    const offsets = new Uint32Array(column.length + 1);
-    for (const [index, value] of column.entries()) {
-      offsets[index + 1] = (offsets[index] ?? 0) + value.length;
-    }
     const text = encoder.encode(column.join(""));
     sections.push({
       count: column.length,
@@ -104,7 +100,7 @@ export const encodeTable = (
       offset: push(text),
       size: text.length,
     });
-    push(bytesOf(offsets));
+    push(bytesOf(Uint32Array.from(column, (value) => value.length)));
   }
 
   const header = encoder.encode(JSON.stringify({ meta, sections }));
@@ -119,6 +115,14 @@ export const encodeTable = (
     cursor += chunk.length;
   }
   return out;
+};
+
+const offsetsOf = (lengths: Uint32Array) => {
+  const offsets = new Uint32Array(lengths.length + 1);
+  for (const [index, length] of lengths.entries()) {
+    offsets[index + 1] = (offsets[index] ?? 0) + length;
+  }
+  return offsets;
 };
 
 export const decodeTable = <Meta>(
@@ -141,10 +145,8 @@ export const decodeTable = <Meta>(
         kind === "str"
           ? {
               count,
-              offsets: new Uint32Array(
-                buffer,
-                base + offset + align(size),
-                count + 1
+              offsets: offsetsOf(
+                new Uint32Array(buffer, base + offset + align(size), count)
               ),
               text: decoder.decode(new Uint8Array(buffer, base + offset, size)),
             }
