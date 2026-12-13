@@ -1,8 +1,17 @@
 import { epochDay } from "@portfolio/core/domain";
-import { DateTime, Effect } from "effect";
+import { load } from "cheerio";
+import { DateTime, Effect, Schema } from "effect";
 
 import { COMPANIES_AT_ONCE, countByAts, findBoard } from "./board.ts";
-import { mergeCompanies, statusCounts } from "./companies.ts";
+import {
+  OWN_SITE,
+  aboutOf,
+  better,
+  mergeCompanies,
+  statusCounts,
+} from "./companies.ts";
+import type { Company } from "./companies.ts";
+import { broken, fetchText } from "./http.ts";
 import {
   Records,
   UNSEARCHED,
@@ -11,10 +20,13 @@ import {
   isSearchable,
 } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
+import { remembered } from "./store.ts";
+import { fits } from "./vc/connector.ts";
 import type { PortfolioCompany, VcConnector } from "./vc/connector.ts";
 import { investors } from "./vc/registry.ts";
 
 const PROGRESS_EVERY = 500;
+const SITE_RANK = aboutOf("", OWN_SITE).rank;
 
 const recordedFor = (
   slug: string,
@@ -28,6 +40,51 @@ const recordedFor = (
       status: status ?? undefined,
       website: domain,
     }));
+
+const metaDescription = (domain: string) => {
+  const url = `https://${domain}`;
+  return fetchText(url).pipe(
+    Effect.timeoutOrElse({
+      duration: "20 seconds",
+      orElse: () => Effect.fail(broken(url, "The homepage took too long")),
+    }),
+    Effect.map((html) => {
+      const $ = load(html);
+      return (
+        $('meta[name="description"]').attr("content") ||
+        $('meta[property="og:description"]').attr("content") ||
+        undefined
+      );
+    })
+  );
+};
+
+const wantsOwnWords = ({ about }: Company) =>
+  !fits(about.text) || about.rank > SITE_RANK;
+
+const inOwnWords = Effect.fn("inOwnWords")(function* inOwnWords(
+  companies: readonly Company[]
+) {
+  const said = yield* remembered(
+    "site-descriptions",
+    companies.filter(wantsOwnWords).map(({ domain }) => domain),
+    Schema.String,
+    metaDescription,
+    COMPANIES_AT_ONCE
+  );
+  return companies.map((company): Company => {
+    const words = said.get(company.domain);
+    return words
+      ? {
+          ...company,
+          about: better(
+            company.about,
+            aboutOf(company.domain, OWN_SITE, words)
+          ),
+        }
+      : company;
+  });
+});
 
 const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf(
   { investor, portfolio }: VcConnector,
@@ -60,7 +117,9 @@ export const discover = Effect.fn("discover")(function* discover() {
     (connector) => portfolioOf(connector, known),
     { concurrency: "unbounded" }
   );
-  const companies = mergeCompanies(portfolios, aliasesIn(known));
+  const companies = yield* inOwnWords(
+    mergeCompanies(portfolios, aliasesIn(known))
+  );
   yield* Effect.logInfo(`${companies.length} companies to look over`);
 
   let done = 0;

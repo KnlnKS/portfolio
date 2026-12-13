@@ -67,7 +67,8 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   name: string,
   keys: readonly string[],
   schema: Schema.Codec<A, unknown>,
-  lookup: (key: string) => Effect.Effect<A | undefined, SourceError, R>
+  lookup: (key: string) => Effect.Effect<A | undefined, SourceError, R>,
+  concurrency = LOOKUPS_AT_ONCE
 ) {
   const store = yield* Store;
   const file = `remembered/${name}.json`;
@@ -87,7 +88,7 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
         Effect.map((value) => [[key, value ?? null] as const]),
         Effect.orElseSucceed(() => [])
       ),
-    { concurrency: LOOKUPS_AT_ONCE }
+    { concurrency }
   );
   const fresh = looked.flat();
   if (fresh.length < unknown.length) {

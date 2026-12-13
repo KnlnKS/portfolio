@@ -29,6 +29,8 @@ A company named by several firms takes one description: the first in `DESCRIBED_
 - Board copy is the board's, not the firm's: General Catalyst, Thrive, 8VC, Battery and Insight share Getro's text for nearly every company they share (26 of 29 between General Catalyst and 8VC), and every Consider board serves the same text. Getro's is accurate, neutral and fresh but runs 3 to 6 sentences (median about 400 characters). Consider's is the company's own careers page: about half in the first person, with hiring calls and investor lists. So both rank below every firm's own words, and the company's own homepage (its meta description) sits between them.
 - Some sources cut their own text: YC's one-liners at 70 characters with "…" (593 of 6,257), Salesforce Ventures' excerpts mid-sentence (31%). Some put exits where the description goes: 51 of Sapphire's 195 are "Acquired by SAP (2011)".
 
+A company whose best description does not fit, or is a Consider board's, has its homepage read once for its meta description (`site-descriptions` in the cache). About 6,200 of 13,760 companies had none that fit before this.
+
 Where each firm's own copy is, when it is not in the list the connector already reads:
 
 - **Index**: the company page's linked data, `Organization.description` (317 of 335). The `WebPage` node repeats it after "Name: ".
