@@ -10,5 +10,11 @@
     "ats": "workable",
     "board": "weekday-1"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "departments": [
+      "Weekday's Internal Team"
+    ],
+    "why": "Its Workable board files Weekday's own jobs under \"Weekday's Internal Team\"; \"Weekday's Client via platform\", \"AI Training\" and \"Weekday's Free Trial\" are clients' jobs, as the board's own introduction says."
+  }
 }

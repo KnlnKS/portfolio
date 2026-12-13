@@ -32,6 +32,7 @@ const KEY_ORDER = [
   "searched",
   "override",
   "aliases",
+  "departments",
   "why",
 ];
 
@@ -64,6 +65,7 @@ const unlessEmpty = <S extends Schema.Top>(schema: S, empty: S["Type"]) =>
 export const Override = Schema.Struct({
   aliases: Schema.optional(Schema.Array(Schema.String)),
   board: Schema.optional(Schema.NullOr(BoardRef)),
+  departments: Schema.optional(Schema.Array(Schema.String)),
   fallback: Schema.optional(CompanyStatus),
   name: Schema.optional(Schema.String),
   status: Schema.optional(CompanyStatus),
@@ -120,7 +122,12 @@ export const aliasesIn = (records: ReadonlyMap<string, CompanyRecord>) =>
   );
 
 export const effective = ({ override, ...record }: CompanyRecord) => {
-  const company = corrected(record, override);
+  const departments = override?.departments;
+  const company = {
+    ...corrected(record, override),
+    owns: (department: string) =>
+      departments === undefined || departments.includes(department),
+  };
   if (isSearchable(company, override)) {
     return company;
   }

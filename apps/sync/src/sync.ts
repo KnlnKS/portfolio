@@ -57,6 +57,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     Effect.fnUntraced(function* index({
       board,
       guessed,
+      owns,
       searched,
       ...company
     }) {
@@ -64,6 +65,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         return { company, guessed, jobs: [], ref: null };
       }
       const postings = yield* readBoard(board).pipe(
+        Effect.map((all) => all.filter(({ department }) => owns(department))),
         Effect.catch((error) =>
           warnUnread(company.name, board, error).pipe(Effect.as([]))
         )

@@ -171,4 +171,22 @@ describe("effective", () => {
       { board: null, guessed: false, name: "Acme", status: "acquired" },
     ]);
   });
+
+  it("owns every department of its board unless a person names the ones that are its own", () => {
+    const { owns } = effective(found);
+    const { owns: ownsListed } = effective({
+      ...found,
+      override: { departments: ["Our Team"], why: "checked" },
+    });
+    expect(
+      ["Our Team", "Clients", ""].map((department) => [
+        owns(department),
+        ownsListed(department),
+      ])
+    ).toStrictEqual([
+      [true, true],
+      [true, false],
+      [true, false],
+    ]);
+  });
 });
