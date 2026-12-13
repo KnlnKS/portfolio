@@ -4,7 +4,6 @@ import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
-import { BriefcaseBusiness } from "lucide";
 
 import { answerable } from "../../catalog.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
@@ -103,7 +102,7 @@ const CompaniesPageNoDeps = Html.component({
             IconToggle(
               h,
               "Hiring now",
-              BriefcaseBusiness,
+              "briefcase",
               Boolean(search.hiring),
               CompaniesMessage.ChangedFilter({
                 name: "hiring",

@@ -3,7 +3,6 @@ import { AsyncResult } from "effect/reactivity";
 import { UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
 import { Html } from "effect/ui/html";
-import { X } from "lucide";
 
 import { ListRoute, clearFilters, filtered } from "../routes.ts";
 import { Icon } from "./controls.ts";
@@ -49,7 +48,7 @@ export const FilterBand = Html.component({
                 .class("clear-button")
                 .attrs({ "aria-label": "Clear filters", type: "button" })
                 .on("click", FilterMessage.ClickedClear())
-                .children(Icon(h, X))
+                .children(Icon(h, "x"))
             ),
       ],
       h.div

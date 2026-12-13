@@ -4,7 +4,6 @@ import { Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Html, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 import { ListNavigation } from "effect/ui/kit";
-import { ChevronDown, Square, SquareCheck, SquareMinus, SquareX } from "lucide";
 
 import { cycled, excluding, list as listed, toggled } from "../routes.ts";
 import { Icon, Logo, Pick, Popover, focus } from "./controls.ts";
@@ -110,10 +109,10 @@ export const uniqueName = (list: readonly Choice[], at: number) => {
 };
 
 const CHECKS = {
-  excluded: SquareX,
-  false: Square,
-  mixed: SquareMinus,
-  true: SquareCheck,
+  excluded: "excluded",
+  false: "unchecked",
+  mixed: "mixed",
+  true: "check",
 } as const;
 
 const checkedAt = (ticked: Uint8Array, mixed: Uint8Array, at: number) => {
@@ -334,7 +333,7 @@ export const Menu = Html.component({
                     type: "button",
                   })
                   .on("click", MenuMessage.ClickedFold({ slug }))
-                  .children(Icon(h, ChevronDown))
+                  .children(Icon(h, "chevron"))
             );
         }),
       ]

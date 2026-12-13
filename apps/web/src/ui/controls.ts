@@ -9,11 +9,19 @@ import {
 } from "effect/ui/html";
 import {
   ArrowDownUp,
+  BriefcaseBusiness,
   ChevronDown,
   Circle,
   CircleDot,
   ExternalLink as ExternalIcon,
+  Eye,
+  EyeOff,
+  Square,
+  SquareCheck,
+  SquareMinus,
+  SquareX,
   Star,
+  X,
 } from "lucide";
 import type { IconNode, SVGProps } from "lucide";
 
@@ -42,28 +50,51 @@ const written = (attrs: SVGProps): Record<string, string> =>
     )
   );
 
-export const Icon = <M>(h: Html.H<M>, node: IconNode) =>
+const ICONS = {
+  briefcase: BriefcaseBusiness,
+  check: SquareCheck,
+  chevron: ChevronDown,
+  circle: Circle,
+  dot: CircleDot,
+  excluded: SquareX,
+  external: ExternalIcon,
+  eye: Eye,
+  hide: EyeOff,
+  mixed: SquareMinus,
+  sort: ArrowDownUp,
+  star: Star,
+  unchecked: Square,
+  x: X,
+} satisfies Record<string, IconNode>;
+
+export type IconName = keyof typeof ICONS;
+
+export const IconSprite = <M>(h: Html.H<M>) =>
   h.svg
-    .class("icon")
-    .attrs({
-      "aria-hidden": "true",
-      fill: "none",
-      stroke: "currentColor",
-      "stroke-linecap": "round",
-      "stroke-linejoin": "round",
-      "stroke-width": "2",
-      viewBox: "0 0 24 24",
-    })
+    .class("sprite")
+    .attr("aria-hidden", "true")
     .children(
-      node.flatMap(([tag, attrs]) =>
-        isShape(tag) ? [h[tag].attrs(written(attrs))] : []
+      Object.entries(ICONS).map(([name, node]) =>
+        h.symbol
+          .attrs({ id: `icon-${name}`, viewBox: "0 0 24 24" })
+          .children(
+            node.flatMap(([tag, attrs]) =>
+              isShape(tag) ? [h[tag].attrs(written(attrs))] : []
+            )
+          )
       )
     );
+
+export const Icon = <M>(h: Html.H<M>, name: IconName) =>
+  h.svg
+    .class("icon")
+    .attr("aria-hidden", "true")
+    .children(h.use.attr("href", `#icon-${name}`));
 
 export const IconToggle = <M>(
   h: Html.H<M>,
   label: string,
-  icon: IconNode,
+  icon: IconName,
   pressed: boolean,
   message: M,
   ...kinds: readonly string[]
@@ -107,7 +138,7 @@ export const ExternalLink = <M>(
   h.a
     .class("external", ...kinds)
     .attrs({ href, rel: "noopener", target: "_blank" })
-    .children(text, Icon(h, ExternalIcon));
+    .children(text, Icon(h, "external"));
 
 export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>
   HtmlCommand.focus(ref, () => Component.noop);
@@ -192,7 +223,7 @@ export const TextButton = <M>(
     .children(text);
 
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
-  IconToggle(h, saved ? "Unsave" : "Save", Star, saved, message, "save");
+  IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message, "save");
 
 export const Toggle = <M>(
   h: Html.H<M>,
@@ -211,7 +242,7 @@ type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;
 export const Pick = <M>(h: Html.H<M>, ...label: View.Children<M, never>) =>
   h.button
     .class("pick")
-    .children(h.span.children(...label), Icon(h, ChevronDown));
+    .children(h.span.children(...label), Icon(h, "chevron"));
 
 const menuId = (title: string) =>
   `${title.toLowerCase().replaceAll(" ", "-")}-menu`;
@@ -248,7 +279,7 @@ export const SortMenu = <M, A extends string>(
     h.button
       .class("icon-button")
       .attr("aria-label", `Sort: ${name(value)}`)
-      .children(Icon(h, ArrowDownUp)),
+      .children(Icon(h, "sort")),
     [
       h.div.attrs({ "aria-label": "Sort", role: "radiogroup" }).children(
         orders.map((order) =>
@@ -262,10 +293,7 @@ export const SortMenu = <M, A extends string>(
               type: "button",
             })
             .on("click", set({ value: order === fallback ? "" : order }))
-            .children(
-              Icon(h, order === value ? CircleDot : Circle),
-              name(order)
-            )
+            .children(Icon(h, order === value ? "dot" : "circle"), name(order))
         )
       ),
     ]

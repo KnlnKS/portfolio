@@ -9,6 +9,7 @@ import { JobPage } from "./features/job/page.ts";
 import { JobsPage } from "./features/jobs/page.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
 import { AppRoute, toggled } from "./routes.ts";
+import { IconSprite } from "./ui/controls.ts";
 import { Heading } from "./ui/page.ts";
 
 const AppMessage = UiSchema.TaggedEnum({
@@ -79,6 +80,7 @@ const AppNoDeps = Html.component({
     const key = AppRoute.printPath(route);
 
     return h.div(
+      IconSprite(h),
       h.header
         .class("top")
         .children(

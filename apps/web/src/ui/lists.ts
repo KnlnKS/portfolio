@@ -1,7 +1,6 @@
 import type { CompanyRef, Investor, JobRow } from "@portfolio/core/domain";
 import type { View } from "effect/ui";
 import { Html } from "effect/ui/html";
-import { EyeOff } from "lucide";
 
 import { AppRoute } from "../routes.ts";
 import { IconToggle, Logo, SaveButton, TextButton } from "./controls.ts";
@@ -93,7 +92,7 @@ export const JobRows = <M>(
                     IconToggle(
                       h,
                       hiding.hidden.includes(row.key) ? "Unhide" : "Hide",
-                      EyeOff,
+                      "hide",
                       hiding.hidden.includes(row.key),
                       hiding.onToggle(row.key)
                     )
