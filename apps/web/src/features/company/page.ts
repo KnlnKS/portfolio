@@ -62,46 +62,43 @@ const CompanyPageNoDeps = Html.component({
           const { company, describedBy, investors, jobs } = value;
           const long = company.description.length > BRIEF;
           const describer =
-            investors.find(({ slug }) => slug === describedBy) ?? describedBy;
+            investors.find(({ slug }) => slug === describedBy)?.name ??
+            describedBy;
           const allJobs = AppRoute.Jobs.href({
             search: { company: company.slug },
           });
           return [
-            h.section.class("band").children(
-              h.h1(Logo(h, company.domain, 64), company.name),
-              h.p
-                .class("lede", long && !more && "clamped")
-                .children(company.description),
-              describedBy &&
-                h.p.class("credit").children(
-                  long &&
-                    TextButton(
-                      h,
-                      more ? "Show less" : "Show more",
-                      CompanyMessage.ClickedMore()
+            h.section
+              .class("band")
+              .children(
+                h.h1(Logo(h, company.domain, 64), company.name),
+                h.p
+                  .class("lede", long && !more && "clamped")
+                  .children(company.description),
+                describedBy &&
+                  h.p
+                    .class("credit")
+                    .children(
+                      long &&
+                        TextButton(
+                          h,
+                          more ? "Show less" : "Show more",
+                          CompanyMessage.ClickedMore()
+                        ),
+                      h.span.children("via ", describer)
                     ),
-                  h.span.children(
-                    "via ",
-                    typeof describer === "string"
-                      ? describer
-                      : h.a
-                          .attr(
-                            "href",
-                            AppRoute.Companies.href({
-                              search: { inv: describer.slug },
-                            })
-                          )
-                          .children(describer.name)
+                h.p
+                  .class("facts")
+                  .children(
+                    company.status && titled(company.status),
+                    ExternalLink(
+                      h,
+                      `https://${company.domain}`,
+                      company.domain
+                    ),
+                    InvestorMarks(h, investors, "Companies")
                   )
-                ),
-              h.p
-                .class("facts")
-                .children(
-                  company.status && titled(company.status),
-                  ExternalLink(h, `https://${company.domain}`, company.domain),
-                  InvestorMarks(h, investors, "Companies")
-                )
-            ),
+              ),
             h.div.class("body").children(
               jobs.total === 0 &&
                 h.p
