@@ -1,7 +1,12 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect, Result, Schema } from "effect";
 
-import { annual, incremental, matches } from "../src/ats/connector.ts";
+import {
+  annual,
+  incremental,
+  matches,
+  statedPay,
+} from "../src/ats/connector.ts";
 import type { Posting } from "../src/ats/connector.ts";
 import { broken } from "../src/http.ts";
 import { memory } from "./support.ts";
@@ -113,6 +118,26 @@ describe("annual", () => {
     const flat = { currency: "USD", max: 90_000, min: 90_000 };
     expect(annual(null, 90_000, "USD")).toStrictEqual(flat);
     expect(annual(90_000, undefined, "USD")).toStrictEqual(flat);
+  });
+
+  it("reads pay stated in thousands or millions, by a sign or a code, with the low end in the high end's units", () => {
+    expect(
+      [
+        "$100K - $220K",
+        "$130 - $200K",
+        "$130K - $160K CAD",
+        "₹1.8M - ₹3M INR",
+        "€3K - €7K EUR / monthly",
+        "$30 - $55 / hourly",
+      ].map(statedPay)
+    ).toStrictEqual([
+      [{ currency: "USD", max: 220_000, min: 100_000 }],
+      [{ currency: "USD", max: 200_000, min: 130_000 }],
+      [{ currency: "CAD", max: 160_000, min: 130_000 }],
+      [{ currency: "INR", max: 3_000_000, min: 1_800_000 }],
+      [{ currency: "EUR", max: 84_000, min: 36_000 }],
+      [{ currency: "USD", max: 114_400, min: 62_400 }],
+    ]);
   });
 
   it("has no salary without a currency or an amount", () => {

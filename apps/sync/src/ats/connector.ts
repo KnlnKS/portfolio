@@ -1,5 +1,5 @@
 import { Ats, Workplace } from "@portfolio/core/domain";
-import { Salary, usdRate } from "@portfolio/core/salary";
+import { CURRENCY_SYMBOLS, Salary, usdRate } from "@portfolio/core/salary";
 import { Array as Arr, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
@@ -115,4 +115,35 @@ export const annual = (
   const code = currency.toUpperCase();
   const times = timesAYear(period ?? "", high, usdRate(code));
   return { currency: code, max: high * times, min: (min ?? high) * times };
+};
+
+const CURRENCIES: Readonly<Record<string, string>> = {
+  ...Object.fromEntries(
+    Object.entries(CURRENCY_SYMBOLS).map(([code, symbol]) => [symbol, code])
+  ),
+  A$: "AUD",
+  C$: "CAD",
+};
+const MAGNITUDES: Readonly<Record<string, number>> = { K: 1e3, M: 1e6 };
+const STATED_PAY =
+  /([^\d\s,.]{1,3})\s?([\d,.]+)([KM])?\+?(?:\s*[–-]\s*[^\d\s,.]{0,3}\s?([\d,.]+)([KM])?)?(?:\s+([A-Z]{3})\b)?\s*(?:\/\s*(\w+))?/u;
+
+const amount = (digits: string | undefined, magnitude = "") =>
+  digits === undefined
+    ? null
+    : Number(digits.replaceAll(",", "")) * (MAGNITUDES[magnitude] ?? 1);
+
+export const statedPay = (text: string) => {
+  const [, sign = "", low, lowMagnitude, high, highMagnitude, code, period] =
+    STATED_PAY.exec(text) ?? [];
+  const currency =
+    code ?? CURRENCIES[sign] ?? (/^[A-Z]{3}$/u.test(sign) ? sign : null);
+  return Arr.fromNullishOr(
+    annual(
+      amount(low, lowMagnitude ?? highMagnitude),
+      amount(high, highMagnitude),
+      currency,
+      period
+    )
+  );
 };

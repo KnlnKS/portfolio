@@ -1,23 +1,11 @@
 import type { Workplace } from "@portfolio/core/domain";
-import { CURRENCY_SYMBOLS } from "@portfolio/core/salary";
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
-import { annual, matches, placeName, unaddressed } from "./connector.ts";
+import { matches, placeName, statedPay, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const NOT_COMPANIES = new Set(["api", "app", "assets", "attachments", "www"]);
-
-const CURRENCIES: Readonly<Record<string, string>> = {
-  ...Object.fromEntries(
-    Object.entries(CURRENCY_SYMBOLS).map(([code, symbol]) => [symbol, code])
-  ),
-  A$: "AUD",
-  C$: "CAD",
-};
-
-const SALARY =
-  /([^\d\s,.]{1,3})\s?([\d,.]+)\+?(?:\s*[–-]\s*[^\d\s,.]{0,3}\s?([\d,.]+))?\s*(?:\/\s*(\w+))?/u;
 
 const Named = Schema.Struct({ name: maybe(Schema.String) });
 
@@ -46,18 +34,6 @@ const Positions = Schema.Array(
 );
 
 type Spot = typeof Place.Type;
-
-const amount = (text: string | undefined) =>
-  text === undefined ? null : Number(text.replaceAll(",", ""));
-
-const payOf = (salary: string) => {
-  const [, symbol = "", low, high, period] = SALARY.exec(salary) ?? [];
-  const currency =
-    CURRENCIES[symbol] ?? (/^[A-Z]{3}$/u.test(symbol) ? symbol : null);
-  return Arr.fromNullishOr(
-    annual(amount(low), amount(high), currency, period ?? "")
-  );
-};
 
 const nameOf = ({ city, country, name, state }: Spot) =>
   placeName(city, state?.name, country?.name) || (name ?? "");
@@ -93,7 +69,7 @@ export const breezy: AtsConnector = {
             ? position.locations
             : Arr.fromNullishOr(position.location)
           ).map((spot) => unaddressed(nameOf(spot))),
-          pay: payOf(position.salary ?? ""),
+          pay: statedPay(position.salary ?? ""),
           postedAt: position.published_date,
           title: position.name,
           url: position.url,
