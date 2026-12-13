@@ -42,11 +42,15 @@ export const FilterBand = Html.component({
       [
         h.slots.search,
         filtered(h.props.route) &&
-          h.button
-            .class("clear-button")
-            .attrs({ "aria-label": "Clear filters", type: "button" })
-            .on("click", FilterMessage.ClickedClear())
-            .children(Icon(h, X)),
+          h.span
+            .class("tips", "flush")
+            .children(
+              h.button
+                .class("clear-button")
+                .attrs({ "aria-label": "Clear filters", type: "button" })
+                .on("click", FilterMessage.ClickedClear())
+                .children(Icon(h, X))
+            ),
       ],
       h.div
         .class("filters")
