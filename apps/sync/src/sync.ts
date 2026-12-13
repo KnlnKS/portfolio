@@ -11,7 +11,7 @@ import {
 import { settleClaims } from "./claims.ts";
 import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
-import { isPlaceholder, normalize } from "./normalize.ts";
+import { isPlaceholder, normalizeBoard } from "./normalize.ts";
 import { locator } from "./places.ts";
 import { Records, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
@@ -81,9 +81,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         slug: company.slug,
       };
       const onBoard = locate(postings.map(({ locations }) => locations));
-      const jobs = postings.map((posting) =>
-        normalize(owner, board, posting, millis, onBoard)
-      );
+      const jobs = normalizeBoard(owner, board, postings, millis, onBoard);
       for (const { detail, job, key } of jobs) {
         yield* snapshot.add("jobs", job.id, key, encodeDetail(detail));
       }

@@ -1,4 +1,4 @@
-import type { JobFunction, Level, Workplace } from "./domain.ts";
+import type { JobFunction, Workplace } from "./domain.ts";
 
 const FUNCTION_RULES: readonly (readonly [JobFunction, RegExp])[] = [
   ["legal", /\b(?:legal|counsel|attorney|paralegal|compliance|regulatory)\b/u],
@@ -45,48 +45,19 @@ const FUNCTION_RULES: readonly (readonly [JobFunction, RegExp])[] = [
   ],
 ];
 
-const INDIVIDUAL_MANAGER =
-  /\b(?:product|program|project|account|community|partner|success|case|office|campaign|content|social media|event|relationship|category|brand|portfolio|territory|channel) manager\b/u;
-
-const LEVEL_RULES: readonly (readonly [Level, RegExp])[] = [
-  ["intern", /\b(?:intern(?:ship)?|co-?op|apprentice|working student)\b/u],
-  [
-    "executive",
-    /\b(?:chief|c[efimopt]o|vp|svp|evp|vice president|head of|president|general manager)\b/u,
-  ],
-  ["manager", /\b(?:director|manager|team lead)\b/u],
-  ["staff", /\b(?:staff|principal|distinguished|fellow)\b/u],
-  ["senior", /\b(?:senior|sr|lead|iii|iv)\b/u],
-  [
-    "junior",
-    /\b(?:junior|jr|associate|entry[- ]level|new grad\w*|graduate|early career|university)\b/u,
-  ],
-];
-
 const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
+
+export const leadPhrase = (title: string) => title.split(HEAD)[0] ?? "";
 
 export const classifyFunction = (title: string, department = "") => {
   const lower = title.toLowerCase();
-  for (const text of [
-    lower.split(HEAD)[0] ?? "",
-    lower,
-    department.toLowerCase(),
-  ]) {
+  for (const text of [leadPhrase(lower), lower, department.toLowerCase()]) {
     const rule = FUNCTION_RULES.find(([, pattern]) => pattern.test(text));
     if (rule) {
       return rule[0];
     }
   }
   return null;
-};
-
-export const classifyLevel = (title: string): Level => {
-  const text = title.toLowerCase();
-  const level = LEVEL_RULES.find(([, pattern]) => pattern.test(text))?.[0];
-  return level === "manager" && INDIVIDUAL_MANAGER.test(text)
-    ? (LEVEL_RULES.slice(3).find(([, pattern]) => pattern.test(text))?.[0] ??
-        "mid")
-    : (level ?? "mid");
 };
 
 export const classifyWorkplace = (text: string): Workplace | null => {

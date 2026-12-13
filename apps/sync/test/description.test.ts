@@ -1,7 +1,7 @@
 import { Markdown } from "effect/ui/html";
 import { describe as suite, expect, it } from "vitest";
 
-import { describe } from "../src/description.ts";
+import { describe, plainText } from "../src/description.ts";
 
 const inline = (content: readonly Markdown.Inline[]): string =>
   content
@@ -61,10 +61,13 @@ suite("describe", () => {
     ]);
   });
 
-  it("promotes a bold-only paragraph to a heading", () => {
+  it("promotes a bold-only paragraph to a heading while it is shorter than a line", () => {
     expect(read("<p><strong>What you'll do</strong></p>")).toStrictEqual([
       "# What you'll do",
     ]);
+    const line = "x".repeat(79);
+    expect(read(`<p><b>${line}</b></p>`)).toStrictEqual([`# ${line}`]);
+    expect(read(`<p><b>${line}<br></b></p>`)).toStrictEqual([`**${line}⏎**`]);
   });
 
   it("unwraps links that are not plain web or mail addresses", () => {
@@ -78,5 +81,15 @@ suite("describe", () => {
     expect(
       Markdown.decodeDocument(Markdown.encodeDocument(document))
     ).toStrictEqual(document);
+  });
+
+  it("reads as text with a line to each paragraph, heading and list item, whatever marks its words", () => {
+    expect(
+      plainText(
+        describe(
+          "<h2>You</h2><ul><li><b>7+</b> years of <a href='https://example.com'><em>real</em> work</a></li><li><p>Ship 7</p><p>years on</p></li></ul>Kind<br>too"
+        )
+      )
+    ).toBe("You\n7+ years of real work\nShip 7\nyears on\nKind too");
   });
 });

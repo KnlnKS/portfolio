@@ -1,20 +1,18 @@
-import {
-  classifyFunction,
-  classifyLevel,
-  classifyWorkplace,
-} from "@portfolio/core/classify";
+import { classifyFunction, classifyWorkplace } from "@portfolio/core/classify";
 import { epochHour } from "@portfolio/core/domain";
-import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
+import type { CompanyRef, JobDetail, Level } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
+import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
 import { formatSalary, usdRate } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
-import { DateTime, Option } from "effect";
+import { Array, DateTime, Option } from "effect";
+import type { Markdown } from "effect/ui/html";
 
 import type { BoardRef, Location, Posting } from "./ats/connector.ts";
-import { describe } from "./description.ts";
+import { describe, plainText } from "./description.ts";
 import type { Located } from "./places.ts";
 
 const EMPLOYMENT = [
@@ -80,6 +78,7 @@ export const normalize = (
   company: CompanyRef,
   { ats, board }: BoardRef,
   posting: Posting,
+  read: { readonly description: Markdown.Document; readonly level: Level },
   now: number,
   locate: (locations: readonly Location[]) => Located
 ): NormalizedJob => {
@@ -102,7 +101,7 @@ export const normalize = (
   );
   const classified = {
     fn: classifyFunction(title, posting.department),
-    level: classifyLevel(title),
+    level: read.level,
     workplace:
       posting.workplace ??
       classifyWorkplace(
@@ -117,7 +116,7 @@ export const normalize = (
       ats,
       company,
       department,
-      description: describe(posting.description),
+      description: read.description,
       employment: employmentOf(posting.employment),
       location: places.map((place) => place.at(-1)).join(" · "),
       postedHour: epochHour(postedAtMillis),
@@ -139,4 +138,26 @@ export const normalize = (
     },
     key: jobKey(company.slug, id),
   };
+};
+
+export const normalizeBoard = (
+  company: CompanyRef,
+  ref: BoardRef,
+  postings: readonly Posting[],
+  now: number,
+  locate: (locations: readonly Location[]) => Located
+): NormalizedJob[] => {
+  const described = postings.map((posting) => {
+    const description = describe(posting.description);
+    return { description, posting, text: plainText(description) };
+  });
+  const levels = classifyLevels(
+    described.map(({ posting, text }) => ({
+      description: text,
+      title: oneLine(posting.title),
+    }))
+  );
+  return Array.zipWith(described, levels, ({ description, posting }, level) =>
+    normalize(company, ref, posting, { description, level }, now, locate)
+  );
 };

@@ -3,7 +3,29 @@ import type { Place } from "@portfolio/core/places";
 import type { Salary } from "@portfolio/core/salary";
 
 import type { Posting } from "../src/ats/connector.ts";
-import { isPlaceholder, normalize } from "../src/normalize.ts";
+import { describe as described } from "../src/description.ts";
+import { isPlaceholder, normalize, normalizeBoard } from "../src/normalize.ts";
+
+const company = {
+  domain: "acme.com",
+  investors: [],
+  name: "Acme",
+  slug: "acme",
+};
+const board = { ats: "lever", board: "acme" } as const;
+
+const posted = (posting: Partial<Posting>): Posting => ({
+  department: "",
+  description: "",
+  employment: "",
+  id: "1",
+  locations: [],
+  pay: [],
+  title: "Engineer",
+  url: "https://jobs.example/1",
+  workplace: null,
+  ...posting,
+});
 
 const normalized = (
   posting: Partial<Posting>,
@@ -13,20 +35,10 @@ const normalized = (
   }: { currencies?: readonly string[]; places?: readonly Place[] } = {}
 ) =>
   normalize(
-    { domain: "acme.com", investors: [], name: "Acme", slug: "acme" },
-    { ats: "lever", board: "acme" },
-    {
-      department: "",
-      description: "",
-      employment: "",
-      id: "1",
-      locations: [],
-      pay: [],
-      title: "Engineer",
-      url: "https://jobs.example/1",
-      workplace: null,
-      ...posting,
-    },
+    company,
+    board,
+    posted(posting),
+    { description: { blocks: [] }, level: "mid" },
     0,
     () => ({ currencies, places })
   );
@@ -74,6 +86,30 @@ describe("normalize", () => {
     expect(role("Software Engineer", "Sales")).not.toBe(
       role("Software Engineer", "R&D")
     );
+  });
+
+  it("gives each posting of a board its description and the level the board's descriptions imply", () => {
+    const jobs = normalizeBoard(
+      company,
+      board,
+      [
+        posted({
+          description: "<ul><li><b>7+</b> years of experience</li></ul>",
+          id: "1",
+        }),
+        posted({ description: "<p>Ship things</p>", id: "2" }),
+      ],
+      0,
+      () => ({ currencies: [], places: [] })
+    );
+    expect(jobs.map(({ job }) => job.level)).toStrictEqual([
+      "senior",
+      "senior",
+    ]);
+    expect(jobs.map(({ detail }) => detail.description)).toStrictEqual([
+      described("<ul><li><b>7+</b> years of experience</li></ul>"),
+      described("<p>Ship things</p>"),
+    ]);
   });
 
   it("files a title under one role whatever place of its own it ends with", () => {

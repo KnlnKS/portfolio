@@ -1,0 +1,218 @@
+import { leadPhrase } from "./classify.ts";
+import { LEVELS } from "./domain.ts";
+import type { Level } from "./domain.ts";
+
+const NAMES_NO_LEVEL: readonly RegExp[] = [
+  /\s(?:to|for|supporting)\s(?:the |our )?(?:ceo|c[a-z]{1,3}o|chief|co-?founders?|founders?|president|vp|svp|evp|vice president|head of|general manager|executives?|leadership)\b[^,(|–—]*/gu,
+  /\boffice of\b[^,(|–—]*|\b(?:ceo|c[a-z]{1,3}o|founders?|founder's)(?:'s)? office\b/gu,
+  /\bmember of (?:the )?(?:\w+ ){0,2}staff\b|\btechnical staff\b|\bmts\b/gu,
+  /\bstaff (?=(?:accountant|attorney|auditor|counsel|nurse|pharmacist|physician|psychiatr\w+|writer)\b)/gu,
+  /\b(?:senior|sr\.?) (?=(?:staff|principal)\b)/gu,
+  /\b(?:shift|crew|kitchen) lead(?:er)?\b|\blead gen\w*|\bmid[- ]market\b/gu,
+  /\b(?:(?:early|emerging) (?:careers?|talent)|university|campus|new grads?|graduate|interns?(?:hips?)?)(?: (?:&|and) [\w ]+?)? (?=recruit|sourc|relations|program manager|hiring)/gu,
+];
+
+const NAMES_A_LEVEL: readonly (readonly [Level, RegExp])[] = [
+  ["senior", /\bchief of staff\b|\bassociate general counsel\b/gu],
+  [
+    "staff",
+    /\bchief (?:engineer|architect)\b|\btechnical fellow\b|\bfield (?:c[it]s?o|chief \w+(?: \w+)? officer)\b/gu,
+  ],
+  [
+    "intern",
+    /\bwerkstudent\w*|\bpraktik\w*|\bstagiaire|^stage\b|\balternan\w*|\best[aá]gi\w*|\bbecari\w*|\bpasant\w*|\bpr[aá]cticas\b|\btirocin\w*|\bstagist\w*/gu,
+  ],
+];
+
+const INTERN =
+  /\bintern(?:ship)?s?\b|\bco-?op\b|\bapprentice\w*|\bworking student\b/u;
+
+const EXECUTIVE_ROLE = /\b(?:chief|ceo|cfo|cto|coo|cmo|cio|cpo|ciso|chro)\b/u;
+
+const EXECUTIVE =
+  /\b(?:[aers]?vp|vice president|head of|president|general manager)\b/u;
+
+const LEADS_PEOPLE =
+  /^(?:(?:senior|sr\.?|group|associate) )?manager\b|\b(?:engineering|engineer|design|team|people|store|area|regional|district|site|plant|branch|production|construction|sdr|bdr|sales development|group product|lead) manager\b|(?<!\b(?:account|client|business development|partner) )\bdirector\b|\b(?:team lead(?:er)?|supervisor|foreman)\b/u;
+
+const MAY_LEAD_PEOPLE = /\b(?:manager|director)\b/u;
+
+const SAYS_IT_LEADS_PEOPLE =
+  /\b(?:(?:your|with|manag\w*|lead\w*|coach\w*|develop\w*|motivat\w*|\d+\+?) direct reports\b|people management (?:experience|responsibilit\w*)|(?:includes?|with) people management\b|manag(?:e|ing) (?:a|your) team\b|lead(?:ing)? (?:a|your) team of \d+|(?:build|grow)(?:ing)?,? and (?:lead|manage|scale)(?:ing)? (?:a|your|the) team\b|manag(?:e|ing),? (?:coach(?:ing)?,? )?and develop (?:a |the |your )?(?:[\w-]+ ){0,3}?(?:team|direct reports?|people|individual contributors|staff)\b|supervis(?:e|ing) (?:a|the|your) (?:team|staff|crew)\b)/u;
+
+const SAYS_IT_HAS_NO_REPORTS =
+  /\bindividual contributor\b|\b(?:no|without(?: any)?(?: formal)?|not have) (?:direct reports|people management)|\bnot (?:to )?(?:a |include |involve )?(?:people )?manag(?:e|ement|er|ing)\b/u;
+
+const INDIVIDUAL_RULES: readonly (readonly [Level, RegExp])[] = [
+  ["staff", /\b(?:staff|principal|distinguished)\b/u],
+  ["senior", /\b(?:senior|sr|snr|lead)\b/u],
+  ["mid", /\b(?:mid[- ]level|intermediate)\b/u],
+  [
+    "junior",
+    /\b(?:junior|jr|associate|entry[- ]level|(?:new|university|recent|college) grad\w*|graduate|(?:early|emerging) (?:careers?|talent)|trainee|fellow(?:ship)?|residency|resident|post-?doc\w*)\b/u,
+  ],
+];
+
+const SALES_DEVELOPMENT =
+  /\b(?:[sb]dr|(?:sales|business|account) development rep(?:resentative)?s?)\b/u;
+
+const GRADES: Readonly<Record<string, Level>> = {
+  1: "junior",
+  2: "mid",
+  3: "senior",
+  4: "senior",
+  i: "junior",
+  ii: "mid",
+  iii: "senior",
+  iv: "senior",
+  mid: "mid",
+};
+
+const GRADE = /\b(?:ii|iii|iv)\b/u;
+const LAST_GRADE = /(?<=^|[\s-])(?:i|[1-4])$/u;
+
+const SPAN = /\b([\w.]+?)\.?\s*(?:[/&+–—-]|\bor\b|\band\b|\bto\b)\s*(\w+)/gu;
+
+const COUNTED = "zero one two three four five six seven eight nine ten".split(
+  " "
+);
+const UNDER_TWENTY = String.raw`1?\d`;
+const FIGURE = String.raw`(?<figure>${UNDER_TWENTY}|${COUNTED.join("|")})\s*(?:\(\d+\)\s*)?`;
+const YEAR = String.raw`(?:years?|yrs?)\b(?!\s+(?:of\s+age|old|ago)\b)`;
+const OR_MORE = String.raw`(?:\+|plus\b|or more\b|(?:-|–|—|to\b)\s*\w+\s*\+?)\s*${YEAR}`;
+const OF_EXPERIENCE = String.raw`years?['’]?\s*\+?\s+(?:of\s+)?(?:[\w-]+\s+){0,4}?experience`;
+const YEARS_ASKED = new RegExp(
+  String.raw`\b(?:at least|minimum(?: of)?)\s+${FIGURE}${YEAR}|\b${FIGURE}(?:${OR_MORE}|${OF_EXPERIENCE})`,
+  "iu"
+);
+const YEAR_WORD = /(?:years?|yrs?)\b/giu;
+
+const MOST_YEARS_OF_A_JUNIOR = 1;
+const FEWEST_YEARS_OF_A_SENIOR = 5;
+
+const yearsAsked = (description: string): number | undefined => {
+  let searched = 0;
+  for (const { index } of description.matchAll(YEAR_WORD)) {
+    if (index >= searched) {
+      const end = description.indexOf("\n", index);
+      searched = end === -1 ? description.length : end;
+      const figure = YEARS_ASKED.exec(
+        description.slice(description.lastIndexOf("\n", index) + 1, searched)
+      )?.groups?.figure?.toLowerCase();
+      if (figure !== undefined) {
+        const counted = COUNTED.indexOf(figure);
+        return counted === -1 ? Number(figure) : counted;
+      }
+    }
+  }
+  return undefined;
+};
+
+const byYears = (description: string): Level | undefined => {
+  const years = yearsAsked(description);
+  if (years === undefined) {
+    return undefined;
+  }
+  if (years <= MOST_YEARS_OF_A_JUNIOR) {
+    return "junior";
+  }
+  return years >= FEWEST_YEARS_OF_A_SENIOR ? "senior" : "mid";
+};
+
+interface Title {
+  readonly role: string;
+  readonly text: string;
+}
+
+const read = (title: string): Title => {
+  let text = title.toLowerCase();
+  for (const phrase of NAMES_NO_LEVEL) {
+    text = text.replace(phrase, "");
+  }
+  for (const [level, phrase] of NAMES_A_LEVEL) {
+    text = text.replace(phrase, level);
+  }
+  return { role: leadPhrase(text).trim(), text };
+};
+
+const leadsPeople = (text: string, description: string) => {
+  if (LEADS_PEOPLE.test(text)) {
+    return true;
+  }
+  if (!MAY_LEAD_PEOPLE.test(text)) {
+    return false;
+  }
+  const said = description.toLowerCase();
+  return SAYS_IT_LEADS_PEOPLE.test(said) && !SAYS_IT_HAS_NO_REPORTS.test(said);
+};
+
+const named = (text: string) =>
+  INDIVIDUAL_RULES.find(([, pattern]) => pattern.test(text))?.[0];
+
+const graded = (word: string) => named(word) ?? GRADES[word];
+
+const lowerOf = (one: Level, other: Level) =>
+  LEVELS.indexOf(one) < LEVELS.indexOf(other) ? one : other;
+
+const individual = ({ role, text }: Title) => {
+  for (const span of text.matchAll(SPAN)) {
+    const [first, last] = [graded(span[1] ?? ""), graded(span[2] ?? "")];
+    if (first && last && !named(text.slice(0, span.index))) {
+      return lowerOf(first, last);
+    }
+  }
+  return (
+    named(text) ??
+    GRADES[(GRADE.exec(text) ?? LAST_GRADE.exec(role))?.[0] ?? ""]
+  );
+};
+
+const stated = (title: Title, description: string) => {
+  const { role, text } = title;
+  if (INTERN.test(text)) {
+    return "intern";
+  }
+  if (EXECUTIVE_ROLE.test(role) || EXECUTIVE.test(text)) {
+    return "executive";
+  }
+  if (leadsPeople(text, description)) {
+    return "manager";
+  }
+  return (
+    individual(title) ?? (SALES_DEVELOPMENT.test(role) ? "junior" : undefined)
+  );
+};
+
+const mostOftenAskedOrMid = (
+  peers: readonly { readonly asked: Level | undefined }[] = []
+) => {
+  let most: Level = "mid";
+  let times = 0;
+  for (const level of LEVELS) {
+    const count = peers.filter(({ asked }) => asked === level).length;
+    if (count > times) {
+      most = level;
+      times = count;
+    }
+  }
+  return most;
+};
+
+export const classifyLevels = (
+  postings: readonly { readonly description: string; readonly title: string }[]
+): Level[] => {
+  const placed = postings.map(({ description, title }) => {
+    const titled = read(title);
+    const level = stated(titled, description);
+    return {
+      asked: level ? undefined : byYears(description),
+      level,
+      role: titled.role,
+    };
+  });
+  const ofRole = Map.groupBy(placed, ({ role }) => role);
+  return placed.map(
+    ({ asked, level, role }) =>
+      level ?? asked ?? mostOftenAskedOrMid(ofRole.get(role))
+  );
+};

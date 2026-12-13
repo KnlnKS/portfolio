@@ -57,14 +57,15 @@ const trimmed = (content: readonly Markdown.Inline[]) => {
   return kept;
 };
 
-const length = (content: readonly Markdown.Inline[]): number =>
-  content.reduce(
-    (sum, inline) =>
-      sum +
-      ("value" in inline ? inline.value.length : 0) +
-      ("content" in inline ? length(inline.content) : 0),
-    0
-  );
+const inlineText = (content: readonly Markdown.Inline[]): string =>
+  content
+    .map((inline) => {
+      if (inline._tag === "Text" || inline._tag === "InlineCode") {
+        return inline.value;
+      }
+      return "content" in inline ? inlineText(inline.content) : " ";
+    })
+    .join("");
 
 const paragraph = (content: Markdown.Inline[]): Markdown.Block[] => {
   const [only] = content;
@@ -73,7 +74,7 @@ const paragraph = (content: Markdown.Inline[]): Markdown.Block[] => {
   }
   return content.length === 1 &&
     only?._tag === "Strong" &&
-    length(only.content) < TITLE
+    inlineText(only.content).length < TITLE
     ? [{ _tag: "Heading", content: only.content, level: HEADING }]
     : [{ _tag: "Paragraph", content }];
 };
@@ -125,3 +126,16 @@ const blocks = (nodes: readonly ChildNode[]): Markdown.Block[] => {
 export const describe = (html: string): Markdown.Document => ({
   blocks: blocks(parseDocument(html).children),
 });
+
+const blockText = (content: readonly Markdown.Block[]): string =>
+  content
+    .map((block) => {
+      if (block._tag === "List") {
+        return block.items.map((item) => blockText(item.blocks)).join("\n");
+      }
+      return "content" in block ? inlineText(block.content) : "";
+    })
+    .join("\n");
+
+export const plainText = (document: Markdown.Document) =>
+  blockText(document.blocks);
