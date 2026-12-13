@@ -1,14 +1,12 @@
 # .brain
 
-What the code knows but cannot say in a name.
+What the code knows but cannot say in a name: how other people's sites and APIs behave, and the decisions whose reason is a measurement. One file per area, a heading per module.
 
-Source files carry no comments. A reason that fits in a name goes in the name; one that a test can pin down goes in the test; one that explains a change goes in the commit message. What is left is knowledge about things outside this repository, mostly how other people's sites and APIs behave, and the few decisions whose reason is a measurement. That lives here, one file per area, under a heading for the module it is about.
-
-When something surprises you, write it down here before you move on.
+Write down what surprised you before you move on. Keep an entry to the fact and the numbers behind it; how the code came to be this way belongs in the commit message.
 
 - [investors.md](investors.md): how each firm's site lists its portfolio
-- [job-boards.md](job-boards.md): how each applicant tracking system answers
-- [sync.md](sync.md): merging companies, settling claims, corrections made by hand
+- [job-boards.md](job-boards.md): how each applicant tracking system answers, and finding a company's board
+- [sync.md](sync.md): merging companies, records and corrections, places, the cache, fetching
 - [snapshot.md](snapshot.md): the file format the sync writes and the site reads
 - [web.md](web.md): rendering, the browser, and deployment
 - [tooling.md](tooling.md): why the lint rules are what they are
