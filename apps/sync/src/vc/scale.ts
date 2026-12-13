@@ -1,7 +1,7 @@
 import {
   investor,
-  linkOn,
   lookedUp,
+  profileOn,
   statusOf,
   withBoard,
 } from "./connector.ts";
@@ -29,7 +29,9 @@ export const scale: VcConnector = {
     lookedUp(
       firm,
       listed,
-      linkOn('.portfolio-col .button:contains("Website") a')
+      profileOn('.portfolio-col .button:contains("Website") a', ($) =>
+        $('meta[name="description"]').attr("content")
+      )
     ),
     getro(776)
   ),

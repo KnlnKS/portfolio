@@ -1,7 +1,13 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { exitIn, investor, linkOn, lookedUp, withBoard } from "./connector.ts";
+import {
+  exitIn,
+  investor,
+  lookedUp,
+  profileOn,
+  withBoard,
+} from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
@@ -55,7 +61,7 @@ export const lux: VcConnector = {
     lookedUp(
       firm,
       listed,
-      linkOn("a.is-accent.is-company-detail:not(.w-condition-invisible)")
+      profileOn("a.is-accent.is-company-detail:not(.w-condition-invisible)")
     ),
     getro(103)
   ),

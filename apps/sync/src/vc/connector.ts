@@ -3,6 +3,7 @@ import type { Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 import { load } from "cheerio";
+import type { CheerioAPI } from "cheerio";
 import { Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 import { decodeHTML } from "entities";
@@ -120,26 +121,44 @@ export const withBoard = <R1, R2>(
     { concurrent: true }
   );
 
-export const linkOn = (selector: string) => (page: string) =>
-  fetchText(page).pipe(
-    Effect.map((html) => load(html)(selector).attr("href") || undefined)
-  );
+export const Profile = Schema.Struct({
+  description: Schema.optional(Schema.String),
+  website: Schema.optional(Schema.String),
+});
+export type Profile = typeof Profile.Type;
+
+export const profileOn =
+  (link: string, about?: (page: CheerioAPI) => string | undefined) =>
+  (page: string) =>
+    fetchText(page).pipe(
+      Effect.map((html): Profile => {
+        const $ = load(html);
+        return {
+          description: about?.($),
+          website: $(link).attr("href") || undefined,
+        };
+      })
+    );
 
 export const lookedUp = Effect.fn("lookedUp")(function* lookedUp<R1, R2>(
   firm: Investor,
   site: Sourced<readonly Listed[], R1>,
-  website: (key: string) => Sourced<string | undefined, R2>
+  profile: (key: string) => Sourced<Profile | undefined, R2>
 ) {
   const checked = WEBSITES[firm.slug] ?? {};
   const listed = yield* site;
-  const websites = yield* remembered(
+  const profiles = yield* remembered(
     firm.slug,
-    listed.map(({ key }) => key).filter((key) => !(key in checked)),
-    Schema.String,
-    website
+    listed.map(({ key }) => key),
+    Profile,
+    profile
   );
-  return listed.map(({ key, ...company }): PortfolioCompany => ({
-    ...company,
-    website: checked[key] ?? websites.get(key) ?? undefined,
-  }));
+  return listed.map(({ key, ...company }): PortfolioCompany => {
+    const found = profiles.get(key);
+    return {
+      ...company,
+      description: company.description || found?.description,
+      website: checked[key] ?? found?.website,
+    };
+  });
 });

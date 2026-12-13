@@ -16,9 +16,21 @@ Many firms have both a portfolio page and a hosted job board (Getro or Consider)
 A firm whose site lists nothing a script can read is read from its board alone. Its companies then carry no status, and one that leaves the board, often by exiting, drops out of its portfolio without a word.
 
 - `withBoard` reads the two at once and lists a company named on both once: with the board's website, and the site's name, status and description. A blank description on the site (Kleiner's older holdings, five of Sapphire's cards) gives way to the board's. Kept apart, the two copies became two companies wherever their websites differ (Insight's site gives alasco.de, its board alasco.com): 305 names in one December 2026 run, about 70 of them from firms whose sites give names only.
-- `lookedUp` reads a site that gives names only, and finds each company's website on its own page. That costs one request per company, once: each answer is remembered between runs under the investor's slug. A firm with a board as well passes the result to `withBoard` like any other.
+- `lookedUp` reads a site that gives names only, and finds each company's website and description on its own page. That costs one request per company, once: each answer is remembered between runs under the investor's slug. A website checked by hand (`overrides.ts`) wins over the page's, but the page is still asked for its description. A firm with a board as well passes the result to `withBoard` like any other.
 - `statusOf` reads the one word in a status field: "Current" and "Private" mean active; "IPO", "Public" and "SPAC" mean public; "Acquired" and "M&A" mean acquired. A word that says a company exited but not how ("Exit", "Exited", "IPO/Acquired") is no status, like a funding stage: a person settles it in the company's record.
 - `exitIn` reads a line of prose, for sites with no such field (Battery, BOND, Craft, GV, Index, Khosla, Lux, Menlo, Norwest). A purchase worded anywhere in it ("Aquired by Adobe", "Merged with Crunchtime") reads as acquired, even beside a ticker ("NASDAQ: POSH; later acquired by Naver"), since the sale came later. Otherwise a listing ("Publicly listed: 2021", "IPO: 2021") or a stock ticker at its start ("NYSE: DASH", Norwest's "Nasdaq: FEYE") reads as public. A sale of a stake ("Majority stake sold to EQT") is no status: a buyout often leaves the company independent and hiring (Egnyte, under GI Partners and TA Associates since 2025), so a person settles it. It is kept away from status fields because an acquired company is never asked for jobs, so a stray word there would drop them without a sign.
+
+## Descriptions
+
+Where each firm's own copy is, when it is not in the list the connector already reads:
+
+- **Index**: the company page's linked data, `Organization.description` (317 of 335). The `WebPage` node repeats it after "Name: ".
+- **Battery**: `.comp-writeup` on the company page, up to its first `<br>`; older exits append "Marketo went public in May 2013" after it.
+- **General Catalyst**: the rich text under the company page's heading, set on 109 of 632. The page's meta description is the firm's boilerplate.
+- **Scale**: the company page's meta description (119 of 119); for most it repeats the Info paragraph, and for newer companies it is a short line of its own. One is a press release listing its investors.
+- **Radical**: Yoast's `description` in the WordPress API, 60 of 60, 127 to 824 characters. The page's `.co-tagline` is shorter but a slogan ("Seeing the unseen").
+- **Insight**: the first paragraph of `.partnership-content-sec1`; the rest is a case study of Insight's part in the company. The site blocks other routes (`/wp-json/`) with a page asking automated tools to stop, so nothing else there is asked.
+- None anywhere: Coatue, Ribbit, NVentures (an industry only), Zeev (`investment` is the firm's role in the deal), BOND, Conviction, First Round (`statement` is an "Imagine if…" line). GV's case studies carry taglines for 16 companies, not read.
 
 ## Hosts several firms share
 

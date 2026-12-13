@@ -4,7 +4,7 @@ import { Effect, Schema } from "effect";
 
 import { fetchText } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor, linkOn, lookedUp, statusOf, text } from "./connector.ts";
+import { investor, lookedUp, profileOn, statusOf, text } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { wordpress } from "./wordpress.ts";
 
@@ -20,7 +20,7 @@ const Company = Schema.Struct({
 
 const STATUS = "company_status-";
 const pageOf = (slug: string) => `${SITE}/companies/${slug}/`;
-const website = linkOn("a.profile__link");
+const profile = profileOn("a.profile__link");
 
 const statusIn = (classes: readonly string[]) =>
   classes.find((name) => name.startsWith(STATUS))?.slice(STATUS.length);
@@ -62,5 +62,5 @@ const firm = investor("Salesforce Ventures", SITE);
 
 export const salesforceVentures: VcConnector = {
   investor: firm,
-  portfolio: lookedUp(firm, listed, (slug) => website(pageOf(slug))),
+  portfolio: lookedUp(firm, listed, (slug) => profile(pageOf(slug))),
 };

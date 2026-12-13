@@ -5,15 +5,17 @@ import { fetchJson } from "../http.ts";
 import {
   exitIn,
   investor,
-  linkOn,
   lookedUp,
+  profileOn,
   statusOf,
+  text,
   withBoard,
 } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const Cards = Schema.Struct({ htmls: Schema.String });
+const EXIT_NOTES = /<br\s*\/?>/u;
 
 const status = (line: string) =>
   statusOf(line.split(";").at(-1)) ?? exitIn(line);
@@ -42,7 +44,13 @@ const firm = investor("Battery Ventures", "https://www.battery.com");
 export const battery: VcConnector = {
   investor: firm,
   portfolio: withBoard(
-    lookedUp(firm, listed, linkOn(".company-detail-logo a")),
+    lookedUp(
+      firm,
+      listed,
+      profileOn(".company-detail-logo a", ($) =>
+        text($(".comp-writeup").html()?.split(EXIT_NOTES)[0] ?? "")
+      )
+    ),
     getro(59_492)
   ),
 };

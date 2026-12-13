@@ -3,7 +3,7 @@ import { Effect, Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
 import { investor, lookedUp, withBoard } from "./connector.ts";
-import type { Listed, VcConnector } from "./connector.ts";
+import type { Listed, Profile, VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const API = "https://www.insightpartners.com/wp-json/insight/v1";
@@ -29,11 +29,21 @@ const companies = (filter = "") =>
     (first) => first.max / PAGE
   ).pipe(Effect.map((lists) => lists.flatMap(({ rows }) => rows)));
 
-const website = (id: string) =>
+const SIGN_OFF = /\s*For more information.*$/u;
+
+const profile = (id: string) =>
   fetchJson(`${API}/get-company-content?id=${id}&detail=true`, Detail).pipe(
-    Effect.map(({ content }) =>
-      load(content)(".partnership-content__social a").first().attr("href")
-    )
+    Effect.map(({ content }): Profile => {
+      const $ = load(content);
+      return {
+        description: $(".partnership-content-sec1 p")
+          .toArray()
+          .map((paragraph) => $(paragraph).text().trim())
+          .find(Boolean)
+          ?.replace(SIGN_OFF, ""),
+        website: $(".partnership-content__social a").first().attr("href"),
+      };
+    })
   );
 
 const HELD = "&status=Current%20Investment";
@@ -56,5 +66,5 @@ const firm = investor("Insight Partners", "https://www.insightpartners.com");
 
 export const insight: VcConnector = {
   investor: firm,
-  portfolio: withBoard(lookedUp(firm, listed, website), getro(246)),
+  portfolio: withBoard(lookedUp(firm, listed, profile), getro(246)),
 };

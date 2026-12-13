@@ -1,7 +1,7 @@
 import {
   investor,
-  linkOn,
   lookedUp,
+  profileOn,
   statusOf,
   withBoard,
 } from "./connector.ts";
@@ -34,7 +34,9 @@ export const generalCatalyst: VcConnector = {
     lookedUp(
       firm,
       listed,
-      linkOn('a.portfolio_link-block:contains("Website")')
+      profileOn('a.portfolio_link-block:contains("Website")', ($) =>
+        $(".portfolio_text-top .w-richtext").text()
+      )
     ),
     getro(222)
   ),

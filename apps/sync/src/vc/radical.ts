@@ -1,11 +1,11 @@
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
-import { fetchText } from "../http.ts";
+import { fetchText, maybe } from "../http.ts";
 import {
   investor,
-  linkOn,
   lookedUp,
+  profileOn,
   statusOf,
   text,
   withBoard,
@@ -19,11 +19,12 @@ const SITE = "https://radical.vc";
 const Company = Schema.Struct({
   link: Schema.String,
   title: Schema.Struct({ rendered: Schema.String }),
+  yoast_head_json: maybe(Schema.Struct({ description: maybe(Schema.String) })),
 });
 
 const listed = Effect.zipWith(
   fetchText(`${SITE}/portfolio/`),
-  wordpress(SITE, "company", "link,title", Company),
+  wordpress(SITE, "company", "link,title,yoast_head_json.description", Company),
   (grid, companies) => {
     const $ = load(grid);
     const shown = new Map(
@@ -36,7 +37,8 @@ const listed = Effect.zipWith(
     );
     return companies
       .filter(({ link }) => shown.has(link))
-      .map(({ link, title }) => ({
+      .map(({ link, title, yoast_head_json: seo }) => ({
+        description: seo?.description,
         key: link,
         name: text(title.rendered),
         status: shown.get(link),
@@ -50,7 +52,7 @@ const firm = investor("Radical Ventures", SITE);
 export const radical: VcConnector = {
   investor: firm,
   portfolio: withBoard(
-    lookedUp(firm, listed, linkOn(".co-meta-item-web a")),
+    lookedUp(firm, listed, profileOn(".co-meta-item-web a")),
     getro(816)
   ),
 };

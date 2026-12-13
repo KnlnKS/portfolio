@@ -201,28 +201,21 @@ describe("withBoard", () => {
   );
 });
 
-const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) => {
-  const asked: string[] = [];
-  return lookedUp(
+const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) =>
+  lookedUp(
     investor(firm, "https://firm.vc"),
     Effect.succeed(Object.keys(pages).map((key) => ({ key, name: key }))),
-    (key) =>
-      Effect.sync(() => {
-        asked.push(key);
-        return key;
-      })
+    (key) => Effect.succeed({ description: key, website: key })
   ).pipe(
-    Effect.map((companies) => ({
-      asked,
-      websites: companies.map(({ website }) => website),
-    })),
+    Effect.map((companies) =>
+      companies.map(({ description, website }) => [description, website])
+    ),
     Effect.provide(memory().layer)
   );
-};
 
 describe("lookedUp", () => {
   it.effect(
-    "takes an investor's websites checked by hand instead of asking its pages",
+    "takes an investor's websites checked by hand over the ones its pages give",
     () =>
       Effect.gen(function* checked() {
         const firms = new Map(
@@ -234,10 +227,10 @@ describe("lookedUp", () => {
         for (const [slug, pages] of Object.entries(WEBSITES)) {
           expect(
             yield* websitesFor(firms.get(slug) ?? "", pages)
-          ).toStrictEqual({ asked: [], websites: Object.values(pages) });
-          expect(
-            (yield* websitesFor("Another Investor", pages)).asked
-          ).toStrictEqual(Object.keys(pages));
+          ).toStrictEqual(Object.entries(pages));
+          expect(yield* websitesFor("Another Investor", pages)).toStrictEqual(
+            Object.keys(pages).map((key) => [key, key])
+          );
         }
       })
   );
