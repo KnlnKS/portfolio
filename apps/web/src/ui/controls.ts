@@ -18,6 +18,7 @@ import {
 import type { IconNode, SVGProps } from "lucide";
 
 import { count } from "./format.ts";
+import conviction from "./logos/conviction.com.webp?no-inline";
 
 const SHAPES = [
   "circle",
@@ -77,6 +78,10 @@ export const IconToggle = <M>(
     .on("click", message)
     .children(Icon(h, icon));
 
+const faviconless: Partial<Record<string, string>> = {
+  "conviction.com": conviction,
+};
+
 export const Logo = <M>(
   h: Html.H<M>,
   domain: string,
@@ -87,7 +92,9 @@ export const Logo = <M>(
     decoding: "async",
     height: `${size}`,
     loading: "lazy",
-    src: `https://www.google.com/s2/favicons?sz=${size > 32 ? 128 : 64}&domain=${domain}`,
+    src:
+      faviconless[domain] ??
+      `https://www.google.com/s2/favicons?sz=${size > 32 ? 128 : 64}&domain=${domain}`,
     width: `${size}`,
   });
 
