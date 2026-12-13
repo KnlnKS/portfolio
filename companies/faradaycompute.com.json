@@ -1,8 +1,8 @@
 {
   "name": "Faraday",
   "status": "active",
-  "description": "Autonomous workers for industrials. Faraday builds RL environments from your business, then trains, deploys, and runs workers in your existing systems.",
-  "describedBy": "faradaycompute.com",
+  "description": "Autonomous Industrial Backoffices",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

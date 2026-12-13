@@ -1,10 +1,11 @@
 {
   "name": "Napkin.AI",
   "status": "active",
-  "description": "Just paste your text, and Napkin AI instantly turns it into flowcharts, mind maps, infographics, diagrams, data charts & slides. No design skills needed.",
-  "describedBy": "napkin.ai",
+  "description": "Napkin empowers anyone to communicate their ideas visually.",
+  "describedBy": "crv",
   "investors": [
-    "accel"
+    "accel",
+    "crv"
   ],
   "searched": "2026-12-08"
 }

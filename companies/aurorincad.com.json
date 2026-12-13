@@ -1,8 +1,8 @@
 {
   "name": "Aurorin CAD",
   "status": "active",
-  "description": "CAD software rebuilt from the ground up. Fast, thoughtfully designed, AI-native, and built for modern engineering workflows.",
-  "describedBy": "aurorincad.com",
+  "description": "Claude code for Mechanical Engineers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

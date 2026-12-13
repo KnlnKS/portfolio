@@ -1,7 +1,7 @@
 {
   "name": "Prism Data",
-  "description": "Prism Data is a cash flow underwriting infrastructure and analytics platform helping lenders expand approvals, lower losses, and more.",
-  "describedBy": "prismdata.com",
+  "description": "Prism Data provides essential open banking infrastructure and cash flow analytics powering the next generation of credit scores. Prism’s API-based, no-PII solution—including its proprietary and market-leading CashScore®—enables financial institutions, fintechs, and other companies to derive powerful new insights from consumer-permissioned deposit account data. Clients can leverage these insights to approve more customers, reduce credit and fraud risk, and better manage existing portfolios. Prism was developed by Petal over nearly a decade and $2B+ in credit originations, resulting in maturity, reliability, compliance, and predictive-power unrivaled in the market today.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

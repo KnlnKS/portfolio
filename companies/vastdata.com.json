@@ -1,11 +1,12 @@
 {
   "name": "VAST Data",
   "status": "active",
-  "description": "VAST delivers the first AI Operating System, unifying storage, database, and compute to drive agentic computing and data intensive workloads. Learn more.",
-  "describedBy": "vastdata.com",
+  "description": "AI operating system company powering the next generation of intelligent systems with a unified software infrastructure stack that was purpose-built to unlock the full potential of AI.",
+  "describedBy": "norwest",
   "investors": [
     "bond",
-    "norwest"
+    "norwest",
+    "nea"
   ],
   "searched": "2026-12-10",
   "override": {

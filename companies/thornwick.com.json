@@ -1,8 +1,8 @@
 {
   "name": "Thornwick",
   "status": "active",
-  "description": "Thornwick is a buy-side M&A advisory firm. We find and approach privately held companies that are not for sale, on behalf of acquirers.",
-  "describedBy": "thornwick.com",
+  "description": "Buy-side M&A Advisory",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

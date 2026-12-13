@@ -1,8 +1,8 @@
 {
   "name": "AppZen",
   "status": "active",
-  "description": "AppZen builds AI Agents for accounts payable and expense management. Purpose-built for finance, trained on $50B+ in enterprise spend, fully auditable.",
-  "describedBy": "appzen.com",
+  "description": "AppZen overhauls the way finance teams work, automating spend approvals and providing insights that help you reduce spend, comply with policy, and streamline process.",
+  "describedBy": "redpoint",
   "investors": [
     "lightspeed",
     "coatue",

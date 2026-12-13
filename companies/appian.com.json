@@ -1,0 +1,15 @@
+{
+  "name": "Appian",
+  "status": "public",
+  "description": "The leading platform for building custom software. Rated #1 by Gartner and Ovum in the BPM space, Appian has built a platform to build applications to address different processes that is lightweight, device independent and deliverable via the cloud.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "appian"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

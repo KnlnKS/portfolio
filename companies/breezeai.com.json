@@ -1,7 +1,7 @@
 {
   "name": "Breeze",
-  "description": "This is the next generation of cargo insurance, purpose-built for freight forwarders and logistics service providers.",
-  "describedBy": "breezeai.com",
+  "description": "Breeze is a fully automated and digital insurance solution, specifically tailored for freight forwarders and logistics companies, backed by advanced technology, big data, and an industry-first machine learning platform. Breeze’s digital insurance solution fully integrates with existing systems and workflows, allowing forwarders and logistics companies to seamlessly offer shippers better protection for their cargo (from issuing insurance policies to end-to-end claims processing), while also generating more revenue for their business. There are no implementation costs or any operational effort to setting up Breeze’s platform, and it can take minutes to be up and running. For more information, visit breezeai.com.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

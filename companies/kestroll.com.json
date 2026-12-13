@@ -1,8 +1,8 @@
 {
   "name": "Kestroll",
   "status": "active",
-  "description": "Kestroll's agents find the ideas, cut your video, get the sign-off, post everywhere and report back, in one workspace for your team and your clients.",
-  "describedBy": "kestroll.com",
+  "description": "AI video editor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

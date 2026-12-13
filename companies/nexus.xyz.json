@@ -1,10 +1,11 @@
 {
   "name": "Nexus",
   "status": "active",
-  "description": "Nexus is an R&D lab focused on frontier computation.",
-  "describedBy": "nexus.xyz",
+  "description": "Powers verifiable computation at scale, building trust, enforcing accountability, and protecting identities online.",
+  "describedBy": "dragonfly",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "dragonfly"
   ],
   "board": {
     "ats": "ashby",

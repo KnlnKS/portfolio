@@ -1,9 +1,10 @@
 {
   "name": "Kinside",
   "status": "acquired",
-  "description": "Powering the $648b Care Economy",
-  "describedBy": "y-combinator",
+  "description": "Kinside, acquired by UrbanSitter, is a marketplace connecting daycares/preschools with working parents via their employers for available and reliable childcare.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ]
 }

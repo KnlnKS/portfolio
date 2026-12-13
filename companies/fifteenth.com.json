@@ -1,8 +1,8 @@
 {
   "name": "Fifteenth",
   "status": "active",
-  "description": "Comprehensive tax planning and filing for people in tech",
-  "describedBy": "fifteenth.com",
+  "description": "Fifteenth provides a platform that integrates Artificial Intelligence with tax-related processes to support individuals managing complex financial situations. It applies predictive tools and expert workflows to streamline tax preparation and planning, structuring data and suggestions in a way that aligns with personal tax needs. The system connects with platforms such as Workday to align tax-related insights with broader financial systems. It enables adaptive guidance through configurable modules that adjust as financial circumstances evolve, offering structured support without overwhelming users.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

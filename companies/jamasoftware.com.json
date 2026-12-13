@@ -1,9 +1,11 @@
 {
   "name": "Jama Software",
-  "description": "Connect requirements, traceability, and product development with Jama Software's product context layer for AI. Build complex products with confidence.",
-  "describedBy": "jamasoftware.com",
+  "status": "acquired",
+  "description": "Jama is a cloud-based collaborative solution used by Global 1,000 companies to define, build and test products.",
+  "describedBy": "madrona",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "madrona"
   ],
   "override": {
     "fallback": "acquired",

@@ -1,0 +1,15 @@
+{
+  "name": "Branch",
+  "status": "active",
+  "description": "Branch helps mobile apps grow with deep links that power referral systems, sharing links, invites and marketing links with full attribution and analytics.",
+  "describedBy": "nea",
+  "investors": [
+    "nea",
+    "madrona"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "branch"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Chalk",
   "status": "active",
-  "description": "Chalk is the platform for production AI, bringing together the context, infrastructure, and continuous learning systems required to run AI in production.",
-  "describedBy": "chalk.ai",
+  "description": "Tired of Spark? So are we. Just-in-time data + Hot-reload + Rust compute",
+  "describedBy": "felicis",
   "investors": [
     "general-catalyst",
     "felicis"

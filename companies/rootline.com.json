@@ -1,8 +1,6 @@
 {
   "name": "Rootline",
   "status": "active",
-  "description": "Your financial infrastructure wasn't built for your platform. Rootline is. Online and in-person payments, splits, fees and automatic reconciliation. All with one API",
-  "describedBy": "rootline.com",
   "investors": [
     "coatue"
   ],

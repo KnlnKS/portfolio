@@ -1,11 +1,12 @@
 {
   "name": "Unify",
   "status": "active",
-  "description": "Our vision is to reinvent how outbound sales works.",
-  "describedBy": "battery-ventures",
+  "description": "Unify is an AI application company in the go to market space backed by Open AI, Thrive Cap, and Emergence Cap.",
+  "describedBy": "neo",
   "investors": [
     "battery-ventures",
-    "thrive-capital"
+    "thrive-capital",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

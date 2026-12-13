@@ -9,7 +9,8 @@
     "y-combinator",
     "greylock",
     "accel",
-    "ivp"
+    "ivp",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

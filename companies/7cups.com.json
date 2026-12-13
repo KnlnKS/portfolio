@@ -1,10 +1,11 @@
 {
   "name": "7cups",
   "status": "active",
-  "description": "Whether you’re looking for a therapist or just someone to talk to right now during some difficult times, 7 Cups is for you. Start for free today.",
-  "describedBy": "7cups.com",
+  "description": "7 Cups is affordable online therapy and free online emotional support provided by trained listeners interacting through an anonymous and 24/7 text chat.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-08"
 }

@@ -1,9 +1,11 @@
 {
   "name": "Superconductive",
+  "status": "active",
   "description": "Always know what to expect from your data.",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "crv"
   ],
   "searched": "2026-12-08",
   "override": {

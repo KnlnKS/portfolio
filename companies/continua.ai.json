@@ -1,7 +1,7 @@
 {
   "name": "Continua",
-  "description": "Continua builds Spolos — personal AI, organizations, and living software — and Wheelie, a development OS for coding agents.",
-  "describedBy": "continua.ai",
+  "description": "We've brought the power of LLMs to group chat. The AI revolution has brought the world incredibly useful tools. But these tools for the most part operate in \"single player\" mode: a back and forth chat between person and machine. We are social creatures, and we are inspired and motivated through group conversation. We asked ourselves how AI can be a quiet and helpful member of group conversations. And then we built this Social AI, and found that it's a remarkable experience for our growing and faithful user base. We envision a future where technology fades into the background, acting not as a demanding interface but as a shared layer of intelligence that enhances human relationships. We invite you to learn more on our blog and see our careers page if you'd like to join us! See https://www.continua.ai/. We are backed by all-star investors and led by a former Google Distinguished Engineer.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

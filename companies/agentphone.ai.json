@@ -1,8 +1,8 @@
 {
   "name": "AgentPhone",
   "status": "active",
-  "description": "AgentPhone gives your AI its own phone number. Handle voice and messages through one unified webhook.",
-  "describedBy": "agentphone.ai",
+  "description": "Phone Numbers for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

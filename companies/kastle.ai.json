@@ -1,8 +1,8 @@
 {
   "name": "Kastle",
   "status": "active",
-  "description": "One platform that keeps originations, fulfillment, and servicing moving 24/7, built for regulated work and connected to the systems you already use.",
-  "describedBy": "kastle.ai",
+  "description": "Kastle is building the AI workforce for consumer lending and financial services. Its platform enables financial institutions to deploy specialized AI agents that execute high-volume work across existing systems, helping financial institutions process payments, originate loans, and scale their contact center and compliance operations.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "y-combinator"

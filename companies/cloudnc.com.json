@@ -1,7 +1,7 @@
 {
   "name": "CloudNC",
-  "description": "CAM Assist integrates with your CAM software to generate machining strategies and toolpaths using AI. Estimate cycle times and program parts faster.",
-  "describedBy": "cloudnc.com",
+  "description": "CloudNC develops advanced software that enables factories to autonomously manufacture precision parts. Precision manufacturing is fundamental to every aspect of modern life - without it, there are no cars, aircraft, or ships. No mobile phones or computers. No houses or hospitals, no factories or power plants. No food. In the modern world, virtually nothing can be made without precision parts. And yet, the manufacturing industry has been slow to modernize and adopt the innovations that are shaping the future. CloudNC's mission is to automate manufacturing and create a clean and sustainable industrial revolution that accelerates humanity. They’re building the autonomous factories of the future to make manufacturing 10x more efficient, sustainable, and faster than anything today. They’re reimagining manufacturing, making it more efficient and productive than ever before, and opening a unique opportunity for investors to transform a $150 billion industry. CloudNC elevates an entire industry and puts manufacturing back at the cutting edge.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

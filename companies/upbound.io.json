@@ -1,7 +1,7 @@
 {
   "name": "Upbound",
-  "description": "Build a platform your users will love. Upbound helps Platform Engineers create environments based on Crossplane control planes. Start for free.",
-  "describedBy": "upbound.io",
+  "description": "Upbound empowers infrastructure and platform teams with intelligent control planes, based on Kubernetes and Crossplane, that provision, operate, and adapt, ensuring your platforms are ready for both humans and agents. Upbound is the creator and maintainer of the popular open source project Crossplane, a framework for building cloud native control planes. The company is a Series B startup and has raised $69M in total funding. Upbound’s investors include GV (formerly Google Ventures), Altimeter Capital and Intel Capital. For more information, please visit upbound.io.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

@@ -1,9 +1,10 @@
 {
   "name": "CareZone",
   "status": "acquired",
-  "description": "CareZone makes it easy to manage multiple medications and organize health information from your smartphone.",
-  "describedBy": "carezone.com",
+  "description": "CareZone is a private service providing organization, communication and productivity tools to those caring for children, senior parents or loved ones",
+  "describedBy": "nea",
   "investors": [
-    "obvious-ventures"
+    "obvious-ventures",
+    "nea"
   ]
 }

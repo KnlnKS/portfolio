@@ -1,0 +1,9 @@
+{
+  "name": "SiTime",
+  "status": "acquired",
+  "description": "MEMS-based oscillators in standard silicon for electronic device applications",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

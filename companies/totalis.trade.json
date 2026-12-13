@@ -1,8 +1,8 @@
 {
   "name": "Totalis",
   "status": "active",
-  "description": "Totalis is a prediction market app on Hyperliquid. Trade HIP-4 outcomes one at a time, or combine two to five into one Combo priced by market makers.",
-  "describedBy": "totalis.trade",
+  "description": "derivative layer for prediction markets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

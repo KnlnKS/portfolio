@@ -1,10 +1,11 @@
 {
   "name": "MBX Biosciences",
-  "status": "active",
+  "status": "public",
   "description": "Improving the treatment of endocrine disorders through transformative peptide therapeutics.",
   "describedBy": "norwest",
   "investors": [
-    "norwest"
+    "norwest",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

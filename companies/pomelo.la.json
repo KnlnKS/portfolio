@@ -1,8 +1,8 @@
 {
   "name": "Pomelo",
   "status": "active",
-  "description": "Tecnología para emisión, procesamiento y gestión de tarjetas de crédito, débito y prepago en América Latina.",
-  "describedBy": "pomelo.la",
+  "description": "Pomelo allows fintechs and tech companies, from startups to industry leaders, to embedded financial services to their business. Their new generation API platform allows companies to build compliant onboarding processes, launch virtual accounts that are connected to the local financial systems, and issue debit and credit cards throughout Latin America.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "index-ventures"

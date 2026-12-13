@@ -1,8 +1,8 @@
 {
   "name": "MetroPCS",
   "status": "public",
-  "description": "At Metro by T-Mobile (formerly MetroPCS), we offer affordable prepaid wireless plans for a wide range of no-contract phones and devices.",
-  "describedBy": "metropcs.com",
+  "description": "affordable prepaid wireless plans",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

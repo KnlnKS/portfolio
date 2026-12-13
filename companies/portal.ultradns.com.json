@@ -1,0 +1,9 @@
+{
+  "name": "UltraDNS",
+  "status": "acquired",
+  "description": "Directory infrastructure provider",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

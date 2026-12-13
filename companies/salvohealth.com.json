@@ -1,7 +1,7 @@
 {
   "name": "Salvo Health",
-  "description": "Salvo Health enables providers treating chronic GI and metabolic liver conditions to enable their practices and hospital departments to move from episodic appointments to offering continuous “wraparound care.”",
-  "describedBy": "salvohealth.com",
+  "description": "Salvo Health enables providers treating chronic GI and metabolic liver conditions to enable their practices and hospital departments to move from episodic appointments to offering continuous \"wraparound care.\" Salvo lets providers including GI private practices, primary care population health ACOs, and health systems to deliver interdisciplinary follow-on care, while keeping patients under their doctor's supervision. In a coordinated approach, doctors can add a team dedicated to follow-on, personalized care plans for each patient, including registered dietitians, gut health specialized nurses, and behavioral health support. This improves patient outcomes and access, while also generating a new service line of revenue for providers, leveraging remote patient monitoring (RPM) covered by insurance, and building a bridge towards Value Based Care bundled services.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures",
     "felicis"

@@ -1,8 +1,8 @@
 {
   "name": "Detectify",
   "status": "active",
-  "description": "Find what's exposed and fix what matters, before attackers do. Real-world hacker research at machine speed. Trusted by 2,100+ teams.",
-  "describedBy": "detectify.com",
+  "description": "Detectify is a key player in the web application security field, offering an automated vulnerability scanning service to help developers and security teams keep up with threats. The company’s network of white-hat hackers allows customers to access cutting-edge security research and scan their websites for the latest vulnerabilities.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

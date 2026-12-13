@@ -1,11 +1,13 @@
 {
   "name": "Twelve Labs",
+  "status": "active",
   "description": "Twelve Labs builds multimodal AI that understands video with human-like comprehension, making massive video libraries as searchable and analyzable as text.",
   "describedBy": "radical-ventures",
   "investors": [
     "index-ventures",
     "nventures",
-    "radical-ventures"
+    "radical-ventures",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

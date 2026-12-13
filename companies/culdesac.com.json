@@ -1,11 +1,12 @@
 {
   "name": "Culdesac",
   "status": "active",
-  "description": "The first walkable neighborhood of its kind in the US designed to connect residents, local shops, and all that Tempe has to offer.",
-  "describedBy": "culdesac.com",
+  "description": "Culdesac is building the neighborhoods of the future, offering full development of smart, driverless communities.",
+  "describedBy": "initialized",
   "investors": [
     "khosla-ventures",
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "lever",

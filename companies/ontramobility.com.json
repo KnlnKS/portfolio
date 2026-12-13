@@ -1,8 +1,8 @@
 {
   "name": "Ontra Mobility",
   "status": "active",
-  "description": "Ontra Mobility is the AI platform for transit planning. Demand modeling and optimization help agencies decide what service to run.",
-  "describedBy": "ontramobility.com",
+  "description": "AI-powered transit planning software",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

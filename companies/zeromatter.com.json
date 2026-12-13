@@ -1,0 +1,14 @@
+{
+  "name": "Zeromatter",
+  "description": "Zeromatter Technologies, Inc. is a software startup building a high-performance simulation platform that enables companies to build, test, and train autonomous systems and complex engineered products in virtual environments.",
+  "describedBy": "spark-capital",
+  "investors": [
+    "spark-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zeromatter"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Durate",
   "status": "active",
-  "description": "Durate is AI physician scheduling software for hospitals and physician groups. Generate full, balanced schedules in seconds and catch coverage gaps early.",
-  "describedBy": "durate.com",
+  "description": "Self-running physician scheduling",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

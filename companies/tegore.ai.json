@@ -1,8 +1,8 @@
 {
   "name": "Tegore",
   "status": "active",
-  "description": "Tegore - Interactive AI-powered learning platform",
-  "describedBy": "tegore.ai",
+  "description": "Your new AI-powered math tutor.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

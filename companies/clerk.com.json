@@ -6,7 +6,9 @@
   "investors": [
     "a16z",
     "menlo-ventures",
-    "south-park-commons"
+    "south-park-commons",
+    "crv",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",

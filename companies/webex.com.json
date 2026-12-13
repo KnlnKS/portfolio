@@ -1,0 +1,9 @@
+{
+  "name": "WebEx Communications",
+  "status": "acquired",
+  "description": "Internet infrastructure for interactive meetings",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

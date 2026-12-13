@@ -1,7 +1,7 @@
 {
   "name": "Bezi",
-  "description": "The AI assistant built for Unity and Unreal Engine developers. Get instant help with debugging, code generation, shader creation, and prototyping. Integrates with the engine and works with your actual project, not generic answers.",
-  "describedBy": "bezi.com",
+  "description": "Bezi enables game designers to prototype independently, developers to focus on complex work, and technical artists to automate their pipelines - solo or at a studio. Ship your next title with quality and efficiency, no more tradeoffs.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

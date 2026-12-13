@@ -1,0 +1,13 @@
+{
+  "name": "Casa",
+  "description": "A personal property manager for every single-family home.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "casa"
+  },
+  "searched": "2026-12-13"
+}

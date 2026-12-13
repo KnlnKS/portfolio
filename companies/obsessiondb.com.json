@@ -1,8 +1,8 @@
 {
   "name": "ObsessionDB",
   "status": "active",
-  "description": "Fully managed hosting for ClickHouse software, or BYOC in your own AWS or Google Cloud account. Obsessive performance per dollar, drop-in replacement.",
-  "describedBy": "obsessiondb.com",
+  "description": "Real-time data warehouse for agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

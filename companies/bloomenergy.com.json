@@ -1,9 +1,11 @@
 {
   "name": "Bloom Energy",
-  "description": "Bloom Energy delivers clean, reliable, scalable onsite power to multiple industries, installed in as little as three months.",
-  "describedBy": "bloomenergy.com",
+  "status": "public",
+  "description": "Solid oxide fuel cell technology and products for distributed electricity and hydrogen generation",
+  "describedBy": "nea",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
   "searched": "2026-12-11",
   "override": {

@@ -1,11 +1,14 @@
 {
   "name": "Patreon",
   "status": "active",
-  "description": "Build a community, share exclusive work, and turn your passion into a thriving business with Patreon. Get started today!",
-  "describedBy": "patreon.com",
+  "description": "Patreon is the leading platform for artists and creators to monetize their content directly from fans.",
+  "describedBy": "initialized",
   "investors": [
     "index-ventures",
-    "coatue"
+    "coatue",
+    "initialized",
+    "crv",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

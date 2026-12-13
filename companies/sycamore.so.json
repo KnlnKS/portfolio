@@ -1,7 +1,7 @@
 {
   "name": "Sycamore",
-  "description": "Sycamore Build turns hard business processes into working software. Sycamore Govern controls every AI system from request to runtime.",
-  "describedBy": "sycamore.so",
+  "description": "Sycamore is building the trusted agent operating system for the enterprise — an OS that lets large organizations deploy AI agents securely across their existing systems, with the identity, governance, and observability that production enterprise environments require. Founded by Sri Viswanath, who spent over two decades building enterprise platforms at global scale (Sun Microsystems, VMware, CTO at Groupon, and CTO at Atlassian where he led its cloud transformation), Sycamore sits at the intersection of two major shifts: enterprise AI adoption and agent security.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

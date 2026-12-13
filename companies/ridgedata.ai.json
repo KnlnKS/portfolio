@@ -1,0 +1,10 @@
+{
+  "name": "Ridge AI",
+  "status": "active",
+  "description": "Ridge AI builds AI-native embedded analytics for B2B software companies. Its platform combines browser-native dashboards built on the Mosaic open-source framework with AI data agents that let end users ask questions in natural language — deployable in hours, not months.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "searched": "2026-12-13"
+}

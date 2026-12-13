@@ -1,8 +1,8 @@
 {
   "name": "Elephant Healthcare",
   "status": "active",
-  "description": "Elephant builds the core software health systems depend on, from national health records with ElephantOS to point-of-care ultrasound programs with ElephantSono.",
-  "describedBy": "elephant.healthcare",
+  "description": "Elephant is constructing a global digital health network that will link all aspects of the healthcare ecosystem. Elephant is a technology company dedicated to addressing major issues in global healthcare. It was founded by doctors and is fueled by medical knowledge. It offers cutting-edge, agile technology with the goal of saving lives and cutting costs. Its software platform helps to digitalize medical clinics by connecting them and providing tools that can transform primary care.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

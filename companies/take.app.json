@@ -1,8 +1,8 @@
 {
   "name": "Take App",
   "status": "active",
-  "description": "Create your online store for WhatsApp. Manage orders, accept local payments with 0% sales commission, and automate updates—all in one place.",
-  "describedBy": "take.app",
+  "description": "Shopify for WhatsApp commerce",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

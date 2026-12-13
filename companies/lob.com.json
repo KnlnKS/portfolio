@@ -1,11 +1,12 @@
 {
   "name": "Lob",
   "status": "active",
-  "description": "Automate and personalize direct mail at scale while our nationwide print network speeds delivery, controls postage costs, and keeps every send compliant.",
-  "describedBy": "lob.com",
+  "description": "Lob offers a suite of APIs for enterprises looking to programmatically send letters, postcards, and checks.",
+  "describedBy": "initialized",
   "investors": [
     "y-combinator",
-    "first-round"
+    "first-round",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

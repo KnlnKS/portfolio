@@ -1,8 +1,8 @@
 {
   "name": "Belvo",
   "status": "active",
-  "description": "Belvo enables financial innovators in Latin America to access and interpret financial data and make payments to build better services.",
-  "describedBy": "belvo.com",
+  "description": "Open Finance API platform for Latam.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

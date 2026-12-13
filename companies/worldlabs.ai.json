@@ -1,8 +1,8 @@
 {
   "name": "World Labs",
   "status": "acquired",
-  "description": "World Labs is a spatial intelligence company, building frontier models that can perceive, generate, and interact with the 3D world.",
-  "describedBy": "worldlabs.ai",
+  "description": "Founded by Fei-Fei Li, World Labs builds large world models that give AI spatial intelligence — the ability to perceive, generate, and interact with the full 3D world, not just 2D images.",
+  "describedBy": "radical-ventures",
   "investors": [
     "a16z",
     "nventures",

@@ -1,0 +1,14 @@
+{
+  "name": "HackerOne",
+  "status": "active",
+  "description": "A marketplace that enables security researchers (i.e. hackers) to connect to enterprises (customers), primarily for vulnerability assessment, penetration testing, and bug bounties",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hackerone"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Linum",
   "status": "active",
-  "description": "A two-person research lab training generative video models from scratch.",
-  "describedBy": "linum.ai",
+  "description": "type text, dream video",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

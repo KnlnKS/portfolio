@@ -1,15 +1,11 @@
 {
   "name": "Wallapop",
-  "status": "active",
+  "status": "acquired",
   "description": "Local mobile marketplace for secondhand goods",
   "describedBy": "accel",
   "investors": [
     "insight-partners",
-    "accel"
-  ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "wallapop"
-  },
-  "searched": "2026-12-08"
+    "accel",
+    "nea"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "name": "Flexpa",
   "status": "active",
-  "description": "Patient-authorized health data API with consent built in, FHIR for anything, and MCP for agents. Claims from 350+ health plans and 45,000+ providers.",
-  "describedBy": "flexpa.com",
+  "description": "Flexpa allows digital health apps to connect to new patient access APIs. Flexpa develops an API to integrate claims histories into any digital health or fintech app. The company was founded in 2021 and is located in San Francisco, California.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

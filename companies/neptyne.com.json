@@ -1,8 +1,8 @@
 {
   "name": "Neptyne",
   "status": "inactive",
-  "description": "Neptyne is making spreadsheets programmable",
-  "describedBy": "neptyne.com",
+  "description": "The programmable spreadsheet.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

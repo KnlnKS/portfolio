@@ -1,8 +1,8 @@
 {
   "name": "Ligo Biosciences",
   "status": "active",
-  "description": "Research notes from Ligo Biosciences on protein design.",
-  "describedBy": "ligo.bio",
+  "description": "Enzyme design models.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

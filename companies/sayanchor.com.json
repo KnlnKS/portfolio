@@ -1,8 +1,6 @@
 {
   "name": "Anchor",
   "status": "active",
-  "description": "Anchor turns client agreements into automated billing and payments, from proposal to paid. No chasing, no revenue leakage. Just $5 per payment received.",
-  "describedBy": "sayanchor.com",
   "investors": [
     "zeev-ventures"
   ],

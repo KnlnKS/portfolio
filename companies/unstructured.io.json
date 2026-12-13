@@ -1,11 +1,13 @@
 {
   "name": "Unstructured",
+  "status": "active",
   "description": "Transforming natural language data from raw to machine learning-ready.",
   "describedBy": "bain-capital-ventures",
   "investors": [
     "menlo-ventures",
     "bain-capital-ventures",
-    "nventures"
+    "nventures",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",

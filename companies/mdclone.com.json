@@ -1,8 +1,8 @@
 {
   "name": "MDClone",
   "status": "active",
-  "description": "Change how you explore, discover, and collaborate with our powerful healthcare data platform. Learn more.",
-  "describedBy": "mdclone.com",
+  "description": "MDClone provides data in real time to everyone across the healthcare ecosystem, in the format they need and with the privacy controls they require. MDClone helps enhance the usability and access of existing data and reduce the costs associated with data aggregation and usage, all while eliminating patient privacy risk.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

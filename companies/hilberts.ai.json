@@ -1,8 +1,8 @@
 {
   "name": "Hilbert",
   "status": "active",
-  "description": "Hilbert is the AI growth platform for consumer brands: one shared model of your business that finds the highest-value growth actions and runs them.",
-  "describedBy": "hilberts.ai",
+  "description": "Hilbert is a data science–first growth platform that gives B2C teams predictive insight into user behavior and revenue drivers. Powered by deep learning and agentic automation, it enables faster, more informed decision-making and aligns teams around a single source of truth to drive compounding growth.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

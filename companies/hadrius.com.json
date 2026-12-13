@@ -4,7 +4,8 @@
   "description": "Automating Securities Compliance",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

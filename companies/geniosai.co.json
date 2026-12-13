@@ -1,8 +1,6 @@
 {
   "name": "Genios AI",
   "status": "active",
-  "description": "GeniosAI gives finance and investment specialists a team of their own. They pull the comps, build the model and draft the memo, and every figure opens to the source it came from.",
-  "describedBy": "geniosai.co",
   "investors": [
     "general-catalyst"
   ],

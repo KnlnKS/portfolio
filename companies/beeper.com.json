@@ -1,9 +1,10 @@
 {
   "name": "Beeper",
   "status": "acquired",
-  "description": "One chat app to rule them all",
-  "describedBy": "y-combinator",
+  "description": "Beeper, acquired by Automattic, is a universal chat app that collates all of your messaging platforms, with secured encryptions and data privacy.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ]
 }

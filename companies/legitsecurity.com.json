@@ -1,10 +1,11 @@
 {
   "name": "Legit Security",
   "status": "active",
-  "description": "Legit Security is the AI-native ASPM platform to detect, fix and prevent AppSec risk from AI-generated code, secrets, and critical vulnerabilities.",
-  "describedBy": "legitsecurity.com",
+  "description": "Legit is the only ASPM platform purpose-built to secure AI-led application development.",
+  "describedBy": "crv",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "crv"
   ],
   "board": {
     "ats": "comeet",

@@ -5,7 +5,8 @@
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
-    "gv"
+    "gv",
+    "initialized"
   ],
   "board": {
     "ats": "lever",

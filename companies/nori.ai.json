@@ -1,8 +1,8 @@
 {
   "name": "Nori",
   "status": "active",
-  "description": "Nori connects your wearables and labs, then tells you exactly what to focus on today — and why.",
-  "describedBy": "nori.ai",
+  "description": "AI health coach in your pocket",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

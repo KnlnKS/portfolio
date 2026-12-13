@@ -4,7 +4,8 @@
   "description": "Accessible diagnostics for everyone.",
   "describedBy": "kleiner-perkins",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "initialized"
   ],
   "searched": "2026-12-11"
 }

@@ -1,0 +1,14 @@
+{
+  "name": "Tune Therapeutics",
+  "status": "active",
+  "description": "Tune Therapeutics is orchestrating the power of the epigenome to treat complex, pervasive diseases that have long eluded treatment.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tunetherapeutics"
+  },
+  "searched": "2026-12-13"
+}

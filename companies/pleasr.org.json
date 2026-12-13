@@ -1,8 +1,11 @@
 {
   "name": "PleasrDAO",
   "status": "active",
+  "description": "PleasrDAO is a decentralized organization collecting and curating culturally significant NFTs.",
+  "describedBy": "dragonfly",
   "investors": [
-    "a16z"
+    "a16z",
+    "dragonfly"
   ],
   "searched": "2026-12-08"
 }

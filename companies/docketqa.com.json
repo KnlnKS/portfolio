@@ -1,8 +1,8 @@
 {
   "name": "Docket",
   "status": "active",
-  "description": "Vision-first end-to-end testing to cover critical flows, eliminate flaky tests, and catch regressions before your users encounter them.",
-  "describedBy": "docketqa.com",
+  "description": "AI agents for web testing",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

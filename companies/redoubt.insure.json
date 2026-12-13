@@ -1,8 +1,8 @@
 {
   "name": "Redoubt Insurance",
   "status": "active",
-  "description": "Utah commercial insurance agency helping contractors, truckers, and small businesses with coverage, COIs, filings, and renewals.",
-  "describedBy": "redoubt.insure",
+  "description": "Autonomous commercial insurance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

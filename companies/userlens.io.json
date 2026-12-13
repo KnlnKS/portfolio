@@ -1,8 +1,8 @@
 {
   "name": "Userlens",
   "status": "active",
-  "description": "Userlens is a customer adoption and retention engine for product teams. Its adoption agent Lumi turns product data into personal nudges that move adoption.",
-  "describedBy": "userlens.io",
+  "description": "Let agents talk to your customers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

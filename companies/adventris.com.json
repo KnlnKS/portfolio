@@ -1,8 +1,8 @@
 {
   "name": "Adventris Pharmaceuticals",
   "status": "active",
-  "description": "Adventris Pharmaceuticals is a biotechnology company focusing on cancer immunotherapy",
-  "describedBy": "adventris.com",
+  "description": "Adventris makes cancer vaccines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

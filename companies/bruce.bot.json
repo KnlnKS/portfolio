@@ -3,7 +3,8 @@
   "description": "Bruce is the trust infrastructure platform for professional services. As an AI-native reputation and discovery layer, it converts real-world relationships and verified performance into structured trust data that powers intelligent search and matching. By scaling trust beyond individual networks, it establishes the system of record for professional trust, aligning market success with real credibility.",
   "describedBy": "sequoia",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "initialized"
   ],
   "searched": "2026-12-08",
   "override": {

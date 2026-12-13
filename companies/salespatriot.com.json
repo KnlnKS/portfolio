@@ -4,7 +4,8 @@
   "description": "Supply chain superintelligence for distribution and procurement",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

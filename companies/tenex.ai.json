@@ -1,8 +1,6 @@
 {
   "name": "Tenex AI",
   "status": "acquired",
-  "description": "TENEX.AI is an AI-native, human-led SOC. Agentic AI triages and investigates every alert, a named analyst owns the escalated and consequential decisions, and you go live in 7 days.",
-  "describedBy": "tenex.ai",
   "investors": [
     "a16z"
   ]

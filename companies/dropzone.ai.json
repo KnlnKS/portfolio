@@ -1,0 +1,14 @@
+{
+  "name": "Dropzone AI",
+  "status": "active",
+  "description": "Dropzone AI weaponizes LLMs for cyber defenders, equipping them with armies of AI agents so that they can overmatch attackers. With Dropzone AI SOC analysts autonomously handling routine Tier 1 alert triage, organizations can spend less time on reactive security and more time on proactive security.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dropzoneai"
+  },
+  "searched": "2026-12-13"
+}

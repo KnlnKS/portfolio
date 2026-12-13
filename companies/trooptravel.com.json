@@ -1,0 +1,14 @@
+{
+  "name": "Troop",
+  "status": "active",
+  "description": "Troop is a next-generation corporate travel meeting management platform.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "586509"
+  },
+  "searched": "2026-12-13"
+}

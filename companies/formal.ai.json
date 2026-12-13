@@ -1,8 +1,8 @@
 {
   "name": "Formal",
   "status": "active",
-  "description": "Control every packet your AI agents send. Formal unifies PAM, SASE, LLM gateway, and MCP gateway into one stack that enforces least privilege inline.",
-  "describedBy": "formal.ai",
+  "description": "Formal builds network security software that helps companies control employee and AI agent access to databases, APIs, and cloud infrastructure, enforce permissions, and audit activity.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator",

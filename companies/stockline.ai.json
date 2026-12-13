@@ -1,8 +1,8 @@
 {
   "name": "Stockline",
   "status": "active",
-  "description": "Stockline is your company’s AI brain: automate sales and purchase entry straight into the ERP, forecast demand, run promotions and turn data into decisions.",
-  "describedBy": "stockline.ai",
+  "description": "AI-native ERP for food wholesalers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

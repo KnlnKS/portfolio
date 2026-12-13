@@ -1,0 +1,14 @@
+{
+  "name": "Habitat Health",
+  "status": "active",
+  "description": "Habitat Health empowers older adults to maintain independence and well-being by delivering medical and social care in partnership with leading healthcare organizations. Through the Program of All-Inclusive Care for the Elderly (PACE), a joint Medicare and Medicaid program, Habitat helps older adults live at home with the support of a dedicated care team, plus benefits like meals and pharmacy coverage included at no cost to qualified participants.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "habitathealth"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,9 +1,11 @@
 {
   "name": "beehiiv",
-  "description": "beehiiv is the newsletter platform built for creators, publishers, and businesses. Grow, publish, and monetize your audience in one place.",
-  "describedBy": "beehiiv.com",
+  "status": "active",
+  "description": "beehiiv is an email newsletter platform enhancing audience engagement, growth, and monetization.",
+  "describedBy": "nea",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "nea"
   ],
   "board": {
     "ats": "bamboohr",

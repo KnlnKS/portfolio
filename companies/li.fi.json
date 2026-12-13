@@ -1,0 +1,8 @@
+{
+  "name": "Li.Finance",
+  "description": "Li.Finance builds infrastructure for cross-chain bridging, swapping, and messaging.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ]
+}

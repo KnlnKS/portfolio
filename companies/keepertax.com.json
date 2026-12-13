@@ -1,8 +1,8 @@
 {
   "name": "Keeper",
   "status": "active",
-  "description": "Keeper finds your deductions and does your books. A tax pro files your taxes. Built for freelancers and the self-employed.",
-  "describedBy": "keepertax.com",
+  "description": "AI tax filing for complex returns",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

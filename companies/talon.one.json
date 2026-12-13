@@ -1,0 +1,15 @@
+{
+  "name": "Talon One",
+  "status": "active",
+  "description": "The leading incentives engine that powers loyalty programs and promotions for the world’s most-loved brands.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "talonone"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

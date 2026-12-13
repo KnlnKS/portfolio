@@ -1,9 +1,11 @@
 {
   "name": "Goody",
-  "description": "Send a gift as easily as a text.",
-  "describedBy": "index-ventures",
+  "status": "active",
+  "description": "Goody is the easiest way to send gifts to the people you care about in your life.",
+  "describedBy": "nea",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

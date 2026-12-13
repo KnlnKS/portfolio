@@ -1,7 +1,7 @@
 {
   "name": "Gadget",
-  "description": "The integrated development platform with everything you need to build, run, and scale web apps, stitched together from the start.",
-  "describedBy": "gadget.dev",
+  "description": "Gadget is a serverless stack for ecommerce app developers. It connects to any ecommerce platform instantly, and enables developers to build apps in a fraction of the time by skipping the busywork.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

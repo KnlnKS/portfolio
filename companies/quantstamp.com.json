@@ -1,10 +1,11 @@
 {
   "name": "Quantstamp",
   "status": "active",
-  "description": "A global leader in blockchain security, Quantstamp has secured billions in digital assets and is trusted by web3's most notable projects.",
-  "describedBy": "quantstamp.com",
+  "description": "Quantstamp conducts smart contract, off-chain, networking, and front-end audits in order to enhance the security of decentralized applications.",
+  "describedBy": "dragonfly",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "dragonfly"
   ],
   "board": {
     "ats": "ashby",

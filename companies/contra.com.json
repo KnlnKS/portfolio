@@ -1,0 +1,15 @@
+{
+  "name": "Contra",
+  "status": "active",
+  "description": "Contra is a professional community that empowers anyone to work independently.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "contra"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

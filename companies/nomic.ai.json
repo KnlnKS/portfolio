@@ -1,0 +1,15 @@
+{
+  "name": "Nomic AI",
+  "status": "active",
+  "description": "Nomic is building fully democratized AI, starting with two core innovations: Atlas, the data engine, and GPT4All, the flagship model.",
+  "describedBy": "contrary",
+  "investors": [
+    "contrary",
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nomic.ai"
+  },
+  "searched": "2026-12-13"
+}

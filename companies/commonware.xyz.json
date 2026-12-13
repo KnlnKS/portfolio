@@ -1,0 +1,14 @@
+{
+  "name": "Commonware",
+  "description": "Commonware provides modular Rust-based blockchain primitives for developers to build customized, high-performance blockchains.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "commonware"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

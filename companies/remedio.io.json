@@ -1,8 +1,8 @@
 {
   "name": "Remedio",
   "status": "active",
-  "description": "The autonomous exposure remediation platform, Remedio identifies, contextualizes, and fixes security risks across devices & AI environments.",
-  "describedBy": "remedio.io",
+  "description": "Remedio is an endpoint security company that helps organizations with endpoint hardening by detecting misconfigurations and remediating them safely and automatically at scale",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

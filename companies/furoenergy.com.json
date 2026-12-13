@@ -1,0 +1,13 @@
+{
+  "name": "Furo",
+  "description": "The Operating System for Industrial Battery Storage",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "furo"
+  },
+  "searched": "2026-12-13"
+}

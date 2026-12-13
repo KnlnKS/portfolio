@@ -1,8 +1,8 @@
 {
   "name": "Shortbread",
   "status": "active",
-  "description": "Read spicy romantic comics. Fully illustrated spicy graphic novels. Created by USA Today Bestselling authors, Kindle bestselling authors.",
-  "describedBy": "shortbread.ai",
+  "description": "Read romance comics.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

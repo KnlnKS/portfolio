@@ -1,11 +1,12 @@
 {
   "name": "Dyna Robotics",
   "status": "active",
-  "description": "Dyna Robotics builds commercial-grade robots that complete end-to-end workflows in hospitality, logistics, and factory operations. Shift after shift.",
-  "describedBy": "dyna.co",
+  "description": "General and robust AI robots that power the future of the physical economy.",
+  "describedBy": "crv",
   "investors": [
     "salesforce-ventures",
-    "first-round"
+    "first-round",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

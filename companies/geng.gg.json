@@ -1,10 +1,11 @@
 {
-  "name": "Gen.G",
+  "name": "Gen.G Esports",
   "status": "active",
   "description": "Gen.G is a global esports organization, offering the premier esports experience for fans, players, and brand partners.",
   "describedBy": "battery-ventures",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "nea"
   ],
   "searched": "2026-12-13"
 }

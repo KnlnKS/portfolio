@@ -1,9 +1,11 @@
 {
   "name": "OneLogin",
-  "description": "Secure your workforce, customers, and partner data with our modern IAM platform at a price that works with your budget.",
-  "describedBy": "onelogin.com",
+  "status": "acquired",
+  "description": "OneLogin by One Identity, a wholly owned subsidiary of Quest Software, leads the market in identity and access management.",
+  "describedBy": "crv",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "crv"
   ],
   "override": {
     "fallback": "acquired",

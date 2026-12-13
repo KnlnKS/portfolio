@@ -1,8 +1,8 @@
 {
   "name": "Geordie",
   "status": "active",
-  "description": "Geordie helps you understand, secure and control your agentic operations, with a continuous view of how each agent works to reduce risk and improve outcomes.",
-  "describedBy": "geordie.ai",
+  "description": "Geordie AI provides a platform focused on the governance, visibility, and security of AI agents used within enterprise environments. The company helps organizations monitor how autonomous agents operate across code repositories, cloud platforms, endpoints, and SaaS tools, while identifying behavioral risks and access issues. Its platform combines agent discovery, posture management, behavioral observability, and real-time mitigation capabilities through a proprietary engine called Beam. Geordie is designed to support enterprises using agentic AI systems by giving security and IT teams continuous insight into agent behavior, decision-making, and tool usage across workflows.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

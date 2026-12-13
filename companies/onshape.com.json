@@ -4,6 +4,7 @@
   "description": "Onshape is the only company in the world 100% focused on cloud and mobile CAD, offering the first professional 3D CAD system that lets everyone on a design team work together using any web browser, phone, or tablet. Onshape was built from scratch for the way today's engineers, designers and manufacturers really work, giving them secure and simultaneous access to a single master version of their CAD data without the hassles of software licenses or copying files. Based in Cambridge, Massachusetts, Onshape includes key members of the original SolidWorks team plus elite engineers from the cloud, data security and mobile industries.",
   "describedBy": "a16z",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ]
 }

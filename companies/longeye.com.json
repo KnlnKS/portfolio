@@ -1,8 +1,8 @@
 {
   "name": "Longeye",
   "status": "active",
-  "description": "Investigative AI for law enforcement. Longeye analyzes digital evidence (video, audio, phone extractions, records) and links every finding back to its source.",
-  "describedBy": "longeye.com",
+  "description": "Longeye develops AI software for law enforcement that analyzes digital evidence, identifies investigative leads, and generates case timelines and reports linked to original sources.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Standard Bots",
   "status": "active",
-  "description": "Expanding human capacity with the world's most accessible robots.",
-  "describedBy": "standardbots.com",
+  "description": "Standard Bots develops industrial robotics systems that combine robotic hardware with AI-driven software to automate manufacturing and operational tasks. Its product portfolio includes collaborative robotic arms with different payload capacities, as well as software platforms that support robot programming, fleet management, and application development. The company’s technology enables users to teach robots through demonstration rather than relying solely on traditional coding methods, allowing robots to perform tasks such as machine tending, inspection, palletizing, welding, and material handling. Standard Bots also provides AI capabilities that allow robots to learn from observed actions, adapt to changes in their environment, and improve task execution over time. In addition to its robotic systems, the company offers operating software, development tools, and integration capabilities designed to support deployment across a range of industrial workflows.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

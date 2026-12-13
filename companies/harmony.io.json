@@ -1,7 +1,7 @@
 {
   "name": "Harmony",
-  "description": "Harmony's AI agents resolve IT and HR requests inside Slack and Teams, learn from every interaction, and keep your service desk and system of record current.",
-  "describedBy": "harmony.io",
+  "description": "Harmony is an AI-first enterprise service management platform that gives every employee an always-on expert for every service request, inside the tools they already use. Deployed in Slack and Microsoft Teams, Harmony's agents draw on a context graph connecting each employee's identity, devices, applications, and history to resolve requests across IT, HR, finance, procurement, and legal automatically, often before a ticket is opened.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

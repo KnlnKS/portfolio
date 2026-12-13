@@ -1,0 +1,14 @@
+{
+  "name": "Spiras Health",
+  "status": "active",
+  "description": "Clinical provider of care management and other health-related services to individuals with complex and chronic needs.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "spiras-health"
+  },
+  "searched": "2026-12-13"
+}

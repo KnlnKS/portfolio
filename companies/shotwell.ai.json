@@ -1,8 +1,8 @@
 {
   "name": "shotwell.ai",
   "status": "active",
-  "description": "Shotwell provides fast, accurate and dense annotations for robotics training data. We segment long videos into discrete steps and detect failures in each step.",
-  "describedBy": "shotwell.ai",
+  "description": "Annotations for robotics data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

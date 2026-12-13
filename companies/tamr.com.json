@@ -1,9 +1,11 @@
 {
   "name": "Tamr",
-  "description": "Tamr's real-time AI-native MDM platform unifies, cleans, and enriches records to power AI initiatives, decision-making, and operations with trustworthy data.",
-  "describedBy": "tamr.com",
+  "status": "active",
+  "description": "Next-generation platform for extracting, transforming, and loading (\"ETL\")/processing data",
+  "describedBy": "nea",
   "investors": [
-    "gv"
+    "gv",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

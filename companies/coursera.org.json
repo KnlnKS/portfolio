@@ -1,9 +1,11 @@
 {
   "name": "Coursera",
-  "description": "Learn job-ready skills with online courses, Professional Certificates, Specializations, and degrees from Google, Meta, Anthropic, DeepLearning.AI, Stanford, and more. Start learning today.",
-  "describedBy": "coursera.org",
+  "status": "public",
+  "description": "Online education platform partnering with leading universities",
+  "describedBy": "nea",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

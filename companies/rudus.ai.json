@@ -1,8 +1,8 @@
 {
   "name": "Rudus",
   "status": "active",
-  "description": "Rudus automates concrete takeoffs, so your estimators can focus on bidding — not measuring.",
-  "describedBy": "rudus.ai",
+  "description": "AI Takeoffs for Concrete",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

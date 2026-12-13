@@ -1,8 +1,8 @@
 {
   "name": "Tlon",
   "status": "active",
-  "description": "Building Urbit, the computer designed to last forever",
-  "describedBy": "urbit.org",
+  "description": "Urbit is a clean-slate reimplementation of the whole system software stack. On the bottom it's a replacement of the lambda calculus, in the middle it's a new functional programming language, on top it's a purely functional network operating system inwhich address space is property.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

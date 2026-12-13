@@ -1,7 +1,7 @@
 {
   "name": "nPlan",
-  "description": "AI that looks into the future of your projects so you can tackle risks before they become issues",
-  "describedBy": "nplan.io",
+  "description": "Trained on a dataset of 750,000 historical schedules representing over $2Tn of construction spend, nPlan’s AI enables teams to tackle risks before they become issues, improve the efficiency of their project controls function, make smarter execution decisions, and protect projects from severe delays and cost overruns.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

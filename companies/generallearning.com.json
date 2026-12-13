@@ -1,8 +1,8 @@
 {
   "name": "General Learning",
   "status": "active",
-  "description": "Accelerating Humanity's Rate of Learning.",
-  "describedBy": "generallearning.com",
+  "description": "AI tutors for students.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

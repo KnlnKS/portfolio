@@ -2,10 +2,11 @@
   "name": "Apex Space",
   "status": "active",
   "description": "Mass-manufacturing productized satellite platforms to accelerate deployment of critical, next-generation constellations.",
-  "describedBy": "apexspace.com",
+  "describedBy": "crv",
   "investors": [
     "a16z",
-    "8vc"
+    "8vc",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

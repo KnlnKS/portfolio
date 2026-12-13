@@ -1,10 +1,11 @@
 {
   "name": "Repacket",
   "status": "active",
-  "description": "Employee security done for you.",
-  "describedBy": "y-combinator",
+  "description": "Repacket makes cybersecurity simple by blocking the majority of online threats by default.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-12"
 }

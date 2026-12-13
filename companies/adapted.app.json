@@ -1,8 +1,8 @@
 {
   "name": "Adapted",
   "status": "active",
-  "description": "Adapted builds evidence-based prehab and mobility programs personalized to your sport, injury history, and goals so you can stay ready.",
-  "describedBy": "adapted.app",
+  "description": "AI physical therapy for athletes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

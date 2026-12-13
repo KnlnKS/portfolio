@@ -1,8 +1,8 @@
 {
   "name": "Saffron",
   "status": "active",
-  "description": "Saffron keeps you in control of your codebase while your agents ship at lightspeed.",
-  "describedBy": "saffron.sh",
+  "description": "The code host for your team & agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Lightscreen AI",
   "status": "active",
-  "description": "Lightscreen is the first AI recruiting copilot, with low-cost, high-signal AI interviews, candidate sourcing, resume screening, and more.",
-  "describedBy": "lightscreen.ai",
+  "description": "Voice + video AI interviewer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

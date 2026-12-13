@@ -1,0 +1,15 @@
+{
+  "name": "Ema",
+  "status": "active",
+  "description": "Agentic AI for HR, IT and Finance. Ema's AI Employees complete the work end to end in the systems your teams already use.",
+  "describedBy": "ema.ai",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ema"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

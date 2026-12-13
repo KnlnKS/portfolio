@@ -1,8 +1,6 @@
 {
   "name": "ShadowBot",
   "status": "active",
-  "description": "影刀面向企业提供 AI Agent 与 RPA 自动化平台，帮助企业设计、管理和持续进化 AI 员工。融合 AI Agent、RPA、Workflow、Skill、企业知识与系统连接能力，让 AI 能够理解业务、调用系统、执行任务，真正进入销售、HR、财务、客服、运营等真实业务流程，推动组织 AI 提效，打造AI原生组织，将组织能力建在 AI 之上。",
-  "describedBy": "yingdao.com",
   "investors": [
     "coatue"
   ],

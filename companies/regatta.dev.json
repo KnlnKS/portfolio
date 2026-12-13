@@ -1,8 +1,8 @@
 {
   "name": "Regatta Data",
   "status": "active",
-  "description": "The distributed database for high-performance transactional, analytical, and agentic AI workloads.",
-  "describedBy": "regatta.dev",
+  "description": "Regatta is an elastic, bulletproof, extreme-performance transactional and analytical database. Execute parallel queries on real-time data alongside fast distributed transactions. Linearly scale performance on hyper-scalable clusters with huge capacities. Represent multiple types of data. Deliver applications with less code and faster.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

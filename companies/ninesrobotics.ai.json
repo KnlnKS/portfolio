@@ -1,8 +1,8 @@
 {
   "name": "Nines",
   "status": "active",
-  "description": "Nines builds robots for the physical maintenance of data center infrastructure.",
-  "describedBy": "ninesrobotics.ai",
+  "description": "Robot pit crew for AI data centers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

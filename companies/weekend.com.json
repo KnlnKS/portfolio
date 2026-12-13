@@ -1,8 +1,8 @@
 {
   "name": "Volley",
   "status": "active",
-  "description": "Play Jeopardy!, Wheel of Fortune, Song Quiz and more on your TV with voice controls. Free 7-day trial. Available on Roku, Fire TV, Samsung and LG.",
-  "describedBy": "weekend.com",
+  "description": "AI games and entertainment on TV",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
     "y-combinator"

@@ -1,8 +1,8 @@
 {
   "name": "Surge",
   "status": "active",
-  "description": "Surge provides the fastest carrier registration, best developer experience, and simplest pricing so that you can add SMS to your app easier than ever.",
-  "describedBy": "surge.app",
+  "description": "Stripe for telephony",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

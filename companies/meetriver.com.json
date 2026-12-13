@@ -1,8 +1,8 @@
 {
   "name": "River",
   "status": "active",
-  "description": "From the first question to the finished book. Research, draft, edit, and publish with AI that works on the page beside you.",
-  "describedBy": "meetriver.com",
+  "description": "AI that works everywhere you do.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

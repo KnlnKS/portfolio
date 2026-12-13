@@ -1,8 +1,8 @@
 {
   "name": "Allowance",
   "status": "active",
-  "description": "Meet Alfie, your personal assistant from Allowance. Visit alfieup.com to get started.",
-  "describedBy": "useallowance.com",
+  "description": "The spend control layer for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

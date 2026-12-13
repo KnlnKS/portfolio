@@ -1,9 +1,11 @@
 {
   "name": "A-Alpha Bio",
+  "status": "active",
   "description": "A-Alpha Bio is building a high-resolution model of biology by measuring protein interactions.",
   "describedBy": "lux-capital",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "madrona"
   ],
   "board": {
     "ats": "greenhouse",

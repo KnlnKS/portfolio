@@ -1,10 +1,11 @@
 {
   "name": "Basalt",
   "status": "active",
-  "description": "Constellations-as-a-Service. Browse Basalt's tailored satellite platforms — Observer and Lantern.",
-  "describedBy": "basalt.space",
+  "description": "Basalt brings AI into orbit for business and defense.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-08"
 }

@@ -1,9 +1,11 @@
 {
   "name": "Rpx Corporation",
-  "description": "We resolve patent risk for companies around the world. RPX is committed to empowering companies that develop, use, or sell technology, to make smarter, more informed patent decisions while saving time and money.",
-  "describedBy": "rpxcorp.com",
+  "status": "public",
+  "description": "RPX Corporation is the leading provider of patent risk solutions, offering defensive buying, acquisition syndication and patent intelligence services.",
+  "describedBy": "crv",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "crv"
   ],
   "searched": "2026-12-11",
   "override": {

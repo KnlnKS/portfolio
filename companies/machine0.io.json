@@ -1,8 +1,8 @@
 {
   "name": "machine0",
   "status": "active",
-  "description": "Up to 60 vCPUs, 240 GB RAM & GPUs. Designed for agents using CLI or MCP. Billed by the minute.",
-  "describedBy": "machine0.io",
+  "description": "AWS for Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

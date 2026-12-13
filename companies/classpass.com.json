@@ -1,16 +1,11 @@
 {
   "name": "ClassPass",
-  "status": "active",
-  "description": "ClassPass is a membership program for fitness classes across multiple gyms and studios, making working out more accessible. With over 25,000 studio, gym, and wellness partners across the globe, ClassPass connects members to a variety of classes and appointments including yoga, cycling, Pilates, boxing, massage, acupuncture, and more. It facilitates the discovery process, using machine learning to surface the most relevant recommendations to its members from a catalog of more than 5 million classes a month. In addition, ClassPass helps to lift the fitness industry daily, working directly with studio partners around the globe to merchandise their excess inventory, find new customers, and generate new streams of revenue.",
-  "describedBy": "general-catalyst",
+  "status": "acquired",
+  "description": "ClassPass is the easiest way to find and book fitness classes.",
+  "describedBy": "crv",
   "investors": [
     "general-catalyst",
-    "gv"
-  ],
-  "board": {
-    "ats": "ashby",
-    "board": "classpass"
-  },
-  "guessed": true,
-  "searched": "2026-12-08"
+    "gv",
+    "crv"
+  ]
 }

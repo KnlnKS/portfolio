@@ -1,0 +1,9 @@
+{
+  "name": "Observe Inc",
+  "status": "acquired",
+  "description": "Observe is an observability platform that enables finding issues faster, fixing them faster and at a lower cost.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ]
+}

@@ -1,8 +1,6 @@
 {
   "name": "Groundcover",
   "status": "active",
-  "description": "Monitor everything you run in the cloud, without compromising on data, control, or cost. Deployed in your cloud. Built for your agents.",
-  "describedBy": "groundcover.com",
   "investors": [
     "zeev-ventures"
   ],

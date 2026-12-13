@@ -1,10 +1,11 @@
 {
   "name": "Polygon",
-  "description": "Polygon Open Money Stack adds instant, programmable stablecoin payments to the systems a business already runs, through one API.",
-  "describedBy": "polygon.technology",
+  "description": "Polygon is an Ethereum-centric blockchain scaling platform focused on products that leverage proof-of-stake and rollup technology.",
+  "describedBy": "dragonfly",
   "investors": [
     "lightspeed",
-    "union-square-ventures"
+    "union-square-ventures",
+    "dragonfly"
   ],
   "board": {
     "ats": "ashby",

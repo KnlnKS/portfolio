@@ -5,7 +5,8 @@
   "describedBy": "ivp",
   "investors": [
     "greylock",
-    "ivp"
+    "ivp",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

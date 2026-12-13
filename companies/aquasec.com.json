@@ -1,8 +1,8 @@
 {
   "name": "Aqua Security",
   "status": "active",
-  "description": "Aquasec monitors code and running workloads, detects real threats, and enforces policy at runtime, turning deep runtime context into powerful control.",
-  "describedBy": "aquasec.com",
+  "description": "Aqua Security stops cloud native attacks. As the pioneer and largest pure-play cloud native security company, Aqua helps customers unlock innovation and build the future of their business. The Aqua Platform is the industry's most integrated Cloud Native Application Protection Platform (CNAPP) securing the entire application lifecycle through prevention, detection and response. Founded in 2015, Aqua is headquartered in Boston, MA and Ramat Gan, IL with Fortune 1000 customers in over 40 countries.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners"

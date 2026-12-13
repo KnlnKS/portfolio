@@ -1,7 +1,7 @@
 {
   "name": "Tilde",
-  "description": "Tilde Research is a moonshot AI lab advancing mechanistic interpretability, new architectures, and pretraining science.",
-  "describedBy": "tilderesearch.com",
+  "description": "Tilde is an AI firm that focuses on developing applied interpretability solutions to improve AI safety and performance. They work on building interpreter models to optimize AI deployments, contributing to advancements in understanding AI systems.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

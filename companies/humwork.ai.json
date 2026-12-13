@@ -1,8 +1,8 @@
 {
   "name": "Humwork",
   "status": "active",
-  "description": "Humans as a Service for AI Agents. On-demand human experts via the Model Context Protocol.",
-  "describedBy": "humwork.ai",
+  "description": "Human experts as API for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

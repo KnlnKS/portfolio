@@ -1,9 +1,10 @@
 {
   "name": "ZeroEntropy",
   "status": "acquired",
-  "description": "Artificial Specialized Intelligence",
-  "describedBy": "y-combinator",
+  "description": "ZeroEntropy is an adaptive AI retrieval engine that understands context, learns from every query, and delivers accurate, personalized results—out of the box.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ]
 }

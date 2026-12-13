@@ -4,7 +4,8 @@
   "description": "Accurate single-molecule quantification of proteins and proteoforms",
   "describedBy": "a16z",
   "investors": [
-    "a16z"
+    "a16z",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",

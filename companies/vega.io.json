@@ -5,7 +5,8 @@
   "describedBy": "accel",
   "investors": [
     "accel",
-    "redpoint"
+    "redpoint",
+    "crv"
   ],
   "board": {
     "ats": "comeet",

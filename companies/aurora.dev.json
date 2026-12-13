@@ -1,0 +1,9 @@
+{
+  "name": "Aurora",
+  "description": "Aurora is an Ethereum Virtual Machine mechanism build on NEAR Protocol that's designed for Ethereum compatibility, scalability, high throughput, and low transaction costs.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Miso Labs",
   "status": "active",
-  "description": "Build voice agents your users will love. Real-time latency, one-shot voice cloning, and on-premises deployment.",
-  "describedBy": "misolabs.ai",
+  "description": "Emotive foundation voice models",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "8vc"

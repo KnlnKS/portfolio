@@ -1,13 +1,12 @@
 {
   "name": "OnePay",
+  "status": "acquired",
+  "description": "One maximizes the power of everyday Americans' paychecks so they have more spending power in their pockets. One helps consumers optimize earnings and reach financial goals faster through an intuitive, easy-to-use platform that brings together credit, funding, transfers, and repayment. Consumers keep more of their money and gain greater control over their finances.",
+  "describedBy": "obvious-ventures",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "obvious-ventures"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "oneapp"
-  },
-  "searched": "2026-12-08",
   "override": {
     "fallback": "active",
     "aliases": [

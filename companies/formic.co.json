@@ -3,7 +3,8 @@
   "description": "Formic democratizes automation, leasing robots to its customers by the hour.",
   "describedBy": "lux-capital",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

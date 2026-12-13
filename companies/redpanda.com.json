@@ -1,8 +1,8 @@
 {
   "name": "Redpanda",
   "status": "active",
-  "description": "Redpanda powers an Agentic Data Plane and Data Streaming platform for real-time performance, AI innovation, and simplified operations.",
-  "describedBy": "redpanda.com",
+  "description": "Redpanda is building the modern streaming data platform for developers. API-compatible with Apache Kafka, Redpanda introduces a breakthrough architecture and disruptive capabilities that make it a simpler, faster, more reliable, and unified engine of record for both real-time and historical enterprise data.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "gv"

@@ -1,8 +1,8 @@
 {
   "name": "Xanadu",
   "status": "public",
-  "description": "Xanadu is building photonic quantum computers that are useful and available to people everywhere, from chips and software to a quantum data center.",
-  "describedBy": "xanadu.ai",
+  "description": "Xanadu is a photonic quantum computing platform that leverages advanced artificial intelligence to integrate quantum silicon photonic chips into existing hardware to create a full-stack quantum computer. Xanadu went public in March 2026 (TSX and NASDAQ: XNDU).",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "radical-ventures"

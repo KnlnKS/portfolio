@@ -1,0 +1,14 @@
+{
+  "name": "Positron AI",
+  "status": "active",
+  "description": "Positron AI builds hardware and software to make AI inference dramatically cheaper and more energy efficient.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "positron"
+  },
+  "searched": "2026-12-13"
+}

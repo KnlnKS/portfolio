@@ -1,8 +1,8 @@
 {
   "name": "Tasker AI",
   "status": "active",
-  "description": "AI agent coworkers that get things done. Hire AI employees and build teams that run themselves.",
-  "describedBy": "tasker.ai",
+  "description": "Your AI co-worker",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

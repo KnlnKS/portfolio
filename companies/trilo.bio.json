@@ -1,0 +1,13 @@
+{
+  "name": "Trilobio",
+  "description": "Trilobio is building the hardware and software to fully automate biology labs, transforming the fields of synthetic and molecular biology.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "trilobio"
+  },
+  "searched": "2026-12-13"
+}

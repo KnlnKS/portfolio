@@ -4,7 +4,8 @@
   "description": "Operating system for engineering transformation.",
   "describedBy": "norwest",
   "investors": [
-    "norwest"
+    "norwest",
+    "madrona"
   ],
   "board": {
     "ats": "dover",

@@ -1,7 +1,7 @@
 {
   "name": "Vela",
-  "description": "Exegy is a provider of unified solutions across the capital markets ecosystem. Learn more about our award-winning products.",
-  "describedBy": "tradevela.com",
+  "description": "Vela is a leading independent provider of trading and market access technology for global multi-asset electronic trading. Our software enables clients to successfully execute on their trading strategies and manage risk across multiple fragmented markets, liquidity pools, and data sources. We help firms successfully differentiate and innovate in an ever-changing, increasingly-regulated and fiercely-competitive landscape, while also reducing total cost of ownership. Vela’s ticker plant, execution gateways, trading platform, and risk and analytics software deliver a unique, ultra-low latency technology stack for electronic low-touch and Direct Market Access (DMA) execution and pricing. We leverage the latest innovations in technology to deliver cutting-edge performance, features and reliability. Our modular stack is accessed through a single set of trading, data and risk APIs and can be delivered as-a-Service from multiple co-location data centers globally. With access to more than 200 venues, Vela provides global coverage across all major asset classes. Clients are supported by an award-winning team of technical and business experts available 24x7 from our multiple offices in the US, Europe, and Asia. Vela’s clients include traders, market makers, brokers, banks, investment firms, exchanges, and other market participants.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

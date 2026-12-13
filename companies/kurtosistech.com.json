@@ -1,8 +1,6 @@
 {
   "name": "Kurtosis",
   "status": "active",
-  "description": "The open source dev environment engine for blockchain infra.",
-  "describedBy": "kurtosistech.com",
   "investors": [
     "coatue"
   ],

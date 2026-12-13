@@ -1,10 +1,11 @@
 {
   "name": "Raise",
   "status": "active",
-  "description": "Raise is the fastest, most rewarding way to pay. Buy digital gift cards from your favorite brands, get quick cashback, stack your rewards & save!",
-  "describedBy": "raise.com",
+  "description": "Raise.com is a marketplace for buying and selling gift cards and store credits",
+  "describedBy": "nea",
   "investors": [
-    "accel"
+    "accel",
+    "nea"
   ],
   "searched": "2026-12-08"
 }

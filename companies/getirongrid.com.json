@@ -1,8 +1,8 @@
 {
   "name": "Iron Grid",
   "status": "active",
-  "description": "IronGrid builds foundation models for datacenters: physics-informed AI for the system-level design and operation of compute infrastructure.",
-  "describedBy": "getirongrid.com",
+  "description": "AI-Native Data Center Engineering",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

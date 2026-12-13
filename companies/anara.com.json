@@ -1,8 +1,8 @@
 {
   "name": "Anara",
   "status": "active",
-  "description": "Anara is the AI workspace for research. Search your library and the web, then write with every claim cited to its source. 4× more accurate than general AI.",
-  "describedBy": "anara.com",
+  "description": "AI for researchers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "aquant",
   "status": "active",
-  "description": "Conversational AI that resolves equipment issues by voice, vision, and text. Built on agentic AI that knows your service, your equipment, and your business.",
-  "describedBy": "aquant.ai",
+  "description": "Aquant's service intelligence platform transforms how organizations deliver service through artificial intelligence. The platform unlocks prescriptive and actionable insights from scattered data and free text and combines them with the collective experience and tribal knowledge of your most trusted experts. It empowers teams to use that intelligence to predict outcomes, optimize service team performance and solve problems to deliver exceptional customer experiences.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners"

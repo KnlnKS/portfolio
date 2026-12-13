@@ -1,10 +1,11 @@
 {
   "name": "Workramp",
   "status": "acquired",
-  "description": "Discover how Learn:Up's learning management system streamlines training with efficient AI role plays and coaching solutions.",
-  "describedBy": "workramp.com",
+  "description": "WorkRamp is the all-in-one learning platform for training, educating, and onboarding employees.",
+  "describedBy": "initialized",
   "investors": [
     "salesforce-ventures",
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ]
 }

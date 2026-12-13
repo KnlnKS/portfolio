@@ -1,8 +1,8 @@
 {
   "name": "Pasito",
   "status": "active",
-  "description": "Pasito is the AI-native company building the future of benefits. Our AI workspace simplifies benefits with pre-trained agents that execute workflows at scale.",
-  "describedBy": "pasito.ai",
+  "description": "Pasito is the AI-native workspace for group health, life, and retirement benefits. By structuring unstructured insurance and benefits data and powering agentic workflows across the benefits lifecycle, Pasito enables carriers, brokers, financial institutions, and employers to eliminate manual work, improve accuracy, and deliver modern, compliant, and personalized benefits experiences at scale.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "y-combinator"

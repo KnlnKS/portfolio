@@ -1,9 +1,10 @@
 {
   "name": "Theorem",
   "status": "acquired",
-  "description": "The mission of Theorem is to make credit safe and available. We use…",
-  "describedBy": "y-combinator",
+  "description": "Theorem, acquired by Pagaya Technologies Ltd., uses data science and machine learning to invest in marketplace lending loans.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ]
 }

@@ -1,7 +1,5 @@
 {
   "name": "astral-sh.vercel.app",
-  "description": "Astral builds high-performance developer tools for the Python ecosystem: Ruff, ty, and uv, an extremely fast Python package manager, written in Rust.",
-  "describedBy": "astral-sh.vercel.app",
   "investors": [
     "accel"
   ],

@@ -1,0 +1,14 @@
+{
+  "name": "Valarian",
+  "status": "active",
+  "description": "Valarian provides the infrastructure and control layer that enables serious organizations to deploy AI and other high-consequence applications at scale without surrendering control of their data, compute or infrastructure.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "valarian"
+  },
+  "searched": "2026-12-13"
+}

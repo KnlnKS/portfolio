@@ -1,0 +1,14 @@
+{
+  "name": "Engram",
+  "description": "We are the first AI lab to build models that continuously train on your feedback, knowledge, and experience.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "engram"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

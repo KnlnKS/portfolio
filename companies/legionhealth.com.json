@@ -1,8 +1,8 @@
 {
   "name": "Legion Health",
   "status": "active",
-  "description": "Online psychiatric care and medication management for adults in Texas and Utah. Explore clinicians, check your insurance and book a video visit.",
-  "describedBy": "legionhealth.com",
+  "description": "Autonomous medical care",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

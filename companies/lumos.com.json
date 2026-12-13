@@ -1,11 +1,12 @@
 {
   "name": "Lumos",
   "status": "active",
-  "description": "Lumos is the first AppStore for companies. Employees can receive access to the right apps and permissions for the right amount of time. Technology gives us superpowers. We believe equipping everyone with superpowers quickly and securely. That’s why we are building Lumos, the first AppStore for companies. Employees can go to their Company AppStore and receive the right access to the right apps and permissions for the right amount of time.",
-  "describedBy": "a16z",
+  "description": "Identity Management for the Agentic Era - Control access so humans, NHIs, and AI agents don't become your next breach.",
+  "describedBy": "neo",
   "investors": [
     "a16z",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

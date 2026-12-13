@@ -1,8 +1,8 @@
 {
   "name": "PLAN0 AI",
   "status": "active",
-  "description": "Upload architectural drawings. Get takeoffs, a 3D model, and a cost estimate in minutes.",
-  "describedBy": "plan0.ai",
+  "description": "Construction Cost Intelligence.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

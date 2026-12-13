@@ -1,8 +1,8 @@
 {
   "name": "Final",
   "status": "acquired",
-  "description": "Rather than a single, static 16-digit card number, Final generates multiple card numbers the consumer can restrict, and manages them, automatically.",
-  "describedBy": "getfinal.com",
+  "description": "A credit card that drastically reduces payment fraud and gives…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

@@ -1,0 +1,14 @@
+{
+  "name": "Transifex",
+  "status": "active",
+  "description": "Localization platform that lets developers and marketers create, publish, and manage translations of frequently updated web apps, mobile apps, and website content.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "xtm"
+  },
+  "searched": "2026-12-13"
+}

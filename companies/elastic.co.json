@@ -1,0 +1,15 @@
+{
+  "name": "Elastic",
+  "status": "public",
+  "description": "Elastic is a search company. As the creators of the Elastic Stack (Elasticsearch, Kibana, Beats, and Logstash), Elastic builds self-managed and SaaS offerings that make data usable in real time and at scale for search, logging, security, and analytics use cases.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "elastic"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

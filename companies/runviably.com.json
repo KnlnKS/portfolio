@@ -1,7 +1,8 @@
 {
   "name": "Viably",
-  "description": "Instantly pre-qualify for small business funding from 25+ specialist lenders. No hard credit pull. Free in 2 minutes. Axifi is the new name of Viably.",
-  "describedBy": "runviably.com",
+  "status": "active",
+  "description": "Viably is a free all-in-one banking, insights, and financial management app designed specifically for small business owners. Viably has built a small business banking experience backed by your business data, with insights tailored to your unique goals. The app is designed for all-in-one visibility into your cash and income–giving you the confidence to know where",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

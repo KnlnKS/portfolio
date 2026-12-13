@@ -1,8 +1,8 @@
 {
   "name": "Parsagon",
   "status": "active",
-  "description": "Parsagon's AI analyzes government communications across 64+ countries. Uncover critical policy insights that Fortune 500 companies and policy firms rely on.",
-  "describedBy": "parsagon.io",
+  "description": "AI to track and analyze public policy",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

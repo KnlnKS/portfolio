@@ -1,0 +1,15 @@
+{
+  "name": "Sprout Social",
+  "status": "public",
+  "description": "Leader in social media management tools for business",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sproutsocial"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

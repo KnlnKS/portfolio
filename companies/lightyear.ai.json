@@ -1,0 +1,13 @@
+{
+  "name": "Lightyear",
+  "description": "Lightyear is an enterprise telecom company that supports companies with internet, WAN, voice, and more.",
+  "describedBy": "contrary",
+  "investors": [
+    "contrary"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lightyear-ai"
+  },
+  "searched": "2026-12-13"
+}

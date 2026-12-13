@@ -1,10 +1,11 @@
 {
   "name": "Nobl9",
   "status": "active",
-  "description": "Nobl9 Reliability Center is powerful service level management software. Manage SLAs, define and monitor SLOs, track latency, and manage service levels.",
-  "describedBy": "nobl9.com",
+  "description": "Nobl9 helps you stop reacting and start managing reliability with intent.",
+  "describedBy": "crv",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "crv"
   ],
   "searched": "2026-12-13"
 }

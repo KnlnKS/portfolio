@@ -1,8 +1,8 @@
 {
   "name": "Clara",
   "status": "active",
-  "description": "Primary care, supported by AI, that never closes, never rushes you, and never forgets the details.",
-  "describedBy": "askclara.com",
+  "description": "AI primary care doctor",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,0 +1,13 @@
+{
+  "name": "1inch Network",
+  "description": "1inch is the leading decentralized exchange aggregator, offering users best execution and gas savings by routing trades across many different DEXs",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "1inch"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Endex",
+  "description": "Autonomous Financial Analysts",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "endex"
+  },
+  "searched": "2026-12-13"
+}

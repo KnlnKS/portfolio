@@ -1,0 +1,15 @@
+{
+  "name": "Liza Health",
+  "status": "active",
+  "description": "Liza Health aims to enable the best primary care — available for everyone.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "liza-health"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

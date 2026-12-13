@@ -3,7 +3,8 @@
   "description": "The agentic platform that learns your compliance program and runs it end-to-end.",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

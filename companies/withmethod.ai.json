@@ -1,8 +1,8 @@
 {
   "name": "Method",
   "status": "active",
-  "description": "Method turns production logs into benchmark data, so every change to your AI agent is tested before you ship.",
-  "describedBy": "withmethod.ai",
+  "description": "Agents that improve",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

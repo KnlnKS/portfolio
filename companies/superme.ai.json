@@ -1,8 +1,8 @@
 {
   "name": "SuperMe",
   "status": "active",
-  "description": "SuperMe brings the experience of people who've done it into your work. Think it through with them, and let your own work speak for itself.",
-  "describedBy": "superme.ai",
+  "description": "AI-native professional network.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

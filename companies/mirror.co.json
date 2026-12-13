@@ -1,7 +1,10 @@
 {
   "name": "Mirror",
   "status": "acquired",
+  "description": "Mirror is the nearly invisible interactive home gym.",
+  "describedBy": "spark-capital",
   "investors": [
-    "first-round"
+    "first-round",
+    "spark-capital"
   ]
 }

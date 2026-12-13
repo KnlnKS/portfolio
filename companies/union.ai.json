@@ -1,0 +1,14 @@
+{
+  "name": "Union.ai",
+  "status": "active",
+  "description": "Union AI provides a unified orchestration platform for Machine Learning workflows, data pipelines and ML-driven products.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "union"
+  },
+  "searched": "2026-12-13"
+}

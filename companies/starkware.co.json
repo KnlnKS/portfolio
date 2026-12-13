@@ -1,12 +1,13 @@
 {
   "name": "StarkWare",
   "status": "active",
-  "description": "StarkWare Industries uses STARK technology to develop a foolproof stack in generating and verifying proofs of computational integrity.",
-  "describedBy": "atomico",
+  "description": "StarkWare develops STARK-based zero-knowledge proof technology powering StarkNet, an Ethereum Layer 2.",
+  "describedBy": "dragonfly",
   "investors": [
     "sequoia",
     "coatue",
-    "atomico"
+    "atomico",
+    "dragonfly"
   ],
   "searched": "2026-12-10"
 }

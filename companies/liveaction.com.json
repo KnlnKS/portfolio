@@ -1,8 +1,8 @@
 {
   "name": "LiveAction",
   "status": "active",
-  "description": "LiveAction is an award-winning software company designed to simplify real-time analytics, network monitoring, and application performance management.",
-  "describedBy": "liveaction.com",
+  "description": "LiveAction is award-winning software designed to simplify network management. Initially developed to aid the U.S. Department of Defense in the operation of its networks, LiveAction features an innovative visual display, real-time big data analytics for decision-making, and deep integration with routers and switches for unparalleled network control. LiveAction accelerates troubleshooting with its QoS control, application-aware, and WAN functionality developed in collaboration with Cisco.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,8 +1,6 @@
 {
   "name": "Mech-Mind",
   "status": "active",
-  "description": "Mech-Mind provides 3D cameras and software suites for robotic system integrators. Typical 3D vision applications include bin picking, depalletizing, machine tending, piece picking and item picking. We have delivered 3000+ applications for 1000+ clients worldwide.",
-  "describedBy": "mech-mind.com",
   "investors": [
     "coatue"
   ],

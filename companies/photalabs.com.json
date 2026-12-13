@@ -1,8 +1,8 @@
 {
   "name": "Phota Labs",
   "status": "active",
-  "description": "Phota Labs builds AI models and agents for photography: Phota, your personal photo assistant, the Phota API for developers and Phota Enterprise for business.",
-  "describedBy": "photalabs.com",
+  "description": "Phota Labs develops research and products in personalized visual generation. Its core breakthrough is a human likeness model that understands and preserves the identity of a specific person or character across lighting, pose, perspective, styling, and context. This enables high-fidelity image editing and generation in creative workflows where character consistency is the bottleneck.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

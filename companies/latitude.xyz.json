@@ -1,0 +1,14 @@
+{
+  "name": "Latitude",
+  "status": "active",
+  "description": "Latitude is a global payments infrastructure company that enables businesses to send real-time cross-border payments.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "latitude-global"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,11 +1,12 @@
 {
   "name": "Patch",
   "status": "active",
-  "description": "Patch is the AI-native services company for environmental markets. One platform for carbon, RECs, and SAFc — embedded experts, proprietary data, built-in AI.",
-  "describedBy": "patch.io",
+  "description": "Patch is the AI-native services company that helps enterprises secure the environmental resources they need to grow sustainably. Patch combines embedded climate expertise, proprietary market data, and purpose-built software that gets smarter with every program it runs. Its strategists work as an extension of sustainability and procurement teams, bringing clarity and execution to fragmented, fast-moving markets. The result is a more competitive, defensible procurement process with less risk and complexity. Patch helps companies including Autodesk, Workday, IFS, and hundreds more build the future of sustainable growth.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
-    "coatue"
+    "coatue",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

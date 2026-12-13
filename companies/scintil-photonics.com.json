@@ -1,7 +1,5 @@
 {
   "name": "Scintil Photonics",
-  "description": "SCINTIL Photonics is a fabless company developing and commercializing silicon photonics with integrated lasers for the AI datacenters. Based on SCINTIL Heterogeneous Integrated Photonics (SHIP™) technology, we enable low-latency, high-density and power-efficient ultra-high-speed optical interconnects. SCINTIL is an international company headquartered in France, with offices in Canada and the United States.",
-  "describedBy": "scintil-photonics.com",
   "investors": [
     "nventures"
   ],

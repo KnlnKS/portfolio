@@ -1,8 +1,8 @@
 {
   "name": "Lucidic AI",
   "status": "active",
-  "description": "Lucidic AI is a training platform for AI agents. It trains custom models and harnesses on your production data to lower cost per task and raise accuracy.",
-  "describedBy": "lucidic.ai",
+  "description": "Reimagining how Machines Learn",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

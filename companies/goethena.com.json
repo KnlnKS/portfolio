@@ -1,10 +1,11 @@
 {
   "name": "Ethena",
   "status": "active",
-  "description": "Ethena puts your hotline, case management, training, disclosures, and policies on one platform, with AI agents built in and AI Analytics across it all.",
-  "describedBy": "goethena.com",
+  "description": "Ethena’s all-in-one compliance training platform helps customers check all their boxes and build a better workplace",
+  "describedBy": "neo",
   "investors": [
-    "felicis"
+    "felicis",
+    "neo"
   ],
   "board": {
     "ats": "lever",

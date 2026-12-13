@@ -10,7 +10,8 @@
     "general-catalyst",
     "y-combinator",
     "coatue",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "initialized"
   ],
   "override": {
     "board": {

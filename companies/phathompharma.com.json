@@ -1,0 +1,14 @@
+{
+  "name": "Phathom Pharmaceuticals",
+  "status": "public",
+  "description": "Phathom Pharmaceuticals is a biopharmaceutical company focused on developing and commercializing new treatments for gastrointestinal (GI) diseases.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "phathompharma"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,12 +1,13 @@
 {
   "name": "Homebound",
-  "description": "Homebound makes finding your dream home easy. Choose a finished home or personalize one in progress, with a tech-enabled process from design to build.",
-  "describedBy": "homebound.com",
+  "description": "Homebound is the first tech-powered homebuilder of it's kind. Now building in California, Texas, Colorado and Florida.",
+  "describedBy": "gv",
   "investors": [
     "khosla-ventures",
     "craft-ventures",
     "gv",
-    "thrive-capital"
+    "thrive-capital",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

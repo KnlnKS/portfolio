@@ -1,0 +1,14 @@
+{
+  "name": "Quotewell",
+  "status": "active",
+  "description": "QuoteWell is a tech-driven commercial insurance wholesale brokerage delivering a responsive and transparent experience.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quotewell"
+  },
+  "searched": "2026-12-13"
+}

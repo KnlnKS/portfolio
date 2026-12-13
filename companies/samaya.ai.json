@@ -1,9 +1,11 @@
 {
   "name": "Samaya",
-  "description": "Samaya brings your firm’s knowledge, public disclosures, and licensed data into financial research. Ask questions, follow the evidence, and delegate work to research agents.",
-  "describedBy": "samaya.ai",
+  "status": "active",
+  "description": "Samaya AI equips finance professionals to build expert AI agents that accelerate research, streamline analysis, and enhance decision-making.",
+  "describedBy": "nea",
   "investors": [
-    "nventures"
+    "nventures",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

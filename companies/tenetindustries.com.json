@@ -1,8 +1,8 @@
 {
   "name": "Tenet Industries",
   "status": "active",
-  "description": "EU PCBA supplier (Munich, DE): SMT assembly from prototype to mid volume. Instant price and ship date from your Gerbers and BOM.",
-  "describedBy": "tenetindustries.com",
+  "description": "AI-automated factory for PCBAs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,9 +1,11 @@
 {
   "name": "Corca Research",
-  "description": "Corca is an intuitive and flexible tool for working with math",
-  "describedBy": "corca.app",
+  "status": "active",
+  "description": "Corca Research is a software company building a collaborative workspace for mathematics that combines WYSIWYG math editing, real-time collaboration, and AI-powered assistance to make mathematical work faster, more intuitive, and computationally connected.",
+  "describedBy": "nea",
   "investors": [
-    "nventures"
+    "nventures",
+    "nea"
   ],
   "searched": "2026-12-08",
   "override": {

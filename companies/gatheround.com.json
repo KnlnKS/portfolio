@@ -1,10 +1,12 @@
 {
   "name": "Gatheround",
-  "description": "Facilitate must-haves like regular team bonding, new hire onboarding, peer learning, and more.",
-  "describedBy": "gatheround.com",
+  "status": "active",
+  "description": "Gatheround is a video communications platform that offers structure to virtual meetings and events that existing tools lack, cultivating company culture and engagement.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Donut acquired Gatheround in December 2024, and the site footer now reads Donut Technologies, Inc."

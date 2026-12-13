@@ -1,8 +1,8 @@
 {
   "name": "Quip",
   "status": "acquired",
-  "description": "Quip is real-time collaborative documents, spreadsheets, and chat embedded inside Salesforce to transform any business process.",
-  "describedBy": "quip.com",
+  "description": "The modern productivity suite.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ]

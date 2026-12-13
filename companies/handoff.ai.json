@@ -1,10 +1,11 @@
 {
   "name": "Handoff",
   "status": "active",
-  "description": "Build estimates, organize the work, and track project costs and payments with an AI assistant built for residential builders and remodelers.",
-  "describedBy": "handoff.ai",
+  "description": "Handoff uses AI to create instant construction estimates and automates business operations for contractors.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "lever",

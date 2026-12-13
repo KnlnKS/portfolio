@@ -1,8 +1,8 @@
 {
   "name": "Atira",
   "status": "active",
-  "description": "Atira is the AI workforce for industrial sales engineering. It turns RFQs, tenders and URS into structured requirements, proven at world-leading manufacturers.",
-  "describedBy": "atira.ai",
+  "description": "AI sales engineering platform",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

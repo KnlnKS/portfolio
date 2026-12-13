@@ -4,7 +4,8 @@
   "description": "Data loss protection, visibility and recovery",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "nea"
   ],
   "override": {
     "status": "acquired",

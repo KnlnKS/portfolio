@@ -1,8 +1,8 @@
 {
   "name": "Agentic Fabriq",
   "status": "active",
-  "description": "Give AI agents identities, enforce user-scoped permissions, and audit governed tool calls across SaaS, MCP servers and databases with Fabriq Enterprise.",
-  "describedBy": "agenticfabriq.com",
+  "description": "The control plane for AI agents.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

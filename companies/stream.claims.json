@@ -1,8 +1,8 @@
 {
   "name": "Stream",
   "status": "active",
-  "description": "The organizations that defend the hardest claims trust Stream to pay what the evidence supports. One AI platform to review, evaluate, and defend injury claims.",
-  "describedBy": "stream.claims",
+  "description": "AI for injury claims defense",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

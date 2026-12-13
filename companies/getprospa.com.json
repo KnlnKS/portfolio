@@ -1,8 +1,8 @@
 {
   "name": "Prospa",
   "status": "active",
-  "description": "Open a business account, access credit, and manage spending with Prospa. Trusted by Nigerian SMEs for fast, secure, and modern business banking.",
-  "describedBy": "getprospa.com",
+  "description": "Banking for businesses",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

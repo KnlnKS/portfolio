@@ -1,8 +1,6 @@
 {
   "name": "Trustmi",
   "status": "active",
-  "description": "Trustmi's Behavioral AI safeguards businesses against social engineering fraud by analyzing anomalies across emails, financial systems, and controls.",
-  "describedBy": "trustmi.ai",
   "investors": [
     "zeev-ventures"
   ],

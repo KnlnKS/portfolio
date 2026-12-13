@@ -1,0 +1,13 @@
+{
+  "name": "Altara",
+  "description": "AI for industrial innovation",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "altara"
+  },
+  "searched": "2026-12-13"
+}

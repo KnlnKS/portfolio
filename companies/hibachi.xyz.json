@@ -1,0 +1,9 @@
+{
+  "name": "Hibachi",
+  "description": "Hibachi is a stablecoin-native FX exchange where currencies trade on a live order book.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-13"
+}

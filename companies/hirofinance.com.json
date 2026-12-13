@@ -1,8 +1,6 @@
 {
   "name": "Hiro",
   "status": "acquired",
-  "description": "Hiro is joining OpenAI to pursue our mission at a much larger scale.",
-  "describedBy": "hirofinance.com",
   "investors": [
     "ribbit-capital",
     "general-catalyst"

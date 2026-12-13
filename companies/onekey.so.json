@@ -1,9 +1,10 @@
 {
   "name": "OneKey",
-  "description": "Secure your crypto assets such as Bitcoin, Ethereum, Solana, Aptos and more, with EAL 6+ top-notch Security. Backed by Coinbase Ventures, Dragonfly Capital, Ribbit Capital.",
-  "describedBy": "onekey.so",
+  "description": "OneKey creates all-in-one, open-source hardware wallets.",
+  "describedBy": "dragonfly",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "dragonfly"
   ],
   "searched": "2026-12-08",
   "override": {

@@ -5,7 +5,8 @@
   "describedBy": "y-combinator",
   "investors": [
     "bessemer",
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

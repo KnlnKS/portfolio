@@ -1,10 +1,11 @@
 {
   "name": "RankScience",
   "status": "active",
-  "description": "RankScience drives real business growth by turning SEO rankings into traffic, leads, and revenue across Google, ChatGPT, and major AI platforms.",
-  "describedBy": "rankscience.com",
+  "description": "RankScience uses data science and NLP to automate SEO, from startups to Fortune 500 companies.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-11"
 }

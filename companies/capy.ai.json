@@ -1,10 +1,11 @@
 {
   "name": "Capy",
   "status": "active",
-  "description": "Orchestrate thousands of agents on any model, across the cloud and your machines.",
-  "describedBy": "capy.ai",
+  "description": "Agent swarms for your engineering team",
+  "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

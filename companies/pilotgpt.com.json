@@ -1,8 +1,6 @@
 {
   "name": "PilotGPT",
   "status": "active",
-  "description": "Meet PilotGPT — AI copilot that reduces workload, and makes flying safer.",
-  "describedBy": "pilotgpt.com",
   "investors": [
     "a16z"
   ],

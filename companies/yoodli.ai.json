@@ -1,0 +1,14 @@
+{
+  "name": "Yoodli",
+  "status": "active",
+  "description": "Yoodli is developing an AI-powered technology that provides feedback on your communication skills.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "yoodliinc"
+  },
+  "searched": "2026-12-13"
+}

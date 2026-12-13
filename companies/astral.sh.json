@@ -1,8 +1,8 @@
 {
   "name": "Astral",
   "status": "acquired",
-  "description": "Astral builds high-performance developer tools for the Python ecosystem: Ruff, ty, and uv, an extremely fast Python package manager, written in Rust.",
-  "describedBy": "astral.sh",
+  "description": "Next-gen Python tooling",
+  "describedBy": "accel",
   "investors": [
     "a16z",
     "accel"

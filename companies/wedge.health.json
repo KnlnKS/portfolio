@@ -1,8 +1,8 @@
 {
   "name": "Wedge",
   "status": "active",
-  "description": "Wedge Health AI agents run Medicaid renewals, referrals, front office, care gaps and A/R inside Epic and other EHRs. HIPAA, SOC 2 Type II.",
-  "describedBy": "wedge.health",
+  "description": "AI Employees for Healthcare",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

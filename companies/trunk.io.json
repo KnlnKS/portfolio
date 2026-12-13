@@ -1,10 +1,11 @@
 {
   "name": "Trunk",
   "status": "active",
-  "description": "Trunk only runs the CI jobs your PR needs, quarantines flaky tests and runs a parallel merge queue. Trusted by Brex, Ramp and Zillow.",
-  "describedBy": "trunk.io",
+  "description": "Trunk offers a developer-in-a-box solution to streamline the engineering process.",
+  "describedBy": "initialized",
   "investors": [
-    "a16z"
+    "a16z",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

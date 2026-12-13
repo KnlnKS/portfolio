@@ -4,7 +4,8 @@
   "description": "Building a GPS alternative 100x more powerful with no hardware needed.",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "searched": "2026-12-08"
 }

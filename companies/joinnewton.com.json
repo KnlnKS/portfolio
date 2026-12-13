@@ -1,8 +1,8 @@
 {
   "name": "Newton",
   "status": "active",
-  "description": "Newton unifies phones, patient outreach, insurance eligibility, and growth analytics in one AI-native platform. Every location runs like your best one.",
-  "describedBy": "joinnewton.com",
+  "description": "AI-powered phone platform for dentists",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Nyne.AI",
-  "description": "Nyne is indexing the decisions behind the world’s knowledge work to help build superintelligence.",
-  "describedBy": "nyne.ai",
+  "description": "People data for AI agents",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

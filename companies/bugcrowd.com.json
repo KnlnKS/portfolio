@@ -1,8 +1,8 @@
 {
   "name": "Bugcrowd",
   "status": "active",
-  "description": "Bugcrowd teams with elite security researchers to reduce risk & improve security ROI through our bug bounty, pen testing, & vulnerability disclosure programs.",
-  "describedBy": "bugcrowd.com",
+  "description": "Bugcrowd connects companies and their applications to a crowd of tens of thousands of security researchers to identify critical software vulnerabilities. Powered by Bugcrowd’s platform, companies of all sizes can run both private and public bounty programs to efficiently test their applications and reward valid vulnerabilities.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "general-catalyst",
     "salesforce-ventures"

@@ -1,0 +1,13 @@
+{
+  "name": "Terminal 49",
+  "description": "Terminal 49 is an all-in-one shipment and container tracking platform.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "terminal49"
+  },
+  "searched": "2026-12-13"
+}

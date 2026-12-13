@@ -1,8 +1,8 @@
 {
   "name": "Stampli",
   "status": "active",
-  "description": "Connect Procurement, Accounts Payable, Vendor Management, Expenses, and Payments in one ERP-integrated Procure-to-Pay platform with Billy.",
-  "describedBy": "stampli.com",
+  "description": "Stampli is a complete AP automation platform that brings together accounts payable communications, documentation, and payments in one place. By centering communications on top of the invoice itself, AP departments collaborate and communicate better with approvers, vendors, and anyone involved with purchases, allowing approvals to happen 5x faster. Stampli’s AI, Billy the Bot, learns an organization’s unique patterns to simplify GL and costing-related coding, automate approval and verification flows, identify duplicate invoices, and reduce time spent on manual data entry. Stampli’s flexible platform fits seamlessly into any existing processes and integrates with financial systems, including NetSuite, Sage Intacct, QuickBooks, Microsoft Dynamics, SAP, and more.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

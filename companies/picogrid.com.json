@@ -4,7 +4,8 @@
   "description": "Picogrid builds hardware-enabled data infrastructure that enables different military assets to stream data among each other.",
   "describedBy": "bessemer",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

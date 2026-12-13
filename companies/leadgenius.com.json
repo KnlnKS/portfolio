@@ -1,10 +1,11 @@
 {
   "name": "LeadGenius",
   "status": "active",
-  "description": "Real-time, compliant B2B contact data and buyer intelligence worldwide. Find decision-makers, activate leads and scale revenue with precision.",
-  "describedBy": "leadgenius.com",
+  "description": "LeadGenius delivers hard-to-find b2b contact and account data, insights, and signals from around the world.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-08"
 }

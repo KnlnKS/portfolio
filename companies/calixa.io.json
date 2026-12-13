@@ -1,11 +1,13 @@
 {
   "name": "Calixa",
-  "description": "Royal Reels official website gives you the option of a $500 welcome bonus or a $10 no deposit bonus if you sign up and play real money pokies.",
-  "describedBy": "calixa.io",
+  "status": "active",
+  "description": "Calixa is a GTM platform that gives teams the product insights they need to find, close, and grow customers amidst a sea of self-serve signups. Calixa pulls together a company’s data from 3rd party apps (Salesforce, Zendesk, Stripe, etc), data warehouses (Snowflake and BigQuery), and product event data (Segment, Amplitude) and turns it into anintuitive",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "kleiner-perkins"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "inactive",
     "why": "The domain now forwards to an unrelated gambling site, and its product is listed as retired in June 2026."

@@ -1,10 +1,11 @@
 {
   "name": "Secureframe",
   "status": "active",
-  "description": "Get compliant, mitigate risk, and build trust with customers using automation backed by world-class experts.",
-  "describedBy": "secureframe.com",
+  "description": "Secureframe helps companies automate security and compliance in weeks rather than months, including SOC 2, ISO 27001, PCI DSS and HIPAA compliance.",
+  "describedBy": "contrary",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

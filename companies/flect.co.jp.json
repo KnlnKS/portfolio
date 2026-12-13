@@ -1,8 +1,8 @@
 {
   "name": "Flect",
   "status": "active",
-  "description": "フレクトは、企業と顧客がデジタルでつながるDXを支援するプロフェッショナルサービスをお客様に提供しています。",
-  "describedBy": "flect.co.jp",
+  "description": "A Salesforce WEB application construction service linked withSalesforce, Heroku, Amazon Web Services from Salesforce CRM / Force.com introduction and customization support.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Astor",
   "status": "active",
-  "description": "Astor knows what you own, watches the market all day and texts you when something matters. You make the call. Free on iPhone.",
-  "describedBy": "astor.app",
+  "description": "Your personal investing agent",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

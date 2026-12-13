@@ -1,8 +1,8 @@
 {
   "name": "Dedalus Labs",
   "status": "active",
-  "description": "Persistent virtual machines for agents from Dedalus Labs.",
-  "describedBy": "dedaluslabs.ai",
+  "description": "Persistent computers for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

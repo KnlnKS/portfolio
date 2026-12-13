@@ -1,0 +1,14 @@
+{
+  "name": "Philo",
+  "status": "active",
+  "description": "Philo is a streaming live television service that lets you watch your favorite shows on your favorite devices anywhere, anytime.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "philo"
+  },
+  "searched": "2026-12-13"
+}

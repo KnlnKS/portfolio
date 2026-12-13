@@ -4,7 +4,8 @@
   "description": "First electric business aircraft designed for hydrogen propulsion",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-08"
 }

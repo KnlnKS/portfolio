@@ -4,7 +4,8 @@
   "description": "Active monitoring platform for developers",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

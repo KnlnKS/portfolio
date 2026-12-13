@@ -1,7 +1,7 @@
 {
   "name": "StackOne",
-  "description": "StackOne is the Tool Gateway for successful AI rollouts: connect AI to every company system and control what it can do in each one, down to the field.",
-  "describedBy": "stackone.com",
+  "description": "StackOne is the Agentic Integration Gateway – a toolkit for building and managing production-grade AI Agent integrations that are reliable, observable, and secure. We handle multi-tenant auth & permissions, multi-step action generation with our code-based AI integration builder, context optimization, and tool calling accuracy. This enables agents to ship with reliable context and actions instead of flaky, limited integrations.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

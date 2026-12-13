@@ -4,7 +4,9 @@
   "describedBy": "sequoia",
   "investors": [
     "sequoia",
-    "gv"
+    "gv",
+    "neo",
+    "contrary"
   ],
   "board": {
     "ats": "greenhouse",

@@ -4,7 +4,8 @@
   "description": "Programmable biology company for psychoactive effect design",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "rippling",

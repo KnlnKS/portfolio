@@ -1,8 +1,8 @@
 {
   "name": "Devtron",
   "status": "active",
-  "description": "Simplify Kubernetes operations with Devtron, the AI for DevOps platform that unifies application, infrastructure, and cost management with smart pipelines.",
-  "describedBy": "devtron.ai",
+  "description": "Devtron is a software delivery platform for application management on Kubernetes. It enables DevOps team to quickly improve the maturity of the DevOps practices within the organization by providing autonomy to the development team along with a fully collaborated environment overseen by the DevOps team. Based in the US and India, Devtron has seen continued adoption across US, Europe and India with some of the fast growing companies as its heavy users",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

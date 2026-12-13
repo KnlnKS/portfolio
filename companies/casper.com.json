@@ -1,10 +1,11 @@
 {
   "name": "Casper",
-  "status": "public",
+  "status": "acquired",
   "description": "An award-winning sleep startup flipping the industry with direct-to-consumer sales",
   "describedBy": "ivp",
   "investors": [
-    "ivp"
+    "ivp",
+    "nea"
   ],
   "override": {
     "status": "acquired",

@@ -1,8 +1,8 @@
 {
   "name": "Jarvie AI",
   "status": "active",
-  "description": "Jarvie is an AI assistant for your iMessage group chats. Plan, learn, and laugh together. Add Jarvie to your group and get started today.",
-  "describedBy": "heyjarvie.com",
+  "description": "Jarvie is an AI assistant for group chats. Add Jarvie to any iMessage chat and the whole group gets an agentic boost, helping coordinate dinner, organize trips, summarize the conversation, look up info, and more. Jarvie gets to know you over time: it has long-term memory, understands your social relationships, and is continuously learning new capabilities.",
+  "describedBy": "lightspeed",
   "investors": [
     "a16z",
     "lightspeed"

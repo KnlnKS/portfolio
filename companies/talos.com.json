@@ -1,10 +1,11 @@
 {
   "name": "Talos",
   "status": "active",
-  "description": "Talos is the institutional platform to trade and manage digital assets, unifying OEMS, PMS and data across the investment lifecycle, with 100+ providers.",
-  "describedBy": "talos.com",
+  "description": "Talos provides buy-side institutions and service providers with technology infrastructure to power the full trade lifecycle for crypto.",
+  "describedBy": "initialized",
   "investors": [
-    "a16z"
+    "a16z",
+    "initialized"
   ],
   "searched": "2026-12-10"
 }

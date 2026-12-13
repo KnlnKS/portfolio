@@ -1,0 +1,13 @@
+{
+  "name": "Sift Science",
+  "description": "Sift offers large-scale machine-learning technology services that help e-commerce businesses detect and fight fraud.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sift"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,7 +1,7 @@
 {
   "name": "Featurespace",
-  "description": "The Featurespace Platform offers cutting-edge, real-time machine learning solutions to prevent fraud and financial crime. Learn more today.",
-  "describedBy": "featurespace.com",
+  "description": "Headquartered in the U.K. and U.S. and with offices in Cambridge, London and Atlanta, Featurespace™ is the world-leader in fraud prevention and creator of the ARIC™ platform, a real-time AI machine learning software that risk scores transactions and other events in more than 180 countries. Featurespace was created out of Cambridge University’s Engineering Department, co-founded by world-renowned experts in applied statistics, the late Professor Bill Fitzgerald and Dave Excell, Featurespace CTO. The ARIC platform combines adaptive behavioral analytics and anomaly detection to automatically identify risk and catch new attacks as they happen. The increased accuracy of understanding behavior strikes the balance between improving fraud detection and operational efficiencies, while also reducing the number of genuine transactions that would be incorrectly declined due to traditional rules by as much as 70 percent.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

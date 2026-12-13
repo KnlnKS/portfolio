@@ -1,8 +1,8 @@
 {
   "name": "River Markets",
   "status": "active",
-  "description": "River Markets is the prime brokerage for prediction markets. Access professional execution across Kalshi, Polymarket, and more from a single platform.",
-  "describedBy": "rivermarkets.com",
+  "description": "Prime brokerage for prediction markets",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

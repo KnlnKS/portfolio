@@ -1,10 +1,11 @@
 {
   "name": "PlexTrac, LLC",
   "status": "active",
-  "description": "Automate penetration test reporting with AI and implement risk-based vulnerability management across your consolidated security data",
-  "describedBy": "plextrac.com",
+  "description": "PlexTrac is a modern collaboration and workflow automation platform for cybersecurity teams.",
+  "describedBy": "madrona",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "madrona"
   ],
   "searched": "2026-12-12"
 }

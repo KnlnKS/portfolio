@@ -1,8 +1,8 @@
 {
   "name": "Honeydew",
   "status": "acquired",
-  "description": "Honeydew's semantic layer for AI and BI enables data teams to create a shared source of truth for their business logic and context",
-  "describedBy": "honeydew.ai",
+  "description": "The home for shared data logic",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

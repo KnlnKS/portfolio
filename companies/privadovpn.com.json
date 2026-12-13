@@ -1,8 +1,8 @@
 {
   "name": "Privado",
   "status": "active",
-  "description": "Stay private online with the best VPN, real-time antivirus, ad blocker, and secure DNS. PrivadoVPN offers full protection in one online security suite.",
-  "describedBy": "privadovpn.com",
+  "description": "Privado is a code scanning solution purpose-built for privacy that discovers personal data, use of data, data flows, leakages to logs & flags privacy issues in the code for GDPR violations or common weakness enumeration (CWE) vulnerabilities.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

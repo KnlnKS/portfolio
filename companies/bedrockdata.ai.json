@@ -1,8 +1,8 @@
 {
   "name": "Bedrock Data",
   "status": "active",
-  "description": "More than DSPM: Bedrock's AI and data security platform unifies data, identity, and AI context so teams see real risk — not noise — without moving data.",
-  "describedBy": "bedrockdata.ai",
+  "description": "Frictionless data security.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

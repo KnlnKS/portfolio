@@ -1,0 +1,13 @@
+{
+  "name": "Miravoice",
+  "description": "Voice AI interviewers that make data gathering effortless",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "miravoice"
+  },
+  "searched": "2026-12-13"
+}

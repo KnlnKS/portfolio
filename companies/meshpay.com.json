@@ -1,0 +1,13 @@
+{
+  "name": "Mesh",
+  "description": "Mesh is a crypto payments network enabling instant transfers, deposits, and payments across wallets and exchanges.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "mesh"
+  },
+  "searched": "2026-12-13"
+}

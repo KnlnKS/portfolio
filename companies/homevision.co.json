@@ -1,0 +1,13 @@
+{
+  "name": "HomeVision",
+  "description": "Comprehensive collateral underwriting, powered by machine intelligence.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "homevision"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Lean Technologies",
   "status": "active",
-  "description": "Lean helps businesses move money, verify identities, and understand customer finances through a single, compliant platform.",
-  "describedBy": "leantech.me",
+  "description": "Lean Technologies is a FinTech startup that develops a platform to provide access to consumer financial data. The company's API suite, designed to abstract developers from the fragmentation of the financial infrastructure, enables businesses to seamlessly access their customers' financial data and initiate instant bank transfers. The company aims to enhance the accessibility, transparency, and utility of financial data and payments for consumers and businesses, promoting a more inclusive and interconnected financial landscape.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "bain-capital-ventures"

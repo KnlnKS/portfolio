@@ -1,7 +1,7 @@
 {
   "name": "Mesa",
-  "description": "Connect agents to the files they need, run parallel agent swarms on instant branches, and track every change through one API with sub-50ms reads and writes.",
-  "describedBy": "mesa.dev",
+  "description": "A versioned filesystem for AI agents",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

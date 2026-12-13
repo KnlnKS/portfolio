@@ -1,10 +1,11 @@
 {
   "name": "EigenLayer",
   "status": "active",
-  "description": "Run open models, build verifiable agents and advance open research. Explore Darkbloom, EigenCompute and Yukon - the products behind EigenCloud’s open AI economy.",
-  "describedBy": "eigenlayer.xyz",
+  "description": "EigenLayer is a restaking protocol on Ethereum that allows staked ETH to be restaked to simultaneously secure multiple protocols via a shared security marketplace.",
+  "describedBy": "dragonfly",
   "investors": [
-    "a16z"
+    "a16z",
+    "dragonfly"
   ],
   "board": {
     "ats": "ashby",

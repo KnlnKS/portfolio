@@ -1,0 +1,9 @@
+{
+  "name": "Renegade",
+  "description": "Renegade is an on-chain dark pool based on multi-party computation (MPC) and zero-knowledge proofs.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-13"
+}

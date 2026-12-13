@@ -1,9 +1,11 @@
 {
   "name": "Granica",
-  "description": "Granica reduces the cost of enterprise AI across data storage, data processing, and agent compute. Everything runs inside your perimeter, and you keep the intelligence your data builds.",
-  "describedBy": "granica.ai",
+  "status": "active",
+  "description": "A data reduction engine that uses machine learning on cloud object stores to do deduplication, compression, tokenization, and caching.",
+  "describedBy": "nea",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

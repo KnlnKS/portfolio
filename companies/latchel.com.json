@@ -1,8 +1,8 @@
 {
   "name": "Latchel",
   "status": "active",
-  "description": "The AI front office built to run 5,000 single-family doors with one coordinator. Frontline 24/7 resolves requests and Autopilot AI coordinates the rest.",
-  "describedBy": "latchel.com",
+  "description": "24-hour emergency property management services to non-institutional residential property managers",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "y-combinator",
     "bain-capital-ventures"

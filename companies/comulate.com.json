@@ -1,9 +1,10 @@
 {
   "name": "Comulate",
-  "description": "Comulate reinvents the revenue process for large broker accounting teams with purpose-built direct bill automation, cash application & carrier payables automation, and more.",
-  "describedBy": "comulate.com",
+  "description": "Transforming insurance with AI",
+  "describedBy": "neo",
   "investors": [
-    "bond"
+    "bond",
+    "neo"
   ],
   "searched": "2026-12-10",
   "override": {

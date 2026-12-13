@@ -1,8 +1,8 @@
 {
   "name": "Otter AI",
   "status": "active",
-  "description": "Otter AI Meeting Agent supports real-time transcription, live chat, automated summaries, insights, and action items.",
-  "describedBy": "otter.ai",
+  "description": "Meeting AI that turns talk into action",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

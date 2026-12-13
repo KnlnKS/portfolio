@@ -1,9 +1,10 @@
 {
   "name": "Runwise",
-  "description": "Runwise is the first end-to-end boiler and heating system management platform—saving owners money, increasing tenant comfort, and radically lowering carbon output.",
-  "describedBy": "menlo-ventures",
+  "description": "Runwise monitors and automatically controls and monitors heating and water systems for large residential and commercial buildings.",
+  "describedBy": "initialized",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

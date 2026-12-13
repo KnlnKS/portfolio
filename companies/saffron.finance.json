@@ -1,0 +1,9 @@
+{
+  "name": "Saffron",
+  "description": "Saffron is a peer to peer risk adjustment protocol, where users customize their risk and return profiles by selecting their own degree of exposure to underlying platforms.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-13"
+}

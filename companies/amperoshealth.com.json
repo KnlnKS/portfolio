@@ -1,0 +1,13 @@
+{
+  "name": "Amperos",
+  "description": "Digital workforce for healthcare revenue recovery",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "amperos"
+  },
+  "searched": "2026-12-13"
+}

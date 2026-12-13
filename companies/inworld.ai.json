@@ -1,11 +1,12 @@
 {
   "name": "Inworld AI",
   "status": "active",
-  "description": "Realtime voice models and LLM inference built for consumer applications. 8x faster time to first token, ~40% lower cost, 99.999% reliability.",
-  "describedBy": "inworld.ai",
+  "description": "Powering the next wave of AI applications with the #1 ranked TTS.",
+  "describedBy": "crv",
   "investors": [
     "lightspeed",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

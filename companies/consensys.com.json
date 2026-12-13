@@ -1,0 +1,13 @@
+{
+  "name": "Consensys",
+  "description": "ConsenSys develops software to help users, developers, and enterprises interact with the Ethereum blockchain and decentralized web.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "consensys"
+  },
+  "searched": "2026-12-13"
+}

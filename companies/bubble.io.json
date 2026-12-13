@@ -1,10 +1,11 @@
 {
   "name": "Bubble",
   "status": "active",
-  "description": "Build with AI when you want speed, edit visually when you want precision — design, database, logic, and privacy rules. Go from idea to launched app fast.",
-  "describedBy": "bubble.io",
+  "description": "Bubble is democratizing technology by replacing full-stack development with no-code.",
+  "describedBy": "neo",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,13 @@
+{
+  "name": "Flint",
+  "description": "Autonomous websites",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flint"
+  },
+  "searched": "2026-12-13"
+}

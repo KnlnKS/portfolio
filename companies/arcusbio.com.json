@@ -1,8 +1,6 @@
 {
   "name": "Arcus Biosciences",
   "status": "public",
-  "description": "Learn about Arcus Biosciences, a clinical-stage biopharmaceutical company focused on developing differentiated molecules and combination therapies for cancer and immune diseases.",
-  "describedBy": "arcusbio.com",
   "investors": [
     "gv"
   ],

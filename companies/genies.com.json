@@ -1,9 +1,11 @@
 {
   "name": "Genies",
-  "description": "Turn a photo or prompt into a 3D AI character with its own look, voice, personality and behavior. Launch it to fans or build it into any game, app or website.",
-  "describedBy": "genies.com",
+  "status": "active",
+  "description": "Genies is culture's leading avatar technology company empowering humans to create their own avatar ecosystems.",
+  "describedBy": "nea",
   "investors": [
-    "bond"
+    "bond",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

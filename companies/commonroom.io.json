@@ -1,10 +1,11 @@
 {
   "name": "Common Room",
   "status": "acquired",
-  "description": "We identify the buyer first. Outreaching, coaching, forecasting and everything in-between runs on complete buyer intelligence your team trusts and relies on.",
-  "describedBy": "commonroom.io",
+  "description": "Common Room’s Customer Intelligence Platform gives thousands of GTM teams an unfair pipeline advantage. Know who to target, when to engage, and how to convert with the most informed GTM AI.",
+  "describedBy": "index-ventures",
   "investors": [
     "index-ventures",
-    "greylock"
+    "greylock",
+    "madrona"
   ]
 }

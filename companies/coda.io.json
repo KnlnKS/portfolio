@@ -1,12 +1,14 @@
 {
   "name": "Coda",
   "status": "acquired",
-  "description": "Coda is an all-in-one platform that blends the flexibility of docs, structure of spreadsheets, power of applications, and intelligence of AI.",
-  "describedBy": "coda.io",
+  "description": "Cloud-based document editor that blends the functionality of traditional word-processing, spreadsheets, and applications into a single interface.",
+  "describedBy": "nea",
   "investors": [
     "khosla-ventures",
     "general-catalyst",
     "greylock",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea",
+    "madrona"
   ]
 }

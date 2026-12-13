@@ -1,7 +1,7 @@
 {
   "name": "SOFR Academy",
-  "description": "Enhancing the efficiency, transparency, and stability of Capital Markets",
-  "describedBy": "sofracademy.com",
+  "description": "SOFR Academy, Inc. is an American financial market infrastructure company focused on developing benchmark credit-spread infrastructure designed to complement risk-free reference rates in global capital markets. In connection with global reference rate reform and the transition away from the London Interbank Offered Rate (LIBOR), which underpinned approximately US$400 trillion in financial contracts globally, the firm operationalized U.S.-dollar Across-the-Curve Credit Spread Indices (AXI) that can be referenced in financial products in conjunction with the Secured Overnight Financing Rate (SOFR) to address asset-liability funding mismatches observed under risk-free rate regimes.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

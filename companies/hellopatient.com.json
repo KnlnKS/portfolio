@@ -1,8 +1,8 @@
 {
   "name": "Hello Patient",
   "status": "active",
-  "description": "Hello Patient builds AI agents for patient conversations: calls, scheduling, intake, billing, and recall across voice, text, and web chat. HIPAA, SOC 2 Type 2.",
-  "describedBy": "hellopatient.com",
+  "description": "AI agents that helps medical practices run leaner, grow faster, and deliver better care by handling end-to-end patient communications across voice, text, and chat",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "8vc",
     "scale-venture-partners"

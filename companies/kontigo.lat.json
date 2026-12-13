@@ -1,8 +1,8 @@
 {
   "name": "Kontigo",
   "status": "active",
-  "description": "Paga, ahorra y gana un 10% anual. El único neobanco que necesitas. Te damos la bienvenida a Kontigo.",
-  "describedBy": "kontigo.lat",
+  "description": "USDC-Smart Neobank for Latinos.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

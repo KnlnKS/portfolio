@@ -1,0 +1,9 @@
+{
+  "name": "Utorg",
+  "description": "Utorg builds API & interfaces for managing stablecoins - on/off-ramps, powering payouts, cross-chain liquidity orchestration, and stablecoin-linked cards.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-13"
+}

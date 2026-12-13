@@ -1,8 +1,8 @@
 {
   "name": "Patent Watch",
   "status": "active",
-  "description": "PatentWatch provides AI claim charting, SEP mapping, prior art and validity analysis, and patent portfolio analytics with source-grounded evidence.",
-  "describedBy": "patentwatch.ai",
+  "description": "AI for detecting patent infringements",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

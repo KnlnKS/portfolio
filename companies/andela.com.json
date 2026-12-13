@@ -1,8 +1,8 @@
 {
   "name": "Andela",
   "status": "active",
-  "description": "Andela helps enterprises adopt and deliver AI: assess how engineering teams use AI, build agentic engineering skills and deploy AI in production.",
-  "describedBy": "andela.com",
+  "description": "Andela is a global talent network that connects companies with vetted, remote engineers in emerging markets. Hundreds of leading companies leverage Andela to scale their engineering teams quickly and cost-effectively.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "gv"

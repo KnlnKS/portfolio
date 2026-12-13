@@ -1,0 +1,14 @@
+{
+  "name": "Nkarta Therapeutics",
+  "status": "public",
+  "description": "Nkarta is a clinical-stage biotechnology company advancing the development of allogeneic natural killer (NK) cell therapies for cancer.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nkartatherapeutics"
+  },
+  "searched": "2026-12-13"
+}

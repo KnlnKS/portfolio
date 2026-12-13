@@ -1,8 +1,8 @@
 {
   "name": "Sovryn",
   "status": "active",
-  "description": "0% interest loans with Sovryn's Zero protocol. Borrow ZUSD or DLLR against your Bitcoin in a fully decentralized system. Increase your earning potential today.",
-  "describedBy": "sovryn.app",
+  "description": "Sovryn is a Bitcoin-based decentralized trading and lending platform. It's developed on RSK, a side chain of the Bitcoin blockchain powered by merge-mining, and is governed by the community.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

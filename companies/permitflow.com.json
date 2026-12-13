@@ -7,7 +7,8 @@
     "y-combinator",
     "accel",
     "felicis",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

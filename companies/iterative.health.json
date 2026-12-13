@@ -1,7 +1,7 @@
 {
   "name": "Iterative Health",
-  "description": "Iterative Health empowers its network of clinical research sites and sponsors to accelerate the development and delivery of novel therapies.",
-  "describedBy": "iterative.health",
+  "description": "We are a leader in the emerging field of computational gastroenterology. We are using artificial intelligence-driven software based on unique datasets, including endoscopic images, to digitize and standardize the highly subjective field of gastroenterology. Longer term, our goal is to build predictive models that are better indicators of therapeutic response and disease outcomes, for use in clinical decision making and creation of novel endpoints for use in clinical trials.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures",
     "gv"

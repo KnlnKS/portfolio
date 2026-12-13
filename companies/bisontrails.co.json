@@ -1,7 +1,11 @@
 {
   "name": "Bison Trails",
+  "status": "acquired",
+  "description": "Bison Trails, acquired by Coinbase and now part of Coinbase Cloud, provides a platform for users to run secure infrastructure on multiple blockchains.",
+  "describedBy": "initialized",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "initialized"
   ],
   "override": {
     "fallback": "acquired",

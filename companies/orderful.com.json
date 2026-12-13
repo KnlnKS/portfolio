@@ -1,10 +1,11 @@
 {
   "name": "Orderful",
   "status": "active",
-  "description": "Orderful is a modern EDI platform for fast compliance, rapid partner onboarding, and real-time issue resolution. Scale EDI without complexity. See how it works.",
-  "describedBy": "orderful.com",
+  "description": "Orderful is a complete cloud EDI platform for manufacturers, distributors, retailers, and technology companies.",
+  "describedBy": "initialized",
   "investors": [
-    "a16z"
+    "a16z",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

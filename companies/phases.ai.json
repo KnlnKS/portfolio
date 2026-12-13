@@ -1,8 +1,8 @@
 {
   "name": "Phases",
   "status": "active",
-  "description": "Robot arms for electronics assembly. No upfront cost, no maintenance fees. You only pay for the hours they work.",
-  "describedBy": "phases.ai",
+  "description": "AI for the physical world",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "FutureClinic",
   "status": "active",
-  "description": "Get healthcare from real, licensed doctors through chat. Start a conversation with our AI assistant, choose your doctor, and get care, all online.",
-  "describedBy": "futureclinic.com",
+  "description": "Personal doctors through chat",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

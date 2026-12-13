@@ -1,8 +1,8 @@
 {
   "name": "Gambit",
   "status": "active",
-  "description": "Gambit maps your business-critical applications and dependencies, powering agents that help your enterprise anticipate, withstand and recover from disruption.",
-  "describedBy": "gambit.security",
+  "description": "AI-native resilience platform",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

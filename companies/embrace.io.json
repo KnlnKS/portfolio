@@ -4,6 +4,7 @@
   "description": "Modern user-focused observability built on OpenTelemetry",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "nea"
   ]
 }

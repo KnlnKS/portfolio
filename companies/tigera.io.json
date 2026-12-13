@@ -1,10 +1,12 @@
 {
   "name": "Tigera",
   "status": "active",
-  "description": "Lynx finds the AI agents running in your Kubernetes clusters, checks every call they make & contains agents that step out of line without any code changes.",
-  "describedBy": "tigera.io",
+  "description": "Tigera provides Calico, a unified network security and observability platform to prevent, detect and mitigate security breaches in Kubernetes clusters. Tigera’s open-source offering, Calico Open Source, is the most widely adopted container networking and security solution.",
+  "describedBy": "insight-partners",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "nea",
+    "madrona"
   ],
   "board": {
     "ats": "greenhouse",

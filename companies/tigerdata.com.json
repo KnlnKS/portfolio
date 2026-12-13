@@ -1,9 +1,11 @@
 {
   "name": "Timescale",
+  "status": "active",
   "description": "Timescale is a leading relational database for time-series, supercharging PostgreSQL for fast, scalable, easy analytics.",
   "describedBy": "redpoint",
   "investors": [
-    "redpoint"
+    "redpoint",
+    "nea"
   ],
   "searched": "2026-12-11",
   "override": {

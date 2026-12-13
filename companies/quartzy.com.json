@@ -1,8 +1,8 @@
 {
   "name": "Quartzy",
   "status": "active",
-  "description": "Quartzy helps biotech and academic labs order supplies, track inventory, and manage procurement in one platform, from first lab bench to IPO.",
-  "describedBy": "quartzy.com",
+  "description": "Marketplace for life science supplies.",
+  "describedBy": "y-combinator",
   "investors": [
     "khosla-ventures",
     "y-combinator"

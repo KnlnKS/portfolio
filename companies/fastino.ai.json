@@ -1,8 +1,8 @@
 {
   "name": "Fastino",
   "status": "active",
-  "description": "Fastino Labs builds open language and decision models for agentic AI, including GLiNER, GLiDE and the Fastino fine-tuning agent. See our research and models.",
-  "describedBy": "fastino.ai",
+  "description": "Fastino powers enterprise AI developers with high-performance, task-optimized language models built to scale. Unlike generic LLMs, Fastino’s models are engineered for accuracy, speed, and security, delivering near-instant CPU inferencing and flexible deployment across environments. Learn more about Fastino and stay updated on the latest announcements, visit www.fastino.ai.",
+  "describedBy": "insight-partners",
   "investors": [
     "khosla-ventures",
     "insight-partners"

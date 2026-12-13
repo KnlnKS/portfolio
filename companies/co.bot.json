@@ -1,12 +1,13 @@
 {
-  "name": "Cobot",
+  "name": "Collaborative Robotics",
   "status": "active",
   "description": "Cobot is redefining the future of human-robot interaction by building practical cobots that have human-like capabilities.",
   "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "khosla-ventures",
-    "general-catalyst"
+    "general-catalyst",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

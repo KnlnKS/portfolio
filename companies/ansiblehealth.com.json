@@ -1,8 +1,8 @@
 {
   "name": "Ansible Health",
   "status": "active",
-  "description": "AnsibleHealth cares for people with heart failure or COPD at home, by video and phone, alongside the doctors they already have. Medicare and most insurance cover it, and most people pay $0.",
-  "describedBy": "ansiblehealth.com",
+  "description": "AnsibleHealth is an early-stage venture-backed MD-led (ex-Googler, Columbia MD/ PhD) healthcare startup that provides tech-enhanced home-based healthcare services to patients suffering from COPD in the United States. AnsibleHealth does this by leveraging technology as well as our own clinical teams of respiratory therapists, and MDs, to remotely monitor, educate, coach, and provide rehab to these patients. We work alongside their current clinical providers to ensure that these patients live long, healthy, and fulfilling lives.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer",
     "first-round"

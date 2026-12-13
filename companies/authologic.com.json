@@ -1,8 +1,8 @@
 {
   "name": "Authologic",
   "status": "active",
-  "description": "Verifying every user with the best method available, at the lowest cost and with the least friction.",
-  "describedBy": "authologic.com",
+  "description": "Stripe for online identity verification",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

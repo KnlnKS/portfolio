@@ -1,9 +1,11 @@
 {
   "name": "Compaq Computer Corporation",
+  "status": "public",
   "description": "Bringing portable computing to the world",
   "describedBy": "kleiner-perkins",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
   "override": {
     "fallback": "acquired",

@@ -1,0 +1,14 @@
+{
+  "name": "Canopy",
+  "status": "active",
+  "description": "Canopy is delightful tax resolution and practice management software. Our client management platform makes tax engagements easier on practitioners and their clients with online client surveys and auto-populated IRS forms. Experience a more seamless client workflow with documents, notes, dates, invoicing, and tax resolution analytics all in one place.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "canopytax"
+  },
+  "searched": "2026-12-13"
+}

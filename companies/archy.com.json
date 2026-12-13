@@ -1,10 +1,11 @@
 {
   "name": "Archy",
   "status": "active",
-  "description": "Archy, an all-in-one cloud dental practice management software, replaces 5+ tools with one system for care, billing, imaging, and reporting. Get a demo.",
-  "describedBy": "archy.com",
+  "description": "AI-native, all-in-one cloud platform for dental practices, with built-in AI agents for scheduling, insurance, payments, charting and imaging.",
+  "describedBy": "crv",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

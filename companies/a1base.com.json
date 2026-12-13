@@ -1,8 +1,8 @@
 {
   "name": "A1Base",
   "status": "active",
-  "description": "With a human-first mindset, A1Base researches and builds consumer AI products for how people connect, create, and belong.",
-  "describedBy": "a1base.com",
+  "description": "The social network layer for AI apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

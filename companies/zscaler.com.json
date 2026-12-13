@@ -1,8 +1,8 @@
 {
   "name": "Zscaler",
   "status": "public",
-  "description": "Zscaler is a leading cloud enterprise security provider helping global businesses adopt zero trust for secure digital transformation.",
-  "describedBy": "zscaler.com",
+  "description": "Zscaler enforces business policy, mitigates risk and provides twice the functionality at a fraction of the cost of current solutions, utilizing a multi-tenant, globally-deployed infrastructure. Zscaler’s integrated, cloud-delivered security services include Web Security, Mobile Security, Email Security and DLP. The company’s services enable organizations to provide the right access to the right users, from any place and on any device—all while empowering the end-user with a rich Internet experience.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

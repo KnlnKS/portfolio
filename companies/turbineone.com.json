@@ -1,8 +1,8 @@
 {
   "name": "TurbineOne",
   "status": "active",
-  "description": "TurbineOne helps frontline teams detect threats, coordinate missions, and execute autonomous operations with mission AI built for the tactical edge.",
-  "describedBy": "turbineone.com",
+  "description": "TurbineOne delivers do-it-yourself Artificial Intelligence & Machine Learning. TurbineOne’s Frontline Perception System (FPS) allows users to build, tune, and deploy computer-powered recognition algorithms without having to code and without requiring a cloud.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

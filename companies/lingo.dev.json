@@ -1,10 +1,11 @@
 {
   "name": "Lingo.dev",
   "status": "active",
-  "description": "On Lingo.dev, teams configure localization engines with glossaries, brand voice, and per-locale model chains, called from code, CLI, CI/CD, or MCP.",
-  "describedBy": "lingo.dev",
+  "description": "The Localization Engineering Platform",
+  "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-08"
 }

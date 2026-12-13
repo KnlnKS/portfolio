@@ -1,0 +1,13 @@
+{
+  "name": "Sapien",
+  "description": "Intelligence to run company finance, operations, and analytics",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sapien"
+  },
+  "searched": "2026-12-13"
+}

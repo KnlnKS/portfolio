@@ -1,10 +1,11 @@
 {
   "name": "Papa",
   "status": "active",
-  "description": "Stay independent at home with friendly companion care. Papa Pals are here to assist with household help, errands, rides, and more.",
-  "describedBy": "papa.com",
+  "description": "Papa helps health plans and employers connect members and their families to real people for help with companionship, everyday tasks, transportation, and more.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,8 +1,8 @@
 {
   "name": "Cobalt Robotics",
   "status": "active",
-  "description": "Cobalt AI compares camera, access control, edge device and company policy data for real-time response to security threats, reducing unwanted alarm noise by up to 95%.",
-  "describedBy": "cobaltrobotics.com",
+  "description": "At Cobalt, we’re on a mission to elevate the work that people do by training machines to do boring tasks better. We believe that one human aspect that can never be replaced is judgment. By creating robots with machine learning, we are able to replace dull, dirty, and dangerous jobs so that the humans responsible for those areas can better focus on what matters. Cobalt was built by best in class engineers with security defense experts, backed by world class investors. Cobalt’s service is designed and managed by military special operations intelligence.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "coatue"

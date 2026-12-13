@@ -1,11 +1,12 @@
 {
   "name": "Workstream",
   "status": "active",
-  "description": "Simplify operations and elevate worker experience. Access data, track milestones, automate hiring, and ensure compliance. See why top companies trust us.",
-  "describedBy": "workstream.us",
+  "description": "Workstream is the smarter way to hire and retain hourly workers.",
+  "describedBy": "crv",
   "investors": [
     "coatue",
-    "bond"
+    "bond",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

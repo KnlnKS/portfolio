@@ -1,0 +1,14 @@
+{
+  "name": "ChannelAdvisor",
+  "status": "public",
+  "description": "Software and services that enable leading online retailers to optimize sales across multiple ecommerce channels",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "rithum"
+  },
+  "searched": "2026-12-13"
+}

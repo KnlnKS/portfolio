@@ -1,8 +1,8 @@
 {
   "name": "RadMate AI",
   "status": "inactive",
-  "description": "Share anything. Curate everything. Your people. Your world. Your rules.",
-  "describedBy": "radmate.ai",
+  "description": "Copilot for radiologists",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

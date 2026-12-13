@@ -1,7 +1,7 @@
 {
   "name": "WireScreen",
-  "description": "WireScreen is the leading risk intelligence platform on Chinese corporations, revealing investments and relationships that shape global markets.",
-  "describedBy": "wirescreen.ai",
+  "description": "WireScreen provides open-source intelligence on corporate ownership, supply chains, investment and business relationships in China. Its platform and api support customers in national security, law enforcement and trade compliance.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

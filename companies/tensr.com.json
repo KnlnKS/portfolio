@@ -1,8 +1,8 @@
 {
   "name": "Tensr",
   "status": "active",
-  "description": "Tensr is building fully autonomous factories. Send a part tonight, ship it tomorrow, at any volume.",
-  "describedBy": "tensr.com",
+  "description": "Robotic factories that build robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

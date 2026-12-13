@@ -1,8 +1,8 @@
 {
   "name": "AnyAlpha",
   "status": "active",
-  "description": "AnyAlpha is an agentic trading platform. You bring the thesis. Your AI agent researches the market, backtests the strategy and trades it for you, 24/7.",
-  "describedBy": "anyalpha.ai",
+  "description": "The agentic trading platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

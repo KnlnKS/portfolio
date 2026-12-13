@@ -1,9 +1,11 @@
 {
   "name": "SendCutSend",
-  "description": "Online sheet metal fabrication service. Get custom parts delivered in just a few days. Upload STEP or DXF files for instant pricing!",
-  "describedBy": "sendcutsend.com",
+  "status": "active",
+  "description": "SendCutSend is an online custom manufacturing service specializing in rapid, high-precision sheet metal fabrication and CNC machining.",
+  "describedBy": "crv",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "crv"
   ],
   "searched": "2026-12-11",
   "override": {

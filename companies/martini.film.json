@@ -1,8 +1,8 @@
 {
   "name": "Martini",
   "status": "active",
-  "description": "Martini is the film set for AI videos: the workspace for AI video production where professionals and AI agents generate, direct, cut and deliver together.",
-  "describedBy": "martini.film",
+  "description": "AI Video Production for Professionals",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

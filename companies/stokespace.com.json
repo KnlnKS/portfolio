@@ -1,10 +1,11 @@
 {
   "name": "Stoke Space",
   "status": "active",
-  "description": "We're unlocking the space economy by harnessing the power of full and rapid reusability with Nova, our 100% reusable rocket.",
-  "describedBy": "stokespace.com",
+  "description": "Seamless mobility to, through, and from space. It starts with 100%…",
+  "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "spark-capital"
   ],
   "searched": "2026-12-10"
 }

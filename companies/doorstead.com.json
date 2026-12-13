@@ -1,0 +1,14 @@
+{
+  "name": "Doorstead",
+  "status": "active",
+  "description": "Doorstead, the premier full-service property management brokerage, has redefined the industry with its upfront rental guarantee product. Doorstead eliminates the headaches, friction and uncertainty involved with owning and managing long-term rental property. Its application of data and technology enables the company to provide steady cash flow to landlords, and superior service to both landlords and tenants alike.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "doorstead"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Boingo Wireless",
+  "status": "public",
+  "description": "Wi-fi based high-speed wireless Internet service",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "boingo"
+  },
+  "searched": "2026-12-13"
+}

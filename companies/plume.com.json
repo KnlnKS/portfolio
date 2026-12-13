@@ -1,8 +1,8 @@
 {
   "name": "Plume",
   "status": "active",
-  "description": "Plume Console brings the intelligence of Plume’s AI-native platform directly to your teams for measurable impact.",
-  "describedBy": "plume.com",
+  "description": "Plume® is the creator of the world's first SaaS experience platform for Communications Service Providers (CSPs) and their subscribers deployed globally. As the only open and hardware-independent solution, Plume enables the rapid delivery of new services for connected homes (and beyond) at massive scale. For consumers, Plume delivers self-optimizing WiFi, cyber-security, access controls, parental controls, motion sensing, and more. CSPs get robust back-end applications for unprecedented visibility and both reactive and pre-emptive support. Plume leverages OpenSync™, an open-source framework which comes pre-integrated and supported on the leading silicon, CPE and platform SDKs.Plume’s investors include Charter Communications, Comcast Cable, Foxconn, Insight Partners, Jackson Square Ventures, Liberty Global Ventures, Presidio Ventures, Qualcomm, Samsung, Service Electric Cablevision, Shaw Ventures, Silicon Valley Bank, and UpBeat Venture Partners.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

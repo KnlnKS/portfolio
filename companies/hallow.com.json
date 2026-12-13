@@ -1,10 +1,11 @@
 {
   "name": "Hallow",
   "status": "active",
-  "description": "Pray every day this Lent with Mark Wahlberg, Chris Pratt, Jonathan Roumie, and millions of others around the world on Hallow, the #1 prayer app.",
-  "describedBy": "hallow.com",
+  "description": "Hallow is a Catholic prayer and meditation app.",
+  "describedBy": "contrary",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "contrary"
   ],
   "board": {
     "ats": "gem",

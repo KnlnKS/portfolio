@@ -1,10 +1,11 @@
 {
   "name": "NG.CASH",
   "status": "active",
-  "description": "Conta digital com cartão Mastercard também para menores de idade: faça PIX, compre com seu cartão e guarde todo mês no cofrinho. Confira já!",
-  "describedBy": "ng.cash",
+  "description": "NG Cash is a Gen Z-focused financial super app.",
+  "describedBy": "nea",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ],
   "searched": "2026-12-08"
 }

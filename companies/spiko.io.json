@@ -1,9 +1,11 @@
 {
   "name": "Spiko",
+  "status": "active",
   "description": "Transforming the European cash management market through tokenized infrastructure",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "nea"
   ],
   "searched": "2026-12-08",
   "override": {

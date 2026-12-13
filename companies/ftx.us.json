@@ -1,10 +1,12 @@
 {
   "name": "FTX Exchange",
+  "status": "active",
   "description": "Global cryptocurrency exchange offering access to cryptocurrency derivatives, futures, spot markets, NFTs, and more",
   "describedBy": "iconiq",
   "investors": [
     "insight-partners",
-    "iconiq"
+    "iconiq",
+    "nea"
   ],
   "override": {
     "fallback": "inactive",

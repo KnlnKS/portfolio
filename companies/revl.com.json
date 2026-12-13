@@ -1,8 +1,8 @@
 {
   "name": "Revl",
   "status": "active",
-  "description": "Revl is an automatic video editing system that makes providing customer videos and photos easy by automating the entire process using artificial intelligence.",
-  "describedBy": "revl.com",
+  "description": "AI edited video souvenirs as a service",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

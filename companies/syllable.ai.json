@@ -1,9 +1,11 @@
 {
   "name": "Syllable",
-  "description": "Syllable is a platform for building AI agents, managing AI operations, tools integrations, and third-party providers of LLMs and AI services.",
-  "describedBy": "khosla-ventures",
+  "status": "active",
+  "description": "Syllable is an AI powered healthcare services company that transforms the way healthcare systems initiate and cultivate relationships with patients.",
+  "describedBy": "nea",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "nea"
   ],
   "board": {
     "ats": "rippling",

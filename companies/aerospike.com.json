@@ -1,0 +1,14 @@
+{
+  "name": "Aerospike",
+  "status": "active",
+  "description": "Offers the only real-time NoSQL database and key value store that delivers predictable high performance for mission-critical, Web-scale applications",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "aerospike-inc"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,7 +1,7 @@
 {
   "name": "DualBird",
-  "description": "10x-100x faster data processing performance with 50%-90% lower costs. No changes required.",
-  "describedBy": "dualbird.io",
+  "description": "DualBird is a data and AI infrastructure company that accelerates existing Apache Spark and Iceberg deployments with cloud-native, hardware-grade acceleration — no code changes or migration required. Founded by veterans of AWS and the semiconductor industry, DualBird is building the new standard in big data processing and AI infrastructure.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

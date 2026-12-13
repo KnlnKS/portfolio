@@ -1,8 +1,8 @@
 {
   "name": "Spherecast",
   "status": "active",
-  "description": "Spherecast turns planning and simulation into autonomous execution across purchases, transfers and production.",
-  "describedBy": "spherecast.ai",
+  "description": "AI Supply Chain Manager for CPG",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

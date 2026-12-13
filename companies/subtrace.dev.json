@@ -1,8 +1,8 @@
 {
   "name": "Subtrace",
   "status": "active",
-  "description": "Get visibility into every backend request—full payload, latency, status, headers, logs—all in one place.",
-  "describedBy": "subtrace.dev",
+  "description": "Zero code network tracer",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

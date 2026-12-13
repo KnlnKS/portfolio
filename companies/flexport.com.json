@@ -10,7 +10,8 @@
     "8vc",
     "gv",
     "felicis",
-    "first-round"
+    "first-round",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

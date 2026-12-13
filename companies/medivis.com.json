@@ -1,9 +1,10 @@
 {
   "name": "MEDIVIS",
-  "description": "Your next navigation system, built for you. FDA-cleared navigation for cranial and thoracolumbar spine surgery. Any scanner. Any implant. Any room.",
-  "describedBy": "medivis.com",
+  "description": "Medivis uses technological advancements in augmented reality and computer vision to create a holographic future for surgery.",
+  "describedBy": "initialized",
   "investors": [
-    "thrive-capital"
+    "thrive-capital",
+    "initialized"
   ],
   "searched": "2026-12-10",
   "override": {

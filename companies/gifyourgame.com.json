@@ -1,8 +1,6 @@
 {
   "name": "Gif Your Game",
   "status": "active",
-  "description": "Render full quality Rocket League and League of Legends clips on our remote GPUs with zero impact to gameplay.",
-  "describedBy": "gifyourgame.com",
   "investors": [
     "coatue"
   ],

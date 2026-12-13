@@ -1,8 +1,8 @@
 {
   "name": "COACH",
   "status": "active",
-  "description": "Coach (formerly Coach IA) gives every field sales rep personalized coaching after every meeting and turns conversations into actionable sales intelligence.",
-  "describedBy": "getcoach.com",
+  "description": "The AI Coach for in person sales reps.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

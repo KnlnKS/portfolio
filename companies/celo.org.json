@@ -1,10 +1,11 @@
 {
   "name": "Celo",
   "status": "active",
-  "description": "Celo is an Ethereum L2 powering fast, low-cost payments, native stablecoins, and DeFi apps — driving real-world adoption and financial inclusion worldwide.",
-  "describedBy": "celo.org",
+  "description": "Celo is an Ethereum Layer 2 built for fast, low-cost payments, stablecoins, and DeFi.",
+  "describedBy": "dragonfly",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "dragonfly"
   ],
   "searched": "2026-12-10"
 }

@@ -1,8 +1,8 @@
 {
   "name": "Modus",
   "status": "active",
-  "description": "Modus is the Context Warehouse for enterprise AI. It continuously learns how a business works and gives every AI application the context it needs.",
-  "describedBy": "getmodus.com",
+  "description": "Modus is the Context Warehouse for enterprise AI: the system of understanding between your data and any agent. Most teams deploying AI on their data find that model capability isn't the bottleneck. Context is. Agents don't know which metric definitions the business trusts, which numbers are current, or how the latest release changed things, so they guess, outputs can't be trusted, and prompts bloat with context that never mattered. Teams either dedicate engineers to maintaining context by hand, and watch it go stale the moment the business changes, or accept bad results. Modus learns how your business actually operates from the work already happening, queries, dashboards, pipelines, code, and tribal knowledge, keeps that understanding current, and composes just the relevant context for every interaction, over MCP or API. More accurate answers, faster, with up to 10x fewer tokens burned.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

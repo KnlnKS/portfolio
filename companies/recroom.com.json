@@ -1,12 +1,12 @@
 {
   "name": "Rec Room",
-  "status": "active",
-  "description": "Rec Room is an AR and VR software company that makes it easy to chat, hang out and explore millions of player-created rooms. Think of it as a digital third place for kids at heart.",
-  "describedBy": "sequoia",
+  "status": "acquired",
+  "description": "Rec Room is an online universe where you play and create games with your friends.",
+  "describedBy": "madrona",
   "investors": [
     "sequoia",
     "coatue",
-    "first-round"
-  ],
-  "searched": "2026-12-12"
+    "first-round",
+    "madrona"
+  ]
 }

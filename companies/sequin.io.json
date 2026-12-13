@@ -1,7 +1,7 @@
 {
   "name": "Sequin",
-  "description": "Get a real-time, bidirectional sync between APIs and your database. Skip query params, rate limits, and webhooks. Build using all the power of Postgres and SQL instead.",
-  "describedBy": "sequin.io",
+  "description": "Sequin sends Postgres changes to your applications and services. It's designed to never miss an insert, update, or delete and provide exactly-once processing of all changes. Try Sequin now to add async triggers to your existing Postgres tables. Or, Sequin can add streaming mechanics to Postgres to do the work of SQS / Kafka without the operational overhead.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

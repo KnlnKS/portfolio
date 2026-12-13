@@ -1,8 +1,8 @@
 {
   "name": "Forward",
   "status": "active",
-  "description": "Forward is the AI-native marketplace connecting debt advisors with private credit funds whose mandates fit the deal, from first match to close.",
-  "describedBy": "useforward.co",
+  "description": "AI-native lender for private credit.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

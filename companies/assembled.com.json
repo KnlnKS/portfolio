@@ -1,0 +1,14 @@
+{
+  "name": "Assembled",
+  "status": "active",
+  "description": "Assembled is the operational backbone of the modern support team. The company’s workforce management platform facilitates the planning and logistics needed to reliably deliver responsive, empathetic support.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "assembledhq"
+  },
+  "searched": "2026-12-13"
+}

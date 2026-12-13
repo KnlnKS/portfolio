@@ -1,11 +1,12 @@
 {
   "name": "Check",
-  "description": "Embed payroll into your platform with Check. Everything you need to build native payroll products for customers of any size, structure, and industry.",
-  "describedBy": "checkhq.com",
+  "description": "Check is a payroll-as-a-service API that allows for embeded payrolls in vertical SaaS, HR, or time-tracking platforms.",
+  "describedBy": "contrary",
   "investors": [
     "index-ventures",
     "battery-ventures",
-    "thrive-capital"
+    "thrive-capital",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

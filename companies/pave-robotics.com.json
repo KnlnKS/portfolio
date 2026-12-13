@@ -1,8 +1,8 @@
 {
   "name": "Pave Robotics",
   "status": "active",
-  "description": "Pave Robotics builds semi-autonomous asphalt crack sealing robots for DOTs, municipalities and paving contractors.",
-  "describedBy": "pave-robotics.com",
+  "description": "Robots that repair roads",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,11 @@
 {
   "name": "Terray Therapeutics",
+  "status": "active",
+  "description": "Terray Therapeutics is an emerging biotechnology company led by pioneers and long-time leaders in AI, medicinal chemistry, biology and preclinical development, automation, and nanotechnology to propel drug discovery into the information age. Terray’s proprietary integrated computational and experimental platforms generate massively scaled, powerfully agnostic chemical data that are purpose-built to power computational learning and reveal new interactions. This foundation is building an iterative, flexible chemistry engine that aims to deliver more precise therapies to patients faster than ever before.",
+  "describedBy": "madrona",
   "investors": [
-    "nventures"
+    "nventures",
+    "madrona"
   ],
   "board": {
     "ats": "rippling",

@@ -4,6 +4,7 @@
   "description": "OctoAI helps developers run, tune, and scale generative AI in the cloud.",
   "describedBy": "amplify-partners",
   "investors": [
-    "amplify-partners"
+    "amplify-partners",
+    "madrona"
   ]
 }

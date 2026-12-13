@@ -1,8 +1,8 @@
 {
   "name": "Stillwind",
   "status": "active",
-  "description": "Send us part numbers. We build KiCad and Altium footprints and symbols to your library standard, most within an hour. Every part is checked pin to pad.",
-  "describedBy": "stillwind.ai",
+  "description": "PCB component librarian",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

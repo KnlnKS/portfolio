@@ -1,8 +1,8 @@
 {
   "name": "Fenrock AI",
   "status": "active",
-  "description": "The first AI workspace for banking back office. Process 20X volume per analyst with bullet-proof audit logs. Built for banks.",
-  "describedBy": "fenrock.ai",
+  "description": "AI agents for banks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

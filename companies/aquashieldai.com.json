@@ -1,8 +1,8 @@
 {
   "name": "AquaShield",
   "status": "active",
-  "description": "AquaShield helps large commercial & residential operators detect leaks early with water intelligence.",
-  "describedBy": "aquashieldai.com",
+  "description": "AI water leak detection for buildings",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

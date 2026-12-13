@@ -1,8 +1,8 @@
 {
   "name": "ArsenalBio",
   "status": "active",
-  "description": "Arsenal Biosciences, Inc. is a clinical stage, programmable cell therapy company focused on solid tumor cell therapies to defeat cancer.",
-  "describedBy": "arsenalbio.com",
+  "description": "ArsenalBiosciences, Inc., is a clinical stage programmable cell therapy company focused on the realization of solid tumor cell therapy to defeat cancer. Our discovery engine comprises precise CRISPR-enabled genome editing, integrated circuits incorporating logic gates for improved tumor targeting, and therapeutic enhancements enabling multiple pharmaceutical functions. With our programmable and computationally driven approach, we aim for enhanced and broader efficacy, increased patient safety, reduced provider costs and expanded market access. Our team is engineering living medicines to attack cancer’s inherent multi-faceted nature and bring dramatic improvements to the lives of patients.",
+  "describedBy": "kleiner-perkins",
   "investors": [
     "kleiner-perkins"
   ],

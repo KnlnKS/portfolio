@@ -1,9 +1,11 @@
 {
   "name": "Divvy",
-  "description": "Automate expense management and reporting with BILL Spend & Expense (formerly Divvy), an expense management software that manages your spending.",
-  "describedBy": "getdivvy.com",
+  "status": "acquired",
+  "description": "Divvy is defining a new category in fintech by fusing payments and expense management into one smart money platform.",
+  "describedBy": "nea",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "nea"
   ],
   "override": {
     "fallback": "acquired",

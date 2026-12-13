@@ -1,7 +1,7 @@
 {
   "name": "Dexory",
-  "description": "Gain real-time warehouse intelligence with DexoryView. AI-driven intelligence that eliminates blind spots, improves accuracy and delivers ROI in under 6 months.",
-  "describedBy": "dexory.com",
+  "description": "Dexory captures real-time insights of warehouse operations using fully autonomous robots and Artificial Intelligence. Dexory is paving the way for AI and robotics to completely transform the world of logistics, automating data collection and building digital twin technology that unlocks insights across all levels of warehouse operations. It is a platform that delivers real-time information for the receiving, storing, and dispatch stages, allowing companies unprecedented access to their operations. The fully autonomous mobile and modular robots measure, track, and find goods across warehouses without workflow disruption. The data is fed real time into digital twins, allowing logistics and warehouses to quickly respond to operational challenges they face on a daily basis.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

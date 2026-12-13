@@ -1,9 +1,10 @@
 {
   "name": "SketchPro.ai",
-  "description": "SketchPro Technologies accelerates the design process by leveraging state-of-the-art technology.",
-  "describedBy": "khosla-ventures",
+  "description": "The creative AI copilot for architecture and interior design.",
+  "describedBy": "neo",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

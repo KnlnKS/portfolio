@@ -1,8 +1,8 @@
 {
   "name": "StormForge",
   "status": "active",
-  "description": "StormForge by CloudBolt automates Kubernetes optimization: cutting costs up to 80% without sacrificing performance.",
-  "describedBy": "stormforge.io",
+  "description": "StormForge is an Application Performance Optimization platform that combines performance testing and automated resource tuning to deliver the best cloud application performance at the lowest possible cost, without manual configuration or tuning.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

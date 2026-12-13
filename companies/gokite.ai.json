@@ -1,7 +1,7 @@
 {
   "name": "Kite",
-  "description": "An agnetic payment infrastructure empowering autonomous agents can operate with trust, governance, and native stablecoin settlement",
-  "describedBy": "gokite.ai",
+  "description": "Kite AI is building the base layer for the agentic internet: an open, decentralized infrastructure where autonomous agents can operate with interoperability and verifiability. By leveraging a network design that incentivizes both the provision and consumption of agentic services, Kite provides unified identity, payment, and governance rails that allow agents to authenticate, transact, and coordinate securely without intermediaries. Leveraging a protocol to protocol token model that promotes ecosystem alignment, Kite is convening a vertically integrated AI ecosystem purpose-built to drive real business outcomes and long-term network sustainability. Backed by leading investors including PayPal Ventures, General Catalyst, 8VC, Samsung Next, and others, Kite AI is led by AI and systems infrastructure veterans from Databricks, Uber, Salesforce, and Near, and supported by partners across the AI and enterprise technology landscape.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

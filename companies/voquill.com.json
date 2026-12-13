@@ -1,8 +1,8 @@
 {
   "name": "Voquill",
   "status": "active",
-  "description": "Voquill Lab is the agentic OS for medical labs: OCR accessioning, hands-free grossing, dictated sign-out, and interfaces that build themselves.",
-  "describedBy": "voquill.com",
+  "description": "The agentic OS for medical labs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

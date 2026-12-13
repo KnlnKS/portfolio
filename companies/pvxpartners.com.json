@@ -1,8 +1,8 @@
 {
   "name": "PvX Partners",
   "status": "active",
-  "description": "The only UA financing platform that shares downside risk with operators. Fund your marketing spend through PvX Capital, benchmark your cohorts with PvX Lambda.",
-  "describedBy": "pvxpartners.com",
+  "description": "PvX Partners is a financial services platform that provides funding solutions and data intelligence tools primarily for consumer app and gaming companies, with a focus on supporting user acquisition strategies. The company offers non-dilutive financing through products such as PvX Capital, which enables businesses to access credit lines tied to marketing performance and repay based on generated revenue rather than fixed terms. Its platform also includes PvX Lambda, a data and analytics system that integrates with existing infrastructure to benchmark performance, analyze cohorts, and guide decision-making using real-time metrics. PvX Partners combines capital provision with market intelligence, using cohort-based evaluation and performance tracking to determine funding eligibility and optimize growth strategies. The company’s model involves sharing in the value generated from acquired users up to a predefined limit, aligning its returns with client performance while reducing reliance on equity financing.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Waypoint",
   "status": "active",
-  "description": "Waypoint is an email API for transactional emails with a visual template builder.",
-  "describedBy": "usewaypoint.com",
+  "description": "The email API built for product teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

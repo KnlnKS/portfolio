@@ -1,16 +1,9 @@
 {
   "name": "Placement",
   "status": "active",
-  "description": "Placement has joined Exec. Existing customers can log in to continue working with their coach.",
-  "describedBy": "placement.com",
   "investors": [
     "coatue"
   ],
-  "board": {
-    "ats": "workable",
-    "board": "exec"
-  },
-  "searched": "2026-12-11",
   "override": {
     "status": "acquired",
     "why": "placement.com reads 'Placement is now Exec... We've joined forces with Exec', and customers now log in at Exec (© 2026 Exec Holdings, Inc.)."

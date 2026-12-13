@@ -1,8 +1,8 @@
 {
   "name": "Lucebox",
   "status": "active",
-  "description": "Lucebox Zero 495: private, always-on AI workstation with up to 192 GB of unified memory and a 32 GB Radeon GPU. Runs DeepSeek V4 Flash locally.",
-  "describedBy": "lucebox.com",
+  "description": "Self-improving inference workstation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

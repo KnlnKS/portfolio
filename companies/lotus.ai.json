@@ -1,10 +1,11 @@
 {
   "name": "Lotus Health AI",
   "status": "active",
-  "description": "Lotus AI gives you personalized care powered by licensed doctors, your health records, and leading medical intelligence.",
-  "describedBy": "lotus.ai",
+  "description": "Your AI doctor, powered by real doctors world-class primary care, free and available 24/7.",
+  "describedBy": "crv",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

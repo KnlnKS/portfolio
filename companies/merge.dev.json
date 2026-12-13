@@ -1,10 +1,11 @@
 {
   "name": "Merge",
   "status": "active",
-  "description": "Merge is the universal context engine for AI. One platform connects your agents to company data, tools, and models to reinvent what your business can do.",
-  "describedBy": "merge.dev",
+  "description": "Unified API for integrations",
+  "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

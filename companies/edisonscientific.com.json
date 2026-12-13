@@ -1,9 +1,10 @@
 {
   "name": "Edison Scientific",
-  "description": "Edison is an AI scientist that autonomously reads, reasons, and experiments across disciplines. Accelerate your research with the world’s first unified AI platform for scientific discovery.",
-  "describedBy": "edisonscientific.com",
+  "description": "Edison Scientific is an AI platform that automates scientific R&D from hypothesis to validated results, turning months of research into hours with autonomous agents that synthesize literature, analyze data, and generate publication-ready discoveries.",
+  "describedBy": "spark-capital",
   "investors": [
-    "nventures"
+    "nventures",
+    "spark-capital"
   ],
   "board": {
     "ats": "ashby",

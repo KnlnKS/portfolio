@@ -1,7 +1,7 @@
 {
   "name": "Pomerium",
-  "description": "Protect private applications and services with identity-aware access that evaluates every request from users, services, and AI agents.",
-  "describedBy": "pomerium.com",
+  "description": "Zero-trust offering for managing secure access to internal applications",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

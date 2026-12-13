@@ -1,6 +1,6 @@
 {
   "name": "Opendoor",
-  "status": "public",
+  "status": "acquired",
   "description": "Online platform that buys homes directly from sellers and resells them, simplifying residential real estate transactions.",
   "describedBy": "craft-ventures",
   "investors": [
@@ -9,11 +9,8 @@
     "coatue",
     "gv",
     "felicis",
-    "norwest"
-  ],
-  "board": {
-    "ats": "rippling",
-    "board": "opendoor"
-  },
-  "searched": "2026-12-11"
+    "norwest",
+    "initialized",
+    "nea"
+  ]
 }

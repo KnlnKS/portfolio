@@ -1,14 +1,15 @@
 {
   "name": "DoorDash",
   "status": "public",
-  "description": "DoorDash is a technology and logistics company that started with on-demand door-to-door delivery. It empowers local businesses to connect with people through their platform of diners and dashers.",
-  "describedBy": "sequoia",
+  "description": "DoorDash is the premier local commerce platform.",
+  "describedBy": "crv",
   "investors": [
     "sequoia",
     "khosla-ventures",
     "y-combinator",
     "coatue",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

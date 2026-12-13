@@ -1,0 +1,9 @@
+{
+  "name": "Koala",
+  "status": "acquired",
+  "description": "Koala uses agentic AI to help reps prioritize the most meaningful signals, qualify accounts and maintain engagement from contact to close.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ]
+}

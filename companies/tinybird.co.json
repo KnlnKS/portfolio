@@ -1,0 +1,14 @@
+{
+  "name": "Tinybird",
+  "status": "active",
+  "description": "The analytics backend for your app.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "tinybird"
+  },
+  "searched": "2026-12-13"
+}

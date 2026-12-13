@@ -1,7 +1,7 @@
 {
   "name": "Limbic",
-  "description": "AI for therapy. Not a chatbot. AI therapy based on clinically proven Cognitive Behavioral Therapy.",
-  "describedBy": "limbic.ai",
+  "description": "AI therapist",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

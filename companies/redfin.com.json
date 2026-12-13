@@ -4,7 +4,8 @@
   "description": "Customer-first real estate brokerage.",
   "describedBy": "greylock",
   "investors": [
-    "greylock"
+    "greylock",
+    "madrona"
   ],
   "searched": "2026-12-08"
 }

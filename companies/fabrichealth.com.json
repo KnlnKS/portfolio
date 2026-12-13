@@ -1,8 +1,8 @@
 {
   "name": "Fabric",
   "status": "active",
-  "description": "Personalized care at population scale. Virtual primary, urgent, and behavioral care from a 50-state clinical team, backed by purpose-built intelligence.",
-  "describedBy": "fabrichealth.com",
+  "description": "Fabric develops an AI-powered healthcare platform that connects patients and providers through virtual care, care navigation, and conversational AI. It automates patient intake, triage, symptom checking, appointment scheduling, and clinical workflows, enabling healthcare organizations to deliver coordinated digital care and improve patient engagement.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst",
     "gv",

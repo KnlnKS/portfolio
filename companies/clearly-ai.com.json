@@ -1,8 +1,8 @@
 {
   "name": "Clearly AI",
   "status": "active",
-  "description": "Review 100% of what ships. Clearly AI automates threat modeling for product security teams, so risks get found, fixed, and verified before launch.",
-  "describedBy": "clearly-ai.com",
+  "description": "Automate security and privacy reviews",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

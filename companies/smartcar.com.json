@@ -1,10 +1,10 @@
 {
   "name": "Smartcar",
-  "status": "active",
-  "description": "Car API to manage EV charging, verify mileage, track fleets, and retrieve vehicle data. Smartcar is the easiest way to connect your app to cars.",
-  "describedBy": "smartcar.com",
+  "status": "acquired",
+  "description": "Smartcar makes it easy for developers to build web and mobile apps that communicate with vehicles.",
+  "describedBy": "nea",
   "investors": [
-    "a16z"
-  ],
-  "searched": "2026-12-08"
+    "a16z",
+    "nea"
+  ]
 }

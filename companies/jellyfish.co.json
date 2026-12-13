@@ -1,8 +1,8 @@
 {
   "name": "Jellyfish",
   "status": "active",
-  "description": "Jellyfish is the intelligence platform for AI-Integrated engineering, helping R&D teams understand impact, adopt best practices, and make smarter decisions.",
-  "describedBy": "jellyfish.co",
+  "description": "Jellyfish is the pioneer Engineering Management Platform that enables engineering leaders to align engineering work with strategic business objectives. By analyzing engineering signals and contextual business data, Jellyfish provides complete visibility into engineering organizations, the work they do, and how they operate. Companies like SessionM (A Mastercard Company), Toast, Medium, Jobvite, and Digital Guardian use Jellyfish to optimize the allocation of engineering resources to focus their teams on what matters most to the business.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners",
     "accel"

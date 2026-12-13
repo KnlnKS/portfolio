@@ -1,10 +1,12 @@
 {
   "name": "Collective Health",
-  "description": "Collective Health is the first integrated solution that allows self-funded employers to administer health insurance plans, control costs, and take care of their people—all in one place.",
-  "describedBy": "redpoint",
+  "status": "active",
+  "description": "Collective Health gives companies a smarter way to provide healthcare coverage through technology.",
+  "describedBy": "nea",
   "investors": [
     "gv",
-    "redpoint"
+    "redpoint",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

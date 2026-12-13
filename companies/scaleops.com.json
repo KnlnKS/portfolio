@@ -1,8 +1,8 @@
 {
   "name": "ScaleOps",
   "status": "active",
-  "description": "Autonomous orchestration for AI infrastructure. ScaleOps continuously allocates and scales CPU, GPU, and memory for every agent, model, and app in production.",
-  "describedBy": "scaleops.com",
+  "description": "ScaleOps is the leading platform for Autonomous Cloud and AI Infrastructure Resource Management, trusted by Fortune 500 companies to run their critical production environments. The platform continuously optimizes compute across CPU, memory, and GPUs without human intervention, enabling enterprises to scale AI and core applications on infrastructure that manages itself. Self-hosted and production-grade, ScaleOps supports cloud, on-premises, and air-gapped environments. Learn more at scaleops.com.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners"

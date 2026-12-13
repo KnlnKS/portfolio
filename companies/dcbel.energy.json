@@ -1,8 +1,6 @@
 {
   "name": "Dcbel",
   "status": "active",
-  "description": "Reduce energy costs and protect your home from blackouts. Ara seamlessly combines the power of solar panels, EVs, home batteries, and the public grid to provide all the energy your home needs.",
-  "describedBy": "dcbel.energy",
   "investors": [
     "coatue"
   ],

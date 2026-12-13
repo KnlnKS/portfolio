@@ -1,8 +1,8 @@
 {
   "name": "OpenSpec",
   "status": "active",
-  "description": "OpenSpec helps teams and coding agents create, refine, and manage living specifications.",
-  "describedBy": "openspec.dev",
+  "description": "Plan mode for complex features",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

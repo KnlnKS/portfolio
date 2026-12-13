@@ -1,0 +1,14 @@
+{
+  "name": "Spektr",
+  "status": "active",
+  "description": "spektr is an AI-powered compliance and onboarding platform built for fintech and enterprise banks, automating KYC/KYB onboarding, risk monitoring, and regulatory workflows through a modular, no-code/code-flexible system with a suite of specialized AI agents.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "spektr"
+  },
+  "searched": "2026-12-13"
+}

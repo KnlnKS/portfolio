@@ -1,0 +1,14 @@
+{
+  "name": "Formlabs",
+  "status": "active",
+  "description": "Formlabs designs and manufactures powerful and accessible 3D printing systems. The company, founded in 2011 by a team of engineers and designers from the MIT Media Lab and Center for Bits and Atoms, is establishing the industry benchmark for professional 3D printing for engineers, designers, and manufacturers around the globe.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "formlabs"
+  },
+  "searched": "2026-12-13"
+}

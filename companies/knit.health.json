@@ -1,0 +1,14 @@
+{
+  "name": "Knit Health",
+  "status": "active",
+  "description": "Knit Health is a healthcare AI company building a foundational model to predict and improve patient care.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "knithealth"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,9 +1,10 @@
 {
   "name": "Gilt Groupe",
   "status": "acquired",
-  "description": "Online luxury retailer.",
-  "describedBy": "norwest",
+  "description": "The leading luxury e-commerce platform disrupting the flash sales and social commerce market",
+  "describedBy": "nea",
   "investors": [
-    "norwest"
+    "norwest",
+    "nea"
   ]
 }

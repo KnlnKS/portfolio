@@ -1,0 +1,13 @@
+{
+  "name": "Augment",
+  "description": "The simplest way to buy and sell shares in private companies.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "augment-markets"
+  },
+  "searched": "2026-12-13"
+}

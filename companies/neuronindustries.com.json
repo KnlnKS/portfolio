@@ -1,8 +1,8 @@
 {
   "name": "Neuron Industries",
   "status": "active",
-  "description": "Program the Cortex AIC industrial controller in plain English. Real-time Python, IDE, HMI, historian, and data streaming in one device.",
-  "describedBy": "neuronindustries.com",
+  "description": "Industrial Controllers built for AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator",
     "obvious-ventures"

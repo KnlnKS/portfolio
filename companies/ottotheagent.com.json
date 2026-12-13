@@ -1,0 +1,10 @@
+{
+  "name": "Otto",
+  "status": "active",
+  "description": "An AI Agent for business travelers.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "searched": "2026-12-13"
+}

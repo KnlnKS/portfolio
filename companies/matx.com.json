@@ -1,0 +1,13 @@
+{
+  "name": "MatX",
+  "description": "MatX is a computer chip manufacturer building high-performance, cost-efficient platforms optimized for large-scale AI workloads and designed to accelerate the development and accessibility of Artificial General Intelligence.",
+  "describedBy": "spark-capital",
+  "investors": [
+    "spark-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "matx"
+  },
+  "searched": "2026-12-13"
+}

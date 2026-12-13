@@ -1,8 +1,8 @@
 {
   "name": "Mandel AI",
   "status": "active",
-  "description": "Mandel runs sourcing and ordering from RFQ through invoice, coordinating suppliers, checking agreements, and keeping your ERP up to date.",
-  "describedBy": "mandel.ai",
+  "description": "AI Coordination Layer for Supply Chain",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

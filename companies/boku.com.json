@@ -1,10 +1,11 @@
 {
   "name": "Boku",
   "status": "public",
-  "description": "Boku is a global mobile payments network providing mobile-enhanced payments in e-commerce and at physical point-of-sale. Boku Identity is the industry's end-to-end identity verification solution. By combining identity verification and authentication capabilities with the Boku Platform, which aggregates and harmonizes mobile network operator systems across 58 countries worldwide, Boku Identity helps global enterprises across multiple industries effectively reduceidentity fraud, drive conversions, ensure compliance, and deliver a superior customer experience. Boku Identity’s privacy-by-design and tokenized identity architecture enables these businesses to onboard and service their customers worldwide while maintaining security and preserving user privacy.",
-  "describedBy": "a16z",
+  "description": "Creating the standard for online payments using your mobile phone, making it easy to pay for digital goods and social experiences across the web",
+  "describedBy": "nea",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,0 +1,9 @@
+{
+  "name": "Engine Yard",
+  "status": "acquired",
+  "description": "Fully-managed Ruby and Rails Hosting and Deployment",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

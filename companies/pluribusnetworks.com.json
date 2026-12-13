@@ -4,6 +4,7 @@
   "description": "Pluribus Networks provides performance-oriented network virtualization for private and public cloud data centers.",
   "describedBy": "menlo-ventures",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "nea"
   ]
 }

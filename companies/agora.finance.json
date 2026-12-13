@@ -1,10 +1,11 @@
 {
   "name": "Agora",
   "status": "active",
-  "description": "Modern money and banking for global business. Hold, move, and earn with Agora. Powered by Agora USD (AUSD), a fully reserved, institutional-grade stablecoin.",
-  "describedBy": "agora.finance",
+  "description": "Agora offers an instant, low-cost gateway to the global economy, bringing the US dollar to individuals and businesses worldwide.",
+  "describedBy": "dragonfly",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "dragonfly"
   ],
   "board": {
     "ats": "gem",

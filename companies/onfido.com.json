@@ -1,10 +1,12 @@
 {
   "name": "Onfido",
+  "status": "active",
   "description": "Onfido digitally proves a user’s real identity using AI technology, by verifying their photo ID and comparing it to their facial biometrics. It means users and businesses can verify their online identities anywhere and anytime, without compromising on experience, inclusion, privacy, or security.",
   "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Entrust completed its acquisition of Onfido on 9 April 2024, and the domain now forwards to entrust.com."

@@ -1,8 +1,6 @@
 {
   "name": "Laminate",
   "status": "active",
-  "description": "Design, manufacture, and fulfill physical debit/credit cards. Keep using the issuing stack you <3. We work with them.",
-  "describedBy": "uselaminate.com",
   "investors": [
     "y-combinator"
   ],

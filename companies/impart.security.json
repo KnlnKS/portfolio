@@ -1,0 +1,10 @@
+{
+  "name": "Impart Security",
+  "status": "active",
+  "description": "Impart Security delivers the world's first AI security platform trusted to operate autonomously in production environments. Using code-based rules and an integrated security IDE, Impart provides adaptive, intelligent protection for APIs and web applications without human oversight or operational burden.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "searched": "2026-12-13"
+}

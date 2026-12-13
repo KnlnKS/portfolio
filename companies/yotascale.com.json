@@ -1,7 +1,7 @@
 {
   "name": "Yotascale",
-  "description": "Yotascale → CoreStack Redirect — built on Replit. Update this description to reflect the app.",
-  "describedBy": "yotascale.com",
+  "description": "Yotascale empowers small FinOps teams with big cloud spend to amplify their impact on cloud cost management. Designed for modern architectures at scale, yet flexible to fit your organization structure, with Yotascale you get end-to-end cost visibility for multi-cloud, containers and services, allocation of costs across hierarchies with your business context, and ML-based optimization, budgeting and forecasting recommendations. Empower your engineers, executives and finance with dynamic data views, send alerts directly to those who take action, and enable self-serve reports—without an army of analysts. #cloudcost #cloudcostmanagement #cloudcostoptimization #cloudfinops #cloudengineering #cloudcostintelligence #optimizeyourcloud #cloudroi",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

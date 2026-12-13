@@ -1,0 +1,13 @@
+{
+  "name": "Monad",
+  "description": "Monad is a high-performance, Ethereum-compatible Layer 1 blockchain built for payments, tokenization, and capital markets.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "monad.foundation"
+  },
+  "searched": "2026-12-13"
+}

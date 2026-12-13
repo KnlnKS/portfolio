@@ -1,9 +1,11 @@
 {
   "name": "Standard Template Labs",
+  "status": "active",
   "description": "A context-aware, AI-native platform for enterprise service management.",
   "describedBy": "iconiq",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

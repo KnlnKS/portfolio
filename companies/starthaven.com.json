@@ -1,7 +1,7 @@
 {
   "name": "MirrorTab",
-  "description": "MirrorTab is now Haven Enterprise. Same technology, same team, under the Haven name.",
-  "describedBy": "mirrortab.com",
+  "description": "We protect customer-facing web sessions by eliminating the session-layer attack surface. Our technology runs entirely server-side—no code changes, no installs. When triggered, we stream encrypted pixels instead of exposing the DOM, tokens, or APIs. Attackers see nothing. Users see a seamless experience. MirrorTab blocks AI bots, session takeovers, and in-browser fraud and scraping. Deployment is fast and flexible—triggered by WAF rules, bot scores, or authentication state. Invisible to users. Built for scale. Backed by GV (Google Ventures), Altman Capital, Valley Capital Partners, Ludlow Ventures, NextGen Venture Partners, and Alumni Ventures.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

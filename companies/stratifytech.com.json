@@ -1,8 +1,10 @@
 {
   "name": "Stratify",
-  "status": "active",
+  "status": "acquired",
+  "description": "Stratify enables organizations to collaboratively create operating budgets, monitor performance, and analyze their business in real time. Designed by finance professionals, Stratify connects to every system that runs your business. We provide guided workflows for coordinated, data-informed planning, and automatically generate analytics that have historically burdened finance teams and are stale upon delivery. Stratify is a machine learning-based, intelligent application. We proactively identify business insights and empower finance teams and budget owners to evolve their business in changing market environments.",
+  "describedBy": "madrona",
   "investors": [
-    "coatue"
-  ],
-  "searched": "2026-12-13"
+    "coatue",
+    "madrona"
+  ]
 }

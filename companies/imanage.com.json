@@ -1,0 +1,15 @@
+{
+  "name": "iManage",
+  "status": "public",
+  "description": "Solutions for business-to-business web based applications and document management applications",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "imanage"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

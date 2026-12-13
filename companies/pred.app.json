@@ -1,8 +1,8 @@
 {
   "name": "Pred",
   "status": "active",
-  "description": "Pred is a peer-to-peer sports prediction exchange. 200ms execution, spreads under 2%, no house edge. Trade sports outcomes like assets. Winners welcome.",
-  "describedBy": "pred.app",
+  "description": "peer-to-peer sports prediction exchange",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

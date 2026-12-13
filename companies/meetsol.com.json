@@ -1,0 +1,14 @@
+{
+  "name": "Sol",
+  "status": "active",
+  "description": "Sol is an agentic core HR system built for how work is changing.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sol"
+  },
+  "searched": "2026-12-13"
+}

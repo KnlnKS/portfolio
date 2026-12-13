@@ -1,9 +1,11 @@
 {
   "name": "Pager",
+  "status": "active",
   "description": "Pager simplifies the medical experience and brings care to patients when and where they need it.",
   "describedBy": "lux-capital",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

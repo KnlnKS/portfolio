@@ -1,8 +1,8 @@
 {
   "name": "Hyperfine Research",
   "status": "public",
-  "description": "The Hyperfine, Inc. Swoop® Portable MR Imaging® system brings brain imaging to the patient at the point of care.",
-  "describedBy": "hyperfinemri.com",
+  "description": "The Swoop® system brings MR brain imaging within reach. Our mission is to revolutionize patient care globally through transformational, accessible, clinically relevant diagnostic imaging and data solutions. Hyperfine, Inc. (Nasdaq: HYPR) is the groundbreaking medical technology company that has redefined brain imaging with the Swoop® system—the world’s first FDA-cleared, portable, ultra-low-field, magnetic resonance brain imaging system capable of providing imaging at multiple points of care. The Swoop® system received initial U.S. Food and Drug Administration (FDA) clearance in 2020. It is a portable ultra-low field magnetic resonance imaging device for producing images that display the internal structure of the head where full diagnostic examination is not clinically practical. When interpreted by a trained physician, these images provide information that can be useful in determining a diagnosis.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

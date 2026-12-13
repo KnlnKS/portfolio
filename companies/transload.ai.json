@@ -1,8 +1,8 @@
 {
   "name": "transload",
   "status": "active",
-  "description": "transload turns your security cameras into a 3D dimensioner for the loading dock. Measure every pallet and parcel — no new hardware needed.",
-  "describedBy": "transload.ai",
+  "description": "Measure freight with security cameras",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

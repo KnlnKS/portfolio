@@ -1,8 +1,8 @@
 {
   "name": "Bringg",
   "status": "active",
-  "description": "Bringg is the world’s last-mile performance engine, built to help retailers and logistics providers deliver new economies of scale.",
-  "describedBy": "bringg.com",
+  "description": "Bringg helps retailers and logistics providers scale up and optimize their fulfillment and delivery services for exceptional last-mile experiences and greater operational efficiency. The data-led cloud platform digitizes and connects supply chain systems, delivery fleets, and customers. Automation and business logic are applied to delivery and fulfillment so businesses can improve delivery capacity, fulfillment services,",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

@@ -1,0 +1,14 @@
+{
+  "name": "Sense",
+  "status": "active",
+  "description": "Real-time insight into your energy use and home activity.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "sense"
+  },
+  "searched": "2026-12-13"
+}

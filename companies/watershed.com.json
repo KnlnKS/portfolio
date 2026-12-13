@@ -1,11 +1,12 @@
 {
   "name": "Watershed",
   "status": "active",
-  "description": "Watershed is a software platform helping companies get to net zero carbon. Its platform equips customers to run a climate program the way they would their business: It analyzes a company’s full carbon footprint, including Scope 3 emissions; maps out a plan to get to net zero; funds carbon removal; and reports progress to stakeholders.",
-  "describedBy": "sequoia",
+  "description": "Series C startup fighting climate change using software that helps businesses decarbonize.",
+  "describedBy": "neo",
   "investors": [
     "sequoia",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

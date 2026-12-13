@@ -1,9 +1,11 @@
 {
   "name": "Pulley",
+  "status": "active",
   "description": "Construction permitting, made predictable",
   "describedBy": "south-park-commons",
   "investors": [
-    "south-park-commons"
+    "south-park-commons",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

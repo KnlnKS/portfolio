@@ -1,0 +1,13 @@
+{
+  "name": "Silo",
+  "description": "Silo is the first produce enterprise resource planning software built for businesses to automate operations, react to market trends, and access capital.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "silo"
+  },
+  "searched": "2026-12-13"
+}

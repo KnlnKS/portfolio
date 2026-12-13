@@ -4,7 +4,8 @@
   "description": "Farm Genetics Made Easy - Using DNA and Software",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

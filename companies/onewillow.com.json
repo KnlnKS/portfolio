@@ -1,0 +1,14 @@
+{
+  "name": "Willow",
+  "status": "active",
+  "description": "The first all-in-one, mobile, wireless, and hands-free wearable breast pump.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "willowinnovations"
+  },
+  "searched": "2026-12-13"
+}

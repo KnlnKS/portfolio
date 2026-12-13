@@ -1,7 +1,7 @@
 {
   "name": "Kouper Health",
-  "description": "AI agents on your EHR that navigate the full patient journey — scheduling, discharge follow-up, and outreach — so every patient is reached, every time.",
-  "describedBy": "kouperhealth.com",
+  "description": "Kouper Health is a healthcare company that focuses on improving the patient, provider, and payor experience during transitions of care. The company leverages direct EHR integration, machine learning, and automation to empower care teams and patients. Their approach is personalized, offering support tailored to the unique needs of each patient and care team. With a small team of dedicated professionals, Kouper Health is committed to fundamentally transforming the way care transitions are managed.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

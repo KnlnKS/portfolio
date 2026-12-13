@@ -1,8 +1,6 @@
 {
   "name": "Please",
   "status": "active",
-  "description": "Please is the toDo app that thinks so you never miss a thing. Create rich toDo lists with zero effort, see them all in one place, stay a step ahead with AI that connects the dots.",
-  "describedBy": "please.ai",
   "investors": [
     "general-catalyst"
   ],

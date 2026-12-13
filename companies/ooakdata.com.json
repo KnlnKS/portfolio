@@ -1,8 +1,8 @@
 {
   "name": "Ooak Data",
   "status": "active",
-  "description": "OOAK turns real company workflows into training environments for frontier labs. Licensed from real companies, anonymized in-house, built for AI agent training.",
-  "describedBy": "ooakdata.com",
+  "description": "We turn company data into training data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

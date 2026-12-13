@@ -1,8 +1,6 @@
 {
   "name": "Sloyd",
   "status": "active",
-  "description": "Create 3D models from text or images with AI. Refine, texture, rig and export for games and 3D printing. Try free; unlimited 3D generations on paid plans.",
-  "describedBy": "sloyd.ai",
   "investors": [
     "a16z"
   ],
