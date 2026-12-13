@@ -7,11 +7,7 @@
 }
 
 .marks {
-  display: flex;
   flex-wrap: wrap;
-  gap: var(--space-1);
-  justify-content: flex-end;
-  margin-left: auto;
 }
 
 .marks a {
@@ -32,6 +28,11 @@
   gap: var(--space-3);
   align-items: center;
   margin-bottom: var(--space-3);
+}
+
+.group-head .marks {
+  justify-content: flex-end;
+  margin-left: auto;
 }
 
 .group-head h2 a,

@@ -9,7 +9,7 @@ import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
 import { ExternalLink, Logo } from "../../ui/controls.ts";
 import { count, titled } from "../../ui/format.ts";
-import { InvestorLinks, JobRows } from "../../ui/lists.ts";
+import { InvestorMarks, JobRows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
@@ -74,7 +74,7 @@ const CompanyPageNoDeps = Html.component({
                       `https://${company.domain}`,
                       company.domain
                     ),
-                    InvestorLinks(h, investors, "Companies")
+                    InvestorMarks(h, investors, "Companies")
                   )
               ),
             h.div.class("body").children(

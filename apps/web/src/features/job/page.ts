@@ -10,7 +10,7 @@ import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
 import { Logo, SaveButton } from "../../ui/controls.ts";
 import { ago, count, titled } from "../../ui/format.ts";
-import { InvestorLinks, JobRows } from "../../ui/lists.ts";
+import { InvestorMarks, JobRows } from "../../ui/lists.ts";
 import { Heading } from "../../ui/page.ts";
 import { GetJob } from "./query.ts";
 
@@ -100,7 +100,7 @@ const JobPageNoDeps = Html.component({
                   h.p
                     .class("facts", "backers")
                     .children(
-                      InvestorLinks(h, company?.investors ?? [], "Jobs")
+                      InvestorMarks(h, company?.investors ?? [], "Jobs")
                     ),
                   h.p.class("actions").children(
                     h.a

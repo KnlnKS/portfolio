@@ -7,35 +7,22 @@ import { AppRoute } from "../routes.ts";
 import { IconToggle, Logo, SaveButton, TextButton } from "./controls.ts";
 import { ago, titled } from "./format.ts";
 
-const InvestorMarks = <M>(
-  h: Html.H<M>,
-  backers: readonly string[],
-  investors: readonly Investor[]
-) =>
-  h.div.class("marks", "tips", "flush").children(
-    investors
-      .filter(({ slug }) => backers.includes(slug))
-      .map(({ domain, name, slug }) =>
-        h.a
-          .key(slug)
-          .attrs({
-            "aria-label": name,
-            href: AppRoute.Jobs.href({ search: { inv: slug } }),
-          })
-          .children(Logo(h, domain, 32))
-      )
-  );
-
-export const InvestorLinks = <M>(
+export const InvestorMarks = <M>(
   h: Html.H<M>,
   investors: readonly Investor[],
-  route: "Companies" | "Jobs"
+  route: "Companies" | "Jobs",
+  ...kinds: readonly string[]
 ) =>
-  investors.map(({ domain, name, slug }) =>
-    h.a
-      .key(slug)
-      .attr("href", AppRoute[route].href({ search: { inv: slug } }))
-      .children(Logo(h, domain, 24), name)
+  h.span.class("marks", "tips", ...kinds).children(
+    investors.map(({ domain, name, slug }) =>
+      h.a
+        .key(slug)
+        .attrs({
+          "aria-label": name,
+          href: AppRoute[route].href({ search: { inv: slug } }),
+        })
+        .children(Logo(h, domain, 32))
+    )
   );
 
 export const Rows = <M, A, C extends View.Children<M>>(
@@ -134,19 +121,22 @@ export const CompanyGroup = <M, C extends View.Children<M>>(
     .key(company.slug)
     .class("group")
     .children(
-      h.header
-        .class("group-head")
-        .children(
-          Logo(h, company.domain, 48),
-          h.h2(
-            h.a
-              .attr(
-                "href",
-                AppRoute.Company.href({ params: { slug: company.slug } })
-              )
-              .children(company.name)
-          ),
-          InvestorMarks(h, company.investors, investors)
+      h.header.class("group-head").children(
+        Logo(h, company.domain, 48),
+        h.h2(
+          h.a
+            .attr(
+              "href",
+              AppRoute.Company.href({ params: { slug: company.slug } })
+            )
+            .children(company.name)
         ),
+        InvestorMarks(
+          h,
+          investors.filter(({ slug }) => company.investors.includes(slug)),
+          "Jobs",
+          "flush"
+        )
+      ),
       children
     );

@@ -185,7 +185,7 @@ main {
 }
 
 .backers {
-  min-height: 24px;
+  min-height: 32px;
 }
 
 .employer {
@@ -200,7 +200,6 @@ main {
   margin-bottom: var(--space-3);
 }
 
-.facts a:not(.external),
 .employer a {
   display: inline-flex;
   gap: var(--space-1);
