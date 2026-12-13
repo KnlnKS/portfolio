@@ -40,6 +40,7 @@ export type Posting = typeof Posting.Type;
 
 export interface AtsConnector {
   readonly ats: Ats;
+  readonly backup?: true;
   readonly find: (html: string) => readonly string[];
   readonly leads?: (html: string) => readonly string[];
   readonly vouching?: (

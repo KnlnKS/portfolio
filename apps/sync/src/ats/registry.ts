@@ -15,6 +15,7 @@ import { lever } from "./lever.ts";
 import { rippling } from "./rippling.ts";
 import { smartrecruiters } from "./smartrecruiters.ts";
 import { workable } from "./workable.ts";
+import { yc } from "./yc.ts";
 
 export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   ashby,
@@ -31,4 +32,5 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   rippling,
   smartrecruiters,
   workable,
+  yc,
 };

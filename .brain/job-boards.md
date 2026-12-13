@@ -32,9 +32,10 @@ Measured over 13,704 figures from some 1,250 boards (December 2026).
 - **Deel**: a missing board is a 200 titled "Job Board Not Found".
 - **Leapsome**: a portal lists postings without descriptions, so each is asked once. Its page shows the portal's shared opening and closing around every description.
 - **HiBob**: `/api/job-ad` serves a whole site with descriptions, and answers 401 without a `companyidentifier` header naming the subdomain. An unknown company is also a 401, not a 404.
-- **YC** (Work at a Startup) is not read: about two in three of its 1,466 hiring companies had no other board, but www.ycombinator.com answers about fifteen requests a minute, too slow for an hourly sync.
+- **Work at a Startup** (YC): www.ycombinator.com answers about fifteen requests a minute, but www.workatastartup.com serves the same jobs and took 4,900 requests in 31 s, sixteen boards at once, without refusing (December 2026); a warm read of all 1,000 boards takes 12 s. A company's page lists its jobs without descriptions or dates, and a job's page answers 406 without `Accept: text/html`. A closed job can stay listed while its page forwards to the YC profile.
+  - Listings go stale (DoorDash's were two years old while its Greenhouse board was live), so a YC board is a backup: taken only when a company has no board of its own, even a quiet one, and YC lists jobs, and searched past on the company's day. YC's directory says which companies are hiring, which gives 1,468 hints; about two in three had no other board.
 - Gem, BambooHR, Dover, Comeet, Workable, Breezy, SmartRecruiters, Deel, HiBob and Leapsome say nothing cheap to check a guess against, so their boards are found only where a page links them.
-- Of 5,374 boardless companies' careers pages, Workable was on 57 and Breezy on 26, ahead of every other unread system but YC's and Workday.
+- Of 5,374 boardless companies' careers pages, Workable was on 57 and Breezy on 26, ahead of every other unread system but Workday.
 
 ## Finding a company's board (`detect.ts`)
 

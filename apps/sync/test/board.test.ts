@@ -46,6 +46,31 @@ const recorded = (fields: Partial<Finding> = {}): Finding => ({
 });
 
 const onLever = (board: string) => ({ ats: "lever" as const, board });
+const onYc = { ats: "yc" as const, board: "acme" };
+const YC_JOBS = "https://www.workatastartup.com/companies/acme";
+
+const pageData = (props: object) =>
+  new Response(
+    `<div data-page="${JSON.stringify({ props }).replaceAll('"', "&quot;")}"></div>`
+  );
+
+const ycListing = (jobs: readonly object[]) => pageData({ company: { jobs } });
+
+const onYcAnd = (ycJobs: readonly object[], board: string) =>
+  web(({ url }) => {
+    if (url === YC_JOBS) {
+      return ycListing(ycJobs);
+    }
+    if (url.startsWith("https://www.workatastartup.com/jobs/")) {
+      return pageData({ job: {} });
+    }
+    return url === lever(board) ? Response.json([]) : refuse(404);
+  });
+
+const onYcToo = (company: Company) => ({
+  ...company,
+  hints: [...company.hints, YC_JOBS],
+});
 
 const hinted = (...boards: string[]) => ({
   ...acme,
@@ -64,6 +89,11 @@ const find = (
       Reading.layer,
       ConsiderBoards.layer,
     ])
+  );
+
+const ycBoardOf = (jobs: readonly object[], company = onYcToo(acme)) =>
+  find(onYcAnd(jobs, "acme-quiet"), undefined, company).pipe(
+    Effect.map(({ board }) => board)
   );
 
 const looksAgain = (domain: string, searched: number) => {
@@ -238,6 +268,47 @@ describe("findBoard", () => {
         site.asked.length = 0;
         yield* find(site, searched, listed);
         expect(site.asked.map(({ url }) => url)).toStrictEqual([lever("acme")]);
+      })
+  );
+
+  it.effect(
+    "falls back to YC's jobs only when the company has no board of its own, and YC lists jobs",
+    () =>
+      Effect.gen(function* backup() {
+        const job = { id: 1, title: "Engineer" };
+        expect(
+          yield* ycBoardOf([job], onYcToo(hinted("acme-quiet")))
+        ).toStrictEqual(onLever("acme-quiet"));
+        expect(yield* ycBoardOf([job])).toStrictEqual(onYc);
+        expect(yield* ycBoardOf([])).toBeNull();
+      })
+  );
+
+  it.effect(
+    "keeps YC's jobs only until the company's day, then searches for its own board",
+    () =>
+      Effect.gen(function* again() {
+        const site = web(({ url }) => {
+          if (url === YC_JOBS) {
+            return ycListing([]);
+          }
+          return url === lever("acme") ? Response.json([ROLE]) : refuse(404);
+        });
+        const known = recorded({ board: onYc, searched: TODAY });
+        const company = onYcToo(hinted("acme"));
+        expect(yield* find(site, known, company)).toStrictEqual(known);
+
+        const due = looksAgain(acme.domain, TODAY);
+        expect(
+          yield* findBoard(company, known, due).pipe(
+            Effect.provide([
+              site.layer,
+              memory().layer,
+              Reading.layer,
+              ConsiderBoards.layer,
+            ])
+          )
+        ).toStrictEqual(recorded({ board: onLever("acme"), searched: due }));
       })
   );
 

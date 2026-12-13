@@ -55,9 +55,15 @@ const daysSinceItsTurn = (domain: string, today: number) =>
 export const isDue = (searched: number | null, today: number, domain: string) =>
   searched === null || today - searched > daysSinceItsTurn(domain, today);
 
+const isBackup = ({ ats }: BoardRef) => connectors[ats].backup === true;
+
+const ownAndBackups = (boards: readonly BoardRef[]) =>
+  [boards.filter((ref) => !isBackup(ref)), boards.filter(isBackup)] as const;
+
 const firstLive = Effect.fn("firstLive")(function* firstLive(
   company: Company,
-  boards: readonly BoardRef[]
+  boards: readonly BoardRef[],
+  { orQuiet = true } = {}
 ) {
   let answering: BoardRef | undefined;
   for (const ref of boards) {
@@ -72,20 +78,30 @@ const firstLive = Effect.fn("firstLive")(function* firstLive(
       answering ??= ref;
     }
   }
-  return answering;
+  return orQuiet ? answering : undefined;
 });
 
 const search = Effect.fn("search")(function* search(company: Company) {
   const hints = yield* considerHints(company.consider);
-  const named = yield* firstLive(
-    company,
+  const [named, namedBackups] = ownAndBackups(
     hinted(company, [...company.hints, ...hints])
   );
-  if (named) {
-    return { board: named, guessed: false };
+  const own = yield* firstLive(company, named);
+  if (own) {
+    return { board: own, guessed: false };
   }
-  const { boards, guessed } = yield* detect(company);
-  return { board: yield* firstLive(company, boards), guessed };
+  const detected = yield* detect(company);
+  const [found, foundBackups] = ownAndBackups(detected.boards);
+  const board = yield* firstLive(company, found);
+  if (board) {
+    return { board, guessed: detected.guessed };
+  }
+  return {
+    board: yield* firstLive(company, [...namedBackups, ...foundBackups], {
+      orQuiet: false,
+    }),
+    guessed: false,
+  };
 });
 
 export const findBoard = Effect.fn("findBoard")(function* findBoard(
@@ -93,9 +109,11 @@ export const findBoard = Effect.fn("findBoard")(function* findBoard(
   previous: Finding,
   today: number
 ) {
-  const stays = previous.board
-    ? (yield* firstLive(company, [previous.board])) !== undefined
-    : !isDue(previous.searched, today, company.domain);
+  const due = isDue(previous.searched, today, company.domain);
+  const stays =
+    previous.board && !(due && isBackup(previous.board))
+      ? (yield* firstLive(company, [previous.board])) !== undefined
+      : !due;
   if (stays) {
     return previous;
   }

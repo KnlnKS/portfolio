@@ -15,8 +15,10 @@ const Results = Schema.Struct({
       ),
       hits: Schema.Array(
         Schema.Struct({
+          isHiring: maybe(Schema.Boolean),
           name: Schema.String,
           one_liner: maybe(Schema.String),
+          slug: Schema.String,
           status: Schema.Literals(["Active", "Public", "Inactive", "Acquired"]),
           website: maybe(Schema.String),
         })
@@ -60,15 +62,25 @@ export const yCombinator: VcConnector = {
           key,
           chunk.map((batch) => ({
             attributesToHighlight: [],
-            attributesToRetrieve: ["name", "one_liner", "status", "website"],
+            attributesToRetrieve: [
+              "isHiring",
+              "name",
+              "one_liner",
+              "slug",
+              "status",
+              "website",
+            ],
             facetFilters: [`batch:${batch}`],
             hitsPerPage: 1000,
           }))
         )
     );
     return results.flat().flatMap(({ hits }) =>
-      hits.map(({ name, one_liner, status, website }) => ({
+      hits.map(({ isHiring, name, one_liner, slug, status, website }) => ({
         description: one_liner,
+        hints: isHiring
+          ? [`https://www.workatastartup.com/companies/${slug}`]
+          : [],
         name,
         status: statusOf(status),
         website,

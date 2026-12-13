@@ -94,8 +94,8 @@ export const fetchText = (url: string, options: RequestOptions = {}) =>
 export const fetchBytes = (url: string) =>
   send(url, {}, (response) => response.arrayBuffer);
 
-export const fetchPage = (url: string) =>
-  send(url, {}, (response) =>
+export const fetchPage = (url: string, options: RequestOptions = {}) =>
+  send(url, options, (response) =>
     Effect.map(response.text, (html) => ({
       cookie: Cookies.toCookieHeader(response.cookies),
       html,
@@ -109,8 +109,12 @@ export const broken = (url: string, cause: unknown) =>
 export const missing = (url: string, cause: unknown) =>
   new SourceError({ cause, status: NOT_FOUND, url });
 
-export const fetchStaying = (url: string, within: string) =>
-  fetchPage(url).pipe(
+export const fetchStaying = (
+  url: string,
+  within: string,
+  options: RequestOptions = {}
+) =>
+  fetchPage(url, options).pipe(
     Effect.flatMap((page) =>
       page.url.startsWith(within)
         ? Effect.succeed(page.html)
