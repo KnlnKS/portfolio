@@ -3,6 +3,7 @@ import { CURRENCY_SYMBOLS, Salary, usdRate } from "@portfolio/core/salary";
 import { Array as Arr, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
+import { isMissing } from "../http.ts";
 import type { SourceError } from "../http.ts";
 import { Store } from "../store.ts";
 
@@ -66,14 +67,19 @@ export const incremental = <Item extends { readonly id: string }, R>(
         (posting) => [posting.id, posting]
       )
     );
-    const [open, failed] = yield* Effect.partition(
+    const [read, failed] = yield* Effect.partition(
       yield* list(board),
       (item) => {
         const posting = fetched.get(item.id);
-        return posting ? Effect.succeed(posting) : detail(board, item);
+        return posting
+          ? Effect.succeed(posting)
+          : detail(board, item).pipe(
+              Effect.catchIf(isMissing, () => Effect.succeed(null))
+            );
       },
       { concurrency: DETAILS_AT_ONCE }
     );
+    const open = read.filter((posting) => posting !== null);
     yield* store.write(file, open);
     const [failure] = failed;
     return failure ? yield* failure : open;

@@ -8,7 +8,7 @@ import {
   statedPay,
 } from "../src/ats/connector.ts";
 import type { Posting } from "../src/ats/connector.ts";
-import { broken } from "../src/http.ts";
+import { broken, missing } from "../src/http.ts";
 import { memory } from "./support.ts";
 
 const posting = (id: string): Posting => ({
@@ -27,18 +27,20 @@ const Id = Schema.Literals(["a", "b", "c", "d", "e"]);
 const Listing = Schema.Struct({
   board: Schema.Literals(["acme", "eu:acme"]),
   failing: Schema.Array(Id),
+  gone: Schema.Array(Id),
   ids: Schema.Array(Id),
 });
 
 describe("incremental", () => {
   it.effect.prop(
-    "fetches a posting until it has it once, for as long as its board lists it",
+    "fetches a posting until it has it once, for as long as its board lists it, leaving out one whose page is gone",
     { listings: Schema.Array(Listing) },
     Effect.fnUntraced(function* runs({ listings }) {
       const store = memory();
       const listed = new Map<string, readonly string[]>();
       const saved = new Map<string, ReadonlySet<string>>();
       const failing = new Set<string>();
+      const gone = new Set<string>();
       const detailed: string[] = [];
       const postings = incremental(
         "lever",
@@ -46,8 +48,11 @@ describe("incremental", () => {
           Effect.succeed((listed.get(board) ?? []).map((id) => ({ id }))),
         (_board, { id }) => {
           detailed.push(id);
-          return failing.has(id)
-            ? Effect.fail(broken(id, "refused"))
+          if (failing.has(id)) {
+            return Effect.fail(broken(id, "refused"));
+          }
+          return gone.has(id)
+            ? Effect.fail(missing(id, "closed"))
             : Effect.succeed(posting(id));
         }
       );
@@ -57,8 +62,12 @@ describe("incremental", () => {
         const open = [...new Set(listing.ids)];
         listed.set(listing.board, open);
         failing.clear();
+        gone.clear();
         for (const id of listing.failing) {
           failing.add(id);
+        }
+        for (const id of listing.gone) {
+          gone.add(id);
         }
         detailed.length = 0;
 
@@ -68,10 +77,12 @@ describe("incremental", () => {
 
         const asked = open.filter((id) => !had.has(id));
         expect(detailed).toStrictEqual(asked);
-        const kept = open.filter((id) => had.has(id) || !failing.has(id));
+        const kept = open.filter(
+          (id) => had.has(id) || (!failing.has(id) && !gone.has(id))
+        );
         saved.set(listing.board, new Set(kept));
         expect(Result.getOrUndefined(found)).toStrictEqual(
-          asked.some((id) => failing.has(id)) ? undefined : open.map(posting)
+          asked.some((id) => failing.has(id)) ? undefined : kept.map(posting)
         );
       }
     })
