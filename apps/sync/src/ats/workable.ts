@@ -1,4 +1,4 @@
-import { Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
 import { BOARD_SLUG, matches, placeName } from "./connector.ts";
@@ -13,24 +13,22 @@ const Place = Schema.Struct({
   region: maybe(Schema.String),
 });
 
-const Account = Schema.Struct({
-  jobs: Schema.Array(
-    Schema.Struct({
-      city: maybe(Schema.String),
-      country: maybe(Schema.String),
-      department: maybe(Schema.String),
-      description: maybe(Schema.String),
-      employment_type: maybe(Schema.String),
-      locations: maybe(Schema.Array(Place)),
-      published_on: maybe(Schema.String),
-      shortcode: Schema.String,
-      state: maybe(Schema.String),
-      telecommuting: maybe(Schema.Boolean),
-      title: Schema.String,
-      url: Schema.String,
-    })
-  ),
+const Job = Schema.Struct({
+  city: maybe(Schema.String),
+  country: maybe(Schema.String),
+  department: maybe(Schema.String),
+  description: maybe(Schema.String),
+  employment_type: maybe(Schema.String),
+  locations: maybe(Schema.Array(Place)),
+  published_on: maybe(Schema.String),
+  shortcode: Schema.String,
+  state: maybe(Schema.String),
+  telecommuting: maybe(Schema.Boolean),
+  title: Schema.String,
+  url: Schema.String,
 });
+
+const Account = Schema.Struct({ jobs: Schema.Array(Job) });
 
 interface Spot {
   readonly city?: string | undefined;
@@ -42,6 +40,12 @@ const placeOf = ({ city, country, region }: Spot) => {
   const name = placeName(city, region, country);
   return { address: name, name };
 };
+
+const placesOf = (job: typeof Job.Type) =>
+  (job.locations?.length
+    ? job.locations.filter(({ hidden }) => hidden !== true)
+    : [{ city: job.city, country: job.country, region: job.state }]
+  ).map(placeOf);
 
 export const workable: AtsConnector = {
   ats: "workable",
@@ -71,21 +75,20 @@ export const workable: AtsConnector = {
       Account
     ).pipe(
       Effect.map(({ jobs }) =>
-        jobs.map((job) => ({
-          department: job.department ?? "",
-          description: job.description ?? "",
-          employment: job.employment_type ?? "",
-          id: job.shortcode,
-          locations: (job.locations?.length
-            ? job.locations.filter(({ hidden }) => hidden !== true)
-            : [{ city: job.city, country: job.country, region: job.state }]
-          ).map(placeOf),
-          pay: [],
-          postedAt: job.published_on,
-          title: job.title,
-          url: job.url,
-          workplace: job.telecommuting === true ? ("remote" as const) : null,
-        }))
+        Object.values(Arr.groupBy(jobs, ({ shortcode }) => shortcode)).map(
+          ([job, ...repeats]) => ({
+            department: job.department ?? "",
+            description: job.description ?? "",
+            employment: job.employment_type ?? "",
+            id: job.shortcode,
+            locations: [job, ...repeats].flatMap(placesOf),
+            pay: [],
+            postedAt: job.published_on,
+            title: job.title,
+            url: job.url,
+            workplace: job.telecommuting === true ? ("remote" as const) : null,
+          })
+        )
       )
     ),
 };

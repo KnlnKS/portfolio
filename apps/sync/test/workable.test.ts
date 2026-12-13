@@ -16,7 +16,7 @@ const job = (fields: object) => ({
 
 describe("workable", () => {
   it.effect(
-    "lists the places a job shows, else the one it names, and reads remote from telecommuting",
+    "lists the places a job shows, else the one it names, under every entry the feed repeats it in, and reads remote from telecommuting",
     Effect.fnUntraced(function* places() {
       const postings = yield* workable.postings("acme").pipe(
         Effect.provide([
@@ -32,7 +32,13 @@ describe("workable", () => {
                   ],
                   telecommuting: true,
                 }),
-                job({ city: "Berlin", country: "Germany", state: "Berlin" }),
+                job({
+                  city: "Berlin",
+                  country: "Germany",
+                  shortcode: "DEF",
+                  state: "Berlin",
+                }),
+                job({ locations: [{ city: "Paris", country: "France" }] }),
               ],
             },
           }).layer,
@@ -45,6 +51,7 @@ describe("workable", () => {
             address: "Warsaw, Masovian, Poland",
             name: "Warsaw, Masovian, Poland",
           },
+          { address: "Paris, France", name: "Paris, France" },
         ],
         [{ address: "Berlin, Germany", name: "Berlin, Germany" }],
       ]);
