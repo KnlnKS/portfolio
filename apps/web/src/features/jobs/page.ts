@@ -11,7 +11,7 @@ import { ALL_JOBS } from "@portfolio/core/jobs";
 import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
-import { Html, HtmlHead } from "effect/ui/html";
+import { Html } from "effect/ui/html";
 import { Eye, EyeOff, Star } from "lucide";
 import type { IconNode } from "lucide";
 
@@ -130,12 +130,6 @@ const JobsPageNoDeps = Html.component({
 }).make({
   head: ($) => [
     Head.title($.props.route.search.q ?? "Jobs at venture-backed companies"),
-    HtmlHead.link({
-      as: "fetch",
-      crossorigin: "anonymous",
-      href: "/data/index.bin",
-      rel: "preload",
-    }),
   ],
   init: ($) => ({
     shown: {},

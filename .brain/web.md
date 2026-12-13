@@ -6,7 +6,7 @@
 
 - The server never opens an index. It renders only the unfiltered first page of jobs or companies, which the sync already worked out and wrote as JSON.
 - The app's `live` flag turns on once the page runs in a browser, which is also when the visitor's saved and hidden jobs become known. Until then a query that is not the unfiltered first page is not asked at all (`answerable`), and the page shows its loading state.
-- In the browser each index is downloaded once and every query is answered locally. A download that failed is not kept, so the next search asks again. The jobs page preloads `index.bin` so the download starts before the script that asks for it has run.
+- In the browser each index is downloaded once and every query is answered locally. A download that failed is not kept, so the next search asks again. The page does not preload `index.bin`: a 2 MB preload in the head shares the first round trips with the HTML, CSS and fonts, and PageSpeed's mobile run counted all of it toward the first paint (LCP 1.2 s became 11.6 s once nothing else hid it).
 - The snapshot only changes when the site is redeployed, which is why queries stay fresh for an hour.
 - A job's page reads two shards: the job's own and its company's, which already holds the company's investors and newest jobs. That is one more small fetch per job page, made alongside the first, instead of copying each company's investors and jobs into every one of its job details.
 
