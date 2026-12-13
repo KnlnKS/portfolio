@@ -92,6 +92,14 @@ describe("findBoards", () => {
     ]);
   });
 
+  it("reads a HiBob site from a job's link", () => {
+    expect(
+      boards(
+        `<a href="https://cloudnc.careers.hibob.com/jobs/8310fabb-3710-4872-853b-b489dfa3e5f4">Role</a>`
+      )
+    ).toStrictEqual(["hibob:cloudnc"]);
+  });
+
   it("reads a Dover careers page linked by its id, and never takes Dover's own board from that link", () => {
     expect(
       boards(`
