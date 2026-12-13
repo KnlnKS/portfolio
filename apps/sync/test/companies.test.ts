@@ -4,6 +4,7 @@ import { Schema } from "effect";
 import {
   DESCRIBED_BEST_BY,
   mergeCompanies,
+  namedAsOnHomepage,
   withSlugs,
 } from "../src/companies.ts";
 import { investor } from "../src/vc/connector.ts";
@@ -150,6 +151,58 @@ describe("mergeCompanies", () => {
     expect(
       merged.map(({ domain, investors }) => [domain, investors.join("+")])
     ).toStrictEqual([["reddit.com", "a+b"]]);
+  });
+});
+
+const named = (names: string[], title: string) => {
+  const [company] = mergeCompanies(
+    names.map((name, at) =>
+      portfolio(`firm-${at}`, [{ name, website: "acme.com" }])
+    ),
+    NO_ALIASES
+  );
+  return company && namedAsOnHomepage(company, title).name;
+};
+
+describe("namedAsOnHomepage", () => {
+  it.each([
+    [
+      ["Pure Storage", "Everpure"],
+      "Unified Data Platform | Everpure (formerly Pure Storage)",
+      "Everpure",
+    ],
+    [
+      ["Thycotic", "Delinea"],
+      "Delinea | Privileged Identity Security | Thycotic",
+      "Delinea",
+    ],
+    [
+      ["Spruce Systems", "SpruceID"],
+      "Digital Trust Infrastructure for Government | SpruceID",
+      "SpruceID",
+    ],
+    [
+      ["Kubeshop", "Testkube"],
+      "Testkube: The Testing Platform for Cloud-Native Teams",
+      "Testkube",
+    ],
+    [
+      ["Cobot", "Collaborative Robotics"],
+      "Collaborative Robotics - Robots that react to you.",
+      "Collaborative Robotics",
+    ],
+    [
+      ["Friends Electric", "Ada"],
+      "Customer service in Canada",
+      "Friends Electric",
+    ],
+    [
+      ["Tahoe Therapeutics", "Vevo Therapeutics"],
+      "Tahoe | Biology",
+      "Tahoe Therapeutics",
+    ],
+  ])("names %j as the homepage %j does", (names, title, expected) => {
+    expect(named(names, title)).toBe(expected);
   });
 });
 

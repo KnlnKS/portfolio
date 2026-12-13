@@ -7,7 +7,9 @@ import {
   OWN_SITE,
   aboutOf,
   better,
+  isNamedVariously,
   mergeCompanies,
+  namedAsOnHomepage,
   statusCounts,
 } from "./companies.ts";
 import type { Company } from "./companies.ts";
@@ -41,7 +43,12 @@ const recordedFor = (
       website: domain,
     }));
 
-const metaDescription = (domain: string) => {
+const Homepage = Schema.Struct({
+  description: Schema.optional(Schema.String),
+  title: Schema.String,
+});
+
+const homepage = (domain: string) => {
   const url = `https://${domain}`;
   return fetchText(url).pipe(
     Effect.timeoutOrElse({
@@ -50,11 +57,18 @@ const metaDescription = (domain: string) => {
     }),
     Effect.map((html) => {
       const $ = load(html);
-      return (
-        $('meta[name="description"]').attr("content") ||
-        $('meta[property="og:description"]').attr("content") ||
-        undefined
-      );
+      return {
+        description:
+          $('meta[name="description"]').attr("content") ||
+          $('meta[property="og:description"]').attr("content") ||
+          undefined,
+        title: [
+          $('meta[property="og:site_name"]').attr("content"),
+          $("title").first().text(),
+        ]
+          .filter(Boolean)
+          .join(" | "),
+      };
     })
   );
 };
@@ -62,27 +76,33 @@ const metaDescription = (domain: string) => {
 const wantsOwnWords = ({ about }: Company) =>
   !fits(about.text) || about.rank > SITE_RANK;
 
-const inOwnWords = Effect.fn("inOwnWords")(function* inOwnWords(
+const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
   companies: readonly Company[]
 ) {
-  const said = yield* remembered(
-    "site-descriptions",
-    companies.filter(wantsOwnWords).map(({ domain }) => domain),
-    Schema.String,
-    metaDescription,
+  const read = yield* remembered(
+    "homepages",
+    companies
+      .filter((company) => wantsOwnWords(company) || isNamedVariously(company))
+      .map(({ domain }) => domain),
+    Homepage,
+    homepage,
     COMPANIES_AT_ONCE
   );
   return companies.map((company): Company => {
-    const words = said.get(company.domain);
-    return words
+    const page = read.get(company.domain);
+    if (!page) {
+      return company;
+    }
+    const named = namedAsOnHomepage(company, page.title);
+    return page.description
       ? {
-          ...company,
+          ...named,
           about: better(
             company.about,
-            aboutOf(company.domain, OWN_SITE, words)
+            aboutOf(company.domain, OWN_SITE, page.description)
           ),
         }
-      : company;
+      : named;
   });
 });
 
@@ -117,7 +137,7 @@ export const discover = Effect.fn("discover")(function* discover() {
     (connector) => portfolioOf(connector, known),
     { concurrency: "unbounded" }
   );
-  const companies = yield* inOwnWords(
+  const companies = yield* asOnHomepages(
     mergeCompanies(portfolios, aliasesIn(known))
   );
   yield* Effect.logInfo(`${companies.length} companies to look over`);

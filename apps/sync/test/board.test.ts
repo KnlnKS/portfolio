@@ -27,6 +27,7 @@ const acme: Company = {
   hints: [],
   investors: [],
   name: "Acme",
+  names: ["Acme"],
   status: null,
 };
 

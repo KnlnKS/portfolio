@@ -78,6 +78,7 @@ export interface Company {
   readonly hints: readonly string[];
   readonly investors: readonly string[];
   readonly name: string;
+  readonly names: readonly string[];
   readonly status: CompanyStatus | null;
 }
 
@@ -102,6 +103,7 @@ const combine = (known: Company | undefined, next: Company): Company =>
         hints: [...known.hints, ...next.hints],
         investors: [...new Set([...known.investors, ...next.investors])],
         name: known.name,
+        names: [...new Set([...known.names, ...next.names])],
         status:
           rank(next.status) > rank(known.status) ? next.status : known.status,
       }
@@ -139,6 +141,7 @@ export const mergeCompanies = (
           hints: listed.hints ?? [],
           investors: [investor.slug],
           name,
+          names: [name],
           status: listed.status ?? null,
         })
       );
@@ -153,6 +156,26 @@ export const mergeCompanies = (
   }
 
   return [...bySite.values()];
+};
+
+const SEPARATOR = /\s[-–—·•]\s|[|:]/u;
+const FORMERLY = /\(?\b(?:formerly|previously|f\.?k\.?a\.?)\b[^|)]*\)?/giu;
+
+export const isNamedVariously = ({ names }: Company) =>
+  new Set(names.map(squash)).size > 1;
+
+export const namedAsOnHomepage = (company: Company, title: string): Company => {
+  const parts = title
+    .replaceAll(FORMERLY, "")
+    .split(SEPARATOR)
+    .map(squash)
+    .filter(Boolean);
+  const [name = company.name] = company.names
+    .map((named) => ({ at: parts.indexOf(squash(named)), named }))
+    .filter(({ at }) => at !== -1)
+    .toSorted((a, b) => a.at - b.at)
+    .map(({ named }) => named);
+  return { ...company, name };
 };
 
 export const withSlugs = <
