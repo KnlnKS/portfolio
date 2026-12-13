@@ -165,7 +165,8 @@
     transform 160ms var(--ease-out);
 }
 
-.settings .on > .icon-button {
+.settings .on > .icon-button,
+.settings .icon-button[aria-pressed="true"] {
   background: var(--on-surface);
   color: var(--surface);
 }

@@ -4,6 +4,7 @@ import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
+import { BriefcaseBusiness } from "lucide";
 
 import { answerable } from "../../catalog.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
@@ -15,11 +16,11 @@ import {
   setFilter,
 } from "../../routes.ts";
 import {
+  IconToggle,
   Logo,
   Pager,
   SearchField,
   SortMenu,
-  Toggle,
 } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
@@ -96,9 +97,18 @@ const CompaniesPageNoDeps = Html.component({
               { search: true }
             ),
             menu("status", "Status", named(STATUSES)),
-            Toggle(h, "Hiring now", search.hiring, set("hiring")),
           ],
           settings: [
+            IconToggle(
+              h,
+              "Hiring now",
+              BriefcaseBusiness,
+              Boolean(search.hiring),
+              CompaniesMessage.ChangedFilter({
+                name: "hiring",
+                value: search.hiring ? "" : "1",
+              })
+            ),
             SortMenu(
               h,
               SORT_NAMES,
