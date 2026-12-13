@@ -10,7 +10,7 @@ import { oneLine } from "@portfolio/core/text";
 import { Array, DateTime, Option } from "effect";
 
 import type { BoardRef, Location, Posting } from "./ats/connector.ts";
-import { describe, plainText } from "./description.ts";
+import { plainText } from "./description.ts";
 import type { Located } from "./places.ts";
 
 const LOWEST_ANNUAL_PAY = 5000;
@@ -115,7 +115,7 @@ export const normalizeBoard = (
 ): NormalizedJob[] => {
   const levels = classifyLevels(
     postings.map((posting) => ({
-      description: plainText(describe(posting.description)),
+      description: plainText(posting.description),
       title: oneLine(posting.title),
     }))
   );
