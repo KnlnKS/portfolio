@@ -7,6 +7,7 @@ import { epochHour } from "@portfolio/core/domain";
 import type { CompanyRef, JobDetail } from "@portfolio/core/domain";
 import { hash32, jobKey } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
+import type { Place } from "@portfolio/core/places";
 import { formatSalary, usdRate } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
@@ -50,6 +51,21 @@ const PLACEHOLDER =
 
 export const isPlaceholder = (title: string) =>
   PLACEHOLDER.test(oneLine(title));
+
+const TITLE_TAIL = /^(.*?)\s*(?:\(([^()]*)\)|[-–—|,:]\s*([^-–—|:()]+))$/u;
+const PLACE_FILLER = new Set(["area", "based", "greater", "metro", "region"]);
+
+const wordsOf = (text: string) => text.toLowerCase().match(/\p{L}+/gu) ?? [];
+
+const unplaced = (title: string, places: readonly Place[]) => {
+  const [, head = title, bracketed, trailing] = TITLE_TAIL.exec(title) ?? [];
+  const named = new Set(places.flat().flatMap(wordsOf));
+  const tail = wordsOf(bracketed ?? trailing ?? "");
+  return tail.length > 0 &&
+    tail.every((word) => named.has(word) || PLACE_FILLER.has(word))
+    ? head
+    : title;
+};
 
 const employmentOf = (raw: string) =>
   EMPLOYMENT.find(([pattern]) => pattern.test(raw))?.[1] ?? "";
@@ -115,7 +131,9 @@ export const normalize = (
       id,
       places,
       postedAtMillis,
-      role: [title, department, classified.level].join("\t").toLowerCase(),
+      role: [unplaced(title, places), department, classified.level]
+        .join("\t")
+        .toLowerCase(),
       salary,
       title,
     },

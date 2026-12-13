@@ -1,4 +1,5 @@
 import { describe, expect, it } from "@effect/vitest";
+import type { Place } from "@portfolio/core/places";
 import type { Salary } from "@portfolio/core/salary";
 
 import type { Posting } from "../src/ats/connector.ts";
@@ -6,7 +7,10 @@ import { isPlaceholder, normalize } from "../src/normalize.ts";
 
 const normalized = (
   posting: Partial<Posting>,
-  currencies: readonly string[] = []
+  {
+    currencies = [],
+    places = [],
+  }: { currencies?: readonly string[]; places?: readonly Place[] } = {}
 ) =>
   normalize(
     { domain: "acme.com", investors: [], name: "Acme", slug: "acme" },
@@ -24,14 +28,18 @@ const normalized = (
       ...posting,
     },
     0,
-    () => ({ currencies, places: [] })
+    () => ({ currencies, places })
   );
 
 const shown = (pay: readonly Salary[], ...currencies: readonly string[]) =>
-  normalized({ pay }, currencies).detail.salary;
+  normalized({ pay }, { currencies }).detail.salary;
 
-const role = (title: string, department: string) =>
-  normalized({ department, title }).job.role;
+const role = (title: string, department = "", ...places: Place[]) =>
+  normalized({ department, title }, { places }).job.role;
+
+const PERTH = ["Oceania", "Australia", "Western Australia", "Perth, Australia"];
+const KOLKATA = ["Asia", "India", "West Bengal", "Kolkata, India"];
+const PORTLAND = ["North America", "United States", "Oregon", "Portland, OR"];
 
 const flat = (max: number, currency = "USD"): Salary => ({
   currency,
@@ -66,6 +74,28 @@ describe("normalize", () => {
     expect(role("Software Engineer", "Sales")).not.toBe(
       role("Software Engineer", "R&D")
     );
+  });
+
+  it("files a title under one role whatever place of its own it ends with", () => {
+    expect([
+      role("Clinical Provider (Kolkata, India)", "", KOLKATA),
+      role("Regional Manager - Portland, OR", "", PORTLAND),
+      role("Key Holder, Perth, #407", "", PERTH),
+      role("Field Rep | Greater Perth Area", "", PERTH),
+    ]).toStrictEqual([
+      role("Clinical Provider (Perth, Australia)", "", PERTH),
+      role("Regional Manager", "", KOLKATA),
+      role("Key Holder"),
+      role("Field Rep"),
+    ]);
+    for (const [named, plain] of [
+      [role("Engineer - Remote", "", PERTH), role("Engineer")],
+      [role("Engineer (Platform)", "", PERTH), role("Engineer")],
+      [role("Engineer - Portland, OR", "", PERTH), role("Engineer")],
+      [role("Engineer, Perth Platform", "", PERTH), role("Engineer")],
+    ]) {
+      expect(named).not.toBe(plain);
+    }
   });
 
   it("shows no pay below what a year of work pays anywhere", () => {
