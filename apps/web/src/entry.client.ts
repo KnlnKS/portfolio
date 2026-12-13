@@ -24,10 +24,13 @@ const answer = () => {
 const hydrate = () => load().then((app) => app.hydrate(answer));
 
 const prefetch = () => {
-  const link = document.createElement("link");
-  link.rel = "prefetch";
-  link.href = url;
-  document.head.append(link);
+  const state = document.querySelector<HTMLElement>("#state")?.dataset.src;
+  for (const href of state ? [url, state] : [url]) {
+    const link = document.createElement("link");
+    link.rel = "prefetch";
+    link.href = href;
+    document.head.append(link);
+  }
 };
 
 const hydrateOnInput = () => {

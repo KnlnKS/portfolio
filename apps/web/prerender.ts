@@ -7,6 +7,7 @@ import { PRERENDERED, prerenderedFile } from "./src/pages.ts";
 
 const ORIGIN = "http://prerender.invalid";
 const FAILED = 'role="alert"';
+const STATE = /<script type="application\/json" id="state">(.*?)<\/script>/su;
 
 const prerender = Effect.gen(function* prerender() {
   const fs = yield* FileSystem.FileSystem;
@@ -40,12 +41,28 @@ const prerender = Effect.gen(function* prerender() {
     }
     return html;
   });
-  for (const route of PRERENDERED) {
+  const write = Effect.fn("write")(function* write(route: string) {
     const html = yield* render(route);
-    const file = path.join(client, prerenderedFile(route));
+    const page = prerenderedFile(route);
+    const state = page.replace(/\.html$/u, ".json");
+    const [tag, json] = STATE.exec(html) ?? [];
+    if (tag === undefined || json === undefined) {
+      return yield* Effect.die(
+        `${route} rendered without its state script. The page could not hydrate. Fix: render the app with HtmlServer's state, as entry.server.ts does.`
+      );
+    }
+    const file = path.join(client, page);
     yield* fs.makeDirectory(path.dirname(file), { recursive: true });
-    yield* fs.writeFileString(file, html);
-  }
+    yield* fs.writeFileString(path.join(client, state), json);
+    return yield* fs.writeFileString(
+      file,
+      html.replace(
+        tag,
+        `<script type="application/json" id="state" data-src="${state}"></script>`
+      )
+    );
+  });
+  yield* Effect.forEach(PRERENDERED, write, { discard: true });
   yield* Effect.promise(dispose);
   yield* Effect.logInfo(`Prerendered ${PRERENDERED.join(", ")}`);
 });
