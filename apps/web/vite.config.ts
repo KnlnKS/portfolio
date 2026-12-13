@@ -23,10 +23,32 @@ const app = (): Plugin => ({
   },
 });
 
+const inlineCss = (): Plugin => ({
+  apply: "build",
+  name: "inline-css",
+  transformIndexHtml: {
+    handler: (html, { bundle = {} }) => {
+      let inlined = html;
+      for (const [name, file] of Object.entries(bundle)) {
+        if (file.type === "asset" && name.endsWith(".css")) {
+          inlined = inlined.replace(
+            new RegExp(`<link rel="stylesheet"[^>]*href="/${name}"[^>]*>`, "u"),
+            () => `<style>${String(file.source)}</style>`
+          );
+          Reflect.deleteProperty(bundle, name);
+        }
+      }
+      return inlined;
+    },
+    order: "post",
+  },
+});
+
 export default defineConfig({
   build: { modulePreload: false, outDir: "dist/client" },
   plugins: [
     app(),
+    inlineCss(),
     plugin({ entry: "/src/entry.server.ts", serverOutDir: "dist/server" }),
   ],
   ssr: { noExternal: ["@portfolio/core"] },
