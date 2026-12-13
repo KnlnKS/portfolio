@@ -10,5 +10,9 @@
     "board": "bybit"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "The exchange is privately held and published post-quantum security measures in December 2026; no listing or sale is reported."
+  }
 }

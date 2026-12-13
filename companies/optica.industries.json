@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "optica.industries"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, describing an aluminum scrap sorting plant due to open in Clarksville, TN in 2027, and it is hiring on Ashby."
+  }
 }

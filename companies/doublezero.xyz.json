@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "doublezero"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "DoubleZero added Hyperliquid peering in October 2026; its 2Z token is not company shares."
+  }
 }

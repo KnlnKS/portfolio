@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "amperos"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "amperoshealth.com forwards to amperos.com, and Amperos raised a $16M Series A led by Bessemer in April 2026."
+  }
 }

@@ -10,5 +10,9 @@
     "ats": "ashby",
     "board": "candidhealth"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "why": "Candid Health raised a $120M Series D led by Sixth Street Growth in July 2026."
+  }
 }

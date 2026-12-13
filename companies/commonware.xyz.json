@@ -10,5 +10,9 @@
     "board": "commonware"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Commonware took a $25M strategic investment from Tempo in November 2025, and Noble said in January 2026 it will move to its stack."
+  }
 }

@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "seamflow"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Seamflow raised a $4.5M seed co-led by Northzone and Initialized in February 2026, and its site is live."
+  }
 }

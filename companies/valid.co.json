@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "valid"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live as an AI-native ad agency after a $5.5M seed led by Canaan in February 2025; no sale or shutdown is reported."
+  }
 }

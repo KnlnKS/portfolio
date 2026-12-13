@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "nearfoundation"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "The NEAR Foundation added Mert Mumtaz to its council in October 2026; its NEAR token is not company shares."
+  }
 }

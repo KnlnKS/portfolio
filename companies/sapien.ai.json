@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "sapien"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Sapien raised a round at a $180M valuation led by Neo in September 2026, and its site is live."
+  }
 }

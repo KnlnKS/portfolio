@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "casa"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and it disclosed a $20M Series A led by Forerunner in April 2026."
+  }
 }

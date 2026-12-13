@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "collective"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live; it bought Open Ledger in April 2026 and launched an Insurance Center in July 2026."
+  }
 }

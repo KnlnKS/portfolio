@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "albedo"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "albedo.space forwards to albedo.com, which markets its VLEO satellite systems after it moved from imagery to satellite buses in October 2025; no sale or shutdown is reported."
+  }
 }

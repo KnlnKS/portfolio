@@ -10,5 +10,9 @@
     "board": "engram"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "engram-lab.com forwards to engram.com, the live site of the continual-learning lab, and no sale or shutdown is reported."
+  }
 }

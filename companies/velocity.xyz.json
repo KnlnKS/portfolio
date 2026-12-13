@@ -10,5 +10,9 @@
     "board": "velocity"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Velocity raised a $38M Series A led by Dragonfly and FirstMark in July 2026."
+  }
 }

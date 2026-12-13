@@ -9,5 +9,9 @@
     "ats": "rippling",
     "board": "silo"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 strategy post, and it bought Pet Tiger in 2025 rather than being bought."
+  }
 }

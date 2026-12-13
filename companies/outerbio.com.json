@@ -8,5 +8,9 @@
     "board": "outerbio"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Outer Biosciences came out of stealth with $23M led by Wing VC in August 2026."
+  }
 }

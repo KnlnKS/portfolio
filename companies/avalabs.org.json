@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "ava-labs"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and Ava Labs is privately held (AVAX is a token, not shares); it published a post-quantum signature proof of concept in December 2026."
+  }
 }

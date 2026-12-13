@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "mesh"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Mesh raised a $75M Series C led by Dragonfly in January 2026."
+  }
 }

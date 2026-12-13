@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "lightyear-ai"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Lightyear launched its Dispatch platform in August 2026 and published a State of Connectivity report in March 2026; no sale is reported."
+  }
 }

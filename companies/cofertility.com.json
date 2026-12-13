@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "cofertility"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and it published a fertility-knowledge survey in November 2026; no sale or shutdown is reported."
+  }
 }

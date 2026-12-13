@@ -9,5 +9,9 @@
     "ats": "breezy",
     "board": "adquick"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live, and in February 2026 OUTFRONT Media announced a multi-year partnership with an equity investment in AdQuick; no sale is reported."
+  }
 }

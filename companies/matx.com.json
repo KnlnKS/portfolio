@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "matx"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "MatX raised a $500M Series B led by Jane Street in February 2026, and Reuters reported in August 2026 that Anthropic set aside buying it."
+  }
 }

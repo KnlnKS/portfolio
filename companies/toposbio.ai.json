@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "toposbio"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Topos Bio came out of stealth with a $10.5M seed round in January 2026, and its site is live."
+  }
 }

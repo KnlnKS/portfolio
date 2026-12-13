@@ -10,5 +10,9 @@
     "board": "ambitus"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, pitching AI agents and training data for frontier labs, and no sale or shutdown is reported."
+  }
 }

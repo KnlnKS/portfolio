@@ -9,5 +9,9 @@
     "ats": "workable",
     "board": "terminal49"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live and it launched an MCP server in June 2026; no sale is reported."
+  }
 }

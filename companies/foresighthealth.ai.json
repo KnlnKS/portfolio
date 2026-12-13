@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "foresight-health"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a care-management service for specialty clinics, after a seed round in April 2026."
+  }
 }

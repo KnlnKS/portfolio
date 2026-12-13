@@ -10,5 +10,9 @@
     "board": "zeromatter"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Zeromatter came out of stealth in November 2026, and its site is live."
+  }
 }

@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "leland"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Its site is live with a 2026 copyright, and it launched an AI Builder Program in March 2026."
+  }
 }

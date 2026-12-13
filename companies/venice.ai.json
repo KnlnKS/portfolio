@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "veniceai"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "why": "Venice raised a $65M Series A led by Dragonfly in July 2026; its VVV token is not company shares."
+  }
 }
