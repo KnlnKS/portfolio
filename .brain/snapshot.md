@@ -34,6 +34,7 @@ Written by `apps/sync`, read by `apps/web`, defined in `packages/core`.
 ## Companies (`companies.ts`, `mask.ts`)
 
 - Rows are stored by open roles, so results come out most-hiring first.
+- The company directory carries each company's newest posting as an epoch hour, 0 for a company with no open jobs, for the "Newest jobs first" order. An hour matches how ages are written. It also ties every company with an undated posting, since those are stamped with the sync's time: in the December 2026 snapshot the first 11 companies share the newest hour and the next 26 the hour before. Ties keep the most-jobs order, so a company whose newest job is "Just now" is ranked by how much it is hiring.
 - A company's investors are a bitmask in the order the snapshot lists them, one 32-bit word for every 32 investors, so the column holds that many words a company. A search marks the companies that share an investor with the ones asked for once, before it walks the rows. One word a company was the format until the 33rd investor, when every sync failed at its last step.
 - An investor carries its domain beside its URL, bare of `www` like a company's. Every logo is asked for by domain, and a page of jobs draws one per backer per group, so the browser was parsing the same 25 URLs again on every render. The sync also drops any listing on an investor's own domain, and reads the same field.
 
