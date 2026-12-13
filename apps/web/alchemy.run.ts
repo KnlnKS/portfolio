@@ -8,7 +8,7 @@ export default Alchemy.Stack(
   Effect.gen(function* stack() {
     const site = yield* Cloudflare.Website.StaticSite("Site", {
       assets: { htmlHandling: "none" },
-      command: "pnpm build",
+      command: "pnpm build && pnpm prerender",
       main: "./src/worker.ts",
       memo: false,
       name: "portfolio",

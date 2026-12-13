@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
+    "prerender": "node prerender.ts",
     "plan": "alchemy plan --stage prod",
     "deploy": "alchemy deploy --stage prod",
     "check": "effect-tsgo tsc -p tsconfig.json",

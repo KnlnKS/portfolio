@@ -1,0 +1,53 @@
+import { NodeRuntime, NodeServices } from "@effect/platform-node";
+import { Context, Effect, FileSystem, Path } from "effect";
+import { FetchHttpClient } from "effect/http";
+
+import { dispose, handler } from "./dist/server/index.js";
+import { PRERENDERED, prerenderedFile } from "./src/pages.ts";
+
+const ORIGIN = "http://prerender.invalid";
+const FAILED = 'role="alert"';
+
+const prerender = Effect.gen(function* prerender() {
+  const fs = yield* FileSystem.FileSystem;
+  const path = yield* Path.Path;
+  const services = yield* Effect.context<FileSystem.FileSystem>();
+  const client = path.join(import.meta.dirname, "dist/client");
+  const assets: typeof fetch = (input) =>
+    Effect.runPromiseWith(services)(
+      fs
+        .readFileString(
+          path.join(
+            client,
+            new URL(input instanceof Request ? input.url : input).pathname
+          )
+        )
+        .pipe(
+          Effect.map((text) => new Response(text)),
+          Effect.orElseSucceed(() => new Response(null, { status: 404 }))
+        )
+    );
+  const context = Context.make(FetchHttpClient.Fetch, assets);
+  const render = Effect.fn("render")(function* render(route: string) {
+    const response = yield* Effect.promise(() =>
+      handler(new Request(new URL(route, ORIGIN)), context)
+    );
+    const html = yield* Effect.promise(() => response.text());
+    if (response.status !== 200 || html.includes(FAILED)) {
+      return yield* Effect.die(
+        `${route} rendered ${response.status} without its data. A page built without the snapshot would be served as if it had one. Fix: run the sync before building, so dist/client/data holds the snapshot.`
+      );
+    }
+    return html;
+  });
+  for (const route of PRERENDERED) {
+    const html = yield* render(route);
+    const file = path.join(client, prerenderedFile(route));
+    yield* fs.makeDirectory(path.dirname(file), { recursive: true });
+    yield* fs.writeFileString(file, html);
+  }
+  yield* Effect.promise(dispose);
+  yield* Effect.logInfo(`Prerendered ${PRERENDERED.join(", ")}`);
+});
+
+NodeRuntime.runMain(prerender.pipe(Effect.provide(NodeServices.layer)));
