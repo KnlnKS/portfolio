@@ -20,6 +20,7 @@ import {
   sortedShard,
 } from "@portfolio/core/ids";
 import type { ShardKind } from "@portfolio/core/ids";
+import { backers, countByStatus } from "@portfolio/core/investors";
 import {
   ALL_JOBS,
   decodeJobIndex,
@@ -186,17 +187,8 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
     yield* seal("jobs", (key) => listed.has(key));
 
     const overview: Overview = {
-      companies: hiring.length,
-      investors: input.investors.map((investor) => {
-        const backed = rows.filter(({ investors }) =>
-          investors.includes(investor.slug)
-        );
-        return {
-          ...investor,
-          companies: backed.length,
-          jobs: backed.reduce((sum, { jobs }) => sum + jobs, 0),
-        };
-      }),
+      companies: countByStatus(rows).companies,
+      investors: backers(input.investors, rows),
       meta: index.meta,
     };
     yield* Effect.all(

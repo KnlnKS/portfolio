@@ -117,7 +117,8 @@ const AppNoDeps = Html.component({
             onEmit: changedPrefs,
             props: { saved: prefs.saved, slug: params.slug },
           }),
-        Investors: () => InvestorsPage(h, { key }),
+        Investors: (investors) =>
+          InvestorsPage(h, { key, props: { route: investors } }),
         Job: ({ params }) =>
           JobPage(h, {
             key,

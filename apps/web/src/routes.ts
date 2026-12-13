@@ -13,6 +13,7 @@ const companyFilters = {
   sort: text,
   status: text,
 };
+const investorFilters = { q: text, sort: text, status: text };
 const jobFilters = {
   company: text,
   days: text,
@@ -29,6 +30,7 @@ const jobFilters = {
 };
 
 export const COMPANY_FILTERS = Struct.keys(companyFilters);
+export const INVESTOR_FILTERS = Struct.keys(investorFilters);
 export const JOB_FILTERS = Struct.keys(jobFilters);
 
 export const AppRoute = Route.union({
@@ -36,16 +38,18 @@ export const AppRoute = Route.union({
   Company: Route.make("/companies/:slug", {
     params: { slug: Schema.String },
   }),
-  Investors: Route.make("/investors"),
+  Investors: Route.make("/investors", { search: investorFilters }),
   Job: Route.make("/jobs/:key", { params: { key: Schema.String } }),
   Jobs: Route.make("/", { search: { ...jobFilters, page } }),
   NotFound: Route.make("/*"),
 });
 
 export const CompaniesRoute = AppRoute.subset(["Companies"]);
+export const InvestorsRoute = AppRoute.subset(["Investors"]);
 export const JobsRoute = AppRoute.subset(["Jobs"]);
-export const ListRoute = AppRoute.subset(["Companies", "Jobs"]);
+export const ListRoute = AppRoute.subset(["Companies", "Investors", "Jobs"]);
 type ListRoute = typeof ListRoute.Type;
+type PagedRoute = typeof CompaniesRoute.Type | typeof JobsRoute.Type;
 
 export const list = (value: string | undefined) =>
   value?.split(",").filter(Boolean) ?? [];
@@ -79,11 +83,13 @@ export const investorsIn = (value: string | undefined) => {
   };
 };
 
+const FIRST_PAGE: Record<string, undefined> = { page: undefined };
+
 const patchFilters = (
   route: ListRoute,
   values: Record<string, string | undefined>
 ) =>
-  Router.patchSearch(AppRoute, route, { ...values, page: undefined }).pipe(
+  Router.patchSearch(AppRoute, route, { ...values, ...FIRST_PAGE }).pipe(
     Command.asNoop
   );
 
@@ -103,7 +109,7 @@ export const clearFilters = (route: ListRoute) =>
 
 export const filtered = (route: ListRoute) => active(route).length > 0;
 
-export const goToPage = (route: ListRoute, to: number) =>
+export const goToPage = (route: PagedRoute, to: number) =>
   Router.patchSearch(
     AppRoute,
     route,

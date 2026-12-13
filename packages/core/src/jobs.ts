@@ -2,6 +2,7 @@ import { Schema } from "effect";
 
 import {
   CompanyStatus,
+  Counts,
   FUNCTIONS,
   GROUPS_PER_PAGE,
   GROUP_ROWS,
@@ -19,6 +20,7 @@ import {
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { jobKey, parseJobKey } from "./ids.ts";
+import { Backer } from "./investors.ts";
 import { investorMasks, investorSlugs, markBacked, sumBacked } from "./mask.ts";
 import { decodePlaces, encodePlaces, locationOf, setsIn } from "./places.ts";
 import type { Place } from "./places.ts";
@@ -87,14 +89,8 @@ const IndexMeta = Schema.Struct({
 type IndexMeta = typeof IndexMeta.Type;
 
 export const Overview = Schema.Struct({
-  companies: Schema.Int,
-  investors: Schema.Array(
-    Schema.Struct({
-      ...Investor.fields,
-      companies: Schema.Int,
-      jobs: Schema.Int,
-    })
-  ),
+  companies: Counts,
+  investors: Schema.Array(Backer),
   meta: IndexMeta,
 });
 export type Overview = typeof Overview.Type;
