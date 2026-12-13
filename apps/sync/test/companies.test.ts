@@ -210,15 +210,20 @@ describe("namedAsOnHomepage", () => {
 describe("hasMovedTo", () => {
   it.each([
     ["Everpure", "purestorage.com", "everpuredata.com", true],
+    ["Physicl/nfinite", "nfinite.app", "nfinite.ai", true],
     ["Angi", "angieslist.com", "angi.com", true],
     ["Above Security", "abovesec.com", "above.security", true],
     ["North One", "northone.com", "relayfi.com", false],
     ["Rappi", "rappi.com", "rappi.com.mx", false],
     ["Firebase", "firebase.com", "firebase.google.com", false],
     ["Recall", "recall.network", "recallnet.github.io", false],
-  ])("%s at %s has moved to %s: %s", (name, domain, landsOn, moved) => {
+  ])("%s at %s has moved to %s: %s", (names, domain, landsOn, moved) => {
     const [company] = mergeCompanies(
-      [portfolio("a", [{ name, website: domain }])],
+      names
+        .split("/")
+        .map((name, at) =>
+          portfolio(`firm-${at}`, [{ name, website: domain }])
+        ),
       NO_ALIASES
     );
     expect(company && hasMovedTo(company, landsOn)).toBe(moved);
