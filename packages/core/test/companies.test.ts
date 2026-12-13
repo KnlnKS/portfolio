@@ -8,7 +8,7 @@ import {
   encodeDirectory,
   searchCompanies,
 } from "../src/companies.ts";
-import type { CompanyQuery } from "../src/companies.ts";
+import type { CompanyQuery, DirectoryCompany } from "../src/companies.ts";
 import { CompanySort, CompanyStatus, PAGE_SIZE } from "../src/domain.ts";
 import type { CompanyRow } from "../src/domain.ts";
 import { tokens } from "../src/text.ts";
@@ -25,6 +25,7 @@ const Company = Schema.Struct({
   backers: upTo(3, InvestorSlug),
   description: Schema.Literals(["", "Spend management", "Issue tracking"]),
   jobs: Schema.Literals([0, 0, 1, 12, 40]),
+  newestHour: Schema.Literals([0, 0, 7, 9]),
   status: Schema.NullOr(CompanyStatus),
   words: oneTo(
     2,
@@ -44,7 +45,7 @@ const Filters = Schema.Struct({
 const listed = (
   { backers, words, ...company }: typeof Company.Type,
   at: number
-): CompanyRow => ({
+): DirectoryCompany => ({
   ...company,
   domain: `${at}.example`,
   investors: backedBy(backers),
@@ -66,7 +67,7 @@ const matches = (company: CompanyRow, query: CompanyQuery) => {
 
 describe("searchCompanies", () => {
   it.prop(
-    "answers any query as a plain filter would, most-hiring or alphabetical first",
+    "answers any query as a plain filter would, most-hiring, newest-hiring or alphabetical first",
     {
       companies: upTo(130, Company),
       filters: Filters,
@@ -81,11 +82,14 @@ describe("searchCompanies", () => {
       const byJobs = rows.toSorted(
         (a, b) => b.jobs - a.jobs || byName(a.name, b.name)
       );
-      const expected = (
-        query.sort === "name"
-          ? byJobs.toSorted((a, b) => byName(a.name, b.name))
-          : byJobs
-      ).filter((company) => matches(company, query));
+      const ordered = {
+        jobs: byJobs,
+        name: byJobs.toSorted((a, b) => byName(a.name, b.name)),
+        newest: byJobs.toSorted((a, b) => b.newestHour - a.newestHour),
+      }[query.sort];
+      const expected = ordered
+        .filter((company) => matches(company, query))
+        .map(({ newestHour: _, ...row }) => row);
       const first = (query.page - 1) * PAGE_SIZE;
       expect(searchCompanies(directory, query)).toStrictEqual({
         rows: expected.slice(first, first + PAGE_SIZE),
@@ -96,7 +100,14 @@ describe("searchCompanies", () => {
   );
   it("lists a long description up to its last whole word within 200 characters, which is more than a row shows", () => {
     const row = listed(
-      { backers: [], description: "", jobs: 0, status: null, words: ["Ramp"] },
+      {
+        backers: [],
+        description: "",
+        jobs: 0,
+        newestHour: 0,
+        status: null,
+        words: ["Ramp"],
+      },
       0
     );
     const directory = decodeDirectory(

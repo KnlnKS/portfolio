@@ -31,6 +31,7 @@ import { SearchCompanies, toCompanyQuery } from "./query.ts";
 const SORT_NAMES = {
   jobs: "Most jobs first",
   name: "Name, A to Z",
+  newest: "Newest jobs first",
 } as const;
 
 const CompaniesMessage = UiSchema.TaggedEnum({

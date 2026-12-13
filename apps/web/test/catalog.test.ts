@@ -32,8 +32,8 @@ const indexes = Effect.all({
     encodeDirectory(
       [],
       [
-        { ...ramp, description: "", jobs: 2, status: null },
-        { ...linear, description: "", jobs: 0, status: null },
+        { ...ramp, description: "", jobs: 2, newestHour: 0, status: null },
+        { ...linear, description: "", jobs: 0, newestHour: 0, status: null },
       ]
     )
   ),

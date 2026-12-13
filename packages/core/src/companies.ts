@@ -54,9 +54,13 @@ const rowText = (text: string) =>
     ? text
     : text.slice(0, ROW_TEXT).replace(/\s+\S*$/u, "");
 
+export interface DirectoryCompany extends CompanyRow {
+  readonly newestHour: number;
+}
+
 export const encodeDirectory = (
   investors: readonly Investor[],
-  companies: readonly CompanyRow[]
+  companies: readonly DirectoryCompany[]
 ) => {
   const rows = companies.toSorted(
     (a, b) => b.jobs - a.jobs || byName(a.name, b.name)
@@ -70,6 +74,7 @@ export const encodeDirectory = (
     ),
     jobs: Uint32Array.from(rows, (row) => row.jobs),
     name: rows.map((row) => foldable(row.name)),
+    newestHour: Uint32Array.from(rows, (row) => row.newestHour),
     slug: rows.map((row) => row.slug),
     status: Uint8Array.from(rows, ({ status }) => code(STATUSES, status)),
   });
@@ -78,15 +83,11 @@ export const encodeDirectory = (
 export const decodeDirectory = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, DirectoryMeta);
   const name = strings(table, "name");
+  const newestHour = u32(table, "newestHour");
+  const rows = lazy(() =>
+    Uint32Array.from({ length: name.count }, (_, at) => at)
+  );
   return {
-    alphabetical: lazy(() => {
-      const names = Array.from({ length: name.count }, (_, at) =>
-        stringAt(name, at)
-      );
-      return Uint32Array.from(names.keys()).toSorted((a, b) =>
-        byName(names[a] ?? "", names[b] ?? "")
-      );
-    }),
     count: name.count,
     description: strings(table, "description"),
     domain: strings(table, "domain"),
@@ -95,6 +96,17 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     meta: table.meta,
     name,
     nameLower: lazy(() => name.text.toLowerCase()),
+    orders: {
+      name: lazy(() => {
+        const names = Array.from(rows(), (at) => stringAt(name, at));
+        return rows().toSorted((a, b) =>
+          byName(names[a] ?? "", names[b] ?? "")
+        );
+      }),
+      newest: lazy(() =>
+        rows().toSorted((a, b) => (newestHour[b] ?? 0) - (newestHour[a] ?? 0))
+      ),
+    },
     slug: strings(table, "slug"),
     status: u8(table, "status"),
   };
@@ -122,7 +134,8 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
     query.investors
   );
   const statuses = query.status.map((status) => code(STATUSES, status));
-  const order = query.sort === "name" ? directory.alphabetical() : undefined;
+  const order =
+    query.sort === "jobs" ? undefined : directory.orders[query.sort]();
   const first = Math.max(0, query.page - 1) * PAGE_SIZE;
   const rows: CompanyRow[] = [];
   let total = 0;

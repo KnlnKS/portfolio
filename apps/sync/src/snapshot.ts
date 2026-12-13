@@ -4,6 +4,7 @@ import {
   decodeDirectory,
   searchCompanies,
 } from "@portfolio/core/companies";
+import { epochHour } from "@portfolio/core/domain";
 import type {
   CompanyDetail,
   CompanyRow,
@@ -131,6 +132,9 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       ({ company: { describedBy, ...company }, jobs }) => ({
         company: { ...company, jobs: jobs.length },
         describedBy,
+        newestHour: epochHour(
+          Math.max(0, ...jobs.map(({ postedAtMillis }) => postedAtMillis))
+        ),
       })
     );
     const rows = companies.map(({ company }) => company);
@@ -144,7 +148,10 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       syncedAt: input.syncedAt,
     });
     const index = decodeJobIndex(indexBytes.buffer);
-    const directoryBytes = encodeDirectory(input.investors, rows);
+    const directoryBytes = encodeDirectory(
+      input.investors,
+      companies.map(({ company, newestHour }) => ({ ...company, newestHour }))
+    );
     const directory = decodeDirectory(directoryBytes.buffer);
 
     for (const { company, describedBy } of companies) {
