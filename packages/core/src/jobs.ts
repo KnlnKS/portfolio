@@ -20,7 +20,7 @@ import {
   Workplace,
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
-import { jobKey, parseJobKey } from "./ids.ts";
+import { hash32, jobKey, parseJobKey } from "./ids.ts";
 import { Backer } from "./investors.ts";
 import { investorMasks, investorSlugs, markBacked, sumBacked } from "./mask.ts";
 import { decodePlaces, encodePlaces, locationOf, setsIn } from "./places.ts";
@@ -103,7 +103,6 @@ export interface IndexedCompany extends CompanyRef {
 export interface IndexedJob {
   readonly company: number;
   readonly fn: JobFunction | null;
-  readonly id: number;
   readonly level: Level | null;
   readonly places: readonly Place[];
   readonly posting: string;
@@ -120,14 +119,11 @@ const POSTING = "\0";
 
 const encodeUrls = (jobs: readonly IndexedJob[]) => {
   const templates = dictionary();
-  const split = jobs.map(({ posting, url }) =>
-    posting !== "" && url.includes(posting)
-      ? { posting, template: url.replaceAll(posting, POSTING) }
-      : { posting: "", template: url }
-  );
   return {
-    posting: split.map(({ posting }) => posting),
-    url: Uint32Array.from(split, ({ template }) => templates.id(template)),
+    posting: jobs.map(({ posting }) => posting),
+    url: Uint32Array.from(jobs, ({ posting, url }) =>
+      templates.id(posting === "" ? url : url.replaceAll(posting, POSTING))
+    ),
     urlTemplate: templates.values(),
   };
 };
@@ -165,7 +161,6 @@ export const encodeJobIndex = (input: {
       job.salary ? currencies.id(job.salary.currency) : 0
     ),
     fn: Uint8Array.from(jobs, (job) => code(FUNCTIONS, job.fn)),
-    id: Uint32Array.from(jobs, (job) => job.id),
     level: Uint8Array.from(jobs, (job) => code(LEVELS, job.level)),
     location: places.location,
     posted: Uint32Array.from(jobs, ({ postedAtMillis }) =>
@@ -196,6 +191,7 @@ export const encodeJobIndex = (input: {
 export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, IndexMeta);
   const title = strings(table, "title");
+  const posting = strings(table, "posting");
   const companyName = strings(table, "companyName");
   const companySlug = strings(table, "companySlug");
 
@@ -219,13 +215,17 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     count: title.count,
     currency: u8(table, "currency"),
     fn: u8(table, "fn"),
-    id: u32(table, "id"),
+    id: lazy(() =>
+      Uint32Array.from({ length: posting.count }, (_, at) =>
+        hash32(stringAt(posting, at))
+      )
+    ),
     level: u8(table, "level"),
     location: u32(table, "location"),
     meta: table.meta,
     places: decodePlaces(table),
     posted: u32(table, "posted"),
-    posting: strings(table, "posting"),
+    posting,
     salaryMax: u32(table, "salaryMax"),
     salaryMin: u32(table, "salaryMin"),
     title,
@@ -253,7 +253,7 @@ const rowAt = (
 ): JobRow => ({
   age: hoursSince(index.posted[at] || null, hour),
   fn: uncode(FUNCTIONS, index.fn[at]),
-  key: jobKey(companySlug, index.id[at] ?? 0),
+  key: jobKey(companySlug, hash32(stringAt(index.posting, at))),
   level: uncode(LEVELS, index.level[at]),
   location: locationOf(index.places, index.location[at] ?? 0),
   salary: formatSalary(
@@ -394,11 +394,13 @@ const checksFor = (
   }
   if (query.only) {
     const only = packKeys(index, query.only);
-    checks.push((at, owner) => only.has(pack(owner, index.id[at] ?? 0)));
+    const ids = index.id();
+    checks.push((at, owner) => only.has(pack(owner, ids[at] ?? 0)));
   }
   if (query.hide.length > 0) {
     const hide = packKeys(index, query.hide);
-    checks.push((at, owner) => !hide.has(pack(owner, index.id[at] ?? 0)));
+    const ids = index.id();
+    checks.push((at, owner) => !hide.has(pack(owner, ids[at] ?? 0)));
   }
   return checks;
 };

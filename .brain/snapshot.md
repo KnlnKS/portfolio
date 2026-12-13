@@ -8,6 +8,8 @@
 
 ## Jobs (`jobs.ts`)
 
+- A posting's URL is kept as its board's pattern with the posting's own id cut out (5,180 patterns for 91,388 jobs, December 2026): whole URLs added 2.1 MB gzip to the index, patterns 1.6 MB.
+- A job's id is a hash of the board's id for the posting, worked out in the browser: kept as a column it was 365 KB gzip, and hashing every row takes 7 to 9 ms on a laptop, only once a search filters by saved or hidden jobs. No two postings of a company share a hash.
 - The largest company has 3,376 open jobs, so a company's rows are asked for a page at a time.
 - The location menu keeps countries with 25 jobs or more and cities with 250 or more (63 and 46 in December 2026; at 100 it was 93 cities). States are left out: beside their largest city they were the same choice twice ("New York" and "New York, NY").
 - `minSalary` is compared with the bottom of a range: compared with the top, `$150k+` kept a job paying $120-180k.

@@ -15,13 +15,12 @@ const linear = {
   slug: "linear",
 };
 
-const job = (company: number, id: number, title: string) => ({
+const job = (company: number, title: string) => ({
   company,
   fn: null,
-  id,
   level: null,
   places: [],
-  posting: "",
+  posting: title,
   postedAtMillis: 0,
   salary: null,
   title,
@@ -46,7 +45,7 @@ const indexes = Effect.all({
         status: null,
       })),
       investors: [],
-      jobs: [job(0, 1, "Engineer"), job(0, 2, "Designer")],
+      jobs: [job(0, "Engineer"), job(0, "Designer")],
       syncedAt: "2026-01-01",
     })
   ),
@@ -74,7 +73,7 @@ describe("Catalog.layerIndex", () => {
       expect([jobs.jobs, designers.jobs]).toStrictEqual([2, 1]);
       expect(designers.groups[0]).toMatchObject({
         company: ramp,
-        rows: [{ key: "ramp-2" }],
+        rows: [{ title: "Designer" }],
       });
       expect(asked).toStrictEqual(["index.bin"]);
 

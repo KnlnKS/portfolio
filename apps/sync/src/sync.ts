@@ -71,7 +71,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         )
       );
       const onBoard = locate(postings.map(({ locations }) => locations));
-      const jobs = normalizeBoard(board, postings, millis, onBoard);
+      const jobs = normalizeBoard(postings, millis, onBoard);
       return { company, guessed, jobs, ref: jobs.length > 0 ? board : null };
     }),
     { concurrency: COMPANIES_AT_ONCE }

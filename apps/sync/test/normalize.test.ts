@@ -6,8 +6,6 @@ import type { Salary } from "@portfolio/core/salary";
 import type { Posting } from "../src/ats/connector.ts";
 import { isPlaceholder, normalize, normalizeBoard } from "../src/normalize.ts";
 
-const board = { ats: "lever", board: "acme" } as const;
-
 const posted = (posting: Partial<Posting>): Posting => ({
   department: "",
   description: "",
@@ -26,8 +24,7 @@ const normalized = (
     currencies = [],
     places = [],
   }: { currencies?: readonly string[]; places?: readonly Place[] } = {}
-) =>
-  normalize(board, posted(posting), "mid", 0, () => ({ currencies, places }));
+) => normalize(posted(posting), "mid", 0, () => ({ currencies, places }));
 
 const shown = (pay: readonly Salary[], ...currencies: readonly string[]) => {
   const { salary } = normalized({ pay }, { currencies });
@@ -88,7 +85,6 @@ describe("normalize", () => {
 
   it("gives each posting of a board the level the board's descriptions imply", () => {
     const jobs = normalizeBoard(
-      board,
       [
         posted({
           description: "<ul><li><b>7+</b> years of experience</li></ul>",

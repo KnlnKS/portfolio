@@ -17,7 +17,7 @@ import {
   epochHour,
 } from "../src/domain.ts";
 import type { JobRow } from "../src/domain.ts";
-import { jobKey } from "../src/ids.ts";
+import { hash32, jobKey } from "../src/ids.ts";
 import type { IndexedCompany, JobQuery } from "../src/jobs.ts";
 import {
   ALL_JOBS,
@@ -73,7 +73,7 @@ const companies: readonly IndexedCompany[] = [
 const BUSY = 4;
 const SMALL = companies.length - BUSY;
 
-const IDS = [0, 1, 2, 3, 30];
+const POSTINGS = ["", "1", "7", "a-1"];
 const PLACES: readonly Place[] = [
   ["Americas", "United States", "New York", "New York, NY"],
   ["Americas", "United States", "Georgia", "Atlanta, GA"],
@@ -90,10 +90,9 @@ const PAY = [0, 100_000, 180_000, 250_000, 400_000];
 const Job = Schema.Struct({
   company: between(0, 2 * SMALL - 1),
   fn: Schema.NullOr(JobFunction),
-  id: Schema.Literals(IDS),
   level: Schema.NullOr(Level),
   places: upTo(5, between(0, PLACES.length - 1)),
-  posting: Schema.Literals(["", "1", "7", "a-1"]),
+  posting: Schema.Literals(POSTINGS),
   postedAtMillis: Schema.NullOr(between(DAY, 120 * DAY)),
   salary: Schema.NullOr(
     Schema.Struct({
@@ -116,7 +115,9 @@ const Job = Schema.Struct({
 });
 
 const Key = Schema.Literals([
-  ...companies.flatMap(({ slug }) => IDS.map((id) => jobKey(slug, id))),
+  ...companies.flatMap(({ slug }) =>
+    POSTINGS.map((posting) => jobKey(slug, hash32(posting)))
+  ),
   "gone-zz",
 ]);
 
@@ -208,7 +209,7 @@ const matches = (
   listed: readonly string[]
 ) => {
   const company = companyOf(job);
-  const key = jobKey(company.slug, job.id);
+  const key = jobKey(company.slug, hash32(job.posting));
   const known = query.investors.filter((slug) =>
     investors.some((investor) => investor.slug === slug)
   );
@@ -247,7 +248,7 @@ const rowOf = (job: Listed, today: number): JobRow => ({
       ? null
       : Math.max(0, today - epochHour(job.postedAtMillis)),
   fn: job.fn,
-  key: jobKey(companyOf(job).slug, job.id),
+  key: jobKey(companyOf(job).slug, hash32(job.posting)),
   level: job.level,
   location: locationOf(job),
   salary: formatSalary(
@@ -350,7 +351,6 @@ const groupedBy = (
 const placedJob = (places: readonly Place[]) => ({
   company: 0,
   fn: null,
-  id: 0,
   level: null,
   places,
   posting: "",
@@ -461,7 +461,7 @@ describe("searchJobs", () => {
         investors,
         jobs: closest.map((title, id) => ({
           ...placedJob([]),
-          id,
+          posting: String(id),
           postedAtMillis: id * DAY,
           title,
         })),

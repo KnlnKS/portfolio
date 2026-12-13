@@ -1,6 +1,5 @@
 import { classifyFunction, classifyWorkplace } from "@portfolio/core/classify";
 import type { Level } from "@portfolio/core/domain";
-import { hash32 } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
@@ -9,7 +8,7 @@ import type { Salary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
 import { Array, DateTime, Option } from "effect";
 
-import type { BoardRef, Location, Posting } from "./ats/connector.ts";
+import type { Location, Posting } from "./ats/connector.ts";
 import { plainText } from "./description.ts";
 import type { Located } from "./places.ts";
 
@@ -61,13 +60,11 @@ export interface NormalizedJob extends Omit<IndexedJob, "company"> {
 }
 
 export const normalize = (
-  { ats, board }: BoardRef,
   posting: Posting,
   level: Level,
   now: number,
   locate: (locations: readonly Location[]) => Located
 ): NormalizedJob => {
-  const id = hash32(`${ats}:${board}:${posting.id}`);
   const title = oneLine(posting.title);
   const department = oneLine(posting.department);
   const { currencies, places } = locate(posting.locations);
@@ -94,7 +91,6 @@ export const normalize = (
 
   return {
     ...classified,
-    id,
     places,
     posting: posting.id,
     postedAtMillis,
@@ -108,7 +104,6 @@ export const normalize = (
 };
 
 export const normalizeBoard = (
-  ref: BoardRef,
   postings: readonly Posting[],
   now: number,
   locate: (locations: readonly Location[]) => Located
@@ -120,6 +115,6 @@ export const normalizeBoard = (
     }))
   );
   return Array.zipWith(postings, levels, (posting, level) =>
-    normalize(ref, posting, level, now, locate)
+    normalize(posting, level, now, locate)
   );
 };
