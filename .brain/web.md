@@ -10,6 +10,14 @@
 - The snapshot only changes when the site is redeployed, which is why queries stay fresh for an hour.
 - A job's page reads two shards: the job's own and its company's, which already holds the company's investors and newest jobs. That is one more small fetch per job page, made alongside the first, instead of copying each company's investors and jobs into every one of its job details.
 
+## When the script runs (`entry.client.ts`, `hydrate.ts`, `vite.config.ts`)
+
+- The page is whole and its links work before any script runs, so the app's script waits for the visitor. `entry.client.ts` is about 1 KB: once the browser is idle it adds a `modulepreload` for the app's chunk, which downloads and compiles it without running it, and the first focus, key, pointer or touch runs it and hydrates.
+- Running the chunk at idle was not enough. Evaluating Effect and the app is one 120 to 150 ms task on PageSpeed's mobile CPU, and hydrating is another 135 ms; both landed inside Lighthouse's window and cost 35 to 50 ms of Total Blocking Time. Waiting for input took it to 0.
+- A URL with a search string hydrates at once: the server answers only the unfiltered first page, so anything else renders its loading state until the app runs.
+- `vite.config.ts` hands the loader the chunk's hashed URL through `virtual:app-url`, which emits `hydrate.ts` as a chunk and exports `import.meta.ROLLUP_FILE_URL_<ref>`. It is the same chunk the dynamic import loads. `modulePreload: false` drops Vite's polyfill and preload helper, which only matter for chunks with dependencies of their own.
+- Until the visitor reaches for the page, saved and hidden jobs are not applied. A pointer moving over the page or a finger starting a scroll is enough.
+
 ## Where the snapshot is read from (`data.ts`, `entry.server.ts`, `worker.ts`)
 
 - In the browser, paths are relative. On the server, a page reads the snapshot from the origin of the request it is answering.

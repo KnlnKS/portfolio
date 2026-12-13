@@ -1,32 +1,40 @@
-import { Effect, Layer, Schema } from "effect";
-import { FetchHttpClient } from "effect/http";
-import { Router } from "effect/ui";
-import { BrowserRouter, HtmlHydrate } from "effect/ui/html";
+import url from "virtual:app-url";
 
-import { App } from "./app.ts";
-import { Catalog } from "./catalog.ts";
-import { Data } from "./data.ts";
-import { AppRoute } from "./routes.ts";
+const INPUT = [
+  "focusin",
+  "keydown",
+  "pointerdown",
+  "pointerover",
+  "touchstart",
+];
 
-const root = document.querySelector("#app");
-const state = document.querySelector("#state")?.textContent;
+const hydrate = () => import("./hydrate.ts").then((module) => module.hydrate());
 
-if (root && state) {
-  HtmlHydrate.hydrate(
-    App,
-    Router.props(AppRoute),
-    root,
-    Schema.decodeSync(
-      Schema.fromJsonString(Schema.Record(Schema.String, Schema.Unknown))
-    )(state)
-  ).pipe(
-    Layer.provide(Catalog.layerIndex),
-    Layer.provide(Data.layer(Effect.succeed(""))),
-    Layer.provide([
-      BrowserRouter.layer({ routes: AppRoute }),
-      FetchHttpClient.layer,
-    ]),
-    Layer.launch,
-    Effect.runFork
-  );
+const prefetch = () => {
+  const link = document.createElement("link");
+  link.rel = "modulepreload";
+  link.href = url;
+  document.head.append(link);
+};
+
+const hydrateOnInput = () => {
+  const stop = new AbortController();
+  const start = () => {
+    stop.abort();
+    void hydrate();
+  };
+  for (const type of INPUT) {
+    addEventListener(type, start, {
+      capture: true,
+      passive: true,
+      signal: stop.signal,
+    });
+  }
+  requestIdleCallback(prefetch);
+};
+
+if (location.search) {
+  void hydrate();
+} else {
+  hydrateOnInput();
 }
