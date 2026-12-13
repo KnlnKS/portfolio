@@ -1,5 +1,4 @@
-export const SHARDS = { companies: 1024, jobs: 8192 } as const;
-export type ShardKind = keyof typeof SHARDS;
+export const SHARDS = 1024;
 
 export const hash32 = (value: string) => {
   let hash = 0x81_1c_9d_c5;
@@ -20,11 +19,13 @@ export const parseJobKey = (key: string) => {
   };
 };
 
-export const shardPath = (kind: ShardKind, id: number) =>
-  `${kind}/${(id % SHARDS[kind]).toString(16).padStart(4, "0")}.bin`;
+const pathOf = (shard: number) =>
+  `companies/${shard.toString(16).padStart(4, "0")}.bin`;
 
-export const shardPaths = (kind: ShardKind) =>
-  Array.from({ length: SHARDS[kind] }, (_, id) => shardPath(kind, id));
+export const shardPath = (key: string) => pathOf(hash32(key) % SHARDS);
+
+export const shardPaths = () =>
+  Array.from({ length: SHARDS }, (_, shard) => pathOf(shard));
 
 export const shardLine = (key: string, record: unknown) =>
   `\n${key}\t${JSON.stringify(record)}`;
@@ -37,14 +38,6 @@ export const shardRecord = (shard: string, key: string) => {
     ? undefined
     : shard.slice(start, end === -1 ? undefined : end);
 };
-
-export const sortedShard = (shard: string, keep: (key: string) => boolean) =>
-  shard
-    .split("\n")
-    .filter((line) => line !== "" && keep(line.slice(0, line.indexOf("\t"))))
-    .toSorted()
-    .map((line) => `\n${line}`)
-    .join("");
 
 export const slugify = (value: string) =>
   value

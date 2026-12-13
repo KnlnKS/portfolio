@@ -106,14 +106,31 @@ export interface IndexedJob {
   readonly id: number;
   readonly level: Level | null;
   readonly places: readonly Place[];
+  readonly posting: string;
   readonly postedAtMillis: number | null;
   readonly salary: Salary | null;
   readonly title: string;
+  readonly url: string;
   readonly workplace: Workplace | null;
 }
 
 const MAX_COMPANIES = 2 ** 16;
 const UNDATED = 0;
+const POSTING = "\0";
+
+const encodeUrls = (jobs: readonly IndexedJob[]) => {
+  const templates = dictionary();
+  const split = jobs.map(({ posting, url }) =>
+    posting !== "" && url.includes(posting)
+      ? { posting, template: url.replaceAll(posting, POSTING) }
+      : { posting: "", template: url }
+  );
+  return {
+    posting: split.map(({ posting }) => posting),
+    url: Uint32Array.from(split, ({ template }) => templates.id(template)),
+    urlTemplate: templates.values(),
+  };
+};
 
 export const encodeJobIndex = (input: {
   readonly companies: readonly IndexedCompany[];
@@ -162,6 +179,7 @@ export const encodeJobIndex = (input: {
     ),
     title: jobs.map((job) => foldable(job.title)),
     workplace: Uint8Array.from(jobs, (job) => code(WORKPLACES, job.workplace)),
+    ...encodeUrls(jobs),
   };
 
   return encodeTable(
@@ -207,10 +225,13 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     meta: table.meta,
     places: decodePlaces(table),
     posted: u32(table, "posted"),
+    posting: strings(table, "posting"),
     salaryMax: u32(table, "salaryMax"),
     salaryMin: u32(table, "salaryMin"),
     title,
     titleLower: lazy(() => title.text.toLowerCase()),
+    url: u32(table, "url"),
+    urlTemplate: strings(table, "urlTemplate"),
     workplace: u8(table, "workplace"),
   };
 };
@@ -241,6 +262,10 @@ const rowAt = (
     index.meta.currencies[index.currency[at] ?? 0] ?? ""
   ),
   title: stringAt(index.title, at),
+  url: stringAt(index.urlTemplate, index.url[at] ?? 0).replaceAll(
+    POSTING,
+    stringAt(index.posting, at)
+  ),
   workplace: uncode(WORKPLACES, index.workplace[at]),
 });
 

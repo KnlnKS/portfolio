@@ -1,6 +1,5 @@
-import { JobDetail, epochHour } from "@portfolio/core/domain";
-import type { CompanyRef } from "@portfolio/core/domain";
-import { DateTime, Effect, Schema } from "effect";
+import { epochHour } from "@portfolio/core/domain";
+import { DateTime, Effect } from "effect";
 
 import {
   COMPANIES_AT_ONCE,
@@ -15,10 +14,8 @@ import { isPlaceholder, normalizeBoard } from "./normalize.ts";
 import { locator } from "./places.ts";
 import { Records, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
-import { openSnapshot } from "./snapshot.ts";
+import { writeSnapshot } from "./snapshot.ts";
 import { investors } from "./vc/registry.ts";
-
-const encodeDetail = Schema.encodeSync(JobDetail);
 
 const listed = (records: ReadonlyMap<string, CompanyRecord>) =>
   withSlugs(
@@ -50,7 +47,6 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     .filter((company) => company.investors.some((slug) => slugs.has(slug)))
     .slice(0, options.limit);
   yield* Effect.logInfo(`${companies.length} companies to index`);
-  const snapshot = yield* openSnapshot(options.out);
 
   const found = yield* Effect.forEach(
     companies,
@@ -74,29 +70,15 @@ export const sync = Effect.fn("sync")(function* sync(options: {
           warnUnread(company.name, board, error).pipe(Effect.as([]))
         )
       );
-      const owner: CompanyRef = {
-        domain: company.domain,
-        investors: company.investors,
-        name: company.name,
-        slug: company.slug,
-      };
       const onBoard = locate(postings.map(({ locations }) => locations));
-      const jobs = normalizeBoard(owner, board, postings, millis, onBoard);
-      for (const { detail, job, key } of jobs) {
-        yield* snapshot.add("jobs", job.id, key, encodeDetail(detail));
-      }
-      return {
-        company,
-        guessed,
-        jobs: jobs.map(({ job }) => job),
-        ref: jobs.length > 0 ? board : null,
-      };
+      const jobs = normalizeBoard(board, postings, millis, onBoard);
+      return { company, guessed, jobs, ref: jobs.length > 0 ? board : null };
     }),
     { concurrency: COMPANIES_AT_ONCE }
   );
 
   const results = settleClaims(found);
-  const written = yield* snapshot.finish({
+  const written = yield* writeSnapshot(options.out, {
     investors: selected,
     results,
     syncedAt: DateTime.formatIso(now),

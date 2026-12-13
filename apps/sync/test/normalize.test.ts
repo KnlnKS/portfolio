@@ -1,17 +1,11 @@
 import { describe, expect, it } from "@effect/vitest";
 import type { Place } from "@portfolio/core/places";
+import { formatSalary } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 
 import type { Posting } from "../src/ats/connector.ts";
-import { describe as described } from "../src/description.ts";
 import { isPlaceholder, normalize, normalizeBoard } from "../src/normalize.ts";
 
-const company = {
-  domain: "acme.com",
-  investors: [],
-  name: "Acme",
-  slug: "acme",
-};
 const board = { ats: "lever", board: "acme" } as const;
 
 const posted = (posting: Partial<Posting>): Posting => ({
@@ -34,20 +28,17 @@ const normalized = (
     places = [],
   }: { currencies?: readonly string[]; places?: readonly Place[] } = {}
 ) =>
-  normalize(
-    company,
-    board,
-    posted(posting),
-    { description: { blocks: [] }, level: "mid" },
-    0,
-    () => ({ currencies, places })
-  );
+  normalize(board, posted(posting), "mid", 0, () => ({ currencies, places }));
 
-const shown = (pay: readonly Salary[], ...currencies: readonly string[]) =>
-  normalized({ pay }, { currencies }).detail.salary;
+const shown = (pay: readonly Salary[], ...currencies: readonly string[]) => {
+  const { salary } = normalized({ pay }, { currencies });
+  return salary
+    ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
+    : "";
+};
 
 const role = (title: string, department = "", ...places: Place[]) =>
-  normalized({ department, title }, { places }).job.role;
+  normalized({ department, title }, { places }).role;
 
 const PERTH = ["Oceania", "Australia", "Western Australia", "Perth, Australia"];
 const KOLKATA = ["Asia", "India", "West Bengal", "Kolkata, India"];
@@ -63,7 +54,7 @@ describe("isPlaceholder", () => {
   it("dates a posting only by what its board says, and never after now", () => {
     expect(
       [undefined, "not a date", "1970-01-01T05:00:00Z", 1e12].map(
-        (postedAt) => normalized({ postedAt }).detail.postedHour
+        (postedAt) => normalized({ postedAt }).postedAtMillis
       )
     ).toStrictEqual([null, null, 0, 0]);
   });
@@ -96,9 +87,8 @@ describe("normalize", () => {
     );
   });
 
-  it("gives each posting of a board its description and the level the board's descriptions imply", () => {
+  it("gives each posting of a board the level the board's descriptions imply", () => {
     const jobs = normalizeBoard(
-      company,
       board,
       [
         posted({
@@ -110,14 +100,7 @@ describe("normalize", () => {
       0,
       () => ({ currencies: [], places: [] })
     );
-    expect(jobs.map(({ job }) => job.level)).toStrictEqual([
-      "senior",
-      "senior",
-    ]);
-    expect(jobs.map(({ detail }) => detail.description)).toStrictEqual([
-      described("<ul><li><b>7+</b> years of experience</li></ul>"),
-      described("<p>Ship things</p>"),
-    ]);
+    expect(jobs.map(({ level }) => level)).toStrictEqual(["senior", "senior"]);
   });
 
   it("files a title under one role whatever place of its own it ends with", () => {

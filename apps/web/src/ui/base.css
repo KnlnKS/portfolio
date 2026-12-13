@@ -249,28 +249,6 @@ main {
   margin-top: var(--space-4);
 }
 
-.backers {
-  min-height: 32px;
-}
-
-.employer {
-  margin-bottom: var(--space-2);
-}
-
-.others {
-  margin-top: var(--space-6);
-}
-
-.others h2 {
-  margin-bottom: var(--space-3);
-}
-
-.employer a {
-  display: inline-flex;
-  gap: var(--space-1);
-  align-items: center;
-}
-
 .body {
   padding-bottom: var(--space-6);
 }
@@ -293,32 +271,6 @@ main {
 [aria-busy="true"] > .groups,
 [aria-busy="true"] > .rows {
   opacity: 0.6;
-}
-
-.prose {
-  max-width: var(--measure);
-  padding-top: var(--space-5);
-  font-size: var(--text-prose);
-  line-height: 1.6;
-}
-
-.prose h3 {
-  margin: var(--space-5) 0 var(--space-1);
-  font-size: var(--text-l);
-  font-weight: 500;
-}
-
-.prose p {
-  margin-block: var(--space-3);
-}
-
-.prose ul,
-.prose ol {
-  padding-left: 1.25em;
-}
-
-.prose strong {
-  font-weight: 600;
 }
 
 @media (max-width: 760px) {

@@ -1,26 +1,17 @@
 import { classifyFunction, classifyWorkplace } from "@portfolio/core/classify";
-import { epochHour } from "@portfolio/core/domain";
-import type { CompanyRef, JobDetail, Level } from "@portfolio/core/domain";
-import { hash32, jobKey } from "@portfolio/core/ids";
+import type { Level } from "@portfolio/core/domain";
+import { hash32 } from "@portfolio/core/ids";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
-import { formatSalary, usdRate } from "@portfolio/core/salary";
+import { usdRate } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
 import { Array, DateTime, Option } from "effect";
-import type { Markdown } from "effect/ui/html";
 
 import type { BoardRef, Location, Posting } from "./ats/connector.ts";
 import { describe, plainText } from "./description.ts";
 import type { Located } from "./places.ts";
-
-const EMPLOYMENT = [
-  [/full|_ft\b/iu, "Full-time"],
-  [/part|_pt\b/iu, "Part-time"],
-  [/intern/iu, "Internship"],
-  [/contract|temp|freelance/iu, "Contract"],
-] as const;
 
 const LOWEST_ANNUAL_PAY = 5000;
 const HIGHEST_ANNUAL_PAY_USD = 2_000_000;
@@ -65,20 +56,14 @@ const unplaced = (title: string, places: readonly Place[]) => {
     : title;
 };
 
-const employmentOf = (raw: string) =>
-  EMPLOYMENT.find(([pattern]) => pattern.test(raw))?.[1] ?? "";
-
-export interface NormalizedJob {
-  readonly detail: JobDetail;
-  readonly job: Omit<IndexedJob, "company"> & { readonly role: string };
-  readonly key: string;
+export interface NormalizedJob extends Omit<IndexedJob, "company"> {
+  readonly role: string;
 }
 
 export const normalize = (
-  company: CompanyRef,
   { ats, board }: BoardRef,
   posting: Posting,
-  read: { readonly description: Markdown.Document; readonly level: Level },
+  level: Level,
   now: number,
   locate: (locations: readonly Location[]) => Located
 ): NormalizedJob => {
@@ -99,7 +84,7 @@ export const normalize = (
   );
   const classified = {
     fn: classifyFunction(title, posting.department),
-    level: read.level,
+    level,
     workplace:
       posting.workplace ??
       classifyWorkplace(
@@ -108,54 +93,33 @@ export const normalize = (
   };
 
   return {
-    detail: {
-      ...classified,
-      applyUrl: posting.url,
-      ats,
-      company,
-      department,
-      description: read.description,
-      employment: employmentOf(posting.employment),
-      location: places.map((place) => place.at(-1)).join(" · "),
-      postedHour: postedAtMillis === null ? null : epochHour(postedAtMillis),
-      salary: salary
-        ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
-        : "",
-      title,
-    },
-    job: {
-      ...classified,
-      id,
-      places,
-      postedAtMillis,
-      role: [unplaced(title, places), department, classified.level]
-        .join("\t")
-        .toLowerCase(),
-      salary,
-      title,
-    },
-    key: jobKey(company.slug, id),
+    ...classified,
+    id,
+    places,
+    posting: posting.id,
+    postedAtMillis,
+    role: [unplaced(title, places), department, classified.level]
+      .join("\t")
+      .toLowerCase(),
+    salary,
+    title,
+    url: posting.url,
   };
 };
 
 export const normalizeBoard = (
-  company: CompanyRef,
   ref: BoardRef,
   postings: readonly Posting[],
   now: number,
   locate: (locations: readonly Location[]) => Located
 ): NormalizedJob[] => {
-  const described = postings.map((posting) => {
-    const description = describe(posting.description);
-    return { description, posting, text: plainText(description) };
-  });
   const levels = classifyLevels(
-    described.map(({ posting, text }) => ({
-      description: text,
+    postings.map((posting) => ({
+      description: plainText(describe(posting.description)),
       title: oneLine(posting.title),
     }))
   );
-  return Array.zipWith(described, levels, ({ description, posting }, level) =>
-    normalize(company, ref, posting, { description, level }, now, locate)
+  return Array.zipWith(postings, levels, (posting, level) =>
+    normalize(ref, posting, level, now, locate)
   );
 };

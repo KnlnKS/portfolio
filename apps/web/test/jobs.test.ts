@@ -30,6 +30,7 @@ const found: JobGroups = {
           location: "",
           salary: "",
           title: "Engineer",
+          url: "https://jobs.ashbyhq.com/ramp/1",
           workplace: null,
         },
       ],

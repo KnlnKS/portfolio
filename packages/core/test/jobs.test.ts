@@ -93,6 +93,7 @@ const Job = Schema.Struct({
   id: Schema.Literals(IDS),
   level: Schema.NullOr(Level),
   places: upTo(5, between(0, PLACES.length - 1)),
+  posting: Schema.Literals(["", "1", "7", "a-1"]),
   postedAtMillis: Schema.NullOr(between(DAY, 120 * DAY)),
   salary: Schema.NullOr(
     Schema.Struct({
@@ -101,6 +102,12 @@ const Job = Schema.Struct({
       min: Schema.Literals(PAY),
     })
   ),
+  url: Schema.Literals([
+    "",
+    "https://a.co/jobs/1",
+    "https://a.co/jobs/a-1?gh_jid=a-1",
+    "https://b1.co/7/1",
+  ]),
   words: upTo(
     3,
     Schema.Literals(["Staff", "Data", "Engineer", "Designer", "Ramp"])
@@ -249,6 +256,7 @@ const rowOf = (job: Listed, today: number): JobRow => ({
     job.salary?.currency ?? ""
   ),
   title: job.title,
+  url: job.url,
   workplace: job.workplace,
 });
 
@@ -345,9 +353,11 @@ const placedJob = (places: readonly Place[]) => ({
   id: 0,
   level: null,
   places,
+  posting: "",
   postedAtMillis: 0,
   salary: null,
   title: "",
+  url: "",
   workplace: null,
 });
 

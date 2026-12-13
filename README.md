@@ -18,11 +18,11 @@ There is no database. `discover` keeps one record per company in `companies/` (n
 | `index.bin`, `companies.bin` | Columnar, gzipped indexes the browser searches |
 | `jobs.json`, `companies.json` | The unfiltered first pages, for server rendering |
 | `overview.json` | Counts and filter options |
-| `jobs/*.bin`, `companies/*.bin` | Detail records, sharded by key |
+| `companies/*.bin` | Company records, sharded by slug |
 
-The Worker renders first pages and detail pages from those files and never opens an index. In the browser each index is downloaded once and every search and filter runs locally.
+The Worker renders first pages and company pages from those files and never opens an index. In the browser each index is downloaded once and every search and filter runs locally.
 
-A job lives at `/jobs/<company>-<id>` (`/jobs/ramp-1x2y3z`), a company at `/companies/<company>`.
+A job links straight to its posting on the company's board; a company lives at `/companies/<company>`.
 
 ## Commands
 

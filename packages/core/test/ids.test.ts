@@ -10,7 +10,6 @@ import {
   shardPaths,
   shardRecord,
   slugify,
-  sortedShard,
 } from "../src/ids.ts";
 import { between, upTo } from "./support.ts";
 
@@ -58,36 +57,12 @@ describe("shards", () => {
   );
 
   it.prop(
-    "seal to the kept records in key order, however they arrived",
-    { keepEven: Schema.Boolean, records: Records },
-    ({ keepEven, records }) => {
-      const { byKey, shard } = shardOf(records);
-      const keep = (key: string) => !keepEven || key.length % 2 === 0;
-      const sealed = sortedShard(shard, keep);
-      expect(
-        sealed
-          .split("\n")
-          .filter(Boolean)
-          .map((line) => line.slice(0, line.indexOf("\t")))
-      ).toStrictEqual([...byKey.keys()].filter(keep).toSorted());
-      for (const [key, record] of byKey) {
-        expect(shardRecord(sealed, key)).toBe(
-          keep(key) ? JSON.stringify(record) : undefined
-        );
-      }
-      expect(
-        sortedShard(sealed.split("\n").toReversed().join("\n"), keep)
-      ).toBe(sealed);
-    }
-  );
-
-  it.prop(
-    "have a fixed set of paths that every id falls into",
-    { id: Id, kind: Schema.Literals(["companies", "jobs"]) },
-    ({ id, kind }) => {
-      const paths = shardPaths(kind);
-      expect(new Set(paths).size).toBe(SHARDS[kind]);
-      expect(paths).toContain(shardPath(kind, id));
+    "have a fixed set of paths that every key falls into",
+    { key: Schema.String },
+    ({ key }) => {
+      const paths = shardPaths();
+      expect(new Set(paths).size).toBe(SHARDS);
+      expect(paths).toContain(shardPath(key));
     }
   );
 });

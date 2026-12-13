@@ -1,5 +1,4 @@
 import { CompanyDetail } from "@portfolio/core/domain";
-import { hash32 } from "@portfolio/core/ids";
 import { Effect, Schema } from "effect";
 import { Query } from "effect/ui";
 
@@ -16,7 +15,7 @@ export class GetCompany extends Query.Service<GetCompany>()("GetCompany", {
       Data,
       (data) =>
         ({ slug }) =>
-          data.record("companies", hash32(slug), slug, CompanyDetail)
+          data.record(slug, CompanyDetail)
     )
   );
 }

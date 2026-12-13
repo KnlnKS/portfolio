@@ -6,7 +6,6 @@
   --blue: #002fa7;
   --on-blue: #fff;
   --on-blue-soft: rgb(255 255 255 / 0.62);
-  --on-blue-pressed: #e3e8f6;
   --surface: var(--paper);
   --on-surface: var(--ink);
   --on-surface-soft: var(--ink-soft);
@@ -14,7 +13,6 @@
   --font: "IBM Plex Serif", "Plex Georgia", "Plex Times", serif;
   --text-s: 0.9375rem;
   --text-m: 1.0625rem;
-  --text-prose: 1.125rem;
   --text-l: 1.25rem;
   --text-brand: clamp(1.3125rem, 1.24rem + 0.29vw, 1.5rem);
   --text-xl: clamp(1.5rem, 1.31rem + 0.76vw, 2rem);

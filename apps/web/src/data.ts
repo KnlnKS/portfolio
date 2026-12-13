@@ -1,5 +1,4 @@
 import { shardPath, shardRecord } from "@portfolio/core/ids";
-import type { ShardKind } from "@portfolio/core/ids";
 import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { Context, Effect, Layer, Schema } from "effect";
@@ -30,8 +29,6 @@ export class Data extends Context.Service<
   {
     readonly read: <A>(file: SnapshotFile<A>) => Effect.Effect<A, DataError>;
     readonly record: <A>(
-      kind: ShardKind,
-      id: number,
       key: string,
       schema: Schema.Codec<A, unknown>
     ) => Effect.Effect<A | null, DataError>;
@@ -66,8 +63,8 @@ export class Data extends Context.Service<
             get(path, (response) => response.text).pipe(
               Effect.flatMap((json) => parsed(path, schema, json))
             ),
-          record: (kind, id, key, schema) => {
-            const path = shardPath(kind, id);
+          record: (key, schema) => {
+            const path = shardPath(key);
             return unzipped(path).pipe(
               Effect.flatMap((shard) => {
                 const json = shardRecord(decoder.decode(shard), key);

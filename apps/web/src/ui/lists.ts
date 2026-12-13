@@ -78,26 +78,28 @@ export const JobRows = <M>(
               ),
           ]
         : [
-            h.div.class("name").children(
-              h.a
-                .class("title")
-                .ref(JobTitle.at(row.key))
-                .attr("href", AppRoute.Job.href({ params: { key: row.key } }))
-                .children(row.title),
-              h.span
-                .class("tips")
-                .children(
-                  SaveButton(h, saved.includes(row.key), onSave(row.key)),
-                  hiding &&
-                    IconToggle(
-                      h,
-                      hiding.hidden.includes(row.key) ? "Unhide" : "Hide",
-                      "hide",
-                      hiding.hidden.includes(row.key),
-                      hiding.onToggle(row.key)
-                    )
-                )
-            ),
+            h.div
+              .class("name")
+              .children(
+                h.a
+                  .class("title")
+                  .ref(JobTitle.at(row.key))
+                  .attrs({ href: row.url, rel: "noopener", target: "_blank" })
+                  .children(row.title),
+                h.span
+                  .class("tips")
+                  .children(
+                    SaveButton(h, saved.includes(row.key), onSave(row.key)),
+                    hiding &&
+                      IconToggle(
+                        h,
+                        hiding.hidden.includes(row.key) ? "Unhide" : "Hide",
+                        "hide",
+                        hiding.hidden.includes(row.key),
+                        hiding.onToggle(row.key)
+                      )
+                  )
+              ),
             h.span
               .class("where", "soft")
               .children(

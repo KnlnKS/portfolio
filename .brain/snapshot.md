@@ -4,7 +4,7 @@
 
 - The indexes are columnar binary, not JSON, so opening a 100,000-row table costs microseconds.
 - No file is named `.gz`: servers decompress such files in transit, and the reader would then unzip plain bytes.
-- Shards always exist and their lines are sorted, so two syncs of the same data write the same bytes.
+- Every shard is written, even an empty one: a missing file reads as a failed download, not as a company that is gone.
 
 ## Jobs (`jobs.ts`)
 
@@ -22,7 +22,7 @@
 
 ## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
 
-- A job's page words its age from the hour posted: a written UTC date read as tomorrow's west of Greenwich in the evening.
+- A job's age is worded from the hour posted: a written UTC date read as tomorrow's west of Greenwich in the evening.
 - USD conversion is rough and only compares salaries. A currency without a rate is worth nothing, so its jobs sort last and pass any ceiling.
 - U+0130 (İ) is the one BMP character whose lowercase is longer, so it is folded before storing to keep `toLowerCase()` aligned with column offsets.
 

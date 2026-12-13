@@ -16,7 +16,7 @@ The commit hook and CI run `pnpm gate`. Nothing merges or deploys without it. A 
 - **No comments in source.** A reason goes in a name, a test, or the commit message. Knowledge about systems outside this repository goes in `.brain/`, under the module it is about. The lint enforces this; a tool directive needs `--` and a reason.
 - **Effect throughout.** No `async`, no `new Promise`, no `try`/`catch` around effects, no global `fetch`, `console`, `Date`, timers or randomness, no Node built-ins outside Effect's platform services. The typecheck reports these as errors.
 - **Schema at every boundary.** Whatever comes from the network, the disk or the URL is decoded by a Schema before it is used. A cached file that no longer decodes is dropped and fetched again.
-- **Speed is a feature.** The Worker never opens an index: it renders from the first-page JSON and detail shards the sync wrote. The browser downloads each index once and answers every search locally. Keep server-only imports out of modules the browser loads, and watch the bundle size the build prints.
+- **Speed is a feature.** The Worker never opens an index: it renders from the first-page JSON and company shards the sync wrote. The browser downloads each index once and answers every search locally. Keep server-only imports out of modules the browser loads, and watch the bundle size the build prints.
 - **Nothing is kept for compatibility.** There is no migration and no old format to read. Change the snapshot or a cache shape freely and run the sync again.
 - **Dependencies are pinned** to exact versions.
 

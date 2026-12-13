@@ -38,10 +38,6 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 - Discovery and the sync keep separate copies: they overlap, and with one copy whichever saved last threw away what the other learnt.
 - What a search found lives in the records, so losing the cache never starts a search from nothing (27 minutes, against under two).
 
-## Writing the snapshot (`snapshot.ts`)
-
-Job descriptions add up to most of a gigabyte, so shard lines are appended in batches and each shard is sorted and compressed once at the end.
-
 ## Fetching (`http.ts`, `client.ts`)
 
 - Retries have one owner, the client: a connector retrying on its own sent one request 36 times, not 6.

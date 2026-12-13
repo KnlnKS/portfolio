@@ -5,7 +5,6 @@ import { Html, HtmlHead } from "effect/ui/html";
 import { CompaniesPage } from "./features/companies/page.ts";
 import { CompanyPage } from "./features/company/page.ts";
 import { InvestorsPage } from "./features/investors/page.ts";
-import { JobPage } from "./features/job/page.ts";
 import { JobsPage } from "./features/jobs/page.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
 import { AppRoute, toggled } from "./routes.ts";
@@ -91,11 +90,7 @@ const AppNoDeps = Html.component({
           h.nav
             .attr("aria-label", "Sections")
             .children(
-              tab(
-                AppRoute.Jobs.href(),
-                "Jobs",
-                route._tag === "Jobs" || route._tag === "Job"
-              ),
+              tab(AppRoute.Jobs.href(), "Jobs", route._tag === "Jobs"),
               tab(
                 AppRoute.Companies.href(),
                 "Companies",
@@ -119,12 +114,6 @@ const AppNoDeps = Html.component({
           }),
         Investors: (investors) =>
           InvestorsPage(h, { key, props: { route: investors } }),
-        Job: ({ params }) =>
-          JobPage(h, {
-            key,
-            onEmit: changedPrefs,
-            props: { job: params.key, saved: prefs.saved },
-          }),
         Jobs: (jobs) =>
           JobsPage(h, {
             key,

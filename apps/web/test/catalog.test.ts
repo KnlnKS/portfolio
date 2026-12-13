@@ -21,9 +21,11 @@ const job = (company: number, id: number, title: string) => ({
   id,
   level: null,
   places: [],
+  posting: "",
   postedAtMillis: 0,
   salary: null,
   title,
+  url: "",
   workplace: null,
 });
 

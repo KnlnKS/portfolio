@@ -1,5 +1,4 @@
 import { Schema } from "effect";
-import { Markdown } from "effect/ui/html";
 
 export const Ats = Schema.Literals([
   "greenhouse",
@@ -19,24 +18,6 @@ export const Ats = Schema.Literals([
   "yc",
 ]);
 export type Ats = typeof Ats.Type;
-
-export const ATS_NAMES: Readonly<Record<Ats, string>> = {
-  ashby: "Ashby",
-  bamboohr: "BambooHR",
-  breezy: "Breezy",
-  comeet: "Comeet",
-  deel: "Deel",
-  dover: "Dover",
-  gem: "Gem",
-  greenhouse: "Greenhouse",
-  hibob: "HiBob",
-  leapsome: "Leapsome",
-  lever: "Lever",
-  rippling: "Rippling",
-  smartrecruiters: "SmartRecruiters",
-  workable: "Workable",
-  yc: "Work at a Startup",
-};
 
 export const WORKPLACES = ["remote", "hybrid", "onsite"] as const;
 export const Workplace = Schema.Literals(WORKPLACES);
@@ -111,26 +92,10 @@ export const JobRow = Schema.Struct({
   location: Schema.String,
   salary: Schema.String,
   title: Schema.String,
+  url: Schema.String,
   workplace: Schema.NullOr(Workplace),
 });
 export type JobRow = typeof JobRow.Type;
-
-export const JobDetail = Schema.Struct({
-  applyUrl: Schema.String,
-  ats: Ats,
-  company: CompanyRef,
-  department: Schema.String,
-  description: Markdown.Document,
-  employment: Schema.String,
-  fn: Schema.NullOr(JobFunction),
-  level: Schema.NullOr(Level),
-  location: Schema.String,
-  postedHour: Schema.NullOr(Schema.Int),
-  salary: Schema.String,
-  title: Schema.String,
-  workplace: Schema.NullOr(Workplace),
-});
-export type JobDetail = typeof JobDetail.Type;
 
 export const CompanyRow = Schema.Struct({
   description: Schema.String,

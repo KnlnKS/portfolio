@@ -392,50 +392,23 @@ main:has(.options:popover-open) > .body {
   text-underline-offset: 0.25em;
 }
 
-.button {
-  display: inline-block;
-  padding: var(--space-2) var(--space-4);
-  background: var(--on-blue);
-  color: var(--blue);
-  font-weight: 500;
-  text-decoration: none;
-}
-
 .icon-button {
   display: inline-flex;
   color: inherit;
   cursor: pointer;
 }
 
-.button,
 .text-button,
 .icon-button {
   transition: transform 160ms var(--ease-out);
 }
 
-.button:active,
 .text-button:active {
   transform: scale(0.97);
 }
 
 .icon-button:active {
   transform: scale(0.95);
-}
-
-.button:active {
-  background: var(--on-blue-pressed);
-}
-
-.actions {
-  display: flex;
-  gap: var(--space-4);
-  align-items: center;
-  margin-top: var(--space-5);
-}
-
-.actions .icon-button .icon {
-  width: 1.5rem;
-  height: 1.5rem;
 }
 
 .save[aria-pressed="true"] .icon {
@@ -539,14 +512,9 @@ main:has(.options:popover-open) > .body {
   .toggle[aria-pressed="false"]:hover {
     border-color: var(--on-surface);
   }
-
-  .button:hover {
-    background: var(--on-blue-pressed);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .button,
   .pick,
   .toggle,
   .text-button,
