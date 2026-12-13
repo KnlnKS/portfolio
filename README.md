@@ -49,7 +49,7 @@ node src/main.ts sync --only sequoia,a16z --limit 200
 
 Companies are merged by website domain. Each is `active`, `public`, `acquired` or `inactive` (shut down), or has no status when no investor says; acquired and inactive companies are listed without jobs. A correction checked by hand goes in the company's record under `override`, which discovery never changes.
 
-The source carries no comments. [.brain/](.brain/README.md) holds what it cannot say: how merging, statuses and overrides work, what each firm's site reports, and how other people's sites behave. [AGENTS.md](AGENTS.md) has the rules for changing the code.
+The source carries no comments. [.brain/](.brain/README.md) holds what it cannot say: how other people's sites behave, and the measurements behind its choices. [AGENTS.md](AGENTS.md) has the rules for changing the code.
 
 ## Deploying
 
