@@ -121,6 +121,7 @@ export const Logo = <M>(
   h.img.class("logo").attrs({
     alt: "",
     decoding: "async",
+    fetchpriority: "low",
     height: `${size}`,
     loading: "lazy",
     src:
