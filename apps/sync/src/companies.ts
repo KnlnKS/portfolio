@@ -161,8 +161,10 @@ export const mergeCompanies = (
 const SEPARATOR = /\s[-–—·•]\s|[|:]/u;
 const FORMERLY = /\(?\b(?:formerly|previously|f\.?k\.?a\.?)\b[^|)]*\)?/giu;
 
-export const isNamedVariously = ({ names }: Company) =>
-  new Set(names.map(squash)).size > 1;
+export const hasMovedTo = ({ domain, name }: Company, landsOn: string) =>
+  landsOn !== domain &&
+  landsOn.split(".").length === 2 &&
+  ownSite(name, landsOn);
 
 export const namedAsOnHomepage = (company: Company, title: string): Company => {
   const parts = title

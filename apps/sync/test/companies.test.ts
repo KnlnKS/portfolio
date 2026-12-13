@@ -3,6 +3,7 @@ import { Schema } from "effect";
 
 import {
   DESCRIBED_BEST_BY,
+  hasMovedTo,
   mergeCompanies,
   namedAsOnHomepage,
   withSlugs,
@@ -203,6 +204,24 @@ describe("namedAsOnHomepage", () => {
     ],
   ])("names %j as the homepage %j does", (names, title, expected) => {
     expect(named(names, title)).toBe(expected);
+  });
+});
+
+describe("hasMovedTo", () => {
+  it.each([
+    ["Everpure", "purestorage.com", "everpuredata.com", true],
+    ["Angi", "angieslist.com", "angi.com", true],
+    ["Above Security", "abovesec.com", "above.security", true],
+    ["North One", "northone.com", "relayfi.com", false],
+    ["Rappi", "rappi.com", "rappi.com.mx", false],
+    ["Firebase", "firebase.com", "firebase.google.com", false],
+    ["Recall", "recall.network", "recallnet.github.io", false],
+  ])("%s at %s has moved to %s: %s", (name, domain, landsOn, moved) => {
+    const [company] = mergeCompanies(
+      [portfolio("a", [{ name, website: domain }])],
+      NO_ALIASES
+    );
+    expect(company && hasMovedTo(company, landsOn)).toBe(moved);
   });
 });
 

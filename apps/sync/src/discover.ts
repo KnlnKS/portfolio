@@ -7,13 +7,13 @@ import {
   OWN_SITE,
   aboutOf,
   better,
-  isNamedVariously,
+  hasMovedTo,
   mergeCompanies,
   namedAsOnHomepage,
   statusCounts,
 } from "./companies.ts";
-import type { Company } from "./companies.ts";
-import { broken, fetchText } from "./http.ts";
+import type { Company, Portfolio } from "./companies.ts";
+import { broken, fetchPage } from "./http.ts";
 import {
   Records,
   UNSEARCHED,
@@ -23,12 +23,11 @@ import {
 } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { remembered } from "./store.ts";
-import { fits } from "./vc/connector.ts";
+import { domainOf } from "./url.ts";
 import type { PortfolioCompany, VcConnector } from "./vc/connector.ts";
 import { investors } from "./vc/registry.ts";
 
 const PROGRESS_EVERY = 500;
-const SITE_RANK = aboutOf("", OWN_SITE).rank;
 
 const recordedFor = (
   slug: string,
@@ -45,23 +44,26 @@ const recordedFor = (
 
 const Homepage = Schema.Struct({
   description: Schema.optional(Schema.String),
+  landsOn: Schema.String,
   title: Schema.String,
 });
+type Homepage = typeof Homepage.Type;
 
 const homepage = (domain: string) => {
   const url = `https://${domain}`;
-  return fetchText(url).pipe(
+  return fetchPage(url).pipe(
     Effect.timeoutOrElse({
       duration: "20 seconds",
       orElse: () => Effect.fail(broken(url, "The homepage took too long")),
     }),
-    Effect.map((html) => {
+    Effect.map(({ html, url: landed }): Homepage => {
       const $ = load(html);
       return {
         description:
           $('meta[name="description"]').attr("content") ||
           $('meta[property="og:description"]').attr("content") ||
           undefined,
+        landsOn: domainOf(landed) ?? domain,
         title: [
           $('meta[property="og:site_name"]').attr("content"),
           $("title").first().text(),
@@ -73,37 +75,54 @@ const homepage = (domain: string) => {
   );
 };
 
-const wantsOwnWords = ({ about }: Company) =>
-  !fits(about.text) || about.rank > SITE_RANK;
+const asOnHomepage = (company: Company, page: Homepage | null | undefined) => {
+  if (!page) {
+    return company;
+  }
+  const named = namedAsOnHomepage(company, page.title);
+  return page.description
+    ? {
+        ...named,
+        about: better(
+          company.about,
+          aboutOf(company.domain, OWN_SITE, page.description)
+        ),
+      }
+    : named;
+};
 
 const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
-  companies: readonly Company[]
+  portfolios: readonly Portfolio[],
+  known: ReadonlyMap<string, CompanyRecord>
 ) {
-  const read = yield* remembered(
+  const aliases = aliasesIn(known);
+  const listed = mergeCompanies(portfolios, aliases);
+  const pages = yield* remembered(
     "homepages",
-    companies
-      .filter((company) => wantsOwnWords(company) || isNamedVariously(company))
-      .map(({ domain }) => domain),
+    listed.map(({ domain }) => domain),
     Homepage,
     homepage,
     COMPANIES_AT_ONCE
   );
-  return companies.map((company): Company => {
-    const page = read.get(company.domain);
-    if (!page) {
-      return company;
-    }
-    const named = namedAsOnHomepage(company, page.title);
-    return page.description
-      ? {
-          ...named,
-          about: better(
-            company.about,
-            aboutOf(company.domain, OWN_SITE, page.description)
-          ),
-        }
-      : named;
-  });
+  const moves = new Map(
+    listed.flatMap((company): [string, string][] => {
+      const landsOn = pages.get(company.domain)?.landsOn;
+      return landsOn &&
+        !known.get(company.domain)?.override &&
+        hasMovedTo(company, landsOn)
+        ? [[company.domain, landsOn]]
+        : [];
+    })
+  );
+  const pageAt = new Map(
+    [...pages].map(([domain, page]) => [moves.get(domain) ?? domain, page])
+  );
+  return {
+    companies: mergeCompanies(portfolios, new Map([...moves, ...aliases])).map(
+      (company) => asOnHomepage(company, pageAt.get(company.domain))
+    ),
+    movedFrom: new Map([...moves].map(([from, to]) => [to, from])),
+  };
 });
 
 const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf(
@@ -137,9 +156,7 @@ export const discover = Effect.fn("discover")(function* discover() {
     (connector) => portfolioOf(connector, known),
     { concurrency: "unbounded" }
   );
-  const companies = yield* asOnHomepages(
-    mergeCompanies(portfolios, aliasesIn(known))
-  );
+  const { companies, movedFrom } = yield* asOnHomepages(portfolios, known);
   yield* Effect.logInfo(`${companies.length} companies to look over`);
 
   let done = 0;
@@ -147,7 +164,9 @@ export const discover = Effect.fn("discover")(function* discover() {
   const found = yield* Effect.forEach(
     companies,
     Effect.fnUntraced(function* record(listed) {
-      const previous = known.get(listed.domain);
+      const previous =
+        known.get(listed.domain) ??
+        known.get(movedFrom.get(listed.domain) ?? "");
       const override = previous?.override;
       const company = corrected(listed, override);
       const finding = isSearchable(company, override)
