@@ -119,7 +119,7 @@ const CompanyPageNoDeps = Html.component({
                   .children(
                     h.a
                       .attr("href", allJobs)
-                      .children(`All ${count(jobs.total)} jobs`)
+                      .children(`All ${count(company.jobs)} jobs`)
                   )
             ),
           ];

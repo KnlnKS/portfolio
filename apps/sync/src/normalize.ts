@@ -50,7 +50,7 @@ const employmentOf = (raw: string) =>
 
 export interface NormalizedJob {
   readonly detail: JobDetail;
-  readonly job: Omit<IndexedJob, "company">;
+  readonly job: Omit<IndexedJob, "company"> & { readonly role: string };
   readonly key: string;
 }
 
@@ -63,6 +63,7 @@ export const normalize = (
 ): NormalizedJob => {
   const id = hash32(`${ats}:${board}:${posting.id}`);
   const title = oneLine(posting.title);
+  const department = oneLine(posting.department);
   const { currencies, places } = locate(posting.locations);
   const postedAtMillis = Math.min(
     now,
@@ -93,7 +94,7 @@ export const normalize = (
       applyUrl: posting.url,
       ats,
       company,
-      department: oneLine(posting.department),
+      department,
       description: describe(posting.description),
       employment: employmentOf(posting.employment),
       location: places.map((place) => place.at(-1)).join(" · "),
@@ -103,7 +104,15 @@ export const normalize = (
         : "",
       title,
     },
-    job: { ...classified, id, places, postedAtMillis, salary, title },
+    job: {
+      ...classified,
+      id,
+      places,
+      postedAtMillis,
+      role: [title, department, classified.level].join("\t").toLowerCase(),
+      salary,
+      title,
+    },
     key: jobKey(company.slug, id),
   };
 };

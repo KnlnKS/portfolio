@@ -1,9 +1,13 @@
 import { describe, expect, it } from "@effect/vitest";
 import type { Salary } from "@portfolio/core/salary";
 
+import type { Posting } from "../src/ats/connector.ts";
 import { normalize } from "../src/normalize.ts";
 
-const shown = (pay: readonly Salary[], ...currencies: readonly string[]) =>
+const normalized = (
+  posting: Partial<Posting>,
+  currencies: readonly string[] = []
+) =>
   normalize(
     { domain: "acme.com", investors: [], name: "Acme", slug: "acme" },
     { ats: "lever", board: "acme" },
@@ -13,14 +17,21 @@ const shown = (pay: readonly Salary[], ...currencies: readonly string[]) =>
       employment: "",
       id: "1",
       locations: [],
-      pay,
+      pay: [],
       title: "Engineer",
       url: "https://jobs.example/1",
       workplace: null,
+      ...posting,
     },
     0,
     () => ({ currencies, places: [] })
-  ).detail.salary;
+  );
+
+const shown = (pay: readonly Salary[], ...currencies: readonly string[]) =>
+  normalized({ pay }, currencies).detail.salary;
+
+const role = (title: string, department: string) =>
+  normalized({ department, title }).job.role;
 
 const flat = (max: number, currency = "USD"): Salary => ({
   currency,
@@ -29,6 +40,15 @@ const flat = (max: number, currency = "USD"): Salary => ({
 });
 
 describe("normalize", () => {
+  it("files a title under one role whatever its case and spacing, and apart in another department", () => {
+    expect(role(" Software  engineer", "R&D")).toBe(
+      role("Software Engineer", "r&d ")
+    );
+    expect(role("Software Engineer", "Sales")).not.toBe(
+      role("Software Engineer", "R&D")
+    );
+  });
+
   it("shows no pay below what a year of work pays anywhere", () => {
     expect(shown([flat(4999)])).toBe("");
     expect(shown([flat(5000)])).toBe("$5k");

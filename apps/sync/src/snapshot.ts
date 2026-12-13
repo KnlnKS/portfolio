@@ -130,7 +130,10 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
   }) {
     const companies = input.results.map(
       ({ company: { describedBy, ...company }, jobs }) => ({
-        company: { ...company, jobs: jobs.length },
+        company: {
+          ...company,
+          jobs: new Set(jobs.map(({ role }) => role)).size,
+        },
         describedBy,
         newestHour: epochHour(
           Math.max(0, ...jobs.map(({ postedAtMillis }) => postedAtMillis))

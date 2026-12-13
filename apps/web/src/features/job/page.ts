@@ -144,7 +144,7 @@ const JobPageNoDeps = Html.component({
                               })
                             )
                             .children(
-                              `All ${count(company.jobs.total)} jobs at ${job.company.name}`
+                              `All ${count(company.company.jobs)} jobs at ${job.company.name}`
                             )
                         )
                     )
