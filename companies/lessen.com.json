@@ -11,5 +11,11 @@
     "ats": "lever",
     "board": "lessen"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "departments": [
+      "-Vendor"
+    ],
+    "why": "Its \"Vendor\" department signs up licensed tradespeople as vendors who \"operate as independent businesses\", not as employees."
+  }
 }

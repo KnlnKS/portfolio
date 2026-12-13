@@ -188,21 +188,20 @@ describe("effective", () => {
     });
   });
 
-  it("owns every department of its board unless a person names the ones that are its own", () => {
-    const { owns } = effective(found);
-    const { owns: ownsListed } = effective({
-      ...found,
-      override: { departments: ["Our Team"], why: "checked" },
-    });
+  it("owns every department of its board but those a person drops, or only those a person names", () => {
+    const owners = [[], ["Our Team"], ["-Clients"]].map(
+      (departments) =>
+        effective({ ...found, override: { departments, why: "checked" } }).owns
+    );
     expect(
-      ["Our Team", "Clients", ""].map((department) => [
-        owns(department),
-        ownsListed(department),
-      ])
+      ["Our Team", "Clients", "", " Clients "].map((department) =>
+        owners.map((owns) => owns(department))
+      )
     ).toStrictEqual([
-      [true, true],
-      [true, false],
-      [true, false],
+      [true, true, true],
+      [true, false, false],
+      [true, false, true],
+      [true, false, false],
     ]);
   });
 });

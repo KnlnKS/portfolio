@@ -12,6 +12,10 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with a 2026 copyright and current autism therapy services."
+    "departments": [
+      "-Start an ABA Practice",
+      "-Join an ABA Practice"
+    ],
+    "why": "Its site is live with a 2026 copyright and current autism therapy services. \"Start an ABA Practice\" invites a BCBA to open a practice of their own (\"instead of hiring BCBAs, we partner with them\"), and \"Join an ABA Practice\" lists jobs at those independent practices; neither is a job at Alpaca."
   }
 }

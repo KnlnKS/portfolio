@@ -13,5 +13,11 @@
     "ats": "ashby",
     "board": "headway"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "departments": [
+      "-Join our provider network!"
+    ],
+    "why": "\"Join our provider network!\" signs up therapists to run their own practice on Headway, not as employees."
+  }
 }

@@ -4,6 +4,7 @@ import {
   epochDay,
   isClosed,
 } from "@portfolio/core/domain";
+import { oneLine } from "@portfolio/core/text";
 import {
   Context,
   DateTime,
@@ -123,15 +124,21 @@ export const aliasesIn = (records: ReadonlyMap<string, CompanyRecord>) =>
   );
 
 export const effective = ({ override, ...record }: CompanyRecord) => {
-  const departments = override?.departments;
+  const listed = override?.departments ?? [];
+  const kept = listed.filter((name) => !name.startsWith("-"));
   const company = {
     ...corrected(record, override),
     ...(override?.description !== undefined && {
       describedBy: "",
       description: override.description,
     }),
-    owns: (department: string) =>
-      departments === undefined || departments.includes(department),
+    owns: (department: string) => {
+      const name = oneLine(department);
+      return (
+        !listed.includes(`-${name}`) &&
+        (kept.length === 0 || kept.includes(name))
+      );
+    },
   };
   if (isSearchable(company, override)) {
     return company;

@@ -10,5 +10,12 @@
     "ats": "ashby",
     "board": "current-advisors"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "departments": [
+      "Current",
+      "Current India"
+    ],
+    "why": "Its Ashby board files Current's own jobs under \"Current\" and \"Current India\"; every other department is one of the accounting firms it partners with (Abacus!, Bowers Accountants & Advisors, Cutler Advisors and 20 more), or \"Current Partner Firms\", whose postings say they are a partner firm's."
+  }
 }
