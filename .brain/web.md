@@ -12,10 +12,12 @@
 
 ## When the script runs (`entry.client.ts`, `hydrate.ts`, `vite.config.ts`)
 
-- The page is whole and its links work before any script runs, so the app's script waits for the visitor. `entry.client.ts` is about 1 KB: once the browser is idle it adds a `modulepreload` for the app's chunk, which downloads and compiles it without running it, and the first focus, key, pointer or touch runs it and hydrates.
-- Running the chunk at idle was not enough. Evaluating Effect and the app is one 120 to 150 ms task on PageSpeed's mobile CPU, and hydrating is another 135 ms; both landed inside Lighthouse's window and cost 35 to 50 ms of Total Blocking Time. Waiting for input took it to 0.
+- The page is whole and its links work before any script runs, so the app's script waits for the visitor. `entry.client.ts` is under 1 KB: once the browser is idle it adds a `prefetch` for the app's chunk, and the first click, key, pointer or touch runs it and hydrates.
+- Running the chunk at idle was not enough. Evaluating Effect and the app is one 120 to 150 ms task on PageSpeed's mobile CPU, and hydrating is another 135 ms; both landed inside Lighthouse's window and cost 35 to 50 ms of Total Blocking Time. A `modulepreload` at idle compiled the chunk on the main thread, one 190 ms task in some runs; a `prefetch` only fills the HTTP cache.
+- Focus is not a sign of the visitor: the jobs page's search box has `autofocus`, so a `focusin` trigger hydrated during Lighthouse's run whenever the focus landed after the loader ran.
 - A URL with a search string hydrates at once: the server answers only the unfiltered first page, so anything else renders its loading state until the app runs.
-- `vite.config.ts` hands the loader the chunk's hashed URL through `virtual:app-url`, which emits `hydrate.ts` as a chunk and exports `import.meta.ROLLUP_FILE_URL_<ref>`. It is the same chunk the dynamic import loads. `modulePreload: false` drops Vite's polyfill and preload helper, which only matter for chunks with dependencies of their own.
+- Effect UI keeps what is typed before it adopts the page and hands it to the fields' handlers, but drops clicks. The loader remembers the last click on a button only script can answer (not a link, a submit or a `popovertarget`, which the browser answers itself) and clicks it again once `hydrateEffect`'s `adopted` completes. A tap on Save as the visitor's first touch saves.
+- `vite.config.ts` gives the loader `virtual:app`: the chunk's hashed URL, from emitting `hydrate.ts` as a chunk and exporting `import.meta.ROLLUP_FILE_URL_<ref>`, and a `load` that imports that URL. Importing the URL rather than the module keeps Vite's preload helper (1.5 KB) out of the loader. The chunk is emitted with `preserveSignature: "exports-only"`; without it Rolldown drops `hydrate` and everything only it reaches, and the chunk still builds, 40 KB smaller and dead.
 - Until the visitor reaches for the page, saved and hidden jobs are not applied. A pointer moving over the page or a finger starting a scroll is enough.
 
 ## Where the snapshot is read from (`data.ts`, `entry.server.ts`, `worker.ts`)

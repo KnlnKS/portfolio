@@ -2,31 +2,31 @@ import { plugin } from "effect/ui/html/HtmlServerVite";
 import { defineConfig } from "vite";
 import type { Plugin } from "vite";
 
-const APP_URL = "virtual:app-url";
-const APP = "/src/hydrate.ts";
+const APP = "virtual:app";
+const HYDRATE = "/src/hydrate.ts";
 
-const appUrl = (): Plugin => ({
+const app = (): Plugin => ({
   load: {
-    filter: { id: new RegExp(`^\0${APP_URL}$`, "u") },
+    filter: { id: new RegExp(`^\0${APP}$`, "u") },
     handler() {
-      if (this.environment.mode === "dev") {
-        return `export default ${JSON.stringify(APP)}`;
-      }
-      const ref = this.emitFile({ id: APP, type: "chunk" });
-      return `export default import.meta.ROLLUP_FILE_URL_${ref}`;
+      const url =
+        this.environment.mode === "dev"
+          ? JSON.stringify(HYDRATE)
+          : `import.meta.ROLLUP_FILE_URL_${this.emitFile({ id: HYDRATE, preserveSignature: "exports-only", type: "chunk" })}`;
+      return `export const url = ${url};\nexport const load = () => import(/* @vite-ignore */ url);`;
     },
   },
-  name: "app-url",
+  name: "app",
   resolveId: {
-    filter: { id: new RegExp(`^${APP_URL}$`, "u") },
-    handler: () => `\0${APP_URL}`,
+    filter: { id: new RegExp(`^${APP}$`, "u") },
+    handler: () => `\0${APP}`,
   },
 });
 
 export default defineConfig({
   build: { modulePreload: false, outDir: "dist/client" },
   plugins: [
-    appUrl(),
+    app(),
     plugin({ entry: "/src/entry.server.ts", serverOutDir: "dist/server" }),
   ],
   ssr: { noExternal: ["@portfolio/core"] },

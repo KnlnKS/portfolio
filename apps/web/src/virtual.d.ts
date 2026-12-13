@@ -1,4 +1,4 @@
-declare module "virtual:app-url" {
-  const url: string;
-  export default url;
+declare module "virtual:app" {
+  export const url: string;
+  export const load: () => Promise<typeof import("./hydrate.ts")>;
 }

@@ -1,33 +1,46 @@
-import url from "virtual:app-url";
+import { load, url } from "virtual:app";
 
-const INPUT = [
-  "focusin",
-  "keydown",
-  "pointerdown",
-  "pointerover",
-  "touchstart",
-];
+const INPUT = ["click", "keydown", "pointerdown", "pointerover", "touchstart"];
 
-const hydrate = () => import("./hydrate.ts").then((module) => module.hydrate());
+const SCRIPTED = "button:not([popovertarget], [type=submit])";
+
+const adopting = new AbortController();
+let unanswered: HTMLElement | null = null;
+
+addEventListener(
+  "click",
+  ({ target }) => {
+    unanswered =
+      target instanceof Element ? target.closest<HTMLElement>(SCRIPTED) : null;
+  },
+  { capture: true, signal: adopting.signal }
+);
+
+const answer = () => {
+  adopting.abort();
+  unanswered?.click();
+};
+
+const hydrate = () => load().then((app) => app.hydrate(answer));
 
 const prefetch = () => {
   const link = document.createElement("link");
-  link.rel = "modulepreload";
+  link.rel = "prefetch";
   link.href = url;
   document.head.append(link);
 };
 
 const hydrateOnInput = () => {
-  const stop = new AbortController();
+  const reached = new AbortController();
   const start = () => {
-    stop.abort();
+    reached.abort();
     void hydrate();
   };
   for (const type of INPUT) {
     addEventListener(type, start, {
       capture: true,
       passive: true,
-      signal: stop.signal,
+      signal: reached.signal,
     });
   }
   requestIdleCallback(prefetch);
