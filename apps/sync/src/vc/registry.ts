@@ -11,6 +11,7 @@ import { coatue } from "./coatue.ts";
 import type { VcConnector } from "./connector.ts";
 import { conviction } from "./conviction.ts";
 import { craft } from "./craft.ts";
+import { dragonfly } from "./dragonfly.ts";
 import { eightVc } from "./eight-vc.ts";
 import { felicis } from "./felicis.ts";
 import { firstRound } from "./first-round.ts";
@@ -89,4 +90,5 @@ export const investors: readonly VcConnector[] = [
   atomico,
   amplify,
   sapphire,
+  dragonfly,
 ];
