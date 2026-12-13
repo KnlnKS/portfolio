@@ -1,11 +1,12 @@
 {
   "name": "Sagimet Biosciences",
-  "description": "We are a clinical-stage biopharmaceutical company advancing a portfolio of novel fatty acid synthase (FASN) inhibitors. FASN is a key […]",
-  "describedBy": "sagimet.com",
+  "status": "acquired",
+  "description": "A clinical-stage biopharmaceutical company focused on developing novel therapeutics to treat important diseases such as the liver disease NASH and specific cancers, with focus on targeting dysfunctional metabolic pathways.",
+  "describedBy": "nea",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
-  "searched": "2026-12-11",
   "override": {
     "fallback": "public",
     "why": "Sagimet IPO'd in 2023 and trades on Nasdaq as SGMT; its site is live and mentions no acquisition."

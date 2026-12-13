@@ -1,10 +1,11 @@
 {
   "name": "Sitetracker",
   "status": "active",
-  "description": "Sitetracker, Inc. powers the successful deployment of critical infrastructure. As the global standard for market leaders, the telecommunications, utility, smart cities, and energy industries rely on Sitetracker to manage millions of sites and projects representing over $25 billion of portfolio holdings globally.",
-  "describedBy": "salesforce-ventures",
+  "description": "Sitetracker is the first complete program and asset management platform designed to modernize end-to-end infrastructure and capital project execution.",
+  "describedBy": "nea",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "nea"
   ],
   "board": {
     "ats": "lever",

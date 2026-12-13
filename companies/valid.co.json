@@ -1,0 +1,13 @@
+{
+  "name": "Valid",
+  "description": "The AI-enabled ad agency.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "valid"
+  },
+  "searched": "2026-12-13"
+}

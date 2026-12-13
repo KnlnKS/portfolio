@@ -1,8 +1,8 @@
 {
   "name": "Spacesheep",
   "status": "active",
-  "description": "Spaces are the place your teams and agents can be productive. Your AI makes the space; your team reads it, comments on it and builds on it.",
-  "describedBy": "spacesheep.dev",
+  "description": "The workspace for agents and teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

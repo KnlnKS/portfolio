@@ -1,8 +1,8 @@
 {
   "name": "DigitalGenius",
   "status": "active",
-  "description": "Transform your customer experience with DigitalGenius – AI-powered customer service automation for pre- and post-purchase questions.",
-  "describedBy": "digitalgenius.com",
+  "description": "DigitalGenius is the AI platform that puts customer support on autopilot by understanding conversations, automating repetitive processes, and delighting your customers. The platform is powered by deep learning that understands your customers’ objectives, then drives automated resolutions through APIs that connect seamlessly to your own backend systems. This is the practical application of AI that",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

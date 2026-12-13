@@ -1,10 +1,10 @@
 {
   "name": "Visual Layer",
-  "status": "active",
+  "status": "acquired",
   "description": "Visual Layer is a Tel Aviv-based startup providing a visual data management platform that scales to billions of images and videos.",
   "describedBy": "insight-partners",
   "investors": [
-    "insight-partners"
-  ],
-  "searched": "2026-12-10"
+    "insight-partners",
+    "madrona"
+  ]
 }

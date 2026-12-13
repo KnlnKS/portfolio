@@ -1,0 +1,14 @@
+{
+  "name": "GreyNoise",
+  "status": "active",
+  "description": "GreyNoise analyzes internet background noise.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "greynoiseintelligence"
+  },
+  "searched": "2026-12-13"
+}

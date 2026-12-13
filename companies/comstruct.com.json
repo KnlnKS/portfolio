@@ -1,7 +1,7 @@
 {
   "name": "Comstruct",
-  "description": "comstruct automatisiert Ihren gesamten Beschaffungsprozess vom Leistungsverzeichnis bis zur fertig geprüften Rechnung.",
-  "describedBy": "comstruct.com",
+  "description": "comstruct is the platform for construction companies to digitize and automate their materials purchasing. All delivery notes, invoices and orders are exchanged digitally with material suppliers. Follow-up processes such as invoice approval are automated. All purchasing data is made available for documentation, analysis and process optimization.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

@@ -1,0 +1,14 @@
+{
+  "name": "Konux",
+  "status": "active",
+  "description": "Munich-based sensor company, combining German engineering quality and the speed of Silicon Valley. The firm develops smart sensor solutions to generate real-time machine insights for industrial companies.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "konux"
+  },
+  "searched": "2026-12-13"
+}

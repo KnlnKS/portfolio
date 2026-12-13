@@ -1,8 +1,8 @@
 {
   "name": "Viggle",
   "status": "active",
-  "description": "Put yourself or your characters into any video. Remix 10,000+ iconic moments or your own clips with Viggle Mix and Viggle Remake.",
-  "describedBy": "viggle.ai",
+  "description": "Controllable Video Generation — powered by JST-1, the first video-3d foundation model with actual physics understanding, starting from making any character move as you want.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

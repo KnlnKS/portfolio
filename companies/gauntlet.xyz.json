@@ -1,10 +1,11 @@
 {
   "name": "Gauntlet",
-  "description": "Gauntlet is crypto's premier yield curator. Fintechs, exchanges, asset managers and issuers partner with Gauntlet for Earn programs and non-custodial vaults.",
-  "describedBy": "gauntlet.xyz",
+  "description": "Gauntlet is a financial modeling and simulation platform that uses techniques from algorithmic trading to inform on-chain protocol management.",
+  "describedBy": "dragonfly",
   "investors": [
     "ribbit-capital",
-    "first-round"
+    "first-round",
+    "dragonfly"
   ],
   "board": {
     "ats": "lever",

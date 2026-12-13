@@ -1,0 +1,10 @@
+{
+  "name": "Ultravox",
+  "status": "active",
+  "description": "Ultravox is a real-time voice AI infrastructure layer that delivers fast, natural, and scalable voice agents. Its purpose-built inference stack powers a best-in-class speech understanding model, while developer tools, including easy-to-use APIs and client-side SDKs, help teams deliver production voice agents faster.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "searched": "2026-12-13"
+}

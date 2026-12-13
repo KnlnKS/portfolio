@@ -1,0 +1,14 @@
+{
+  "name": "NeuroPace",
+  "status": "public",
+  "description": "Developing implantable devices for the treatment of neurological disorders by responsive brain stimulation",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "neuropace"
+  },
+  "searched": "2026-12-13"
+}

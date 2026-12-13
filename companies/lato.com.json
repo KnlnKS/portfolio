@@ -1,8 +1,8 @@
 {
   "name": "LATO",
   "status": "active",
-  "description": "LATO runs the research behind a deal: expert and customer interviews, public data and your fund's own knowledge, turned into a study you can question.",
-  "describedBy": "lato.com",
+  "description": "Predict how market participants behave",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

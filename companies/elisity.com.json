@@ -1,8 +1,8 @@
 {
   "name": "Elisity",
   "status": "active",
-  "description": "Elisity delivers identity-based microsegmentation for users, devices, workloads and AI agents to help contain lateral movement across your network.",
-  "describedBy": "elisity.com",
+  "description": "Elisity revolutionizes network security, implementing dynamic, context-aware policies that adapt to modern cyber threats, offering a fresh take on safeguarding network resources.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

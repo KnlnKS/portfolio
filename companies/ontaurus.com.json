@@ -1,8 +1,8 @@
 {
   "name": "Taurus",
   "status": "active",
-  "description": "Taurus builds consumer brands autonomously. From formulation to doorstep, run by agents. We move atoms at the speed of bits.",
-  "describedBy": "ontaurus.com",
+  "description": "Taurus is a developer of AI systems to support consumer brands, business operations, and revenue-generating workflows. The company builds AI-powered tools that automate tasks, analyze business signals, and assist with decision-making across commercial activities. Its technology enables organizations to leverage autonomous AI agents for workflow execution, operational efficiency, and business intelligence.",
+  "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
   ],

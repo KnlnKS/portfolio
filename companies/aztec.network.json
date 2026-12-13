@@ -1,8 +1,8 @@
 {
   "name": "Aztec",
   "status": "active",
-  "description": "Aztec is the platform for unstoppable private apps: a decentralized Ethereum L2 where developers build without gatekeepers and users keep their privacy.",
-  "describedBy": "aztec.network",
+  "description": "Aztec develops an ethereum trading protocol that enables private transactions across the public blockchain. Aztec develops an ethereum trading protocol that enables private transactions across the public blockchain. Its renowned research team is the force behind PLONK, the lightning-fast standard in zero-knowledge technologies. The team has brought multiple R&D breakthroughs to Layer 2 on Ethereum and has deep experience in deploying complex cryptosystems to Web3.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "DimOrder",
   "status": "active",
-  "description": "DimPOS自助點單系統讓顧客自行下單，版面簡單易用，電子餐廳包括圖片，小食及飲品加配選項及儲存喜愛食物，增加舖面效益及餐廳價單利率。 DimPOS連接 DimOrder外送平台App，作為點單星級產品之一，提供全港跨區外送服務，伸連前台與後台系統，讓餐廳更容易管理外賣訂單，開拓更廣闊客源。",
-  "describedBy": "dimorder.com",
+  "description": "Toast for Southeast Asia",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

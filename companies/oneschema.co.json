@@ -1,11 +1,12 @@
 {
   "name": "OneSchema",
   "status": "active",
-  "description": "An AI cowork built for massive datasets and sensitive data. Combine lakehouse scale, spreadsheet control, and reusable team skills in OneSchema.",
-  "describedBy": "oneschema.co",
+  "description": "One Schema is a cloud-based platform that helps detect and rectify errors, fix, and validate data.",
+  "describedBy": "contrary",
   "investors": [
     "general-catalyst",
-    "y-combinator"
+    "y-combinator",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

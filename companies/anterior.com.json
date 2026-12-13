@@ -1,9 +1,12 @@
 {
   "name": "Anterior",
-  "description": "Clinical AI for health plans, TPAs and delegated entities that lowers medical and operating costs while improving member outcomes and provider satisfaction.",
-  "describedBy": "anterior.com",
+  "status": "active",
+  "description": "AI co-pilot for administering US healthcare Insurance",
+  "describedBy": "neo",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "neo",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

@@ -1,8 +1,8 @@
 {
   "name": "Summer Engine",
   "status": "active",
-  "description": "The AI game engine. Build real 2D and 3D games with Claude Code, Codex, Cursor or Summer Agent, publish on Summer Games or Steam, and earn.",
-  "describedBy": "summerengine.com",
+  "description": "The AI game engine.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Minicor",
   "status": "active",
-  "description": "Minicor agentically builds self-healing automations on any no-API system, then hands you an API endpoint to call.",
-  "describedBy": "minicor.com",
+  "description": "Scalable windows desktop automations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

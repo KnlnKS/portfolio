@@ -4,7 +4,8 @@
   "description": "Unifying how the optical industry does business.",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "gem",

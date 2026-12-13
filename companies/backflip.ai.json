@@ -1,10 +1,11 @@
 {
   "name": "Backflip AI",
   "status": "active",
-  "description": "3D asset generation",
-  "describedBy": "a16z",
+  "description": "Backflip is pioneering AI technology for the designers and engineers who create the physical infrastructure of modern life.",
+  "describedBy": "nea",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

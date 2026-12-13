@@ -1,8 +1,8 @@
 {
   "name": "Paper Star",
   "status": "active",
-  "description": "Redline is a tool to show and tell what you want: circle it, say it, and send it to Claude, Cursor, ChatGPT, or any agent.",
-  "describedBy": "echoecho.ai",
+  "description": "Long-horizon agents for teams",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

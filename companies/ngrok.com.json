@@ -1,8 +1,8 @@
 {
   "name": "Ngrok",
   "status": "active",
-  "description": "ngrok is developer infrastructure that routes and secures traffic to your apps, APIs, and AI models, wherever they run. Start on localhost, ship to prod.",
-  "describedBy": "ngrok.com",
+  "description": "ngrok is simplified, API-first ingress-as-a-service. More than 5 million developers at companies like Zendesk, Copado, and Veritas trust ngrok to get their apps online faster and keep security happy. ngrok’s simplicity has made it a de-facto standard tool among developers, and the world’s top technology brands — including Microsoft, GitHub, Okta, Shopify, Zoom, and Twilio — recommend it throughout their documentation. The company is venture backed by Lightspeed Venture Partners and Coatue.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed",
     "coatue"

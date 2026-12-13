@@ -1,0 +1,14 @@
+{
+  "name": "GPTZero",
+  "description": "The most popular AI detection platform with over 2M users. We make sure content is authentic, original and worth reading",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gptzero"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

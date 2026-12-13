@@ -1,8 +1,8 @@
 {
   "name": "Noname Security",
   "status": "acquired",
-  "description": "Akamai API Security enables organizations to gain full visibility into their entire API estate with continuous detection and real-time analysis.",
-  "describedBy": "nonamesecurity.com",
+  "description": "Noname Security eliminates API security blind spots and protects enterprises from data leakage, authorization issues, abuse, misuse and data corruption with no agents and no network modifications. Fortune 500 companies trust Noname's holistic API security platform to see and secure their APIs. Noname is a privately held company headquartered in Palo Alto, California, with an office in Tel Aviv.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners"

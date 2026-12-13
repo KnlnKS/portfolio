@@ -1,7 +1,5 @@
 {
   "name": "Moonlake AI",
-  "description": "Moonlake is a frontier AI lab building physics world models and simulation infrastructure to accelerate robot eval and deployment.",
-  "describedBy": "moonlakeai.com",
   "investors": [
     "nventures"
   ],

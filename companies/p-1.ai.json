@@ -1,9 +1,11 @@
 {
   "name": "P-1 AI",
-  "description": "Archie is an AI engineer for the physical world. He works as a member of your engineering team, in the tools your engineers already use.",
-  "describedBy": "p-1.ai",
+  "status": "active",
+  "description": "P-1 AI is building an AI engineer for the physical world.",
+  "describedBy": "nea",
   "investors": [
-    "radical-ventures"
+    "radical-ventures",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

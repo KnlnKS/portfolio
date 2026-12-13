@@ -1,7 +1,7 @@
 {
   "name": "Reindeer AI",
-  "description": "Keeping AI agents up to date with your evolving processes, workflows, and policies feels like a full-time job. Reindeer makes it easy to maintain every agent.",
-  "describedBy": "reindeer.ai",
+  "description": "Reindeer AI empowers enterprises to streamline operations by automating high‑volume, labor‑intensive digital processes. Reindeer develops, implements, and manages AI agents customized to each enterprise's workflows and business logic. These agents integrate seamlessly with existing systems of record and deliver complete, end‑to‑end automation. Reindeer works with enterprises on workflows such as payment approvals, quote generation, KYC, AML, ledger reconciliation, and track‑and‑trace, delivering significant improvements in customer satisfaction and revenue capture through higher quality, speed, and cost efficiency.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

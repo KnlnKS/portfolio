@@ -1,8 +1,8 @@
 {
   "name": "Revenir",
   "status": "active",
-  "description": "Revenir makes reclaiming VAT on purchases abroad easy and form-free.",
-  "describedBy": "revenir.ai",
+  "description": "First API solution for tax returns.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,10 @@
 {
   "name": "Limitless",
   "status": "acquired",
+  "description": "A software company that has developed a unique solution for memory enhancement, ultimately offering universal search for humans.",
+  "describedBy": "nea",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ]
 }

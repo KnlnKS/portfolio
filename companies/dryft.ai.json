@@ -1,10 +1,11 @@
 {
   "name": "Dryft",
   "status": "active",
-  "description": "Dryft is a software company that specializes in Artificial Intelligence in optimizing manufacturing operations.",
-  "describedBy": "general-catalyst",
+  "description": "We build artificial intelligence that mimics, optimizes, & automates complex human decisions in manufacturing operations",
+  "describedBy": "neo",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

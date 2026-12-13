@@ -1,8 +1,8 @@
 {
   "name": "Skyflow",
   "status": "active",
-  "description": "The runtime AI data control platform for enterprises. Skyflow sanitizes data on ingest, protects it at runtime, and enforces policy so you can ship AI safely.",
-  "describedBy": "skyflow.com",
+  "description": "Founded in 2019, Skyflow is a data privacy vault for sensitive data. The company's founders wanted to radically transform how businesses handle their users’ financial, healthcare and other personal data -- the data that powers the digital economy. Inspired by the data vaults that leaders like Apple and Netflix built to handle customer data, Skyflow's vision was to deliver the same kind of data privacy vault as a simple and elegant API, something any developer could easily build into their application, the same way they use Stripe, Twilio, or Okta. Skyflow is based in Palo Alto, California, with offices in Bangalore, India.",
+  "describedBy": "insight-partners",
   "investors": [
     "khosla-ventures",
     "insight-partners"

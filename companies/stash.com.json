@@ -1,17 +1,13 @@
 {
   "name": "Stash",
-  "status": "active",
+  "status": "acquired",
   "description": "Stash is on a mission to provide all Americans with the education, tools and guidance needed to unlock their own financial opportunity.",
   "describedBy": "union-square-ventures",
   "investors": [
     "coatue",
-    "union-square-ventures"
+    "union-square-ventures",
+    "nea"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "stashinvest"
-  },
-  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

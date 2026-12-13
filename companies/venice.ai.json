@@ -1,0 +1,13 @@
+{
+  "name": "Venice",
+  "description": "Venice is a private AI platform for generating text, images, characters, and video without storing user data.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "veniceai"
+  },
+  "searched": "2026-12-13"
+}

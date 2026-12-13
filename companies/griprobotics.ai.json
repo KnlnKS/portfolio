@@ -1,8 +1,8 @@
 {
   "name": "Grip",
   "status": "active",
-  "description": "Redefining the economics of waste management.",
-  "describedBy": "griprobotics.ai",
+  "description": "Robots for waste manipulation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,0 +1,9 @@
+{
+  "name": "PIN",
+  "description": "PIN (power in numbers) helps set up and launch community funds, providing the back office and legal framework, and handling yearly taxes.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "searched": "2026-12-13"
+}

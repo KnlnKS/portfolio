@@ -1,8 +1,8 @@
 {
   "name": "Imply",
   "status": "active",
-  "description": "Immediate access to all your security data, wherever it lives. Imply is the data platform that lets you keep more, search faster, and spend less.",
-  "describedBy": "imply.io",
+  "description": "Built from Apache Druid, Imply helps developers become the new heroes of analytics by delivering interactive data experiences on real-time and historical data, with limitless scale and at the best economics.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "khosla-ventures",

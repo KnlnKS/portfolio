@@ -1,0 +1,10 @@
+{
+  "name": "DeltaStream",
+  "status": "active",
+  "description": "DeltaStream provides a serverless database to manage, secure and process all streams with SQL on cloud.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

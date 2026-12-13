@@ -1,0 +1,10 @@
+{
+  "name": "Slope",
+  "status": "active",
+  "description": "Slope is a clinical trial execution platform that orchestrates the entire biospecimen lifecycle across all study stakeholders. Slope captures sample data from sites as they perform study activities, providing sponsors with real-time access to the biospecimen data they need to make critical study decisions.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,6 @@
 {
   "name": "Roadrunner",
   "status": "active",
-  "description": "The enterprise quoting platform for configuration, pricing, quoting, and approvals. Prompt to approved quote in minutes, with AI agents at every step.",
-  "describedBy": "roadrunner.ai",
   "investors": [
     "kleiner-perkins"
   ],

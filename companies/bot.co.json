@@ -1,9 +1,10 @@
 {
   "name": "The Bot Company",
-  "description": "The Robot Relations Department of The Bot Company",
-  "describedBy": "bot.co",
+  "description": "The Bot Company is a robotics engineer company building robots that do chores and save you time.",
+  "describedBy": "spark-capital",
   "investors": [
-    "bond"
+    "bond",
+    "spark-capital"
   ],
   "board": {
     "ats": "ashby",

@@ -1,11 +1,12 @@
 {
   "name": "Adyton",
-  "description": "Digitizing communications, personnel, and materiel management, giving command ground-truth data from garrison to battlespace",
-  "describedBy": "adyton.io",
+  "description": "Adyton makes mobile applications for the Department of Defense, offering logistics and communications tools to improve military operations.",
+  "describedBy": "initialized",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "initialized"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-13",
   "override": {
     "fallback": "active",
     "aliases": [

@@ -1,9 +1,11 @@
 {
   "name": "Deciduous Therapeutics",
-  "description": "Deciduous Therapeutics is an aging therapeutics company developing a novel class of immune-modulatory therapies that clear senescent cells and promote a healthy lifespan. Deciduous is led by Anil Bhushan, a professor at UCSF, and Robin Mansukhani, a five-time biotech founder.",
-  "describedBy": "8vc",
+  "status": "active",
+  "description": "Deciduous is developing a novel class of immune-modulatory therapies designed to promote a healthy lifespan.",
+  "describedBy": "crv",
   "investors": [
-    "8vc"
+    "8vc",
+    "crv"
   ],
   "searched": "2026-12-08",
   "override": {

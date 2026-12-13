@@ -1,7 +1,8 @@
 {
   "name": "NS1",
-  "description": "IBM NS1 Connect provides managed authoritative DNS with anycast routing and automated failover to reduce latency, improve resilience and keep apps available.",
-  "describedBy": "ns1.com",
+  "status": "active",
+  "description": "The internet and applications powering our world depend on NS1. Billions of people connect to work, school, entertainment, and healthcare and stay informed because of the company’s innovative technology. NS1 delivers smart network control to optimize every digital interaction and enable customers to confidently exceed digital demand expectations. The NS1 Connect platform orchestrates all the",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

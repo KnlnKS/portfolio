@@ -1,8 +1,8 @@
 {
   "name": "Partna",
   "status": "active",
-  "description": "Collect, convert, and settle payments between African currencies and USD/stablecoins. One API for onramp, offramp, and cross-border settlement.",
-  "describedBy": "getpartna.com",
+  "description": "Unlock African payments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

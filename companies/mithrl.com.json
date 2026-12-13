@@ -1,7 +1,7 @@
 {
   "name": "Mithrl",
-  "description": "The Scientific Decision Engine built for enterprise R&D.",
-  "describedBy": "mithrl.com",
+  "description": "Mithrl is the AI infrastructure company for biopharma. Mithrl designs and deploys custom AI agents across the drug development pipeline and gives teams the ability to build and run their own agents in-house, all grounded in a proprietary biomedical world model built for reproducibility, auditability, and transparency.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

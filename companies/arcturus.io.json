@@ -1,0 +1,13 @@
+{
+  "name": "Arcturus",
+  "description": "Arcturus is an advanced materials company that infuses carbon nanomaterials into metals to unlock step-change improvements in electrical, thermal, and mechanical performance.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arcturus"
+  },
+  "searched": "2026-12-13"
+}

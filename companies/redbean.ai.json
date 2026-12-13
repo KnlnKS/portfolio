@@ -1,8 +1,8 @@
 {
   "name": "Redbean",
   "status": "active",
-  "description": "Create characters, build towns, form relationships, and watch your stories unfold in a living world.",
-  "describedBy": "redbean.ai",
+  "description": "Make games and stories with AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

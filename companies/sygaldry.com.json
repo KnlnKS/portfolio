@@ -1,10 +1,11 @@
 {
   "name": "Sygaldry Technologies",
   "status": "active",
-  "description": "Sygaldry builds quantum-accelerated AI servers to exponentially speed up AI training and inference, cutting compute costs and improving energy efficiency",
-  "describedBy": "sygaldry.com",
+  "description": "Sygaldry is building the infrastructure for quantum superintelligence.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

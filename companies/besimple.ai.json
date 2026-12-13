@@ -1,8 +1,8 @@
 {
   "name": "Besimple AI",
   "status": "active",
-  "description": "Custom conversational audio datasets, expert annotation, and licensed voice actor data for training and evaluating speech and voice AI models.",
-  "describedBy": "besimple.ai",
+  "description": "Voice data for AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

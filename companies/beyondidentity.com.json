@@ -1,0 +1,14 @@
+{
+  "name": "Beyond Identity",
+  "status": "active",
+  "description": "Beyond Identity's mission is to empower the next generation of secure digital business. By eliminating passwords and creating a fundamentally secure Chain of Trust™, our customers are able to increase business velocity, implement new business models, and reduce operating costs.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "beyondidentity"
+  },
+  "searched": "2026-12-13"
+}

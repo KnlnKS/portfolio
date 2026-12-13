@@ -5,6 +5,7 @@
   "describedBy": "bessemer",
   "investors": [
     "lightspeed",
-    "bessemer"
+    "bessemer",
+    "crv"
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "name": "Upworthy",
+  "status": "active",
+  "description": "Curated shareable content",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

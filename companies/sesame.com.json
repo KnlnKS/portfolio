@@ -1,12 +1,13 @@
 {
   "name": "Sesame AI",
   "status": "active",
-  "description": "Sesame is bringing the computer to life with its conversational AI and connected hardware. They are building a voice-first AI companion and lightweight eyewear for consumers.",
-  "describedBy": "redpoint",
+  "description": "Sesame.ai builds highly natural, emotionally aware voice AI designed for real, flowing conversations.",
+  "describedBy": "spark-capital",
   "investors": [
     "sequoia",
     "a16z",
-    "redpoint"
+    "redpoint",
+    "spark-capital"
   ],
   "board": {
     "ats": "ashby",

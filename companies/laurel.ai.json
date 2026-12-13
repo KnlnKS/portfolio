@@ -6,7 +6,8 @@
   "investors": [
     "gv",
     "ivp",
-    "first-round"
+    "first-round",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

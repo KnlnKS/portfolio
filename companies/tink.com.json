@@ -1,7 +1,7 @@
 {
   "name": "Tink",
-  "description": "Tink’s open banking platform has over 6000 connections to European banks and institutions, and offers enriched and categorised financial data – through 1 API.",
-  "describedBy": "tink.com",
+  "description": "Founded in Stockholm in 2012, Tink is a cloud-based platform that provides the infrastructure and value-adding data products that are enabling the future of financial services. Currently consisting of Account Aggregation, Payment Initiation, Personal Finance Management and Data Enrichment – Tink’s products can be used to develop standalone services or be integrated into existing banking applications. The company has 150 employees and its partners include SEB, ABN AMRO, BNP Paribas Fortis, Nordea and Klarna. Insight Venture Partners, Sunstone, SEB, Creades, Nordea Ventures and ABN AMRO Digital Impact Fund have invested in Tink.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

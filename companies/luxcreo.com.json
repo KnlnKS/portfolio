@@ -1,8 +1,6 @@
 {
   "name": "LuxCreo",
   "status": "active",
-  "description": "LuxCreo's dental 3D printer and medical 3D printer platform lets doctors design, produce, and deliver same-day custom treatments, from aligners to devices.",
-  "describedBy": "luxcreo.com",
   "investors": [
     "kleiner-perkins"
   ],

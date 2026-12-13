@@ -1,8 +1,8 @@
 {
   "name": "My NextDerma",
   "status": "active",
-  "description": "Consulta online con dermatólogos certificados en todo México. Agenda una consulta online y recibe tratamientos de laboratorios reconocidos a precios accesibles.",
-  "describedBy": "mynextderma.com",
+  "description": "Dermatology telehealth app for LatAm",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

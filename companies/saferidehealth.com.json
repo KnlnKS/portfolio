@@ -1,0 +1,14 @@
+{
+  "name": "SafeRide Health",
+  "status": "active",
+  "description": "SafeRide Health is a platform that delivers medical transport (via Lyft, certified wheelchair fleets or ambulance) to streamline care coordination and improve patient outcomes.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "saferidehealth"
+  },
+  "searched": "2026-12-13"
+}

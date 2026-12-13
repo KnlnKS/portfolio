@@ -1,8 +1,8 @@
 {
   "name": "Snorkel AI",
   "status": "active",
-  "description": "Snorkel AI builds specialized training data, benchmarks, and evaluation environments that help frontier models and agents perform in high-stakes domains.",
-  "describedBy": "snorkel.ai",
+  "description": "Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes. Snorkel is the creator of Open Benchmarks Grants, which supports frontier AI benchmarks like Agents' Last Exam and OS World.",
+  "describedBy": "insight-partners",
   "investors": [
     "lightspeed",
     "insight-partners",

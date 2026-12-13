@@ -1,8 +1,8 @@
 {
   "name": "Dayjob",
   "status": "active",
-  "description": "Smarter job scheduling for waste management teams. Plan faster. Manage jobs better. Save time and get more done with Dayjob.",
-  "describedBy": "getdayjob.ai",
+  "description": "AI Scheduling for Short Haul Trucks",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

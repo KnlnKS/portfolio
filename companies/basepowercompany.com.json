@@ -1,15 +1,17 @@
 {
   "name": "Base Power",
   "status": "active",
-  "description": "Base is building the future of American power. Base is deploying a nationwide network of distributed batteries that strengthens critical infrastructure and saves Americans money.",
-  "describedBy": "salesforce-ventures",
+  "description": "Base is building the future of American power by modernizing the grid as the first engineering-led, technology-driven power company.",
+  "describedBy": "contrary",
   "investors": [
     "a16z",
     "lightspeed",
     "ribbit-capital",
     "salesforce-ventures",
     "thrive-capital",
-    "bond"
+    "bond",
+    "contrary",
+    "spark-capital"
   ],
   "board": {
     "ats": "ashby",

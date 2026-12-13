@@ -1,0 +1,14 @@
+{
+  "name": "Datavisor",
+  "status": "active",
+  "description": "Provides security analytics for consumer facing web and mobile sites.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "56790"
+  },
+  "searched": "2026-12-13"
+}

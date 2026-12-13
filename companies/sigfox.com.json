@@ -1,10 +1,12 @@
 {
   "name": "SigFox",
-  "description": "The Sigfox 0G Technology is a LPWAN dedicated to Massive IoT. Connect your devices securely at low cost in the most energy-efficient way!",
-  "describedBy": "sigfox.com",
+  "status": "active",
+  "description": "Sigfox is the initiator of the 0G network and the world’s leading IoT (Internet of Things) service provider. Its global network, available in 60 countries with 1 billion people covered, allows billions of devices to connect to the Internet, in a straightforward way, while consuming as little energy as possible. Sigfox empowers companies and NGO’s",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Its site shows a banner saying Sigfox is now part of UnaBiz and lists UnaBiz SAS in the footer."

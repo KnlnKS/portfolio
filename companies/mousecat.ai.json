@@ -1,8 +1,8 @@
 {
   "name": "MouseCat",
   "status": "active",
-  "description": "MouseCat is the trust layer for AI risk decisions: signals on people and businesses, and a self-improving decision platform for fraud and compliance.",
-  "describedBy": "mousecat.ai",
+  "description": "AI to fight financial crime",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Bridgecard",
   "status": "inactive",
-  "description": "Issue physical or virtual cards that carry a MasterCard or Visa logo to your users with our card issuing APIs. Get started in a week.",
-  "describedBy": "bridgecard.cards",
+  "description": "Card issuer for Africa",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

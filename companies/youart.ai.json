@@ -1,8 +1,8 @@
 {
   "name": "YouArt",
   "status": "active",
-  "description": "Generate AI images and videos free on YouArt — Free Mode runs select models at zero credits. Unlimited models, templates and workflows, plus a path to monetize.",
-  "describedBy": "youart.ai",
+  "description": "Codex for creative team",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

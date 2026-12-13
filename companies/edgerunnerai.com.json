@@ -1,0 +1,14 @@
+{
+  "name": "EdgeRunner AI",
+  "status": "active",
+  "description": "EdgeRunner AI is on a mission to build generative AI for the edge that is safe, secure, and transparent. EdgeRunner AI develops small, task-specific ultra-efficient language models (UELMs) that operate without needing internet access, improving data privacy, security, and compliance. By providing generative AI solutions that run locally on any device or hardware, EdgeRunner AI enables enterprises and organizations to leverage AI technology responsibly, without compromising performance or security.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "edgerunner-ai"
+  },
+  "searched": "2026-12-13"
+}

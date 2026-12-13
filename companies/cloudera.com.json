@@ -1,8 +1,8 @@
 {
   "name": "Cloudera",
   "status": "acquired",
-  "description": "Cloudera is the only hybrid data and AI platform company that brings AI to data anywhere: In clouds, in data centers, and at the edge.",
-  "describedBy": "cloudera.com",
+  "description": "Data management and analytics platform",
+  "describedBy": "accel",
   "investors": [
     "greylock",
     "accel",

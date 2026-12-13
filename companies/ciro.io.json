@@ -1,10 +1,10 @@
 {
   "name": "Ciro",
-  "status": "active",
-  "description": "GTM AI that books you 5-8 meetings/week",
-  "describedBy": "y-combinator",
+  "status": "acquired",
+  "description": "Ciro is a sales productivity app that changes how sales teams find customers.",
+  "describedBy": "crv",
   "investors": [
-    "y-combinator"
-  ],
-  "searched": "2026-12-10"
+    "y-combinator",
+    "crv"
+  ]
 }

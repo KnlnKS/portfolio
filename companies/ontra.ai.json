@@ -1,8 +1,8 @@
 {
   "name": "Ontra",
   "status": "active",
-  "description": "Ontra provides AI-native legal and compliance services for private markets. Purpose-built AI and private markets experts deliver finished work.",
-  "describedBy": "ontra.ai",
+  "description": "Ontra (formerly InCloudCounsel) combines AI-enabled software with a global network of highly-trained lawyers to offer a comprehensive solution for recurring legal workflows. By streamlining repetitive legal processes and transforming contracts into structured data, Ontra lowers costs, improves quality and reduces turnaround times.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

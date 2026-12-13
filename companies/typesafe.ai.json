@@ -1,11 +1,12 @@
 {
   "name": "TypeSafe AI",
   "status": "active",
-  "description": "TypeSafe AI develops AI models for automated decision-making in software, helping developers classify, score, and route information through structured outputs with confidence estimates that guide when to act or request human review.",
-  "describedBy": "a16z",
+  "description": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, with models designed to make decisions inside software.",
+  "describedBy": "dragonfly",
   "investors": [
     "sequoia",
-    "a16z"
+    "a16z",
+    "dragonfly"
   ],
   "board": {
     "ats": "ashby",

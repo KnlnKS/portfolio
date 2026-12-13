@@ -1,9 +1,11 @@
 {
   "name": "Cvent",
-  "description": "Cvent provides software to planners for event management, marketing and attendee engagement, and also helps hotels win business through our sourcing platforms.",
-  "describedBy": "cvent.com",
+  "status": "acquired",
+  "description": "World's largest software-as-a-service (SaaS) provider of online event management, venue selection and web survey solutions",
+  "describedBy": "nea",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "nea"
   ],
   "override": {
     "fallback": "acquired",

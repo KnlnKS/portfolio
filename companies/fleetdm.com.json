@@ -1,0 +1,10 @@
+{
+  "name": "Fleet",
+  "status": "active",
+  "description": "It's time device management went open source.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Fundbox",
   "status": "active",
-  "description": "Fundbox helps platforms launch embedded business financing with 6+ capital products, modular infrastructure, and end-to-end program management.",
-  "describedBy": "fundbox.com",
+  "description": "Fundbox is a pioneer in embedded capital products for small and medium-sized businesses, providing fast, simple access to credit directly through the tools businesses already use. Since 2013, Fundbox has helped over 170,000 small businesses unlock more than $6.5 billion in working capital. As the capital infrastructure behind the digital SMB economy, Fundbox enables platforms to embed financial tools seamlessly into their user experiences.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

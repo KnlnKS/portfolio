@@ -1,8 +1,8 @@
 {
   "name": "Juicebox",
   "status": "active",
-  "description": "Find, verify, and email perfect-fit candidates in one prompt. Search 800M+ profiles across 30+ sources and hire faster with AI",
-  "describedBy": "juicebox.ai",
+  "description": "Juicebox is the AI recruiting platform that analyzes millions of profiles using natural language. It ranks candidates against pre-set criteria, recommends the best matches and handles outreach and coordination. With Juicebox, teams win better candidates, faster.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "y-combinator"

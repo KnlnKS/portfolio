@@ -1,7 +1,7 @@
 {
   "name": "Beamable",
-  "description": "One line of code is all you need to build your own custom server logic via microservices along with a world of LiveOps tools and live services.",
-  "describedBy": "beamable.com",
+  "description": "Build Fast. Launch Smart. No Limits. That's Beamable. The game backend platform that helps studios build, operate, and scale live games faster - without reinventing the infrastructure. Whether you’re running a free-to-play mobile RPG or a Web3-powered MMO, Beamable gives your team the tools to launch faster, monetize smarter, and stay in control. Designed for Unity and Unreal, Beamable offers plug-and-play features like multiplayer services, commerce systems, live events, and social tools - all operable by non-engineers through our LiveOps Portal. Beamable also powers decentralized games via Beamable.Network, our DePIN (Decentralized Physical Infrastructure Network) built to scale online games with greater performance, security, and cost-efficiency. From indie startups to AAA studios, thousands of developers choose Beamable to ship games, grow communities, and power long-term success.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

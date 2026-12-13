@@ -1,8 +1,6 @@
 {
   "name": "Portofino Technologies",
   "status": "active",
-  "description": "Portofino Technologies provides digital asset market making for exchanges, token projects and investors. Built for execution, resilience and precision.",
-  "describedBy": "portofino.tech",
   "investors": [
     "coatue"
   ],

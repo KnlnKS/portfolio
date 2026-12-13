@@ -1,0 +1,14 @@
+{
+  "name": "Formation Bio",
+  "description": "TrialSpark is a technology company that helps bring treatments to patients faster by reimagining how clinical trials are run.",
+  "describedBy": "spark-capital",
+  "investors": [
+    "spark-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "formationbio"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

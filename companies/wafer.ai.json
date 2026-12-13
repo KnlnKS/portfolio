@@ -1,8 +1,8 @@
 {
   "name": "Wafer",
   "status": "active",
-  "description": "Wafer learns how your workload behaves and continuously optimizes the serving stack for better performance, reliability, and efficiency.",
-  "describedBy": "wafer.ai",
+  "description": "AI that makes AI fast",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

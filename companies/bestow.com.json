@@ -1,9 +1,11 @@
 {
   "name": "Bestow",
-  "description": "Bestow is the leading end-to-end life insurance SaaS company partnering with top carriers to modernize and transform the way they do business.",
-  "describedBy": "bestow.com",
+  "status": "active",
+  "description": "Bestow is an insurance technology company offering term life insurance that is accessible and affordable to families.",
+  "describedBy": "nea",
   "investors": [
-    "8vc"
+    "8vc",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

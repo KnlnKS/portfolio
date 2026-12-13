@@ -1,0 +1,13 @@
+{
+  "name": "Serve Robotics",
+  "description": "Serve is the first human-friendly sidewalk delivery robot that does its job fast and cheap",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "serverobotics"
+  },
+  "searched": "2026-12-13"
+}

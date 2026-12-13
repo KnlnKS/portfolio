@@ -1,0 +1,9 @@
+{
+  "name": "Nginx",
+  "status": "acquired",
+  "description": "A high performance web company that provides products, solutions and services for its renowned open source software, NGINX. Run by the busiest websites on the Internet, NGINX enables companies to match increasing demand for faster web experiences at scale.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

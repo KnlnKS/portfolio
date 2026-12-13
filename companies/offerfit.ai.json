@@ -1,8 +1,8 @@
 {
   "name": "OfferFit",
   "status": "acquired",
-  "description": "Deliver 1:1 personalization with BrazeAI Decisioning Studio™. Use all your first-party data to maximize impact and create experiences unique to every customer.",
-  "describedBy": "offerfit.ai",
+  "description": "OfferFit is a ML-powered, automated experimentation platform for lifecycle marketers that enables true mass personalization on a 1:1 basis, all tailored to the specific goal of the marketers.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ]

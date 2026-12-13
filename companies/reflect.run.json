@@ -1,8 +1,8 @@
 {
   "name": "Reflect",
   "status": "acquired",
-  "description": "Explore how Reflect uses AI-powered automation to create, run, and maintain tests across web and mobile apps as interfaces and user journeys change.",
-  "describedBy": "reflect.run",
+  "description": "No-code test automation for web apps",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

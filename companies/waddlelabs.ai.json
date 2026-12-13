@@ -1,8 +1,8 @@
 {
   "name": "Waddle Labs",
   "status": "active",
-  "description": "Research in agent interaction, machine learning, and systems infrastructure for robotics control.",
-  "describedBy": "waddlelabs.ai",
+  "description": "LLMs that control robots",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

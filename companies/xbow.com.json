@@ -1,7 +1,7 @@
 {
   "name": "XBOW",
-  "description": "XBOW is an autonomous offensive security platform that simulates real attacks to find and validate vulnerabilities in your applications. Get a demo today.",
-  "describedBy": "xbow.com",
+  "description": "XBOW is an AI-powered offensive security company that automates pentesting and accelerates the discovery of vulnerabilities and exploits in all types of software.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "nventures"

@@ -1,7 +1,5 @@
 {
   "name": "Plex",
-  "description": "Plex has free movies and TV shows available with no sign up required.",
-  "describedBy": "plex.tv",
   "investors": [
     "kleiner-perkins"
   ],

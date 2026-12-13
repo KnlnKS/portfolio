@@ -1,8 +1,8 @@
 {
   "name": "Palmier",
   "status": "active",
-  "description": "Automate repeatable video work with Claude or Codex, generate media on the timeline, and export to your professional editor.",
-  "describedBy": "palmier.io",
+  "description": "Video editor built for AI",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

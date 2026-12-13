@@ -1,0 +1,9 @@
+{
+  "name": "Firebase",
+  "status": "acquired",
+  "description": "A real-time backend that lets developers build real-time apps very quickly without managing servers or worrying about scaling",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

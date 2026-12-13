@@ -1,8 +1,6 @@
 {
   "name": "Context.ai",
   "status": "acquired",
-  "description": "Agents and the platform they run on, inside your own cloud.",
-  "describedBy": "context.ai",
   "investors": [
     "gv"
   ]

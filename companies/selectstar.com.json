@@ -1,8 +1,8 @@
 {
   "name": "Select Star",
   "status": "active",
-  "description": "Select Star is a modern data governance platform that gets your data AI-ready. Automated data catalog, lineage, and semantic models built on your existing data.",
-  "describedBy": "selectstar.com",
+  "description": "Select Star is a data catalog and discovery platform built for modern enterprises. Our platform automatically catalogs & documents database tables and BI dashboards, providing actionable intelligence for our customers in 24 hrs. With Select Star, you can find out where your data is coming from, which dashboards are built on top of it, who is using the data, and how they are using it.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

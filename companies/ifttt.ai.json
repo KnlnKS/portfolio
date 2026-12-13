@@ -1,11 +1,12 @@
 {
   "name": "IFTTT",
   "status": "active",
-  "description": "Tell IFTTT what to automate and AI builds it for you. Connect Google, Slack, Discord and 1,000+ more apps — no code needed. Start free.",
-  "describedBy": "ifttt.ai",
+  "description": "IFTTT (aka IF This Then That) automates your business and home so that you can save time and get more done. Over 25 million individuals have used IFTTT to automate workflows that save multiple hours out of a typical day. IFTTT’s simple, no-code interface, combined with 800+ of the most popular business, productivity, and smart home apps, allowsyou to quickly create powerful business and home automations. Save time and achieve more with IFTTT.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
-    "norwest"
+    "norwest",
+    "nea"
   ],
   "searched": "2026-12-08",
   "override": {

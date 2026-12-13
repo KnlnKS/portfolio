@@ -1,8 +1,8 @@
 {
   "name": "Parallel Bio",
   "status": "active",
-  "description": "Parallel Bio grows human immune organoids from a diverse biobank and tests drugs on them in an AI-driven lab, to predict which drugs will work in people.",
-  "describedBy": "parallel.bio",
+  "description": "Using the immune system to cure disease",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

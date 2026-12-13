@@ -1,8 +1,8 @@
 {
   "name": "Flutter",
   "status": "acquired",
-  "description": "Flutter transforms the entire app development process. Build, test, and deploy beautiful mobile, web, desktop, and embedded apps from a single codebase.",
-  "describedBy": "flutter.dev",
+  "description": "Flutter is \"visual Siri for web apps and Kinect for causal gaming\" and combines patent-pending computer vision technology with the built-in webcams in laptops, iPads, smartphones and TVs (in near future). It lets users control these devices with finger gestures, facial expressions, hints and body-language.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ]

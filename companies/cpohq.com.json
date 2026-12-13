@@ -1,11 +1,12 @@
 {
   "name": "Knoetic",
   "status": "active",
-  "description": "CPOHQ is the #1 platform for 3,000+ Chief People Officers: a private CPO community, an AI Chief of Staff, and AI agents for the people function.",
-  "describedBy": "knoetic.com",
+  "description": "Knoetic is the all-in-one platform people analytics platform built for Chief People Officers.",
+  "describedBy": "contrary",
   "investors": [
     "menlo-ventures",
-    "accel"
+    "accel",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

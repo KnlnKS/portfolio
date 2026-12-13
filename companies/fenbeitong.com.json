@@ -1,7 +1,5 @@
 {
   "name": "Fenbeitong",
-  "description": "分贝通，AI支出管理平台。一个平台，同时满足企业商旅消费和费控报销需求，同时覆盖企业国内和出海费用支出。运用大数据BI和大模型AI技术，给员工带来干掉报销的体验，帮企业实现15%以上的降本增效。",
-  "describedBy": "fenbeitong.com",
   "investors": [
     "ribbit-capital"
   ],

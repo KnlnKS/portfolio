@@ -1,8 +1,8 @@
 {
   "name": "Touchmark",
   "status": "active",
-  "description": "The world runs on inference. Touchmark is the market for reserving it.",
-  "describedBy": "touchmark.ai",
+  "description": "Market for future inference capacity",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

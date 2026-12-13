@@ -1,8 +1,8 @@
 {
   "name": "Splunk",
   "status": "public",
-  "description": "Unify security and observability at petabyte scale on the Splunk data platform for trusted AI. Stop threats and prevent downtime at machine speed.",
-  "describedBy": "splunk.com",
+  "description": "Splunk Inc. provides the engine for machine data. Splunk software enables organizations to monitor, search, analyze, visualize and act on massive streams of real-time and historical machine data.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

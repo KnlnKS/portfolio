@@ -1,9 +1,11 @@
 {
   "name": "OpenHands AI",
+  "status": "active",
   "description": "OpenHands AI is an open-source AI platform for autonomous software engineering development, powered by AI and LLMs.",
   "describedBy": "menlo-ventures",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",

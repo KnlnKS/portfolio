@@ -1,8 +1,8 @@
 {
   "name": "Strada",
   "status": "active",
-  "description": "Automate servicing, claims and sales operations with enterprise-grade agentic AI built for insurance.",
-  "describedBy": "getstrada.com",
+  "description": "AI agents that run insurance operations",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,9 +1,10 @@
 {
   "name": "Ava",
-  "description": "Ava develops a live captioning platform that uses AI to transcribe what people say. It is committed to total accessibility for the 466M deaf/hard of hearing worldwide.",
-  "describedBy": "khosla-ventures",
+  "description": "Ava offers transcription services for businesses and educators to caption and translate live conversations with accuracy.",
+  "describedBy": "initialized",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "initialized"
   ],
   "searched": "2026-12-08",
   "override": {

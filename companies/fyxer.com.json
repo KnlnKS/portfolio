@@ -1,0 +1,14 @@
+{
+  "name": "Fyxer AI",
+  "status": "active",
+  "description": "Fyxer AI provides intuitive productivity tools specifically designed for everyday professionals. The platform seamlessly integrates into existing workflows, automating repetitive tasks such as email management, meeting summaries, scheduling, and proactive follow-ups. Born out of the founders’ experience building a successful $5M virtual executive assistant business, Fyxer deeply understands the real-world productivity challenges faced by professionals across industries. By eliminating low-value tasks and reducing tech complexity, Fyxer empowers professionals to reclaim their time and focus on high-impact, human-centric work.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fyxer"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Conviva",
+  "status": "active",
+  "description": "Develops technology for distributing video over the Internet in a managed peer-to-peer network",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "conviva"
+  },
+  "searched": "2026-12-13"
+}

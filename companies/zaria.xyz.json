@@ -1,7 +1,7 @@
 {
   "name": "Zaria",
-  "description": "The real-time infrastructure layer that mark-to-market credit has been missing. Loan servicing & collateral management for modern lenders.",
-  "describedBy": "zaria.xyz",
+  "description": "Zaria is the real-time infrastructure layer for structured finance and digital asset-backed lending. Its single platform handles loan servicing, backup servicing, collateral management, and agency services for assets that trade around the clock, replacing the dozen-plus legacy systems corporate trustees typically stitch together to service one deal.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

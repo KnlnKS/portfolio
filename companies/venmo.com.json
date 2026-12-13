@@ -1,8 +1,8 @@
 {
   "name": "Venmo",
   "status": "acquired",
-  "description": "Welcome to Venmo! Manage your account balance, send/receive money, split bills, pay friends, and stay connected with your network all in one place.",
-  "describedBy": "venmo.com",
+  "description": "Mobile payment solutions for consumers",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ]

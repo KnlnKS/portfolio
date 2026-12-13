@@ -1,0 +1,13 @@
+{
+  "name": "Conduit",
+  "description": "Conduit connects domestic payment rails around the world to a unified onchain payments layer.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "conduitfinancial"
+  },
+  "searched": "2026-12-13"
+}

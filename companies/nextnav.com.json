@@ -1,0 +1,14 @@
+{
+  "name": "NextNav",
+  "status": "public",
+  "description": "Deploying its urban and indoor positioning service across the U.S.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "nextnav"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Freya",
   "status": "active",
-  "description": "Freya's English voice model. Two voices on a balance, one of them human. Listen, then choose.",
-  "describedBy": "freyavoice.ai",
+  "description": "Voice AI for Enterprises",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

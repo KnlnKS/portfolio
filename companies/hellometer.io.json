@@ -1,8 +1,8 @@
 {
   "name": "Hellometer",
   "status": "active",
-  "description": "Camera-based AI that times the drive-thru and lobby, monitors the kitchen, and flags loss at every location. 47s faster wait times. Schedule a demo.",
-  "describedBy": "hellometer.io",
+  "description": "Making fast food faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

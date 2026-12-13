@@ -1,8 +1,8 @@
 {
   "name": "Cowrie",
   "status": "active",
-  "description": "Cowrie is a full-service consulting firm specializing in helping decentralized organizations reach their full potential.",
-  "describedBy": "cowrie.io",
+  "description": "Cowrie provides tax compliance, entity structuring, and administrative services for decentralized protocols, using blockchain analysis to support onchain reporting and tax filings.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

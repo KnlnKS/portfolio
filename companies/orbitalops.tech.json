@@ -4,7 +4,8 @@
   "description": "High Thrust Space Vehicles for Satellite Defense",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,0 +1,14 @@
+{
+  "name": "Detail",
+  "description": "We're building an AI engineer to solve technical debt.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "detail"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Arpari",
   "status": "active",
-  "description": "Treasury management built for complex account structures. Seamlessly and securely manage your treasury operations from a single platform.",
-  "describedBy": "arpari.com",
+  "description": "Multibank treasury management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

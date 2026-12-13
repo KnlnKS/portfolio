@@ -1,8 +1,8 @@
 {
   "name": "AICE",
   "status": "active",
-  "description": "AICE is a European defense company that builds modular autonomous underwater vehicles for fleet defense.",
-  "describedBy": "aicepower.com",
+  "description": "Submarine drones for defense",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

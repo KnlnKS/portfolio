@@ -1,8 +1,8 @@
 {
   "name": "Rivet",
   "status": "active",
-  "description": "Rivet Actors give agents durable execution, persistent state, and untrusted code execution in your own backend. Open-source and self-hostable.",
-  "describedBy": "rivet.dev",
+  "description": "The orchestrator for agentic workloads.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

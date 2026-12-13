@@ -1,8 +1,8 @@
 {
   "name": "Atrisa",
   "status": "active",
-  "description": "Atrisa gives analog design teams an AI copilot for designing circuits, running simulations, and debugging faster.",
-  "describedBy": "atrisa.ai",
+  "description": "AI Agents for Analog Circuit Design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

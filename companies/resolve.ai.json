@@ -1,8 +1,8 @@
 {
   "name": "ResolveAI",
   "status": "active",
-  "description": "Goes on-call on your behalf and autonomously resolves incidents",
-  "describedBy": "resolve.ai",
+  "description": "Resolve AI is an agentic AI platform that autonomously triages, investigates, and resolves production incidents across code, infrastructure, and observability tools — reducing engineering toil without human intervention.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "lightspeed",
     "salesforce-ventures",

@@ -1,8 +1,8 @@
 {
   "name": "RealPact",
   "status": "active",
-  "description": "Automate real estate contracts with AI. Pull MLS data, fill contracts, and close deals in minutes. Save 165+ hours per year.",
-  "describedBy": "realpact.ai",
+  "description": "AI-native OS for Real Estate Brokerages",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

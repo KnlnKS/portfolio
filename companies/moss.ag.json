@@ -1,0 +1,8 @@
+{
+  "name": "moss",
+  "description": "Real-time farm intelligence with data collected by robots",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ]
+}

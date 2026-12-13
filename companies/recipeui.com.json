@@ -1,8 +1,8 @@
 {
   "name": "RecipeUI",
   "status": "active",
-  "description": "Open source Postman alternative with type safety. Make error-free requests to ChatGPT, OpenAI, Nasa, Reddit, and more.",
-  "describedBy": "recipeui.com",
+  "description": "The open source Postman alternative.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

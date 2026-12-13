@@ -1,0 +1,13 @@
+{
+  "name": "DoubleZero",
+  "description": "The internet optimized for high-performance distributed systems.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "doublezero"
+  },
+  "searched": "2026-12-13"
+}

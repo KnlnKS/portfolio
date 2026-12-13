@@ -1,10 +1,11 @@
 {
   "name": "Wizard",
   "status": "active",
-  "description": "Wizard operates a commerce technology startup to transform e-commerce with conversational AI. The company was founded in 2021 and is headquartered in New York.",
-  "describedBy": "accel",
+  "description": "Wizard is a conversational commerce platform empowering brands to engage, market, and transact with consumers—all via text.",
+  "describedBy": "nea",
   "investors": [
-    "accel"
+    "accel",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

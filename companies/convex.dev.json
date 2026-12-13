@@ -1,10 +1,11 @@
 {
   "name": "Convex",
   "status": "active",
-  "description": "All gas, no breakages. Convex is the reactive backend platform that keeps up with you and your agents.",
-  "describedBy": "convex.dev",
+  "description": "Series-A startup building the reactive backend-as-a-service with everything you need to build your product.",
+  "describedBy": "neo",
   "investors": [
-    "a16z"
+    "a16z",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

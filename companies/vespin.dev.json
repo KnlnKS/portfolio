@@ -1,8 +1,8 @@
 {
   "name": "Vespin",
   "status": "active",
-  "description": "Vespin is where your team and its coding agents work through every task together.",
-  "describedBy": "vespin.dev",
+  "description": "An inbox for your coding agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

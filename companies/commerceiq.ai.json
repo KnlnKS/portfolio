@@ -1,10 +1,11 @@
 {
   "name": "CommerceIQ",
   "status": "active",
-  "description": "From Amazon to Walmart, optimize your media & content to drive incremental sales with AllyAI, the Retail OS from CommerceIQ",
-  "describedBy": "commerceiq.ai",
+  "description": "CommerceIQ is the leading Retail Ecommerce Management Platform, unlocking profitable market share growth for consumer brands through intelligent automation. Its unified platform applies machine learning and automation across marketing, supply chain, and sales operations to help brands boost share-of-voice (SOV), minimize out-of-stock (OOS), and prevent revenue leakage. With worldwide retail ecommerce growth expected to reach $7.4 trillion in 2025, mastering operational scale and unit economics through retail ecommerce channels is essential. Nestle, Colgate, Whirlpool, and more than 2,200 consumer goods leaders use CommerceIQ as the single source of truth for their retail ecommerce. https://www.commerceiq.ai",
+  "describedBy": "insight-partners",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "madrona"
   ],
   "board": {
     "ats": "greenhouse",

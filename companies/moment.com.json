@@ -1,12 +1,14 @@
 {
   "name": "Moment",
   "status": "active",
-  "description": "Building the future with the world's largest wealth firms",
-  "describedBy": "moment.com",
+  "description": "Modern fixed income trading and data APIs for wealth platforms",
+  "describedBy": "neo",
   "investors": [
     "a16z",
     "lightspeed",
-    "index-ventures"
+    "index-ventures",
+    "neo",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

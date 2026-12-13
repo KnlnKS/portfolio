@@ -1,8 +1,8 @@
 {
   "name": "Iambic Therapeutics",
   "status": "active",
-  "description": "Iambic has created a cutting-edge AI-driven platform to tackle the most challenging design problems in drug discovery and address unmet patient need.",
-  "describedBy": "iambic.ai",
+  "description": "Iambic Therapeutics tackles challenging design problems in drug discovery with its physics-based AI platform. Its automated data pipelines help refine target profiles for drug candidates and enable high-throughput chemistry and biology to rapidly generate small-molecule therapeutics.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "coatue",

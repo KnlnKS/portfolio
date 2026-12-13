@@ -1,0 +1,13 @@
+{
+  "name": "Caliza",
+  "description": "Caliza's financial infrastructure removes global borders from commerce, enabling firms to offer real-time settlement and dollar accounts to their customers.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "caliza-financial-technologies"
+  },
+  "searched": "2026-12-13"
+}

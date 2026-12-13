@@ -1,10 +1,11 @@
 {
   "name": "BuzzFeed",
   "status": "public",
-  "description": "Media|Publishing|Entertainment BuzzFeed is a company. Focused on delivering reporting, and viral content across subject areas. Our technology detects what is trending on the web, and connects people in realtime with content of the moment. Our site is rapidly growing and reaches more than 60 million monthly unique visitors.",
-  "describedBy": "a16z",
+  "description": "Publishes the hottest, most social content on the web",
+  "describedBy": "nea",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

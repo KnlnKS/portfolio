@@ -1,8 +1,8 @@
 {
   "name": "Teleport",
   "status": "active",
-  "description": "Teleport unifies human, machine, and AI identities with strong identity implementation to speed up engineering, improve resiliency, and secure AI in production.",
-  "describedBy": "goteleport.com",
+  "description": "Teleport empowers developers to easily access cloud and edge infrastructure with consolidated access to cloud resources including servers, databases, and Kubernetes.",
+  "describedBy": "bessemer",
   "investors": [
     "insight-partners",
     "bessemer",

@@ -1,9 +1,11 @@
 {
   "name": "Fulcrum",
-  "description": "One AI platform for the entire account lifecycle, from prospecting to renewal, built into the systems your team already uses.",
-  "describedBy": "withfulcrum.com",
+  "status": "active",
+  "description": "AI for insurance brokerages",
+  "describedBy": "south-park-commons",
   "investors": [
-    "south-park-commons"
+    "south-park-commons",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

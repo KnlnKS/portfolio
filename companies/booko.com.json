@@ -1,8 +1,8 @@
 {
   "name": "Booko",
   "status": "active",
-  "description": "Booko is a dynamic pricing platform for businesses that sell time. It prices every class, appointment and tour by forecast demand, inside your booking system.",
-  "describedBy": "booko.com",
+  "description": "Dynamically pricing the whole economy.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

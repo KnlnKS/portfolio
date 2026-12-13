@@ -1,0 +1,10 @@
+{
+  "name": "Enceladus",
+  "status": "active",
+  "description": "Biotech company aimed at creating the next generation of genetic medicines.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

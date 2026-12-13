@@ -1,0 +1,10 @@
+{
+  "name": "OANDA",
+  "status": "active",
+  "description": "Provides online foreign exchange, currency trading and information services to forex traders, businesses and travelers",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

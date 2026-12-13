@@ -1,10 +1,11 @@
 {
   "name": "MixerBox",
   "status": "active",
-  "description": "AI Super-Apps to Live Easier | The anything anytime superapps…",
-  "describedBy": "y-combinator",
+  "description": "MixerBox is an all-in-one media player for listening to music, videos, and podcasts from various services.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-13"
 }

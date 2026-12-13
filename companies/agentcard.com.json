@@ -1,8 +1,8 @@
 {
   "name": "Agentcard",
   "status": "active",
-  "description": "Let your users' AI agents pay with their own card, saved once and approved with a passkey, Face ID or voice. For teams building agents.",
-  "describedBy": "agentcard.com",
+  "description": "let agents buy anything online",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,0 +1,13 @@
+{
+  "name": "Matter Labs",
+  "description": "Matter Labs is the creator of zkSync, an Ethereum scaling solution using zero-knowledge proofs to enable the mainstream adoption of public blockchains.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "matter-labs"
+  },
+  "searched": "2026-12-13"
+}

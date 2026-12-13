@@ -1,0 +1,14 @@
+{
+  "name": "CoreStory",
+  "status": "active",
+  "description": "CoreStory delivers enterprise-grade code intelligence for modernization, onboarding, and governance.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "corestory"
+  },
+  "searched": "2026-12-13"
+}

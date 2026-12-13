@@ -1,9 +1,11 @@
 {
   "name": "Northspyre",
-  "description": "Northspyre helps development teams manage projects with clarity and control. Get real-time data, predictive insights, and tools to scale.",
-  "describedBy": "northspyre.com",
+  "status": "active",
+  "description": "Transforming real estate development with automation, analytics and AI.",
+  "describedBy": "crv",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

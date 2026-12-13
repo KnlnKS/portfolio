@@ -1,8 +1,8 @@
 {
   "name": "SnapTrade",
   "status": "active",
-  "description": "Connect your app to 400M+ retail investor accounts with one API. SnapTrade is the unified trading API for real-time portfolio data, trading, and aggregation.",
-  "describedBy": "snaptrade.com",
+  "description": "Plaid for trading",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

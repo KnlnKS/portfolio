@@ -1,8 +1,8 @@
 {
   "name": "Bevel",
   "status": "active",
-  "description": "Bevel is the connected health coach that turns your wearables, bloodwork, and lifestyle into personalized recommendations.",
-  "describedBy": "bevel.health",
+  "description": "Your health, quantified and coached",
+  "describedBy": "south-park-commons",
   "investors": [
     "general-catalyst",
     "south-park-commons"

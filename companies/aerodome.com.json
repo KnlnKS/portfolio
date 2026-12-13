@@ -1,10 +1,11 @@
 {
   "name": "Aerodome",
-  "status": "active",
-  "description": "Aerodome is bringing the future of air support to public safety agencies around the world. Using a fully integrated, fully remote, automated, and AI-driven software operating system, we equip agencies with highly advanced, 24/7 drone-as-first-response capabilities. This means police and fire departments can automatically fly a drone to an emergency incident located anywhere in their city in less than 3 minutes, every time. State and Federal agencies can use Aerodome stations to immediately detect wildfires as soon as they start, helping prevent them from escalating into the devastating tragedies we've seen over the years.",
-  "describedBy": "a16z",
+  "status": "acquired",
+  "description": "Making communities safer with advanced drone-as-first-responder (DFR) technology.",
+  "describedBy": "crv",
   "investors": [
-    "a16z"
+    "a16z",
+    "crv"
   ],
   "override": {
     "status": "acquired",

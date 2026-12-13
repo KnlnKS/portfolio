@@ -1,13 +1,14 @@
 {
   "name": "Synthesia",
   "status": "active",
-  "description": "Official Synthesia site. The AI video platform trusted by 90%+ of the Fortune 100 to communicate, train, and upskill teams in 140+ languages.",
-  "describedBy": "synthesia.io",
+  "description": "Synthesia is an enterprise AI video communications platform that empowers users to make video content - without cameras, microphones, or studios.",
+  "describedBy": "nea",
   "investors": [
     "accel",
     "gv",
     "nventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

@@ -1,10 +1,11 @@
 {
   "name": "Encord",
   "status": "active",
-  "description": "The data layer for physical AI",
-  "describedBy": "y-combinator",
+  "description": "Encord is the universal data layer for AI.",
+  "describedBy": "crv",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

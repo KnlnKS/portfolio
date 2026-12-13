@@ -1,8 +1,8 @@
 {
   "name": "Compound",
   "status": "active",
-  "description": "The global market for capital. Connecting suppliers and borrowers through secure and transparent lending markets.",
-  "describedBy": "compound.finance",
+  "description": "We're blockchain enthusiasts working together in San Francisco, California with a mission to make Ethereum assets more efficient and productive. The majority of cryptocurrencies sit idle on exchanges and in wallets, yielding no interest. At Compound, we're creating interest rate markets to unlock the value of these assets, empowering investors with new opportunities to profit. We are developing an Ethereum protocol that establishes money markets with algorithmically set interest rates. Compound algorithmically adjusts money market interest rates based on asset-specific supply and demand. That means that for the first time, users and applications can frictionlessly exchange the time value of Ethereum assets without having to negotiate terms, rates, or complex flows. Each money market is transparent, auditable, and completely predictable; perfect for profit-seeking humans and machines alike.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "south-park-commons"

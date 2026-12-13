@@ -1,0 +1,13 @@
+{
+  "name": "Bellhops",
+  "description": "Bellhops is a full-service moving company that can be booked online with $0 down.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "bellhop"
+  },
+  "searched": "2026-12-13"
+}

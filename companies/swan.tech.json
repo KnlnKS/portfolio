@@ -1,8 +1,6 @@
 {
   "name": "Swan",
   "status": "active",
-  "description": "A modular autonomy platform built for real-world operations.",
-  "describedBy": "swan.tech",
   "investors": [
     "a16z"
   ],

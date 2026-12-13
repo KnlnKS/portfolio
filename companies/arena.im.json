@@ -1,9 +1,10 @@
 {
   "name": "Arena",
-  "description": "Bring your audience from social media to your website or app with the power of AI. Build and monetize your community with Arena's Community-Building platform.",
-  "describedBy": "arena.im",
+  "description": "Arena helps brands create meaningful conversations and transition them into transactions with Commerce AI, Live Blog and Live Chat.",
+  "describedBy": "crv",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

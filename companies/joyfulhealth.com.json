@@ -1,0 +1,14 @@
+{
+  "name": "Joyful Health",
+  "status": "active",
+  "description": "Automating financial operations for healthcare providers - starting with handling denials and unpaid claims.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "joyfulhealth"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,12 +1,13 @@
 {
   "name": "Handshake",
   "status": "active",
-  "description": "The largest expert network for learning, earning, and growing careers in the AI economy, giving everyone an accessible first step into an AI-powered career.",
-  "describedBy": "joinhandshake.com",
+  "description": "Handshake is a career network and recruiting platform for college students and alumni.",
+  "describedBy": "spark-capital",
   "investors": [
     "lightspeed",
     "coatue",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "spark-capital"
   ],
   "board": {
     "ats": "ashby",

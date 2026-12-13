@@ -1,8 +1,8 @@
 {
   "name": "Most Robotic",
   "status": "active",
-  "description": "A robotics research lab pushing what's possible with physical AI",
-  "describedBy": "mostrobotic.com",
+  "description": "Robotics research lab",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

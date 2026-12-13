@@ -1,8 +1,8 @@
 {
   "name": "Serverless",
   "status": "active",
-  "description": "Deploy APIs, scheduled tasks, workflows and event-driven apps to AWS Lambda easily with the Serverless Framework.",
-  "describedBy": "serverless.com",
+  "description": "Severless is a significant open source developer framework to build and deploy applications on top of serverless cloud platforms like AWS Lambda, Azure Functions and Google Cloud Functions.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

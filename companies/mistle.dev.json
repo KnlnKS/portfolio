@@ -1,8 +1,8 @@
 {
   "name": "Mistle",
   "status": "inactive",
-  "description": "Run open-source background agents that work across repositories, investigate issues, prepare code changes, and hand work back for human review.",
-  "describedBy": "mistle.dev",
+  "description": "Open source background agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

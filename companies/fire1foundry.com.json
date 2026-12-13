@@ -1,0 +1,10 @@
+{
+  "name": "FIRE1",
+  "status": "active",
+  "description": "Implantable remote monitoring device for heart failure patients.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

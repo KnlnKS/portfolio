@@ -1,8 +1,8 @@
 {
   "name": "FastJVM",
   "status": "active",
-  "description": "FastJVM research notes, disclosures, and experiments. Research in progress; no product release yet.",
-  "describedBy": "fastjvm.com",
+  "description": "Making the JVM faster",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

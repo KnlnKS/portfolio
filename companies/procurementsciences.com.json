@@ -1,8 +1,8 @@
 {
   "name": "Procurement Sciences",
   "status": "active",
-  "description": "Procurement Sciences AI helps you find, manage & bid on federal, state, & local government opportunities. Use AI for proposals & win more government contracts.",
-  "describedBy": "procurementsciences.com",
+  "description": "Procurement Sciences (PSci) is a workflow software platform that leverages artificial intelligence to assist contractors in searching for bids and creating proposals to more effectively win government contracts.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

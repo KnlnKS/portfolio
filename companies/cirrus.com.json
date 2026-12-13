@@ -1,0 +1,14 @@
+{
+  "name": "Cirrus Logic",
+  "status": "public",
+  "description": "Semi-standard integrated circuits using proprietary storage/logic array methodology.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "eu:cirrus"
+  },
+  "searched": "2026-12-13"
+}

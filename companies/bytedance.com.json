@@ -1,11 +1,12 @@
 {
   "name": "ByteDance",
   "status": "active",
-  "description": "ByteDance develops products and services that empower people and organizations to create, connect, and discover.",
-  "describedBy": "bytedance.com",
+  "description": "Inspire creativity, enrich life",
+  "describedBy": "greylock",
   "investors": [
     "greylock",
-    "coatue"
+    "coatue",
+    "nea"
   ],
   "searched": "2026-12-08"
 }

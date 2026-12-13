@@ -1,0 +1,9 @@
+{
+  "name": "MileIQ",
+  "status": "acquired",
+  "description": "MileIQ automatically logs your drives and calculates their value.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ]
+}

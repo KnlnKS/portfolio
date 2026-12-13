@@ -1,10 +1,11 @@
 {
   "name": "Partiful",
-  "description": "Plan events in seconds with fun, free event pages. Invite guests with a link, track RSVPs, send Text Blasts, and sell tickets.",
-  "describedBy": "partiful.com",
+  "description": "Partiful is a social events platform that manages invites, RSVPs, chats, details, and photo sharing.",
+  "describedBy": "initialized",
   "investors": [
     "gv",
-    "bond"
+    "bond",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

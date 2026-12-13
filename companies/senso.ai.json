@@ -1,8 +1,8 @@
 {
   "name": "Senso",
   "status": "acquired",
-  "description": "Senso is the trusted AI answer. Verified Sources — your ground truth, checked claim by claim and published where AI agents read, cite, and act.",
-  "describedBy": "senso.ai",
+  "description": "Control what AI says about you",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

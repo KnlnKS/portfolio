@@ -1,8 +1,8 @@
 {
   "name": "CeresAI",
   "status": "active",
-  "description": "Ceres is building AI for Agricultural Intelligence. Ceres is the world's most advanced data analytics platform for agriculture.",
-  "describedBy": "ceres.ai",
+  "description": "CeresAI (fka Ceres Imaging) is a California-based aerial spectral imagery and analytics company that serves farmers and agribusinesses. Using proprietary sensors, analytics, machine learning models, and plant science, Ceres delivers university-validated imagery-based intelligence to farms in the US and Australia. This enables customers to identify pest, disease, water, and fertilizer issues weeks before they are visible to the naked eye.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

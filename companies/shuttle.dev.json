@@ -1,8 +1,8 @@
 {
   "name": "Shuttle",
   "status": "inactive",
-  "description": "Develop backends with zero infra setup using Shuttle: Code-driven cloud provisioning.",
-  "describedBy": "shuttle.dev",
+  "description": "Build Backends. Fast.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

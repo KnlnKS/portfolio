@@ -1,8 +1,8 @@
 {
   "name": "TensorPool",
   "status": "acquired",
-  "description": "Deploy GPU clusters in seconds with TensorPool. Simple, fast, and affordable GPU infrastructure for ML training and inference.",
-  "describedBy": "tensorpool.dev",
+  "description": "Vercel For GPUs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

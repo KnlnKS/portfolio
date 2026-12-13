@@ -1,10 +1,11 @@
 {
   "name": "Spaceium Inc",
   "status": "active",
-  "description": "Spaceium builds fully automated refueling stations in orbit, and the open standard port that lets any spacecraft use them.",
-  "describedBy": "spaceium.com",
+  "description": "Spaceium is building in-space refueling stations to power the space superhighway.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

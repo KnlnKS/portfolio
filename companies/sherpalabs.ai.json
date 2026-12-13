@@ -1,8 +1,8 @@
 {
   "name": "Sherpa Labs",
   "status": "active",
-  "description": "Sherpa Labs builds ultra-realistic RL environments, benchmarks, and training data for frontier AI labs.",
-  "describedBy": "sherpalabs.ai",
+  "description": "Frontier Data",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

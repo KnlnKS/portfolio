@@ -1,11 +1,12 @@
 {
   "name": "Raindrop",
   "status": "active",
-  "description": "Trace agent runs, detect issues in production, and test fixes with evals and simulations before you ship.",
-  "describedBy": "raindrop.ai",
+  "description": "Sentry for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "lightspeed",
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

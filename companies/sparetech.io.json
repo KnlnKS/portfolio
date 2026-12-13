@@ -1,8 +1,8 @@
 {
   "name": "Sparetech",
   "status": "active",
-  "description": "Built on verified manufacturer data, SPARETECH's AI standardizes material master data, right-sizes inventory, powers network sourcing, and surplus resale.",
-  "describedBy": "sparetech.io",
+  "description": "SPARETECH develops a collaboration-platform for manufacturing companies to digitize their inventories of spare parts, calculate their real demand, compare parts from different suppliers and source the appropriate part outside or within their production network.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

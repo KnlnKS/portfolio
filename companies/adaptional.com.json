@@ -1,8 +1,8 @@
 {
   "name": "Adaptional",
   "status": "active",
-  "description": "Review 100% of open claims for compliance, accuracy, leakage, subrogation, and fraud.",
-  "describedBy": "adaptional.com",
+  "description": "AI-powered insurance claims review",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

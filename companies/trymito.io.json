@@ -1,8 +1,8 @@
 {
   "name": "Mito",
   "status": "active",
-  "description": "Mito is AI for your Jupyter Notebook workflow. Use the Jupyter Agent, SQL, Database Connections, and Streamlit Apps for EDA and automations.",
-  "describedBy": "trymito.io",
+  "description": "Cursor for data analysis",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

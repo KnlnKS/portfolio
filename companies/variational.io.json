@@ -1,0 +1,9 @@
+{
+  "name": "Variational",
+  "description": "Variational is a peer-to-peer derivatives protocol enabling users to create, trade, and settle custom derivatives directly on-chain.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "searched": "2026-12-13"
+}

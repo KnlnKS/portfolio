@@ -4,7 +4,8 @@
   "description": "Investing app that teaches you how to invest",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "contrary"
   ],
   "searched": "2026-12-10"
 }

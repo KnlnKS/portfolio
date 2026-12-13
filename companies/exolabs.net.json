@@ -1,0 +1,14 @@
+{
+  "name": "Exo",
+  "description": "Exo Labs builds open-source software for running frontier AI models across distributed clusters of everyday devices.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "exo"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

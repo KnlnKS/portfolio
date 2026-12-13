@@ -1,0 +1,14 @@
+{
+  "name": "Ketch",
+  "status": "active",
+  "description": "Ketch is modern privacy management software that keeps your data clean, permissioned and AI-ready.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ketch"
+  },
+  "searched": "2026-12-13"
+}

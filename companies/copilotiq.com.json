@@ -1,8 +1,8 @@
 {
   "name": "CopilotIQ",
   "status": "active",
-  "description": "Transform your health plan with CopilotIQ's patient-centric platform. Harness the power of data to drive actionable insights and improve outcomes.",
-  "describedBy": "copilotiq.com",
+  "description": "CopilotIQ of at-home medical care for people with high blood pressure, diabetes, and heart disease which uses monitoring technology, personalized care, and one-on-one weekly nurse calls.",
+  "describedBy": "bessemer",
   "investors": [
     "bessemer"
   ],

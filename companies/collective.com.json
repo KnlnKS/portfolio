@@ -1,0 +1,13 @@
+{
+  "name": "Collective",
+  "description": "Collective provides financial concierge services for self-employed people and businesses.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "collective"
+  },
+  "searched": "2026-12-13"
+}

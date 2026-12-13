@@ -1,13 +1,14 @@
 {
   "name": "HubSpot",
   "status": "public",
-  "description": "HubSpot's customer platform includes all the marketing, sales, customer service, and CRM software you need to grow your business.",
-  "describedBy": "hubspot.com",
+  "description": "The agentic customer platform to scale your business.",
+  "describedBy": "crv",
   "investors": [
     "sequoia",
     "general-catalyst",
     "salesforce-ventures",
-    "gv"
+    "gv",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,7 +1,7 @@
 {
   "name": "Oumi",
-  "description": "Train models and agents. Run inference. Improve continuously. Fully automated, transparent, and under your control.",
-  "describedBy": "oumi.ai",
+  "description": "Oumi is a dynamic community of researchers, developers, and institutions united in their mission to make frontier AI more open, collaborative, and accessible. Oumi offers an unconditionally open-source AI platform that empowers the broader community to push the boundaries of AI while enabling enterprises to enhance and truly own their AI destiny. The Oumi platform allows users to build, evaluate, and deploy cutting-edge AI models at any scale through an all-in-one, fully open-source solution.",
+  "describedBy": "obvious-ventures",
   "investors": [
     "obvious-ventures"
   ],

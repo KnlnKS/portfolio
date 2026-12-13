@@ -1,8 +1,8 @@
 {
   "name": "Modelence",
   "status": "active",
-  "description": "Deploy apps from Claude Code, Cursor or Codex to a production cloud on AWS, with databases, scaling and monitoring set up on the first deploy. Start free.",
-  "describedBy": "modelence.com",
+  "description": "Production infrastructure on autopilot",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

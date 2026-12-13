@@ -1,8 +1,8 @@
 {
   "name": "FlowEQ",
   "status": "active",
-  "description": "FlowEQ's no-code platform embeds within your existing systems and accelerates important recurring workflows.",
-  "describedBy": "floweq.com",
+  "description": "No-code workflow tool",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

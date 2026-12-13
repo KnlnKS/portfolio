@@ -1,0 +1,10 @@
+{
+  "name": "Koudai",
+  "status": "active",
+  "description": "A mobile first Chinese marketplace, akin to Craigslist with transaction capability.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

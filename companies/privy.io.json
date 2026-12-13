@@ -1,7 +1,7 @@
 {
   "name": "Privy",
-  "description": "Build wallets, hold crypto, move stablecoins, and automate financial operations with programmable money.",
-  "describedBy": "privy.io",
+  "description": "Privy (acquired by Stripe) builds privacy tooling for Web3. With Privy, developers can manage users’ private data off-chain. Privy makes user data simple. With a few lines of code, developers integrate sensitive user data into your product securely. They can build more delightful experiences into their product. Their users stay in control of their data.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "ribbit-capital"

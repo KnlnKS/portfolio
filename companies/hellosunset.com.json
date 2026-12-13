@@ -1,8 +1,8 @@
 {
   "name": "Sunset",
   "status": "active",
-  "description": "Sunset's estate settlement platform finds every account and asset the deceased left, then helps you claim and close them. Trusted by over 20,000 families.",
-  "describedBy": "hellosunset.com",
+  "description": "Find and move money after a death",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,6 @@
 {
   "name": "Singular Genomics",
   "status": "active",
-  "description": "Unlock population-scale spatial multiomics with G4X™. 500-plex RNA, 18-plex protein, and fH&E at subcellular resolution.",
-  "describedBy": "singulargenomics.com",
   "investors": [
     "coatue"
   ],

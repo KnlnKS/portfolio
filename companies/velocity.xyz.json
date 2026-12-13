@@ -1,0 +1,14 @@
+{
+  "name": "Velocity",
+  "description": "Velocity is a stablecoin payments infrastructure platform for enterprise treasury and cross-border payments.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "velocity"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

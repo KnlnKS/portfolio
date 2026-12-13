@@ -1,11 +1,12 @@
 {
   "name": "Envoy",
   "status": "active",
-  "description": "Trusted visitor management, workplace management, and emergency management to help your company run a better and safer workplace.",
-  "describedBy": "envoy.com",
+  "description": "Envoy provides the leading full-service workplace visitor and employee workspace management platform.",
+  "describedBy": "initialized",
   "investors": [
     "a16z",
-    "menlo-ventures"
+    "menlo-ventures",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

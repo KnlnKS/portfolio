@@ -1,0 +1,9 @@
+{
+  "name": "Loxo Oncology",
+  "status": "acquired",
+  "description": "Biopharma company developing targeted cancer therapies for genetically-defined patient populations",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

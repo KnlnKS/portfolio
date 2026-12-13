@@ -1,0 +1,15 @@
+{
+  "name": "Acadia Pharmaceuticals",
+  "status": "public",
+  "description": "Biopharmaceutical company focused on innovative small molecule drugs that address unmet medical needs in neurological and related central nervous system disorders",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "acadiapharmaceuticals"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

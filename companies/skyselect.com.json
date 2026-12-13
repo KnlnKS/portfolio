@@ -1,10 +1,11 @@
 {
   "name": "SkySelect",
-  "description": "Business-to-business marketplace for aircraft spare parts and repair stations to a network of supply brokers",
-  "describedBy": "bain-capital-ventures",
+  "description": "SkySelect is an eProcurement-as-a-Service (ePaaS) platform for aircraft parts.",
+  "describedBy": "initialized",
   "investors": [
     "lux-capital",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "initialized"
   ],
   "searched": "2026-12-08",
   "override": {

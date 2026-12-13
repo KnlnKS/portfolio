@@ -1,8 +1,8 @@
 {
   "name": "Finout",
   "status": "active",
-  "description": "Finout unifies cloud, AI, and SaaS spend in one FinOps platform: prove ROI, optimize costs down to the token level, and eliminate waste automatically",
-  "describedBy": "finout.io",
+  "description": "Finout is an enterprise-grade FinOps solution that helps companies easily allocate, manage and reduce their cloud spending across their entire infrastructure. Finout’s solution provides the entire organization with complete visibility & context for your cloud costs, helping them save money, work smarter, & innovate more profitably, all without adding code or an agent.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

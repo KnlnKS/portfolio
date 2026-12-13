@@ -1,0 +1,14 @@
+{
+  "name": "Ibasis",
+  "status": "public",
+  "description": "iBASIS is the independent force driving transformation in global communications.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "deel",
+    "board": "ibasis"
+  },
+  "searched": "2026-12-13"
+}

@@ -5,7 +5,8 @@
   "describedBy": "greylock",
   "investors": [
     "index-ventures",
-    "greylock"
+    "greylock",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

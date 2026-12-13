@@ -1,10 +1,11 @@
 {
   "name": "Automox",
   "status": "active",
-  "description": "Automox is the easiest-to-use, most-recommended, and most efficient cloud-native solution for endpoint management. Delivered as a modern cloud service with cross-platform support, Automox consolidates IT operations into a single console that offers the visibility, insights, and control organizations need to manage their highly distributed environments. Automox enables businesses to take infinite action across their IT operations at a scale and efficiency that's only possible with a cloud-native solution.",
-  "describedBy": "insight-partners",
+  "description": "Patch everything. Automate anything. AI is here for IT.",
+  "describedBy": "crv",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

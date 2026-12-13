@@ -1,0 +1,14 @@
+{
+  "name": "Mythic",
+  "status": "active",
+  "description": "Mythic is ushering in a new era of accelerated computing with its Analog Processing Units (APUs)—a fundamentally different approach to AI inference that collapses compute and memory into a single plane.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "mythic-ai.com"
+  },
+  "searched": "2026-12-13"
+}

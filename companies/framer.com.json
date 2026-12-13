@@ -1,8 +1,8 @@
 {
   "name": "Framer",
   "status": "active",
-  "description": "The free website builder with a design agent that takes you from idea to launch. Changes stay editable, with hosting, CMS, analytics, SEO, and AEO built in.",
-  "describedBy": "framer.com",
+  "description": "Interactive prototyping tool",
+  "describedBy": "accel",
   "investors": [
     "accel",
     "atomico"

@@ -1,7 +1,7 @@
 {
   "name": "Cequence Security",
-  "description": "Cequence enables organizations to realize the promise of AI while defending their applications and APIs from attacks, abuse, and fraud.",
-  "describedBy": "cequence.ai",
+  "description": "Cequence protects an organization’s applications and APIs from attacks, business logic abuse, fraud, and AI, with unified API discovery, compliance, and application protection.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
   ],

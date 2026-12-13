@@ -1,10 +1,11 @@
 {
   "name": "AstroForge",
   "status": "active",
-  "description": "We Mine Asteroids",
-  "describedBy": "y-combinator",
+  "description": "AstroForge mines asteroids to extract valuable minerals in space.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "gem",

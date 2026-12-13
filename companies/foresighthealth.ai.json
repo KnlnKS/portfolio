@@ -1,0 +1,13 @@
+{
+  "name": "Foresight Health",
+  "description": "AI-native healthcare provider",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "foresight-health"
+  },
+  "searched": "2026-12-13"
+}

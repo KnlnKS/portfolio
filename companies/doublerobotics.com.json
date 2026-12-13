@@ -1,10 +1,11 @@
 {
   "name": "Double Robotics",
   "status": "active",
-  "description": "Telepresence robots",
-  "describedBy": "y-combinator",
+  "description": "Double helps telecommuters feel more connected to their colleagues by giving them a physical presence with the world's leading telepresence robot.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-08"
 }

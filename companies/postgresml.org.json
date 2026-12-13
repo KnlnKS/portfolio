@@ -6,7 +6,6 @@
   "investors": [
     "amplify-partners"
   ],
-  "searched": "2026-12-11",
   "override": {
     "status": "inactive",
     "why": "postgresml.org now forwards to unrelated Indonesian slot-gambling pages, PostgresML's hosted cloud was reported shut down in 2025, and its GitHub repo has had no pushes since July 2025."

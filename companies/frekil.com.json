@@ -1,8 +1,8 @@
 {
   "name": "Frekil",
   "status": "active",
-  "description": "Frekil is an AI RWE platform. AI agents run real-world evidence studies from protocol to cohort feasibility, analysis and final report, on your own data.",
-  "describedBy": "frekil.com",
+  "description": "RWE Generation in minutes",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

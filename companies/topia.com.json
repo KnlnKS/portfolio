@@ -1,0 +1,14 @@
+{
+  "name": "Topia",
+  "status": "active",
+  "description": "Topia is a cloud-based platform for employee relocation and global mobility.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "topia"
+  },
+  "searched": "2026-12-13"
+}

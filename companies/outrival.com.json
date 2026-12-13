@@ -4,7 +4,8 @@
   "description": "Outbound AI Agents for Education, Insurance, and Travel",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

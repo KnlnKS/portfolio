@@ -3,7 +3,8 @@
   "description": "Mecka AI is the robotics data and infrastructure company powering the next generation of physical AI.",
   "describedBy": "sequoia",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

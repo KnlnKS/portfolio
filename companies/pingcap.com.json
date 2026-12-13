@@ -1,8 +1,6 @@
 {
   "name": "PingCap",
   "status": "active",
-  "description": "TiDB is the distributed SQL database built for AI agents. Vectors, transactions, and analytics in one engine with ACID guarantees and elastic scale.",
-  "describedBy": "pingcap.com",
   "investors": [
     "coatue"
   ],

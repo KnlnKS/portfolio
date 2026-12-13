@@ -1,8 +1,6 @@
 {
   "name": "Sumble",
   "status": "active",
-  "description": "Find the teams, technologies, and active initiatives inside your target accounts - so you reach the right people with the right message.",
-  "describedBy": "sumble.com",
   "investors": [
     "coatue"
   ],

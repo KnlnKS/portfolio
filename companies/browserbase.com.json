@@ -4,7 +4,8 @@
   "description": "Browser infrastructure for AI agents & applications",
   "describedBy": "kleiner-perkins",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "crv"
   ],
   "board": {
     "ats": "greenhouse",

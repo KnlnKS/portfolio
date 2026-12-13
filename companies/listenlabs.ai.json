@@ -1,11 +1,12 @@
 {
   "name": "Listen Labs",
   "status": "acquired",
-  "description": "Customer research conducted, analyzed, and summarized by AI.",
-  "describedBy": "listenlabs.ai",
+  "description": "Listen is an AI customer researcher that talks to thousands of people, revealing exactly what they want",
+  "describedBy": "neo",
   "investors": [
     "sequoia",
     "ribbit-capital",
-    "conviction"
+    "conviction",
+    "neo"
   ]
 }

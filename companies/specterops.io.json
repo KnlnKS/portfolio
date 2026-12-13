@@ -1,8 +1,8 @@
 {
   "name": "SpecterOps",
   "status": "active",
-  "description": "Stop identity attacks before they happen. SpecterOps provides Identity Attack Path Management from an attacker's perspective. Creators of BloodHound.",
-  "describedBy": "specterops.io",
+  "description": "SpecterOps is a cybersecurity company specializing in adversary simulation, detection engineering, and threat-informed defense. With deep expertise in offensive and defensive security, SpecterOps delivers advanced red teaming, penetration testing, and security training services that help organizations identify vulnerabilities and strengthen their cyber resilience. Known for developing open-source tools like BloodHound, SpecterOps empowers security teams to visualize and analyze Active Directory attack paths, harden environments, and proactively defend against real-world threats. Whether you’re focused on purple teaming, identity security, or securing enterprise infrastructure, SpecterOps provides cutting-edge solutions to help organizations outmaneuver modern adversaries.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

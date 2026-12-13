@@ -1,8 +1,8 @@
 {
   "name": "Ordr",
   "status": "active",
-  "description": "Know every connected device, test every policy and stop lateral movement on the network you already own. No agents, no new enforcement hardware.",
-  "describedBy": "ordr.net",
+  "description": "Ordr provides enterprises with visibility and control over every class of network-connected device and system. The Ordr Systems Control Engine is a purpose-built solution to fully map the device flow genome at scale, using machine learning to continuously inspect, classify and baseline the behavior of every device.",
+  "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
   ],

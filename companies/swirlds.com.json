@@ -1,0 +1,10 @@
+{
+  "name": "Swirlds",
+  "status": "active",
+  "description": "Swirlds enables developers to create distributed applications with unlimited scope and scale. Leveraging the hashgraph distributed consensus algorithm, developers can build trusted applications that are always available, without the use of central servers.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

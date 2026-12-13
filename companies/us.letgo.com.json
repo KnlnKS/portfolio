@@ -1,10 +1,13 @@
 {
   "name": "LetGo",
-  "description": "Letgo's free and highly-rated app is a fast and easy way to buy and sell used goods locally. The mobile marketplace allows users to post an item for sale and create a custom, Hollywood-style ad in seconds, plus browse what’s for sale in their area, and chat instantly and privately with other buyers and sellers nearby. letgo was founded in January 2015 by Alec Oxenford and Jordi Castello, with Enrique Linares soon after joining as founding CEO. The company launched its platform publicly in May 2015 and the mobile app has already been downloaded millions of times. Oxenford, an expert and accomplished entrepreneur in ecommerce, previously founded and scaled global online classifieds leader OLX (co-founded by Fabrice Grinda), which has hundreds of millions of active users in India, Brazil, Poland and other growth markets around the world. letgo is headquartered in the Netherlands, with offices in New York and Barcelona.",
-  "describedBy": "insight-partners",
+  "status": "active",
+  "description": "Letgo is a free, person-to-person, mobile classifieds app that allows users to buy from, sell to and chat with others locally.",
+  "describedBy": "nea",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "nea"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "OfferUp acquired letgo's US business in 2020, and us.letgo.com no longer resolves."

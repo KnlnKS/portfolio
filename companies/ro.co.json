@@ -5,7 +5,8 @@
   "describedBy": "union-square-ventures",
   "investors": [
     "general-catalyst",
-    "union-square-ventures"
+    "union-square-ventures",
+    "initialized"
   ],
   "override": {
     "board": {

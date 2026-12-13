@@ -1,9 +1,10 @@
 {
   "name": "Lightmatter",
-  "description": "Rethinking the limits of AI, Lightmatter merges photonics and computing to build a future where speed, efficiency, and intelligence converge.",
-  "describedBy": "lightmatter.co",
+  "description": "Lightmatter combines electronics, photonics, and new algorithms to create a next-generation computing platform purpose-built for artificial intelligence.",
+  "describedBy": "spark-capital",
   "investors": [
-    "gv"
+    "gv",
+    "spark-capital"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,10 +1,11 @@
 {
   "name": "Manifold",
   "status": "active",
-  "description": "Manifold builds tools to create, sell, and distribute digital goods on Ethereum.",
-  "describedBy": "manifold.xyz",
+  "description": "Manifold enables web3 creators to have creative ownership, preserve on-chain provenance, and interoperate with all major NFT marketplaces.",
+  "describedBy": "initialized",
   "investors": [
-    "a16z"
+    "a16z",
+    "initialized"
   ],
   "searched": "2026-12-08"
 }

@@ -1,8 +1,8 @@
 {
   "name": "Coactive",
   "status": "active",
-  "description": "Coactive's multimodal AI platform turns video and image into context you define. Talk to your content the way you talk to your data, at petabyte scale.",
-  "describedBy": "coactive.ai",
+  "description": "Coactive AI is a machine learning platform that unlocks analytics and insights from unstructured image and video data. Coactive AI brings unstructured data and assists analysts in making image and video data useful. Providing unprecedented insights, ease of use, and lightning-fast speeds.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "bessemer"

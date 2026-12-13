@@ -1,7 +1,7 @@
 {
   "name": "Inco",
-  "description": "Inco is the privacy layer for blockchains — powering private transactions, DeFi, gaming, and governance with TEE-based encrypted computation.",
-  "describedBy": "inco.org",
+  "description": "Programmable privacy for blockchains",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],

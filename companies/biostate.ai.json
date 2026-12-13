@@ -1,8 +1,8 @@
 {
   "name": "Biostate AI",
   "status": "active",
-  "description": "Biostate AI connects samples, data, and decisions to redefine precision health.",
-  "describedBy": "biostate.ai",
+  "description": "AI-powered RNA sequencing",
+  "describedBy": "accel",
   "investors": [
     "accel"
   ],

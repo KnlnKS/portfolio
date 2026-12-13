@@ -1,8 +1,6 @@
 {
   "name": "Unsupervised",
   "status": "active",
-  "description": "Unsupervised builds AI systems for data analysis.",
-  "describedBy": "unsupervised.com",
   "investors": [
     "coatue"
   ],

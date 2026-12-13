@@ -1,10 +1,12 @@
 {
   "name": "Resilience",
+  "status": "active",
   "description": "Resilience (National Resilience, Inc.) is a first-of-its-kind manufacturing and technology company dedicated to broadening access to complex medicines and protecting biopharmaceutical supply chains against disruption. Founded in 2020, the company is building a sustainable network of high-tech, end-to-end manufacturing solutions to ensure the medicines of today and tomorrow can be made quickly, safely, and at scale.",
   "describedBy": "8vc",
   "investors": [
     "8vc",
-    "gv"
+    "gv",
+    "nea"
   ],
   "searched": "2026-12-08",
   "override": {

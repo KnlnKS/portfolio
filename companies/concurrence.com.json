@@ -4,7 +4,8 @@
   "description": "Concurrence is the healthcare data and AI platform for leading institutions to deliver AI-powered care.",
   "describedBy": "general-catalyst",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",

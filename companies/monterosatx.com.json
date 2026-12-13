@@ -1,10 +1,11 @@
 {
   "name": "Monte Rosa Therapeutics",
   "status": "public",
-  "description": "Pioneering Therapies for Cancer and Beyond – Our drug discovery platform is tailored to promote specific protein ubiquitination and subsequent proteasomal degradation of disease-causing, undruggable proteins, in essence leading to pharmacological protein knockout with high efficiency and accuracy.",
-  "describedBy": "monterosatx.com",
+  "description": "Monte Rosa Therapeutics is a biotechnology company developing molecular glues to degrade disease-causing proteins by creating a platform that designs small molecules that reprogram ubiquitin ligases to eliminate disease drivers previously deemed undruggable.",
+  "describedBy": "nea",
   "investors": [
-    "gv"
+    "gv",
+    "nea"
   ],
   "searched": "2026-12-08"
 }

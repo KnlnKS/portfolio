@@ -1,8 +1,8 @@
 {
   "name": "World Mechanics",
   "status": "active",
-  "description": "To build interpretable AI that understands the physical world and enables safe, reliable, effective action within it.",
-  "describedBy": "worldmechanics.ai",
+  "description": "World Mechanics develops interpretability methods for physical AI, helping teams understand how models perceive the world, diagnose failures, and improve systems before deployment.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

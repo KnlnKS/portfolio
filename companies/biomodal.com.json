@@ -1,7 +1,7 @@
 {
   "name": "biomodal",
-  "description": "biomodal's duet platform reads genetics, methylation and fragmentomics from the same DNA molecule — integrated multiomic insight from a single sample.",
-  "describedBy": "biomodal.com",
+  "description": "biomodal is an omics based life-sciences technology and analytics company delivering products that bring the dynamism of our ever-changing biology into focus. Their duet multiomics solution enables more epigenetic information from a single, low input DNA library without complex, resource intensive bioinformatics or harsh chemical treatment. Their single-base-resolution, phased sequencing approach unlocks the combinatorial power of genetic and epigenetic information in one workflow, elucidating greater biological insight within the fields of cancer, neurodegenerative disease, and ageing.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
     "gv"

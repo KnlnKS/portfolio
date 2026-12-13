@@ -1,7 +1,7 @@
 {
   "name": "Polarr",
-  "description": "Web and mobile photo and video filters and editing tools",
-  "describedBy": "polarr.com",
+  "description": "Polarr develops AI technology for photography, video and other creative use cases to provide developers tools and resources to create world-class applications that enable and inspire everyone to make beautiful creations. Starting in 2014, Polarr has built some of the best AI powered photo and video editing tools on the market and has continuously pushed the boundaries of creativity with each iteration. Polarr's newest offering for 2023, currently in beta, is Polarr Next, the world's first adaptive AI that learns your aesthetics on the fly, edits all your photos, and saves you hundreds of hours a year, in a single workflow.",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],

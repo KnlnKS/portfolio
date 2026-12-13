@@ -1,14 +1,15 @@
 {
   "name": "Etched",
   "status": "active",
-  "description": "Co-designed chips, racks, and software to push the pareto frontier to best-in-class throughput and interactivity.",
-  "describedBy": "etched.com",
+  "description": "Building frontier inference clusters to run the world's inference.",
+  "describedBy": "neo",
   "investors": [
     "sequoia",
     "ribbit-capital",
     "bain-capital-ventures",
     "radical-ventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

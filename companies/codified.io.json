@@ -1,0 +1,13 @@
+{
+  "name": "Codified",
+  "description": "Codified provides a simple, fast experience for tools and humans to request access to data, delivering customers the ability to access data in accordance with all the rules of the company.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "engineering--codified"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Moving Atoms",
   "status": "active",
-  "description": "AI-powered scan to BIM: upload a point cloud from any laser scanner and get a native Revit model with parametric families, plus IFC and DWG, within 48 hours.",
-  "describedBy": "movingatoms.ai",
+  "description": "AI Scan to BIM",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

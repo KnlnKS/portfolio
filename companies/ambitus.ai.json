@@ -1,0 +1,14 @@
+{
+  "name": "Ambitus AI",
+  "description": "Minimizing the sim2real gap for knowledge work",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ambitus"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

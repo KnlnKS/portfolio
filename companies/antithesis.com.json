@@ -1,8 +1,8 @@
 {
   "name": "Antithesis",
   "status": "active",
-  "description": "Antithesis is an autonomous software testing platform that finds the bugs others miss.",
-  "describedBy": "antithesis.com",
+  "description": "Antithesis is one of the pioneers of Deterministic Simulation Testing: their platform runs your complete system, exhaustively analyzes its behavior, and exposes bugs as quickly as agents introduce them.",
+  "describedBy": "amplify-partners",
   "investors": [
     "amplify-partners"
   ],

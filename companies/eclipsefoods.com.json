@@ -1,10 +1,11 @@
 {
   "name": "Eclipse Foods",
   "status": "active",
-  "description": "Non-dairy soft serve, ice cream, and customizable dessert bases. Exceptional taste, texture, and performance made for foodservice.",
-  "describedBy": "eclipsefoods.com",
+  "description": "Eclipse is a proprietary plant-based dairy replacement, offering the same consistency and flavor as traditional milk.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-13"
 }

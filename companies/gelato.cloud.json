@@ -1,0 +1,13 @@
+{
+  "name": "Gelato",
+  "description": "Gelato allows developers to create augmented smart contracts that are automated, gasless, and off-chain aware.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "gelato-cloud"
+  },
+  "searched": "2026-12-13"
+}

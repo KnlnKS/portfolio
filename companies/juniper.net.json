@@ -1,11 +1,14 @@
 {
   "name": "Juniper Networks",
+  "status": "public",
   "description": "Juniper Networks is a news network that designs, develops, and sells products and services, along with network infrastructure.",
   "describedBy": "redpoint",
   "investors": [
     "kleiner-perkins",
-    "redpoint"
+    "redpoint",
+    "nea"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by Hewlett Packard Enterprise, closing July 2, 2025."

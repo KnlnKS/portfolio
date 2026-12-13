@@ -1,8 +1,8 @@
 {
   "name": "Knox",
   "status": "active",
-  "description": "Knox is a fully authorized government cloud. Host your app with us, inherit our FedRAMP, IL4 and IL5 authorizations, and sell to government in 90 days.",
-  "describedBy": "knoxsystems.com",
+  "description": "FedRAMP as a service",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

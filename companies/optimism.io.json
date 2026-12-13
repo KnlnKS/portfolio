@@ -4,7 +4,9 @@
   "description": "Optimism is an Ethereum-based decentralized infrastructure platform that allows for instant transactions and scalable smart contracts.",
   "describedBy": "a16z",
   "investors": [
-    "a16z"
+    "a16z",
+    "dragonfly",
+    "spark-capital"
   ],
   "board": {
     "ats": "ashby",

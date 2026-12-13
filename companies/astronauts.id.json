@@ -1,8 +1,8 @@
 {
   "name": "ASTRO Indonesia",
   "status": "active",
-  "description": "Situs Belanja Kebutuhan Harian Online dengan Harga Terjangkau dan Kualitas Terbaik. Pesan Kebutuhan Harian di ASTRO Pasti Sampai dalam Hitungan Menit",
-  "describedBy": "astronauts.id",
+  "description": "Online grocery delivery in Indonesia",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

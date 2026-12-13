@@ -1,8 +1,6 @@
 {
   "name": "Instant Design",
   "status": "active",
-  "description": "即时设计是第一款面向国内设计师的专业在线UI设计工具，支持多人实时协作、原型交互、资源管理与开发标注，拥有海量的设计资源与素材。兼容Figma、Sketch、XD文件格式，浏览器即可使用，永久免费。立即体验高效、流畅的国产设计工具！",
-  "describedBy": "js.design",
   "investors": [
     "coatue"
   ],

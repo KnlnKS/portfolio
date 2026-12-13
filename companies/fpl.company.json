@@ -1,8 +1,8 @@
 {
   "name": "First Person Labs",
   "status": "active",
-  "description": "We are an applied research lab working on how AI can understand us deeply, how to protect that understanding, and how it can empower us to do great things.",
-  "describedBy": "fpl.company",
+  "description": "First Person Labs is an applied AI research lab building portable, user-owned models that help AI understand individuals while keeping people in control of their personal information.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

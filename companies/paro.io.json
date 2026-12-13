@@ -1,0 +1,9 @@
+{
+  "name": "Paro",
+  "status": "active",
+  "description": "Paro is a curated marketplace connecting freelance finance professionals with mid-market and enterprise companies that are seeking quality subject matter experts for project-based work.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "name": "Solver",
   "status": "acquired",
-  "description": "Automatically craft and manage on-brand marketing content and campaigns for your business with Solver AI.",
-  "describedBy": "solver.ai",
+  "description": "Powered by proprietary models and a brand-new out-of-the-editor UX, Solver is an agent that completes repository-level tasks directly from natural instructions — even text taken verbatim from an issue tracker. Solver is a “full-stack” ML company on a mission to radically improve developer productivity: they build their own datasets, models, platform, and user experience. The team has built a suite of novel foundation models over what we believe to be the most comprehensive software-engineering dataset in existence today.",
+  "describedBy": "radical-ventures",
   "investors": [
     "radical-ventures"
   ]

@@ -1,0 +1,14 @@
+{
+  "name": "ResortPass",
+  "status": "active",
+  "description": "ResortPass makes it easy to indulge in the luxury of a spectacular getaway—without ever leaving town.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "resortpass"
+  },
+  "searched": "2026-12-13"
+}

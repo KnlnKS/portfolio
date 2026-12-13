@@ -1,10 +1,12 @@
 {
   "name": "Avalor",
+  "status": "active",
   "description": "Avalor’s data fabric helps security teams make faster, more accurate decisions.",
   "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "The domain permanently redirects to zscaler.com's vulnerability management page, consistent with Zscaler having bought Avalor."

@@ -1,8 +1,8 @@
 {
   "name": "LemonSlice",
   "status": "active",
-  "description": "Interactive AI avatars that talk in real time. Try one free, or add the LemonSlice avatar API to your app with LiveKit, Pipecat or any voice provider.",
-  "describedBy": "lemonslice.com",
+  "description": "Give your voice agents a face",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

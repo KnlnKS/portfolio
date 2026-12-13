@@ -1,10 +1,11 @@
 {
   "name": "Profluent",
   "status": "active",
-  "description": "Profluent Bio is an AI-first protein design company that designs novel, optimal proteins that bypass existing barriers in industry.",
-  "describedBy": "insight-partners",
+  "description": "Profluent is advancing the frontier of AI research in biology and making biology programmable.",
+  "describedBy": "spark-capital",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "spark-capital"
   ],
   "board": {
     "ats": "greenhouse",

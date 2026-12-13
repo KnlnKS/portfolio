@@ -1,10 +1,11 @@
 {
-  "name": "Lido Finance",
+  "name": "Lido",
   "status": "active",
-  "description": "Empowering and securing Ethereum since 2020",
-  "describedBy": "lido.fi",
+  "description": "Lido is a leading liquid staking platform.",
+  "describedBy": "dragonfly",
   "investors": [
-    "a16z"
+    "a16z",
+    "dragonfly"
   ],
   "board": {
     "ats": "ashby",

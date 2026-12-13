@@ -1,9 +1,11 @@
 {
   "name": "Instabase",
+  "status": "active",
   "description": "Why does the world need another computer?",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "nea"
   ],
   "searched": "2026-12-10",
   "override": {

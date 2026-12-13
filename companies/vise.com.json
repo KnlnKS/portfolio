@@ -1,10 +1,11 @@
 {
   "name": "Vise",
-  "description": "Build smarter portfolios, harvest more losses, and run your practice from one platform. SEC-registered. 333K+ accounts, $165B+ platform assets.",
-  "describedBy": "vise.com",
+  "description": "Vise is an AI-driven investment management platform for financial advisors.",
+  "describedBy": "contrary",
   "investors": [
     "sequoia",
-    "bond"
+    "bond",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

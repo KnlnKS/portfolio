@@ -1,7 +1,7 @@
 {
   "name": "Graphcore",
-  "description": "Graphcore has built a new type of processor for machine intelligence to accelerate machine learning and AI applications for a world of intelligent machines",
-  "describedBy": "graphcore.ai",
+  "description": "At Graphcore, we’re building the future of AI compute. We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale. As part of the SoftBank Group, backed by significant long-term investment, we are delivering key technology into the fast-growing SoftBank AI ecosystem. To meet the vast and exciting AI opportunity, Graphcore is expanding its teams around the world. We are bringing together the brightest minds to solve the toughest problems, in a place where everyone has the opportunity to make an impact on the company, our products and the future of artificial intelligence.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Kinde",
-  "description": "Kinde is the all-in-one developer platform for authentication, access management and billing - secure and monetize your SaaS from day one.",
-  "describedBy": "kinde.com",
+  "description": "Kinde is a fully-integrated developer platform, providing SaaS and AI app infrastructure to thousands of businesses globally. Get started for free in minutes using one of over 20 SDKs. - Comprehensive authentication: including SSO, MFA, SAML, social, passwordless and more. - Secure user and organization management for handling B2C and B2B+ business setups. - Stripe Connect billing integration for creating plans, managing entitlements, and charging customers. - Release management controls with feature flags. - BYO custom workflows for triggering actions in adjacent systems. - Fully customizable user experiences via CSS and design controls, including support for most languages. We want to create a world with more founders through the rapid acceleration of SaaS product development. Every day, Kinde gives our community of more than 25,000 founders and partners across the globe, the infrastructure they need to build anything they can imagine.",
+  "describedBy": "felicis",
   "investors": [
     "felicis"
   ],

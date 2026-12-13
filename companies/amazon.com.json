@@ -1,9 +1,11 @@
 {
   "name": "Amazon",
+  "status": "public",
   "description": "Earth’s most customer-centric company",
   "describedBy": "kleiner-perkins",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "madrona"
   ],
   "searched": "2026-12-13",
   "override": {

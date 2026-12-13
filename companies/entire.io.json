@@ -1,10 +1,11 @@
 {
   "name": "Entire",
   "status": "active",
-  "description": "Host code and agent sessions together on a fast, distributed Git network. Give your agents the context to understand, collaborate, and ship.",
-  "describedBy": "entire.io",
+  "description": "Entire is building the next developer platform for the era of AI agents - where humans and machines collaborate, learn and ship software together.",
+  "describedBy": "madrona",
   "investors": [
-    "felicis"
+    "felicis",
+    "madrona"
   ],
   "searched": "2026-12-10"
 }

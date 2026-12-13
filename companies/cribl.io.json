@@ -8,7 +8,8 @@
     "greylock",
     "gv",
     "redpoint",
-    "ivp"
+    "ivp",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

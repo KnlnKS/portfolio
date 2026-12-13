@@ -1,0 +1,13 @@
+{
+  "name": "Bluesky",
+  "description": "Social media as it should be.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "bluesky"
+  },
+  "searched": "2026-12-13"
+}

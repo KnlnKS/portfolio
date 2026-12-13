@@ -1,0 +1,13 @@
+{
+  "name": "dub",
+  "description": "First Regulated Copy-trading Platform",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "dub"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Alfred",
+  "status": "active",
+  "description": "Alfred provides a concierge service that manages weekly personal needs from third-party vendors such as dry cleaning, grocery delivery and cleaning.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

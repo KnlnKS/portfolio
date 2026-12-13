@@ -1,9 +1,10 @@
 {
   "name": "Numbers Station",
   "status": "acquired",
-  "description": "Intelligent data stack automation.",
-  "describedBy": "norwest",
+  "description": "Numbers Station is Automating the Data Stack starting with AI Powered Data Transformation.",
+  "describedBy": "madrona",
   "investors": [
-    "norwest"
+    "norwest",
+    "madrona"
   ]
 }

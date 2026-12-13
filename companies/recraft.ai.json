@@ -1,10 +1,12 @@
 {
   "name": "Recraft AI",
-  "description": "Recraft is a top-ranked text-to-image model and design platform for photorealism, vector generation, custom styles, mockups, and more",
-  "describedBy": "recraft.ai",
+  "status": "active",
+  "description": "Image generation and editing tool",
+  "describedBy": "accel",
   "investors": [
     "south-park-commons",
-    "accel"
+    "accel",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",

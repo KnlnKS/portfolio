@@ -1,10 +1,12 @@
 {
   "name": "Collate",
+  "status": "active",
   "description": "Collate automates regulatory-documentation workflows using generative AI for diagnostics, medical device and drug-development firms, from concept through market launch.",
   "describedBy": "redpoint",
   "investors": [
     "redpoint",
-    "first-round"
+    "first-round",
+    "crv"
   ],
   "board": {
     "ats": "lever",

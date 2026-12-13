@@ -1,14 +1,15 @@
 {
   "name": "Blend",
   "status": "public",
-  "description": "Blend makes the process of getting a loan or opening a deposit account simpler, faster, and more secure, helping financial services firms build customer relationships that last a lifetime.",
-  "describedBy": "salesforce-ventures",
+  "description": "Blend is cloud banking infrastructure powering billions of dollars in financial transactions everyday.",
+  "describedBy": "initialized",
   "investors": [
     "lightspeed",
     "salesforce-ventures",
     "greylock",
     "8vc",
-    "coatue"
+    "coatue",
+    "initialized"
   ],
   "override": {
     "board": {

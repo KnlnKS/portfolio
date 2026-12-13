@@ -1,0 +1,14 @@
+{
+  "name": "Enigma",
+  "status": "active",
+  "description": "Enigma is an operational data management and intelligence company. We place data into the context of the real world and make it connected, open, and actionable.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "enigmaio"
+  },
+  "searched": "2026-12-13"
+}

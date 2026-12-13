@@ -1,10 +1,11 @@
 {
   "name": "Pano AI",
   "status": "active",
-  "description": "Improve wildfire & bushfire response with Pano's early detection & intelligence system. Equip first responders with data for faster, safer coordinated action.",
-  "describedBy": "pano.ai",
+  "description": "Pano is building the world’s first, fully-integrated disaster management platform focused on climate change resilience.",
+  "describedBy": "initialized",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

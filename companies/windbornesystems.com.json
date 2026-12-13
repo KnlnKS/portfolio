@@ -1,7 +1,7 @@
 {
   "name": "WindBorne",
-  "description": "WindBorne fuses atmospheric data from long-duration balloons with state-of-the-art AI models.",
-  "describedBy": "windbornesystems.com",
+  "description": "AI-powered weather balloons",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
     "lux-capital"

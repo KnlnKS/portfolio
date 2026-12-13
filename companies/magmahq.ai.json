@@ -1,8 +1,8 @@
 {
   "name": "Magma",
   "status": "active",
-  "description": "Magma helps companies building AI agents turn their interaction data into revenue.",
-  "describedBy": "magmahq.ai",
+  "description": "Monetize your agent's traces.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

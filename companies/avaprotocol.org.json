@@ -1,8 +1,8 @@
 {
   "name": "Ava Protocol",
   "status": "active",
-  "description": "Protect and automate your DeFi. Ava suggests actions based on your portfolio and acts within limits you set. Start read-only in Telegram.",
-  "describedBy": "avaprotocol.org",
+  "description": "Automate your on-chain actions with AI.",
+  "describedBy": "greylock",
   "investors": [
     "greylock"
   ],

@@ -1,0 +1,14 @@
+{
+  "name": "Nitra",
+  "status": "active",
+  "description": "Nitra offers a simpler, smarter way for healthcare practices to manage their spending and create time for what matters.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "nitra"
+  },
+  "searched": "2026-12-13"
+}

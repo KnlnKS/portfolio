@@ -1,10 +1,11 @@
 {
   "name": "Martian",
   "status": "active",
-  "description": "Martian automatically routes every prompt to the best LLM.",
-  "describedBy": "general-catalyst",
+  "description": "Martian builds AI tooling by understanding the algorithms underlying intelligence and providing developers with opportunities to save time and money.",
+  "describedBy": "nea",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "nea"
   ],
   "searched": "2026-12-13"
 }

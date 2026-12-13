@@ -1,7 +1,7 @@
 {
   "name": "Parasail",
-  "description": "Parasail is the inference cloud for AI-native startups. Run any open model with production reliability, flexible scaling, and per-token pricing.",
-  "describedBy": "parasail.io",
+  "description": "Parasail is the first AI Deployment Network built for the new era of open and scalable AI. We connect teams to the world’s largest pool of on-demand GPU compute—giving AI builders fast, flexible, and cost-efficient infrastructure to deploy and scale models without contracts, quotas, or cloud complexity. From real-time inference to massive batch jobs, Parasail intelligently matches workloads across a global GPU network, optimizing for performance, price, and geography. No DevOps burden, no vendor lock-in—just plug-and-play access to high-performance infrastructure that works with the latest open-source models and evolving AI stacks. Companies like Weights & Biases, Elicit, Rasa, Everpilot, and Oumi are already building faster and saving up to 30x on costs with Parasail. The future of AI deployment isn’t a single cloud. It’s a global compute network. Parasail is making that future a reality. 🔗 www.parasail.io",
+  "describedBy": "threshold-ventures",
   "investors": [
     "threshold-ventures"
   ],

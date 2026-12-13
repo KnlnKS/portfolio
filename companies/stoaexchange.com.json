@@ -1,8 +1,8 @@
 {
   "name": "Stoa",
   "status": "active",
-  "description": "Stoa is the institutional marketplace to buy and sell GPUs and AI hardware, with verified counterparties and price discovery.",
-  "describedBy": "stoaexchange.com",
+  "description": "The market behind AI hardware.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,10 +1,12 @@
 {
   "name": "Spotnana",
+  "status": "active",
   "description": "Corporate travel management platform that offers access to an open stack of microservices that connect with any relevant third-party travel solution provider",
   "describedBy": "iconiq",
   "investors": [
     "8vc",
-    "iconiq"
+    "iconiq",
+    "madrona"
   ],
   "board": {
     "ats": "gem",

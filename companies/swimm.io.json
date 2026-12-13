@@ -1,8 +1,8 @@
 {
   "name": "Swimm",
   "status": "active",
-  "description": "We build what you need, grounded in your existing system, and leave your team an agent-ready foundation to keep building on, with Swimm or on their own.",
-  "describedBy": "swimm.io",
+  "description": "Swimm helps engineering teams better understand their code, through knowledge building and continuous, auto-synced documentation. With Swimm, continuous documentation becomes an integral part of the development lifecycle. The platform allows engineers to build documentation that includes “live” snippets from the codebase that auto-sync with changes. This incorporates the creation and maintenance of code documentation into the development workflow.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

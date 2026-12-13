@@ -1,11 +1,17 @@
 {
   "name": "Cogito",
-  "description": "The newest addition to Verint delivers customer and employee experience real-time scores and insights. Learn more about Cogito.",
-  "describedBy": "cogitocorp.com",
+  "status": "active",
+  "description": "Cogito is a computer service company that enhances the emotional intelligence of phone professionals by applying behavioral science through artificial intelligence and machine learning. Its software evaluates hundreds of behavioral signals through voice to provide live conversation coaching for agents and a real-time measure of customer experiencefor every call.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "battery-ventures"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "verint"
+  },
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by Verint in 2024; the domain forwards to verint.com."

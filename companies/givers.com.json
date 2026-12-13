@@ -1,0 +1,14 @@
+{
+  "name": "Givers",
+  "status": "active",
+  "description": "Givers enrolls, supports and pays family caregivers through state programs.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "givers"
+  },
+  "searched": "2026-12-13"
+}

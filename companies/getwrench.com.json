@@ -1,0 +1,10 @@
+{
+  "name": "Wrench",
+  "status": "active",
+  "description": "Wrench brings the mechanic to your car, making maintenance and repair easy and convenient.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "searched": "2026-12-13"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Hired",
+  "status": "active",
+  "description": "Hired is a two-sided marketplace that connects talent with top tech companies.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

@@ -1,9 +1,11 @@
 {
   "name": "Vinci",
-  "description": "AI hardware design",
-  "describedBy": "khosla-ventures",
+  "status": "active",
+  "description": "Vinci is building the intelligence infrastructure for a new era of hardware engineering.",
+  "describedBy": "madrona",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",

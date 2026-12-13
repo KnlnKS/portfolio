@@ -1,8 +1,8 @@
 {
   "name": "Cora",
   "status": "active",
-  "description": "Cora uses compatible health data and available goals, plans, logs, preferences, and relevant history to help you decide what to do next.",
-  "describedBy": "corahealth.app",
+  "description": "AI Fitness Coach",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Tem.",
-  "description": "RED™ by tem prices business energy outside the wholesale market. Every charge itemised, typical savings around 30%. 8,500+ UK sites already run on RED™.",
-  "describedBy": "tem.energy",
+  "description": "Tem provides a modern utility infrastructure that bypasses traditional wholesale market layers and intermediaries to establish predictable pricing frameworks. Through its proprietary product architecture, the network executes half-hourly data matching protocols that optimize electricity allocations using real-time demand and supply parameters. Furthermore, the system processes energy contracts, facilitates customer billing oversight, and tracks traceable environmental outputs for its commercial users.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

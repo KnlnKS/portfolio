@@ -1,0 +1,9 @@
+{
+  "name": "Pilot AI",
+  "status": "acquired",
+  "description": "Pilot AI Labs has built a computationally efficient deep-learning computer vision framework that runs directly on embedded platforms and the commodity silicon that is prevalent in these platforms.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

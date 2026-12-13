@@ -1,9 +1,11 @@
 {
   "name": "Good Leap",
-  "description": "GoodLeap is a tech company delivering best-in-class financing and software products for sustainable solutions.",
-  "describedBy": "goodleap.com",
+  "status": "active",
+  "description": "Mission-driven company aiming to address climate change by providing seamless, low-cost residential solar loans and home mortgages.",
+  "describedBy": "nea",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "nea"
   ],
   "board": {
     "ats": "lever",

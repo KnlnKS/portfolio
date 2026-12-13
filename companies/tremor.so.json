@@ -1,8 +1,8 @@
 {
   "name": "Tremor",
   "status": "acquired",
-  "description": "Open-source, accessible React UI components styled with Tailwind CSS to build charts and dashboards.",
-  "describedBy": "tremor.so",
+  "description": "The UI toolkit for Dashboards",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

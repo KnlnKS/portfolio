@@ -1,8 +1,6 @@
 {
   "name": "Haystack",
   "status": "active",
-  "description": "A home base for employees, no matter where they work.",
-  "describedBy": "haystackteam.com",
   "investors": [
     "coatue"
   ],

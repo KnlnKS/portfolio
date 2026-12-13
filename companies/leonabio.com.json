@@ -1,0 +1,14 @@
+{
+  "name": "LeonaBio",
+  "status": "active",
+  "description": "LeonaBio is dedicated to the development of novel therapeutics for diseases with high unmet needs, including treatment-resistant metastatic breast cancer and amyotrophic lateral sclerosis (ALS), with the goal of improving patient’s lives.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "leonabio"
+  },
+  "searched": "2026-12-13"
+}

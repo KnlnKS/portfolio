@@ -1,0 +1,14 @@
+{
+  "name": "Narmi",
+  "status": "active",
+  "description": "Narmi helps digitize the nation's 11,500 financial institutions through its best-of-breed account opening and digital banking platforms.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "narmi"
+  },
+  "searched": "2026-12-13"
+}

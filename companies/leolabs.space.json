@@ -1,8 +1,8 @@
 {
   "name": "Leo Labs",
   "status": "active",
-  "description": "LeoLabs delivers the Orbital Intelligence operators need to detect, track, characterize, and respond to threats in space.",
-  "describedBy": "leolabs.space",
+  "description": "Founded in 2016 as a venture-funded spinout of Silicon Valley research pioneer, SRI International, LeoLabs provides access to critical mapping and SSA data for low Earth orbit. LeoLabs' services include collision prevention, risk assessment, constellation monitoring, and commercial SSA. LeoLabs today serves space agencies, commercial satellite operators, defense, and scientific/academic organizations that are driving generational change in LEO. LeoLabs' core technology includes a patent-pending global phased-array radar network which tracks debris and satellites in LEO. Observations generated from this network are the foundation of the LeoLabs mapping and SSA software platform, providing timely and accurate orbital and situational data.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

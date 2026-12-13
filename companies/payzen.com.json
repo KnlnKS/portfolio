@@ -1,0 +1,14 @@
+{
+  "name": "PayZen",
+  "status": "active",
+  "description": "Leading healthcare payment platform that uses unique datasets to power our proprietary model that identifies the best solution for each patient to access and afford care, while removing the administrative burden for providers.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "payzen-inc"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "MetricWire",
   "status": "active",
-  "description": "Metricwire helps organations measure real-world experiences to inform innovative treatments, services and policies that impact the outcomes people value.",
-  "describedBy": "metricwire.com",
+  "description": "Mobile surveys for researchers",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Circulor",
   "status": "active",
-  "description": "A Digital Product Passport without trustable supply chain data won't pass due diligence. Ours will. From material origin to production, we prove every claim.",
-  "describedBy": "circulor.com",
+  "description": "Circulor enables businesses to fully analyse, track and manage their supply chains to support responsible sourcing and improve sustainability. It does this by providing an enterprise software platform, which creates a reliable chain of custody of materials and attaches sustainability and other ESG data to that flow of materials.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

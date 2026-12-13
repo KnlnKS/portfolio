@@ -1,8 +1,8 @@
 {
   "name": "Haven",
   "status": "active",
-  "description": "Haven trains and manages custom AI workers that answer every maintenance call and leasing lead, around the clock.",
-  "describedBy": "usehaven.ai",
+  "description": "AI workforce for property management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

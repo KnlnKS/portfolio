@@ -1,0 +1,14 @@
+{
+  "name": "Concourse",
+  "status": "active",
+  "description": "AI agents for corporate finance teams.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "concourse"
+  },
+  "searched": "2026-12-13"
+}

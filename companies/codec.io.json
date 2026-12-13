@@ -1,8 +1,8 @@
 {
   "name": "Codec",
   "status": "active",
-  "description": "Codec is a tool to turn your everyday videos into movies.",
-  "describedBy": "codec.io",
+  "description": "Turn everyday videos into movies.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Alector",
   "status": "public",
-  "description": "Alector is a biopharmaceutical company that develops therapies for the treatment of neurodegeneration diseases.",
-  "describedBy": "alector.com",
+  "description": "We are a late-stage clinical biotechnology company with a mission to make degenerative brain disorders history. Our robust portfolio of therapies is focused on counteracting the devastating progression of neurodegenerative diseases, particularly in areas of high unmet need where therapeutic options are limited. We are at the forefront of a scientific and clinical revolution, committed to understanding the complex mechanisms that drive neurodegenerative diseases, including the roles of toxic misfolded proteins, deficient proteins, and lysosomal, immune system, and neuronal dysfunction. We aim to develop product candidates that remove toxic proteins, replace critical deficient proteins, and restore immune and nerve cells to normal function. To pursue this aim, we are advancing a portfolio of programs that address genetically validated targets. These programs leverage our deep understanding of the genetic underpinnings of these diseases, combined with our expertise in drug development, proprietary protein engineering, antibody discovery, and our innovative Alector Brain Carrier (ABC) technology for blood-brain barrier (BBB) transport. We are advancing ABC, our proprietary, versatile BBB technology platform and selectively applying it within our portfolio. Alector is based in South San Francisco, CA. We were founded in 2013 by thought leaders in biotechnology, neuroscience, and antibody drug discovery.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

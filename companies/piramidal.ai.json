@@ -1,8 +1,8 @@
 {
   "name": "Piramidal",
   "status": "active",
-  "description": "Production-ready EEG foundation models delivering expert-level clinical performance.",
-  "describedBy": "piramidal.ai",
+  "description": "Foundation Models for the Brain",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

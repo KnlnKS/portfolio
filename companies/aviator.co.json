@@ -1,8 +1,8 @@
 {
   "name": "Aviator",
   "status": "active",
-  "description": "Shared context, faster reviews, deterministic verification, and merge-to-deploy automation built for the volume AI creates.",
-  "describedBy": "aviator.co",
+  "description": "Code review, merge queue and releases for teams shipping with AI…",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

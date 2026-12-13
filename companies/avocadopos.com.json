@@ -1,8 +1,8 @@
 {
   "name": "Avocado",
   "status": "active",
-  "description": "Avocado brings POS, payments, online ordering, kitchen displays, loyalty, and reporting together for food trucks, cafés, and restaurants.",
-  "describedBy": "avocadopos.com",
+  "description": "AI-Native Restaurant POS",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

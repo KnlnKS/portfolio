@@ -1,8 +1,8 @@
 {
   "name": "Hippo Scribe",
   "status": "active",
-  "description": "AI-Assisted Clinical Documentation. Start Free trial, no credit card needed",
-  "describedBy": "gethipposcribe.com",
+  "description": "AI assisted documentation for PT/OT/SLP",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

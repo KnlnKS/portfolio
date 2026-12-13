@@ -1,13 +1,14 @@
 {
   "name": "Reflection AI",
   "status": "active",
-  "description": "Make intelligence open and accessible to all",
-  "describedBy": "reflection.ai",
+  "description": "Frontier open intelligence accessible to all.",
+  "describedBy": "crv",
   "investors": [
     "sequoia",
     "lightspeed",
     "battery-ventures",
-    "nventures"
+    "nventures",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

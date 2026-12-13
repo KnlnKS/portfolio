@@ -1,9 +1,11 @@
 {
   "name": "Signal Sciences",
+  "status": "acquired",
   "description": "Signal Sciences is a software as a service platform providing security monitoring and defence for your web application.",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "crv"
   ],
   "override": {
     "fallback": "acquired",

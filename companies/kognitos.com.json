@@ -1,7 +1,7 @@
 {
   "name": "Kognitos",
-  "description": "Kognitos is a neurosymbolic agentic AI platform that automates finance, AP, healthcare, and IT workflows in plain English",
-  "describedBy": "kognitos.com",
+  "description": "Kognitos is an AI platform that automates business operations through neurosymbolic AI. It provides pre-built AI agents that analyze data and extract key information without requiring coding skills. Users can automate processes using plain English, making it accessible for sales teams to streamline their workflows. The platform emphasizes governance and tool consolidation, allowing organizations to enhance efficiency in their operations. Kognitos supports Sales Development Representatives by simplifying data retrieval and analysis, enabling them to focus on strategic tasks rather than manual data management. Overall, Kognitos transforms how businesses approach automation and data handling.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

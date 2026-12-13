@@ -1,7 +1,7 @@
 {
   "name": "DNAnexus",
-  "description": "DNAnexus is the trusted global standard for managing, analyzing and collaborating on large-scale multi-omic and clinical data to advance precision health.",
-  "describedBy": "dnanexus.com",
+  "description": "Founded in 2009, DNAnexus is the world's most trusted platform for omics data enablement, transforming the most complex data in healthcare into a governed, AI‑ready, reusable asset. DNAnexus gives pharmaceutical, diagnostic, health system, biobank, and regulatory organizations a single platform to contextualize, orchestrate, and federate multimodal omics data, translating it into a source code for discovery. Today, DNAnexus is where the largest globally connected community of scientists synthesizes biological intelligence at unmatched industrial scale. More than 64,000 researchers across 54 countries and 130+ enterprise customers run production‑grade and regulatory‑grade omics work on DNAnexus, processing 135+ petabytes of genomic and multimodal data. Learn more at dnanexus.com.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],

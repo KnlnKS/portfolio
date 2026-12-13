@@ -1,8 +1,6 @@
 {
   "name": "Halliday",
   "status": "active",
-  "description": "Simplified crypto, stablecoin, and bank deposits for onchain apps. One widget and API unifies onramps, offramps, exchange transfers, and cross-chain deposits.",
-  "describedBy": "halliday.xyz",
   "investors": [
     "a16z"
   ],

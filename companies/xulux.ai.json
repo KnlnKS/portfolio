@@ -1,8 +1,8 @@
 {
   "name": "Xulux",
   "status": "active",
-  "description": "Xulux creates evals that find bugs in your agent experience. Test your devtool across models and harnesses, uncover root causes, and fix failed agent workflows.",
-  "describedBy": "xulux.ai",
+  "description": "Prepare your devtool for agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

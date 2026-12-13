@@ -1,8 +1,8 @@
 {
   "name": "Ably",
   "status": "active",
-  "description": "Ably is the realtime platform for AI streaming, chat, collaboration, and live data. 1B+ devices a month and no global outage since 2019. Start free.",
-  "describedBy": "ably.com",
+  "description": "Ably is the platform to power synchronized digital experiences in realtime. We provide a suite of APIs to build, extend, and deliver powerful event-driven applications. Organizations such as Bloomberg, HubSpot, Hopin, Verizon and Tennis Australia depend on Ably to offload the growing complexity of business critical realtime data synchronization so they can grow revenue and market share.In the same way that content delivery networks simplify and underpin large parts of the internet, Ably is the invisible platform and infrastructure layer powering the realtime revolution on a global scale. As the de facto platform for developers at organizations of all sizes, Ably is on track to reach one billion devices per month by 2023.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "OM1",
   "status": "active",
-  "description": "OM1 uses AI and real-world data to help life sciences and providers predict outcomes, accelerate research, and improve patient care.",
-  "describedBy": "om1.com",
+  "description": "OM1 uses machine learning to create unique datasets based on real-world evidence that help healthcare companies accelerate regulatory approvals and better measure ROI.",
+  "describedBy": "scale-venture-partners",
   "investors": [
     "general-catalyst",
     "scale-venture-partners"

@@ -1,8 +1,8 @@
 {
   "name": "Runware",
   "status": "active",
-  "description": "One API for 400K+ AI models, plus serverless GPUs and reserved GPU capacity, all on modular data centers we design, build and run to cost less.",
-  "describedBy": "runware.ai",
+  "description": "Runware delivers AI-as-a-Service at 90% lower cost and with higher speed than competitors. Built for scale, the service has already powered 4 billion+ creations for +100K developers and +250M end-users worldwide. Founded in 2023 and headquartered in San Francisco, Runware is backed by Insight Partners and a16z Speedrun. Learn more about Runware at runware.ai.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Concourse",
   "status": "active",
-  "description": "Finance AI agents your team designs, runs, and owns. Build, share, and govern the agents that run your close, forecasting, and reporting.",
-  "describedBy": "concourse.ai",
+  "description": "Concourse is building AI agents for corporate finance teams. Concourse works alongside finance teams to assist in day-to-day operations by taking on the most manual and time consuming work. Core to the platform is an AI analyst tailor-built for finance teams that is available at any hour of the day, accessible via natural language, and built with full connectivity to a company’s existing financial systems. Concourse enables team members to more effectively retrieve and analyze data, generate charts and reports, and answer ad-hoc questions.",
+  "describedBy": "a16z",
   "investors": [
     "a16z",
     "y-combinator"

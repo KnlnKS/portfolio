@@ -1,8 +1,8 @@
 {
   "name": "Kooltra",
   "status": "active",
-  "description": "Kooltra is the all-in-one FX and payments platform for financial institutions: treasury, compliance, FX trading, and automation in one cloud platform.",
-  "describedBy": "kooltra.com",
+  "description": "Kooltra provides an integrated back and middle office SaaS system for institutional FX brokers that speeds their time to market. Founded in Toronto in 2012 by FX industry experts, its cloud-based platform provides an innovative competitive alternative to legacy FX systems and integrates easily with multiple trading systems and liquidity providers.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

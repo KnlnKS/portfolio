@@ -1,8 +1,8 @@
 {
   "name": "Albacore Inc.",
   "status": "active",
-  "description": "Albacore builds mass-produced long-range drone submarines for undersea dominance at scale.",
-  "describedBy": "albacore.inc",
+  "description": "Drone submarines",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

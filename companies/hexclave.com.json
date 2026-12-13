@@ -1,8 +1,8 @@
 {
   "name": "Hexclave",
   "status": "active",
-  "description": "Hexclave is the open-source platform for everything user. Modular building blocks — auth, payments, emails, analytics — that fit around your product.",
-  "describedBy": "hexclave.com",
+  "description": "The user infrastructure platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -4,7 +4,8 @@
   "description": "Marketing analytics for the world's biggest brand marketers",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "greenhouse",

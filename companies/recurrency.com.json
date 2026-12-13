@@ -1,11 +1,12 @@
 {
   "name": "Recurrency",
   "status": "active",
-  "description": "The #1 ERP Automation Platform. Built for Growing Distributors. Recurrency automates sales, purchasing, and pricing workflows in your existing ERP",
-  "describedBy": "recurrency.com",
+  "description": "ERP Automation, built for growing distributors.",
+  "describedBy": "contrary",
   "investors": [
     "bessemer",
-    "y-combinator"
+    "y-combinator",
+    "contrary"
   ],
   "searched": "2026-12-11"
 }

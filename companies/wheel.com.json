@@ -1,12 +1,13 @@
 {
   "name": "Wheel",
   "status": "active",
-  "description": "Wheel is a healthcare technology company that brings together the tech infrastructure and clinicians to power virtual care and telehealth. It provides companies and clinicians with everything they need to deliver care virtually. Today, Wheel powers virtual-first care for the most forward-thinking organizations in healthcare — including digitalhealth companies, clinical lab networks, retailers, and tech",
-  "describedBy": "salesforce-ventures",
+  "description": "A leading provider of telehealth and virtual care solutions that set the standard in next-generation healthcare delivery.",
+  "describedBy": "crv",
   "investors": [
     "lightspeed",
     "salesforce-ventures",
-    "coatue"
+    "coatue",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

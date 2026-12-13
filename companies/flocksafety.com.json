@@ -9,7 +9,9 @@
     "y-combinator",
     "bedrock",
     "coatue",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "initialized",
+    "crv"
   ],
   "board": {
     "ats": "ashby",

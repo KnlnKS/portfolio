@@ -1,8 +1,8 @@
 {
   "name": "Upstream",
   "status": "active",
-  "description": "Upstream is the AI email assistant for Gmail. It organizes your inbox, drafts replies in your voice, and surfaces follow-ups. Backed by Y Combinator.",
-  "describedBy": "upstream.do",
+  "description": "The inbox that handles itself",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

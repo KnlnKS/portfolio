@@ -4,7 +4,8 @@
   "description": "High Performance Computing Built for the Cloud",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",

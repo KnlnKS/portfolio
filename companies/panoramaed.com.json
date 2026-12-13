@@ -1,11 +1,12 @@
 {
   "name": "Panorama Education",
   "status": "active",
-  "description": "Discover how Panorama’s secure, AI-driven educational software for schools helps 2,000+ districts improve academics, MTSS, school climate, and student outcomes.",
-  "describedBy": "panoramaed.com",
+  "description": "Panorama offers an all-in-one data platform for school districts, pulling key student information into one place with visual dashboard reporting.",
+  "describedBy": "initialized",
   "investors": [
     "y-combinator",
-    "gv"
+    "gv",
+    "initialized"
   ],
   "board": {
     "ats": "workable",

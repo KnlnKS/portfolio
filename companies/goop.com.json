@@ -1,10 +1,11 @@
 {
   "name": "Goop",
   "status": "active",
-  "description": "Launched in the fall of 2008 out of Gwyneth Paltrow’s kitchen as a homespun weekly newsletter, GP wanted a place to organize her unbiased travel recommendations, health-centric recipes, and shopping discoveries for friends, and she also wanted to get her own questions—about health, fitness, and the psyche—answered. It has always been a place for GP to introduce some of the incredible experts who have mentored her throughout her life, and a place where readers can find suggestions about where to shop, eat, and stay from a trusted friend—not from an anonymous, crowd-sourced recommendation engine.",
-  "describedBy": "lightspeed",
+  "description": "An eCommerce company focused on the verticals of beauty, fashion, home and food.",
+  "describedBy": "nea",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

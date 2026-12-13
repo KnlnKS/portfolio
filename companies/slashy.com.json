@@ -1,8 +1,8 @@
 {
   "name": "Slashy",
   "status": "active",
-  "description": "Slashy drafts replies in your voice, schedules meetings, and handles follow ups, so you spend less time managing email.",
-  "describedBy": "slashy.com",
+  "description": "Cursor for Email",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

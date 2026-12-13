@@ -1,8 +1,8 @@
 {
   "name": "Halmos Labs",
   "status": "active",
-  "description": "Halmos Labs is rebuilding drug development, starting by letting any agent access any bio lab on earth.",
-  "describedBy": "halmoslabs.com",
+  "description": "One API to any physical experiment",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

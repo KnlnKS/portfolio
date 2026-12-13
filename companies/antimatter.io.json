@@ -1,0 +1,9 @@
+{
+  "name": "Antimatter",
+  "status": "acquired",
+  "description": "Antimatter is a cryptographic infrastructure service enabling B2B SaaS companies to provably guarantee the security of their customers' data, fundamentally solving the challenges of data security and privacy requirements without requiring any changes to code.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

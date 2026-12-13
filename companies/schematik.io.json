@@ -1,7 +1,7 @@
 {
   "name": "Schematik",
-  "description": "Describe what you want to build and get code, wiring diagrams, and step-by-step hardware instructions in minutes.",
-  "describedBy": "schematik.io",
+  "description": "Schematik is one of the first generative AI platforms for hardware design. Describe what you want to build in plain English, and Schematik returns the code, wiring diagrams, component shopping list, and step-by-step assembly instructions to make it. Founded by Sam Beek after he spent five years scaling a creative software company, Schematik is working to bring the speed and accessibility of AI to the world of physical components, helping lower the barrier to entry for makers, hobbyists, and engineers alike.",
+  "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],

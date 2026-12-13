@@ -1,8 +1,8 @@
 {
   "name": "Trava",
   "status": "active",
-  "description": "Trava is the AI compliance platform built for global trade, helping importers protect margin, reduce risk, and scale with confidence.",
-  "describedBy": "usetrava.com",
+  "description": "AI agents for global trade compliance",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

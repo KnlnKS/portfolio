@@ -1,9 +1,11 @@
 {
   "name": "Valar Atomics",
-  "description": "Valar Atomics is mass manufacturing advanced nuclear reactors to make energy cheaper and more abundant in the universe than ever before.",
-  "describedBy": "valaratomics.com",
+  "description": "Valar Atomics is scaling nuclear energy for heavy industrial power and clean hydrocarbon fuel production.",
+  "describedBy": "initialized",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "initialized",
+    "contrary"
   ],
   "override": {
     "fallback": "active",

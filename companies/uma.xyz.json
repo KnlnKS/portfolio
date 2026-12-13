@@ -1,0 +1,8 @@
+{
+  "name": "UMA Protocol",
+  "description": "UMA is a decentralized Optimistic Oracle protocol for bringing verifiable real-world data on-chain, securing applications like Polymarket and the Across bridge.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Datum",
+  "status": "active",
+  "description": "Reimagining the Internet for AI.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "datum"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

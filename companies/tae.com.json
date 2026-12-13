@@ -1,0 +1,9 @@
+{
+  "name": "Tri Alpha Energy",
+  "status": "active",
+  "description": "Alternative energy company employing unique technology for plasma (ionized media) generation of electricity",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

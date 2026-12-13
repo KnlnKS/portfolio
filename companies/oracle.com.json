@@ -1,11 +1,12 @@
 {
   "name": "Oracle",
   "status": "public",
-  "description": "For decades, Oracle has engineered integrated hardware and software systems for some of the largest companies in the world. Oracle optimizes cloud monitoring and storage, develops databases and enterprises, and provides complementary services for cloud and real-world data centers.",
-  "describedBy": "sequoia",
+  "description": "Enterprise-level software products, services, and hosted solutions serving the clinical trials and drug safety markets.",
+  "describedBy": "nea",
   "investors": [
     "sequoia",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
   "searched": "2026-12-13"
 }

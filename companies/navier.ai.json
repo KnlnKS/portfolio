@@ -1,8 +1,8 @@
 {
   "name": "Navier AI",
   "status": "active",
-  "description": "CAD, simulation, and code in one platform, driven by agents. In Prism, an engineering agent plans the work, runs your solvers, and authors reports.",
-  "describedBy": "navier.ai",
+  "description": "Agent-Driven Engineering",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

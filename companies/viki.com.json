@@ -1,9 +1,10 @@
 {
   "name": "Viki",
   "status": "acquired",
-  "description": "Stream FREE Asian Dramas & Movies with English subtitles: Korean, Chinese, Japanese Dramas & more. From romance to action, find it on Viki!",
-  "describedBy": "viki.com",
+  "description": "Video streaming service with over 35 million monthly active users.",
+  "describedBy": "crv",
   "investors": [
-    "a16z"
+    "a16z",
+    "crv"
   ]
 }

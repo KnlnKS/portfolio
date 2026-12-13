@@ -1,10 +1,11 @@
 {
   "name": "Mashgin",
   "status": "active",
-  "description": "Powering billions of transactions for thousands of retailers, we're the only patented 3D AI checkout. Just place items and our AI does the rest in 0.5 seconds.",
-  "describedBy": "mashgin.com",
+  "description": "Mashgin is the world's fastest self-checkout system powered by AI and computer vision. Consumers demand instant gratification.",
+  "describedBy": "nea",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "nea"
   ],
   "board": {
     "ats": "lever",

@@ -1,8 +1,8 @@
 {
   "name": "rct AI",
   "status": "active",
-  "description": "Providing AI solutions to the game industry",
-  "describedBy": "rct.ai",
+  "description": "build AI NPCs",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

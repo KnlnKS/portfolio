@@ -1,11 +1,12 @@
 {
   "name": "EveryRealm",
   "status": "active",
-  "description": "Develops and invests in businesses related to virtual worlds and social video gaming—an ecosystem also known as immersive media. Everyrealm is a digital real estate vehicle that invests in virtual worlds through NFTs. They invest in, manage, and develop assets including NFTs, virtual real estate, metaverse platforms, gaming, and infrastructure.",
-  "describedBy": "a16z",
+  "description": "Everyrealm invests in, manages, and develops assets spanning NFTs, the metaverse, and gaming.",
+  "describedBy": "dragonfly",
   "investors": [
     "a16z",
-    "lightspeed"
+    "lightspeed",
+    "dragonfly"
   ],
   "searched": "2026-12-13"
 }

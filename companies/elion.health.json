@@ -1,9 +1,11 @@
 {
   "name": "Elion",
-  "description": "Elion is an independent and authoritative digital health software marketplace. Elion is the trusted source for healthcare builders to discover, evaluate, and select the software they need to run their businesses. The company's mission is to improve healthcare delivery by enabling startups and incumbents alike to make better, faster technology decisions.",
-  "describedBy": "8vc",
+  "status": "active",
+  "description": "Elion is building an AI-powered research and intelligence platform for healthcare technology.",
+  "describedBy": "nea",
   "investors": [
-    "8vc"
+    "8vc",
+    "nea"
   ],
   "searched": "2026-12-11",
   "override": {

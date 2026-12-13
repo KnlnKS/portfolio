@@ -1,8 +1,8 @@
 {
   "name": "Replicant",
   "status": "active",
-  "description": "Enterprise AI agents that resolve customer calls the first time, so your live agents can focus on the ones that need them.",
-  "describedBy": "replicant.ai",
+  "description": "Replicant helps companies automate their most common customer service calls while empowering agents to focus on more complex and nuanced customer challenges. Replicant’s AI platform allows consumers to engage in natural conversations across voice, messaging and other digital channels to resolve their customer support issues, without the wait, 24/7.",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
     "norwest"

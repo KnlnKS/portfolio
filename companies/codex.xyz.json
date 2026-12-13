@@ -1,0 +1,14 @@
+{
+  "name": "Codex",
+  "description": "The native chain for all stablecoins",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "codex"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

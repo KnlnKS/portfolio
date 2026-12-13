@@ -1,8 +1,8 @@
 {
   "name": "Porter",
   "status": "active",
-  "description": "Run agents and applications in your own AWS, GCP, or Azure account. Credentials and data never leave your VPC.",
-  "describedBy": "porter.run",
+  "description": "Easiest way to deploy on AWS/GCP/Azure",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

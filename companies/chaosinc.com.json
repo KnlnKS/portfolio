@@ -1,10 +1,12 @@
 {
   "name": "Chaos",
-  "description": "Creating the time to change the outcome.",
-  "describedBy": "chaosinc.com",
+  "status": "active",
+  "description": "CHAOS Industries is a technology company that is building the next generation of defense and critical industry technologies.",
+  "describedBy": "nea",
   "investors": [
     "8vc",
-    "accel"
+    "accel",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

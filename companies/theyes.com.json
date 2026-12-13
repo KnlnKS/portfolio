@@ -1,9 +1,11 @@
 {
   "name": "THE YES",
-  "description": "Discover recipes, home ideas, style inspiration and other ideas to try.",
-  "describedBy": "theyes.com",
+  "status": "acquired",
+  "description": "The Yes is a next generation AI-powered shopping platform poised to rewrite the architecture of e-commerce.",
+  "describedBy": "nea",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "nea"
   ],
   "override": {
     "fallback": "acquired",

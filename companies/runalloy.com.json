@@ -1,9 +1,10 @@
 {
   "name": "Alloy Automation",
-  "description": "From enabling secure autonomous AI agents to powering your product’s integration marketplace, we help you build faster and enhance your product with one enterprise-grade integration platform.",
-  "describedBy": "runalloy.com",
+  "description": "Alloy Automation is an integration development platform for product teams to more quickly launch ERP, CRM, commerce, and other key SaaS integrations. Companies like Amazon, Gorgias, and Drip trust Alloy Automation for their integration infrastructure.",
+  "describedBy": "contrary",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "contrary"
   ],
   "searched": "2026-12-08",
   "override": {

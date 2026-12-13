@@ -1,11 +1,12 @@
 {
   "name": "Fenris Games",
   "status": "active",
-  "description": "Fenris creates virtual worlds more meaningful than real life.",
-  "describedBy": "fenris.com",
+  "description": "Fenris Creations is an independent video game developer best known for creating and operating EVE Online, the pioneering massively multiplayer online game.",
+  "describedBy": "nea",
   "investors": [
     "a16z",
-    "lightspeed"
+    "lightspeed",
+    "nea"
   ],
   "searched": "2026-12-10",
   "override": {

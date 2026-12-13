@@ -1,7 +1,7 @@
 {
   "name": "Scarlet",
-  "description": "The only Notified Body specialised in software and AI - a medical device certification process built for SaMD and AIaMD manufacturers.",
-  "describedBy": "scarlet.cc",
+  "description": "Scarlet assesses Artificial Intelligence (AI) medical devices and medical software for compliance with applicable regulatory requirements. The company provides conformity assessment services for manufacturers seeking approval to market software-based medical devices under European and United Kingdom medical device regulations. Its services include product certification, quality management system assessments, certificate transfers, ongoing surveillance, and evaluations of software updates and changes to AI models. Scarlet also assesses management systems against standards covering medical device quality, information security, and Artificial Intelligence management. Its assessment processes accommodate iterative software development, enabling manufacturers to submit product modifications and maintain regulatory compliance as their technologies evolve. The company supports developers of AI-powered healthcare applications across areas such as medical imaging, diagnostic support, digital therapy, and clinical decision-making. Through its certification activities, Scarlet helps medical technology manufacturers address regulatory obligations and prepare their software products for use in healthcare settings.",
+  "describedBy": "atomico",
   "investors": [
     "atomico"
   ],

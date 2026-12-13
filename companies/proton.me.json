@@ -1,0 +1,15 @@
+{
+  "name": "Proton",
+  "status": "active",
+  "description": "Protect your privacy with one encrypted ecosystem: mail, VPN, drive, pass and more.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "proton"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

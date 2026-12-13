@@ -1,8 +1,8 @@
 {
   "name": "OpenTools",
   "status": "active",
-  "description": "OpenTools gets your store ready for agentic commerce, so AI agents like ChatGPT, Claude and Perplexity can buy from it. Get a free score in 20 seconds.",
-  "describedBy": "opentools.com",
+  "description": "The API for LLM tool use",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,0 +1,14 @@
+{
+  "name": "Aviatrix",
+  "status": "active",
+  "description": "Network infrastructure for the cloud era.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aviatrix"
+  },
+  "searched": "2026-12-13"
+}

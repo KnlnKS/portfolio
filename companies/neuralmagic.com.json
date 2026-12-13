@@ -1,10 +1,11 @@
 {
   "name": "Neural Magic",
-  "status": "active",
-  "description": "From live events to hands-on product demos to deep technical research, see what we're doing with AI at Red Hat.",
-  "describedBy": "neuralmagic.com",
+  "status": "acquired",
+  "description": "Neural Magic's 'No-Hardware AI' uses software to execute deep learning workloads at scale. Founded by a team from MIT CSAIL, Neural Magic is unlocking the power of CPUs to deliver state-of-the-art ML performance. Neural Magic machine learning engine enables ML applications to be run in new places, on new kinds of workloads.",
+  "describedBy": "a16z",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ],
   "override": {
     "status": "acquired",

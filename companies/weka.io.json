@@ -1,8 +1,8 @@
 {
   "name": "Weka",
   "status": "active",
-  "description": "Accelerate your AI and HPC workloads. Discover WEKA® NeuralMesh™, the high-performance, software-defined storage system built for accelerated compute.",
-  "describedBy": "weka.io",
+  "description": "Cloud storage solutions.",
+  "describedBy": "norwest",
   "investors": [
     "norwest"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Codes Health",
   "status": "active",
-  "description": "HIPAA-compliant medical record retrieval for plaintiff law firms in all 50 states, with AI-powered summaries and a 10–12 day turnaround.",
-  "describedBy": "codeshealth.com",
+  "description": "AI-native medical record retrieval",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

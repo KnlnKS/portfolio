@@ -1,8 +1,8 @@
 {
   "name": "Cartage",
   "status": "active",
-  "description": "Wilson quotes, books and tracks your freight, chases carriers, files every document and pays every invoice.",
-  "describedBy": "cartage.ai",
+  "description": "Autonomous freight coordination",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Biconomy",
-  "description": "Biconomy is the universal execution layer for Web3. Composable orchestration, gas sponsorship, cross-chain transactions, and smart sessions for AI agents.",
-  "describedBy": "biconomy.io",
+  "description": "Biconomy is a Web3 infrastructure platform that simplifies blockchain interaction by removing onboarding complexities and enabling seamless multi-chain workflows. Developers can build user-friendly decentralized applications with easy transaction management, gas payment flexibility, and advanced automation, all powered by Biconomy's modular and scalable developer SDK & API. Explore what AA can do for you: http://rebrand.ly/sdk-book-demo Our Account Abstraction SDK has helped power user onboarding and retention for more than 4M+ users and 400 dApps, such as Onyx by J.P Morgan, Trust Wallet, Acentrik by Mercedes-Benz, The Sandbox, dYdX, and FanTV. By empowering end-users to use dApps and transact on-chain without native knowledge of wallets, crypto or gas fees management, see how dApps are scaling fast with our AA-SDK. If you want to be a part of the future of the internet and are passionate about crypto – our team is for you!",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

@@ -1,9 +1,10 @@
 {
   "name": "Reltio",
   "status": "acquired",
-  "description": "Unify siloed data into trusted 360 views with Reltio. Power AI, improve operations, and drive growth with real-time context intelligence.",
-  "describedBy": "reltio.com",
+  "description": "Acquired by SAP (2026)",
+  "describedBy": "sapphire-ventures",
   "investors": [
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "nea"
   ]
 }

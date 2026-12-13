@@ -6,11 +6,6 @@
   "investors": [
     "bessemer"
   ],
-  "board": {
-    "ats": "lever",
-    "board": "signinsolutions"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Its homepage now reads 'Sign In Enterprise (formerly Traction Guest) is now Sign In Solutions' on signinsolutions.com, so the business is part of Sign In Solutions."

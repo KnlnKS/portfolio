@@ -1,8 +1,6 @@
 {
   "name": "Dandy",
   "status": "active",
-  "description": "The first dental lab to fully integrate scanning, design, and in-house manufacturing. Free hardware, in-house production, and technicians on call.",
-  "describedBy": "meetdandy.com",
   "investors": [
     "general-catalyst"
   ],

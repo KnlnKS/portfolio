@@ -1,8 +1,8 @@
 {
   "name": "Beam",
   "status": "active",
-  "description": "Sandboxes, VMs and GPUs for agents and models. Launch machines in half a second and only pay while your code is running.",
-  "describedBy": "beam.cloud",
+  "description": "AI-Native Cloud Platform",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

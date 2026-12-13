@@ -1,7 +1,5 @@
 {
   "name": "Pacific Biosciences of California",
-  "description": "PacBio highly accurate long-read sequencing provides the most comprehensive view of genomes, transcriptomes, and epigenomes. Learn how SMRT sequencing powers genomic insights in humans, plants, animals and microbes.",
-  "describedBy": "pacificbiosciences.com",
   "investors": [
     "kleiner-perkins"
   ],

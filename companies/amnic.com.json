@@ -1,7 +1,7 @@
 {
   "name": "Amnic",
-  "description": "Amnic AI is a FinOps OS powered by AI agents to streamline cloud cost management and role-specific agents to automate reporting, RCA, and anomaly detection.",
-  "describedBy": "amnic.com",
+  "description": "Amnic is a cloud cost management and engineering intelligence platform powered by context-aware AI agents. It helps Engineering, DevOps, and FinOps teams analyze cloud spending, identify cost optimization opportunities, and trace infrastructure changes across cloud environments. The platform integrates with major cloud providers and developer tools to improve cost governance, operational efficiency, and engineering visibility. Amnic delivers a wide range of features including cost allocation, unit economics, K8s visibility, cost analyzer, alerts and custom reporting, anomaly detection, budgeting, forecasting, and smart tagging. FinOps, DevOps, and SRE teams rely on Amnic to deliver a simplified view into their cloud costs, allowing them to maintain governance and build a culture of cost optimization. Setup in 5 minutes and get 30 days of free trial. Visit www.amnic.com to get started.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

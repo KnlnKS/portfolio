@@ -4,7 +4,8 @@
   "description": "AI Workers for Healthcare Orgs to Find, Call & Schedule More Patients.",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "searched": "2026-12-08"
 }

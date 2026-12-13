@@ -1,0 +1,13 @@
+{
+  "name": "Cofertility",
+  "description": "Cofertility is a fertility ecosystem that enables women to freeze their eggs for free when they donate half of the eggs to a family that otherwise can’t conceive, providing support and education for everyone involved along the way.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cofertility"
+  },
+  "searched": "2026-12-13"
+}

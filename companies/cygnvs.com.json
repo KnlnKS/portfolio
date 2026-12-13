@@ -1,8 +1,8 @@
 {
   "name": "CYGNVS",
   "status": "active",
-  "description": "Run cyber incident response out-of-band, from security to the board. CYGNVS AI, trained on 26,000+ incidents, guides every decision when systems are down.",
-  "describedBy": "cygnvs.com",
+  "description": "CYGNVS provides a cyber crisis response platform designed to help organizations stay connected, confident, in control, and compliant before, during, and after a cyber crisis.",
+  "describedBy": "a16z",
   "investors": [
     "a16z"
   ],

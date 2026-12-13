@@ -1,7 +1,5 @@
 {
   "name": "Citrix",
-  "description": "Discover the new Citrix platform, revolutionizing application delivery with enhanced security, Zero Trust frameworks, and unmatched performance. Dive into industry-specific solutions for healthcare, financial services, and government. Uncover new use cases with Citrix and NetScaler, from centralized app management to mission-critical application delivery.",
-  "describedBy": "citrix.com",
   "investors": [
     "kleiner-perkins"
   ],

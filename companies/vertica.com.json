@@ -1,0 +1,9 @@
+{
+  "name": "Vertica",
+  "status": "acquired",
+  "description": "Ultra-fast, grid-enabled column-oriented database software for data warehousing",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

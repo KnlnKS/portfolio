@@ -1,0 +1,14 @@
+{
+  "name": "Jack & Jill",
+  "status": "active",
+  "description": "Jack & Jill pairs an AI agent for candidates with an AI agent for hiring companies, and introduces people directly to the hiring manager only when both agree it's a strong match.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "jack-jill"
+  },
+  "searched": "2026-12-13"
+}

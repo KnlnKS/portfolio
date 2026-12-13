@@ -1,10 +1,12 @@
 {
   "name": "Oculus",
+  "status": "acquired",
   "description": "Oculus develops virtual reality platforms and products that let people experience anything, with anyone.",
   "describedBy": "founders-fund",
   "investors": [
     "founders-fund",
-    "8vc"
+    "8vc",
+    "spark-capital"
   ],
   "override": {
     "fallback": "acquired",

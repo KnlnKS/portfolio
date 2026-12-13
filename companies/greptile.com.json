@@ -5,7 +5,8 @@
   "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures",
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "override": {
     "board": {

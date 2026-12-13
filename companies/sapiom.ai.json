@@ -4,7 +4,8 @@
   "description": "Enterprise financial automation platform for autonomous AI agents",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "dragonfly"
   ],
   "board": {
     "ats": "ashby",

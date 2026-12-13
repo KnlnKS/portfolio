@@ -1,0 +1,12 @@
+{
+  "name": "Outer Bio",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "outerbio"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

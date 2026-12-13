@@ -1,8 +1,8 @@
 {
   "name": "Minded",
   "status": "active",
-  "description": "No briefs, no backlogs, no prompts. Just the report shipped, the dashboard live, the campaign launched, the way your team would do it.",
-  "describedBy": "minded.com",
+  "description": "Cursor for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

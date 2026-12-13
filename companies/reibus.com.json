@@ -1,9 +1,10 @@
 {
   "name": "Reibus International",
-  "description": "Open-deck logistics and metals transportation, backed by a team that knows your business.",
-  "describedBy": "reibus.com",
+  "description": "Reibus is a marketplace for buying and selling industrial commodities.",
+  "describedBy": "initialized",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "initialized"
   ],
   "searched": "2026-12-11",
   "override": {

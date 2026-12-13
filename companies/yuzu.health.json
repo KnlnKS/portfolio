@@ -1,11 +1,12 @@
 {
   "name": "Yuzu Health",
   "status": "active",
-  "description": "Yuzu Health is on a mission to simplify health plan administration from the ground up, starting with claims processing as a third-party administrator (TPA) for plan designers who create employer health insurance plans.",
-  "describedBy": "menlo-ventures",
+  "description": "Effortless administration for health plans",
+  "describedBy": "neo",
   "investors": [
     "menlo-ventures",
-    "general-catalyst"
+    "general-catalyst",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

@@ -1,8 +1,8 @@
 {
   "name": "Vesta",
   "status": "active",
-  "description": "Vesta is the AI-native mortgage LOS where your people and AI agents work loans together, automating operations from application to funding.",
-  "describedBy": "vesta.com",
+  "description": "Provides core origination software for mortgage lenders that streamlines the financial process",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "a16z",
     "bain-capital-ventures"

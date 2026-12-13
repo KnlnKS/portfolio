@@ -1,8 +1,8 @@
 {
   "name": "Gridsight",
   "status": "active",
-  "description": "Unlock hosting capacity. Accelerate flexible interconnection. Orchestrate DER at scale.",
-  "describedBy": "gridsight.ai",
+  "description": "Gridsight is an AI-powered unified capacity management platform that helps utilities unlock more capacity from the electric grid. Founded in Sydney, Australia in 2020, Gridsight combines utility-specific grid models, electrical physics, data, and AI to give utilities a dynamic, decision-ready view of what their networks can carry, where and when. The platform helps utilities connect new demand faster, make better use of existing infrastructure, and direct investment where it can have the greatest impact. Gridsight believes energy should enable economic and technological progress, not limit it. Their mission is to make abundant, affordable clean energy the default, globally.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

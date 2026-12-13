@@ -1,8 +1,8 @@
 {
   "name": "Oolka",
   "status": "active",
-  "description": "Oolka is the personal finance AI agent for a billion Indians. Dhruva finds what's costing you, tells you what to do, and gets it done with your yes.",
-  "describedBy": "oolka.in",
+  "description": "AI-powered credit management app",
+  "describedBy": "accel",
   "investors": [
     "lightspeed",
     "accel"

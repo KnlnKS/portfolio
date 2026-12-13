@@ -1,8 +1,8 @@
 {
   "name": "Procoto",
   "status": "acquired",
-  "description": "Procurement / sourcing software landing page (Procoto-inspired layout)",
-  "describedBy": "procoto.com",
+  "description": "Self-service RFP management",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

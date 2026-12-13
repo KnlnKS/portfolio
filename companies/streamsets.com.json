@@ -4,6 +4,7 @@
   "description": "StreamSets provides data ingest technology for the next generation of big data applications. Its enterprise-grade infrastructure accelerates data analysis and decision making by bringing unprecedented transparency and event processing to data in motion.",
   "describedBy": "battery-ventures",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "nea"
   ]
 }

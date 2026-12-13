@@ -1,10 +1,11 @@
 {
   "name": "Metabase",
   "status": "active",
-  "description": "Metabase grounds every answer in your semantic layer — your metrics and business logic — so you can inspect the query behind it.",
-  "describedBy": "metabase.com",
+  "description": "Metabase is bringing data tools with the elegance and simplicity of consumer products to the world of enterprise business intelligence. Metabase's Open Source analytics and business intelligence application installs in minutes, and can connect to most commonly used databases. It lets anyone in your company quickly ask questions, and create dashboards or nightly emails without knowing SQL. The company provides an opinionated open source starting point for how companies should measure, analyze and share their data as well as a suite of tools to address the complexity that arises as they grow.",
+  "describedBy": "insight-partners",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "nea"
   ],
   "override": {
     "board": {

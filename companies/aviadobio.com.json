@@ -1,0 +1,14 @@
+{
+  "name": "AviadoBio",
+  "status": "active",
+  "description": "AviadoBio is a biotechnology company developing transformative gene therapies for neurodegenerative disorders using a novel neuroanatomy-led approach to drug delivery.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "aviadobio"
+  },
+  "searched": "2026-12-13"
+}

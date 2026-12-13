@@ -4,7 +4,8 @@
   "description": "Datasaur builds private AI/agents for enterprise/government",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
   "searched": "2026-12-13"
 }

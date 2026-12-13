@@ -1,12 +1,14 @@
 {
   "name": "RadPod",
   "status": "active",
-  "description": "Compound gives buy-side teams always-on AI deal agents. Like an analyst on your team, they watch your companies and build models, decks and memos.",
-  "describedBy": "radpod.ai",
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "ashby",
+    "board": "compound%20jobs"
+  },
+  "searched": "2026-12-13",
   "override": {
     "name": "Compound",
     "aliases": [

@@ -1,9 +1,11 @@
 {
   "name": "FabFitFun",
-  "description": "FabFitFun - Beauty, Fitness, Lifestyle",
-  "describedBy": "fabfitfun.com",
+  "status": "active",
+  "description": "FabFitFun inspires people to lead happier lives by trying new things. Our seasonal subscription offers members a curated surprise of full-size products across beauty, fashion, fitness, wellness, and beyond. FabFitFun is also the parent company of a growing collection of branded product and lifestyle brands, including ISH.",
+  "describedBy": "nea",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
   "searched": "2026-12-11",
   "override": {

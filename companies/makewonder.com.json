@@ -1,9 +1,11 @@
 {
   "name": "Wonder Workshop",
-  "description": "Our robots put the power of play into students' hands so they can dream up new adventures while learning to code at any skill level. Each discovery leads to another and we take satisfaction in their accomplishments, as they build self-confidence so that we can make a lasting contribution to their future. We are a multidisciplinary team of software and hardware designers, engineers, educators, and business leaders focused on developing a software platform for educators and mobile applications for students to use with our robots. Our founders come from Google, Apple, and Amazon, and together they blend their backgrounds to create cohesive multi-platform experiences. To learn more, visit www.makewonder.com.",
-  "describedBy": "gv",
+  "status": "active",
+  "description": "Wonder Workshop is a platform that makes programming fun and accessible for children while they play.",
+  "describedBy": "madrona",
   "investors": [
-    "gv"
+    "gv",
+    "madrona"
   ],
   "searched": "2026-12-12",
   "override": {

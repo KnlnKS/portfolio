@@ -1,8 +1,6 @@
 {
   "name": "Graphy",
   "status": "active",
-  "description": "Build editable, on-brand charts into your product with Graphy’s React charting SDK, fully typed for TypeScript. Add AI agents for chart creation, data transformation, and narrative.",
-  "describedBy": "graphy.dev",
   "investors": [
     "coatue"
   ],

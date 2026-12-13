@@ -1,0 +1,13 @@
+{
+  "name": "Optica Industries",
+  "description": "Rebuilding America's metal supply.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "optica.industries"
+  },
+  "searched": "2026-12-13"
+}

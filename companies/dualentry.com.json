@@ -1,11 +1,12 @@
 {
   "name": "DualEntry",
-  "description": "DualEntry is the AI-native ERP for scaling finance teams. Automate 90% of manual accounting, close in days, and handle 10x more transactions.",
-  "describedBy": "dualentry.com",
+  "description": "DualEntry is an AI-native accounting suite for high-growth mid-market enterprises, built by and for accountants.",
+  "describedBy": "contrary",
   "investors": [
     "lightspeed",
     "khosla-ventures",
-    "gv"
+    "gv",
+    "contrary"
   ],
   "board": {
     "ats": "ashby",

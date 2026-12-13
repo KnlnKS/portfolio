@@ -1,9 +1,11 @@
 {
   "name": "Route",
+  "status": "active",
   "description": "Package tracking and shipping protection app for online shoppers, integrated with ecommerce stores.",
   "describedBy": "craft-ventures",
   "investors": [
-    "craft-ventures"
+    "craft-ventures",
+    "madrona"
   ],
   "board": {
     "ats": "greenhouse",

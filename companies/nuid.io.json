@@ -1,7 +1,7 @@
 {
   "name": "NuID",
-  "description": "Secure, simple, and trustlessles authentication API for developers and businesses. Enhance privacy and security by eliminating password storage.",
-  "describedBy": "nuid.io",
+  "description": "NuID is a pioneer in trustless authentication and decentralized digital identity. The NuID platform leverages zero knowledge cryptography and blockchain technology to eliminate the need for businesses to store passwords and other authentication credentials. NuID’s unified protocol for strong authentication supports passwords, tokens, and biometrics—enabling businesses to reduce security risks and streamline user experience. Our mission is to end wide-scale credential breaches by returning data ownership to the individual.",
+  "describedBy": "8vc",
   "investors": [
     "8vc"
   ],

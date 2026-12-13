@@ -1,0 +1,14 @@
+{
+  "name": "Gossamer Bio",
+  "status": "public",
+  "description": "Biopharmaceutical company developing seralutinib for the treatment of pulmonary arterial hypertension (PAH).",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gossamerbio"
+  },
+  "searched": "2026-12-13"
+}

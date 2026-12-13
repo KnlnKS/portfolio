@@ -1,8 +1,8 @@
 {
   "name": "Qualitate",
   "status": "active",
-  "description": "AI-moderated expert interviews, a structured transcript library, and research agents in one continuous intelligence system for investors and enterprises.",
-  "describedBy": "qualitate.io",
+  "description": "Qualitate is the first continuous intelligence system for primary research, helping enterprises and investment firms answer critical questions with fresh evidence from industry experts. Its AI Interviewer conducts thousands of proactive expert interviews each month, building a continuously updated library of structured primary research. Customers can explore that evidence through research agents and launch private custom projects with a single prompt, receiving synthesized findings in days. Each interview informs the next, delivering continuous intelligence that helps teams spot market changes and go deeper on the questions that matter.",
+  "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
   ],

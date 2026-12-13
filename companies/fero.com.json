@@ -1,8 +1,6 @@
 {
   "name": "Fero",
   "status": "active",
-  "description": "Welcome to FERO",
-  "describedBy": "fero.com",
   "investors": [
     "coatue"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Dexto",
   "status": "active",
-  "description": "Dexto is the operating system for AI-native companies. Give it a goal and a team of agents works on it at once, with one shared memory.",
-  "describedBy": "dexto.ai",
+  "description": "AWS for AI Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

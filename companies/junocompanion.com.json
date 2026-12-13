@@ -1,8 +1,8 @@
 {
   "name": "Juno",
   "status": "active",
-  "description": "Juno is a free chronic illness support app. Pace your energy, log symptoms by voice and bring a clear report to your doctor. Rated 4.8 by 10,000+ users.",
-  "describedBy": "junocompanion.com",
+  "description": "AI Health Assistant for Chronic Illness",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -1,15 +1,12 @@
 {
   "name": "GumGum",
-  "description": "A global advertising technology company identifying the moments consumers are most receptive — delivering mindset-driven campaigns across CTV, online video, and high-impact display at scale.",
-  "describedBy": "gumgum.com",
+  "status": "acquired",
+  "description": "The world’s first and largest in-image advertising platform.",
+  "describedBy": "nea",
   "investors": [
-    "first-round"
+    "first-round",
+    "nea"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "gumgum"
-  },
-  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
     "why": "GumGum is still an independent private ad company that bought JustPremium and Playground xyz in 2021, with no later sale reported."

@@ -1,8 +1,8 @@
 {
   "name": "Butter",
   "status": "active",
-  "description": "Butter is building bVisor, an incredibly lightweight sandbox runtime for AI agents.",
-  "describedBy": "butter.dev",
+  "description": "Embedded Sandboxes for Agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

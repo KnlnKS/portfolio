@@ -1,8 +1,6 @@
 {
   "name": "Async",
   "status": "active",
-  "description": "A small team in New York.",
-  "describedBy": "withasync.com",
   "investors": [
     "y-combinator"
   ],

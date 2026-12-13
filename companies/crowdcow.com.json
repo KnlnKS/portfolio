@@ -1,0 +1,14 @@
+{
+  "name": "Crowd Cow",
+  "status": "active",
+  "description": "Crowd Cow enables independent farmers and producers in the U.S. beef industry to sell to consumers directly online through the Crowd Cow platform.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "crowd-cow"
+  },
+  "searched": "2026-12-13"
+}

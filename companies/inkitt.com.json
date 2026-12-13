@@ -5,7 +5,8 @@
   "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
   "override": {
     "fallback": "active",

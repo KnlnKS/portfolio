@@ -1,0 +1,10 @@
+{
+  "name": "Moda Operandi",
+  "status": "active",
+  "description": "Membership service that allows customers to pre-order the latest runway collections",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

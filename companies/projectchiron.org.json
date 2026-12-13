@@ -1,8 +1,8 @@
 {
   "name": "Chiron",
   "status": "active",
-  "description": "The math tutor that teaches, never lectures.",
-  "describedBy": "projectchiron.org",
+  "description": "Grammarly for Math ✏️",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

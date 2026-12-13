@@ -1,0 +1,14 @@
+{
+  "name": "August",
+  "status": "active",
+  "description": "August is automating legal workflows end-to-end for mid-market law firms.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "august"
+  },
+  "searched": "2026-12-13"
+}

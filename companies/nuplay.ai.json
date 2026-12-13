@@ -1,13 +1,13 @@
 {
   "name": "Nurix",
   "status": "active",
-  "description": "Self-improving Al agents that run customer and employee experience end to end, for retail, CPG, consumer services and more. Book a demo.",
-  "describedBy": "nurix.ai",
+  "description": "AI design and implementation partner",
+  "describedBy": "accel",
   "investors": [
     "general-catalyst",
     "accel"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-13",
   "override": {
     "name": "NuPlay AI",
     "aliases": [

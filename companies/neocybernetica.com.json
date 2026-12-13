@@ -1,0 +1,14 @@
+{
+  "name": "Neo Cybernetica",
+  "status": "active",
+  "description": "Deep tech stealth startup developing sufficiently advanced cybernetics technology.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "neocybernetica"
+  },
+  "searched": "2026-12-13"
+}

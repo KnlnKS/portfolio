@@ -1,0 +1,13 @@
+{
+  "name": "Castle",
+  "description": "Castle helps homeowners simplify their home payments and save $10,000+",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "castle"
+  },
+  "searched": "2026-12-13"
+}

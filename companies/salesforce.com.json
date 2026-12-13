@@ -1,8 +1,13 @@
 {
   "name": "EdgeSpring",
+  "status": "public",
+  "description": "Customer relationship management (CRM) services",
+  "describedBy": "nea",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "nea"
   ],
+  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Salesforce bought EdgeSpring in June 2013; the domain is Salesforce's own site."

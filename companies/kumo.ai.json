@@ -1,8 +1,8 @@
 {
   "name": "Kumo",
   "status": "acquired",
-  "description": "Understand how the Structured Data Models Client turns related tables and a predictive query into a Kumo Relational request sent to a NIM.",
-  "describedBy": "kumo.ai",
+  "description": "Kumo is a SaaS AI platform for the modern data stack that allows businesses to make faster, simpler, and smarter predictions. Founded by several pre-eminent AI executives from companies like Pinterest, Airbnb, and LinkedIn, the core technology that underpins Kumo’s product has been in development for the past five years through Stanford/Dortmund labs and PyG open-source software. Kumo makes graph learning easy to use – so any business can leverage the power of graph-based AI to better their business.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ]

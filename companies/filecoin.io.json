@@ -1,7 +1,7 @@
 {
   "name": "Filecoin",
-  "description": "Filecoin is the world's largest open storage network, built to keep data secure and sovereign.",
-  "describedBy": "filecoin.io",
+  "description": "Filecoin is a decentralized storage network designed to store humanity’s most important information. The network verifies that data is stored securely through cryptographic proofs.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia"
   ],

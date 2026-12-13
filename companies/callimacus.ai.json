@@ -1,8 +1,8 @@
 {
   "name": "Callimacus",
   "status": "active",
-  "description": "The first platform for a new generation of digital experiences",
-  "describedBy": "callimacus.ai",
+  "description": "Callimacus is a “Generative Experience” platform developed by Solomei AI, the technology lab founded by Brunello Cucinelli S.p.A. in 2021. The platform replaces traditional page-based website architecture with a pageless, intent-driven design that composes and organizes content in real time as users navigate",
+  "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],

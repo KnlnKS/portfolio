@@ -1,0 +1,13 @@
+{
+  "name": "Topos Bio",
+  "description": "Modeling proteins to develop therapeutics for neurodegenerative diseases.",
+  "describedBy": "neo",
+  "investors": [
+    "neo"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "toposbio"
+  },
+  "searched": "2026-12-13"
+}

@@ -1,7 +1,5 @@
 {
   "name": "Assured",
-  "description": "Assured is an AI-powered provider network management platform whose agents execute credentialing, payer enrollment, roster management, and ongoing monitoring. NCQA-certified CVO.",
-  "describedBy": "withassured.com",
   "investors": [
     "first-round"
   ],

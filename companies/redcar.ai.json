@@ -1,11 +1,11 @@
 {
   "name": "Redcar",
-  "description": "Redcar is the only AI for job management built for home services companies. Trusted by America's top plumbing and HVAC companies.",
-  "describedBy": "redcar.io",
+  "description": "Redcar is the only AI for job management built for home service companies. Redcar AI and humans work every job together directly in your FSM: coordinating, escalating, following up, and reporting on every job.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-13",
   "override": {
     "fallback": "active",
     "aliases": [

@@ -1,0 +1,13 @@
+{
+  "name": "Sabi",
+  "description": "Sabi is a brain-computer interface company developing a cap that allows users to control technology with their thoughts.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sabi"
+  },
+  "searched": "2026-12-13"
+}

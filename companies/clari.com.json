@@ -6,7 +6,8 @@
   "investors": [
     "sequoia",
     "bain-capital-ventures",
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "madrona"
   ],
   "override": {
     "fallback": "acquired",

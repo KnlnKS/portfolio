@@ -1,0 +1,14 @@
+{
+  "name": "TerraClear",
+  "status": "active",
+  "description": "TerraClear frees farmers from the worst jobs on the farm. Founded in 2017, TerraClear integrates computer vision, artificial intelligence, and robotics to automate what many consider the most frustrating problem in agriculture—rock removal. Impacting hundreds of millions of acres around the world, TerraClear is transforming this manual and slow task into state of the art solutions that work for every farmer. TerraClear’s diverse team of farmers, engineers, and business leaders is passionate about solving the labor crisis in agriculture one painful job at atime.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "terraclear"
+  },
+  "searched": "2026-12-13"
+}

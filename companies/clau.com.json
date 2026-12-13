@@ -1,8 +1,8 @@
 {
   "name": "Clau",
   "status": "inactive",
-  "description": "Información confiable sobre el mercado inmobiliario mexicano. Aprende sobre compra, venta, créditos hipotecarios y más con guías expertas de Clau.",
-  "describedBy": "clau.com",
+  "description": "The real estate superapp for Mexico",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

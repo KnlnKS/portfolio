@@ -1,9 +1,11 @@
 {
   "name": "Strive Health",
+  "status": "active",
   "description": "Strive delivers compassionate kidney care the way it should be done.",
   "describedBy": "redpoint",
   "investors": [
-    "redpoint"
+    "redpoint",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

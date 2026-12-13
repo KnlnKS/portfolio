@@ -1,0 +1,10 @@
+{
+  "name": "Chelsio Communications",
+  "status": "active",
+  "description": "Fabless semiconductor focused on host bus adapters",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "searched": "2026-12-13"
+}

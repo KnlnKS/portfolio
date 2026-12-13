@@ -1,0 +1,14 @@
+{
+  "name": "Thesis",
+  "description": "Thesis is a Bitcoin venture studio behind tBTC and Threshold Network, building trustless Bitcoin bridges and crypto infrastructure since 2014.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "thesis"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

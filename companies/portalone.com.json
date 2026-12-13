@@ -1,8 +1,6 @@
 {
   "name": "PortalOne",
   "status": "active",
-  "description": "Time to play Hybrid Games",
-  "describedBy": "portalone.com",
   "investors": [
     "coatue"
   ],

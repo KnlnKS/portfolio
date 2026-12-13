@@ -1,8 +1,8 @@
 {
   "name": "Aerotime",
   "status": "inactive",
-  "description": "One stream of all your action items and delegations to never miss a priority and keep the team in sync",
-  "describedBy": "aerotime.com",
+  "description": "Calendar that kills time fragmentation",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

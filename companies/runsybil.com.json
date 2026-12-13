@@ -1,7 +1,7 @@
 {
   "name": "Runsybil",
-  "description": "Sybil continuously tests your applications like a real attacker, validates every finding before you see it, and helps your team fix what matters. Book a demo.",
-  "describedBy": "runsybil.com",
+  "description": "RunSybil is an AI-powered offensive security platform that continuously tests your applications and infrastructure for exploitable vulnerabilities across your entire stack, on every deployment.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "khosla-ventures",
     "menlo-ventures",

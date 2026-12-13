@@ -1,8 +1,11 @@
 {
   "name": "Theorycraft Games",
   "status": "active",
+  "description": "Theorycraft is an independent game studio developing deep games that can be played with friends and serve the fundamental human needs of belonging, creativity and mastery.",
+  "describedBy": "nea",
   "investors": [
-    "a16z"
+    "a16z",
+    "nea"
   ],
   "override": {
     "board": {

@@ -1,0 +1,14 @@
+{
+  "name": "Mejuri",
+  "status": "active",
+  "description": "Mejuri is a global fine jewelry company that believes luxury should be accessible, fun, and part of your everyday. The brand works with top jewelers, who commit to exceptional craftsmanship and ethical practices, to eliminate middlemen and produce quality essentials to sell directly to consumers.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "mejuri"
+  },
+  "searched": "2026-12-13"
+}

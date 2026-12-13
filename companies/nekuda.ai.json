@@ -1,0 +1,10 @@
+{
+  "name": "Nekuda",
+  "status": "active",
+  "description": "Nekuda enables AI agents to purchase online — safely and autonomously. Its infrastructure helps agents handle payment credentials securely, execute transactions, and capture user intent with transparent mandates. By bridging the gap between human oversight and agentic autonomy, Nekuda is redefining what’s possible in digital commerce.",
+  "describedBy": "madrona",
+  "investors": [
+    "madrona"
+  ],
+  "searched": "2026-12-13"
+}

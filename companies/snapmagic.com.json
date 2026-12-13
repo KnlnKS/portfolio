@@ -1,8 +1,8 @@
 {
   "name": "SnapMagic",
   "status": "active",
-  "description": "Meet SnapMagic Engineer: agentic circuit design built on trusted CAD models to help engineers create electronics faster in their existing workflows.",
-  "describedBy": "snapmagic.com",
+  "description": "AI-assisted electronics design",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

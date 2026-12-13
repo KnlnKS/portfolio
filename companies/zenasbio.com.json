@@ -1,10 +1,11 @@
 {
   "name": "Zenas BioPharma",
-  "status": "active",
+  "status": "public",
   "description": "A biopharmaceutical company developing inflammation and immunology-directed therapies.",
   "describedBy": "norwest",
   "investors": [
-    "norwest"
+    "norwest",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

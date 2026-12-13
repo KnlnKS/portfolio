@@ -5,7 +5,12 @@
   "investors": [
     "atomico"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "ashby",
+    "board": "mondoo"
+  },
+  "guessed": true,
+  "searched": "2026-12-13",
   "override": {
     "fallback": "active",
     "aliases": [

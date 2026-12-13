@@ -1,9 +1,11 @@
 {
   "name": "Cruise",
   "status": "acquired",
-  "description": "Self-driving cars.",
-  "describedBy": "y-combinator",
+  "description": "Cruise, acquired by GM, is building technology to make vehicle operations fully autonomous.",
+  "describedBy": "initialized",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized",
+    "spark-capital"
   ]
 }

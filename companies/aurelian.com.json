@@ -4,7 +4,8 @@
   "description": "Automating non-emergency calls for 911 centers",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

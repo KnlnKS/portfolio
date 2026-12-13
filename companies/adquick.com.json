@@ -1,0 +1,13 @@
+{
+  "name": "AdQuick",
+  "description": "AdQuick is a marketplace to buy and sell outdoor advertising as well as online tools to measure campaign attribution.",
+  "describedBy": "initialized",
+  "investors": [
+    "initialized"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "adquick"
+  },
+  "searched": "2026-12-13"
+}

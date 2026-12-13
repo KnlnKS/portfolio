@@ -1,8 +1,8 @@
 {
   "name": "Edgerun",
   "status": "active",
-  "description": "Edgerun Industries builds military exoskeletons that increase human strength and endurance.",
-  "describedBy": "edgerun.com",
+  "description": "Military exoskeletons",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

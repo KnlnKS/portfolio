@@ -1,9 +1,10 @@
 {
   "name": "Adaption",
-  "description": "Adaption is building adaptive intelligence that continually learns. Efficient, evolving AI for any industry or language.",
-  "describedBy": "adaptionlabs.ai",
+  "description": "Everything intelligent adapts. So should AI.",
+  "describedBy": "neo",
   "investors": [
-    "threshold-ventures"
+    "threshold-ventures",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

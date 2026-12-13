@@ -1,0 +1,15 @@
+{
+  "name": "Glacier",
+  "status": "active",
+  "description": "Glacier democratizes access to automation and data intelligence across the circular economy. The company's mission is to fight climate change by ending waste, starting with cutting-edge AI and robotic solutions for the recycling industry.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "glacier"
+  },
+  "guessed": true,
+  "searched": "2026-12-13"
+}

@@ -1,8 +1,8 @@
 {
   "name": "InstaBox",
   "status": "active",
-  "description": "Cloud computers for AI agents. Persistent multi-OS (Linux, Android, macOS, Windows) VMs and GPU sandboxes with instant snapshots and one-command setup.",
-  "describedBy": "instabox.sh",
+  "description": "Cloud computers for AI agents",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

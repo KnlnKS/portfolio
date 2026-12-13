@@ -1,0 +1,14 @@
+{
+  "name": "Alliance",
+  "description": "Alliance is a network and accelerator for Web3 domain experts.",
+  "describedBy": "dragonfly",
+  "investors": [
+    "dragonfly",
+    "initialized"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "alliance"
+  },
+  "searched": "2026-12-13"
+}

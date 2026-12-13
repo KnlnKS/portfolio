@@ -1,8 +1,8 @@
 {
   "name": "Mirabelle",
   "status": "active",
-  "description": "Mirabelle is a robot chef. She cooks a fresh meal, so you save time for your passions and your people.",
-  "describedBy": "meetmirabelle.com",
+  "description": "Your own chef at home",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

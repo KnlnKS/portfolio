@@ -4,7 +4,8 @@
   "description": "Reinforcement Learning (RL) for AI Agents",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "crv"
   ],
   "searched": "2026-12-08"
 }

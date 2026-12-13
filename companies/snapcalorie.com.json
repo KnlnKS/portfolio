@@ -1,8 +1,8 @@
 {
   "name": "SnapCalorie",
   "status": "active",
-  "description": "Track calories in seconds with AI. Take a photo, get instant nutrition info. Free meal planning tools included.",
-  "describedBy": "snapcalorie.com",
+  "description": "Single photo nutrition tracking.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

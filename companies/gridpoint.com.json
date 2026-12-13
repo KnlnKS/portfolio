@@ -1,0 +1,9 @@
+{
+  "name": "GridPoint",
+  "status": "acquired",
+  "description": "Provider of smart grid solutions to electric utilities",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ]
+}

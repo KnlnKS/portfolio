@@ -1,0 +1,14 @@
+{
+  "name": "IonQ",
+  "status": "public",
+  "description": "IonQ is developing quantum computers designed to solve the world's most complex problems, and transform business, society and the planet for the better.",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ionq"
+  },
+  "searched": "2026-12-13"
+}

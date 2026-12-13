@@ -1,8 +1,8 @@
 {
   "name": "Outerbase",
   "status": "acquired",
-  "description": "Effortlessly manage and explore your database with AI, no expertise needed. Collaborate seamlessly for a smarter data experience.",
-  "describedBy": "outerbase.com",
+  "description": "The interface for your database",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

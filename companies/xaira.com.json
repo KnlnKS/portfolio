@@ -1,12 +1,13 @@
 {
   "name": "Xaira",
   "status": "active",
-  "description": "We’re pioneering the discovery and development of life-changing medicines through the transformative power of artificial intelligence",
-  "describedBy": "xaira.com",
+  "description": "Xaira Therapeutics is an integrated biotechnology company driving advances in artificial intelligence to learn the language of life and transform how we treat disease.",
+  "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
     "lightspeed",
-    "menlo-ventures"
+    "menlo-ventures",
+    "nea"
   ],
   "board": {
     "ats": "greenhouse",

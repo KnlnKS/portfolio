@@ -1,8 +1,8 @@
 {
   "name": "Button Computer",
   "status": "active",
-  "description": "Button is the wearable AI that can talk. It's a button that you clip to your shirt. You press it to talk to AI, and it responds immediately.",
-  "describedBy": "buttoncomputer.com",
+  "description": "The tiny computer built for voice AI.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

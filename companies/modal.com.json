@@ -11,7 +11,8 @@
     "accel",
     "kleiner-perkins",
     "redpoint",
-    "amplify-partners"
+    "amplify-partners",
+    "neo"
   ],
   "board": {
     "ats": "ashby",

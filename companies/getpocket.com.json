@@ -1,7 +1,10 @@
 {
   "name": "Pocket",
   "status": "acquired",
+  "description": "A cross-platform service that lets you save what you find on the web to watch and read on any device.",
+  "describedBy": "nea",
   "investors": [
-    "gv"
+    "gv",
+    "nea"
   ]
 }

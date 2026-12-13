@@ -1,8 +1,8 @@
 {
   "name": "Star",
   "status": "active",
-  "description": "Star builds real games from a description: multiplayer servers, leaderboards, and hosting included. Export to itch.io or Windows anytime.",
-  "describedBy": "buildwithstar.com",
+  "description": "Make games with AI - no coding required",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

@@ -4,7 +4,8 @@
   "description": "AI operating system to enhance enterprise productivity",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "madrona"
   ],
   "board": {
     "ats": "ashby",
