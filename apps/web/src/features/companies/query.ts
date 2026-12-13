@@ -5,7 +5,7 @@ import { Query } from "effect/ui";
 
 import { Catalog } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
-import { among, list } from "../../routes.ts";
+import { among, investorsIn } from "../../routes.ts";
 import type { CompaniesRoute } from "../../routes.ts";
 
 export class SearchCompanies extends Query.Service<SearchCompanies>()(
@@ -26,7 +26,7 @@ export const toCompanyQuery = (
   search: (typeof CompaniesRoute.Type)["search"]
 ): CompanyQuery => ({
   hiring: Boolean(search.hiring),
-  investors: list(search.inv),
+  ...investorsIn(search.inv),
   page: search.page,
   q: search.q ?? "",
   sort: among(COMPANY_SORTS, search.sort)[0] ?? ALL_COMPANIES.sort,

@@ -208,8 +208,10 @@ export const Toggle = <M>(
 
 type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;
 
-export const Pick = <M>(h: Html.H<M>, text: string) =>
-  h.button.class("pick").children(text, Icon(h, ChevronDown));
+export const Pick = <M>(h: Html.H<M>, ...label: View.Children<M, never>) =>
+  h.button
+    .class("pick")
+    .children(h.span.children(...label), Icon(h, ChevronDown));
 
 const menuId = (title: string) =>
   `${title.toLowerCase().replaceAll(" ", "-")}-menu`;

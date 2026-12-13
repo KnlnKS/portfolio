@@ -54,6 +54,7 @@ export const JobQuery = Schema.Struct({
   shown: Schema.Record(Schema.String, Schema.Int),
   sort: Sort,
   status: Schema.Array(CompanyStatus),
+  withoutInvestors: Schema.Array(Schema.String),
   workplace: Schema.Array(Workplace),
 });
 export type JobQuery = typeof JobQuery.Type;
@@ -73,6 +74,7 @@ export const ALL_JOBS: JobQuery = {
   shown: {},
   sort: "newest",
   status: [],
+  withoutInvestors: [],
   workplace: [],
 };
 
@@ -348,6 +350,14 @@ const checksFor = (
   if (query.company) {
     const company = index.companyIndex().get(query.company);
     checks.push((_, owner) => owner === company);
+  }
+  const shunned = markBacked(
+    index.meta.investors,
+    index.companyInvestors,
+    query.withoutInvestors
+  );
+  if (shunned) {
+    checks.push((_, owner) => shunned[owner] !== 1);
   }
   if (query.minSalary > 0) {
     const floor = usdFloor(index);

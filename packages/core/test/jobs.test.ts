@@ -120,6 +120,7 @@ const Filters = Schema.Struct({
   hide: oneTo(4, Key),
   investors: oneTo(2, InvestorSlug),
   level: oneTo(2, Level),
+  withoutInvestors: oneTo(2, InvestorSlug),
   minSalary: Schema.Literals([100, 250]),
   only: upTo(6, Key),
   page: between(1, 3),
@@ -214,6 +215,7 @@ const matches = (
     query.company === "" || query.company === company.slug,
     known.length === 0 ||
       known.some((slug) => company.investors.includes(slug)),
+    !query.withoutInvestors.some((slug) => company.investors.includes(slug)),
     among(query.status, company.status),
     floorOf(job) >= query.minSalary,
     located(job, query, listed),

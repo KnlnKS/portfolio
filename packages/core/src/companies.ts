@@ -28,6 +28,7 @@ export const CompanyQuery = Schema.Struct({
   q: Schema.String,
   sort: CompanySort,
   status: Schema.Array(CompanyStatus),
+  withoutInvestors: Schema.Array(Schema.String),
 });
 export type CompanyQuery = typeof CompanyQuery.Type;
 
@@ -38,6 +39,7 @@ export const ALL_COMPANIES: CompanyQuery = {
   q: "",
   sort: "jobs",
   status: [],
+  withoutInvestors: [],
 };
 
 export const { compare: byName } = new Intl.Collator(undefined, {
@@ -133,6 +135,11 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
     directory.investors,
     query.investors
   );
+  const shunned = markBacked(
+    directory.meta.investors,
+    directory.investors,
+    query.withoutInvestors
+  );
   const statuses = query.status.map((status) => code(STATUSES, status));
   const order =
     query.sort === "jobs" ? undefined : directory.orders[query.sort]();
@@ -146,6 +153,7 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
       (query.hiring && directory.jobs[at] === 0) ||
       (statuses.length > 0 && !statuses.includes(directory.status[at] ?? 0)) ||
       (backed && backed[at] !== 1) ||
+      shunned?.[at] === 1 ||
       hits.some((hit) => hit[at] !== 1)
     ) {
       continue;

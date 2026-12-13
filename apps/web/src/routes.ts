@@ -56,6 +56,29 @@ export const among = <A extends string>(values: readonly A[], value?: string) =>
 export const toggled = (keys: readonly string[], key: string) =>
   keys.includes(key) ? keys.filter((kept) => kept !== key) : [...keys, key];
 
+const EXCLUDED = "-";
+
+export const excluding = (key: string) => `${EXCLUDED}${key}`;
+
+export const cycled = (keys: readonly string[], key: string) => {
+  if (keys.includes(key)) {
+    return keys.map((kept) => (kept === key ? excluding(key) : kept));
+  }
+  return keys.includes(excluding(key))
+    ? keys.filter((kept) => kept !== excluding(key))
+    : [...keys, key];
+};
+
+export const investorsIn = (value: string | undefined) => {
+  const keys = list(value);
+  return {
+    investors: keys.filter((key) => !key.startsWith(EXCLUDED)),
+    withoutInvestors: keys.flatMap((key) =>
+      key.startsWith(EXCLUDED) ? [key.slice(EXCLUDED.length)] : []
+    ),
+  };
+};
+
 const patchFilters = (
   route: ListRoute,
   values: Record<string, string | undefined>

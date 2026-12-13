@@ -18,7 +18,7 @@ describe("toJobQuery", () => {
           company: "ramp",
           days: "soon",
           fn: "design,astrology,engineering",
-          inv: "sequoia,,a16z",
+          inv: "sequoia,,-a16z,gv",
           level: "",
           loc: "new-york-ny,,london-uk",
           page: 3,
@@ -36,7 +36,7 @@ describe("toJobQuery", () => {
       days: 0,
       fn: ["engineering", "design"],
       hide: ["ramp-1"],
-      investors: ["sequoia", "a16z"],
+      investors: ["sequoia", "gv"],
       level: [],
       minSalary: 150_000,
       only: ["ramp-2"],
@@ -46,6 +46,7 @@ describe("toJobQuery", () => {
       shown: {},
       sort: "salary",
       status: ["public"],
+      withoutInvestors: ["a16z"],
       workplace: ["remote"],
     });
   });
@@ -77,14 +78,14 @@ describe("toCompanyQuery", () => {
     expect(toCompanyQuery({ page: 1 })).toStrictEqual(ALL_COMPANIES);
   });
 
-  it("reads the hiring switch, the investors, statuses and order picked", () => {
+  it("reads the hiring switch, the investors in and out, statuses and order picked", () => {
     expect(
       toCompanyQuery({
         hiring: "1",
-        inv: "a16z",
+        inv: "a16z,-sequoia",
         page: 2,
         q: "ai",
-        sort: "name",
+        sort: "newest",
         status: "acquired,thriving,public",
       })
     ).toStrictEqual({
@@ -92,8 +93,9 @@ describe("toCompanyQuery", () => {
       investors: ["a16z"],
       page: 2,
       q: "ai",
-      sort: "name",
+      sort: "newest",
       status: ["public", "acquired"],
+      withoutInvestors: ["sequoia"],
     });
   });
 });

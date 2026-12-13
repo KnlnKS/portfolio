@@ -95,7 +95,7 @@ const CompaniesPageNoDeps = Html.component({
               "inv",
               "Investor",
               flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
-              { search: true }
+              { excludes: true, search: true }
             ),
             menu("status", "Status", named(STATUSES)),
           ],

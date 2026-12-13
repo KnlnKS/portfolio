@@ -40,6 +40,7 @@ const Filters = Schema.Struct({
   q: Schema.Literals(["ramp", "LABS ai", "data  linear", "zzz"]),
   sort: CompanySort,
   status: oneTo(2, CompanyStatus),
+  withoutInvestors: oneTo(2, InvestorSlug),
 });
 
 const listed = (
@@ -61,6 +62,7 @@ const matches = (company: CompanyRow, query: CompanyQuery) => {
       (company.status !== null && query.status.includes(company.status))) &&
     (known.length === 0 ||
       known.some((slug) => company.investors.includes(slug))) &&
+    !query.withoutInvestors.some((slug) => company.investors.includes(slug)) &&
     tokens(query.q).every((token) => company.name.toLowerCase().includes(token))
   );
 };

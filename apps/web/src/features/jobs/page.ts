@@ -216,6 +216,7 @@ const JobsPageNoDeps = Html.component({
               { search: true }
             ),
             menu("inv", "Investor", flat(investors, counts?.investors), {
+              excludes: true,
               search: true,
             }),
             menu("wp", "Workplace", named(WORKPLACES, counts?.workplace)),
