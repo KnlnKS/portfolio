@@ -265,6 +265,10 @@
   display: grid;
 }
 
+.options:empty {
+  display: none;
+}
+
 main:has(.options:popover-open) > .body {
   pointer-events: none;
 }

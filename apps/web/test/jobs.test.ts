@@ -41,6 +41,26 @@ const found: JobGroups = {
 };
 
 describe("JobsPage", () => {
+  it.effect("draws the rows without their buttons until the app is live", () =>
+    Effect.gen(function* asleep() {
+      const scene = yield* HtmlScene.make(JobsPage, {
+        live: false,
+        prefs: { hidden: [], saved: [] },
+        route: AppRoute.Jobs(),
+        visit: 0,
+      });
+      scene.keepPending("overview").loaded("jobs", found);
+      scene.expect(HtmlLocator.role("link", { name: "Engineer" })).toExist();
+      const buttons = () =>
+        ["Save", "Hide"].map(
+          (name) => scene.all(HtmlLocator.role("button", { name })).length
+        );
+      expect(buttons()).toStrictEqual([0, 0]);
+      scene.props((props) => ({ ...props, live: true }));
+      expect(buttons()).toStrictEqual([1, 1]);
+    })
+  );
+
   it.effect(
     "keeps a job hidden a moment ago in the list, with an Undo, until the address changes",
     () =>

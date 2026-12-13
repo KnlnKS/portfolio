@@ -252,23 +252,25 @@ const PLACES = [
 
 describe("Menu", () => {
   it.effect.prop(
-    "draws, while its filter is empty, exactly the rows whose every ancestor is open",
+    "draws, once live and while its filter is empty, exactly the rows whose every ancestor is open",
     {
       clicks: upTo(8, between(0, 11)),
+      live: Schema.Boolean,
       parents: oneTo(12, between(-1, 11)),
     },
-    Effect.fnUntraced(function* folded({ clicks, parents }) {
+    Effect.fnUntraced(function* folded({ clicks, live, parents }) {
       const tree = treeOf(parents);
       const scene = yield* HtmlScene.make(Menu, {
         excludes: false,
         list: tree,
+        live,
         picked: [],
         search: false,
         title: "Location",
       });
       const opened = new Set<number>();
       const open = (row: number): boolean =>
-        row < 0 || (opened.has(row) && open(tree[row]?.parent ?? -1));
+        live && (row < 0 || (opened.has(row) && open(tree[row]?.parent ?? -1)));
       for (const click of clicks) {
         const fold = Locator.attr("aria-label", `Inside ${click}`);
         if (scene.query(fold)) {
@@ -298,6 +300,7 @@ describe("Menu", () => {
       const scene = yield* HtmlScene.make(Menu, {
         excludes: false,
         list: flat(places.map((name) => ({ name, slug: name }))),
+        live: true,
         picked: [],
         search: true,
         title: "Location",

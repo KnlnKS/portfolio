@@ -46,6 +46,7 @@ export const JobRows = <M>(
   h: Html.H<M>,
   {
     hiding,
+    live,
     onSave,
     rows,
     saved,
@@ -55,6 +56,7 @@ export const JobRows = <M>(
       readonly onToggle: (key: string) => M;
       readonly undo: readonly string[];
     };
+    readonly live: boolean;
     readonly onSave: (key: string) => M;
     readonly rows: readonly JobRow[];
     readonly saved: readonly string[];
@@ -78,17 +80,17 @@ export const JobRows = <M>(
               ),
           ]
         : [
-            h.div
-              .class("name")
-              .children(
-                h.a
-                  .class("title")
-                  .ref(JobTitle.at(row.key))
-                  .attrs({ href: row.url, rel: "noopener", target: "_blank" })
-                  .children(row.title),
-                h.span
-                  .class("tips")
-                  .children(
+            h.div.class("name").children(
+              h.a
+                .class("title")
+                .ref(JobTitle.at(row.key))
+                .attrs({ href: row.url, rel: "noopener", target: "_blank" })
+                .children(row.title),
+              h.span
+                .class("tips")
+                .attr("style", `--buttons: ${hiding ? 2 : 1}`)
+                .children(
+                  live && [
                     SaveButton(h, saved.includes(row.key), onSave(row.key)),
                     hiding &&
                       IconToggle(
@@ -97,9 +99,10 @@ export const JobRows = <M>(
                         "hide",
                         hiding.hidden.includes(row.key),
                         hiding.onToggle(row.key)
-                      )
-                  )
-              ),
+                      ),
+                  ]
+                )
+            ),
             h.span
               .class("where", "soft")
               .children(

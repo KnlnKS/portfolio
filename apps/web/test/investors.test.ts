@@ -36,6 +36,7 @@ describe("InvestorsPage", () => {
     () =>
       Effect.gen(function* picked() {
         const scene = yield* HtmlScene.make(InvestorsPage, {
+          live: true,
           route: AppRoute.Investors({ search: { status: "acquired" } }),
         });
         scene.loaded("overview", overview);

@@ -173,6 +173,7 @@ export const Menu = Html.component({
   props: Schema.Struct({
     excludes: Schema.Boolean,
     list: Schema.Array(Option),
+    live: Schema.Boolean,
     picked: Schema.Array(Schema.String),
     search: Schema.Boolean,
     title: Schema.String,
@@ -214,7 +215,7 @@ export const Menu = Html.component({
     TypedFilter: ($, { value }) => $.evolve({ text: value }),
   },
   view: (h, { fine, open, text }) => {
-    const { list, picked, search, title } = h.props;
+    const { list, live, picked, search, title } = h.props;
     const ticked = tickedIn(list, picked);
     const mixed = mixedIn(list, ticked);
     const opened = new Set(open);
@@ -264,79 +265,92 @@ export const Menu = Html.component({
           ]),
           { preventDefault: true }
         ),
-      [
-        search &&
-          h.input
-            .class("filter")
-            .ref(Filter)
-            .attrs({
-              "aria-label": `Filter the ${title.toLowerCase()} list`,
-              autofocus: fine ? "" : undefined,
-              placeholder: "Filter",
-              type: "search",
-            })
-            .value(text)
-            .on("input", ({ value }) => MenuMessage.TypedFilter({ value }))
-            .on(
-              "keydown",
-              HtmlKeyboard.shortcuts([
-                {
-                  key: "ArrowDown",
-                  message: MenuMessage.PressedArrow({ to: stops[1] ?? null }),
-                  whileTyping: true,
-                },
-                ...(wanted !== "" && first
-                  ? [
-                      {
-                        key: "Enter",
-                        message: MenuMessage.ClickedChoice({ at: first.at }),
-                        whileTyping: true,
-                      },
-                    ]
-                  : []),
-              ]),
-              { preventDefault: true }
-            ),
-        first === undefined && h.p.class("none").children("Nothing matches"),
-        ...rows.map(({ at, count: left, depth, domain, folds, name, slug }) => {
-          const checked = chosen.has(excluding(slug))
-            ? "excluded"
-            : checkedAt(ticked, mixed, at);
-          return h.div
-            .key(slug)
-            .class("choice", ticked[at] === 1 && !chosen.has(slug) && "implied")
-            .attr("data-depth", `${depth}`)
-            .children(
-              h.button
-                .ref(Item.at(slug))
+      live
+        ? [
+            search &&
+              h.input
+                .class("filter")
+                .ref(Filter)
                 .attrs({
-                  "aria-checked": checked === "excluded" ? "false" : checked,
-                  role: "checkbox",
-                  type: "button",
+                  "aria-label": `Filter the ${title.toLowerCase()} list`,
+                  autofocus: fine ? "" : undefined,
+                  placeholder: "Filter",
+                  type: "search",
                 })
-                .on("click", MenuMessage.ClickedChoice({ at }))
-                .on("keydown", moved(slug), { preventDefault: true })
-                .children(
-                  Icon(h, CHECKS[checked]),
-                  domain !== undefined && Logo(h, domain, 24),
-                  checked === "excluded" ? Excluded(h, name) : name,
-                  left !== undefined &&
-                    checked !== "excluded" &&
-                    h.span.class("tally").children(count(left))
+                .value(text)
+                .on("input", ({ value }) => MenuMessage.TypedFilter({ value }))
+                .on(
+                  "keydown",
+                  HtmlKeyboard.shortcuts([
+                    {
+                      key: "ArrowDown",
+                      message: MenuMessage.PressedArrow({
+                        to: stops[1] ?? null,
+                      }),
+                      whileTyping: true,
+                    },
+                    ...(wanted !== "" && first
+                      ? [
+                          {
+                            key: "Enter",
+                            message: MenuMessage.ClickedChoice({
+                              at: first.at,
+                            }),
+                            whileTyping: true,
+                          },
+                        ]
+                      : []),
+                  ]),
+                  { preventDefault: true }
                 ),
-              folds &&
-                h.button
-                  .class("fold")
-                  .attrs({
-                    "aria-expanded": `${opened.has(slug)}`,
-                    "aria-label": `Inside ${name}`,
-                    type: "button",
-                  })
-                  .on("click", MenuMessage.ClickedFold({ slug }))
-                  .children(Icon(h, "chevron"))
-            );
-        }),
-      ]
+            first === undefined &&
+              h.p.class("none").children("Nothing matches"),
+            ...rows.map(
+              ({ at, count: left, depth, domain, folds, name, slug }) => {
+                const checked = chosen.has(excluding(slug))
+                  ? "excluded"
+                  : checkedAt(ticked, mixed, at);
+                return h.div
+                  .key(slug)
+                  .class(
+                    "choice",
+                    ticked[at] === 1 && !chosen.has(slug) && "implied"
+                  )
+                  .attr("data-depth", `${depth}`)
+                  .children(
+                    h.button
+                      .ref(Item.at(slug))
+                      .attrs({
+                        "aria-checked":
+                          checked === "excluded" ? "false" : checked,
+                        role: "checkbox",
+                        type: "button",
+                      })
+                      .on("click", MenuMessage.ClickedChoice({ at }))
+                      .on("keydown", moved(slug), { preventDefault: true })
+                      .children(
+                        Icon(h, CHECKS[checked]),
+                        domain !== undefined && Logo(h, domain, 24),
+                        checked === "excluded" ? Excluded(h, name) : name,
+                        left !== undefined &&
+                          checked !== "excluded" &&
+                          h.span.class("tally").children(count(left))
+                      ),
+                    folds &&
+                      h.button
+                        .class("fold")
+                        .attrs({
+                          "aria-expanded": `${opened.has(slug)}`,
+                          "aria-label": `Inside ${name}`,
+                          type: "button",
+                        })
+                        .on("click", MenuMessage.ClickedFold({ slug }))
+                        .children(Icon(h, "chevron"))
+                  );
+              }
+            ),
+          ]
+        : []
     );
   },
 });
@@ -345,7 +359,8 @@ export const menusFor =
   <M, N extends string>(
     h: Html.H<M>,
     picks: Readonly<Partial<Record<N, string | undefined>>>,
-    set: (name: N) => (change: { readonly value: string }) => M
+    set: (name: N) => (change: { readonly value: string }) => M,
+    live: boolean
   ) =>
   (
     name: N,
@@ -356,5 +371,12 @@ export const menusFor =
     Menu(h, {
       key: name,
       onEmit: set(name),
-      props: { excludes, list, picked: listed(picks[name]), search, title },
+      props: {
+        excludes,
+        list,
+        live,
+        picked: listed(picks[name]),
+        search,
+        title,
+      },
     });

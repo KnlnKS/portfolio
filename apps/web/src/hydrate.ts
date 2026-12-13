@@ -19,6 +19,8 @@ const readState = (script: HTMLElement) =>
       )
     : Effect.succeed(script.textContent);
 
+const inATaskOfItsOwn = Effect.yieldNow;
+
 export const hydrate = (adopted: () => void) => {
   const root = document.querySelector("#app");
   const script = document.querySelector<HTMLElement>("#state");
@@ -26,6 +28,7 @@ export const hydrate = (adopted: () => void) => {
     ? Layer.effectDiscard(
         readState(script).pipe(
           Effect.flatMap(decodeState),
+          Effect.tap(inATaskOfItsOwn),
           Effect.flatMap((state) =>
             HtmlHydrate.hydrateEffect(App, Router.props(AppRoute), root, state)
           ),

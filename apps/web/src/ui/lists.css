@@ -142,8 +142,16 @@
 }
 
 .row .icon-button .icon {
-  width: 1.125rem;
-  height: 1.125rem;
+  width: var(--icon);
+  height: var(--icon);
+}
+
+.name .tips {
+  --icon: 1.125rem;
+  --gap: var(--space-1);
+
+  gap: var(--gap);
+  min-width: calc(var(--buttons) * (var(--icon) + var(--gap)) - var(--gap));
 }
 
 .row [aria-pressed="true"],
@@ -165,8 +173,9 @@
 }
 
 @media (pointer: coarse) {
-  .row .tips {
-    gap: var(--space-4);
+  .name .tips {
+    --gap: var(--space-4);
+
     margin-left: auto;
   }
 

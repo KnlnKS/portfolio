@@ -68,10 +68,10 @@ const CompaniesPageNoDeps = Html.component({
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
   },
   view: (h) => {
-    const { route } = h.props;
+    const { live, route } = h.props;
     const { search } = route;
     const { companies } = h.queries;
-    const menu = menusFor(h, search, set);
+    const menu = menusFor(h, search, set, live);
     return h.main(
       FilterBand(h, {
         key: "filters",

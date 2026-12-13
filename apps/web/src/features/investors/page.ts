@@ -49,7 +49,7 @@ const InvestorsPageNoDeps = Html.component({
   message: InvestorsMessage,
   model: Schema.Struct({}),
   name: "InvestorsPage",
-  props: Schema.Struct({ route: InvestorsRoute }),
+  props: Schema.Struct({ live: Schema.Boolean, route: InvestorsRoute }),
   queries: { overview: { args: () => ({}), query: GetOverview } },
 }).make({
   head: () => [Head.title("Investors")],
@@ -59,7 +59,7 @@ const InvestorsPageNoDeps = Html.component({
       $.run(setFilter($.props.route, name, value)),
   },
   view: (h) => {
-    const { route } = h.props;
+    const { live, route } = h.props;
     const { search } = route;
     const { overview } = h.queries;
     const query = toInvestorQuery(search);
@@ -84,7 +84,12 @@ const InvestorsPageNoDeps = Html.component({
             },
           }),
           menus: [
-            menusFor(h, search, set)(
+            menusFor(
+              h,
+              search,
+              set,
+              live
+            )(
               "status",
               "Status",
               named(

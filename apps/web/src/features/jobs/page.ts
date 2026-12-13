@@ -155,7 +155,7 @@ const JobsPageNoDeps = Html.component({
     },
   },
   view: (h, { undo }) => {
-    const { prefs, route, visit } = h.props;
+    const { live, prefs, route, visit } = h.props;
     const { search } = route;
     const { jobs } = h.queries;
     const employer =
@@ -167,7 +167,7 @@ const JobsPageNoDeps = Html.component({
       (loaded) => loaded.investors
     );
     const counts = AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined;
-    const menu = menusFor(h, search, set);
+    const menu = menusFor(h, search, set, live);
     const { fallback, orders, sort } = sorting(search);
     const only = (pick: keyof Prefs, icon: IconName, ...kinds: string[]) => {
       const on = search.only === pick;
@@ -245,6 +245,7 @@ const JobsPageNoDeps = Html.component({
                     onToggle: (key) => JobsMessage.ToggledHidden({ key }),
                     undo: undoable(undo, visit),
                   },
+                  live,
                   onSave: (key) => JobsMessage.ClickedSave({ key }),
                   rows,
                   saved: prefs.saved,

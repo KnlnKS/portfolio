@@ -25,6 +25,7 @@ const CompanyPageNoDeps = Html.component({
   model: Schema.Struct({ more: Schema.Boolean }),
   name: "CompanyPage",
   props: Schema.Struct({
+    live: Schema.Boolean,
     saved: Schema.Array(Schema.String),
     slug: Schema.String,
   }),
@@ -109,6 +110,7 @@ const CompanyPageNoDeps = Html.component({
                       : "No open jobs found on a supported job board."
                   ),
               JobRows(h, {
+                live: h.props.live,
                 onSave: (key) => CompanyMessage.ClickedSave({ key }),
                 rows: jobs.rows,
                 saved: h.props.saved,
