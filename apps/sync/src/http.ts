@@ -196,6 +196,16 @@ export const capture = (url: string, text: string, pattern: RegExp) => {
     : Effect.succeed(found);
 };
 
+export const inlined = <A>(
+  url: string,
+  script: RegExp,
+  schema: Schema.Codec<A, unknown>
+) =>
+  fetchText(url).pipe(
+    Effect.flatMap((html) => capture(url, html, script)),
+    Effect.flatMap(parseJson(url, schema))
+  );
+
 export const paged = <A, E, R>(
   fetch: (page: number) => Effect.Effect<A, E, R>,
   pages: (first: A) => number

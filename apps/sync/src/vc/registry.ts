@@ -9,8 +9,10 @@ import { bessemer } from "./bessemer.ts";
 import { bond } from "./bond.ts";
 import { coatue } from "./coatue.ts";
 import type { VcConnector } from "./connector.ts";
+import { contrary } from "./contrary.ts";
 import { conviction } from "./conviction.ts";
 import { craft } from "./craft.ts";
+import { crv } from "./crv.ts";
 import { dragonfly } from "./dragonfly.ts";
 import { eightVc } from "./eight-vc.ts";
 import { felicis } from "./felicis.ts";
@@ -21,13 +23,17 @@ import { greylock } from "./greylock.ts";
 import { gv } from "./gv.ts";
 import { iconiq } from "./iconiq.ts";
 import { indexVentures } from "./index-ventures.ts";
+import { initialized } from "./initialized.ts";
 import { insight } from "./insight.ts";
 import { ivp } from "./ivp.ts";
 import { khosla } from "./khosla.ts";
 import { kleinerPerkins } from "./kleiner-perkins.ts";
 import { lightspeed } from "./lightspeed.ts";
 import { lux } from "./lux.ts";
+import { madrona } from "./madrona.ts";
 import { menlo } from "./menlo.ts";
+import { nea } from "./nea.ts";
+import { neo } from "./neo.ts";
 import { norwest } from "./norwest.ts";
 import { nventures } from "./nventures.ts";
 import { obvious } from "./obvious.ts";
@@ -39,6 +45,7 @@ import { sapphire } from "./sapphire.ts";
 import { scale } from "./scale.ts";
 import { sequoia } from "./sequoia.ts";
 import { southParkCommons } from "./south-park-commons.ts";
+import { spark } from "./spark.ts";
 import { threshold } from "./threshold.ts";
 import { thrive } from "./thrive.ts";
 import { unionSquareVentures } from "./union-square-ventures.ts";
@@ -91,4 +98,11 @@ export const investors: readonly VcConnector[] = [
   amplify,
   sapphire,
   dragonfly,
+  neo,
+  initialized,
+  crv,
+  contrary,
+  nea,
+  spark,
+  madrona,
 ];

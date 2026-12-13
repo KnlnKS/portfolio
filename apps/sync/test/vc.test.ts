@@ -15,9 +15,14 @@ import {
 } from "../src/vc/connector.ts";
 import type { PortfolioCompany } from "../src/vc/connector.ts";
 import { ConsiderBoards, consider, considerHints } from "../src/vc/consider.ts";
+import { crvStatus } from "../src/vc/crv.ts";
 import { gvStatus } from "../src/vc/gv.ts";
+import { initializedStatus } from "../src/vc/initialized.ts";
+import { madronaCompanies } from "../src/vc/madrona.ts";
+import { neaStatus } from "../src/vc/nea.ts";
+import { nextList } from "../src/vc/next.ts";
 import { investors } from "../src/vc/registry.ts";
-import { sanity } from "../src/vc/sanity.ts";
+import { sanityCompanies } from "../src/vc/sanity.ts";
 import { sapphireStatus } from "../src/vc/sapphire.ts";
 import { webflow } from "../src/vc/webflow.ts";
 import { wordpress } from "../src/vc/wordpress.ts";
@@ -113,6 +118,18 @@ describe("exitIn", () => {
   });
 });
 
+describe("crvStatus", () => {
+  it("reads the latest line of a company's timeline", () => {
+    readEach(crvStatus, {
+      "": undefined,
+      "2013  - Founded": undefined,
+      "2018  - Partnered": "active",
+      "May 2018 - Acquired by Cisco": "acquired",
+      "November 2021 - IPO (BRDS)": "public",
+    });
+  });
+});
+
 describe("gvStatus", () => {
   it("reads GV's buyer field, setting aside the company's own purchases", () => {
     readEach(gvStatus, {
@@ -122,6 +139,69 @@ describe("gvStatus", () => {
       "NASDAQ: ARMO<br>Acquired by Eli Lilly, 2018": "acquired",
       "NASDAQ: HOOD": "public",
       "NASDAQ: RVMD, Acquired EQRx 2023": "public",
+    });
+  });
+});
+
+describe("initializedStatus", () => {
+  it("reads a sale named right after the company, and nothing said later on", () => {
+    readEach(initializedStatus, {
+      "Algolia, the search API, is used by thousands of companies.": undefined,
+      "Athelas, merged with Commure, is medical testing.": "acquired",
+      "Cron, acquired by Notion, is the next-generation calendar.": "acquired",
+      "Ramp is spend management that helps finance teams, acquired or not.":
+        undefined,
+      "Shopkick, a rewards app, was acquired by SK Telecom.": undefined,
+    });
+  });
+});
+
+const madronaCard = (name: string, journey: string) => `
+  <li class="post_item" id="${name}">
+    <div class="co_name">${name}</div>
+    <div class="co_journey">
+      <div class="section_title">Investment Journey</div>${journey}
+    </div>
+    <div class="co_links">
+      <a href="https://jobs.madrona.com/companies/${name}">Jobs</a>
+      <a href="https://${name}.com">Website</a>
+    </div>
+  </li>`;
+
+describe("madronaCompanies", () => {
+  it("reads how a company left from the lines under its journey's heading, for those the exits page shows", () => {
+    const sold = madronaCard("sold", "Acquired by Workday<br>Public Oct. 2021");
+    const listed = madronaCard("listed", "Public April 2018<br>NYSE: SMAR");
+    const quiet = madronaCard("quiet", "");
+    const held = madronaCard("held", "Acquired by nobody yet");
+    expect(
+      madronaCompanies(sold + listed + quiet + held, sold + listed + quiet)
+    ).toStrictEqual(
+      [
+        ["sold", "acquired"],
+        ["listed", "public"],
+        ["quiet", undefined],
+        ["held", "active"],
+      ].map(([name, status]) => ({
+        description: "",
+        name,
+        status,
+        website: `https://${name}.com`,
+      }))
+    );
+  });
+});
+
+describe("neaStatus", () => {
+  it("reads the status NEA's list gives, then how a company left", () => {
+    readEach(neaStatus, {
+      "": undefined,
+      "Acquired by Concentra": "acquired",
+      "Acquired. Acquired by Johnson & Johnson": "acquired",
+      "IPO/Acquired. Acquired by Abbott": "acquired",
+      "IPO/Public. NASDAQ: ACAD": "public",
+      "NASDAQ: VIRX": "public",
+      Private: "active",
     });
   });
 });
@@ -350,20 +430,67 @@ describe("webflow", () => {
   );
 });
 
-describe("sanity", () => {
-  it.effect("unwraps the result of an escaped query", () =>
-    Effect.gen(function* queried() {
-      const site = serving({
-        "https://abc.apicdn.sanity.io/v2023-08-01/data/query/production?query=*%5B_type%3D%3D%22company%22%5D":
-          { result: [{ id: 1 }] },
-      });
-      const found = yield* sanity(
-        "abc",
-        '*[_type=="company"]',
-        Schema.Array(Post)
-      ).pipe(Effect.provide(site.layer));
-      expect(found).toStrictEqual([{ id: 1 }]);
-    })
+const pushed = (rows: string, splitAt: number) =>
+  [rows.slice(0, splitAt), rows.slice(splitAt)]
+    .map(
+      (chunk) =>
+        `<script>self.__next_f.push([1,${JSON.stringify(chunk)}])</script>`
+    )
+    .join("");
+
+describe("nextList", () => {
+  it.effect(
+    "finds the first list whose items are objects, one of them with a key, in the rows a Next.js page streams across chunks",
+    () =>
+      Effect.gen(function* found() {
+        const rows = [
+          '1:I[123,["a"],"default"]',
+          '2:["$","nav",null,{"links":[{"href":"/"}]}]',
+          '3:["$","a",null,{"website":"firm.vc"}]',
+          '4:["$","$L5",null,{"companies":[{"name":"A"},{"name":"B","website":"b.com"}]}]',
+        ].join("\n");
+        const page = pushed(rows, rows.indexOf('"website"'));
+        const site = web(() => new Response(page));
+        const Item = Schema.Struct({ name: Schema.String });
+        const companies = yield* nextList(
+          "https://firm.vc",
+          "website",
+          Item
+        ).pipe(Effect.provide(site.layer));
+        const missing = yield* nextList("https://firm.vc", "url", Item).pipe(
+          Effect.flip,
+          Effect.provide(site.layer)
+        );
+        expect(companies).toStrictEqual([{ name: "A" }, { name: "B" }]);
+        expect(missing.url).toBe("https://firm.vc");
+      })
+  );
+});
+
+describe("sanityCompanies", () => {
+  it.effect(
+    "escapes its query and reads each status the way its firm words it",
+    () =>
+      Effect.gen(function* queried() {
+        const site = serving({
+          "https://abc.apicdn.sanity.io/v2023-08-01/data/query/production?query=*%5B_type%3D%3D%22company%22%5D":
+            {
+              result: [
+                { name: "A", status: "2018 - Partnered" },
+                { name: "B", status: null },
+              ],
+            },
+        });
+        const found = yield* sanityCompanies(
+          "abc",
+          '*[_type=="company"]',
+          crvStatus
+        ).pipe(Effect.provide(site.layer));
+        expect(found).toStrictEqual([
+          { name: "A", status: "active" },
+          { name: "B", status: undefined },
+        ]);
+      })
   );
 });
 

@@ -3,10 +3,10 @@ import type { HttpClient } from "effect/http";
 
 import { capture, fetchJson, fetchPage, maybe } from "../http.ts";
 import type { SourceError } from "../http.ts";
+import { HINTS } from "./connector.ts";
 import type { ConsiderListing, PortfolioCompany } from "./connector.ts";
 
 const COMPANIES_AT_MOST = 1000;
-const HINTS = 5;
 
 const Companies = Schema.Struct({
   companies: Schema.Array(

@@ -95,6 +95,11 @@ export const exitIn = (prose = ""): CompanyStatus | undefined =>
   ((TICKER.test(prose) || PUBLIC.test(prose)) && "public") ||
   undefined;
 
+export const HINTS = 5;
+
+export const hintsOf = (postings?: readonly { readonly url: string }[]) =>
+  postings?.slice(0, HINTS).map(({ url }) => url);
+
 type Sourced<A, R> = Effect.Effect<A, SourceError, R>;
 
 export interface Listed {
@@ -136,6 +141,9 @@ export const withBoard = <R1, R2>(
     },
     { concurrent: true }
   );
+
+export const LINKED_DATA =
+  /<script type="application\/ld\+json">(.*?)<\/script>/su;
 
 export const Profile = Schema.Struct({
   description: Schema.optional(Schema.String),

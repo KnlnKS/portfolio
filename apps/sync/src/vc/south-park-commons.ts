@@ -1,13 +1,12 @@
 import { load } from "cheerio";
 import { Array as Arr, Effect, Schema } from "effect";
 
-import { capture, fetchText, parseJson } from "../http.ts";
+import { fetchText, inlined } from "../http.ts";
 import { remembered } from "../store.ts";
-import { investor, statusOf } from "./connector.ts";
+import { hintsOf, investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const SITE = "https://www.southparkcommons.com";
-const HINTS = 5;
 
 const Companies = Schema.Array(
   Schema.Struct({
@@ -25,18 +24,6 @@ const Jobs = Schema.Array(
   })
 );
 
-const inlined = <A>(
-  url: string,
-  id: string,
-  schema: Schema.Codec<A, unknown>
-) =>
-  fetchText(url).pipe(
-    Effect.flatMap((html) =>
-      capture(url, html, new RegExp(`id="${id}">(.*?)</script>`, "su"))
-    ),
-    Effect.flatMap(parseJson(url, schema))
-  );
-
 const website = (slug: string) =>
   fetchText(`${SITE}/companies/${slug}`).pipe(
     Effect.map((html) =>
@@ -51,10 +38,14 @@ export const southParkCommons: VcConnector = {
   portfolio: Effect.gen(function* portfolio() {
     const companies = yield* inlined(
       `${SITE}/companies`,
-      "company-data",
+      /id="company-data">(.*?)<\/script>/su,
       Companies
     );
-    const jobs = yield* inlined(`${SITE}/jobs`, "jobs-data", Jobs);
+    const jobs = yield* inlined(
+      `${SITE}/jobs`,
+      /id="jobs-data">(.*?)<\/script>/su,
+      Jobs
+    );
     const hiring = Arr.groupBy(jobs, ({ companySlug }) => companySlug);
     const websites = yield* remembered(
       "south-park-commons",
@@ -64,7 +55,7 @@ export const southParkCommons: VcConnector = {
     );
     return companies.map(({ bio, name, slug, status }) => ({
       description: bio,
-      hints: hiring[slug]?.slice(0, HINTS).map(({ url }) => url),
+      hints: hintsOf(hiring[slug]),
       name,
       status: statusOf(status),
       website:

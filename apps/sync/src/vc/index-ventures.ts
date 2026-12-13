@@ -1,8 +1,8 @@
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
-import { capture, fetchText, maybe, parseJson } from "../http.ts";
-import { exitIn, investor, lookedUp } from "./connector.ts";
+import { fetchText, inlined, maybe } from "../http.ts";
+import { LINKED_DATA, exitIn, investor, lookedUp } from "./connector.ts";
 import type { Profile, VcConnector } from "./connector.ts";
 
 const SITE = "https://www.indexventures.com";
@@ -17,17 +17,8 @@ const LinkedData = Schema.Struct({
   ),
 });
 
-const profile = (path: string) => {
-  const url = `${SITE}${path}`;
-  return fetchText(url).pipe(
-    Effect.flatMap((html) =>
-      capture(
-        url,
-        html,
-        /<script type="application\/ld\+json">(.*?)<\/script>/su
-      )
-    ),
-    Effect.flatMap(parseJson(url, LinkedData)),
+const profile = (path: string) =>
+  inlined(`${SITE}${path}`, LINKED_DATA, LinkedData).pipe(
     Effect.map(({ "@graph": graph }): Profile => {
       const organization = graph.find(
         (node) => node["@type"] === "Organization"
@@ -38,7 +29,6 @@ const profile = (path: string) => {
       };
     })
   );
-};
 
 const listed = fetchText(`${SITE}/companies/`).pipe(
   Effect.map((html) => {
