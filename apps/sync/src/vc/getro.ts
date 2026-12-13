@@ -32,6 +32,7 @@ export const getro = (collection: number) =>
       pages.flatMap(({ results }) =>
         results.companies.map(
           ({ description, domain, name }): PortfolioCompany => ({
+            copy: "getro",
             description,
             name,
             website: domain,

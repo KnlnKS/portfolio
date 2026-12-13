@@ -21,8 +21,8 @@ import {
 const TODAY = 20_000;
 
 const acme: Company = {
+  about: { by: "", rank: 0, text: "" },
   consider: [],
-  description: "",
   domain: "acme.com",
   hints: [],
   investors: [],

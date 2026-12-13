@@ -22,8 +22,8 @@ const recordedFor = (
 ): PortfolioCompany[] =>
   [...known]
     .filter(([, { investors: listing }]) => listing.includes(slug))
-    .map(([domain, { description, name, status }]) => ({
-      description,
+    .map(([domain, { describedBy, description, name, status }]) => ({
+      description: describedBy === slug ? description : undefined,
       name,
       status: status ?? undefined,
       website: domain,
@@ -81,7 +81,8 @@ export const discover = Effect.fn("discover")(function* discover() {
         : UNSEARCHED;
       const next: CompanyRecord = {
         ...finding,
-        description: listed.description,
+        describedBy: listed.about.text && listed.about.by,
+        description: listed.about.text,
         investors: listed.investors,
         name: listed.name,
         override,

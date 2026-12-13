@@ -2,6 +2,7 @@ import { describe, expect, it } from "@effect/vitest";
 import { Effect, Fiber, Schema } from "effect";
 import { TestClock } from "effect/testing";
 
+import { DESCRIBED_BEST_BY, OWN_SITE } from "../src/companies.ts";
 import { WEBSITES } from "../src/overrides.ts";
 import {
   aside,
@@ -157,9 +158,11 @@ describe("aside", () => {
 
 describe("withBoard", () => {
   it.effect(
-    "lists a company on both once, with the board's website and the site's words for it",
+    "lists a company on both once, with the board's website and the site's words for it unless only the board's are 40 to 160 characters",
     () =>
       Effect.gen(function* joined() {
+        const rambling = "Orbit launches rockets. ".repeat(8).trim();
+        const fitting = "Orbit launches small satellites into low Earth orbit.";
         const companies = yield* withBoard(
           Effect.succeed<PortfolioCompany[]>([
             {
@@ -169,14 +172,27 @@ describe("withBoard", () => {
               website: "acme.de",
             },
             { description: "Rockets", name: "Orbit" },
+            { description: rambling, name: "Orbital" },
             { name: "Solo", status: "inactive", website: "solo.dev" },
           ]),
           Effect.succeed<PortfolioCompany[]>([
-            { description: "Anvils", name: "acme", website: "acme.com" },
             {
+              copy: "getro",
+              description: "Anvils",
+              name: "acme",
+              website: "acme.com",
+            },
+            {
+              copy: "getro",
               description: "Satellites",
               name: "ORBIT",
               website: "orbit.space",
+            },
+            {
+              copy: "getro",
+              description: fitting,
+              name: "Orbital",
+              website: "orbital.space",
             },
             { name: "New", website: "new.io" },
           ])
@@ -184,16 +200,25 @@ describe("withBoard", () => {
         expect(companies).toStrictEqual([
           { name: "Solo", status: "inactive", website: "solo.dev" },
           {
+            copy: "getro",
             description: "Anvils",
             name: "Acme, Inc.",
             status: "acquired",
             website: "acme.com",
           },
           {
+            copy: undefined,
             description: "Rockets",
             name: "Orbit",
             status: undefined,
             website: "orbit.space",
+          },
+          {
+            copy: "getro",
+            description: fitting,
+            name: "Orbital",
+            status: undefined,
+            website: "orbital.space",
           },
           { name: "New", website: "new.io" },
         ]);
@@ -234,6 +259,20 @@ describe("lookedUp", () => {
         }
       })
   );
+});
+
+describe("DESCRIBED_BEST_BY", () => {
+  it("ranks only investors that are registered, and the sources beside them", () => {
+    const known = new Set([
+      ...investors.map(({ investor: firm }) => firm.slug),
+      "getro",
+      "consider",
+      OWN_SITE,
+    ]);
+    expect(DESCRIBED_BEST_BY.filter((slug) => !known.has(slug))).toStrictEqual(
+      []
+    );
+  });
 });
 
 const Post = Schema.Struct({ id: Schema.Int });
@@ -355,12 +394,14 @@ describe("consider", () => {
         expect(companies).toStrictEqual([
           {
             consider: listedAt("Acme Inc"),
+            copy: "consider",
             description: undefined,
             name: "Acme",
             website: "acme.com",
           },
           {
             consider: listedAt("Stealth"),
+            copy: "consider",
             description: undefined,
             name: "Stealth",
             website: undefined,

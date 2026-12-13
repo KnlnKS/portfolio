@@ -14,6 +14,7 @@ const RECORDED = new Map<string, CompanyRecord>([
     "acme.com",
     {
       ...UNSEARCHED,
+      describedBy: "accel",
       description: "Anvils",
       investors: ["insight-partners", "accel"],
       name: "Acme",
@@ -25,6 +26,7 @@ const RECORDED = new Map<string, CompanyRecord>([
     "solo.io",
     {
       ...UNSEARCHED,
+      describedBy: "",
       description: "",
       investors: ["insight-partners"],
       name: "Solo",

@@ -16,7 +16,7 @@
 
 ## One record per company (`records.ts`, `companies/`)
 
-Every company an investor lists has a record at `companies/<domain>.json`: its name, status, description, investors, board, whether that board was guessed, and the day it was last searched for one. Discovery rewrites all of it each day except `override`, which only a person writes and which wins over anything a site says, `fallback` aside:
+Every company an investor lists has a record at `companies/<domain>.json`: its name, status, description and who wrote it, investors, board, whether that board was guessed, and the day it was last searched for one. Discovery rewrites all of it each day except `override`, which only a person writes and which wins over anything a site says, `fallback` aside:
 
 - `name` and `status`: what the sites have wrong. The board search matches against the corrected name.
 - `fallback`: a status checked by hand for a company no site settles. It gives way as soon as a site says one, since a hand check goes stale: the 2,486 written in December 2026 sat in `status` at first, where a firm reporting a sale later would have been ignored and the company's jobs kept.

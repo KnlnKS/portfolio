@@ -4,13 +4,76 @@ import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 
 import { companyDomain, squash } from "./url.ts";
+import { outranks } from "./vc/connector.ts";
 import type { ConsiderListing, PortfolioCompany } from "./vc/connector.ts";
 
-const DESCRIPTION = 220;
+export const OWN_SITE = "site";
+
+export const DESCRIBED_BEST_BY = [
+  "menlo-ventures",
+  "redpoint",
+  "amplify-partners",
+  "a16z",
+  "founders-fund",
+  "bessemer",
+  "lux-capital",
+  "sequoia",
+  "salesforce-ventures",
+  "union-square-ventures",
+  "index-ventures",
+  "battery-ventures",
+  "scale-venture-partners",
+  "radical-ventures",
+  "general-catalyst",
+  "insight-partners",
+  "iconiq",
+  "norwest",
+  "accel",
+  "craft-ventures",
+  "ivp",
+  "bain-capital-ventures",
+  "felicis",
+  "y-combinator",
+  "sapphire-ventures",
+  "greylock",
+  "south-park-commons",
+  "bedrock",
+  "kleiner-perkins",
+  "khosla-ventures",
+  "obvious-ventures",
+  "lightspeed",
+  "8vc",
+  "getro",
+  OWN_SITE,
+  "consider",
+];
+
+const UNRANKED = DESCRIBED_BEST_BY.indexOf("getro") - 0.5;
+const INVISIBLE = /[\u200B-\u200D\uFEFF]/gu;
+
+export interface About {
+  readonly by: string;
+  readonly rank: number;
+  readonly text: string;
+}
+
+export const aboutOf = (by: string, writer: string, text = ""): About => {
+  const rank = DESCRIBED_BEST_BY.indexOf(writer);
+  return {
+    by,
+    rank: rank === -1 ? UNRANKED : rank,
+    text: oneLine(text.replaceAll(INVISIBLE, "")),
+  };
+};
+
+export const better = (one: About, other: About) => {
+  const [higher, lower] = one.rank <= other.rank ? [one, other] : [other, one];
+  return outranks(lower.text, higher.text) ? lower : higher;
+};
 
 export interface Company {
+  readonly about: About;
   readonly consider: readonly ConsiderListing[];
-  readonly description: string;
   readonly domain: string;
   readonly hints: readonly string[];
   readonly investors: readonly string[];
@@ -23,20 +86,6 @@ export interface Portfolio {
   readonly investor: Investor;
 }
 
-const WHOLE_SENTENCES = /^.{60,}[.!?](?=\s)/u;
-
-const brief = (description = "") => {
-  const line = oneLine(description);
-  if (line.length <= DESCRIPTION) {
-    return line;
-  }
-  const clipped = line.slice(0, DESCRIPTION + 1);
-  return (
-    WHOLE_SENTENCES.exec(clipped)?.[0] ??
-    `${clipped.slice(0, DESCRIPTION).replace(/\s+\S*$/u, "")}…`
-  );
-};
-
 const rank = (status?: CompanyStatus | null) =>
   status ? STATUSES.indexOf(status) : -1;
 
@@ -47,8 +96,8 @@ const ownSite = (name: string, domain: string) =>
 const combine = (known: Company | undefined, next: Company): Company =>
   known
     ? {
+        about: better(known.about, next.about),
         consider: [...known.consider, ...next.consider],
-        description: known.description || next.description,
         domain: known.domain,
         hints: [...known.hints, ...next.hints],
         investors: [...new Set([...known.investors, ...next.investors])],
@@ -80,8 +129,12 @@ export const mergeCompanies = (
       byDomain.set(
         domain,
         combine(byDomain.get(domain), {
+          about: aboutOf(
+            investor.slug,
+            listed.copy ?? investor.slug,
+            listed.description
+          ),
           consider: listed.consider ? [listed.consider] : [],
-          description: brief(listed.description),
           domain,
           hints: listed.hints ?? [],
           investors: [investor.slug],

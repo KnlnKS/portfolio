@@ -1,6 +1,11 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "@effect/vitest";
+import { Schema } from "effect";
 
-import { mergeCompanies, withSlugs } from "../src/companies.ts";
+import {
+  DESCRIBED_BEST_BY,
+  mergeCompanies,
+  withSlugs,
+} from "../src/companies.ts";
 import { investor } from "../src/vc/connector.ts";
 import type { PortfolioCompany } from "../src/vc/connector.ts";
 
@@ -11,11 +16,33 @@ const portfolio = (slug: string, companies: PortfolioCompany[]) => ({
 
 const NO_ALIASES = new Map<string, string>();
 
-const described = (description: string) =>
-  mergeCompanies(
-    [portfolio("a", [{ description, name: "Ramp", website: "ramp.com" }])],
-    NO_ALIASES
-  )[0]?.description;
+const WHOLE = "Ramp is the finance automation platform that saves time.";
+const DESCRIPTIONS = [
+  "",
+  "Finance simplified",
+  WHOLE,
+  `${WHOLE} `.repeat(4).trim(),
+  "Ramp is the finance automation platform designed to save…",
+];
+const FIRMS = ["menlo-ventures", "a16z", "y-combinator", "unranked-vc"];
+
+const Listing = Schema.Struct({
+  copy: Schema.optional(Schema.Literals(["getro", "consider"])),
+  description: Schema.Literals(DESCRIPTIONS),
+  firm: Schema.Literals(FIRMS),
+});
+
+const ranked = (writer: string) => {
+  const rank = DESCRIBED_BEST_BY.indexOf(writer);
+  return rank === -1 ? DESCRIBED_BEST_BY.indexOf("getro") - 0.5 : rank;
+};
+
+const unfit = (text: string) => {
+  if (text === "") {
+    return 2;
+  }
+  return text.length >= 40 && text.length <= 160 && !text.endsWith("…") ? 0 : 1;
+};
 
 describe("mergeCompanies", () => {
   it("keeps one company per site, with every investor and the furthest status", () => {
@@ -58,20 +85,38 @@ describe("mergeCompanies", () => {
     ]);
   });
 
-  it("ends a long description at its last whole sentence, or at a word when it has none to end at", () => {
-    const sentence = `${"Ramp saves companies time and money ".repeat(3).trim()}.`;
-    const rambling = "Ramp is the finance platform for ".repeat(9);
-    expect(described(sentence)).toBe(sentence);
-    expect(described(`${sentence} ${sentence} ${sentence}`)).toBe(
-      `${sentence} ${sentence}`
-    );
-    expect(described(rambling)).toBe(
-      `${rambling.slice(0, 220).replace(/\s+\S*$/u, "")}…`
-    );
-    expect(described(`Hi. ${rambling}`)).toBe(
-      `${`Hi. ${rambling}`.slice(0, 220).replace(/\s+\S*$/u, "")}…`
-    );
-  });
+  it.prop(
+    "describes a company in the best-ranked words of 40 to 160 characters, or the best-ranked words at all",
+    { listings: Schema.Array(Listing) },
+    ({ listings }) => {
+      const [about] = mergeCompanies(
+        listings.map(({ copy, description, firm }) =>
+          portfolio(firm, [
+            {
+              ...(copy && { copy }),
+              description,
+              name: "Ramp",
+              website: "ramp.com",
+            },
+          ])
+        ),
+        NO_ALIASES
+      ).map((company) => company.about);
+      const [best] = listings
+        .map(({ copy, description, firm }) => ({
+          by: firm,
+          key: [unfit(description), ranked(copy ?? firm)],
+          text: description,
+        }))
+        .toSorted(
+          ({ key: [a = 0, b = 0] }, { key: [c = 0, d = 0] }) => a - c || b - d
+        );
+      expect(about && { by: about.by, text: about.text }).toStrictEqual(
+        best && { by: best.by, text: best.text }
+      );
+    },
+    { arbitrary: { runs: 300 } }
+  );
 
   it("lists no investor as a portfolio company", () => {
     const merged = mergeCompanies(

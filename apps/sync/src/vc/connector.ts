@@ -25,6 +25,7 @@ export type ConsiderListing = typeof ConsiderListing.Type;
 
 export const PortfolioCompany = Schema.Struct({
   consider: Schema.optional(ConsiderListing),
+  copy: Schema.optional(Schema.Literals(["getro", "consider"])),
   description: Schema.optional(Schema.String),
   hints: Schema.optional(Schema.Array(Schema.String)),
   name: Schema.String,
@@ -51,6 +52,17 @@ export const investor = (name: string, url: string): Investor => {
   }
   return { domain, name, slug: slugify(name), url };
 };
+
+const FITS = { least: 40, most: 160 };
+const CUT = /(?:…|\.\.\.)$/u;
+
+export const fits = (description = "") =>
+  description.length >= FITS.least &&
+  description.length <= FITS.most &&
+  !CUT.test(description);
+
+export const outranks = (lower = "", higher = "") =>
+  lower !== "" && (higher === "" || (fits(lower) && !fits(higher)));
 
 export const text = (html: string) =>
   oneLine(decodeHTML(html.replaceAll(/<[^>]*>/gu, " ")));
@@ -108,9 +120,13 @@ export const withBoard = <R1, R2>(
           return company;
         }
         paired.add(own);
+        const words = outranks(company.description, own.description)
+          ? company
+          : own;
         return {
           ...company,
-          description: own.description || company.description,
+          copy: words.copy,
+          description: words.description,
           name: own.name,
           status: own.status ?? company.status,
           website: company.website ?? own.website,

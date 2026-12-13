@@ -13,6 +13,7 @@ import {
 
 const ACME: CompanyRecord = {
   ...UNSEARCHED,
+  describedBy: "",
   description: "",
   investors: [],
   name: "Acme",

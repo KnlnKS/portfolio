@@ -24,6 +24,7 @@ const KEY_ORDER = [
   "status",
   "fallback",
   "description",
+  "describedBy",
   "investors",
   "ats",
   "board",
@@ -73,6 +74,7 @@ type Override = typeof Override.Type;
 
 export const CompanyRecord = Schema.Struct({
   board: unlessEmpty(Schema.NullOr(BoardRef), null),
+  describedBy: unlessEmpty(Schema.String, ""),
   description: unlessEmpty(Schema.String, ""),
   guessed: unlessEmpty(Schema.Boolean, false),
   investors: Schema.Array(Schema.String),
