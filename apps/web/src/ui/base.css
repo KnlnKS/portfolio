@@ -176,6 +176,22 @@ main {
   font-size: var(--text-l);
 }
 
+.lede.clamped {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.credit {
+  display: flex;
+  gap: var(--space-1) var(--space-3);
+  margin-top: var(--space-1);
+  color: var(--on-surface-soft);
+  font-size: var(--text-s);
+}
+
 .facts {
   display: flex;
   flex-wrap: wrap;

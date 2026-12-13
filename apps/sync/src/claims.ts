@@ -5,16 +5,18 @@ import type { BoardRef } from "./ats/connector.ts";
 import { namedAfter } from "./ats/detect.ts";
 import { squash } from "./url.ts";
 
-interface Indexed<Job> {
-  readonly company: Omit<CompanyRow, "jobs">;
+type Listed = Omit<CompanyRow, "jobs">;
+
+interface Indexed<Job, Company extends Listed> {
+  readonly company: Company;
   readonly guessed: boolean;
   readonly jobs: readonly Job[];
   readonly ref: BoardRef | null;
 }
 
-export const settleClaims = <Job>(
-  found: readonly Indexed<Job>[]
-): Indexed<Job>[] =>
+export const settleClaims = <Job, Company extends Listed>(
+  found: readonly Indexed<Job, Company>[]
+): Indexed<Job, Company>[] =>
   Object.values(
     Arr.groupBy(found, ({ company, ref }) =>
       ref ? `${ref.ats}:${ref.board}` : company.domain
@@ -31,7 +33,7 @@ export const settleClaims = <Job>(
           Number(a.guessed) - Number(b.guessed) ||
           b.company.investors.length - a.company.investors.length
       );
-    const same = (rival: Indexed<Job>) =>
+    const same = (rival: Indexed<Job, Company>) =>
       rival === owner ||
       (owner !== undefined &&
         !owner.guessed &&
@@ -42,7 +44,7 @@ export const settleClaims = <Job>(
         rivals.filter(same).flatMap(({ company }) => company.investors)
       ),
     ];
-    return rivals.flatMap((rival): Indexed<Job>[] => {
+    return rivals.flatMap((rival): Indexed<Job, Company>[] => {
       if (rival === owner) {
         return [{ ...rival, company: { ...rival.company, investors } }];
       }

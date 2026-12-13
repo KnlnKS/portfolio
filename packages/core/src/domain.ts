@@ -165,6 +165,7 @@ export type JobGroups = typeof JobGroups.Type;
 
 export const CompanyDetail = Schema.Struct({
   company: CompanyRow,
+  describedBy: Schema.String,
   investors: Schema.Array(Investor),
   jobs: paged(JobRow),
 });

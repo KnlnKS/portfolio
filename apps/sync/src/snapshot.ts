@@ -119,16 +119,21 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
   const finish = Effect.fn("snapshot.finish")(function* finish(input: {
     readonly investors: readonly Investor[];
     readonly results: readonly {
-      readonly company: Omit<CompanyRow, "jobs">;
+      readonly company: Omit<CompanyRow, "jobs"> & {
+        readonly describedBy: string;
+      };
       readonly jobs: readonly NormalizedJob["job"][];
     }[];
     readonly syncedAt: string;
     readonly hour: number;
   }) {
-    const companies = input.results.map(({ company, jobs }) => ({
-      ...company,
-      jobs: jobs.length,
-    }));
+    const companies = input.results.map(
+      ({ company: { describedBy, ...company }, jobs }) => ({
+        company: { ...company, jobs: jobs.length },
+        describedBy,
+      })
+    );
+    const rows = companies.map(({ company }) => company);
     const hiring = input.results.filter(({ jobs }) => jobs.length > 0);
     const indexBytes = encodeJobIndex({
       companies: hiring.map(({ company }) => company),
@@ -139,10 +144,10 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
       syncedAt: input.syncedAt,
     });
     const index = decodeJobIndex(indexBytes.buffer);
-    const directoryBytes = encodeDirectory(input.investors, companies);
+    const directoryBytes = encodeDirectory(input.investors, rows);
     const directory = decodeDirectory(directoryBytes.buffer);
 
-    for (const company of companies) {
+    for (const { company, describedBy } of companies) {
       const [open] =
         company.jobs > 0
           ? searchJobs(
@@ -153,6 +158,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
           : [];
       const detail: CompanyDetail = {
         company,
+        describedBy,
         investors: input.investors.filter(({ slug }) =>
           company.investors.includes(slug)
         ),
@@ -172,7 +178,7 @@ export const openSnapshot = Effect.fn("openSnapshot")(function* openSnapshot(
     const overview: Overview = {
       companies: hiring.length,
       investors: input.investors.map((investor) => {
-        const backed = companies.filter(({ investors }) =>
+        const backed = rows.filter(({ investors }) =>
           investors.includes(investor.slug)
         );
         return {
