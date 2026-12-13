@@ -47,6 +47,13 @@ export const { compare: byName } = new Intl.Collator(undefined, {
 
 const DirectoryMeta = Schema.Struct({ investors: Schema.Array(Investor) });
 
+const ROW_TEXT = 200;
+
+const rowText = (text: string) =>
+  text.length <= ROW_TEXT
+    ? text
+    : text.slice(0, ROW_TEXT).replace(/\s+\S*$/u, "");
+
 export const encodeDirectory = (
   investors: readonly Investor[],
   companies: readonly CompanyRow[]
@@ -55,7 +62,7 @@ export const encodeDirectory = (
     (a, b) => b.jobs - a.jobs || byName(a.name, b.name)
   );
   return encodeTable({ investors } satisfies typeof DirectoryMeta.Type, {
-    description: rows.map((row) => row.description),
+    description: rows.map((row) => rowText(row.description)),
     domain: rows.map((row) => row.domain),
     investors: investorMasks(
       investors,

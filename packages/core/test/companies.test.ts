@@ -94,4 +94,18 @@ describe("searchCompanies", () => {
     },
     { arbitrary: { runs: 300, size: 130 } }
   );
+  it("lists a long description up to its last whole word within 200 characters, which is more than a row shows", () => {
+    const row = listed(
+      { backers: [], description: "", jobs: 0, status: null, words: ["Ramp"] },
+      0
+    );
+    const directory = decodeDirectory(
+      encodeDirectory(investors, [
+        { ...row, description: "Ramps ".repeat(40).trim() },
+      ]).buffer
+    );
+    expect(searchCompanies(directory, ALL_COMPANIES).rows[0]?.description).toBe(
+      "Ramps ".repeat(33).trim()
+    );
+  });
 });
