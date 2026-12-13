@@ -1,0 +1,17 @@
+{
+  "name": "Kapital Bank",
+  "status": "active",
+  "description": "Solicita crédito empresarial o tarjeta de crédito, abre tu cuenta de inversión, haz transferencias internacionales y opera divisas en Kapital.",
+  "describedBy": "kapital.mx",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-13",
+  "override": {
+    "name": "Kapital",
+    "aliases": [
+      "kapital.mx"
+    ],
+    "why": "Renamed Kapital Bank to Kapital; kapital.mx forwards to kapital.com."
+  }
+}

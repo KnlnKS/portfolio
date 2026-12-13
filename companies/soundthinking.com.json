@@ -1,0 +1,17 @@
+{
+  "name": "ShotSpotter",
+  "status": "public",
+  "description": "Gunfire detection and location technology.",
+  "describedBy": "norwest",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "name": "SoundThinking",
+    "aliases": [
+      "shotspotter.com"
+    ],
+    "why": "Renamed ShotSpotter to SoundThinking; shotspotter.com forwards to soundthinking.com."
+  }
+}

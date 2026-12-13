@@ -1,0 +1,20 @@
+{
+  "name": "NewCore",
+  "description": "The identity platform purpose-built to secure humans and AI agents — not retrofitted to support them.",
+  "describedBy": "index-ventures",
+  "investors": [
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "newcore/4b.00d"
+  },
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "newcore.io"
+    ],
+    "why": "newcore.io forwards to a live newcore.com site, and no sale or shutdown was found."
+  }
+}

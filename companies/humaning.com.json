@@ -1,0 +1,16 @@
+{
+  "name": "Humaning",
+  "description": "Humaning operates a media company intended to provide movie-like trailers to promote games. It was started in 2019 and is based in Los Angeles, California.",
+  "describedBy": "8vc",
+  "investors": [
+    "8vc"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "humaning.app"
+    ],
+    "why": "It forwards to the live humaning.com site, and no sale or shutdown was found."
+  }
+}

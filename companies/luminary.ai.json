@@ -1,0 +1,20 @@
+{
+  "name": "Luminary",
+  "description": "The full-stack Physics AI platform. Build Large Physics Models that predict how your designs behave in seconds, from design through operations.",
+  "describedBy": "luminarycloud.com",
+  "investors": [
+    "nventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "luminarycloud"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "luminarycloud.com"
+    ],
+    "why": "The domain forwards to luminary.ai, which is live, and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Circadia Health",
+  "description": "FDA-cleared contactless monitoring that predicts patient decline and cuts readmissions ~30% in skilled nursing and post-acute care. See a demo.",
+  "describedBy": "circadia.health",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "circadiahealth"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "circadia.health"
+    ],
+    "why": "Its site is live at circadiahealth.com, and no sale or shutdown is reported."
+  }
+}

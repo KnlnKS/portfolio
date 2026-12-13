@@ -1,0 +1,20 @@
+{
+  "name": "Spara",
+  "description": "Spara builds and deploys conversational AI agents across chat, email, and voice that qualify leads, engage prospects, and drive sales pipeline.",
+  "describedBy": "radical-ventures",
+  "investors": [
+    "radical-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "spara"
+  },
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "spara.co"
+    ],
+    "why": "Its site is live (now spara.com) with a current AI agent platform, and no sale or shutdown is reported."
+  }
+}

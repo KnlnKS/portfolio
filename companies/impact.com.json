@@ -1,0 +1,21 @@
+{
+  "name": "Impact Radius",
+  "description": "Impact is transforming the way enterprises manage and optimize all types of partnerships.",
+  "describedBy": "redpoint",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "impact"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "name": "impact.com",
+    "fallback": "active",
+    "aliases": [
+      "impactradius.com"
+    ],
+    "why": "The domain forwards to impact.com, a 2026 site of Impact Tech, Inc., which is Impact Radius under its new name, and no sale or IPO is reported. Renamed Impact Radius to impact.com; impactradius.com forwards to impact.com."
+  }
+}

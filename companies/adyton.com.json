@@ -1,0 +1,16 @@
+{
+  "name": "Adyton",
+  "description": "Digitizing communications, personnel, and materiel management, giving command ground-truth data from garrison to battlespace",
+  "describedBy": "adyton.io",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "adyton.io"
+    ],
+    "why": "Its site is live (now adyton.com) with current mission operations software, and no sale is reported."
+  }
+}

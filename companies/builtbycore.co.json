@@ -1,0 +1,16 @@
+{
+  "name": "Core",
+  "description": "#1 Construction Field Execution Platform. Schedules, Logistics, Drawings, Messaging for Supers. Schedule activities integrated with your systems. Easiest to create look aheads you can view on maps, drawings, messaging and anywhere else the superintendent needs it. AI-driven risk detection. Crews by Core is an integrated platform for everything the field needs to keep crews moving- all in one.",
+  "describedBy": "gv",
+  "investors": [
+    "gv"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "bycore.com"
+    ],
+    "why": "The domain forwards to builtbycore.co, a live site, and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Elligo Health Research",
+  "status": "active",
+  "description": "Streamlines clinical trials through integrated care, recruitment, and patient-centered retention.",
+  "describedBy": "norwest",
+  "investors": [
+    "norwest"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Elligo",
+    "aliases": [
+      "elligohealthresearch.com"
+    ],
+    "why": "Renamed Elligo Health Research to Elligo; elligohealthresearch.com forwards to elligo.com."
+  }
+}

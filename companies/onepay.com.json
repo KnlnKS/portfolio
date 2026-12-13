@@ -1,0 +1,18 @@
+{
+  "name": "OnePay",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "oneapp"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "onefinance.com"
+    ],
+    "why": "onefinance.com redirects to the live onepay.com, a Walmart-backed fintech."
+  }
+}

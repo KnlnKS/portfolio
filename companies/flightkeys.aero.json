@@ -1,0 +1,16 @@
+{
+  "name": "Flightkeys",
+  "description": "Flightkeys has been founded as a research and development company in April 2015 by global aviation experts.",
+  "describedBy": "insight-partners",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "flightkeys.com"
+    ],
+    "why": "Its site, now flightkeys.aero, is live; Insight Partners invested in 2024 and no sale is reported."
+  }
+}

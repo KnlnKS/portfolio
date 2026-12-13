@@ -1,0 +1,16 @@
+{
+  "name": "Tera Software Group",
+  "description": "A subsidiary of Insight Partners dedicated to acquiring and scaling exceptional software companies through strategic growth and operational excellence.",
+  "describedBy": "insight-partners",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "terasoftwaregroup.com"
+    ],
+    "why": "Its site (now terasoftwaregroup.ai) is live, and no sale or shutdown is reported."
+  }
+}

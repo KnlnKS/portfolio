@@ -1,0 +1,21 @@
+{
+  "name": "Rue Four",
+  "description": "AI Procurement, Inventory and AP for multi-location healthcare groups. POs, receiving, 3-way match and approvals across every location. Contract pricing enforced on every order. Purchasing, inventory, and finance, finally connected. Rue AI agents anticipate demand and help your team buy smarter, so every location stays ready for care.",
+  "describedBy": "joinrue.com",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "joinrue"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Rue",
+    "fallback": "active",
+    "aliases": [
+      "joinrue.com"
+    ],
+    "why": "The domain serves the live Rue Four site for medical practice procurement, with no acquisition mentioned. Renamed Rue Four to Rue; joinrue.com forwards to joinrue.ai."
+  }
+}

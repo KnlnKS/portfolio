@@ -1,0 +1,16 @@
+{
+  "name": "BharatSemi",
+  "description": "Powering technological breakthroughs for mission-critical applications",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "bsemis.com"
+    ],
+    "why": "The domain forwards to bharatsemi.ai, which is live, and no sale or shutdown is reported."
+  }
+}

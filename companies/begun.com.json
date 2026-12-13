@@ -1,0 +1,17 @@
+{
+  "name": "Ethos",
+  "status": "active",
+  "description": "Begun matches human expertise with companies that need it. We pay out over $1M/day to experts worldwide.",
+  "describedBy": "askethos.com",
+  "investors": [
+    "general-catalyst"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Begun",
+    "aliases": [
+      "askethos.com"
+    ],
+    "why": "Renamed Ethos to Begun; askethos.com forwards to begun.com."
+  }
+}

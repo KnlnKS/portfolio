@@ -1,0 +1,20 @@
+{
+  "name": "Monograph",
+  "description": "Take control of your firm's financial health with an easy-to-use budget tracking solution built for architecture, landscape, and interior firms.",
+  "describedBy": "index-ventures",
+  "investors": [
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "monograph"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "monograph.io"
+    ],
+    "why": "The domain forwards to monograph.com, which is live, and no sale or shutdown is reported."
+  }
+}

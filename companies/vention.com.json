@@ -1,0 +1,17 @@
+{
+  "name": "Vention",
+  "description": "Helping manufacturing companies automate their production floors in just a few days.",
+  "describedBy": "bain-capital-ventures",
+  "investors": [
+    "bain-capital-ventures",
+    "nventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "vention.io"
+    ],
+    "why": "The domain forwards to vention.com, which is live with current automation products."
+  }
+}

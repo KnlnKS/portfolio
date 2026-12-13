@@ -1,0 +1,20 @@
+{
+  "name": "Advocate",
+  "description": "Advocate helps thousands of workers claim Social Security benefits quickly and easily. Find out if you’re eligible and get expert support today.",
+  "describedBy": "ouradvocates.com",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "advocate"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "ouradvocates.com"
+    ],
+    "why": "Its domain forwards to the live joinadvocate.com site, and no sale or shutdown is reported."
+  }
+}

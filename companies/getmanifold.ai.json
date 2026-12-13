@@ -1,0 +1,17 @@
+{
+  "name": "Manifold Freight",
+  "status": "active",
+  "description": "Aggregating Spot Freight Opportunities for Carriers",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Manifold",
+    "aliases": [
+      "manifoldfreight.com"
+    ],
+    "why": "Renamed Manifold Freight to Manifold; manifoldfreight.com forwards to getmanifold.ai."
+  }
+}

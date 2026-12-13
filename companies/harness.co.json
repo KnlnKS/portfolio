@@ -1,0 +1,17 @@
+{
+  "name": "Harness Wealth",
+  "description": "Consumer wealth management platform connecting financial advisory professionals to new clients",
+  "describedBy": "bain-capital-ventures",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "name": "Harness",
+    "fallback": "active",
+    "aliases": [
+      "harnesswealth.com"
+    ],
+    "why": "The domain forwards to harness.co, a live site for the renamed company. Renamed Harness Wealth to Harness; harnesswealth.com forwards to harness.co."
+  }
+}

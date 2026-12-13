@@ -1,0 +1,21 @@
+{
+  "name": "Latch",
+  "status": "public",
+  "description": "Latch is building the first universal smart-access platform. The company's mission is to enable flexible, seamless and secure digital access to physical spaces. The company listed publicly [NASDAQ: LTCH] in 2021.",
+  "describedBy": "lux-capital",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "door"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "name": "DOOR",
+    "aliases": [
+      "latch.com"
+    ],
+    "why": "Renamed Latch to DOOR; latch.com forwards to door.com."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Cerebras Systems",
+  "status": "active",
+  "description": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
+  "describedBy": "cerebras.net",
+  "investors": [
+    "coatue"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "cerebras"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Cerebras",
+    "aliases": [
+      "cerebras.net"
+    ],
+    "why": "Renamed Cerebras Systems to Cerebras; cerebras.net forwards to cerebras.ai."
+  }
+}

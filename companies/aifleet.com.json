@@ -1,0 +1,16 @@
+{
+  "name": "Aifleet",
+  "description": "AI Fleet is a technology company that is disrupting the $800b antiquated trucking industry. By leveraging advanced algorithms, we are introducing efficiency into the supply chain, empowering our drivers to maximize their earning potential, and prioritize their time home with family. We are creating the first truly scalable trucking company by reversing the industry trend of high driver turnover and underutilized assets",
+  "describedBy": "obvious-ventures",
+  "investors": [
+    "obvious-ventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "theaifleet.com"
+    ],
+    "why": "The domain forwards to the live aifleet.com site, and no sale or shutdown is reported."
+  }
+}

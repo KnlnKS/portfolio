@@ -1,0 +1,21 @@
+{
+  "name": "Plate IQ",
+  "status": "active",
+  "description": "Ottimate's AI-powered accounts payable automation software helps finance teams process invoices faster, cut costs, and gain full control over AP.",
+  "describedBy": "plateiq.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "ottimate"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Ottimate",
+    "aliases": [
+      "plateiq.com"
+    ],
+    "why": "Renamed Plate IQ to Ottimate; plateiq.com forwards to ottimate.com."
+  }
+}

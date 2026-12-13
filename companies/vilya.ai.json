@@ -1,0 +1,21 @@
+{
+  "name": "Vilya",
+  "description": "Vilya creates macrocycles using AI and synthetic biology, designing novel therapeutics inspired by nature, beyond evolution’s reach.",
+  "describedBy": "vilyatx.com",
+  "investors": [
+    "menlo-ventures",
+    "nventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "vilya"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "vilyatx.com"
+    ],
+    "why": "vilyatx.com forwards to vilya.ai, a live site for the same company, and no sale is reported."
+  }
+}

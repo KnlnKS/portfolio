@@ -1,0 +1,16 @@
+{
+  "name": "Paravel",
+  "description": "Paravel is a designer and manufacturer of luggage bags and travel accessories. The company's product catalog includes luggage, kits, and accessories hand-painted and customized with appliqué designs and monograms.",
+  "describedBy": "8vc",
+  "investors": [
+    "8vc"
+  ],
+  "searched": "2026-12-12",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "tourparavel.com"
+    ],
+    "why": "The domain forwards to paravel.com, which is live with current luggage products, and no sale or shutdown is reported."
+  }
+}

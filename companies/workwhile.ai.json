@@ -1,0 +1,21 @@
+{
+  "name": "WorkWhile",
+  "description": "Hire event staff and warehouse talent near you, fast. WorkWhile connects businesses with reliable, flexible professionals for logistics, production, and events.",
+  "describedBy": "workwhilejobs.com",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "workwhilejobs"
+  },
+  "guessed": true,
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "workwhilejobs.com"
+    ],
+    "why": "Forwards to workwhile.ai, which is live with a 2026 copyright, and no sale or shutdown is reported."
+  }
+}

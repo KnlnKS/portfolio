@@ -1,0 +1,17 @@
+{
+  "name": "Overlord",
+  "status": "active",
+  "description": "AI Accountability Partner",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Forfeit",
+    "aliases": [
+      "overlord.app"
+    ],
+    "why": "Renamed Overlord to Forfeit; overlord.app forwards to forfeit.app."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Meru.com",
+  "status": "active",
+  "description": "The one-stop-shop for auto-parts in Mexico.",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Meru",
+    "aliases": [
+      "meru.com"
+    ],
+    "why": "Renamed Meru.com to Meru; meru.com forwards to getmeru.com."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Roon",
+  "description": "Roon was founded by an interdisciplinary team of scientists, doctors, patients, caregivers, designers, engineers, product managers and content producers. We aspire to be the place where all people experiencing challenging health conditions go to find information, community and support. We build products that re-imagine medical content and health communities today.",
+  "describedBy": "sequoia",
+  "investors": [
+    "sequoia"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "roon.care"
+    ],
+    "why": "The domain forwards to roon.com, which is live, and no sale or shutdown was found."
+  }
+}

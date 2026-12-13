@@ -1,0 +1,16 @@
+{
+  "name": "Loctax",
+  "description": "Loctax is the first collaborative tax governance platform for global in-house tax teams",
+  "describedBy": "index-ventures",
+  "investors": [
+    "index-ventures"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "loc.tax"
+    ],
+    "why": "Its site is live as the Loctax global tax intelligence platform, and no sale or shutdown is reported. loc.tax forwards to loctax.com."
+  }
+}

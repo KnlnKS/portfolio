@@ -1,0 +1,19 @@
+{
+  "name": "Candidly",
+  "status": "active",
+  "description": "Candidly is an AI-driven student debt and savings optimization platform that addresses the full lifecycle of education expenses.",
+  "describedBy": "salesforce-ventures",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "candidly"
+    },
+    "aliases": [
+      "candid.ly"
+    ],
+    "why": "The Greenhouse board candidly is Candidly, checked by hand: board header describes Candidly's AI student debt and savings platform. candid.ly links no board that discovery could find or confirm. candid.ly forwards to getcandidly.com."
+  }
+}

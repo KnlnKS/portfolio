@@ -1,0 +1,21 @@
+{
+  "name": "HEO Robotics",
+  "status": "active",
+  "description": "We visually monitor space objects for governments and defense",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "heo"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "name": "HEO",
+    "aliases": [
+      "heo-robotics.com"
+    ],
+    "why": "Renamed HEO Robotics to HEO; heo-robotics.com forwards to heospace.com."
+  }
+}

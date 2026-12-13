@@ -1,0 +1,16 @@
+{
+  "name": "Smol",
+  "description": "A smol revolution in laundry and cleaning; heavy on dirt, lighter on the planet. Laundry Capsules, Sprays, Dishwash tabs & more. Trial for FREE today!",
+  "describedBy": "smolproducts.com",
+  "investors": [
+    "gv"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "smolproducts.com"
+    ],
+    "why": "Its site is live with current cleaning products (now smol.com), and no sale or shutdown is reported."
+  }
+}

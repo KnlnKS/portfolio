@@ -1,0 +1,16 @@
+{
+  "name": "Vosbor",
+  "description": "Vosbor is the first digital marketplace for global trade in bulk agricultural commodities.",
+  "describedBy": "lux-capital",
+  "investors": [
+    "lux-capital"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "vosbor.com"
+    ],
+    "why": "vosbor.com forwards to the live vosbor.ai site, and no sale or shutdown is reported."
+  }
+}

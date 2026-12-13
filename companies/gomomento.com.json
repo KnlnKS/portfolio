@@ -1,0 +1,16 @@
+{
+  "name": "Momento",
+  "description": "Making databases fast and indestructible with serverless cache.",
+  "describedBy": "bain-capital-ventures",
+  "investors": [
+    "bain-capital-ventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "momentohq.com"
+    ],
+    "why": "Its site responds behind a Cloudflare check, and no sale or shutdown is reported. momentohq.com forwards to gomomento.com."
+  }
+}

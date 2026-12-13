@@ -1,0 +1,18 @@
+{
+  "name": "Rarebird",
+  "status": "active",
+  "description": "Elevating mental health to be a part of your daily coffee ritual.",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator",
+    "first-round"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "NEUCAFF",
+    "aliases": [
+      "rarebird.coffee"
+    ],
+    "why": "Renamed Rarebird to NEUCAFF; rarebird.coffee forwards to drinkneucaff.com."
+  }
+}

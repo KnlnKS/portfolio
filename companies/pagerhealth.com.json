@@ -1,0 +1,20 @@
+{
+  "name": "Pager",
+  "description": "Pager simplifies the medical experience and brings care to patients when and where they need it.",
+  "describedBy": "lux-capital",
+  "investors": [
+    "lux-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pagerhealth"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "pager.com"
+    ],
+    "why": "The domain forwards to pagerhealth.com, a live site showing a 2026 copyright for Pager, Inc."
+  }
+}

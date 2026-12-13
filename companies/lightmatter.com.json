@@ -1,0 +1,20 @@
+{
+  "name": "Lightmatter",
+  "description": "Rethinking the limits of AI, Lightmatter merges photonics and computing to build a future where speed, efficiency, and intelligence converge.",
+  "describedBy": "lightmatter.co",
+  "investors": [
+    "gv"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lightmatter"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "lightmatter.co"
+    ],
+    "why": "Its site responds and no sale or shutdown is reported for this photonic computing company. lightmatter.co forwards to lightmatter.com."
+  }
+}

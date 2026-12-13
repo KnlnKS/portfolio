@@ -1,0 +1,16 @@
+{
+  "name": "QueryPal",
+  "description": "QueryPal, formerly CtrlStack, transforms your support operations by slashing ticket response times.",
+  "describedBy": "sequoia",
+  "investors": [
+    "sequoia"
+  ],
+  "searched": "2026-12-12",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "ctrlstack.com"
+    ],
+    "why": "CtrlStack renamed itself QueryPal, and ctrlstack.com forwards to the live querypal.com."
+  }
+}

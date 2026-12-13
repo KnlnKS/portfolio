@@ -1,0 +1,20 @@
+{
+  "name": "Sekai",
+  "description": "Sekai is an AI-powered interactive content platform that enables users to create, play, remix, and share mini-apps without coding. The platform converts text prompts into interactive experiences such as games, quizzes, polls, digital cards, utilities, and other playable content that can be accessed instantly across devices. Users can modify existing creations, customize content for different purposes, and distribute interactive experiences through shareable links. Sekai also provides a community-driven environment where creators explore, reuse, and build upon content developed by other users, supporting collaborative creation and engagement through interactive media rather than traditional static content.",
+  "describedBy": "khosla-ventures",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sekai"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "sekaiapp.com"
+    ],
+    "why": "sekaiapp.com forwards to sekai.ai, the same company's live site."
+  }
+}

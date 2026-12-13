@@ -1,0 +1,20 @@
+{
+  "name": "Alt",
+  "description": "Buy and sell graded sports cards on Alt. Pay $0 sales tax and save on shipping fees.",
+  "describedBy": "onlyalt.com",
+  "investors": [
+    "first-round"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alt"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "onlyalt.com"
+    ],
+    "why": "The domain forwards to alt.xyz, the same collectibles company's live site, and 2026 news reports it raising funding with no sale reported."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Allscripts",
+  "status": "public",
+  "description": "Allscripts provides healthcare information technology solutions. Allscripts went public in July 1999 (NASDAQ: MDRX).",
+  "describedBy": "bessemer",
+  "investors": [
+    "bessemer"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Veradigm",
+    "aliases": [
+      "allscripts.com"
+    ],
+    "why": "Renamed Allscripts to Veradigm; allscripts.com forwards to veradigm.com."
+  }
+}

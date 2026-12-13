@@ -1,0 +1,15 @@
+{
+  "name": "BrightHire",
+  "description": "The future of hiring is rigorous, fast and fair.",
+  "describedBy": "index-ventures",
+  "investors": [
+    "index-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "aliases": [
+      "brighthire.ai"
+    ],
+    "why": "Zoom acquired BrightHire, announced in November 2025 and closed in December 2025. brighthire.ai forwards to brighthire.com."
+  }
+}

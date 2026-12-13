@@ -1,0 +1,20 @@
+{
+  "name": "Clearco",
+  "description": "ClearAngel is a data-driven angel investor that provides automated angel investments and advice for early-stage founders. ClearAngel gives early-stage founders the opportunity to access non-dilutive capital with a partner that provides a platform with deep analytical insights and performance metrics to optimize business performance.",
+  "describedBy": "8vc",
+  "investors": [
+    "8vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "clearco"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "clearbanc.com"
+    ],
+    "why": "Clearco rebranded and its domain forwards to clear.co, which is live; no sale is reported."
+  }
+}

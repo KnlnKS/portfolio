@@ -1,0 +1,18 @@
+{
+  "name": "MindsDB",
+  "status": "active",
+  "description": "Access leading AI models through one API or delegate work to MindsHub Agents. Choose your models, collaborate with your team, and control access and spending.",
+  "describedBy": "mindsdb.com",
+  "investors": [
+    "y-combinator",
+    "nventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "MindsHub",
+    "aliases": [
+      "mindsdb.com"
+    ],
+    "why": "Renamed MindsDB to MindsHub; mindsdb.com forwards to mindshub.ai."
+  }
+}

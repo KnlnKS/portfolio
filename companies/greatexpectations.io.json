@@ -1,0 +1,17 @@
+{
+  "name": "Superconductive",
+  "description": "Always know what to expect from your data.",
+  "describedBy": "index-ventures",
+  "investors": [
+    "index-ventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Great Expectations (GX)",
+    "fallback": "active",
+    "aliases": [
+      "superconductive.com"
+    ],
+    "why": "The domain forwards to greatexpectations.io, the live site of the company, which renamed itself Great Expectations. Renamed Superconductive to Great Expectations (GX); superconductive.com forwards to greatexpectations.io."
+  }
+}

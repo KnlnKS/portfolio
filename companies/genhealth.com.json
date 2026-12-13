@@ -1,0 +1,17 @@
+{
+  "name": "GenHealth.ai",
+  "description": "Generative AI for healthcare operations — intake, eligibility, prior auth, and more.",
+  "describedBy": "craft-ventures",
+  "investors": [
+    "craft-ventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "GenHealth",
+    "fallback": "active",
+    "aliases": [
+      "genhealth.ai"
+    ],
+    "why": "Its site is live and no sale or shutdown is reported. Renamed GenHealth.ai to GenHealth; genhealth.ai forwards to genhealth.com."
+  }
+}

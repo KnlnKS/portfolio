@@ -1,0 +1,19 @@
+{
+  "name": "LabGenius",
+  "description": "LabGenius combines artificial intelligence, robotic automation and synthetic biology to evolve next-generation protein therapeutics.",
+  "describedBy": "lux-capital",
+  "investors": [
+    "lux-capital",
+    "obvious-ventures",
+    "felicis",
+    "atomico"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "labgeni.us"
+    ],
+    "why": "labgeni.us forwards to labgeniustx.com, LabGenius's live site, with no sale or shutdown reported."
+  }
+}

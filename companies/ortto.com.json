@@ -1,0 +1,16 @@
+{
+  "name": "Ortto inc.",
+  "description": "Ortto’s marketing automation and customer data platform unifies your data, messaging and analytics on a single platform.",
+  "describedBy": "autopilotapp.com",
+  "investors": [
+    "salesforce-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "autopilotapp.com"
+    ],
+    "why": "Autopilot now operates as Ortto, whose site is live with current products, and no sale or shutdown is reported. autopilotapp.com forwards to ortto.com."
+  }
+}

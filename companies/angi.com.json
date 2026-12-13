@@ -1,0 +1,21 @@
+{
+  "name": "Angie’s List",
+  "status": "public",
+  "description": "Angie’s List is where thousands of consumers share their ratings and reviews on local service providers in more than 330 different categories.",
+  "describedBy": "battery-ventures",
+  "investors": [
+    "battery-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "angi"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Angi",
+    "aliases": [
+      "angieslist.com"
+    ],
+    "why": "Renamed Angie’s List to Angi; angieslist.com forwards to angi.com."
+  }
+}

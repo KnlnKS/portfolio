@@ -1,0 +1,16 @@
+{
+  "name": "Accacia",
+  "description": "Accacia empowers real estate with AI-driven tools & sustainable materials to reduce carbon emissions, measure impact, and drive scalable green transformation.",
+  "describedBy": "accacia.ai",
+  "investors": [
+    "accel"
+  ],
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "accacia.ai"
+    ],
+    "why": "Its site is live, now at accacia.com, with a current sustainability platform."
+  }
+}

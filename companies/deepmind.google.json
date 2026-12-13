@@ -1,0 +1,15 @@
+{
+  "name": "DeepMind",
+  "description": "DeepMind is the world leader in artificial intelligence research and its application for positive impact.",
+  "describedBy": "founders-fund",
+  "investors": [
+    "founders-fund"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "aliases": [
+      "deepmind.com"
+    ],
+    "why": "Google acquired DeepMind in 2014, and deepmind.com now redirects to deepmind.google."
+  }
+}

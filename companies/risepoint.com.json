@@ -1,0 +1,17 @@
+{
+  "name": "Academic Partnerships",
+  "description": "Risepoint partners with universities to develop, launch, and grow their high-quality, affordable, workforce-focused online programs.",
+  "describedBy": "academicpartnerships.com",
+  "investors": [
+    "insight-partners"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Risepoint",
+    "fallback": "active",
+    "aliases": [
+      "academicpartnerships.com"
+    ],
+    "why": "Academic Partnerships renamed itself Risepoint, and its domain redirects to risepoint.com, which is live. Renamed Academic Partnerships to Risepoint; academicpartnerships.com forwards to risepoint.com."
+  }
+}

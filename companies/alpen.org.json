@@ -1,0 +1,21 @@
+{
+  "name": "Alpen Labs",
+  "description": "Alpen powers Bitcoin-native financial markets, secured by zero-knowledge proofs.",
+  "describedBy": "alpenlabs.io",
+  "investors": [
+    "ribbit-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "alpenlabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "alpenlabs.io"
+    ],
+    "why": "The domain redirects to its live site at alpen.org with current Bitcoin and zero-knowledge products."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Movella",
+  "status": "active",
+  "investors": [
+    "kleiner-perkins"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Xsens",
+    "aliases": [
+      "movella.com"
+    ],
+    "why": "Renamed Movella to Xsens; movella.com forwards to xsens.com."
+  }
+}

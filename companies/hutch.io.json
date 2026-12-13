@@ -1,0 +1,15 @@
+{
+  "name": "Hutch Games",
+  "description": "Hutch is a development studio that's dedicated to making the best racing games for mobile.",
+  "describedBy": "hutchgames.com",
+  "investors": [
+    "index-ventures"
+  ],
+  "override": {
+    "fallback": "acquired",
+    "aliases": [
+      "hutchgames.com"
+    ],
+    "why": "Modern Times Group acquired Hutch Games in December 2020 for up to $375 million. hutchgames.com forwards to hutch.io."
+  }
+}

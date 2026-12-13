@@ -1,0 +1,16 @@
+{
+  "name": "Mandrel",
+  "description": "Mandrel is building the AI-native ERP for physical goods businesses.",
+  "describedBy": "lux-capital",
+  "investors": [
+    "lux-capital"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "mandrel.tech"
+    ],
+    "why": "The domain forwards to the live site mandrel.inc, and no sale or shutdown is reported."
+  }
+}

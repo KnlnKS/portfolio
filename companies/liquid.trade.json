@@ -1,0 +1,20 @@
+{
+  "name": "Liquid",
+  "description": "Liquid is a decentralized trading platform that offers non-custodial crypto trading options.",
+  "describedBy": "general-catalyst",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "liquid"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "tryliquid.xyz"
+    ],
+    "why": "tryliquid.xyz forwards to liquid.trade, which is live, and no sale or shutdown is reported."
+  }
+}

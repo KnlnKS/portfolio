@@ -1,0 +1,17 @@
+{
+  "name": "The Sentience Company",
+  "description": "Building the personal AI that thinks, remembers, and acts like you",
+  "describedBy": "bain-capital-ventures",
+  "investors": [
+    "south-park-commons",
+    "bain-capital-ventures"
+  ],
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "sentience.company"
+    ],
+    "why": "sentience.company forwards to sentience.com, a live site for the same digital-memory company under a new domain."
+  }
+}

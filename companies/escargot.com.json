@@ -1,0 +1,16 @@
+{
+  "name": "Escargot",
+  "description": "Choose or create a card. Write your message. We print and mail it by the next business day. Unique cards by independent artists.",
+  "describedBy": "helloescargot.com",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-10",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "helloescargot.com"
+    ],
+    "why": "The domain forwards to escargot.com, which is live, and no sale is reported."
+  }
+}

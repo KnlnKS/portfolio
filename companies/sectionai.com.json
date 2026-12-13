@@ -1,0 +1,23 @@
+{
+  "name": "Section",
+  "status": "active",
+  "description": "Section4 is democratizing business education through innovative and engaging 2-3 week sprints.",
+  "describedBy": "general-catalyst",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "section"
+  },
+  "searched": "2026-12-09",
+  "override": {
+    "name": "Section",
+    "fallback": "active",
+    "aliases": [
+      "section4.com",
+      "sectionschool.com"
+    ],
+    "why": "section4.com forwards to sectionai.com, the same education company under its new name Section, which is live. sectionschool.com forwards here: both forward to sectionai.com and carry Section's Dover board. Section4 is now Section; its site is sectionai.com."
+  }
+}

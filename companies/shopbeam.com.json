@@ -1,0 +1,16 @@
+{
+  "name": "Beam",
+  "description": "Beam is on a mission to empower people to improve their physical and mental wellness. Founders Matt & Kevin design products using natural and science-backed ingredients specially formulated to optimize all the systems of the body, from day to night. Beam products are the fuel for you to push your limits, pursue your passions, and start your own wellness revolution.",
+  "describedBy": "obvious-ventures",
+  "investors": [
+    "obvious-ventures"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "beamtlc.com"
+    ],
+    "why": "Its store is live with a December 2026 holiday delivery offer, and no sale or shutdown is reported. beamtlc.com forwards to shopbeam.com."
+  }
+}

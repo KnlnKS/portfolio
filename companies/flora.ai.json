@@ -1,0 +1,21 @@
+{
+  "name": "Flora Fauna",
+  "description": "Flora is building an AI-powered 'infinite canvas' for creative professionals.",
+  "describedBy": "redpoint",
+  "investors": [
+    "redpoint"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flora"
+  },
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Flora",
+    "fallback": "active",
+    "aliases": [
+      "florafauna.ai"
+    ],
+    "why": "The domain forwards to flora.ai, the live site of FLORA, with no acquisition mentioned. Renamed Flora Fauna to Flora; florafauna.ai forwards to flora.ai."
+  }
+}

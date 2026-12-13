@@ -1,0 +1,17 @@
+{
+  "name": "Quince Therapeutics",
+  "status": "public",
+  "description": "IRulya was founded to pursue an approach that impacts the underlying disease biology and delivers such therapy directly to the site of disease in the lungs.",
+  "describedBy": "quincetx.com",
+  "investors": [
+    "sequoia"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "name": "IRulya Therapeutics",
+    "aliases": [
+      "quincetx.com"
+    ],
+    "why": "Renamed Quince Therapeutics to IRulya Therapeutics; quincetx.com forwards to irulya.com."
+  }
+}

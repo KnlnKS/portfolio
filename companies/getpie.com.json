@@ -1,0 +1,16 @@
+{
+  "name": "Pie",
+  "description": "Grow with Pie’s AI marketing platform for local businesses. Get AI Search, hyperlocal growth, and 24/7 AI Front Desk support.",
+  "describedBy": "getpie.co",
+  "investors": [
+    "lightspeed"
+  ],
+  "searched": "2026-12-08",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "getpie.co"
+    ],
+    "why": "The domain forwards to getpie.com, a live site with a 2026 copyright, and no sale is reported."
+  }
+}

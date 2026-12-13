@@ -1,0 +1,21 @@
+{
+  "name": "Formulary Financial",
+  "description": "Formulary Financial designs tools that enhance financial decision-making, streamline workflows, and optimize portfolio oversight for institutional clients. Its technology applies machine learning to improve the accuracy and efficiency of financial processes while maintaining compliance with industry standards.",
+  "describedBy": "khosla-ventures",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "formulary"
+  },
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Formulary",
+    "fallback": "active",
+    "aliases": [
+      "formulary.co"
+    ],
+    "why": "The domain forwards to formulary.ai, which is live with a 2026 copyright and shows no sale or shutdown. Renamed Formulary Financial to Formulary; formulary.co forwards to formulary.ai."
+  }
+}

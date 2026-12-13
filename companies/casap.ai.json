@@ -1,0 +1,20 @@
+{
+  "name": "Casap",
+  "description": "We are leveraging decades of experience to build AI-driven tools that enable finance professionals to do their best work. Our mission is driven by cutting-edge technology, client success, and a deep sense of empathy. We are committed to creating innovative solutions that expedite resolution and provide financial peace of mind. We win when our clients win. Casap safeguards your bottom line with a dual shield—exceptional automated compliant operations that don't just reduce fraud loss, they delight your cardholders in the process.",
+  "describedBy": "lightspeed",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "casap"
+  },
+  "searched": "2026-12-09",
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "casaphq.com"
+    ],
+    "why": "The domain forwards to casap.ai, which is live with current AI finance products."
+  }
+}
