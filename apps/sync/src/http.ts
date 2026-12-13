@@ -45,6 +45,9 @@ export const isMissing = (error: SourceError) =>
 const isUnavailable = ({ status }: SourceError) =>
   status === TOO_MANY_REQUESTS || (status !== null && status >= SERVER_ERROR);
 
+export const isRefusal = (error: SourceError) =>
+  error.status !== null && !isUnavailable(error);
+
 interface RequestOptions {
   readonly body?: unknown;
   readonly form?: Readonly<Record<string, string>>;

@@ -13,7 +13,7 @@ import {
   statusCounts,
 } from "./companies.ts";
 import type { Company, Portfolio } from "./companies.ts";
-import { broken, fetchPage } from "./http.ts";
+import { broken, fetchPage, isRefusal } from "./http.ts";
 import {
   Records,
   UNSEARCHED,
@@ -71,7 +71,8 @@ const homepage = (domain: string) => {
           .filter(Boolean)
           .join(" | "),
       };
-    })
+    }),
+    Effect.catchIf(isRefusal, () => Effect.succeed(undefined))
   );
 };
 

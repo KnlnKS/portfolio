@@ -36,17 +36,19 @@ const RECORDED = new Map([
 
 const discovered = (
   recorded: ReadonlyMap<string, CompanyRecord>,
-  answer: Parameters<typeof web>[0]
+  answer: Parameters<typeof web>[0],
+  runs = 1
 ) =>
   Effect.gen(function* run() {
     const fs = yield* FileSystem.FileSystem;
     const root = yield* fs.makeTempDirectoryScoped();
-    return yield* Effect.gen(function* discovering() {
+    const scripted = web(answer);
+    const kept = yield* Effect.gen(function* discovering() {
       const records = yield* Records;
       yield* Effect.forEach(recorded, ([domain, record]) =>
         records.write(domain, record)
       );
-      yield* discover();
+      yield* Effect.repeat(discover(), { times: runs - 1 });
       return yield* records.read;
     }).pipe(
       Effect.provide(
@@ -55,9 +57,10 @@ const discovered = (
           memory().layer,
           Reading.layer,
           ConsiderBoards.layer
-        ).pipe(Layer.provideMerge(web(answer).layer))
+        ).pipe(Layer.provideMerge(scripted.layer))
       )
     );
+    return { asked: scripted.asked.map(({ url }) => url), kept };
   }).pipe(Effect.provide(NodeServices.layer));
 
 const landingOn = (url: string) => {
@@ -71,9 +74,8 @@ describe("discover", () => {
     "keeps every company recorded for a firm whose portfolio cannot be read",
     () =>
       Effect.gen(function* down() {
-        expect(yield* discovered(RECORDED, () => refuse(503))).toStrictEqual(
-          RECORDED
-        );
+        const { kept } = yield* discovered(RECORDED, () => refuse(503));
+        expect(kept).toStrictEqual(RECORDED);
       })
   );
 
@@ -81,7 +83,7 @@ describe("discover", () => {
     "records a company under the domain its homepage forwards to, unless a person corrected it",
     () =>
       Effect.gen(function* moved() {
-        const kept = yield* discovered(
+        const { kept } = yield* discovered(
           new Map([
             ["acme.com", ACME],
             ["solo.io", { ...SOLO, override: { why: "Checked" } }],
@@ -97,6 +99,23 @@ describe("discover", () => {
           "solo.io",
         ]);
         expect(kept.get("acmeworks.com")).toStrictEqual(ACME);
+      })
+  );
+
+  it.effect(
+    "asks a homepage that refused once, and one that was down again next run",
+    () =>
+      Effect.gen(function* refused() {
+        const { asked } = yield* discovered(
+          RECORDED,
+          ({ url }) => refuse(url === "https://acme.com/" ? 403 : 503),
+          2
+        );
+        expect(
+          ["https://acme.com/", "https://solo.io/"].map(
+            (homepage) => asked.filter((url) => url === homepage).length
+          )
+        ).toStrictEqual([1, 2]);
       })
   );
 });
