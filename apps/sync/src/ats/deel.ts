@@ -37,7 +37,6 @@ const Posted = Schema.Struct({
   ),
   datePosted: maybe(Schema.String),
   description: maybe(Schema.String),
-  employmentType: maybe(Schema.Array(Schema.String)),
   jobLocation: maybe(
     Schema.Array(
       Schema.Struct({
@@ -105,7 +104,6 @@ export const deel: AtsConnector = {
           return {
             department: "",
             description: posted.description ?? "",
-            employment: (posted.employmentType ?? []).join(", "),
             id: listed.id,
             locations: (posted.jobLocation ?? [])
               .flatMap(({ address }) => address?.addressLocality ?? [])

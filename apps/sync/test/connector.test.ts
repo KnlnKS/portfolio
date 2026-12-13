@@ -14,7 +14,6 @@ import { memory } from "./support.ts";
 const posting = (id: string): Posting => ({
   department: "",
   description: "",
-  employment: "",
   id,
   locations: [],
   pay: [],

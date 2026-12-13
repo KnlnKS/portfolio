@@ -25,7 +25,6 @@ const Listing = Schema.Struct({
       ),
       name: Schema.String,
       releasedDate: maybe(Schema.String),
-      typeOfEmployment: maybe(Labelled),
     })
   ),
   totalFound: Schema.Number,
@@ -86,7 +85,6 @@ export const smartrecruiters: AtsConnector = {
             .filter(({ text }) => text)
             .map(({ text, title }) => `<h3>${title ?? ""}</h3>${text ?? ""}`)
             .join(""),
-          employment: opening.typeOfEmployment?.label ?? "",
           id: opening.id,
           locations: [unaddressed(opening.location?.fullLocation ?? "")],
           pay: [],

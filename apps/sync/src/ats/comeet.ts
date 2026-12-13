@@ -32,7 +32,6 @@ const Positions = Schema.Array(
       })
     ),
     department: maybe(Schema.String),
-    employment_type: maybe(Schema.String),
     location: maybe(
       Schema.Struct({
         is_remote: maybe(Schema.Boolean),
@@ -75,7 +74,6 @@ export const comeet: AtsConnector = {
           description: (position.custom_fields?.details ?? [])
             .map(({ name, value }) => `<h3>${name ?? ""}</h3>${value ?? ""}`)
             .join(""),
-          employment: position.employment_type ?? "",
           id: position.uid,
           locations: [unaddressed(position.location?.name ?? "")],
           pay: [],

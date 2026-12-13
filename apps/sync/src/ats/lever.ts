@@ -11,7 +11,6 @@ const Postings = Schema.Array(
     categories: maybe(
       Schema.Struct({
         allLocations: maybe(Schema.Array(Schema.String)),
-        commitment: maybe(Schema.String),
         department: maybe(Schema.String),
         location: maybe(Schema.String),
         team: maybe(Schema.String),
@@ -68,7 +67,6 @@ export const lever: AtsConnector = {
           department:
             posting.categories?.department ?? posting.categories?.team ?? "",
           description: descriptionOf(posting),
-          employment: posting.categories?.commitment ?? "",
           id: posting.id,
           locations: (
             posting.categories?.allLocations ?? [

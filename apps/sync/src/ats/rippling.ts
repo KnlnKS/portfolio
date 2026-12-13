@@ -38,7 +38,6 @@ const Detail = Schema.Struct({
   description: maybe(
     Schema.Struct({ company: maybe(Schema.String), role: maybe(Schema.String) })
   ),
-  employmentType: maybe(Schema.Struct({ id: maybe(Schema.String) })),
   payRangeDetails: maybe(
     Schema.Array(
       Schema.Struct({
@@ -94,7 +93,6 @@ export const rippling: AtsConnector = {
         Effect.map((detail) => ({
           department: item.department?.name ?? "",
           description: `${detail.description?.company ?? ""}${detail.description?.role ?? ""}`,
-          employment: detail.employmentType?.id ?? "",
           id: item.id,
           locations: (item.locations ?? []).map(({ name }) =>
             unaddressed(name ?? "")

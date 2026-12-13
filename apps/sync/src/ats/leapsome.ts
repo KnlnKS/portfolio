@@ -27,7 +27,6 @@ const Listed = Schema.Struct({
     )
   ),
   departmentName: maybe(Schema.String),
-  employmentType: maybe(Schema.String),
   externalTitle: Schema.String,
   locationName: maybe(Schema.String),
   locationType: maybe(Schema.String),
@@ -66,7 +65,6 @@ const detail = (board: string, listed: Item) =>
         description: [sharedOpeningText, posting.description, sharedClosingText]
           .filter(Boolean)
           .join(""),
-        employment: listed.employmentType ?? "",
         id: listed.id,
         locations: [
           {

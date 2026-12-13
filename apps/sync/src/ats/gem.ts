@@ -14,7 +14,6 @@ const Posts = Schema.Array(
     departments: maybe(
       Schema.Array(Schema.Struct({ name: maybe(Schema.String) }))
     ),
-    employment_type: maybe(Schema.String),
     first_published_at: maybe(Schema.String),
     id: Schema.String,
     location: Place,
@@ -52,7 +51,6 @@ export const gem: AtsConnector = {
         posts.map((post) => ({
           department: post.departments?.[0]?.name ?? "",
           description: post.content ?? "",
-          employment: post.employment_type ?? "",
           id: post.id,
           locations: placesOf(post).map((place) => unaddressed(place)),
           pay: [],

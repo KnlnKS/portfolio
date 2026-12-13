@@ -128,7 +128,6 @@ export const greenhouse: AtsConnector = {
         jobs.map((job) => ({
           department: job.departments?.[0]?.name ?? "",
           description: decodeHTML(job.content ?? ""),
-          employment: "",
           id: String(job.id),
           locations: (job.location?.name ?? "")
             .split(/\s*[|•;]\s*/u)

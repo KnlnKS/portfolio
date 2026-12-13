@@ -34,7 +34,6 @@ const Job = Schema.Struct({
   compensation: maybe(
     Schema.Struct({
       currency_code: maybe(Schema.String),
-      employment_type: maybe(Schema.String),
       lower_bound: maybe(Schema.Number),
       open_to_sharing_comp: maybe(Schema.Boolean),
       salary_range_type: maybe(Schema.String),
@@ -97,7 +96,6 @@ export const dover: AtsConnector = {
         return {
           department: listing.department,
           description: job.user_provided_description ?? "",
-          employment: pay?.employment_type ?? "",
           id: listing.id,
           locations: (job.locations ?? []).map(({ name }) =>
             unaddressed(name ?? "")

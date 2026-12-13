@@ -11,7 +11,6 @@ const board = { ats: "lever", board: "acme" } as const;
 const posted = (posting: Partial<Posting>): Posting => ({
   department: "",
   description: "",
-  employment: "",
   id: "1",
   locations: [],
   pay: [],

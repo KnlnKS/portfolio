@@ -48,7 +48,6 @@ const Board = Schema.Struct({
       ),
       department: maybe(Schema.String),
       descriptionHtml: maybe(Schema.String),
-      employmentType: maybe(Schema.String),
       id: Schema.String,
       isListed: maybe(Schema.Boolean),
       isRemote: maybe(Schema.Boolean),
@@ -131,7 +130,6 @@ export const ashby: AtsConnector = {
           .map((job) => ({
             department: job.department ?? job.team ?? "",
             description: job.descriptionHtml ?? "",
-            employment: job.employmentType ?? "",
             id: job.id,
             locations: [job, ...(job.secondaryLocations ?? [])].map(locationOf),
             pay: payOf(job),

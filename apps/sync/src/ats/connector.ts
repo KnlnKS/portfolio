@@ -27,7 +27,6 @@ export const placeName = (...parts: readonly (string | undefined)[]) =>
 export const Posting = Schema.Struct({
   department: Schema.String,
   description: Schema.String,
-  employment: Schema.String,
   id: Schema.String,
   locations: Schema.Array(Location),
   pay: Schema.Array(Salary),

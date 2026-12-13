@@ -13,7 +13,6 @@ const Ads = Schema.Struct({
       country: maybe(Schema.String),
       department: maybe(Schema.String),
       description: maybe(Schema.String),
-      employmentType: maybe(Schema.String),
       id: Schema.String,
       payTransparencyMaxSalary: maybe(Schema.Number),
       payTransparencyMinSalary: maybe(Schema.Number),
@@ -43,7 +42,6 @@ export const hibob: AtsConnector = {
         jobAdDetails.map((ad) => ({
           department: ad.department ?? "",
           description: ad.description ?? "",
-          employment: ad.employmentType ?? "",
           id: ad.id,
           locations: [unaddressed(placeName(ad.site, ad.country))],
           pay: Arr.fromNullishOr(

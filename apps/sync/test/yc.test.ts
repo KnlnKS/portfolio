@@ -24,7 +24,6 @@ describe("yc", () => {
                   jobs: [
                     {
                       id: 7,
-                      jobType: "Full-time",
                       location: "San Francisco, CA, US / Remote (US)",
                       salaryRange: "$120K - $180K",
                       title: "Engineer",

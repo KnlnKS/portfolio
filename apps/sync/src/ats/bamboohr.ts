@@ -16,7 +16,6 @@ const List = Schema.Struct({
     Schema.Struct({
       atsLocation: maybe(Place),
       departmentLabel: maybe(Schema.String),
-      employmentStatusLabel: maybe(Schema.String),
       id: Schema.String,
       isRemote: maybe(Schema.Boolean),
       jobOpeningName: Schema.String,
@@ -78,7 +77,6 @@ export const bamboohr: AtsConnector = {
         Effect.map(({ result: { jobOpening } }) => ({
           department: opening.departmentLabel ?? "",
           description: jobOpening.description ?? "",
-          employment: opening.employmentStatusLabel ?? "",
           id: opening.id,
           locations: [unaddressed(placeOf(opening))],
           pay: [],

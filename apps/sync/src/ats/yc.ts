@@ -20,7 +20,6 @@ const Company = Schema.Struct({
       jobs: Schema.Array(
         Schema.Struct({
           id: Schema.Number,
-          jobType: maybe(Schema.String),
           location: maybe(Schema.String),
           salaryRange: maybe(Schema.String),
           title: Schema.String,
@@ -79,7 +78,6 @@ export const yc: AtsConnector = {
         Effect.map(({ props }) => ({
           department: "",
           description: props.job.descriptionHtml ?? "",
-          employment: job.jobType ?? "",
           id: job.id,
           locations: (job.location ?? "").split(" / ").map(unaddressed),
           pay: statedPay(job.salaryRange ?? ""),

@@ -28,7 +28,6 @@ const Positions = Schema.Array(
     name: Schema.String,
     published_date: maybe(Schema.String),
     salary: maybe(Schema.String),
-    type: maybe(Named),
     url: Schema.String,
   })
 );
@@ -63,7 +62,6 @@ export const breezy: AtsConnector = {
         positions.map((position) => ({
           department: position.department ?? "",
           description: position.description ?? "",
-          employment: position.type?.name ?? "",
           id: position.id,
           locations: (position.locations?.length
             ? position.locations

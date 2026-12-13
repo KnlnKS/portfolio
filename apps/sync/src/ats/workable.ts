@@ -18,7 +18,6 @@ const Job = Schema.Struct({
   country: maybe(Schema.String),
   department: maybe(Schema.String),
   description: maybe(Schema.String),
-  employment_type: maybe(Schema.String),
   locations: maybe(Schema.Array(Place)),
   published_on: maybe(Schema.String),
   shortcode: Schema.String,
@@ -79,7 +78,6 @@ export const workable: AtsConnector = {
           ([job, ...repeats]) => ({
             department: job.department ?? "",
             description: job.description ?? "",
-            employment: job.employment_type ?? "",
             id: job.shortcode,
             locations: [job, ...repeats].flatMap(placesOf),
             pay: [],

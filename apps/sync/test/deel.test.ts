@@ -35,7 +35,6 @@ describe("deel", () => {
                 currency: "GBP",
                 value: { maxValue: 90_000, minValue: 70_000, unitText: "YEAR" },
               },
-              employmentType: ["FULL_TIME"],
               jobLocation: [{ address: { addressLocality: "Remote" } }],
               title: "Engineer",
               url: JOB_PAGE,
