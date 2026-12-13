@@ -4,7 +4,18 @@
   "description": "Building The Next Generation of Night Vision Devices",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "initialized"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "board": {
+      "ats": "yc",
+      "board": "deepnight"
+    },
+    "aliases": [
+      "deepnight.ai"
+    ],
+    "why": "deepnight.ai, where Initialized lists it, forwards here. Its careers page links to its Work at a Startup page, deepnight."
+  }
 }

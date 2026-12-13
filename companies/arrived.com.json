@@ -8,6 +8,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",
-    "why": "Arrived launched its Secondary Market in November 2025, and its site is live; arrived.breezy.hr is its board, empty for now."
+    "board": {
+      "ats": "breezy",
+      "board": "arrived"
+    },
+    "why": "Arrived launched its Secondary Market in November 2025, and its site is live; arrived.breezy.hr is its board, empty for now. arrived.breezy.hr is titled Openings at Arrived."
   }
 }

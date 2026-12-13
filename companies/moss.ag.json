@@ -7,6 +7,10 @@
   ],
   "override": {
     "fallback": "active",
-    "why": "moss.ag forwards to moss.inc, which links to its Ashby board, after a seed round in November 2025."
+    "board": {
+      "ats": "ashby",
+      "board": "mossrobotics"
+    },
+    "why": "moss.ag forwards to moss.inc, which links to its Ashby board, after a seed round in November 2025. moss.inc links to its Ashby board, mossrobotics."
   }
 }

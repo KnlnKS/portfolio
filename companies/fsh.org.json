@@ -7,6 +7,10 @@
   ],
   "override": {
     "fallback": "active",
-    "why": "Its site is live, and its Ashby board lists about 10 roles at FSH Technologies in Philadelphia."
+    "board": {
+      "ats": "ashby",
+      "board": "FSH"
+    },
+    "why": "Its site is live, and its Ashby board lists about 10 roles at FSH Technologies in Philadelphia. Its Ashby board, FSH, describes FSH Technologies' software for local governments."
   }
 }

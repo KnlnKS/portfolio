@@ -8,6 +8,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",
-    "why": "Empower renamed itself Tilt in August 2025 and empower.me no longer resolves; tilt.com is live and links to its Ashby board."
+    "board": {
+      "ats": "ashby",
+      "board": "tilthq"
+    },
+    "why": "Empower renamed itself Tilt in August 2025 and empower.me no longer resolves; tilt.com is live and links to its Ashby board. tilt.com links to its Ashby board, tilthq."
   }
 }

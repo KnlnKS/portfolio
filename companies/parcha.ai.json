@@ -8,6 +8,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",
-    "why": "Parcha renamed itself Grep AI and launched AI Swarms in October 2026; its Work at a Startup page is grep-ai."
+    "board": {
+      "ats": "yc",
+      "board": "grep-ai"
+    },
+    "why": "Parcha renamed itself Grep AI and launched AI Swarms in October 2026; its Work at a Startup page is grep-ai. Its Work at a Startup page is grep-ai, its name since renaming itself Grep AI."
   }
 }

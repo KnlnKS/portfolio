@@ -8,6 +8,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",
-    "why": "Clarify bought Seam AI in July 2026, and its Ashby board lists the roles on clarify.ai/careers."
+    "board": {
+      "ats": "ashby",
+      "board": "clarify"
+    },
+    "why": "Clarify bought Seam AI in July 2026, and its Ashby board lists the roles on clarify.ai/careers. Its Ashby board, clarify, lists the roles on clarify.ai/careers."
   }
 }

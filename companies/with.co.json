@@ -7,6 +7,10 @@
   ],
   "override": {
     "fallback": "active",
-    "why": "Its site is live, now moving neighbourhood buildings into community ownership; its Ashby board names with.co, and is empty for now."
+    "board": {
+      "ats": "ashby",
+      "board": "withco"
+    },
+    "why": "Its site is live, now moving neighbourhood buildings into community ownership; its Ashby board names with.co, and is empty for now. Its Ashby board, withco, names with.co as its website."
   }
 }

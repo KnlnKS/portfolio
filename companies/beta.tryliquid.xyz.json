@@ -8,6 +8,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",
-    "why": "Liquid raised an $18M Series A in April 2026, and its Ashby board lists its New York roles."
+    "board": {
+      "ats": "ashby",
+      "board": "liquid"
+    },
+    "why": "Liquid raised an $18M Series A in April 2026, and its Ashby board lists its New York roles. Its Ashby board, liquid, lists its New York roles."
   }
 }

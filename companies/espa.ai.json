@@ -7,6 +7,10 @@
   ],
   "override": {
     "fallback": "active",
-    "why": "Espa launched in May 2026 with backing from Neo and Village Global, and its Ashby board lists its roles."
+    "board": {
+      "ats": "ashby",
+      "board": "espa"
+    },
+    "why": "Espa launched in May 2026 with backing from Neo and Village Global, and its Ashby board lists its roles. Its Ashby board, espa, lists its founding roles."
   }
 }

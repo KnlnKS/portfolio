@@ -8,6 +8,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",
-    "why": "Voltra has grown from its EV-charging API into a wider energy-infrastructure platform; its Dover board is under the slug voltra."
+    "board": {
+      "ats": "dover",
+      "board": "voltra"
+    },
+    "why": "Voltra has grown from its EV-charging API into a wider energy-infrastructure platform, and no sale or shutdown is reported. Dover's careers page voltra is Voltra Energy's; the voltra-careers address its site links to is unknown to Dover's API."
   }
 }

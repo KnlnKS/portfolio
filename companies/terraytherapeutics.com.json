@@ -8,6 +8,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",
-    "why": "Terray launched EMMI TerraBind in February 2026, and its Rippling board lists its Monrovia roles."
+    "board": {
+      "ats": "rippling",
+      "board": "terraytx"
+    },
+    "why": "Terray launched EMMI TerraBind in February 2026, and its Rippling board lists its Monrovia roles. terraytx.ai links to its Rippling board, terraytx; its Greenhouse board is gone."
   }
 }
