@@ -141,6 +141,22 @@ describe("mergeCompanies", () => {
     expect(merged.map(({ domain }) => domain)).toStrictEqual(["anthropic.com"]);
   });
 
+  it("lists no company whose website is a page on a shared host", () => {
+    const merged = mergeCompanies(
+      [
+        portfolio("neo", [
+          { name: "Lab", website: "https://docs.google.com/document/d/1" },
+          { name: "Deck", website: "https://drive.google.com/file/d/2" },
+          { name: "Site", website: "https://sites.google.com/view/site" },
+          { name: "Form", website: "https://forms.gle/3" },
+          { name: "Google", website: "https://google.com" },
+        ]),
+      ],
+      NO_ALIASES
+    );
+    expect(merged.map(({ domain }) => domain)).toStrictEqual(["google.com"]);
+  });
+
   it("folds a domain into the one it is an alias of", () => {
     const merged = mergeCompanies(
       [
