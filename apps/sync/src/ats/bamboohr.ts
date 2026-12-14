@@ -1,7 +1,7 @@
 import type { Workplace } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
-import { fetchStaying, maybe, parseJson } from "../http.ts";
+import { fetchUnforwarded, maybe, parseJson } from "../http.ts";
 import { incremental, matches, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -44,12 +44,8 @@ const WORKPLACES: Readonly<Record<string, Workplace>> = {
 
 const site = (board: string) => `https://${board}.bamboohr.com/careers`;
 
-const fetchOwn = <A>(
-  board: string,
-  url: string,
-  schema: Schema.Codec<A, unknown>
-) =>
-  fetchStaying(url, site(board)).pipe(Effect.flatMap(parseJson(url, schema)));
+const fetchOwn = <A>(url: string, schema: Schema.Codec<A, unknown>) =>
+  fetchUnforwarded(url).pipe(Effect.flatMap(parseJson(url, schema)));
 
 const placeOf = ({ atsLocation, location }: Opening) =>
   [location, atsLocation]
@@ -69,11 +65,11 @@ export const bamboohr: AtsConnector = {
   postings: incremental(
     "bamboohr",
     (board) =>
-      fetchOwn(board, `${site(board)}/list`, List).pipe(
+      fetchOwn(`${site(board)}/list`, List).pipe(
         Effect.map(({ result }) => result)
       ),
     (board, opening) =>
-      fetchOwn(board, `${site(board)}/${opening.id}/detail`, Detail).pipe(
+      fetchOwn(`${site(board)}/${opening.id}/detail`, Detail).pipe(
         Effect.map(({ result: { jobOpening } }) => ({
           department: opening.departmentLabel ?? "",
           description: jobOpening.description ?? "",

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "@effect/vitest";
 import { between } from "@portfolio/core/test/support";
-import { Effect, Schema } from "effect";
+import { Effect, Layer, Schema } from "effect";
+import { FetchHttpClient, HttpClient } from "effect/http";
 
 import {
   capture,
@@ -9,6 +10,7 @@ import {
   fetchPage,
   fetchStaying,
   fetchText,
+  fetchUnforwarded,
   isMissing,
   maybe,
   paged,
@@ -174,6 +176,30 @@ describe("fetchStaying", () => {
         fetchStaying(`${home}list`, home).pipe(
           Effect.provide(landing("https://jobs.example/"))
         )
+      );
+      expect(isMissing(gone)).toBe(true);
+    })
+  );
+});
+
+const signInLoop: typeof globalThis.fetch = (_, init) =>
+  init?.redirect === "manual"
+    ? Promise.resolve(
+        new Response(null, { headers: { location: "/login" }, status: 302 })
+      )
+    : Promise.reject(new TypeError("redirect count exceeded"));
+
+describe("fetchUnforwarded", () => {
+  it.effect("takes a page that forwards as missing without following it", () =>
+    Effect.gen(function* forwarded() {
+      const gone = yield* Effect.flip(fetchUnforwarded(URL)).pipe(
+        Effect.provide(
+          Layer.effect(
+            HttpClient.HttpClient,
+            Effect.map(HttpClient.HttpClient, HttpClient.filterStatusOk)
+          ).pipe(Layer.provide(FetchHttpClient.layer))
+        ),
+        Effect.provideService(FetchHttpClient.Fetch, signInLoop)
       );
       expect(isMissing(gone)).toBe(true);
     })

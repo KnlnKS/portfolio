@@ -8,6 +8,7 @@ import {
 } from "effect";
 import type { Duration } from "effect";
 import {
+  FetchHttpClient,
   HttpClient,
   HttpClientError,
   HttpClientRequest,
@@ -19,7 +20,9 @@ import { Store } from "./store.ts";
 
 export const ANSWERS_WITHIN = "60 seconds";
 const REVALIDATION_ANSWERS_WITHIN = "2 seconds";
+const REDIRECTION = 300;
 const NOT_MODIFIED = 304;
+const BAD_REQUEST = 400;
 const NOT_FOUND = 404;
 const GONE = 410;
 export const TOO_MANY_REQUESTS = 429;
@@ -119,6 +122,17 @@ export const fetchStaying = (
       page.url.startsWith(within)
         ? Effect.succeed(page.html)
         : Effect.fail(missing(url, `Nothing here: it forwards to ${page.url}`))
+    )
+  );
+
+const isForward = ({ status }: SourceError) =>
+  status !== null && status >= REDIRECTION && status < BAD_REQUEST;
+
+export const fetchUnforwarded = (url: string) =>
+  fetchText(url).pipe(
+    Effect.provideService(FetchHttpClient.RequestInit, { redirect: "manual" }),
+    Effect.catchIf(isForward, ({ status }) =>
+      Effect.fail(missing(url, `Nothing here: it answers ${status}`))
     )
   );
 

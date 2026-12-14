@@ -23,7 +23,7 @@ Measured over 13,704 figures from some 1,250 boards (December 2026).
 - **Ashby**: robots.txt disallows `/api/`, and the API names no organization or website, so a guess is checked against the public page's boot data (3,000 pages at 50 a second, none refused). `isRemote` is also true for hybrid roles.
 - **Rippling**: without `groupJobsByLocation` a job repeats per location. The current embed is a `<div id="rr-job-board" data-job-board-id>` drawn by a script, so no `ats.rippling.com` address appears in the page.
 - **Gem**: no ETag. Embeds load `jobs.gem.com/gem/embed`, which reads as Gem's own board and gave five companies Gem's jobs.
-- **BambooHR**: a missing board forwards to www.bamboohr.com instead of answering 404.
+- **BambooHR**: a live board answers `/careers/list` and each job's `/detail` without forwarding. A missing board forwards to www.bamboohr.com instead of answering 404, and one whose careers site is switched off forwards to `/login.php`, which forwards to SAML and back without end (Elementary, December 2026). So any forward is a gone board, and none is followed.
 - **Dover**: newer links are `app.dover.com/dover/careers/<uuid>`, where `dover` is fixed and would read as Dover's own board.
 - **Comeet**: the hosted page needs both name and uid, forwarding home when either is wrong, and embeds every position, so no API token is needed. Its only date, `time_updated`, is when a job was last edited, and it keeps moving: 32 of Alice's 37 jobs had one from the last 18 hours (December 2026). Nothing says when a job was posted, so its jobs are undated.
 - **Workable**: a job in several places is an entry per place sharing one `shortcode` (Weekday: 1,425 entries for 913 jobs). `/j/<shortcode>` links name no account.
