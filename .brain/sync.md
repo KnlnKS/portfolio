@@ -44,3 +44,4 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 - Retries have one owner, the client: a connector retrying on its own sent one request 36 times, not 6.
 - `ENOTFOUND` and certificate failures are asked once: neither changes within the 15 s retries span, and they held a fifth of the search's time on company sites. Resets, 429s and 5xx are retried, which recovered 22 pages.
 - A timed-out attempt is not repeated: a hanging host cost six minutes.
+- Node resolves every hostname on libuv's thread pool, four threads by default, so 256 companies at once queued behind DNS: 14,253 of 14,514 homepages timed out in CI, and the discover job took 42 to 59 minutes. The start script sets `UV_THREADPOOL_SIZE=128`: 3,000 homepages took 30 s, a median of 0.6 s against 10.7 s; 64 was as fast, 256 and 1024 timed out more.
