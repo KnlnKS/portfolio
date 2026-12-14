@@ -1,5 +1,7 @@
+import { epochDay } from "@portfolio/core/domain";
 import {
   Context,
+  DateTime,
   Effect,
   FileSystem,
   Layer,
@@ -68,24 +70,38 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   keys: readonly string[],
   schema: Schema.Codec<A, unknown>,
   lookup: (key: string) => Effect.Effect<A | undefined, SourceError, R>,
-  concurrency = LOOKUPS_AT_ONCE
+  {
+    concurrency = LOOKUPS_AT_ONCE,
+    keepFor = Infinity,
+  }: { readonly concurrency?: number; readonly keepFor?: number } = {}
 ) {
   const store = yield* Store;
+  const today = epochDay(DateTime.toEpochMillis(yield* DateTime.now));
   const file = `remembered/${name}.json`;
   const known = new Map(
     Object.entries(
       (yield* store.read(
         file,
-        Schema.Record(Schema.String, Schema.NullOr(schema))
+        Schema.Record(
+          Schema.String,
+          Schema.Struct({ read: Schema.Int, value: Schema.NullOr(schema) })
+        )
       )) ?? {}
     )
   );
-  const unknown = keys.filter((key) => !known.has(key));
+  const readOn = (key: string) => known.get(key)?.read ?? today;
+  const stale = keys
+    .filter((key) => today - readOn(key) >= keepFor)
+    .toSorted((a, b) => readOn(a) - readOn(b) || a.localeCompare(b))
+    .slice(0, Math.ceil(keys.length / keepFor));
+  const unknown = [...keys.filter((key) => !known.has(key)), ...stale];
   const looked = yield* Effect.forEach(
     unknown,
     (key) =>
       lookup(key).pipe(
-        Effect.map((value) => [[key, value ?? null] as const]),
+        Effect.map((value) => [
+          [key, { read: today, value: value ?? null }] as const,
+        ]),
         Effect.orElseSucceed(() => [])
       ),
     { concurrency }
@@ -96,10 +112,9 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
       `${unknown.length - fresh.length} of ${unknown.length} ${name} lookups got no answer; looking them up again next run`
     );
   }
-  if (fresh.length === 0) {
-    return known;
-  }
   const all = new Map([...known, ...fresh]);
-  yield* store.write(file, Object.fromEntries(all));
-  return all;
+  if (fresh.length > 0) {
+    yield* store.write(file, Object.fromEntries(all));
+  }
+  return new Map(Array.from(all, ([key, { value }]) => [key, value]));
 });

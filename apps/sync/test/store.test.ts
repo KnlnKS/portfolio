@@ -1,6 +1,8 @@
 import { NodeServices } from "@effect/platform-node";
 import { describe, expect, it } from "@effect/vitest";
+import { DAY_MILLIS } from "@portfolio/core/domain";
 import { Effect, FileSystem, Schema } from "effect";
+import { TestClock } from "effect/testing";
 
 import { SourceError } from "../src/http.ts";
 import { Store, remembered } from "../src/store.ts";
@@ -103,6 +105,46 @@ describe("remembered", () => {
         expect(known).toStrictEqual(answers);
         expect(store.written.length - writes).toBe(Number(answered.length > 0));
       }
+    })
+  );
+
+  it.effect(
+    "looks up again, oldest first, a share of the answers older than it keeps them",
+    Effect.fnUntraced(function* expiring() {
+      const store = memory();
+      const keys = ["a", "b", "c", "d", "e", "f"];
+      let refuse = false;
+      const runOn = Effect.fnUntraced(function* runOn(day: number) {
+        yield* TestClock.setTime(day * DAY_MILLIS);
+        const asked: string[] = [];
+        const known = yield* remembered(
+          "pages",
+          keys,
+          Schema.String,
+          (key) =>
+            Effect.suspend(() => {
+              asked.push(key);
+              return refuse
+                ? Effect.fail(
+                    new SourceError({ cause: "down", status: 503, url: key })
+                  )
+                : Effect.succeed(`${key}@${day}`);
+            }),
+          { keepFor: 3 }
+        ).pipe(Effect.provide(store.layer));
+        return { asked, known: Object.fromEntries(known) };
+      });
+
+      expect((yield* runOn(0)).asked).toStrictEqual(keys);
+      expect((yield* runOn(2)).asked).toStrictEqual([]);
+      expect((yield* runOn(3)).asked).toStrictEqual(["a", "b"]);
+      expect((yield* runOn(4)).asked).toStrictEqual(["c", "d"]);
+      refuse = true;
+      const refused = yield* runOn(5);
+      expect(refused.asked).toStrictEqual(["e", "f"]);
+      expect(refused.known).toMatchObject({ a: "a@3", e: "e@0", f: "f@0" });
+      refuse = false;
+      expect((yield* runOn(6)).asked).toStrictEqual(["e", "f"]);
     })
   );
 });

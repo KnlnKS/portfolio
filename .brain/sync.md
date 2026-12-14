@@ -37,6 +37,7 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 
 - Discovery and the sync keep separate copies: they overlap, and with one copy whichever saved last threw away what the other learnt.
 - What a search found lives in the records, so losing the cache never starts a search from nothing (27 minutes, against under two).
+- Homepages are read again after 30 days, a thirtieth of them a run: kept forever, an early read outlived the site. dragonfly.xyz stayed a Dragonfly portfolio company after it began forwarding to the firm's own dragonfly.com, and a homepage that once refused a script was never asked again.
 
 ## Fetching (`http.ts`, `client.ts`)
 
