@@ -3,7 +3,13 @@ import type { View } from "effect/ui";
 import { Html } from "effect/ui/html";
 
 import { AppRoute } from "../routes.ts";
-import { IconToggle, Logo, SaveButton, TextButton } from "./controls.ts";
+import {
+  ExternalLink,
+  IconToggle,
+  Logo,
+  SaveButton,
+  TextButton,
+} from "./controls.ts";
 import { ago, titled } from "./format.ts";
 
 export const InvestorMarks = <M>(
@@ -81,11 +87,9 @@ export const JobRows = <M>(
           ]
         : [
             h.div.class("name").children(
-              h.a
-                .class("title")
-                .ref(JobTitle.at(row.key))
-                .attrs({ href: row.url, rel: "noopener", target: "_blank" })
-                .children(row.title),
+              ExternalLink(h, row.url, row.title, "title").ref(
+                JobTitle.at(row.key)
+              ),
               h.span
                 .class("tips")
                 .attr("style", `--buttons: ${hiding ? 2 : 1}`)

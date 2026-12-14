@@ -91,6 +91,22 @@
   text-overflow: ellipsis;
 }
 
+.job-row .title {
+  display: flex;
+  align-items: center;
+}
+
+.job-row .title > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.job-row .title .icon {
+  width: 0.7em;
+  height: 0.7em;
+  color: var(--ink-soft);
+}
+
 .row .title::after {
   position: absolute;
   inset: 0;
@@ -221,6 +237,7 @@
   }
 
   .job-row .title {
+    display: block;
     font-size: var(--text-m);
     white-space: normal;
   }

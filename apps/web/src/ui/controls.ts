@@ -139,7 +139,7 @@ export const ExternalLink = <M>(
   h.a
     .class("external", ...kinds)
     .attrs({ href, rel: "noopener", target: "_blank" })
-    .children(text, Icon(h, "external"));
+    .children(h.span(text), Icon(h, "external"));
 
 export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>
   HtmlCommand.focus(ref, () => Component.noop);
