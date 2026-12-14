@@ -78,6 +78,7 @@ const JobsMessage = UiSchema.TaggedEnum({
   ClickedMore: { rows: Schema.Int, slug: Schema.String },
   ClickedPage: { page: Schema.Int },
   ClickedSave: { key: Schema.String },
+  Hovered: { slug: Schema.String },
   ToggledHidden: { key: Schema.String },
 });
 
@@ -90,6 +91,7 @@ const JobsPageNoDeps = Html.component({
   events: PrefsEvent,
   message: JobsMessage,
   model: Schema.Struct({
+    hovered: Schema.String,
     shown: Schema.Record(Schema.String, Schema.Int),
     undo: Undo,
   }),
@@ -101,6 +103,12 @@ const JobsPageNoDeps = Html.component({
     visit: Schema.Int,
   }),
   queries: {
+    about: {
+      args: ({ model: { hovered } }) =>
+        hovered ? { slug: hovered } : undefined,
+      debounce: "150 millis",
+      query: GetCompany,
+    },
     company: {
       args: ({ props: { route } }) =>
         route.search.company ? { slug: route.search.company } : undefined,
@@ -131,6 +139,7 @@ const JobsPageNoDeps = Html.component({
     Head.title($.props.route.search.q ?? "Jobs at venture-backed companies"),
   ],
   init: ($) => ({
+    hovered: "",
     shown: {},
     undo: { keys: [], visit: $.props.visit },
   }),
@@ -141,6 +150,7 @@ const JobsPageNoDeps = Html.component({
       $.evolve({ shown: { ...$.model.shown, [slug]: rows } }),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
     ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
+    Hovered: ($, { slug }) => $.evolve({ hovered: slug }),
     ToggledHidden: ($, { key }) => {
       const { prefs, visit } = $.props;
       const kept = undoable($.model.undo, visit).filter(
@@ -157,7 +167,10 @@ const JobsPageNoDeps = Html.component({
   view: (h, { undo }) => {
     const { live, prefs, route, visit } = h.props;
     const { search } = route;
-    const { jobs } = h.queries;
+    const { about, jobs } = h.queries;
+    const described = AsyncResult.isSuccess(about)
+      ? about.value?.company
+      : undefined;
     const employer =
       (AsyncResult.isSuccess(h.queries.company) &&
         h.queries.company.value?.company.name) ||
@@ -238,29 +251,41 @@ const JobsPageNoDeps = Html.component({
           h.div.class("groups").children(
             found.groups.map(({ company, rows, total }) => {
               const more = Math.min(PAGE_SIZE, total - rows.length);
-              return CompanyGroup(h, company, investors, [
-                JobRows(h, {
-                  hiding: {
-                    hidden: prefs.hidden,
-                    onToggle: (key) => JobsMessage.ToggledHidden({ key }),
-                    undo: undoable(undo, visit),
-                  },
-                  live,
-                  onSave: (key) => JobsMessage.ClickedSave({ key }),
-                  rows,
-                  saved: prefs.saved,
-                }),
-                more > 0 &&
-                  TextButton(
-                    h,
-                    `Show ${count(more)} more at ${company.name}`,
-                    JobsMessage.ClickedMore({
-                      rows: rows.length + more,
-                      slug: company.slug,
-                    }),
-                    "more"
-                  ),
-              ]);
+              return CompanyGroup(
+                h,
+                {
+                  company,
+                  description:
+                    described?.slug === company.slug
+                      ? described.description
+                      : undefined,
+                  investors,
+                  onHover: JobsMessage.Hovered({ slug: company.slug }),
+                },
+                [
+                  JobRows(h, {
+                    hiding: {
+                      hidden: prefs.hidden,
+                      onToggle: (key) => JobsMessage.ToggledHidden({ key }),
+                      undo: undoable(undo, visit),
+                    },
+                    live,
+                    onSave: (key) => JobsMessage.ClickedSave({ key }),
+                    rows,
+                    saved: prefs.saved,
+                  }),
+                  more > 0 &&
+                    TextButton(
+                      h,
+                      `Show ${count(more)} more at ${company.name}`,
+                      JobsMessage.ClickedMore({
+                        rows: rows.length + more,
+                        slug: company.slug,
+                      }),
+                      "more"
+                    ),
+                ]
+              );
             })
           ),
           Pager(

@@ -24,6 +24,7 @@
 - The result count lives in the results' `.summary` line, which is also the live status: the search placeholder that held it vanishes on the first keystroke, just when the count changes. The sort and toggles sit there too, since the filter row has no room for them at 1024px.
 - A company chip takes its name from the company's shard: the search names a company only while one of its jobs matches.
 - Only Investor can be excluded: no one asked to exclude anything else, and excluding a country would raise what happens to its cities.
+- A company's description reaches the jobs list only when its name or logo is hovered, from its shard (4.6 KB gzip on average): carried in the index, the 3,368 hiring companies' descriptions were 134 KB gzip on a 2.9 MB download, and 1.2 KB brotli on the first page's 4.7 KB. The fetch waits 150 ms, so a sweep down the list asks for the shard of the company the pointer stops on, not of every company it crosses.
 - A keystroke reaches the page in 5 to 11 ms with the index loaded (73,866 jobs), so the list is rendered whole without memoising.
 
 ## Styles and assets (`ui/`)

@@ -121,8 +121,17 @@ export const JobRows = <M>(
 
 export const CompanyGroup = <M, C extends View.Children<M>>(
   h: Html.H<M>,
-  company: CompanyRef,
-  investors: readonly Investor[],
+  {
+    company,
+    description,
+    investors,
+    onHover,
+  }: {
+    readonly company: CompanyRef;
+    readonly description: string | undefined;
+    readonly investors: readonly Investor[];
+    readonly onHover: M;
+  },
   children: C
 ) =>
   h.section
@@ -130,14 +139,14 @@ export const CompanyGroup = <M, C extends View.Children<M>>(
     .class("group")
     .children(
       h.header.class("group-head").children(
-        Logo(h, company.domain, 48),
-        h.h2(
+        h.h2.class("tips").children(
           h.a
-            .attr(
-              "href",
-              AppRoute.Company.href({ params: { slug: company.slug } })
-            )
-            .children(company.name)
+            .attrs({
+              "aria-description": description || undefined,
+              href: AppRoute.Company.href({ params: { slug: company.slug } }),
+            })
+            .on("pointerenter", onHover)
+            .children(Logo(h, company.domain, 48), company.name)
         ),
         InvestorMarks(
           h,

@@ -30,6 +30,12 @@
   margin-bottom: var(--space-3);
 }
 
+.group-head h2 a {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+}
+
 .group-head .marks {
   justify-content: flex-end;
   margin-left: auto;

@@ -432,11 +432,11 @@ main:has(.options:popover-open) > .body {
   transition: --tip 0s;
 }
 
-.tips :is(a, button)[aria-label] {
+.tips :is(a, button):is([aria-label], [aria-description]) {
   position: relative;
 }
 
-.tips :is(a, button)[aria-label]::after {
+.tips :is(a, button):is([aria-label], [aria-description])::after {
   position: absolute;
   top: calc(100% + var(--space-1));
   left: 50%;
@@ -459,8 +459,18 @@ main:has(.options:popover-open) > .body {
     scale 125ms var(--ease-out);
 }
 
-.tips :is(a, button)[aria-label]:hover {
+.tips :is(a, button):is([aria-label], [aria-description]):hover {
   z-index: 2;
+}
+
+.tips a[aria-description]::after {
+  left: 0;
+  width: max-content;
+  max-width: min(24rem, 80vw);
+  letter-spacing: normal;
+  white-space: normal;
+  content: attr(aria-description);
+  translate: none;
 }
 
 .tips.flush :is(a, button)[aria-label]::after {
@@ -480,7 +490,7 @@ main:has(.options:popover-open) > .body {
     transition: --tip 0s 400ms;
   }
 
-  .tips :is(a, button)[aria-label]:hover::after {
+  .tips :is(a, button):is([aria-label], [aria-description]):hover::after {
     opacity: var(--tip);
     scale: calc(0.97 + 0.03 * var(--tip));
   }
