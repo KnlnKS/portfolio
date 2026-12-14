@@ -38,7 +38,6 @@ const Board = Schema.Struct({
         )
       ),
       title: Schema.String,
-      updated_at: maybe(Schema.String),
     })
   ),
 });
@@ -133,7 +132,7 @@ export const greenhouse: AtsConnector = {
             .split(/\s*[|•;]\s*/u)
             .map((place) => unaddressed(place)),
           pay: payOf(job),
-          postedAt: job.first_published ?? job.updated_at,
+          postedAt: job.first_published,
           title: job.title,
           url: job.absolute_url,
           workplace: workplaceOf(job),
