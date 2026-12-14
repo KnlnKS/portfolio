@@ -1,8 +1,8 @@
 {
   "name": "Fern",
   "status": "acquired",
-  "description": "Fern is an open-source platform for generating software development kits (SDKs) and application programming interface (API) documentation. Fern was acquired by Postman in 2026.",
-  "describedBy": "bessemer",
+  "description": "Start with OpenAPI. Generate SDKs in multiple languages, interactive API documentation, and an agent-first CLI.",
+  "describedBy": "buildwithfern.com",
   "investors": [
     "bessemer",
     "y-combinator"

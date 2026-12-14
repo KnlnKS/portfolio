@@ -1,5 +1,7 @@
 {
   "name": "Waze",
+  "description": "Get driving directions, a live traffic map &amp; road alerts. Download the GPS traffic app, powered by community.",
+  "describedBy": "waze.com",
   "investors": [
     "kleiner-perkins"
   ],

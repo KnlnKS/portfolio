@@ -1,8 +1,8 @@
 {
   "name": "Petrichor",
   "status": "active",
-  "description": "Data to make models better scientists.",
-  "describedBy": "y-combinator",
+  "description": "We record biology experiments in full, so that models can learn how the work is actually done.",
+  "describedBy": "petrichorbio.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Mandiant",
+  "description": "Transform cyber defense with Mandiant. Engage frontline experts for incident response, threat intelligence services, and cyber risk management.",
+  "describedBy": "mandiant.com",
   "investors": [
     "kleiner-perkins"
   ],

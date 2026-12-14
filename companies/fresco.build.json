@@ -1,0 +1,10 @@
+{
+  "name": "Fresco",
+  "status": "active",
+  "description": "Upload drawings and specs for a free Division 8 takeoff. Faster bids, fewer mistakes.",
+  "describedBy": "fresco.build",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-12"
+}

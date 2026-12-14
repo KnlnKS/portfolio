@@ -1,8 +1,8 @@
 {
-  "name": "Stacks AI",
+  "name": "Stacks",
   "status": "active",
-  "description": "Stacks builds purpose-built AI for enterprise accounting. We automate the most manual and error-prone finance workflows so teams can close faster and focus on high-impact work. Trusted by modern global enterprises, including public companies, Stacks supports finance teams across North America and Europe, with offices in Amsterdam, London, and New York.",
-  "describedBy": "lightspeed",
+  "description": "Stacks brings accounting teams and AI agents into one workspace for reconciliations, close and reporting. Explore real-time accounting. Book a demo.",
+  "describedBy": "stacks.ai",
   "investors": [
     "lightspeed",
     "general-catalyst"

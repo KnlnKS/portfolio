@@ -1,8 +1,8 @@
 {
   "name": "Equip Health",
   "status": "active",
-  "description": "Equip is a virtual program helping families recover from eating disorders at home with comprehensive, gold-standard care created by experts in the field and people in recovery. Equip’s five-person care teams include dieticians, physicians, therapists, and mentors who deliver wrap-around support to provide families progress and lasting recovery. Kristina Saffran and Erin Parks co-founded the company in San Diego, California, in 2019.",
-  "describedBy": "general-catalyst",
+  "description": "Virtual, evidence-based eating disorder treatment for all diagnoses.",
+  "describedBy": "equip.health",
   "investors": [
     "general-catalyst"
   ],

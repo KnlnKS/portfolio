@@ -1,6 +1,8 @@
 {
   "name": "BirdBuddy",
   "status": "active",
+  "description": "Birdbuddy is a smart bird feeder that notifies you of feathered visitors, captures their photos and organizes them in a beautiful collection!",
+  "describedBy": "mybirdbuddy.com",
   "investors": [
     "general-catalyst"
   ],
