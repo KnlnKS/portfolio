@@ -1,7 +1,7 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
-import { capture, fetchStaying, maybe, parseJson } from "../http.ts";
+import { capture, fetchStaying, maybe, missing, parseJson } from "../http.ts";
 import { unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -13,6 +13,7 @@ const HOSTED_LINK = new RegExp(
   String.raw`comeet\.com?/jobs/(${NAME})/(${UID})\b`,
   "giu"
 );
+const DEACTIVATED = /account has been deactivated/u;
 const SETUP = /COMEET\.init\(\{([\s\S]{0,2000}?)\}\)/giu;
 const SET_UID = new RegExp(String.raw`"company-uid"\s*:\s*"(${UID})"`, "iu");
 const SET_NAME = new RegExp(String.raw`"company-name"\s*:\s*"(${NAME})"`, "iu");
@@ -65,6 +66,10 @@ export const comeet: AtsConnector = {
   postings: (board) => {
     const url = `${HOSTED}/${board}`;
     return fetchStaying(url, url).pipe(
+      Effect.filterOrFail(
+        (html) => !DEACTIVATED.test(html),
+        () => missing(url, "The account is deactivated")
+      ),
       Effect.flatMap((html) => capture(url, html, POSITIONS)),
       Effect.flatMap(parseJson(url, Positions)),
       Effect.map((positions) =>
