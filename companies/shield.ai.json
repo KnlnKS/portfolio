@@ -1,8 +1,8 @@
 {
   "name": "Shield AI",
   "status": "active",
-  "description": "Shield AI's mission is to protect service members and innocent civilians with artificially intelligent systems. Our initial focus is on the last several miles of the battlefield where we lack capability to collect intelligence. This area is beyond the view of high altitude sensors, too dangerous for people, and too complex for robots to navigate. Consequently, service members are asked to make life altering decisions with limited information. Mistakes are made that cost lives and incur massive collateral damage. Such mistakes cause the United States to lose support of local populations and make conflict unwinnable. This problem is widely recognized throughout the DoD, including the most senior leadership. To address this problem, we are building swarms of small intelligent robots to collect the critical missing information. The systems will scour indoor and outdoor spaces in search of threats and innocent people. They will be deployed by people, trucks, ships, aircraft, and other robots. These robots will become more numerous in combat areas than soldiers. Synthesized information will be presented to service members who will be empowered to make decisions leading to intended outcomes without collateral damage. Conflict becomes less brutal.",
-  "describedBy": "a16z",
+  "description": "Shield is a defense-tech company building the world's best AI pilots and next-generation aircraft.",
+  "describedBy": "shield.ai",
   "investors": [
     "a16z"
   ],

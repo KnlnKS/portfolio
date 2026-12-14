@@ -1,5 +1,7 @@
 {
   "name": "DIY",
+  "description": "DIY is a safe online community where kids can connect, share their creations of common interests like Art, Minecraft, Roblox, Music, and more!",
+  "describedBy": "diy.org",
   "investors": [
     "kleiner-perkins"
   ],

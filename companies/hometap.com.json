@@ -1,8 +1,8 @@
 {
   "name": "HomeTap",
   "status": "active",
-  "description": "Hometap is a fintech company that offers home equity investments, providing homeowners with immediate access to funds without the need for loans or selling their home. Homeowners can use the funds for whatever they'd like, from paying off debt to making renovations, without added debt or monthly payments.",
-  "describedBy": "general-catalyst",
+  "description": "Hometap provides a loan alternative called a home equity investment, allowing homeowners to tap their home equity without monthly payments",
+  "describedBy": "hometap.com",
   "investors": [
     "general-catalyst"
   ],

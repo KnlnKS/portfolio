@@ -1,8 +1,8 @@
 {
   "name": "PlainID",
   "status": "active",
-  "description": "PlainID provides both Business AND Admin teams with a simple and intuitive means to control their organization’s entire authorization process, all based on your own business logic.",
-  "describedBy": "insight-partners",
+  "description": "Secure AI agents, APIs, data, and apps with PlainID’s runtime authorization platform. Centralize policies and enforce least-privilege access at scale.",
+  "describedBy": "plainid.com",
   "investors": [
     "insight-partners"
   ],

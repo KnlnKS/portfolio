@@ -1,8 +1,8 @@
 {
   "name": "Scalar",
   "status": "active",
-  "description": "Scalar analyzes your business context and delivers actionable strategic insights with the precision of a seasoned C-suite executive. Built to make you extraordinarily strategic, Scalar is the best way to get an expert-level business strategy with AI.",
-  "describedBy": "general-catalyst",
+  "description": "Scalar is the infrastructure layer between an API and the agents that use it. One OpenAPI document in; docs, SDKs, and a hosted MCP server out.",
+  "describedBy": "scalar.com",
   "investors": [
     "general-catalyst"
   ],

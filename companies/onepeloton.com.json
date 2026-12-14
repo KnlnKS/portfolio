@@ -1,5 +1,7 @@
 {
   "name": "Peloton",
+  "description": "Discover Peloton’s fitness equipment and personalized workout plans. From cardio to strength, find an exercise program that keeps you motivated and on track.",
+  "describedBy": "onepeloton.com",
   "investors": [
     "coatue",
     "kleiner-perkins"

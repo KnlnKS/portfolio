@@ -1,8 +1,8 @@
 {
   "name": "Frontegg",
   "status": "active",
-  "description": "Frontegg provides user management capabilities for modern applications. It empowers software teams with user infrastructure features for the product-led era, from fundamental authentication flows to the most complex customer-facing capabilities. Since its founding in 2019, Frontegg has raised $30M from top-tier global VCs Insight Partners, Pitango First, i3 Equity and Global Founders Capital, and is currently used by dozens of fast-growing companies around the globe.",
-  "describedBy": "insight-partners",
+  "description": "Frontegg is customer identity and access management (CIAM) for B2B SaaS: login, SSO, SCIM, multi-tenancy and a customer admin portal. Free up to 7,500 MAU.",
+  "describedBy": "frontegg.com",
   "investors": [
     "insight-partners"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "Terra Industries",
+  "description": "Terra builds autonomous air, ground, and command systems to protect critical infrastructure and resources across the Global South.",
+  "describedBy": "terraindustries.co",
   "investors": [
     "8vc"
   ],

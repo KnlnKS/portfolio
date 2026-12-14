@@ -1,0 +1,14 @@
+{
+  "name": "Bot MD",
+  "status": "active",
+  "description": "AI Clinical Assistant for Doctors",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "bot-md"
+  },
+  "searched": "2026-12-14"
+}

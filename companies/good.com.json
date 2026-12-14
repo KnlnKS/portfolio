@@ -1,5 +1,7 @@
 {
   "name": "Good Technology",
+  "description": "Learn how BlackBerry operates through two divisions — BlackBerry Secure Communications and QNX — delivering mission‑critical security and embedded software.",
+  "describedBy": "good.com",
   "investors": [
     "kleiner-perkins"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Lola",
   "status": "acquired",
-  "description": "Lola Agent is an AI which acts like the world's best travel agent who knows all of your preferences.",
-  "describedBy": "gv",
+  "description": "Lola is an AI assistant for experiences. Find hotels and restaurants, get insider access, and book it all in one place.",
+  "describedBy": "lola.com",
   "investors": [
     "accel",
     "gv"

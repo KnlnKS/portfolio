@@ -1,8 +1,8 @@
 {
   "name": "Studdy",
   "status": "active",
-  "description": "An AI tutor that helps you study",
-  "describedBy": "y-combinator",
+  "description": "Meet your AI whiteboard tutor. Studdy teaches you step-by-step on an interactive whiteboard — covering math, science, and more. Try it free.",
+  "describedBy": "studdyai.com",
   "investors": [
     "y-combinator"
   ],

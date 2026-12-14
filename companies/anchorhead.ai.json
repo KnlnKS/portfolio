@@ -1,8 +1,8 @@
 {
   "name": "Anchorhead",
   "status": "active",
-  "description": "Evals for frontier research agents",
-  "describedBy": "y-combinator",
+  "description": "We have domain experts build real-world, custom evals for product teams — so you can assess capabilities, find edge cases, and prove value to customers.",
+  "describedBy": "anchorhead.ai",
   "investors": [
     "y-combinator"
   ],

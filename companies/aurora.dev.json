@@ -1,7 +1,7 @@
 {
   "name": "Aurora",
-  "description": "Aurora is an Ethereum Virtual Machine mechanism build on NEAR Protocol that's designed for Ethereum compatibility, scalability, high throughput, and low transaction costs.",
-  "describedBy": "dragonfly",
+  "description": "Any chain. Any asset. One integration. Aurora Intents Connect is the cross-chain execution layer for your app.",
+  "describedBy": "aurora.dev",
   "investors": [
     "dragonfly"
   ],

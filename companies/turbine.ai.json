@@ -1,8 +1,8 @@
 {
   "name": "Turbine",
   "status": "active",
-  "description": "AI driven drug discovery",
-  "describedBy": "accel",
+  "description": "Turbine's vLab® built for biopharma: run millions of in silico experiments and take only the best candidates to the wet lab.",
+  "describedBy": "turbine.ai",
   "investors": [
     "accel"
   ],

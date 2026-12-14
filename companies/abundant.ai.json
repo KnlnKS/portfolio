@@ -1,8 +1,8 @@
 {
   "name": "Abundant",
   "status": "active",
-  "description": "Agent simulation and RL for researchers",
-  "describedBy": "y-combinator",
+  "description": "Environments and datasets for RL. Powering the world's leading AI labs.",
+  "describedBy": "abundant.ai",
   "investors": [
     "y-combinator"
   ],

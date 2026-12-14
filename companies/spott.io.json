@@ -1,8 +1,8 @@
 {
   "name": "Spott",
   "status": "active",
-  "description": "AI-native ATS/CRM for recruiting firms",
-  "describedBy": "y-combinator",
+  "description": "Spott is the AI-native ATS and CRM built for recruitment and staffing firms to manage candidates, automate workflows, and close placements faster.",
+  "describedBy": "spott.io",
   "investors": [
     "y-combinator"
   ],

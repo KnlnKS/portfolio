@@ -1,8 +1,8 @@
 {
   "name": "OverOps",
   "status": "active",
-  "description": "OverOps is a real-time event intelligence company that enables organizations to understand when and why their applications break in production. OverOps dynamically captures unique smart data from inside the application runtime that allows operations and development teams to troubleshoot 10X faster than traditional log management solutions. In its first year OverOps has attracted over 120 customers like Samsung, HP Enterprise and Cotiviti who are transforming the way they manage applications in production.",
-  "describedBy": "lightspeed",
+  "description": "Resolve incidents faster with AI-driven triage, contextual insights, and streamlined collaboration for improved reliability and reduced downtime.",
+  "describedBy": "overops.com",
   "investors": [
     "lightspeed"
   ],

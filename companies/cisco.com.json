@@ -1,8 +1,8 @@
 {
   "name": "Cisco",
   "status": "public",
-  "description": "Cisco was one of the first companies to sell commercially successful routers for multiple network protocols. Today Cisco connects people, data and processes through its cloud-computing applications and services. Its hardware, software and services create the internet solutions that make networks possible.",
-  "describedBy": "sequoia",
+  "description": "Cisco is a worldwide technology leader powering an inclusive future for all. Learn more about our products, services, solutions, and innovations.",
+  "describedBy": "cisco.com",
   "investors": [
     "sequoia",
     "kleiner-perkins"

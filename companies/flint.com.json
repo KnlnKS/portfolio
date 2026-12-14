@@ -1,8 +1,10 @@
 {
   "name": "Flint",
-  "description": "Autonomous websites",
-  "describedBy": "neo",
+  "status": "active",
+  "description": "Flint publishes high-converting, on-brand, GEO-ranked landing pages weeks ahead of time and without rebuilds.",
+  "describedBy": "accel",
   "investors": [
+    "accel",
     "neo"
   ],
   "board": {

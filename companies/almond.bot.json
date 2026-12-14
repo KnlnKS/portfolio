@@ -1,8 +1,8 @@
 {
   "name": "Almond",
   "status": "active",
-  "description": "America's robot factory",
-  "describedBy": "y-combinator",
+  "description": "Axol, a dual-arm robot, and Raven, NVIDIA Jetson computers with 8× GMSL2 and CAN FD: hardware for builders working on physical AI.",
+  "describedBy": "almond.bot",
   "investors": [
     "y-combinator"
   ],

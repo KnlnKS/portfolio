@@ -1,7 +1,7 @@
 {
   "name": "Flatfile",
-  "description": "Obvious develops an AI-powered workspace platform for creating and managing business content, workflows, and applications. The platform enables users to generate documents, spreadsheets, presentations, dashboards, timelines, and custom applications through AI-assisted tools and collaborative features. It also supports workflow automation, recurring tasks, integrations with external systems, and shared workspaces for teams. Obvious provides built-in tools for coding, project organization, meeting transcription, and data management within a unified interface. The platform is used across functions such as Marketing, Recruiting, Operations, and Business Analysis.",
-  "describedBy": "scale-venture-partners",
+  "description": "Flatfile is the AI data preparation and migration software that helps teams extract, prepare, map, transform, and validate messy data.",
+  "describedBy": "flatfile.com",
   "investors": [
     "scale-venture-partners"
   ],

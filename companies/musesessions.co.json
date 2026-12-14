@@ -1,8 +1,8 @@
 {
   "name": "Muse App Inc",
   "status": "active",
-  "description": "Luis Caballero, born in Oklahoma City, acquired a diverse set of self-taught skills at an early age, including music production, website development, and social media growth. He leveraged these skills to fund his computer science studies at the University of Oklahoma, where he would eventually meet his cofounder, Sung Choi. Originally from South Korea, Sung moved to the U.S. in second grade and always had a passion for programming and making products, which persisted into his college years and led to the decision to collaborate with Luis. Together, they founded Muse, a collaboration platform for music creators designed to simplify the process of producing, recording, and sharing ideas in real time.",
-  "describedBy": "a16z",
+  "description": "Muse is a virtual music studio. Download the Muse app to record, produce, and collaborate in real-time. Join our community and make music online with any DAW.",
+  "describedBy": "musesessions.co",
   "investors": [
     "a16z"
   ],

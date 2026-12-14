@@ -1,7 +1,7 @@
 {
   "name": "Neo4j",
-  "description": "Neo4j Graph Intelligence Platform transforms data into knowledge, powering dynamic, personalized, and autonomous AI systems and intelligent applications so organizations can act faster with confidence.",
-  "describedBy": "gv",
+  "description": "Connect data as it's stored with Neo4j. Perform powerful, complex queries at scale and speed with our graph data platform.",
+  "describedBy": "neo4j.com",
   "investors": [
     "gv"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Specific.ai",
   "status": "active",
+  "description": "SpecificAI provides SLM Factory, an Auto Distillation Platform that turns repeatable LLM tasks into small models that beat or match the LLM on that task.",
+  "describedBy": "specific.ai",
   "investors": [
     "zeev-ventures"
   ],

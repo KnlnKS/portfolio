@@ -1,6 +1,8 @@
 {
   "name": "Proximal",
   "status": "active",
+  "description": "Proximal is a research lab for coding data. We build the data engine behind the next generation of autonomous coding agents.",
+  "describedBy": "proximal.so",
   "investors": [
     "general-catalyst"
   ],

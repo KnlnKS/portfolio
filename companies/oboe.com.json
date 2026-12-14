@@ -1,7 +1,10 @@
 {
   "name": "Oboe",
   "status": "active",
+  "description": "Puzzles designed to make you a little smarter every day",
+  "describedBy": "oboe.com",
   "investors": [
     "a16z"
-  ]
+  ],
+  "searched": "2026-12-14"
 }

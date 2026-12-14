@@ -5,12 +5,6 @@
   "investors": [
     "neo"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "gptzero"
-  },
-  "guessed": true,
-  "searched": "2026-12-13",
   "override": {
     "status": "acquired",
     "why": "Superhuman (formerly Grammarly) announced it was buying GPTZero on June 23, 2026, and the deal closed by October 2026."

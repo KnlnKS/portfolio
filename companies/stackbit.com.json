@@ -1,7 +1,7 @@
 {
   "name": "Stackbit",
-  "description": "Stackbit is powering the modern, composable web stack. Enterprise customers (TELUS, Takeda, Wellster, Abodu) and their award-winning agency partners (AKQA, Novvum, Rangle, Havas, Appnovation, Apply) use Stackbit's Site Builder Platform to launch 1 to 1,000+ websites modern, headless, and cloud based tools like Contentful, Netlify, Sanity, Shopify, Ninetailed, and others.",
-  "describedBy": "kleiner-perkins",
+  "description": "Start with a prompt, agent, or code. Netlify gives you everything you need to create, share, and run your app at any scale.",
+  "describedBy": "stackbit.com",
   "investors": [
     "kleiner-perkins"
   ],

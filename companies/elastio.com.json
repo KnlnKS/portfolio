@@ -1,7 +1,7 @@
 {
   "name": "elastio",
-  "description": "Cloud backup service that provides backup and recovery solutions",
-  "describedBy": "bain-capital-ventures",
+  "description": "Elastio AI investigates machine images and snapshots for evidence of compromise. Hunt detects ransomware, malware, and corruption to inform recovery decisions.",
+  "describedBy": "elastio.com",
   "investors": [
     "bain-capital-ventures"
   ],

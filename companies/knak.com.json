@@ -1,8 +1,8 @@
 {
   "name": "Knak",
   "status": "active",
-  "description": "Knak is the first codeless campaign creation platform built for enterprise marketing teams. It lets anyone create beautiful, on-brand emails and landing pages, with no coding or outside support required. Knak integrates seamlessly with top marketing automation platforms like Adobe Campaign, Adobe Marketo Engage, Oracle Eloqua, Oracle Responsys, Salesforce Marketing Cloud, and Salesforce Pardot, to name a few. Trusted by some of the world's largest brands, Knak helps enterprise marketers get to market with digital campaigns in minutes or hours, rather than days or weeks.",
-  "describedBy": "insight-partners",
+  "description": "Knak is the Agentic Production Layer for enterprise marketing, where AI-forward teams produce on-brand emails, landing pages, and campaigns at scale.",
+  "describedBy": "knak.com",
   "investors": [
     "insight-partners"
   ],

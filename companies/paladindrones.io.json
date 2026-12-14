@@ -1,8 +1,8 @@
 {
-  "name": "Paladin Drones",
+  "name": "Paladin",
   "status": "active",
-  "description": "We deploy autonomous drones to 911 calls. Our software gives first…",
-  "describedBy": "y-combinator",
+  "description": "Get eyes on scene in under 90 seconds. Paladin delivers real-time aerial intelligence before first responders arrive, improving safety and response.",
+  "describedBy": "paladindrones.io",
   "investors": [
     "khosla-ventures",
     "y-combinator"

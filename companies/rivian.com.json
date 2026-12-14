@@ -1,6 +1,8 @@
 {
   "name": "Rivian",
   "status": "active",
+  "description": "Discover Rivian's long-range electric vehicles, innovative EV trucks, SUVs and vans built for adventure. Join the movement towards a sustainable future.",
+  "describedBy": "rivian.com",
   "investors": [
     "coatue"
   ],

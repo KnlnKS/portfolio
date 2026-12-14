@@ -1,6 +1,8 @@
 {
   "name": "Aspire Health",
   "status": "acquired",
+  "description": "Trusted for 30+ years, CareMore Health provides personalized primary care, chronic condition support, and Medicare-friendly doctors for coordinated care.",
+  "describedBy": "aspirehealthcare.com",
   "investors": [
     "gv"
   ]

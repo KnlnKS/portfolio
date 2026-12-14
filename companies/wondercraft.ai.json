@@ -1,8 +1,8 @@
 {
   "name": "Wondercraft",
   "status": "active",
-  "description": "Create video by chatting to AI",
-  "describedBy": "y-combinator",
+  "description": "AI-native video studio with a real editor, every top model and an AI agent as your creative assistant. Create videos and podcasts by chatting with AI.",
+  "describedBy": "wondercraft.ai",
   "investors": [
     "y-combinator"
   ],

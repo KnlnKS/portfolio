@@ -1,8 +1,8 @@
 {
   "name": "Hamming AI",
   "status": "active",
-  "description": "Complete QA platform for voice agents",
-  "describedBy": "y-combinator",
+  "description": "Hamming is the security layer for voice and chat agents: testing before launch, red teaming before release, monitoring on every live call.",
+  "describedBy": "hamming.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "MessageMe",
   "status": "acquired",
+  "description": "Experience the free messenger that everyone's talking about.",
+  "describedBy": "messageme.com",
   "investors": [
     "gv"
   ]

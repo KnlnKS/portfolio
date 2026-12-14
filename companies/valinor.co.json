@@ -1,8 +1,8 @@
 {
   "name": "Valinor",
   "status": "active",
-  "description": "Developer of a go-to-market engine designed for technologists building products for defense. The company provides a marketplace for the development of technologists building products to get more products into the hands of warfighters and public servants who need them, enabling builders, government, and capital providers to participate in the defense and broader government tech landscape and ensure real mission gaps are fulfilled.",
-  "describedBy": "general-catalyst",
+  "description": "Valinor is a new kind of defense and government tech company. We build and buy mission-critical technologies to fill the gaps others ignore.",
+  "describedBy": "valinor.co",
   "investors": [
     "general-catalyst"
   ],

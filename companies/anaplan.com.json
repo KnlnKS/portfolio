@@ -1,8 +1,8 @@
 {
   "name": "Anaplan",
   "status": "public",
-  "description": "Anaplan is the leading planning and performance management platform for smart businesses. Anaplan delivers an unrivaled planning and modeling engine, predictive analytics, collaboration in the cloud, and a simple interface for business users.",
-  "describedBy": "salesforce-ventures",
+  "description": "The scenario planning and analysis platform where AI, data, and planning converge to make the right decisions, right now.",
+  "describedBy": "anaplan.com",
   "investors": [
     "salesforce-ventures",
     "coatue"

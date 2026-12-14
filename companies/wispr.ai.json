@@ -1,8 +1,8 @@
 {
   "name": "Wispr AI",
   "status": "active",
-  "description": "Wispr is the voice interface company building a faster, more intuitive way to interact with your devices. Its first product, Flow, brings fast, accurate speech-to-text and AI-powered commands to every app.",
-  "describedBy": "nea",
+  "description": "Flow makes writing quick and clear with seamless voice dictation. It is the fastest, smartest way to type with your voice.",
+  "describedBy": "wispr.ai",
   "investors": [
     "nea"
   ],

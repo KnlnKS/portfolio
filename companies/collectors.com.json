@@ -1,7 +1,7 @@
 {
   "name": "Collectors",
-  "description": "Collectors provides a solution for collectible authentication and management. Collectors brands include PSA (trading cards and memorabilia), PCGS (coins and currency), and WATA (video games and pop culture), as well as Goldin, an online collectibles marketplace. The company assists collectors in pursuing their passion by providing grading and authentication tools, as well as marketplaces to buy and sell collectibles.",
-  "describedBy": "thrive-capital",
+  "description": "The infrastructure that powers trust, security, and opportunity in collectibles.",
+  "describedBy": "collectors.com",
   "investors": [
     "thrive-capital"
   ],

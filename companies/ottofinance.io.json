@@ -1,7 +1,7 @@
 {
   "name": "Otto Finance",
-  "description": "Otto is transforming wealth management by automating key advisory workflows with AI, freeing wealth managers from outdated systems and processes. Its orchestration platform enhances efficiency, enabling advisers to serve more clients with precision. Otto streamlines & automates client onboarding, servicing, reporting, and communication, generating content and highlighting key actions. The platform also elevates the client experience through a next-gen portal, delivering scalable, personalised service seamlessly integrated into the adviser’s workflow.",
-  "describedBy": "sequoia",
+  "description": "The AI automation and governance platform for regulated UK wealth management. Automate onboarding, annual reviews, and compliance — with a full audit trail.",
+  "describedBy": "ottofinance.io",
   "investors": [
     "sequoia"
   ],

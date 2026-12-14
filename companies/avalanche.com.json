@@ -1,8 +1,10 @@
 {
   "name": "Avalanche",
+  "status": "active",
   "description": "Avalanche is a high-speed, low-cost blockchain platform for decentralized applications and enterprise blockchain deployments.",
   "describedBy": "dragonfly",
   "investors": [
+    "a16z",
     "dragonfly"
   ],
   "searched": "2026-12-13"

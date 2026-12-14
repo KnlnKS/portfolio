@@ -1,7 +1,7 @@
 {
   "name": "Portkey",
-  "description": "AI Gateway, Guardrails, and Governance. Processing 14 Billion+ LLM tokens every day. Backed by Lightspeed.",
-  "describedBy": "lightspeed",
+  "description": "Democratize and productionize Gen AI across your entire org with Portkey's suite of AI gateway, observability, guardrails, and prompt management modules.",
+  "describedBy": "portkey.ai",
   "investors": [
     "lightspeed"
   ],

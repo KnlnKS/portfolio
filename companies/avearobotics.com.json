@@ -1,8 +1,8 @@
 {
   "name": "Avea Robotics",
   "status": "acquired",
-  "description": "The human-in-the-loop system for robots",
-  "describedBy": "y-combinator",
+  "description": "Remotely operate, monitor, recover, and improve robots in the real world — from the first teleoperation demo to fleet-scale supervised autonomy.",
+  "describedBy": "avearobotics.com",
   "investors": [
     "y-combinator"
   ]

@@ -1,6 +1,8 @@
 {
   "name": "Commerce Layer",
   "status": "active",
+  "description": "AI agents will discover products, make recommendations, and complete purchases on behalf of people. Commerce Layer provides the API infrastructure powering this shift.",
+  "describedBy": "commercelayer.io",
   "investors": [
     "coatue"
   ],

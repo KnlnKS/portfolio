@@ -1,8 +1,8 @@
 {
   "name": "Rowboat Labs",
   "status": "active",
-  "description": "Open-source AI coworker with memory",
-  "describedBy": "y-combinator",
+  "description": "Spin up agents, add them to a group chat, and let them collaborate on shared goals. Free and open source.",
+  "describedBy": "rowboatlabs.com",
   "investors": [
     "y-combinator"
   ],

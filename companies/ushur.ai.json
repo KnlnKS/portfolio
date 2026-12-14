@@ -1,7 +1,7 @@
 {
   "name": "Ushur",
-  "description": "Ushur delivers the world’s first AI-powered Customer Experience Automation™ platform that has been purpose-built, from the ground up, to intelligently automate entire customer journeys, end to end. Designed to deliver delightful, hyper-personalized customer experiences through rapid issue resolution and unified, omnichannel engagement, Ushur is the first-of-its-kind system of intelligence. It combines Conversational Automation and Knowledge Work Automation in a No-Code, Cloud-native, SaaS platform to digitally transform every step of the complete enterprise customer experience – from Micro-engagements™ to entire customer journeys.",
-  "describedBy": "8vc",
+  "description": "AI agents that resolve customer requests end to end across voice, SMS, email, and web. Built for healthcare, insurance, financial services, and public sector.",
+  "describedBy": "ushur.ai",
   "investors": [
     "8vc"
   ],

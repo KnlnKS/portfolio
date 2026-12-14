@@ -1,8 +1,8 @@
 {
   "name": "Claros",
   "status": "active",
-  "description": "Claros is a power management technology company that develops hardware and software solutions for data center power delivery and AI computing infrastructure. The company develops Integrated Voltage Regulators (IVRs) that deliver power closer to AI processors to reduce energy loss and improve compute efficiency. It also develops Power Gateway, an 800 VDC intelligent power distribution platform designed to reduce power conversion losses and coordinate energy from utilities, generators, renewable sources, and energy storage systems. Claros focuses on improving power efficiency, compute density, reliability, and infrastructure costs for data centers and AI workloads.",
-  "describedBy": "general-catalyst",
+  "description": "Reimagine your data center infrastructure, optimize your energy efficiency, and unlock sustainable, high-performance computing with Claros.",
+  "describedBy": "claros.tech",
   "investors": [
     "general-catalyst"
   ],

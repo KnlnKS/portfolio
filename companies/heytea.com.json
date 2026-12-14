@@ -1,6 +1,8 @@
 {
   "name": "HeyTea",
   "status": "active",
+  "description": "heytea - new style tea by inspiration",
+  "describedBy": "heytea.com",
   "investors": [
     "coatue"
   ],

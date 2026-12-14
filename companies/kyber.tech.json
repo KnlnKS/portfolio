@@ -1,7 +1,7 @@
 {
   "name": "Kyber",
-  "description": "Kyber is building the real-time infrastructure that makes machines feel local. Kyber technology helps enable instant, secure, and reliable remote control and observation of remote desktops, robots, drones, autonomous vehicles, 3D/XR universes, and AI agents with the lowest latency possible, transforming remote interaction into a seamless real-time experience. It adapts to any networks and networking conditions.",
-  "describedBy": "lightspeed",
+  "description": "Kyber is real-time infrastructure for machine control. Robots, drones, vehicles. Remote desktops. Immersive environments.",
+  "describedBy": "kyber.tech",
   "investors": [
     "lightspeed"
   ],

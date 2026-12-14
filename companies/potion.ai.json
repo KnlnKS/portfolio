@@ -1,8 +1,8 @@
 {
   "name": "Potion",
   "status": "active",
-  "description": "AI for product formulation",
-  "describedBy": "y-combinator",
+  "description": "Think it, create it—with AI-native software for ingredient management, formulation, and compliance",
+  "describedBy": "potion.ai",
   "investors": [
     "y-combinator"
   ],

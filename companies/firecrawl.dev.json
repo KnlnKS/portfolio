@@ -1,8 +1,8 @@
 {
   "name": "Firecrawl",
   "status": "active",
-  "description": "The open knowledge economy for AI.",
-  "describedBy": "y-combinator",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "describedBy": "firecrawl.dev",
   "investors": [
     "y-combinator"
   ],

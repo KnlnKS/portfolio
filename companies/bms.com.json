@@ -1,5 +1,7 @@
 {
   "name": "iPierian",
+  "description": "Bristol Myers Squibb is a global biopharmaceutical company committed to discovering, developing and delivering innovative medicines to patients with serious diseases.",
+  "describedBy": "bms.com",
   "investors": [
     "kleiner-perkins"
   ],

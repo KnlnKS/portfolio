@@ -1,7 +1,7 @@
 {
   "name": "Healthleap",
-  "description": "Healthleap shows hospital clinicians which patients need them first. Its software reads the EHR of every inpatient each night. It screens each patient for conditions that often go undiagnosed. Clinicians see the results in the EHR every morning. Patients at risk get care earlier in their stay. Providers get paid for the care they deliver.",
-  "describedBy": "sequoia",
+  "description": "Healthleap helps hospital nutrition teams prioritize adult inpatient assessments with daily AI malnutrition screening and nutrition-risk scores in the EHR.",
+  "describedBy": "healthleap.ai",
   "investors": [
     "sequoia",
     "first-round"

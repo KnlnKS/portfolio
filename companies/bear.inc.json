@@ -1,8 +1,8 @@
 {
   "name": "Bear",
   "status": "active",
-  "description": "AI-native accounting firm.",
-  "describedBy": "y-combinator",
+  "description": "Bear on tekoälynatiivi tilitoimisto. Lähetät kuitit ja kysymykset viestillä, ja kirjanpitosi on ajan tasalla joka päivä.",
+  "describedBy": "bear.inc",
   "investors": [
     "y-combinator"
   ],

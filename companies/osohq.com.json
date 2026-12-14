@@ -1,8 +1,8 @@
 {
   "name": "Oso",
   "status": "acquired",
-  "description": "Oso puts security in the hands of the makers by presenting security as code. It gives developers a library for authorization, with the freedom to shape and extend it as their needs evolve. By offloading this mental work, developers all over the world can shift their focus to moving fast.",
-  "describedBy": "sequoia",
+  "description": "Oso helps companies run agents in production with confidence using monitoring, access controls, and automated least privilege.",
+  "describedBy": "osohq.com",
   "investors": [
     "sequoia",
     "felicis"

@@ -1,6 +1,8 @@
 {
   "name": "Wonderbly",
   "status": "acquired",
+  "description": "Browse Wonderbly's personalized kids’ and adult books for the perfect gift to make your loved ones feel extraordinarily special. Choose yours today.",
+  "describedBy": "wonderbly.com",
   "investors": [
     "gv"
   ]

@@ -1,7 +1,7 @@
 {
   "name": "Anatomy",
-  "description": "Anatomy is building the financial OS for healthcare. A provider’s financial data currently lives in two places, the mail and bank accounts, and those systems sit in separate silos. Providers and the billing organizations that serve them can struggle to see which insurance revenue has been paid and which needs follow-up. Anatomy is designed to be a single system of record for money and remittance data: converting EOBs to ERAs with AI, digitizing payments and mail through lockbox services, and automating bank reconciliation and posting. Every payment matched to the remittance behind it.",
-  "describedBy": "lightspeed",
+  "description": "Automate healthcare payments from mailroom to posting. Anatomy deposits checks, converts EOBs to 835s, and matches every deposit to its claim. Book a demo.",
+  "describedBy": "anatomy.com",
   "investors": [
     "lightspeed"
   ],

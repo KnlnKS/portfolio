@@ -1,8 +1,10 @@
 {
   "name": "Altara",
-  "description": "AI for industrial innovation",
-  "describedBy": "neo",
+  "status": "active",
+  "description": "Scientific intelligence platform for the physical sciences.",
+  "describedBy": "greylock",
   "investors": [
+    "greylock",
     "neo"
   ],
   "board": {

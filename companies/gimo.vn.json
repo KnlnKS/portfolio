@@ -5,5 +5,10 @@
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "gimo"
+  },
+  "searched": "2026-12-14"
 }

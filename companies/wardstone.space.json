@@ -1,0 +1,14 @@
+{
+  "name": "Wardstone",
+  "status": "active",
+  "description": "We design, build, and deploy modular interceptors to kinetically counter air-breathing and ballistic missiles.",
+  "describedBy": "wardstone.space",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "wardstone-space"
+  },
+  "searched": "2026-12-09"
+}

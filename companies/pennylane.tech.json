@@ -1,7 +1,7 @@
 {
   "name": "Pennylane",
-  "description": "Pennylane is a full-stack financial management platform connecting all financial data for business owners and their CPAs. It offers a full and detailed overview that helps business owners make smarter decisions and manage their finances.",
-  "describedBy": "sequoia",
+  "description": "Nos clients, startups et TPE/PMEs, savent que leur compta est bien tenue et peuvent accéder à une vue pilotage customisée mise à jour en temps réel.",
+  "describedBy": "pennylane.tech",
   "investors": [
     "sequoia"
   ],

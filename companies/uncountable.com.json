@@ -1,7 +1,7 @@
 {
   "name": "Uncountable",
-  "description": "Uncountable provides a unified R&D laboratory informatics platform for digital transformation in industrial research and development. The company offers a cloud-based solution purpose-built for R&D environments that allows enterprises to unify experimental data, accelerate product development cycles, and deploy AI-driven optimization tools. Its AI-powered solution helps enterprise R&D organizations modernize and streamline data management and analysis—providing scientists, chemists, and researchers with a single and easily accessible web-based platform that comes integrated with all the critical data systems and tools used in the laboratory, including Electronic Lab Notebooks (ELNs), Laboratory Information Management Systems (LIMS), Product Lifecycle Management (PLM), Quality Management Systems (QMS), and advanced visualization and reporting tools.",
-  "describedBy": "8vc",
+  "description": "Uncountable is the AI platform that unifies R&D, QC, and PLM data across the full product lifecycle, for traceability, compliance, and faster decisions.",
+  "describedBy": "uncountable.com",
   "investors": [
     "8vc"
   ],

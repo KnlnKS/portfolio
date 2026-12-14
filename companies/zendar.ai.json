@@ -1,0 +1,15 @@
+{
+  "name": "Zendar",
+  "status": "active",
+  "description": "Multi-Mission Enterprise Robots. Zendar installs, operates and maintains the robots and shuttles that run your site’s rounds, deliveries and trips.",
+  "describedBy": "zendar.ai",
+  "investors": [
+    "khosla-ventures",
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "zendar"
+  },
+  "searched": "2026-12-11"
+}

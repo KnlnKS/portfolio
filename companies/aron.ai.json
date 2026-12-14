@@ -1,10 +1,11 @@
 {
   "name": "Negotiateai Inc.",
-  "description": "NegotiateAI Inc. provides a procurement platform designed to analyze, benchmark, and automate negotiations for indirect spending. The platform aims to capture savings in manufacturing procurement by streamlining processes and enhancing efficiency.",
-  "describedBy": "menlo-ventures",
+  "description": "Aron runs the work of procurement. Sourcing, supplier chasing and invoice checks, starting from the files you already have. No integration required.",
+  "describedBy": "aron.ai",
   "investors": [
     "menlo-ventures"
   ],
+  "searched": "2026-12-14",
   "override": {
     "name": "Aron",
     "fallback": "active",

@@ -1,7 +1,7 @@
 {
   "name": "Breeze.cash",
-  "description": "Breeze is the agentic workforce for payments. AI agents run fraud, chargebacks, approvals and payouts as one operation, owning the rails and the risk so payments are not the blocker for growth. Companies can launch without a new currency, a new bank account, a new entity or a new tax stack, and they plug into Breeze instead of scaling a payments team themselves.",
-  "describedBy": "sequoia",
+  "description": "Breeze is the agentic workforce for payments. AI agents run fraud, chargebacks, approvals and payouts as one operation, owning the rails and the risk.",
+  "describedBy": "breeze.com",
   "investors": [
     "sequoia"
   ],

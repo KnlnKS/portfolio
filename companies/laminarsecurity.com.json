@@ -1,8 +1,8 @@
 {
   "name": "Laminar Security",
   "status": "acquired",
-  "description": "Laminar’s Cloud Data Security Platform protects data for everything you build and run in the cloud across cloud providers and cloud data warehouses such as Snowflake. The platform autonomously and continuously discovers and classifies new datastores for complete visibility, prioritizes risk based on sensitivity and data risk posture, secures data by remediating weak controls, and actively monitors for egress and access anomalies. Designed for the",
-  "describedBy": "salesforce-ventures",
+  "description": "Unify Microsoft 365 recovery across data, identity, posture, and AI. Restore your Minimum Viable Business in hours, not weeks, with autonomous recovery.",
+  "describedBy": "laminarsecurity.com",
   "investors": [
     "salesforce-ventures"
   ]

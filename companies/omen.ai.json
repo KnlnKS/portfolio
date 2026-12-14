@@ -5,5 +5,10 @@
   "describedBy": "crv",
   "investors": [
     "crv"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "omenai"
+  },
+  "searched": "2026-12-14"
 }

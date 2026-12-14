@@ -1,8 +1,8 @@
 {
   "name": "GetDot",
   "status": "active",
-  "description": "Your AI Data Analyst",
-  "describedBy": "y-combinator",
+  "description": "Dot is the AI data analyst for your team. Ask in Slack, Teams or email and get the number, the chart and the work behind it. Trusted by Duolingo and Choco.",
+  "describedBy": "getdot.ai",
   "investors": [
     "y-combinator"
   ],

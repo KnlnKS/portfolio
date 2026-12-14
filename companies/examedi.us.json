@@ -1,8 +1,8 @@
 {
   "name": "Examedi",
   "status": "active",
-  "description": "Examedi is a healthcare startup that provides nurse and lab technician services directly at patients' homes for appointments. Examedi connects the availabilities of healthcare providers with patients.",
-  "describedBy": "general-catalyst",
+  "description": "Take care of your health and your loved ones in the simplest way. Schedule here",
+  "describedBy": "examedi.us",
   "investors": [
     "general-catalyst",
     "8vc"

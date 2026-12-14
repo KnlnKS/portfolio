@@ -1,8 +1,8 @@
 {
   "name": "Truvio",
   "status": "active",
-  "description": "Truvio helps customers and partners close the ERP Value Gap by unifying finance, operations, and commerce within a Microsoft-native suite. By embedding deep domain expertise and AI-driven automation directly into Dynamics 365, Truvio aligns ERP capabilities with real-world complexity, automating repeatable work, guiding exceptions, and keeping processes compliant and in flow.",
-  "describedBy": "insight-partners",
+  "description": "Deploy autonomous AI agents for Microsoft Dynamics 365. Truvio bridges the ERP value gap with intelligent automation for Finance, AP, and Commerce.",
+  "describedBy": "truvio.com",
   "investors": [
     "insight-partners"
   ],

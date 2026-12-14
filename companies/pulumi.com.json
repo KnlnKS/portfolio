@@ -1,8 +1,8 @@
 {
   "name": "Pulumi",
   "status": "active",
-  "description": "Pulumi gives cloud engineering teams the ability to leverage the cloud in all aspects of their software -- including infrastructure provisioning, architecture, policy and testing. It supports all public, private, and hybrid clouds, in addition to 50+ other infrastructure providers, using familiar languages and tools including Python, JavaScript, TypeScript, Go and .NET/C#.",
-  "describedBy": "nea",
+  "description": "Pulumi is an open-source infrastructure as code platform that helps humans and agents build and manage cloud infrastructure with real programming languages.",
+  "describedBy": "pulumi.com",
   "investors": [
     "nea",
     "madrona"

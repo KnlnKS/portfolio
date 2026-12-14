@@ -1,6 +1,8 @@
 {
   "name": "Editas Medicine",
   "status": "public",
+  "description": "Editas Medicine is a leading gene editing company focused on developing CRISPR medicines for people with serious diseases.",
+  "describedBy": "editasmedicine.com",
   "investors": [
     "gv"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Pacific Fusion",
   "status": "active",
-  "description": "Pacific Fusion was founded in 2023 with the mission to power the world with abundant, affordable, clean energy. We are rapidly designing and building a pulsed magnetic fusion system to achieve net facility gain (more fusion energy output than stored energy input). In parallel, we are developing the key components required to build affordable fusion systems. Our plans are ambitious. We have raised more than $900M to date from investors, resourcing us to deliver on these plans. We are bringing together experienced scientists, engineers, and operators from the fusion community, hard tech industry, and other sectors. We are united by a shared sense of urgency to provide clean power for the world, particularly managing climate change while meeting growing global energy demand.",
-  "describedBy": "lightspeed",
+  "description": "Pacific Fusion was founded in 2023 with the mission to power the world with abundant, affordable, clean energy.",
+  "describedBy": "pacificfusion.com",
   "investors": [
     "lightspeed",
     "general-catalyst"

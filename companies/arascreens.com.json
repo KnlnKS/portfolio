@@ -1,6 +1,8 @@
 {
   "name": "Ara",
   "status": "active",
+  "description": "Ara designs, deploys and operates outdoor digital signage networks built to survive direct sun, extreme heat and 24/7 transit conditions. 4,600+ screens live, 4.1B monthly impressions.",
+  "describedBy": "arascreens.com",
   "investors": [
     "coatue"
   ],

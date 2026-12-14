@@ -1,8 +1,8 @@
 {
   "name": "Tavily",
   "status": "active",
-  "description": "Tavily is building the search layer that connects AI agents to the real-time web. Used by over a million monthly users, Tavily provides a suite of web-access APIs that allow agents to search, crawl, and extract structured insights from public and private sources at scale.",
-  "describedBy": "insight-partners",
+  "description": "Tavily is the real‑time search engine built for AI agents scaling from prototype to production. Get high-quality, fresh, structured web context from one API.",
+  "describedBy": "tavily.com",
   "investors": [
     "insight-partners"
   ],

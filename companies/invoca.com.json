@@ -1,8 +1,8 @@
 {
   "name": "Invoca",
   "status": "active",
-  "description": "Invoca is the leader in conversation intelligence for revenue teams that enables marketing, sales, customer experience, and eCommerce teams to understand and immediately act on the information consumers share via conversations. Through deep integrations with leading technology platforms, revenue teams can turn conversation data into automated action to enhance every digital touchpoint and human interaction,",
-  "describedBy": "salesforce-ventures",
+  "description": "Convert more inbound leads with AI that engages, qualifies, and routes high-intent buyers across online and offline journeys.",
+  "describedBy": "invoca.com",
   "investors": [
     "salesforce-ventures",
     "accel"

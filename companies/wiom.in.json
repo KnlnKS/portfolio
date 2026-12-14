@@ -1,8 +1,8 @@
 {
   "name": "Wiom",
   "status": "active",
-  "description": "Decentralized internet provider",
-  "describedBy": "accel",
+  "description": "रिचार्ज-वाला घर का नेट। जब चाहो नेट हो, जितना चाहिए उतना। मोबाइल डेटा नहीं, ब्रॉडबैंड नहीं, घर का अपना नेट।",
+  "describedBy": "wiom.in",
   "investors": [
     "accel"
   ],

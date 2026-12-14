@@ -1,8 +1,8 @@
 {
   "name": "Freesolo",
   "status": "active",
-  "description": "Product Native Models",
-  "describedBy": "y-combinator",
+  "description": "Freesolo builds tools for autonomous, efficient, and inexpensive training of small models.",
+  "describedBy": "freesolo.co",
   "investors": [
     "y-combinator"
   ],

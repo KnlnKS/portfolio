@@ -1,8 +1,8 @@
 {
   "name": "Highlight",
   "status": "active",
-  "description": "Highlight captures meeting content, screen context, and communication data to generate summaries, action items, and searchable insights. The platform supports meeting preparation, transcription, and contextual note-taking without requiring separate bots across tools. It enables users to query past interactions and documents to plan tasks and retrieve relevant information quickly. Highlight also offers daily briefs and aggregated activity summaries to help users track work and prioritize tasks. Its infrastructure includes encryption, controlled data handling, and system-level integration to support secure and continuous workflow assistance.",
-  "describedBy": "khosla-ventures",
+  "description": "Highlight is AI that captures what matters across your meetings, screen, and tools, then drafts the follow-ups where your work happens. Free to start.",
+  "describedBy": "highlightai.com",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

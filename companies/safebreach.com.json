@@ -1,7 +1,7 @@
 {
   "name": "SafeBreach",
-  "description": "SafeBreach is the leader in enterprise-grade exposure validation, providing the world’s largest brands with safe and scalable capabilities to understand, measure and remediate threat exposure and associated cyber risk. The award-winning SafeBreach exposure validation platform combines pioneering breach and attack simulation and innovative attack path validation capabilities to help enterprise security teams measure and address security gaps at the perimeter and beyond. Backed by a world-renowned original threat research team and world-class support, SafeBreach helps enterprises transform their security strategy from reactive to proactive safely and at scale. To learn more about how SafeBreach helps enterprises with end-to-end exposure visibility, visit www.safebreach.com.",
-  "describedBy": "sequoia",
+  "description": "SafeBreach is the AI CTEM platform for the enterprise—grounded in adversarial exposure validation (AEV) to prioritize, prove, and reduce cyber risk.",
+  "describedBy": "safebreach.com",
   "investors": [
     "sequoia"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "LaunchNotes",
   "status": "active",
-  "description": "LaunchNotes provides a Product Success Platform to modernize the product development cycle for the next generation of software-powered companies. With a full suite of tools for targeted announcements, feedback collection, and shareable product roadmaps, and more, LaunchNotes helps teams keep their customers, colleagues, and other key stakeholders securely connected to the product development lifecycle. The platform is trusted by some of today’s leading technology companies, including Loom, Hopin, Drata, Flatfile, Amplitude, MURAL, and many others. LaunchNotes’ leadership team has a successful track record of running product, engineering, and go-to-market teams at some of Silicon Valley’s most successful companies, including Atlassian, Autodesk, and Mozilla. To date the company has raised over $16 million from top investors. To learn more, visit launchnotes.com.",
-  "describedBy": "insight-partners",
+  "description": "LaunchNotes is the release notes tool built for modern enterprise teams: draft with AI, publish through MCP-connected agents, and keep every team aligned.",
+  "describedBy": "launchnotes.com",
   "investors": [
     "insight-partners"
   ],

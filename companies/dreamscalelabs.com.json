@@ -1,8 +1,8 @@
 {
   "name": "Dreamscale Labs",
   "status": "active",
-  "description": "Cloud inference for robotics",
-  "describedBy": "y-combinator",
+  "description": "Fast, reliable, and private infrastructure for robot training and inference.",
+  "describedBy": "dreamscalelabs.com",
   "investors": [
     "y-combinator"
   ],

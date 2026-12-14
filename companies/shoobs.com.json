@@ -1,8 +1,8 @@
 {
   "name": "Shoobs",
   "status": "active",
-  "description": "We help you find and book tickets to great entertainment events that…",
-  "describedBy": "y-combinator",
+  "description": "Find and Book tickets for events that match your taste",
+  "describedBy": "shoobs.com",
   "investors": [
     "y-combinator"
   ],

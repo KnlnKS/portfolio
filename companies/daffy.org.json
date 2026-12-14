@@ -1,5 +1,7 @@
 {
   "name": "Daffy",
+  "description": "Daffy makes giving simple, tax-smart, and rewarding. Open a donor-advised fund in minutes, contribute cash, stock, or crypto, get an instant tax deduction, and support over 1.7M charities—all from one modern platform.",
+  "describedBy": "daffy.org",
   "investors": [
     "ribbit-capital"
   ],

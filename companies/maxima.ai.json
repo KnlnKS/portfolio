@@ -1,8 +1,8 @@
 {
   "name": "Maxima",
   "status": "active",
-  "description": "Maxima is the first agentic AI platform for enterprise accounting, purpose built to deliver SOX ready, real-time close. From painful journal entries, unwieldy reconciliations to needle in the haystack flux commentaries, Maxima automates the most painful and error prone tasks across record to report operations.",
-  "describedBy": "redpoint",
+  "description": "Maxima is an AI-native accounting platform that automates journal entries, reconciliations, flux analysis, and financial close with audit-ready accuracy.",
+  "describedBy": "maxima.ai",
   "investors": [
     "kleiner-perkins",
     "redpoint"

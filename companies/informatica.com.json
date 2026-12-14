@@ -1,8 +1,8 @@
 {
   "name": "Informatica",
   "status": "acquired",
-  "description": "Informatica, an Enterprise Cloud Data Management leader, empowers businesses to realize the transformative power of data. We have pioneered a new category of software, the Informatica Intelligent Data Management Cloud™(IDMC), powered by AI and a cloud-first, cloud-native, end-to-end data management platform that connects, manages, and unifies data across any multi-cloud, hybrid system, empowering enterprises to",
-  "describedBy": "salesforce-ventures",
+  "description": "Power every agent with AI-ready data with best-in-class enterprise cloud data management solutions from Informatica.",
+  "describedBy": "informatica.com",
   "investors": [
     "lightspeed",
     "salesforce-ventures"

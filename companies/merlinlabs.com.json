@@ -1,5 +1,7 @@
 {
   "name": "Merlin",
+  "description": "Building Autonomous Aerospace today",
+  "describedBy": "merlinlabs.com",
   "investors": [
     "first-round"
   ],

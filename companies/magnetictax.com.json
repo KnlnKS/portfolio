@@ -1,8 +1,8 @@
 {
   "name": "Magnetic",
   "status": "active",
-  "description": "AI Tax Preparer for CPA firms",
-  "describedBy": "y-combinator",
+  "description": "Magnetic is AI tax software that drafts your 1040 returns, then a licensed US-based EA/CPA reviews each one. Back in 2–4 days, ready for your final review.",
+  "describedBy": "magnetictax.com",
   "investors": [
     "y-combinator"
   ],

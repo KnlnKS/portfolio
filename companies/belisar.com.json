@@ -1,8 +1,8 @@
 {
   "name": "Belisar",
   "status": "active",
-  "description": "Belisar builds an AI-powered CRM and market intelligence platform that helps government contractors identify opportunities, manage relationships, and develop proposals to win government business.",
-  "describedBy": "a16z",
+  "description": "Belisar is the CRM designed for federal contracting. Its AI-native platform fuses market intelligence with internal context for a unified operating picture.",
+  "describedBy": "belisar.com",
   "investors": [
     "a16z"
   ],

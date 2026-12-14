@@ -1,7 +1,7 @@
 {
   "name": "Cymphony",
-  "description": "Cymphony is the AI security solution for the new workforce. As AI agents and NHIs join the workforce, obscurity stops being a defense—and identity and data security collapse into a single workforce access control problem. With its Workforce Graph, Cymphony maps every person and AI agent in the organization—what they can access, what data they touch and how they behave—then surfaces the risks that actually matter and makes remediation simple, whether automatically or with the security team in control.",
-  "describedBy": "sequoia",
+  "description": "AI can expose years of sensitive data in seconds. Roll out enterprise AI without missing a beat.",
+  "describedBy": "cymphony.io",
   "investors": [
     "sequoia"
   ],

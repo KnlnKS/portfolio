@@ -1,8 +1,8 @@
 {
   "name": "Nekuda",
   "status": "active",
-  "description": "Nekuda enables AI agents to purchase online — safely and autonomously. Its infrastructure helps agents handle payment credentials securely, execute transactions, and capture user intent with transparent mandates. By bridging the gap between human oversight and agentic autonomy, Nekuda is redefining what’s possible in digital commerce.",
-  "describedBy": "madrona",
+  "description": "Get more from your WebMCP tools. Understand what agents can do on your website, test what works, and build what’s missing.",
+  "describedBy": "nekuda.ai",
   "investors": [
     "madrona"
   ],

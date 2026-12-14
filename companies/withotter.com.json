@@ -1,8 +1,8 @@
 {
   "name": "Otter",
   "status": "active",
-  "description": "Otter connects parents in need of childcare with caregivers in the community. The company's platform helps to meet with nearby stay-at-home parents who offer a parenting approach and can take care of kids, enabling parents to manage their scheduling, payment, and pick-up and drop-off logistics.",
-  "describedBy": "a16z",
+  "description": "Otter matches parents who need care with trusted sitters in their community, on-demand.",
+  "describedBy": "withotter.com",
   "investors": [
     "sequoia",
     "a16z"

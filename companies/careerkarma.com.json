@@ -1,7 +1,7 @@
 {
   "name": "Career Karma",
-  "description": "Career Karma helps people find their human path in an AI world. Careers today aren't linear, they're built through skill-building, reinvention, and the occasional leap of faith. We help people navigate that path with a free AI advisor and a network of vetted training programs spanning software engineering, data science, cybersecurity, AI, and skilled trades like CDL and HVAC. We don't just point people toward a program. We help them understand where they are, where they could go, and what it actually takes to get there, matched to their goals, learning style, budget, and timeline. Because the future of work isn't about competing with AI. It's about building the skills that make you irreplaceable.",
-  "describedBy": "gv",
+  "description": "Compare career training programs in tech, trades, and skilled careers. Get matched to programs based on your goals, learning style, and budget.",
+  "describedBy": "careerkarma.com",
   "investors": [
     "gv"
   ],

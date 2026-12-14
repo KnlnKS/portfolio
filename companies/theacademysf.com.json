@@ -1,6 +1,8 @@
 {
   "name": "The Horowitz Andreessen Academy (HAA)",
   "status": "active",
+  "description": "An Academy for unusually ambitious young people. Build your own projects in San Francisco, learn from the people shaping the future, and work inside leading companies.",
+  "describedBy": "theacademysf.com",
   "investors": [
     "a16z"
   ],

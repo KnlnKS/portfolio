@@ -1,8 +1,8 @@
 {
   "name": "Adaptive Security",
   "status": "active",
-  "description": "Adaptive is the human security platform for the AI era. AI has fundamentally changed the threat landscape. Deepfakes make social engineering more convincing, AI-generated phishing makes sophisticated attacks easier to scale, and the rapid adoption of AI tools and agents introduces entirely new risks inside the organization. Adaptive brings together security awareness training, phishing simulations, agentic email security, and AI governance to secure every attack surface where work happens. The platform trains employees against emerging threats, stops sophisticated attacks in the inbox, and secures risky AI and agent usage. Every product works together, combining signals across employees, email, browsers, and devices to continuously understand and reduce human risk. More than 1,000 leading organizations trust Adaptive, rating it 4.9/5 on G2 and Gartner with an NPS of 94. Recognized by Fortune and Fast Company and featured in CNN, BBC, WSJ, Politico, and Variety, Adaptive has raised over $100M from investors including OpenAI and NVIDIA.",
-  "describedBy": "bain-capital-ventures",
+  "description": "Human security for the AI era. Adaptive unifies security awareness training, phishing simulations, agentic email security, and AI governance.",
+  "describedBy": "adaptivesecurity.com",
   "investors": [
     "a16z",
     "bain-capital-ventures",

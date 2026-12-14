@@ -1,7 +1,7 @@
 {
   "name": "Infra",
-  "description": "Modern infrastructure access",
-  "describedBy": "8vc",
+  "description": "Infra provides authentication and access management to servers and Kubernetes clusters. - infrahq/infra",
+  "describedBy": "infrahq.com",
   "investors": [
     "8vc"
   ],

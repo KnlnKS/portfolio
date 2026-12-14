@@ -1,7 +1,7 @@
 {
   "name": "Almanac Health",
-  "description": "Almanac Health is a research-validated clinical AI platform that brings specialist-grade knowledge to clinicians at the point of care. Founded by physician-researcher Cyril Zakka, MD — author of one of NEJM AI's most-cited papers on retrieval-augmented generation for clinical medicine — Almanac is a unified clinical decision support system designed to work within existing electronic health record workflows, governed by institutional controls, and grounded in peer-reviewed evidence rather than pharmaceutical promotion. The platform is built to give every clinician fast, evidence-based answers across specialties, from primary care to highly specialized fields.",
-  "describedBy": "lightspeed",
+  "description": "Ask clinical questions, explore medical evidence, and get help with everyday work. Your conversations, files, and tools together in one place.",
+  "describedBy": "almanac.chat",
   "investors": [
     "lightspeed",
     "general-catalyst"

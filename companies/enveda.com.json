@@ -1,7 +1,7 @@
 {
   "name": "Enveda",
-  "description": "Enveda discovers medicines by studying the chemistry of nature and translating natural compounds into potential therapeutic candidates. The company combines computational methods, analytical chemistry, biology, and machine learning to identify molecules, understand their biological activity, and support drug discovery. Its platform examines complex natural mixtures to determine molecular structures and their effects on biological systems. Enveda also develops a pipeline of drug candidates targeting areas of human health and provides research capabilities focused on discovering and developing medicines derived from natural sources.",
-  "describedBy": "lux-capital",
+  "description": "Enveda exists to give hope to millions of people around the world by accelerating the discovery of better medicines.",
+  "describedBy": "enveda.com",
   "investors": [
     "lux-capital"
   ],

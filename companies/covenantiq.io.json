@@ -1,8 +1,8 @@
 {
   "name": "CovenantIQ",
   "status": "active",
-  "description": "CovenantIQ transforms middle-market lending and streamlines underwriting and monitoring of cash flow-based loans for banks, private credit firms, and middle-market businesses. By normalizing and analyzing borrower financial data, CovenantIQ surfaces actionable insights that would take analysts hours to uncover manually. CovenantIQ’s AI engine continuously learns from your portfolio's data patterns, delivering increasingly sophisticated insights that help predict potential challenges and opportunities. CovenantIQ provides the intelligence you need to make informed decisions swiftly.",
-  "describedBy": "madrona",
+  "description": "CovenantIQ eliminates the manual work behind borrower monitoring so analysts can focus on risk, not data. Built for banks and private credit funds.",
+  "describedBy": "covenantiq.io",
   "investors": [
     "madrona"
   ],

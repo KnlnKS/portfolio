@@ -1,8 +1,8 @@
 {
   "name": "Crustdata",
   "status": "active",
-  "description": "Real-time B2B data via simple APIs",
-  "describedBy": "y-combinator",
+  "description": "Crustdata provides real-time B2B data API for AI agents with 1B+ people and 60M+ companies to power sales, recruiting, and investment workflows.",
+  "describedBy": "crustdata.com",
   "investors": [
     "y-combinator"
   ],

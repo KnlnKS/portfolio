@@ -1,8 +1,8 @@
 {
   "name": "PgDog",
   "status": "active",
-  "description": "Scaling engine for PostgreSQL",
-  "describedBy": "y-combinator",
+  "description": "PgDog is an open-source connection pooler, load balancer, and sharding proxy for PostgreSQL.",
+  "describedBy": "pgdog.dev",
   "investors": [
     "y-combinator"
   ],

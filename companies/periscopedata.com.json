@@ -1,8 +1,8 @@
 {
   "name": "Periscope Data",
   "status": "acquired",
-  "description": "Periscope Data brings data together in a single platform and delivers SQL, Python, and R in one solution. In May 2019, Periscope Data merged with Bessemer portfolio company, Sisense.",
-  "describedBy": "bessemer",
+  "description": "Sisense delivers AI-powered embedded analytics to unlock insights and convert data into revenue with pro-code, low-code, and no-code flexibility",
+  "describedBy": "periscopedata.com",
   "investors": [
     "bessemer",
     "gv"

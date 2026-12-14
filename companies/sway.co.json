@@ -5,6 +5,7 @@
   "investors": [
     "neo"
   ],
+  "searched": "2026-12-14",
   "override": {
     "fallback": "active",
     "why": "Its site is live, with blog posts from March and September 2026."

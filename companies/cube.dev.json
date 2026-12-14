@@ -1,10 +1,11 @@
 {
-  "name": "Cube.js",
+  "name": "Cube",
   "description": "Making data accessible and consistent across every application with API-first business intelligence for data engineers and app developers.",
   "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],
+  "searched": "2026-12-14",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

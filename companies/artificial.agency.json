@@ -1,7 +1,7 @@
 {
   "name": "Artificial Agency",
-  "description": "Artificial Agency builds an AI-powered behavior engine that brings dynamic, unscripted NPCs and real-time decision-making to video games. Founded by former Google DeepMind researchers, the platform lets developers embed agents with perception, personality, and goals directly into gameplay.",
-  "describedBy": "radical-ventures",
+  "description": "Virtual Players to test your game, fill a team and help people learn to play.",
+  "describedBy": "artificial.agency",
   "investors": [
     "radical-ventures"
   ],

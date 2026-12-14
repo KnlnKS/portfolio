@@ -1,7 +1,7 @@
 {
   "name": "Star Catcher",
-  "description": "Star Catcher's mission is to eliminate power constraints on satellites and other spacecraft by constructing the Star Catcher Network: the world’s first space-based energy grid.",
-  "describedBy": "initialized",
+  "description": "The first power grid in space. Scalable, on-demand energy for satellites — delivering up to 10x more power to boost uptime, capability, and market access.",
+  "describedBy": "star-catcher.com",
   "investors": [
     "initialized"
   ],

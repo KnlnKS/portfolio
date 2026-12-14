@@ -1,8 +1,8 @@
 {
-  "name": "Thycotic",
+  "name": "Delinea",
   "status": "active",
-  "description": "Thycotic, a global leader in IT security, is the fastest growing provider of Privilege Access Management solutions that protect an organization's most valuable assets from cyber-attacks and insider threats. Thycotic secures privileged account access for more than 7,500 organizations worldwide, including Fortune 500 enterprises. Thycotic's award winning Privilege Management Security solutions minimize privileged credential risk, limits user privileges and controls applications on endpoints and servers. Thycotic was founded in 1996 with corporate headquarters in Washington, D.C. and global offices in the U.K. and Australia.",
-  "describedBy": "insight-partners",
+  "description": "Try Delinea's AI-driven identity security, authorization and PAM solutions to secure privileged access across your organization in real time.",
+  "describedBy": "delinea.com",
   "investors": [
     "insight-partners"
   ],

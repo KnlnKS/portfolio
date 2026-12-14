@@ -1,8 +1,8 @@
 {
   "name": "CodeWisp",
   "status": "active",
-  "description": "Anyone can create real games with AI",
-  "describedBy": "y-combinator",
+  "description": "Go from idea to playable game in minutes with CodeWisp!",
+  "describedBy": "codewisp.ai",
   "investors": [
     "y-combinator"
   ],

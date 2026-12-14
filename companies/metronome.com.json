@@ -1,8 +1,8 @@
 {
   "name": "Metronome",
   "status": "acquired",
-  "description": "Metronome helps software companies launch, iterate, and scale their business models with billing infrastructure that works at any size and stage. Push your data into Metronome and rapidly iterate on your evolving business model without rearchitecting billing or rewriting code.",
-  "describedBy": "a16z",
+  "description": "Metronome is the usage-based billing platform that helps you launch products faster. Easily model your pricing today, iterate confidently tomorrow.",
+  "describedBy": "metronome.com",
   "investors": [
     "a16z",
     "general-catalyst",

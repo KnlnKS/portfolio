@@ -1,8 +1,8 @@
 {
   "name": "FireEye",
   "status": "public",
-  "description": "FireEye brought a fresh perspective to network security when it launched in 2004. Today FireEye’s virtual machine-based security platform protects countless Fortune 500 companies and governments worldwide against cyberattacks and malware.",
-  "describedBy": "sequoia",
+  "description": "Trellix provide operational threat intelligence and automated AI-powered threat detection and response to address the evolving threat landscape.",
+  "describedBy": "fireeye.com",
   "investors": [
     "sequoia",
     "norwest"

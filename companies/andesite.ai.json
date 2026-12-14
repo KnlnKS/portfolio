@@ -1,8 +1,8 @@
 {
   "name": "Andesite",
   "status": "active",
-  "description": "Andesite AI focuses on improving the capabilities and efficiencies of cyber defense teams. Andesite’s bionic SOC revolutionizes human-AI collaboration in cybersecurity, enhancing human expertise and enabling SOC teams to transition from reactive alert triaging to proactive threat hunting. This streamlines investigations and strengthens security outcomes, equipping defenders with the tools they need to better protect their organizations’ assets, people, and customers.",
-  "describedBy": "general-catalyst",
+  "description": "We enable cybersecurity teams to automate and accelerate investigations, connect data silos, and decrease time to investigate and respond.",
+  "describedBy": "andesite.ai",
   "investors": [
     "general-catalyst"
   ],

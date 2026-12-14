@@ -1,8 +1,8 @@
 {
   "name": "Campus",
   "status": "active",
-  "description": "Campus is an accredited online two-year college that provides online learning services. It offers an online educational platform that prioritizes student success by providing live online and in-person associate degrees and certificate programs to help students have the facility of community college accessible across the country.",
-  "describedBy": "general-catalyst",
+  "description": "Campus is an online college with professors who also teach at top universities. Explore our online programs. Elite education for all.",
+  "describedBy": "campus.edu",
   "investors": [
     "general-catalyst",
     "8vc"

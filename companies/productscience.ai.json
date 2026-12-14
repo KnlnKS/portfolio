@@ -1,6 +1,8 @@
 {
   "name": "Product Science",
   "status": "active",
+  "description": "Decentralized Training for Frontier AI",
+  "describedBy": "productscience.ai",
   "investors": [
     "coatue"
   ],

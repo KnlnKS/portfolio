@@ -1,8 +1,8 @@
 {
   "name": "Deepr",
   "status": "active",
-  "description": "Austin Webster grew up in Memphis and has a design background with over 15 years of practical experience in the fields of industrial design and product/software development, working with teams to deliver products to Fortune 500 retailers. But it was his passion for music led him to found Deepr, a music discovery platform that uses artificial intelligence to help users find new music they love. Darrell Thompson, a 30-year music industry vet, joined Austin as a cofounder after witnessing his hustle and passion.",
-  "describedBy": "a16z",
+  "description": "Deepr is a free iPhone app that shows who wrote, produced and played on any song, traces its samples, and turns any credits into a playlist. Powered by Shazam.",
+  "describedBy": "deeprmusic.com",
   "investors": [
     "a16z"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "PointOne",
   "status": "active",
-  "description": "AI Time Platform for Law Firms",
-  "describedBy": "y-combinator",
+  "description": "PointOne captures work as it happens and drafts time entries for review, then shows firm leaders where the time goes and how AI tools are being used.",
+  "describedBy": "pointone.com",
   "investors": [
     "y-combinator",
     "8vc"

@@ -1,7 +1,7 @@
 {
   "name": "AngelList",
-  "description": "AngelList builds the infrastructure where capital, creativity, and hard work come together to accelerate the rate of innovation. Our platform supports over $171B in assets on platform, over 25K funds and syndicates, and 72K active investors. AngelList is the de facto platform for investing in the next generation of great startups. AngelList's suite of products includes: 🚀 Venture Funds 🔭 Scout Funds ⚡ SPVs 🌐 http://meridian.angellist.com 🔑 http://USVC.com 💰 Nova.net",
-  "describedBy": "gv",
+  "description": "How GPs manage their funds, investors invest in startups, and capital moves between them.",
+  "describedBy": "angellist.com",
   "investors": [
     "gv"
   ],

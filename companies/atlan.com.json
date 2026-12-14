@@ -1,8 +1,8 @@
 {
   "name": "Atlan",
   "status": "active",
-  "description": "Atlan is a modern data collaboration workspace. By acting as a virtual hub for data assets ranging from tables and dashboards to models and code, Atlan enables teams to create a single source of truth for all their data assets and collaborate across the modern data stack through deep integrations with collaboration tools like Slack,",
-  "describedBy": "salesforce-ventures",
+  "description": "The missing context layer for enterprise AI. Atlan gives every AI agent the data graph, business logic, and governance to act on trusted data.",
+  "describedBy": "atlan.com",
   "investors": [
     "insight-partners",
     "salesforce-ventures"

@@ -1,8 +1,8 @@
 {
-  "name": "AIM",
+  "name": "AIM Intelligent Machines",
   "status": "active",
-  "description": "Planetary-scale earthmoving",
-  "describedBy": "khosla-ventures",
+  "description": "AIM delivers autonomous earthmoving for mining, construction, and defense. Transform your fleet with AI-powered machines that maximize productivity and safety.",
+  "describedBy": "aim.vision",
   "investors": [
     "khosla-ventures",
     "general-catalyst"

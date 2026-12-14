@@ -1,8 +1,8 @@
 {
   "name": "Zania",
   "status": "active",
-  "description": "Zania builds autonomous AI agents that execute enterprise security risk and compliance workflows end-to-end—delivering accuracy, resilience, and explainability at scale.",
-  "describedBy": "nea",
+  "description": "Zania helps GRC teams collect evidence, assess controls and vendors, and follow up on findings with AI agents and human review.",
+  "describedBy": "zania.ai",
   "investors": [
     "menlo-ventures",
     "nea"

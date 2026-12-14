@@ -1,8 +1,8 @@
 {
   "name": "OpenCode",
   "status": "active",
-  "description": "The open source AI coding agent",
-  "describedBy": "y-combinator",
+  "description": "OpenCode is the open source coding agent that works where you do. Connect AI models from 200+ providers, including Claude, GPT and Gemini, or start free.",
+  "describedBy": "opencode.ai",
   "investors": [
     "y-combinator",
     "nventures"

@@ -1,5 +1,7 @@
 {
   "name": "Opstrace",
+  "description": "Opstrace is the only open source observability distribution.",
+  "describedBy": "opstrace.com",
   "investors": [
     "kleiner-perkins"
   ],

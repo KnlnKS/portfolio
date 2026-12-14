@@ -1,8 +1,8 @@
 {
   "name": "Convoke",
   "status": "active",
-  "description": "Convoke unifies biopharma companies' internal knowledge, workflows, and external data into a continuously updating workspace. Customers use Convoke to automate analysis, codify decision logic, and accelerate outputs across drug development and commercialization.",
-  "describedBy": "kleiner-perkins",
+  "description": "AI OS for drug development: unify knowledge, automate workflows, and accelerate decisions across biotech with Convoke’s intelligent platform.",
+  "describedBy": "convoke.bio",
   "investors": [
     "kleiner-perkins"
   ],

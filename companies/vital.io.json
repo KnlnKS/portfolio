@@ -1,7 +1,7 @@
 {
   "name": "Vital",
-  "description": "Vital guides patients during & after an ER or hospital stay. Advanced AI predicts wait times, explains test results, and increases follow-up & medication adherence. The result is happier patients, better outcomes, and system loyalty worth millions. See a full suite (ER, Inpatient, Access) demo + outcomes: https://www.loom.com/share/1518e559e9fb4fb8a147435270d6cfc5 Founded by Mint.com creator Aaron Patzer (@apatzer) and Emergency Physician Dr. Justin Schrager, Vital is a HIPAA-compliant cloud-based experience layer that integrates with any electronic health record system.",
-  "describedBy": "threshold-ventures",
+  "description": "Transform patient care with Vital's AI technology. Trusted by 100+ hospitals to improve satisfaction, reduce wait times, and boost HCAHPS scores.",
+  "describedBy": "vital.io",
   "investors": [
     "threshold-ventures",
     "first-round"

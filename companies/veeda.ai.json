@@ -1,7 +1,7 @@
 {
   "name": "Veeda",
-  "description": "Veeda AI builds multimodal foundation world models that simulate physical reality, creating infinitely scalable environments where robots and other embodied agents learn through interaction. By moving trial-and-error learning out of the real world and into simulation, Veeda aims to unlock the scaling moment for physical AI. Founded in Toronto by former NVIDIA research leaders Sanja Fidler, Zan Gojcic, and Huan Ling, Veeda combines deep expertise in simulation, 3D, and generative AI with firsthand experience building large-scale world models. Radical Ventures co-led the company’s $90M seed round in 2026 alongside Khosla Ventures.",
-  "describedBy": "radical-ventures",
+  "description": "Veeda AI builds multimodal foundation world models: scalable simulations of physical reality where embodied agents learn through interaction.",
+  "describedBy": "veeda.ai",
   "investors": [
     "radical-ventures"
   ],

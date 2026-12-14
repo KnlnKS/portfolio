@@ -1,8 +1,8 @@
 {
   "name": "Entropy",
   "status": "active",
-  "description": "Entropy provides crypto custody services to keep private keys secure and make assets available on demand. Its services specialize in creating a decentralized network leveraging advanced threshold cryptography and multi-party computation.",
-  "describedBy": "a16z",
+  "description": "Entropy liberates users from on-chain friction through novel cryptography to build autonomous systems.",
+  "describedBy": "entropy.xyz",
   "investors": [
     "a16z"
   ],

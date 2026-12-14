@@ -1,7 +1,7 @@
 {
   "name": "Crossmint",
-  "description": "Crossmint is a one-stop-shop developer platform for building modern financial applications, from the next generation of fintechs to applications that leverage AI agent–driven commerce. With just a few lines of code, developers can integrate programmable wallets, stablecoin payments, tokenization, on/off ramps, compliance, and agentic commerce tools — all from a single vendor, without the need for a large team of blockchain engineers. From companies like MoneyGram and Visa to entire nation states, our more than 40,000 clients use Crossmint to launch new financial products, tokenize assets, and build applications for agentic commerce — all on fully managed infrastructure across 50+ chains.",
-  "describedBy": "first-round",
+  "description": "Crossmint offers fintechs one API for stablecoin wallets, payments, onramps, offramps, and virtual accounts. Trusted by MoneyGram and Robinhood.",
+  "describedBy": "crossmint.com",
   "investors": [
     "ribbit-capital",
     "first-round"

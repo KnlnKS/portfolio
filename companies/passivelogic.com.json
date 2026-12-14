@@ -1,5 +1,7 @@
 {
   "name": "PassiveLogic",
+  "description": "PassiveLogic uses physics-based world models to create and execute building goals through connected autonomous controls. Explore Studio and Hive.",
+  "describedBy": "passivelogic.com",
   "investors": [
     "nventures"
   ],

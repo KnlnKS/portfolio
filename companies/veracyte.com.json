@@ -1,5 +1,7 @@
 {
   "name": "Veracyte",
+  "description": "Veracyte serves as an ally in the race against cancer, providing clinicians and patients with molecular tests that reveal key insights into tumor biology.",
+  "describedBy": "veracyte.com",
   "investors": [
     "kleiner-perkins"
   ],

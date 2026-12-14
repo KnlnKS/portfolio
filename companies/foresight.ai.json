@@ -1,0 +1,14 @@
+{
+  "name": "Foresight",
+  "status": "active",
+  "description": "Turn fragmented market, portfolio, and document data into trusted context for sourcing and portfolio decisions. Trusted by leading VC and PE firms.",
+  "describedBy": "foresight.ai",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "foresight"
+  },
+  "searched": "2026-12-13"
+}

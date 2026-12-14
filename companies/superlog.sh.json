@@ -1,8 +1,8 @@
 {
   "name": "Superlog",
   "status": "active",
-  "description": "Make software self-healing",
-  "describedBy": "y-combinator",
+  "description": "Superlog scans your logs, finds the production issues your alerts miss, and posts each to Slack with its impact, root cause, and a suggested fix.",
+  "describedBy": "superlog.sh",
   "investors": [
     "y-combinator"
   ],

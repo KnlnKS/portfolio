@@ -1,8 +1,8 @@
 {
   "name": "Maya Labs",
   "status": "active",
-  "description": "Building self-programming machines",
-  "describedBy": "y-combinator",
+  "description": "Applied research lab on a mission to build machines which can program themselves to do any task.",
+  "describedBy": "mayalabs.io",
   "investors": [
     "y-combinator"
   ],

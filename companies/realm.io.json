@@ -1,8 +1,8 @@
 {
   "name": "Realm",
   "status": "acquired",
-  "description": "Better data structures = no DB.",
-  "describedBy": "y-combinator",
+  "description": "Atlas Device SDKs are deprecated and reached end-of-life on September 30, 2025. Learn which App Services capabilities are affected and how to migrate.",
+  "describedBy": "realm.io",
   "investors": [
     "y-combinator"
   ]

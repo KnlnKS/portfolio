@@ -1,6 +1,8 @@
 {
   "name": "SiFive",
   "status": "active",
+  "description": "As the pioneers who introduced RISC-V to the world, SiFive is transforming the future of compute by bringing the limitless potential of RISC-V to the highest performance and most data-intensive applications in the world.",
+  "describedBy": "sifive.com",
   "investors": [
     "coatue"
   ],

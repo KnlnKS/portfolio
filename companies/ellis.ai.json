@@ -1,5 +1,7 @@
 {
   "name": "Ellis",
+  "description": "Ellis connects and reconciles portfolio, fund, and investor data across the systems you already use. Every number traceable. Run every fund from one trusted view.",
+  "describedBy": "ellis.ai",
   "investors": [
     "first-round"
   ],

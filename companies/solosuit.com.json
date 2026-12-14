@@ -1,8 +1,8 @@
 {
   "name": "Solo",
   "status": "active",
-  "description": "We help people resolve debt.",
-  "describedBy": "y-combinator",
+  "description": "See all your debts in one place and settle them for less than you owe. If you’ve been sued, you can file an Answer with Solo too.",
+  "describedBy": "solosuit.com",
   "investors": [
     "y-combinator"
   ],

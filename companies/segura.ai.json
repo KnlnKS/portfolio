@@ -1,6 +1,8 @@
 {
   "name": "Segura",
   "status": "active",
+  "description": "Construindo super corretores de seguros com acesso, tecnologia e atendimento exclusivo.",
+  "describedBy": "segura.ai",
   "investors": [
     "a16z"
   ],

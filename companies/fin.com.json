@@ -1,8 +1,8 @@
 {
   "name": "Fin",
   "status": "active",
-  "description": "Continuous operations insight platform",
-  "describedBy": "accel",
+  "description": "Fin.com is cross-border payments infrastructure for fintechs, marketplaces and enterprises: one API for pay-ins, payouts, virtual accounts and wallets.",
+  "describedBy": "fin.com",
   "investors": [
     "accel"
   ],

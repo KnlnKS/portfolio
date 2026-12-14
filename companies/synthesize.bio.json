@@ -1,8 +1,8 @@
 {
   "name": "Synthesize Bio",
   "status": "active",
-  "description": "Synthesize Bio is pioneering a new era of biomedical research with generative AI. Synthesize Bio’s flagship model, GEM-1, generates gene expression data with accuracy that matches data from real laboratory and clinical samples, allowing scientists to accelerate discovery, inform experimental design, and guide clinical trials with unprecedented speed. Founded by scientists for scientists, Synthesize Bio is building a future where the only limit on running experiments is a researcher's imagination.",
-  "describedBy": "madrona",
+  "description": "Virtual human models that generate human biology. Use VERDICT to evaluate assets, investments, and clinical trial designs, with evidence from held-out trials.",
+  "describedBy": "synthesize.bio",
   "investors": [
     "madrona"
   ],

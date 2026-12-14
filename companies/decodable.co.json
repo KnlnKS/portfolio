@@ -1,7 +1,7 @@
 {
   "name": "Decodable",
-  "description": "A stream processing solution that allows data engineers to connect, query, transform and manage streams through a SaaS platform with minimal operational overhead",
-  "describedBy": "bain-capital-ventures",
+  "description": "Powered by Apache Flink® and Debezium, Decodable provides a fast, easy, yet powerful stream processing platform free from the pain, time, and cost of assembling the individual components.",
+  "describedBy": "decodable.co",
   "investors": [
     "bain-capital-ventures"
   ],

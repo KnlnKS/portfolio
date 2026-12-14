@@ -1,6 +1,8 @@
 {
   "name": "Gyft",
   "status": "acquired",
+  "description": "Gyft is the best way to buy & send gift cards online for retailers like Amazon, Starbucks, and iTunes. Use the Gyft mobile app to balance check gift cards.",
+  "describedBy": "gyft.com",
   "investors": [
     "gv"
   ]

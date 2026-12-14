@@ -1,8 +1,8 @@
 {
   "name": "Briya",
   "status": "active",
-  "description": "Briya is a cutting-edge data exchange solution that achieves the “holy grail” of data: longitudinal, linked, and live. Built on game-changing decentralized architecture, Briya’s platform is the most secure in the industry, and yet more affordable, 10x faster, and FHIR standardized. Briya is powered by the idea that access to high quality data creates a healthy, inclusive, and thriving society.",
-  "describedBy": "insight-partners",
+  "description": "Briya AIRE scientific AI environment for clinical and RWD research. Turn any data into defensible evidence with AI that works step by step with researchers.",
+  "describedBy": "briya.com",
   "investors": [
     "insight-partners"
   ],

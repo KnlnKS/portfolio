@@ -1,8 +1,8 @@
 {
-  "name": "Tulip Interfaces",
+  "name": "Tulip",
   "status": "active",
-  "description": "Tulip, the leader in frontline operations, is empowering the world's frontline workforce to improve the productivity of their teams, the quality of their output, and the efficiency of their operations. With Tulip's no-code platform, companies can empower those closest to operations to digitally transform their operations and gain real-time visibility into the people, tools, machines, and processes involved--all in a matter of days. Companies of all sizes, across industries have implemented Tulip's intuitive platform to solve some of the most pressing challenges in operations. A spinoff out of MIT, the company is headquartered in Somerville, MA, with operations in Hungary and Germany. It has been recognized as a Challenger on the 2021 Gartner Magic Quadrant for Manufacturing Execution Systems (MES), Frost and Sullivan Entrepreneurial Company of the year and a World Economic Forum Technology Pioneer.",
-  "describedBy": "insight-partners",
+  "description": "Tulip is a composable, AI-native platform manufacturers use to build and connect solutions to improve production tracking, quality, traceability, and more.",
+  "describedBy": "tulip.co",
   "investors": [
     "insight-partners",
     "nea"

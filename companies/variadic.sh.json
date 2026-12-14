@@ -1,5 +1,7 @@
 {
   "name": "Variadic",
+  "description": "Variadic is an open-source company building best-in-class tooling for humans and agents.",
+  "describedBy": "variadic.sh",
   "investors": [
     "a16z"
   ],

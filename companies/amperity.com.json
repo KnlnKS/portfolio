@@ -1,8 +1,8 @@
 {
   "name": "Amperity",
   "status": "active",
-  "description": "Amperity is the leading Customer Data Platform provider that helps companies use data to improve marketing performance, build long-term customer loyalty and drive growth. Amperity's flagship enterprise CDP is used by many of the world's most loved brands, such as Alaska Airlines, Crocs, Endeavour Drinks, Kendra Scott, Kroger, Lucky Brand, Planet Fitness, Seattle Sounders FC, Under Armour and Wyndham Hotels & Resorts.",
-  "describedBy": "madrona",
+  "description": "Amperity resolves messy customer data into one trusted view, so enterprise brands can recognize every customer and act in real time.",
+  "describedBy": "amperity.com",
   "investors": [
     "general-catalyst",
     "madrona"

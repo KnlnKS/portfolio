@@ -1,8 +1,8 @@
 {
   "name": "DNSFilter",
   "status": "active",
-  "description": "DNSFilter is redefining how organizations secure their largest threat vector: the Internet itself. DNSFilter is making the Internet safer and workplaces more productive, by actively blocking an average of 12 million threat queries every single day and resolving upwards of 130 billion daily queries. With 79% of attacks using Domain Name System (DNS), DNSFilter provides the world’s fastest protective DNS powered by AI, blocking threats an average of 10 days faster than other threat feeds. Over 35 million users trust DNSFilter to protect them from phishing, malware, and advanced cyber threats.",
-  "describedBy": "insight-partners",
+  "description": "The DNS filtering service trusted by 57,000+ organizations. DNSFilter's DNS security software blocks malware, phishing, and unwanted sites in minutes.",
+  "describedBy": "dnsfilter.com",
   "investors": [
     "insight-partners"
   ],

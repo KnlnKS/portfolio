@@ -1,8 +1,8 @@
 {
   "name": "Catalant",
   "status": "active",
-  "description": "Catalant is a software company that provides global enterprises with software solutions to access business expertise on demand. The company helps more than 30% of the Fortune 100 get from strategy to execution faster, with software that helps businesses accelerate mission-critical work and more than 65,000 experts and 1,000 firms who help them deliver it. Catalant platform is designed to enable the process of strategy execution, starting with entering in a business’ most important strategic objectives, aligning work and breaking it down into distinct elements, accessing and deploying needed internal and external resources, collaborating to execute it, measuring the work’s value, and providing insights to keep improving how it all gets done. It has built a global network of more than 27,000 boutique firms, custom teams, and independent experts, as well as best-in-class software tools for engaging and managing this market. Catalant is headquartered in Boston, Massachusetts, and serves customers around the world.",
-  "describedBy": "general-catalyst",
+  "description": "Access to independent consultants, subject-matter experts, consulting teams, program and project managers.",
+  "describedBy": "catalant.com",
   "investors": [
     "general-catalyst"
   ],

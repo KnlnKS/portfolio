@@ -1,8 +1,8 @@
 {
   "name": "Lightup",
   "status": "active",
-  "description": "Lightup enables data-driven businesses to achieve their full potential. Modern businesses are dealing with unprecedented volumes of real-time data, operating in environments that are constantly changing internally and externally. To get the most out of data-driven operations, businesses need the ability to continuously measure the performance of their data-driven operations at fine granularity across the entire pipeline. Lightup is enabling businesses to continuously track vitals of their data-driven operations at the finest granularity, catch problems before their customers do, and fix them before they impact business. The founding team brings together a unique combination of experience in big data, stream processing and rigorous statistical signal processing - crucial for building a data stability platform. We have over three decades of industry experience in multiple game changing startups and industry stalwarts like Google, GlobalFoundries and VMware.",
-  "describedBy": "a16z",
+  "description": "Lightup is an AI-powered data quality monitoring platform that detects, diagnoses, and helps resolve data issues across your entire data stack.",
+  "describedBy": "lightup.ai",
   "investors": [
     "a16z"
   ],

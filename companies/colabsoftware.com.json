@@ -1,8 +1,8 @@
 {
-  "name": "CoLab Software",
+  "name": "CoLab",
   "status": "active",
-  "description": "CoLab is a web-based CoDesign and collaboration tool that lets your team share CAD, provide feedback with full mechanical context, and capture the critical design data that your other systems don’t—giving you a design review and collaboration process that’s standardized, simplified, and twice-as-fast. Today CoLab is trusted by Fortune 500 companies like Johnson Controls and Hyundai Mobis, who use the platform to accelerate design cycles by 51%, drive continuous improvement, and reduce product costs and changes.",
-  "describedBy": "insight-partners",
+  "description": "Run AI-powered design reviews, capture expert feedback, and turn engineering knowledge into faster decisions.",
+  "describedBy": "colabsoftware.com",
   "investors": [
     "insight-partners",
     "y-combinator"

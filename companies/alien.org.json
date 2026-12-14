@@ -1,7 +1,7 @@
 {
   "name": "Alien",
-  "description": "Alien is building trust infrastructure for the agentic economy, with a decentralized identity L1 network that verifies humans and links AI agents to their human owners.",
-  "describedBy": "initialized",
+  "description": "Prove you're human without giving up your data. Alien ID uses biometrics and CHVP to establish unique identity on-chain - no government ID, no data leaks.",
+  "describedBy": "alien.org",
   "investors": [
     "initialized"
   ],

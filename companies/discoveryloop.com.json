@@ -1,8 +1,8 @@
 {
   "name": "Discovery Loop",
   "status": "active",
-  "description": "Discovery Loop is a public benefit company automating the scientific method, deploying AI systems that run thousands of experiments in parallel — proposing hypotheses, executing tests, analyzing results, and iterating without human intervention. The team is starting with the automation of machine learning research, then intends to take on challenges across engineering, medicine, materials science, and clean energy — bringing together deep expertise in silicon, foundation models, and large-scale distributed computing.",
-  "describedBy": "radical-ventures",
+  "description": "Discovery Loop is building AI systems that automate the experimental loops of science and engineering. Continuous Exploration.",
+  "describedBy": "discoveryloop.com",
   "investors": [
     "radical-ventures",
     "kleiner-perkins"

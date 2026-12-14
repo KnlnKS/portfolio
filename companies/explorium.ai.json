@@ -1,8 +1,8 @@
 {
   "name": "Explorium",
   "status": "active",
-  "description": "Explorium provides the first External Data Platform to improve Analytics and Machine Learning. Explorium enables organizations to automatically discover and use thousands of relevant data signals to improve predictions and ML model performance. Explorium External Data Platform empowers data scientists and analysts to acquire and integrate third-party data efficiently, cost-effectively and in compliance with regulations. With faster, better insights from their models, organizations across fintech, insurance, consumer goods, retail and e-commerce can increase revenue, streamline operations and reduce risks.",
-  "describedBy": "insight-partners",
+  "description": "The B2B data foundation for AI agents. Access go-to-market data and infrastructure built to power context-aware AI products and strategies.",
+  "describedBy": "explorium.ai",
   "investors": [
     "insight-partners"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Altana AI",
   "status": "active",
-  "description": "Altana AI is the first dynamic, intelligent, universal map of the global supply chain. Altana’s AI solution can detect and share information across a customer’s value chain to help identify risks, such as high-emitting activities, out-of-compliance actions, signs of poor labor practices, and much more.",
-  "describedBy": "salesforce-ventures",
+  "description": "Altana is the AI network where businesses, logistics providers, and governments are rearchitecting global trade.",
+  "describedBy": "altana.ai",
   "investors": [
     "salesforce-ventures",
     "gv"

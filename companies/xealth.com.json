@@ -1,7 +1,7 @@
 {
   "name": "Xealth",
-  "description": "Xealth is the ultimate orchestration layer for digital health, connecting the EHR, digital tools, patient data, and care teams into one coordinated ecosystem. Now part of Samsung’s connected care vision, Xealth enhances decision-making, reduces friction, and supports enterprise-wide digital health strategies. Trusted by more than 400 hospitals and nearly 100 solution partners, Xealth provides a scalable foundation for delivering connected, personalized, and preventative care—empowering health systems to drive improved outcomes, engagement, and operational efficiency while advancing digital transformation.",
-  "describedBy": "threshold-ventures",
+  "description": "Connect your digital health vendors so doctors can order, deliver and monitor care from a single digital health integration platform.",
+  "describedBy": "xealth.com",
   "investors": [
     "threshold-ventures"
   ],

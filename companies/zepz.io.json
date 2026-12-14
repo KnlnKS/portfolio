@@ -1,0 +1,14 @@
+{
+  "name": "Zepz",
+  "status": "active",
+  "description": "International money transfer service",
+  "describedBy": "accel",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "hibob",
+    "board": "zepz"
+  },
+  "searched": "2026-12-14"
+}

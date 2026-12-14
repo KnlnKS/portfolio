@@ -1,8 +1,8 @@
 {
   "name": "Bloomy",
   "status": "active",
-  "description": "AI-native learning for every school",
-  "describedBy": "y-combinator",
+  "description": "An AI tutor for every K–12 student in ELA, Math and Writing. It teaches one skill at a time, never gives the answer, and shows teachers where each student is.",
+  "describedBy": "bloomylearning.com",
   "investors": [
     "y-combinator"
   ],

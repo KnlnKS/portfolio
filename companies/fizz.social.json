@@ -1,0 +1,15 @@
+{
+  "name": "Fizz",
+  "status": "active",
+  "description": "Join real, unfiltered conversations about everything happening in your world. Fizz is the social platform for verified college students.",
+  "describedBy": "fizz.social",
+  "investors": [
+    "lightspeed",
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fizz"
+  },
+  "searched": "2026-12-08"
+}

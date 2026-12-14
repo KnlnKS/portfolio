@@ -1,6 +1,8 @@
 {
   "name": "Numos",
   "status": "active",
+  "description": "Numos AI agents automate accounting and FP&A: close, AP/AR, reconciliations, and variance analysis, so your finance team can focus on strategy.",
+  "describedBy": "numos.ai",
   "investors": [
     "general-catalyst"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Decent",
   "status": "acquired",
-  "description": "Cross-chain routing + trading APIs. One-click transactions with any…",
-  "describedBy": "y-combinator",
+  "description": "DeFi's liquidity layer. Cross-chain trades, stablecoin routing, and gasless execution in a single headless API.",
+  "describedBy": "decent.xyz",
   "investors": [
     "y-combinator"
   ]

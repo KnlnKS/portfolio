@@ -1,7 +1,7 @@
 {
   "name": "January AI",
-  "description": "January AI is a precision health technology company building the intelligence infrastructure behind the next generation of health and wellness products. Our Developer Platform gives digital health companies access to January’s metabolic and nutrition intelligence through APIs and SDKs, including industry-leading meal scanning, food logging, personalized glucose predictions, food intelligence, and longitudinal health insights. Instead of building complex nutrition databases and predictive models from scratch, teams can integrate these capabilities directly into their own products. January’s technology was first developed and proven through our consumer app, used by hundreds of thousands of people to understand how food and daily behaviors affect their health. Today, we’re making that same infrastructure available to developers, startups, healthcare organizations, and digital health platforms. January also develops technology that organizes fragmented health data into clinically grounded, longitudinal context, helping AI understand the individual behind the data and deliver more personalized and predictive insights. Co-founded by Noosheen Hashemi and Stanford Professor Dr. Michael Snyder, January combines years of clinical research, real-world data, and consumer product development. Our work has been recognized by CES, Fast Company, Inc., and The Wall Street Journal, and January has been qualified by Mayo Clinic Platform and the Centers for Medicare & Medicaid Services. Our mission is to make precision health intelligence easier to build into the products people use every day.",
-  "describedBy": "felicis",
+  "description": "Build better health experiences without building the health intelligence underneath them. Meal Scan, device-free glucose prediction, and the Health Context Engine, through APIs or complete experiences.",
+  "describedBy": "january.ai",
   "investors": [
     "felicis"
   ],

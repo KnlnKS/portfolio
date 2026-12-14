@@ -1,7 +1,7 @@
 {
   "name": "OpsLevel",
-  "description": "The OpsLevel developer portal removes engineering team friction by opening up self-serve access to the tools and knowledge your developers need to move faster.",
-  "describedBy": "threshold-ventures",
+  "description": "OpsLevel is the engine that runs your software factory, with catalog context, agentic workflows, and guardrails that bring in people when it matters.",
+  "describedBy": "opslevel.com",
   "investors": [
     "threshold-ventures"
   ],

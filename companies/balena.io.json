@@ -1,7 +1,7 @@
 {
   "name": "balena",
-  "description": "Balena is a complete set of tools for building, deploying, and managing fleets of connected Linux devices. We provide infrastructure and tools for fleet owners so they can focus on developing their applications and growing their fleets with as little friction as possible. Our tools are designed to work well together as a platform, but you can also pick and choose the components you need for your project, and adapt them to your particular use case. We know that no two IoT projects are the same and there is no one-size-fits-all solution. All your devices and their running services can be managed, monitored, and updated through the web dashboard, or through our API via the CLI and SDK. We’ve solved the hard problems so you as the fleet owner can focus on your application, not your infrastructure.",
-  "describedBy": "threshold-ventures",
+  "description": "Deploy, update and manage fleets of Linux edge and IoT devices at scale. Balena gives you OTA updates, remote access and container-based deployment.",
+  "describedBy": "balena.io",
   "investors": [
     "threshold-ventures"
   ],

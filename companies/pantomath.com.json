@@ -1,8 +1,8 @@
 {
   "name": "Pantomath",
   "status": "active",
-  "description": "Pantomath is an automated data operations platform that detects and resolves data issues in real time. The company uses autonomous AI agents to automate root-cause analysis and perform full self-resolution. These purpose-built agents are trained to remediate and self-heal data pipelines across the entire data stack, eliminating data downtime and preventing bad data from leading to poor decisions. Implementing Pantomath is simple. Our wide range of connectors seamlessly integrates into a variety of data tools in minutes. With pre-configured monitors and AI agents auto-deployed for various use cases, customers see immediate value and streamlined operations. Automate data operations and eliminate data reliability issues with Pantomath.",
-  "describedBy": "general-catalyst",
+  "description": "Pantomath is an AI-powered Data Operations Center that monitors and autonomously resolves data issues across the entire data stack.",
+  "describedBy": "pantomath.com",
   "investors": [
     "general-catalyst"
   ],

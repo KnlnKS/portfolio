@@ -1,8 +1,8 @@
 {
   "name": "DataStax",
   "status": "acquired",
-  "description": "Providing an AI Platform as a Service that makes it possible for developers to build GenAI applications that match the scale of their ambition.",
-  "describedBy": "lightspeed",
+  "description": "Deepening watsonx capabilities to address enterprise gen AI data needs with DataStax.",
+  "describedBy": "datastax.com",
   "investors": [
     "lightspeed",
     "scale-venture-partners",

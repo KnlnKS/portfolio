@@ -1,0 +1,10 @@
+{
+  "name": "Sculpta",
+  "status": "active",
+  "description": "Ground-truth transcriptomics for artificial cellular intelligence. BOB-seq: bioorthogonal barcode sequencing, 96 samples at a time.",
+  "describedBy": "sculpta.bio",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-14"
+}

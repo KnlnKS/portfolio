@@ -1,6 +1,8 @@
 {
   "name": "Clustrix",
   "status": "acquired",
+  "description": "Keep your databases online with MariaDB Enterprise Platform. MaxScale, Galera Cluster and Raft clustering give you automatic failover, read scaling and zero data loss.",
+  "describedBy": "clustrix.com",
   "investors": [
     "y-combinator"
   ]

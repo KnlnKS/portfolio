@@ -1,5 +1,7 @@
 {
   "name": "Alpen Labs",
+  "description": "Alpen powers Bitcoin-native financial markets, secured by zero-knowledge proofs.",
+  "describedBy": "alpen.org",
   "investors": [
     "ribbit-capital"
   ],

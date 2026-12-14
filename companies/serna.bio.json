@@ -1,8 +1,8 @@
 {
   "name": "Serna Bio",
   "status": "active",
-  "description": "Genetic Medicine with Small Molecules",
-  "describedBy": "y-combinator",
+  "description": "Serna Bio makes RNA druggable, using AI to design small molecules unconstrained by the human mind — opening every gene as a therapeutic target.",
+  "describedBy": "serna.bio",
   "investors": [
     "y-combinator"
   ],

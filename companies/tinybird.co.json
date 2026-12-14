@@ -1,8 +1,8 @@
 {
   "name": "Tinybird",
   "status": "active",
-  "description": "The analytics backend for your app.",
-  "describedBy": "crv",
+  "description": "The data infrastructure and tooling to ship enterprise grade analytical features faster and at a fraction of the cost",
+  "describedBy": "tinybird.co",
   "investors": [
     "crv"
   ],

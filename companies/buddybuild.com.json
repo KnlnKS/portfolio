@@ -1,5 +1,7 @@
 {
   "name": "BuddyBuild",
+  "description": "Xcode Cloud is a continuous integration and delivery service built into Xcode and designed expressly for Apple developers.",
+  "describedBy": "buddybuild.com",
   "investors": [
     "kleiner-perkins"
   ],

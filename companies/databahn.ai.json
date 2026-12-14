@@ -1,8 +1,8 @@
 {
   "name": "DataBahn",
   "status": "active",
-  "description": "DataBahn provides an AI-powered platform designed for smarter data pipeline management, enabling the collection, integration, routing, and optimization of telemetry data with high precision and minimal friction. The platform assists organizations in securely collecting, enriching, orchestrating, and optimizing their enterprise data, focusing on enhancing information security and operational efficacy. By eliminating fragmented toolchains and reducing operational overhead, DataBahn delivers real-time insights, intelligent automation and immediate ROI—without added complexity.",
-  "describedBy": "insight-partners",
+  "description": "DataBahn’s agentic data control plane gives security, IT, and AI teams clean telemetry: move it anywhere, detect threats in-stream, search it in place.",
+  "describedBy": "databahn.ai",
   "investors": [
     "insight-partners"
   ],

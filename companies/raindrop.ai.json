@@ -1,8 +1,8 @@
 {
   "name": "Raindrop",
   "status": "active",
-  "description": "Sentry for AI Agents",
-  "describedBy": "y-combinator",
+  "description": "Trace agent runs, detect issues in production, and test fixes with evals and simulations before you ship.",
+  "describedBy": "raindrop.ai",
   "investors": [
     "lightspeed",
     "y-combinator",

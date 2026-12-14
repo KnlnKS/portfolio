@@ -5,7 +5,6 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-13",
   "override": {
     "fallback": "active",
     "board": {

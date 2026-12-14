@@ -1,8 +1,8 @@
 {
   "name": "Helium",
   "status": "active",
-  "description": "Self Improving Software",
-  "describedBy": "y-combinator",
+  "description": "Build and A/B test paywalls for iOS and Android apps. Launch experiments in minutes.",
+  "describedBy": "tryhelium.com",
   "investors": [
     "y-combinator"
   ],

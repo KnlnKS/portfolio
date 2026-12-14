@@ -1,0 +1,15 @@
+{
+  "name": "Mitti",
+  "status": "active",
+  "description": "The operations system that gives your teams the confidence to work safely, meet higher standards, and see what's happening across every site.",
+  "describedBy": "mitti.com",
+  "investors": [
+    "insight-partners",
+    "index-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mitti"
+  },
+  "searched": "2026-12-11"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Vibe Kanban",
   "status": "active",
-  "description": "Plan and review AI generated code",
-  "describedBy": "y-combinator",
+  "description": "The ultimate project management tool for teams building with AI coding agents.",
+  "describedBy": "vibekanban.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Augury",
   "status": "active",
-  "description": "Augury is making machines more reliable by combining two key shifts in the industry: artificial intelligence and the Internet of Things. The intersection of these trends allows Augury to provide industry leaders with full visibility and control of the health and performance of their machines, thereby greatly accelerating productivity, safety, and positive environmental impact.",
-  "describedBy": "insight-partners",
+  "description": "Predictive maintenance and agentic AI for manufacturing, grounded in a contextgraph of your plant data. Prevent failures and keep production running.",
+  "describedBy": "augury.com",
   "investors": [
     "insight-partners",
     "first-round"

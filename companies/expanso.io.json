@@ -1,8 +1,8 @@
 {
   "name": "Expanso",
   "status": "active",
-  "description": "Expanso, building upon their open-source Bacalhau Project, offers a platform for efficient and secure computation. It helps customers orchestrate jobs to run directly where data is generated and stored, thereby eliminating costly data transfers. Only the results are moved, not the data itself. The unique Compute Over Data approach simplifies data management, ensures privacy, and boosts big data processing. This is particularly beneficial in an increasingly distributed world, where data is generated and stored in various locations.",
-  "describedBy": "general-catalyst",
+  "description": "Filter noise and enforce data policies before telemetry hits Snowflake or Splunk. Expanso runs pipelines on your own nodes, where the data is created.",
+  "describedBy": "expanso.io",
   "investors": [
     "general-catalyst"
   ],

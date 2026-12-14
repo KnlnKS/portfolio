@@ -1,8 +1,8 @@
 {
   "name": "Upward",
   "status": "active",
-  "description": "Since its founding, UPWARD has been involved in the construction of many commercial systems as a top-class system integrator in Japan that specializes in location information and Web technologies based on open source. In the last few years, as everyone has been able to utilize location information on mobile devices, we focused on the potential",
-  "describedBy": "salesforce-ventures",
+  "description": "UPWARDは、外回り営業に特化した顧客データの記録・活用を効率化するアプリです。滞在記録の自動入力で日報の入力漏れをなくし、行くべき先を地図で可視化。データを活用した戦略的な訪問活動を実現します。",
+  "describedBy": "upward.jp",
   "investors": [
     "salesforce-ventures"
   ],

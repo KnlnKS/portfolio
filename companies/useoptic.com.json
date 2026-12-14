@@ -1,8 +1,8 @@
 {
   "name": "Optic",
   "status": "acquired",
-  "description": "Making APIs Developer-friendly",
-  "describedBy": "y-combinator",
+  "description": "OpenAPI linting, diffing and testing. Optic helps prevent breaking changes, publish accurate documentation and improve the design of your APIs. - opticdev/optic",
+  "describedBy": "useoptic.com",
   "investors": [
     "y-combinator"
   ]

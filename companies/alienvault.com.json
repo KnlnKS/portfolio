@@ -1,5 +1,7 @@
 {
   "name": "AlienVault",
+  "description": "AT&T Cybersecurity delivers advanced mobile security, network security solutions, and data protection to ensure the integrity and security of your business operations.",
+  "describedBy": "alienvault.com",
   "investors": [
     "kleiner-perkins"
   ],

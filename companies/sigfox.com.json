@@ -1,8 +1,8 @@
 {
   "name": "SigFox",
   "status": "active",
-  "description": "Sigfox is the initiator of the 0G network and the world’s leading IoT (Internet of Things) service provider. Its global network, available in 60 countries with 1 billion people covered, allows billions of devices to connect to the Internet, in a straightforward way, while consuming as little energy as possible. Sigfox empowers companies and NGO’s",
-  "describedBy": "salesforce-ventures",
+  "description": "The Sigfox 0G Technology is a LPWAN dedicated to Massive IoT. Connect your devices securely at low cost in the most energy-efficient way!",
+  "describedBy": "sigfox.com",
   "investors": [
     "salesforce-ventures"
   ],

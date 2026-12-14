@@ -1,6 +1,8 @@
 {
   "name": "Redwood Materials",
   "status": "active",
+  "description": "Redwood Materials is building the U.S. stockpile of critical materials and deploying large-scale energy storage systems that power data centers and the nation’s grid.",
+  "describedBy": "redwoodmaterials.com",
   "investors": [
     "coatue",
     "nventures"

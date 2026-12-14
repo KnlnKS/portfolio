@@ -1,8 +1,8 @@
 {
   "name": "encentive",
   "status": "active",
-  "description": "We provide an energy demand management platform that connects energy providers with energy demanding appliances. We solve the problem of wasting valuable renewable energy by rewarding appliance owners for shifting their electricity demand to times when renewable energy is abundant. We put renewable energy to work. Efficient, scalable, and fully automated!",
-  "describedBy": "general-catalyst",
+  "description": "Senken Sie vollautomatisch die Energiekosten und CO₂ Ihres Unternehmens durch die KI-basierte Energiemanagement-Plattform von encentive.",
+  "describedBy": "encentive.de",
   "investors": [
     "general-catalyst"
   ],

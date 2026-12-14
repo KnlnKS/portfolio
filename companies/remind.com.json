@@ -1,7 +1,7 @@
 {
   "name": "Remind",
-  "description": "Remind is a communication platform that reaches students and families where they are. We believe that relationships drive success in education, and we’re building a platform that supports learning wherever it happens. Today, the Remind platform is home to one of the largest free services in education, a school communication business that supports millions of students, and an online tutoring solution that provides help outside the classroom. Founded in 2011, Remind is backed by GSV Ventures, Kleiner Perkins, Owl Ventures, and Social Capital. For more information, visit Remind.com.",
-  "describedBy": "first-round",
+  "description": "Remind is a communication platform for teachers and for organizations outside of K-12 schools and districts, including youth organizations, sports programs, and nonprofits. K-12 schools and districts are served by ParentSquare.",
+  "describedBy": "remind.com",
   "investors": [
     "kleiner-perkins",
     "first-round"

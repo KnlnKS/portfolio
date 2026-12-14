@@ -1,0 +1,15 @@
+{
+  "name": "Replicant",
+  "status": "active",
+  "description": "Enterprise AI agents that resolve customer calls the first time, so your live agents can focus on the ones that need them.",
+  "describedBy": "replicant.com",
+  "investors": [
+    "salesforce-ventures",
+    "norwest"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "replicant"
+  },
+  "searched": "2026-12-08"
+}

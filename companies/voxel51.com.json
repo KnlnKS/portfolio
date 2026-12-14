@@ -1,8 +1,8 @@
 {
   "name": "Voxel51",
   "status": "active",
-  "description": "Voxel51 is an AI software company that enables computer vision data scientists to rapidly curate and experiment with their datasets in order to build higher performing machine learning systems.",
-  "describedBy": "bessemer",
+  "description": "Voxel51 is the data platform for physical AI. Search, visualize, curate, and annotate multimodal data to find where models fail and fix it. Built on FiftyOne.",
+  "describedBy": "voxel51.com",
   "investors": [
     "bessemer"
   ],

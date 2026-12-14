@@ -1,8 +1,8 @@
 {
   "name": "Panelytic",
   "status": "active",
-  "description": "Payment infrastructure for machines",
-  "describedBy": "y-combinator",
+  "description": "Payments, identity, and financial controls for autonomous machines.",
+  "describedBy": "panelytic.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Acunote",
   "status": "active",
+  "description": "Online project management and Scrum software. Acunote is fast and easy to use, shows actual progress, not just wishful thinking and provides powerful analytics.",
+  "describedBy": "acunote.com",
   "investors": [
     "y-combinator"
   ],

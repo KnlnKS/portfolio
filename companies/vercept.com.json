@@ -1,8 +1,8 @@
 {
   "name": "Vercept",
   "status": "acquired",
-  "description": "Vercept is an AI-native company building software that helps organizations turn complex data and workflows into intelligent, automated systems. By combining modern AI infrastructure with intuitive interfaces, Vercept enables teams to move from insight to action faster. Its flagship application, Vy, used AI to “see” and understand screen elements much like a human does. Users could instruct Vy via natural language or demonstrations to automate repetitive tasks, such as data entry, video production, or file organization.",
-  "describedBy": "madrona",
+  "description": "Vercept is joining Anthropic to continue building the future of human-computer interaction.",
+  "describedBy": "vercept.com",
   "investors": [
     "madrona"
   ]

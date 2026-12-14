@@ -1,6 +1,8 @@
 {
   "name": "Vungle",
   "status": "acquired",
+  "description": "Liftoff helps advertisers, publishers, game developers and DSPs scale revenue growth with solutions to market and monetize mobile apps.",
+  "describedBy": "vungle.com",
   "investors": [
     "gv"
   ]

@@ -1,8 +1,8 @@
 {
   "name": "Rudderstack",
   "status": "active",
-  "description": "RudderStack is the warehouse-first, customer data platform built for developers that was incubated at S28 Capital. The company takes a new approach to building and operating customer data infrastructure, making it easy to collect, unify, transform, and store customer data as well as securely route it to a wide range of common, popular tools. To learn more, visit rudderstack.com.",
-  "describedBy": "insight-partners",
+  "description": "RudderStack brings agentic power to the entire customer data lifecycle. Collect, unify, activate, and govern your data from one warehouse-native platform.",
+  "describedBy": "rudderstack.com",
   "investors": [
     "insight-partners",
     "kleiner-perkins"

@@ -1,8 +1,8 @@
 {
   "name": "Dataland",
   "status": "active",
-  "description": "AI agents for customer support.",
-  "describedBy": "y-combinator",
+  "description": "Dataland builds custom AI agents that resolve your hardest support cases the way your best human agents do.",
+  "describedBy": "dataland.io",
   "investors": [
     "y-combinator",
     "south-park-commons"

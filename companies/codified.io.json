@@ -1,15 +1,10 @@
 {
   "name": "Codified",
-  "description": "Codified provides a simple, fast experience for tools and humans to request access to data, delivering customers the ability to access data in accordance with all the rules of the company.",
-  "describedBy": "madrona",
+  "description": "AI Governance for the enterprise, plug the leaks in your Generative AI Application",
+  "describedBy": "codified.io",
   "investors": [
     "madrona"
   ],
-  "board": {
-    "ats": "gem",
-    "board": "engineering--codified"
-  },
-  "searched": "2026-12-13",
   "override": {
     "status": "inactive",
     "why": "GeekWire reported in 2025 that Codified was winding down as its founder joined Google, and CB Insights says it ceased operations in December 2025."

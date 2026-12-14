@@ -1,8 +1,8 @@
 {
   "name": "ICEYE",
   "status": "active",
-  "description": "ICEYE is a space technology company that develops and operates a constellation of synthetic aperture radar (SAR) satellites used for Earth observation and persistent monitoring. The company provides satellite imagery and data that enable governments, defense organizations, insurers, financial institutions, and other commercial users to monitor activities and environmental conditions across the globe. Its SAR technology captures imagery regardless of cloud cover, weather conditions, or time of day, supporting applications such as disaster response, infrastructure monitoring, maritime awareness, environmental monitoring, and security operations. ICEYE also delivers satellite-based intelligence systems and analytical solutions that help organizations assess events, track changes, and make operational decisions using near real-time information. Through its satellite network and data services, the company supports monitoring and situational awareness across a range of public and commercial sectors.",
-  "describedBy": "general-catalyst",
+  "description": "ICEYE is the world leader in sovereign intelligence from space.",
+  "describedBy": "iceye.com",
   "investors": [
     "general-catalyst"
   ],

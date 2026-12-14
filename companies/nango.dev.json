@@ -1,8 +1,8 @@
 {
   "name": "Nango",
   "status": "active",
-  "description": "A single API for all your integrations",
-  "describedBy": "y-combinator",
+  "description": "Nango is the tool-calling layer for AI agents, with 27,000+ tools across 1,800+ APIs.",
+  "describedBy": "nango.dev",
   "investors": [
     "y-combinator"
   ],

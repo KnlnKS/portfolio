@@ -1,8 +1,8 @@
 {
   "name": "Tienda Crypto",
   "status": "active",
-  "description": "Crypto Exchange and Payment API Gateway",
-  "describedBy": "y-combinator",
+  "description": "Compra y vende tus criptomonedas de forma segura y fácil en TiendaCrypto",
+  "describedBy": "tiendacrypto.com",
   "investors": [
     "y-combinator"
   ],

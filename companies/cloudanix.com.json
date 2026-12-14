@@ -1,8 +1,8 @@
 {
   "name": "Cloudanix",
   "status": "active",
-  "description": "Cloud and Container Security Platform",
-  "describedBy": "y-combinator",
+  "description": "Unified cloud security platform for AWS, Azure, GCP, and Kubernetes. CNAPP with CSPM, CIEM, CWPP, CDR, and JIT Access. Start your free trial now.",
+  "describedBy": "cloudanix.com",
   "investors": [
     "y-combinator"
   ],

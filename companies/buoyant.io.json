@@ -1,7 +1,7 @@
 {
   "name": "Buoyant",
-  "description": "Buoyant brings security, reliability, and efficiency to modern, cloud-native enterprise. The creators of the category-defining open source Linkerd service mesh, Buoyant allows organizations to build world-class security and reliability into their networks, including granular L7 authorization policy, zero-trust enforcement, cross-cluster failover, cost-aware multicluster routing, and more, without changing any application code and underlying networking configuration.",
-  "describedBy": "gv",
+  "description": "Self-hosted AI inference and enterprise service mesh for Kubernetes, from the creators of Linkerd. Run models and services on infrastructure you control.",
+  "describedBy": "buoyant.io",
   "investors": [
     "gv"
   ],

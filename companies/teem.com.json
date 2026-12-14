@@ -1,6 +1,8 @@
 {
   "name": "Teem",
   "status": "acquired",
+  "description": "Eptura is your hub for all things Teem, from workplace experience software and best practices to customer support.",
+  "describedBy": "teem.com",
   "investors": [
     "gv"
   ]

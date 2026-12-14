@@ -1,8 +1,8 @@
 {
   "name": "Testsigma",
   "status": "active",
-  "description": "AI-powered test automation platform",
-  "describedBy": "accel",
+  "description": "Agentic test automation that generates, runs, heals, and diagnoses tests then scores your release confidence. Know you’re safe to ship, not just green.",
+  "describedBy": "testsigma.com",
   "investors": [
     "accel"
   ],

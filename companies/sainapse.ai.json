@@ -1,0 +1,15 @@
+{
+  "name": "Sainapse",
+  "status": "active",
+  "description": "Sainapse reads tickets, orders, and documents and finishes the work inside Freshdesk, Salesforce, ServiceNow, Gmail, ManageEngine, SAP, or Oracle.",
+  "describedBy": "sainapse.ai",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sainapse"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

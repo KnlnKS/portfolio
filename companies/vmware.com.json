@@ -1,8 +1,8 @@
 {
   "name": "Intrinsic",
   "status": "active",
-  "description": "Intrinsic is a preventive security tool that protects applications from exploits and malicious code. It uses a new application-level runtime virtualization technology to automatically enforce security policies on applications.",
-  "describedBy": "nea",
+  "description": "Optimize cloud infrastructure with VMware for app platforms, private cloud, edge, networking, and security.",
+  "describedBy": "vmware.com",
   "investors": [
     "nea"
   ],

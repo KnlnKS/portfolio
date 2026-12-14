@@ -1,8 +1,8 @@
 {
   "name": "Streamline Systems",
   "status": "active",
-  "description": "Building the replacement for GPS",
-  "describedBy": "y-combinator",
+  "description": "GPS-denied navigation for expendable systems.",
+  "describedBy": "streamlinesystems.ltd",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Scout",
   "status": "active",
-  "description": "Scout is an AI news aggregator that turns your role, industry, and…",
-  "describedBy": "y-combinator",
+  "description": "Scout is an AI news aggregator and daily briefing app built around your role, your industry, and your city.",
+  "describedBy": "thedailyscout.com",
   "investors": [
     "y-combinator"
   ],

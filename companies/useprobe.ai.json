@@ -1,8 +1,8 @@
 {
   "name": "Probe",
   "status": "active",
-  "description": "The Agent-Native Research Stack",
-  "describedBy": "y-combinator",
+  "description": "An agent-native Weights & Biases alternative. Claude Code, Codex and Cursor log your training runs, metrics and decisions, so AI researchers move faster.",
+  "describedBy": "useprobe.ai",
   "investors": [
     "y-combinator"
   ],

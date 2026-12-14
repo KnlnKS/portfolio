@@ -1,8 +1,8 @@
 {
   "name": "PoloTab",
   "status": "active",
-  "description": "Restaurant software that actually works",
-  "describedBy": "y-combinator",
+  "description": "Software y punto de venta para cafeterías y restaurantes en México. Comandas rápidas, inventarios precisos y operación incluso sin internet.",
+  "describedBy": "polotab.com",
   "investors": [
     "y-combinator"
   ],

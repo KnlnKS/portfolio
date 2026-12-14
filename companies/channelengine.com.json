@@ -1,8 +1,8 @@
 {
   "name": "ChannelEngine",
   "status": "active",
-  "description": "With a single powerful Software as a Service integration, ChannelEngine connects a seller's systems to international marketplaces and sales channels while optimizing sales, minimizing time, and maximizing profit and reach. It offers brands, distributors, and retailers automated order and return systems, an advanced management suite, and a rich partner ecosystem to bring their sales to the next level. ChannelEngine empowers companies by creating a seamless integration between businesses and marketplaces. Learn more: www.channelengine.com.",
-  "describedBy": "general-catalyst",
+  "description": "ChannelEngine is a marketplace integration platform that helps brands and retailers manage and automate multichannel ecommerce sales across 1300+ channels.",
+  "describedBy": "channelengine.com",
   "investors": [
     "general-catalyst",
     "atomico"

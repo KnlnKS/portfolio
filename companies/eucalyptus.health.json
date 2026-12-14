@@ -1,5 +1,7 @@
 {
   "name": "Eucalyptus",
+  "description": "Eucalyptus or 'Euc' for short, delivers high-touch, high-quality healthcare to patients around the world who want to live better, for longer.",
+  "describedBy": "eucalyptus.health",
   "investors": [
     "bond"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Candis",
   "status": "active",
-  "description": "CANDIS utilizes AI and Machine Learning to automate and reshape bookkeeping and financial workflows for businesses across Europe. CANDIS collects invoices, transaction details and documents from multiple data sources, streamlines their approval process, creates accounting records and reconciles them with payments. Thousands of businesses and their accounting firms are saving 80% of their time from invoice retrieval to accounting, as reported in FinTech Global.",
-  "describedBy": "lightspeed",
+  "description": "Die Rechnungsmanagement-Software von Candis digitalisiert und automatisiert deine Rechnungsverarbeitungsprozesse – vom Rechnungseingang bis zur Archivierung.",
+  "describedBy": "candis.io",
   "investors": [
     "lightspeed"
   ],

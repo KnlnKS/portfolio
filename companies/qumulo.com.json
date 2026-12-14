@@ -1,8 +1,8 @@
 {
   "name": "Qumulo",
   "status": "active",
-  "description": "Qumulo fundamentally changes how enterprises store and manage enormous numbers of digital assets. By creating the world’s first data-aware scale-out NAS software, Qumulo enables customers to answer critical questions about their data footprint in real-time and at incredible scale.",
-  "describedBy": "madrona",
+  "description": "Store, manage, and simplify all your unstructured data and hybrid workflows in one platform, anywhere - at the edge, in the core, or in any cloud.",
+  "describedBy": "qumulo.com",
   "investors": [
     "kleiner-perkins",
     "madrona"

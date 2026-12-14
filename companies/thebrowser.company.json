@@ -1,8 +1,8 @@
 {
   "name": "The Browser Company",
   "status": "active",
-  "description": "The Browser Company aims to improve upon browsing software that has remained largely unchanged. Their goal is to update the browser to enable users to access the internet in a better way.",
-  "describedBy": "salesforce-ventures",
+  "description": "We’re building a better way to use the internet, starting with your browser.",
+  "describedBy": "thebrowser.company",
   "investors": [
     "salesforce-ventures"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Pangea",
   "status": "acquired",
-  "description": "Pangea's AI Security Platform empowers security teams to secure AI from cloud to code. With Pangea, organizations can enable secure workforce AI use and innovation and ship secure AI applications faster with an AI Detection & Response platform and the industry's most comprehensive set of AI guardrails. Pangea stops LLM security threats ranging from prompt injection to sensitive data leakage, covers 8 out of 10 OWASP Top Ten Risks for LLMs, and accelerates engineering velocity while unlocking AI runtime visibility and control for security teams. For more information, please visit http://pangea.cloud",
-  "describedBy": "gv",
+  "description": "Pangea empowers organizations to ship secure AI applications quickly with the industry's broadest set of AI security guardrails that can be added with just a few lines of code.",
+  "describedBy": "pangea.cloud",
   "investors": [
     "gv"
   ]

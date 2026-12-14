@@ -1,6 +1,8 @@
 {
   "name": "CacheFlow",
   "status": "acquired",
+  "description": "HubSpot’s AI-powered CPQ software helps sales teams configure, price, and quote faster, with approvals, e-signature, and payments in one platform.",
+  "describedBy": "getcacheflow.com",
   "investors": [
     "gv"
   ]

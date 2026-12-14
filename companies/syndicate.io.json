@@ -1,8 +1,8 @@
 {
   "name": "Syndicate",
   "status": "active",
-  "description": "Syndicate is a decentralized asset management platform and social network. It creates an investing syndicate for 1000x less time and money. Syndicate is a decentralized investing protocol and social network that's transforming how the world creates value.",
-  "describedBy": "a16z",
+  "description": "Syndicate enables developers to create scalable, atomically composable appchains with complete control over the network, sequencer, and economy.",
+  "describedBy": "syndicate.io",
   "investors": [
     "a16z"
   ],

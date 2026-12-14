@@ -1,7 +1,7 @@
 {
   "name": "SetSail",
-  "description": "SetSail is a sales data and acceleration platform that provides learning-based insights and incentives for sales teams. SetSail empowers organizations with deep visibility into the sales pipeline and smart, real-time incentives that drive superior sales behaviors and ultimately results. Backed by many years of experience in sales, data science, and enterprise-level CRM, SetSail is changing how organizations think about sales performance in the age of artificial intelligence.",
-  "describedBy": "insight-partners",
+  "description": "SetSail is a sales data platform that automates sales activity capture, provides revenue intelligence, and improves sales performance to drive more revenue.",
+  "describedBy": "setsail.co",
   "investors": [
     "insight-partners"
   ],

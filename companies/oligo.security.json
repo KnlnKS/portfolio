@@ -1,8 +1,8 @@
 {
-  "name": "Oligo",
+  "name": "Oligo Security",
   "status": "active",
-  "description": "Oligo aims to streamline the usage of open source by making it secure and easy to protect. Through focusing developers on the relevant vulnerabilities we make the fixing process significantly shorter. Our ability to precisely enforce the permissions of each library ensures a safe way to use open source software.",
-  "describedBy": "lightspeed",
+  "description": "Oligo Security is a runtime security platform that helps organizations detect, investigate, and block AI threats across cloud, code, and AI agents in real time.",
+  "describedBy": "oligo.security",
   "investors": [
     "lightspeed"
   ],

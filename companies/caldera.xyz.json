@@ -1,7 +1,7 @@
 {
   "name": "Caldera",
-  "description": "Caldera specializes in building high-performance, customizable, and application-specific layer-two blockchains. These custom-built blockchains (Caldera Chains) offer high throughput, low latency, and customizable features for optimizing the performance and user experience of decentralized applications, with the ability to process hundreds of transactions per second and sub-second confirmation times.",
-  "describedBy": "sequoia",
+  "description": "Caldera is a network of interconnected, purpose-built blockchains, settling on Ethereum.",
+  "describedBy": "caldera.xyz",
   "investors": [
     "sequoia",
     "dragonfly"

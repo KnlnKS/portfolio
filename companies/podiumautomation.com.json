@@ -1,6 +1,8 @@
 {
   "name": "Podium Automation",
   "status": "active",
+  "description": "Custom control panels designed, built, and shipped in four weeks. Software-enabled precision, UL 508A certified, no surprises.",
+  "describedBy": "podiumautomation.com",
   "investors": [
     "a16z"
   ],

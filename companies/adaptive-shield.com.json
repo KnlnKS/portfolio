@@ -1,8 +1,8 @@
 {
   "name": "Adaptive Shield",
   "status": "active",
-  "description": "Adaptive Shield, the leading SaaS Security Posture Management (SSPM) company, enables security teams to locate and fix configuration weaknesses quickly in their SaaS environment, ensuring compliance with company and industry standards. Founded by Maor Bin and Jony Shlomoff, Adaptive Shield works with many Fortune 500 enterprises to help them gain control over their SaaS threat landscape. The company's management team has vast experience in cybersecurity leadership, delivering cybersecurity solutions and cloud enterprise software.",
-  "describedBy": "insight-partners",
+  "description": "Falcon Shield delivers AI-powered breach protection with fully managed detection, response, and threat hunting across endpoint, identity, and cloud.",
+  "describedBy": "adaptive-shield.com",
   "investors": [
     "insight-partners"
   ],

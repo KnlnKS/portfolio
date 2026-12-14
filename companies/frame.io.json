@@ -1,8 +1,8 @@
 {
   "name": "Frame.io",
   "status": "acquired",
-  "description": "Frame.io is the world's leading cloud-based video collaboration platform, designed to streamline the video creation process by centralizing all media assets—and all feedback—in one secure place that's easily accessible from anywhere in the world. Frame.io integrates with most major professional video tools, acting as the connective tissue of the entire video ecosystem, no matter the scale. Conceived and designed by video creators, the UI is intuitive and simple for both highly technical professionals and less-technical clients to use with little (or no) training. The world's leading creators and innovators trust Frame.io every day to help power their video workflows, including Turner Broadcasting, Disney, NASA, Snapchat, BBC, BuzzFeed, TED, Adobe, Udemy, Google, Fox Sports, Media Monks, Ogilvy and VICE Media.",
-  "describedBy": "insight-partners",
+  "description": "Frame.io centralizes all of your files, feedback, and people on one secure platform, so you can deliver exceptional creative faster.",
+  "describedBy": "frame.io",
   "investors": [
     "insight-partners",
     "accel"

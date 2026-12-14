@@ -1,8 +1,8 @@
 {
   "name": "Unitrends",
   "status": "active",
-  "description": "The trusted provider of all-in-one backup solutions, Unitrends enables its customers to focus on their business instead of backup. The company's family of scalable, all-in-one appliances and software solutions for backup, archiving, instant recovery and disaster recovery protects corporate data, over 100 different versions of servers, operating systems (including Windows, Hyper-V, VMware, Mac OS, Linux, AIX, Solaris and many others), SAN, NAS, hypervisors (including Hyper-V and VMware) and applications (including Exchange, SQL, Oracle and many others). Unitrends is the preferred choice of IT professionals because the company sets the standard in virtual, physical and cloud server data protection with instant recovery that enables complete system recovery in less than five minutes while Unitrends' pricing offers the lowest TCO in the industry. Unitrends' regionally-based support team boasts a 98% customer satisfaction rate.",
-  "describedBy": "insight-partners",
+  "description": "Unitrends all-in-one enterprise backup and continuity increases uptime and confidence in a world in which IT professionals must do more with less.",
+  "describedBy": "unitrends.com",
   "investors": [
     "insight-partners"
   ],

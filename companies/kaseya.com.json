@@ -1,8 +1,8 @@
 {
   "name": "Kaseya",
   "status": "active",
-  "description": "Kaseya is a leading global provider of IT Service Management software services. They are the industry's only vendor to provide a complete IT Service management SaaS solution, along with an on-premises solution built on the same core technology. Kaseya solutions are in use by more than 10,000 worldwide customers. Their technology empowers any sized IT operation -- from individual IT professionals at small-to-medium sized businesses to large corporations and IT service providers -- to proactively manage and control IT assets remotely, easily and efficiently from one integrated Web-based platform. Kaseya solutions are used in a wide variety of industries, from healthcare to education, finance, government and more. The company is privately held with over 30 offices in 23 countries. To learn more, please visit http://www.kaseya.com.",
-  "describedBy": "insight-partners",
+  "description": "Kaseya is a leading global provider of IT management solutions, helping MSPs and IT teams grow smarter through streamlined and simplified IT operations.",
+  "describedBy": "kaseya.com",
   "investors": [
     "insight-partners"
   ],

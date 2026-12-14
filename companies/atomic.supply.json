@@ -1,8 +1,8 @@
 {
   "name": "Atomic",
   "status": "active",
-  "description": "Atomic is an early-stage supply-demand management software startup revolutionizing the way businesses optimize their operations. Atomic's agentic AI allows companies to take control of inventory, automating supply planning and empowering organizations to efficiently manage their supply chains, streamline demand forecasting, and enhance overall operational efficiency.",
-  "describedBy": "madrona",
+  "description": "Planning built for your business. And keeps up as it changes. AI models every unit you make, buy and move, tests every what-if, and explains every decision.",
+  "describedBy": "atomic.supply",
   "investors": [
     "madrona"
   ],

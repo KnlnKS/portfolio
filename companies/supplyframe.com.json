@@ -1,5 +1,7 @@
 {
   "name": "Supplyframe",
+  "description": "A Global Engineering Network",
+  "describedBy": "supplyframe.com",
   "investors": [
     "kleiner-perkins"
   ],

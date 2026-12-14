@@ -1,6 +1,8 @@
 {
   "name": "VIPkid",
   "status": "active",
+  "description": "VIPKID为您提供1对1外教口语课程和英语体系课程,经8年学术沉淀,累计服务100万学员、1.5亿节课时,签约8万北美外教,100%本科学历、硕博占比33%以上,帮助您从零学英语,足不出户练口语.登录官网领免费试听课程,学英语来VIPKID！",
+  "describedBy": "vipkid.com.cn",
   "investors": [
     "coatue"
   ],

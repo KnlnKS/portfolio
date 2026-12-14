@@ -1,6 +1,8 @@
 {
   "name": "TheSkimm",
   "status": "acquired",
+  "description": "theSkimm makes it easier to live smarter. Get all the info you need from AM to PM, wherever you are.",
+  "describedBy": "theskimm.com",
   "investors": [
     "gv"
   ]

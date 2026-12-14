@@ -1,7 +1,7 @@
 {
   "name": "Whistic",
-  "description": "Whistic's AI-powered platform gives information security and compliance teams the power to run world-class third-party risk management and customer trust programs with a unified, intuitive experience that streamlines both sides of the vendor risk assessment process. Enable a Custom TPRM Program: Easily manage all aspects of a third-party risk program and significantly reduce the potential for a costly data breach. Meet regulatory compliance and audit requirements in a simple, automated process. Manage and Share a Trust Center: Substantially reduce inbound questionnaire response requests and manage all security and compliance information from one platform for a fast and easy solution to search, publish, share, and confidently meet a customer’s assessment requirements. One-of-a-Kind Network: Whistic’s Trust Catalog offers the industry’s most robust network where vendors and their customers can connect and seamlessly exchange on-demand security and compliance information, eliminating the need for a manual assessment.",
-  "describedBy": "battery-ventures",
+  "description": "Automate vendor assessments, monitor third-party risk, test security controls, and share trusted evidence with customers using Whistic.",
+  "describedBy": "whistic.com",
   "investors": [
     "battery-ventures"
   ],

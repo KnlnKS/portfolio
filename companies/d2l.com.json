@@ -5,5 +5,11 @@
   "describedBy": "nea",
   "investors": [
     "nea"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "d2l"
+  },
+  "guessed": true,
+  "searched": "2026-12-14"
 }

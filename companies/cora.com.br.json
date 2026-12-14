@@ -1,5 +1,7 @@
 {
   "name": "Cora",
+  "description": "Abra sua conta PJ gratuita na Cora e organize as finanças da empresa. Tenha cartão PJ sem anuidade, Pix, boletos e gestão de cobranças em um só lugar.",
+  "describedBy": "cora.com.br",
   "investors": [
     "ribbit-capital"
   ],

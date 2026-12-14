@@ -1,7 +1,7 @@
 {
   "name": "Vmax",
-  "description": "Automating reinforcement learning",
-  "describedBy": "south-park-commons",
+  "description": "Vmax is developing AI capable of open-ended learning, with agents that define their own goals and exceed human performance across every domain",
+  "describedBy": "vmax.ai",
   "investors": [
     "south-park-commons"
   ],

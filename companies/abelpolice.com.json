@@ -1,8 +1,8 @@
 {
   "name": "Abel Police",
   "status": "active",
-  "description": "Automating police paperwork",
-  "describedBy": "y-combinator",
+  "description": "Abel gives police agencies AI-powered report writing, CJIS-compliant chat, and citizen online reporting - built for innovative law enforcement agencies.",
+  "describedBy": "abelpolice.com",
   "investors": [
     "y-combinator"
   ],

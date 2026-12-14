@@ -1,0 +1,10 @@
+{
+  "name": "Nym",
+  "status": "active",
+  "description": "NymVPN is a decentralized VPN with mixnet technology and zero-knowledge proofs. Protects your metadata, not just your IP. Anonymous signup. Try free.",
+  "describedBy": "nym.com",
+  "investors": [
+    "a16z"
+  ],
+  "searched": "2026-12-14"
+}

@@ -1,8 +1,8 @@
 {
   "name": "Syrup",
   "status": "active",
-  "description": "AI-powered inventory optimization",
-  "describedBy": "accel",
+  "description": "The scenario planning and analysis platform where AI, data, and planning converge to make the right decisions, right now.",
+  "describedBy": "syrup.tech",
   "investors": [
     "accel"
   ],

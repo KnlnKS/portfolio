@@ -1,6 +1,8 @@
 {
   "name": "Eyebot",
   "status": "active",
+  "description": "Getting a glasses prescription has never been easier with Eyebot's automated vision test kiosk. Every prescription is doctor-written and delivered in minutes.",
+  "describedBy": "eyebot.co",
   "investors": [
     "general-catalyst"
   ],

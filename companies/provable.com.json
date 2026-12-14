@@ -1,8 +1,8 @@
 {
   "name": "Aleo",
   "status": "active",
-  "description": "Aleo develops a private application building platform designed to facilitate absolute privacy on blockchains. Its platform offer toolkits for Windows, Linux, and macOS which allow users to write, deploy and share applications easily with a package manager, enabling them to compile and test codes without compromising privacy.",
-  "describedBy": "a16z",
+  "description": "Provable equips developers to build secure, private applications on Aleo, redefining trust and empowering digital privacy.",
+  "describedBy": "provable.com",
   "investors": [
     "a16z"
   ],

@@ -1,8 +1,8 @@
 {
-  "name": "PictorLabs.ai",
+  "name": "PictorLabs",
   "status": "active",
-  "description": "PictorLabs is a software company that is transforming the practice of histopathology with AI-powered virtual staining. Based in Los Angeles and spun off from the UCLA Colleges of Engineering and Medicine, PictorLabs is a venture-backed startup leading the digital transformation of histological staining. By delivering digitally stained slides in minutes, PictorLabs enables faster results with better insights for research, pharma, and clinical applications, ultimately improving patient outcomes.",
-  "describedBy": "insight-partners",
+  "description": "Extract more intelligence from archived H&E slides with AI-powered virtual staining. No new tissue needed. For clinical trials, diagnostics & oncology.",
+  "describedBy": "pictorlabs.ai",
   "investors": [
     "insight-partners"
   ],

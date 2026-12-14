@@ -1,8 +1,8 @@
 {
   "name": "Chatter",
   "status": "acquired",
-  "description": "Dead simple LLM testing and iteration",
-  "describedBy": "y-combinator",
+  "description": "Chatter lets anyone in your team iterate on and test your LLM prompts and chains, giving you faster iteration cycles and more reliable products.",
+  "describedBy": "chatter.anish.xyz",
   "investors": [
     "y-combinator"
   ]

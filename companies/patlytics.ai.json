@@ -1,7 +1,7 @@
 {
   "name": "Patlytics",
-  "description": "Patlytics is an AI-powered patent intelligence platform that provides tools for patent drafting, analysis, and portfolio management, enabling companies to improve research efficiency and streamline patent-related processes. The platform facilitates the identification of potential infringements, assists in the evaluation of patent portfolios, and supports the overall management of intellectual property assets. By leveraging advanced algorithms and data analytics, Patlytics helps organizations optimize their patent strategies and make informed decisions regarding their intellectual property.",
-  "describedBy": "8vc",
+  "description": "The end-to-end AI platform for the entire patent lifecycle: drafting, office actions, invalidity, infringement, and portfolio analysis. Purpose-built for IP.",
+  "describedBy": "patlytics.ai",
   "investors": [
     "8vc"
   ],

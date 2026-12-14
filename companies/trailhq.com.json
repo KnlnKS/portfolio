@@ -1,8 +1,8 @@
 {
   "name": "Trail",
   "status": "active",
-  "description": "AI-powered document processing",
-  "describedBy": "accel",
+  "description": "Turn your docs, Notion, Slack and SOPs into governed business rules any AI agent can follow — with every answer cited back to its source.",
+  "describedBy": "trailhq.com",
   "investors": [
     "accel"
   ],

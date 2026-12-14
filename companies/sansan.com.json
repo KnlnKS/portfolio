@@ -1,8 +1,8 @@
 {
   "name": "Sansan",
   "status": "public",
-  "description": "Since its founding in 2007, Sansan has focused on delivering its cloud based contact management service to customers in Japan and beyond. Sansan is setting the standard in Japan for cloud-based contact management, with annually doubling numbers of users from over 7,000 premium corporate users including the Japanese Government (METI). Sansan Inc. isbased in Tokyo,",
-  "describedBy": "salesforce-ventures",
+  "description": "Sansan centralizes business cards, contacts, online activity and meeting history into one company-wide database, then uses AI to grow revenue and cut costs.",
+  "describedBy": "sansan.com",
   "investors": [
     "salesforce-ventures"
   ],

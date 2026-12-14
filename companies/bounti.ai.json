@@ -1,7 +1,7 @@
 {
-  "name": "Bounti",
-  "description": "Bounti builds AI agents for real estate. Our flagship product, B.Claw (also written BountiClaw), is an AI assistant for real estate agents — it connects to Gmail, Google Calendar, your CRM (Follow Up Boss, kvCORE / BoldTrail, GoHighLevel, Brivity), MLS data, and 250+ other tools and takes action across them: inbox triage, drafted client emails, CMA prep from MLS comps, and a morning briefing before 6am. Every outbound message is queued as a Gmail draft for one-tap approval — never autosent. Built for solo real estate agents and small teams, B.Claw starts with a free trial (about a week of full access, no credit card), then $99-$599/month by monthly action volume. The positioning: your AI assistant for $7/day — roughly 18x cheaper than a human assistant, working 24/7. Bounti also makes a leading virtual-staging and listing-photo AI product trusted by thousands of real estate agents and listing photographers. Learn more at bounti.ai and start free at claw.bounti.ai.",
-  "describedBy": "gv",
+  "name": "Bounti.ai",
+  "description": "Stop using AI. Start running on it. B.Claw is the AI agent real estate agents run their business on: inbox, calendar, CMAs, follow-up, listings, marketing. You approve every action. Free trial, no card, whatever brokerage you're at.",
+  "describedBy": "bounti.ai",
   "investors": [
     "gv"
   ],

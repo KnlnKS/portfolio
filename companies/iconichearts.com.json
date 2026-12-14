@@ -1,6 +1,8 @@
 {
   "name": "Iconic Hearts",
   "status": "active",
+  "description": "Landing Page for Iconic Hearts Inc",
+  "describedBy": "iconichearts.com",
   "investors": [
     "coatue"
   ],

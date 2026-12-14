@@ -1,8 +1,8 @@
 {
   "name": "WeaveGrid",
   "status": "active",
-  "description": "WeaveGrid works with utilities, automakers, EVSEs, and EV owners to enable and accelerate the electrification of transportation. Using machine learning, optimization, and predictive analytics, WeaveGrid’s software solution solves several EV-grid integration challenges for utilities in a systems-oriented manner; helps integrate renewable energy resources on the grid; and saves utility customers money on their bills. WeaveGrid’s",
-  "describedBy": "salesforce-ventures",
+  "description": "WeaveGrid enables utilities to manage load growth reliably and affordably through world-class software, machine learning, and data technology.",
+  "describedBy": "weavegrid.com",
   "investors": [
     "salesforce-ventures",
     "coatue"

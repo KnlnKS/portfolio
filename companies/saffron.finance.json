@@ -1,7 +1,7 @@
 {
   "name": "Saffron",
-  "description": "Saffron is a peer to peer risk adjustment protocol, where users customize their risk and return profiles by selecting their own degree of exposure to underlying platforms.",
-  "describedBy": "dragonfly",
+  "description": "Saffron is a peer-to-peer risk adjustment protocol. Underlying yield is transformed by a smart contract system according to users' indicated risk.",
+  "describedBy": "saffron.finance",
   "investors": [
     "dragonfly"
   ],

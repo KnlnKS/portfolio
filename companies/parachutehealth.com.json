@@ -1,8 +1,8 @@
 {
   "name": "Parachute Health",
   "status": "active",
-  "description": "Parachute Health is a healthcare technology platform that is transforming the way patients receive the care they need to properly manage their health and recovery at home. Parachute leverages sophisticated machine learning technology to replace the antiquated process for prescribing orders for Durable Medical Equipment (DME) via fax and paper records. Parachute improves patient care and reduces costs for payors, providers, and suppliers by dramatically reducing order errors, insurance claim denials and time spent ordering equipment.",
-  "describedBy": "insight-partners",
+  "description": "Digital infrastructure for clinicians, HME providers, and health plans to accelerate DME ordering and fulfillment.",
+  "describedBy": "parachutehealth.com",
   "investors": [
     "insight-partners"
   ],

@@ -1,6 +1,8 @@
 {
   "name": "Heron Power",
   "status": "active",
+  "description": "Heron manufactures medium-voltage power conversion platforms for solar, storage, and data centers. 98.6% efficiency, built in the USA.",
+  "describedBy": "heronpower.com",
   "investors": [
     "a16z"
   ],

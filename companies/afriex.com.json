@@ -1,8 +1,10 @@
 {
   "name": "Afriex",
+  "status": "active",
   "description": "Afriex allows users to make instant, affordable money transfers both at home and abroad.",
   "describedBy": "dragonfly",
   "investors": [
+    "y-combinator",
     "dragonfly"
   ],
   "searched": "2026-12-13"

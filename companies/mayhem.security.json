@@ -1,8 +1,8 @@
 {
   "name": "Mayhem",
   "status": "acquired",
-  "description": "Mayhem was founded with the mission to make the world’s critical software safe. The company has been applying its patented technology from over a decade of CMU research to solving the difficult challenge of making software safer.",
-  "describedBy": "nea",
+  "description": "Tailored for developers, Mayhem rapidly produces thousands of tests, offering actionable insights and seamless integration.",
+  "describedBy": "mayhem.security",
   "investors": [
     "nea"
   ]

@@ -5,5 +5,10 @@
   "describedBy": "madrona",
   "investors": [
     "madrona"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "read-ai"
+  },
+  "searched": "2026-12-14"
 }

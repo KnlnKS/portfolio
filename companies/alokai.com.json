@@ -1,8 +1,8 @@
 {
   "name": "Alokai",
   "status": "active",
-  "description": "Frontend Platform for eCommerce",
-  "describedBy": "y-combinator",
+  "description": "Alokai (previously Vue Storefront) is the frontend platform for enterprise composable commerce: storefront, data layer, cloud, monitoring and AI, in one.",
+  "describedBy": "alokai.com",
   "investors": [
     "y-combinator"
   ],

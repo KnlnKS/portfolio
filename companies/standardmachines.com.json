@@ -1,8 +1,8 @@
 {
   "name": "Standard Machines",
   "status": "active",
-  "description": "Automating Chip Design",
-  "describedBy": "y-combinator",
+  "description": "Standard Machines is a research company building autonomous systems to design and discover chips.",
+  "describedBy": "standardmachines.com",
   "investors": [
     "y-combinator"
   ],

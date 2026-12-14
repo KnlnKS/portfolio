@@ -1,8 +1,8 @@
 {
   "name": "InQuery",
   "status": "active",
-  "description": "Intelligent Medical Record Reviews",
-  "describedBy": "y-combinator",
+  "description": "InQuery retrieves medical records and bills for personal injury law firms, then turns them into chronologies, specials, and demand drafts.",
+  "describedBy": "inquery.ai",
   "investors": [
     "y-combinator"
   ],

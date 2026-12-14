@@ -1,8 +1,8 @@
 {
   "name": "Code Four",
   "status": "active",
-  "description": "Modernizing the police workflow.",
-  "describedBy": "y-combinator",
+  "description": "Code Four turns body-cam video and case files into police report drafts and investigative leads, with every line traced to the clip or record it came from.",
+  "describedBy": "codefour.us",
   "investors": [
     "y-combinator"
   ],

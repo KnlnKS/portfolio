@@ -1,8 +1,8 @@
 {
   "name": "Akeneo",
   "status": "active",
-  "description": "Akeneo is a global leader in Product Experience Management (PXM) helping businesses with products to unlock growth opportunities by delivering a consistent and compelling product experience across all channels, including eCommerce, mobile, print, points of sale and beyond. With its open platform, leading PIM, add-ons, connectors and marketplace, Akeneo PXM Studio dramatically improves product data",
-  "describedBy": "salesforce-ventures",
+  "description": "Centralize, enrich, and syndicate product data to deliver consistent omnichannel experiences that drive sales.",
+  "describedBy": "akeneo.com",
   "investors": [
     "salesforce-ventures"
   ],

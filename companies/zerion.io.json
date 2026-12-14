@@ -1,8 +1,8 @@
 {
   "name": "Zerion",
   "status": "active",
-  "description": "Zerion is a web3 smart, social wallet and investing tool that enables anyone with a mobile phone or computer to explore every corner of web3 from DeFi to NFTs - all in one place.",
-  "describedBy": "lightspeed",
+  "description": "Zerion: a DeFi wallet, Ethereum wallet, and Solana wallet in one. Track crypto portfolio with our DeFi tracker and wallet tracker across 67 chains.",
+  "describedBy": "zerion.io",
   "investors": [
     "lightspeed"
   ],

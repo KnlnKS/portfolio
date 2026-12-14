@@ -1,8 +1,8 @@
 {
   "name": "Glasskube",
   "status": "active",
-  "description": "Ship self-hosted software with Distr",
-  "describedBy": "y-combinator",
+  "description": "Open source registry, customer portal, licenses, Docker and Kubernetes controllers, automatic updates, logs and alerts for software your customers self-host.",
+  "describedBy": "distr.sh",
   "investors": [
     "y-combinator"
   ],

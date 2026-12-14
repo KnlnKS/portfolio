@@ -5,6 +5,7 @@
   "investors": [
     "index-ventures"
   ],
+  "searched": "2026-12-14",
   "override": {
     "name": "Ready",
     "fallback": "active",

@@ -1,8 +1,8 @@
 {
   "name": "Cerulion",
   "status": "active",
-  "description": "Open source operating system for robots",
-  "describedBy": "y-combinator",
+  "description": "Cerulion is one robot API that lets software teams add commercial robots to the products they already sell, from quadrupeds to mobile robots and arms.",
+  "describedBy": "cerulion.com",
   "investors": [
     "y-combinator"
   ],

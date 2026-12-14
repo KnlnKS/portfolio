@@ -1,0 +1,14 @@
+{
+  "name": "Aseon Labs",
+  "status": "active",
+  "description": "Robotic vehicle stations that clean, charge, and inspect autonomous vehicles — deployed across the city so AVs stay on the road.",
+  "describedBy": "aseon.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "aseon-labs"
+  },
+  "searched": "2026-12-14"
+}

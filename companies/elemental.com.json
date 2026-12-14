@@ -1,6 +1,8 @@
 {
   "name": "Elemental",
   "status": "acquired",
+  "description": "AWS Elemental offers the most purpose-built media services, software, and appliances of any cloud to make creating, transforming, and delivering digital content fast and easy. With pay-as-you-go Media Services and advanced video processing appliances, you can produce high-impact creative projects and outstanding viewing experiences.",
+  "describedBy": "elemental.com",
   "investors": [
     "general-catalyst"
   ]

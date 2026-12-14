@@ -1,8 +1,8 @@
 {
   "name": "Truv",
   "status": "active",
-  "description": "Truv is the industry-leading consumer-permissioned data platform with unmatched coverage, compliance, and data quality. With Truv, your customers easily verify income and employment, assets, insurance, switch direct deposit and more, at 60-80% cost savings compared to traditional verification methods. We're proud to be a Freddie Mac Loan Product Advisor® asset and income modeler (AIM) provider and Fannie Mae Desktop Underwriter® (DU®) validation service provider—the only consumer-permissioned VOIE platform with both accreditations, solidifying our commitment to delivering top-notch verification services tailored for mortgage lenders, banks, and credit unions.",
-  "describedBy": "kleiner-perkins",
+  "description": "Build faster operating workflows with an income verification API powered by consumer-permissioned payroll, employment, and banking data.",
+  "describedBy": "truv.com",
   "investors": [
     "kleiner-perkins"
   ],

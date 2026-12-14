@@ -1,5 +1,7 @@
 {
   "name": "Mercado Libre",
+  "description": "Compre productos con Envío Gratis en el día en Mercado Libre. Encuentre miles de marcas y productos a precios increíbles.",
+  "describedBy": "mercadolibre.com",
   "investors": [
     "ribbit-capital"
   ],

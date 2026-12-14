@@ -1,0 +1,14 @@
+{
+  "name": "Newton Research",
+  "status": "active",
+  "description": "Newton is the decision intelligence layer for media. Expert agents, built on marketing science, find what's driving sales and direct your next media dollar.",
+  "describedBy": "newton.ai",
+  "investors": [
+    "bessemer"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "newtonresearch"
+  },
+  "searched": "2026-12-08"
+}

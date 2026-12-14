@@ -1,8 +1,8 @@
 {
   "name": "Anagram",
   "status": "active",
-  "description": "Anagram is the world’s first human-driven security platform that delivers real results. It goes beyond traditional methods — like outdated videos and quizzes — by offering AI-driven phishing simulations and interactive, customizable training designed to engage and educate employees. It's hands-on learning approach and immersive puzzles ensure lasting behavior change, turning your workforce into a proactive line of defense against cyber threats.",
-  "describedBy": "madrona",
+  "description": "Anagram replaces video-and-quiz training with short, interactive puzzles, plus secure code training, AI phishing simulations and a real-time AI coach.",
+  "describedBy": "anagramsecurity.com",
   "investors": [
     "general-catalyst",
     "madrona"

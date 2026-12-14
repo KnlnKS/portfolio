@@ -1,5 +1,7 @@
 {
   "name": "ArcSight",
+  "description": "OpenText Threat Detection and Response combines AI cybersecurity and adaptive threat detection to uncover insider threats and reduce SOC alert fatigue",
+  "describedBy": "arcsight.com",
   "investors": [
     "kleiner-perkins"
   ],

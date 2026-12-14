@@ -1,5 +1,7 @@
 {
   "name": "Corner Health",
+  "description": "Find an independent primary care provider near you who takes your insurance and has real time to listen. Same-day, evening, and Saturday visits in AZ & WA.",
+  "describedBy": "cornerhealth.com",
   "investors": [
     "first-round"
   ],

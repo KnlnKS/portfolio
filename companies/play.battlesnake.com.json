@@ -1,8 +1,8 @@
 {
   "name": "Battlesnake",
   "status": "acquired",
-  "description": "Battlesnake is a multi-player programming game for experienced web developers where your code is the controller. We build games for programmers that encourage self-directed learning, are challenging to master, and are fun to share with friends and family.",
-  "describedBy": "madrona",
+  "description": "A competitive game where your code battles other Battlesnakes.",
+  "describedBy": "play.battlesnake.com",
   "investors": [
     "madrona"
   ]

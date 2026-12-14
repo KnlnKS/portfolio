@@ -1,8 +1,8 @@
 {
   "name": "Prosimo",
   "status": "active",
-  "description": "Prosimo delivers a simplified multi-cloud infrastructure for distributed enterprise cloud journeys. Their services include this stack, which combines cloud networking, performance, security, observability, and cost management.",
-  "describedBy": "general-catalyst",
+  "description": "A practical guide to cloud networking, multi-cloud infrastructure, application performance, enterprise connectivity, and operational efficiency.",
+  "describedBy": "prosimo.io",
   "investors": [
     "general-catalyst"
   ],

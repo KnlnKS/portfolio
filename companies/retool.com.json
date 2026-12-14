@@ -1,8 +1,8 @@
 {
   "name": "Retool",
   "status": "active",
-  "description": "Retool is the fast way to build your own custom internal tools.",
-  "describedBy": "sequoia",
+  "description": "Build, deploy, and manage internal tools with Retool's unified engine. Connect to any database, API, or LLM. Leverage AI throughout your business.",
+  "describedBy": "retool.com",
   "investors": [
     "sequoia",
     "y-combinator",

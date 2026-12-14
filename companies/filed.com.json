@@ -1,7 +1,7 @@
 {
   "name": "Filed.",
-  "description": "AI tax preparer for CPA firms",
-  "describedBy": "neo",
+  "description": "AI tax preparation and review software for accounting firms. Filed preps and reviews returns inside CCH Axcess, Lacerte, Drake and ProConnect.",
+  "describedBy": "filed.com",
   "investors": [
     "neo"
   ],

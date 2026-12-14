@@ -1,8 +1,8 @@
 {
   "name": "Cognito",
   "status": "acquired",
-  "description": "Frictionless, modern identity verification that starts with just a…",
-  "describedBy": "y-combinator",
+  "description": "Cognito identity verification provides instant KYC and AML compliance, watchlist screening, and more, globally, with just a few lines of code.",
+  "describedBy": "cognitohq.com",
   "investors": [
     "y-combinator"
   ]

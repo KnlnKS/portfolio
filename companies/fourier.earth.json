@@ -1,8 +1,8 @@
 {
   "name": "Fourier",
   "status": "active",
-  "description": "Fourier is developing a modular and fully automated hydrogen production system, designed to be deployed where and when it is needed the most. This eliminates the need for hydrogen transportation. The company aims to make on-site hydrogen universally accessible, contributing to a sustainable energy future. Their innovative architecture is a key element in this mission.",
-  "describedBy": "general-catalyst",
+  "description": "Fourier builds hydrogen storage that keeps a site running for days.",
+  "describedBy": "fourier.earth",
   "investors": [
     "general-catalyst"
   ],

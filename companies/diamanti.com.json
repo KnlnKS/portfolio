@@ -1,7 +1,7 @@
 {
   "name": "Diamanti",
-  "description": "Diamanti provides software solutions that solve the challenges of container-based hybrid clouds with the best enterprise-optimized platform for managing Kubernetes at any scale. Diamanti’s Kubernetes management platform propels enterprises to break from legacy architectures and rapidly adopt and expand Kubernetes on-premises and in the cloud, with security, high availability and resilience built in. Based in San Jose, California, Diamanti is backed by venture investors ClearSky, CRV, Engineering Capital, Goldman Sachs, GSR Ventures, Northgate Capital, Threshold Ventures (formerly DFJ Venture), and Translink Capital. For more information visit www.diamanti.com or follow @DiamantiCom.",
-  "describedBy": "threshold-ventures",
+  "description": "Run applications, databases, virtual machines, containers, and AI with Diamanti FusionX on one enterprise platform across the infrastructure you choose.",
+  "describedBy": "diamanti.com",
   "investors": [
     "threshold-ventures"
   ],

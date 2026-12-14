@@ -1,8 +1,8 @@
 {
   "name": "Poll Everywhere",
   "status": "active",
-  "description": "Interactive meetings and presentations",
-  "describedBy": "y-combinator",
+  "description": "Add interactive polls to any presentation in under 2 minutes. Works with your existing presentation tools. No downloads required for participants.",
+  "describedBy": "polleverywhere.com",
   "investors": [
     "y-combinator"
   ],

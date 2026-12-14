@@ -1,8 +1,8 @@
 {
   "name": "Landing.ai",
   "status": "active",
-  "description": "Landing AI™ is pioneering the next era of AI in which companies with even limited data sets can realize the business and operational value of AI and move AI projects from proof-of-concept to full scale production. Guided by a data-centric AI approach, Landing AI’s flagship product is LandingLens™, an enterprise MLOps platform that offers to build, iterate and operationalize AI powered visual inspection solutions for manufacturers. With data quality being key to the success of production AI systems, LandingLens™ enables users to achieve optimal data accuracy and consistency. Founded by Dr. Andrew Ng, co-founder of Coursera, former chief scientist of Baidu, and founding lead of Google Brain, Landing AI is uniquely positioned to lead the development of AI from a technology that benefits a few to a technology that benefits all.",
-  "describedBy": "insight-partners",
+  "description": "AI document extraction that turns PDFs, scans and forms into structured data, with every value traced to its place on the page. Start free.",
+  "describedBy": "landing.ai",
   "investors": [
     "insight-partners"
   ],

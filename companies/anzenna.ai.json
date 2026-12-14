@@ -1,7 +1,7 @@
 {
   "name": "Anzenna",
-  "description": "Anzenna is the first solution to unify AI Usage Control and Insider Risk Management. It governs AI agents and employees across browsers, IDEs, MCP, OAuth apps, and data movement, linking every AI action to a verified identity. With autonomous, evidence-backed investigations and real-time remediation, Anzenna stops threats that access control alone cannot detect.",
-  "describedBy": "8vc",
+  "description": "Anzenna is AI DLP and insider risk management without the alert fatigue. It catches sensitive data heading to AI tools and ties each action to a person.",
+  "describedBy": "anzenna.ai",
   "investors": [
     "8vc"
   ],

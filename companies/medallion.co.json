@@ -1,8 +1,8 @@
 {
   "name": "Medallion",
   "status": "active",
-  "description": "Medallion reduces healthcare paperwork with its all-in-one licensing, credentialing and payer enrollment platform. Its workflow automation streamlines back-office operations so providers can put the focus back to patients.",
-  "describedBy": "sequoia",
+  "description": "Provider credentialing and enrollment reimagined. Accelerate time-to-revenue, stay compliant, and scale provider operations without adding headcount.",
+  "describedBy": "medallion.co",
   "investors": [
     "sequoia",
     "salesforce-ventures",

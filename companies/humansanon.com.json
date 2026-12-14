@@ -1,6 +1,8 @@
 {
   "name": "Humans Anonymous",
   "status": "active",
+  "description": "Being a human is hard. You're not alone. Anonymous audio spaces for mental health.",
+  "describedBy": "humansanon.com",
   "investors": [
     "general-catalyst"
   ],

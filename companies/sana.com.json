@@ -1,6 +1,8 @@
 {
   "name": "Sana Biotechnology",
   "status": "public",
+  "description": "Sana is creating engineered cells to repair and control genes in cells or replace missing or damaged cells to solve the underlying causes of disease.",
+  "describedBy": "sana.com",
   "investors": [
     "gv"
   ],

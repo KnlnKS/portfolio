@@ -1,7 +1,7 @@
 {
   "name": "Tessell",
-  "description": "Tessell is on a mission to be the go-to DBaaS platform for startups and established enterprises by bringing together the benefits of cloud elasticity, utility economics, and enterprise-level governance and security. With its high-performance, durable data infrastructure, and cross-region replication capabilities, Tessell is perfect for hosting critical databases. The platform's intuitive and streamlined approach to deploying cloud databases eliminates the need for manual and repetitive data management tasks, freeing up developers and data engineers to concentrate on creating great products, satisfying customers, and driving business success. Tessell is a hyper-growth Database-as-a-Service (DBaaS) company offering a revolutionary data infrastructure and management platform for both cloud-born and cloud-defining enterprises.",
-  "describedBy": "lightspeed",
+  "description": "One control plane for your entire database estate. Migrate, manage, optimize and modernize every database engine on every cloud, inside your own account.",
+  "describedBy": "tessell.com",
   "investors": [
     "lightspeed"
   ],

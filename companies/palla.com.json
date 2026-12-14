@@ -1,8 +1,8 @@
 {
   "name": "Palla",
   "status": "active",
-  "description": "P2P Cross border payments",
-  "describedBy": "y-combinator",
+  "description": "The platform for instant cross-border P2P payments. Built for Fintechs and FIs.",
+  "describedBy": "palla.com",
   "investors": [
     "y-combinator"
   ],

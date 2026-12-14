@@ -1,8 +1,8 @@
 {
   "name": "Amorphic Labs",
   "status": "active",
-  "description": "OpenRouter for Agent Tools",
-  "describedBy": "y-combinator",
+  "description": "Connect your agent once, and it can find, pay for and use the best tool for any task from one balance.",
+  "describedBy": "agentmuxer.com",
   "investors": [
     "y-combinator"
   ],

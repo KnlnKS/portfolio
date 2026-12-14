@@ -1,8 +1,8 @@
 {
   "name": "Bountiful",
   "status": "active",
-  "description": "An Operating System for agriculture.",
-  "describedBy": "y-combinator",
+  "description": "Bountiful provides transparent analytics and yield forecasting for farmers and the greater agricultural industry.",
+  "describedBy": "bountiful.ag",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "CONUS",
   "status": "active",
-  "description": "Medical Device Platform for Hospitals",
-  "describedBy": "y-combinator",
+  "description": "CONUS structures fragmented medical device information for surgeons.",
+  "describedBy": "conus-med.com",
   "investors": [
     "y-combinator"
   ],

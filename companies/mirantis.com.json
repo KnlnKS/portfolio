@@ -1,8 +1,8 @@
 {
   "name": "Mirantis",
   "status": "acquired",
-  "description": "Mirantis is the world’s leading OpenStack company. Mirantis delivers all the software, services, training and support needed for running OpenStack. More customers rely on Mirantis than any other company to get to production deployment of OpenStack at scale. Among the top three companies worldwide in contributing open source software to OpenStack, Mirantis has helped build and deploy some of the largest OpenStack clouds at companies such as Cisco, Comcast, DirectTV, Ericsson, Expedia, NASA, NTT Docomo, PayPal, Symantec, Samsung, WebEx and Workday.",
-  "describedBy": "insight-partners",
+  "description": "The simple and frictionless way to manage AI workload clusters across clouds, on-prem, hybrid and edge",
+  "describedBy": "mirantis.com",
   "investors": [
     "insight-partners",
     "sapphire-ventures"

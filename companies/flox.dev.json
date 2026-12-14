@@ -1,0 +1,14 @@
+{
+  "name": "Flox",
+  "status": "active",
+  "description": "Flox gives platform teams one declared environment that stays reproducible for every developer and agent, from the first commit through to production.",
+  "describedBy": "flox.dev",
+  "investors": [
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "flox"
+  },
+  "searched": "2026-12-13"
+}

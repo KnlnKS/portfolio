@@ -1,7 +1,7 @@
 {
   "name": "Shackleton AI",
-  "description": "Shackleton AI is a United States-based construction technology company developing an artificial intelligence-powered operating system for real estate development and construction management. Its integrated platform combines project planning, bidding, budgeting, procurement, scheduling, field reporting, financial management, and communications into a unified system. Through specialized AI agents, Shackleton automates repetitive administrative tasks, identifies potential project risks, monitors budget changes, coordinates subcontractors, and streamlines construction workflows. The company serves general contractors, property owners, developers, franchise operators, and multi-location retail businesses, helping them improve project visibility, reduce manual work, control costs, and accelerate construction delivery. Founded as a standalone business in 2026 by Michael Ragheb, Hassan Yasin, and Olexandr Kaltsev, Shackleton originated from technology developed within Ernest, a construction company. It is backed by Battery Ventures and other venture capital investors and manages more than $1 billion in construction project value across over 15 US states.",
-  "describedBy": "battery-ventures",
+  "description": "Shackleton helps contractors manage projects, finances, and teams in one platform. From bid to closeout, build smarter with AI-powered construction management.",
+  "describedBy": "shackleton.ai",
   "investors": [
     "battery-ventures"
   ],

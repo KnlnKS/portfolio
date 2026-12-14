@@ -1,6 +1,8 @@
 {
   "name": "Phia",
   "status": "active",
+  "description": "Phia is a free AI shopping app and browser extension that compares prices across 220,000+ retail and resale sites, finds coupons, and earns rewards.",
+  "describedBy": "phia.com",
   "investors": [
     "kleiner-perkins"
   ],

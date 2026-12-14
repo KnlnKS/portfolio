@@ -1,8 +1,8 @@
 {
   "name": "Verta",
   "status": "active",
-  "description": "Verta builds software infrastructure to help enterprise data science and machine learning (ML) teams develop and deploy ML models. Verta enables anyone to streamline your data science and ML workflows and deploy models into production faster while ensuring real-time model health.",
-  "describedBy": "general-catalyst",
+  "description": "Understand how Cloudera helps large companies move from idea to impact faster, giving you the tools to build, scale, and secure AI.",
+  "describedBy": "verta.ai",
   "investors": [
     "general-catalyst"
   ],

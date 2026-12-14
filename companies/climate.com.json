@@ -1,6 +1,8 @@
 {
   "name": "The Climate Corporation",
   "status": "acquired",
+  "description": "Make data-driven decisions on your farm with Climate FieldView, the all-in-one digital farming solution that helps growers like you maximize your results.",
+  "describedBy": "climate.com",
   "investors": [
     "gv",
     "first-round"

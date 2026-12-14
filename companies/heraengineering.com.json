@@ -1,0 +1,10 @@
+{
+  "name": "HERA",
+  "status": "active",
+  "description": "HERA checks drawings, drafts documents, and reviews revisions. Every finding traced to its source and governing requirement.",
+  "describedBy": "heraengineering.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-08"
+}

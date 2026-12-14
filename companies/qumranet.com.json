@@ -1,8 +1,8 @@
 {
   "name": "Qumranet",
   "status": "acquired",
-  "description": "Virtual infrastructure platform.",
-  "describedBy": "norwest",
+  "description": "A feature of Red Hat OpenShift that seamlessly integrates virtual machines into a modern hybrid cloud infrastructure platform.",
+  "describedBy": "qumranet.com",
   "investors": [
     "norwest"
   ]

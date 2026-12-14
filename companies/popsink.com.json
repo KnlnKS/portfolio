@@ -1,7 +1,7 @@
 {
   "name": "Popsink",
-  "description": "Popsink helps teams build and deploy data products whose impact generalizes well beyond dashboards. It provides a simple interface for users to easily capture, process and share data with humans and systems alike - all in real-time.",
-  "describedBy": "sequoia",
+  "description": "Mission-critical data replication for enterprise. Power systems, analytics, and AI with real-time pipelines. Fresh data, always.",
+  "describedBy": "popsink.com",
   "investors": [
     "sequoia"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Subimage",
   "status": "active",
-  "description": "The Open-Core Security Graph",
-  "describedBy": "y-combinator",
+  "description": "Subimage (from the team behind Cartography) is an open-core security graph, investigation tool, and CNAPP for your infrastructure.",
+  "describedBy": "subimage.io",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Odyssey",
-  "description": "Odyssey is an AI lab pioneering world models: causal, multimodal systems that learn to simulate and interact with the world. This foundational technology promises to revolutionize robotics, autonomous driving, agent training, science, healthcare, education, gaming, defense, energy, and beyond.",
-  "describedBy": "gv",
+  "description": "Odyssey is an AI lab pioneering world models: causal, multimodal systems that learn to simulate and interact with the world.",
+  "describedBy": "odyssey.systems",
   "investors": [
     "gv",
     "nventures"

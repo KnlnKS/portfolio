@@ -1,8 +1,8 @@
 {
   "name": "Lemon Markets",
   "status": "active",
-  "description": "Lemon Markets is a stock trading API for developers. It offers frictionless trading, reliable market data and a vivid developer community - with no hidden costs. Today, it powers personalized savings plans and automated trading strategies. Tomorrow, it enables neobanks to embed stock trading in their product and contextual use cases like reinvesting tax refunds. Founded in 2020, lemon.markets aims to become the infrastructure for the next 100 million European retail investors. Built by developers, consumed by everyone.",
-  "describedBy": "lightspeed",
+  "description": "Enable your customers to invest in Stocks and ETFs with the lemon.markets brokerage API",
+  "describedBy": "lemon.markets",
   "investors": [
     "lightspeed"
   ],

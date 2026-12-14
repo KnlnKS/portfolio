@@ -1,8 +1,8 @@
 {
   "name": "Intenseye",
   "status": "active",
-  "description": "Intenseye is a New York City and Istanbul-based AI-powered employee health and safety (EHS) software platform that helps the world’s largest enterprises to scale employee health and safety across their facility footprints. Using the latest breakthroughs in computer vision, Intenseye empowers health and safety teams to monitor their facilities 24/7, receive real-time violation notifications, and operationalize their rapid response procedures. Since its founding in 2018, Intenseye’s software is today protecting over 30,000 employees across over 30 cities around the world for leading global industrial groups and Fortune 500 companies.",
-  "describedBy": "insight-partners",
+  "description": "Prevent serious workplace injuries in real time. Intenseye runs computer-vision AI on your cameras or its Sentinel devices for safety, operations, and quality.",
+  "describedBy": "intenseye.com",
   "investors": [
     "lightspeed",
     "insight-partners"

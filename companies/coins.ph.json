@@ -1,5 +1,7 @@
 {
   "name": "Coins.ph",
+  "description": "BSP-regulated e-wallet for Filipinos. Pay bills, Use QRPH at 600k+ stores, send money home in seconds, buy & sell crypto in pesos. Download free.",
+  "describedBy": "coins.ph",
   "investors": [
     "ribbit-capital"
   ],

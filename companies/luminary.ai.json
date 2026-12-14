@@ -1,5 +1,7 @@
 {
   "name": "Luminary",
+  "description": "The full-stack Physics AI platform. Build Large Physics Models that predict how your designs behave in seconds, from design through operations.",
+  "describedBy": "luminary.ai",
   "investors": [
     "nventures"
   ],

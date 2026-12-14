@@ -1,8 +1,8 @@
 {
   "name": "Beyond Identity",
   "status": "active",
-  "description": "Beyond Identity's mission is to empower the next generation of secure digital business. By eliminating passwords and creating a fundamentally secure Chain of Trust™, our customers are able to increase business velocity, implement new business models, and reduce operating costs.",
-  "describedBy": "nea",
+  "description": "Make identity-based attacks impossible with phishing-resistant MFA, device trust, and continuous risk-based authentication.",
+  "describedBy": "beyondidentity.com",
   "investors": [
     "nea"
   ],

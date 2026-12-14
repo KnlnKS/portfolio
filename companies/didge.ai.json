@@ -1,0 +1,14 @@
+{
+  "name": "Nextera Robotics | DIDGE.ai",
+  "status": "active",
+  "description": "AI-native Robotics",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "nextera-robotics-didgeai"
+  },
+  "searched": "2026-12-14"
+}

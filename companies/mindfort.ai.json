@@ -1,8 +1,8 @@
 {
   "name": "MindFort",
   "status": "active",
-  "description": "Autonomous Security Swarms",
-  "describedBy": "y-combinator",
+  "description": "MindFort is the security swarm platform. Thousands of AI agents test your live applications in parallel, prove every exploit, and retest each fix at scale.",
+  "describedBy": "mindfort.ai",
   "investors": [
     "y-combinator"
   ],

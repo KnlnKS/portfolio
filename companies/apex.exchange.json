@@ -1,7 +1,7 @@
 {
   "name": "ApeX Protocol",
-  "description": "ApeX is a decentralized protocol for trading perpetual swaps on Ethereum. It enables direct trading of any token pair without middlemen, and users keep full control of their keys. The goal is to make crypto trading open and secure for all.",
-  "describedBy": "dragonfly",
+  "description": "Trade 100+ crypto perpetuals with up to 100x leverage on ApeX Omni — the decentralized perpetual exchange. Self-custody, zero gas fees, up to 0% trading fees.",
+  "describedBy": "apex.exchange",
   "investors": [
     "dragonfly"
   ],

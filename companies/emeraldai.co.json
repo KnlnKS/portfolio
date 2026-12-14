@@ -1,8 +1,8 @@
 {
   "name": "Emerald AI",
   "status": "active",
-  "description": "Emerald AI makes AI’s power demand flexible, transforming data centers into valuable grid partners and unlocking massive capacity on existing grid infrastructure to power the AI revolution today.",
-  "describedBy": "salesforce-ventures",
+  "description": "Emerald AI turns AI data centers into flexible grid assets, unlocking power capacity for AI while protecting grid reliability and energy affordability.",
+  "describedBy": "emeraldai.co",
   "investors": [
     "salesforce-ventures",
     "radical-ventures"

@@ -1,8 +1,8 @@
 {
   "name": "CesiumAstro",
   "status": "active",
-  "description": "Headquartered near Austin, Texas, CesiumAstro is a global leader in space and defense communications systems, delivering next-generation systems for space and airborne platforms that connect, detect, and defend across commercial, government, and national security missions. Its vertically integrated portfolio spans custom silicon, active phased arrays, software-defined payloads, user terminals, satellites, and mission software, with in-house design, manufacturing, and testing certified to AS9100D and ISO 9001:2015 standards. In October 2026, CesiumAstro put its first satellite, Element-1, on orbit.",
-  "describedBy": "insight-partners",
+  "description": "CesiumAstro delivers scalable satellites, terminals, and software-defined systems for the missions that matter—built for performance, ready to deploy.",
+  "describedBy": "cesiumastro.com",
   "investors": [
     "insight-partners",
     "kleiner-perkins"

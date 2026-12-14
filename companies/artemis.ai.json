@@ -1,7 +1,7 @@
 {
   "name": "Artemis",
-  "description": "Artemis is a crypto financial data platform that standardizes on-chain and market metrics for institutional investors, offering a terminal, API, Excel plugin, and AI analyst tools.",
-  "describedBy": "dragonfly",
+  "description": "See what your friends are buying, share your portfolio, and get AI research on any stock or crypto. Join the waitlist.",
+  "describedBy": "artemis.ai",
   "investors": [
     "dragonfly"
   ],

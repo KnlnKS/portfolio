@@ -1,8 +1,8 @@
 {
-  "name": "Kubit AI, Inc.",
+  "name": "Kubit",
   "status": "active",
-  "description": "Kubit is the only Transparent Product Analytics platform that works with any cloud data warehouse through No-ETL integration. They help product people optimize user acquisition, engagement and retention through Self-Service analytics.",
-  "describedBy": "insight-partners",
+  "description": "Kubit labels every agent span, groups runs by execution path and joins them to what users did next, in Databricks, Snowflake, BigQuery or ClickHouse.",
+  "describedBy": "kubit.ai",
   "investors": [
     "insight-partners"
   ],

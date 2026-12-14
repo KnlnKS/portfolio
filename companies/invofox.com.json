@@ -1,8 +1,8 @@
 {
   "name": "Invofox",
   "status": "active",
-  "description": "Invofox is the document parsing and data extraction API for software…",
-  "describedBy": "y-combinator",
+  "description": "Turn invoices, payslips, contracts and any document into structured JSON via one API. +99% accuracy with continuous learning. SOC 2, GDPR, ISO 27001.",
+  "describedBy": "invofox.com",
   "investors": [
     "y-combinator"
   ],

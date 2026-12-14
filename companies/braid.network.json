@@ -5,7 +5,6 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13",
   "override": {
     "status": "inactive",
     "why": "braid.network forwards to an expireddomains.com listing, with no news of the company since its August 2023 seed."

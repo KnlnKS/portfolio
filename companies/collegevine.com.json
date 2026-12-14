@@ -1,7 +1,7 @@
 {
   "name": "CollegeVine",
-  "description": "CollegeVine is an AI agent platform for universities to streamline workflows, drive operational efficiency, and create a better experience for students, faculty, and staff.",
-  "describedBy": "menlo-ventures",
+  "description": "CollegeVine builds one model of your institution from the systems you already run, then plans, acts and measures on it.",
+  "describedBy": "collegevine.com",
   "investors": [
     "menlo-ventures"
   ],

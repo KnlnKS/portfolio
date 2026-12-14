@@ -1,9 +1,14 @@
 {
   "name": "Koyal",
   "status": "active",
-  "description": "Agentic AI Filmmaking Platform",
-  "describedBy": "y-combinator",
+  "description": "Koyal is the AI film company behind Koyal Act 3, Film Arena, Studio Koko and Koyal Experiences.",
+  "describedBy": "koyal.ai",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "koyal"
+  },
+  "searched": "2026-12-14"
 }

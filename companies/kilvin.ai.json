@@ -1,8 +1,8 @@
 {
   "name": "Kilvin",
   "status": "active",
-  "description": "Custom software for your business",
-  "describedBy": "y-combinator",
+  "description": "Kilvin is the hosting and collaboration platform for your AI-generated tools. Securely build, deploy, and share with your team in seconds.",
+  "describedBy": "kilvin.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Aviro",
   "status": "active",
-  "description": "Environments for Long Horizon Work",
-  "describedBy": "y-combinator",
+  "description": "Aviro designs challenging worlds for AI models to explore and solve problems, delivered as post-training datasets and reinforcement learning environments.",
+  "describedBy": "aviro.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Health Universe",
   "status": "active",
-  "description": "The platform for building, sharing, and deploying Health AI. We're bringing the brightest researchers and model developers together with clinicians and life sciences companies to accelerate the future of healthcare.",
-  "describedBy": "kleiner-perkins",
+  "description": "The workflow infrastructure for health AI. Health Universe helps clinicians, health systems, and researchers build, validate, and deploy AI seamlessly — HIPAA, SOC2, and ONC compliant.",
+  "describedBy": "healthuniverse.com",
   "investors": [
     "kleiner-perkins"
   ],

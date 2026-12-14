@@ -1,8 +1,8 @@
 {
   "name": "Infinite Athlete",
   "status": "active",
-  "description": "Born out of the idea that the world can do better in all aspects of sports and live events – the fan, the game, and the athlete experience – Infinite Athlete’s mission is to create a single technological foundation across all major sports, upon which innovative sports technology and media products can be built. This foundation will combine and connect sports data from all sources, which will create infinite possibilities. We also create interactive AR experiences for fans that improve the engagement with teams and players. These experiences can be personalized and easily integrate with social media. With unprecedented access to sporting events, we aim to partner with sports leagues around the world to implement this technology. With hands-on R&D at live events, we are developing edge hardware that streams to our cloud-based ML systems.",
-  "describedBy": "a16z",
+  "description": "Our mission is to build an operating system for sports that powers infinite innovation and makes sports better for the fan, the game, and the athlete.",
+  "describedBy": "infiniteathlete.ai",
   "investors": [
     "a16z"
   ],

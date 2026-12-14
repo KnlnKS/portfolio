@@ -1,7 +1,7 @@
 {
   "name": "Reveal Technology",
-  "description": "Reveal Technology is a visual analytics and edge artificial intelligence company that offers a defense tech platform and AI products that generate critical intelligence for military and public safety users. The company provides offline intelligence platforms designed to function without network connectivity, supporting real-time decision-making in contested or remote environments. Its main products include Farsight, which generates 3D maps from drone video, and Identifi, a mobile biometric identification tool. These technologies are deployed by the U.S. Army, Special Operations Command, Marine Corps, and various international military forces.",
-  "describedBy": "8vc",
+  "description": "Reveal builds mission software that enables warriors to plan, execute, and win at the tactical edge.",
+  "describedBy": "revealtech.ai",
   "investors": [
     "8vc"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Swell",
   "status": "acquired",
-  "description": "A Google News/Flipboard-type app for audio on your mobile device. The idea is there are lots of times when you can only listen vs. read (running, driving, cooking, walking). Concept.io is recreating digital radio (non-music), making it personalized and interactive. A sample stream could include: machine reading of tweets, updates on sports games for teams you follow, reminders of TV shows you like, warning of nearby accidents, etc.",
-  "describedBy": "a16z",
+  "description": "A small experimental incubator for AI, built by the team behind Skava and Swell. Stay curious.",
+  "describedBy": "swell.life",
   "investors": [
     "a16z"
   ]

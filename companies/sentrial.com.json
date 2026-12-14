@@ -1,8 +1,8 @@
 {
   "name": "Sentrial",
   "status": "active",
-  "description": "Datadog for Agent Reliability",
-  "describedBy": "y-combinator",
+  "description": "Turn production failures into your next improvement. Find agent issues, build regression tests, and compare changes before your next release.",
+  "describedBy": "sentrial.com",
   "investors": [
     "y-combinator"
   ],

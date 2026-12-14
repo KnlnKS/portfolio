@@ -1,8 +1,8 @@
 {
   "name": "Arpari",
   "status": "active",
-  "description": "Multibank treasury management",
-  "describedBy": "y-combinator",
+  "description": "Arpari is multi-bank treasury software: every bank and entity in one cash view by 7 AM, bank data sent to your books, month end reconciled, payments approved.",
+  "describedBy": "arpari.com",
   "investors": [
     "y-combinator"
   ],

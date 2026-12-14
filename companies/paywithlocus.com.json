@@ -1,8 +1,8 @@
 {
   "name": "Locus",
   "status": "active",
-  "description": "Payment infrastructure for AI agents",
-  "describedBy": "y-combinator",
+  "description": "Give your customers' agents thousands of paid APIs through one integration. Locus meters every call and bills each user at base cost plus your markup.",
+  "describedBy": "paywithlocus.com",
   "investors": [
     "y-combinator"
   ],

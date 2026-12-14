@@ -1,8 +1,8 @@
 {
   "name": "ZenCity",
   "status": "active",
-  "description": "Zencity uses AI and big data to reinvent the way local governments make decisions. Its platform helps cities, counties, and other government agencies understand their residents’ real needs and priorities, eliminating the guesswork from policymaking.",
-  "describedBy": "salesforce-ventures",
+  "description": "Join over 600 local governments globally using AI-native community engagement. Monitor sentiment, run surveys, and embed community insight into every decision.",
+  "describedBy": "zencity.io",
   "investors": [
     "salesforce-ventures"
   ],

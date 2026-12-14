@@ -1,5 +1,7 @@
 {
   "name": "Audible",
+  "description": "Try Audible free for 30 days. Discover best-selling audiobooks, free podcasts, and exclusive Audible Originals. Listen offline with the Audible app.",
+  "describedBy": "audible.com",
   "investors": [
     "zeev-ventures",
     "kleiner-perkins"

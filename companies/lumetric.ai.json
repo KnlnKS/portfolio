@@ -1,8 +1,8 @@
 {
   "name": "Lumetric",
   "status": "acquired",
-  "description": "The AI Analyst For Deal Teams",
-  "describedBy": "y-combinator",
+  "description": "An AI coworker for business professionals that actually does the work. Models, decks, data cleanup, and more.",
+  "describedBy": "lumetric.ai",
   "investors": [
     "y-combinator"
   ]

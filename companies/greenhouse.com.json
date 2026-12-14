@@ -1,8 +1,8 @@
 {
-  "name": "Greenhouse Software",
+  "name": "Greenhouse",
   "status": "acquired",
-  "description": "Recruiting software as a service",
-  "describedBy": "felicis",
+  "description": "Greenhouse is more than a hiring platform or ATS. We’re a complete hiring ecosystem that brings employers and job seekers together in one place.",
+  "describedBy": "greenhouse.com",
   "investors": [
     "felicis",
     "kleiner-perkins"

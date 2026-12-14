@@ -1,8 +1,8 @@
 {
   "name": "Pactum",
   "status": "active",
-  "description": "Pactum is a leading provider of AI-powered autonomous negotiation platforms, revolutionizing enterprise procurement by automating supplier negotiations at scale. Their innovative solution enables Fortune 500 companies to conduct thousands of simultaneous negotiations, optimizing contract terms and unlocking significant cost savings. By leveraging agentic AI, Pactum enhances supplier engagement, accelerates deal cycles, and empowers procurement teams to focus on strategic initiatives. With proven success in industries such as logistics, retail, and manufacturing, Pactum is transforming the way businesses approach procurement negotiations.",
-  "describedBy": "insight-partners",
+  "description": "Pactum digital workers run indirect procurement from intake to purchase order, guided by your policies and strategy.",
+  "describedBy": "pactum.com",
   "investors": [
     "insight-partners",
     "atomico"

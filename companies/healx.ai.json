@@ -1,7 +1,7 @@
 {
   "name": "Healx",
-  "description": "Healx is a rare disease biotechnology company that uses generative AI for drug discovery. Healx utilizes advanced artificial intelligence (AI) and machine learning technologies to identify potential drug candidates and repurpose existing drugs for new therapeutic applications. By focusing on drug repurposing, Healx aims to find new uses for existing medications, leveraging their known safety profiles and reducing the risk and cost associated with developing new drugs from scratch.",
-  "describedBy": "atomico",
+  "description": "Building the world’s first AI-native rare disease pharma. End to end.",
+  "describedBy": "healx.ai",
   "investors": [
     "atomico"
   ],

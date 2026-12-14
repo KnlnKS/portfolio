@@ -1,8 +1,8 @@
 {
   "name": "Flick",
   "status": "active",
-  "description": "Flick is a software tool that helps filmmakers produce films end-to-end using AI.",
-  "describedBy": "gv",
+  "description": "Flick is an AI filmmaking platform for storytellers to script, generate, and edit cinematic films—all on one canvas. Free to start.",
+  "describedBy": "flick.art",
   "investors": [
     "y-combinator",
     "gv"

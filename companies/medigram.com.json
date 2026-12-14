@@ -1,8 +1,8 @@
 {
   "name": "Medigram",
   "status": "active",
-  "description": "We are making a HIPAA-compliant, Groupme app for doctors to…",
-  "describedBy": "y-combinator",
+  "description": "The governance and evidence infrastructure for consequential AI and agent decisions in healthcare.",
+  "describedBy": "medigram.com",
   "investors": [
     "y-combinator"
   ],

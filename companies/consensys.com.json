@@ -1,8 +1,10 @@
 {
   "name": "Consensys",
-  "description": "ConsenSys develops software to help users, developers, and enterprises interact with the Ethereum blockchain and decentralized web.",
-  "describedBy": "dragonfly",
+  "status": "active",
+  "description": "Ethereum software company behind MetaMask, Infura and Linea.",
+  "describedBy": "union-square-ventures",
   "investors": [
+    "union-square-ventures",
     "dragonfly"
   ],
   "board": {

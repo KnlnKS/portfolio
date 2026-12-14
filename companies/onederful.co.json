@@ -1,8 +1,8 @@
 {
   "name": "onederful",
   "status": "acquired",
-  "description": "Dental Insurance API",
-  "describedBy": "y-combinator",
+  "description": "Get dental eligibility & benefits information via API. 3 choices for better real-time data, easier building, and scalable infrastructure.",
+  "describedBy": "onederful.co",
   "investors": [
     "y-combinator"
   ]

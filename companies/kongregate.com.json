@@ -1,8 +1,8 @@
 {
   "name": "Kongregate",
   "status": "acquired",
-  "description": "Kongregate is a browser based game portal combining over 45,000 games with achievements, high scores, chat, profiles, virtual goods, and other community features. Kongregate reaches more than 14 million players per month, who spend over 27 million hours on the site.",
-  "describedBy": "lightspeed",
+  "description": "Kongregate is a portal for free online games that features user-created content, chat, badges, and player achievements.",
+  "describedBy": "kongregate.com",
   "investors": [
     "lightspeed"
   ]

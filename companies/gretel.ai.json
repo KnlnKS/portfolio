@@ -1,8 +1,8 @@
 {
   "name": "Gretel",
   "status": "acquired",
-  "description": "Create safe, shareable data.",
-  "describedBy": "greylock",
+  "description": "Build SDG pipelines to power conversational AI, benchmarks, and agentic AI workflows with NVIDIA NeMo synthetic data tools.",
+  "describedBy": "gretel.ai",
   "investors": [
     "greylock"
   ]

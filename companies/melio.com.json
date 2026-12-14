@@ -1,0 +1,14 @@
+{
+  "name": "Melio Payments",
+  "status": "acquired",
+  "description": "Melio simplifies accounts payable and receivable processes for small businesses.",
+  "describedBy": "general-catalyst",
+  "investors": [
+    "general-catalyst",
+    "bessemer",
+    "salesforce-ventures",
+    "coatue",
+    "accel",
+    "thrive-capital"
+  ]
+}

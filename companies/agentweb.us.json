@@ -1,8 +1,8 @@
 {
   "name": "AgentWeb",
   "status": "active",
-  "description": "Reliable web infrastructure for agents",
-  "describedBy": "y-combinator",
+  "description": "AgentWeb gives AI agents verified, callable actions on real websites like LinkedIn and Amazon, with 2FA and bot protection handled. Sign up free.",
+  "describedBy": "agentweb.us",
   "investors": [
     "y-combinator"
   ],

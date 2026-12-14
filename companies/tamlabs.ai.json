@@ -1,8 +1,8 @@
 {
   "name": "TamLabs",
   "status": "active",
-  "description": "Agent teams for complex work",
-  "describedBy": "y-combinator",
+  "description": "TamLabs builds agent teams for complex work.",
+  "describedBy": "tamlabs.ai",
   "investors": [
     "y-combinator"
   ],

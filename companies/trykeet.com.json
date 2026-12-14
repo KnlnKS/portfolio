@@ -1,8 +1,8 @@
 {
   "name": "Keet",
   "status": "active",
-  "description": "An app to create courses on anything.",
-  "describedBy": "y-combinator",
+  "description": "Generate personalized, interactive courses on any topic with short explainer videos and Duolingo-style games. Backed by Y Combinator.",
+  "describedBy": "trykeet.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Primer",
   "status": "active",
-  "description": "Primer is a tool for B2B sellers and marketers to access and combine rich data that not only builds out a robust and quality audience as your top of funnel but also guides GTM teams on how to effectively engage that funnel via automated workflows.",
-  "describedBy": "salesforce-ventures",
+  "description": "Primer finds your ICP, tells you what to test, and proves what works on LinkedIn, Meta, Google, YouTube and Reddit. Grounded in your buyer and revenue data.",
+  "describedBy": "sayprimer.com",
   "investors": [
     "salesforce-ventures"
   ],

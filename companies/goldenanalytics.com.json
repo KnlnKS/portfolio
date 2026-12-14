@@ -1,8 +1,8 @@
 {
   "name": "Golden Analytics",
   "status": "active",
-  "description": "Golden Analytics is an AI-native data analytics platform that eliminates the friction of traditional tools by instantly surfacing insights, patterns, and visualizations the moment users connect their data.",
-  "describedBy": "nea",
+  "description": "Golden is an AI-native business intelligence platform that automates data prep and generates dashboards instantly. Built for enterprise analytics teams.",
+  "describedBy": "goldenanalytics.com",
   "investors": [
     "insight-partners",
     "nea",

@@ -1,8 +1,8 @@
 {
   "name": "Okteto",
   "status": "active",
-  "description": "Ephemeral environments on Kubernetes",
-  "describedBy": "y-combinator",
+  "description": "Ephemeral environments on Kubernetes for every developer, coding agent and pull request, built from a single definition and free of configuration drift.",
+  "describedBy": "okteto.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Hyperspell",
   "status": "active",
-  "description": "Your Company Brain",
-  "describedBy": "y-combinator",
+  "description": "A detailed real-time model of your company. Designed with your security, privacy, and control in mind.",
+  "describedBy": "hyperspell.com",
   "investors": [
     "y-combinator"
   ],

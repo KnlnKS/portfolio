@@ -1,8 +1,8 @@
 {
   "name": "item",
   "status": "active",
-  "description": "The AI-Native CRM that works for you",
-  "describedBy": "y-combinator",
+  "description": "item replaces your legacy CRM. AI agents use your customer data and business context to research accounts, update records, and prepare follow-ups.",
+  "describedBy": "item.app",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Clumio",
-  "description": "Authentic SaaS for Enterprise Backup",
-  "describedBy": "index-ventures",
+  "description": "Cloud backup and recovery for AWS and Google Cloud. Air-gapped, immutable backups and fast, scalable recovery. API-first, no infrastructure to manage.",
+  "describedBy": "clumio.com",
   "investors": [
     "index-ventures"
   ],

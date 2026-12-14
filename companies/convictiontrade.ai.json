@@ -1,8 +1,8 @@
 {
   "name": "Conviction",
   "status": "active",
-  "description": "Agentic Trading Desk in Your Pocket",
-  "describedBy": "y-combinator",
+  "description": "Conviction lets you describe a trading idea in natural language, backtest it, and turn it into an AI agent that monitors the market and acts for you.",
+  "describedBy": "convictiontrade.ai",
   "investors": [
     "y-combinator"
   ],

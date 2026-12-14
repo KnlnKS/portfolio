@@ -1,8 +1,8 @@
 {
   "name": "Conductor",
   "status": "acquired",
-  "description": "Run a team of coding agents on your Mac",
-  "describedBy": "y-combinator",
+  "description": "Run coding agents in isolated cloud sandboxes with Conductor Cloud.",
+  "describedBy": "conductor.build",
   "investors": [
     "y-combinator"
   ]

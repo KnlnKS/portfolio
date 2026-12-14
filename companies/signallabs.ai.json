@@ -1,7 +1,7 @@
 {
   "name": "Signal Labs",
-  "description": "Signal Labs is building \"attention infrastructure\" — an AI-first coordination layer that helps large institutions decide which signals deserve action, who should act, and when. Its first product, SignalOS, targets the U.S. healthcare payment stack, where claims, authorizations, and clinical data are high-volume and fundamentally miscoordinated across payors and providers. Founded by Raj Ronanki — former CEO of Lyric and former President of Carelon Digital Platforms at Elevance Health — Signal Labs aims to extend its architecture beyond healthcare into cybersecurity, freight and logistics, energy, financial services, and other complex multi-party industries.",
-  "describedBy": "lightspeed",
+  "description": "Signal Labs is the enterprise AI platform that routes the signals that matter to the people who must act, to grow revenue, protect margin and build trust.",
+  "describedBy": "signallabs.ai",
   "investors": [
     "lightspeed"
   ],

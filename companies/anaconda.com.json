@@ -1,8 +1,8 @@
 {
   "name": "Anaconda",
   "status": "active",
-  "description": "Anaconda is built to advance AI with open source at scale, giving builders and organizations the confidence to increase productivity, and save time, spend and risk associated with open source. 95% of the Fortune 500 including Panasonic, AmTrust, Booz Allen Hamilton and over 50 million users rely on the value The Anaconda AI Platform delivers through a centralized approach to sourcing, securing, building, and deploying AI. With 21 billion downloads and growing, Anaconda has established itself as the gold standard for Python, data science, and AI and the enterprise-ready solution of choice for AI innovation. Anaconda is backed by world-class investors including Insight Partners. Learn more at https://www.anaconda.com.",
-  "describedBy": "insight-partners",
+  "description": "Anaconda is the trusted foundation for AI-native development. Secure, orchestrate, and accelerate data and AI at scale, from first experiment to production.",
+  "describedBy": "anaconda.com",
   "investors": [
     "insight-partners"
   ],

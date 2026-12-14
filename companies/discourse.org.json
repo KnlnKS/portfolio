@@ -1,7 +1,7 @@
 {
   "name": "Discourse",
-  "description": "Discourse is a powerful community platform that enhances online communication by combining the power of long-form discussion with real-time chat. Our all-in-one platform includes moderation controls, custom user privileges, powerful reporting, and over 60 official plugins to make each Discourse site a unique experience. Start your 14-day free trial and unlock the power of Discourse. 🚀",
-  "describedBy": "first-round",
+  "description": "Discourse is the customizable, scalable community platform powering more than 22,000 communities that create knowledge through conversation.",
+  "describedBy": "discourse.org",
   "investors": [
     "first-round"
   ],

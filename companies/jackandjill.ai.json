@@ -1,8 +1,8 @@
 {
   "name": "Jack & Jill",
   "status": "active",
-  "description": "Jack & Jill pairs an AI agent for candidates with an AI agent for hiring companies, and introduces people directly to the hiring manager only when both agree it's a strong match.",
-  "describedBy": "madrona",
+  "description": "Jack is the AI agent for careers. Jill is the AI agent for hiring. Together they introduce remarkable people to ambitious companies.",
+  "describedBy": "jackandjill.ai",
   "investors": [
     "madrona"
   ],

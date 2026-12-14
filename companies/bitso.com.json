@@ -1,6 +1,8 @@
 {
   "name": "Bitso",
   "status": "active",
+  "description": "Invest in crypto, bitcoin, ethereum, and global stocks. Earn yields, send, and receive money securely with Bitso. Join millions, growing their money with one powerful app.",
+  "describedBy": "bitso.com",
   "investors": [
     "coatue",
     "bond"

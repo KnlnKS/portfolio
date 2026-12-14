@@ -1,8 +1,8 @@
 {
   "name": "Virtue AI",
   "status": "active",
-  "description": "The AI Security & Compliance Platform for Your Applications. Virtue AI helps enterprises secure their AI systems and agents from development to deployment—accelerating time to market while ensuring trust, compliance, and resilience.",
-  "describedBy": "lightspeed",
+  "description": "FortiAIGate is a self-hosted AI gateway for AI security and governance. It protects LLMs, agentic AI, and MCP tools, enforces usage policy, and controls spend.",
+  "describedBy": "virtueai.com",
   "investors": [
     "lightspeed"
   ],

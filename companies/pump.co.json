@@ -1,8 +1,8 @@
 {
   "name": "Pump.co",
   "status": "active",
-  "description": "The Costco for cloud is here 🔥🔥",
-  "describedBy": "y-combinator",
+  "description": "Pump lowers your AWS, GCP, Azure, and AI inference bills automatically with pooled commitments and smart routing. Free to join, read-only, live in minutes.",
+  "describedBy": "pump.co",
   "investors": [
     "y-combinator"
   ],

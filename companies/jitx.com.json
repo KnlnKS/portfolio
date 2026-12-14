@@ -1,8 +1,8 @@
 {
   "name": "JITX",
   "status": "active",
-  "description": "Circuit boards are in every piece of electronics you have ever owned from your smartphone to your car, and are designed today by the determined efforts of expert electrical engineers. JITX lets these engineers write code to design circuit boards, bringing all the power of software development to hardware design.",
-  "describedBy": "sequoia",
+  "description": "JITX is a way to design circuit boards faster and with fewer errors. Instead of manually drafting and reviewing designs, write code to generate your hardware.",
+  "describedBy": "jitx.com",
   "investors": [
     "sequoia",
     "y-combinator"

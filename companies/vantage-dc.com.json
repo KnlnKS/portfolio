@@ -1,6 +1,8 @@
 {
   "name": "Vantage Data Centers",
   "status": "active",
+  "description": "Vantage Data Centers provides innovative, scalable wholesale data center campuses to hyperscalers, cloud providers and large enterprises across North America and Europe.",
+  "describedBy": "vantage-dc.com",
   "investors": [
     "coatue"
   ],

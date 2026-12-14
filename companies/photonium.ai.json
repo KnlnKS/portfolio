@@ -1,0 +1,14 @@
+{
+  "name": "Photonium",
+  "status": "active",
+  "description": "AI-Powered Optical Consulting & Software",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "photonium"
+  },
+  "searched": "2026-12-14"
+}

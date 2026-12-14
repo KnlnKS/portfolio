@@ -1,8 +1,8 @@
 {
   "name": "SupportLogic",
   "status": "active",
-  "description": "SupportLogic is the leader in Support Experience (SX) management and post-sales Customer Experience (CX) observability. The SupportLogic SX platform enables companies to proactively understand and act on the voice of the customer, protect customer relationships, and retain revenue. Using predictive and generative AI, SupportLogic extracts and analyzes customer sentiment signals from both structured and unstructured data and provides recommendations, content, and collaborative workflows. SupportLogic is helping global enterprises like Salesforce, Qlik, Nutanix, Rubrik, and Snowflake to prevent customer escalations, reduce churn, and elevate the customer support experience. To learn more, visit supportlogic.com.",
-  "describedBy": "general-catalyst",
+  "description": "Enterprise AI infrastructure and autonomous agents to predict escalations, detect sentiment, automate case routing and coaching.",
+  "describedBy": "supportlogic.com",
   "investors": [
     "general-catalyst"
   ],

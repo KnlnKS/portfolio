@@ -1,8 +1,8 @@
 {
   "name": "AirKit",
   "status": "acquired",
-  "description": "Airkit provides the industry’s-first CX Automation Platform to help Fortune 500 and enterprise brands lower cost to serve, drive revenue, and increase CSAT – faster. Easily launch customer-facing experiences that are hyper-personalized, span any channel (text, chat, voice, web, app), and extend any system via APIs.",
-  "describedBy": "salesforce-ventures",
+  "description": "Build and customize autonomous AI agents to support your employees and customers 24/7, including full integration with the Salesforce ecosystem.",
+  "describedBy": "airkit.com",
   "investors": [
     "salesforce-ventures",
     "accel"

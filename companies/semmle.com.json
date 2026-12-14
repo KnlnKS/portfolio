@@ -1,8 +1,8 @@
 {
   "name": "Semmle",
   "status": "acquired",
-  "description": "Code analysis platform",
-  "describedBy": "accel",
+  "description": "Today we’re announcing a big step in securing the open source supply chain: we’re welcoming Semmle to the GitHub.",
+  "describedBy": "semmle.com",
   "investors": [
     "accel"
   ]

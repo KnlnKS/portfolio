@@ -1,8 +1,8 @@
 {
   "name": "The Token Company",
   "status": "active",
-  "description": "Continual Learning",
-  "describedBy": "y-combinator",
+  "description": "The Token Company is a research lab working on continually learning artificial intelligence.",
+  "describedBy": "thetokencompany.com",
   "investors": [
     "y-combinator"
   ],

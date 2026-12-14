@@ -1,7 +1,7 @@
 {
   "name": "Abstract",
-  "description": "Abstract started from a question. Specifically, \"Why don't designers have proper version control?\" And so our first product was born: a tool to manage, version, and document design files in one place. Since our 2017 launch, Abstract has been the leading platform for file-based design collaboration, helping more than 7,000 companies improve workflows including Wayfair, Cisco, Docusign, Microsoft, and Zendesk. Today, we build products to support the huge portion of a designer’s job that isn’t drawing, kerning, or prototyping. Because design teams deserve their own space to collaborate. Abstract is that place for tracking tasks, reviewing designs, and measuring what works. We call it design intelligence.",
-  "describedBy": "first-round",
+  "description": "Abstract",
+  "describedBy": "abstract.app",
   "investors": [
     "first-round"
   ],

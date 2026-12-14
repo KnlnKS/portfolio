@@ -1,8 +1,8 @@
 {
   "name": "Descope",
   "status": "active",
-  "description": "Descope helps every developer build secure, frictionless authentication and user journeys for any application. Our no-code workflow builder, SDKs, and APIs enable developers to easily create and customize passwordless authentication flows for every user interaction. Designed by security experts, Descope also protects against account takeover fraud and session theft by identifying risky user signals to enact step-up authentication. Founded in 2022, Descope is headquartered in Los Altos, CA and is a member of the FIDO Alliance.",
-  "describedBy": "lightspeed",
+  "description": "Build secure, frictionless identity journeys for your users, business customers, partners, AI agents, and MCP servers with the Descope External IAM Platform.",
+  "describedBy": "descope.com",
   "investors": [
     "lightspeed"
   ],

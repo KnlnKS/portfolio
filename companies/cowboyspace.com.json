@@ -1,13 +1,14 @@
 {
   "name": "Cowboy Space Corporation",
   "status": "active",
-  "description": "Cowboy Space Corporation (formerly Aetherflux) is building vertically integrated orbital infrastructure for the AI era, spanning launch vehicles, space-based power and in-orbit compute.",
-  "describedBy": "index-ventures",
+  "description": "Earth's energy grid can't run at the pace of AI. We are building a space-based power grid with solar-powered GPU data centers in Low Earth Orbit.",
+  "describedBy": "cowboyspace.com",
   "investors": [
     "a16z",
     "ribbit-capital",
     "index-ventures",
-    "ivp"
+    "ivp",
+    "nea"
   ],
   "board": {
     "ats": "ashby",

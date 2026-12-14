@@ -1,6 +1,8 @@
 {
   "name": "Sila",
   "status": "active",
+  "description": "Sila is the agent messenger for your company, where your team and AI agents work as one. Every team creates and runs agents that work around the clock achieving more ambitious goals. With no code required, Sila becomes the foundation your entire company grows on. Our mission: to bring superintelligence to every business in the world.",
+  "describedBy": "silahq.com",
   "investors": [
     "y-combinator"
   ],

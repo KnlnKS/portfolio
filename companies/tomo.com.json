@@ -1,5 +1,7 @@
 {
   "name": "Tomo",
+  "description": "Buy a home or refinance with zero lender fees and rates averaging 0.25% below the market median. Tomo Mortgage's TrueRate® tool shows you a fair rate before you apply.",
+  "describedBy": "tomo.com",
   "investors": [
     "ribbit-capital"
   ],

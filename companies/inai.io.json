@@ -1,8 +1,8 @@
 {
   "name": "inai",
   "status": "acquired",
-  "description": "Seamlessly integrate with multiple PSPs through a single API to collect, payout, optimize, reconcile, and automate your payment operations.",
-  "describedBy": "inai.io",
+  "description": "Segment for global payments",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ]

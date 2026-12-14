@@ -1,8 +1,8 @@
 {
   "name": "Roundabout Technologies",
   "status": "active",
-  "description": "Software for AI-powered traffic lights",
-  "describedBy": "y-combinator",
+  "description": "Roundabout Technologies makes AI-powered traffic signals that dramatically improve traffic flow and safety by perceiving every car, bike, bus, and pedestrian.",
+  "describedBy": "roundabout.tech",
   "investors": [
     "y-combinator"
   ],

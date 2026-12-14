@@ -1,8 +1,8 @@
 {
   "name": "Kiteworks",
   "status": "active",
-  "description": "Kiteworks’ mission is to empower organizations to effectively manage risk in every send, share, receive, and save of sensitive content. The Kiteworks platform provides customers with a Private Content Network that delivers content governance, compliance, and protection. The platform unifies, tracks, controls, and secures sensitive content moving within, into, and out of their organization, significantly improving risk management and ensuring regulatory compliance on all sensitive content communications. Headquartered in Silicon Valley, Kiteworks protects over 100 million end users for over 3,650 global enterprises and government agencies.",
-  "describedBy": "insight-partners",
+  "description": "Kiteworks governs sensitive data access, use, and sharing — with built-in compliance for employees and AI agents alike. One control plane for every workflow.",
+  "describedBy": "kiteworks.com",
   "investors": [
     "insight-partners"
   ],

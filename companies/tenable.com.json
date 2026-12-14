@@ -1,8 +1,8 @@
 {
   "name": "Tenable",
   "status": "public",
-  "description": "Tenable Network Security provides continuous network monitoring to identify vulnerabilities, reduce risk, ensure compliance and respond to threats. Our family of products includes SecurityCenter Continuous View™, which provides the most comprehensive and integrated view of network health, and Nessus®, the global standard in detecting and assessing network data. Tenable is relied upon by many of the world’s largest corporations, not-for-profit organizations and public sector agencies, including the entire U.S. Department of Defense.",
-  "describedBy": "insight-partners",
+  "description": "The leader in exposure management and AI security, Tenable cybersecurity solutions reduce cyber risk across IT, OT, cloud, identity & hybrid attack surfaces.",
+  "describedBy": "tenable.com",
   "investors": [
     "insight-partners",
     "accel"

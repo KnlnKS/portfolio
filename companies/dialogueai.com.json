@@ -1,7 +1,7 @@
 {
   "name": "Dialogue AI",
-  "description": "Dialogue AI is a market research platform that uses AI to automate and accelerate every stage of the research process, from study design to participant recruitment to AI-moderated interviews and real-time synthesis of insights. The platform offers adaptive AI-led interviews, automated reporting, seamless business integration, and supports various research formats, allowing businesses to make agile, data-driven decisions aligned with real-world market changes.",
-  "describedBy": "lightspeed",
+  "description": "Dialogue is an AI-native customer research platform that helps teams uncover needs, test ideas, and capture authentic feedback through AI-moderated interviews.",
+  "describedBy": "dialogueai.com",
   "investors": [
     "lightspeed"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Basalt",
   "status": "active",
-  "description": "Basalt is a tool that integrates into EMRs to help clinical and admissions teams make faster, more consistent decisions by pulling together patient data, applying clinical criteria, and surfacing what actually matters without manual chart digging.",
-  "describedBy": "nea",
+  "description": "Basalt builds AI for healthcare admissions so the right patients get a bed faster.",
+  "describedBy": "basalt.health",
   "investors": [
     "nea"
   ],

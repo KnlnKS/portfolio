@@ -1,8 +1,8 @@
 {
   "name": "Alkera AI",
   "status": "active",
-  "description": "AI platform for enterprise data teams",
-  "describedBy": "y-combinator",
+  "description": "Alkera brings data engineering, analysis, and science into collaborative multiplayer workspaces for humans and agents.",
+  "describedBy": "alkera.ai",
   "investors": [
     "y-combinator"
   ],

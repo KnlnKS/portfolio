@@ -1,8 +1,8 @@
 {
   "name": "Expected Parrot",
   "status": "active",
-  "description": "Simulate your customers with AI agents",
-  "describedBy": "y-combinator",
+  "description": "Use AI simulation alongside surveys and interviews with real people to test assumptions, validate findings, and inform decisions.",
+  "describedBy": "expectedparrot.com",
   "investors": [
     "y-combinator"
   ],

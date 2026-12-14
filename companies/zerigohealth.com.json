@@ -1,8 +1,8 @@
 {
-  "name": "Zerigo",
+  "name": "Zerigo Health",
   "status": "active",
-  "description": "Clarify Medical is innovating a well-established treatment, UVB therapy, to become easier, more convenient, more empowering, and more connected for psoriasis, eczema, and vitiligo patients. The company also focused on developing innovative technology, products, and services that improve care for people with chronic skin conditions. Clarify Medical is indicated for the localized phototherapeutic treatment of dermatologic conditions such as psoriasis, vitiligo, atopic dermatitis (eczema), seborrheic dermatitis, and leukoderma on all skin types (I-VI). It is the first and only connected phototherapy system that uses an app on the patient’s own smartphone (iOS or Android) to manage the dose, frequency, and duration of UVB light therapy, helping to ensure that patients receive the proper doses recommended by the American Academy of Dermatology and Vitiligo Working Group. The treatment regimen is prescribed by the patient’s physician but monitored and controlled by the Clarify System, enabling patients to administer treatment with clinical precision in the convenience of their homes. The connected system monitors dosing, adherence, compliance, patient progress, and satisfaction.",
-  "describedBy": "general-catalyst",
+  "description": "Zerigo Health is reinventing treatment for psoriasis, eczema, and vitiligo by making narrowband UVB phototherapy portable, convenient, and accessible.",
+  "describedBy": "zerigohealth.com",
   "investors": [
     "general-catalyst"
   ],

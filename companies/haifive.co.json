@@ -1,6 +1,8 @@
 {
   "name": "hAI",
   "status": "active",
+  "description": "A place for close friends.",
+  "describedBy": "haifive.co",
   "investors": [
     "general-catalyst"
   ],

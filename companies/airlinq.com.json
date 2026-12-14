@@ -1,6 +1,8 @@
 {
   "name": "Airlinq",
   "status": "active",
+  "description": "Airlinq enabling the development of next-gen mobility & edge solutions to deliver ecosystem monetization for automakers, MNOs and consumers globally.",
+  "describedBy": "airlinq.com",
   "investors": [
     "zeev-ventures"
   ],

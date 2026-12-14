@@ -5,7 +5,6 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-13",
   "override": {
     "status": "inactive",
     "why": "jetson.app forwards to a domain-for-sale page on atom.com, and PitchBook lists the company as out of business."

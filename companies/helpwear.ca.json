@@ -1,6 +1,8 @@
 {
   "name": "HelpWear",
   "status": "active",
+  "description": "HelpWear is building the hardware to enable telemedicine. Patients and physicians can learn more about us and The HeartWatch ambulatory ECG monitor here.",
+  "describedBy": "helpwear.ca",
   "investors": [
     "y-combinator"
   ],

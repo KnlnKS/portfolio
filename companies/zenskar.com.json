@@ -1,8 +1,8 @@
 {
   "name": "Zenskar",
   "status": "active",
-  "description": "Zenskar is a billing software for SaaS companies to easily manage their business. Zenskar specializes in complex pricing and handling contracts seamlessly, usage data metering, automated revenue accounting, viewing KPIs, and setting up dunning workflows, enabling companies to keep track of sales and payments received, and manage cash effectively.",
-  "describedBy": "bessemer",
+  "description": "AI-native billing and RevRec automation for real-world complexity — without workarounds. Agents execute, humans supervise. That's Zero-Touch Finance.",
+  "describedBy": "zenskar.com",
   "investors": [
     "bessemer"
   ],

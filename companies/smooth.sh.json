@@ -1,8 +1,8 @@
 {
   "name": "Smooth",
   "status": "active",
-  "description": "Fast, simple, reliable AI browser agent",
-  "describedBy": "y-combinator",
+  "description": "We handle the infra so you can focus on building agents that search, scrape, and interact with the web at scale.",
+  "describedBy": "smooth.sh",
   "investors": [
     "y-combinator"
   ],

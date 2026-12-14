@@ -1,8 +1,8 @@
 {
   "name": "Alif Semiconductor",
   "status": "active",
-  "description": "AI enabled embedded chips",
-  "describedBy": "kleiner-perkins",
+  "description": "Alif Semiconductor is revolutionizing the way developers create products using secure 32-bit microcontrollers, with Arm cores for AI/ML acceleration.",
+  "describedBy": "alifsemi.com",
   "investors": [
     "lightspeed",
     "kleiner-perkins"

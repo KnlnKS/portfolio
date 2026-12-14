@@ -1,8 +1,8 @@
 {
   "name": "Lucebox",
   "status": "active",
-  "description": "Self-improving inference workstation",
-  "describedBy": "y-combinator",
+  "description": "Lucebox Zero 495: self-improving local AI workstation with up to 192 GB unified memory, 32 GB Radeon R9700, DeepSeek V4.1 Flash at 54 tok/s, open source.",
+  "describedBy": "lucebox.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "wajo.ai",
-  "description": "Tell Fo what needs doing. It makes the calls, books the appointments, chases refunds and pays – and checks with you before it spends.",
-  "describedBy": "wajo.ai",
+  "description": "Wajo builds proactive, self-learning action agents that go beyond recommendations and complete real-world tasks. Fo, our first consumer agent, can book appointments, coordinate vendors, handle travel changes, place orders, and also hire agent-human teams to do things it can’t. Teams can also build agents for business operations and customer care.",
+  "describedBy": "khosla-ventures",
   "investors": [
     "khosla-ventures"
   ],

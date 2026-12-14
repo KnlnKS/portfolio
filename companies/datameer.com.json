@@ -1,5 +1,7 @@
 {
   "name": "Datameer",
+  "description": "Datameer is a low-code data transformation platform built natively for Snowflake. Transform, analyze and automate data quickly and accurately.",
+  "describedBy": "datameer.com",
   "investors": [
     "kleiner-perkins"
   ],

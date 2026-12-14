@@ -1,0 +1,10 @@
+{
+  "name": "Viktor",
+  "status": "active",
+  "description": "AI coworker embedded in Slack and Teams",
+  "describedBy": "accel",
+  "investors": [
+    "accel"
+  ],
+  "searched": "2026-12-14"
+}

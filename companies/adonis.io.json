@@ -1,6 +1,8 @@
 {
   "name": "Adonis",
   "status": "active",
+  "description": "Transform healthcare billing with Adonis' AI revenue cycle management software for enhanced outcomes and instant revenue insights.",
+  "describedBy": "adonis.io",
   "investors": [
     "general-catalyst"
   ],

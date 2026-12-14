@@ -1,5 +1,7 @@
 {
   "name": "Navra",
+  "description": "One intuitive interface to curated onchain markets, yield and institutional-grade controls.",
+  "describedBy": "navra.com",
   "investors": [
     "ribbit-capital"
   ],

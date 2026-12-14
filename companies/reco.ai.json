@@ -1,8 +1,8 @@
 {
   "name": "Reco",
   "status": "active",
-  "description": "Reco is the leader in Dynamic SaaS Security — the only approach that eliminates the SaaS Security Gap (the growing gap between what you can protect and what’s outpacing your security). This gap is driven by SaaS Sprawl — the proliferation of apps, AI, and identities; the challenge of keeping their configurations secure amidst constant updates, and the challenge of finding threats hidden within an ever-growing number of events. Dynamic SaaS Security keeps pace with this sprawl, no matter how fast it evolves, by covering the entire SaaS lifecycle — cradle to grave. It tracks all apps, SaaS-to-SaaS connections, Shadow SaaS, AI Agents, and Shadow AI tools, including their users and data, and adds support for new apps in days, not quarters. It maintains airtight posture and compliance — even as apps and AI Agents are added or updated. And it also ensures accounts remain secure, access privileges are minimized, and alerts are provided for critical threats.",
-  "describedBy": "insight-partners",
+  "description": "See every AI agent in your environment, who owns it, what it can access, and where the risk is. Reco secures agentic AI from day one across 285+ apps.",
+  "describedBy": "reco.ai",
   "investors": [
     "insight-partners",
     "zeev-ventures"

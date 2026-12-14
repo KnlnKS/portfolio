@@ -1,8 +1,8 @@
 {
   "name": "Taobotics",
   "status": "active",
-  "description": "Autonomous robots for retails.",
-  "describedBy": "y-combinator",
+  "description": "朝闻道机器人提供 ROS 机器人、无人车、无人机、机器鱼、激光扫描仪和科研教学平台，服务高校科研、机器人教育和行业应用。",
+  "describedBy": "taobotics.com",
   "investors": [
     "y-combinator"
   ],

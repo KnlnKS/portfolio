@@ -1,8 +1,8 @@
 {
   "name": "Ravenna",
   "status": "active",
-  "description": "Ravenna is an AI-powered enterprise service management (ESM) solution designed to streamline internal support directly within collaboration platforms where work already takes place, such as Slack and Teams. By automating repetitive tasks and providing intelligent, proactive assistance, Ravenna empowers internal teams to deliver instant, effortless support. The future of internal support starts now.",
-  "describedBy": "madrona",
+  "description": "Ravenna is the AI-native ITSM that resolves IT, HR and ops requests inside Slack and Teams, from access requests to onboarding, without new headcount.",
+  "describedBy": "ravenna.ai",
   "investors": [
     "khosla-ventures",
     "madrona"

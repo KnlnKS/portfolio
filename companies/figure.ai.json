@@ -1,6 +1,8 @@
 {
   "name": "Figure AI",
   "status": "active",
+  "description": "Figure is the first-of-its-kind AI robotics company bringing a general purpose humanoid to life.",
+  "describedBy": "figure.ai",
   "investors": [
     "coatue"
   ],

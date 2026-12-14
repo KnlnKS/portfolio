@@ -1,6 +1,8 @@
 {
   "name": "FarMart",
   "status": "active",
+  "description": "Join India's most trusted AI-powered food sourcing network. FarMart connects food companies, processors, and logistics on a single platform.",
+  "describedBy": "farmart.co",
   "investors": [
     "general-catalyst"
   ],

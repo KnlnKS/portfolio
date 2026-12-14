@@ -1,7 +1,7 @@
 {
   "name": "Flow Engineering",
-  "description": "Humanoid robots, reusable rockets, self-driving cars. Flow is the platform hardware engineers use to design, build, and test the world’s most complex physical systems with velocity and rigor. Companies like Rivian, Joby, Astranis, and Radiant Nuclear are built on Flow.",
-  "describedBy": "sequoia",
+  "description": "Flow is the iterative requirements and verification platform built for hardware teams to ship complex systems faster.",
+  "describedBy": "flowengineering.com",
   "investors": [
     "sequoia"
   ],

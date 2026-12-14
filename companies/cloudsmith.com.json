@@ -1,8 +1,8 @@
 {
   "name": "Cloudsmith",
   "status": "active",
-  "description": "Cloudsmith is the software supply chain platform for modern enterprises. As an artifact management repository, Cloudsmith controls, secures, and distributes the binary libraries, packages, containers, models, and datasets that make up over 90% of every software build. With a truly cloud-native multi-tenant platform, a global pre-optimized package delivery network, and support for over 30 formats and operating systems, Cloudsmith is the single source of truth for platform engineers supporting hundreds of teams and thousands of developers across large organizations.",
-  "describedBy": "insight-partners",
+  "description": "The cloud-native alternative to JFrog Artifactory. Control, secure, and distribute every package and container at enterprise scale, fully managed.",
+  "describedBy": "cloudsmith.com",
   "investors": [
     "insight-partners"
   ],

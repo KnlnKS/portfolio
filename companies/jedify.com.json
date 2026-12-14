@@ -1,8 +1,8 @@
 {
   "name": "Jedify",
   "status": "active",
-  "description": "Fuses business context with data from multiple sources into a unified context layer that powers grounded, scalable, and efficient enterprise-grade AI applications.",
-  "describedBy": "norwest",
+  "description": "Jedify fuses your business logic and data into a single context layer built for AI.",
+  "describedBy": "jedify.com",
   "investors": [
     "norwest"
   ],

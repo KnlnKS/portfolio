@@ -1,8 +1,8 @@
 {
   "name": "MobileBoost",
   "status": "active",
-  "description": "AI SDET for mobile apps",
-  "describedBy": "y-combinator",
+  "description": "AI-powered mobile test automation. Works inside XCUITest, Espresso, and Appium. Handle the UI that native automation and AI-generated test code cannot reach.",
+  "describedBy": "mobileboost.io",
   "investors": [
     "y-combinator"
   ],

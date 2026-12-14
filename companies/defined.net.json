@@ -1,6 +1,8 @@
 {
   "name": "Defined Networking",
   "status": "active",
+  "description": "Managed Nebula is a zero trust mesh VPN built on open-source Nebula. Connect any hosts over direct, end-to-end encrypted tunnels. Free for up to 100 hosts.",
+  "describedBy": "defined.net",
   "investors": [
     "coatue"
   ],

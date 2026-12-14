@@ -1,8 +1,8 @@
 {
-  "name": "Beacon",
+  "name": "Beacon Biosignals",
   "status": "active",
-  "description": "Beacon Biosignals is a neurotechnology company focused on bringing precision neuroscience into clinical trials and treatments for brain- and sleep-related disorders. The company’s core offering includes an FDA-cleared wearable device (the Waveband headband) that captures high-fidelity EEG during sleep and wake states, combined with an AI-driven analytics platform that processes millions of hours of neural data to extract biomarkers of brain function. Its end-to-end solution supports pharmaceutical and biotech clients by providing tools for patient stratification, dose-response monitoring, and early-stage disease progression, enabling trials to be more precise and efficient.",
-  "describedBy": "general-catalyst",
+  "description": "Building the future of brain health with AI-driven neurotechnology.",
+  "describedBy": "beacon.bio",
   "investors": [
     "general-catalyst",
     "gv"

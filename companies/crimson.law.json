@@ -1,8 +1,8 @@
 {
   "name": "Crimson",
   "status": "active",
-  "description": "The AI Associate for Litigation Lawyers",
-  "describedBy": "y-combinator",
+  "description": "Crimson understands the whole case and helps litigators analyze case files, build chronologies, draft briefs, and stay on top of correspondence and deadlines.",
+  "describedBy": "crimson.law",
   "investors": [
     "y-combinator"
   ],

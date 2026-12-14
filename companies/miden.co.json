@@ -1,8 +1,8 @@
 {
   "name": "Miden",
   "status": "active",
-  "description": "Card issuer processor and banking stack for businesses in Sub-…",
-  "describedBy": "y-combinator",
+  "description": "Enterprise payments infrastructure platform that helps businesses manage collections, payouts, card issuing, and treasury across Africa",
+  "describedBy": "miden.co",
   "investors": [
     "y-combinator"
   ],

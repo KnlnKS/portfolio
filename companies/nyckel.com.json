@@ -1,8 +1,8 @@
 {
   "name": "Nyckel",
   "status": "active",
-  "description": "Classify Anything",
-  "describedBy": "y-combinator",
+  "description": "Train a custom classifier in minutes, with confidence calibrated to your data. No ML pipeline, labeling tools, or infrastructure to manage.",
+  "describedBy": "nyckel.com",
   "investors": [
     "y-combinator"
   ],

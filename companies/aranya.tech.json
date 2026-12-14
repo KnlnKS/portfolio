@@ -1,5 +1,7 @@
 {
   "name": "Aranya",
+  "description": "Aranya is the multicluster operating system that turns any bare metal into custom production-ready clusters in 48 hours. Powered by clusterdOS.",
+  "describedBy": "aranya.tech",
   "investors": [
     "first-round"
   ],

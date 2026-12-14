@@ -1,8 +1,8 @@
 {
-  "name": "Forte Labs, Inc.",
+  "name": "Forte",
   "status": "active",
-  "description": "Headquartered in San Francisco, Forte is developing blockchain technology platforms and products built for the games industry. By tackling hard technology problems behind the scenes, Forte is forging a more collaborative future between game developers, players and creators. The founding team of Forte is comprised of experts in game platform development, game design and publishing from leading companies such as Kabam, GarageGames, Unity, Linden Lab, and Gen.G Esports.",
-  "describedBy": "a16z",
+  "description": "Forte Rules Engine is the premier on-chain compliance solution for blockchain projects.",
+  "describedBy": "forte.io",
   "investors": [
     "a16z",
     "battery-ventures"

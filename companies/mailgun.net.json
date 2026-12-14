@@ -1,9 +1,0 @@
-{
-  "name": "Mailgun",
-  "status": "acquired",
-  "description": "Email API service.",
-  "describedBy": "y-combinator",
-  "investors": [
-    "y-combinator"
-  ]
-}

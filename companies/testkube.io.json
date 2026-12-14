@@ -1,8 +1,8 @@
 {
-  "name": "Kubeshop",
+  "name": "Testkube",
   "status": "active",
-  "description": "Founded in 2023 as a spin-off from Kubeshop, Testkube is focused on solving challenges teams face when scaling software test automation - by giving teams speed, flexibility, and control without forcing them to abandon their existing tools. Learn more at www.testkube.io.",
-  "describedBy": "insight-partners",
+  "description": "Testkube is the testing platform that orchestrates any automated test, works with any CI/CD tool, and runs inside your own cloud-native infrastructure.",
+  "describedBy": "testkube.io",
   "investors": [
     "insight-partners"
   ],

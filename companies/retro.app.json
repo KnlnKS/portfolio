@@ -1,7 +1,7 @@
 {
   "name": "Retro",
-  "description": "Operator of a consumer technology company intended to offer social applications for friends and family. The company offers a friends-only photo journal platform for moments big and small, enabling users to share what's happening in their lives with a small group of friends and family members.",
-  "describedBy": "thrive-capital",
+  "description": "A friends-only photo journal for moments big and small",
+  "describedBy": "retro.app",
   "investors": [
     "thrive-capital"
   ],

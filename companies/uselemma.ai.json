@@ -1,8 +1,8 @@
 {
   "name": "Lemma",
   "status": "active",
-  "description": "Production Monitoring for AI agents",
-  "describedBy": "y-combinator",
+  "description": "Surface silent failures, pull context across traces, improve your agent before users churn.",
+  "describedBy": "uselemma.ai",
   "investors": [
     "y-combinator"
   ],

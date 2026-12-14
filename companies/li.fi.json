@@ -4,5 +4,10 @@
   "describedBy": "dragonfly",
   "investors": [
     "dragonfly"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "li.fi"
+  },
+  "searched": "2026-12-14"
 }

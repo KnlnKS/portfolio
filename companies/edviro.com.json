@@ -1,0 +1,14 @@
+{
+  "name": "Edviro",
+  "status": "active",
+  "description": "Edviro flags building problems, drafts work orders for your team to approve, and verifies the fix. Used in 130+ buildings.",
+  "describedBy": "edviro.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "edviro"
+  },
+  "searched": "2026-12-14"
+}

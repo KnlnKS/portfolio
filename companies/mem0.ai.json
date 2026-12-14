@@ -1,8 +1,8 @@
 {
   "name": "Mem0",
   "status": "active",
-  "description": "The Memory layer for AI Agents",
-  "describedBy": "y-combinator",
+  "description": "Mem0 is the memory and context layer for AI agents. It remembers each user across sessions and returns only what the next response needs. Free to start.",
+  "describedBy": "mem0.ai",
   "investors": [
     "y-combinator"
   ],

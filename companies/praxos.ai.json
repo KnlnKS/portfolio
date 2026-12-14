@@ -1,8 +1,8 @@
 {
   "name": "Praxos",
   "status": "active",
-  "description": "Team messaging with built-in memory",
-  "describedBy": "y-combinator",
+  "description": "Praxos is team messaging with memory built in. Catch up, pick up the work or hand it to an agent without another briefing.",
+  "describedBy": "praxos.ai",
   "investors": [
     "y-combinator"
   ],

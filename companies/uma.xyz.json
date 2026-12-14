@@ -4,5 +4,10 @@
   "describedBy": "dragonfly",
   "investors": [
     "dragonfly"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "risklabs"
+  },
+  "searched": "2026-12-14"
 }

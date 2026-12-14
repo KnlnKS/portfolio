@@ -1,8 +1,8 @@
 {
   "name": "Rossum",
   "status": "active",
-  "description": "Rossum provides a comprehensive transactional document automation platform to more than 275 enterprise businesses worldwide. The mission is to empower an individual to seamlessly process a million transactions annually. Centered on boosting productivity and precision, Rossum's cloud-native solution, driven by AI, revolutionizes entire business workflows. It mitigates risks, improves business relationships, and extracts real-time strategic insights from transactional data. The platform's flexible design effortlessly combines human expertise and technology, presenting enterprises with a customized solution for maximizing the benefits of automation.",
-  "describedBy": "general-catalyst",
+  "description": "Automate complex transactional workflows with Rossum’s AI document processing solution. Reduce manual tasks, increase accuracy, drive efficiency.",
+  "describedBy": "rossum.ai",
   "investors": [
     "general-catalyst"
   ],

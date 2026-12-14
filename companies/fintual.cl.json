@@ -1,8 +1,8 @@
 {
   "name": "Fintual",
   "status": "active",
-  "description": "Fintual provides easy access to a balanced investment portfolio through its easy-to-use app. Launched in Chile in 2018, and Mexico in 2021, Fintual has a regulatory license that allows it to offer mostly global ETFs.",
-  "describedBy": "sequoia",
+  "description": "Fintual es la app líder en inversiones reguladas en la región: +200 mil personas invierten fácil y sin mínimos en fondos, APV, acciones y ETFs.",
+  "describedBy": "fintual.cl",
   "investors": [
     "sequoia",
     "y-combinator"

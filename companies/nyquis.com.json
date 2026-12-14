@@ -1,7 +1,7 @@
 {
   "name": "Nyquis",
-  "description": "Catching faults before they catch fire",
-  "describedBy": "south-park-commons",
+  "description": "Nyquis gives utilities real-time vision into the electric grid, from the signal at the wire to the decisions that protect and expand it.",
+  "describedBy": "nyquis.com",
   "investors": [
     "south-park-commons"
   ],

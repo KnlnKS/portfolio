@@ -1,8 +1,8 @@
 {
-  "name": "Tigris Data",
+  "name": "Tigris",
   "status": "acquired",
-  "description": "Tigris develops a globally distributed cloud object storage platform designed for software development, artificial intelligence, and machine learning workloads. Its service provides S3-compatible storage that allows developers to store, retrieve, and manage unstructured data across cloud environments. The platform automatically distributes data across geographic regions to support low-latency access without requiring users to manage replication or caching infrastructure. Its storage capabilities include bucket management, object versioning, snapshots, copy-on-write bucket forks, lifecycle policies, and automated data recovery. Tigris also provides zero-egress-fee data transfers, allowing applications and AI workloads to move and access stored information across cloud providers without additional bandwidth charges. Its developer tools include software development kits, command-line interfaces, APIs, and integrations with existing cloud applications and AI frameworks. The company also offers tools for AI agents, including an MCP server that enables AI assistants to access and interact with stored data. Its platform supports applications such as AI model training, inference, dataset management, media storage, and application development. Tigris serves developers, startups, and enterprises seeking scalable storage infrastructure for distributed applications and data-intensive workloads.",
-  "describedBy": "general-catalyst",
+  "description": "Tigris is S3-compatible object storage for any cloud. Put your data in one place, run your compute anywhere, and pay nothing to move it out.",
+  "describedBy": "tigrisdata.com",
   "investors": [
     "a16z",
     "general-catalyst",

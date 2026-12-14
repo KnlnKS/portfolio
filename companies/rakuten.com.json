@@ -1,6 +1,8 @@
 {
   "name": "Rakuten",
   "status": "active",
+  "description": "Since 1999, we've paid our members over $3.6 Billion in Cash Back. Join now for an extra 10% Cash Back boost. Shop 3,500+ stores using coupons or cash back!",
+  "describedBy": "rakuten.com",
   "investors": [
     "general-catalyst"
   ],

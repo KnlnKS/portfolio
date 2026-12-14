@@ -1,5 +1,7 @@
 {
   "name": "Ethereum",
+  "description": "Ethereum is a decentralized platform for resilient apps and infrastructure. Control your money, data, and identity, with no bank or middleman needed.",
+  "describedBy": "ethereum.org",
   "investors": [
     "ribbit-capital"
   ],

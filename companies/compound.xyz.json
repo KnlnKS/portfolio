@@ -1,8 +1,11 @@
 {
-  "name": "Compound Labs",
+  "name": "Compound",
+  "status": "active",
   "description": "Compound is an algorithmic, autonomous interest rate protocol built for developers, to unlock a universe of open financial applications.",
   "describedBy": "dragonfly",
   "investors": [
+    "a16z",
+    "south-park-commons",
     "dragonfly"
   ],
   "searched": "2026-12-13"

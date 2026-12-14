@@ -1,8 +1,8 @@
 {
   "name": "Workera",
   "status": "active",
-  "description": "Workera is the precision upskilling platform helping enterprises, governments and individuals upskill and reskill to meet the critical demand for key technological capabilities including data science, machine learning and artificial intelligence. The Workera platform provides AI-driven mentorship at scale with its adaptive assessments and personalized learning plans that drive measurable results to close the skills gap.",
-  "describedBy": "nea",
+  "description": "Workera's four AI agents give enterprises one verified skills signal for hiring, upskilling, project resources, performance management, and internal mobility.",
+  "describedBy": "workera.ai",
   "investors": [
     "nea"
   ],

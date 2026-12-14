@@ -1,8 +1,8 @@
 {
   "name": "Denormalized",
   "status": "inactive",
-  "description": "serverless platform for real-time data",
-  "describedBy": "y-combinator",
+  "description": "A fast, embeddable stream processing engine built on Apache DataFusion. Process millions of events per second on a single node.",
+  "describedBy": "denormalized.io",
   "investors": [
     "y-combinator"
   ]

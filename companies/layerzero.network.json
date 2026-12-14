@@ -1,8 +1,8 @@
 {
   "name": "LayerZero",
   "status": "active",
-  "description": "LayerZero Labs is a blockchain messaging protocol developer that allows decentralized applications build across multiple blockchains. The company is a User Application (UA) configurable on-chain endpoint that runs a ULN.",
-  "describedBy": "a16z",
+  "description": "Permissionless Infrastructure for a Better World",
+  "describedBy": "layerzero.network",
   "investors": [
     "sequoia",
     "a16z"

@@ -1,8 +1,8 @@
 {
   "name": "Lightrun",
   "status": "active",
-  "description": "Lightrun is a Tel Aviv-based startup that is transforming the developer experience, bringing a developer-native observability platform. The company is the first to bring \"shift left\" observability, giving developers deeper insights into running applications by allowing them to insert logs, metrics and traces and more during runtime. Boasting the richest set of observability pillar tools for observing applications directly from within the IDE, Lightrun simplifies every aspect of incident resolution. Lightrun is ISO-27001 certified and is proud to have some of the most innovative technology companies in the world as customers, including Taboola, Sisense, Tufin and more.",
-  "describedBy": "insight-partners",
+  "description": "Lightrun builds AI agents with operational context to prevent and resolve failures across your enterprise software, systems, and processes.",
+  "describedBy": "lightrun.com",
   "investors": [
     "insight-partners",
     "accel"

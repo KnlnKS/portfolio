@@ -1,8 +1,8 @@
 {
   "name": "Alma",
   "status": "acquired",
-  "description": "Launched in 2018, Alma is on a mission to simplify access to high quality, affordable mental health care by supporting mental health care providers in building thriving private practices. With Alma’s membership-based network, providers gain access to a suite of practice management tools, insurance contracting support, and programming for continued education, all in the service of helping to provide the highest quality care to a diverse clientele. Alma’s investors include Insight Partners, Optum Ventures, Tusk Ventures, First Round Capital, Primary Venture Partners, Sound Ventures, BoxGroup, Rainfall Ventures, and Able Partners.",
-  "describedBy": "insight-partners",
+  "description": "Alma makes it easy to find high-quality, affordable mental health care.",
+  "describedBy": "helloalma.com",
   "investors": [
     "insight-partners",
     "first-round"

@@ -1,8 +1,8 @@
 {
   "name": "Antora Energy",
   "status": "active",
-  "description": "Antora Energy builds thermal batteries that store electricity as heat in solid carbon blocks — delivering affordable, reliable, around-the-clock power to data centers, factories, and the grid without supply chain constraints.",
-  "describedBy": "salesforce-ventures",
+  "description": "Antora’s thermal batteries store low-cost electricity as heat and deliver it 24/7 as firm power or heat for industry, data centers, and the grid.",
+  "describedBy": "antora.com",
   "investors": [
     "ribbit-capital",
     "salesforce-ventures"

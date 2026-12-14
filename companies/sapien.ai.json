@@ -1,8 +1,10 @@
 {
   "name": "Sapien",
+  "status": "active",
   "description": "Intelligence to run company finance, operations, and analytics",
   "describedBy": "neo",
   "investors": [
+    "general-catalyst",
     "neo"
   ],
   "board": {

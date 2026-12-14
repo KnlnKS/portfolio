@@ -1,11 +1,10 @@
 {
   "name": "Vesto",
-  "description": "The smarter home for corporate cash.",
-  "describedBy": "contrary",
+  "description": "Join 100+ leading companies using Vesto to connect and control all of their global financial accounts from one dashboard.",
+  "describedBy": "getvesto.com",
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-13",
   "override": {
     "status": "acquired",
     "why": "Ramp bought Vesto in October 2026, and its founder joined Ramp's product team."

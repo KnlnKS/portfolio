@@ -1,7 +1,7 @@
 {
   "name": "Alljoined",
-  "description": "Alljoined interprets neural signals from consumer-grade EEG devices to translate thoughts, emotions, and intended actions into digital commands. Its technology focuses on enhancing interaction between humans and machines by enabling intuitive control and communication without physical input devices or implants. Alljoined’s work supports applications across accessibility, gaming, wellness, and human-computer interaction research, contributing to the broader advancement of neural signal processing and cognitive technology integration.",
-  "describedBy": "khosla-ventures",
+  "description": "Alljoined is making human thought legible to AI through non-invasive BCI.",
+  "describedBy": "alljoined.com",
   "investors": [
     "khosla-ventures"
   ],

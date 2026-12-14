@@ -1,8 +1,8 @@
 {
   "name": "Diffuse Bio",
   "status": "active",
-  "description": "Generative AI for protein design",
-  "describedBy": "y-combinator",
+  "description": "Our team of scientists build AI to engineer new and useful proteins with unprecedented control and accuracy.",
+  "describedBy": "diffuse.bio",
   "investors": [
     "y-combinator"
   ],

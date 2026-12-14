@@ -1,6 +1,8 @@
 {
   "name": "HTTPie",
   "status": "active",
+  "description": "Making APIs simple and intuitive for those building the tools of our time.",
+  "describedBy": "httpie.io",
   "investors": [
     "coatue"
   ],

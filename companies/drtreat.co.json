@@ -1,0 +1,9 @@
+{
+  "name": "Dr. Treat",
+  "status": "inactive",
+  "description": "Dr. Treat provides comprehensive pet care in San Francisco, CA. Call us today to schedule your pet's appointment with our veterinarians.",
+  "describedBy": "drtreat.co",
+  "investors": [
+    "y-combinator"
+  ]
+}

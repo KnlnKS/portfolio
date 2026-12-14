@@ -1,8 +1,8 @@
 {
   "name": "Hessian",
   "status": "active",
-  "description": "Forward-deployed AI Agents",
-  "describedBy": "y-combinator",
+  "description": "We forward deploy with you to apply agents to your use-cases, using your existing tooling.",
+  "describedBy": "hessian.sh",
   "investors": [
     "y-combinator"
   ],

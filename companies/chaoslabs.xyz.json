@@ -1,8 +1,8 @@
 {
   "name": "Chaos Labs",
   "status": "active",
-  "description": "Chaos Labs is an innovative automated, on-chain economic security system enabling crypto protocols to optimize risk management and capital efficiency while protecting user funds. We use world-class custom EVM simulations to understand protocol mechanics and scenario implications. Notable protocols, including Aave, GMX, dYdX, Venus, and more, use our platform and tools to help them manage and secure billions of dollars in assets.",
-  "describedBy": "lightspeed",
+  "description": "Chaos Labs is an applied AI research lab advancing autonomous intelligence through cybersecurity, alignment, and inference. Proven at trillion-dollar scale.",
+  "describedBy": "chaoslabs.xyz",
   "investors": [
     "lightspeed"
   ],

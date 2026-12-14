@@ -1,8 +1,8 @@
 {
   "name": "Parametric",
   "status": "active",
-  "description": "Physical businesses that run themselves",
-  "describedBy": "y-combinator",
+  "description": "Parametric builds Bit, a two-armed mobile robot that businesses hire for repetitive warehouse work such as box assembly, pack out, taping and folding.",
+  "describedBy": "parametric.company",
   "investors": [
     "y-combinator"
   ],

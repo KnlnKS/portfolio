@@ -1,6 +1,8 @@
 {
   "name": "Ostra Security",
   "status": "active",
+  "description": "Ostra Cybersecurity combines best-in-class tools, proprietary technology and exceptional talent to deliver Fortune 100-level protection for businesses of all sizes.",
+  "describedBy": "ostrasecurity.com",
   "investors": [
     "general-catalyst"
   ],

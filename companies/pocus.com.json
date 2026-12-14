@@ -1,8 +1,8 @@
 {
   "name": "Pocus",
   "status": "active",
-  "description": "Pocus is the first Product-Led Sales platform that turns product data into revenue. Equip sales teams with the data they need to convert their best users into high-value customers — all without ongoing engineering support. Pocus brings together product usage, customer fit, and buying intent data into one view, with insights tailored to your business — whether the VP of Engineering is actively engaged, the product went viral within a specific team, or an account hit a paywall — so you can take the right action at the right time. Pocus turns product data into revenue by: 🪄 Converting more free trials 🪄 Finding needle in the haystack opportunities 🪄 Increasing sales rep efficiency 🪄 Reaching out to the right buyer with the right messages at the right time",
-  "describedBy": "first-round",
+  "description": "Help 10x sales teams with AI-driven sales playbooks, account research, and prospecting. Equip reps with precise signals to power every GTM playbook across the entire customer journey.",
+  "describedBy": "pocus.com",
   "investors": [
     "coatue",
     "first-round"

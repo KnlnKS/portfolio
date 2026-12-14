@@ -1,5 +1,7 @@
 {
   "name": "Tactic",
+  "description": "Generate new customer insights using AI from web, internal, and 3rd party data in a few clicks.",
+  "describedBy": "tactic.fyi",
   "investors": [
     "index-ventures"
   ],

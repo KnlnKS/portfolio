@@ -1,7 +1,7 @@
 {
   "name": "Anam",
-  "description": "Anam is building lifelike AI personas indistinguishable from real people, powering sales agents and enablement tools that drive conversion and adoption. They’re already working with leading customers like Henkel, Siemens, Preply, Vivun, and ASU.",
-  "describedBy": "redpoint",
+  "description": "Build real-time interactive AI avatars with Anam's API. Low-latency conversational video AI for customer service, training, and sales.",
+  "describedBy": "anam.ai",
   "investors": [
     "redpoint"
   ],

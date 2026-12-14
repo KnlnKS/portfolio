@@ -1,8 +1,8 @@
 {
   "name": "Mobilewalla",
   "status": "active",
-  "description": "Mobilewalla provides innovative AI solutions that give data scientists flexible tools and highly predictive data to improve the feature engineering process, increasing efficiency, and creating high performing machine learning models.",
-  "describedBy": "madrona",
+  "description": "Vertical AI built on 2.2B devices and 50B+ daily signals in 40+ countries. Track telco market share and switching, or score new-to-credit borrowers.",
+  "describedBy": "mobilewalla.com",
   "investors": [
     "madrona"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Safety CLI Cybersecurity",
-  "description": "Safety CLI is a Python dependency vulnerability scanner designed to enhance software supply chain security by detecting packages with known vulnerabilities and malicious packages in local development environments, CI/CD, and production systems. Safety CLI can be deployed in minutes and provides clear, actionable recommendations for remediation of detected vulnerabilities. Leveraging the industry's most comprehensive database of vulnerabilities and malicious packages, Safety CLI Scanner allows teams to detect vulnerabilities at every stage of the software development lifecycle. Key Features - Versatile, comprehensive dependency security scanning for Python packages. - Leverages Safety DB, the most comprehensive vulnerability data available for Python. - Clear output with detailed recommendations for vulnerability remediation. - Automatically updates requirements files to secure versions of dependencies where available, guided by your project's policy settings. - Scanning of individual requirements files and project directories or system-wide scans on developer machines, CI/CD pipelines, and Production systems to detect vulnerable or malicious dependencies. - JSON, SBOM, HTML and text output. - Easy integration with CI/CD pipelines, including GitHub Actions. - Enterprise Ready: Safety CLI can be deployed to large teams with complex project setups with ease, on-premise or as a SaaS product.",
-  "describedBy": "first-round",
+  "description": "Safety gives security teams real-time visibility and governance over every AI tool, package, MCP server, and IDE extension across their developer fleet.",
+  "describedBy": "getsafety.com",
   "investors": [
     "first-round"
   ],

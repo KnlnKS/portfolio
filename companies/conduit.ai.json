@@ -1,8 +1,8 @@
 {
   "name": "Conduit",
   "status": "active",
-  "description": "AI Agents for Hospitality",
-  "describedBy": "y-combinator",
+  "description": "AI agents for hotels and vacation rentals. Resolve guest requests, handle check-in and upsells, and run field operations autonomously.",
+  "describedBy": "conduit.ai",
   "investors": [
     "y-combinator"
   ],

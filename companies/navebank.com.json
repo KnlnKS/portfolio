@@ -1,5 +1,7 @@
 {
   "name": "Nave Bank",
+  "description": "Nave Bank® es el primer banco de Puerto Rico creado con un enfoque digital. Impulsa las operaciones de tu negocio con una plataforma bancaria fácil de navegar.",
+  "describedBy": "navebank.com",
   "investors": [
     "ribbit-capital"
   ],

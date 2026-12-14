@@ -1,8 +1,8 @@
 {
   "name": "Fuchsia",
   "status": "active",
-  "description": "Vanta for hardware",
-  "describedBy": "y-combinator",
+  "description": "Fuchsia maps applicable standards, drafts lab-ready documentation, and connects hardware teams with qualified testing partners.",
+  "describedBy": "getfuchsia.ai",
   "investors": [
     "y-combinator"
   ],

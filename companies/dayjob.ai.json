@@ -1,0 +1,14 @@
+{
+  "name": "Dayjob",
+  "status": "active",
+  "description": "Smarter job scheduling for waste management teams. Plan faster. Manage jobs better. Save time and get more done with Dayjob.",
+  "describedBy": "dayjob.ai",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "dayjob-ai"
+  },
+  "searched": "2026-12-08"
+}

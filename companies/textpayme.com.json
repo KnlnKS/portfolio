@@ -1,6 +1,8 @@
 {
   "name": "TextPayMe",
   "status": "acquired",
+  "description": "Amazon Pay is an online payment service that makes checkout on your site fast and secure for hundreds of millions of Amazon customers around the world.",
+  "describedBy": "textpayme.com",
   "investors": [
     "y-combinator"
   ]

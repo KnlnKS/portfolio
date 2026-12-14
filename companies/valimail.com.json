@@ -1,8 +1,8 @@
 {
   "name": "Valimail",
   "status": "active",
-  "description": "Valimail is delivering trust with a fully automated anti-phishing technology driving the global trustworthiness of digital communications. Valimail’s Trust Layer™ is the only complete platform for stopping fake email, protecting brands, and helping ensure compliance. Since its founding in 2015, the company has maintained unprecedented customer loyalty with 100% retention. Valimail authenticates billions of messages a month for some of the world's biggest companies, including Uber, Fannie Mae, WeWork, and the U.S. Agency for International Development.",
-  "describedBy": "insight-partners",
+  "description": "Protect your business from phishing and spoofing 4x faster with Valimail’s automated DMARC, DKIM, and SPF email authentication solutions.",
+  "describedBy": "valimail.com",
   "investors": [
     "insight-partners"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Mithril",
   "status": "active",
-  "description": "Your compute sanctuary. Rest easy knowing you can get the compute you need for any AI workload",
-  "describedBy": "lightspeed",
+  "description": "Mithril orchestrates multi-cloud GPUs so you don't have to. Provision GPU VMs and run ML workloads through a single platform with transparent pricing.",
+  "describedBy": "mithril.ai",
   "investors": [
     "sequoia",
     "lightspeed",

@@ -1,7 +1,7 @@
 {
   "name": "Twain",
-  "description": "Twain is used by growth teams to build and deploy accurate, self-learning GTM agents, from inbound to CRM nurture to outbound plays. The platform relies on three core ideas: deep research to find the most relevant and recent signals, a qualification flow to ensure prospecting quality, and a content-writing model that puts context and signals together into a high-quality touchpoint—all happening automatically. This creates a zero-prompt, zero-technical-knowledge-required platform fast-growing scale-ups can use via the platform, API or native integrations.",
-  "describedBy": "sequoia",
+  "description": "Better pipeline comes from accurate messaging. Twain researches prospects in real-time so your outreach leads with relevant signals.",
+  "describedBy": "twain.ai",
   "investors": [
     "sequoia"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "doxxnet",
   "status": "active",
-  "description": "Doxxnet is a private networking platform that connects people, devices, and AI agents through encrypted channels, with tools for secure communication, file sharing, and network control.",
-  "describedBy": "a16z",
+  "description": "doxx.net is an Agentic Defined Network (ADN). Browse privately and connect people and agents through encrypted networking, calls, messages and file sharing.",
+  "describedBy": "doxx.net",
   "investors": [
     "a16z"
   ],

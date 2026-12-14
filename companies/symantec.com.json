@@ -1,5 +1,7 @@
 {
   "name": "Symantec",
+  "description": "To meet today's Cyber Security challenges, enterprises need an integrated cyber defense platform that integrates industry-leading solutions and solves for the most pressing C-level challenges like evolving threats, privacy & compliance, and digital transformation.",
+  "describedBy": "symantec.com",
   "investors": [
     "kleiner-perkins"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "BrightInsight",
   "status": "active",
-  "description": "BrightInsight provides the leading global regulated digital health platform for biopharma and medtech. Every line of code of our BrightInsight Platform is built under a Quality Management System to support and optimize regulated drugs, devices and software through integrated data and actionable insights. The Platform can enable our customers to drive increased patient adherence and engagement across therapeutic areas, with active projects in diabetes, respiratory, oncology, ophthalmology, obesity, hematology, immunology, neurology and more. The BrightInsight™ Platform uses software and services to capture, transmit and analyze data from CE-marked and FDA-regulated medical devices, combination products, apps and Software as a Medical Device, in compliance with global security, privacy and regulatory requirements. Deployed as a managed service, the platform accelerates time to market for biopharma and medtech companies, reduces the cost of implementation and maintenance versus a custom solution, and scales across products and global markets.",
-  "describedBy": "insight-partners",
+  "description": "AI-driven personalization, first-party patient insights and a regulated foundation. BrightInsight helps biopharma turn treatment starts into persistence.",
+  "describedBy": "brightinsight.com",
   "investors": [
     "insight-partners",
     "general-catalyst"

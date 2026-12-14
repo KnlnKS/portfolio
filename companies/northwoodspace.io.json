@@ -1,6 +1,8 @@
 {
   "name": "Northwood Space",
   "status": "active",
+  "description": "Take space missions further faster",
+  "describedBy": "northwoodspace.io",
   "investors": [
     "a16z"
   ],

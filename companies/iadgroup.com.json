@@ -1,0 +1,14 @@
+{
+  "name": "IAD",
+  "status": "active",
+  "description": "La rencontre de l'Immobilier, du Digital et du Marketing de Réseau.",
+  "describedBy": "iadgroup.com",
+  "investors": [
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "iad"
+  },
+  "searched": "2026-12-11"
+}

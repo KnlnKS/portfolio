@@ -1,8 +1,8 @@
 {
   "name": "Gimlet Labs",
   "status": "active",
-  "description": "Gimlet provides serverless inference for AI agents, handling scheduling, orchestration, and optimization, so you can focus on adding new capabilities to your agents.",
-  "describedBy": "menlo-ventures",
+  "description": "Gimlet Labs is an applied research lab focused on building high performance AI systems.",
+  "describedBy": "gimletlabs.ai",
   "investors": [
     "a16z",
     "menlo-ventures",

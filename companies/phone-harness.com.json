@@ -1,8 +1,8 @@
 {
   "name": "Phone Harness",
   "status": "active",
-  "description": "Let your agent use phones",
-  "describedBy": "y-combinator",
+  "description": "Let your AI agent tap, type, and scroll through the apps on your iPhone or Android. Open source. No jailbreak, no API.",
+  "describedBy": "phone-harness.com",
   "investors": [
     "y-combinator"
   ],

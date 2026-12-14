@@ -1,7 +1,7 @@
 {
   "name": "Voltage",
-  "description": "Voltage is the leading Lightning payments platform provider, enabling businesses to send and receive Bitcoin and stablecoin payments instantly and at low cost. As the longest-running Lightning infrastructure provider, Voltage powers global settlement with enterprise-grade security, scalability, and performance. Our tools make it easy for exchanges, fintechs, and financial institutions to integrate Lightning and build the future of money.",
-  "describedBy": "gv",
+  "description": "Voltage makes it dead simple to scale your business using the fastest, most permissionless payments network in the entire world. We give financial platforms the tools to send value instantly, globally, and at scale. Without the drag of legacy rails.",
+  "describedBy": "voltage.cloud",
   "investors": [
     "gv"
   ],

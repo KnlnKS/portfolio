@@ -1,7 +1,7 @@
 {
   "name": "Hyperline",
-  "description": "Hyperline introduces a radically simple pricing and billing solution that solves two of the most critical aspects of running a business: setting prices and getting paid. The company’s platform guides users to the right pricing models for their customers’ needs and ensures billing according to that model is seamless. This results in a better experience for customers and increased revenue for businesses.",
-  "describedBy": "index-ventures",
+  "description": "Usage-based billing and quote-to-cash for AI companies: real-time metering, credits and commits, CPQ, invoicing and revenue recognition in one platform.",
+  "describedBy": "hyperline.co",
   "investors": [
     "index-ventures"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Litmus",
   "status": "active",
-  "description": "Evals for humans",
-  "describedBy": "y-combinator",
+  "description": "Litmus tests candidates in realistic work environments so you can see how they build.",
+  "describedBy": "litmushiring.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Valkryn",
   "status": "active",
-  "description": "Valkryn builds test and evaluation infrastructure that helps defense organizations measure and compare the performance of robotic and autonomous systems under realistic combat conditions.",
-  "describedBy": "a16z",
+  "description": "Valkryn builds the infrastructure for generating ground truth. Neutral test and evaluation infrastructure for the robotic and autonomous era.",
+  "describedBy": "valkryn.co",
   "investors": [
     "a16z"
   ],

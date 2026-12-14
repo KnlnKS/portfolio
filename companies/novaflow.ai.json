@@ -1,8 +1,8 @@
 {
   "name": "Novaflow",
   "status": "active",
-  "description": "The AI data analyst for biology labs",
-  "describedBy": "y-combinator",
+  "description": "NovaFlow turns raw instrument data into the right statistics, publication-ready figures, and writeup-ready results in hours, not weeks.",
+  "describedBy": "novaflow.ai",
   "investors": [
     "y-combinator"
   ],

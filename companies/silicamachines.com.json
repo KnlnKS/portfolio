@@ -1,8 +1,8 @@
 {
   "name": "Silica",
   "status": "active",
-  "description": "Actuators for Physical AI",
-  "describedBy": "y-combinator",
+  "description": "Actuators that help robots feel the world around them.",
+  "describedBy": "silicamachines.com",
   "investors": [
     "y-combinator"
   ],

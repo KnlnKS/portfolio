@@ -1,6 +1,8 @@
 {
   "name": "Upstash",
   "status": "active",
+  "description": "Serverless Redis, Vector and Search databases with low latency and pay-as-you-go pricing. Upstash is the data platform for modern and AI applications — create a Redis database in seconds.",
+  "describedBy": "upstash.com",
   "investors": [
     "a16z"
   ],

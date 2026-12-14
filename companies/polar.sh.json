@@ -1,8 +1,8 @@
 {
   "name": "Polar",
   "status": "active",
-  "description": "Payment infrastructure for developers",
-  "describedBy": "accel",
+  "description": "Polar is the Merchant of Record for developers building AI-era software: payments, subscriptions, and usage-based billing, with global tax handled for you.",
+  "describedBy": "polar.sh",
   "investors": [
     "accel"
   ],

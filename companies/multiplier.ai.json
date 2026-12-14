@@ -1,8 +1,8 @@
 {
   "name": "Multiplier",
   "status": "active",
-  "description": "Agent harnesses for asset managers",
-  "describedBy": "y-combinator",
+  "description": "AI software for asset managers, combining agent infrastructure, firm-specific workflows, automated research, data organization, and hands-on support.",
+  "describedBy": "multiplier.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Decart",
-  "description": "The Decart efficient AI platform provides an order of magnitude improvement in both training and inferencing of the largest generative models. Leveraging these advanced capabilities, Decart is able to train foundational generative interactive models and make it accessible for everyone in real-time.",
-  "describedBy": "sequoia",
+  "description": "Decart is a frontier AI lab building realtime world models - environments that respond instantly and run at millisecond latency with unprecedented efficiency.",
+  "describedBy": "decart.ai",
   "investors": [
     "sequoia",
     "zeev-ventures",

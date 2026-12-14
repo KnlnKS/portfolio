@@ -1,7 +1,7 @@
 {
   "name": "Circadia Health",
-  "description": "Circadia improves clinical outcomes by using an FDA-approved truly contactless patient monitoring system to detect problems early. The technology measures a patient's respiratory rate from up to 8 feet away, with nothing on the bed or body required. Clinicians use this data to forecast medical events such as Congestive Heart Failure, COPD exacerbations, pneumonia, sepsis, urinary tract infections, and falls several hours or days in advance. To provide personalized, predictive risk alerts 24/7, a team of virtual nurses reviews device data and analyzes trends in the patient's electronic health record.",
-  "describedBy": "khosla-ventures",
+  "description": "FDA-cleared contactless monitoring that predicts patient decline and cuts readmissions ~30% in skilled nursing and post-acute care. See a demo.",
+  "describedBy": "circadiahealth.com",
   "investors": [
     "khosla-ventures"
   ],

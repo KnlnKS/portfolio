@@ -1,8 +1,8 @@
 {
   "name": "Voker",
   "status": "active",
-  "description": "The Agent Analytics Platform",
-  "describedBy": "y-combinator",
+  "description": "The Agent Analytics Platform for monitoring and improving your AI agents in the wild. No more digging through logs, fix agents before users complain.",
+  "describedBy": "voker.ai",
   "investors": [
     "y-combinator"
   ],

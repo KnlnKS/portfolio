@@ -1,8 +1,8 @@
 {
   "name": "Verdant",
   "status": "active",
-  "description": "AI Agents to Make Local Gov Efficient",
-  "describedBy": "y-combinator",
+  "description": "Compare zoning codes, draft text amendments, review plans and track permits from application to final inspection with Verdant for cities and counties.",
+  "describedBy": "verdantapp.com",
   "investors": [
     "y-combinator"
   ],

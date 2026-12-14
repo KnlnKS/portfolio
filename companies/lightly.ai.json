@@ -1,8 +1,8 @@
 {
   "name": "Lightly",
   "status": "active",
-  "description": "Help ML teams label the right data",
-  "describedBy": "y-combinator",
+  "description": "Improve machine learning models by pretraining them on your data and curating vision data for fine-tuning.",
+  "describedBy": "lightly.ai",
   "investors": [
     "y-combinator"
   ],

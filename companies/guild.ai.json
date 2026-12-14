@@ -1,7 +1,7 @@
 {
   "name": "Guild.ai",
-  "description": "Introducing Guild.ai. Our mission is simple: make building with AI as open and collaborative as open source. We’re creating tools for the next generation of intelligent systems, designed for builders who see craft, reliability, scale, and community as essential. By making AI development open, transparent, and collaborative, we’re enabling builders to move faster, ship with confidence, and learn from one another as they shape what comes next.",
-  "describedBy": "gv",
+  "description": "The control plane for AI agents. Guild lets engineering teams manage, govern, and share every agent in production — with security and observability built in.",
+  "describedBy": "guild.ai",
   "investors": [
     "gv"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Physna",
-  "description": "Physna codifies 3D models into detailed data for software applications. It was founded on the principle that computers should be taught to think in 3D and analyze geometric objects like written code.",
-  "describedBy": "sequoia",
+  "description": "Physna identifies any part by its 3D geometry, from CAD, scans or photos, to find duplicates, alternates and suppliers across PLM and ERP.",
+  "describedBy": "physna.com",
   "investors": [
     "sequoia",
     "gv"

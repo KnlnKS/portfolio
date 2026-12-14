@@ -1,5 +1,7 @@
 {
   "name": "ThinkLabs",
+  "description": "Physics-informed AI agents delivering continuous automation for grid planning and operations.",
+  "describedBy": "thinklabs.ai",
   "investors": [
     "nventures"
   ],

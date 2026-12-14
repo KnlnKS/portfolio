@@ -1,8 +1,8 @@
 {
   "name": "Omnifold",
   "status": "active",
-  "description": "Omnifold precisely models the underlying mechanics of supply chains and commercial operations to deliver an intelligent, self-improving forecasting algorithm specific to the complexities of your business. Technology designed by Stanford, MIT, and Google researchers, and based on advances in deep learning, reinforcement learning, and optimization, Omnifold's mission is to eliminate waste and accelerate growth in every market with physical products.",
-  "describedBy": "lightspeed",
+  "description": "The AI planning platform purpose-built for your business. Discover the growth, margin, and cash your generic planning tools can't see.",
+  "describedBy": "omnifold.ai",
   "investors": [
     "lightspeed",
     "kleiner-perkins"

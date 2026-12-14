@@ -1,8 +1,8 @@
 {
   "name": "Vilya",
   "status": "active",
-  "description": "Vilya is creating a novel class of medicines to treat disease targets inside cells, leveraging its proprietary AI engine to design for drug-like properties and ultimately generate new drug candidates.",
-  "describedBy": "menlo-ventures",
+  "description": "Vilya creates macrocycles using AI and synthetic biology, designing novel therapeutics inspired by nature, beyond evolution’s reach.",
+  "describedBy": "vilya.ai",
   "investors": [
     "menlo-ventures",
     "nventures",

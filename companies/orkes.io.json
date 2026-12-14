@@ -1,8 +1,8 @@
 {
   "name": "Orkes",
   "status": "active",
-  "description": "Orkes, an orchestration platform for developers, helps scale distributed applications, modernize workflows for durability and protect against software failures and downtimes.",
-  "describedBy": "battery-ventures",
+  "description": "Orkes Conductor is a durable execution platform for workflow orchestration and AI agent orchestration: durable workflows across AI agents, services, and people.",
+  "describedBy": "orkes.io",
   "investors": [
     "battery-ventures"
   ],

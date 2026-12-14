@@ -1,6 +1,8 @@
 {
   "name": "Rani Therapeutics",
   "status": "public",
+  "description": "Millions of patients with chronic conditions require biologic drugs that today can only be injected. Patient aversion to injections has promoted a significant interest in the oral delivery of biologics, and we believe the solution is the RaniPill® capsule.",
+  "describedBy": "ranitherapeutics.com",
   "investors": [
     "gv"
   ],

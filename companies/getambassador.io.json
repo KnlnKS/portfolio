@@ -1,8 +1,8 @@
 {
   "name": "Ambassador Labs",
   "status": "active",
-  "description": "Ambassador Labs (formerly known as Datawire) develops the most popular API gateway solution for Kubernetes. Built on the trusted Envoy Proxy, the Ambassador Edge Stack enables developers to own the services they deliver. Our customers code, test, and ship services at blistering fast rates compared to their competitors. This ease of installation, breadth of services, and support for full-cycle development have resulted in thousands of companies adopting Ambassador Edge Stack including Microsoft, PTC, Nvidia, and Ticketmaster.",
-  "describedBy": "insight-partners",
+  "description": "Gravitee Edge Stack + Gravitee streamline multi-gateway API management with unified visibility, governance, and a single developer portal for all your APIs",
+  "describedBy": "getambassador.io",
   "investors": [
     "insight-partners"
   ],

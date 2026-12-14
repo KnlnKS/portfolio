@@ -1,6 +1,8 @@
 {
   "name": "Reserve",
   "status": "acquired",
+  "description": "Discover restaurants to love in your city and beyond. Get the latest restaurant intel and explore Resy’s curated guides to find the right spot for any occasion. Book your table now through the Resy iOS or Android app, or on Resy.com.",
+  "describedBy": "reserve.com",
   "investors": [
     "gv"
   ]

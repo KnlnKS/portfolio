@@ -1,8 +1,8 @@
 {
   "name": "shortkit",
   "status": "active",
-  "description": "Media infra for consumer apps",
-  "describedBy": "y-combinator",
+  "description": "Native SDKs and managed video infrastructure for playback, uploads, and live video. Build the experience your app needs with ShortKit.",
+  "describedBy": "shortkit.dev",
   "investors": [
     "y-combinator"
   ],

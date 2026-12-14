@@ -1,8 +1,8 @@
 {
   "name": "Embedder",
   "status": "active",
-  "description": "Autonomous Firmware Engineer",
-  "describedBy": "y-combinator",
+  "description": "The autonomous firmware engineer. Embedder brings up boards, debugs firmware, and runs HIL tests on real hardware.",
+  "describedBy": "embedder.com",
   "investors": [
     "y-combinator"
   ],

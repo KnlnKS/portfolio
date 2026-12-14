@@ -1,8 +1,8 @@
 {
   "name": "Aviern",
   "status": "active",
-  "description": "Unmanned cargo airplanes",
-  "describedBy": "y-combinator",
+  "description": "Nobody on board. Aviern builds unmanned cargo airplanes: the A1000 carries a 1,000 lb payload up to 1,000 miles.",
+  "describedBy": "aviern.com",
   "investors": [
     "y-combinator"
   ],

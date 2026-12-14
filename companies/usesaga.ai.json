@@ -1,8 +1,8 @@
 {
   "name": "Saga AI",
   "status": "active",
-  "description": "AI agents for patient access: referral intake, eligibility, and prior…",
-  "describedBy": "y-combinator",
+  "description": "Saga's AI agents answer patient calls and read every referral, fax, and form, then do the work in your EHR: scheduling, prior auth, eligibility, intake.",
+  "describedBy": "usesaga.ai",
   "investors": [
     "y-combinator"
   ],

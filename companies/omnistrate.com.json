@@ -1,8 +1,8 @@
 {
   "name": "Omnistrate",
   "status": "active",
-  "description": "Build your control plane to deploy your product in your customer VPC…",
-  "describedBy": "y-combinator",
+  "description": "Omnistrate is the universal software distribution platform that helps ISVs standardize delivery across Hosted, BYOC, and On-prem environments at any scale.",
+  "describedBy": "omnistrate.com",
   "investors": [
     "y-combinator"
   ],

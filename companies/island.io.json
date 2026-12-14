@@ -1,8 +1,8 @@
 {
   "name": "Island",
   "status": "active",
-  "description": "Island is how organizations safely scale in the AI era. Its enterprise platform for people and agents is designed to unify policies and give IT and security leaders a single view of how work happens. With Island, teams can see, govern, protect, and enable human and agentic workers across browsers, apps, endpoints, and the network while optimizing compute and AI costs. Fortune 500 and Forbes Global 2000 companies trust Island to modernize their architectures, reduce complexity, and protect data across millions of users.",
-  "describedBy": "sequoia",
+  "description": "The Island Platform is the frontier control plane for human and AI workers. It enables, governs, and protects work across endpoint, network, data, and identity.",
+  "describedBy": "island.io",
   "investors": [
     "sequoia",
     "insight-partners",

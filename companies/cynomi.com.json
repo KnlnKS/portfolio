@@ -1,8 +1,8 @@
 {
   "name": "Cynomi",
   "status": "active",
-  "description": "Cynomi offers a central cybersecurity hub for MSPs and MSSPs, designed to scale cybersecurity and compliance services while improving clients’ security posture. Acting as a CISO Copilot, the AI-powered platform standardizes processes and provides step by step guidance, making it easier to manage cybersecurity for more clients while boosting productivity and improving service quality. Automating processes like risk assessment and management, compliance readiness, remediation planning and reporting, Cynomi reduces manual work by up to 70% to accelerate cybersecurity and compliance journeys.",
-  "describedBy": "insight-partners",
+  "description": "The intelligence layer for MSP, MSSP and vCISO security, compliance and advisory. CISO Intelligence runs every client's program and grows security revenue.",
+  "describedBy": "cynomi.com",
   "investors": [
     "insight-partners"
   ],

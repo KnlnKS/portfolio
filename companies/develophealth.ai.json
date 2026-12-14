@@ -1,7 +1,7 @@
 {
   "name": "Develop Health",
-  "description": "Prior authorization, automated",
-  "describedBy": "south-park-commons",
+  "description": "Automate prior authorization and predict medication coverage, cost, and requirements at the point of prescription. 5x throughput, more approvals.",
+  "describedBy": "develophealth.ai",
   "investors": [
     "south-park-commons"
   ],

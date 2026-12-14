@@ -1,8 +1,8 @@
 {
   "name": "Andco",
   "status": "active",
-  "description": "Agents that build personal injury cases",
-  "describedBy": "y-combinator",
+  "description": "Andco is the case action system for personal injury law firms. AI agents retrieve police reports, open insurance claims, and collect medical records and bills.",
+  "describedBy": "useandco.com",
   "investors": [
     "y-combinator"
   ],

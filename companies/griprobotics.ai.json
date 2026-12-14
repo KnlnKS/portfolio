@@ -1,8 +1,8 @@
 {
   "name": "Grip",
   "status": "active",
-  "description": "Robots for waste manipulation",
-  "describedBy": "y-combinator",
+  "description": "Grip is building an intelligent general-purpose robot to manipulate and sort waste with superhuman speed and dexterity.",
+  "describedBy": "griprobotics.ai",
   "investors": [
     "y-combinator"
   ],

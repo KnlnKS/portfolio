@@ -1,8 +1,8 @@
 {
   "name": "Cloudant",
   "status": "acquired",
-  "description": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
-  "describedBy": "y-combinator",
+  "description": "Built on CouchDB technology, IBM Cloudant supports flexible, schema-free JSON document storage, which is ideal for apps that need rapid, iterative development.",
+  "describedBy": "cloudant.com",
   "investors": [
     "y-combinator"
   ]

@@ -1,8 +1,8 @@
 {
   "name": "Thyme",
   "status": "acquired",
-  "description": "The OS for financial advisors",
-  "describedBy": "y-combinator",
+  "description": "Thyme is the AI platform for financial advisors. We help you run meetings, onboard clients, and parse documents, so that you can focus on client relationships.",
+  "describedBy": "meetthyme.com",
   "investors": [
     "y-combinator"
   ]

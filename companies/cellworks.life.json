@@ -1,7 +1,7 @@
 {
   "name": "Cellworks",
-  "description": "Cellworks is a personalized medicine platform that uses AI to predict successful matches between patients and drug therapies, which are then clinically validated. This technology drives down costs and provides payors with transparency.",
-  "describedBy": "sequoia",
+  "description": "Cellworks fuses mechanistic biology, clinical guidelines, and 300M+ patient records to model individual drug response for BioPharma and health systems.",
+  "describedBy": "cellworks.life",
   "investors": [
     "sequoia"
   ],

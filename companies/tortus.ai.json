@@ -1,7 +1,7 @@
 {
   "name": "TORTUS AI",
-  "description": "TORTUS AI creates and operates an online tool using artificial intelligence for the healthcare industry. It aims to eliminate human error in medicine through clinician co-working with AI. It provides an AI agent for healthcare, a digital worker that can take over all digital tasks from a clinician such as documentation, requesting tests, accessing and summarizing patient information. TORTUS AI was founded in 2022 and is based in London, England.",
-  "describedBy": "khosla-ventures",
+  "description": "The clinical AI partner to NHS systems - safe, regulated, proven at scale across 2.5 million consultations.",
+  "describedBy": "tortus.ai",
   "investors": [
     "khosla-ventures"
   ],

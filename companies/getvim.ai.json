@@ -1,7 +1,7 @@
 {
   "name": "Vim",
-  "description": "Vim is reimagining how healthcare technology works, starting where it matters most: the point of care. We’ve built a frictionless, in-EHR platform that allows payers, providers, and developers to collaborate in real time without the usual barriers, delays, or heavy integrations. Through our embedded marketplace and developer platform, we bring intelligent applications and relevant data directly into clinical workflows. Whether deploying our own solutions or enabling others to build on Vim CanvasTM, we reduce administrative burden, accelerate performance, and improve care delivery, without disrupting providers’ existing tools or routines. Thousands of provider organizations and many of the nation’s largest health plans use Vim to close care gaps, manage risk, and deliver actionable insights where decisions are made. Our growing ecosystem turns fragmented point solutions into coordinated, context-aware experiences, making healthcare smarter, simpler, and more aligned. We’re not here to layer on complexity. We’re building the infrastructure healthcare should have had all along. Mission: To power affordable, high-quality healthcare through seamless connectivity at the point of care.",
-  "describedBy": "sequoia",
+  "description": "Agentic AI for the healthcare enterprise. Vim connects the systems, data and teams you already have and puts AI agents to work across them on one platform.",
+  "describedBy": "getvim.ai",
   "investors": [
     "sequoia"
   ],

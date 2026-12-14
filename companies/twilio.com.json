@@ -1,20 +1,15 @@
 {
   "name": "Twilio",
-  "status": "public",
+  "status": "acquired",
   "description": "Twilio is a cloud communications platform that lets developers easily add messaging, voice, and video into web and mobile applications.",
   "describedBy": "redpoint",
   "investors": [
     "founders-fund",
     "bessemer",
     "salesforce-ventures",
+    "bain-capital-ventures",
     "craft-ventures",
     "redpoint",
     "union-square-ventures"
-  ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "twilio"
-  },
-  "guessed": true,
-  "searched": "2026-12-08"
+  ]
 }

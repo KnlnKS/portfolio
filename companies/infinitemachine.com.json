@@ -1,6 +1,8 @@
 {
   "name": "Infinite Machine",
   "status": "active",
+  "description": "Infinite Machine builds electric vehicles for city life. Olto: $3,495 bike-lane e-bike, 35-mi range. P1: $7,995, 65 mph. Test ride in NYC.",
+  "describedBy": "infinitemachine.com",
   "investors": [
     "a16z"
   ],

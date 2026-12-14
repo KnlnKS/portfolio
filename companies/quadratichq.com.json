@@ -1,7 +1,7 @@
 {
   "name": "Quadratic",
-  "description": "The AI Spreadsheet. Built for modern data analysis in a familiar spreadsheet interface. Connect data, prompt, transform, analyze, visualize, and share results. Seamlessly pull data from various sources (Databases, CSVs, APIs, or wherever else your data lives) and analyze it with Python, SQL, JavaScript, and spreadsheet formulas.",
-  "describedBy": "gv",
+  "description": "Ask an agent and automate your work across spreadsheets, docs, and slides. Quadratic agents pull your data, do the analysis, and write it up, while you edit the same files.",
+  "describedBy": "quadratichq.com",
   "investors": [
     "gv"
   ],

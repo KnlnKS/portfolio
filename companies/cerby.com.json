@@ -1,8 +1,8 @@
 {
   "name": "Cerby",
   "status": "active",
-  "description": "Cerby is a cybersecurity company focused on helping enterprises harness Shadow IT. Cerby delivers a seamless end-user experience and addresses the shadow IT problem by enabling end-users to onboard and securely use applications of their own choosing.",
-  "describedBy": "salesforce-ventures",
+  "description": "Cerby controls access for all agents and apps, even ones with no API. It reaches what no other tool can and kills access the moment it should.",
+  "describedBy": "cerby.com",
   "investors": [
     "salesforce-ventures"
   ],

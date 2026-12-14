@@ -1,8 +1,8 @@
 {
   "name": "Seam",
   "status": "active",
-  "description": "API for IoT Devices",
-  "describedBy": "y-combinator",
+  "description": "Connect apps and AI agents to locks, thermostats, sensors, and cameras. Automate access, energy, and monitoring across brands with one API.",
+  "describedBy": "seam.co",
   "investors": [
     "y-combinator"
   ],

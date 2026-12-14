@@ -1,8 +1,8 @@
 {
   "name": "Kasten",
   "status": "active",
-  "description": "Kasten reinvents the data management toolset for the modern cloud-native infrastructure for the purpose of empowering enterprises to easily build, deploy, and manage stateful containerized applications at scale. Founded in 2017 by experts in the areas of Kubernetes, storage, and distributed systems, Kasten is headquartered in Los Altos, CA with offices in Salt Lake City, UT.",
-  "describedBy": "insight-partners",
+  "description": "Veeam Kasten delivers policy-driven Kubernetes backup, disaster recovery, and app mobility across OpenShift, EKS, AKS, and GKE. Try free for 60 days.",
+  "describedBy": "kasten.io",
   "investors": [
     "insight-partners"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "Reality Defender",
   "status": "active",
-  "description": "Enterprise Deepfake Detection",
-  "describedBy": "y-combinator",
+  "description": "Detect deepfakes in audio, video, and images. Identify AI callers and add detection to live calls, meetings, and applications.",
+  "describedBy": "realitydefender.com",
   "investors": [
     "y-combinator"
   ],

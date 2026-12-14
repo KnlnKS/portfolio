@@ -1,8 +1,8 @@
 {
-  "name": "Turnitin (iParadigms)",
+  "name": "Turnitin",
   "status": "acquired",
-  "description": "Turnitin is revolutionizing the experience of writing to learn. Turnitin’s formative feedback and originality checking services promote critical thinking, ensure academic integrity, and help students improve their writing. Turnitin provides instructors with the tools to engage students in the writing process, provide personalized feedback, and assess student progress over time. Turnitin is used by more than 26 million students at 15,000 institutions in 140 countries. Backed by Insight Venture Partners, GIC, Norwest Venture Partners, Lead Edge Capital and Georgian Partners, Turnitin is headquartered in Oakland, Calif., with international offices in Newcastle, U.K., Utrecht, Netherlands and Melbourne, Australia.",
-  "describedBy": "insight-partners",
+  "description": "Turnitin solutions promote academic integrity, streamline grading and feedback, deter plagiarism, and improve student outcomes.",
+  "describedBy": "turnitin.com",
   "investors": [
     "insight-partners",
     "norwest"

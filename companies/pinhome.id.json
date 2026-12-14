@@ -1,5 +1,7 @@
 {
   "name": "Pinhome",
+  "description": "Temukan pilihan terbaik rumah dijual, sewa apartemen, cari ruko dan kantor di Pinhome.id. Kemudahan proses transaksi langsung melalui handphone Anda.",
+  "describedBy": "pinhome.id",
   "investors": [
     "ribbit-capital"
   ],

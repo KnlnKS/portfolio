@@ -1,7 +1,7 @@
 {
   "name": "Delve Bio",
-  "description": "We are a well-funded biotech company backed by some of the most experienced operators and investors in the biotech industry. Our co-founders are highly experienced researchers, clinicians, and entrepreneurs, on a mission to improve precision medicine with cutting-edge genomic technology.",
-  "describedBy": "gv",
+  "description": "Delve Bio leverages mNGS to empower labs and clinicians with the results they need to diagnose routine and rare infectious diseases.",
+  "describedBy": "delve.bio",
   "investors": [
     "gv"
   ],

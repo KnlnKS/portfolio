@@ -1,6 +1,8 @@
 {
   "name": "Blue Frog Gaming",
   "status": "active",
+  "description": "SFC2 is the rebirth of Starfleet Commander: a free, persistent space strategy MMO that plays in your browser. Colonize planets, research technology, command real-time fleets, and wage war alongside your alliance.",
+  "describedBy": "bluefroggaming.com",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
   "name": "BuildJet",
   "status": "active",
-  "description": "High-performance computing cloud",
-  "describedBy": "y-combinator",
+  "description": "Change 1 line, get 2x faster and cheaper builds",
+  "describedBy": "buildjet.com",
   "investors": [
     "y-combinator"
   ],

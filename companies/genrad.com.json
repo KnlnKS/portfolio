@@ -1,6 +1,8 @@
 {
   "name": "General Radar",
   "status": "active",
+  "description": "World's Highest Performance Digital Pulse Compression Radars",
+  "describedBy": "genrad.com",
   "investors": [
     "kleiner-perkins"
   ],

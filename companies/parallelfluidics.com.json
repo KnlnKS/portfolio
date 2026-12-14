@@ -1,7 +1,7 @@
 {
   "name": "Parallel Fluidics",
-  "description": "Autonomous science isn't possible while scientists are stuck operating manual instruments. Parallel Fluidics FPUs (Flow Processing Units) automate biopharma workflows on the commodity hardware already installed in every lab. No custom robot installs, no new instruments, no service contracts.",
-  "describedBy": "8vc",
+  "description": "Flow Processing Units (FPUs) combine microfluidics with high-throughput automation to run full workflows on the hardware you already own.",
+  "describedBy": "parallelfluidics.com",
   "investors": [
     "8vc"
   ],

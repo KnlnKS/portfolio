@@ -1,6 +1,8 @@
 {
   "name": "Braintrust",
   "status": "active",
+  "description": "Braintrust delivers elite talent, AI recruiting tools, and workflow automation for enterprise teams. The AI-powered network trusted by 1,000+ companies across 100+ countries.",
+  "describedBy": "usebraintrust.com",
   "investors": [
     "coatue"
   ],

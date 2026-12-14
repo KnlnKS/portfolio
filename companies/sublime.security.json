@@ -1,8 +1,8 @@
 {
   "name": "Sublime Security",
   "status": "active",
-  "description": "The new standard for email security",
-  "describedBy": "ivp",
+  "description": "Agentic email security platform tailored to your organization. Stop phishing, BEC, and advanced threats with transparent detection and adaptive protection.",
+  "describedBy": "sublime.security",
   "investors": [
     "index-ventures",
     "ivp"

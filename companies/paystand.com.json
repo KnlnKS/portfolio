@@ -1,7 +1,7 @@
 {
   "name": "PayStand",
-  "description": "Paystand is on a mission to create a more open financial system, starting with B2B payments. Using blockchain and cloud technology, they pioneered Payments-as-a-Service to digitize and automate the entire cash lifecycle. Their software makes it possible to digitize receivables, automate processing, reduce time-to-cash, eliminate transaction fees, and enable new revenue.",
-  "describedBy": "battery-ventures",
+  "description": "AR, expense management, and international payments on one agentic B2B payment network. Zero transaction fees. Native to NetSuite and Sage Intacct.",
+  "describedBy": "paystand.com",
   "investors": [
     "battery-ventures"
   ],

@@ -1,7 +1,7 @@
 {
   "name": "Aalto",
-  "description": "Aalto is the modern and flexible way to buy or sell a home. With Aalto’s direct marketplace, it takes a seller less than five minutes to share their home directly with qualified buyers, without the fees and contracts required by traditional real estate. Thousands of buyers and sellers across the San Francisco Bay Area are already using Aalto, with new homes added daily. To learn more, visit www.aalto.com.",
-  "describedBy": "sequoia",
+  "description": "Agent-level data on demand, online offer creation, cash back at closing",
+  "describedBy": "aalto.com",
   "investors": [
     "sequoia"
   ],

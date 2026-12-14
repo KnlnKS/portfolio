@@ -1,0 +1,10 @@
+{
+  "name": "Feyn",
+  "status": "active",
+  "description": "Train custom models on your data. Keep learning in production. Run faster and cheaper inference. Own the weights.",
+  "describedBy": "feyn.ai",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-12"
+}

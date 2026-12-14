@@ -1,7 +1,7 @@
 {
   "name": "Canonic Security",
-  "description": "Canonic is a SaaS Application Security platform that continuously profiles apps and user accounts, identifies suspicious or out-of-policy behavior, and automatically reduces the SaaS attack surface. Canonic’s patent-pending App Sandbox captures any add-on and integration behavior — it provides access intelligence as well as threat & vulnerability insight by dynamically assessing network, data and platform API activities.",
-  "describedBy": "first-round",
+  "description": "Canonic streamlines app review, continuously monitors apps, and reduces the risks involved in third-party access to your data.",
+  "describedBy": "canonic.security",
   "investors": [
     "first-round"
   ],

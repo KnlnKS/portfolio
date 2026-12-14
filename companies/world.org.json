@@ -1,8 +1,8 @@
 {
-  "name": "Worldcoin",
+  "name": "World",
   "status": "active",
-  "description": "Worldcoin is a digital currency that will launch by giving a free share to every human on Earth. Worldcoin consists of a privacy-preserving digital identity (World ID) and, where laws allow, a digital currency (WLD) received simply for being human.",
-  "describedBy": "a16z",
+  "description": "Prove you're human online with World ID. World is building a more trusted internet for everyone in the age of AI.",
+  "describedBy": "world.org",
   "investors": [
     "a16z",
     "khosla-ventures"

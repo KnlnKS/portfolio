@@ -1,8 +1,8 @@
 {
   "name": "Labelbox",
   "status": "active",
-  "description": "Build computer vision products for the real world. Labelbox offers a complete solution for your training data problem with fast labeling tools, human workforce, data management, a powerful API and automation features.",
-  "describedBy": "a16z",
+  "description": "Frontier AI labs train on Labelbox environments and expert data. Engineering and research teams hand their recurring work to agents on Recursion.",
+  "describedBy": "labelbox.com",
   "investors": [
     "a16z",
     "kleiner-perkins",

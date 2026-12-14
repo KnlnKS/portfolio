@@ -1,0 +1,16 @@
+{
+  "name": "Domino Data Lab",
+  "status": "active",
+  "description": "Experience the power of Enterprise AI with Domino Data Lab. Accelerate research, deploy models, and foster collaboration among code-first data science teams.",
+  "describedBy": "domino.ai",
+  "investors": [
+    "sequoia",
+    "coatue"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dominodatalab"
+  },
+  "guessed": true,
+  "searched": "2026-12-09"
+}

@@ -1,6 +1,8 @@
 {
   "name": "Roebling",
   "status": "active",
+  "description": "Techno-economic models, FEL studies, and capex estimates for chemicals, energy, minerals, and bioindustrial projects.",
+  "describedBy": "roebling.com",
   "investors": [
     "a16z"
   ],

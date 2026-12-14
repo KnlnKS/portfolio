@@ -1,8 +1,8 @@
 {
   "name": "Crossfit",
   "status": "active",
-  "description": "CrossFit is the platform to improve health, happiness, and performance. CrossFit is committed to creating a welcoming and inclusive environment for everyone, and millions of people have already experienced CrossFit’s transformational benefits through workouts in more than 14,000 affiliated gyms across 158 countries.",
-  "describedBy": "general-catalyst",
+  "description": "CrossFit offers a results-based, community-driven approach that helps you build fitness and improve your health. Learn more about CrossFit here!",
+  "describedBy": "crossfit.com",
   "investors": [
     "general-catalyst"
   ],

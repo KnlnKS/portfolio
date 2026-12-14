@@ -1,8 +1,8 @@
 {
   "name": "Kalpa Labs",
   "status": "active",
-  "description": "Scaling Generalist Speech models",
-  "describedBy": "y-combinator",
+  "description": "Kalpa Labs is building one model for all of audio. Today: kalpa-tts-1, text-to-speech in English and Hindi, about 300 ms to first audio when streaming.",
+  "describedBy": "kalpalabs.ai",
   "investors": [
     "y-combinator"
   ],

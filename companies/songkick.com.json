@@ -1,6 +1,8 @@
 {
   "name": "Songkick",
   "status": "acquired",
+  "description": "Find live music near you, track your favorite artists, get instant concert alerts and buy tickets for all the best upcoming concerts.",
+  "describedBy": "songkick.com",
   "investors": [
     "y-combinator"
   ]

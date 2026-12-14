@@ -1,8 +1,8 @@
 {
   "name": "Klarify",
   "status": "active",
-  "description": "AI Agent for Therapists",
-  "describedBy": "y-combinator",
+  "description": "Klarify is an AI assistant for therapists. It writes session notes and treatment plans for you, and keeps every session HIPAA, PIPEDA, and PHIPA compliant.",
+  "describedBy": "klarify.ca",
   "investors": [
     "y-combinator"
   ],

@@ -1,8 +1,8 @@
 {
-  "name": "FlagshipRTL",
+  "name": "Flagship",
   "status": "active",
-  "description": "Flagship is a cutting-edge retail inventory planning platform that leverages advanced AI and machine learning models to provide predictive analytics for inventory decisions. By integrating multiple data streams and applying proprietary algorithms, Flagship helps brands and retailers optimize their inventory assortment, minimizing overstock and reducing lost sales due to understock.",
-  "describedBy": "insight-partners",
+  "description": "Flagship is AI-powered inventory optimization software built for modern retail. Automate planning, and prevent stock outs at scale.",
+  "describedBy": "flagshiprtl.com",
   "investors": [
     "insight-partners"
   ],

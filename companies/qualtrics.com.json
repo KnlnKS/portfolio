@@ -1,8 +1,8 @@
 {
   "name": "Qualtrics",
   "status": "acquired",
-  "description": "Qualtrics is a single system of record for all experience data. Initially created to run surveys in the cloud, today Qualtrics allows organizations to manage the four core experiences of business—customer, product, employee and brand experiences—on one platform.",
-  "describedBy": "sequoia",
+  "description": "Simulate customer and employee experiences before they happen, predict what comes next, and take intelligent action that drives better outcomes.",
+  "describedBy": "qualtrics.com",
   "investors": [
     "sequoia",
     "insight-partners",

@@ -1,8 +1,8 @@
 {
   "name": "Convox",
   "status": "acquired",
-  "description": "Open-source tools for deploying, managing, and monitoring cloud…",
-  "describedBy": "y-combinator",
+  "description": "Deploy and scale applications in your own AWS, GCP, Azure, or DigitalOcean account. Heroku-simple workflows on Kubernetes, without lock-in. Start free.",
+  "describedBy": "convox.com",
   "investors": [
     "y-combinator"
   ]

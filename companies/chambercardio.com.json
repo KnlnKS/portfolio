@@ -1,8 +1,8 @@
 {
   "name": "Chamber Cardio",
   "status": "active",
-  "description": "Chamber Cardio is a healthcare platform that enhances cardiovascular health services, offering panel management, financial metrics, clinical data, software support, and value-based contracting, enabling patients and healthcare sectors to receive appropriate treatment.",
-  "describedBy": "general-catalyst",
+  "description": "Chamber Cardio connects cardiology signals, workflows and patient context so cardiologists see the full picture, act earlier and succeed in value-based care.",
+  "describedBy": "chambercardio.com",
   "investors": [
     "general-catalyst"
   ],

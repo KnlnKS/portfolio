@@ -1,8 +1,8 @@
 {
   "name": "Didit",
   "status": "active",
-  "description": "One API for identity and fraud.",
-  "describedBy": "y-combinator",
+  "description": "Infrastructure for identity and fraud. One API. 25+ modules. $0.33 per full KYC. $0.15 wallet screening. $10 of free credit every month.",
+  "describedBy": "didit.me",
   "investors": [
     "y-combinator"
   ],

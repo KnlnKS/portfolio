@@ -1,8 +1,8 @@
 {
   "name": "Wayco",
   "status": "active",
-  "description": "AI operator for medlegal cases",
-  "describedBy": "y-combinator",
+  "description": "Wayco is the AI operator for MedLegal cases — medical help and legal representation, free, for every American.",
+  "describedBy": "wayco.ai",
   "investors": [
     "y-combinator"
   ],

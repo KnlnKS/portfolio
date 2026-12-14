@@ -1,7 +1,7 @@
 {
   "name": "Turnstile",
-  "description": "Turnstile is the modern stack for usage-based software.",
-  "describedBy": "first-round",
+  "description": "Turnstile is the billing system for complex B2B SaaS. Bill custom contracts, ramps, and usage accurately from day one — no spreadsheets, no re-keying.",
+  "describedBy": "turnstile.ai",
   "investors": [
     "first-round"
   ],

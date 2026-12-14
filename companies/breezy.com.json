@@ -1,5 +1,7 @@
 {
   "name": "Breezy",
+  "description": "Breezy is a mobile-first AI workspace for real estate agents that provides virtual assistant services and CRM systems for realtors and brokerages.",
+  "describedBy": "breezy.com",
   "investors": [
     "ribbit-capital"
   ],

@@ -1,5 +1,7 @@
 {
   "name": "BOSS Zhipin",
+  "description": "BOSS直聘是权威领先的招聘网，开启人才网招聘求职新时代，招聘求职找工作，BOSS直聘，直接谈！",
+  "describedBy": "zhipin.com",
   "investors": [
     "coatue"
   ],

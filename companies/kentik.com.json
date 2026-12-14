@@ -1,7 +1,7 @@
 {
   "name": "Kentik",
-  "description": "Kentik is a network management platform that provides visibility, performance, and security services to digital enterprises. As network and service operators and developers, we’ve spent our professional lives designing and running large-scale networks. We know the shortcomings of available tools. What we always wanted — but never found — was an infrastructure visibility solution that’s scalable, powerful, easy to use, and affordable. We started Kentik to create that solution.",
-  "describedBy": "first-round",
+  "description": "Kentik is the network intelligence platform for modern infrastructure teams. Improve network observability, performance, and security. Network monitoring and analytics for traffic, routing, synthetic testing, and cloud.",
+  "describedBy": "kentik.com",
   "investors": [
     "first-round"
   ],

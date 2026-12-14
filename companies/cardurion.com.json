@@ -1,8 +1,8 @@
 {
-  "name": "Cardurion Pharmaceuticals",
+  "name": "Cardurion",
   "status": "active",
-  "description": "Development-stage biopharma company focused on cardiovascular drugs",
-  "describedBy": "gv",
+  "description": "Transforming the treatment of cardiovascular disease and heart failure",
+  "describedBy": "cardurion.com",
   "investors": [
     "gv",
     "nea"

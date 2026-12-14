@@ -1,7 +1,7 @@
 {
   "name": "Redis Labs",
-  "description": "Open-source in-memory NoSQL database",
-  "describedBy": "bain-capital-ventures",
+  "description": "Developers love Redis. Unlock the full potential of the Redis database with Redis Enterprise and start building blazing fast apps.",
+  "describedBy": "redis.io",
   "investors": [
     "bain-capital-ventures"
   ],

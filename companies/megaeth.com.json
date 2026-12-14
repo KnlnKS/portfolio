@@ -1,7 +1,7 @@
 {
   "name": "MegaEth",
-  "description": "The first real-time blockchain.",
-  "describedBy": "dragonfly",
+  "description": "MegaETH is real-time Ethereum, streaming transactions at lightning speed: sub-millisecond latency and over 100,000 transactions per second.",
+  "describedBy": "megaeth.com",
   "investors": [
     "dragonfly"
   ],

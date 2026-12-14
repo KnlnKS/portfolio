@@ -1,8 +1,8 @@
 {
   "name": "Karumi",
   "status": "active",
-  "description": "The Waymo of Personalized demos",
-  "describedBy": "y-combinator",
+  "description": "Karumi builds AI agents that know your product and show it live, not a recording: an AI demo agent for your website, sales calls, onboarding and support.",
+  "describedBy": "karumi.ai",
   "investors": [
     "y-combinator"
   ],

@@ -1,0 +1,14 @@
+{
+  "name": "Attune",
+  "status": "active",
+  "description": "Attune is an applied AI company reimagining how people buy, sell, and rent homes.",
+  "describedBy": "attune.inc",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "attune"
+  },
+  "searched": "2026-12-14"
+}

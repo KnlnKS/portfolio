@@ -1,8 +1,8 @@
 {
   "name": "Pingo",
   "status": "active",
-  "description": "Your personal AI for language learning",
-  "describedBy": "y-combinator",
+  "description": "Pingo is an AI language learning app that helps you learn by talking. Practice real conversations in 25+ languages.",
+  "describedBy": "pingo.ai",
   "investors": [
     "y-combinator"
   ],

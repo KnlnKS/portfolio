@@ -1,8 +1,8 @@
 {
-  "name": "Reevoai",
+  "name": "Reevo",
   "status": "active",
-  "description": "AI-native revenue operating system",
-  "describedBy": "kleiner-perkins",
+  "description": "Reevo is the AI-native sales platform for prospecting, outreach, deal management, forecasting, coaching, and CRM powered by the full context of your business.",
+  "describedBy": "reevo.ai",
   "investors": [
     "khosla-ventures",
     "kleiner-perkins"

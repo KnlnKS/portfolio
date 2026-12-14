@@ -1,6 +1,8 @@
 {
   "name": "Movella",
   "status": "active",
+  "description": "Xsens delivers industry-leading motion capture suits and inertial sensor modules for entertainment, health & sports, humanoid robotics, and industrial automation.",
+  "describedBy": "xsens.com",
   "investors": [
     "kleiner-perkins"
   ],

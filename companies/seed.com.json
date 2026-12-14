@@ -5,6 +5,12 @@
   "investors": [
     "8vc"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "seed"
+  },
+  "guessed": true,
+  "searched": "2026-12-14",
   "override": {
     "fallback": "active",
     "aliases": [
