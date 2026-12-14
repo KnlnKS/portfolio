@@ -26,7 +26,7 @@ export const InvestorMarks = <M>(
 
 export const Rows = <M, A, C extends View.Children<M>>(
   h: Html.H<M>,
-  kind: "company" | "investor" | "job",
+  kind: "company" | "job",
   rows: readonly A[],
   key: (row: A) => string,
   cells: (row: A) => C

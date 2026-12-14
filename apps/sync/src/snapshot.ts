@@ -11,14 +11,12 @@ import type {
   Investor,
 } from "@portfolio/core/domain";
 import { shardLine, shardPath, shardPaths } from "@portfolio/core/ids";
-import { backers, countByStatus } from "@portfolio/core/investors";
 import {
   ALL_JOBS,
   decodeJobIndex,
   encodeJobIndex,
   searchJobs,
 } from "@portfolio/core/jobs";
-import type { Overview } from "@portfolio/core/jobs";
 import {
   COMPANY_DIRECTORY,
   FIRST_COMPANIES,
@@ -71,7 +69,6 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
       ),
     })
   );
-  const rows = companies.map(({ company }) => company);
   const hiring = input.results.filter(({ jobs }) => jobs.length > 0);
   const indexBytes = encodeJobIndex({
     companies: hiring.map(({ company }) => company),
@@ -117,11 +114,6 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
     { concurrency: FILES_AT_ONCE, discard: true }
   );
 
-  const overview: Overview = {
-    companies: countByStatus(rows).companies,
-    investors: backers(input.investors, rows),
-    meta: index.meta,
-  };
   yield* Effect.all(
     [
       fs.writeFile(path.join(root, JOB_INDEX), yield* gzip(indexBytes)),
@@ -131,7 +123,7 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
       ),
       writeJson(FIRST_COMPANIES, searchCompanies(directory, ALL_COMPANIES)),
       writeJson(FIRST_JOBS, searchJobs(index, ALL_JOBS, input.hour)),
-      writeJson(OVERVIEW, overview),
+      writeJson(OVERVIEW, index.meta),
     ],
     { discard: true }
   );

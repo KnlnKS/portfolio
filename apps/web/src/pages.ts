@@ -1,10 +1,6 @@
 import { AppRoute } from "./routes.ts";
 
-export const PRERENDERED = [
-  AppRoute.Jobs.href(),
-  AppRoute.Companies.href(),
-  AppRoute.Investors.href(),
-];
+export const PRERENDERED = [AppRoute.Jobs.href(), AppRoute.Companies.href()];
 
 export const prerenderedFile = (route: string) =>
   `/pages${route === "/" ? "/index" : route}.html`;

@@ -205,7 +205,7 @@ const JobsPageNoDeps = Html.component({
             menu(
               "loc",
               "Location",
-              listedIn(h.queries.overview, (loaded) => loaded.meta.places),
+              listedIn(h.queries.overview, (loaded) => loaded.places),
               { search: true }
             ),
             menu("inv", "Investor", flat(investors, counts?.investors), {

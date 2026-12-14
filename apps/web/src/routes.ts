@@ -13,7 +13,6 @@ const companyFilters = {
   sort: text,
   status: text,
 };
-const investorFilters = { q: text, sort: text, status: text };
 const jobFilters = {
   company: text,
   days: text,
@@ -30,7 +29,6 @@ const jobFilters = {
 };
 
 export const COMPANY_FILTERS = Struct.keys(companyFilters);
-export const INVESTOR_FILTERS = Struct.keys(investorFilters);
 export const JOB_FILTERS = Struct.keys(jobFilters);
 
 export const AppRoute = Route.union({
@@ -38,15 +36,13 @@ export const AppRoute = Route.union({
   Company: Route.make("/companies/:slug", {
     params: { slug: Schema.String },
   }),
-  Investors: Route.make("/investors", { search: investorFilters }),
   Jobs: Route.make("/", { search: { ...jobFilters, page } }),
   NotFound: Route.make("/*"),
 });
 
 export const CompaniesRoute = AppRoute.subset(["Companies"]);
-export const InvestorsRoute = AppRoute.subset(["Investors"]);
 export const JobsRoute = AppRoute.subset(["Jobs"]);
-export const ListRoute = AppRoute.subset(["Companies", "Investors", "Jobs"]);
+export const ListRoute = AppRoute.subset(["Companies", "Jobs"]);
 type ListRoute = typeof ListRoute.Type;
 type PagedRoute = typeof CompaniesRoute.Type | typeof JobsRoute.Type;
 

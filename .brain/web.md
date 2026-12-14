@@ -49,5 +49,5 @@
 ## Deployment (`alchemy.run.ts`, `worker.ts`)
 
 - `htmlHandling: "none"`, so `/` reaches the Worker instead of `index.html`; `memo: false`, because the snapshot is gitignored and the input hash would miss it.
-- The three list pages are prerendered at deploy: 105 to 120 ms to first byte against 170 to 360 ms rendered in the Worker, for the same page, since the snapshot changes only on deploy. `pnpm gate` builds without prerendering.
+- The two list pages are prerendered at deploy: 105 to 120 ms to first byte against 170 to 360 ms rendered in the Worker, for the same page, since the snapshot changes only on deploy. `pnpm gate` builds without prerendering.
 - The assets binding answers any hostname; only the path matters.

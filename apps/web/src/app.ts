@@ -4,7 +4,6 @@ import { Html, HtmlHead } from "effect/ui/html";
 
 import { CompaniesPage } from "./features/companies/page.ts";
 import { CompanyPage } from "./features/company/page.ts";
-import { InvestorsPage } from "./features/investors/page.ts";
 import { JobsPage } from "./features/jobs/page.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
 import { AppRoute, toggled } from "./routes.ts";
@@ -95,11 +94,6 @@ const AppNoDeps = Html.component({
                 AppRoute.Companies.href(),
                 "Companies",
                 route._tag === "Companies" || route._tag === "Company"
-              ),
-              tab(
-                AppRoute.Investors.href(),
-                "Investors",
-                route._tag === "Investors"
               )
             )
         ),
@@ -112,8 +106,6 @@ const AppNoDeps = Html.component({
             onEmit: changedPrefs,
             props: { live, saved: prefs.saved, slug: params.slug },
           }),
-        Investors: (investors) =>
-          InvestorsPage(h, { key, props: { live, route: investors } }),
         Jobs: (jobs) =>
           JobsPage(h, {
             key,

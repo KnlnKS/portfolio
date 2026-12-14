@@ -2,7 +2,6 @@ import { Schema } from "effect";
 
 import {
   CompanyStatus,
-  Counts,
   FUNCTIONS,
   GROUPS_PER_PAGE,
   GROUP_ROWS,
@@ -21,7 +20,6 @@ import {
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { hash32, jobKey, parseJobKey } from "./ids.ts";
-import { Backer } from "./investors.ts";
 import { investorMasks, investorSlugs, markBacked, sumBacked } from "./mask.ts";
 import { decodePlaces, encodePlaces, locationOf, setsIn } from "./places.ts";
 import type { Place } from "./places.ts";
@@ -81,18 +79,11 @@ export const ALL_JOBS: JobQuery = {
   workplace: [],
 };
 
-const IndexMeta = Schema.Struct({
+export const Overview = Schema.Struct({
   currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
   syncedAt: Schema.String,
   places: Schema.Array(Choice),
-});
-type IndexMeta = typeof IndexMeta.Type;
-
-export const Overview = Schema.Struct({
-  companies: Counts,
-  investors: Schema.Array(Backer),
-  meta: IndexMeta,
 });
 export type Overview = typeof Overview.Type;
 
@@ -183,13 +174,13 @@ export const encodeJobIndex = (input: {
       investors: input.investors,
       syncedAt: input.syncedAt,
       places: places.menu,
-    } satisfies IndexMeta,
+    } satisfies Overview,
     { ...columns, ...places.columns }
   );
 };
 
 export const decodeJobIndex = (buffer: ArrayBuffer) => {
-  const table = decodeTable(buffer, IndexMeta);
+  const table = decodeTable(buffer, Overview);
   const title = strings(table, "title");
   const posting = strings(table, "posting");
   const companyName = strings(table, "companyName");

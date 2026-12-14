@@ -71,10 +71,6 @@
   grid-template-columns: 32px minmax(0, 16rem) minmax(0, 1fr) 5.5rem 5.5rem;
 }
 
-.investor-row {
-  grid-template-columns: 32px minmax(0, 1fr) 9rem 7rem 5.5rem;
-}
-
 .row > * {
   overflow: hidden;
   text-overflow: ellipsis;
@@ -135,8 +131,7 @@
   text-align: right;
 }
 
-.row .icon-button,
-.row .over {
+.row .icon-button {
   position: relative;
   z-index: 1;
 }
@@ -256,32 +251,11 @@
   }
 
   .company-row .about,
-  .company-row .status,
-  .investor-row .external {
+  .company-row .status {
     display: none;
   }
 
   .company-row {
     grid-template-columns: 32px minmax(0, 1fr) auto;
-  }
-
-  .investor-row {
-    grid-template:
-      "logo name name" auto
-      "logo companies jobs" auto / 32px auto 1fr;
-    gap: 0 var(--space-2);
-  }
-
-  .investor-row .logo {
-    grid-area: logo;
-  }
-
-  .investor-row .title {
-    grid-area: name;
-  }
-
-  .investor-row .end {
-    font-size: var(--text-s);
-    text-align: left;
   }
 }
