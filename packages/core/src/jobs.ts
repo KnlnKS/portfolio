@@ -105,6 +105,8 @@ export interface IndexedJob {
 }
 
 const MAX_COMPANIES = 2 ** 16;
+const UNSAID_WORKPLACE: Workplace = "onsite";
+const UNSAID_WORKPLACE_CODE = code(WORKPLACES, UNSAID_WORKPLACE);
 const UNDATED = 0;
 const POSTING = "\0";
 
@@ -223,7 +225,9 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     titleLower: lazy(() => title.text.toLowerCase()),
     url: u32(table, "url"),
     urlTemplate: strings(table, "urlTemplate"),
-    workplace: u8(table, "workplace"),
+    workplace: u8(table, "workplace").map(
+      (stored) => stored || UNSAID_WORKPLACE_CODE
+    ),
   };
 };
 
@@ -257,7 +261,7 @@ const rowAt = (
     POSTING,
     stringAt(index.posting, at)
   ),
-  workplace: uncode(WORKPLACES, index.workplace[at]),
+  workplace: uncode(WORKPLACES, index.workplace[at]) ?? UNSAID_WORKPLACE,
 });
 
 type Check = (at: number, owner: number) => boolean;

@@ -31,7 +31,7 @@ const found: JobGroups = {
           salary: "",
           title: "Engineer",
           url: "https://jobs.ashbyhq.com/ramp/1",
-          workplace: null,
+          workplace: "onsite",
         },
       ],
       total: 1,

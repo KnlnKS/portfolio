@@ -202,6 +202,8 @@ const located = (
         !listed.includes(slugOf(path[3])))
   );
 
+const workplaceOf = (job: Listed) => job.workplace ?? "onsite";
+
 const matches = (
   job: Listed,
   query: JobQuery,
@@ -218,7 +220,7 @@ const matches = (
     query.days === 0 ||
       (job.postedAtMillis !== null &&
         epochHour(job.postedAtMillis) >= today - query.days * HOURS_PER_DAY),
-    among(query.workplace, job.workplace),
+    among(query.workplace, workplaceOf(job)),
     among(query.fn, job.fn),
     among(query.level, job.level),
     query.company === "" || query.company === company.slug,
@@ -258,7 +260,7 @@ const rowOf = (job: Listed, today: number): JobRow => ({
   ),
   title: job.title,
   url: job.url,
-  workplace: job.workplace,
+  workplace: workplaceOf(job),
 });
 
 const closeness = (job: Listed, query: JobQuery) => {
@@ -329,7 +331,7 @@ const groupedBy = (
       workplace: tallied(
         WORKPLACES,
         matching({ ...query, workplace: [] }),
-        (job, workplace) => job.workplace === workplace
+        (job, workplace) => workplaceOf(job) === workplace
       ),
     },
     groups: hiring.slice(first, first + GROUPS_PER_PAGE).map((company) => {

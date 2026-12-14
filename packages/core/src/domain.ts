@@ -91,7 +91,7 @@ export const JobRow = Schema.Struct({
   salary: Schema.String,
   title: Schema.String,
   url: Schema.String,
-  workplace: Schema.NullOr(Workplace),
+  workplace: Workplace,
 });
 export type JobRow = typeof JobRow.Type;
 

@@ -110,7 +110,7 @@ export const JobRows = <M>(
             h.span
               .class("where", "soft")
               .children(
-                [row.workplace && titled(row.workplace), row.location]
+                [titled(row.workplace), row.location]
                   .filter(Boolean)
                   .join(" · ")
               ),
