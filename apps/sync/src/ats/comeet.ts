@@ -39,7 +39,6 @@ const Positions = Schema.Array(
       })
     ),
     name: Schema.String,
-    time_updated: maybe(Schema.String),
     uid: Schema.String,
     url_active_page: maybe(Schema.String),
     url_comeet_hosted_page: maybe(Schema.String),
@@ -77,7 +76,6 @@ export const comeet: AtsConnector = {
           id: position.uid,
           locations: [unaddressed(position.location?.name ?? "")],
           pay: [],
-          postedAt: position.time_updated,
           title: position.name,
           url:
             position.url_active_page ?? position.url_comeet_hosted_page ?? url,
