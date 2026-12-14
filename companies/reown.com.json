@@ -5,7 +5,11 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "workable",
+    "board": "walletconnect"
+  },
+  "searched": "2026-12-14",
   "override": {
     "fallback": "active",
     "why": "Reown, the rebranded WalletConnect, has a live site (2026) and no acquisition is reported."

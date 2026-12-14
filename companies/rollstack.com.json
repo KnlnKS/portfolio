@@ -7,5 +7,9 @@
     "insight-partners",
     "y-combinator"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "yc",
+    "board": "rollstack-2"
+  },
+  "searched": "2026-12-14"
 }

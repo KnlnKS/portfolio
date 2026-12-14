@@ -13,5 +13,9 @@
     "kleiner-perkins",
     "redpoint"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "whatnot"
+  },
+  "searched": "2026-12-14"
 }

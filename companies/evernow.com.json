@@ -1,9 +1,11 @@
 {
   "name": "Evernow",
-  "description": "Evernow is a provider of women's health care services before, during, and after menopause. Their platform has online access to specialized doctors, science-backed information, and treatments, along with conversations and information about effective care for changing hormones, enabling women to live longer and healthier lives.",
-  "describedBy": "8vc",
+  "status": "active",
+  "description": "Evernow is a company focused on helping women over 40 live longer, healthier lives. Using research and a responsive telehealth platform, it is building a new way of delivering healthcare based on science, innovation, and women's lived experience with menopause.",
+  "describedBy": "nea",
   "investors": [
-    "8vc"
+    "8vc",
+    "nea"
   ],
   "searched": "2026-12-08",
   "override": {
