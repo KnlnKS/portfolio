@@ -73,7 +73,7 @@ const homepage = (domain: string) => {
           .join(" | "),
       };
     }),
-    Effect.catchIf(isRefusal, () => Effect.succeed(undefined))
+    Effect.catchIf(isRefusal, () => Effect.undefined)
   );
 };
 
