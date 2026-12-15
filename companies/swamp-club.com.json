@@ -6,5 +6,11 @@
   "investors": [
     "amplify-partners"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "aliases": [
+      "systeminit.com"
+    ],
+    "why": "System Initiative archived its software and now builds Swamp, an AI automation CLI, at swamp-club.com; systeminit.com no longer resolves."
+  }
 }

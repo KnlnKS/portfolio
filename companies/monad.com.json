@@ -5,9 +5,12 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-10",
   "override": {
     "fallback": "active",
-    "why": "No sale or shutdown was found, though its site returned a TLS error when checked."
+    "aliases": [
+      "monad.security",
+      "trymonad.co"
+    ],
+    "why": "monad.security no longer completes a TLS handshake and trymonad.co serves no valid certificate, but Monad operates its security data pipeline at monad.com with no sale reported."
   }
 }

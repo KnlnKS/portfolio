@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "inactive",
+    "why": "Gravel shut down in December 2024; gravel.co.id no longer resolves."
+  }
 }

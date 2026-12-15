@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "novaintelligence"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "novasoftware.ai"
+    ],
+    "why": "novasoftware.ai no longer completes a TLS handshake, but Nova Intelligence runs its SAP-focused agentic platform at novaintelligence.com with no sale reported."
+  }
 }

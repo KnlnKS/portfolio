@@ -4,5 +4,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "status": "inactive",
+    "why": "Mayd filed for insolvency in June 2024 and was liquidated in December 2024 after no investor was found; getmayd.com returns a Cloudflare 520."
+  }
 }

@@ -1,0 +1,15 @@
+{
+  "name": "IndusInd Bank",
+  "status": "public",
+  "description": "Private sector bank in India.",
+  "describedBy": "norwest",
+  "investors": [
+    "norwest"
+  ],
+  "override": {
+    "aliases": [
+      "indusind.com"
+    ],
+    "why": "indusind.com forwards to a www host that no longer resolves, because IndusInd Bank moved its site to indusind.bank.in."
+  }
+}

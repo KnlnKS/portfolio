@@ -6,5 +6,10 @@
   "investors": [
     "sapphire-ventures"
   ],
-  "searched": "2026-12-11"
+  "override": {
+    "aliases": [
+      "paytmbank.com"
+    ],
+    "why": "paytmbank.com no longer resolves after the RBI cancelled Paytm Payments Bank's licence in April 2026, but Paytm operates a live site at paytm.com."
+  }
 }

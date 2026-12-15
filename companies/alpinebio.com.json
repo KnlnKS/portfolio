@@ -7,5 +7,10 @@
     "a16z",
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "override": {
+    "aliases": [
+      "nobellfoods.com"
+    ],
+    "why": "Nobell Foods renamed itself Alpine Bio in 2024, and nobellfoods.com no longer resolves while the company operates a live site at alpinebio.com."
+  }
 }

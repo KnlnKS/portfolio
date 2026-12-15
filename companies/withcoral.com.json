@@ -5,9 +5,11 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-11",
   "override": {
     "fallback": "active",
-    "why": "Phoebe was renamed Coral and publicly launched its open-source data retrieval layer in April 2026."
+    "aliases": [
+      "phoebe.ai"
+    ],
+    "why": "phoebe.ai no longer resolves because Phoebe renamed itself Coral, and Phoebe Technology Limited runs it at withcoral.com."
   }
 }

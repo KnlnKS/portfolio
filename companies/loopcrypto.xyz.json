@@ -6,5 +6,9 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Loop Crypto folded its whole team into Lead Bank in December 2025, and loopcrypto.xyz no longer resolves."
+  }
 }

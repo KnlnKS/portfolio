@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Xplore Technologies in April 2015 after a bank foreclosure; motioncomputing.com no longer resolves."
+  }
 }

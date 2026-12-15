@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Enjoei shut down the Elo7 marketplace in May 2026; elo7.com.br no longer resolves and www.elo7.com.br returns not found."
+  }
 }

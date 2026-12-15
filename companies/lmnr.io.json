@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
-    "why": "Laminar's TLS handshake failed, but the open-source observability product is still maintained and no shutdown was found."
+    "status": "acquired",
+    "why": "The Laminar cloud data security company was acquired by Rubrik in August 2023; lmnr.io belongs to an unrelated LLM observability startup of the same name."
   }
 }

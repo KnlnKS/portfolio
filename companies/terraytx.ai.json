@@ -15,8 +15,9 @@
   "override": {
     "fallback": "active",
     "aliases": [
-      "terraytx.com"
+      "terraytx.com",
+      "terraytherapeutics.com"
     ],
-    "why": "Its site (now terraytx.ai) is live with current content, and no sale or shutdown is reported. terraytx.com forwards to terraytx.ai, Terray Therapeutics' own site."
+    "why": "Its site (now terraytx.ai) is live with current content, and no sale or shutdown is reported. terraytx.com forwards to terraytx.ai, Terray Therapeutics' own site. terraytherapeutics.com forwards to terraytx.ai, where Terray Therapeutics runs a live site with a 2026 footer."
   }
 }

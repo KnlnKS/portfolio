@@ -1,0 +1,15 @@
+{
+  "name": "Helloverify",
+  "status": "active",
+  "description": "Helloverify is a background screening platform (Checkr for India).",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "override": {
+    "aliases": [
+      "helloverify.ae"
+    ],
+    "why": "helloverify.ae fails TLS, but www.helloverify.ae forwards to helloverify.com, where HelloVerify runs a live background verification site."
+  }
+}

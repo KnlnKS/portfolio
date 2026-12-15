@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Fashionara shut down in May 2016 after running short of cash."
+  }
 }

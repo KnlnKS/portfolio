@@ -1,0 +1,15 @@
+{
+  "name": "Posha",
+  "status": "active",
+  "description": "Intelligent kitchen robot",
+  "describedBy": "accel",
+  "investors": [
+    "accel"
+  ],
+  "override": {
+    "aliases": [
+      "eatwithnymble.com"
+    ],
+    "why": "Nymble renamed itself Posha, and eatwithnymble.com no longer serves while the company operates a live site at posha.com."
+  }
+}

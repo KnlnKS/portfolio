@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Eyeview ran out of cash and shut down in December 2019, and Aki Technologies bought its technology in January 2020; eyeviewdigital.com no longer resolves."
+  }
 }

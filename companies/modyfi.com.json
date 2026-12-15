@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Figma in April 2025 and its app shut on June 13, 2025; modyfi.com now fails its TLS handshake."
+  }
 }

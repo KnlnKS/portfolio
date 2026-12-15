@@ -6,9 +6,11 @@
     "bain-capital-ventures",
     "initialized"
   ],
-  "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "The old hummingbot.io domain no longer resolves, but the Hummingbot market-making project continues; no shutdown was found."
+    "aliases": [
+      "hummingbot.io"
+    ],
+    "why": "hummingbot.io no longer resolves, but the Hummingbot Foundation runs the project at hummingbot.org."
   }
 }

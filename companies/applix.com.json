@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Acquired by Cognos for $339 million in October 2007, and Cognos was itself bought by IBM in 2008; applix.com now returns a 502."
+  }
 }

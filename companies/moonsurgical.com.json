@@ -1,0 +1,13 @@
+{
+  "name": "Moon Surgical",
+  "investors": [
+    "nventures"
+  ],
+  "override": {
+    "fallback": "active",
+    "aliases": [
+      "moonsurgical.io"
+    ],
+    "why": "moonsurgical.io no longer resolves, but Moon Surgical operates a live site at moonsurgical.com with no sale reported."
+  }
+}

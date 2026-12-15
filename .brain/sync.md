@@ -11,6 +11,7 @@
 - When investors disagree the later of active, public, inactive, acquired wins, since sites are slow to record exits. Acquired outranks inactive because YC marks some acqui-hired startups inactive.
 - Investors often link a bought company to its buyer's site (Siri to apple.com), so an exit counts only on the company's own domain.
 - Settling a `fallback` by hand: a domain that no longer resolves, is for sale or serves someone else's page, with no news since, reads as inactive; one that only refuses or times out is left alone. Check a quick answer against the domain: of 100 rechecked, a second look changed 16.
+- A dead homepage is weak evidence of closure. Of 265 companies shown as open whose homepage gave no answer, a search found 30 sold, 33 shut and 24 alive at another domain; 142 had no news either way and keep their investors' status.
 
 ## Records (`records.ts`, `companies/`)
 

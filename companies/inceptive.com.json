@@ -11,5 +11,11 @@
     "ats": "greenhouse",
     "board": "inceptive"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "inceptivemedicine.com"
+    ],
+    "why": "inceptivemedicine.com no longer resolves, but Inceptive operates a live site at inceptive.com and signed an Alnylam collaboration in June 2026."
+  }
 }

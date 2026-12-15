@@ -5,9 +5,11 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-10",
   "override": {
     "fallback": "active",
+    "aliases": [
+      "kymeta.com"
+    ],
     "why": "kymeta.com no longer resolves, but Kymeta Corp operates a live site at kymetacorp.com with no sale reported."
   }
 }

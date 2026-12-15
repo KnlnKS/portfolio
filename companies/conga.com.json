@@ -12,5 +12,11 @@
     "board": "conga"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "novatuscontracts.com"
+    ],
+    "why": "Conga bought Novatus in 2016, and novatuscontracts.com no longer resolves while Conga operates a live site at conga.com."
+  }
 }

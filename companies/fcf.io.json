@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Fan Controlled Football paused its league in 2023 after losing its funding and never returned; fcf.io now returns Cloudflare errors."
+  }
 }

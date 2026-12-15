@@ -13,6 +13,9 @@
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "aliases": [
+      "iterativescopes.com"
+    ],
+    "why": "Its site is live with current products, and no sale or shutdown is reported. iterativescopes.com now points at an unconfigured WP Engine host, but Iterative Health operates a live site at iterative.health and closed a Series C in April 2026."
   }
 }

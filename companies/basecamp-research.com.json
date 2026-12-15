@@ -1,0 +1,17 @@
+{
+  "name": "Basecamp Research",
+  "investors": [
+    "nventures"
+  ],
+  "override": {
+    "fallback": "active",
+    "board": {
+      "ats": "ashby",
+      "board": "basecamp-research"
+    },
+    "aliases": [
+      "basecampresearch.com"
+    ],
+    "why": "basecampresearch.com no longer resolves, but Basecamp Research operates a live site at basecamp-research.com with no sale reported."
+  }
+}

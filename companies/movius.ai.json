@@ -1,0 +1,15 @@
+{
+  "name": "Movius Interactive Corporation",
+  "status": "active",
+  "description": "Provider of messaging, collaboration and mobile media solutions",
+  "describedBy": "nea",
+  "investors": [
+    "nea"
+  ],
+  "override": {
+    "aliases": [
+      "moviuscorp.com"
+    ],
+    "why": "moviuscorp.com times out, but Movius Interactive Corporation operates a live site at movius.ai with a 2026 footer and no sale reported."
+  }
+}

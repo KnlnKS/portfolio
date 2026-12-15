@@ -6,5 +6,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Fortify dissolved, and Tethon 3D bought its patents and materials technology in March 2026; 3dfortify.com no longer completes a TLS handshake."
+  }
 }
