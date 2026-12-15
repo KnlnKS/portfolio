@@ -1,4 +1,4 @@
-import { byName, searchable } from "@portfolio/core/text";
+import { searchable } from "@portfolio/core/text";
 import { Choice, ROOT, depthsOf, markDescendants } from "@portfolio/core/tree";
 import { Schema } from "effect";
 import { UiSchema } from "effect/ui";
@@ -25,11 +25,6 @@ export const flat = (
     ...(counts && { count: counts[at] ?? 0 }),
     parent: ROOT,
   }));
-
-export const alphabetical = (
-  options: readonly Omit<Option, "parent">[],
-  counts?: readonly number[]
-) => flat(options, counts).toSorted((a, b) => byName(a.name, b.name));
 
 export const named = (values: readonly string[], counts?: readonly number[]) =>
   flat(

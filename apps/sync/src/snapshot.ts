@@ -26,6 +26,7 @@ import {
   gzip,
 } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
+import { byName } from "@portfolio/core/text";
 import { Effect, FileSystem, Path, Schema } from "effect";
 
 import type { NormalizedJob } from "./normalize.ts";
@@ -57,6 +58,7 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
       Effect.flatMap((json) => fs.writeFileString(path.join(root, file), json))
     );
 
+  const investors = input.investors.toSorted((a, b) => byName(a.name, b.name));
   const companies = input.results.map(
     ({ company: { describedBy, ...company }, jobs }) => ({
       company: {
@@ -72,7 +74,7 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   const hiring = input.results.filter(({ jobs }) => jobs.length > 0);
   const indexBytes = encodeJobIndex({
     companies: hiring.map(({ company }) => company),
-    investors: input.investors,
+    investors,
     jobs: hiring.flatMap(({ jobs }, company) =>
       jobs.map((job) => ({ ...job, company }))
     ),
@@ -80,7 +82,7 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   });
   const index = decodeJobIndex(indexBytes.buffer);
   const directoryBytes = encodeDirectory(
-    input.investors,
+    investors,
     companies.map(({ company, newestHour }) => ({ ...company, newestHour }))
   );
   const directory = decodeDirectory(directoryBytes.buffer);
@@ -95,7 +97,7 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
     const detail: CompanyDetail = {
       company,
       describedBy,
-      investors: input.investors.filter(({ slug }) =>
+      investors: investors.filter(({ slug }) =>
         company.investors.includes(slug)
       ),
       jobs: { rows: open?.rows ?? [], total: open?.total ?? 0 },

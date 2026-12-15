@@ -37,7 +37,7 @@ import {
 import type { IconName } from "../../ui/controls.ts";
 import { companyCount, count, counted } from "../../ui/format.ts";
 import { CompanyGroup, JobRows, JobTitle, JobUndo } from "../../ui/lists.ts";
-import { alphabetical, menusFor, named } from "../../ui/menu.ts";
+import { flat, menusFor, named } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
 import { SearchJobs, sorting, toJobQuery } from "./query.ts";
 
@@ -221,15 +221,10 @@ const JobsPageNoDeps = Html.component({
               listedIn(h.queries.overview, (loaded) => loaded.places),
               { search: true }
             ),
-            menu(
-              "inv",
-              "Investor",
-              alphabetical(investors, counts?.investors),
-              {
-                excludes: true,
-                search: true,
-              }
-            ),
+            menu("inv", "Investor", flat(investors, counts?.investors), {
+              excludes: true,
+              search: true,
+            }),
             menu("wp", "Workplace", named(WORKPLACES, counts?.workplace)),
             menu("fn", "Function", named(FUNCTIONS, counts?.fn)),
             menu("level", "Level", named(LEVELS, counts?.level)),

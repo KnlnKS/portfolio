@@ -23,7 +23,7 @@ import {
 } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
-import { alphabetical, menusFor, named } from "../../ui/menu.ts";
+import { flat, menusFor, named } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
@@ -93,9 +93,7 @@ const CompaniesPageNoDeps = Html.component({
             menu(
               "inv",
               "Investor",
-              alphabetical(
-                listedIn(h.queries.overview, (loaded) => loaded.investors)
-              ),
+              flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
               { excludes: true, search: true }
             ),
             menu("status", "Status", named(STATUSES)),
