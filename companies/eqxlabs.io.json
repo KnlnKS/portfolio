@@ -1,7 +1,7 @@
 {
   "name": "EQX Labs",
-  "description": "Modern infrastructure for global stock trading.",
-  "describedBy": "south-park-commons",
+  "description": "Trade spot U.S. equities 24/7 on Hyperliquid. Every token is backed 1:1 by shares at DTC-member custodians StoneX, Clear Street and Alpaca. No EQX added fees.",
+  "describedBy": "eqxlabs.io",
   "investors": [
     "south-park-commons"
   ],

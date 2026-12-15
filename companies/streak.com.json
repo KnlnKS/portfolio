@@ -7,5 +7,9 @@
     "y-combinator",
     "initialized"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "streak"
+  },
+  "searched": "2026-12-15"
 }

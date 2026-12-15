@@ -5,7 +5,12 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "ashby",
+    "board": "agi-inc"
+  },
+  "guessed": true,
+  "searched": "2026-12-15",
   "override": {
     "name": "AGI, Inc.",
     "fallback": "active",

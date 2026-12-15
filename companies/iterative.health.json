@@ -1,8 +1,10 @@
 {
   "name": "Iterative Health",
+  "status": "active",
   "description": "Iterative Health empowers its network of clinical research sites and sponsors to accelerate the development and delivery of novel therapies.",
   "describedBy": "iterative.health",
   "investors": [
+    "insight-partners",
     "obvious-ventures",
     "gv"
   ],

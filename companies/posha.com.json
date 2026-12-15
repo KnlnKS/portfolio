@@ -1,11 +1,12 @@
 {
   "name": "Posha",
   "status": "active",
-  "description": "Intelligent kitchen robot",
-  "describedBy": "accel",
+  "description": "Posha is your family's autonomous kitchen robot, designed to cook dinner like a human chef. Buy Now.",
+  "describedBy": "posha.com",
   "investors": [
     "accel"
   ],
+  "searched": "2026-12-15",
   "override": {
     "aliases": [
       "eatwithnymble.com"

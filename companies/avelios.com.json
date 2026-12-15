@@ -1,10 +1,15 @@
 {
   "name": "Avelios",
-  "description": "Avelios is a modern and modular hospital information system, including documentation (EHR, medication, operating room management); administration (billing, staff, clinic management); patient portals; AI solutions, and more.",
-  "describedBy": "sequoia",
+  "description": "Die benutzerfreundliche, modulare und datengetriebene Softwareplattform für Kliniken.",
+  "describedBy": "avelios.com",
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "avelios-medical"
+  },
+  "searched": "2026-12-15",
   "override": {
     "fallback": "active",
     "aliases": [

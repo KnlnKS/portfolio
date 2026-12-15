@@ -1,11 +1,12 @@
 {
-  "name": "hummingbot.io",
+  "name": "Hummingbot",
   "description": "Hummingbot is an open source toolbox for professional liquidity providers.",
   "describedBy": "initialized",
   "investors": [
     "bain-capital-ventures",
     "initialized"
   ],
+  "searched": "2026-12-15",
   "override": {
     "fallback": "active",
     "aliases": [

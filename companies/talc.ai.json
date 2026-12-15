@@ -1,10 +1,9 @@
 {
   "name": "Talc",
-  "status": "active",
+  "status": "inactive",
   "description": "Event extraction for Medical Researchers",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-14"
+  ]
 }

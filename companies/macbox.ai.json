@@ -1,0 +1,10 @@
+{
+  "name": "Macbox",
+  "status": "active",
+  "description": "Build and test native iOS apps from Linux, Windows (WSL), or the cloud. Your coding agent runs Xcode on macbox and you try the app in your browser.",
+  "describedBy": "macbox.ai",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-15"
+}

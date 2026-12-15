@@ -6,11 +6,6 @@
   "investors": [
     "a16z"
   ],
-  "board": {
-    "ats": "comeet",
-    "board": "rapidapi/03.001"
-  },
-  "searched": "2026-12-09",
   "override": {
     "status": "acquired",
     "why": "Nokia bought Rapid's technology and R&D unit in November 2024; rapidapi.com is now Nokia API Hub, with no careers page, and its Comeet account is deactivated."

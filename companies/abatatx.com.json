@@ -6,7 +6,6 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-12",
   "override": {
     "status": "inactive",
     "why": "Abata Therapeutics ceased operations in August 2025; abatatx.com now points at an unconfigured WP Engine host."

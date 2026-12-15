@@ -5,7 +5,7 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-15",
   "override": {
     "fallback": "active",
     "why": "getfibr.co no longer resolves, but fibr.ai is a live site for Fibr's adaptive web experience product."

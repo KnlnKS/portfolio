@@ -7,5 +7,9 @@
     "y-combinator",
     "first-round"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "proception-inc"
+  },
+  "searched": "2026-12-15"
 }

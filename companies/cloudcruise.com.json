@@ -1,10 +1,14 @@
 {
   "name": "CloudCruise",
   "status": "active",
-  "description": "The developer platform for fast and reliable browser agents",
+  "description": "The developer platform for deterministic computer use",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "cloudcruise"
+  },
+  "searched": "2026-12-15"
 }

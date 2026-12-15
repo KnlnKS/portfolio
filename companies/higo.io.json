@@ -1,12 +1,11 @@
 {
   "name": "Higo",
   "status": "active",
-  "description": "B2B payments in Latin America",
+  "description": "Higo is to transform B2B payments for small and medium-sized businesses in Latin America.",
   "describedBy": "accel",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-10",
   "override": {
     "status": "acquired",
     "why": "Acquired by Payana, under whose brand it has run in Mexico since March 2025; higo.io no longer serves its site."

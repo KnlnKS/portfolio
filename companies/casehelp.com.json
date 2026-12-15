@@ -1,0 +1,14 @@
+{
+  "name": "Wayco",
+  "status": "active",
+  "description": "Check your accident claim for free in a few minutes, get a call back in English or Spanish, and find open class-action settlements. Not a law firm.",
+  "describedBy": "casehelp.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "wayco"
+  },
+  "searched": "2026-12-15"
+}

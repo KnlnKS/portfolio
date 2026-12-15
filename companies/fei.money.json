@@ -6,7 +6,6 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-08",
   "override": {
     "status": "inactive",
     "why": "Tribe DAO voted in August 2022 to wind down Fei Protocol and redeem FEI for DAI, and fei.money no longer resolves."

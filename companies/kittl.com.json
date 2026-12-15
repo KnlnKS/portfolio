@@ -6,5 +6,9 @@
   "investors": [
     "ivp"
   ],
-  "searched": "2026-12-11"
+  "board": {
+    "ats": "leapsome",
+    "board": "kittl-technologies-gmbh"
+  },
+  "searched": "2026-12-15"
 }

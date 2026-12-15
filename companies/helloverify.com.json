@@ -6,6 +6,11 @@
   "investors": [
     "y-combinator"
   ],
+  "board": {
+    "ats": "yc",
+    "board": "helloverify"
+  },
+  "searched": "2026-12-15",
   "override": {
     "aliases": [
       "helloverify.ae"

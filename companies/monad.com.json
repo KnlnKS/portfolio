@@ -1,10 +1,12 @@
 {
   "name": "Monad",
-  "description": "Founded by security industry veterans and backed by world-class investors, Monad provides data infrastructure for the modern enterprise security data lake. It connects to the most important security tools, organizes data from those tools into a schema that fits analytics needs, and delivers it directly to data warehouses. Security teams use Monad to get a consolidated view of security data and to create sophisticated security analytics.",
-  "describedBy": "sequoia",
+  "description": "Monad normalizes, filters, enriches, and routes your security data before it hits your SIEM — cutting ingestion costs and freeing teams to focus on threats.",
+  "describedBy": "monad.com",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "index-ventures"
   ],
+  "searched": "2026-12-15",
   "override": {
     "fallback": "active",
     "aliases": [

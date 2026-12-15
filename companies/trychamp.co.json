@@ -1,10 +1,9 @@
 {
   "name": "Champ",
-  "status": "active",
+  "status": "inactive",
   "description": "AI SDR",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

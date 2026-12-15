@@ -1,8 +1,11 @@
 {
   "name": "Moon Surgical",
+  "description": "Create the OR of the future, one that is sustainable, efficient, and digitalized.",
+  "describedBy": "moonsurgical.com",
   "investors": [
     "nventures"
   ],
+  "searched": "2026-12-15",
   "override": {
     "fallback": "active",
     "aliases": [

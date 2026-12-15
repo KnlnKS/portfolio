@@ -6,6 +6,11 @@
   "investors": [
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "lever",
+    "board": "paytm"
+  },
+  "searched": "2026-12-15",
   "override": {
     "aliases": [
       "paytmbank.com"

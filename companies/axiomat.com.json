@@ -1,8 +1,8 @@
 {
   "name": "Axiomat",
   "status": "active",
-  "description": "The formal verification layer for enterprise AI",
-  "describedBy": "y-combinator",
+  "description": "AI answers sound right. Axiomat makes sure. Axiomat is a data layer that answers questions according to the logic of your business. Backed by Y Combinator.",
+  "describedBy": "axiomat.com",
   "investors": [
     "y-combinator"
   ],

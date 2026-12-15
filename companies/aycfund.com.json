@@ -1,10 +1,9 @@
 {
   "name": "AYC Fund",
-  "status": "active",
+  "status": "inactive",
   "description": "YC-backed AI quantitative trading firm running a private systematic digital asset program for qualified clients.",
   "describedBy": "aycfund.com",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

@@ -8,7 +8,11 @@
     "norwest",
     "nea"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "ifttt"
+  },
+  "searched": "2026-12-15",
   "override": {
     "aliases": [
       "ifttt.com"

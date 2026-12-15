@@ -1,8 +1,8 @@
 {
   "name": "Mate Security",
   "status": "active",
-  "description": "Mate provides an AI-powered SOC solution that learns from an organization’s best analysts and builds contextual data.",
-  "describedBy": "insight-partners",
+  "description": "One accurate agentic system for every security use case. Mate grounds AI agents in your organization’s context and validates every decision they make.",
+  "describedBy": "mate.security",
   "investors": [
     "insight-partners"
   ],
