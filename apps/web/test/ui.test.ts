@@ -1,6 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
 import { between, oneTo, upTo } from "@portfolio/core/test/support";
-import { searchable } from "@portfolio/core/text";
+import { byName, searchable } from "@portfolio/core/text";
 import { Effect, Schema } from "effect";
 import { UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
@@ -12,6 +12,7 @@ import { Pager } from "../src/ui/controls.ts";
 import { ago, counted } from "../src/ui/format.ts";
 import {
   Menu,
+  alphabetical,
   flat,
   mixedIn,
   tickedIn,
@@ -74,6 +75,34 @@ describe("counted", () => {
       const [digits, noun] = counted(value, "job").split(" ");
       expect(Number(digits?.replaceAll(",", ""))).toBe(value);
       expect(noun).toBe(value === 1 ? "job" : "jobs");
+    }
+  );
+});
+
+describe("alphabetical", () => {
+  it.prop(
+    "orders options by name and keeps each count with its own option",
+    {
+      rows: upTo(
+        12,
+        Schema.Struct({
+          count: between(0, 9),
+          name: Schema.Literals(["a16z", "Accel", "accel", "8VC", "Zeev", "Ñ"]),
+        })
+      ),
+    },
+    ({ rows }) => {
+      const options = rows.map(({ name }, at) => ({ name, slug: `${at}` }));
+      const sorted = alphabetical(
+        options,
+        rows.map(({ count }) => count)
+      );
+      expect(sorted.map(({ name }) => name)).toStrictEqual(
+        rows.map(({ name }) => name).toSorted(byName)
+      );
+      for (const { count, slug } of sorted) {
+        expect(count).toBe(rows[Number(slug)]?.count);
+      }
     }
   );
 });

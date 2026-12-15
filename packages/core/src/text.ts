@@ -5,6 +5,11 @@ export const lazy = <A>(make: () => A) => {
   return () => (value ??= { current: make() }).current;
 };
 
+export const { compare: byName } = new Intl.Collator(undefined, {
+  ignorePunctuation: true,
+  numeric: true,
+});
+
 export const foldable = (value: string) => value.replaceAll("İ", "I");
 
 export const searchable = (value: string) =>

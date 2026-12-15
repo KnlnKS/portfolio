@@ -3,7 +3,6 @@ import { Schema, Struct } from "effect";
 
 import {
   ALL_COMPANIES,
-  byName,
   decodeDirectory,
   encodeDirectory,
   searchCompanies,
@@ -11,7 +10,7 @@ import {
 import type { CompanyQuery, DirectoryCompany } from "../src/companies.ts";
 import { CompanySort, CompanyStatus, PAGE_SIZE } from "../src/domain.ts";
 import type { CompanyRow } from "../src/domain.ts";
-import { tokens } from "../src/text.ts";
+import { byName, tokens } from "../src/text.ts";
 import {
   InvestorSlug,
   backedBy,

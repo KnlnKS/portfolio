@@ -19,7 +19,7 @@ import {
   u8,
   uncode,
 } from "./table.ts";
-import { foldable, lazy, markHits, tokens } from "./text.ts";
+import { byName, foldable, lazy, markHits, tokens } from "./text.ts";
 
 export const CompanyQuery = Schema.Struct({
   hiring: Schema.Boolean,
@@ -41,11 +41,6 @@ export const ALL_COMPANIES: CompanyQuery = {
   status: [],
   withoutInvestors: [],
 };
-
-export const { compare: byName } = new Intl.Collator(undefined, {
-  ignorePunctuation: true,
-  numeric: true,
-});
 
 const DirectoryMeta = Schema.Struct({ investors: Schema.Array(Investor) });
 
