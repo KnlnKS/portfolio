@@ -1,0 +1,14 @@
+{
+  "name": "Spotter",
+  "status": "active",
+  "description": "Spotter is providing financing to YouTube creators to grow or diversify their business.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "spotter"
+  },
+  "searched": "2026-12-16"
+}

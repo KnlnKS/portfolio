@@ -1,0 +1,10 @@
+{
+  "name": "NeuBird AI",
+  "status": "active",
+  "description": "NeuBird is the AI SRE that finds root cause in under 5 minutes at 94% accuracy, prevents the next outage, and remembers every fix. Delivered as a service on the observability stack you already run.",
+  "describedBy": "neubird.ai",
+  "investors": [
+    "m12"
+  ],
+  "searched": "2026-12-16"
+}

@@ -1,9 +1,11 @@
 {
   "name": "Digits",
-  "description": "Digits is AI-native accounting software with 24/7 automated bookkeeping, real-time financials, AI Bill Pay, and invoicing. Free trial.",
-  "describedBy": "digits.com",
+  "status": "active",
+  "description": "Digits is building finance tools powered by their proprietary Living Model technology.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-11",
   "override": {

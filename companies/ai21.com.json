@@ -1,11 +1,12 @@
 {
-  "name": "AI21 Labs",
+  "name": "AI21",
   "status": "active",
   "description": "AI21 Labs is reimagining the way humans read and write, for the better.",
   "describedBy": "8vc",
   "investors": [
     "8vc",
-    "coatue"
+    "coatue",
+    "intel-capital"
   ],
   "board": {
     "ats": "comeet",

@@ -1,0 +1,15 @@
+{
+  "name": "LTK",
+  "status": "active",
+  "description": "LTK is transforming commerce with creator-guided shopping.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "shopltk"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

@@ -10,11 +10,6 @@
     "accel",
     "crv"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "bird"
-  },
-  "searched": "2026-12-11",
   "override": {
     "status": "acquired",
     "why": "Bird Global was delisted from the NYSE in September 2023, filed Chapter 11 in December 2023, and its business was bought by Third Lane Mobility in 2024; it still operates privately under that owner."

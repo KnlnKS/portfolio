@@ -1,17 +1,11 @@
 {
   "name": "Cogito",
-  "status": "active",
   "description": "The newest addition to Verint delivers customer and employee experience real-time scores and insights. Learn more about Cogito.",
   "describedBy": "cogitocorp.com",
   "investors": [
     "salesforce-ventures",
     "battery-ventures"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "verint"
-  },
-  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by Verint in 2024; the domain forwards to verint.com."

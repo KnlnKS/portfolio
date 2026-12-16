@@ -1,0 +1,9 @@
+{
+  "name": "Moderne",
+  "description": "Moderne builds the knowledge, discovery, and execution tools coding agents rely on to operate faster, more accurately, and at far lower cost across real-world software systems. Powered by the OpenRewrite Lossless Semantic Tree (LST), the industry’s most comprehensive context model for code for understanding and transforming your code at scale.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "searched": "2026-12-16"
+}

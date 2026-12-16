@@ -1,0 +1,15 @@
+{
+  "name": "InMobi",
+  "status": "active",
+  "description": "InMobi is helping brands understand, identify, engage, and acquire consumers.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "inmobi"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

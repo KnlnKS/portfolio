@@ -1,10 +1,11 @@
 {
   "name": "ArsenalBio",
   "status": "active",
-  "description": "Arsenal Biosciences, Inc. is a clinical stage, programmable cell therapy company focused on solid tumor cell therapies to defeat cancer.",
-  "describedBy": "arsenalbio.com",
+  "description": "ArsenalBio is fighting cancer by developing next generation T cell therapies.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "lever",

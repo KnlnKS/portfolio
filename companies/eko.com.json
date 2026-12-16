@@ -1,9 +1,10 @@
 {
   "name": "eko",
-  "description": "Eko brings everything known about each product into one place, then puts it to work: retailer listings made right, product media that keeps up, and support beyond words.",
-  "describedBy": "eko.com",
+  "description": "Eko is pioneering a seamless and shoppable video solution that brings the delight of IRL shopping to your online customers, leveraging the best of both worlds.",
+  "describedBy": "intel-capital",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "intel-capital"
   ],
   "searched": "2026-12-16",
   "override": {

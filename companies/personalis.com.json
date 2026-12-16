@@ -6,11 +6,6 @@
   "investors": [
     "lightspeed"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "personalisinc"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Tempus AI completed its acquisition of Personalis on 1 December 2026, and Personalis deregistered on 11 December 2026."

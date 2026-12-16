@@ -11,6 +11,11 @@
     "coatue",
     "initialized"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "reddit"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "public",
     "aliases": [

@@ -1,9 +1,11 @@
 {
   "name": "Hexagon Bio",
-  "description": "Hexagon Bio is a biotechnology company that discovers and develops new cancer therapies using microbial natural products, genomic data, and artificial intelligence. Its research focuses on antibody-drug conjugates, which combine antibodies that recognize specific cancer cells with drug compounds designed to destroy them. The company’s discovery platform analyzes microbial genomes and chemical compounds to identify molecules with new mechanisms of action, including protein translation inhibitors that interfere with cancer cell protein production. Its development pipeline includes HEX-360, a candidate targeting HER2-positive solid tumors, alongside research programs exploring additional drug payloads and combinations. Hexagon Bio integrates computational biology, genomics, metabolomics, synthetic biology, medicinal chemistry, and laboratory research to identify therapeutic compounds and evaluate their potential for cancer treatment. Its work aims to develop targeted therapies that address resistance to existing treatments and investigate treatment options for different types of solid tumors.",
-  "describedBy": "8vc",
+  "status": "active",
+  "description": "Hexagon Bio is identifying novel medicines encoded in the global metagenome and brings them to patients.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "8vc"
+    "8vc",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

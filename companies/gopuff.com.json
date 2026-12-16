@@ -4,7 +4,8 @@
   "description": "Instant needs delivery platform providing daily essentials",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "softbank-vision-fund"
   ],
   "override": {
     "board": {

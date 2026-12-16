@@ -1,0 +1,14 @@
+{
+  "name": "OpusClip",
+  "status": "active",
+  "description": "OpusClip is delivering one-click, agentic video editing solutions that eliminate manual work for content creators.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "opusclip"
+  },
+  "searched": "2026-12-16"
+}

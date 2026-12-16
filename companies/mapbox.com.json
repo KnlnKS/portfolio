@@ -1,0 +1,15 @@
+{
+  "name": "MapBox",
+  "status": "active",
+  "description": "MapBox is using precise location data to change the way we navigate the world.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mapbox"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

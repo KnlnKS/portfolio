@@ -1,15 +1,17 @@
 {
   "name": "Class",
   "status": "active",
-  "description": "Class provides Class for Zoom, which integrates the Class software on the Zoom Meetings platform to help teachers take attendance, hand out assignments, give a quiz or test, grade work, proctor exams, or talk one-on-one with a student.",
-  "describedBy": "salesforce-ventures",
+  "description": "Class Technologies is enhancing virtual classrooms by adding teaching and learning tools to Zoom.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "insight-partners",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "softbank-vision-fund",
+    "emergence"
   ],
   "board": {
     "ats": "bamboohr",
     "board": "classtechnologies"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-16"
 }

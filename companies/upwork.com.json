@@ -1,11 +1,17 @@
 {
-  "name": "Upwork (formerly oDesk)",
+  "name": "Upwork",
   "status": "acquired",
   "description": "Software solutions for services procurement and management (SPM)",
   "describedBy": "nea",
   "investors": [
     "nea"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "upwork"
+  },
+  "guessed": true,
+  "searched": "2026-12-16",
   "override": {
     "status": "public",
     "why": "Upwork is still listed on Nasdaq and reported its third-quarter 2026 results, checked on 2026-12-16."

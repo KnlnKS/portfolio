@@ -1,13 +1,14 @@
 {
   "name": "Ethos",
   "status": "public",
-  "description": "Get life insurance from Ethos without a medical exam, approved in as little as 10 minutes. Apply online to see your real rate, without the wait.",
-  "describedBy": "ethos.com",
+  "description": "Ethos is providing a faster, better, and easier life insurance experience for customers.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "sequoia",
     "general-catalyst",
     "accel",
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

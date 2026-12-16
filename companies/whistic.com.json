@@ -1,9 +1,11 @@
 {
   "name": "Whistic",
+  "status": "active",
   "description": "Automate vendor assessments, monitor third-party risk, test security controls, and share trusted evidence with customers using Whistic.",
   "describedBy": "whistic.com",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "emergence"
   ],
   "board": {
     "ats": "rippling",

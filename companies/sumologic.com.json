@@ -11,6 +11,11 @@
     "ivp",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "sumologic"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "Francisco Partners took Sumo Logic private in 2023; it runs and hires on its own."

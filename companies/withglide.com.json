@@ -1,0 +1,14 @@
+{
+  "name": "Glide",
+  "status": "active",
+  "description": "Glide is an AI-powered platform for banks and credit unions: digital account opening, loan applications, onboarding and AI agents, from first click to funded.",
+  "describedBy": "withglide.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "glide"
+  },
+  "searched": "2026-12-16"
+}

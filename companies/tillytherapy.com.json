@@ -1,12 +1,13 @@
 {
-  "name": "Elemy",
+  "name": "Tilly",
   "status": "active",
   "description": "Nationwide provider of childhood mental and behavioral healthcare",
   "describedBy": "felicis",
   "investors": [
     "general-catalyst",
     "8vc",
-    "felicis"
+    "felicis",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-15",
   "override": {

@@ -1,0 +1,14 @@
+{
+  "name": "Verda",
+  "status": "active",
+  "description": "Verda provides a full-stack AI cloud platform for the development, training, and deployment of AI models.",
+  "describedBy": "emergence",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "verda"
+  },
+  "searched": "2026-12-16"
+}

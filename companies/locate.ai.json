@@ -1,9 +1,11 @@
 {
   "name": "Locate",
+  "status": "active",
   "description": "Locate pairs proprietary AI site-selection models with full-service real estate advisory to help multi-unit brands open locations that perform.",
   "describedBy": "locate.ai",
   "investors": [
-    "8vc"
+    "8vc",
+    "pear-vc"
   ],
   "board": {
     "ats": "rippling",

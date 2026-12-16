@@ -7,6 +7,11 @@
     "a16z",
     "y-combinator"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "rutter"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "No sale found; it was still adding customers in March 2026, checked on 2026-12-16."

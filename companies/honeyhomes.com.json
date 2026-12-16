@@ -1,9 +1,11 @@
 {
   "name": "Honey Homes",
+  "status": "active",
   "description": "One trusted craftsman who learns your home and takes care of repairs, upgrades, and maintenance, all booked in one app.",
   "describedBy": "honeyhomes.com",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "pear-vc"
   ],
   "board": {
     "ats": "ashby",

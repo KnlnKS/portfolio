@@ -7,6 +7,11 @@
     "general-catalyst",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "pingidentity"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "Thoma Bravo took Ping Identity private in 2022 and merged ForgeRock into it; it runs and hires on its own."

@@ -1,0 +1,14 @@
+{
+  "name": "Roivant",
+  "status": "public",
+  "description": "Roivant is rapidly developing innovative medicines through a novel form of industrial organization in R&D.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "roivantsciences"
+  },
+  "searched": "2026-12-16"
+}

@@ -13,8 +13,8 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "status": "active",
     "fallback": "active",
-    "why": "Its site is live, offering developer tools for Bitcoin layers. Hiro Systems PBC, a private developer of Stacks/Bitcoin tooling, is still operating and hiring, and posted product news on 11 August 2026.",
-    "status": "active"
+    "why": "Its site is live, offering developer tools for Bitcoin layers. Hiro Systems PBC, a private developer of Stacks/Bitcoin tooling, is still operating and hiring, and posted product news on 11 August 2026."
   }
 }

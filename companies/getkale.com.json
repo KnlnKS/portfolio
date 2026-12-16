@@ -1,0 +1,15 @@
+{
+  "name": "Kale",
+  "status": "active",
+  "description": "Join Kale to earn rewards by creating authentic content about brands you already love. Sign up free and turn your social posts into real money.",
+  "describedBy": "getkale.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kale"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Neura Health",
+  "status": "active",
+  "description": "Expert neurological care at your fingertips",
+  "describedBy": "neurahealth.co",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "neurahealth"
+  },
+  "searched": "2026-12-16"
+}

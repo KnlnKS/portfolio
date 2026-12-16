@@ -1,9 +1,11 @@
 {
   "name": "Zum",
-  "description": "Zum CMX serves 7,500+ schools (across 19 states) with 98% on-time performance. Managed student transportation, AI routing, and real-time tracking for districts.",
-  "describedBy": "ridezum.com",
+  "status": "active",
+  "description": "Zūm is reimagining student transportation through its cloud-based platform.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "gem",

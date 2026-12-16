@@ -1,0 +1,10 @@
+{
+  "name": "Finkargo",
+  "status": "active",
+  "description": "Entiende en qué van tus importaciones, identifica a tiempo lo que necesita atención y toma decisiones con más claridad.",
+  "describedBy": "finkargo.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

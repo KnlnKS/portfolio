@@ -1,9 +1,11 @@
 {
   "name": "Beamery",
+  "status": "active",
   "description": "Beamery is a provider of recruiting software that transforms the way companies hire the best talent.",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "m12"
   ],
   "board": {
     "ats": "ashby",

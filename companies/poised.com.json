@@ -1,12 +1,10 @@
 {
   "name": "Poised",
-  "status": "active",
   "description": "Poised is an AI-powered communication coach that provides personalized feedback and lessons by observing your online meetings.",
   "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Deepgram acquired Poised's assets, IP and talent in June 2024, and the site now says the product shuts down on 10/8/2026."

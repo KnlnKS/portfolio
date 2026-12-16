@@ -1,0 +1,14 @@
+{
+  "name": "eToro",
+  "status": "public",
+  "description": "eToro is connecting users to global markets and to each other so that everyone can invest in a simple and transparent way.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "etoroltd"
+  },
+  "searched": "2026-12-16"
+}

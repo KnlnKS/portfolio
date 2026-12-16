@@ -1,9 +1,11 @@
 {
   "name": "AlphaSense",
-  "description": "Find company insights, market data and research across 500M+ documents instantly. Make faster, confident decisions with AlphaSense's AI-powered platform.",
-  "describedBy": "alpha-sense.com",
+  "status": "active",
+  "description": "AlphaSense is helping companies remove uncertainty from decision-making through its market intelligence and search platform",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "bond"
+    "bond",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

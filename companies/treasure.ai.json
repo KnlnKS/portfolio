@@ -1,0 +1,14 @@
+{
+  "name": "Treasure Data",
+  "status": "active",
+  "description": "Treasure Data is building an enterprise CDP to power purposeful engagements for every customer, every time.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "jobs.treasure.ai"
+  },
+  "searched": "2026-12-16"
+}

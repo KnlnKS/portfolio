@@ -1,10 +1,11 @@
 {
   "name": "Relay Therapeutics",
   "status": "public",
-  "description": "Relay Therapeutics® puts protein motion at the heart of drug discovery to dramatically expand therapeutic possibilities.",
-  "describedBy": "relaytx.com",
+  "description": "Relay Therapeutics is transforming the drug discovery process with unparalleled insights into protein motion.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "override": {
     "board": {

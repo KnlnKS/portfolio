@@ -1,11 +1,13 @@
 {
   "name": "Polygon",
+  "status": "public",
   "description": "Polygon is an Ethereum-centric blockchain scaling platform focused on products that leverage proof-of-stake and rollup technology.",
   "describedBy": "dragonfly",
   "investors": [
     "lightspeed",
     "union-square-ventures",
-    "dragonfly"
+    "dragonfly",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

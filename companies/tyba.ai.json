@@ -1,0 +1,14 @@
+{
+  "name": "Tyba",
+  "status": "active",
+  "description": "AI-powered, end-to-end simulation and operating platform to help develop, manage, and optimize standalone and hybrid energy storage projects.",
+  "describedBy": "tyba.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tyba"
+  },
+  "searched": "2026-12-16"
+}

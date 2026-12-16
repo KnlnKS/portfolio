@@ -1,11 +1,12 @@
 {
   "name": "Copado",
   "status": "active",
-  "description": "Copado is the Intelligent DevOps Platform for Salesforce. Agentia® brings AI to every stage of delivery, and Valo keeps changes governed after they go live.",
-  "describedBy": "copado.com",
+  "description": "Copado is harnessing DevOps for SaaS applications to power the world's largest digital transformation projects.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "insight-partners",
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "rippling",

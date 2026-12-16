@@ -4,7 +4,8 @@
   "description": "Run agents and applications in your own AWS, GCP, or Azure account. Credentials and data never leave your VPC.",
   "describedBy": "porter.run",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "firstmark"
   ],
   "searched": "2026-12-10"
 }

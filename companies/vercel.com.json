@@ -13,7 +13,8 @@
     "accel",
     "gv",
     "ivp",
-    "crv"
+    "crv",
+    "firstmark"
   ],
   "board": {
     "ats": "greenhouse",

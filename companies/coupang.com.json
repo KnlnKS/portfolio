@@ -1,0 +1,15 @@
+{
+  "name": "Coupang",
+  "status": "public",
+  "description": "Coupang is transforming e-commerce end-to-end.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "coupang"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

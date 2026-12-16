@@ -1,9 +1,11 @@
 {
   "name": "Deep Genomics",
-  "description": "Deep Genomics recruits from among the top 1% of recent graduates and seasoned experts at the intersection of Genomics, Drug Development, and AI.",
-  "describedBy": "khosla-ventures",
+  "status": "active",
+  "description": "Deep Genomics is using AI and machine learning to program safe and effective RNA therapies for genetic diseases.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "lever",

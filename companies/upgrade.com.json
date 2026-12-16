@@ -6,11 +6,12 @@
   "investors": [
     "ribbit-capital",
     "coatue",
-    "union-square-ventures"
+    "union-square-ventures",
+    "firstmark"
   ],
   "board": {
-    "ats": "greenhouse",
+    "ats": "ashby",
     "board": "upgrade"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-16"
 }

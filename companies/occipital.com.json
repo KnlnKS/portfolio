@@ -1,0 +1,13 @@
+{
+  "name": "Occipital",
+  "description": "Use Twindo's LiDAR-powered scans to create 99% accurate as-built CAD models. Compatible with Revit, AutoCAD, & more. Save time measuring and modeling.",
+  "describedBy": "occipital.com",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "twindo"
+  },
+  "searched": "2026-12-16"
+}

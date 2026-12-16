@@ -1,12 +1,13 @@
 {
   "name": "Observe.AI",
   "status": "active",
-  "description": "Observe.AI transforms customer service experiences and improves agent performance by helping businesses analyze 100% of calls and streamline quality assurance workflows.",
-  "describedBy": "menlo-ventures",
+  "description": "Observe.AI is empowering contact centers with AI to improve customer experience and drive revenue.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "menlo-ventures",
     "y-combinator",
-    "scale-venture-partners"
+    "scale-venture-partners",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

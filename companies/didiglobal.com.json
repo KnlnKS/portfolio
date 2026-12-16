@@ -1,11 +1,12 @@
 {
   "name": "Didi Global",
-  "status": "active",
+  "status": "public",
   "description": "Didi Chuxing is a mobile transportation platform, offering a full range of commuting options to 400 cities in China.",
   "describedBy": "nea",
   "investors": [
     "coatue",
-    "nea"
+    "nea",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08",
   "override": {

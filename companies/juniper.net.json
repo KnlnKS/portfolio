@@ -8,10 +8,9 @@
     "redpoint",
     "nea"
   ],
-  "searched": "2026-12-16",
   "override": {
+    "status": "acquired",
     "fallback": "acquired",
-    "why": "Acquired by Hewlett Packard Enterprise, closing July 2, 2025. Hewlett Packard Enterprise completed its acquisition of Juniper Networks on 2 July 2025 at $40 a share, and Juniper's shares came off the NYSE.",
-    "status": "acquired"
+    "why": "Acquired by Hewlett Packard Enterprise, closing July 2, 2025. Hewlett Packard Enterprise completed its acquisition of Juniper Networks on 2 July 2025 at $40 a share, and Juniper's shares came off the NYSE."
   }
 }

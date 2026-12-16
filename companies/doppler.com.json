@@ -9,6 +9,11 @@
     "gv",
     "crv"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "doppler"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "No sale found; Doppler launched its own products through 2026, checked on 2026-12-16."

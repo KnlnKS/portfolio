@@ -1,0 +1,14 @@
+{
+  "name": "Baya Systems",
+  "description": "Baya Systems is leading the next wave of foundational, high-performance, and modular semiconductor systems technologies that are chiplet-ready and accelerate intelligent compute everywhere. Inspired by the baya bird’s nest-weaving ability, Baya integrates best-in-class compute, communication, and I/O components into seamless, energy-efficient solutions. Its software-based design and exploration platform enhances performance, yield and reusability, enabling cutting-edge, cost-effective innovation across multiple industries. A member of the EE Times 2025 Silicon 100 and recipient of Frost & Sullivan’s 2025 Technology Innovation Leader award in semiconductor IP interconnect, Baya is backed by leading investors including Matrix Partners, Maverick Silicon, Synopsys Inc., and Intel Capital. For more information, visit Bayasystems.com.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "bayasystems"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

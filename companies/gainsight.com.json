@@ -11,6 +11,11 @@
     "battery-ventures",
     "bain-capital-ventures"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "gainsight"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "Vista took a majority stake in Gainsight in November 2020; it runs on its own, checked on 2026-12-16."

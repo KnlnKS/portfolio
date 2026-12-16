@@ -4,7 +4,8 @@
   "description": "Manage Health & Performance of Your Chips and Systems. Optimize power, performance, quality, and reliability, with the #1 solution for on-chip monitoring.",
   "describedBy": "proteantecs.com",
   "investors": [
-    "zeev-ventures"
+    "zeev-ventures",
+    "intel-capital"
   ],
   "board": {
     "ats": "comeet",

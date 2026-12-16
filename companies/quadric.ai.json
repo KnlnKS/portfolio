@@ -1,0 +1,14 @@
+{
+  "name": "Quadric.io",
+  "status": "active",
+  "description": "Your silicon. Your models. Your roadmap. Flexible AI accelerator IP that is powering the next generation of AI chips.",
+  "describedBy": "quadric.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quadric"
+  },
+  "searched": "2026-12-16"
+}

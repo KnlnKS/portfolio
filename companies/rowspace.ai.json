@@ -1,9 +1,11 @@
 {
   "name": "Rowspace",
-  "description": "You built your firm's edge. Compound it with AI.",
-  "describedBy": "rowspace.ai",
+  "status": "active",
+  "description": "Developer of an AI-powered platform intended for Financial Services. The company is currently operating in Stealth Mode.",
+  "describedBy": "emergence",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "emergence"
   ],
   "board": {
     "ats": "ashby",

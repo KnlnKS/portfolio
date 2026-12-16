@@ -1,13 +1,13 @@
 {
   "name": "Palo Alto Networks",
-  "status": "acquired",
+  "status": "public",
   "description": "Cybersecurity platform for serverless, cloud, and container-based applications",
   "describedBy": "iconiq",
   "investors": [
     "sequoia",
-    "bain-capital-ventures",
     "greylock",
     "accel",
     "iconiq"
-  ]
+  ],
+  "searched": "2026-12-16"
 }

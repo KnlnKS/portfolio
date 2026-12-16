@@ -1,0 +1,13 @@
+{
+  "name": "Omaze",
+  "description": "Ever wondered how to meet a celebrity, win a trip, or get in on luxury car bidding? Omaze has an online sweepstakes for you. Make a donation and enter to win!",
+  "describedBy": "omaze.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "omaze"
+  },
+  "searched": "2026-12-16"
+}

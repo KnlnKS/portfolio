@@ -1,15 +1,10 @@
 {
   "name": "Salesloft",
-  "status": "active",
+  "status": "acquired",
   "description": "Turn buyer signals into action with Salesloft's AI Predictive Revenue System. Learn how top revenue teams close deals faster and explore the platform.",
   "describedBy": "salesloft.com",
   "investors": [
-    "insight-partners"
-  ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "salesloft"
-  },
-  "guessed": true,
-  "searched": "2026-12-08"
+    "insight-partners",
+    "emergence"
+  ]
 }

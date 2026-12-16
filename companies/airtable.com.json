@@ -1,6 +1,6 @@
 {
   "name": "Airtable",
-  "status": "acquired",
+  "status": "active",
   "description": "Easy-to-use online platform for creating and sharing relational databases",
   "describedBy": "iconiq",
   "investors": [
@@ -8,5 +8,10 @@
     "coatue",
     "iconiq",
     "crv"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "airtable"
+  },
+  "searched": "2026-12-16"
 }

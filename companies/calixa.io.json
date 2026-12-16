@@ -1,13 +1,11 @@
 {
   "name": "Calixa",
-  "status": "active",
   "description": "Royal Reels official website gives you the option of a $500 welcome bonus or a $10 no deposit bonus if you sign up and play real money pokies.",
   "describedBy": "calixa.io",
   "investors": [
     "salesforce-ventures",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-13",
   "override": {
     "fallback": "inactive",
     "why": "The domain now forwards to an unrelated gambling site, and its product is listed as retired in June 2026."

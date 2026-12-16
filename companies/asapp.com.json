@@ -1,0 +1,14 @@
+{
+  "name": "ASAPP",
+  "status": "active",
+  "description": "ASAPP delivers the leading agentic customer experience platform for enterprises at scale.",
+  "describedBy": "asapp.com",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "asapp-2"
+  },
+  "searched": "2026-12-16"
+}

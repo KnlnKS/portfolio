@@ -1,9 +1,11 @@
 {
   "name": "Nuon",
+  "status": "active",
   "description": "Nuon helps you run your app on your customer's cloud.",
   "describedBy": "redpoint",
   "investors": [
-    "redpoint"
+    "redpoint",
+    "m12"
   ],
   "searched": "2026-12-11",
   "override": {

@@ -1,0 +1,15 @@
+{
+  "name": "7shifts",
+  "status": "active",
+  "description": "7shifts is simplifying team management to help restauranters improve operating performance.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "7shifts"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

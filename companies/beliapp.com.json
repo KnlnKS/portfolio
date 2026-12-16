@@ -1,0 +1,13 @@
+{
+  "name": "Beli",
+  "description": "Beli is an application that specializes in tracking, sharing, and discovering restaurants, as well as organizing travel lists and maps.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "beli"
+  },
+  "searched": "2026-12-16"
+}

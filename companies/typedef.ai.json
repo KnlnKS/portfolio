@@ -1,0 +1,10 @@
+{
+  "name": "Typedef",
+  "status": "active",
+  "description": "A live context layer, compiled from your code, that checks every AI answer and every change before it ships.",
+  "describedBy": "typedef.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

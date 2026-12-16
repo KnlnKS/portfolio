@@ -4,12 +4,13 @@
   "description": "Developers get Console and GitOps for velocity. Platform teams get a proxy and controls for reliable standards, on top of the Kafka you already run.",
   "describedBy": "conduktor.io",
   "investors": [
-    "accel"
+    "accel",
+    "m12"
   ],
   "board": {
     "ats": "ashby",
     "board": "conduktor.io"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-16"
 }

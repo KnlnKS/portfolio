@@ -5,11 +5,12 @@
   "describedBy": "redpoint",
   "investors": [
     "redpoint",
-    "norwest"
+    "norwest",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "rippling",
     "board": "fabric-inc"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-16"
 }

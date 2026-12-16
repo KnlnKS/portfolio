@@ -1,0 +1,14 @@
+{
+  "name": "Tessera Therapeutics",
+  "status": "active",
+  "description": "Tessera Therapeutics is pioneering Gene Writing, a new category of genetic medicine.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tesseratherapeutics"
+  },
+  "searched": "2026-12-16"
+}

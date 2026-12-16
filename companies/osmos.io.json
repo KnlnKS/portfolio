@@ -1,10 +1,11 @@
 {
   "name": "Osmos",
-  "status": "active",
+  "status": "acquired",
   "description": "Osmos is on a mission to make B2B data collaboration a simple, secure, and delightful experience. Powered by real-time data transformations, embeddable uploaders, and an intuitive no-code experience for end-users, Osmos takes the pain out of importing and sharing data with external parties and systems.",
   "describedBy": "lightspeed",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "pear-vc"
   ],
   "override": {
     "status": "acquired",

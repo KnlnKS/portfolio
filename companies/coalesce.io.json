@@ -1,0 +1,14 @@
+{
+  "name": "Coalesce",
+  "status": "active",
+  "description": "Turn business requirements into governed data pipelines with any AI agent, built on your standards and context, with a human in the loop.",
+  "describedBy": "coalesce.io",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "coalesce"
+  },
+  "searched": "2026-12-16"
+}

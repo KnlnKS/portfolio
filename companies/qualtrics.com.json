@@ -1,13 +1,20 @@
 {
   "name": "Qualtrics",
   "status": "acquired",
-  "description": "Simulate customer and employee experiences before they happen, predict what comes next, and take intelligent action that drives better outcomes.",
-  "describedBy": "qualtrics.com",
+  "description": "Qualtrics is changing the way organizations manage and improve the four core experiences of business — customer, employee, product, and brand.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "sequoia",
     "insight-partners",
-    "accel"
+    "accel",
+    "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "qualtrics"
+  },
+  "guessed": true,
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "Silver Lake and CPP Investments took Qualtrics private in June 2023; it runs and hires on its own."

@@ -1,0 +1,15 @@
+{
+  "name": "Real Sports",
+  "status": "active",
+  "description": "Real makes sport data accessible, social, and fun.",
+  "describedBy": "realapp.link",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "realapp"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

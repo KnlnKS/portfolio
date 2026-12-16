@@ -1,0 +1,10 @@
+{
+  "name": "Karlsgate",
+  "status": "active",
+  "description": "Karlsgate enables protected data workflows that enforce governance as data is processed, matched, and shared, without exposing identity or losing control.",
+  "describedBy": "karlsgate.com",
+  "investors": [
+    "m12"
+  ],
+  "searched": "2026-12-16"
+}

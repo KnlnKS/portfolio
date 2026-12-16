@@ -1,0 +1,14 @@
+{
+  "name": "Sendcloud",
+  "status": "active",
+  "description": "Sendcloud is helping e-commerce companies optimize shipping to meet today’s delivery demands.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "jobs.sendcloud.com"
+  },
+  "searched": "2026-12-16"
+}

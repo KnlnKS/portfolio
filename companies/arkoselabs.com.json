@@ -1,0 +1,15 @@
+{
+  "name": "Arkose Labs",
+  "status": "active",
+  "description": "Arkose Labs is providing technology solutions to fight cybercrime and fraud.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "m12",
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arkoselabs"
+  },
+  "searched": "2026-12-16"
+}

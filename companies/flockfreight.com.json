@@ -1,9 +1,11 @@
 {
   "name": "Flock Freight",
-  "description": "Turn unused truckload space into real value with Shared Truckload. Shippers benefit from reduced costs and reliable service, carriers boost their earnings, and together we help reduce our carbon footprint. Get a demo today.",
-  "describedBy": "flockfreight.com",
+  "status": "active",
+  "description": "Flock Freight is using proprietary algorithms to optimize transit routes and pool multiple shipments together into one full truckload.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08",
   "override": {

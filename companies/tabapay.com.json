@@ -1,0 +1,14 @@
+{
+  "name": "TabaPay",
+  "status": "active",
+  "description": "TabaPay is enabling secure, reliable, and low-cost instant payments and payouts for fintechs.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "tabapay"
+  },
+  "searched": "2026-12-16"
+}

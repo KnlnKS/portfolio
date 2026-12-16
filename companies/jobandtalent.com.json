@@ -1,9 +1,11 @@
 {
-  "name": "Jobandtalent",
-  "description": "Find and manage your workforce with AI-driven hiring, scheduling, and performance tools designed to increase productivity by up to 30%.",
-  "describedBy": "jobandtalent.com",
+  "name": "Job&Talent",
+  "status": "active",
+  "description": "Job&Talent is changing the global marketplace for temporary work, improving job security and supporting a more engaged workforce.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "atomico"
+    "atomico",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-13",
   "override": {

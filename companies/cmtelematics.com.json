@@ -1,11 +1,12 @@
 {
-  "name": "Cambridge Mobile Telematics",
+  "name": "CMT.AI",
   "status": "active",
-  "description": "CMT.AI is the world’s largest telematics and AI company for safer mobility. Our technology has helped prevent over 155,000 crashes worldwide.",
-  "describedBy": "cmtelematics.com",
+  "description": "CMT.AI is making the world’s roads and drivers safer.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "general-catalyst",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,0 +1,14 @@
+{
+  "name": "Blueberry",
+  "status": "active",
+  "description": "Blueberry helps global and fast-growing B2C brands convert social traffic into revenue with AI agents that send personalized DMs and automatically reply to customer comments to drive conversions and loyalty.",
+  "describedBy": "blueberry.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pear-vc"
+  },
+  "searched": "2026-12-16"
+}

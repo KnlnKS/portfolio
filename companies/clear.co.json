@@ -1,9 +1,12 @@
 {
   "name": "Clearco",
-  "description": "ClearAngel is a data-driven angel investor that provides automated angel investments and advice for early-stage founders. ClearAngel gives early-stage founders the opportunity to access non-dilutive capital with a partner that provides a platform with deep analytical insights and performance metrics to optimize business performance.",
-  "describedBy": "8vc",
+  "status": "active",
+  "description": "Clearco is providing capital, advice, and other services to help founders grow their e-commerce businesses.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "8vc"
+    "8vc",
+    "softbank-vision-fund",
+    "emergence"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,14 @@
+{
+  "name": "Agility Robotics",
+  "status": "public",
+  "description": "Agility Robotics is building advanced humanoid robots for industrial and commercial applications.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "agilityrobotics"
+  },
+  "searched": "2026-12-16"
+}

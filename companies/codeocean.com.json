@@ -4,7 +4,8 @@
   "description": "Code Ocean standardizes research workflow and enables computational research creation, organization, and collaboration.",
   "describedBy": "battery-ventures",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "m12"
   ],
   "board": {
     "ats": "comeet",

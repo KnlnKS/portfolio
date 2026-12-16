@@ -1,9 +1,11 @@
 {
   "name": "Mechanical Orchard",
+  "status": "active",
   "description": "Imogen rewrites mainframe systems into modern, cloud-ready code and verifies every step against real production behavior, so nothing breaks.",
   "describedBy": "mechanical-orchard.com",
   "investors": [
-    "gv"
+    "gv",
+    "emergence"
   ],
   "board": {
     "ats": "lever",

@@ -1,0 +1,14 @@
+{
+  "name": "Phinity Labs",
+  "status": "active",
+  "description": "Phinity's agents design, verify, and tape out custom chips end-to-end.",
+  "describedBy": "phinity.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "phinitylabs"
+  },
+  "searched": "2026-12-16"
+}

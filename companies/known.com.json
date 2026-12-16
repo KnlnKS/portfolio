@@ -1,0 +1,14 @@
+{
+  "name": "Known",
+  "status": "active",
+  "description": "Known is your pocket matchmaker: a swipeless dating app that gets to know you first, makes one considered introduction at a time, and helps plan the date.",
+  "describedBy": "known.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "known"
+  },
+  "searched": "2026-12-16"
+}

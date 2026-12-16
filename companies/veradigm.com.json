@@ -9,10 +9,10 @@
   "searched": "2026-12-13",
   "override": {
     "name": "Veradigm",
+    "status": "active",
     "aliases": [
       "allscripts.com"
     ],
-    "why": "Renamed Allscripts to Veradigm; allscripts.com forwards to veradigm.com. Allscripts, renamed Veradigm, was suspended from Nasdaq on 29 February 2024 and now trades on OTC Markets' Expert Market (MDRX); it still operates and filed a 10-K on 26 May 2026.",
-    "status": "active"
+    "why": "Renamed Allscripts to Veradigm; allscripts.com forwards to veradigm.com. Allscripts, renamed Veradigm, was suspended from Nasdaq on 29 February 2024 and now trades on OTC Markets' Expert Market (MDRX); it still operates and filed a 10-K on 26 May 2026."
   }
 }

@@ -1,9 +1,9 @@
 {
   "name": "Laminar Security",
-  "status": "acquired",
   "description": "Unify Microsoft 365 recovery across data, identity, posture, and AI. Restore your Minimum Viable Business in hours, not weeks, with autonomous recovery.",
   "describedBy": "laminarsecurity.com",
   "investors": [
     "salesforce-ventures"
-  ]
+  ],
+  "searched": "2026-12-16"
 }

@@ -10,6 +10,11 @@
     "gv",
     "first-round"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "singlestore"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "aliases": [

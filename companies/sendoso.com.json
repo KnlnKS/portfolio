@@ -1,10 +1,12 @@
 {
   "name": "Sendoso",
+  "status": "active",
   "description": "Corporate gifting and direct mail platform for sales and marketing teams.",
   "describedBy": "craft-ventures",
   "investors": [
     "craft-ventures",
-    "felicis"
+    "felicis",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08",
   "override": {

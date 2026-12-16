@@ -1,0 +1,14 @@
+{
+  "name": "d-Matrix",
+  "status": "active",
+  "description": "d-Matrix is redefining AI inference with memory-centric compute built for ultra-low latency, greater efficiency, and scalable AI infrastructure.",
+  "describedBy": "d-matrix.ai",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "d-matrix"
+  },
+  "searched": "2026-12-16"
+}

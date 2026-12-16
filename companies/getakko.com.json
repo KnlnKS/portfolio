@@ -1,0 +1,15 @@
+{
+  "name": "Akko",
+  "status": "active",
+  "description": "Are you looking for a way to provide phone and device insurance to your customers, clients, or team?",
+  "describedBy": "getakko.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "akko"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

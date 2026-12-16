@@ -7,9 +7,8 @@
     "y-combinator"
   ],
   "board": {
-    "ats": "ashby",
-    "board": "serifhealth"
+    "ats": "yc",
+    "board": "serif-health"
   },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-16"
 }

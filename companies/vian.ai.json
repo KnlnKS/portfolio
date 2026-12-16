@@ -1,0 +1,14 @@
+{
+  "name": "Vianai Systems",
+  "status": "active",
+  "description": "Vianai Systems is creating a human-centered AI platform to address the unfulfilled promise of enterprise AI.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "vianai-systems"
+  },
+  "searched": "2026-12-16"
+}

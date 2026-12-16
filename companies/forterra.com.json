@@ -1,0 +1,14 @@
+{
+  "name": "Forterra",
+  "status": "active",
+  "description": "Forterra is developing autonomous and robotics solutions for transportation and logistics.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "forterra"
+  },
+  "searched": "2026-12-16"
+}

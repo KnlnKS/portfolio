@@ -1,11 +1,12 @@
 {
   "name": "Policy Bazaar",
-  "status": "active",
-  "description": "Compare insurance policies offered by various insurers in India & buy insurance policy online. Get instant quotes & save huge on premiums.",
-  "describedBy": "policybazaar.com",
+  "status": "public",
+  "description": "Policybazaar is making insurance in India fair, transparent and sustainable.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "ribbit-capital",
-    "general-catalyst"
+    "general-catalyst",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08"
 }

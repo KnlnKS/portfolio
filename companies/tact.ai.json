@@ -6,7 +6,8 @@
   "investors": [
     "salesforce-ventures",
     "accel",
-    "redpoint"
+    "redpoint",
+    "m12"
   ],
   "override": {
     "status": "acquired",

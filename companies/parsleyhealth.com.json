@@ -1,0 +1,14 @@
+{
+  "name": "Parsley Health",
+  "description": "Parsley Health is a new kind of healthcare service that integrates technology, nutrition, wellness, and prevention into cutting-edge primary care. The company was founded in 2016 by Dr. Robin Berzin, M.D., a Columbia-trained physician, digital health expert, and leader in functional medicine. Parsley clinics are currently open in Los Angeles, New York City, and San Francisco. Learn more at www.parsleyhealth.com.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "parsleyhealth"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

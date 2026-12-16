@@ -4,7 +4,8 @@
   "description": "Claroty is a cybersecurity software company focused on protecting industrial control networks.",
   "describedBy": "bessemer",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "comeet",

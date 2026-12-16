@@ -1,10 +1,11 @@
 {
   "name": "Fountain",
   "status": "active",
-  "description": "Frontline Superintelligence. The #1 agent that runs your frontline operations",
-  "describedBy": "fountain.com",
+  "description": "Fountain is helping enterprises find and hire talent through smart, fast, and seamless recruiting.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08"
 }

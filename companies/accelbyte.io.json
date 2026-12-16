@@ -1,0 +1,14 @@
+{
+  "name": "AccelByte",
+  "status": "active",
+  "description": "Accelbyte is enabling developers to quickly build, scale, and operate live service games.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "accelbyte"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,11 +1,12 @@
 {
   "name": "Perk",
   "status": "active",
-  "description": "Perk offers the freedom travelers want, and the control companies need. Enjoy an industry-leading travel inventory, 24/7 support and easy booking.",
-  "describedBy": "perk.com",
+  "description": "Perk is using AI to pioneer the future of business travel for small and midsize companies.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "general-catalyst",
-    "atomico"
+    "atomico",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

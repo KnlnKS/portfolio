@@ -1,10 +1,12 @@
 {
   "name": "Clutter",
-  "description": "Clutter is a provider of on-demand storage and moving services used to help customers store their physical belongings. The company aims to consistently provide hassle-free and affordable services by investing in exceptional people, smart technology, and pristine spaces. Clutter was founded in 2015 and is headquartered in Culver City, California.",
-  "describedBy": "8vc",
+  "status": "acquired",
+  "description": "Clutter is changing the way people store and manage their physical belongings.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "8vc",
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "override": {
     "fallback": "acquired",

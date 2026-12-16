@@ -4,7 +4,8 @@
   "description": "Know who is really on the other end. Account takeover protection that verifies the person behind every help desk and support request.",
   "describedBy": "trusona.com",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "m12"
   ],
   "searched": "2026-12-11"
 }

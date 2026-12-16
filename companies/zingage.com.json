@@ -6,11 +6,10 @@
     "south-park-commons"
   ],
   "board": {
-    "ats": "ashby",
+    "ats": "dover",
     "board": "zingage"
   },
-  "guessed": true,
-  "searched": "2026-12-08",
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current home care products, and no sale or shutdown was found."

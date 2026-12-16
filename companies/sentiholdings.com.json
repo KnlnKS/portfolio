@@ -1,5 +1,5 @@
 {
-  "name": "Senti Biosciences",
+  "name": "Senti Bio",
   "status": "public",
   "description": "Senti Biosciences is a Bay Area biotech company focused on outsmarting complex diseases with more intelligent medicines.",
   "describedBy": "lux-capital",
@@ -7,13 +7,14 @@
     "menlo-ventures",
     "lux-capital",
     "8vc",
-    "nea"
+    "nea",
+    "pear-vc"
   ],
   "board": {
     "ats": "lever",
     "board": "sentibio"
   },
-  "searched": "2026-12-08",
+  "searched": "2026-12-16",
   "override": {
     "aliases": [
       "sentibio.com"

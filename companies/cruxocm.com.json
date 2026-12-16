@@ -1,0 +1,14 @@
+{
+  "name": "CruxOCM",
+  "status": "active",
+  "description": "CruxOCM deploys, governs, and scales autonomous control across midstream assets — on validated physics, under operator authority.",
+  "describedBy": "cruxocm.com",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "cruxocm"
+  },
+  "searched": "2026-12-16"
+}

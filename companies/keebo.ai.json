@@ -1,0 +1,14 @@
+{
+  "name": "Keebo",
+  "status": "active",
+  "description": "Keebo is an autonomous data warehouse optimization company. Its agentic AI tunes Snowflake and Databricks warehouses for 27% average savings.",
+  "describedBy": "keebo.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "keebo"
+  },
+  "searched": "2026-12-16"
+}

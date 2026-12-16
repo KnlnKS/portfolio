@@ -1,0 +1,14 @@
+{
+  "name": "Seven Starling",
+  "status": "active",
+  "description": "Specialized online mental health care for women. Get support navigating fertility, pregnancy, postpartum, early parenthood, and menopause. Covered by insurance.",
+  "describedBy": "sevenstarling.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "seven-starling"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,10 +1,12 @@
 {
   "name": "WindBorne Systems",
+  "status": "active",
   "description": "WindBorne fuses atmospheric data from long-duration balloons with state-of-the-art AI models.",
   "describedBy": "windbornesystems.com",
   "investors": [
     "khosla-ventures",
-    "lux-capital"
+    "lux-capital",
+    "pear-vc"
   ],
   "board": {
     "ats": "ashby",

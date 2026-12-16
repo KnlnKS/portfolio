@@ -1,0 +1,13 @@
+{
+  "name": "VillageSQL",
+  "description": "VillageSQL Server is a drop-in replacement for MySQL with extensions for the agentic AI era: install extensions for AI prompts, UUIDs, crypto, HTTP, and REST.",
+  "describedBy": "villagesql.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "villagesql"
+  },
+  "searched": "2026-12-16"
+}

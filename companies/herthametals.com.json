@@ -1,9 +1,11 @@
 {
   "name": "Hertha Metals",
+  "status": "active",
   "description": "Low-emission steel cheaper than coal-based steel",
   "describedBy": "khosla-ventures",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "pear-vc"
   ],
   "searched": "2026-12-13",
   "override": {

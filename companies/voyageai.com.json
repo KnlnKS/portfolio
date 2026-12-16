@@ -4,6 +4,7 @@
   "description": "Building embedding/vectorization models, customized for your domain and company, for better retrieval quality.",
   "describedBy": "crv",
   "investors": [
-    "crv"
+    "crv",
+    "pear-vc"
   ]
 }

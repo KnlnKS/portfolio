@@ -1,0 +1,15 @@
+{
+  "name": "Netradyne",
+  "status": "active",
+  "description": "Netradyne is using AI and edge computing to improve driver and fleet safety.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "m12",
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "netradyne"
+  },
+  "searched": "2026-12-16"
+}

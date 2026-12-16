@@ -1,10 +1,11 @@
 {
   "name": "Veho",
   "status": "active",
-  "description": "Power your e-commerce growth with trusted last-mile delivery. Veho offers reliable parcel shipping and a better customer experience at scale.",
-  "describedBy": "shipveho.com",
+  "description": "Veho is increasing customer loyalty for ecommerce brands with flexible parcel delivery experiences.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

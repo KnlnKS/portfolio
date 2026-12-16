@@ -1,9 +1,11 @@
 {
   "name": "Didero",
+  "status": "active",
   "description": "Didero is the leading agentic system for procurement: AI agents that automate sourcing, purchase orders and AP for manufacturers and distributors.",
   "describedBy": "didero.ai",
   "investors": [
-    "first-round"
+    "first-round",
+    "m12"
   ],
   "board": {
     "ats": "ashby",

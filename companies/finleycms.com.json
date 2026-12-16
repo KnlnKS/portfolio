@@ -1,9 +1,10 @@
 {
   "name": "Finley",
   "status": "acquired",
-  "description": "Streamline your debt capital raise and management",
-  "describedBy": "y-combinator",
+  "description": "Simplifying the debt capital raise and management process.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "bain-capital-ventures"
   ]
 }

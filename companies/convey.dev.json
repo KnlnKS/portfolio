@@ -1,9 +1,11 @@
 {
   "name": "Convey",
+  "status": "active",
   "description": "Convey helps leading enterprises deploy digital teammates that run autonomously in the background. Since Q3 2025, Convey teammates have completed over 900,000 hours of work for companies like NBCUniversal, Samsara, Faire, Unity, and Univision.",
   "describedBy": "khosla-ventures",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "pear-vc"
   ],
   "override": {
     "fallback": "active",

@@ -1,11 +1,12 @@
 {
   "name": "PicsArt",
   "status": "active",
-  "description": "Picsart is a free-to-use ecosystem of content, tools and inspiration. It has amassed one of the largest open-source content collections in the world, with free-to-edit photos, stickers, backgrounds and templates.",
-  "describedBy": "sequoia",
+  "description": "Picsart is making it easy for creators to quickly make compelling content.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "sequoia",
-    "insight-partners"
+    "insight-partners",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

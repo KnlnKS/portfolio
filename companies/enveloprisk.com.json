@@ -1,0 +1,14 @@
+{
+  "name": "Envelop Risk",
+  "status": "active",
+  "description": "Envelop Risk is building the next generation of cyber reinsurance products.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "enveloprisk"
+  },
+  "searched": "2026-12-16"
+}

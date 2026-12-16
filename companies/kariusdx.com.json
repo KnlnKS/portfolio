@@ -1,12 +1,13 @@
 {
   "name": "karius",
   "status": "active",
-  "description": "Innovative infectious disease diagnostics powered by microbial DNA and NGS—enabling earlier, broader, and more precise infection detection.",
-  "describedBy": "kariusdx.com",
+  "description": "Karius is using genomics and AI to advance infectious disease diagnostics.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "lightspeed",
     "khosla-ventures",
-    "general-catalyst"
+    "general-catalyst",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "lever",

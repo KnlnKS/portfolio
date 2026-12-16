@@ -1,0 +1,10 @@
+{
+  "name": "Invoke Bio",
+  "status": "active",
+  "description": "Invoke Bio is developing personalized cancer vaccines, each built from a single patient's own tumor data, using an AI model trained on in-human data.",
+  "describedBy": "invoke.bio",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

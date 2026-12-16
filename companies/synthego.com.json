@@ -1,11 +1,18 @@
 {
   "name": "Synthego",
-  "description": "High-quality, scalable solutions for CRISPR research, molecular biology and diagnostic workflows.",
-  "describedBy": "synthego.com",
+  "status": "active",
+  "description": "Synthego uses genome engineering to accelerate life science R&D in pursuit of improved human health.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "menlo-ventures",
-    "8vc"
+    "8vc",
+    "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "lever",
+    "board": "synthego"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "acquired",
     "why": "Synthego went through a 2025 bankruptcy sale of its assets, and its site now presents a CRISPR and molecular diagnostics guide under new ownership."

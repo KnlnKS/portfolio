@@ -1,9 +1,11 @@
 {
-  "name": "Redis Labs",
-  "description": "Developers love Redis. Unlock the full potential of the Redis database with Redis Enterprise and start building blazing fast apps.",
-  "describedBy": "redis.io",
+  "name": "Redis",
+  "status": "active",
+  "description": "Redis is helping organizations quickly process, analyze, predict, and take action with real-time data.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

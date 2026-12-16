@@ -1,0 +1,14 @@
+{
+  "name": "SpyCloud",
+  "status": "active",
+  "description": "SpyCloud prevents account takeover, ransomware, and fraud by illuminating identity exposures criminals use. See what attackers see and stop them first with the world’s largest repository of recaptured breach & malware data.",
+  "describedBy": "spycloud.com",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "spycloud"
+  },
+  "searched": "2026-12-16"
+}

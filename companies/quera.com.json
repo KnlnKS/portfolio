@@ -1,9 +1,11 @@
 {
   "name": "QuEra",
-  "description": "QuEra builds fault-tolerant quantum computers from neutral atoms, on Amazon Braket from 2028 and inside HPC centers, grounded in peer-reviewed research.",
-  "describedBy": "quera.com",
+  "status": "active",
+  "description": "QuEra Computing is harnessing neutral atoms to develop the world's most powerful quantum computing platforms.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "nventures"
+    "nventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

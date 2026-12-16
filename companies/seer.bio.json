@@ -1,0 +1,14 @@
+{
+  "name": "Seer",
+  "status": "public",
+  "description": "Seer is developing the tools researchers need to discover and understand the proteome.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "seer"
+  },
+  "searched": "2026-12-16"
+}

@@ -4,7 +4,8 @@
   "description": "AI Property Manager for Airbnb & Short-Term Rental Hosts",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "pear-vc"
   ],
   "board": {
     "ats": "dover",

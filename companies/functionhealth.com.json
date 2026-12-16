@@ -8,12 +8,12 @@
     "menlo-ventures",
     "general-catalyst",
     "battery-ventures",
-    "redpoint"
+    "redpoint",
+    "firstmark"
   ],
   "board": {
-    "ats": "ashby",
+    "ats": "gem",
     "board": "function-health"
   },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-16"
 }

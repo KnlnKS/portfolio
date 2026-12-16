@@ -1,0 +1,14 @@
+{
+  "name": "Neumora",
+  "status": "public",
+  "description": "Neumora is pioneering precision medicines for brain diseases through its data-driven platform.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "neumora"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,11 +1,12 @@
 {
   "name": "CommerceIQ",
   "status": "active",
-  "description": "From Amazon to Walmart, optimize your media & content to drive incremental sales with AllyAI, the Retail OS from CommerceIQ",
-  "describedBy": "commerceiq.ai",
+  "description": "CommerceIQ is unlocking profitable ecommerce growth for consumer brands through intelligent automation.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "insight-partners",
-    "madrona"
+    "madrona",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

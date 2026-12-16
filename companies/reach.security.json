@@ -1,0 +1,13 @@
+{
+  "name": "Reach Security",
+  "description": "Reach finds and fixes gaps in misconfigured and drifted security controls, and mitigates unpatched vulnerabilities with compensating controls.",
+  "describedBy": "reach.security",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "reach"
+  },
+  "searched": "2026-12-16"
+}

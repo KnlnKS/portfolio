@@ -1,10 +1,11 @@
 {
   "name": "DayOne",
   "status": "active",
-  "description": "DayOne is a pioneering data center company delivering sustainable, interconnected infrastructure across Asia-Pacific and Europe. Discover our solutions.",
-  "describedBy": "dayonedc.com",
+  "description": "DayOne is delivering next-gen digital infrastructure to power the world’s most connected industries.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "coatue"
+    "coatue",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-16"
 }

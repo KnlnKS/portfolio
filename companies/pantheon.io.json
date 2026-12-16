@@ -1,11 +1,12 @@
 {
   "name": "Pantheon",
   "status": "active",
-  "description": "Pantheon.io is the platform built for WordPress, Drupal, and Next.js. We deliver your business needs to build, host, and manage with digital speed and agility.",
-  "describedBy": "pantheon.io",
+  "description": "Pantheon is providing a better way to build modern websites that deliver extraordinary results.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "scale-venture-partners",
-    "first-round"
+    "first-round",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

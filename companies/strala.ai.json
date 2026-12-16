@@ -1,0 +1,14 @@
+{
+  "name": "Strala",
+  "status": "active",
+  "description": "Strala Group is an insurance company that provides an AI-powered outsourced claims processor for insurance carriers, captives, and MGAs.",
+  "describedBy": "emergence",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "strala-ai"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,10 +1,12 @@
 {
   "name": "DCG",
+  "status": "active",
   "description": "Building bitcoin and blockchain companies to accelerate the development of a better financial system.",
   "describedBy": "bain-capital-ventures",
   "investors": [
     "ribbit-capital",
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

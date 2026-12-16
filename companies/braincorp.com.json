@@ -1,0 +1,14 @@
+{
+  "name": "Brain Corp",
+  "status": "active",
+  "description": "Brain Corp is developing intelligent, autonomous navigation systems for everyday machines.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "braincorporation"
+  },
+  "searched": "2026-12-16"
+}

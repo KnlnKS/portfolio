@@ -4,7 +4,8 @@
   "description": "Cloud-native cyber deception",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "firstmark"
   ],
   "board": {
     "ats": "ashby",

@@ -10,7 +10,8 @@
     "ats": "ashby",
     "board": "recharge"
   },
-  "searched": "2026-12-08",
+  "guessed": true,
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "aliases": [

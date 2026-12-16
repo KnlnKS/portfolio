@@ -1,0 +1,14 @@
+{
+  "name": "Mend",
+  "status": "active",
+  "description": "Traditional application security misses AI risk. Standalone AI security tools miss your code. Mend.io closes the gap with unified security for AppSec and AI.",
+  "describedBy": "mend.io",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mend-io"
+  },
+  "searched": "2026-12-16"
+}

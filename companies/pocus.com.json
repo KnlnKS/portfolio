@@ -1,11 +1,12 @@
 {
   "name": "Pocus",
-  "status": "active",
+  "status": "acquired",
   "description": "Help 10x sales teams with AI-driven sales playbooks, account research, and prospecting. Equip reps with precise signals to power every GTM playbook across the entire customer journey.",
   "describedBy": "pocus.com",
   "investors": [
     "coatue",
-    "first-round"
+    "first-round",
+    "pear-vc"
   ],
   "override": {
     "status": "acquired",

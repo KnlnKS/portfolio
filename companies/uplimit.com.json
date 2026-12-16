@@ -1,10 +1,15 @@
 {
   "name": "Uplimit",
-  "status": "acquired",
+  "status": "active",
   "description": "Define learning objectives this morning. Ship your first program this afternoon. Know if it's working by Friday.",
   "describedBy": "uplimit.com",
   "investors": [
     "salesforce-ventures",
     "greylock"
-  ]
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "ddd0dcc9-a311-4b3a-853c-2529114b313b"
+  },
+  "searched": "2026-12-16"
 }

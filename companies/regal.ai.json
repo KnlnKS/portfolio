@@ -1,0 +1,14 @@
+{
+  "name": "Regal",
+  "status": "active",
+  "description": "Build long-horizon agentic experiences that handle business-critical work and increase customer lifetime value.",
+  "describedBy": "regal.ai",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "regal.ai"
+  },
+  "searched": "2026-12-16"
+}

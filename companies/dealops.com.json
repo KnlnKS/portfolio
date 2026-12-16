@@ -1,9 +1,11 @@
 {
   "name": "Dealops",
+  "status": "active",
   "description": "Deal pricing platform for high-growth B2B companies.",
   "describedBy": "general-catalyst",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "pear-vc"
   ],
   "board": {
     "ats": "ashby",

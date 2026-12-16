@@ -4,7 +4,8 @@
   "description": "AI-powered flow cytometry analysis software for conventional and spectral data: Resolve takes raw FCS files to phenotyped cells and a report for every sample.",
   "describedBy": "ozette.com",
   "investors": [
-    "madrona"
+    "madrona",
+    "m12"
   ],
   "searched": "2026-12-13",
   "override": {

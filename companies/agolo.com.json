@@ -1,0 +1,14 @@
+{
+  "name": "Agolo",
+  "status": "active",
+  "description": "Source-cited AI answers for support, maintenance, and military teams. No hallucinations, ever.",
+  "describedBy": "agolo.com",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "implicit"
+  },
+  "searched": "2026-12-16"
+}

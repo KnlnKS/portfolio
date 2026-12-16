@@ -1,10 +1,11 @@
 {
-  "name": "Loop",
+  "name": "Loop Returns",
   "status": "active",
   "description": "Loop's AI-powered platform unites tracking, editing, returns, exchanges, fraud prevention, shipping and more.",
   "describedBy": "crv",
   "investors": [
-    "crv"
+    "crv",
+    "firstmark"
   ],
   "board": {
     "ats": "lever",

@@ -1,0 +1,13 @@
+{
+  "name": "Pico",
+  "description": "Pico is a leading provider of technology services for the financial markets community. Pico provides a best-in-class portfolio of innovative, transparent, low-latency markets solutions coupled with an agile and expert service delivery model. Instant access to financial markets is provided via PicoNet™, a globally comprehensive network platform instrumented natively with Corvil analytics and telemetry. Clients choose Pico when they want the freedom to move fast and create an operational edge in the fast-paced world of financial markets.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "picoquantitativetrading"
+  },
+  "searched": "2026-12-16"
+}

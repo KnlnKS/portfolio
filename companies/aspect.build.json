@@ -1,0 +1,9 @@
+{
+  "name": "Aspect Build",
+  "description": "As developers, we understand the challenges of maintaining productivity as a project scales with more team members and lines of code. We love monorepos, but we don't love the drag they can introduce on developer satisfaction and efficiency. Bazel is a powerful solution, but it has a steep learning curve. Aspect steps in to bridge this divide, streamlining Bazel adoption and management for Developer Infrastructure teams.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ConfigHub",
+  "status": "active",
+  "description": "Production change is now the bottleneck. With ConfigHub, people and agents change live systems as fast as software is written. Every change coordinated, checked and recorded.",
+  "describedBy": "confighub.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

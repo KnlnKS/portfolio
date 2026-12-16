@@ -1,9 +1,10 @@
 {
   "name": "Metsera",
   "status": "acquired",
-  "description": "Metsera is now part of Pfizer! Together with our Pfizer colleagues, we will continue our mission to advance the next generation of medicines for obesity and cardiometabolic diseases. Learn more here: https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera Metsera social media accounts, including this page, will no longer be active or monitored. Please follow Pfizer for updates: https://www.linkedin.com/company/pfizer/",
-  "describedBy": "gv",
+  "description": "Metsera is accelerating next generation medicines and combination therapies, shaping the future treatment of obesity and metabolic diseases.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ]
 }

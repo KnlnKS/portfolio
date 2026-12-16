@@ -4,7 +4,8 @@
   "description": "Software for pharmacies to move beyond dispensing",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "m12"
   ],
   "board": {
     "ats": "yc",

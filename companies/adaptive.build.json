@@ -4,7 +4,9 @@
   "description": "AI agents handle job costing, AP, billing, and WIP for construction companies. Works with QuickBooks, Foundation, and Sage. No ERP migration needed.",
   "describedBy": "adaptive.build",
   "investors": [
-    "a16z"
+    "a16z",
+    "pear-vc",
+    "emergence"
   ],
   "board": {
     "ats": "ashby",

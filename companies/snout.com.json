@@ -1,0 +1,14 @@
+{
+  "name": "SnoutID",
+  "status": "active",
+  "description": "Snout helps veterinary clinics offer affordable monthly pet wellness plans, making preventive care accessible and stress-free for pet owners.",
+  "describedBy": "snout.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "snout"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Orchard",
+  "description": "With Orchard, buying a new home is simple and stress-free. Orchard enables you to buy your next house before selling your current home. Get started today.",
+  "describedBy": "orchard.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "orchard"
+  },
+  "searched": "2026-12-16"
+}

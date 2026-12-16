@@ -4,7 +4,8 @@
   "description": "Exchange your rentals for shares in a diversified real estate fund via a 721 exchange. Defer capital gains taxes, keep the income, retire from landlording.",
   "describedBy": "flockhomes.com",
   "investors": [
-    "a16z"
+    "a16z",
+    "pear-vc"
   ],
   "board": {
     "ats": "greenhouse",

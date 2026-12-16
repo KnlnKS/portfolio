@@ -1,0 +1,14 @@
+{
+  "name": "Phaselaw",
+  "status": "active",
+  "description": "Cut review time by up to 92%. Automate deduplication, document review and redaction for DSARs, FOI, public records and legal disclosures.",
+  "describedBy": "phase.law",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pear-vc"
+  },
+  "searched": "2026-12-16"
+}

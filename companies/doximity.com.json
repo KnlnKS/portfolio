@@ -1,0 +1,14 @@
+{
+  "name": "Doximity",
+  "status": "public",
+  "description": "Doximity is an online networking service for medical professionals. Launched in 2010, the platform offers its members curated medical news, telehealth tools, and case collaboration.",
+  "describedBy": "emergence",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "doximity"
+  },
+  "searched": "2026-12-16"
+}

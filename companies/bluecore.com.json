@@ -5,7 +5,8 @@
   "describedBy": "norwest",
   "investors": [
     "felicis",
-    "norwest"
+    "norwest",
+    "firstmark"
   ],
   "override": {
     "fallback": "acquired",

@@ -1,0 +1,15 @@
+{
+  "name": "Cloudbeds",
+  "status": "active",
+  "description": "Cloudbeds is providing hotel owners with an integrated platform to manage and grow their business.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cloudbeds"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

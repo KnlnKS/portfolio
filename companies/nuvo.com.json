@@ -1,10 +1,12 @@
 {
   "name": "Nuvo",
+  "status": "active",
   "description": "Nuvo is building the infrastructure to accelerate the trade of physical goods.",
   "describedBy": "index-ventures",
   "investors": [
     "sequoia",
-    "index-ventures"
+    "index-ventures",
+    "pear-vc"
   ],
   "board": {
     "ats": "gem",

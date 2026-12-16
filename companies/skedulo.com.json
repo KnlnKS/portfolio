@@ -1,0 +1,15 @@
+{
+  "name": "Skedulo",
+  "status": "active",
+  "description": "Skedulo is empowering organizations to manage, engage, and analyze their deskless workforce.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "m12",
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "skedulo"
+  },
+  "searched": "2026-12-16"
+}

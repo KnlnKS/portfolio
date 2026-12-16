@@ -4,9 +4,9 @@
   "description": "Next Billion is an influential spatial data + AI platform that helps enterprises build, scale and manage their own mapping ecosystem. Their AI-powered unified platform solves highly complex location problems. NextBillion.ai’s aim is to build a self-sustaining location ecosystem for every enterprise — enabling a billion different maps for millions of enterprises.",
   "describedBy": "lightspeed",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "m12"
   ],
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "Velocitor Solutions completed its purchase on 1 October 2025, keeping the brand (worktruckonline.com, sdcexec.com); M12 lists it as exited."

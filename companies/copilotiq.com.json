@@ -1,10 +1,11 @@
 {
   "name": "CopilotIQ",
   "status": "active",
-  "description": "Transform your health plan with CopilotIQ's patient-centric platform. Harness the power of data to drive actionable insights and improve outcomes.",
-  "describedBy": "copilotiq.com",
+  "description": "CopilotIQ is using data and machine learning to help clinicians predict and prevent serious medical events.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

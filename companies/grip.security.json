@@ -1,0 +1,13 @@
+{
+  "name": "Grip Security",
+  "description": "Grip delivers AI SaaS security, discovering shadow AI, securing non-human identities, and enforcing continuous governance across enterprise SaaS.",
+  "describedBy": "grip.security",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "grip/a8.001"
+  },
+  "searched": "2026-12-16"
+}

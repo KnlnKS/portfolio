@@ -1,9 +1,11 @@
 {
-  "name": "Fetch Rewards",
+  "name": "Fetch",
+  "status": "active",
   "description": "Mobile shopping platform that rewards shoppers with savings on everyday purchases by simply scanning a receipt",
   "describedBy": "iconiq",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-13",
   "override": {

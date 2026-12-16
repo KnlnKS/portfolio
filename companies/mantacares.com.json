@@ -1,0 +1,14 @@
+{
+  "name": "Manta Cares",
+  "status": "active",
+  "description": "Navigate your cancer journey confidently. Free Cancer Maps, tools, and expert resources for breast & lung cancer patients, survivors, and care partners.",
+  "describedBy": "mantacares.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mantacares"
+  },
+  "searched": "2026-12-16"
+}

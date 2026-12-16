@@ -1,9 +1,11 @@
 {
   "name": "Big Health",
-  "description": "Proven digital treatments and programs that deliver effective, accessible care for the most common mental health conditions. Get started today.",
-  "describedBy": "bighealth.com",
+  "status": "active",
+  "description": "Big Health is using digital therapeutics to expand access to non-drug alternatives for mental health.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "lever",

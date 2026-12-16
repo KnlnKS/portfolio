@@ -1,10 +1,11 @@
 {
   "name": "Nauto",
   "status": "active",
-  "description": "Self driving made simple.",
-  "describedBy": "greylock",
+  "description": "Nauto is using AI to make driving safer and smarter.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "greylock"
+    "greylock",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-14"
 }

@@ -1,0 +1,9 @@
+{
+  "name": "SurrealDB",
+  "description": "SurrealDB is the database and memory for every agent: it starts on its first query, scales to zero, speaks PostgreSQL and MySQL, and remembers in one query.",
+  "describedBy": "surrealdb.com",
+  "investors": [
+    "firstmark"
+  ],
+  "searched": "2026-12-16"
+}

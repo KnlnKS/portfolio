@@ -1,13 +1,14 @@
 {
   "name": "Cameo",
   "status": "active",
-  "description": "Marketplace for consumers to book short-form video shout outs from celebrities",
-  "describedBy": "lightspeed",
+  "description": "Cameo is connecting fans directly with their favorite pop culture icons via personalized video messages, live calls, and direct messages.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "lightspeed",
     "bain-capital-ventures",
     "gv",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-14"
 }

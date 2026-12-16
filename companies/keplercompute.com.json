@@ -1,0 +1,14 @@
+{
+  "name": "Kepler Computing",
+  "description": "Kepler builds frontier memory and logic for AI.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "keplercompute"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

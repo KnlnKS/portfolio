@@ -10,6 +10,11 @@
     "iconiq",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "gem",
+    "board": "gem"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "No sale found; Gem launched products in 2026, checked on 2026-12-16."

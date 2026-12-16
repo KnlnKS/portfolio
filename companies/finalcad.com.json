@@ -1,9 +1,13 @@
 {
   "name": "Finalcad",
-  "status": "acquired",
   "description": "Pilotez vos projets avec Finalcad, logiciel de suivi de chantier d’Orisha Construction. coordination, qualité et sécurité sur vos chantiers.",
   "describedBy": "finalcad.com",
   "investors": [
     "salesforce-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.orisha.com"
+  },
+  "searched": "2026-12-16"
 }

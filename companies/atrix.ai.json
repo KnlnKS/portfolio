@@ -1,0 +1,15 @@
+{
+  "name": "Atrix AI",
+  "status": "active",
+  "description": "Atrix AI helps Medical Affairs, Commercial, Clinical, and Regulatory teams unlock the potential of their data to drive strategic outcomes that advance their missions.",
+  "describedBy": "atrix.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "atrix"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

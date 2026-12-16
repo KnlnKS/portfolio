@@ -1,10 +1,12 @@
 {
   "name": "Reibus International",
+  "status": "active",
   "description": "Reibus is a marketplace for buying and selling industrial commodities.",
   "describedBy": "initialized",
   "investors": [
     "battery-ventures",
-    "initialized"
+    "initialized",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-11",
   "override": {

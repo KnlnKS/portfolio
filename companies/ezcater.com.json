@@ -1,12 +1,13 @@
 {
   "name": "ezcater",
   "status": "active",
-  "description": "Get office catering from restaurants near you. Check out menus, reviews, and on-time delivery ratings.",
-  "describedBy": "ezcater.com",
+  "description": "ezCater is redefining corporate catering in its mission to feed every workplace.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "lightspeed",
     "insight-partners",
-    "iconiq"
+    "iconiq",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,0 +1,14 @@
+{
+  "name": "TrueFoundry",
+  "description": "Deploy, secure, and scale LLMs and AI agents with TrueFoundry's enterprise AI Gateway and MCP Gateway. Rate limiting, observability, and compliance built in.",
+  "describedBy": "truefoundry.com",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "truefoundry"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

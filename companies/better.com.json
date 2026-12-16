@@ -1,9 +1,11 @@
 {
   "name": "Better Mortgage",
-  "description": "Better Mortgage Corporation is a direct lender dedicated to providing a fast, transparent digital mortgage experience backed by superior customer support.",
-  "describedBy": "better.com",
+  "status": "public",
+  "description": "Better is unlocking new opportunities throughout the homeownership journey.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

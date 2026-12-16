@@ -1,0 +1,10 @@
+{
+  "name": "Oodle AI",
+  "status": "active",
+  "description": "Observability built for agents. Give AI full production context across software and agents, with full-fidelity telemetry and sub-second queries at 80% lower cost.",
+  "describedBy": "oodle.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

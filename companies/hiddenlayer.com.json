@@ -1,0 +1,15 @@
+{
+  "name": "HiddenLayer",
+  "status": "active",
+  "description": "Secure your AI with HiddenLayer’s end-to-end platform that detects threats, protects models, and ensures safe, compliant AI adoption at scale.",
+  "describedBy": "hiddenlayer.com",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hiddenlayer"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

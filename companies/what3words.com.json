@@ -1,0 +1,13 @@
+{
+  "name": "What3Words",
+  "description": "Every 3 metre square of the world has been given a unique combination of three words. Used for e-commerce and delivery, navigation, emergencies and more.",
+  "describedBy": "what3words.com",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "what3words"
+  },
+  "searched": "2026-12-16"
+}

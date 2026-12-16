@@ -1,0 +1,14 @@
+{
+  "name": "Philo Labs",
+  "status": "active",
+  "description": "We build parallel universes and evals so visual agents can improve themselves, across temporal, spatial and causal reasoning.",
+  "describedBy": "philolabs.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "philolabs"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,11 +1,12 @@
 {
   "name": "Andela",
   "status": "active",
-  "description": "Andela helps enterprises adopt and deliver AI: assess how engineering teams use AI, build agentic engineering skills and deploy AI in production.",
-  "describedBy": "andela.com",
+  "description": "Andela is building a global talent marketplace that connects top organizations with technologists.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "salesforce-ventures",
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

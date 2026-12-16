@@ -1,10 +1,12 @@
 {
   "name": "RightHand Robotics",
-  "description": "RightHand Robotics offers advanced robotic piece-picking technology for efficient and predictable order fulfillment. Contact us today to learn how.",
-  "describedBy": "righthandrobotics.com",
+  "status": "active",
+  "description": "RightHand Robotics is building a data-driven picking platform for predictable order fulfillment.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "menlo-ventures",
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "breezy",

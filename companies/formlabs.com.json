@@ -1,10 +1,11 @@
 {
   "name": "Formlabs",
   "status": "active",
-  "description": "Formlabs is the largest supplier of professional stereolithography (SLA) and selective laser sintering (SLS) 3D printers in the world.",
-  "describedBy": "formlabs.com",
+  "description": "Formlabs is expanding access to 3D printing, so anyone can make anything.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "nea"
+    "nea",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

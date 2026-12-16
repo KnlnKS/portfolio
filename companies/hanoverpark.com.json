@@ -1,0 +1,14 @@
+{
+  "name": "Hanover Park",
+  "status": "active",
+  "description": "Hanover Park is an information technology company that offers fund administration, portfolio management, artificial intelligence, enterprise resource planning, analytics, data collection, and SaaS services.",
+  "describedBy": "emergence",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hanover-park"
+  },
+  "searched": "2026-12-16"
+}

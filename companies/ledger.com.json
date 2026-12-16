@@ -1,0 +1,13 @@
+{
+  "name": "Ledger",
+  "description": "Secure your crypto assets such as Bitcoin, Ethereum, XRP, Monero, and more. Give yourself peace of mind by knowing that your cryptocurrencies are safe",
+  "describedBy": "ledger.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ledger"
+  },
+  "searched": "2026-12-16"
+}

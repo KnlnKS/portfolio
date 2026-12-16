@@ -4,7 +4,8 @@
   "description": "August is automating legal workflows end-to-end for mid-market law firms.",
   "describedBy": "nea",
   "investors": [
-    "nea"
+    "nea",
+    "pear-vc"
   ],
   "board": {
     "ats": "ashby",

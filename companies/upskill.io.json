@@ -1,9 +1,13 @@
 {
   "name": "Upskill",
-  "status": "acquired",
   "description": "Upskill provides wearable technology to connect hands-on workers from the factory to the warehouse to the jobsite.",
   "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "teamviewer.teamtailor.com"
+  },
+  "searched": "2026-12-16"
 }

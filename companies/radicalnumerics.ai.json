@@ -1,9 +1,11 @@
 {
   "name": "Radical Numerics",
+  "status": "active",
   "description": "Radical Numerics is building biological AI to understand, predict, and design biology while strengthening defenses against biological threats.",
   "describedBy": "radicalnumerics.ai",
   "investors": [
-    "obvious-ventures"
+    "obvious-ventures",
+    "emergence"
   ],
   "board": {
     "ats": "ashby",

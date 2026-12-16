@@ -1,0 +1,14 @@
+{
+  "name": "DICE",
+  "status": "active",
+  "description": "DICE is connecting fans to live shows and streams spanning music, arts and culture.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "dice"
+  },
+  "searched": "2026-12-16"
+}

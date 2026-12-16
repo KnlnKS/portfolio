@@ -1,0 +1,13 @@
+{
+  "name": "Bonusly",
+  "description": "Bonusly is the recognition and rewards platform teams love to use. Celebrate wins, reward great work, and see your culture in real time.",
+  "describedBy": "bonusly.com",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "bonusly"
+  },
+  "searched": "2026-12-16"
+}

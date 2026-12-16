@@ -1,10 +1,11 @@
 {
   "name": "M1",
   "status": "active",
-  "description": "Welcome to M1, where long-term wealth-builders invest, save, and borrow with built-in fiduciary advice from M1 Advisor.",
-  "describedBy": "m1.com",
+  "description": "M1 Finance is building a finance super app to help people manage and grow their money with control and automation.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "coatue"
+    "coatue",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "smartrecruiters",

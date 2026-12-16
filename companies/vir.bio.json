@@ -1,10 +1,11 @@
 {
   "name": "Vir Biotechnology",
   "status": "public",
-  "description": "Vir is leveraging immunologic breakthroughs to address unmet patient needs in infectious disease and beyond.",
-  "describedBy": "vir.bio",
+  "description": "Vir is integrating breakthroughs in science, technology, and medicine to transform the treatment of infectious diseases.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

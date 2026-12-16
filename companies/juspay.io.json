@@ -1,10 +1,11 @@
 {
   "name": "Juspay",
   "status": "active",
-  "description": "Digital payment solutions",
-  "describedBy": "accel",
+  "description": "Juspay is unifying payment options to offer a seamless, secure, and reliable digital experience.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "accel"
+    "accel",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-11"
 }

@@ -1,0 +1,10 @@
+{
+  "name": "Foundry",
+  "status": "active",
+  "description": "Mithril orchestrates multi-cloud GPUs so you don't have to. Provision GPU VMs and run ML workloads through a single platform with transparent pricing.",
+  "describedBy": "mlfoundry.com",
+  "investors": [
+    "m12"
+  ],
+  "searched": "2026-12-16"
+}

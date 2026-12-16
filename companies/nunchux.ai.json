@@ -1,0 +1,14 @@
+{
+  "name": "Nunchux",
+  "status": "active",
+  "description": "Leading the next generation of efficient multimodal AI.",
+  "describedBy": "nunchux.ai",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "nunchux"
+  },
+  "searched": "2026-12-16"
+}

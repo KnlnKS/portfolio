@@ -1,0 +1,13 @@
+{
+  "name": "Skylo",
+  "description": "Skylo Technologies is a satellite network service provider offering a hybrid capability that allows off-the-shelf, NTN-capable cellular chipsets and devices to connect directly over existing satellites. Devices connected over satellite are managed and served by Skylo’s commercial NTN vRAN, featuring a 3GPP standards-based cloud-native base station and core. Skylo works with existing satellite operators, terrestrial mobile network operators, and device makers to provide subscribers with an anywhere, anytime connectivity solution that seamlessly roams between terrestrial and satellite networks.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "skylo"
+  },
+  "searched": "2026-12-16"
+}

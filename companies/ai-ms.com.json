@@ -1,0 +1,10 @@
+{
+  "name": "AI Medical Service",
+  "status": "active",
+  "description": "AI Medical Service is using AI to improve the accuracy of endoscopic exams in detecting early-stage cancer.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MerQube",
+  "description": "MerQube is a pioneer in the development of technology for next generation index-linked investing. Index-linked investing underpins the USD 17 trillion global passive investment industry.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "merqube"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Articul8 AI",
+  "description": "The Domain-Specific GenAI Platform, Purpose-Built for Your Data and Mission",
+  "describedBy": "articul8.ai",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "articul8"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

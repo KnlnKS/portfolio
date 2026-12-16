@@ -1,10 +1,11 @@
 {
   "name": "Dewpoint Therapeutics",
   "status": "active",
-  "description": "Dewpoint Therapeutics is a biotech company developing a drug platform that targets biomolecular condensates. Its technology uses machine-learning-based image analysis tools for visualizing condensates and offers an engine for genetically linked condensatopathy, which is a collection of engineered cell lines with trackable condensates to prevent harmful protein sequestration, helping healthcare providers to have access to new therapies to address unmet needs. The company was founded in 2018 and is headquartered in Boston, Massachusetts.",
-  "describedBy": "general-catalyst",
+  "description": "Dewpoint is translating condensate biology into much-needed medicines.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-10"
 }

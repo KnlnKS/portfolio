@@ -1,0 +1,14 @@
+{
+  "name": "Esusu",
+  "status": "active",
+  "description": "Esusu is building a platform for renter financial health.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "deel",
+    "board": "b5e3689c-100a-472f-a2ad-4409cf300896"
+  },
+  "searched": "2026-12-16"
+}

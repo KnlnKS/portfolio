@@ -1,0 +1,10 @@
+{
+  "name": "Sparse Labs",
+  "status": "active",
+  "description": "The visual pathway for robotics. Compression, preprocessing and annotation for training data.",
+  "describedBy": "sparselabs.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

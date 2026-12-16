@@ -1,9 +1,11 @@
 {
-  "name": "Nightfall (Shoreline Labs)",
+  "name": "Nightfall",
+  "status": "active",
   "description": "Providing easy-to-use, effective cloud data leak prevention with machine learning-powered Cloud-Native Data Protection.",
   "describedBy": "bain-capital-ventures",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "pear-vc"
   ],
   "board": {
     "ats": "ashby",

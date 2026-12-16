@@ -1,0 +1,14 @@
+{
+  "name": "Edera",
+  "status": "active",
+  "description": "Edera is the secure execution platform for all software. Hardware-enforced isolation for every workload, agent, and container — with zero performance tax.",
+  "describedBy": "edera.dev",
+  "investors": [
+    "m12"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "edera"
+  },
+  "searched": "2026-12-16"
+}

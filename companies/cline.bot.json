@@ -1,0 +1,15 @@
+{
+  "name": "Cline",
+  "status": "active",
+  "description": "Cline is a developer of an open-source AI coding agent that automates software creation tasks within integrated development environments. It supports planning, file editing, terminal operations, and web browsing, all under user supervision. Cline integrates with multiple AI models and uses client-side architecture so code and API usage stay under user control. The product includes Plan Mode and Model Context Protocol (MCP) integration, enabling exploration of codebases, defining project-specific rules, and accessing external systems. It also offers team features like shared credits, admin controls, usage analytics, and audit logging, built on top of the same transparent, open-source core.",
+  "describedBy": "emergence",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cline"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

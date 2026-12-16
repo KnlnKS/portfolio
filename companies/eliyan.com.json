@@ -1,0 +1,13 @@
+{
+  "name": "Eliyan",
+  "description": "Chiplet bandwidth without the interposer. NuLink and NuLink-X interconnect IP that smashes the I/O wall in Gen AI sub-systems.",
+  "describedBy": "eliyan.com",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "eliyan"
+  },
+  "searched": "2026-12-16"
+}

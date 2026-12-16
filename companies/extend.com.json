@@ -1,0 +1,14 @@
+{
+  "name": "Extend",
+  "status": "active",
+  "description": "Extend is providing extended warranties to help customers protect their purchases.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "extend"
+  },
+  "searched": "2026-12-16"
+}

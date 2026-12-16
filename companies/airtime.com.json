@@ -1,10 +1,12 @@
 {
   "name": "Airtime",
-  "description": "Look your best on video. Present with impact. Virtual backgrounds, screen recorder, present with a friend. Works with Zoom, Meet, Teams, and Webex.",
-  "describedBy": "airtime.com",
+  "status": "active",
+  "description": "Airtime is creating a new way to communicate via video.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "sequoia",
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-12",
   "override": {

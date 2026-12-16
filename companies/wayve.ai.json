@@ -1,0 +1,15 @@
+{
+  "name": "Wayve",
+  "status": "active",
+  "description": "Wayve is redefining autonomous driving with end-to-end AI solutions that provide adaptable, scalable autonomy across the world.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wayve"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

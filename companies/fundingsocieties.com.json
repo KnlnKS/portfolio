@@ -1,0 +1,14 @@
+{
+  "name": "Funding Societies",
+  "status": "active",
+  "description": "Funding Societies is advancing financing, software, and neobanking to SMEs in Southeast Asia.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "fundingsocieties"
+  },
+  "searched": "2026-12-16"
+}

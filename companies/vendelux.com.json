@@ -1,0 +1,14 @@
+{
+  "name": "Vendelux",
+  "description": "Vendelux is a provider of an AI-powered event intelligence platform that helps marketers make more data-driven decisions around event attendance, sponsorship, and hosting. Customers match CRM data against a proprietary database of over 30,000 events, including speaker, sponsor, and attendee information, to easily find their prospects, customers, and competitors everywhere they are going to be.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vendelux"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

@@ -1,10 +1,11 @@
 {
   "name": "FirstCry",
-  "status": "active",
+  "status": "public",
   "description": "The market leader in the online baby &amp; kids segment the market leader in the fast growing babycare retailing market in India",
   "describedBy": "nea",
   "investors": [
-    "nea"
+    "nea",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-15"
 }

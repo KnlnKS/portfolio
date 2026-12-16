@@ -1,10 +1,11 @@
 {
   "name": "Plume",
   "status": "active",
-  "description": "Plume Console brings the intelligence of Plume’s AI-native platform directly to your teams for measurable impact.",
-  "describedBy": "plume.com",
+  "description": "Plume enables smarter connectivity and experiences in homes and beyond through its cloud data platform.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "softbank-vision-fund"
   ],
   "override": {
     "board": {

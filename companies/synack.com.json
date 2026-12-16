@@ -1,10 +1,12 @@
 {
   "name": "Synack",
   "status": "acquired",
-  "description": "Synack combines AI-powered penetration testing with elite human researchers to deliver continuous pentesting at scale on a modern PTaaS platform.",
-  "describedBy": "synack.com",
+  "description": "We are Synack, the premier on-demand security platform for continuous penetration testing and vulnerability management.",
+  "describedBy": "intel-capital",
   "investors": [
     "gv",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "m12",
+    "intel-capital"
   ]
 }

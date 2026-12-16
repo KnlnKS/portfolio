@@ -1,0 +1,14 @@
+{
+  "name": "Agile Robots",
+  "status": "active",
+  "description": "Agile Robots is connecting AI with advanced robotics to solve challenging industry problems.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "agilerobotsse"
+  },
+  "searched": "2026-12-16"
+}

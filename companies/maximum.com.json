@@ -1,0 +1,13 @@
+{
+  "name": "Maximum",
+  "status": "active",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "maximum"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

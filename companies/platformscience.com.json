@@ -1,10 +1,17 @@
 {
   "name": "Platform Science",
-  "description": "Platform Science delivers fleet management solutions and telematics software built for drivers. Get ELD, apps, and real-time insights. Contact us.",
-  "describedBy": "platformscience.com",
+  "status": "active",
+  "description": "Platform Science is developing a fleet management platform to streamline logistics.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "8vc"
+    "8vc",
+    "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "platformscience"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "acquired",
     "why": "Trimble agreed to acquire Platform Science; its site is still live with a 2026 copyright."

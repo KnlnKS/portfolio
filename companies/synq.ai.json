@@ -4,7 +4,8 @@
   "description": "Synq is the AI-native HCM built for the agentic era. It does the HR work: answers people in Slack and Teams, runs HR cycles and builds what you describe.",
   "describedBy": "synq.ai",
   "investors": [
-    "accel"
+    "accel",
+    "intel-capital"
   ],
   "board": {
     "ats": "comeet",

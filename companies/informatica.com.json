@@ -1,10 +1,11 @@
 {
   "name": "Informatica",
-  "status": "acquired",
+  "status": "public",
   "description": "Power every agent with AI-ready data with best-in-class enterprise cloud data management solutions from Informatica.",
   "describedBy": "informatica.com",
   "investors": [
     "lightspeed",
     "salesforce-ventures"
-  ]
+  ],
+  "searched": "2026-12-16"
 }

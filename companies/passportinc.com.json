@@ -1,7 +1,8 @@
 {
   "name": "Passport",
-  "description": "Passport is the #1 parking compliance platform for cities — mobile payments, digital enforcement, permitting, and curbside management. Trusted by 800+ agencies.",
-  "describedBy": "passportinc.com",
+  "status": "acquired",
+  "description": "Powering all your parking and mobility needs on one platform.",
+  "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
   ],

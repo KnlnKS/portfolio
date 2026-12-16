@@ -4,7 +4,8 @@
   "description": "Envisagenics is an Artificial Intelligence-driven biotechnology company that focuses on the discovery of novel RNA splicing variants that cause cancer and other genetic diseases. Its principal technology is the SpliceCore® discovery platform. The platform re-envisions the human genome with a validated exon-centric approach, combined with machine learning algorithms and high-performance computing. It is up to 250 times more likely to discover novel targets than gene-centric discovery tools. Using innovative technology and RNA analysis expertise, Envisagenics accelerates the development of highly specific therapeutics that modulate RNA splicing events that drive pathogenesis of oncology, neurodegenerative, and metabolic disorders.",
   "describedBy": "madrona",
   "investors": [
-    "madrona"
+    "madrona",
+    "m12"
   ],
   "searched": "2026-12-13"
 }

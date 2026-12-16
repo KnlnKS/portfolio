@@ -1,0 +1,14 @@
+{
+  "name": "LM Studio",
+  "description": "LM Studio builds local AI apps without dealing with dependencies.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "lm-studio"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

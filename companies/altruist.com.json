@@ -1,11 +1,16 @@
 {
   "name": "Altruist",
-  "status": "acquired",
+  "status": "active",
   "description": "Altruist combines a self-clearing brokerage with software for account opening, trading, reporting, and billing.",
   "describedBy": "iconiq",
   "investors": [
     "insight-partners",
     "salesforce-ventures",
     "iconiq"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "altruist"
+  },
+  "searched": "2026-12-16"
 }

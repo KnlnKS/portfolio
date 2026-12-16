@@ -1,0 +1,9 @@
+{
+  "name": "Estuary",
+  "description": "Estuary (formerly Estuary Flow) runs CDC, ETL and streaming pipelines in one managed platform, moving data to your warehouse, lake and AI apps.",
+  "describedBy": "estuary.dev",
+  "investors": [
+    "firstmark"
+  ],
+  "searched": "2026-12-16"
+}

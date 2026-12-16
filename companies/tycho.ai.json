@@ -1,0 +1,13 @@
+{
+  "name": "Tycho Ai",
+  "description": "Tycho AI is an unmanned aerial vehicle technology (UAV) company building resilient navigation and AI systems for unmanned vehicles.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tycho-ai"
+  },
+  "searched": "2026-12-16"
+}

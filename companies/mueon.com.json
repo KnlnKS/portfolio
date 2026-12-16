@@ -1,0 +1,14 @@
+{
+  "name": "Mueon",
+  "description": "Mueon Corporation is pioneering exponential computing by rethinking data center architecture. Its core innovation, Cubelets™, replaces racks of servers and cables with modular, stackable units that combine compute, memory, power delivery, and thermal management – reducing space, improving efficiency, and simplifying integration.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mueon"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

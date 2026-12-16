@@ -1,0 +1,13 @@
+{
+  "name": "EUV Tech",
+  "description": "Founded in 1997, EUV Tech is a pioneer and global leader in the development and fabrication of EUV metrology tools for advanced computer chip manufacturing. EUV Tech supplies the semiconductor industry with leading-edge metrology solutions using ultra-short wavelength extreme ultraviolet light. EUV Tech’s tools enable the fabrication of the most advanced computer chips and are found on the production lines of the world’s leading chip manufacturers and their mask suppliers. Please visit euvtech.com for more information.",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "euvtech"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,9 +1,9 @@
 {
   "name": "Protect AI",
-  "status": "acquired",
   "description": "A category creator defining the MLSecOps space with a platform that addresses the security challenges faced by AI and ML systems",
   "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
-  ]
+  ],
+  "searched": "2026-12-16"
 }

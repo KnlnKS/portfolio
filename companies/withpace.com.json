@@ -1,10 +1,12 @@
 {
   "name": "Pace",
+  "status": "active",
   "description": "Pace is the AI operations partner for the world’s leading insurers. They combine AI agents with deep industry expertise to automate mission critical back-office operations.",
   "describedBy": "sequoia",
   "investors": [
     "sequoia",
-    "thrive-capital"
+    "thrive-capital",
+    "emergence"
   ],
   "board": {
     "ats": "ashby",

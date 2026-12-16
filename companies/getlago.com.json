@@ -1,10 +1,11 @@
 {
   "name": "Lago",
   "status": "active",
-  "description": "The AI Native Billing Platform",
-  "describedBy": "y-combinator",
+  "description": "Lago synchronizes customer data to business tools. The company was founded in 2021 and is headquartered in New Castle County, Delaware.",
+  "describedBy": "firstmark",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "firstmark"
   ],
   "searched": "2026-12-08"
 }

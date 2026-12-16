@@ -1,0 +1,10 @@
+{
+  "name": "Novu",
+  "status": "active",
+  "description": "Novu is the open-source notification and agent communication infrastructure. Connect AI agents and products to customers across in-app, email, SMS, push, WhatsApp, Slack, Microsoft Teams, and Telegram with one API. Start with npx novu connect.",
+  "describedBy": "novu.co",
+  "investors": [
+    "m12"
+  ],
+  "searched": "2026-12-16"
+}

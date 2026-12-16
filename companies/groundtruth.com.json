@@ -4,9 +4,10 @@
   "description": "The leading global technology platform driving in-store visits and sales by leveraging location as the primary source of intent",
   "describedBy": "ivp",
   "investors": [
-    "ivp"
+    "ivp",
+    "m12",
+    "emergence"
   ],
-  "searched": "2026-12-11",
   "override": {
     "status": "acquired",
     "why": "ZeroToOne.AI bought it on 25 March 2026 (groundtruth.com/article/zerotooneai-acquires-groundtruth); M12 lists it as exited."

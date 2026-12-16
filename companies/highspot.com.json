@@ -1,6 +1,6 @@
 {
   "name": "Highspot",
-  "status": "acquired",
+  "status": "active",
   "description": "Sales enablement platform that helps organizations increase the performance and productivity of sales teams",
   "describedBy": "iconiq",
   "investors": [
@@ -8,5 +8,6 @@
     "iconiq",
     "sapphire-ventures",
     "madrona"
-  ]
+  ],
+  "searched": "2026-12-16"
 }

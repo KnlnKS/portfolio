@@ -4,7 +4,10 @@
   "description": "End-to-end security and governance for every AI agent across the enterprise.",
   "describedBy": "norwest",
   "investors": [
-    "norwest"
+    "norwest",
+    "m12",
+    "softbank-vision-fund",
+    "intel-capital"
   ],
   "board": {
     "ats": "comeet",

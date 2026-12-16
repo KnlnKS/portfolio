@@ -1,9 +1,11 @@
 {
   "name": "Wellhub",
-  "description": "Wellhub's mission is to defeat inactivity. They help companies revolutionize how inactive employees engage in physical activity, driving lasting behavioral change. Their 2000+ clients credit Gympass' unmatched variety, convenience, and flexibility with helping to improve employee engagement, individual performance, and overall business success.",
-  "describedBy": "atomico",
+  "status": "active",
+  "description": "Wellhub is defeating inactivity through its corporate fitness platform.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "atomico"
+    "atomico",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-16",
   "override": {

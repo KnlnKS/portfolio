@@ -1,11 +1,12 @@
 {
   "name": "DriveWealth",
   "status": "active",
-  "description": "DriveWealth's award-winning APIs power modern investing for 150+ fintechs, brokers, and advisors worldwide, making it easy to launch new products fast.",
-  "describedBy": "drivewealth.com",
+  "description": "DriveWealth is helping banks and payment apps bring investing to everyone, everywhere.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "insight-partners",
-    "accel"
+    "accel",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "ashby",

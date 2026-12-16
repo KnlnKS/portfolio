@@ -1,0 +1,14 @@
+{
+  "name": "POSH",
+  "description": "Posh is a social platform designed for creating and discovering real-life experiences, ranging from club parties to music festivals. Curated by design and built for impact, Posh gives organizers and attendees the tools to create, discover, and amplify the experiences that define their scene. From intimate activities to large-scale events, we power real-world connections through seamless ticketing and event discovery.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "posh"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

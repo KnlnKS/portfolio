@@ -1,0 +1,14 @@
+{
+  "name": "Umoja",
+  "status": "active",
+  "description": "Umoja is developing a new approach to cancer therapy that retools a patient’s immune system.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "umojabiopharma"
+  },
+  "searched": "2026-12-16"
+}

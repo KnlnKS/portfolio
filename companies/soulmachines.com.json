@@ -1,10 +1,11 @@
 {
   "name": "Soul Machines",
   "status": "active",
-  "description": "Easily deploy lifelike Digital Workers across your org with Soul Machines Digital Workforce or Workforce Connect, or create AI Agents in Studio. Try free!",
-  "describedBy": "soulmachines.com",
+  "description": "Soul Machines is creating autonomously animated digital humans to create personalized customer experiences.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08"
 }

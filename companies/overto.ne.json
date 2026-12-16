@@ -1,0 +1,14 @@
+{
+  "name": "Overtone",
+  "description": "Overtone dating app uses AI and voice tools to create more personal, thoughtful connections.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "overtone"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

@@ -3,7 +3,8 @@
   "description": "Build a platform your users will love. Upbound helps Platform Engineers create environments based on Crossplane control planes. Start for free.",
   "describedBy": "upbound.io",
   "investors": [
-    "gv"
+    "gv",
+    "intel-capital"
   ],
   "board": {
     "ats": "greenhouse",

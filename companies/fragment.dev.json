@@ -1,0 +1,9 @@
+{
+  "name": "Fragment",
+  "description": "Fragment is the financial system for agentic payments. Ledger, payments, and reconciliation APIs that let AI agents move money and account for it.",
+  "describedBy": "fragment.dev",
+  "investors": [
+    "firstmark"
+  ],
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Orchid Security",
+  "description": "Identity dark matter hides in applications. Orchid makes it visible, governable, and measurable.",
+  "describedBy": "orchid.security",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "orchid_security/4a.001"
+  },
+  "searched": "2026-12-16"
+}

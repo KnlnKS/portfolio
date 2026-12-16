@@ -4,7 +4,9 @@
   "description": "Xsight Labs is a fabless semiconductor company that enables end-to-end connectivity for the next generation of cloud service providers and hyperscale data center networks.",
   "describedBy": "battery-ventures",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "m12",
+    "intel-capital"
   ],
   "searched": "2026-12-16"
 }

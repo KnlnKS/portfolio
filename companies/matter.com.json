@@ -1,0 +1,14 @@
+{
+  "name": "Matter Intelligence",
+  "status": "active",
+  "description": "Matter Intelligence is pioneering a new ultraspectral vision ecosystem that sees molecular chemistry, unlocking superintelligent vision for the physical world.",
+  "describedBy": "matter.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "matter-intelligence"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,5 +1,6 @@
 {
   "name": "PsiQuantum",
+  "status": "active",
   "description": "PsiQuantum is building the world’s first useful quantum computer.",
   "describedBy": "redpoint",
   "investors": [
@@ -7,7 +8,8 @@
     "ribbit-capital",
     "nventures",
     "redpoint",
-    "atomico"
+    "atomico",
+    "m12"
   ],
   "board": {
     "ats": "greenhouse",

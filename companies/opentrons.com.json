@@ -1,11 +1,12 @@
 {
   "name": "Opentrons",
   "status": "active",
-  "description": "We make robots for biologists.",
-  "describedBy": "y-combinator",
+  "description": "Opentrons is building an open-source robotics platform to accelerate life sciences innovation.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "khosla-ventures",
-    "y-combinator"
+    "y-combinator",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-15"
 }

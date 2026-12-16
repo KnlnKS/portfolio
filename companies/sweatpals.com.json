@@ -1,0 +1,14 @@
+{
+  "name": "SweatPals",
+  "status": "active",
+  "description": "Join wellness clubs, workout classes and recovery experiences near you. Meet people who move like you, show up together and make fitness social.",
+  "describedBy": "sweatpals.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sweatpals"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,9 +1,11 @@
 {
   "name": "Casap",
+  "status": "active",
   "description": "Casap combines AI agents and financial services expertise to resolve disputes, fraud, claims, collections and more, from first signal to final outcome.",
   "describedBy": "casap.ai",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "emergence"
   ],
   "board": {
     "ats": "gem",

@@ -1,9 +1,11 @@
 {
   "name": "Gatsby Events",
+  "status": "active",
   "description": "Gatsby is a new event tool built for teams, to make guest list planning and event coordination a breeze. They combine the beauty of invites with the behind-the-scenes functionality needed to execute on an unforgettable event — and the follow-up conversations that follow.",
   "describedBy": "8vc",
   "investors": [
-    "8vc"
+    "8vc",
+    "pear-vc"
   ],
   "searched": "2026-12-08",
   "override": {

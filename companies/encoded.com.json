@@ -1,10 +1,12 @@
 {
   "name": "Encoded Therapeutics",
-  "description": "Encoded Therapeutics, a precision gene therapy company, is developing genomics-driven medicines that have the potential to transform the treatment paradigm for severe genetic disorders.",
-  "describedBy": "menlo-ventures",
+  "status": "active",
+  "description": "Encoded Therapeutics is advancing life-changing therapies through precision medicine.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "menlo-ventures",
-    "gv"
+    "gv",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "workable",

@@ -1,9 +1,11 @@
 {
   "name": "Hi Marley",
+  "status": "active",
   "description": "The trusted communication platform for P&C insurance.",
   "describedBy": "himarley.com",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "emergence"
   ],
   "board": {
     "ats": "greenhouse",

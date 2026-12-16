@@ -1,0 +1,10 @@
+{
+  "name": "Stably AI",
+  "status": "active",
+  "description": "We make Orca, MIT open source terminal-based agent orchestrator",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-16"
+}

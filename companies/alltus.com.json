@@ -4,7 +4,8 @@
   "description": "Just Appraised makes software for local governments.",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "pear-vc"
   ],
   "board": {
     "ats": "rippling",

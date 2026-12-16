@@ -4,7 +4,8 @@
   "description": "MemVerge builds memory-centric AI infrastructure: MemoryBox for personal AI memory, Memory Machine AI for GPU orchestration, and Memory Machine X for CXL.",
   "describedBy": "memverge.ai",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "intel-capital"
   ],
   "board": {
     "ats": "bamboohr",

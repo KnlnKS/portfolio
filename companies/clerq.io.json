@@ -1,0 +1,13 @@
+{
+  "name": "Clerq",
+  "description": "Clerq is an online payment platform that provides account verification, payment processing, bookkeeping, compliance, and fraud prevention.",
+  "describedBy": "firstmark",
+  "investors": [
+    "firstmark"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "clerq"
+  },
+  "searched": "2026-12-16"
+}

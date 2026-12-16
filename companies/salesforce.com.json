@@ -1,16 +1,16 @@
 {
-  "name": "EdgeSpring",
+  "name": "Salesforce",
   "status": "public",
   "description": "Customer relationship management (CRM) services",
   "describedBy": "nea",
   "investors": [
     "kleiner-perkins",
-    "nea"
+    "nea",
+    "emergence"
   ],
-  "searched": "2026-12-13",
   "override": {
+    "status": "acquired",
     "fallback": "acquired",
-    "why": "Salesforce bought EdgeSpring in June 2013; the domain is Salesforce's own site. Salesforce acquired EdgeSpring on 12 June 2013 for about $134 million.",
-    "status": "acquired"
+    "why": "Salesforce bought EdgeSpring in June 2013; the domain is Salesforce's own site. Salesforce acquired EdgeSpring on 12 June 2013 for about $134 million."
   }
 }

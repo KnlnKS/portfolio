@@ -1,0 +1,9 @@
+{
+  "name": "Wexler",
+  "status": "acquired",
+  "description": "Wexler analyses every fact in every document to show what the evidence actually supports.",
+  "describedBy": "wexler.ai",
+  "investors": [
+    "pear-vc"
+  ]
+}

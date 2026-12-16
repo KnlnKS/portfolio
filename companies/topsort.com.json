@@ -1,0 +1,14 @@
+{
+  "name": "Topsort",
+  "status": "active",
+  "description": "Topsort is Commerce AI for retailers and marketplaces: grow your retail media network with sponsored listings, sub-5ms auctions, offsite and in-store ads.",
+  "describedBy": "topsort.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "topsort"
+  },
+  "searched": "2026-12-16"
+}

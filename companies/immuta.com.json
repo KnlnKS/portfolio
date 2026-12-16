@@ -1,0 +1,13 @@
+{
+  "name": "Immuta",
+  "description": "Immuta is the authorization layer for data access. One set of rules decides every request, in under a second, for every human and every agent.",
+  "describedBy": "immuta.com",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "immuta"
+  },
+  "searched": "2026-12-16"
+}

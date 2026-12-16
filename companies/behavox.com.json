@@ -1,9 +1,11 @@
 {
   "name": "Behavox",
+  "status": "active",
   "description": "Behavox is an AI-driven platform that transforms behavior in the financial workplace.",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

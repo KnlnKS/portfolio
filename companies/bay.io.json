@@ -4,7 +4,8 @@
   "description": "Bay is an AI agent security platform that understands organizational context and agent intent to enforce security policies across the enterprise in real time.",
   "describedBy": "battery-ventures",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "m12"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,14 @@
+{
+  "name": "Farmraise",
+  "status": "active",
+  "description": "FarmRaise helps ag organizations manage enrollment, documents, reporting, and payments for farmer programs and grants in one easy platform.",
+  "describedBy": "farmraise.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "farmraise"
+  },
+  "searched": "2026-12-16"
+}

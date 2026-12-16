@@ -1,12 +1,10 @@
 {
   "name": "Silverline",
-  "status": "active",
   "description": "From strategic planning to implementation and ongoing support, we can guide you through every phase of your Salesforce journey.",
   "describedBy": "silverlinecrm.com",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-14",
   "override": {
     "fallback": "acquired",
     "why": "The live site brands the firm as Mphasis Silverline throughout, showing Mphasis bought Silverline."

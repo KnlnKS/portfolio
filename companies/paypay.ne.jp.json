@@ -1,0 +1,14 @@
+{
+  "name": "PayPay",
+  "status": "public",
+  "description": "PayPay is transforming everyday commerce in Japan with secure, seamless mobile payments.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "paypay"
+  },
+  "searched": "2026-12-16"
+}

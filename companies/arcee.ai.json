@@ -1,0 +1,15 @@
+{
+  "name": "Arcee AI",
+  "status": "active",
+  "description": "Arcee is an open intelligence lab based in the U.S. Our models are open-weight, transparent, customizable, and built to run wherever you need them.",
+  "describedBy": "arcee.ai",
+  "investors": [
+    "m12",
+    "emergence"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "arceeai"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "TeachShare",
+  "status": "active",
+  "description": "TeachShare is where lesson creation meets learning science - a leading platform for educators to create and differentiate instructional materials and curriculum with AI. Trusted by over 100,000 educators.",
+  "describedBy": "teachshare.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pear-vc"
+  },
+  "searched": "2026-12-16"
+}

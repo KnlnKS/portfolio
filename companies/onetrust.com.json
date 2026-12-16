@@ -1,11 +1,12 @@
 {
   "name": "OneTrust",
   "status": "active",
-  "description": "OneTrust helps companies manage privacy, consent, and AI governance while automating compliance and reducing risk to build trust and drive innovation.",
-  "describedBy": "onetrust.com",
+  "description": "OneTrust is operationalizing trust for companies through its privacy, security and compliance platform.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "insight-partners",
-    "coatue"
+    "coatue",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

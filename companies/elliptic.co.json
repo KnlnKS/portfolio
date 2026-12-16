@@ -1,0 +1,15 @@
+{
+  "name": "Elliptic",
+  "status": "active",
+  "description": "Elliptic is making crypto safer for financial institutions and crypto companies.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "elliptic"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
+}

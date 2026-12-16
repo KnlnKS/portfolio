@@ -1,0 +1,14 @@
+{
+  "name": "Aviary",
+  "status": "active",
+  "description": "Aviary Health helps health systems scale virtual cardiac rehab, pulmonary rehab, and care management with clinical operations and workflow infrastructure.",
+  "describedBy": "aviaryhealth.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "aviary"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,10 +1,11 @@
 {
   "name": "AbogenBio",
   "status": "active",
-  "description": "艾博生物成立于2019年1月，是一家专注于信使核糖核酸（mRNA）药物研发的临床期创新型生物医药公司，拥有业界领先并具有自主知识产权的mRNA和纳米递送技术平台。公司已建立了丰富的产品管线，涵盖传染病防治和肿瘤免疫等领域。",
-  "describedBy": "abogenbio.com",
+  "description": "Abogen is developing mRNA-based therapeutics for the treatment of cancer and infectious diseases.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "coatue"
+    "coatue",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08"
 }

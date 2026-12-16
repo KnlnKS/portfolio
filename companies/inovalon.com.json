@@ -1,10 +1,14 @@
 {
   "name": "Inovalon",
-  "status": "acquired",
+  "status": "active",
   "description": "A technology company combining data analytics and targeted interventions to achieve meaningful impact across the healthcare landscape.",
   "describedBy": "insight-partners",
   "investors": [
-    "insight-partners",
-    "bain-capital-ventures"
-  ]
+    "insight-partners"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "inovalon"
+  },
+  "searched": "2026-12-16"
 }

@@ -1,0 +1,10 @@
+{
+  "name": "EmCasa",
+  "status": "active",
+  "description": "Todos os apartamentos e casas à venda em São Paulo e Rio de Janeiro, com os melhores corretores do mercado imobiliário.",
+  "describedBy": "emcasa.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

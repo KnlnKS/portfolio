@@ -1,0 +1,14 @@
+{
+  "name": "ZenBusiness",
+  "status": "active",
+  "description": "ZenBusiness is building a single platform to help entrepreneurs launch, run, and grow their businesses.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zenbusiness"
+  },
+  "searched": "2026-12-16"
+}

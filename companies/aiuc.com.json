@@ -1,9 +1,11 @@
 {
   "name": "AIUC",
-  "description": "AIUC certifies and insures AI agents to unlock secure adoption.",
-  "describedBy": "aiuc.com",
+  "status": "active",
+  "description": "Certify the world's fastest-growing AI companies’ AI security",
+  "describedBy": "emergence",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "emergence"
   ],
   "board": {
     "ats": "ashby",

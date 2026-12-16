@@ -1,12 +1,13 @@
 {
   "name": "ByteDance",
   "status": "active",
-  "description": "ByteDance develops products and services that empower people and organizations to create, connect, and discover.",
-  "describedBy": "bytedance.com",
+  "description": "ByteDance is enabling people to discover and create a world of content powered by technology.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "greylock",
     "coatue",
-    "nea"
+    "nea",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-08"
 }

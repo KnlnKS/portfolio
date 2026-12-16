@@ -1,0 +1,14 @@
+{
+  "name": "360Learning",
+  "status": "active",
+  "description": "360Learning is empowering companies to drive culture and growth through collaborative learning.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "360learning"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Conduit Intelligence",
+  "description": "Conduit Intelligence focuses on building brain-computer interface technology designed to translate neural signals into actionable inputs for software systems. Its platform supports high-bandwidth interaction, allowing users to control applications and automate tasks through cognitive input while maintaining human oversight. The company conducts data collection and testing to refine signal interpretation and system performance. Its work combines machine learning, neuroscience, and human-in-the-loop processes to support new interaction models between users and computers.",
+  "describedBy": "emergence",
+  "investors": [
+    "emergence"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "conduitintelligence"
+  },
+  "searched": "2026-12-16"
+}

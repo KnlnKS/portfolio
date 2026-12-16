@@ -1,0 +1,14 @@
+{
+  "name": "Frontdesk",
+  "status": "active",
+  "description": "AI for property management that supports every resident, from leasing and maintenance to rent and renewals, with one shared resident history.",
+  "describedBy": "myaifrontdesk.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pear-vc"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "UpDoc AI",
+  "status": "active",
+  "description": "UpDoc’s platform combines Clinical AI with physician coordination to deliver proactive, evidence-based care at scale. And the applications are limitless.",
+  "describedBy": "updoc.ai",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "updoc"
+  },
+  "searched": "2026-12-16"
+}

@@ -13,10 +13,10 @@
   "searched": "2026-12-11",
   "override": {
     "name": "DOOR",
+    "status": "active",
     "aliases": [
       "latch.com"
     ],
-    "why": "Renamed Latch to DOOR; latch.com forwards to door.com. Latch, now DOOR, was delisted from Nasdaq in 2023 and is quoted only over the counter.",
-    "status": "active"
+    "why": "Renamed Latch to DOOR; latch.com forwards to door.com. Latch, now DOOR, was delisted from Nasdaq in 2023 and is quoted only over the counter."
   }
 }

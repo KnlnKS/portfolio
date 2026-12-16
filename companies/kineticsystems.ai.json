@@ -1,0 +1,14 @@
+{
+  "name": "Kinetic Systems",
+  "status": "active",
+  "description": "Data infrastructure for autonomous healthcare",
+  "describedBy": "general-catalyst",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kineticsystems"
+  },
+  "searched": "2026-12-16"
+}

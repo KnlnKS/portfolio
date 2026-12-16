@@ -1,11 +1,12 @@
 {
   "name": "Grab",
   "status": "public",
-  "description": "Grab is Southeast Asia’s leading superapp. It provides everyday services like Deliveries, Mobility, Financial Services, and More.",
-  "describedBy": "grab.com",
+  "description": "Grab is connecting millions of consumers to millions of drivers, merchants, and businesses in Southeast Asia.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "lightspeed",
-    "coatue"
+    "coatue",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-10"
 }

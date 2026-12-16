@@ -7,6 +7,11 @@
     "insight-partners",
     "battery-ventures"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "a-place-for-mom"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "Silver Lake and General Atlantic have owned A Place for Mom since 2017; it runs on its own, checked on 2026-12-16."

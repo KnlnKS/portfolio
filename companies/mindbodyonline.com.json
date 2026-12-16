@@ -8,6 +8,12 @@
     "bain-capital-ventures",
     "ivp"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "mindbody"
+  },
+  "guessed": true,
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "Vista took Mindbody private in February 2019; it runs on its own, checked on 2026-12-16."

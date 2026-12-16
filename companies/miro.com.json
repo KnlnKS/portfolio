@@ -1,11 +1,17 @@
 {
   "name": "Miro",
-  "status": "acquired",
+  "status": "active",
   "description": "Online visual collaboration platform that enables collocated, distributed, and remote teams to work together without the constraints of a physical location",
   "describedBy": "iconiq",
   "investors": [
     "salesforce-ventures",
     "accel",
     "iconiq"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "miro"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
 }

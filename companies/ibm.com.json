@@ -1,10 +1,7 @@
 {
-  "name": "Turbonomic (IBM)",
-  "status": "acquired",
-  "description": "Making infrastructure spend, data center refresh costs and engineering time more efficient with smarter resource management.",
-  "describedBy": "bain-capital-ventures",
+  "name": "Internet Security Systems",
   "investors": [
-    "bain-capital-ventures",
     "kleiner-perkins"
-  ]
+  ],
+  "searched": "2026-12-16"
 }

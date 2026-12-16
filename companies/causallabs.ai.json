@@ -4,7 +4,8 @@
   "description": "Causal Labs is building a Large Physics foundation Model (LPM) to learn causality through physics and weather.",
   "describedBy": "union-square-ventures",
   "investors": [
-    "union-square-ventures"
+    "union-square-ventures",
+    "emergence"
   ],
   "board": {
     "ats": "ashby",

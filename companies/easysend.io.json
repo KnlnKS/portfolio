@@ -1,0 +1,13 @@
+{
+  "name": "EasySend",
+  "description": "Create AI-powered customer journeys and workflows from onboarding to renewals, fully integrated with your core systems.",
+  "describedBy": "easysend.io",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "easysend/d5.009"
+  },
+  "searched": "2026-12-16"
+}

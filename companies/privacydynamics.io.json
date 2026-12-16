@@ -1,12 +1,10 @@
 {
   "name": "Privacy Dynamics",
-  "status": "active",
   "description": "Privacy Dynamics is the developer of de-identification tools intended to measure, monitor and manage data privacy.",
   "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
     "why": "Xata announced that it acquired Privacy Dynamics."

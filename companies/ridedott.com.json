@@ -1,0 +1,14 @@
+{
+  "name": "Dott",
+  "status": "active",
+  "description": "Dott is rethinking urban transportation by offering easily accessible and affordable mobility services.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "deel",
+    "board": "dott"
+  },
+  "searched": "2026-12-16"
+}

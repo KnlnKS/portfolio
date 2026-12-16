@@ -4,7 +4,8 @@
   "description": "Battery-free Bluetooth technology for the IoT market.",
   "describedBy": "norwest",
   "investors": [
-    "norwest"
+    "norwest",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "comeet",

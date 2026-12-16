@@ -1,0 +1,10 @@
+{
+  "name": "Abstractive",
+  "status": "active",
+  "description": "Retrieve medical records nationwide, review AI medical record summaries, and get answers linked to the original notes before you see your patient.",
+  "describedBy": "abstractivehealth.com",
+  "investors": [
+    "pear-vc"
+  ],
+  "searched": "2026-12-16"
+}

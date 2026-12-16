@@ -6,19 +6,20 @@
   "investors": [
     "a16z",
     "gv",
-    "union-square-ventures"
+    "union-square-ventures",
+    "firstmark"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "helium"
   },
-  "searched": "2026-12-08",
+  "searched": "2026-12-16",
   "override": {
+    "status": "active",
     "fallback": "active",
     "aliases": [
       "nova.xyz"
     ],
-    "why": "Its site is live with current network products, and no sale or shutdown is reported. nova.xyz forwards here: Nova Labs is the company behind Helium and now goes by Helium; our status 'public' is wrong. Nova Labs is privately held; it sold Helium Mobile to Noble Mobile in June 2026 and runs its other businesses.",
-    "status": "active"
+    "why": "Its site is live with current network products, and no sale or shutdown is reported. nova.xyz forwards here: Nova Labs is the company behind Helium and now goes by Helium; our status 'public' is wrong. Nova Labs is privately held; it sold Helium Mobile to Noble Mobile in June 2026 and runs its other businesses."
   }
 }

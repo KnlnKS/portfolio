@@ -1,0 +1,14 @@
+{
+  "name": "NeuroNav",
+  "status": "active",
+  "description": "NeuroNav offers services to children, teens and transition adults with intellectual or developmental disabilities to navigate the California Self-Determination Program.",
+  "describedBy": "neuronav.org",
+  "investors": [
+    "pear-vc"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "pear-vc"
+  },
+  "searched": "2026-12-16"
+}

@@ -1,6 +1,6 @@
 {
   "name": "Salto",
-  "status": "acquired",
+  "status": "active",
   "description": "Automated configuration management for enterprise applications",
   "describedBy": "accel",
   "investors": [
@@ -8,6 +8,7 @@
     "salesforce-ventures",
     "accel"
   ],
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "No sale found; Salto's site is live in 2026, checked on 2026-12-16."

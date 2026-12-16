@@ -3,7 +3,8 @@
   "description": "Firsthand lets publishers and brands build and distribute their own AI agents to consumers while retaining full control over their data and content.",
   "describedBy": "radical-ventures",
   "investors": [
-    "radical-ventures"
+    "radical-ventures",
+    "firstmark"
   ],
   "board": {
     "ats": "ashby",

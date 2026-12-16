@@ -1,9 +1,11 @@
 {
   "name": "Neuron23",
-  "description": "Neuron23 is developing a precision medicine approach designed to improve the lives of people with Parkinson’s disease.",
-  "describedBy": "neuron23.com",
+  "status": "active",
+  "description": "Neuron23 is using data and genomics to create precision medicines that fight debilitating diseases.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "softbank-vision-fund"
   ],
   "searched": "2026-12-11",
   "override": {

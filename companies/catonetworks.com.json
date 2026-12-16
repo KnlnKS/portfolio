@@ -1,12 +1,13 @@
 {
   "name": "Cato Networks",
   "status": "active",
-  "description": "Cloud-based secure network enterprise.",
-  "describedBy": "greylock",
+  "description": "Cato Networks is eliminating the complexity, rigidity, and risks long associated with enterprise networking and security.",
+  "describedBy": "softbank-vision-fund",
   "investors": [
     "lightspeed",
     "greylock",
-    "coatue"
+    "coatue",
+    "softbank-vision-fund"
   ],
   "board": {
     "ats": "greenhouse",

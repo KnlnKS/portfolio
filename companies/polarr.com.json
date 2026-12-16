@@ -1,11 +1,12 @@
 {
   "name": "Polarr",
+  "status": "acquired",
   "description": "Web and mobile photo and video filters and editing tools",
   "describedBy": "polarr.com",
   "investors": [
-    "threshold-ventures"
+    "threshold-ventures",
+    "pear-vc"
   ],
-  "searched": "2026-12-10",
   "override": {
     "fallback": "active",
     "why": "Its site is live and lists current photo and video editing apps, with no sale reported."

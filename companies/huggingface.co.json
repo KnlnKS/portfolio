@@ -1,14 +1,20 @@
 {
   "name": "Hugging Face",
-  "status": "acquired",
+  "status": "active",
   "description": "Hugging Face is on a mission to advance and democratize Natural Language Processing.",
   "describedBy": "lux-capital",
   "investors": [
     "sequoia",
     "salesforce-ventures",
     "lux-capital",
-    "coatue"
+    "coatue",
+    "intel-capital"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "huggingface"
+  },
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "NVIDIA agreed to buy Hugging Face on 2 September 2026; the deal is under DOJ review and not expected to close before 2027, checked on 2026-12-16."

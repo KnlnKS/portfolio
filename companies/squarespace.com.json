@@ -7,6 +7,12 @@
     "index-ventures",
     "accel"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "squarespace"
+  },
+  "guessed": true,
+  "searched": "2026-12-16",
   "override": {
     "status": "active",
     "why": "Permira took Squarespace private in October 2024; it runs and hires on its own."

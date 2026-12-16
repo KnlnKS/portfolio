@@ -1,0 +1,14 @@
+{
+  "name": "Cargomatic",
+  "status": "active",
+  "description": "Cargomatic is transforming freight logistics by connecting shippers and carriers through real-time matching and automation.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cargomatic"
+  },
+  "searched": "2026-12-16"
+}

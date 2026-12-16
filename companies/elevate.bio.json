@@ -1,0 +1,14 @@
+{
+  "name": "ElevateBio",
+  "status": "active",
+  "description": "ElevateBio is powering the development of innovative cell and gene therapies.",
+  "describedBy": "softbank-vision-fund",
+  "investors": [
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "elevatebio"
+  },
+  "searched": "2026-12-16"
+}

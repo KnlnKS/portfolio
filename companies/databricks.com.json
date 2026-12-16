@@ -1,22 +1,27 @@
 {
   "name": "Databricks",
-  "status": "acquired",
+  "status": "active",
   "description": "Databricks unifies all your data, analytics, and AI on one platform.",
   "describedBy": "lux-capital",
   "investors": [
-    "sequoia",
     "a16z",
     "lightspeed",
     "insight-partners",
     "salesforce-ventures",
     "lux-capital",
     "battery-ventures",
-    "bain-capital-ventures",
     "coatue",
     "thrive-capital",
     "iconiq",
     "bond",
     "kleiner-perkins",
-    "nea"
-  ]
+    "nea",
+    "softbank-vision-fund"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "databricks"
+  },
+  "guessed": true,
+  "searched": "2026-12-16"
 }
