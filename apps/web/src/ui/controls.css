@@ -124,7 +124,8 @@
 }
 
 @supports (animation-timeline: scroll()) {
-  .line {
+  .line,
+  .group-head .marks {
     mask-image: linear-gradient(
       to right,
       transparent,

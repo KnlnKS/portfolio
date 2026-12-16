@@ -37,8 +37,14 @@
 }
 
 .group-head .marks {
-  justify-content: flex-end;
+  justify-content: safe flex-end;
   margin-left: auto;
+}
+
+@media (width > 760px) {
+  .group-head .marks {
+    mask-image: none;
+  }
 }
 
 .group-head h2 a,
@@ -280,5 +286,13 @@
 
   .company-row {
     grid-template-columns: 32px minmax(0, 1fr) auto;
+  }
+
+  .group-head .marks {
+    flex: 1 40%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
   }
 }
