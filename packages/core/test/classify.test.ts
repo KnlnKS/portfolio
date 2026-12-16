@@ -15,6 +15,20 @@ describe("classifyFunction", () => {
     ["Staff Product Designer", "design"],
     ["Customer Success Manager", "customer"],
     ["General Counsel", "legal"],
+    ["Senior Design Verification Engineer", "engineering"],
+    ["Growth Engineer", "engineering"],
+    ["Senior RF Communications Engineer, Space", "engineering"],
+    ["Product Compliance Engineer", "engineering"],
+    ["Security Operations Analyst", "engineering"],
+    ["Chief Information Security Officer", "engineering"],
+    ["Physical Security Specialist", "operations"],
+    ["Senior Industrial Security Analyst", "operations"],
+    ["Hardware Design Engineer", "engineering"],
+    ["Security Officer I (Armed)", "operations"],
+    ["Psychiatric Nurse Practitioner (PMHNP)", "clinical"],
+    ["Board Certified Behavior Analyst (BCBA)", "clinical"],
+    ["Urgent Care Medical Assistant", "clinical"],
+    ["Senior Clinical Data Engineer", "data"],
   ])("%s → %s", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
   });

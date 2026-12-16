@@ -1,6 +1,7 @@
 import { describe, expect, it } from "@effect/vitest";
 import { ALL_COMPANIES, encodeDirectory } from "@portfolio/core/companies";
 import { ALL_JOBS, encodeJobIndex } from "@portfolio/core/jobs";
+import type { IndexedJob } from "@portfolio/core/jobs";
 import { gzip } from "@portfolio/core/snapshot";
 import { Effect, Layer } from "effect";
 
@@ -15,7 +16,7 @@ const linear = {
   slug: "linear",
 };
 
-const job = (company: number, title: string) => ({
+const job = (company: number, title: string): IndexedJob => ({
   company,
   fn: null,
   level: null,
@@ -25,7 +26,7 @@ const job = (company: number, title: string) => ({
   salary: null,
   title,
   url: "",
-  workplace: null,
+  workplace: "onsite",
 });
 
 const indexes = Effect.all({

@@ -24,6 +24,13 @@ export const unaddressed = (name: string): Location => ({ address: "", name });
 export const placeName = (...parts: readonly (string | undefined)[]) =>
   Arr.dedupe(parts.flatMap((part) => part || [])).join(", ");
 
+export const locatedAt = (
+  ...parts: readonly (string | undefined)[]
+): Location => {
+  const name = placeName(...parts);
+  return { address: name, name };
+};
+
 export const Posting = Schema.Struct({
   department: Schema.String,
   description: Schema.String,
@@ -134,10 +141,25 @@ const MAGNITUDES: Readonly<Record<string, number>> = { K: 1e3, M: 1e6 };
 const STATED_PAY =
   /([^\d\s,.]{1,3})\s?([\d,.]+)([KM])?\+?(?:\s*[–-]\s*[^\d\s,.]{0,3}\s?([\d,.]+)([KM])?)?(?:\s+([A-Z]{3})\b)?\s*(?:\/\s*(\w+))?/u;
 
+const SHORTEST_WHOLE_AMOUNT = 1000;
+
 const amount = (digits: string | undefined, magnitude = "") =>
   digits === undefined
     ? null
     : Number(digits.replaceAll(",", "")) * (MAGNITUDES[magnitude] ?? 1);
+
+const bottomOf = (
+  digits: string | undefined,
+  magnitude: string | undefined,
+  topMagnitude: string | undefined
+) => {
+  const written = amount(digits, magnitude);
+  return magnitude === undefined &&
+    written !== null &&
+    written < SHORTEST_WHOLE_AMOUNT
+    ? amount(digits, topMagnitude)
+    : written;
+};
 
 export const statedPay = (text: string) => {
   const [, sign = "", low, lowMagnitude, high, highMagnitude, code, period] =
@@ -146,7 +168,7 @@ export const statedPay = (text: string) => {
     code ?? CURRENCIES[sign] ?? (/^[A-Z]{3}$/u.test(sign) ? sign : null);
   return Arr.fromNullishOr(
     annual(
-      amount(low, lowMagnitude ?? highMagnitude),
+      bottomOf(low, lowMagnitude, highMagnitude),
       amount(high, highMagnitude),
       currency,
       period

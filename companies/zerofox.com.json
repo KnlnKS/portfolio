@@ -10,5 +10,9 @@
     "ats": "rippling",
     "board": "zerofox-careers"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "active",
+    "why": "Haveli Investments took ZeroFOX private in 2024; it runs and hires on its own."
+  }
 }

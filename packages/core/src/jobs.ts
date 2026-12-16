@@ -15,6 +15,7 @@ import {
   PAGE_SIZE,
   STATUSES,
   Sort,
+  UNSAID_WORKPLACE,
   WORKPLACES,
   Workplace,
 } from "./domain.ts";
@@ -101,12 +102,10 @@ export interface IndexedJob {
   readonly salary: Salary | null;
   readonly title: string;
   readonly url: string;
-  readonly workplace: Workplace | null;
+  readonly workplace: Workplace;
 }
 
 const MAX_COMPANIES = 2 ** 16;
-const UNSAID_WORKPLACE: Workplace = "onsite";
-const UNSAID_WORKPLACE_CODE = code(WORKPLACES, UNSAID_WORKPLACE);
 const UNDATED = 0;
 const POSTING = "\0";
 
@@ -225,9 +224,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     titleLower: lazy(() => title.text.toLowerCase()),
     url: u32(table, "url"),
     urlTemplate: strings(table, "urlTemplate"),
-    workplace: u8(table, "workplace").map(
-      (stored) => stored || UNSAID_WORKPLACE_CODE
-    ),
+    workplace: u8(table, "workplace"),
   };
 };
 

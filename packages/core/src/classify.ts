@@ -1,6 +1,21 @@
 import type { JobFunction, Workplace } from "./domain.ts";
 
-const FUNCTION_RULES: readonly (readonly [JobFunction, RegExp])[] = [
+type Rules = readonly (readonly [JobFunction, RegExp])[];
+
+const COMPOUNDS: Rules = [
+  ["clinical", /\bbehavio\w* (?:analyst|technician)\b/u],
+  [
+    "operations",
+    /\b(?:physical|industrial|site|facility|personnel|special) security\b/u,
+  ],
+  [
+    "engineering",
+    /\b(?:(?:growth|content|events?|compliance|ui) (?:software )?(?:engineer\w*|developer)|design (?:engineer\w*|verification)|(?:rf|radio|satellite|tactical|signals) communications|communications (?:systems|signals)|(?:security|soc|cyber\w*|threat|forensics?) (?:[\w&]+ ){0,2}analyst|information (?:systems? )?security)\b/u,
+  ],
+  ["operations", /\bsecurity (?:officer|guard)\b/u],
+];
+
+const TOPICS: Rules = [
   ["legal", /\b(?:legal|counsel|attorney|paralegal|compliance|regulatory)\b/u],
   [
     "people",
@@ -22,10 +37,7 @@ const FUNCTION_RULES: readonly (readonly [JobFunction, RegExp])[] = [
     "marketing",
     /\b(?:marketing|growth|content|communications|comms|brand|seo|community|developer (?:relations|advocate)|devrel|copywriter|social media|events?)\b/u,
   ],
-  [
-    "design",
-    /\b(?:designer|design(?! engineer)|ux|ui|creative|illustrator)\b/u,
-  ],
+  ["design", /\b(?:designer|design|ux|ui|creative|illustrator)\b/u],
   [
     "product",
     /\b(?:product (?:manager|management|lead|owner|director|operations|analyst)|head of product|vp,? (?:of )?product|(?:technical )?program manager)\b/u,
@@ -40,10 +52,16 @@ const FUNCTION_RULES: readonly (readonly [JobFunction, RegExp])[] = [
     /\b(?:engineer\w*|developer|swe|sre|devops|architect|programmer|technical staff|firmware|cto|software|infrastructure|security|machine learning|ml|ai)\b/u,
   ],
   [
+    "clinical",
+    /\b(?:nurs(?:e|es|ing)|physicians?|psychiatr\w*|psycholog\w*|\w*therapists?|clinic\w*|(?:genetic|mental health|addiction|licensed) counsel+ors?|doulas?|midwi\w+|pharmacist|dentist|dental|hygienist|dietitian|nutritionist|medical (?:assistant|director)|phlebotom\w*|caregiver|care (?:coordinator|navigator|manager)|health coach|(?:rn|lpn|lvn|cna|np|fnp|pmhnp|lcsw|lmft|lpc|bcba|rbt)s?)\b/u,
+  ],
+  [
     "operations",
     /\b(?:operations|ops|supply chain|logistics|chief of staff|strategy|procurement|assistant|office manager|facilities|manufactur\w*|technician|project manager)\b/u,
   ],
 ];
+
+const FUNCTION_RULES = [...COMPOUNDS, ...TOPICS];
 
 const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
 
@@ -58,6 +76,41 @@ export const classifyFunction = (title: string, department = "") => {
     }
   }
   return null;
+};
+
+const DAYS = String.raw`(?:\d|one|two|three|four|five)(?:\s*(?:-|–|to|or)\s*(?:\d|two|three|four|five))?`;
+const ROLE = String.raw`(?:role|position|job|opportunity)`;
+
+const DISCLAIMED =
+  /\b(?:not|never|no|non)[- ](?:a |an |considering |offer(?:ing)? )?(?:fully |100% )?(?:remote|hybrid)\b|\b(?:remote|hybrid)(?: (?:or|and|\/) (?:remote|hybrid))?(?: work| roles?| candidates| applicants| options?)? (?:will|is|are|can)(?: not|n['’]t)\b/gu;
+
+const DESCRIBED: readonly (readonly [Workplace, RegExp])[] = [
+  [
+    "onsite",
+    new RegExp(
+      String.raw`\b(?:on[- ]?site|in[- ]person|in[- ]office) ${ROLE}\b|\b(?:five|5|full[- ]time) days (?:a|per|each) week\b|\b5 days ?/ ?week\b|\bthis ${ROLE} is (?:based )?(?:fully |100% )?(?:on[- ]?site|in[- ]person|in[- ]office)\b|\b(?:fully|100%) (?:on[- ]?site|in[- ]office|in[- ]person)\b`,
+      "u"
+    ),
+  ],
+  [
+    "hybrid",
+    new RegExp(
+      String.raw`\b(?:is a|this) hybrid ${ROLE}\b|\bhybrid (?:role|position|schedule|working)\b|\b${DAYS}\s*days? (?:a|per|each) week (?:in|at|from) (?:the|our|an?) (?:\w+ )?office\b|\bin[- ]office ${DAYS} days\b`,
+      "u"
+    ),
+  ],
+  [
+    "remote",
+    new RegExp(
+      String.raw`\b(?:fully|100%|completely|entirely) remote ${ROLE}\b|\bremote[- ]${ROLE}\b|\bthis (?:is a )?${ROLE}(?: is)? (?:fully |100% )?remote\b|\b(?:role|position|job) (?:is|can be) (?:performed |done |based )?(?:fully |100% )?remote(?:ly)?\b`,
+      "u"
+    ),
+  ],
+];
+
+export const describedWorkplace = (description: string) => {
+  const said = description.toLowerCase().replaceAll(DISCLAIMED, " ");
+  return DESCRIBED.find(([, pattern]) => pattern.test(said))?.[0] ?? null;
 };
 
 export const classifyWorkplace = (text: string): Workplace | null => {

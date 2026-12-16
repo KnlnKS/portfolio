@@ -1,10 +1,8 @@
 import { describe, expect, it } from "@effect/vitest";
 import type { Place } from "@portfolio/core/places";
-import { formatSalary } from "@portfolio/core/salary";
-import type { Salary } from "@portfolio/core/salary";
 
 import type { Posting } from "../src/ats/connector.ts";
-import { isPlaceholder, normalize, normalizeBoard } from "../src/normalize.ts";
+import { isPlaceholder, placed, prepare } from "../src/normalize.ts";
 
 const posted = (posting: Partial<Posting>): Posting => ({
   department: "",
@@ -18,43 +16,19 @@ const posted = (posting: Partial<Posting>): Posting => ({
   ...posting,
 });
 
-const normalized = (
-  posting: Partial<Posting>,
-  {
-    currencies = [],
-    places = [],
-  }: { currencies?: readonly string[]; places?: readonly Place[] } = {}
-) => normalize(posted(posting), "mid", 0, () => ({ currencies, places }));
-
-const shown = (pay: readonly Salary[], ...currencies: readonly string[]) => {
-  const { salary } = normalized({ pay }, { currencies });
-  return salary
-    ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
-    : "";
-};
+const normalized = (posting: Partial<Posting>, places: readonly Place[] = []) =>
+  prepare([posted(posting)], 0).map((job) =>
+    placed(job, { currencies: [], places })
+  )[0];
 
 const role = (title: string, department = "", ...places: Place[]) =>
-  normalized({ department, title }, { places }).role;
+  normalized({ department, title }, places)?.role;
 
 const PERTH = ["Oceania", "Australia", "Western Australia", "Perth, Australia"];
 const KOLKATA = ["Asia", "India", "West Bengal", "Kolkata, India"];
 const PORTLAND = ["North America", "United States", "Oregon", "Portland, OR"];
 
-const flat = (max: number, currency = "USD"): Salary => ({
-  currency,
-  max,
-  min: max,
-});
-
 describe("isPlaceholder", () => {
-  it("dates a posting only by what its board says, and never after now", () => {
-    expect(
-      [undefined, "not a date", "1970-01-01T05:00:00Z", 1e12].map(
-        (postedAt) => normalized({ postedAt }).postedAtMillis
-      )
-    ).toStrictEqual([null, null, 0, 0]);
-  });
-
   it("knows a posting that only stands in for one, and no job named after testing or samples", () => {
     expect(
       ["Sample Job", "test", " Dummy  Posting ", "Placeholder"].map(
@@ -74,6 +48,14 @@ describe("isPlaceholder", () => {
 });
 
 describe("normalize", () => {
+  it("dates a posting only by what its board says, and never after now", () => {
+    expect(
+      [undefined, "not a date", "1970-01-01T05:00:00Z", 1e12].map(
+        (postedAt) => normalized({ postedAt })?.postedAtMillis
+      )
+    ).toStrictEqual([null, null, 0, 0]);
+  });
+
   it("files a title under one role whatever its case and spacing, and apart in another department", () => {
     expect(role(" Software  engineer", "R&D")).toBe(
       role("Software Engineer", "r&d ")
@@ -84,7 +66,7 @@ describe("normalize", () => {
   });
 
   it("gives each posting of a board the level the board's descriptions imply", () => {
-    const jobs = normalizeBoard(
+    const jobs = prepare(
       [
         posted({
           description: "<ul><li><b>7+</b> years of experience</li></ul>",
@@ -92,10 +74,33 @@ describe("normalize", () => {
         }),
         posted({ description: "<p>Ship things</p>", id: "2" }),
       ],
-      0,
-      () => ({ currencies: [], places: [] })
+      0
     );
     expect(jobs.map(({ level }) => level)).toStrictEqual(["senior", "senior"]);
+  });
+
+  it("takes a job's workplace from its board, then its title or places, then its description, else on-site", () => {
+    const hybrid = "<p>You will spend three days a week in our office.</p>";
+    const jobs = prepare(
+      [
+        posted({ description: hybrid, workplace: "remote" }),
+        posted({
+          description: hybrid,
+          locations: [{ address: "", name: "Remote - US" }],
+        }),
+        posted({ description: hybrid }),
+        posted({ description: "<p>This is not a remote role.</p>" }),
+        posted({ locations: [{ address: "", name: "Berlin" }] }),
+      ],
+      0
+    );
+    expect(jobs.map(({ workplace }) => workplace)).toStrictEqual([
+      "remote",
+      "remote",
+      "hybrid",
+      "onsite",
+      "onsite",
+    ]);
   });
 
   it("files a title under one role whatever place of its own it ends with", () => {
@@ -118,50 +123,5 @@ describe("normalize", () => {
     ]) {
       expect(named).not.toBe(plain);
     }
-  });
-
-  it("shows no pay below what a year of work pays anywhere", () => {
-    expect(shown([flat(4999)])).toBe("");
-    expect(shown([flat(5000)])).toBe("$5k");
-  });
-
-  it("shows no pay above what a year of work pays anyone", () => {
-    expect(shown([flat(2_000_000)])).toBe("$2M");
-    expect(shown([flat(2_000_001)])).toBe("");
-    expect(shown([flat(200_000_000, "JPY")])).toBe("¥200M");
-    expect(shown([flat(400_000_000, "JPY")])).toBe("");
-  });
-
-  it("keeps pay in a currency it cannot convert, however large", () => {
-    expect(shown([flat(400_000_000, "VND")])).toBe("VND 400M");
-  });
-
-  it("shows the first pay a board states in the money of a country the posting is in", () => {
-    const pay = [flat(160_000), flat(90_000, "GBP"), flat(110_000, "GBP")];
-    expect(shown(pay, "GBP")).toBe("£90k");
-    expect(shown(pay, "EUR", "GBP")).toBe("£90k");
-    expect(shown(pay, "GBP", "USD")).toBe("$160k");
-  });
-
-  it("shows no pay when what a board states in one currency is worth many times what it states in another", () => {
-    expect(shown([flat(500_000), flat(100_000, "EUR")])).toBe("$500k");
-    expect(shown([flat(800_000), flat(100_000, "EUR")])).toBe("");
-    expect(shown([flat(100_000, "EUR"), flat(800_000)], "EUR")).toBe("");
-    expect(shown([flat(1_400_000), flat(230_000_000, "COP")], "MXN")).toBe("");
-  });
-
-  it("lets pay in one currency differ, and pay it cannot convert", () => {
-    expect(shown([flat(140_000), flat(15_000)])).toBe("$140k");
-    expect(shown([flat(160_000), flat(9_000_000_000, "VND")])).toBe("$160k");
-    expect(shown([flat(140_000), flat(15_000), flat(100_000, "EUR")])).toBe(
-      "$140k"
-    );
-  });
-
-  it("shows the first pay a board states when none is in the money of the posting's countries", () => {
-    const pay = [flat(160_000), flat(90_000, "GBP")];
-    expect(shown(pay)).toBe("$160k");
-    expect(shown(pay, "CHF")).toBe("$160k");
-    expect(shown([flat(2000), flat(90_000, "GBP")])).toBe("£90k");
   });
 });

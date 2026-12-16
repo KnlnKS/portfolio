@@ -18,7 +18,7 @@ import {
 } from "../src/domain.ts";
 import type { JobRow } from "../src/domain.ts";
 import { hash32, jobKey } from "../src/ids.ts";
-import type { IndexedCompany, JobQuery } from "../src/jobs.ts";
+import type { IndexedCompany, IndexedJob, JobQuery } from "../src/jobs.ts";
 import {
   ALL_JOBS,
   decodeJobIndex,
@@ -111,7 +111,7 @@ const Job = Schema.Struct({
     3,
     Schema.Literals(["Staff", "Data", "Engineer", "Designer", "Ramp"])
   ),
-  workplace: Schema.NullOr(Workplace),
+  workplace: Workplace,
 });
 
 const Key = Schema.Literals([
@@ -202,8 +202,6 @@ const located = (
         !listed.includes(slugOf(path[3])))
   );
 
-const workplaceOf = (job: Listed) => job.workplace ?? "onsite";
-
 const matches = (
   job: Listed,
   query: JobQuery,
@@ -220,7 +218,7 @@ const matches = (
     query.days === 0 ||
       (job.postedAtMillis !== null &&
         epochHour(job.postedAtMillis) >= today - query.days * HOURS_PER_DAY),
-    among(query.workplace, workplaceOf(job)),
+    among(query.workplace, job.workplace),
     among(query.fn, job.fn),
     among(query.level, job.level),
     query.company === "" || query.company === company.slug,
@@ -260,7 +258,7 @@ const rowOf = (job: Listed, today: number): JobRow => ({
   ),
   title: job.title,
   url: job.url,
-  workplace: workplaceOf(job),
+  workplace: job.workplace,
 });
 
 const closeness = (job: Listed, query: JobQuery) => {
@@ -331,7 +329,7 @@ const groupedBy = (
       workplace: tallied(
         WORKPLACES,
         matching({ ...query, workplace: [] }),
-        (job, workplace) => workplaceOf(job) === workplace
+        (job, workplace) => job.workplace === workplace
       ),
     },
     groups: hiring.slice(first, first + GROUPS_PER_PAGE).map((company) => {
@@ -350,7 +348,7 @@ const groupedBy = (
   };
 };
 
-const placedJob = (places: readonly Place[]) => ({
+const placedJob = (places: readonly Place[]): IndexedJob => ({
   company: 0,
   fn: null,
   level: null,
@@ -360,7 +358,7 @@ const placedJob = (places: readonly Place[]) => ({
   salary: null,
   title: "",
   url: "",
-  workplace: null,
+  workplace: "onsite",
 });
 
 const expectSearched = (

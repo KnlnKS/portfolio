@@ -15,6 +15,8 @@ export const Ats = Schema.Literals([
   "deel",
   "hibob",
   "leapsome",
+  "recruitee",
+  "teamtailor",
   "yc",
 ]);
 export type Ats = typeof Ats.Type;
@@ -22,6 +24,7 @@ export type Ats = typeof Ats.Type;
 export const WORKPLACES = ["remote", "hybrid", "onsite"] as const;
 export const Workplace = Schema.Literals(WORKPLACES);
 export type Workplace = typeof Workplace.Type;
+export const UNSAID_WORKPLACE: Workplace = "onsite";
 
 export const FUNCTIONS = [
   "engineering",
@@ -36,6 +39,7 @@ export const FUNCTIONS = [
   "finance",
   "people",
   "legal",
+  "clinical",
 ] as const;
 export const JobFunction = Schema.Literals(FUNCTIONS);
 export type JobFunction = typeof JobFunction.Type;

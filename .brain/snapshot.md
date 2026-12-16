@@ -28,6 +28,10 @@
 - USD conversion is rough and only compares salaries. A currency without a rate is worth nothing, so its jobs sort last and pass any ceiling.
 - U+0130 (İ) is the one BMP character whose lowercase is longer, so it is folded before storing to keep `toLowerCase()` aligned with column offsets.
 
+## Workplace (`classify.ts`)
+
+- 40,272 of 93,628 jobs (December 2026) had no workplace from their board, title or places. Read against 31,225 Ashby jobs that state one, a description's plain statements were right 93% of the time for on-site (3,089), 89% for remote (732) and 77% for hybrid (1,411); most hybrid misses ask for three days a week in the office under a board that says on-site. Denials ("not a remote role") are struck first. What none of these settles is on-site.
+
 ## Levels (`level.ts`)
 
 Measured on the December 2026 snapshot of 91,798 jobs, of which 39,280 titles name no level.

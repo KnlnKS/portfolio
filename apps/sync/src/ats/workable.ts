@@ -1,7 +1,7 @@
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import { BOARD_SLUG, matches, placeName } from "./connector.ts";
+import { BOARD_SLUG, locatedAt, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const NOT_ACCOUNTS = new Set(["apply", "www", "jobs", "resources"]);
@@ -29,22 +29,11 @@ const Job = Schema.Struct({
 
 const Account = Schema.Struct({ jobs: Schema.Array(Job) });
 
-interface Spot {
-  readonly city?: string | undefined;
-  readonly country?: string | undefined;
-  readonly region?: string | undefined;
-}
-
-const placeOf = ({ city, country, region }: Spot) => {
-  const name = placeName(city, region, country);
-  return { address: name, name };
-};
-
 const placesOf = (job: typeof Job.Type) =>
   (job.locations?.length
     ? job.locations.filter(({ hidden }) => hidden !== true)
     : [{ city: job.city, country: job.country, region: job.state }]
-  ).map(placeOf);
+  ).map(({ city, country, region }) => locatedAt(city, region, country));
 
 export const workable: AtsConnector = {
   ats: "workable",

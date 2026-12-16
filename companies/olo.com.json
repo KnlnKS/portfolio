@@ -10,5 +10,9 @@
     "ats": "lever",
     "board": "olo"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "Thoma Bravo took Olo private on 12 September 2025 and delisted it from the NYSE; it runs under its own name."
+  }
 }

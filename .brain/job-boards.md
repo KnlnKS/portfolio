@@ -1,12 +1,13 @@
 # Job boards
 
-## Pay (`connector.ts`, `normalize.ts`)
+## Pay (`connector.ts`, `pay.ts`)
 
 Measured over 13,704 figures from some 1,250 boards (December 2026).
 
 - Period labels are often wrong, always the same way: a year's pay under a shorter period (Waymo's 251,000 as "Hourly"). No real hourly rate was above 160 dollars and no false one below 70,000; no real monthly one above 19,532, no false one below 110,000. So a rate that would exceed 500,000 a year is already a year's pay.
 - A figure under 100 labelled yearly or not at all is hourly (392 of 413 such figures under 1,000 were hourly jobs). The rest were thousands left off, and fall under the floor.
 - Under 5,000 a year is never pay (placeholders of 1 or 2, a dentist's day rate); above the dollar ceiling is a typo (Illumio's 264 million). The highest real figure was OpenAI's 1,100,000.
+- A range spanning over four times its bottom (40 of 33,639) is a digit lost or added (Natera $8,300–$124,400, Samsara £93,000–£1,400,000) or a commission or founding role. When ten times the bottom is within twice the top, it reads as whichever corrected range sits nearer $180k, the median US range; otherwise as its top.
 - Statements in several currencies are one job priced in several countries, and stay within 3.2 times of each other in dollars. Reading only the first showed 15 of 314 postings another country's pay, so the one in the posting's own country's money is shown; past six times apart none is, since one is a typo and nothing says which. Same-currency statements are never merged: they are as often base beside bonus.
 
 ## Downloading only what changed (`http.ts`)
@@ -34,7 +35,10 @@ Measured over 13,704 figures from some 1,250 boards (December 2026).
 - **HiBob**: `/api/job-ad` serves a whole site with descriptions, and answers 401 without a `companyidentifier` header naming the subdomain. An unknown company is also a 401, not a 404.
 - **Work at a Startup** (YC): www.ycombinator.com answers about fifteen requests a minute, but www.workatastartup.com serves the same jobs and took 4,900 requests in 31 s, sixteen boards at once, without refusing (December 2026); a warm read of all 1,000 boards takes 12 s. A company's page lists its jobs without descriptions or dates, and a job's page answers 406 without `Accept: text/html`. A closed job can stay listed while its page forwards to the YC profile.
   - Listings go stale (DoorDash's were two years old while its Greenhouse board was live), so a YC board is a backup: taken only when a company has no board of its own, even a quiet one, and YC lists jobs, and searched past on the company's day. YC's directory says which companies are hiring, which gives 1,468 hints; about two in three had no other board.
-- Gem, BambooHR, Dover, Comeet, Workable, Breezy, SmartRecruiters, Deel, HiBob and Leapsome say nothing cheap to check a guess against, so their boards are found only where a page links them.
+- **Workday** is not read. Its `wday/cxs/<tenant>/<site>/jobs` API answers curl, but Cloudflare in front of it refuses Node's fetch with 429 whatever the user agent or HTTP version: 32 of the 40 Workday sites on boardless companies' careers pages refused the first request from Node, while curl from the same address got through (December 2026). A site also refuses everything for many minutes after two requests a second, even from curl.
+- **Teamtailor**: no public API without a key, but every career site serves `/jobs.rss` with places, department and `remoteStatus` (`none`, `onsite`, `hybrid`, `fully`), and links it from its pages, which is how a custom domain (careers.voi.com) is found. The feed's `tt` namespace tells it from any other system's.
+- **Recruitee**: `<company>.recruitee.com/api/offers/` lists everything; pay figures are strings. Custom careers domains call that address from their pages.
+- Gem, BambooHR, Dover, Comeet, Workable, Breezy, SmartRecruiters, Deel, HiBob, Leapsome, Teamtailor and Recruitee say nothing cheap to check a guess against, so their boards are found only where a page links them.
 - Of 5,374 boardless companies' careers pages, Workable was on 57 and Breezy on 26, ahead of every other unread system but Workday.
 
 ## Finding a company's board (`detect.ts`)

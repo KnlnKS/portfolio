@@ -11,5 +11,9 @@
     "board": "vonage"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Ericsson completed its purchase of Vonage in July 2022 and delisted it from Nasdaq."
+  }
 }

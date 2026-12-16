@@ -12,5 +12,9 @@
     "board": "2u"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "2U left Nasdaq through Chapter 11 and emerged privately held in September 2024; it still runs and hires."
+  }
 }

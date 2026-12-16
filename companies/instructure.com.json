@@ -12,5 +12,9 @@
     "board": "instructure"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "KKR took Instructure private in November 2024; it runs and hires on its own."
+  }
 }

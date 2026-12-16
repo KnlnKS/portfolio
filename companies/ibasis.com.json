@@ -10,5 +10,9 @@
     "ats": "deel",
     "board": "ibasis"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "KPN bought all of iBasis in 2009 and sold it to Tofane Global in 2022; it has not been listed since 2009."
+  }
 }

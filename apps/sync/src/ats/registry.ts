@@ -12,8 +12,10 @@ import { greenhouse } from "./greenhouse.ts";
 import { hibob } from "./hibob.ts";
 import { leapsome } from "./leapsome.ts";
 import { lever } from "./lever.ts";
+import { recruitee } from "./recruitee.ts";
 import { rippling } from "./rippling.ts";
 import { smartrecruiters } from "./smartrecruiters.ts";
+import { teamtailor } from "./teamtailor.ts";
 import { workable } from "./workable.ts";
 import { yc } from "./yc.ts";
 
@@ -29,8 +31,10 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   hibob,
   leapsome,
   lever,
+  recruitee,
   rippling,
   smartrecruiters,
+  teamtailor,
   workable,
   yc,
 };

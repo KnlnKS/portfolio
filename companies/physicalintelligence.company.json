@@ -10,12 +10,25 @@
     "lux-capital",
     "nventures",
     "thrive-capital",
-    "bond"
+    "bond",
+    "index-ventures",
+    "salesforce-ventures",
+    "accel",
+    "iconiq",
+    "redpoint",
+    "neo",
+    "nea"
   ],
   "board": {
     "ats": "ashby",
     "board": "physicalintelligence"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "pi.website"
+    ],
+    "why": "pi.website is Physical Intelligence's own site and physicalintelligence.company its first domain, whose site its Ashby board names; firms list it under either, which split its investors across two records."
+  }
 }

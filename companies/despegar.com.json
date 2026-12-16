@@ -9,6 +9,7 @@
     "accel"
   ],
   "override": {
+    "status": "acquired",
     "board": {
       "ats": "lever",
       "board": "despegar"
@@ -16,6 +17,6 @@
     "aliases": [
       "us.despegar.com"
     ],
-    "why": "The Lever board despegar is Despegar.com, checked by hand: postings are from Despegar, the Latin American travel company, in Buenos Aires and Mexico. despegar.com links no board that discovery could find or confirm. Investors list it under us.despegar.com as well, its US storefront."
+    "why": "Prosus completed its purchase of Despegar on 15 May 2025 and delisted it from the NYSE."
   }
 }

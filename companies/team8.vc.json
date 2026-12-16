@@ -10,5 +10,9 @@
     "ats": "comeet",
     "board": "team8/61.003"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "board": null,
+    "why": "Team8 is a venture foundry. Its Comeet board posts the jobs of the startups it builds and backs (Bluespine, Briya, Lumia Security, Charm Security, its stealth startups), each titled with that startup's name; two of its 32 jobs were Team8's own and no department sets them apart."
+  }
 }

@@ -5,11 +5,18 @@
   "describedBy": "vinted.com",
   "investors": [
     "lightspeed",
-    "insight-partners"
+    "insight-partners",
+    "accel"
   ],
   "board": {
     "ats": "greenhouse",
     "board": "vinteden"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "aliases": [
+      "vinted.fr"
+    ],
+    "why": "vinted.fr is Vinted's French marketplace and forwards to www.vinted.fr; Accel lists Vinted under it, which split it from the record holding its Greenhouse board."
+  }
 }

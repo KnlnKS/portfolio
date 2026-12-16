@@ -11,5 +11,9 @@
     "ats": "greenhouse",
     "board": "avidxchangeinc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "TPG and Corpay took AvidXchange private on 15 October 2025 and delisted it from Nasdaq; it runs and hires on its own."
+  }
 }

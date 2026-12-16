@@ -16,6 +16,8 @@ import type { Geography } from "./geonames.ts";
 const LONE_CITY_POPULATION = 10_000;
 const EXTRA_PLACE_POPULATION = 100_000;
 const HOME_WEIGHT = 3;
+const NAMED_ELSEWHERE_WEIGHT = 3;
+const FEWEST_NAMINGS_ELSEWHERE = 10;
 const DWARFED = 20;
 const LONGEST_NAME = 5;
 
@@ -34,6 +36,8 @@ const NOISE = new Set(
     .split(" ")
 );
 
+const SUBDIVIDED =
+  /([^/;|•]+?)\s*\/\s*(\p{Lu}{2,4})\s*\/\s*([^/;|•]*[^/;|•\s])/gu;
 const PIECES = /[/;|•&]|(?<=[\p{L}),]) (?:or|and) (?=[\p{L}(])/iu;
 const WORDS = /[\p{L}\p{N}][\p{L}\p{N}.'’]*|,/gu;
 const CODE = /^[A-Z]{2,3}$/u;
@@ -64,6 +68,7 @@ interface Named {
 
 interface Board {
   readonly countries: ReadonlySet<Area>;
+  readonly elsewhere: ReadonlyMap<Area, number>;
   readonly places: ReadonlySet<Area>;
 }
 
@@ -254,6 +259,30 @@ const addressed = (
     return there.length > 0 ? { ...span, readings: favoured } : span;
   });
 
+const isHome = (area: Area, { countries }: Board) => {
+  const country = countryOf(area);
+  return country !== undefined && countries.has(country);
+};
+
+const mostNamedElsewhere = ({ readings }: Span, board: Board) => {
+  const named = readings.every(({ area }) => area.kind === "city")
+    ? readings.filter(({ name }) => name !== "other")
+    : [];
+  let top: Area | undefined;
+  let most = FEWEST_NAMINGS_ELSEWHERE - 1;
+  for (const { area } of named) {
+    const times = board.elsewhere.get(area) ?? 0;
+    if (times > most) {
+      top = area;
+      most = times;
+    }
+  }
+  return top &&
+    (isHome(top, board) || !readings.some(({ area }) => isHome(area, board)))
+    ? top
+    : undefined;
+};
+
 const best = (
   words: readonly string[],
   open: readonly Span[],
@@ -267,6 +296,7 @@ const best = (
       rest.flatMap(({ readings }) => readings.map(({ area }) => area))
     );
     const dwarfed = dwarfedIn(span);
+    const known = mostNamedElsewhere(span, board);
     for (const reading of narrowed(span, board)) {
       const { area } = reading;
       const support = enclosing(
@@ -279,8 +309,10 @@ const best = (
       const favoured = reading.name === "favourite";
       const backed = support > 0 || echoed || favoured;
       const guess =
-        !backed && area.weight < smallest(area) && !board.places.has(area);
-      const country = countryOf(area);
+        !backed &&
+        area.weight < smallest(area) &&
+        !board.places.has(area) &&
+        area !== known;
       const choice: Choice = {
         area,
         certain: backed || (area.kind !== "city" && span.readings.length === 1),
@@ -290,9 +322,8 @@ const best = (
         support,
         weight:
           weighed(reading) *
-          (country !== undefined && board.countries.has(country)
-            ? HOME_WEIGHT
-            : 1),
+          (isHome(area, board) ? HOME_WEIGHT : 1) *
+          (area === known ? NAMED_ELSEWHERE_WEIGHT : 1),
       };
       if (!guess && (!top || outranks(choice, top))) {
         top = choice;
@@ -338,7 +369,11 @@ const resolvePiece = (
   return found.toSorted((a, b) => a.span.at - b.span.at);
 };
 
-const NOWHERE: Board = { countries: new Set(), places: new Set() };
+const NOWHERE: Board = {
+  countries: new Set(),
+  elsewhere: new Map(),
+  places: new Set(),
+};
 
 const mostSpecific = (named: readonly Named[]) => {
   const unique = [
@@ -353,6 +388,28 @@ const currencyOf = ({ currencies }: Gazetteer, area: Area) => {
   const country = countryOf(area);
   return country && currencies.get(country);
 };
+
+const isCountry = (readings: readonly Reading[] | undefined) =>
+  readings?.some(({ area }) => area.kind === "country") ?? false;
+
+const unslashed = ({ codes, names }: Gazetteer, name: string) =>
+  name.replaceAll(
+    SUBDIVIDED,
+    (whole, place: string, code: string, country: string) =>
+      isCountry(names.get(searchable(country))) && !isCountry(codes.get(code))
+        ? `${place}, ${country}`
+        : whole
+  );
+
+const certainIn = (
+  read: (location: Location) => readonly Named[],
+  postings: readonly (readonly Location[])[]
+) =>
+  postings
+    .flat()
+    .flatMap((location) => read(location))
+    .filter((named) => named.certain)
+    .map(({ area }) => area);
 
 export interface Located {
   readonly currencies: readonly string[];
@@ -369,7 +426,7 @@ export const locator = (geography: Geography) => {
         .flatMap((piece) => resolvePiece(index, piece, board, address));
     const placesIn = ({ address, name }: Location) => {
       const named = namedIn(
-        name,
+        unslashed(index, name),
         namedIn(address, []).map(({ area }) => area)
       );
       return named.length > 1 ? named.filter(({ span }) => !span.zone) : named;
@@ -381,29 +438,35 @@ export const locator = (geography: Geography) => {
       return known;
     };
   };
-  const alone = reader(NOWHERE);
-  return (postings: readonly (readonly Location[])[]) => {
-    const certain = postings
-      .flat()
-      .flatMap((location) => alone(location))
-      .filter((named) => named.certain);
-    const places = new Set(certain.map(({ area }) => area));
-    const countries = new Set(
-      certain
-        .map(({ area }) => countryOf(area))
-        .filter((country) => country !== undefined)
-    );
-    const read = reader({ countries, places });
-    return (locations: readonly Location[]): Located => {
-      const named = mostSpecific(
-        locations.flatMap((location) => read(location))
-      );
-      return {
-        currencies: named
-          .map(({ area }) => currencyOf(index, area))
-          .filter((currency) => currency !== undefined),
-        places: named.map(({ place }) => place),
-      };
+  const plainly = reader(NOWHERE);
+  return (everywhere: readonly (readonly Location[])[]) => {
+    const elsewhere = new Map<Area, number>();
+    for (const area of certainIn(plainly, everywhere)) {
+      elsewhere.set(area, (elsewhere.get(area) ?? 0) + 1);
+    }
+    const alone = reader({ ...NOWHERE, elsewhere });
+    return (postings: readonly (readonly Location[])[]): Located[] => {
+      const certain = certainIn(alone, postings);
+      const read = reader({
+        countries: new Set(
+          certain
+            .map((area) => countryOf(area))
+            .filter((country) => country !== undefined)
+        ),
+        elsewhere,
+        places: new Set(certain),
+      });
+      return postings.map((locations) => {
+        const named = mostSpecific(
+          locations.flatMap((location) => read(location))
+        );
+        return {
+          currencies: named
+            .map(({ area }) => currencyOf(index, area))
+            .filter((currency) => currency !== undefined),
+          places: named.map(({ place }) => place),
+        };
+      });
     };
   };
 };

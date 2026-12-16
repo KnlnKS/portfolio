@@ -1,5 +1,5 @@
 import { epochHour } from "@portfolio/core/domain";
-import { DateTime, Effect } from "effect";
+import { Array, DateTime, Effect } from "effect";
 
 import {
   COMPANIES_AT_ONCE,
@@ -10,7 +10,7 @@ import {
 import { settleClaims } from "./claims.ts";
 import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
-import { isPlaceholder, normalizeBoard } from "./normalize.ts";
+import { isPlaceholder, placed, prepare } from "./normalize.ts";
 import { locator } from "./places.ts";
 import { Records, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
@@ -48,7 +48,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     .slice(0, options.limit);
   yield* Effect.logInfo(`${companies.length} companies to index`);
 
-  const found = yield* Effect.forEach(
+  const read = yield* Effect.forEach(
     companies,
     Effect.fnUntraced(function* index({
       board,
@@ -57,25 +57,37 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       searched,
       ...company
     }) {
-      if (board === null) {
-        return { company, guessed, jobs: [], ref: null };
-      }
-      const postings = yield* readBoard(board).pipe(
-        Effect.map((all) =>
-          all.filter(
-            ({ department, title }) => owns(department) && !isPlaceholder(title)
-          )
-        ),
-        Effect.catch((error) =>
-          warnUnread(company.name, board, error).pipe(Effect.as([]))
-        )
-      );
-      const onBoard = locate(postings.map(({ locations }) => locations));
-      const jobs = normalizeBoard(postings, millis, onBoard);
-      return { company, guessed, jobs, ref: jobs.length > 0 ? board : null };
+      const postings =
+        board === null
+          ? []
+          : yield* readBoard(board).pipe(
+              Effect.map((all) =>
+                all.filter(
+                  ({ department, title }) =>
+                    owns(department) && !isPlaceholder(title)
+                )
+              ),
+              Effect.catch((error) =>
+                warnUnread(company.name, board, error).pipe(Effect.as([]))
+              )
+            );
+      return {
+        board,
+        company,
+        guessed,
+        jobs: prepare(postings, millis),
+        locations: postings.map(({ locations }) => locations),
+      };
     }),
     { concurrency: COMPANIES_AT_ONCE }
   );
+  const onBoardOf = locate(read.flatMap(({ locations }) => locations));
+  const found = read.map(({ board, company, guessed, jobs, locations }) => ({
+    company,
+    guessed,
+    jobs: Array.zipWith(jobs, onBoardOf(locations), placed),
+    ref: jobs.length > 0 ? board : null,
+  }));
 
   const results = settleClaims(found);
   const written = yield* writeSnapshot(options.out, {

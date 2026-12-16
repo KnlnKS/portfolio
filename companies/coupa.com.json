@@ -8,10 +8,11 @@
     "iconiq"
   ],
   "override": {
+    "status": "active",
     "board": {
       "ats": "lever",
       "board": "coupa"
     },
-    "why": "The Lever board coupa is Coupa, checked by hand: postings describe Coupa's total spend management platform. coupa.com links no board that discovery could find or confirm."
+    "why": "Thoma Bravo took Coupa private in February 2023; it runs and hires on its own."
   }
 }

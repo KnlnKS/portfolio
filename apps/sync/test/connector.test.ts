@@ -130,7 +130,7 @@ describe("annual", () => {
     expect(annual(90_000, undefined, "USD")).toStrictEqual(flat);
   });
 
-  it("reads pay stated in thousands or millions, by a sign or a code, with the low end in the high end's units", () => {
+  it("reads pay stated in thousands or millions, by a sign or a code, with a short low end in the high end's units", () => {
     expect(
       [
         "$100K - $220K",
@@ -139,6 +139,7 @@ describe("annual", () => {
         "₹1.8M - ₹3M INR",
         "€3K - €7K EUR / monthly",
         "$30 - $55 / hourly",
+        "$72000 - $120K",
       ].map(statedPay)
     ).toStrictEqual([
       [{ currency: "USD", max: 220_000, min: 100_000 }],
@@ -147,6 +148,7 @@ describe("annual", () => {
       [{ currency: "INR", max: 3_000_000, min: 1_800_000 }],
       [{ currency: "EUR", max: 84_000, min: 36_000 }],
       [{ currency: "USD", max: 114_400, min: 62_400 }],
+      [{ currency: "USD", max: 120_000, min: 72_000 }],
     ]);
   });
 

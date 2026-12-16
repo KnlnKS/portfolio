@@ -12,5 +12,9 @@
     "board": "anaplan"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "Thoma Bravo took Anaplan private in June 2022; it runs and hires on its own."
+  }
 }

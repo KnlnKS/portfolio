@@ -7,10 +7,11 @@
     "accel"
   ],
   "override": {
+    "status": "active",
     "board": {
       "ats": "lever",
       "board": "modeln"
     },
-    "why": "The Lever board modeln is Model N, checked by hand: postings describe Model N's revenue management for life sciences. modeln.com links no board that discovery could find or confirm."
+    "why": "Vista Equity took Model N private in 2024; it runs and hires on its own."
   }
 }

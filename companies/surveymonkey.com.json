@@ -12,5 +12,9 @@
     "board": "surveymonkey"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "STG took Momentive, SurveyMonkey's parent, private in May 2023; it runs and hires on its own."
+  }
 }

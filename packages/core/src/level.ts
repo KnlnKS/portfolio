@@ -30,10 +30,10 @@ const INTERN =
 const EXECUTIVE_ROLE = /\b(?:chief|ceo|cfo|cto|coo|cmo|cio|cpo|ciso|chro)\b/u;
 
 const EXECUTIVE =
-  /\b(?:[aers]?vp|vice president|head of|president|general manager)\b/u;
+  /\b(?:[aers]?vp|vice president|head of|president|general manager)\b|(?<!\b(?:account|client|business development|partner) )\bdirector\b/u;
 
 const LEADS_PEOPLE =
-  /^(?:(?:senior|sr\.?|group|associate) )?manager\b|\b(?:engineering|engineer|design|team|people|store|area|regional|district|site|plant|branch|production|construction|sdr|bdr|sales development|group product|lead) manager\b|(?<!\b(?:account|client|business development|partner) )\bdirector\b|\b(?:team lead(?:er)?|supervisor|foreman)\b/u;
+  /^(?:(?:senior|sr\.?|group|associate) )?manager\b|\b(?:engineering|engineer|design|team|people|store|area|regional|district|site|plant|branch|production|construction|sdr|bdr|sales development|group product|lead) manager\b|\b(?:team lead(?:er)?|supervisor|foreman)\b/u;
 
 const MAY_LEAD_PEOPLE = /\b(?:manager|director)\b/u;
 

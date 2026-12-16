@@ -82,6 +82,7 @@ describe("classifyLevels", () => {
     ["Chief Engineer, Maritime", "staff"],
     ["Field CTO, EMEA", "staff"],
     ["RVP, Enterprise Sales", "executive"],
+    ["Director of Sales", "executive"],
     ["Software Engineer, Emerging Talent", "junior"],
     ["Sales Development Representative, DACH", "junior"],
     ["Enterprise BDR", "junior"],
@@ -169,7 +170,6 @@ describe("classifyLevels", () => {
       expect(classifyLevel(title)).toBe("manager");
     }
     expect(classifyLevel("Account Director")).toBe("mid");
-    expect(classifyLevel("Director of Sales")).toBe("manager");
     expect(classifyLevel("Software Engineer", leadsATeam)).toBe("mid");
   });
 

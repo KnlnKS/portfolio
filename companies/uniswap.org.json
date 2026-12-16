@@ -13,5 +13,9 @@
     "board": "uniswap"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "Uniswap Labs has never listed shares; firms marking it exited mean their token or stake, not the company."
+  }
 }

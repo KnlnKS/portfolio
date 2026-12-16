@@ -2,8 +2,10 @@ import { describe, expect, it } from "@effect/vitest";
 import { Schema } from "effect";
 
 import { unaddressed } from "../src/ats/connector.ts";
+import type { Location } from "../src/ats/connector.ts";
 import type { Geography } from "../src/geonames.ts";
 import { locator } from "../src/places.ts";
+import type { Located } from "../src/places.ts";
 
 const geography: Geography = {
   cities: [
@@ -84,26 +86,33 @@ const geography: Geography = {
   ],
 };
 
-const onBoard = locator(geography);
-
 const bare = (names: readonly string[]) =>
   names.map((name) => unaddressed(name));
 
-const among = (...postings: readonly (readonly string[])[]) => {
-  const read = onBoard(postings.map(bare));
-  return (...names: readonly string[]) => read(bare(names)).places;
+const seen = (...everywhere: readonly (readonly string[])[]) => {
+  const onBoard = locator(geography)(everywhere.map(bare));
+  return (...postings: readonly (readonly Location[])[]) =>
+    onBoard(postings).at(-1) ?? { currencies: [], places: [] };
 };
 
-const locate = (names: readonly string[]) => among(names)(...names);
+const onBoard = seen();
+
+const among = (...postings: readonly (readonly string[])[]) =>
+  onBoard(...postings.map(bare)).places;
+
+const lastOf = ({ places }: Located) => places.map((place) => place.at(-1));
 
 const moneyOf = (...names: readonly string[]) =>
-  onBoard([bare(names)])(bare(names)).currencies;
+  onBoard(bare(names)).currencies;
 
 const addressed = (name: string, address: string) =>
-  onBoard([])([{ address, name }]).places.map((place) => place.at(-1));
+  lastOf(onBoard([{ address, name }]));
+
+const named = (times: number, name: string) =>
+  seen(...Array.from({ length: times }, () => [name]));
 
 const labels = (...locations: readonly string[]) =>
-  locate(locations).map((place) => place.at(-1));
+  lastOf(onBoard(bare(locations)));
 
 const SPELLINGS = {
   "Bengaluru, India": [
@@ -151,13 +160,13 @@ describe("locator", () => {
 
   it("writes each place as its region, country, state and city, leaving out what it lacks", () => {
     expect(
-      locate(["Austin, TX", "Singapore", "Texas", "Morocco"])
+      among(["Austin, TX", "Singapore", "Texas", "Morocco"])
     ).toStrictEqual([
       ["Americas", "United States", "Texas", "Austin, TX"],
       ["Asia-Pacific", "Singapore"],
       ["Middle East & Africa", "Morocco"],
     ]);
-    expect(locate(["Munich"])).toStrictEqual([
+    expect(among(["Munich"])).toStrictEqual([
       ["Europe", "Germany", "Bavaria, Germany", "Munich, Germany"],
     ]);
   });
@@ -242,7 +251,7 @@ describe("locator", () => {
   });
 
   it("reads a state's name as the city it is named after", () => {
-    expect(locate(["Tokyo"])).toStrictEqual([
+    expect(among(["Tokyo"])).toStrictEqual([
       ["Asia-Pacific", "Japan", "Tokyo, Japan", "Tokyo, Japan"],
     ]);
   });
@@ -280,19 +289,55 @@ describe("locator", () => {
   });
 
   it("reads a bare name as the city in a country the company names plainly elsewhere, and only then", () => {
-    expect(among(["Austin, TX"], ["San Mateo"])("San Mateo")).toStrictEqual([
+    expect(among(["Austin, TX"], ["San Mateo"])).toStrictEqual([
       ["Americas", "United States", "California", "San Mateo, CA"],
     ]);
-    expect(among(["Austin, TX"], ["Waterloo"])("Waterloo")).toStrictEqual([
+    expect(among(["Austin, TX"], ["Waterloo"])).toStrictEqual([
       ["Americas", "United States", "Iowa", "Waterloo, IA"],
     ]);
-    expect(among(["San Mateo"], ["Remote"])("San Mateo")).toStrictEqual([
+    expect(among(["Remote"], ["San Mateo"])).toStrictEqual([
       [
         "Asia-Pacific",
         "Philippines",
         "Calabarzon, Philippines",
         "San Mateo, Philippines",
       ],
+    ]);
+  });
+
+  it("reads a bare name as the place of that name other companies name plainly, before a larger namesake outside the company's countries", () => {
+    expect(lastOf(named(10, "Bastrop, TX")(bare(["Bastrop"])))).toStrictEqual([
+      "Bastrop, TX",
+    ]);
+    expect(
+      lastOf(named(10, "San Mateo, CA")(bare(["San Mateo"])))
+    ).toStrictEqual(["San Mateo, CA"]);
+    expect(
+      lastOf(named(9, "San Mateo, CA")(bare(["San Mateo"])))
+    ).toStrictEqual(["San Mateo, Philippines"]);
+    expect(lastOf(named(10, "Portland, ME")(bare(["Portland"])))).toStrictEqual(
+      ["Portland, OR"]
+    );
+    expect(lastOf(named(10, "Austin, TX")(bare(["Waterloo"])))).toStrictEqual([
+      "Waterloo, Canada",
+    ]);
+    expect(
+      lastOf(
+        named(10, "San Mateo, Philippines")(
+          bare(["United States"]),
+          bare(["San Mateo"])
+        )
+      )
+    ).toStrictEqual(["San Mateo, CA"]);
+  });
+
+  it("reads a city written with its state's code and country between slashes as that city", () => {
+    expect(labels("Manchester / NJ / United Kingdom")).toStrictEqual([
+      "Manchester, UK",
+    ]);
+    expect(labels("Remote / US / Canada")).toStrictEqual([
+      "United States",
+      "Canada",
     ]);
   });
 
@@ -351,12 +396,10 @@ describe("locator", () => {
   });
 
   it("reads one name apart at each of its addresses", () => {
-    expect(
-      onBoard([])([
-        unaddressed("San Mateo"),
-        { address: "San Mateo, California, United States", name: "San Mateo" },
-      ]).places.map((place) => place.at(-1))
-    ).toStrictEqual(["San Mateo, Philippines", "San Mateo, CA"]);
+    expect([
+      addressed("San Mateo", ""),
+      addressed("San Mateo", "San Mateo, California, United States"),
+    ]).toStrictEqual([["San Mateo, Philippines"], ["San Mateo, CA"]]);
   });
 
   it("keeps what a name says when its address is elsewhere or only near a dwarfed namesake", () => {
@@ -381,12 +424,10 @@ describe("locator", () => {
   });
 
   it("reads a bare name as the place of that name the company names plainly elsewhere, however small", () => {
-    expect(among(["Portland, ME"], ["Portland"])("Portland")).toStrictEqual([
+    expect(among(["Portland, ME"], ["Portland"])).toStrictEqual([
       ["Americas", "United States", "Maine", "Portland, ME"],
     ]);
-    expect(
-      among(["Portland, NY"], ["Portland Office"])("Portland Office")
-    ).toStrictEqual([
+    expect(among(["Portland, NY"], ["Portland Office"])).toStrictEqual([
       ["Americas", "United States", "New York", "Portland, NY"],
     ]);
   });
