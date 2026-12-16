@@ -1,15 +1,10 @@
 {
   "name": "hyperexponential",
-  "status": "active",
+  "status": "acquired",
   "description": "hyperexponential is a pricing decision-intelligence platform for property-casualty insurers and reinsurers.",
   "describedBy": "battery-ventures",
   "investors": [
     "a16z",
     "battery-ventures"
-  ],
-  "board": {
-    "ats": "ashby",
-    "board": "hyperexponential"
-  },
-  "searched": "2026-12-08"
+  ]
 }

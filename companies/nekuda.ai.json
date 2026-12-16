@@ -1,8 +1,8 @@
 {
   "name": "Nekuda",
   "status": "active",
-  "description": "Get more from your WebMCP tools. Understand what agents can do on your website, test what works, and build what’s missing.",
-  "describedBy": "nekuda.ai",
+  "description": "Nekuda builds infrastructure that makes business websites work for AI agents, so companies can keep serving their customers directly on the open web.",
+  "describedBy": "madrona",
   "investors": [
     "madrona"
   ],

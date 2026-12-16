@@ -1,9 +1,11 @@
 {
   "name": "Mecka",
+  "status": "active",
   "description": "Mecka AI is the robotics data and infrastructure company powering the next generation of physical AI.",
-  "describedBy": "sequoia",
+  "describedBy": "lightspeed",
   "investors": [
     "sequoia",
+    "lightspeed",
     "neo"
   ],
   "board": {

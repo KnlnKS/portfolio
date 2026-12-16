@@ -1,7 +1,7 @@
 {
   "name": "Simplex",
   "status": "active",
-  "description": "AI agents to enroll providers with payors",
+  "description": "Headless git infrastructure",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
