@@ -2,6 +2,9 @@ import { Effect, Option, Predicate, Schema } from "effect";
 
 import { broken, decodeFrom, fetchText } from "../http.ts";
 
+export const NEXT_DATA =
+  /<script id="__NEXT_DATA__" type="application\/json">(.*?)<\/script>/su;
+
 const CHUNK = /self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)/gsu;
 const ROW = /^[0-9a-f]+:(?=[[{])/u;
 

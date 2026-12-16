@@ -9,6 +9,7 @@ import {
   exitIn,
   investor,
   lookedUp,
+  stageStatus,
   statusOf,
   text,
   withBoard,
@@ -18,6 +19,7 @@ import { ConsiderBoards, consider, considerHints } from "../src/vc/consider.ts";
 import { crvStatus } from "../src/vc/crv.ts";
 import { gvStatus } from "../src/vc/gv.ts";
 import { initializedStatus } from "../src/vc/initialized.ts";
+import { formOf, m12Status } from "../src/vc/m12.ts";
 import { madronaCompanies } from "../src/vc/madrona.ts";
 import { neaStatus } from "../src/vc/nea.ts";
 import { nextList } from "../src/vc/next.ts";
@@ -139,6 +141,47 @@ describe("gvStatus", () => {
       "NASDAQ: ARMO<br>Acquired by Eli Lilly, 2018": "acquired",
       "NASDAQ: HOOD": "public",
       "NASDAQ: RVMD, Acquired EQRx 2023": "public",
+    });
+  });
+});
+
+describe("m12Status", () => {
+  it("reads a stage as private, and says nothing of how an exited company left", () => {
+    readEach(m12Status, {
+      "": undefined,
+      active: "active",
+      early: "active",
+      exited: undefined,
+      growth: "active",
+    });
+  });
+});
+
+describe("formOf", () => {
+  it("names each nested value by its path in brackets, as PHP reads a form, with nulls left empty", () => {
+    expect(
+      formOf({
+        query: { paged: null, post_type: "portfolio", tax: [{ terms: [7] }] },
+        widget_settings: { lazy: false, posts_num: 40 },
+      })
+    ).toStrictEqual({
+      "query[paged]": "",
+      "query[post_type]": "portfolio",
+      "query[tax][0][terms][0]": "7",
+      "widget_settings[lazy]": "false",
+      "widget_settings[posts_num]": "40",
+    });
+  });
+});
+
+describe("stageStatus", () => {
+  it("reads a funding stage as private unless it names an exit", () => {
+    readEach(stageStatus, {
+      "": undefined,
+      acquired: "acquired",
+      ipo: "public",
+      "pre-seed": "active",
+      "series-e": "active",
     });
   });
 });
@@ -319,6 +362,32 @@ const websitesFor = (firm: string, pages: Readonly<Record<string, string>>) =>
   );
 
 describe("lookedUp", () => {
+  it.effect(
+    "takes the name and status a company's page gives over the listing's",
+    () =>
+      Effect.gen(function* named() {
+        const companies = yield* lookedUp(
+          investor("Firm", "https://firm.vc"),
+          Effect.succeed([
+            { key: "named", name: "", status: "active" as const },
+            { key: "bare", name: "Bare" },
+          ]),
+          (key) =>
+            Effect.succeed(
+              key === "named"
+                ? { name: "Orbital", status: "acquired" as const }
+                : {}
+            )
+        ).pipe(Effect.provide(memory().layer));
+        expect(
+          companies.map(({ name, status }) => [name, status])
+        ).toStrictEqual([
+          ["Orbital", "acquired"],
+          ["Bare", undefined],
+        ]);
+      })
+  );
+
   it.effect(
     "takes an investor's websites checked by hand over the ones its pages give",
     () =>

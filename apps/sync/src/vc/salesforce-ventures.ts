@@ -1,12 +1,10 @@
-import { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchText } from "../http.ts";
-import { remembered } from "../store.ts";
-import { investor, lookedUp, profileOn, statusOf, text } from "./connector.ts";
-import type { VcConnector } from "./connector.ts";
-import { wordpress } from "./wordpress.ts";
+import { investor, lookedUp, statusOf, text } from "./connector.ts";
+import type { Profile, VcConnector } from "./connector.ts";
+import { termIn, wordpress } from "./wordpress.ts";
 
 const SITE = "https://salesforceventures.com";
 
@@ -18,49 +16,38 @@ const Company = Schema.Struct({
   title: Rendered,
 });
 
-const STATUS = "company_status-";
-const pageOf = (slug: string) => `${SITE}/companies/${slug}/`;
-const profile = profileOn("a.profile__link");
-
-const statusIn = (classes: readonly string[]) =>
-  classes.find((name) => name.startsWith(STATUS))?.slice(STATUS.length);
-
-const exitOn = (slug: string) =>
-  fetchText(pageOf(slug)).pipe(
-    Effect.map((html) => {
+const profile = (slug: string) =>
+  fetchText(`${SITE}/companies/${slug}/`).pipe(
+    Effect.map((html): Profile => {
       const $ = load(html);
       const fact = (title: string) =>
         $(`.profile-more-info-subtitle:contains("${title}")`).next().text();
-      return fact("Acquired By") ? "acquired" : statusOf(fact("Status"));
+      return {
+        status: fact("Acquired By") ? "acquired" : statusOf(fact("Status")),
+        website: $("a.profile__link").attr("href") || undefined,
+      };
     })
   );
 
-const listed = Effect.gen(function* listed() {
-  const companies = yield* wordpress(
-    SITE,
-    "companies",
-    "slug,title,excerpt,class_list",
-    Company
-  );
-  const exits = yield* remembered(
-    "salesforce-ventures-exits",
-    companies
-      .filter(({ class_list }) => statusIn(class_list) === "exited")
-      .map(({ slug }) => slug),
-    CompanyStatus,
-    exitOn
-  );
-  return companies.map(({ class_list, excerpt, slug, title }) => ({
-    description: text(excerpt.rendered),
-    key: slug,
-    name: text(title.rendered),
-    status: exits.get(slug) ?? statusOf(statusIn(class_list)),
-  }));
-});
+const listed = wordpress(
+  SITE,
+  "companies",
+  "slug,title,excerpt,class_list",
+  Company
+).pipe(
+  Effect.map((companies) =>
+    companies.map(({ class_list, excerpt, slug, title }) => ({
+      description: text(excerpt.rendered),
+      key: slug,
+      name: text(title.rendered),
+      status: statusOf(termIn(class_list, "company_status")),
+    }))
+  )
+);
 
 const firm = investor("Salesforce Ventures", SITE);
 
 export const salesforceVentures: VcConnector = {
   investor: firm,
-  portfolio: lookedUp(firm, listed, (slug) => profile(pageOf(slug))),
+  portfolio: lookedUp(firm, listed, profile),
 };

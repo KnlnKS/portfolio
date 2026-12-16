@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Velocitor Solutions completed its purchase on 1 October 2025, keeping the brand (worktruckonline.com, sdcexec.com); M12 lists it as exited."
+  }
 }

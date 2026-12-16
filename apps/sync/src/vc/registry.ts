@@ -15,8 +15,10 @@ import { craft } from "./craft.ts";
 import { crv } from "./crv.ts";
 import { dragonfly } from "./dragonfly.ts";
 import { eightVc } from "./eight-vc.ts";
+import { emergence } from "./emergence.ts";
 import { felicis } from "./felicis.ts";
 import { firstRound } from "./first-round.ts";
+import { firstmark } from "./firstmark.ts";
 import { foundersFund } from "./founders-fund.ts";
 import { generalCatalyst } from "./general-catalyst.ts";
 import { greylock } from "./greylock.ts";
@@ -25,11 +27,13 @@ import { iconiq } from "./iconiq.ts";
 import { indexVentures } from "./index-ventures.ts";
 import { initialized } from "./initialized.ts";
 import { insight } from "./insight.ts";
+import { intelCapital } from "./intel-capital.ts";
 import { ivp } from "./ivp.ts";
 import { khosla } from "./khosla.ts";
 import { kleinerPerkins } from "./kleiner-perkins.ts";
 import { lightspeed } from "./lightspeed.ts";
 import { lux } from "./lux.ts";
+import { m12 } from "./m12.ts";
 import { madrona } from "./madrona.ts";
 import { menlo } from "./menlo.ts";
 import { nea } from "./nea.ts";
@@ -37,6 +41,7 @@ import { neo } from "./neo.ts";
 import { norwest } from "./norwest.ts";
 import { nventures } from "./nventures.ts";
 import { obvious } from "./obvious.ts";
+import { pear } from "./pear.ts";
 import { radical } from "./radical.ts";
 import { redpoint } from "./redpoint.ts";
 import { ribbit } from "./ribbit.ts";
@@ -44,6 +49,7 @@ import { salesforceVentures } from "./salesforce-ventures.ts";
 import { sapphire } from "./sapphire.ts";
 import { scale } from "./scale.ts";
 import { sequoia } from "./sequoia.ts";
+import { softbank } from "./softbank.ts";
 import { southParkCommons } from "./south-park-commons.ts";
 import { spark } from "./spark.ts";
 import { threshold } from "./threshold.ts";
@@ -105,4 +111,10 @@ export const investors: readonly VcConnector[] = [
   nea,
   spark,
   madrona,
+  pear,
+  m12,
+  softbank,
+  intelCapital,
+  emergence,
+  firstmark,
 ];

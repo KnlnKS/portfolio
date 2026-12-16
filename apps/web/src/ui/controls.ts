@@ -27,6 +27,7 @@ import type { IconNode, SVGProps } from "lucide";
 
 import { count } from "./format.ts";
 import conviction from "./logos/conviction.com.webp?no-inline";
+import visionfund from "./logos/visionfund.com.webp?no-inline";
 
 const SHAPES = [
   "circle",
@@ -109,8 +110,9 @@ export const IconToggle = <M>(
     .on("click", message)
     .children(Icon(h, icon));
 
-const faviconless: Partial<Record<string, string>> = {
+const bundledLogos: Partial<Record<string, string>> = {
   "conviction.com": conviction,
+  "visionfund.com": visionfund,
 };
 
 export const Logo = <M>(
@@ -125,7 +127,7 @@ export const Logo = <M>(
     height: `${size}`,
     loading: "lazy",
     src:
-      faviconless[domain] ??
+      bundledLogos[domain] ??
       `https://www.google.com/s2/favicons?sz=${size > 32 ? 128 : 64}&domain=${domain}`,
     width: `${size}`,
   });

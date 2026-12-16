@@ -37,17 +37,21 @@ Only what a connector cannot show.
 - **Coatue**, **Insight**, **Kleiner Perkins**: their only non-active status ("Exit", "Prior Investment", "Prior") covers IPOs and sales alike, so it is no status.
 - **CRV**: jobs.crv.com points at a Consider board that is gone.
 - **Dragonfly**: its Gem board holds only "Dragonfly Portfolio" postings, so dragonfly.com, once listed as a company, is the firm's own domain.
+- **Emergence**: a company's grid card is its logo alone, so its name and status come from its page, which links no website. Websites come from the Getro board, paired by name, or are checked by hand where the board spells a name otherwise or omits an exit. Bolt is StackBlitz (Bolt.new); the OpenAI Deployment Company is OpenAI's and has no site of its own, so it is not indexed.
 - **First Round**: its Consider board forwards to a sign-in, but the page still carries the session the search accepts without an account (December 2026). If that closes, the firm reads as down.
+- **FirstMark**: firstmark.com answers every script, robots.txt included, with a Cloudflare challenge (403); read from its Getro board.
 - **GV**: `acquiredBy` may name the company's own purchase ("NASDAQ: RVMD, Acquired EQRx 2023"), which `gvStatus` sets aside, or a buyer with no verb, which is no status.
 - **ICONIQ**, **Initialized**: some sold companies link to their buyer.
 - **Index**: the slot after a name mixes tickers, acquirers and former names, so only a ticker is trusted.
+- **Intel Capital**: a company's website and words come only from the `portfolio_modal` admin-ajax call, which answers "Direct access not allowed" with a 200 unless it carries both the `X-Requested-With` and `Referer` its page script sends. The portfolio lists only current holdings.
 - **Insight**: the server fixes 12 a page, about 160 requests a run. Cloudflare answers bursts with a 429 and refuses everything for about ten minutes; one request every 1.5 s got all 170. Responses are JSON encoded inside a JSON string, and `/wp-json/` answers with a page asking automated tools to stop.
+- **M12**: `stage-exited` means M12 left, not that the company did. Of the 30 checked in December 2026, 18 were sold (SGNL, Moondream, Arize, Guardrails, Wallaroo, Split, Prevedere, NextBillion.ai, HYAS, GroundTruth, Fordefi, Evisort; for parts, Tact.ai, Nautilus Labs, Hazy, Directly, CognitiveScale, CodeSee), 3 closed (Voodle, CNEX Labs, Bytewax), 7 run on (Webee, RapidSOS, Pickit, Mental Canvas, MedMe, env zero, Aqua) and Scuba and Artificial went quiet. Fourteen posts have no stage. The REST API has no websites; the grid's pages do.
 - **NEA**: statamic.nea.com and careers.nea.com answer scripts with a Cloudflare challenge.
 - **Neo**: its job board needs a login.
 - **Radical**: the REST API keeps two companies the grid hides, so the grid decides who is listed.
 - **Redpoint**: the site hides 56 old exits (`display: false`), and `stage` is the round invested at, so nothing says who exited.
 - **Ribbit**, **Sequoia**: the data's URL is hashed and changes every deploy.
-- **Salesforce Ventures**: a company page links a website even when it has none.
+- **Salesforce Ventures**: a company page links a website even when it has none. The class list's `company_status` lags the page's Status (The Browser Company still `active` after Atlassian bought it, December 2026), so the page decides.
 - **Scale**: System Initiative is left out: systeminit.com no longer resolves, and nothing public says Swamp is the same company.
 - **Threshold**: threshold.vc answers scripts with a Cloudflare challenge (403); read from its Consider board.
 - **Thrive**: thrivecap.com names no company; read from its Getro board, which leaves some holdings out. Ethos went offline in April 2025, Thrive One needs a login, and 13F filings list only public holdings.

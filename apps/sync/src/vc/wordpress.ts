@@ -27,3 +27,8 @@ export const wordpress = Effect.fn("wordpress")(function* wordpress<A>(
     }
   }
 });
+
+export const termIn = (classes: readonly string[], taxonomy: string) =>
+  classes
+    .find((name) => name.startsWith(`${taxonomy}-`))
+    ?.slice(taxonomy.length + 1);

@@ -86,6 +86,9 @@ const WORDS: Readonly<Record<string, CompanyStatus>> = {
 
 export const statusOf = (word = "") => WORDS[word.trim().toLowerCase()];
 
+export const stageStatus = (stage = "") =>
+  stage === "" ? undefined : (statusOf(stage) ?? "active");
+
 const ACQUIRED = /\b(?:ac?quired|acquisition|m&a|merged)\b/iu;
 const PUBLIC = /\b(?:ipo|public(?:ly)?)\b/iu;
 const TICKER = /^\s*(?:[A-Z]+|Nasdaq):/u;
@@ -147,22 +150,26 @@ export const LINKED_DATA =
 
 export const Profile = Schema.Struct({
   description: Schema.optional(Schema.String),
+  name: Schema.optional(Schema.String),
+  status: Schema.optional(CompanyStatus),
   website: Schema.optional(Schema.String),
 });
 export type Profile = typeof Profile.Type;
 
+export const profileIn =
+  (link: string, about?: (page: CheerioAPI) => string | undefined) =>
+  (html: string): Profile => {
+    const $ = load(html);
+    return {
+      description: about?.($),
+      website: $(link).attr("href") || undefined,
+    };
+  };
+
 export const profileOn =
   (link: string, about?: (page: CheerioAPI) => string | undefined) =>
   (page: string) =>
-    fetchText(page).pipe(
-      Effect.map((html): Profile => {
-        const $ = load(html);
-        return {
-          description: about?.($),
-          website: $(link).attr("href") || undefined,
-        };
-      })
-    );
+    fetchText(page).pipe(Effect.map(profileIn(link, about)));
 
 export const lookedUp = Effect.fn("lookedUp")(function* lookedUp<R1, R2>(
   firm: Investor,
@@ -182,6 +189,8 @@ export const lookedUp = Effect.fn("lookedUp")(function* lookedUp<R1, R2>(
     return {
       ...company,
       description: company.description || found?.description,
+      name: found?.name ?? company.name,
+      status: found?.status ?? company.status,
       website: checked[key] ?? found?.website,
     };
   });
