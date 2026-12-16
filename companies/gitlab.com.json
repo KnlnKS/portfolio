@@ -15,5 +15,12 @@
     "ats": "greenhouse",
     "board": "gitlabcrm"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "gitlab"
+    },
+    "why": "The Greenhouse board gitlab is GitLab, checked by hand: its 235 postings link to GitLab's own board. Discovery found gitlabcrm, which holds only expression-of-interest forms."
+  }
 }

@@ -15,6 +15,7 @@ const DETAILS_AT_ONCE = 6;
 
 export const Location = Schema.Struct({
   address: Schema.String,
+  country: Schema.optionalKey(Schema.String),
   name: Schema.String,
 });
 export type Location = typeof Location.Type;

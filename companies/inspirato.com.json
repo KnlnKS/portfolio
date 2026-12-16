@@ -7,5 +7,9 @@
     "ivp",
     "first-round"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "Exclusive Investments, parent of The Exclusive Collective, completed its acquisition of Inspirato on 3 February 2026, delisting it from Nasdaq."
+  }
 }

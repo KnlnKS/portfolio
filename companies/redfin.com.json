@@ -7,5 +7,9 @@
     "greylock",
     "madrona"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Rocket Companies completed its acquisition of Redfin on 1 July 2025."
+  }
 }

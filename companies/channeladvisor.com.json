@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "rithum"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "CommerceHub bought ChannelAdvisor on 15 November 2022; the combined company is Rithum."
+  }
 }

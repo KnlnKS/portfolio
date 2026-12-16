@@ -1,3 +1,4 @@
+import { hash32 } from "@portfolio/core/ids";
 import {
   Context,
   Effect,
@@ -156,15 +157,33 @@ export const fetchJson = <A>(
     headers: { accept: "application/json", ...options.headers },
   }).pipe(Effect.flatMap(parseJson(url, schema)));
 
+const shapes = new WeakMap<object, string>();
+
+const shapeOf = (schema: Schema.Top) => {
+  let shape = shapes.get(schema);
+  if (shape === undefined) {
+    shape = hash32(
+      JSON.stringify(Schema.toJsonSchemaDocument(schema))
+    ).toString(36);
+    shapes.set(schema, shape);
+  }
+  return shape;
+};
+
 export const fetchJsonCached = Effect.fn("fetchJsonCached")(function* cached<A>(
   url: string,
   schema: Schema.Codec<A, unknown>
 ) {
   const store = yield* Store;
   const file = `answers/${encodeURIComponent(url)}.json`;
+  const shape = shapeOf(schema);
   const kept = yield* store.read(
     file,
-    Schema.Struct({ answer: schema, etag: Schema.String })
+    Schema.Struct({
+      shape: Schema.Literal(shape),
+      etag: Schema.String,
+      answer: schema,
+    })
   );
   const fresh = send(
     url,
@@ -185,7 +204,7 @@ export const fetchJsonCached = Effect.fn("fetchJsonCached")(function* cached<A>(
   ).pipe(
     Effect.flatMap(({ etag, text }) =>
       Effect.tap(parseJson(url, schema)(text), (answer) =>
-        etag ? store.write(file, { answer, etag }) : Effect.void
+        etag ? store.write(file, { answer, etag, shape }) : Effect.void
       )
     )
   );

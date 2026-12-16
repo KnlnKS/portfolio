@@ -11,5 +11,9 @@
     "board": "coreweave"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "public",
+    "why": "CoreWeave trades on Nasdaq as CRWV."
+  }
 }

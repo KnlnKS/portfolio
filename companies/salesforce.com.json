@@ -10,6 +10,7 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
-    "why": "Salesforce bought EdgeSpring in June 2013; the domain is Salesforce's own site."
+    "why": "Salesforce bought EdgeSpring in June 2013; the domain is Salesforce's own site. Salesforce acquired EdgeSpring on 12 June 2013 for about $134 million.",
+    "status": "acquired"
   }
 }

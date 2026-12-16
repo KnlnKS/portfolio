@@ -6,5 +6,9 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "V99, a management-led buyer group, completed its $4.80-a-share take-private of Telenav on 17 February 2021, and Telenav still operates privately from Santa Clara."
+  }
 }

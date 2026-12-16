@@ -27,6 +27,9 @@ const Board = Schema.Struct({
           Schema.Struct({ name: Schema.String, value: Schema.Unknown })
         )
       ),
+      offices: maybe(
+        Schema.Array(Schema.Struct({ name: maybe(Schema.String) }))
+      ),
       pay_input_ranges: maybe(
         Schema.Array(
           Schema.Struct({
@@ -44,17 +47,31 @@ const Board = Schema.Struct({
 
 type Job = (typeof Board.Type)["jobs"][number];
 
+const SENT_WHOLE = new Set(["HUF", "JPY"]);
+
 const payOf = ({ pay_input_ranges }: Job) =>
-  (pay_input_ranges ?? []).flatMap((range) =>
-    Arr.fromNullishOr(
+  (pay_input_ranges ?? []).flatMap((range) => {
+    const unit = SENT_WHOLE.has(range.currency_type ?? "") ? 1 : 100;
+    return Arr.fromNullishOr(
       annual(
-        (range.min_cents ?? 0) / 100,
-        (range.max_cents ?? 0) / 100,
+        (range.min_cents ?? 0) / unit,
+        (range.max_cents ?? 0) / unit,
         range.currency_type,
         range.title
       )
-    )
-  );
+    );
+  });
+
+const NAMES_ONLY_A_WORKPLACE =
+  /^(?:hybrid|distributed|in[- ]office|on[- ]?site)$/iu;
+
+const locationsOf = ({ location, offices }: Job) => {
+  const named = (location?.name ?? "").split(/\s*[|•;]\s*/u);
+  const placed = named.every((part) => NAMES_ONLY_A_WORKPLACE.test(part))
+    ? [...named, ...(offices ?? []).map(({ name }) => name ?? "")]
+    : named;
+  return placed.map((place) => unaddressed(place));
+};
 
 const workplaceOf = ({ metadata }: Job) => {
   const type = metadata?.find(({ name }) =>
@@ -128,9 +145,7 @@ export const greenhouse: AtsConnector = {
           department: job.departments?.[0]?.name ?? "",
           description: decodeHTML(job.content ?? ""),
           id: String(job.id),
-          locations: (job.location?.name ?? "")
-            .split(/\s*[|•;]\s*/u)
-            .map((place) => unaddressed(place)),
+          locations: locationsOf(job),
           pay: payOf(job),
           postedAt: job.first_published,
           title: job.title,

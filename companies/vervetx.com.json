@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Eli Lilly acquired Verve Therapeutics in 2025."
+  }
 }

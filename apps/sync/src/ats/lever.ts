@@ -3,7 +3,7 @@ import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
 import { annual, matches, unaddressed } from "./connector.ts";
-import type { AtsConnector } from "./connector.ts";
+import type { AtsConnector, Location } from "./connector.ts";
 
 const Postings = Schema.Array(
   Schema.Struct({
@@ -16,6 +16,7 @@ const Postings = Schema.Array(
         team: maybe(Schema.String),
       })
     ),
+    country: maybe(Schema.String),
     createdAt: maybe(Schema.Number),
     description: maybe(Schema.String),
     hostedUrl: Schema.String,
@@ -47,6 +48,16 @@ const descriptionOf = (posting: (typeof Postings.Type)[number]) =>
     posting.additional ?? "",
   ].join("");
 
+const locationsOf = ({
+  categories,
+  country,
+}: (typeof Postings.Type)[number]): readonly Location[] => {
+  const names = categories?.allLocations ?? [categories?.location ?? ""];
+  return names.length === 1 && country
+    ? names.map((name) => ({ address: "", country, name }))
+    : names.map((name) => unaddressed(name));
+};
+
 const endpoint = (board: string) => {
   const [site, region] = board.split(":").toReversed();
   return `https://api.${region ? "eu." : ""}lever.co/v0/postings/${site}?mode=json`;
@@ -68,11 +79,7 @@ export const lever: AtsConnector = {
             posting.categories?.department ?? posting.categories?.team ?? "",
           description: descriptionOf(posting),
           id: posting.id,
-          locations: (
-            posting.categories?.allLocations ?? [
-              posting.categories?.location ?? "",
-            ]
-          ).map((place) => unaddressed(place)),
+          locations: locationsOf(posting),
           pay: Arr.fromNullishOr(
             annual(
               posting.salaryRange?.min,

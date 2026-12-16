@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "status": "acquired",
+    "why": "Vaccitech, renamed Barinthus Bio, was acquired by scheme of arrangement on 9 September 2026 and combined with Clywedog Therapeutics on 20 November 2026; the combined company trades on Nasdaq as CLYD, with former Clywedog holders owning about 66%."
+  }
 }

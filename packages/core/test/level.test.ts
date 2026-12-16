@@ -94,6 +94,8 @@ describe("classifyLevels", () => {
     ["Senior Member of Technical Staff", "senior"],
     ["Staff Accountant", "mid"],
     ["Associate General Counsel", "senior"],
+    ["Associate Counsel, Corporate", "mid"],
+    ["Strategic Account Director, Financial Services", "senior"],
     ["Research Fellow", "junior"],
     ["Technical Fellow, Propulsion", "staff"],
     ["Shift Lead", "mid"],
@@ -169,7 +171,7 @@ describe("classifyLevels", () => {
     ]) {
       expect(classifyLevel(title)).toBe("manager");
     }
-    expect(classifyLevel("Account Director")).toBe("mid");
+    expect(classifyLevel("Account Director")).toBe("senior");
     expect(classifyLevel("Software Engineer", leadsATeam)).toBe("mid");
   });
 

@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "status": "acquired",
+    "why": "The Norwest-backed Serviceware is ServiceWare Technologies (Norwest Equity Partners V held 13.9% at its 2000 IPO), which was renamed Knova Software and acquired by Consona Corporation on 14 March 2007."
+  }
 }

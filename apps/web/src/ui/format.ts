@@ -1,9 +1,9 @@
 import { HOURS_PER_DAY } from "@portfolio/core/domain";
 
+const NAMES: Readonly<Record<string, string>> = { it: "IT", onsite: "On-site" };
+
 export const titled = (value: string) =>
-  value === "onsite"
-    ? "On-site"
-    : `${value.slice(0, 1).toUpperCase()}${value.slice(1)}`;
+  NAMES[value] ?? `${value.slice(0, 1).toUpperCase()}${value.slice(1)}`;
 
 export const count = (value: number) => value.toLocaleString("en-US");
 

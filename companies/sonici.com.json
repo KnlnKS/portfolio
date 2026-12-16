@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "William Demant Holding acquired Otix Global (renamed from Sonic Innovations in 2009) in November 2010, and Sonic is now a Demant hearing-aid brand."
+  }
 }

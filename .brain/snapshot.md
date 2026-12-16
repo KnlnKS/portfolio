@@ -31,6 +31,7 @@
 ## Workplace (`classify.ts`)
 
 - 40,272 of 93,628 jobs (December 2026) had no workplace from their board, title or places. Read against 31,225 Ashby jobs that state one, a description's plain statements were right 93% of the time for on-site (3,089), 89% for remote (732) and 77% for hybrid (1,411); most hybrid misses ask for three days a week in the office under a board that says on-site. Denials ("not a remote role") are struck first. What none of these settles is on-site.
+- Places are read for a workplace before the title: of 89,174 cached Greenhouse, Lever and Ashby jobs, that changed three, each for the better ("Manager, Remote Rider Assistance" in "Ann Arbor, MI - Onsite"; "Product Director (Hybrid Casual)" in "Remote Europe"), where reading them as one phrase let the title's word win (December 2026).
 
 ## Levels (`level.ts`)
 

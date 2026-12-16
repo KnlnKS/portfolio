@@ -7,5 +7,9 @@
     "sequoia",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "active",
+    "why": "PIF, Silver Lake and Affinity Partners took Electronic Arts private in a $55 billion buyout that closed on 4 August 2026; it runs on its own."
+  }
 }

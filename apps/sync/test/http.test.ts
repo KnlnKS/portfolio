@@ -119,6 +119,33 @@ describe("fetchJsonCached", () => {
       }
     })
   );
+
+  it.effect(
+    "downloads an answer again, in its place, when it is read for optional fields it was not kept with",
+    Effect.fnUntraced(function* runs() {
+      const store = memory();
+      const site = web(({ headers }) =>
+        headers["if-none-match"]
+          ? refuse(304)
+          : Response.json(
+              { age: 3, name: "Rex" },
+              { headers: { etag: '"v1"' } }
+            )
+      );
+      const Aged = Schema.Struct({
+        age: Schema.optionalKey(Schema.Number),
+        name: Schema.String,
+      });
+      const read = <A>(schema: Schema.Codec<A, unknown>) =>
+        fetchJsonCached(URL, schema).pipe(
+          Effect.provide([site.layer, store.layer])
+        );
+      yield* read(Pet);
+      expect(yield* read(Pet)).toStrictEqual({ name: "Rex" });
+      expect(yield* read(Aged)).toStrictEqual({ age: 3, name: "Rex" });
+      expect(new Set(store.written).size).toBe(1);
+    })
+  );
 });
 
 describe("fetchText", () => {

@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "status": "active",
+    "why": "EQT and Digital Colony completed their take-private of Zayo Group in March 2020, and Zayo still operates privately; in March 2025 it agreed to buy Crown Castle's fiber solutions business."
+  }
 }

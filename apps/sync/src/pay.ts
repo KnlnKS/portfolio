@@ -37,7 +37,9 @@ const repaired = (pay: Salary): Salary => {
 };
 
 const isAYearsPay = (pay: Salary) =>
-  pay.max >= LOWEST_ANNUAL_PAY && worth(pay) <= HIGHEST_ANNUAL_PAY_USD;
+  usdRate(pay.currency) > 0
+    ? worth(pay) >= LOWEST_ANNUAL_PAY && worth(pay) <= HIGHEST_ANNUAL_PAY_USD
+    : pay.max >= LOWEST_ANNUAL_PAY;
 
 const agreeing = (pay: readonly Salary[]) => {
   const tops = new Map<string, number>();

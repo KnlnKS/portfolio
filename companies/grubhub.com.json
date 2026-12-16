@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "status": "acquired",
+    "why": "Wonder bought Grubhub from Just Eat Takeaway for $650 million in 2025."
+  }
 }

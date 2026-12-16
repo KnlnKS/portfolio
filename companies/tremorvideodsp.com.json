@@ -6,5 +6,9 @@
   "investors": [
     "sapphire-ventures"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "Tremor Video sold its DSP to Taptica in 2017 and, renamed Telaria, was acquired by Rubicon Project (now Magnite) on 1 April 2020."
+  }
 }

@@ -108,6 +108,7 @@ export interface Reading {
 }
 
 export interface Gazetteer {
+  readonly cityStates: Set<Area>;
   readonly codes: Map<string, Reading[]>;
   readonly currencies: Map<Area, string>;
   readonly names: Map<string, Reading[]>;
@@ -135,6 +136,9 @@ export const within = (area: Area, outer: Area) => {
 
 export const countryOf = (area: Area): Area | undefined =>
   area.kind === "country" ? area : area.parent && countryOf(area.parent);
+
+export const countryCoded = ({ codes }: Gazetteer, code: string) =>
+  codes.get(code)?.find(({ area }) => area.kind === "country")?.area;
 
 export const pathOf = (area: Area): Place => {
   const path = Array.from({ length: DEPTH[area.kind] + 1 }, () => "");
@@ -256,7 +260,9 @@ const addCities = (
   for (const [given, ascii, others, code, admin, population] of cities) {
     const country = nations.get(code);
     const name = RENAMED[given] ?? given;
-    if (country && searchable(name) !== searchable(country.label)) {
+    if (country && searchable(name) === searchable(country.label)) {
+      index.cityStates.add(country);
+    } else if (country) {
       const state = states.get(`${code}.${admin}`);
       const parent = state ?? country;
       const city = makeArea(
@@ -290,6 +296,7 @@ export const gazetteer = ({
   regions,
 }: Geography): Gazetteer => {
   const index: Gazetteer = {
+    cityStates: new Set(),
     codes: new Map(),
     currencies: new Map(),
     names: new Map(),

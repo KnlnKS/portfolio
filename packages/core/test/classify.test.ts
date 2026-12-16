@@ -29,6 +29,18 @@ describe("classifyFunction", () => {
     ["Board Certified Behavior Analyst (BCBA)", "clinical"],
     ["Urgent Care Medical Assistant", "clinical"],
     ["Senior Clinical Data Engineer", "data"],
+    ["Forward Deployed Software Engineer", "sales"],
+    ["Staff Software Engineer -Tax Setup", "engineering"],
+    ["SoC Micro-Architect & RTL Designer", "engineering"],
+    ["Director of Product Security", "engineering"],
+    ["Senior Director, Product, Ads", "product"],
+    ["Commercial Contracts Lawyer", "legal"],
+    ["IT Support Specialist", "it"],
+    ["Retail Sales Associate (Seattle Premium Outlets)", "retail"],
+    ["Senior CNC Machinist - B Shift", "trades"],
+    ["Staff SDET", "engineering"],
+    ["Clinical QA Nurse (RN)", "clinical"],
+    ["Community Health Worker - Long Beach", "clinical"],
   ])("%s → %s", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
   });

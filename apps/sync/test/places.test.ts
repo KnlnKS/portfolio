@@ -44,6 +44,11 @@ const geography: Geography = {
     ["Norwalk", "Norwalk", "", "US", "CT", 88_000],
     ["Los Angeles", "Los Angeles", "L.A.", "US", "CA", 3_800_000],
     ["Ontario", "Ontario", "", "US", "CA", 175_000],
+    ["Alexandria", "Alexandria", "", "EG", "", 5_200_000],
+    ["Alexandria", "Alexandria", "", "US", "VA", 155_000],
+    ["Stratford", "Stratford", "", "GB", "ENG", 51_000],
+    ["East London", "East London", "", "ZA", "", 267_000],
+    ["El Salvador", "El Salvador", "", "MX", "", 4000],
   ],
   countries: [
     ["US", "USA", "United States", 331_000_000, "NA", "USD"],
@@ -61,6 +66,12 @@ const geography: Geography = {
     ["EE", "EST", "Estonia", 1_300_000, "EU", "EUR"],
     ["PT", "PRT", "Portugal", 10_000_000, "EU", "EUR"],
     ["LA", "LAO", "Laos", 7_800_000, "AS", "LAK"],
+    ["EG", "EGY", "Egypt", 110_000_000, "AF", "EGP"],
+    ["ZA", "ZAF", "South Africa", 60_000_000, "AF", "ZAR"],
+    ["MX", "MEX", "Mexico", 128_000_000, "NA", "MXN"],
+    ["CO", "COL", "Colombia", 52_000_000, "SA", "COP"],
+    ["SV", "SLV", "El Salvador", 6_300_000, "NA", "USD"],
+    ["AR", "ARG", "Argentina", 46_000_000, "SA", "ARS"],
   ],
   regions: [
     ["US.CA", "California", "California"],
@@ -74,6 +85,7 @@ const geography: Geography = {
     ["US.DE", "Delaware", "Delaware"],
     ["US.CT", "Connecticut", "Connecticut"],
     ["US.IA", "Iowa", "Iowa"],
+    ["US.VA", "Virginia", "Virginia"],
     ["GB.ENG", "England", "England"],
     ["CA.08", "Ontario", "Ontario"],
     ["CA.01", "Alberta", "Alberta"],
@@ -92,7 +104,11 @@ const bare = (names: readonly string[]) =>
 const seen = (...everywhere: readonly (readonly string[])[]) => {
   const onBoard = locator(geography)(everywhere.map(bare));
   return (...postings: readonly (readonly Location[])[]) =>
-    onBoard(postings).at(-1) ?? { currencies: [], places: [] };
+    onBoard(postings).at(-1) ?? {
+      countrywide: false,
+      currencies: [],
+      places: [],
+    };
 };
 
 const onBoard = seen();
@@ -104,6 +120,14 @@ const lastOf = ({ places }: Located) => places.map((place) => place.at(-1));
 
 const moneyOf = (...names: readonly string[]) =>
   onBoard(bare(names)).currencies;
+
+const inCountry = (country?: string) =>
+  lastOf(
+    onBoard([{ address: "", name: "Alexandria", ...(country && { country }) }])
+  );
+
+const countrywide = (...names: readonly string[]) =>
+  onBoard(bare(names)).countrywide;
 
 const addressed = (name: string, address: string) =>
   lastOf(onBoard([{ address, name }]));
@@ -179,6 +203,13 @@ describe("locator", () => {
     ]);
     expect(moneyOf("United Kingdom")).toStrictEqual(["GBP"]);
     expect(moneyOf("Europe")).toStrictEqual([]);
+  });
+
+  it("says a posting is countrywide when it names only countries or regions, and a city-state is a city", () => {
+    expect(countrywide("United Kingdom", "Europe")).toBe(true);
+    expect(countrywide("United Kingdom", "London")).toBe(false);
+    expect(countrywide("Singapore")).toBe(false);
+    expect(countrywide("Remote")).toBe(false);
   });
 
   it("lets a qualifier pick between cities of the same name", () => {
@@ -429,6 +460,29 @@ describe("locator", () => {
     ]);
     expect(among(["Portland, NY"], ["Portland Office"])).toStrictEqual([
       ["Americas", "United States", "New York", "Portland, NY"],
+    ]);
+  });
+
+  it("reads a name as the place of that name in the country its board gives, however dwarfed", () => {
+    expect(inCountry("US")).toStrictEqual(["Alexandria, VA"]);
+    expect(inCountry()).toStrictEqual(["Alexandria, Egypt"]);
+  });
+
+  it("takes no second city from one name outside its address's country, though other countries it lists", () => {
+    expect(
+      addressed("Stratford, East London", "London, United Kingdom")
+    ).toStrictEqual(["Stratford, UK"]);
+    expect(
+      addressed("United Kingdom, Germany", "London, United Kingdom")
+    ).toStrictEqual(["United Kingdom", "Germany"]);
+  });
+
+  it("reads a list of three or more countries as countries, not towns in one another", () => {
+    expect(labels("Mexico, Colombia, El Salvador, Argentina")).toStrictEqual([
+      "Mexico",
+      "Colombia",
+      "El Salvador",
+      "Argentina",
     ]);
   });
 

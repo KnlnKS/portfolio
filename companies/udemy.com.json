@@ -10,6 +10,7 @@
   "searched": "2026-12-11",
   "override": {
     "fallback": "acquired",
-    "why": "Udemy agreed in December 2025 to merge into Coursera, a deal due to close in 2026; this could not be re-checked live."
+    "why": "Udemy agreed in December 2025 to merge into Coursera, a deal due to close in 2026; this could not be re-checked live. Coursera completed its all-stock acquisition of Udemy on 11 May 2026.",
+    "status": "acquired"
   }
 }

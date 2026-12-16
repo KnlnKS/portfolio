@@ -28,6 +28,7 @@ export const UNSAID_WORKPLACE: Workplace = "onsite";
 
 export const FUNCTIONS = [
   "engineering",
+  "it",
   "data",
   "research",
   "product",
@@ -35,7 +36,9 @@ export const FUNCTIONS = [
   "sales",
   "marketing",
   "customer",
+  "retail",
   "operations",
+  "trades",
   "finance",
   "people",
   "legal",

@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "GlycoMimetics completed a reverse merger with Crescent Biopharma in June 2025 (8-K of 18 June 2025) and the listed company was renamed Crescent Biopharma, Inc.; glycomimetics.com now redirects to crescentbiopharma.com."
+  }
 }

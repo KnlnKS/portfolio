@@ -7,5 +7,9 @@
     "lightspeed",
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "active",
+    "why": "Riverbed Technology is privately held and operating, owned by Vector Capital since 11 July 2023; Thoma Bravo had taken it private in April 2015 and Apollo recapitalized it in December 2021."
+  }
 }

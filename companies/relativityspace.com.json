@@ -9,5 +9,12 @@
     "y-combinator",
     "coatue"
   ],
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "relativity"
+    },
+    "why": "The Greenhouse board relativity is Relativity Space, checked by hand: postings describe Terran rockets built in Long Beach. relativityspace.com links no board that discovery could find or confirm."
+  }
 }

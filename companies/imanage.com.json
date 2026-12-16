@@ -11,5 +11,9 @@
     "board": "imanage"
   },
   "guessed": true,
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "active",
+    "why": "iManage is privately held and operating; Bain Capital Tech Opportunities took a minority stake in April 2023, and there is no sign of a 2026 sale. The original iManage Inc. was bought by Interwoven in 2003, and the business was spun back out of HP in 2015."
+  }
 }

@@ -151,35 +151,48 @@ describe("readBoard", () => {
 });
 
 describe("findBoard", () => {
-  it.effect("keeps the board it recorded while that board answers", () =>
-    Effect.gen(function* kept() {
-      const site = web(({ url }) =>
-        url === lever("down") ? refuse(500) : Response.json([])
-      );
-      for (const board of ["acme", "down"]) {
-        const known = recorded({ board: onLever(board), searched: 1 });
-        expect(yield* find(site, known)).toStrictEqual(known);
-      }
-      expect(site.asked.map(({ url }) => url)).toStrictEqual([
-        lever("acme"),
-        lever("down"),
-      ]);
-    })
+  it.effect(
+    "keeps the board it recorded while that board answers, until its day if it lists no jobs",
+    () =>
+      Effect.gen(function* kept() {
+        const site = web(({ url }) => {
+          const answers: Record<string, Response> = {
+            [lever("down")]: refuse(500),
+            [lever("hiring")]: Response.json([ROLE]),
+            [lever("quiet")]: Response.json([]),
+          };
+          return answers[url] ?? refuse(404);
+        });
+        for (const board of ["quiet", "down"]) {
+          const known = recorded({ board: onLever(board), searched: TODAY });
+          expect(yield* find(site, known)).toStrictEqual(known);
+        }
+        const due = recorded({ board: onLever("quiet"), searched: 1 });
+        expect(yield* find(site, due, hinted("hiring"))).toStrictEqual({
+          ...recorded({ board: onLever("hiring") }),
+          searched: TODAY,
+        });
+        expect(yield* find(site, due)).toStrictEqual({
+          ...due,
+          searched: TODAY,
+        });
+      })
   );
 
-  it.effect("searches again at once when the board it recorded is gone", () =>
-    Effect.gen(function* moved() {
-      const site = serving({ [lever("acme")]: [ROLE] });
-      const found = yield* find(
-        site,
-        recorded({ board: onLever("old") }),
-        hinted("acme")
-      );
-      expect(found).toStrictEqual({
-        ...recorded({ board: onLever("acme") }),
-        searched: TODAY,
-      });
-    })
+  it.effect(
+    "searches again at once when the board it recorded is gone, and forgets it was guessed",
+    () =>
+      Effect.gen(function* moved() {
+        const site = serving({ [lever("acme")]: [ROLE] });
+        const gone = recorded({ board: onLever("old"), guessed: true });
+        expect(yield* find(site, gone, hinted("acme"))).toStrictEqual({
+          ...recorded({ board: onLever("acme") }),
+          searched: TODAY,
+        });
+        expect(yield* find(site, gone)).toStrictEqual(
+          recorded({ searched: TODAY })
+        );
+      })
   );
 
   it.effect("asks nobody before its day of the fortnight", () =>

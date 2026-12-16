@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "inactive",
+    "why": "ObsEva left Nasdaq in March 2023, and the Geneva Court of First Instance declared it bankrupt on 28 May 2024; it is now ObsEva SA en liquidation."
+  }
 }

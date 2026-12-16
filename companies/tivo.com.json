@@ -10,6 +10,7 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "acquired",
-    "why": "TiVo was acquired by Xperi in 2020, and the combined company later took the TiVo name."
+    "why": "TiVo was acquired by Xperi in 2020, and the combined company later took the TiVo name. Rovi Corporation acquired TiVo Inc. for $1.1 billion on 29 April 2016 and took the TiVo name; that company then merged into Xperi on 1 June 2020.",
+    "status": "acquired"
   }
 }

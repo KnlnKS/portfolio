@@ -6,5 +6,9 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "status": "active",
+    "why": "Zora is privately held and runs its platform; it has no stock listing."
+  }
 }

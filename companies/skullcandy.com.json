@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Bose acquired Skullcandy on 21 October 2026; Skullcandy had been private, owned by Mill Road Capital, since October 2016."
+  }
 }

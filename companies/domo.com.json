@@ -8,5 +8,9 @@
     "greylock",
     "ivp"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Progress Software bought substantially all of Domo's assets and staff on 22 September 2026; the listed shell was renamed Huckleberry."
+  }
 }

@@ -6,5 +6,9 @@
   "investors": [
     "ivp"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "acquired",
+    "why": "Adobe acquired Marketo from Vista Equity Partners in a $4.75 billion deal announced on 20 September 2018."
+  }
 }

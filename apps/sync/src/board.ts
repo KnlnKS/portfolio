@@ -60,25 +60,32 @@ const isBackup = ({ ats }: BoardRef) => connectors[ats].backup === true;
 const ownAndBackups = (boards: readonly BoardRef[]) =>
   [boards.filter((ref) => !isBackup(ref)), boards.filter(isBackup)] as const;
 
+interface Live {
+  readonly board: BoardRef;
+  readonly guessed: boolean;
+  readonly hiring: boolean;
+}
+
 const firstLive = Effect.fn("firstLive")(function* firstLive(
   company: Company,
   boards: readonly BoardRef[],
-  { orQuiet = true } = {}
+  guessed: boolean
 ) {
-  let answering: BoardRef | undefined;
-  for (const ref of boards) {
-    const result = yield* Effect.result(readBoard(ref));
+  let quiet: Live | undefined;
+  for (const board of boards) {
+    const result = yield* Effect.result(readBoard(board));
     if (Result.isSuccess(result)) {
       if (result.success.length > 0) {
-        return ref;
+        return { board, guessed, hiring: true } satisfies Live;
       }
-      answering ??= ref;
-    } else if (!isMissing(result.failure)) {
-      yield* warnUnread(company.name, ref, result.failure);
-      answering ??= ref;
+    } else if (isMissing(result.failure)) {
+      continue;
+    } else {
+      yield* warnUnread(company.name, board, result.failure);
     }
+    quiet ??= { board, guessed, hiring: false };
   }
-  return orQuiet ? answering : undefined;
+  return quiet;
 });
 
 const search = Effect.fn("search")(function* search(company: Company) {
@@ -86,22 +93,23 @@ const search = Effect.fn("search")(function* search(company: Company) {
   const [named, namedBackups] = ownAndBackups(
     hinted(company, [...company.hints, ...hints])
   );
-  const own = yield* firstLive(company, named);
-  if (own) {
-    return { board: own, guessed: false };
+  const own = yield* firstLive(company, named, false);
+  if (own?.hiring) {
+    return own;
   }
   const detected = yield* detect(company);
   const [found, foundBackups] = ownAndBackups(detected.boards);
-  const board = yield* firstLive(company, found);
-  if (board) {
-    return { board, guessed: detected.guessed };
+  const other = yield* firstLive(company, found, detected.guessed);
+  const live = other?.hiring ? other : (own ?? other);
+  if (live) {
+    return live;
   }
-  return {
-    board: yield* firstLive(company, [...namedBackups, ...foundBackups], {
-      orQuiet: false,
-    }),
-    guessed: false,
-  };
+  const backup = yield* firstLive(
+    company,
+    [...namedBackups, ...foundBackups],
+    false
+  );
+  return backup?.hiring ? backup : undefined;
 });
 
 export const findBoard = Effect.fn("findBoard")(function* findBoard(
@@ -110,17 +118,17 @@ export const findBoard = Effect.fn("findBoard")(function* findBoard(
   today: number
 ) {
   const due = isDue(previous.searched, today, company.domain);
-  const stays =
+  const kept =
     previous.board && !(due && isBackup(previous.board))
-      ? (yield* firstLive(company, [previous.board])) !== undefined
-      : !due;
-  if (stays) {
+      ? yield* firstLive(company, [previous.board], previous.guessed)
+      : undefined;
+  if (kept?.hiring || (!due && (kept || !previous.board))) {
     return previous;
   }
-  const { board, guessed } = yield* search(company);
+  const found = (yield* search(company)) ?? kept;
   return {
-    board: board ?? null,
-    guessed: board !== undefined && guessed,
+    board: found?.board ?? null,
+    guessed: found?.guessed ?? false,
     searched: today,
   } satisfies Finding;
 });

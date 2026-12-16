@@ -16,9 +16,13 @@ const posted = (posting: Partial<Posting>): Posting => ({
   ...posting,
 });
 
-const normalized = (posting: Partial<Posting>, places: readonly Place[] = []) =>
+const normalized = (
+  posting: Partial<Posting>,
+  places: readonly Place[] = [],
+  countrywide = false
+) =>
   prepare([posted(posting)], 0).map((job) =>
-    placed(job, { currencies: [], places })
+    placed(job, { countrywide, currencies: [], places })
   )[0];
 
 const role = (title: string, department = "", ...places: Place[]) =>
@@ -79,26 +83,35 @@ describe("normalize", () => {
     expect(jobs.map(({ level }) => level)).toStrictEqual(["senior", "senior"]);
   });
 
-  it("takes a job's workplace from its board, then its title or places, then its description, else on-site", () => {
+  it("takes a job's workplace from its board, then its places, then its title, then its description, then whether it names only whole countries, else on-site", () => {
     const hybrid = "<p>You will spend three days a week in our office.</p>";
-    const jobs = prepare(
+    expect(
       [
-        posted({ description: hybrid, workplace: "remote" }),
-        posted({
+        normalized({ description: hybrid, workplace: "remote" }),
+        normalized({
           description: hybrid,
           locations: [{ address: "", name: "Remote - US" }],
         }),
-        posted({ description: hybrid }),
-        posted({ description: "<p>This is not a remote role.</p>" }),
-        posted({ locations: [{ address: "", name: "Berlin" }] }),
-      ],
-      0
-    );
-    expect(jobs.map(({ workplace }) => workplace)).toStrictEqual([
+        normalized({
+          locations: [{ address: "", name: "Ann Arbor, MI - Onsite" }],
+          title: "Manager, Remote Rider Assistance",
+        }),
+        normalized({ description: hybrid }, [], true),
+        normalized({ description: "<p>#LI-Hybrid</p>" }),
+        normalized({ title: "Senior Distributed Systems Engineer" }),
+        normalized({ description: "<p>This is not a remote role.</p>" }),
+        normalized({}, [["North America", "United States"]], true),
+        normalized({ locations: [{ address: "", name: "Berlin" }] }),
+      ].map((job) => job?.workplace)
+    ).toStrictEqual([
       "remote",
       "remote",
+      "onsite",
+      "hybrid",
       "hybrid",
       "onsite",
+      "onsite",
+      "remote",
       "onsite",
     ]);
   });

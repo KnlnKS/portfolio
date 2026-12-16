@@ -14,5 +14,9 @@
     "board": "confluent"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "IBM completed its acquisition of Confluent on 17 March 2026, after announcing it on 8 December 2025."
+  }
 }

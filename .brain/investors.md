@@ -32,14 +32,16 @@ Only what a connector cannot show.
 - **Atomico**: atomico.com answers every script, robots.txt included, with Vercel's checkpoint (429); read from its Getro board.
 - **Bain Capital Ventures**: more companies load through a server action whose id changes every deploy. Its board is all of Bain Capital's; private equity holdings are tagged `bain-pe` and left out, and asking for `bain-ventures` alone returns one company.
 - **Battery**: websites appear only on company pages. The site answers about 40 pages a minute, then a Cloudflare 429; at 36 a minute all 100 were answered, so it is asked every 1.65 s. Its robots.txt asks a 600 s crawl delay (a day and a half a run), which is not kept.
-- **Bedrock**: companies are named only by logo alt text; Bitcoin is listed and is not a company.
+- **Bedrock**: companies are named only by logo alt text; Bitcoin is listed and is not a company. The site names five companies in all (December 2026).
 - **BOND**: `investments_kp` lists the partners' earlier Kleiner deals, which BOND did not make.
 - **Coatue**, **Insight**, **Kleiner Perkins**: their only non-active status ("Exit", "Prior Investment", "Prior") covers IPOs and sales alike, so it is no status.
+- **Contrary**: Prismic holds 42 `portco` documents, and the `investments` list (48 rows) leaves out any company that has not agreed to be named (December 2026).
 - **CRV**: jobs.crv.com points at a Consider board that is gone.
 - **Dragonfly**: its Gem board holds only "Dragonfly Portfolio" postings, so dragonfly.com, once listed as a company, is the firm's own domain.
 - **Emergence**: a company's grid card is its logo alone, so its name and status come from its page, which links no website. Websites come from the Getro board, paired by name, or are checked by hand where the board spells a name otherwise or omits an exit. Bolt is StackBlitz (Bolt.new); the OpenAI Deployment Company is OpenAI's and has no site of its own, so it is not indexed.
 - **First Round**: its Consider board forwards to a sign-in, but the page still carries the session the search accepts without an account (December 2026). If that closes, the firm reads as down.
 - **FirstMark**: firstmark.com answers every script, robots.txt included, with a Cloudflare challenge (403); read from its Getro board.
+- **Founders Fund**: WordPress holds 64 companies; the three without a website link are not indexed (December 2026).
 - **GV**: `acquiredBy` may name the company's own purchase ("NASDAQ: RVMD, Acquired EQRx 2023"), which `gvStatus` sets aside, or a buyer with no verb, which is no status.
 - **ICONIQ**, **Initialized**: some sold companies link to their buyer.
 - **Index**: the slot after a name mixes tickers, acquirers and former names, so only a ticker is trusted.
@@ -53,6 +55,7 @@ Only what a connector cannot show.
 - **Ribbit**, **Sequoia**: the data's URL is hashed and changes every deploy.
 - **Salesforce Ventures**: a company page links a website even when it has none. The class list's `company_status` lags the page's Status (The Browser Company still `active` after Atlassian bought it, December 2026), so the page decides.
 - **Scale**: System Initiative is left out: systeminit.com no longer resolves, and nothing public says Swamp is the same company.
+- **Spark**: the "all companies" list names 46, and the sector lists below it repeat them (December 2026).
 - **Threshold**: threshold.vc answers scripts with a Cloudflare challenge (403); read from its Consider board.
 - **Thrive**: thrivecap.com names no company; read from its Getro board, which leaves some holdings out. Ethos went offline in April 2025, Thrive One needs a login, and 13F filings list only public holdings.
 - **Y Combinator**: Algolia answers at most 1,000 hits a query and 50 queries a request; the page's search key expires within two days.

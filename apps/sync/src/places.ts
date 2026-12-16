@@ -3,6 +3,7 @@ import { searchable } from "@portfolio/core/text";
 
 import type { Location } from "./ats/connector.ts";
 import {
+  countryCoded,
   countryOf,
   gazetteer,
   makeArea,
@@ -20,6 +21,7 @@ const NAMED_ELSEWHERE_WEIGHT = 3;
 const FEWEST_NAMINGS_ELSEWHERE = 10;
 const DWARFED = 20;
 const LONGEST_NAME = 5;
+const FEWEST_COUNTRIES_IN_A_LIST = 3;
 
 const NOISE = new Set(
   [
@@ -333,21 +335,63 @@ const best = (
   return top;
 };
 
+const isCountry = (readings: readonly Reading[] | undefined) =>
+  readings?.some(({ area }) => area.kind === "country") ?? false;
+
+const asCountries = (spans: readonly Span[]): readonly Span[] =>
+  spans.length >= FEWEST_COUNTRIES_IN_A_LIST &&
+  spans.every(({ readings }) => isCountry(readings))
+    ? spans.map((span) => ({
+        ...span,
+        readings: span.readings.filter(({ area }) => area.kind === "country"),
+      }))
+    : spans;
+
+const inCountry = (
+  spans: readonly Span[],
+  country: Area | undefined
+): readonly Span[] =>
+  country
+    ? spans.map((span) => {
+        const there = span.readings.filter(
+          ({ area }) => area === country || within(area, country)
+        );
+        return there.length > 0 ? { ...span, readings: there } : span;
+      })
+    : spans;
+
+const strays = ({ area, echoed, support }: Choice, address: readonly Area[]) =>
+  area.kind === "city" &&
+  address.length > 0 &&
+  support === 0 &&
+  !echoed &&
+  !address.some((at) => countryOf(at) === countryOf(area));
+
+interface Given {
+  readonly address: readonly Area[];
+  readonly country: Area | undefined;
+}
+
+const UNGIVEN: Given = { address: [], country: undefined };
+
 const resolvePiece = (
   index: Gazetteer,
   piece: string,
   board: Board,
-  address: readonly Area[]
+  { address, country }: Given
 ) => {
   const words = piece.match(WORDS) ?? [];
   const { spans, unknown } = spansOf(index, words);
   const found: Named[] = [];
-  let open = addressed(spans, address);
+  let open = addressed(asCountries(inCountry(spans, country)), address);
   for (
     let choice = best(words, open, board, smallestAlone);
     choice;
     choice = best(words, open, board, smallestExtra)
   ) {
+    if (found.length > 0 && strays(choice, address)) {
+      break;
+    }
     const { area: chosen, span } = choice;
     const town = townBefore(words, unknown, open, span, chosen);
     const area = town?.area ?? chosen;
@@ -389,14 +433,12 @@ const currencyOf = ({ currencies }: Gazetteer, area: Area) => {
   return country && currencies.get(country);
 };
 
-const isCountry = (readings: readonly Reading[] | undefined) =>
-  readings?.some(({ area }) => area.kind === "country") ?? false;
-
-const unslashed = ({ codes, names }: Gazetteer, name: string) =>
+const unslashed = (index: Gazetteer, name: string) =>
   name.replaceAll(
     SUBDIVIDED,
     (whole, place: string, code: string, country: string) =>
-      isCountry(names.get(searchable(country))) && !isCountry(codes.get(code))
+      isCountry(index.names.get(searchable(country))) &&
+      !countryCoded(index, code)
         ? `${place}, ${country}`
         : whole
   );
@@ -412,27 +454,36 @@ const certainIn = (
     .map(({ area }) => area);
 
 export interface Located {
+  readonly countrywide: boolean;
   readonly currencies: readonly string[];
   readonly places: readonly Place[];
 }
+
+const isCountrywide = ({ cityStates }: Gazetteer, named: readonly Named[]) =>
+  named.length > 0 &&
+  named.every(
+    ({ area }) =>
+      area.kind === "region" ||
+      (area.kind === "country" && !cityStates.has(area))
+  );
 
 export const locator = (geography: Geography) => {
   const index = gazetteer(geography);
   const reader = (board: Board) => {
     const resolved = new Map<string, readonly Named[]>();
-    const namedIn = (phrase: string, address: readonly Area[]) =>
+    const namedIn = (phrase: string, given: Given) =>
       phrase
         .split(PIECES)
-        .flatMap((piece) => resolvePiece(index, piece, board, address));
-    const placesIn = ({ address, name }: Location) => {
-      const named = namedIn(
-        unslashed(index, name),
-        namedIn(address, []).map(({ area }) => area)
-      );
+        .flatMap((piece) => resolvePiece(index, piece, board, given));
+    const placesIn = ({ address, country = "", name }: Location) => {
+      const named = namedIn(unslashed(index, name), {
+        address: namedIn(address, UNGIVEN).map(({ area }) => area),
+        country: countryCoded(index, country),
+      });
       return named.length > 1 ? named.filter(({ span }) => !span.zone) : named;
     };
     return (location: Location) => {
-      const key = `${location.name}\n${location.address}`;
+      const key = `${location.name}\n${location.address}\n${location.country ?? ""}`;
       const known = resolved.get(key) ?? placesIn(location);
       resolved.set(key, known);
       return known;
@@ -461,6 +512,7 @@ export const locator = (geography: Geography) => {
           locations.flatMap((location) => read(location))
         );
         return {
+          countrywide: isCountrywide(index, named),
           currencies: named
             .map(({ area }) => currencyOf(index, area))
             .filter((currency) => currency !== undefined),

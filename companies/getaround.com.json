@@ -7,5 +7,9 @@
     "menlo-ventures",
     "accel"
   ],
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "inactive",
+    "why": "Getaround shut its US operations in February 2025, sold its European business to GoMore in April 2026, and in June 2026 its board announced a plan to dissolve and liquidate the company."
+  }
 }

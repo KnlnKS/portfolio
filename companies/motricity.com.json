@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "why": "Motricity became a subsidiary of Voltari in April 2013, and Voltari was bought by Carl Icahn's Starfire Holding Corporation, closing and deregistering on 25 September 2019."
+  }
 }

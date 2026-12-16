@@ -13,7 +13,11 @@ const NAMES_NO_LEVEL: readonly RegExp[] = [
 ];
 
 const NAMES_A_LEVEL: readonly (readonly [Level, RegExp])[] = [
-  ["senior", /\bchief of staff\b|\bassociate general counsel\b/gu],
+  [
+    "senior",
+    /\bchief of staff\b|\bassociate general counsel\b|\b(?:account|client|business development|partner) director\b/gu,
+  ],
+  ["mid", /\bassociate counsel\b/gu],
   [
     "staff",
     /\bchief (?:engineer|architect)\b|\btechnical fellow\b|\bfield (?:c[it]s?o|chief \w+(?: \w+)? officer)\b/gu,
@@ -30,7 +34,7 @@ const INTERN =
 const EXECUTIVE_ROLE = /\b(?:chief|ceo|cfo|cto|coo|cmo|cio|cpo|ciso|chro)\b/u;
 
 const EXECUTIVE =
-  /\b(?:[aers]?vp|vice president|head of|president|general manager)\b|(?<!\b(?:account|client|business development|partner) )\bdirector\b/u;
+  /\b(?:[aers]?vp|vice president|head of|president|general manager|director)\b/u;
 
 const LEADS_PEOPLE =
   /^(?:(?:senior|sr\.?|group|associate) )?manager\b|\b(?:engineering|engineer|design|team|people|store|area|regional|district|site|plant|branch|production|construction|sdr|bdr|sales development|group product|lead) manager\b|\b(?:team lead(?:er)?|supervisor|foreman)\b/u;
@@ -130,7 +134,7 @@ const read = (title: string): Title => {
     text = text.replace(phrase, "");
   }
   for (const [level, phrase] of NAMES_A_LEVEL) {
-    text = text.replace(phrase, level);
+    text = text.replace(phrase, `${level}-level`);
   }
   return { role: leadPhrase(text).trim(), text };
 };

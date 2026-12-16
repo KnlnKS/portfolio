@@ -7,5 +7,9 @@
     "bain-capital-ventures",
     "accel"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "status": "active",
+    "why": "RentoMojo's site is live and renting furniture, appliances and electronics, and I found no IPO or acquisition."
+  }
 }

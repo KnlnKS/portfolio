@@ -8,5 +8,12 @@
     "bond",
     "crv"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "board": {
+      "ats": "greenhouse",
+      "board": "workstream"
+    },
+    "why": "The Greenhouse board workstream is Workstream, checked by hand: postings link to careers.workstream.us and describe its hiring platform for hourly workers. workstream.us links no board that discovery could find or confirm."
+  }
 }

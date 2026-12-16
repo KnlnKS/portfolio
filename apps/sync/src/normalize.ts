@@ -4,6 +4,7 @@ import {
   describedWorkplace,
 } from "@portfolio/core/classify";
 import { UNSAID_WORKPLACE } from "@portfolio/core/domain";
+import type { Workplace } from "@portfolio/core/domain";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
@@ -43,10 +44,11 @@ export interface NormalizedJob extends Omit<IndexedJob, "company"> {
 
 export interface Prepared extends Omit<
   NormalizedJob,
-  "places" | "role" | "salary"
+  "places" | "role" | "salary" | "workplace"
 > {
   readonly department: string;
   readonly pay: readonly Salary[];
+  readonly workplace: Workplace | null;
 }
 
 const postedBy = (at: Posting["postedAt"], now: number) =>
@@ -83,10 +85,10 @@ export const prepare = (
         workplace:
           posting.workplace ??
           classifyWorkplace(
-            [title, ...posting.locations.map(({ name }) => name)].join(" ")
+            posting.locations.map(({ name }) => name).join(" ")
           ) ??
-          describedWorkplace(description) ??
-          UNSAID_WORKPLACE,
+          classifyWorkplace(title) ??
+          describedWorkplace(description),
       };
     }
   );
@@ -94,10 +96,11 @@ export const prepare = (
 
 export const placed = (
   { department, pay, ...job }: Prepared,
-  { currencies, places }: Located
+  { countrywide, currencies, places }: Located
 ): NormalizedJob => ({
   ...job,
   places,
+  workplace: job.workplace ?? (countrywide ? "remote" : UNSAID_WORKPLACE),
   role: [unplaced(job.title, places), department, job.level]
     .join("\t")
     .toLowerCase(),

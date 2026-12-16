@@ -67,9 +67,12 @@ describe("salaryOf", () => {
     );
   });
 
-  it("shows no pay below what a year of work pays anywhere", () => {
+  it("shows no pay below what a year of work pays anywhere, in dollars where it can tell", () => {
     expect(shown([flat(4999)])).toBe("");
     expect(shown([flat(5000)])).toBe("$5k");
+    expect(shown([flat(100_000, "CLP")])).toBe("");
+    expect(shown([flat(4999, "VND")])).toBe("");
+    expect(shown([flat(5000, "VND")])).toBe("VND 5k");
   });
 
   it("shows no pay above what a year of work pays anyone", () => {
