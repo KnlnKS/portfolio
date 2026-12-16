@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { maybe } from "../http.ts";
-import { aside, exitIn, investor } from "./connector.ts";
+import { investor } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 import { nextList } from "./next.ts";
 
@@ -19,15 +19,11 @@ export const neo: VcConnector = {
     Company
   ).pipe(
     Effect.map((companies) =>
-      companies.map(({ name, oneLiner, websiteUrl }): PortfolioCompany => {
-        const { name: title, note } = aside(name);
-        return {
-          description: oneLiner,
-          name: title,
-          status: exitIn(note),
-          website: websiteUrl,
-        };
-      })
+      companies.map(({ name, oneLiner, websiteUrl }): PortfolioCompany => ({
+        description: oneLiner,
+        name,
+        website: websiteUrl,
+      }))
     )
   ),
 };

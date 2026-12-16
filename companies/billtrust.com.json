@@ -5,5 +5,9 @@
   "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "EQT took Billtrust private in December 2022; it runs and hires on its own."
+  }
 }

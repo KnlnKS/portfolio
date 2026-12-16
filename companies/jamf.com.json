@@ -5,5 +5,9 @@
   "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "Francisco Partners took Jamf private in January 2026; it runs and hires on its own."
+  }
 }

@@ -10,5 +10,9 @@
     "accel",
     "ivp",
     "sapphire-ventures"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "Francisco Partners took Sumo Logic private in 2023; it runs and hires on its own."
+  }
 }

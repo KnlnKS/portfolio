@@ -8,5 +8,9 @@
     "greylock",
     "coatue",
     "accel"
-  ]
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Clockwise shut down on 27 March 2026; Salesforce hired its team without buying the company, checked on 2026-12-16."
+  }
 }

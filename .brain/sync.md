@@ -2,7 +2,7 @@
 
 ## One company per domain (`companies.ts`, `url.ts`)
 
-- Investors keep old domains: 514 of 13,760 homepages forwarded elsewhere, 436 to a domain named like the company. So a company moves to where its homepage lands when that is a bare `name.tld` one of its names fits. Subdomains and country sites are not a move: they are a buyer's page (firebase.google.com), a host (recallnet.github.io) or a geo-redirect (rappi.com.mx). 3,322 homepages gave the sync nothing, mostly bot protection.
+- Investors keep old domains: 514 of 13,760 homepages forwarded elsewhere, 436 to a domain named like the company. So a company moves to where its homepage lands when that is a bare `name.tld` one of its names fits. Subdomains and country sites are not a move: they are a buyer's page (firebase.google.com), a host (recallnet.github.io) or a geo-redirect (rappi.com.mx). A bracket in a listed name is a note. Of the 82 recorded in December 2026, about 30 gave a former name ("Upwork (formerly oDesk)", "Chargify (Is Now Maxio)"), which counts as one more name; the rest named a buyer, an abbreviation or an exit. Bain Capital Ventures writes "Tecton (Databricks)" and "SendGrid (acquired by Twilio in 2018)": read whole as names, they moved each bought company into its buyer, Databricks and Twilio became acquired, and each took its startup's investors. 3,322 homepages gave the sync nothing, mostly bot protection.
 - Investors keep old names too, and which one won depended on which firm was read first. The homepage's `og:site_name` and `<title>` pick among the listed names; a name only inside a part does not count, or Ada would be named by "Canada".
 - Several firms' boards list the firm itself, so a listing on any investor's domain is dropped.
 

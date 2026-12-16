@@ -120,6 +120,52 @@ describe("mergeCompanies", () => {
     { arbitrary: { runs: 300 } }
   );
 
+  it("reads a bracket after a listed name as a note: a former name is one more name, an exit word the status, a buyer nothing", () => {
+    const merged = mergeCompanies(
+      [
+        portfolio("a", [
+          {
+            name: "Tecton (Databricks)",
+            status: "acquired",
+            website: "databricks.com",
+          },
+          {
+            name: "Turbonomic  (IBM)",
+            status: "acquired",
+            website: "turbonomic.com",
+          },
+          {
+            name: "Fin(formerly Intercom)",
+            status: "acquired",
+            website: "intercom.com",
+          },
+          { name: "Tilt (f.k.a. Delphia)", website: "delphia.com" },
+          {
+            name: "InfoScout (acquired by Numerator in 2017)",
+            website: "infoscout.co",
+          },
+          {
+            name: "Posh (NASDAQ: POSH)",
+            status: "acquired",
+            website: "poshmark.com",
+          },
+        ]),
+      ],
+      NO_ALIASES
+    );
+    expect(
+      merged
+        .toSorted((a, b) => a.domain.localeCompare(b.domain))
+        .map(({ domain, names, status }) => [domain, names.join("/"), status])
+    ).toStrictEqual([
+      ["delphia.com", "Tilt/Delphia", null],
+      ["infoscout.co", "InfoScout", "acquired"],
+      ["intercom.com", "Fin/Intercom", "acquired"],
+      ["poshmark.com", "Posh", "acquired"],
+      ["turbonomic.com", "Turbonomic", "acquired"],
+    ]);
+  });
+
   it("lists no investor as a portfolio company", () => {
     const merged = mergeCompanies(
       [

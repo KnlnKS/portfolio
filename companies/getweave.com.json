@@ -7,5 +7,9 @@
     "bessemer",
     "y-combinator",
     "initialized"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "Francisco Partners completed its take-private of Weave in late October 2026; it runs under its own name, checked on 2026-12-16."
+  }
 }

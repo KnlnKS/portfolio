@@ -67,11 +67,6 @@ export const outranks = (lower = "", higher = "") =>
 export const text = (html: string) =>
   oneLine(decodeHTML(html.replaceAll(/<[^>]*>/gu, " ")));
 
-export const aside = (name: string) => {
-  const [, title = name, note = ""] = /^(.+?)\s*\((.+)\)$/u.exec(name) ?? [];
-  return { name: title, note };
-};
-
 const WORDS: Readonly<Record<string, CompanyStatus>> = {
   acquired: "acquired",
   active: "active",

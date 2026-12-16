@@ -6,9 +6,5 @@
   "investors": [
     "insight-partners",
     "first-round"
-  ],
-  "override": {
-    "status": "acquired",
-    "why": "Alma is now part of Spring Health: its site says so, and its careers page points to Spring Health's roles."
-  }
+  ]
 }

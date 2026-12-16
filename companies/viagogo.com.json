@@ -6,11 +6,11 @@
     "insight-partners"
   ],
   "override": {
-    "fallback": "acquired",
+    "status": "public",
     "board": {
       "ats": "greenhouse",
       "board": "viagogo"
     },
-    "why": "The Greenhouse board viagogo is viagogo, the ticket marketplace, checked by hand. It never names viagogo.com, so a guess at it cannot be confirmed. Viagogo bought StubHub in 2020 and the two have since operated as one company."
+    "why": "The Greenhouse board viagogo is viagogo, the ticket marketplace, checked by hand. It never names viagogo.com, so a guess at it cannot be confirmed. Viagogo bought StubHub in 2020, and the combined company has been listed on the NYSE as StubHub Holdings since September 2025."
   }
 }

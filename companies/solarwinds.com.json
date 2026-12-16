@@ -6,7 +6,7 @@
     "insight-partners"
   ],
   "override": {
-    "fallback": "acquired",
-    "why": "Turn/River Capital took SolarWinds private in a deal completed in April 2025."
+    "status": "active",
+    "why": "Turn/River Capital took SolarWinds private in April 2025; it runs and hires on its own."
   }
 }

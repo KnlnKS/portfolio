@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { capture, decodeFrom, fetchText } from "../http.ts";
-import { aside, investor } from "./connector.ts";
+import { investor } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
 const SITE = "https://www.zeevventures.com/";
@@ -31,7 +31,7 @@ export const zeev: VcConnector = {
     Effect.flatMap(decodeFrom(SITE, Widget)),
     Effect.map(({ companies }) =>
       companies.map(({ exited, name, website }): PortfolioCompany => ({
-        name: aside(name).name,
+        name,
         status: exited ? undefined : "active",
         website,
       }))

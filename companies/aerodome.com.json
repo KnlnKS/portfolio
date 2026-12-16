@@ -6,9 +6,5 @@
   "investors": [
     "a16z",
     "crv"
-  ],
-  "override": {
-    "status": "acquired",
-    "why": "Acquired by Flock Safety in 2024; aerodome.com now forwards to flocksafety.com."
-  }
+  ]
 }

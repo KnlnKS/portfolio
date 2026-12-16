@@ -5,7 +5,6 @@ import { TestClock } from "effect/testing";
 import { DESCRIBED_BEST_BY, OWN_SITE } from "../src/companies.ts";
 import { WEBSITES } from "../src/overrides.ts";
 import {
-  aside,
   exitIn,
   investor,
   lookedUp,
@@ -258,25 +257,6 @@ describe("sapphireStatus", () => {
       "filter__private filter__stage": "active",
     });
   });
-});
-
-describe("aside", () => {
-  it.prop(
-    "parts a trailing parenthetical from the name it qualifies",
-    {
-      gap: Schema.Literals(["", " ", "  "]),
-      name: Schema.Literals(["Navan", "Weights & Biases", "A.I. Co", "X"]),
-      note: Schema.Literals([
-        "formerly TripActions",
-        "NYSE: YOU",
-        "aka Marble (now Flare)",
-      ]),
-    },
-    ({ gap, name, note }) => {
-      expect(aside(`${name}${gap}(${note})`)).toStrictEqual({ name, note });
-      expect(aside(name)).toStrictEqual({ name, note: "" });
-    }
-  );
 });
 
 describe("withBoard", () => {

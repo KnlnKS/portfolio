@@ -8,5 +8,9 @@
     "coatue",
     "first-round",
     "madrona"
-  ]
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Rec Room shut down on 1 June 2026; Snap bought only some of its assets, checked on 2026-12-16."
+  }
 }

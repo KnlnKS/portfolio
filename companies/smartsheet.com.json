@@ -6,11 +6,11 @@
     "insight-partners"
   ],
   "override": {
-    "fallback": "acquired",
+    "status": "active",
     "board": {
       "ats": "greenhouse",
       "board": "smartsheet"
     },
-    "why": "The Greenhouse board smartsheet is Smartsheet, with about eighty roles, checked by hand. It never names smartsheet.com, so a guess at it cannot be confirmed. Blackstone and Vista took Smartsheet private in a deal completed in January 2025."
+    "why": "The Greenhouse board smartsheet is Smartsheet, with about eighty roles, checked by hand. It never names smartsheet.com, so a guess at it cannot be confirmed. Blackstone and Vista took Smartsheet private in January 2025; it runs and hires on its own."
   }
 }

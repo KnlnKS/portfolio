@@ -12,5 +12,9 @@
     "norwest",
     "initialized",
     "nea"
-  ]
+  ],
+  "override": {
+    "status": "public",
+    "why": "NEA writes its 2020 SPAC listing as \"Acquired by Social Capital Hedosophia II\". Opendoor is still listed on Nasdaq, checked on 2026-12-16."
+  }
 }

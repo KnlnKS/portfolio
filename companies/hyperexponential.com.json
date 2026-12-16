@@ -6,5 +6,9 @@
   "investors": [
     "a16z",
     "battery-ventures"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "No sale found; its last round was a $73M Series B in January 2024, checked on 2026-12-16."
+  }
 }

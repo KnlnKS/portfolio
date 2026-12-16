@@ -6,9 +6,5 @@
   "investors": [
     "ivp",
     "nea"
-  ],
-  "override": {
-    "status": "acquired",
-    "why": "Taken private in 2022 and acquired by Carpenter Co. in 2024, whose UKG board its careers page uses."
-  }
+  ]
 }

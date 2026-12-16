@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
-import { aside, exitIn, investor } from "./connector.ts";
+import { investor } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
 const Investments = Schema.Struct({
@@ -23,10 +23,10 @@ export const bond: VcConnector = {
     Investments
   ).pipe(
     Effect.map(({ data }) =>
-      data.investments_bond.edges.map(({ node }): PortfolioCompany => {
-        const { name, note } = aside(node.name);
-        return { name, status: exitIn(note), website: node.url };
-      })
+      data.investments_bond.edges.map(({ node }): PortfolioCompany => ({
+        name: node.name,
+        website: node.url,
+      }))
     )
   ),
 };

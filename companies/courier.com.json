@@ -7,5 +7,9 @@
     "bessemer",
     "y-combinator",
     "gv"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "No sale found; Courier was still shipping its own product in mid-2026, checked on 2026-12-16."
+  }
 }

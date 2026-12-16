@@ -48,7 +48,7 @@ Only what a connector cannot show.
 - **Intel Capital**: a company's website and words come only from the `portfolio_modal` admin-ajax call, which answers "Direct access not allowed" with a 200 unless it carries both the `X-Requested-With` and `Referer` its page script sends. The portfolio lists only current holdings.
 - **Insight**: the server fixes 12 a page, about 160 requests a run. Cloudflare answers bursts with a 429 and refuses everything for about ten minutes; one request every 1.5 s got all 170. Responses are JSON encoded inside a JSON string, and `/wp-json/` answers with a page asking automated tools to stop.
 - **M12**: `stage-exited` means M12 left, not that the company did. Of the 30 checked in December 2026, 18 were sold (SGNL, Moondream, Arize, Guardrails, Wallaroo, Split, Prevedere, NextBillion.ai, HYAS, GroundTruth, Fordefi, Evisort; for parts, Tact.ai, Nautilus Labs, Hazy, Directly, CognitiveScale, CodeSee), 3 closed (Voodle, CNEX Labs, Bytewax), 7 run on (Webee, RapidSOS, Pickit, Mental Canvas, MedMe, env zero, Aqua) and Scuba and Artificial went quiet. Fourteen posts have no stage. The REST API has no websites; the grid's pages do.
-- **NEA**: statamic.nea.com and careers.nea.com answer scripts with a Cloudflare challenge.
+- **NEA**: statamic.nea.com and careers.nea.com answer scripts with a Cloudflare challenge. Its list files a SPAC listing or reverse merger under "IPO/Acquired", the shell named as the buyer ("Acquired by Social Capital Hedosophia II" for Opendoor), the same words as a later sale (3Com, Tableau). Of its 83 such entries, Opendoor, Wheels Up and Korro Bio were still listed under their own names in December 2026; they are set by hand.
 - **Neo**: its job board needs a login.
 - **Radical**: the REST API keeps two companies the grid hides, so the grid decides who is listed.
 - **Redpoint**: the site hides 56 old exits (`display: false`), and `stage` is the round invested at, so nothing says who exited.
@@ -58,7 +58,7 @@ Only what a connector cannot show.
 - **Spark**: the "all companies" list names 46, and the sector lists below it repeat them (December 2026).
 - **Threshold**: threshold.vc answers scripts with a Cloudflare challenge (403); read from its Consider board.
 - **Thrive**: thrivecap.com names no company; read from its Getro board, which leaves some holdings out. Ethos went offline in April 2025, Thrive One needs a login, and 13F filings list only public holdings.
-- **Y Combinator**: Algolia answers at most 1,000 hits a query and 50 queries a request; the page's search key expires within two days.
+- **Y Combinator**: Algolia answers at most 1,000 hits a query and 50 queries a request; the page's search key expires within two days. Its "Acquired" names no buyer, and in December 2026 six companies it so marks had no sale a search could find and were still shipping (Gem, Rutter, Courier, Doppler, Axoni, Coursedog); a private-equity stake may be what it counts. Its word still stands: it marks 763 recorded companies acquired, 625 on its word alone, and 12 were corrected by hand.
 - **Zeev**: Seal's website is DocuSign's post about buying it, Novee's the template `www.company.com`.
 
 ## Firms checked and not read (December 2026)

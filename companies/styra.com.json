@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures",
     "accel"
-  ]
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Apple hired Styra's founders and team in August 2025 without buying the company; Styra wound down, checked on 2026-12-16."
+  }
 }

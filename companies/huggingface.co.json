@@ -8,5 +8,9 @@
     "salesforce-ventures",
     "lux-capital",
     "coatue"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "NVIDIA agreed to buy Hugging Face on 2 September 2026; the deal is under DOJ review and not expected to close before 2027, checked on 2026-12-16."
+  }
 }

@@ -6,9 +6,5 @@
   "investors": [
     "a16z",
     "nea"
-  ],
-  "override": {
-    "status": "acquired",
-    "why": "Acquired by Red Hat in 2025; neuralmagic.com now forwards to redhat.com."
-  }
+  ]
 }

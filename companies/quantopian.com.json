@@ -6,5 +6,9 @@
   "investors": [
     "a16z",
     "bessemer"
-  ]
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Quantopian shut down in November 2020; most of its staff joined Robinhood without a sale, checked on 2026-12-16."
+  }
 }

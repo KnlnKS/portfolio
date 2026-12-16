@@ -4,7 +4,7 @@ import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 
 import { companyDomain, squash } from "./url.ts";
-import { outranks } from "./vc/connector.ts";
+import { exitIn, outranks } from "./vc/connector.ts";
 import type { ConsiderListing, PortfolioCompany } from "./vc/connector.ts";
 
 export const OWN_SITE = "site";
@@ -94,6 +94,21 @@ const ownSite = (name: string, domain: string) =>
   squash(domain).includes(squash(name)) ||
   squash(name).includes(squash(domain.split(".")[0] ?? ""));
 
+const NOTE = /^(.+?)\s*\((.+)\)$/u;
+const RENAMED =
+  /^(?:formerly|previously|prev|prior|was|is now|[af]\.?k\.?a\.?|dba)\b\W*(\w.*)/iu;
+
+const asListed = (listed: PortfolioCompany) => {
+  const named = listed.name.trim();
+  const [, name = named, note = ""] = NOTE.exec(named) ?? [];
+  const [, renamed] = RENAMED.exec(note) ?? [];
+  return {
+    name,
+    names: renamed ? [name, renamed] : [name],
+    status: listed.status ?? exitIn(note) ?? null,
+  };
+};
+
 const combine = (known: Company | undefined, next: Company): Company =>
   known
     ? {
@@ -119,12 +134,12 @@ export const mergeCompanies = (
     for (const listed of companies) {
       const listedAt = companyDomain(listed.website);
       const domain = listedAt && (aliases.get(listedAt) ?? listedAt);
-      const name = listed.name.trim();
+      const { name, names, status } = asListed(listed);
       if (
         !domain ||
         firms.has(domain) ||
         !name ||
-        (isClosed(listed.status) && !ownSite(name, domain))
+        (isClosed(status) && !names.some((named) => ownSite(named, domain)))
       ) {
         continue;
       }
@@ -141,8 +156,8 @@ export const mergeCompanies = (
           hints: listed.hints ?? [],
           investors: [investor.slug],
           name,
-          names: [name],
-          status: listed.status ?? null,
+          names,
+          status,
         })
       );
     }
@@ -158,8 +173,7 @@ export const mergeCompanies = (
   return [...bySite.values()];
 };
 
-const SEPARATOR = /\s[-–—·•]\s|[|:]/u;
-const FORMERLY = /\(?\b(?:formerly|previously|f\.?k\.?a\.?)\b[^|)]*\)?/giu;
+const SEPARATOR = /\s[-–—·•]\s|[|:()]/u;
 
 export const hasMovedTo = ({ domain, names }: Company, landsOn: string) =>
   landsOn !== domain &&
@@ -167,11 +181,7 @@ export const hasMovedTo = ({ domain, names }: Company, landsOn: string) =>
   names.some((name) => ownSite(name, landsOn));
 
 export const namedAsOnHomepage = (company: Company, title: string): Company => {
-  const parts = title
-    .replaceAll(FORMERLY, "")
-    .split(SEPARATOR)
-    .map(squash)
-    .filter(Boolean);
+  const parts = title.split(SEPARATOR).map(squash).filter(Boolean);
   const [name = company.name] = company.names
     .map((named) => ({ at: parts.indexOf(squash(named)), named }))
     .filter(({ at }) => at !== -1)

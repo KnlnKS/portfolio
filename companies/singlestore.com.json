@@ -11,9 +11,10 @@
     "first-round"
   ],
   "override": {
+    "status": "active",
     "aliases": [
       "memsql.com"
     ],
-    "why": "memsql.com forwards to singlestore.com, the same company's site, checked on 2026-12-09."
+    "why": "memsql.com forwards to singlestore.com, the same company's site, checked on 2026-12-09. Vector Capital bought SingleStore in October 2025; it keeps its management and runs on its own, checked on 2026-12-16."
   }
 }

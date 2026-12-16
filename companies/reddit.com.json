@@ -12,9 +12,10 @@
     "initialized"
   ],
   "override": {
+    "status": "public",
     "aliases": [
       "redditinc.com"
     ],
-    "why": "Investors list it under redditinc.com as well."
+    "why": "Investors list it under redditinc.com as well. Reddit is still listed on the NYSE, checked on 2026-12-16."
   }
 }

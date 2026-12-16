@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator",
     "coatue"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "No sale found; Coursedog itself bought ClassRanked in April 2026, checked on 2026-12-16."
+  }
 }

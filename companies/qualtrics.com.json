@@ -7,5 +7,9 @@
     "sequoia",
     "insight-partners",
     "accel"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "Silver Lake and CPP Investments took Qualtrics private in June 2023; it runs and hires on its own."
+  }
 }

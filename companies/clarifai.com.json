@@ -9,5 +9,9 @@
     "gv",
     "union-square-ventures",
     "nea"
-  ]
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "Nebius hired Clarifai's core team and licensed its IP in May 2026 without buying the company; the platform shut down in July 2026, checked on 2026-12-16."
+  }
 }

@@ -8,5 +8,9 @@
     "y-combinator",
     "gv",
     "crv"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "No sale found; Doppler launched its own products through 2026, checked on 2026-12-16."
+  }
 }

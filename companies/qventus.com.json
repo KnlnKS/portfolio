@@ -7,5 +7,9 @@
     "bessemer",
     "y-combinator",
     "norwest"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "No sale found; Qventus raised a KKR-led Series D in January 2025, checked on 2026-12-16."
+  }
 }

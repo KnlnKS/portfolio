@@ -9,9 +9,5 @@
     "gv",
     "kleiner-perkins",
     "sapphire-ventures"
-  ],
-  "override": {
-    "fallback": "active",
-    "why": "Its site is live with current AI support products, and it remains an independent private company."
-  }
+  ]
 }

@@ -9,5 +9,9 @@
     "accel",
     "iconiq",
     "sapphire-ventures"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "No sale found; Gem launched products in 2026, checked on 2026-12-16."
+  }
 }

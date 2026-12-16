@@ -5,5 +5,9 @@
   "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
-  ]
+  ],
+  "override": {
+    "status": "inactive",
+    "why": "NetDragon bought Edmodo in 2018 and shut it down in September 2022, checked on 2026-12-16."
+  }
 }

@@ -7,5 +7,9 @@
     "greylock",
     "accel",
     "gv"
-  ]
+  ],
+  "override": {
+    "status": "active",
+    "why": "KKR and CD&R took Cloudera private in October 2021; it runs on its own, checked on 2026-12-16."
+  }
 }
