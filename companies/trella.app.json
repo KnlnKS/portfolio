@@ -5,5 +5,10 @@
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.trella.app"
+  },
+  "searched": "2026-12-16"
 }

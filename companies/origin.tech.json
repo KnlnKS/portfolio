@@ -1,0 +1,14 @@
+{
+  "name": "Origin",
+  "status": "active",
+  "description": "Building embodied AI for the construction industry",
+  "describedBy": "accel",
+  "investors": [
+    "accel"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "origin-10x"
+  },
+  "searched": "2026-12-16"
+}

@@ -5,6 +5,11 @@
   "investors": [
     "neo"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.filed.com"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Filed raised $17.2M led by Northzone in May 2025, and its site is live."

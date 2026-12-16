@@ -5,6 +5,11 @@
   "investors": [
     "khosla-ventures"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "luzia.teamtailor.com"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live and no sale or shutdown is reported."

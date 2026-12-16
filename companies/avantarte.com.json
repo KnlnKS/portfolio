@@ -5,5 +5,10 @@
   "describedBy": "bessemer",
   "investors": [
     "bessemer"
-  ]
+  ],
+  "board": {
+    "ats": "recruitee",
+    "board": "avantarte"
+  },
+  "searched": "2026-12-16"
 }

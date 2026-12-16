@@ -5,5 +5,10 @@
   "describedBy": "lightyear.com",
   "investors": [
     "lightspeed"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "lightyear.teamtailor.com"
+  },
+  "searched": "2026-12-16"
 }

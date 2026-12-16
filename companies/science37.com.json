@@ -7,11 +7,6 @@
     "lux-capital",
     "gv"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "science37"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "why": "eMed completed its purchase of Science 37 in March 2024 and delisted it from Nasdaq."

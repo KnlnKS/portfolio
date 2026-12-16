@@ -5,6 +5,11 @@
   "investors": [
     "index-ventures"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.atlar.com"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current treasury software, and no sale or shutdown is reported."

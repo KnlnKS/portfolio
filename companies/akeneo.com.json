@@ -6,6 +6,11 @@
   "investors": [
     "salesforce-ventures"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.akeneo.com"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current 2026 product and analyst content, and no sale is mentioned."

@@ -7,7 +7,9 @@
     "lightspeed",
     "menlo-ventures",
     "salesforce-ventures",
-    "south-park-commons"
+    "battery-ventures",
+    "south-park-commons",
+    "nea"
   ],
   "override": {
     "fallback": "active",

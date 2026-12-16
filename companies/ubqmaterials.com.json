@@ -5,5 +5,10 @@
   "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "recruitee",
+    "board": "ubqmaterials"
+  },
+  "searched": "2026-12-16"
 }

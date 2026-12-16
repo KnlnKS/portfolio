@@ -5,5 +5,10 @@
   "describedBy": "fourth.com",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.fourth.com"
+  },
+  "searched": "2026-12-16"
 }

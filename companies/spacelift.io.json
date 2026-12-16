@@ -5,5 +5,10 @@
   "describedBy": "insight-partners",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.spacelift.io"
+  },
+  "searched": "2026-12-16"
 }

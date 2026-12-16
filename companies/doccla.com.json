@@ -5,5 +5,10 @@
   "describedBy": "general-catalyst",
   "investors": [
     "general-catalyst"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.doccla.com"
+  },
+  "searched": "2026-12-16"
 }

@@ -5,5 +5,10 @@
   "describedBy": "portalone.com",
   "investors": [
     "coatue"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "join.portalone.com"
+  },
+  "searched": "2026-12-16"
 }

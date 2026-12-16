@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "rippling",
+    "board": "squid"
+  },
+  "searched": "2026-12-16"
 }

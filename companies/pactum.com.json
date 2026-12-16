@@ -6,5 +6,10 @@
   "investors": [
     "insight-partners",
     "atomico"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.pactum.com"
+  },
+  "searched": "2026-12-16"
 }

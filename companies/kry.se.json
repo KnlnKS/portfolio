@@ -6,5 +6,10 @@
   "investors": [
     "index-ventures",
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "career.kry.se"
+  },
+  "searched": "2026-12-16"
 }

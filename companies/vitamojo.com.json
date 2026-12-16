@@ -5,5 +5,10 @@
   "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.vitamojo.com"
+  },
+  "searched": "2026-12-16"
 }

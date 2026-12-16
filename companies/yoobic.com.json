@@ -5,5 +5,10 @@
   "describedBy": "yoobic.com",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.yoobic.com"
+  },
+  "searched": "2026-12-16"
 }

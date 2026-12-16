@@ -1,0 +1,15 @@
+{
+  "name": "All Purpose",
+  "status": "active",
+  "description": "All Purpose is an AI research and deployment company developing collective intelligence that is safe, capable, and efficient.",
+  "describedBy": "nea",
+  "investors": [
+    "menlo-ventures",
+    "nea"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "allpurpose"
+  },
+  "searched": "2026-12-16"
+}

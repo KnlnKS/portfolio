@@ -5,5 +5,10 @@
   "describedBy": "candis.io",
   "investors": [
     "lightspeed"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "jobs.candis.io"
+  },
+  "searched": "2026-12-16"
 }

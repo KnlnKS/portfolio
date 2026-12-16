@@ -5,5 +5,10 @@
   "describedBy": "detectify.com",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.detectify.com"
+  },
+  "searched": "2026-12-16"
 }

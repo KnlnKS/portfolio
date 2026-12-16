@@ -5,6 +5,11 @@
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "jobs.draftea.com"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "The domain forwards to the live draftea.mx betting platform, and no sale or shutdown is reported."

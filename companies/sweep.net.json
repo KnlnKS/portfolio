@@ -5,5 +5,10 @@
   "describedBy": "sweep.net",
   "investors": [
     "coatue"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "sweep.teamtailor.com"
+  },
+  "searched": "2026-12-16"
 }

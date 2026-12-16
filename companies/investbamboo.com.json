@@ -5,5 +5,10 @@
   "describedBy": "investbamboo.com",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "bamboo.teamtailor.com"
+  },
+  "searched": "2026-12-16"
 }

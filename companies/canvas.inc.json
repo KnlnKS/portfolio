@@ -1,10 +1,9 @@
 {
   "name": "Canvas",
-  "status": "active",
+  "status": "inactive",
   "description": "Building AI systems that improve from experience.",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

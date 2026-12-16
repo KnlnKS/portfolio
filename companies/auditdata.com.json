@@ -5,6 +5,11 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "recruitee",
+    "board": "auditdata"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current practice management software, and no sale or shutdown is reported."

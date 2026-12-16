@@ -5,6 +5,11 @@
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.two.inc"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live with a 2026 copyright and current customer stories, and no sale or shutdown is reported."

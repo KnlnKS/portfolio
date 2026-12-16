@@ -5,5 +5,10 @@
   "describedBy": "unobravo.com",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "unobravointernational.teamtailor.com"
+  },
+  "searched": "2026-12-16"
 }

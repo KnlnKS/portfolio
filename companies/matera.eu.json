@@ -5,6 +5,11 @@
   "investors": [
     "index-ventures"
   ],
+  "board": {
+    "ats": "recruitee",
+    "board": "matera"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live and presents its French co-ownership management service, and no sale or shutdown was found."

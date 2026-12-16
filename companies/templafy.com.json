@@ -5,5 +5,10 @@
   "describedBy": "templafy.com",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "templafy.teamtailor.com"
+  },
+  "searched": "2026-12-16"
 }

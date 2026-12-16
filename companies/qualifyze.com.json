@@ -5,5 +5,10 @@
   "describedBy": "qualifyze.com",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "recruitee",
+    "board": "qualifyzegmbh"
+  },
+  "searched": "2026-12-16"
 }

@@ -5,6 +5,11 @@
   "investors": [
     "threshold-ventures"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "jobs.balena.io"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live, and in January 2026 it took a minority growth investment from LoneTree Capital."

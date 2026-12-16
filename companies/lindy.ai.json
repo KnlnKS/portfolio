@@ -7,5 +7,10 @@
     "menlo-ventures",
     "battery-ventures",
     "coatue"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.lindy.ai"
+  },
+  "searched": "2026-12-16"
 }

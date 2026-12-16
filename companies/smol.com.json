@@ -5,6 +5,11 @@
   "investors": [
     "gv"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.smolproducts.com"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "aliases": [

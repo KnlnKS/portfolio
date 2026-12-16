@@ -5,5 +5,10 @@
   "describedBy": "optoscale.no",
   "investors": [
     "insight-partners"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "optoscale.teamtailor.com"
+  },
+  "searched": "2026-12-16"
 }

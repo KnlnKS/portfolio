@@ -5,7 +5,11 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "workable",
+    "board": "fyto"
+  },
+  "searched": "2026-12-16",
   "override": {
     "fallback": "active",
     "why": "Its site is live and no sale or shutdown is reported."
