@@ -25,7 +25,7 @@
 
 .group-head {
   display: flex;
-  gap: var(--space-3);
+  gap: var(--space-4);
   align-items: center;
   margin-bottom: var(--space-3);
 }
@@ -294,5 +294,9 @@
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
+  }
+
+  .group-head .marks a::after {
+    content: none;
   }
 }
