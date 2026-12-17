@@ -43,6 +43,10 @@ describe("classifyFunction", () => {
     ["Staff SDET", "engineering"],
     ["Clinical QA Nurse (RN)", "clinical"],
     ["Community Health Worker - Long Beach", "clinical"],
+    ["Head of AI (All Genders)", "engineering"],
+    ["AI Platform Team Lead", "engineering"],
+    ["Applied AI - Forward Deployed Engineer - Defense", "sales"],
+    ["AI Silicon, Analog Mask Designer", "engineering"],
   ])("%s → %s", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
   });
@@ -50,6 +54,15 @@ describe("classifyFunction", () => {
   it("falls back to the department", () => {
     expect(classifyFunction("Wizard", "Engineering")).toBe("engineering");
     expect(classifyFunction("Wizard")).toBeNull();
+  });
+
+  it("reads AI in a title or department as no function of its own", () => {
+    expect(
+      classifyFunction("AI Deployment Strategist", "Customer Experience")
+    ).toBe("customer");
+    expect(
+      classifyFunction("Strategic Projects Lead", "Handshake AI")
+    ).toBeNull();
   });
 
   it("reads an economist as research before an AI department", () => {

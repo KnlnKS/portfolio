@@ -16,7 +16,7 @@ const COMPOUNDS: Rules = [
   ],
   [
     "engineering",
-    /\b(?:design (?:engineer\w*|verification)|(?:rtl|asic|analog|physical|pcb|ic|chip|silicon|circuit|mixed[- ]signal|soc|fpga|electrical|mechanical|structural) design(?:ers?)?)\b/u,
+    /\b(?:design (?:engineer\w*|verification)|(?:rtl|asic|analog|mask|physical|pcb|ic|chip|silicon|circuit|mixed[- ]signal|soc|fpga|electrical|mechanical|structural) design(?:ers?)?)\b/u,
   ],
   [
     "engineering",
@@ -27,6 +27,10 @@ const COMPOUNDS: Rules = [
     /\b(?:(?:security|soc|cyber\w*|threat|forensics?) (?:[\w&]+ ){0,2}analyst|information (?:systems? )?security|product security)\b/u,
   ],
   ["operations", /\bsecurity (?:officer|guard)\b/u],
+  [
+    "engineering",
+    /^(?:(?:head|vp|vice president|director|chief) (?:of )?(?:applied )?ai|(?:applied )?ai(?: platform| algorithm| tech| team)* (?:lead|intern))$/u,
+  ],
 ];
 
 const TOPICS: Rules = [
@@ -74,7 +78,7 @@ const TOPICS: Rules = [
   ["research", /\b(?:research\w*|scientist|economists?)\b/u],
   [
     "engineering",
-    /\b(?:engineer\w*|developer|swe|sre|devops|architect|programmer|technical staff|firmware|cto|software|infrastructure|security|machine learning|ml|ai)\b/u,
+    /\b(?:engineer\w*|developer|swe|sre|devops|architect|programmer|technical staff|firmware|cto|software|infrastructure|security|machine learning|ml)\b/u,
   ],
   [
     "clinical",
