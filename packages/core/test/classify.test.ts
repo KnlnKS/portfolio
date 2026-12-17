@@ -17,6 +17,8 @@ describe("classifyFunction", () => {
     ["General Counsel", "legal"],
     ["Senior Design Verification Engineer", "engineering"],
     ["Growth Engineer", "engineering"],
+    ["Content Engineer", "marketing"],
+    ["Technical Content Engineer", "marketing"],
     ["Senior RF Communications Engineer, Space", "engineering"],
     ["Product Compliance Engineer", "engineering"],
     ["Security Operations Analyst", "engineering"],
@@ -48,5 +50,11 @@ describe("classifyFunction", () => {
   it("falls back to the department", () => {
     expect(classifyFunction("Wizard", "Engineering")).toBe("engineering");
     expect(classifyFunction("Wizard")).toBeNull();
+  });
+
+  it("reads an economist as research before an AI department", () => {
+    expect(
+      classifyFunction("Economist, Atlas Benchmarks", "Handshake AI")
+    ).toBe("research");
   });
 });

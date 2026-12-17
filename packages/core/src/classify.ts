@@ -12,7 +12,7 @@ const COMPOUNDS: Rules = [
   ["sales", /\bforward deployed\b/u],
   [
     "engineering",
-    /\b(?:software (?:engineer\w*|developer|development)|(?:growth|content|events?|compliance|privacy|ui) (?:software )?(?:engineer\w*|developer))\b/u,
+    /\b(?:software (?:engineer\w*|developer|development)|(?:growth|events?|compliance|privacy|ui) (?:software )?(?:engineer\w*|developer))\b/u,
   ],
   [
     "engineering",
@@ -71,7 +71,7 @@ const TOPICS: Rules = [
     "data",
     /\b(?:data (?:scientist|analyst|engineer|science)|analytics|analyst|business intelligence)\b/u,
   ],
-  ["research", /\b(?:research\w*|scientist)\b/u],
+  ["research", /\b(?:research\w*|scientist|economists?)\b/u],
   [
     "engineering",
     /\b(?:engineer\w*|developer|swe|sre|devops|architect|programmer|technical staff|firmware|cto|software|infrastructure|security|machine learning|ml|ai)\b/u,
