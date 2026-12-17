@@ -89,6 +89,7 @@ export const lever: AtsConnector = {
             )
           ),
           postedAt: posting.createdAt,
+          team: posting.categories?.team,
           title: posting.text,
           url: posting.hostedUrl,
           workplace: classifyWorkplace(posting.workplaceType ?? ""),

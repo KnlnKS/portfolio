@@ -113,9 +113,16 @@ const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
 
 export const leadPhrase = (title: string) => title.split(HEAD)[0] ?? "";
 
-export const classifyFunction = (title: string, department = "") => {
+export const classifyFunction = (
+  title: string,
+  ...groups: readonly string[]
+) => {
   const lower = title.toLowerCase();
-  for (const text of [leadPhrase(lower), lower, department.toLowerCase()]) {
+  for (const text of [
+    leadPhrase(lower),
+    lower,
+    ...groups.map((group) => group.toLowerCase()),
+  ]) {
     const rule = FUNCTION_RULES.find(([, pattern]) => pattern.test(text));
     if (rule) {
       return rule[0];

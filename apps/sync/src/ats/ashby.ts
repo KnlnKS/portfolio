@@ -134,6 +134,7 @@ export const ashby: AtsConnector = {
             locations: [job, ...(job.secondaryLocations ?? [])].map(locationOf),
             pay: payOf(job),
             postedAt: job.publishedAt,
+            team: job.team,
             title: job.title,
             url: job.jobUrl,
             workplace: workplaceOf(job),

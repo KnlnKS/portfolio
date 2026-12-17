@@ -28,6 +28,13 @@ const normalized = (
 const role = (title: string, department = "", ...places: Place[]) =>
   normalized({ department, title }, places)?.role;
 
+const teamed = (team?: string) =>
+  normalized({
+    department: "Careers Engineering",
+    team,
+    title: "Strategic Projects Lead",
+  })?.fn;
+
 const PERTH = ["Oceania", "Australia", "Western Australia", "Perth, Australia"];
 const KOLKATA = ["Asia", "India", "West Bengal", "Kolkata, India"];
 const PORTLAND = ["North America", "United States", "Oregon", "Portland, OR"];
@@ -67,6 +74,14 @@ describe("normalize", () => {
     expect(role("Software Engineer", "Sales")).not.toBe(
       role("Software Engineer", "R&D")
     );
+  });
+
+  it("reads a function from the posting's team before its department", () => {
+    expect([
+      teamed("Delivery Operations"),
+      teamed("Benchmarks"),
+      teamed(),
+    ]).toStrictEqual(["operations", "engineering", "engineering"]);
   });
 
   it("gives each posting of a board the level the board's descriptions imply", () => {

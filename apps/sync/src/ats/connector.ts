@@ -39,6 +39,7 @@ export const Posting = Schema.Struct({
   locations: Schema.Array(Location),
   pay: Schema.Array(Salary),
   postedAt: Schema.optional(Schema.Union([Schema.String, Schema.Number])),
+  team: Schema.optional(Schema.String),
   title: Schema.String,
   url: Schema.String,
   workplace: Schema.NullOr(Workplace),

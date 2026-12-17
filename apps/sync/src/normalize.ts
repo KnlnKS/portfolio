@@ -75,7 +75,7 @@ export const prepare = (
       const department = oneLine(posting.department);
       return {
         department,
-        fn: classifyFunction(title, department),
+        fn: classifyFunction(title, oneLine(posting.team ?? ""), department),
         level,
         pay: posting.pay,
         postedAtMillis: postedBy(posting.postedAt, now),
