@@ -64,7 +64,7 @@ const TOPICS: Rules = [
   ],
   [
     "marketing",
-    /\b(?:marketing|growth|content|communications|comms|brand|seo|community|developer (?:relations|advocate)|devrel|copywriter|social media|events?)\b/u,
+    /\b(?:marketing|marketers?|growth|content|communications|comms|brand|seo|community|developer (?:relations|advocate)|devrel|copywriter|social media|events?)\b/u,
   ],
   ["design", /\b(?:designer|design|ux|ui|creative|illustrator)\b/u],
   [
@@ -107,7 +107,7 @@ const TOPICS: Rules = [
   ],
   [
     "operations",
-    /\b(?:operations|ops|supply chain|logistics|chief of staff|strategy|procurement|assistant|office manager|facilities|manufactur\w*|project manager)\b/u,
+    /\b(?:operations|ops|supply chain|logistics|chief of staff|strategy|procurement|assistant|executive business partner|office manager|facilities|manufactur\w*|project manager)\b/u,
   ],
 ];
 

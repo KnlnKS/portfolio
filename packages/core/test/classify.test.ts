@@ -46,7 +46,9 @@ describe("classifyFunction", () => {
     ["Head of AI (All Genders)", "engineering"],
     ["AI Platform Team Lead", "engineering"],
     ["Applied AI - Forward Deployed Engineer - Defense", "sales"],
+    ["Product Marketer, AI Products", "marketing"],
     ["AI Silicon, Analog Mask Designer", "engineering"],
+    ["Executive Business Partner", "operations"],
   ])("%s → %s", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
   });
