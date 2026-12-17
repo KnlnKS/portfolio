@@ -552,9 +552,15 @@ main:has(.options:popover-open) > .body {
     gap: var(--space-4);
   }
 
+  .filters {
+    anchor-name: --filters;
+  }
+
   .options {
-    inset: anchor(bottom) var(--gutter) auto;
+    position: absolute;
+    inset: anchor(--filters bottom) var(--gutter) auto;
     width: auto;
+    margin: 0;
     position-area: none;
   }
 }
