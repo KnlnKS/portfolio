@@ -1,9 +1,11 @@
 {
   "name": "Turbopuffer",
-  "description": "vector and full-text search built on object storage: fast, 10x cheaper, and extremely scalable",
-  "describedBy": "turbopuffer.com",
+  "status": "active",
+  "description": "turbopuffer builds vector and full-text search built on object storage that's fast, 10x cheaper, and extremely scalable.",
+  "describedBy": "amplify-partners",
   "investors": [
-    "thrive-capital"
+    "thrive-capital",
+    "amplify-partners"
   ],
   "board": {
     "ats": "ashby",

@@ -1,8 +1,6 @@
 {
   "name": "Ripple Labs",
-  "investors": [
-    "gv"
-  ],
+  "investors": [],
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",

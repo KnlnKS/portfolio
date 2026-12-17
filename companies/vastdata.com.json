@@ -8,7 +8,11 @@
     "norwest",
     "nea"
   ],
-  "searched": "2026-12-10",
+  "board": {
+    "ats": "comeet",
+    "board": "vastdata/43.001"
+  },
+  "searched": "2026-12-17",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and no IPO or sale was found."

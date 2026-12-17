@@ -1,10 +1,11 @@
 {
   "name": "Revyl",
   "status": "active",
-  "description": "Verification infrastructure for cloud agents",
-  "describedBy": "y-combinator",
+  "description": "Verification infrastructure for coding agents: it tests their changes on real devices, simulators and browsers.",
+  "describedBy": "felicis",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "felicis"
   ],
   "board": {
     "ats": "yc",

@@ -1,0 +1,10 @@
+{
+  "name": "Sponge",
+  "status": "active",
+  "description": "Run CAD and 3D agents on Windows GPU workstations. Snapshot and fork Linux VMs for parallel reinforcement learning rollouts and evaluations.",
+  "describedBy": "sandboost.com",
+  "investors": [
+    "y-combinator"
+  ],
+  "searched": "2026-12-17"
+}

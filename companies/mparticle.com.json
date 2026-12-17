@@ -1,10 +1,13 @@
 {
   "name": "mParticle",
-  "status": "acquired",
   "description": "Supercharging marketing stacks with better customer data.",
   "describedBy": "bain-capital-ventures",
   "investors": [
-    "bain-capital-ventures",
-    "gv"
-  ]
+    "bain-capital-ventures"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "157387"
+  },
+  "searched": "2026-12-17"
 }

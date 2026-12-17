@@ -6,5 +6,10 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "ashby",
+    "board": "canopy"
+  },
+  "guessed": true,
+  "searched": "2026-12-17"
 }

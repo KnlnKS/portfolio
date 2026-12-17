@@ -6,7 +6,11 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "yc",
+    "board": "groundcontrol"
+  },
+  "searched": "2026-12-17",
   "override": {
     "aliases": [
       "rungroundcontrol.com"

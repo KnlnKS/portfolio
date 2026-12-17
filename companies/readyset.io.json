@@ -7,7 +7,11 @@
     "index-ventures",
     "amplify-partners"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "greenhouse",
+    "board": "readysettechnologyinc"
+  },
+  "searched": "2026-12-17",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current product pages for SQL caching, and no sale or shutdown is reported."

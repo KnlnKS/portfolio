@@ -1,9 +1,7 @@
 {
   "name": "Magenta Therapeutics",
   "status": "public",
-  "investors": [
-    "gv"
-  ],
+  "investors": [],
   "override": {
     "status": "acquired",
     "why": "Merged into Dianthus Therapeutics in 2023; magentatx.com no longer answers."

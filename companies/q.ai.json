@@ -1,8 +1,7 @@
 {
-  "name": "Q.ai",
-  "status": "acquired",
+  "name": "Q",
   "investors": [
-    "gv",
     "kleiner-perkins"
-  ]
+  ],
+  "searched": "2026-12-17"
 }

@@ -1,0 +1,14 @@
+{
+  "name": "Framework",
+  "description": "Software orchestrated textile production and fulfillment. Domestic, reliable, built for speed and scale.",
+  "describedBy": "crv",
+  "investors": [
+    "crv"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "framework"
+  },
+  "guessed": true,
+  "searched": "2026-12-17"
+}

@@ -5,7 +5,7 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13",
+  "searched": "2026-12-17",
   "override": {
     "fallback": "active",
     "why": "synquote.com forwards to synq.xyz, a live token-trading app that still names synquote.com."

@@ -10,5 +10,9 @@
     "iconiq",
     "amplify-partners"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "fivetran"
+  },
+  "searched": "2026-12-17"
 }
