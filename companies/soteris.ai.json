@@ -2,9 +2,7 @@
   "name": "Soteris",
   "description": "Soteris provides artificial intelligence-based pricing tools to the insurance business. The company is working hard to transform the entire insurance value chain and would like to keep you updated on developments.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-17",
   "override": {
     "fallback": "active",

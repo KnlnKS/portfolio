@@ -1,0 +1,14 @@
+{
+  "name": "Freight Company",
+  "description": "Freight Company is a logistics technology company operating an AI-powered freight marketplace that connects shippers directly with motor carriers. Its platform automates carrier verification, freight booking, shipment tracking, document management, and payment processing, reducing reliance on traditional freight brokers.",
+  "describedBy": "khosla-ventures",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "freight-company"
+  },
+  "guessed": true,
+  "searched": "2026-12-18"
+}

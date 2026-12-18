@@ -7,8 +7,8 @@
     "y-combinator"
   ],
   "board": {
-    "ats": "gem",
-    "board": "chasi-ai"
+    "ats": "yc",
+    "board": "chasi"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-18"
 }

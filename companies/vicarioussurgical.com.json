@@ -2,9 +2,7 @@
   "name": "Vicarious Surgical",
   "description": "Vicarious Surgical is a next-generation robotics company developing a disruptive technology with the goal of increasing the efficiency of surgical procedures, improving patient outcomes, and reducing healthcare costs. Vicarious Surgical aims to revolutionize the field of minimally invasive surgery by developing advanced robotic systems that allow surgeons to perform complex procedures with greater precision and control. The company's robotic system is designed to be compact and portable, enabling it to be easily integrated into existing operating rooms without significant modifications. The robot's design also aims to minimize the invasiveness of surgical procedures, leading to faster patient recovery times and reduced post-operative discomfort.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-14",
   "override": {
     "fallback": "public",

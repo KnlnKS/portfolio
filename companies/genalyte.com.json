@@ -2,9 +2,7 @@
   "name": "Genalyte",
   "description": "Get real-time lab results in under 30 minutes without leaving your clinic. Genalyte’s on-site platform makes blood testing faster, easier, and more reliable.",
   "describedBy": "genalyte.com",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "board": {
     "ats": "lever",
     "board": "genalyte"

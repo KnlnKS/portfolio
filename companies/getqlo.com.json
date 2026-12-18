@@ -1,7 +1,7 @@
 {
   "name": "Qlo",
   "status": "active",
-  "description": "Legora for commercial insurance carriers",
+  "description": "Underwrite commercial insurance in Copilot or ChatGPT",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"

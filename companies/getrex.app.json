@@ -4,7 +4,6 @@
   "description": "Consumer app that enables users to find and share recommendations",
   "describedBy": "accel",
   "investors": [
-    "khosla-ventures",
     "accel",
     "redpoint"
   ],

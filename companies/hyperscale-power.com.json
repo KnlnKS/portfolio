@@ -1,0 +1,13 @@
+{
+  "name": "Hyperscale Power",
+  "description": "Rack-scale solid-state power conversion for any system where megawatts must stay compact.",
+  "describedBy": "hyperscale-power.com",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hyperscale-power"
+  },
+  "searched": "2026-12-18"
+}

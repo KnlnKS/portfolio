@@ -1,0 +1,9 @@
+{
+  "name": "Caylex",
+  "description": "We build AI agent infrastructure that connects, orchestrates and governs interactions across enterprise software. Our platform includes: - Server Foundry: Creates custom Model Context Protocol (MCP) servers from APIs, web applications and databases. - Navigator: Helps AI agents discover tools, access relevant context and execute workflows across connected systems. - Governance: Manages authentication, permissions, security controls and audit trails for AI agent activities.",
+  "describedBy": "khosla-ventures",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "searched": "2026-12-18"
+}

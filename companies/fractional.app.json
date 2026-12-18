@@ -7,5 +7,9 @@
     "y-combinator",
     "contrary"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "fractional"
+  },
+  "searched": "2026-12-18"
 }

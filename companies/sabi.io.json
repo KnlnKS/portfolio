@@ -5,11 +5,7 @@
   "investors": [
     "initialized"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "sabi"
-  },
-  "searched": "2026-12-13",
+  "searched": "2026-12-18",
   "override": {
     "fallback": "active",
     "why": "sabi.io forwards to sabi.com, where Sabi takes a waitlist for its EEG cap after coming out of stealth in April 2026."

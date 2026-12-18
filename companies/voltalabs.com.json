@@ -1,10 +1,9 @@
 {
-  "name": "Volta Labs",
+  "name": "Volta Labs, Inc.",
   "status": "active",
   "description": "Unlocking the utility of genomics for the world.",
   "describedBy": "y-combinator",
   "investors": [
-    "khosla-ventures",
     "y-combinator"
   ],
   "board": {

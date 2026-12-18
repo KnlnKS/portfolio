@@ -2,9 +2,7 @@
   "name": "Uhnder",
   "description": "Uhnder is a start-up developing products for sensing, cognition, and communication for the Internet of Things (IoT) market. It is headquartered in California, with engineering and operations based in Austin and St. Louis. Uhnder develops a digital automotive radar-on-chip designed to automate systems for safety and better feedback response. Uhnder disrupts the autonomous vehicle business with what it says is a more accurate and reliable alternative to light detection and ranging, known as LIDAR, which is one of the most common technologies used to make vehicles more aware of their surroundings. Uhnder's chip helps to avoid collisions, alerts to potential problems, and assists with quick localization, as electronic fences for navigation and localization and for communication.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-17",
   "override": {
     "fallback": "active",

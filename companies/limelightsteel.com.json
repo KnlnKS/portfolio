@@ -2,9 +2,7 @@
   "name": "Limelight Steel",
   "description": "Limelight Steel produces zero-emissions steel while using 40 percent less energy than any other technology. Its mission is to eliminate fossil fuels from steelmaking, which currently contributes over 7 percent of global CO2 emissions, by providing clean industrial heat specifically tuned for iron ore.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "board": {
     "ats": "ashby",
     "board": "limelight-steel"

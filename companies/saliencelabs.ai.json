@@ -1,0 +1,14 @@
+{
+  "name": "Salience Labs",
+  "description": "Salience Labs is a leader in photonic solutions targeting connectivity for AI datacenter infrastructure. Founded in 2021 and backed by over a decade of research from the University of Oxford in the UK and the University of Münster in Germany, Salience’s innovative developments in photonic switching technology enable high-speed, ultra-low latency networking fabrics that remove infrastructure bottlenecks for AI workloads. Learn more at www.saliencelabs.ai",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "salience-labs"
+  },
+  "guessed": true,
+  "searched": "2026-12-18"
+}

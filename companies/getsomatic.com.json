@@ -1,9 +1,10 @@
 {
-  "name": "SOMATIC",
+  "name": "Somatic",
   "status": "active",
   "description": "Bathroom cleaning robots for office buildings.",
   "describedBy": "y-combinator",
   "investors": [
+    "khosla-ventures",
     "y-combinator"
   ],
   "searched": "2026-12-15"

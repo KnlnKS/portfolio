@@ -1,8 +1,12 @@
 {
   "name": "OpenStore",
   "status": "active",
+  "description": "OpenStore's mission is to provide life-changing liquidity to ecommerce entrepreneurs.",
+  "describedBy": "lux-capital",
   "investors": [
-    "general-catalyst"
+    "khosla-ventures",
+    "general-catalyst",
+    "lux-capital"
   ],
   "searched": "2026-12-13"
 }

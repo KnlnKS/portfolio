@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "ashby",
+    "board": "trexo%20robotics"
+  },
+  "searched": "2026-12-18"
 }

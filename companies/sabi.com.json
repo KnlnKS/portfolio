@@ -5,12 +5,7 @@
   "investors": [
     "khosla-ventures"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "sabi"
-  },
-  "guessed": true,
-  "searched": "2026-12-08",
+  "searched": "2026-12-18",
   "override": {
     "fallback": "active",
     "why": "Its site is live and no sale or shutdown was found."

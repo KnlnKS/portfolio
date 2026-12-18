@@ -1,9 +1,10 @@
 {
-  "name": "Blue Origin",
+  "name": "BLUE ORIGIN",
   "status": "active",
   "description": "Aviation and Aerospace Component Manufacturer",
   "describedBy": "accel",
   "investors": [
+    "khosla-ventures",
     "accel"
   ],
   "searched": "2026-12-10"

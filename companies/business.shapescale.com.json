@@ -1,0 +1,14 @@
+{
+  "name": "ShapeScale",
+  "status": "active",
+  "description": "3D body scanner for clinics, med spas, and gyms.",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "shapescale"
+  },
+  "searched": "2026-12-18"
+}

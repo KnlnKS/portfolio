@@ -1,0 +1,13 @@
+{
+  "name": "Fulfil",
+  "description": "Fully automated pick and pack, all temperatures and categories, item level data and control. Fulfil delivers what no other automation can.",
+  "describedBy": "fulfil.com",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fulfil"
+  },
+  "searched": "2026-12-18"
+}

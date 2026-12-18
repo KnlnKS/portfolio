@@ -1,9 +1,10 @@
 {
   "name": "Operand",
   "status": "active",
-  "description": "Operand Inc. deploys frontier AI systems that set strategy for businesses.",
-  "describedBy": "felicis",
+  "description": "Operand is engaged in the development of an Artificial Intelligence system aimed at supplanting conventional consulting methodologies.",
+  "describedBy": "khosla-ventures",
   "investors": [
+    "khosla-ventures",
     "y-combinator",
     "felicis"
   ],

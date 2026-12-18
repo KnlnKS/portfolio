@@ -1,0 +1,13 @@
+{
+  "name": "A2z Radiology Ai",
+  "description": "a2z Radiology AI builds AI to support radiologists, hospitals, and care teams in acute care imaging. Our portfolio spans 17 specified findings across two FDA-cleared devices, a2z-Abdo-Triage and a2z-Unified-Triage. Our software flags suspected positive abdomen-pelvis CT studies to help radiology teams prioritize review. Both devices are indicated for adults aged 22 and older, with or without IV contrast, and work alongside standard image interpretation. Our name reflects our founding ambition: comprehensive medical image interpretation, from A to Z. Each expansion of our cleared scope brings us closer to that goal. Backed by Khosla Ventures and SeaX Ventures.",
+  "describedBy": "khosla-ventures",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "a2zradiology"
+  },
+  "searched": "2026-12-18"
+}

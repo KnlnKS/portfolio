@@ -2,9 +2,7 @@
   "name": "CureSkin",
   "description": "CureSkin is a mobile application for derma-care. It uses computer vision to recommend treatment to patients who don’t have access to trained professionals.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-10",
   "override": {
     "fallback": "active",

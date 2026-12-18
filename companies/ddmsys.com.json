@@ -2,9 +2,7 @@
   "name": "DDM Systems",
   "description": "DDM Systems is a manufacturer of metal components for diverse industries.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-15",
   "override": {
     "fallback": "active",

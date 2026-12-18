@@ -2,9 +2,7 @@
   "name": "Matrix Industries",
   "description": "MATRIX Proximity is a buried, self-powered sensor network that detects intruders and tells a person, vehicle and animal apart. It never needs a battery change.",
   "describedBy": "matrixindustries.com",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",

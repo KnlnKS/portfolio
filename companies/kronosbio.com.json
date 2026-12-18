@@ -1,9 +1,7 @@
 {
   "name": "Kronos Bio",
   "status": "public",
-  "investors": [
-    "gv"
-  ],
+  "investors": [],
   "override": {
     "status": "acquired",
     "why": "Acquired by Concentra Biosciences in 2025; kronosbio.com is a parking page."

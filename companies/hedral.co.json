@@ -1,0 +1,14 @@
+{
+  "name": "Hedral",
+  "description": "Hedral is a developer of architectural, engineering, and construction technology to build a new standard for building architecture.",
+  "describedBy": "khosla-ventures",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hedral"
+  },
+  "guessed": true,
+  "searched": "2026-12-18"
+}

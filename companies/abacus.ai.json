@@ -1,10 +1,9 @@
 {
-  "name": "Abacus.AI",
+  "name": "Abacus.ai",
   "status": "active",
   "description": "Effortlessly Embed Cutting-Edge AI Into Your Applications",
   "describedBy": "index-ventures",
   "investors": [
-    "khosla-ventures",
     "index-ventures",
     "coatue"
   ],

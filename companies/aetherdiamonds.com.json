@@ -2,9 +2,7 @@
   "name": "Aether Diamonds",
   "description": "Aether Diamonds produces the world's first and only diamonds made 100% from captured carbon. Certified B Corp. 2022 Fast Company Top 10 Most Innovative Consumer Goods Companies. 2022 \"Best for the World\" B Corp.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",

@@ -2,9 +2,7 @@
   "name": "TeraWatt Technology",
   "description": "TeraWatt Technology is an advanced battery startup that develops, manufactures, and commercializes next-generation lithium-ion batteries with ultra-high energy density, high power output, enhanced safety, and competitive cost, targeting demanding applications such as electric vehicles, drones, eVTOL aircraft, and energy storage systems.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-12",
   "override": {
     "fallback": "active",

@@ -2,9 +2,7 @@
   "name": "Oobli",
   "description": "Meet Oobli! Groundbreaking low-sugar products with sweetness from protein and zero alternative sweeteners. This is a sweet revolution.",
   "describedBy": "oobli.com",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-12",
   "override": {
     "fallback": "active",

@@ -1,0 +1,13 @@
+{
+  "name": "NOETIK",
+  "description": "Noetik builds frontier AI foundation models, trained on one of the largest multimodal tumor datasets, to predict how cancer patients will respond to treatment.",
+  "describedBy": "noetik.ai",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "noetikprospects"
+  },
+  "searched": "2026-12-18"
+}

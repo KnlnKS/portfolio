@@ -1,0 +1,13 @@
+{
+  "name": "vCluster",
+  "description": "Give every tenant their own isolated cluster. Built for AI Cloud Providers and Enterprise AI factories running production AI infrastructure.",
+  "describedBy": "vcluster.com",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "vclusterlabs"
+  },
+  "searched": "2026-12-18"
+}

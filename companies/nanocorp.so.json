@@ -1,8 +1,8 @@
 {
   "name": "NanoCorp",
   "status": "active",
-  "description": "Autonomous Companies Run by AI Working While You Sleep.",
-  "describedBy": "y-combinator",
+  "description": "Build and launch autonomous AI businesses that work while you sleep. AI agents hire staff, run tasks on schedules, and report back. No coding required.",
+  "describedBy": "nanocorp.so",
   "investors": [
     "y-combinator"
   ],

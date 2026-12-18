@@ -2,9 +2,7 @@
   "name": "Tula Technology",
   "description": "Tula is driven by an overriding passion to increase efficiency and improve the environment. With more than 320 patents for multiple technologies issued or pending – and a combined 450 years of engineering work behind them – we’re focused primarily on applications for passenger automobiles and commercial heavy-duty trucks powered by gasoline, diesel, alternative fuels, and electricity. Our approach to improving efficiency really sets us apart. We come at it with software solutions, not hardware, and we deliver proven results with one million vehicles on the road using our technologies to decrease harmful emissions and increase fuel savings. But we’re not stopping there. We’re exploring efficiency in other means of mobility, robotics, e-aviation, and industrial machinery. Tula drives efficiency.",
   "describedBy": "khosla-ventures",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",

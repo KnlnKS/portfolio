@@ -3,7 +3,8 @@
   "description": "Photonics at scale.",
   "describedBy": "bessemer",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "intel-capital"
   ],
   "board": {
     "ats": "greenhouse",

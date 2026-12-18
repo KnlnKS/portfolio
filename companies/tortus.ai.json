@@ -2,9 +2,7 @@
   "name": "TORTUS AI",
   "description": "The clinical AI partner to NHS systems - safe, regulated, proven at scale across 2.5 million consultations.",
   "describedBy": "tortus.ai",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "board": {
     "ats": "ashby",
     "board": "tortus"

@@ -1,11 +1,12 @@
 {
-  "name": "Merlin",
-  "description": "Building Autonomous Aerospace today",
-  "describedBy": "merlinlabs.com",
+  "name": "Merlin Labs",
+  "description": "Merlin Labs is building an autonomous infrastructure for the sky above us, enabling goods and eventually people to fly without pilots. It specializes in the fields of software, transportation, and information technology. The company was founded in 2018 and is headquartered in Boston, Massachusetts.",
+  "describedBy": "khosla-ventures",
   "investors": [
+    "khosla-ventures",
     "first-round"
   ],
-  "searched": "2026-12-11",
+  "searched": "2026-12-18",
   "override": {
     "fallback": "public",
     "why": "Merlin listed on Nasdaq as MRLN in March 2026 via a SPAC merger with Inflection Point Acquisition Corp. IV."

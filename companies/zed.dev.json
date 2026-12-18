@@ -11,7 +11,7 @@
     "board": "zed"
   },
   "guessed": true,
-  "searched": "2026-12-08",
+  "searched": "2026-12-18",
   "override": {
     "fallback": "active",
     "why": "Its site is live and the Zed editor is still being actively developed, with no sale or shutdown reported."

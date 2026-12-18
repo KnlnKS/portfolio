@@ -2,9 +2,7 @@
   "name": "Invoy",
   "description": "Track metabolism with patented breath biomarker tech. Real-time fat burn insights, personalized coaching, and actionable health guidance from Invoy.",
   "describedBy": "invoy.com",
-  "investors": [
-    "khosla-ventures"
-  ],
+  "investors": [],
   "searched": "2026-12-10",
   "override": {
     "fallback": "active",

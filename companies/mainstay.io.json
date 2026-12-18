@@ -1,0 +1,13 @@
+{
+  "name": "Mainstay",
+  "description": "Mainstay is the residential real estate platform for investors, property managers and brokerages. Underwrite, price, list and manage homes in one system.",
+  "describedBy": "mainstay.io",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mainstay"
+  },
+  "searched": "2026-12-18"
+}

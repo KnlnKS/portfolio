@@ -1,9 +1,10 @@
 {
   "name": "Wafer",
   "status": "active",
-  "description": "Wafer learns how your workload behaves and continuously optimizes the serving stack for better performance, reliability, and efficiency.",
-  "describedBy": "wafer.ai",
+  "description": "Profile, optimize, and ship GPU kernels faster, all while staying in your own editor",
+  "describedBy": "khosla-ventures",
   "investors": [
+    "khosla-ventures",
     "y-combinator"
   ],
   "board": {

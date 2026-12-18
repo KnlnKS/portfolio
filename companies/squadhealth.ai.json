@@ -1,0 +1,13 @@
+{
+  "name": "Squad Health",
+  "description": "Get patients on therapy faster with AI that speeds up benefits, prior authorizations, and patient assistance. Every drug, every payer — free for all providers.",
+  "describedBy": "squadhealth.ai",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "squadhealth"
+  },
+  "searched": "2026-12-18"
+}

@@ -1,10 +1,13 @@
 {
   "name": "strongDM",
-  "status": "acquired",
   "description": "Delinea and StrongDM will empower ephemeral and credential-based access models, enabling continuous, context-aware, policy-based authorization",
   "describedBy": "strongdm.com",
   "investors": [
-    "sequoia",
-    "gv"
-  ]
+    "sequoia"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "delinea"
+  },
+  "searched": "2026-12-18"
 }

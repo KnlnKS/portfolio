@@ -1,8 +1,6 @@
 {
   "name": "Pager",
-  "investors": [
-    "gv"
-  ],
+  "investors": [],
   "override": {
     "fallback": "inactive",
     "why": "pager.xyz no longer resolves, and no successor or announcement was found."

@@ -1,0 +1,13 @@
+{
+  "name": "QuantWare",
+  "description": "Enter the KiloQubit era with QuantWare and VIO™ - the 3D scaling architecture that leads to faster and exponentially more powerful quantum computing.",
+  "describedBy": "quantware.com",
+  "investors": [
+    "intel-capital"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quantware"
+  },
+  "searched": "2026-12-18"
+}

@@ -4,6 +4,7 @@
   "description": "AWS for precision manufacturing",
   "describedBy": "y-combinator",
   "investors": [
+    "khosla-ventures",
     "y-combinator"
   ],
   "override": {
