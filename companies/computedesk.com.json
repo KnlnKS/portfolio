@@ -1,0 +1,13 @@
+{
+  "name": "Compute Desk",
+  "description": "Daily GPU rental price indexes for H100, H200, B200 and B300, plus the tools to trade, clear and hedge compute.",
+  "describedBy": "computedesk.com",
+  "investors": [
+    "lightspeed"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "compute-desk"
+  },
+  "searched": "2026-12-19"
+}

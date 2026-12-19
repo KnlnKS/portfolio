@@ -6,11 +6,6 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "yc",
-    "board": "crew"
-  },
-  "searched": "2026-12-14",
   "override": {
     "status": "inactive",
     "why": "crew.work became a GoDaddy parking page between June and October 2026 and app.crew.work no longer resolves; nothing is reported since its 2023 seed, and its one YC job is five years old."

@@ -3,9 +3,7 @@
   "status": "public",
   "description": "Aerohive Networks reduces the cost and complexity of today’s networks with cloud-enabled Wi-Fi and routing solutions for medium and large enterprise headquarters, branch offices and teleworkers. IPO in 2014 and was acquired by Extreme Networks in 2019.",
   "describedBy": "lightspeed",
-  "investors": [
-    "lightspeed"
-  ],
+  "investors": [],
   "override": {
     "status": "acquired",
     "why": "Acquired by Extreme Networks in 2019; aerohive.com no longer answers."

@@ -1,7 +1,6 @@
 {
-  "name": "Phone.com",
-  "status": "public",
-  "description": "Mobile Internet Software Platform. IPO, 1999.",
+  "name": "Enea Openwave",
+  "description": "Enea acquired Openwave in February 2018 to be included in their broader portfolio. Continue to follow us here: https://www.linkedin.com/showcase/enea-for-communication-service-providers/ ---------------------- Enea Openwave empowers mobile operators to manage and monetize encrypted traffic, alleviates RAN congestion, and unifies data across 5G applications through its Subscriber Data Management and Video Traffic Management solutions. Our solutions are cloud-native and support services across 4G and 5G, enterprise networks, and Wi-Fi. We adhere to industry standards, including 3GPP, enabling operators to deliver open ecosystems where multiple providers may contribute specialist components. Proven over many years, our solutions today are used in 8 of the top 10 mobile operators globally, including deployment of the largest Unified Data repository anywhere in the world. High availability, unsurpassed reliability, and sub-millisecond response times are our fundamental starting points developed from over 20 years of R&D Our global customer base consists of over 50 of the largest communication service providers, including AT&T, Du, KDDI, Orange, Rogers, Sprint, Telus, T-Mobile, Telefonica, Telstra, Vodafone, and Zain.",
   "describedBy": "lightspeed",
   "investors": [
     "lightspeed"

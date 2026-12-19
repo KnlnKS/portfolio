@@ -1,10 +1,9 @@
 {
   "name": "Guac",
-  "status": "active",
+  "status": "acquired",
   "description": "AI-powered forecasting & replenishment for grocery",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-13"
+  ]
 }

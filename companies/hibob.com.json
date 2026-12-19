@@ -7,5 +7,9 @@
     "bessemer",
     "battery-ventures"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "hibob",
+    "board": "hibob-e013d08dd01044"
+  },
+  "searched": "2026-12-19"
 }

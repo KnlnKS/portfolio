@@ -6,10 +6,10 @@
     "sequoia"
   ],
   "board": {
-    "ats": "greenhouse",
-    "board": "noomgrowth"
+    "ats": "ashby",
+    "board": "noom-inc"
   },
-  "searched": "2026-12-08",
+  "searched": "2026-12-19",
   "override": {
     "fallback": "active",
     "why": "Its site is live with current products, and it remains a private company."

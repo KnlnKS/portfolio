@@ -1,0 +1,14 @@
+{
+  "name": "Catharos",
+  "status": "active",
+  "description": "Co-founded by Nobel laureate Dr. Steven Chu, Catharos is developing affordable direct air capture and long-duration flow batteries.",
+  "describedBy": "catharos.com",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "catharos"
+  },
+  "searched": "2026-12-19"
+}

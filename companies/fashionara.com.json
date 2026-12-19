@@ -3,9 +3,7 @@
   "status": "active",
   "description": "Fashionara is an online fashion company in India selling premium and luxury fashion brands across apparel, footwear and accessories.",
   "describedBy": "lightspeed",
-  "investors": [
-    "lightspeed"
-  ],
+  "investors": [],
   "override": {
     "status": "inactive",
     "why": "Fashionara shut down in May 2016 after running short of cash."

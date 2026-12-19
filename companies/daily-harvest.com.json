@@ -1,10 +1,9 @@
 {
   "name": "Daily Harvest",
-  "status": "active",
+  "status": "acquired",
   "description": "Your daily nourishment routine, simplified. A health food delivery service built on protein, smoothies, oat bowls, elixirs, and boosters. No subscription needed",
   "describedBy": "daily-harvest.com",
   "investors": [
     "lightspeed"
-  ],
-  "searched": "2026-12-08"
+  ]
 }

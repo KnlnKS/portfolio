@@ -1,8 +1,9 @@
 {
-  "name": "Tem.",
+  "name": "tem",
   "description": "RED™ by tem prices business energy outside the wholesale market. Every charge itemised, typical savings around 30%. 8,500+ UK sites already run on RED™.",
   "describedBy": "tem.energy",
   "investors": [
+    "lightspeed",
     "atomico"
   ],
   "board": {

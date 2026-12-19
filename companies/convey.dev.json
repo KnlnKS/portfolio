@@ -1,9 +1,10 @@
 {
   "name": "Convey",
   "status": "active",
-  "description": "Convey helps leading enterprises deploy digital teammates that run autonomously in the background. Since Q3 2025, Convey teammates have completed over 900,000 hours of work for companies like NBCUniversal, Samsara, Faire, Unity, and Univision.",
-  "describedBy": "khosla-ventures",
+  "description": "Convey builds AI agents that learn from employees’ workflows to automate tasks such as drafting sales proposals, launching ad campaigns, and reconciling invoices.",
+  "describedBy": "a16z",
   "investors": [
+    "a16z",
     "khosla-ventures",
     "pear-vc"
   ],

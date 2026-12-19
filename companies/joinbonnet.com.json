@@ -1,10 +1,9 @@
 {
   "name": "Bonnet",
-  "status": "acquired",
   "description": "Plan your route, charge your car and pay for all your charging with Europe’s best & most reliable choice of chargers",
   "describedBy": "gv",
   "investors": [
-    "lightspeed",
     "gv"
-  ]
+  ],
+  "searched": "2026-12-19"
 }

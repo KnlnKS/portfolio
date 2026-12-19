@@ -1,0 +1,14 @@
+{
+  "name": "Voltai",
+  "status": "active",
+  "description": "Engines for superintelligence, built for silicon",
+  "describedBy": "general-catalyst",
+  "investors": [
+    "general-catalyst"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "voltai.careers"
+  },
+  "searched": "2026-12-19"
+}

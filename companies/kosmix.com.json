@@ -1,9 +1,9 @@
 {
-  "name": "Kosmix",
-  "status": "acquired",
+  "name": "WalmartLabs",
   "description": "Kosmix scours the Web to automatically generate home pages for any topic",
   "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
-  ]
+  ],
+  "searched": "2026-12-19"
 }

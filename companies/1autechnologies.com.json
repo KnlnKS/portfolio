@@ -1,8 +1,9 @@
 {
-  "name": "1AU Technologies",
+  "name": "1AU",
   "description": "Photonics at scale.",
   "describedBy": "bessemer",
   "investors": [
+    "lightspeed",
     "bessemer",
     "intel-capital"
   ],

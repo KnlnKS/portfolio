@@ -6,12 +6,6 @@
   "investors": [
     "a16z"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "sound.xyz"
-  },
-  "guessed": true,
-  "searched": "2026-12-08",
   "override": {
     "status": "inactive",
     "why": "www.sound.xyz says the platform went offline on January 16, 2026; the team moved on to Vault (vault.fm), which closes on December 31, 2026."

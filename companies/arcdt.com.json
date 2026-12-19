@@ -1,0 +1,14 @@
+{
+  "name": "Arc DT",
+  "status": "active",
+  "description": "Arc helps restaurants automate drive-thru ordering with voice AI and track order accuracy, service times, and average order value across locations.",
+  "describedBy": "a16z",
+  "investors": [
+    "a16z"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "arc"
+  },
+  "searched": "2026-12-19"
+}

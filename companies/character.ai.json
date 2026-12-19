@@ -10,7 +10,8 @@
     "ats": "ashby",
     "board": "character"
   },
-  "searched": "2026-12-08",
+  "guessed": true,
+  "searched": "2026-12-19",
   "override": {
     "fallback": "active",
     "why": "Its site is live; Google licensed its technology and hired staff in 2024 but did not buy the company."

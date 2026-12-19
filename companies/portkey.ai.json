@@ -1,11 +1,11 @@
 {
   "name": "Portkey",
+  "status": "acquired",
   "description": "Democratize and productionize Gen AI across your entire org with Portkey's suite of AI gateway, observability, guardrails, and prompt management modules.",
   "describedBy": "portkey.ai",
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-18",
   "override": {
     "fallback": "active",
     "why": "Its site is live with a current AI gateway product, and no sale or shutdown was found."

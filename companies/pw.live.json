@@ -1,11 +1,12 @@
 {
   "name": "Physics Wallah",
+  "status": "public",
   "description": "Physics Wallah is an edtech company dedicated to providing high-quality and affordable learning resources for students preparing for competitive exams like JEE, NEET, and other entrance tests. With a focus on accessible and personalized education, Physics Wallah aims to simplify complex concepts and empower students from diverse backgrounds to achieve their academic goals.",
   "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-19",
   "override": {
     "fallback": "public",
     "why": "Physics Wallah listed on the Indian stock exchanges after its IPO in November 2025."

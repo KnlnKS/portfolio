@@ -1,5 +1,5 @@
 {
-  "name": "ezcater",
+  "name": "ezCater",
   "status": "active",
   "description": "ezCater is redefining corporate catering in its mission to feed every workplace.",
   "describedBy": "softbank-vision-fund",
@@ -11,7 +11,7 @@
   ],
   "board": {
     "ats": "greenhouse",
-    "board": "ezcaterinc"
+    "board": "ezcatertalentcommunity"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-19"
 }

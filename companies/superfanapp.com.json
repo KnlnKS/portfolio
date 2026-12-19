@@ -3,9 +3,7 @@
   "status": "active",
   "description": "SuperFan lets anybody text their favorite social media stars and get a personalized reply. They use NLP technology to help stars efficiently message all their fans. Fan obsession with one-to-one interactions makes SuperFan the most engaging medium of communication between social media stars and their followers.",
   "describedBy": "lightspeed",
-  "investors": [
-    "lightspeed"
-  ],
+  "investors": [],
   "override": {
     "status": "inactive",
     "why": "superfanapp.com now forwards to hugedomains.com, a parked or unrelated page."

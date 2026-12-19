@@ -5,7 +5,7 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-19",
   "override": {
     "fallback": "active",
     "why": "Its server returned errors, but the Litmatch app is still operating and no shutdown was found."

@@ -1,9 +1,10 @@
 {
-  "name": "ZenZap",
+  "name": "Zenzap",
   "status": "active",
   "description": "Agentic Work Chat for SMBs and Mid-Market.",
   "describedBy": "bessemer",
   "investors": [
+    "lightspeed",
     "bessemer"
   ],
   "searched": "2026-12-14"

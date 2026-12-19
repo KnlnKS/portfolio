@@ -4,6 +4,7 @@
   "description": "Endor Labs is an application security platform built for AI-generated and human-written code, helping teams prioritize and fix real risk across the SDLC.",
   "describedBy": "endorlabs.com",
   "investors": [
+    "lightspeed",
     "coatue"
   ],
   "board": {
