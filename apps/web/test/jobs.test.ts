@@ -1,5 +1,4 @@
 import { describe, expect, it } from "@effect/vitest";
-import type { JobGroups } from "@portfolio/core/domain";
 import { Effect } from "effect";
 import { HtmlCommand } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
@@ -7,43 +6,13 @@ import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 import { JobsPage } from "../src/features/jobs/page.ts";
 import { PrefsEvent } from "../src/prefs.ts";
 import { AppRoute } from "../src/routes.ts";
-
-const KEY = "ramp-1";
-
-const found: JobGroups = {
-  companies: 1,
-  counts: { fn: [], investors: [], level: [], status: [], workplace: [] },
-  groups: [
-    {
-      company: {
-        domain: "ramp.com",
-        investors: [],
-        name: "Ramp",
-        slug: "ramp",
-      },
-      rows: [
-        {
-          age: 0,
-          fn: null,
-          key: KEY,
-          level: null,
-          location: "",
-          salary: "",
-          title: "Engineer",
-          url: "https://jobs.ashbyhq.com/ramp/1",
-          workplace: "onsite",
-        },
-      ],
-      total: 1,
-    },
-  ],
-  jobs: 1,
-};
+import { KEY, found } from "./support.ts";
 
 describe("JobsPage", () => {
   it.effect("draws the rows without their buttons until the app is live", () =>
     Effect.gen(function* asleep() {
       const scene = yield* HtmlScene.make(JobsPage, {
+        hour: 0,
         live: false,
         prefs: { hidden: [], saved: [] },
         route: AppRoute.Jobs(),
@@ -66,6 +35,7 @@ describe("JobsPage", () => {
     () =>
       Effect.gen(function* undone() {
         const scene = yield* HtmlScene.make(JobsPage, {
+          hour: 0,
           live: true,
           prefs: { hidden: [], saved: [] },
           route: AppRoute.Jobs(),

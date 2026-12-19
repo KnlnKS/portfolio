@@ -8,7 +8,6 @@ import {
   Investor,
   HOURS_PER_DAY,
   epochHour,
-  hoursSince,
   JobFunction,
   LEVELS,
   Level,
@@ -237,17 +236,12 @@ const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   slug: stringAt(index.companySlug, at),
 });
 
-const rowAt = (
-  index: JobIndex,
-  at: number,
-  companySlug: string,
-  hour: number
-): JobRow => ({
-  age: hoursSince(index.posted[at] || null, hour),
+const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => ({
   fn: uncode(FUNCTIONS, index.fn[at]),
   key: jobKey(companySlug, hash32(stringAt(index.posting, at))),
   level: uncode(LEVELS, index.level[at]),
   location: locationOf(index.places, index.location[at] ?? 0),
+  posted: index.posted[at] || null,
   salary: formatSalary(
     index.salaryMin[at] ?? 0,
     index.salaryMax[at] ?? 0,
@@ -569,7 +563,7 @@ export const searchJobs = (
             0,
             shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS)
           )
-          .map((at) => rowAt(index, at, slug, hour)),
+          .map((at) => rowAt(index, at, slug)),
         total: totals[owner] ?? 0,
       };
     }),

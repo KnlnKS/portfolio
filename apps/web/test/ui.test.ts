@@ -44,19 +44,27 @@ const spanOf = (label: string) => {
 };
 
 const hoursSaid = (hours: number) => {
-  const { amount, unit } = spanOf(ago(hours));
+  const { amount, unit } = spanOf(ago(0, hours));
   return amount * unit;
 };
 
 describe("ago", () => {
   it.prop(
-    "counts whole units, at least two of any it numbers, and never overstates",
-    { hours: between(0, 96_000) },
-    ({ hours }) => {
-      const { amount, unit, worded } = spanOf(ago(hours));
+    "counts whole units since the posting hour, at least two of any it numbers, and never overstates",
+    { hours: between(0, 96_000), posted: between(0, 500_000) },
+    ({ hours, posted }) => {
+      const { amount, unit, worded } = spanOf(ago(posted, posted + hours));
       expect(amount * unit).toBeLessThanOrEqual(hours);
       expect(hours).toBeLessThan((amount + 1) * unit);
       expect(worded || amount >= 2).toBe(true);
+    }
+  );
+
+  it.prop(
+    "reads a posting dated after the visitor's clock as just posted",
+    { ahead: between(0, 96_000), hour: between(0, 500_000) },
+    ({ ahead, hour }) => {
+      expect(ago(hour + ahead, hour)).toBe("Just now");
     }
   );
 

@@ -90,11 +90,11 @@ export const CompanyRef = Schema.Struct({
 export type CompanyRef = typeof CompanyRef.Type;
 
 export const JobRow = Schema.Struct({
-  age: Schema.NullOr(Schema.Int),
   fn: Schema.NullOr(JobFunction),
   key: Schema.String,
   level: Schema.NullOr(Level),
   location: Schema.String,
+  posted: Schema.NullOr(Schema.Int),
   salary: Schema.String,
   title: Schema.String,
   url: Schema.String,
@@ -158,6 +158,3 @@ export const DAY_MILLIS = HOURS_PER_DAY * HOUR_MILLIS;
 export const epochDay = (millis: number) => Math.floor(millis / DAY_MILLIS);
 
 export const epochHour = (millis: number) => Math.floor(millis / HOUR_MILLIS);
-
-export const hoursSince = (postedHour: number | null, hour: number) =>
-  postedHour === null ? null : Math.max(0, hour - postedHour);

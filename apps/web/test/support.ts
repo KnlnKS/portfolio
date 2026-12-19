@@ -1,3 +1,4 @@
+import type { JobGroups } from "@portfolio/core/domain";
 import { Effect, Layer } from "effect";
 import { HttpClient, HttpClientResponse } from "effect/http";
 
@@ -26,4 +27,36 @@ export const site = (files: Readonly<Record<string, BodyInit>>) => {
       Layer.provide(Layer.succeed(HttpClient.HttpClient, client))
     ),
   };
+};
+
+export const KEY = "ramp-1";
+
+export const found: JobGroups = {
+  companies: 1,
+  counts: { fn: [], investors: [], level: [], status: [], workplace: [] },
+  groups: [
+    {
+      company: {
+        domain: "ramp.com",
+        investors: [],
+        name: "Ramp",
+        slug: "ramp",
+      },
+      rows: [
+        {
+          fn: null,
+          key: KEY,
+          level: null,
+          location: "",
+          posted: 0,
+          salary: "",
+          title: "Engineer",
+          url: "https://jobs.ashbyhq.com/ramp/1",
+          workplace: "onsite",
+        },
+      ],
+      total: 1,
+    },
+  ],
+  jobs: 1,
 };

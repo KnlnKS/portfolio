@@ -1,10 +1,12 @@
 import { Layer, Schema } from "effect";
+import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
 
 import { CompaniesPage } from "./features/companies/page.ts";
 import { CompanyPage } from "./features/company/page.ts";
 import { JobsPage } from "./features/jobs/page.ts";
+import { CurrentHour, RereadHour, hourLayer } from "./hour.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
 import { AppRoute, toggled } from "./routes.ts";
 import { IconSprite } from "./ui/controls.ts";
@@ -29,6 +31,7 @@ const AppNoDeps = Html.component({
   }),
   name: "App",
   props: Schema.Struct({ route: AppRoute }),
+  queries: { hour: { args: () => ({}), query: CurrentHour } },
 }).make({
   head: () => [
     Head.titleTemplate((title) => `${title} · Portfolio`),
@@ -45,7 +48,9 @@ const AppNoDeps = Html.component({
       prefs: NO_PREFS,
       route: $.props.route,
       visit: 0,
-    }).run(LoadPrefs.make({}).pipe(Command.map(AppMessage.LoadedPrefs))),
+    })
+      .run(LoadPrefs.make({}).pipe(Command.map(AppMessage.LoadedPrefs)))
+      .run(RereadHour.make({}).pipe(Command.asNoop)),
   subscriptions: ({ model }) => [
     Router.subscription(AppRoute, model.route, (route) =>
       AppMessage.ChangedRoute({ route })
@@ -76,6 +81,7 @@ const AppNoDeps = Html.component({
         .attrs({ "aria-current": current ? "page" : undefined, href })
         .children(text);
     const key = AppRoute.printPath(route);
+    const hour = AsyncResult.getOrElse(h.queries.hour, () => null);
 
     return h.div(
       IconSprite(h),
@@ -104,13 +110,13 @@ const AppNoDeps = Html.component({
           CompanyPage(h, {
             key,
             onEmit: changedPrefs,
-            props: { live, saved: prefs.saved, slug: params.slug },
+            props: { hour, live, saved: prefs.saved, slug: params.slug },
           }),
         Jobs: (jobs) =>
           JobsPage(h, {
             key,
             onEmit: changedPrefs,
-            props: { live, prefs, route: jobs, visit },
+            props: { hour, live, prefs, route: jobs, visit },
           }),
         NotFound: () =>
           h.main(
@@ -126,5 +132,7 @@ const AppNoDeps = Html.component({
 });
 
 export const App = AppNoDeps.pipe(
-  Component.provide(Layer.mergeAll(LoadPrefs.layer, StorePrefs.layer))
+  Component.provide(
+    Layer.mergeAll(hourLayer, LoadPrefs.layer, StorePrefs.layer)
+  )
 );

@@ -97,6 +97,7 @@ const JobsPageNoDeps = Html.component({
   }),
   name: "JobsPage",
   props: Schema.Struct({
+    hour: Schema.NullOr(Schema.Int),
     live: Schema.Boolean,
     prefs: Prefs,
     route: JobsRoute,
@@ -165,7 +166,7 @@ const JobsPageNoDeps = Html.component({
     },
   },
   view: (h, { undo }) => {
-    const { live, prefs, route, visit } = h.props;
+    const { hour, live, prefs, route, visit } = h.props;
     const { search } = route;
     const { about, jobs } = h.queries;
     const described = AsyncResult.isSuccess(about)
@@ -269,6 +270,7 @@ const JobsPageNoDeps = Html.component({
                       onToggle: (key) => JobsMessage.ToggledHidden({ key }),
                       undo: undoable(undo, visit),
                     },
+                    hour,
                     live,
                     onSave: (key) => JobsMessage.ClickedSave({ key }),
                     rows,

@@ -242,15 +242,12 @@ const locationOf = ({ places }: Listed) =>
     ...(places.length > 3 ? [`+${places.length - 3}`] : []),
   ].join(" · ");
 
-const rowOf = (job: Listed, today: number): JobRow => ({
-  age:
-    job.postedAtMillis === null
-      ? null
-      : Math.max(0, today - epochHour(job.postedAtMillis)),
+const rowOf = (job: Listed): JobRow => ({
   fn: job.fn,
   key: jobKey(companyOf(job).slug, hash32(job.posting)),
   level: job.level,
   location: locationOf(job),
+  posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
   salary: formatSalary(
     thousands(job.salary?.min),
     thousands(job.salary?.max),
@@ -340,7 +337,7 @@ const groupedBy = (
         : opened;
       return {
         company: Struct.omit(company, ["status"]),
-        rows: own.slice(0, shown).map((job) => rowOf(job, today)),
+        rows: own.slice(0, shown).map(rowOf),
         total: own.length,
       };
     }),

@@ -52,6 +52,7 @@ export const JobRows = <M>(
   h: Html.H<M>,
   {
     hiding,
+    hour,
     live,
     onSave,
     rows,
@@ -62,6 +63,7 @@ export const JobRows = <M>(
       readonly onToggle: (key: string) => M;
       readonly undo: readonly string[];
     };
+    readonly hour: number | null;
     readonly live: boolean;
     readonly onSave: (key: string) => M;
     readonly rows: readonly JobRow[];
@@ -115,7 +117,7 @@ export const JobRows = <M>(
                   .join(" · ")
               ),
             h.span.class("pay").children(row.salary),
-            h.span.class("age", "soft", "end").children(ago(row.age)),
+            h.span.class("age", "soft", "end").children(ago(row.posted, hour)),
           ]
   );
 

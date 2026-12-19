@@ -13,6 +13,7 @@
 - The loader imports the chunk's URL, not the module, to keep Vite's 1.5 KB preload helper out. The chunk needs `preserveSignature: "exports-only"`, or Rolldown drops `hydrate` and still builds, 40 KB smaller and dead.
 - `vite build` imports `entry.server.ts` in Node, so it must not need anything only a Worker has.
 - A download is judged by whether it decodes, not its status: an error page is never the gzip or JSON asked for.
+- A job's age is worded from the visitor's clock (`hour.ts`): rows carry the hour posted, since a prerendered `/` is as old as the last sync, which GitHub starts every 4 to 6 hours. Effect UI never refetches a hydrated query while it adopts the page, and the App already watches `CurrentHour` by then, so `RereadHour` invalidates it at wake.
 
 ## Lists (`features/jobs/page.ts`, `ui/`)
 
