@@ -2,7 +2,7 @@ import { definePlugin, defineRule } from "@oxlint/plugins";
 import type { ESTree } from "@oxlint/plugins";
 
 const DIRECTIVE =
-  /^\s*(?:(?:oxlint|eslint)-(?:disable|enable)|@ts-(?:expect-error|ignore|nocheck)|@effect-diagnostics|oxfmt-ignore|prettier-ignore|(?:v8|c8|istanbul) ignore)\b/u;
+  /^\s*(?:(?:oxlint|eslint)-(?:disable|enable)|@ts-(?:expect-error|ignore|nocheck)|@effect-diagnostics|@vitest-environment|oxfmt-ignore|prettier-ignore|(?:v8|c8|istanbul) ignore)\b/u;
 const REASON = / -- \S/u;
 const TRIPLE_SLASH = /^\/\s*<(?:reference|amd-)/u;
 const SAFETY = /^ SAFETY: \S/u;
