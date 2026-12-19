@@ -1,11 +1,13 @@
-import { Context } from "effect";
+import { Context, Effect } from "effect";
 import { FetchHttpClient } from "effect/http";
 
 import { handler } from "../dist/server/index.js";
+import { dispatchSync } from "./dispatch.ts";
 import { prerenderedFor } from "./pages.ts";
 
 interface Env {
   readonly ASSETS: { readonly fetch: typeof fetch };
+  readonly SYNC_DISPATCH_TOKEN: string;
 }
 
 export default {
@@ -22,4 +24,10 @@ export default {
       ? ASSETS.fetch(page).then((served) => (served.ok ? served : render()))
       : render();
   },
+  scheduled: (_: unknown, { SYNC_DISPATCH_TOKEN }: Env) =>
+    Effect.runPromise(
+      dispatchSync(SYNC_DISPATCH_TOKEN).pipe(
+        Effect.provide(FetchHttpClient.layer)
+      )
+    ),
 };
