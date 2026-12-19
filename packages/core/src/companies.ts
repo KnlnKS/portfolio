@@ -70,6 +70,7 @@ export const encodeDirectory = (
       rows.map((row) => row.investors)
     ),
     jobs: Uint32Array.from(rows, (row) => row.jobs),
+    logo: Uint8Array.from(rows, (row) => Number(row.logo)),
     name: rows.map((row) => foldable(row.name)),
     newestHour: Uint32Array.from(rows, (row) => row.newestHour),
     slug: rows.map((row) => row.slug),
@@ -90,6 +91,7 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     domain: strings(table, "domain"),
     investors: u32(table, "investors"),
     jobs: u32(table, "jobs"),
+    logo: u8(table, "logo"),
     meta: table.meta,
     name,
     nameLower: lazy(() => name.text.toLowerCase()),
@@ -116,6 +118,7 @@ const rowAt = (directory: Directory, at: number): CompanyRow => ({
   domain: stringAt(directory.domain, at),
   investors: investorSlugs(directory.meta.investors, directory.investors, at),
   jobs: directory.jobs[at] ?? 0,
+  logo: directory.logo[at] === 1,
   name: stringAt(directory.name, at),
   slug: stringAt(directory.slug, at),
   status: uncode(STATUSES, directory.status[at]),

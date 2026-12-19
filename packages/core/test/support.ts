@@ -11,6 +11,7 @@ export const oneTo = <S extends Schema.Top>(most: number, item: S) =>
 
 export const investors = ["alpha", "beta", "gamma"].map((slug) => ({
   domain: `${slug}.vc`,
+  logo: slug !== "beta",
   name: slug.toUpperCase(),
   slug,
   url: `https://${slug}.vc`,

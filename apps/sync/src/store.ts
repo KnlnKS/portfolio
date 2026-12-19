@@ -78,17 +78,11 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   const store = yield* Store;
   const today = epochDay(DateTime.toEpochMillis(yield* DateTime.now));
   const file = `remembered/${name}.json`;
-  const known = new Map(
-    Object.entries(
-      (yield* store.read(
-        file,
-        Schema.Record(
-          Schema.String,
-          Schema.Struct({ read: Schema.Int, value: Schema.NullOr(schema) })
-        )
-      )) ?? {}
-    )
+  const Known = Schema.Record(
+    Schema.String,
+    Schema.Struct({ read: Schema.Int, value: Schema.NullOr(schema) })
   );
+  const known = new Map(Object.entries((yield* store.read(file, Known)) ?? {}));
   const readOn = (key: string) => known.get(key)?.read ?? today;
   const stale = keys
     .filter((key) => today - readOn(key) >= keepFor)
@@ -114,7 +108,12 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   }
   const all = new Map([...known, ...fresh]);
   if (fresh.length > 0) {
-    yield* store.write(file, Object.fromEntries(all));
+    yield* store.write(
+      file,
+      yield* Schema.encodeEffect(Known)(Object.fromEntries(all)).pipe(
+        Effect.orDie
+      )
+    );
   }
   return new Map(Array.from(all, ([key, { value }]) => [key, value]));
 });

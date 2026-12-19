@@ -22,8 +22,8 @@ const run = Command.make(
       Flag.withDefault("")
     ),
     out: Flag.String("out").pipe(
-      Flag.withDescription("Where the site's data files are written"),
-      Flag.withDefault("../web/public/data")
+      Flag.withDescription("Where the site's data files and logos are written"),
+      Flag.withDefault("../web/public")
     ),
   },
   ({ limit, only, out }) =>

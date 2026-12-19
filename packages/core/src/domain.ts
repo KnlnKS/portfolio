@@ -75,6 +75,7 @@ export const isClosed = (status: CompanyStatus | null | undefined) =>
 
 export const Investor = Schema.Struct({
   domain: Schema.String,
+  logo: Schema.Boolean,
   name: Schema.String,
   slug: Schema.String,
   url: Schema.String,
@@ -84,6 +85,7 @@ export type Investor = typeof Investor.Type;
 export const CompanyRef = Schema.Struct({
   domain: Schema.String,
   investors: Schema.Array(Schema.String),
+  logo: Schema.Boolean,
   name: Schema.String,
   slug: Schema.String,
 });
@@ -107,6 +109,7 @@ export const CompanyRow = Schema.Struct({
   domain: Schema.String,
   investors: Schema.Array(Schema.String),
   jobs: Schema.Int,
+  logo: Schema.Boolean,
   name: Schema.String,
   slug: Schema.String,
   status: Schema.NullOr(CompanyStatus),

@@ -13,6 +13,7 @@ const Option = Schema.Struct({
   ...Choice.fields,
   count: Schema.optional(Schema.Int),
   domain: Schema.optional(Schema.String),
+  logo: Schema.optional(Schema.Boolean),
 });
 type Option = typeof Option.Type;
 
@@ -306,7 +307,7 @@ export const Menu = Html.component({
             first === undefined &&
               h.p.class("none").children("Nothing matches"),
             ...rows.map(
-              ({ at, count: left, depth, domain, folds, name, slug }) => {
+              ({ at, count: left, depth, domain, folds, logo, name, slug }) => {
                 const checked = chosen.has(excluding(slug))
                   ? "excluded"
                   : checkedAt(ticked, mixed, at);
@@ -330,7 +331,8 @@ export const Menu = Html.component({
                       .on("keydown", moved(slug), { preventDefault: true })
                       .children(
                         Icon(h, CHECKS[checked]),
-                        domain !== undefined && Logo(h, domain, 24),
+                        domain !== undefined &&
+                          Logo(h, { domain, logo: logo === true, name }, 24),
                         checked === "excluded" ? Excluded(h, name) : name,
                         left !== undefined &&
                           checked !== "excluded" &&

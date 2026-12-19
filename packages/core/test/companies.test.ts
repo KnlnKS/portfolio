@@ -24,6 +24,7 @@ const Company = Schema.Struct({
   backers: upTo(3, InvestorSlug),
   description: Schema.Literals(["", "Spend management", "Issue tracking"]),
   jobs: Schema.Literals([0, 0, 1, 12, 40]),
+  logo: Schema.Boolean,
   newestHour: Schema.Literals([0, 0, 7, 9]),
   status: Schema.NullOr(CompanyStatus),
   words: oneTo(
@@ -105,6 +106,7 @@ describe("searchCompanies", () => {
         backers: [],
         description: "",
         jobs: 0,
+        logo: false,
         newestHour: 0,
         status: null,
         words: ["Ramp"],

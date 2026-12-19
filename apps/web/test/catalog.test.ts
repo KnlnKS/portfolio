@@ -8,10 +8,17 @@ import { Effect, Layer } from "effect";
 import { Catalog, answerable } from "../src/catalog.ts";
 import { site } from "./support.ts";
 
-const ramp = { domain: "ramp.com", investors: [], name: "Ramp", slug: "ramp" };
+const ramp = {
+  domain: "ramp.com",
+  investors: [],
+  logo: true,
+  name: "Ramp",
+  slug: "ramp",
+};
 const linear = {
   domain: "linear.app",
   investors: [],
+  logo: false,
   name: "Linear",
   slug: "linear",
 };

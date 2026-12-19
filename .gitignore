@@ -9,5 +9,6 @@ dist
 .DS_Store
 # Snapshot written by `pnpm sync`; deployed as static assets, never committed.
 apps/web/public/data
+apps/web/public/logos
 .cache
 .claude/worktrees

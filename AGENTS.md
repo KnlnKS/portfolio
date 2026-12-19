@@ -31,6 +31,7 @@ The commit hook and CI run `pnpm gate`. Nothing merges or deploys without it. A 
 | An investor | one file in `apps/sync/src/vc`, registered in `registry.ts` |
 | A job board | one file in `apps/sync/src/ats`, registered in `registry.ts` |
 | A correction checked by hand | `companies/<domain>.json`, under `override`; a website a firm's page lacks, `apps/sync/src/overrides.ts` |
+| A logo Google has no icon for | `apps/sync/logos/<domain>.webp` |
 | Anything the sync writes and the site reads | `packages/core` |
 
 Before writing a helper, look for it in `vc/connector.ts`, `ats/connector.ts`, `http.ts` and `packages/core/src/text.ts`.

@@ -35,6 +35,7 @@ const DAY = 86_400_000;
 const ramp: IndexedCompany = {
   domain: "ramp.com",
   investors: ["alpha"],
+  logo: true,
   name: "Ramp",
   slug: "ramp",
   status: "public",
@@ -44,6 +45,7 @@ const companies: readonly IndexedCompany[] = [
   {
     domain: "linear.app",
     investors: ["alpha", "gamma"],
+    logo: false,
     name: "Linear",
     slug: "linear",
     status: "active",
@@ -51,6 +53,7 @@ const companies: readonly IndexedCompany[] = [
   {
     domain: "acme.co",
     investors: ["beta"],
+    logo: true,
     name: "Acme Data Co",
     slug: "acme-co",
     status: null,
@@ -58,6 +61,7 @@ const companies: readonly IndexedCompany[] = [
   {
     domain: "constructor.io",
     investors: ["beta"],
+    logo: false,
     name: "Constructor",
     slug: "constructor",
     status: "active",
@@ -65,6 +69,7 @@ const companies: readonly IndexedCompany[] = [
   ...Array.from({ length: 2 * GROUPS_PER_PAGE }, (_, at) => ({
     domain: `small${at}.example`,
     investors: at % 2 === 0 ? ["gamma"] : [],
+    logo: at % 3 === 0,
     name: `Small ${at}`,
     slug: `small-${at}`,
     status: STATUSES[at % 3] ?? null,

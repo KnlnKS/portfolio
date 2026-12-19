@@ -5,6 +5,9 @@ import { CompanyList, JobGroups } from "./domain.ts";
 import { Overview } from "./jobs.ts";
 
 export const SNAPSHOT_DIRECTORY = "data";
+export const LOGO_DIRECTORY = "logos";
+
+export const logoPath = (domain: string) => `${LOGO_DIRECTORY}/${domain}.webp`;
 
 export const JOB_INDEX = "index.bin";
 export const COMPANY_DIRECTORY = "companies.bin";

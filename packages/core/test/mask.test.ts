@@ -9,12 +9,7 @@ import {
 import { between, upTo } from "./support.ts";
 
 const named = (count: number) =>
-  Array.from({ length: count }, (_, at) => ({
-    domain: "",
-    name: `Firm ${at}`,
-    slug: `firm-${at}`,
-    url: "",
-  }));
+  Array.from({ length: count }, (_, at) => ({ slug: `firm-${at}` }));
 
 const picks = upTo(8, between(0, 80));
 const slugsOf = (picked: readonly number[]) => picked.map((at) => `firm-${at}`);

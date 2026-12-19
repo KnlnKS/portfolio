@@ -34,8 +34,10 @@ export const PortfolioCompany = Schema.Struct({
 });
 export type PortfolioCompany = typeof PortfolioCompany.Type;
 
+export type Firm = Omit<Investor, "logo">;
+
 export interface VcConnector {
-  readonly investor: Investor;
+  readonly investor: Firm;
   readonly portfolio: Effect.Effect<
     readonly PortfolioCompany[],
     SourceError,
@@ -43,7 +45,7 @@ export interface VcConnector {
   >;
 }
 
-export const investor = (name: string, url: string): Investor => {
+export const investor = (name: string, url: string): Firm => {
   const domain = domainOf(url);
   if (domain === undefined) {
     throw new TypeError(
@@ -167,7 +169,7 @@ export const profileOn =
     fetchText(page).pipe(Effect.map(profileIn(link, about)));
 
 export const lookedUp = Effect.fn("lookedUp")(function* lookedUp<R1, R2>(
-  firm: Investor,
+  firm: Firm,
   site: Sourced<readonly Listed[], R1>,
   profile: (key: string) => Sourced<Profile | undefined, R2>
 ) {

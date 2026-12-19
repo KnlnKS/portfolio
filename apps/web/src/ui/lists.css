@@ -4,6 +4,24 @@
   outline: 1px solid rgb(0 0 0 / 0.1);
   outline-offset: -1px;
   background: var(--paper);
+  object-fit: contain;
+}
+
+.monogram {
+  display: inline-grid;
+  place-items: center;
+  width: var(--size);
+  height: var(--size);
+  background: var(--tile);
+  color: var(--ink-soft);
+  font-size: calc(var(--size) / 2);
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.monogram::before {
+  content: attr(data-initial);
 }
 
 .marks {

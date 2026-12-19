@@ -10,6 +10,7 @@ import {
 import { settleClaims } from "./claims.ts";
 import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
+import { logosOf } from "./logos.ts";
 import { isPlaceholder, placed, prepare } from "./normalize.ts";
 import { locator } from "./places.ts";
 import { Records, effective } from "./records.ts";
@@ -90,8 +91,17 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   }));
 
   const results = settleClaims(found);
+  const logos = yield* logosOf([
+    ...new Set([
+      ...selected.map(({ domain }) => domain),
+      ...results.flatMap(({ company, jobs }) =>
+        jobs.length > 0 ? [company.domain] : []
+      ),
+    ]),
+  ]);
   const written = yield* writeSnapshot(options.out, {
     investors: selected,
+    logos,
     results,
     syncedAt: DateTime.formatIso(now),
     hour: epochHour(millis),

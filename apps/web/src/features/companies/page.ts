@@ -128,7 +128,7 @@ const CompaniesPageNoDeps = Html.component({
             found.rows,
             (row) => row.slug,
             (row) => [
-              Logo(h, row.domain, 32),
+              Logo(h, row, 32),
               h.a
                 .class("title")
                 .attr(

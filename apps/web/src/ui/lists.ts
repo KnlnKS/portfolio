@@ -19,14 +19,14 @@ export const InvestorMarks = <M>(
   ...kinds: readonly string[]
 ) =>
   h.span.class("marks", "tips", ...kinds).children(
-    investors.map(({ domain, name, slug }) =>
+    investors.map((investor) =>
       h.a
-        .key(slug)
+        .key(investor.slug)
         .attrs({
-          "aria-label": name,
-          href: AppRoute[route].href({ search: { inv: slug } }),
+          "aria-label": investor.name,
+          href: AppRoute[route].href({ search: { inv: investor.slug } }),
         })
-        .children(Logo(h, domain, 32))
+        .children(Logo(h, investor, 32))
     )
   );
 
@@ -148,7 +148,7 @@ export const CompanyGroup = <M, C extends View.Children<M>>(
               href: AppRoute.Company.href({ params: { slug: company.slug } }),
             })
             .on("pointerenter", onHover)
-            .children(Logo(h, company.domain, 48), company.name)
+            .children(Logo(h, company, 48), company.name)
         ),
         InvestorMarks(
           h,

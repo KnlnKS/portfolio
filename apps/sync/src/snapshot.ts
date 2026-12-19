@@ -5,11 +5,7 @@ import {
   searchCompanies,
 } from "@portfolio/core/companies";
 import { epochHour } from "@portfolio/core/domain";
-import type {
-  CompanyDetail,
-  CompanyRow,
-  Investor,
-} from "@portfolio/core/domain";
+import type { CompanyDetail } from "@portfolio/core/domain";
 import { shardLine, shardPath, shardPaths } from "@portfolio/core/ids";
 import {
   ALL_JOBS,
@@ -22,14 +18,19 @@ import {
   FIRST_COMPANIES,
   FIRST_JOBS,
   JOB_INDEX,
+  LOGO_DIRECTORY,
   OVERVIEW,
+  SNAPSHOT_DIRECTORY,
   gzip,
+  logoPath,
 } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { byName } from "@portfolio/core/text";
 import { Effect, FileSystem, Path, Schema } from "effect";
 
+import type { Listed } from "./claims.ts";
 import type { NormalizedJob } from "./normalize.ts";
+import type { Firm } from "./vc/connector.ts";
 
 const FILES_AT_ONCE = 32;
 
@@ -38,11 +39,10 @@ const encoder = new TextEncoder();
 export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   root: string,
   input: {
-    readonly investors: readonly Investor[];
+    readonly investors: readonly Firm[];
+    readonly logos: ReadonlyMap<string, Uint8Array>;
     readonly results: readonly {
-      readonly company: Omit<CompanyRow, "jobs"> & {
-        readonly describedBy: string;
-      };
+      readonly company: Listed & { readonly describedBy: string };
       readonly jobs: readonly NormalizedJob[];
     }[];
     readonly syncedAt: string;
@@ -51,32 +51,40 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
 ) {
   const fs = yield* FileSystem.FileSystem;
   const path = yield* Path.Path;
+  const data = path.join(root, SNAPSHOT_DIRECTORY);
+  const logos = path.join(root, LOGO_DIRECTORY);
+  const hasLogo = ({ domain }: { readonly domain: string }) =>
+    input.logos.has(domain);
 
   const writeJson = <A>({ path: file, schema }: SnapshotFile<A>, value: A) =>
     Schema.encodeEffect(Schema.fromJsonString(schema))(value).pipe(
       Effect.orDie,
-      Effect.flatMap((json) => fs.writeFileString(path.join(root, file), json))
+      Effect.flatMap((json) => fs.writeFileString(path.join(data, file), json))
     );
 
-  const investors = input.investors.toSorted((a, b) => byName(a.name, b.name));
+  const investors = input.investors
+    .map((firm) => ({ ...firm, logo: hasLogo(firm) }))
+    .toSorted((a, b) => byName(a.name, b.name));
   const companies = input.results.map(
     ({ company: { describedBy, ...company }, jobs }) => ({
       company: {
         ...company,
         jobs: new Set(jobs.map(({ role }) => role)).size,
+        logo: hasLogo(company),
       },
       describedBy,
       newestHour: epochHour(
         Math.max(0, ...jobs.map(({ postedAtMillis }) => postedAtMillis ?? 0))
       ),
+      postings: jobs,
     })
   );
-  const hiring = input.results.filter(({ jobs }) => jobs.length > 0);
+  const hiring = companies.filter(({ postings }) => postings.length > 0);
   const indexBytes = encodeJobIndex({
     companies: hiring.map(({ company }) => company),
     investors,
-    jobs: hiring.flatMap(({ jobs }, company) =>
-      jobs.map((job) => ({ ...job, company }))
+    jobs: hiring.flatMap(({ postings }, company) =>
+      postings.map((job) => ({ ...job, company }))
     ),
     syncedAt: input.syncedAt,
   });
@@ -105,22 +113,35 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
     shards.get(shardPath(company.slug))?.push(shardLine(company.slug, detail));
   }
 
-  yield* fs.remove(root, { force: true, recursive: true });
-  yield* fs.makeDirectory(path.join(root, "companies"), { recursive: true });
+  yield* Effect.forEach(
+    [data, logos],
+    (folder) => fs.remove(folder, { force: true, recursive: true }),
+    { discard: true }
+  );
+  yield* Effect.forEach(
+    [path.join(data, "companies"), logos],
+    (folder) => fs.makeDirectory(folder, { recursive: true }),
+    { discard: true }
+  );
   yield* Effect.forEach(
     shards,
     ([file, lines]) =>
       gzip(encoder.encode(lines.join(""))).pipe(
-        Effect.flatMap((zipped) => fs.writeFile(path.join(root, file), zipped))
+        Effect.flatMap((zipped) => fs.writeFile(path.join(data, file), zipped))
       ),
+    { concurrency: FILES_AT_ONCE, discard: true }
+  );
+  yield* Effect.forEach(
+    input.logos,
+    ([domain, bytes]) => fs.writeFile(path.join(root, logoPath(domain)), bytes),
     { concurrency: FILES_AT_ONCE, discard: true }
   );
 
   yield* Effect.all(
     [
-      fs.writeFile(path.join(root, JOB_INDEX), yield* gzip(indexBytes)),
+      fs.writeFile(path.join(data, JOB_INDEX), yield* gzip(indexBytes)),
       fs.writeFile(
-        path.join(root, COMPANY_DIRECTORY),
+        path.join(data, COMPANY_DIRECTORY),
         yield* gzip(directoryBytes)
       ),
       writeJson(FIRST_COMPANIES, searchCompanies(directory, ALL_COMPANIES)),

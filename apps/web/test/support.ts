@@ -39,6 +39,7 @@ export const found: JobGroups = {
       company: {
         domain: "ramp.com",
         investors: [],
+        logo: true,
         name: "Ramp",
         slug: "ramp",
       },

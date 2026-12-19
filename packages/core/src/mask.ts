@@ -1,15 +1,16 @@
 import type { Investor } from "./domain.ts";
 
+type Firms = readonly Pick<Investor, "slug">[];
+
 const WORD_BITS = 32;
 
-const wordsFor = (investors: readonly Investor[]) =>
-  Math.ceil(investors.length / WORD_BITS);
+const wordsFor = (investors: Firms) => Math.ceil(investors.length / WORD_BITS);
 
 const wordOf = (bit: number) => Math.floor(bit / WORD_BITS);
 const bitOf = (bit: number) => 1 << (bit % WORD_BITS);
 
 export const investorMasks = (
-  investors: readonly Investor[],
+  investors: Firms,
   rows: readonly (readonly string[])[]
 ) => {
   const words = wordsFor(investors);
@@ -28,7 +29,7 @@ export const investorMasks = (
 };
 
 export const investorSlugs = (
-  investors: readonly Investor[],
+  investors: Firms,
   masks: Uint32Array,
   row: number
 ) => {
@@ -50,7 +51,7 @@ const overlapping = (masks: Uint32Array, wanted: Uint32Array) => {
 };
 
 export const markBacked = (
-  investors: readonly Investor[],
+  investors: Firms,
   masks: Uint32Array,
   slugs: readonly string[]
 ) => {
@@ -63,7 +64,7 @@ export const markBacked = (
 const lowestBit = (word: number) => 31 - Math.clz32(word & -word);
 
 export const sumBacked = (
-  investors: readonly Investor[],
+  investors: Firms,
   masks: Uint32Array,
   amounts: Uint32Array
 ) => {

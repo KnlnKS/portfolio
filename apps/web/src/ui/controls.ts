@@ -1,3 +1,5 @@
+import type { CompanyRef } from "@portfolio/core/domain";
+import { logoPath } from "@portfolio/core/snapshot";
 import { Schema } from "effect";
 import { Component, UiSchema } from "effect/ui";
 import type { Renderer, View } from "effect/ui";
@@ -26,8 +28,6 @@ import {
 import type { IconNode, SVGProps } from "lucide";
 
 import { count } from "./format.ts";
-import conviction from "./logos/conviction.com.webp?no-inline";
-import visionfund from "./logos/visionfund.com.webp?no-inline";
 
 const SHAPES = [
   "circle",
@@ -110,27 +110,25 @@ export const IconToggle = <M>(
     .on("click", message)
     .children(Icon(h, icon));
 
-const bundledLogos: Partial<Record<string, string>> = {
-  "conviction.com": conviction,
-  "visionfund.com": visionfund,
-};
-
 export const Logo = <M>(
   h: Html.H<M>,
-  domain: string,
+  { domain, logo, name }: Pick<CompanyRef, "domain" | "logo" | "name">,
   size: 24 | 32 | 48 | 64
 ) =>
-  h.img.class("logo").attrs({
-    alt: "",
-    decoding: "async",
-    fetchpriority: "low",
-    height: `${size}`,
-    loading: "lazy",
-    src:
-      bundledLogos[domain] ??
-      `https://www.google.com/s2/favicons?sz=${size > 32 ? 128 : 64}&domain=${domain}`,
-    width: `${size}`,
-  });
+  logo
+    ? h.img.class("logo").attrs({
+        alt: "",
+        decoding: "async",
+        fetchpriority: "low",
+        height: `${size}`,
+        loading: "lazy",
+        src: `/${logoPath(domain)}`,
+        width: `${size}`,
+      })
+    : h.span
+        .class("logo", "monogram")
+        .attrs({ "aria-hidden": "true", "data-initial": name.charAt(0) })
+        .style({ "--size": `${size}px` });
 
 export const ExternalLink = <M>(
   h: Html.H<M>,

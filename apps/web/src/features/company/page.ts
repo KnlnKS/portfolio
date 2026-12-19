@@ -73,7 +73,7 @@ const CompanyPageNoDeps = Html.component({
             h.section
               .class("band")
               .children(
-                h.h1(Logo(h, company.domain, 64), company.name),
+                h.h1(Logo(h, company, 64), company.name),
                 h.p
                   .class("lede", long && !more && "clamped")
                   .children(company.description),

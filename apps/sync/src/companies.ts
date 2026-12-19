@@ -1,11 +1,15 @@
 import { STATUSES, isClosed } from "@portfolio/core/domain";
-import type { CompanyStatus, Investor } from "@portfolio/core/domain";
+import type { CompanyStatus } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 
 import { companyDomain, squash } from "./url.ts";
 import { exitIn, outranks } from "./vc/connector.ts";
-import type { ConsiderListing, PortfolioCompany } from "./vc/connector.ts";
+import type {
+  ConsiderListing,
+  Firm,
+  PortfolioCompany,
+} from "./vc/connector.ts";
 
 export const OWN_SITE = "site";
 
@@ -84,7 +88,7 @@ export interface Company {
 
 export interface Portfolio {
   readonly companies: readonly PortfolioCompany[];
-  readonly investor: Investor;
+  readonly investor: Firm;
 }
 
 const rank = (status?: CompanyStatus | null) =>

@@ -43,6 +43,15 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 - A board's answer is kept as its schema decoded it, which is 1.34 to 2.4 times smaller than the raw answer (n8n's Ashby board 1.15 MB against 1.91 MB, December 2026), so the file records the schema's shape and a schema that reads more fields fetches it again. Naming the file after the shape instead left every older shape's file behind: one worktree's cache reached 7,626 files and 2.0 GB, against 3,387 and 832 MB.
 - Homepages are read again after 30 days, a thirtieth of them a run: kept forever, an early read outlived the site. dragonfly.xyz stayed a Dragonfly portfolio company after it began forwarding to the firm's own dragonfly.com, and a homepage that once refused a script was never asked again.
 
+## Logos (`logos.ts`)
+
+Measured on 200 domains in December 2026, of which Google had no icon for 10. The first full run asked for 4,125 icons, found none for 57 and wrote 4,070 logos, 569 B each on average (2.3 MB), within the three minutes the sync already took.
+
+- Google is asked for 64px, the most a row draws at 2x: shrinking its 128px icon gave 1,205 B a logo against 703 B, and a fifth of domains have no icon that large anyway.
+- Each icon is encoded lossy and lossless and the smaller kept. Lossy alone averaged 935 B, more than Google's own PNG (843 B). An icon under 64px is not enlarged, since the browser scales it as well.
+- Google answers 404 for a domain it has no icon for: 57 of 4,125 in December 2026. A logo drawn by hand for such a domain goes in `apps/sync/logos/`, already the 64px WebP the site serves, and Google is never asked for it. Encoding 56 hand-drawn files on every sync took 7 s, which timed out the test under the gate.
+- Where a site had no square icon, the hand-drawn logo came from its YC or investor page, or its header: the symbol beside the wordmark where there is one, otherwise the wordmark's first letter on the brand's own background. Google has icons for `www.foundation-industries.com` and `www.zensors.com` but not for the bare domains, whose sites fail.
+
 ## Fetching (`http.ts`, `client.ts`)
 
 - Retries have one owner, the client: a connector retrying on its own sent one request 36 times, not 6.

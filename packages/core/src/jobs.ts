@@ -143,6 +143,9 @@ export const encodeJobIndex = (input: {
       input.investors,
       input.companies.map((company) => company.investors)
     ),
+    companyLogo: Uint8Array.from(input.companies, (company) =>
+      Number(company.logo)
+    ),
     companyName: input.companies.map((company) => foldable(company.name)),
     companySlug: input.companies.map((company) => company.slug),
     companyStatus: Uint8Array.from(input.companies, (company) =>
@@ -201,6 +204,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     companyInvestors: u32(table, "companyInvestors"),
     companyName,
     companyNameLower: lazy(() => companyName.text.toLowerCase()),
+    companyLogo: u8(table, "companyLogo"),
     companySlug,
     companyStatus: u8(table, "companyStatus"),
     count: title.count,
@@ -232,6 +236,7 @@ type JobIndex = ReturnType<typeof decodeJobIndex>;
 const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   domain: stringAt(index.companyDomain, at),
   investors: investorSlugs(index.meta.investors, index.companyInvestors, at),
+  logo: index.companyLogo[at] === 1,
   name: stringAt(index.companyName, at),
   slug: stringAt(index.companySlug, at),
 });

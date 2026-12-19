@@ -3,3 +3,6 @@
 
 /data/*
   Cache-Control: public, max-age=600
+
+/logos/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

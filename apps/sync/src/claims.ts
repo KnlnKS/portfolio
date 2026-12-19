@@ -5,7 +5,7 @@ import type { BoardRef } from "./ats/connector.ts";
 import { namedAfter } from "./ats/detect.ts";
 import { squash } from "./url.ts";
 
-type Listed = Omit<CompanyRow, "jobs">;
+export type Listed = Omit<CompanyRow, "jobs" | "logo">;
 
 interface Indexed<Job, Company extends Listed> {
   readonly company: Company;
