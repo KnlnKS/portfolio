@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "reach"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "It raised a Series B of more than $50M led by Top Tier Capital Partners in October 2026, and no sale or shutdown is reported."
+  }
 }

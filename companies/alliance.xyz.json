@@ -12,7 +12,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its accelerator site is live, running the ALL18 cohort from September 2026 and taking applications for ALL19."
   }
 }

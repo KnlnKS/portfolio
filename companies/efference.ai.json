@@ -1,6 +1,6 @@
 {
   "name": "Efference",
-  "status": "active",
+  "status": "private",
   "description": "Cameras and scheduled uplink for off-device inference and training. Explore Mono, Stereo, and Node for human and robotic data collection and deployments.",
   "describedBy": "efference.ai",
   "investors": [

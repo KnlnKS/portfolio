@@ -5,5 +5,10 @@
   "describedBy": "redhat.com",
   "investors": [
     "greylock"
-  ]
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "redhat.wd5.myworkdayjobs.com/jobs"
+  },
+  "searched": "2026-12-20"
 }

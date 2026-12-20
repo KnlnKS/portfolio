@@ -7,7 +7,7 @@
   ],
   "override": {
     "status": "inactive",
-    "fallback": "active",
+    "fallback": "private",
     "why": "The domain forwards to eomeds.com, which is live, and no sale or shutdown is reported. EveryONE Medicines shut down in March 2026, per BioSpace and CB Insights; its new domain eomeds.com no longer answers."
   }
 }

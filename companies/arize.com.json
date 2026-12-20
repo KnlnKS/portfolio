@@ -6,5 +6,10 @@
   "investors": [
     "battery-ventures",
     "m12"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "arizeai"
+  },
+  "searched": "2026-12-20"
 }

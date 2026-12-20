@@ -7,6 +7,11 @@
     "iconiq",
     "first-round"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "evolutioniq"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "CCC Intelligent Solutions acquired EvolutionIQ in January 2025."

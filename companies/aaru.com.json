@@ -1,6 +1,6 @@
 {
   "name": "Aaru",
-  "status": "active",
+  "status": "private",
   "description": "Aaru creates simulation software that recreates the world using a multi-agent approach.",
   "describedBy": "redpoint",
   "investors": [

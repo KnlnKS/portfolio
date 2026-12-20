@@ -1,6 +1,6 @@
 {
   "name": "oneNav",
-  "status": "active",
+  "status": "private",
   "description": "First pure L5 GNSS receiver supercharged by artificial intelligence.",
   "describedBy": "norwest",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current GNSS receiver products, and no sale or shutdown is reported."
   }
 }

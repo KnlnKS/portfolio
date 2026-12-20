@@ -1,6 +1,6 @@
 {
   "name": "Supabase",
-  "status": "active",
+  "status": "private",
   "description": "Supabase is the open-source Postgres platform giving developers a complete backend — database, auth, storage, realtime, and more — through a single SDK.",
   "describedBy": "salesforce-ventures",
   "investors": [

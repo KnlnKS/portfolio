@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its Rama site is live, and its demo repository was updated in November 2026."
   }
 }

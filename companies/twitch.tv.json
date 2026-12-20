@@ -8,6 +8,11 @@
     "y-combinator",
     "felicis"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "twitch"
+  },
+  "searched": "2026-12-20",
   "override": {
     "aliases": [
       "twitch.com"

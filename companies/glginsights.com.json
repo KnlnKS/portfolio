@@ -1,6 +1,6 @@
 {
   "name": "Gerson Lehrman Group",
-  "status": "active",
+  "status": "private",
   "description": "Gerson Lehrman Group (GLG) is the world's leading platform connecting business to insight.",
   "describedBy": "bessemer",
   "investors": [
@@ -8,7 +8,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "glg.it"
     ],

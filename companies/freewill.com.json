@@ -1,6 +1,6 @@
 {
   "name": "Freewill",
-  "status": "active",
+  "status": "private",
   "description": "Provider of technology to make the largest and most impactful charitable donations easier for donors to give and simpler for nonprofit organizations to receive",
   "describedBy": "iconiq",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products and no sale or shutdown is reported."
   }
 }

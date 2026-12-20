@@ -1,6 +1,6 @@
 {
   "name": "Power",
-  "status": "active",
+  "status": "private",
   "description": "Making it easy for patients to find and access leading medical research.",
   "describedBy": "crv",
   "investors": [
@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current pages, and no sale or shutdown is reported."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Netdata",
-  "status": "active",
+  "status": "private",
   "description": "Netdata provides open-source, distributed, real-time, performance and health monitoring for systems and applications.",
   "describedBy": "bessemer",
   "investors": [

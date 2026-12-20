@@ -1,6 +1,6 @@
 {
   "name": "Tsuga",
-  "status": "active",
+  "status": "private",
   "description": "Tsuga is a bring-your-own-cloud observability platform for logs, metrics, traces, and APM. Your data stays in your cloud while we manage the rest.",
   "describedBy": "tsuga.com",
   "investors": [

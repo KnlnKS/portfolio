@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Visa added Monad as a stablecoin settlement network in November 2026; its MON token is not company shares."
   }
 }

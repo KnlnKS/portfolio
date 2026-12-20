@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "honeydew"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with offers dated December 2026 and its job board posted a role on 18 December 2026, and no sale or shutdown is reported."
+  }
 }

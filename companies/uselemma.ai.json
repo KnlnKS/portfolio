@@ -1,6 +1,6 @@
 {
   "name": "Lemma",
-  "status": "active",
+  "status": "private",
   "description": "Surface silent failures, pull context across traces, improve your agent before users churn.",
   "describedBy": "uselemma.ai",
   "investors": [

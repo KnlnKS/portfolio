@@ -1,6 +1,6 @@
 {
   "name": "Anrok",
-  "status": "active",
+  "status": "private",
   "description": "Tax engine for the modern internet economy.",
   "describedBy": "sapphire-ventures",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live (the server blocks scripted requests), and no sale or shutdown is reported."
   }
 }

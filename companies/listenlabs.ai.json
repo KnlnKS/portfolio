@@ -8,5 +8,10 @@
     "ribbit-capital",
     "conviction",
     "neo"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "listenlabs"
+  },
+  "searched": "2026-12-20"
 }

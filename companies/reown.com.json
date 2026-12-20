@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-14",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Reown, the rebranded WalletConnect, has a live site (2026) and no acquisition is reported."
   }
 }

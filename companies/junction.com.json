@@ -1,6 +1,6 @@
 {
   "name": "Junction",
-  "status": "active",
+  "status": "private",
   "description": "API for at-home health data",
   "describedBy": "y-combinator",
   "investors": [

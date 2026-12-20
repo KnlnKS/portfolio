@@ -1,6 +1,6 @@
 {
   "name": "Darkgrade",
-  "status": "active",
+  "status": "private",
   "description": "Darkgrade runs a Sony, Canon or Nikon camera from your computer: Studio for Mac, MCP tools for Claude and Cursor, the darkgrade CLI and the Slate library.",
   "describedBy": "darkgrade.com",
   "investors": [

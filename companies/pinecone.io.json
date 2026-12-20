@@ -1,6 +1,6 @@
 {
   "name": "Pinecone",
-  "status": "active",
+  "status": "private",
   "description": "Pinecone makes it easy to build high-performance AI applications with its managed, cloud-native vector database and simple API.",
   "describedBy": "menlo-ventures",
   "investors": [

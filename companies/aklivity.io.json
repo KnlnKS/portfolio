@@ -1,6 +1,6 @@
 {
   "name": "Aklivity",
-  "status": "active",
+  "status": "private",
   "description": "Connect AI agents and applications to LLMs, MCP tools, APIs, and Kafka with Zilla. Enforce security and governance through one high-performance, multi-protocol gateway.",
   "describedBy": "aklivity.io",
   "investors": [

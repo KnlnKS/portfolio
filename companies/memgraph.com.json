@@ -1,6 +1,6 @@
 {
   "name": "Memgraph",
-  "status": "active",
+  "status": "private",
   "description": "The in-memory graph database for GraphRAG, AI memory, agentic AI, and real-time analytics such as fraud detection. Cypher-compatible and free to start.",
   "describedBy": "memgraph.com",
   "investors": [

@@ -6,5 +6,10 @@
   "investors": [
     "a16z",
     "crv"
-  ]
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "rakuten.wd1.myworkdayjobs.com/RakutenVikiSingapore"
+  },
+  "searched": "2026-12-20"
 }

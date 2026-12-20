@@ -1,6 +1,6 @@
 {
   "name": "Partcl",
-  "status": "active",
+  "status": "private",
   "description": "Partcl uses AI and GPUs to optimize chip design and speed up timing analysis workflows.",
   "describedBy": "khosla-ventures",
   "investors": [

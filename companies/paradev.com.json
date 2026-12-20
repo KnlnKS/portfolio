@@ -1,6 +1,6 @@
 {
   "name": "Paradev",
-  "status": "active",
+  "status": "private",
   "description": "Paradev (formerly Superset): The open-source workspace for running Claude Code, Codex, and any agent in parallel on separate branches, locally or in the cloud.",
   "describedBy": "paradev.com",
   "investors": [

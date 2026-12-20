@@ -1,6 +1,6 @@
 {
   "name": "Native",
-  "status": "active",
+  "status": "private",
   "description": "Native turns the security controls built into AWS, Azure, Google Cloud, and OCI into active, operational defenses. Define intent once. Enforce it everywhere.",
   "describedBy": "native.security",
   "investors": [

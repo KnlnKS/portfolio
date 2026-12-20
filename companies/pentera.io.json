@@ -1,6 +1,6 @@
 {
   "name": "Pentera",
-  "status": "active",
+  "status": "private",
   "description": "The Pentera Platform executes AI-driven adversarial testing in production to validate exploitability, prioritize remediation, and reduce exposure.",
   "describedBy": "pentera.io",
   "investors": [

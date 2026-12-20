@@ -1,6 +1,6 @@
 {
   "name": "primeNumber",
-  "status": "active",
+  "status": "private",
   "description": "PrimeNumber’s is a SaaS-based data integration service that enables engineers to automate the data acquisition process.",
   "describedBy": "salesforce-ventures",
   "investors": [

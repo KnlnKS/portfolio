@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "delinea"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "acquired",
+    "why": "Delinea completed its acquisition of StrongDM in March 2026, and strongdm.com now redirects to delinea.com/strongdm."
+  }
 }

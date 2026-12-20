@@ -7,5 +7,10 @@
     "a16z",
     "gv",
     "crv"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "udacity"
+  },
+  "searched": "2026-12-20"
 }

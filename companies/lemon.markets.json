@@ -1,6 +1,6 @@
 {
   "name": "Lemon Markets",
-  "status": "active",
+  "status": "private",
   "description": "Enable your customers to invest in Stocks and ETFs with the lemon.markets brokerage API",
   "describedBy": "lemon.markets",
   "investors": [

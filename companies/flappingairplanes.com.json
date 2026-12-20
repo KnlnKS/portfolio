@@ -1,6 +1,6 @@
 {
   "name": "Flapping Airplanes",
-  "status": "active",
+  "status": "private",
   "description": "Flapping Airplanes is a foundational AI research lab devoted to solving the data efficiency problem.",
   "describedBy": "sequoia",
   "investors": [
@@ -13,7 +13,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live as an AI research lab, and no sale or shutdown is reported."
   }
 }

@@ -1,4 +1,3 @@
-import { CompanyStatus } from "@portfolio/core/domain";
 import type { Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
@@ -23,13 +22,22 @@ export const ConsiderListing = Schema.Struct({
 });
 export type ConsiderListing = typeof ConsiderListing.Type;
 
+export const LISTED_STATUSES = [
+  "private",
+  "public",
+  "inactive",
+  "acquired",
+] as const;
+export const ListedStatus = Schema.Literals(LISTED_STATUSES);
+export type ListedStatus = typeof ListedStatus.Type;
+
 export const PortfolioCompany = Schema.Struct({
   consider: Schema.optional(ConsiderListing),
   copy: Schema.optional(Schema.Literals(["getro", "consider"])),
   description: Schema.optional(Schema.String),
   hints: Schema.optional(Schema.Array(Schema.String)),
   name: Schema.String,
-  status: Schema.optional(CompanyStatus),
+  status: Schema.optional(ListedStatus),
   website: Schema.optional(Schema.String),
 });
 export type PortfolioCompany = typeof PortfolioCompany.Type;
@@ -69,14 +77,14 @@ export const outranks = (lower = "", higher = "") =>
 export const text = (html: string) =>
   oneLine(decodeHTML(html.replaceAll(/<[^>]*>/gu, " ")));
 
-const WORDS: Readonly<Record<string, CompanyStatus>> = {
+const WORDS: Readonly<Record<string, ListedStatus>> = {
   acquired: "acquired",
-  active: "active",
-  current: "active",
+  active: "private",
+  current: "private",
   inactive: "inactive",
   ipo: "public",
   "m&a": "acquired",
-  private: "active",
+  private: "private",
   public: "public",
   spac: "public",
 };
@@ -84,13 +92,13 @@ const WORDS: Readonly<Record<string, CompanyStatus>> = {
 export const statusOf = (word = "") => WORDS[word.trim().toLowerCase()];
 
 export const stageStatus = (stage = "") =>
-  stage === "" ? undefined : (statusOf(stage) ?? "active");
+  stage === "" ? undefined : (statusOf(stage) ?? "private");
 
 const ACQUIRED = /\b(?:ac?quired|acquisition|m&a|merged)\b/iu;
 const PUBLIC = /\b(?:ipo|public(?:ly)?)\b/iu;
 const TICKER = /^\s*(?:[A-Z]+|Nasdaq):/u;
 
-export const exitIn = (prose = ""): CompanyStatus | undefined =>
+export const exitIn = (prose = ""): ListedStatus | undefined =>
   (ACQUIRED.test(prose) && "acquired") ||
   ((TICKER.test(prose) || PUBLIC.test(prose)) && "public") ||
   undefined;
@@ -106,7 +114,7 @@ export interface Listed {
   readonly description?: string | undefined;
   readonly key: string;
   readonly name: string;
-  readonly status?: CompanyStatus | undefined;
+  readonly status?: ListedStatus | undefined;
 }
 
 export const withBoard = <R1, R2>(
@@ -148,7 +156,7 @@ export const LINKED_DATA =
 export const Profile = Schema.Struct({
   description: Schema.optional(Schema.String),
   name: Schema.optional(Schema.String),
-  status: Schema.optional(CompanyStatus),
+  status: Schema.optional(ListedStatus),
   website: Schema.optional(Schema.String),
 });
 export type Profile = typeof Profile.Type;

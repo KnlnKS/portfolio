@@ -1,6 +1,6 @@
 {
   "name": "Salus",
-  "status": "active",
+  "status": "private",
   "description": "Guardrails to validate your agent's actions before they execute",
   "describedBy": "y-combinator",
   "investors": [

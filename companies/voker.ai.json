@@ -1,6 +1,6 @@
 {
   "name": "Voker",
-  "status": "active",
+  "status": "private",
   "description": "The Agent Analytics Platform for monitoring and improving your AI agents in the wild. No more digging through logs, fix agents before users complain.",
   "describedBy": "voker.ai",
   "investors": [

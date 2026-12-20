@@ -1,6 +1,6 @@
 {
   "name": "Netmaker",
-  "status": "active",
+  "status": "private",
   "description": "Automated WireGuard networks for distributed systems and Kubernetes",
   "describedBy": "y-combinator",
   "investors": [

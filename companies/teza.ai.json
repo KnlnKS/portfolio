@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "teza.ai serves a live Teza site, and no acquisition or shutdown was found."
   }
 }

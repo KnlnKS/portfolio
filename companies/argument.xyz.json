@@ -1,6 +1,6 @@
 {
   "name": "Argument Computer Corporation",
-  "status": "active",
+  "status": "private",
   "description": "Argument builds ix: zero-knowledge proof-carrying code for Lean 4.",
   "describedBy": "argument.xyz",
   "investors": [

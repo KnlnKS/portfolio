@@ -1,6 +1,6 @@
 {
   "name": "Raindrop",
-  "status": "active",
+  "status": "private",
   "description": "Trace agent runs, detect issues in production, and test fixes with evals and simulations before you ship.",
   "describedBy": "raindrop.ai",
   "investors": [

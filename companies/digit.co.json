@@ -1,10 +1,16 @@
 {
   "name": "Digit",
-  "description": "Named #1 savings app of 2025 by Bankrate. Build up savings and meet your goals without even thinking about it.",
-  "describedBy": "digit.co",
+  "description": "We’re on a mission to make financial health effortless for everyone. In 2015, we launched the first truly personalized and automated savings app that has helped members save over $7 billion towards their financial goals to date. Today, we fully automate the day-to-day work of managing all personal finances including banking, saving, budgeting, investing, and retirement. Digit gives members the power of an all-in-one financial app that helps them effortlessly manage their money based on their individual financial situation and goals, alongside financial best practices. Our goal is to help members stress less about their money day-to-day while helping them build a strong foundation for their future. This is especially important considering that financial health is the number one cause of stress in America. Seventy percent of Americans are financially unhealthy: one in five has zero retirement savings, the average college student graduates with $37K in student loans, and the national credit card debt has reached a record high of more than $1 trillion. Poor financial health can limit access to essentials like quality healthcare and education. As one of the first companies to successfully automate financial health, we face fascinating product challenges, like building decision-making AI and “human in the loop” machine learning. We’re building groundbreaking technology to make financial health approachable, simple, and automatic for our members. In doing so, our members can focus on other important parts of their lives, knowing that Digit has them covered. We’re united by our mission, powered by our culture of trust, and committed to doing the best work of our lives, together. To learn more, reach out to recruiting@digit.co or visit our careers page to browse open positions.",
+  "describedBy": "gv",
   "investors": [
     "gv"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "digit"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Oportun acquired Digit in 2021, and digit.co now redirects to Oportun's savings page."

@@ -1,6 +1,6 @@
 {
   "name": "DCG",
-  "status": "active",
+  "status": "private",
   "description": "Building bitcoin and blockchain companies to accelerate the development of a better financial system.",
   "describedBy": "bain-capital-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

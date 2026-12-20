@@ -1,6 +1,6 @@
 {
   "name": "Remedio",
-  "status": "active",
+  "status": "private",
   "description": "The autonomous exposure remediation platform, Remedio identifies, contextualizes, and fixes security risks across devices & AI environments.",
   "describedBy": "remedio.io",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "DuckDuckGo",
-  "status": "active",
+  "status": "private",
   "description": "DuckDuckGo is the Internet privacy company for everyone who’s had enough of online tracking and wants to take back their privacy now.",
   "describedBy": "lux-capital",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its search engine is live and independent, with no sale or listing reported."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "EngFlow",
-  "status": "active",
+  "status": "private",
   "description": "Faster builds and tests, shareable build and test results, Bazel improvements: created by the Bazel experts, we deliver solutions that keep engineers in flow.",
   "describedBy": "engflow.com",
   "investors": [

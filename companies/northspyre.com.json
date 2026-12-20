@@ -1,6 +1,6 @@
 {
   "name": "Northspyre",
-  "status": "active",
+  "status": "private",
   "description": "Transforming real estate development with automation, analytics and AI.",
   "describedBy": "crv",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown was found."
   }
 }

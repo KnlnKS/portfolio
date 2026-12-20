@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "grai"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "It bought the social music app Hangout in September 2026 after a $9M seed round co-led by Khosla, and no sale or shutdown of GRAI is reported."
+  }
 }

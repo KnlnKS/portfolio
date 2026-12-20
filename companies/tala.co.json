@@ -1,6 +1,6 @@
 {
   "name": "Tala",
-  "status": "active",
+  "status": "private",
   "description": "A mobile technology and data science company that’s changing the way credit scoring and financial services work around the world",
   "describedBy": "ivp",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current credit and savings products and no sale or shutdown is reported."
   }
 }

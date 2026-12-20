@@ -7,7 +7,7 @@
   ],
   "override": {
     "status": "acquired",
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported. Grubhub's parent company Wonder acquired Claim in January 2026 (TechCrunch, 20 Jan 2026). The Claim app closed on 8 Oct 2026 and its footer reads 'Now part of Wonder Group, Inc.'."
   }
 }

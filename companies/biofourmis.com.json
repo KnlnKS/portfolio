@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "Biofourmis merged with CopilotIQ in an all-stock deal in October 2024 under CopilotIQ's chief executive, and ActiGraph bought its life-science business in January 2025."
+  }
 }

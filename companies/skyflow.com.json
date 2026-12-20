@@ -1,6 +1,6 @@
 {
   "name": "Skyflow",
-  "status": "active",
+  "status": "private",
   "description": "The runtime AI data control platform for enterprises. Skyflow sanitizes data on ingest, protects it at runtime, and enforces policy so you can ship AI safely.",
   "describedBy": "skyflow.com",
   "investors": [

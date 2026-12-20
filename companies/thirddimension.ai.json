@@ -5,5 +5,10 @@
   "describedBy": "thirddimension.ai",
   "investors": [
     "felicis"
-  ]
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "third-dimension"
+  },
+  "searched": "2026-12-20"
 }

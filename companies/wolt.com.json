@@ -5,6 +5,12 @@
   "investors": [
     "iconiq"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "wolt"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "DoorDash acquired Wolt in 2022, and it now operates as a DoorDash subsidiary."

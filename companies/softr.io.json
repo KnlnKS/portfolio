@@ -5,5 +5,9 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer and a March 2026 product launch, and nothing on it reports a sale or shutdown."
+  }
 }

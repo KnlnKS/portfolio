@@ -1,6 +1,6 @@
 {
   "name": "Trajectory",
-  "status": "active",
+  "status": "private",
   "description": "Trajectory is building a continual learning platform that helps enterprises post-train their own models based on their product usage telemetry",
   "describedBy": "bessemer",
   "investors": [

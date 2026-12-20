@@ -5,5 +5,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "acquired",
+    "why": "Teutonic Holdings, the parent of Broadvoice, bought IKANO Communications and its DSL Extreme brand in 2015; its site answers only over plain HTTP and is frozen with that sale as its last news."
+  }
 }

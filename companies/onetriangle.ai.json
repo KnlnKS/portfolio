@@ -1,6 +1,6 @@
 {
   "name": "OneTriangle",
-  "status": "active",
+  "status": "private",
   "description": "Prefill optimizations for the fastest inference",
   "describedBy": "y-combinator",
   "investors": [

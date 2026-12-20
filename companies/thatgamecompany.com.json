@@ -1,6 +1,6 @@
 {
   "name": "thatgamecompany",
-  "status": "active",
+  "status": "private",
   "description": "thatgamecompany is a game studio dedicated to creating timeless interactive entertainment that inspires human connection worldwide. Critically acclaimed games Journey, Flower and flOw.",
   "describedBy": "thatgamecompany.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live as an independent game studio, and no sale or shutdown is reported."
   }
 }

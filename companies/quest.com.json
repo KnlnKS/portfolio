@@ -7,8 +7,8 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "status": "active",
-    "fallback": "active",
+    "status": "private",
+    "fallback": "private",
     "why": "Its site is live with current software products, and no sale or shutdown is reported. Dell bought Quest Software in September 2012, sold it to Francisco Partners and Elliott in November 2016, and Clearlake Capital has owned it since November 2021; it still operates as its own company, buying Anetac in June 2026."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "mlop",
-  "status": "active",
+  "status": "private",
   "description": "Experiment tracking for training ML models",
   "describedBy": "y-combinator",
   "investors": [

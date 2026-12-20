@@ -1,6 +1,6 @@
 {
   "name": "Fintual",
-  "status": "active",
+  "status": "private",
   "description": "Fintual es la app líder en inversiones reguladas en la región: +200 mil personas invierten fácil y sin mínimos en fondos, APV, acciones y ETFs.",
   "describedBy": "fintual.cl",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "fintual.com"
     ],

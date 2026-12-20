@@ -1,6 +1,6 @@
 {
   "name": "Waybill",
-  "status": "active",
+  "status": "private",
   "description": "Agentic procurement & inventory for deep tech teams.",
   "describedBy": "y-combinator",
   "investors": [

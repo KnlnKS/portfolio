@@ -1,6 +1,6 @@
 {
   "name": "ScaleOps",
-  "status": "active",
+  "status": "private",
   "description": "Autonomous orchestration for AI infrastructure. ScaleOps continuously allocates and scales CPU, GPU, and memory for every agent, model, and app in production.",
   "describedBy": "scaleops.com",
   "investors": [

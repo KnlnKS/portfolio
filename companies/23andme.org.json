@@ -9,6 +9,11 @@
     "sapphire-ventures",
     "nea"
   ],
+  "board": {
+    "ats": "rippling",
+    "board": "23andme"
+  },
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "aliases": [

@@ -1,6 +1,6 @@
 {
   "name": "Airtime",
-  "status": "active",
+  "status": "private",
   "description": "Airtime is creating a new way to communicate via video.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright as the renamed mmhmm, and no sale is reported."
   }
 }

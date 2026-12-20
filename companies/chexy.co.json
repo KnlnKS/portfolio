@@ -5,5 +5,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with current bill-payment products and a 2026 footer, and it states no sale or shutdown."
+  }
 }

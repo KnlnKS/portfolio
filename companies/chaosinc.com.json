@@ -1,6 +1,6 @@
 {
   "name": "Chaos",
-  "status": "active",
+  "status": "private",
   "description": "CHAOS Industries is a technology company that is building the next generation of defense and critical industry technologies.",
   "describedBy": "nea",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current defense technology content, and no sale or shutdown is reported."
   }
 }

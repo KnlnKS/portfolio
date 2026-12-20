@@ -14,5 +14,11 @@
     "thrive-capital",
     "bond",
     "softbank-vision-fund"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "wiz"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

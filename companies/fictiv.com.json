@@ -5,5 +5,10 @@
   "describedBy": "accel",
   "investors": [
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fictiv"
+  },
+  "searched": "2026-12-20"
 }

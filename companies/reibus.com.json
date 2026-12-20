@@ -1,6 +1,6 @@
 {
   "name": "Reibus International",
-  "status": "active",
+  "status": "private",
   "description": "Reibus is a marketplace for buying and selling industrial commodities.",
   "describedBy": "initialized",
   "investors": [
@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

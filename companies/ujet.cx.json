@@ -1,6 +1,6 @@
 {
   "name": "UJET",
-  "status": "active",
+  "status": "private",
   "description": "Empowering support organizations with automated contact center processes.",
   "describedBy": "sapphire-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "ujet.co"
     ],

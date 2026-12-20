@@ -1,6 +1,6 @@
 {
   "name": "TestBox",
-  "status": "active",
+  "status": "private",
   "description": "Go beyond demo automation. TestBox is the GTM infrastructure that powers live product sandboxes with real data to win buyer trust. Stop faking, start closing.",
   "describedBy": "testbox.com",
   "investors": [

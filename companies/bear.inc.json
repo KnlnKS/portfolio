@@ -1,6 +1,6 @@
 {
   "name": "Bear",
-  "status": "active",
+  "status": "private",
   "description": "Bear on tekoälynatiivi tilitoimisto. Lähetät kuitit ja kysymykset viestillä, ja kirjanpitosi on ajan tasalla joka päivä.",
   "describedBy": "bear.inc",
   "investors": [

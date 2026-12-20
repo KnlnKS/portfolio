@@ -1,6 +1,6 @@
 {
   "name": "Collective Health",
-  "status": "active",
+  "status": "private",
   "description": "Collective Health gives companies a smarter way to provide healthcare coverage through technology.",
   "describedBy": "nea",
   "investors": [
@@ -16,7 +16,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products and no sale or shutdown is reported."
   }
 }

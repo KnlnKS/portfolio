@@ -1,6 +1,6 @@
 {
   "name": "Yubico",
-  "status": "active",
+  "status": "private",
   "description": "Get the YubiKey, the #1 security key, offering strong two factor authentication from industry leader Yubico.",
   "describedBy": "yubico.com",
   "investors": [

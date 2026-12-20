@@ -1,6 +1,6 @@
 {
   "name": "Neocis",
-  "status": "active",
+  "status": "private",
   "description": "Transforming dental surgery with advanced robotics.",
   "describedBy": "norwest",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-14",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is up behind a bot check, and no sale or shutdown was found."
   }
 }

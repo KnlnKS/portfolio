@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The domain forwards to the live draftea.mx betting platform, and no sale or shutdown is reported."
   }
 }

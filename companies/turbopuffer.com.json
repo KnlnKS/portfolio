@@ -1,6 +1,6 @@
 {
   "name": "Turbopuffer",
-  "status": "active",
+  "status": "private",
   "description": "turbopuffer builds vector and full-text search built on object storage that's fast, 10x cheaper, and extremely scalable.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

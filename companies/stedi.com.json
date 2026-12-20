@@ -1,6 +1,6 @@
 {
   "name": "Stedi",
-  "status": "active",
+  "status": "private",
   "description": "Programmable healthcare clearinghouse and EDI platform",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -15,7 +15,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

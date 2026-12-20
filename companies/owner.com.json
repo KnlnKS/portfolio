@@ -12,7 +12,7 @@
   "guessed": true,
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Owner is a live private company for restaurant online ordering, and no sale is reported."
   }
 }

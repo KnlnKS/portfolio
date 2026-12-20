@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and mentions 2026, after an $8M seed in May 2025; no sale or shutdown is reported."
   }
 }

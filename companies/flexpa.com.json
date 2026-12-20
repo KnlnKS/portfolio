@@ -1,6 +1,6 @@
 {
   "name": "Flexpa",
-  "status": "active",
+  "status": "private",
   "description": "Patient-authorized health data API with consent built in, FHIR for anything, and MCP for agents. Claims from 350+ health plans and 45,000+ providers.",
   "describedBy": "flexpa.com",
   "investors": [

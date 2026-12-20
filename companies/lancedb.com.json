@@ -1,6 +1,6 @@
 {
   "name": "LanceDB",
-  "status": "active",
+  "status": "private",
   "description": "Open-source, serverless vectordb for production-scale generative AI",
   "describedBy": "y-combinator",
   "investors": [

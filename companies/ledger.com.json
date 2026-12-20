@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "ledger"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "It explored a US IPO in January 2026 and then paused it without filing, so it has not listed, and no sale is reported."
+  }
 }

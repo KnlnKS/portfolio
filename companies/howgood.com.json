@@ -5,5 +5,9 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with 2026 content, it announced a partnership with Green Project Technologies in February 2026, and no sale is reported."
+  }
 }

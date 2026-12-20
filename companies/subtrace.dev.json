@@ -1,6 +1,6 @@
 {
   "name": "Subtrace",
-  "status": "active",
+  "status": "private",
   "description": "Get visibility into every backend request—full payload, latency, status, headers, logs—all in one place.",
   "describedBy": "subtrace.dev",
   "investors": [

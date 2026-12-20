@@ -5,6 +5,11 @@
   "investors": [
     "bond"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "eucalyptus"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "aliases": [

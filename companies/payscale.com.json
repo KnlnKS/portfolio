@@ -7,6 +7,12 @@
     "insight-partners",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "payscale"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Francisco Partners took a majority stake in PayScale in 2018, and it now operates as a private-equity-owned company."

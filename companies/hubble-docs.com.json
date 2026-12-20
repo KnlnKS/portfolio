@@ -1,6 +1,6 @@
 {
   "name": "Hubble",
-  "status": "active",
+  "status": "private",
   "description": "Hubble（ハブル）は、契約書の作成から管理までを行える契約書管理クラウドです。 さまざまなコミュニケーションツールや電子締結サービスとも連携しながら、締結版の契約書管理だけでなく、バージョン管理、差分チェックなどの契約業務を効率化。契約に関わる業務を一本化し、あなたの仕事を強力にサポートします。",
   "describedBy": "hubble-docs.com",
   "investors": [

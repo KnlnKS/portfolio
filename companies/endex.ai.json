@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with 2026 research posts after a $14M round led by the OpenAI Startup Fund in 2025, and no sale is reported."
   }
 }

@@ -8,5 +8,10 @@
     "y-combinator",
     "kleiner-perkins",
     "ivp"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "brex"
+  },
+  "searched": "2026-12-20"
 }

@@ -1,6 +1,6 @@
 {
   "name": "SonarSource",
-  "status": "active",
+  "status": "private",
   "description": "SonarSource provides tools for continuous code quality and security.",
   "describedBy": "general-catalyst",
   "investors": [

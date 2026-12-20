@@ -1,6 +1,6 @@
 {
   "name": "Evidence",
-  "status": "active",
+  "status": "private",
   "description": "Evidence is an open source, code-based alternative to drag-and-drop BI tools. Build polished data products with just SQL and markdown.",
   "describedBy": "evidence.dev",
   "investors": [

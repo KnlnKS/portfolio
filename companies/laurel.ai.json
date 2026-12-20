@@ -1,6 +1,6 @@
 {
   "name": "Laurel",
-  "status": "active",
+  "status": "private",
   "description": "AI timekeeping that grows profit and happiness",
   "describedBy": "ivp",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current product pages, and no sale or shutdown is reported."
   }
 }

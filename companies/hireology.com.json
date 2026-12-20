@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and searches show only small acquisitions made by Hireology, none of Hireology itself."
   }
 }

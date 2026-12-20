@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The domain forwards to the live Photobox UK site, which shows 2026 promotions."
   }
 }

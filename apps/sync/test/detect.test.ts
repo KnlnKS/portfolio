@@ -304,6 +304,12 @@ describe("hinted", () => {
       { ats: "lever", board: "partnerco" },
     ]);
   });
+
+  it("takes for an acquired company only the board named after it, the other being its buyer's", () => {
+    expect(
+      hinted({ ...acme, status: "acquired" }, [lever("buyerco", "acme-labs")])
+    ).toStrictEqual([{ ats: "lever", board: "acme-labs" }]);
+  });
 });
 
 describe("detect", () => {

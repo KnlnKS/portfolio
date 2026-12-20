@@ -8,7 +8,7 @@
   "searched": "2026-12-12",
   "override": {
     "name": "KeyCare",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "keycaremedical.com"
     ],

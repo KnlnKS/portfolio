@@ -12,7 +12,7 @@
   "guessed": true,
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Zeromatter came out of stealth in November 2026, and its site is live."
   }
 }

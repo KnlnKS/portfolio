@@ -7,5 +7,10 @@
     "general-catalyst",
     "bessemer",
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "moonvalley"
+  },
+  "searched": "2026-12-20"
 }

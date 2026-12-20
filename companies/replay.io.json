@@ -1,6 +1,6 @@
 {
   "name": "Replay",
-  "status": "active",
+  "status": "private",
   "description": "Replay QA autonomously tests every build for bugs, security flaws, and accessibility failures — then files root-caused bug reports your team can act on.",
   "describedBy": "replay.io",
   "investors": [

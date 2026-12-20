@@ -1,6 +1,6 @@
 {
   "name": "Anyscale",
-  "status": "active",
+  "status": "private",
   "description": "Anyscale is a fully-managed scalable Ray compute platform to develop, deploy, and manage Ray applications.",
   "describedBy": "amplify-partners",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "CruxOCM",
-  "status": "active",
+  "status": "private",
   "description": "CruxOCM deploys, governs, and scales autonomous control across midstream assets — on validated physics, under operator authority.",
   "describedBy": "cruxocm.com",
   "investors": [

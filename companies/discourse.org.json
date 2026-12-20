@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Still operating its own live site and no sale is reported."
   }
 }

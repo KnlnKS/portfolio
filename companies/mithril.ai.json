@@ -1,6 +1,6 @@
 {
   "name": "Mithril",
-  "status": "active",
+  "status": "private",
   "description": "Mithril orchestrates multi-cloud GPUs so you don't have to. Provision GPU VMs and run ML workloads through a single platform with transparent pricing.",
   "describedBy": "mithril.ai",
   "investors": [

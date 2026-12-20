@@ -6,5 +6,10 @@
   "investors": [
     "salesforce-ventures",
     "felicis"
-  ]
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "fluxx"
+  },
+  "searched": "2026-12-20"
 }

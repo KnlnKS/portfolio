@@ -1,6 +1,6 @@
 {
   "name": "Snorkel AI",
-  "status": "active",
+  "status": "private",
   "description": "Snorkel AI builds specialized training data, benchmarks, and evaluation environments that help frontier models and agents perform in high-stakes domains.",
   "describedBy": "snorkel.ai",
   "investors": [

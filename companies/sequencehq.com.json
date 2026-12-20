@@ -6,5 +6,10 @@
   "investors": [
     "a16z",
     "salesforce-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "sequence"
+  },
+  "searched": "2026-12-20"
 }

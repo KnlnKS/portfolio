@@ -1,6 +1,6 @@
 {
   "name": "OpenHands",
-  "status": "active",
+  "status": "private",
   "description": "OpenHands AI is an open-source AI platform for autonomous software engineering development, powered by AI and LLMs.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current open-source agent products, and no sale or shutdown is reported."
   }
 }

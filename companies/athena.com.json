@@ -5,5 +5,12 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "aliases": [
+      "athenago.com"
+    ],
+    "why": "The domain redirects to athena.com, which is live with current executive-assistant services, careers and a 2026 footer."
+  }
 }

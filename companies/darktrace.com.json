@@ -5,6 +5,11 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "darktrace.wd3.myworkdayjobs.com/DarktaceExternal"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Thoma Bravo took Darktrace private in 2024 for about $5.3 billion."

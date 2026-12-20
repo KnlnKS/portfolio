@@ -12,7 +12,7 @@
   "guessed": true,
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and its open-source exo repository was updated in June 2026; no sale or shutdown is reported."
   }
 }

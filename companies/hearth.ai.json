@@ -5,5 +5,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "The domain serves a live landing page at labs.hearth.ai describing Hearth AI's relational intelligence software, and it states no sale or shutdown."
+  }
 }

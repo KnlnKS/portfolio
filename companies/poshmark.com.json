@@ -5,5 +5,11 @@
   "describedBy": "menlo-ventures",
   "investors": [
     "menlo-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "poshmark"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

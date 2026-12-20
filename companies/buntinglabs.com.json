@@ -1,6 +1,6 @@
 {
   "name": "Bunting Labs",
-  "status": "active",
+  "status": "private",
   "description": "Automatically georectify, vectorize, and extract metadata from map PDFs like plan sets, as-builts, and subsurface utility maps.",
   "describedBy": "buntinglabs.com",
   "investors": [

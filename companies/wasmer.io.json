@@ -1,6 +1,6 @@
 {
   "name": "Wasmer",
-  "status": "active",
+  "status": "private",
   "description": "Run your apps in lightweight WebAssembly sandboxes: locally or on our cloud. Deploy and scale apps and AI agents on Wasmer Edge. Start for free.",
   "describedBy": "wasmer.io",
   "investors": [

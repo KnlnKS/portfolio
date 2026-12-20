@@ -12,7 +12,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "Formulary",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "formulary.co"
     ],

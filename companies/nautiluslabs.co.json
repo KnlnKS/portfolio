@@ -3,5 +3,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "acquired",
+    "why": "Danelec bought Nautilus Labs' AI platform and took on about 20 of its staff in November 2023."
+  }
 }

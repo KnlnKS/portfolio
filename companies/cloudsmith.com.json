@@ -1,6 +1,6 @@
 {
   "name": "Cloudsmith",
-  "status": "active",
+  "status": "private",
   "description": "The cloud-native alternative to JFrog Artifactory. Control, secure, and distribute every package and container at enterprise scale, fully managed.",
   "describedBy": "cloudsmith.com",
   "investors": [

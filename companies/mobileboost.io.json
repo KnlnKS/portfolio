@@ -1,6 +1,6 @@
 {
   "name": "MobileBoost",
-  "status": "active",
+  "status": "private",
   "description": "AI-powered mobile test automation. Works inside XCUITest, Espresso, and Appium. Handle the UI that native automation and AI-generated test code cannot reach.",
   "describedBy": "mobileboost.io",
   "investors": [

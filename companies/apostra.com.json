@@ -9,5 +9,9 @@
     "ats": "rippling",
     "board": "scope3pbc"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Scope3 renamed itself Apostra in September 2026 and cut its staff to about forty; no sale or shutdown is reported."
+  }
 }

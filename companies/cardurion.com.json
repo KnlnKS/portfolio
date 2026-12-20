@@ -1,6 +1,6 @@
 {
   "name": "Cardurion",
-  "status": "active",
+  "status": "private",
   "description": "Transforming the treatment of cardiovascular disease and heart failure",
   "describedBy": "cardurion.com",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-18",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is up and no sale or shutdown is reported for the private cardiovascular drug developer."
   }
 }

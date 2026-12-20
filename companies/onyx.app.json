@@ -5,5 +5,10 @@
   "describedBy": "onyx.app",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "onyx"
+  },
+  "searched": "2026-12-20"
 }

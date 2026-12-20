@@ -1,6 +1,6 @@
 {
   "name": "Shorebird",
-  "status": "active",
+  "status": "private",
   "description": "Shorebird delivers over-the-air code push updates for Flutter, enabling instant Dart code fixes and rollbacks without store resubmissions.",
   "describedBy": "accel",
   "investors": [

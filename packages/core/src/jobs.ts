@@ -88,7 +88,7 @@ export const Overview = Schema.Struct({
 export type Overview = typeof Overview.Type;
 
 export interface IndexedCompany extends CompanyRef {
-  readonly status: CompanyStatus | null;
+  readonly status: CompanyStatus;
 }
 
 export interface IndexedJob {

@@ -4,7 +4,7 @@
   "describedBy": "khosla-ventures",
   "investors": [],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "greenhouse",
       "board": "devrev"

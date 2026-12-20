@@ -1,6 +1,6 @@
 {
   "name": "Locate",
-  "status": "active",
+  "status": "private",
   "description": "Locate pairs proprietary AI site-selection models with full-service real estate advisory to help multi-unit brands open locations that perform.",
   "describedBy": "locate.ai",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported."
   }
 }

@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Bionexo is operating and acquiring companies (Tasy from Philips in 2025-2026), though its bare domain returns a 404."
   }
 }

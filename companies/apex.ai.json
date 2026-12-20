@@ -1,6 +1,6 @@
 {
   "name": "Apex.AI",
-  "status": "active",
+  "status": "private",
   "description": "Apex.AI builds robust, reliable, safe, secure, and certified software for autonomous vehicles and other autonomous mobility systems. Apex.OS is a runtime software environment that is built on ROS 2 (Robot Operating System) and provides a production-grade safety-certified realtime framework for developing safe and secure autonomous vehicle applications. Apex.Autonomy provides functional building blocks for autonomous vehicles on top of Apex.OS, such as libraries for 3D perception, localization, and planning.",
   "describedBy": "lightspeed",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "SigmanticAI",
-  "status": "active",
+  "status": "private",
   "description": "SigmanticAI is the AI teammate for chip design, accelerating every stage from RTL generation to verification and silicon. Zero data retention.",
   "describedBy": "sigmanticai.com",
   "investors": [

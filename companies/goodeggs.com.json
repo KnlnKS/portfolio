@@ -8,5 +8,10 @@
     "index-ventures",
     "obvious-ventures",
     "gv"
-  ]
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "goodeggs"
+  },
+  "searched": "2026-12-20"
 }

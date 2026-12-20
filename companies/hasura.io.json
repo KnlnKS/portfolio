@@ -1,6 +1,6 @@
 {
   "name": "Hasura",
-  "status": "active",
+  "status": "private",
   "description": "Multiplayer AI with a WIki. Interact with your team on PromptQL, and watch conversations turn into execution. It's like Slack - for AI-first teams.",
   "describedBy": "lightspeed",
   "investors": [

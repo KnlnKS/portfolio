@@ -1,6 +1,6 @@
 {
   "name": "Ampersand",
-  "status": "active",
+  "status": "private",
   "description": "Ampersand is a declarative integration runtime that enables AI agents to read from, write to, and subscribe to events in their customers' systems of record.",
   "describedBy": "bessemer",
   "investors": [

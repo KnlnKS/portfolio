@@ -1,6 +1,6 @@
 {
   "name": "Traversal",
-  "status": "active",
+  "status": "private",
   "description": "Traversal is an AI SRE agent that troubleshoots, resolves and prevents production incidents—so engineers can ship features, not fixes.",
   "describedBy": "sequoia",
   "investors": [

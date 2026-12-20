@@ -1,6 +1,6 @@
 {
   "name": "Fossa",
-  "status": "active",
+  "status": "private",
   "description": "Open-source license compliance, security management, and software bill of materials (SBOM) solutions.",
   "describedBy": "norwest",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products and no sale or shutdown is reported."
   }
 }

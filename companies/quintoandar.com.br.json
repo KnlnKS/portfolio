@@ -12,7 +12,7 @@
   "guessed": true,
   "searched": "2026-12-09",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current property listings, and no sale or shutdown is reported."
   }
 }

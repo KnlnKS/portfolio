@@ -6,5 +6,10 @@
   "investors": [
     "a16z",
     "menlo-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "openrouter"
+  },
+  "searched": "2026-12-20"
 }

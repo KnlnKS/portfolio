@@ -1,6 +1,6 @@
 {
   "name": "Corsair",
-  "status": "active",
+  "status": "private",
   "description": "One MCP URL for Claude, ChatGPT and Cursor. Connect 1,000+ apps, keep tool bloat out of your agent's context, and give it memory in a git repo you own.",
   "describedBy": "corsair.dev",
   "investors": [

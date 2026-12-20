@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "brooklinen"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its store is live, and it remains privately held by Freeman Spogli and Summit Partners with no sale or IPO reported."
+  }
 }

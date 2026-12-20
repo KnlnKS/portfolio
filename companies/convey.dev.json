@@ -1,6 +1,6 @@
 {
   "name": "Convey",
-  "status": "active",
+  "status": "private",
   "description": "Convey builds AI agents that learn from employees’ workflows to automate tasks such as drafting sales proposals, launching ad campaigns, and reconciling invoices.",
   "describedBy": "a16z",
   "investors": [
@@ -9,7 +9,7 @@
     "pear-vc"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "ashby",
       "board": "conveydev"

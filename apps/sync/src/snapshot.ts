@@ -79,11 +79,10 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
       postings: jobs,
     })
   );
-  const hiring = companies.filter(({ postings }) => postings.length > 0);
   const indexBytes = encodeJobIndex({
-    companies: hiring.map(({ company }) => company),
+    companies: companies.map(({ company }) => company),
     investors,
-    jobs: hiring.flatMap(({ postings }, company) =>
+    jobs: companies.flatMap(({ postings }, company) =>
       postings.map((job) => ({ ...job, company }))
     ),
     syncedAt: input.syncedAt,
@@ -97,11 +96,11 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
 
   const shards = new Map(shardPaths().map((file) => [file, [""]]));
   for (const { company, describedBy } of companies) {
-    const [open] =
-      company.jobs > 0
-        ? searchJobs(index, { ...ALL_JOBS, company: company.slug }, input.hour)
-            .groups
-        : [];
+    const [open] = searchJobs(
+      index,
+      { ...ALL_JOBS, company: company.slug },
+      input.hour
+    ).groups;
     const detail: CompanyDetail = {
       company,
       describedBy,
@@ -150,5 +149,5 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
     ],
     { discard: true }
   );
-  return { companies: hiring.length, jobs: index.count };
+  return { companies: companies.length, jobs: index.count };
 });

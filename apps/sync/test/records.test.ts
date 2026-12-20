@@ -8,6 +8,7 @@ import {
   Records,
   UNSEARCHED,
   effective,
+  isSearchable,
   recordText,
 } from "../src/records.ts";
 
@@ -125,6 +126,26 @@ describe("Records", () => {
   );
 });
 
+describe("isSearchable", () => {
+  const acme = { domain: "acme.com", names: ["Acme"], status: null };
+  const searched = (
+    company: Partial<Parameters<typeof isSearchable>[0]>,
+    override?: Parameters<typeof isSearchable>[1]
+  ) => isSearchable({ ...acme, ...company }, override);
+
+  it("searches for a board unless a person set one, the company shut down, or it was bought and is listed on its buyer's site", () => {
+    expect([
+      searched({}),
+      searched({ status: "acquired" }),
+      searched({ names: ["Acme", "Roadrunner"], status: "acquired" }),
+      searched({ names: ["Roadrunner"], status: "acquired" }),
+      searched({ names: ["Roadrunner"], status: "public" }),
+      searched({ status: "inactive" }),
+      searched({}, { board: null, why: "checked" }),
+    ]).toStrictEqual([true, true, true, false, true, false, false]);
+  });
+});
+
 describe("effective", () => {
   const ON_LEVER = { ats: "lever" as const, board: "acme" };
   const BY_HAND = { ats: "ashby" as const, board: "acme" };
@@ -138,12 +159,14 @@ describe("effective", () => {
         { ...found, override: { board: BY_HAND, why: "checked" } },
         { ...found, override: { name: "ACME", why: "checked" } },
         { ...found, override: { status: "acquired" as const, why: "checked" } },
-        { ...found, status: "inactive" as const },
         { ...found, status: "public" as const },
-        { ...found, override: { fallback: "active" as const, why: "checked" } },
         {
           ...found,
-          override: { fallback: "active" as const, why: "checked" },
+          override: { fallback: "private" as const, why: "checked" },
+        },
+        {
+          ...found,
+          override: { fallback: "private" as const, why: "checked" },
           status: "acquired" as const,
         },
         {
@@ -163,12 +186,11 @@ describe("effective", () => {
       { board: null, guessed: false, name: "Acme", status: null },
       { board: BY_HAND, guessed: false, name: "Acme", status: null },
       { board: ON_LEVER, guessed: true, name: "ACME", status: null },
-      { board: null, guessed: false, name: "Acme", status: "acquired" },
-      { board: null, guessed: false, name: "Acme", status: "inactive" },
+      { board: ON_LEVER, guessed: true, name: "Acme", status: "acquired" },
       { board: ON_LEVER, guessed: true, name: "Acme", status: "public" },
-      { board: ON_LEVER, guessed: true, name: "Acme", status: "active" },
-      { board: null, guessed: false, name: "Acme", status: "acquired" },
-      { board: null, guessed: false, name: "Acme", status: "acquired" },
+      { board: ON_LEVER, guessed: true, name: "Acme", status: "private" },
+      { board: ON_LEVER, guessed: true, name: "Acme", status: "acquired" },
+      { board: ON_LEVER, guessed: false, name: "Acme", status: "acquired" },
     ]);
   });
 

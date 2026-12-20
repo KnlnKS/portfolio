@@ -1,6 +1,6 @@
 {
   "name": "P-1 AI",
-  "status": "active",
+  "status": "private",
   "description": "P-1 AI is building an AI engineer for the physical world.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current product pages, and no sale or shutdown is reported."
   }
 }

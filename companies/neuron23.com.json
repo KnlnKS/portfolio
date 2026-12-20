@@ -1,6 +1,6 @@
 {
   "name": "Neuron23",
-  "status": "active",
+  "status": "private",
   "description": "Neuron23 is using data and genomics to create precision medicines that fight debilitating diseases.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright and June 2026 news, describing an independent company with its own investors."
   }
 }

@@ -5,5 +5,13 @@
   "describedBy": "norwest",
   "investors": [
     "norwest"
-  ]
+  ],
+  "searched": "2026-12-20",
+  "override": {
+    "board": {
+      "ats": "rippling",
+      "board": "galvanizetherapeutics"
+    },
+    "why": "Galvanize Therapeutics hires on its own board; its domain only abbreviates its name."
+  }
 }

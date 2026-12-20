@@ -1,6 +1,6 @@
 {
   "name": "Rain",
-  "status": "active",
+  "status": "private",
   "description": "Developing financial infrastructure to make money move as freely as water.",
   "describedBy": "iconiq",
   "investors": [
@@ -18,7 +18,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "raincards.xyz"
     ],

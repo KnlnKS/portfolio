@@ -1,6 +1,6 @@
 {
   "name": "Channel3",
-  "status": "active",
+  "status": "private",
   "description": "Database of every product on the internet",
   "describedBy": "y-combinator",
   "investors": [

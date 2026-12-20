@@ -1,6 +1,6 @@
 {
   "name": "Hi Marley",
-  "status": "active",
+  "status": "private",
   "description": "The trusted communication platform for P&C insurance.",
   "describedBy": "himarley.com",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no acquisition was found in 2026 searches."
   }
 }

@@ -1,0 +1,17 @@
+{
+  "name": "OliverIQ",
+  "description": "OliverIQ is developing a next generation smart home solution converging automation, security, entertainment and communications for consumers",
+  "describedBy": "intel-capital",
+  "investors": [
+    "intel-capital"
+  ],
+  "searched": "2026-12-16",
+  "override": {
+    "name": "SAVI iQ",
+    "fallback": "private",
+    "aliases": [
+      "oliveriq.com"
+    ],
+    "why": "OliverIQ merged with SAVI Controls in March 2025 to form SAVI iQ, a private company led by OliverIQ's chief executive; oliveriq.com redirects to saviiq.com."
+  }
+}

@@ -6,5 +6,11 @@
   "investors": [
     "felicis",
     "kleiner-perkins"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "greenhouse"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

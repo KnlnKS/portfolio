@@ -1,4 +1,3 @@
-import { isClosed } from "@portfolio/core/domain";
 import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
@@ -92,7 +91,7 @@ const CompanyPageNoDeps = Html.component({
                 h.p
                   .class("facts")
                   .children(
-                    company.status && titled(company.status),
+                    titled(company.status),
                     ExternalLink(
                       h,
                       `https://${company.domain}`,
@@ -102,14 +101,6 @@ const CompanyPageNoDeps = Html.component({
                   )
               ),
             h.div.class("body").children(
-              jobs.total === 0 &&
-                h.p
-                  .class("summary")
-                  .children(
-                    isClosed(company.status)
-                      ? "Jobs are not indexed for companies that were acquired or shut down."
-                      : "No open jobs found on a supported job board."
-                  ),
               JobRows(h, {
                 hour: h.props.hour,
                 live: h.props.live,

@@ -1,6 +1,6 @@
 {
   "name": "DeepInfra",
-  "status": "active",
+  "status": "private",
   "description": "Run the top AI models using a simple API, pay per use",
   "describedBy": "felicis",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Spur",
-  "status": "active",
+  "status": "private",
   "description": "Spur Intelligence Corporation is a company that specializes in providing intelligence solutions. Spur brings visibility to the anonymized internet. The company provides security, fraud, and threat hunting teams with verified IP intelligence. The platform offers detection features (VPN Detection, Residential Proxy Detection, IP Geolocation, AI & Bot Detection) and delivery methods (API, On-Prem Data Feeds, Session Enrichment), allowing clients to incorporate Spur intelligence into authentication, threat identification, fraud scoring, analytics, and compliance frameworks.",
   "describedBy": "insight-partners",
   "investors": [

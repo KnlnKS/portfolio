@@ -1,6 +1,6 @@
 {
   "name": "Ambral",
-  "status": "active",
+  "status": "private",
   "description": "Evaluate, fine-tune, and serve AI models on your workloads.",
   "describedBy": "y-combinator",
   "investors": [

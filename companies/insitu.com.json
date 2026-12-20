@@ -5,5 +5,10 @@
   "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "insitu.wd1.myworkdayjobs.com/Careers"
+  },
+  "searched": "2026-12-20"
 }

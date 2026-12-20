@@ -13,7 +13,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "Apostra",
-    "fallback": "active",
+    "fallback": "private",
     "why": "scope3.com forwards to apostra.com, which presents 'Scope3 by Apostra' as a live ad-tech business, so the company continues under a new name. Renamed Scope3 to Apostra; scope3.com forwards to apostra.com."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Magic",
-  "status": "active",
+  "status": "private",
   "description": "Magic is building a true AI colleague for software engineering.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported."
   }
 }

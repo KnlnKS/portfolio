@@ -9,5 +9,10 @@
     "gv",
     "kleiner-perkins",
     "sapphire-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "intercom"
+  },
+  "searched": "2026-12-20"
 }

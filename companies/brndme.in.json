@@ -1,6 +1,6 @@
 {
   "name": "BRND.ME",
-  "status": "active",
+  "status": "private",
   "description": "BRND.ME (formerly Mensa Brands) builds and scales health, wellness, and lifestyle brands. 8+ brands, 5M+ customers — founded in Bengaluru in 2021.",
   "describedBy": "brndme.in",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-19",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "brndme.co.in",
       "mensabrands.com"

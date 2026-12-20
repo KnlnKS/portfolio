@@ -1,6 +1,6 @@
 {
   "name": "Standard Metrics",
-  "status": "active",
+  "status": "private",
   "description": "Standard Metrics provides an automated data platform designed to offer portfolio management services and insights to founders and investors.",
   "describedBy": "salesforce-ventures",
   "investors": [

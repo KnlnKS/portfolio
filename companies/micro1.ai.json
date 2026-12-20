@@ -5,5 +5,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and it raised over $100M at a $4B valuation in 2026 with no listing or sale reported."
+  }
 }

@@ -6,6 +6,11 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "talkspacepsychiatry"
+  },
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Universal Health Services completed its $835 million acquisition of Talkspace on 17 August 2026."

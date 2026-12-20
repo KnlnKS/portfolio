@@ -12,7 +12,7 @@
   "searched": "2026-12-11",
   "override": {
     "name": "impact.com",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "impactradius.com"
     ],

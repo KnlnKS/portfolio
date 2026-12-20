@@ -5,5 +5,10 @@
   "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "integralads.wd1.myworkdayjobs.com/IAScareers"
+  },
+  "searched": "2026-12-20"
 }

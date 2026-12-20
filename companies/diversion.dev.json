@@ -1,6 +1,6 @@
 {
   "name": "Diversion",
-  "status": "active",
+  "status": "private",
   "description": "A scalable, cloud-native Perforce and Git alternative",
   "describedBy": "y-combinator",
   "investors": [

@@ -7,7 +7,7 @@
     "first-round"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "ashby",
       "board": "manifest-law"

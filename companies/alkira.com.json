@@ -7,5 +7,10 @@
     "sequoia",
     "gv",
     "kleiner-perkins"
-  ]
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "alkira"
+  },
+  "searched": "2026-12-20"
 }

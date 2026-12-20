@@ -7,5 +7,10 @@
     "battery-ventures",
     "iconiq",
     "first-round"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "smartling"
+  },
+  "searched": "2026-12-20"
 }

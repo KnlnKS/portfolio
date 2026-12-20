@@ -1,6 +1,6 @@
 {
   "name": "Section",
-  "status": "active",
+  "status": "private",
   "description": "Section4 is democratizing business education through innovative and engaging 2-3 week sprints.",
   "describedBy": "general-catalyst",
   "investors": [
@@ -13,7 +13,7 @@
   "searched": "2026-12-09",
   "override": {
     "name": "Section",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "section4.com",
       "sectionschool.com"

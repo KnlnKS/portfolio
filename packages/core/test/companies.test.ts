@@ -23,10 +23,10 @@ import {
 const Company = Schema.Struct({
   backers: upTo(3, InvestorSlug),
   description: Schema.Literals(["", "Spend management", "Issue tracking"]),
-  jobs: Schema.Literals([0, 0, 1, 12, 40]),
+  jobs: Schema.Literals([1, 1, 3, 12, 40]),
   logo: Schema.Boolean,
   newestHour: Schema.Literals([0, 0, 7, 9]),
-  status: Schema.NullOr(CompanyStatus),
+  status: CompanyStatus,
   words: oneTo(
     2,
     Schema.Literals(["Ramp", "Linear", "Data", "Labs", "AI", ".io", "10x", "9"])
@@ -34,7 +34,6 @@ const Company = Schema.Struct({
 });
 
 const Filters = Schema.Struct({
-  hiring: Schema.Literal(true),
   investors: oneTo(2, InvestorSlug),
   page: between(1, 3),
   q: Schema.Literals(["ramp", "LABS ai", "data  linear", "zzz"]),
@@ -57,9 +56,7 @@ const listed = (
 const matches = (company: CompanyRow, query: CompanyQuery) => {
   const known = backedBy(query.investors);
   return (
-    (!query.hiring || company.jobs > 0) &&
-    (query.status.length === 0 ||
-      (company.status !== null && query.status.includes(company.status))) &&
+    (query.status.length === 0 || query.status.includes(company.status)) &&
     (known.length === 0 ||
       known.some((slug) => company.investors.includes(slug))) &&
     !query.withoutInvestors.some((slug) => company.investors.includes(slug)) &&
@@ -105,10 +102,10 @@ describe("searchCompanies", () => {
       {
         backers: [],
         description: "",
-        jobs: 0,
+        jobs: 1,
         logo: false,
         newestHour: 0,
-        status: null,
+        status: "private",
         words: ["Ramp"],
       },
       0

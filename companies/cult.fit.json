@@ -1,6 +1,6 @@
 {
   "name": "Cult.fit",
-  "status": "active",
+  "status": "private",
   "description": "Digital and offline health and fitness experiences",
   "describedBy": "accel",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "cure.fit"
     ],

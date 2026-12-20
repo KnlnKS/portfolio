@@ -5,5 +5,10 @@
   "describedBy": "norwest",
   "investors": [
     "norwest"
-  ]
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "absencesoft"
+  },
+  "searched": "2026-12-20"
 }

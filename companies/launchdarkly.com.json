@@ -1,6 +1,6 @@
 {
   "name": "LaunchDarkly",
-  "status": "active",
+  "status": "private",
   "description": "LaunchDarkly is a Feature Management Platform that serves over 100 billion feature flags daily to help software teams build better software, faster.",
   "describedBy": "redpoint",
   "investors": [

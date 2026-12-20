@@ -1,6 +1,6 @@
 {
   "name": "Sherpa Labs",
-  "status": "active",
+  "status": "private",
   "description": "Sherpa Labs builds ultra-realistic RL environments, benchmarks, and training data for frontier AI labs.",
   "describedBy": "sherpalabs.ai",
   "investors": [

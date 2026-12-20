@@ -1,6 +1,6 @@
 {
   "name": "SpecterOps",
-  "status": "active",
+  "status": "private",
   "description": "Stop identity attacks before they happen. SpecterOps provides Identity Attack Path Management from an attacker's perspective. Creators of BloodHound.",
   "describedBy": "specterops.io",
   "investors": [

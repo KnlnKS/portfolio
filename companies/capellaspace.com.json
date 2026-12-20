@@ -5,5 +5,10 @@
   "describedBy": "capellaspace.com",
   "investors": [
     "pear-vc"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "capellaspace"
+  },
+  "searched": "2026-12-20"
 }

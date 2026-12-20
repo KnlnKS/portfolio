@@ -1,6 +1,6 @@
 {
   "name": "SID",
-  "status": "active",
+  "status": "private",
   "description": "SID trains retrieval models that are more accurate, cheaper, and faster.",
   "describedBy": "sid.ai",
   "investors": [

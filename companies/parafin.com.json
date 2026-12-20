@@ -13,7 +13,7 @@
   "guessed": true,
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with blog posts through December 2026 and carries no notice of a sale or shutdown."
+  }
 }

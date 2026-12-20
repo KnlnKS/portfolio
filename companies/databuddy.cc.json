@@ -1,6 +1,6 @@
 {
   "name": "Databuddy",
-  "status": "active",
+  "status": "private",
   "description": "Databuddy watches every metric and customer, then tells your team in Slack within minutes what changed, who it affects, why and what to do.",
   "describedBy": "databuddy.cc",
   "investors": [

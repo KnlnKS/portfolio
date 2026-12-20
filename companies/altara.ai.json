@@ -1,6 +1,6 @@
 {
   "name": "Altara",
-  "status": "active",
+  "status": "private",
   "description": "Scientific intelligence platform for the physical sciences.",
   "describedBy": "greylock",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and it announced a $7M seed round led by Greylock in May 2026."
   }
 }

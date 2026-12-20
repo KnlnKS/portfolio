@@ -1,6 +1,6 @@
 {
   "name": "Inworld AI",
-  "status": "active",
+  "status": "private",
   "description": "Powering the next wave of AI applications with the #1 ranked TTS.",
   "describedBy": "crv",
   "investors": [
@@ -16,7 +16,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current runtime products, and no sale or shutdown is reported."
   }
 }

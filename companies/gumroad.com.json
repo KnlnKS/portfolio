@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Gumroad is still operating independently and made a 2026 acquisition of the Small Bets community."
   }
 }

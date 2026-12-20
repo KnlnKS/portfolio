@@ -1,6 +1,6 @@
 {
   "name": "AuthZed",
-  "status": "active",
+  "status": "private",
   "description": "Authzed is a database for application permissions.",
   "describedBy": "amplify-partners",
   "investors": [

@@ -5,5 +5,10 @@
   "describedBy": "avetta.com",
   "investors": [
     "norwest"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "avetta"
+  },
+  "searched": "2026-12-20"
 }

@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Lightyear launched its Dispatch platform in August 2026 and published a State of Connectivity report in March 2026; no sale is reported."
   }
 }

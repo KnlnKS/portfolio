@@ -1,6 +1,6 @@
 {
   "name": "Zum",
-  "status": "active",
+  "status": "private",
   "description": "Zūm is reimagining student transportation through its cloud-based platform.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-09",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

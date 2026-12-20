@@ -1,9 +1,4 @@
-import {
-  CompanyStatus,
-  DAY_MILLIS,
-  epochDay,
-  isClosed,
-} from "@portfolio/core/domain";
+import { DAY_MILLIS, epochDay } from "@portfolio/core/domain";
 import { oneLine } from "@portfolio/core/text";
 import {
   Context,
@@ -18,6 +13,9 @@ import {
 } from "effect";
 
 import { BoardRef } from "./ats/connector.ts";
+import { isOnOwnSite } from "./companies.ts";
+import type { Company } from "./companies.ts";
+import { ListedStatus } from "./vc/connector.ts";
 
 const FILES_AT_ONCE = 64;
 const KEY_ORDER = [
@@ -68,9 +66,9 @@ export const Override = Schema.Struct({
   board: Schema.optional(Schema.NullOr(BoardRef)),
   departments: Schema.optional(Schema.Array(Schema.String)),
   description: Schema.optional(Schema.String),
-  fallback: Schema.optional(CompanyStatus),
+  fallback: Schema.optional(ListedStatus),
   name: Schema.optional(Schema.String),
-  status: Schema.optional(CompanyStatus),
+  status: Schema.optional(ListedStatus),
   why: Schema.String,
 });
 
@@ -85,7 +83,7 @@ export const CompanyRecord = Schema.Struct({
   name: Schema.String,
   override: Schema.optional(Override),
   searched: unlessEmpty(Schema.NullOr(IsoDay), null),
-  status: unlessEmpty(Schema.NullOr(CompanyStatus), null),
+  status: unlessEmpty(Schema.NullOr(ListedStatus), null),
 });
 export type CompanyRecord = typeof CompanyRecord.Type;
 
@@ -100,7 +98,7 @@ export const UNSEARCHED: Finding = {
 export const corrected = <
   Listed extends {
     readonly name: string;
-    readonly status: CompanyStatus | null;
+    readonly status: ListedStatus | null;
   },
 >(
   listed: Listed,
@@ -112,9 +110,12 @@ export const corrected = <
 });
 
 export const isSearchable = (
-  company: { readonly status: CompanyStatus | null },
+  company: Pick<Company, "domain" | "names" | "status">,
   override: Override | undefined
-) => !isClosed(company.status) && override?.board === undefined;
+) =>
+  override?.board === undefined &&
+  company.status !== "inactive" &&
+  (company.status !== "acquired" || isOnOwnSite(company));
 
 export const aliasesIn = (records: ReadonlyMap<string, CompanyRecord>) =>
   new Map(
@@ -140,14 +141,8 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
       );
     },
   };
-  if (isSearchable(company, override)) {
-    return company;
-  }
-  return {
-    ...company,
-    board: isClosed(company.status) ? null : (override?.board ?? null),
-    guessed: false,
-  };
+  const board = override?.board;
+  return board === undefined ? company : { ...company, board, guessed: false };
 };
 
 const decodeRecord = Schema.decodeEffect(Schema.fromJsonString(CompanyRecord));

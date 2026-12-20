@@ -13,5 +13,10 @@
     "ivp",
     "spark-capital",
     "softbank-vision-fund"
-  ]
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "salesforce.wd12.myworkdayjobs.com/Slack"
+  },
+  "searched": "2026-12-20"
 }

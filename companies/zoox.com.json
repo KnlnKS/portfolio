@@ -5,5 +5,10 @@
   "describedBy": "lux-capital",
   "investors": [
     "lux-capital"
-  ]
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "zoox"
+  },
+  "searched": "2026-12-20"
 }

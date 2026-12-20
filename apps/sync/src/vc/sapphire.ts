@@ -1,18 +1,21 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
 import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
 import { investor, withBoard } from "./connector.ts";
-import type { PortfolioCompany, VcConnector } from "./connector.ts";
+import type {
+  ListedStatus,
+  PortfolioCompany,
+  VcConnector,
+} from "./connector.ts";
 import { getro } from "./getro.ts";
 
 const SITE = "https://sapphireventures.com";
 
-const FILTERS: readonly (readonly [string, CompanyStatus])[] = [
+const FILTERS: readonly (readonly [string, ListedStatus])[] = [
   ["filter__ma", "acquired"],
   ["filter__ipo", "public"],
-  ["filter__private", "active"],
+  ["filter__private", "private"],
 ];
 
 export const sapphireStatus = (classes = "") =>

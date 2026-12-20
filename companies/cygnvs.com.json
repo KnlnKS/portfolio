@@ -1,6 +1,6 @@
 {
   "name": "CYGNVS",
-  "status": "active",
+  "status": "private",
   "description": "Run cyber incident response out-of-band, from security to the board. CYGNVS AI, trained on 26,000+ incidents, guides every decision when systems are down.",
   "describedBy": "cygnvs.com",
   "investors": [

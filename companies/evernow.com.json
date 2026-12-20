@@ -1,6 +1,6 @@
 {
   "name": "Evernow",
-  "status": "active",
+  "status": "private",
   "description": "Get expert menopause care, treatments, and prescriptions online with Evernow. Learn more and get care at Evernow.",
   "describedBy": "evernow.com",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current services, and no sale or shutdown is reported."
   }
 }

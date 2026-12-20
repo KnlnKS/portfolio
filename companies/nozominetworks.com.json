@@ -5,6 +5,11 @@
   "investors": [
     "lux-capital"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nozominetworks"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Mitsubishi Electric agreed to buy Nozomi Networks in 2025."

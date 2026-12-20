@@ -1,6 +1,6 @@
 {
   "name": "Unstructured",
-  "status": "active",
+  "status": "private",
   "description": "Transforming natural language data from raw to machine learning-ready.",
   "describedBy": "bain-capital-ventures",
   "investors": [
@@ -16,7 +16,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

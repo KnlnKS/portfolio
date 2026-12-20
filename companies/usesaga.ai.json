@@ -1,6 +1,6 @@
 {
   "name": "Saga AI",
-  "status": "active",
+  "status": "private",
   "description": "Saga's AI agents answer patient calls and read every referral, fax, and form, then do the work in your EHR: scheduling, prior auth, eligibility, intake.",
   "describedBy": "usesaga.ai",
   "investors": [

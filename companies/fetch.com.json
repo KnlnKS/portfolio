@@ -1,6 +1,6 @@
 {
   "name": "Fetch",
-  "status": "active",
+  "status": "private",
   "description": "Mobile shopping platform that rewards shoppers with savings on everyday purchases by simply scanning a receipt",
   "describedBy": "iconiq",
   "investors": [
@@ -10,7 +10,7 @@
   "searched": "2026-12-13",
   "override": {
     "name": "Fetch",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "fetchrewards.com"
     ],

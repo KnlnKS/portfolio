@@ -1,6 +1,6 @@
 {
   "name": "e6data",
-  "status": "active",
+  "status": "private",
   "description": "Building a cloud-native SQL compute engine",
   "describedBy": "accel",
   "investors": [

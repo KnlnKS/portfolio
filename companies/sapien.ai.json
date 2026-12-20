@@ -1,6 +1,6 @@
 {
   "name": "Sapien",
-  "status": "active",
+  "status": "private",
   "description": "Intelligence to run company finance, operations, and analytics",
   "describedBy": "neo",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Sapien raised a round at a $180M valuation led by Neo in September 2026, and its site is live."
   }
 }

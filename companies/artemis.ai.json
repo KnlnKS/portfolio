@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-15"
+  "searched": "2026-12-15",
+  "override": {
+    "fallback": "private",
+    "why": "Token Terminal agreed in December 2026 to buy only its crypto data business; Artemis continues as an independent investing app."
+  }
 }

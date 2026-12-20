@@ -1,6 +1,6 @@
 {
   "name": "Plexium",
-  "status": "active",
+  "status": "private",
   "description": "Plexium focuses on targeted protein degraders to reinvent the way medicines are discovered.",
   "describedBy": "lux-capital",
   "investors": [
@@ -15,7 +15,7 @@
   "guessed": true,
   "searched": "2026-12-09",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

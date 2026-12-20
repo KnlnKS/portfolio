@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer and a working product, and no sale or shutdown is reported since its November 2025 seed round."
+  }
 }

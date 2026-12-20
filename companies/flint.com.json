@@ -1,6 +1,6 @@
 {
   "name": "Flint",
-  "status": "active",
+  "status": "private",
   "description": "Flint publishes high-converting, on-brand, GEO-ranked landing pages weeks ahead of time and without rebuilds.",
   "describedBy": "accel",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and has added AI ads agents after a $5M seed led by Accel in October 2025; no sale or shutdown is reported."
   }
 }

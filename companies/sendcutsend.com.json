@@ -1,6 +1,6 @@
 {
   "name": "SendCutSend",
-  "status": "active",
+  "status": "private",
   "description": "SendCutSend is an online custom manufacturing service specializing in rapid, high-precision sheet metal fabrication and CNC machining.",
   "describedBy": "crv",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current services, and no sale or shutdown is reported."
   }
 }

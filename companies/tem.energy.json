@@ -13,7 +13,7 @@
   "guessed": true,
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live at tem.energy, a UK energy transaction company, with no sale or shutdown reported."
   }
 }

@@ -1,0 +1,17 @@
+{
+  "name": "Comp",
+  "description": "Zivo is the CHRO's AI transformation partner. Forward deployed HR transformation teams and custom technology co-build your AI-native HR function.",
+  "describedBy": "comp.vc",
+  "investors": [
+    "khosla-ventures"
+  ],
+  "searched": "2026-12-18",
+  "override": {
+    "name": "Zivo",
+    "fallback": "private",
+    "aliases": [
+      "comp.vc"
+    ],
+    "why": "Comp renamed itself Zivo and comp.vc redirects to zivo.ai, which is live with a 2026 footer; it raised a Khosla-led Series A in February 2026."
+  }
+}

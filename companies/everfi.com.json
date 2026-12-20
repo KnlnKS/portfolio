@@ -5,5 +5,10 @@
   "describedBy": "nea",
   "investors": [
     "nea"
-  ]
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "everfi"
+  },
+  "searched": "2026-12-20"
 }

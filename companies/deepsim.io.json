@@ -1,6 +1,6 @@
 {
   "name": "Deepsim",
-  "status": "active",
+  "status": "private",
   "description": "An AI physics simulator for AI chip design",
   "describedBy": "y-combinator",
   "investors": [

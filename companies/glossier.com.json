@@ -1,6 +1,6 @@
 {
   "name": "Glossier",
-  "status": "active",
+  "status": "private",
   "description": "A digitally native, mobile-first beauty and skincare brand making everyday essentials",
   "describedBy": "ivp",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its store is live and no sale of the company is known."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Alluxio",
-  "status": "active",
+  "status": "private",
   "description": "Proven at global web scale in production for modern data services, Alluxio is the developer of open source data orchestration software for the cloud. Alluxio moves data closer to AI and machine learning compute frameworks in any cloud across clusters, regions, clouds and countries, providing memory-speed data access to files and objects. Intelligent data tiering and data management deliver consistent high performance to customers in financial services, high tech, retail and telecommunications.",
   "describedBy": "a16z",
   "investors": [

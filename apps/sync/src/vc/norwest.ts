@@ -20,7 +20,7 @@ const listed = fetchText(`${SITE}/companies/`).pipe(
           name: part("tile__name").text().trim(),
           status:
             $(tile).attr("data-status") === "active"
-              ? "active"
+              ? "private"
               : exitIn(part("tile__exit").text()),
           website: part("tile__inner").attr("href"),
         };

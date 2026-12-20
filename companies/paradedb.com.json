@@ -1,6 +1,6 @@
 {
   "name": "ParadeDB",
-  "status": "active",
+  "status": "private",
   "description": "Open-source, Postgres-compatible database designed to perform search & analytics on large-scale data.",
   "describedBy": "craft-ventures",
   "investors": [

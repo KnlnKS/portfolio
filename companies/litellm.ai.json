@@ -1,6 +1,6 @@
 {
   "name": "LiteLLM",
-  "status": "active",
+  "status": "private",
   "description": "Call every LLM API like it's OpenAI [100+ LLMs]",
   "describedBy": "y-combinator",
   "investors": [

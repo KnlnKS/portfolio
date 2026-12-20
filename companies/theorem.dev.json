@@ -1,6 +1,6 @@
 {
   "name": "Theorem",
-  "status": "active",
+  "status": "private",
   "description": "Program verification so even your systems engineers can vibecode",
   "describedBy": "y-combinator",
   "investors": [

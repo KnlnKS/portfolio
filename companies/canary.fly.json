@@ -1,6 +1,6 @@
 {
   "name": "Canary",
-  "status": "active",
+  "status": "private",
   "description": "Adversarial AI that breaks your AI",
   "describedBy": "y-combinator",
   "investors": [

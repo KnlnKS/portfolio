@@ -5,6 +5,11 @@
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "summerhealth"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Doctronic announced on July 29, 2026 that it had acquired Summer Health."

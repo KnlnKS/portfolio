@@ -60,7 +60,7 @@ export const LEVELS = [
 export const Level = Schema.Literals(LEVELS);
 export type Level = typeof Level.Type;
 
-export const STATUSES = ["active", "public", "inactive", "acquired"] as const;
+export const STATUSES = ["private", "public", "acquired"] as const;
 export const CompanyStatus = Schema.Literals(STATUSES);
 export type CompanyStatus = typeof CompanyStatus.Type;
 
@@ -70,9 +70,6 @@ export type Sort = typeof Sort.Type;
 
 export const COMPANY_SORTS = ["jobs", "newest", "name"] as const;
 export const CompanySort = Schema.Literals(COMPANY_SORTS);
-
-export const isClosed = (status: CompanyStatus | null | undefined) =>
-  status === "acquired" || status === "inactive";
 
 export const Investor = Schema.Struct({
   domain: Schema.String,
@@ -113,7 +110,7 @@ export const CompanyRow = Schema.Struct({
   logo: Schema.Boolean,
   name: Schema.String,
   slug: Schema.String,
-  status: Schema.NullOr(CompanyStatus),
+  status: CompanyStatus,
 });
 export type CompanyRow = typeof CompanyRow.Type;
 

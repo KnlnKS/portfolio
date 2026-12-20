@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current rabbit OS3 product pages, and no sale or shutdown is reported."
   }
 }

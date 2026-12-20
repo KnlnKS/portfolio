@@ -5,5 +5,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "inactive",
+    "why": "Its site has been removed from its host, its game domains no longer resolve, and no news of the studio appears after it was spun out when Forte bought N3TWORK's platform."
+  }
 }

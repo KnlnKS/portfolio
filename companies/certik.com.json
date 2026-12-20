@@ -1,6 +1,6 @@
 {
   "name": "CertiK",
-  "status": "active",
+  "status": "private",
   "description": "CertiK is a pioneer in blockchain security, utilizing best-in-class AI technology to secure and monitor blockchain protocols and smart contracts.",
   "describedBy": "insight-partners",
   "investors": [
@@ -16,7 +16,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "CertiK",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "certik.org"
     ],

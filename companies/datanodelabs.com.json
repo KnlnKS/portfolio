@@ -1,6 +1,6 @@
 {
   "name": "DataNode",
-  "status": "active",
+  "status": "private",
   "description": "Quantitative models for physical markets",
   "describedBy": "y-combinator",
   "investors": [

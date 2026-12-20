@@ -1,6 +1,6 @@
 {
   "name": "Tolan",
-  "status": "active",
+  "status": "private",
   "description": "Tolan is building friendly guides that support people in their everyday lives",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with the Tolan AI companion app, and no sale or shutdown is reported."
   }
 }

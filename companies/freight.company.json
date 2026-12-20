@@ -10,5 +10,9 @@
     "board": "freight-company"
   },
   "guessed": true,
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "It left stealth with a $20M seed round led by Eclipse with Khosla, its site is live as a current freight marketplace, and no sale or shutdown is reported."
+  }
 }

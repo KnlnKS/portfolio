@@ -9,5 +9,13 @@
     "ats": "greenhouse",
     "board": "twindo"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "name": "Twindo",
+    "fallback": "private",
+    "aliases": [
+      "occipital.com"
+    ],
+    "why": "Occipital Inc. now trades as Twindo: occipital.com redirects to twindo.com, whose 2026 footer still names Occipital Inc. and whose company page says Twindo evolved from Occipital."
+  }
 }

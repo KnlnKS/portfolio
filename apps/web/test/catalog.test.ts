@@ -23,6 +23,8 @@ const linear = {
   slug: "linear",
 };
 
+const PRIVATE = { status: "private" } as const;
+
 const job = (company: number, title: string): IndexedJob => ({
   company,
   fn: null,
@@ -41,17 +43,14 @@ const indexes = Effect.all({
     encodeDirectory(
       [],
       [
-        { ...ramp, description: "", jobs: 2, newestHour: 0, status: null },
-        { ...linear, description: "", jobs: 0, newestHour: 0, status: null },
+        { ...ramp, ...PRIVATE, description: "", jobs: 2, newestHour: 0 },
+        { ...linear, ...PRIVATE, description: "", jobs: 1, newestHour: 0 },
       ]
     )
   ),
   "index.bin": gzip(
     encodeJobIndex({
-      companies: [ramp, linear].map((company) => ({
-        ...company,
-        status: null,
-      })),
+      companies: [ramp, linear].map((company) => ({ ...company, ...PRIVATE })),
       investors: [],
       jobs: [job(0, "Engineer"), job(0, "Designer")],
       syncedAt: "2026-01-01",
@@ -86,15 +85,10 @@ describe("Catalog.layerIndex", () => {
       expect(asked).toStrictEqual(["index.bin"]);
 
       const companies = yield* catalog.companies(ALL_COMPANIES);
-      const hiring = yield* catalog.companies({
-        ...ALL_COMPANIES,
-        hiring: true,
-      });
       expect(companies.rows.map(({ slug }) => slug)).toStrictEqual([
         "ramp",
         "linear",
       ]);
-      expect(hiring.rows.map(({ slug }) => slug)).toStrictEqual(["ramp"]);
       expect(asked).toStrictEqual(["index.bin", "companies.bin"]);
     })
   );

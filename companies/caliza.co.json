@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "caliza.co forwards to caliza.com, which is live with current product pages; no sale or shutdown is reported."
   }
 }

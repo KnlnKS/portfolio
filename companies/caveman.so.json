@@ -1,6 +1,6 @@
 {
   "name": "Caveman",
-  "status": "active",
+  "status": "private",
   "description": "Caveman is the agent cloud: deploy durable agents, run cloud sandboxes, route unified inference at list price, and evaluate every run.",
   "describedBy": "caveman.so",
   "investors": [

@@ -5,5 +5,9 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live showing its autonomous turrets and team, and no sale or shutdown is reported."
+  }
 }

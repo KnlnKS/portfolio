@@ -1,6 +1,6 @@
 {
   "name": "ResolveAI",
-  "status": "active",
+  "status": "private",
   "description": "Goes on-call on your behalf and autonomously resolves incidents",
   "describedBy": "resolve.ai",
   "investors": [

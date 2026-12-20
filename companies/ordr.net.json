@@ -1,6 +1,6 @@
 {
   "name": "Ordr",
-  "status": "active",
+  "status": "private",
   "description": "Know every connected device, test every policy and stop lateral movement on the network you already own. No agents, no new enforcement hardware.",
   "describedBy": "ordr.net",
   "investors": [

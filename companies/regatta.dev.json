@@ -1,6 +1,6 @@
 {
   "name": "Regatta Data",
-  "status": "active",
+  "status": "private",
   "description": "The distributed database for high-performance transactional, analytical, and agentic AI workloads.",
   "describedBy": "regatta.dev",
   "investors": [

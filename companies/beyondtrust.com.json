@@ -5,6 +5,12 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "beyondtrust"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Francisco Partners acquired BeyondTrust in 2018, and it remains privately owned."

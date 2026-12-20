@@ -1,6 +1,6 @@
 {
   "name": "Imprint",
-  "status": "active",
+  "status": "private",
   "description": "Modern loyalty based credit card solutions",
   "describedBy": "kleiner-perkins",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current co-branded card products, and no sale or shutdown is reported."
   }
 }

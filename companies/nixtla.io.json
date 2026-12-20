@@ -5,5 +5,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with blog posts from December 2026, and it names no buyer."
+  }
 }

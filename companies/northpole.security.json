@@ -1,6 +1,6 @@
 {
   "name": "North Pole Security",
-  "status": "active",
+  "status": "private",
   "description": "North Pole Security builds proactive endpoint protection for macOS. Workshop is the control plane for Santa, the open source allowlisting tool from Google.",
   "describedBy": "northpole.security",
   "investors": [

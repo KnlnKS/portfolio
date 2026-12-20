@@ -1,6 +1,6 @@
 {
   "name": "Behavox",
-  "status": "active",
+  "status": "private",
   "description": "Behavox is an AI-driven platform that transforms behavior in the financial workplace.",
   "describedBy": "index-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "It raised $175M from HPS in June 2026 and bought Apiax in October 2026, with no sale of the company reported."
   }
 }

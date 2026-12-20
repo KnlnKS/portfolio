@@ -1,6 +1,6 @@
 {
   "name": "Hue",
-  "status": "active",
+  "status": "private",
   "description": "Simulated environments for agent evaluation",
   "describedBy": "y-combinator",
   "investors": [

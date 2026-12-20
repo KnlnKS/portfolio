@@ -5,5 +5,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "CrowdStrike agreed to buy SGNL for about $740M in January 2026, and its domain now lands on CrowdStrike's identity security page."
+  }
 }

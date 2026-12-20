@@ -1,6 +1,6 @@
 {
   "name": "JetInsight",
-  "status": "active",
+  "status": "private",
   "description": "JetInsight's best-in-class quoting and fleet management software helps aircraft charter operators run and grow safer, more efficient, and more profitable businesses. We work with hundreds of operators across the US and are building the world's largest network of on-demand aircraft.",
   "describedBy": "first-round",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "JetInsight is a live private company exhibiting at 2026 aviation events, with no sale reported."
   }
 }

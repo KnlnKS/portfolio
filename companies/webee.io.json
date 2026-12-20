@@ -5,5 +5,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with current products and a blog last updated in June 2025, and nothing on it reports a sale or shutdown."
+  }
 }

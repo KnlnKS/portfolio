@@ -8,5 +8,10 @@
     "index-ventures",
     "y-combinator",
     "neo"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gather"
+  },
+  "searched": "2026-12-20"
 }

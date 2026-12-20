@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-14",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, now presenting Hologram Labs as a consumer AI product lab."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Warp Sciences",
-  "status": "active",
+  "status": "private",
   "description": "Warp Sciences is building the infrastructure for faster drug discovery with automated labs that design, run, and learn from experiments.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and describes automated drug discovery labs, with no sale or shutdown reported."
   }
 }

@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "meadowport"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with current services and a 2026 footer, and no sale or shutdown was found."
+  }
 }

@@ -5,5 +5,10 @@
   "describedBy": "tryskylink.com",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "skylink"
+  },
+  "searched": "2026-12-20"
 }

@@ -7,5 +7,10 @@
     "y-combinator",
     "bain-capital-ventures",
     "pear-vc"
-  ]
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "emburse"
+  },
+  "searched": "2026-12-20"
 }

@@ -1,6 +1,6 @@
 {
   "name": "camelAI",
-  "status": "active",
+  "status": "private",
   "description": "Host durable AI agents with camelRun, camelAI’s MIT-licensed runtime. Use our cloud or deploy to your own Cloudflare account.",
   "describedBy": "camelai.com",
   "investors": [

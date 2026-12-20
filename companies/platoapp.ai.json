@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with the Plato field sales app for wholesale distributors, and no sale is reported."
   }
 }

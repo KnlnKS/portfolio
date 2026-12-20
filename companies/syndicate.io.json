@@ -1,6 +1,6 @@
 {
   "name": "Syndicate",
-  "status": "active",
+  "status": "private",
   "description": "Syndicate enables developers to create scalable, atomically composable appchains with complete control over the network, sequencer, and economy.",
   "describedBy": "syndicate.io",
   "investors": [

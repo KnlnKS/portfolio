@@ -1,6 +1,6 @@
 {
   "name": "Gecko Security",
-  "status": "active",
+  "status": "private",
   "description": "Get a grip on a codebase that grows every week with Gecko, the AI security engineer that fixes whole vulnerability classes so issues don’t repeat.",
   "describedBy": "gecko.security",
   "investors": [

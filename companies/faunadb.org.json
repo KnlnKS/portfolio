@@ -1,6 +1,6 @@
 {
   "name": "Fauna",
-  "status": "active",
+  "status": "private",
   "description": "FaunaDB is a strongly consistent OLTP database with a hybrid document-relational data model accessed via a NoSQL query language (FQL).",
   "describedBy": "crv",
   "investors": [

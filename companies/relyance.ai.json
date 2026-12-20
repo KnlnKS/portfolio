@@ -1,6 +1,6 @@
 {
   "name": "Relyance AI",
-  "status": "active",
+  "status": "private",
   "description": "Relyance AI is the most comprehensive trust and data governance platform, automating privacy compliance, data security posture, and AI governance operations.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

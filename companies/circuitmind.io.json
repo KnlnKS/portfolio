@@ -1,6 +1,6 @@
 {
   "name": "Circuit Mind",
-  "status": "active",
+  "status": "private",
   "description": "Generate, verify, and optimize hardware designs with provable accuracy, inside your ECAD tools. Validated by Los Alamos National Laboratory.",
   "describedBy": "circuitmind.io",
   "investors": [

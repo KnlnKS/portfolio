@@ -1,6 +1,6 @@
 {
   "name": "Vinci",
-  "status": "active",
+  "status": "private",
   "description": "Vinci is building the intelligence infrastructure for a new era of hardware engineering.",
   "describedBy": "madrona",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "vinci4d.ai"
     ],

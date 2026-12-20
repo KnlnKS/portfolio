@@ -5,5 +5,9 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and it raised a $23M Series A extension in February 2026."
+  }
 }

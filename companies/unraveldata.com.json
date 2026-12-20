@@ -1,6 +1,6 @@
 {
   "name": "Unravel Data",
-  "status": "active",
+  "status": "private",
   "description": "Unravel Data automates and simplifies Big Data operations (DataOps) with a full-stack performance intelligence platform that accelerates application performance, optimizes multi-tenant resource usage, and provides operations intelligence—all from a single location.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current product content, and no sale or shutdown could be found."
   }
 }

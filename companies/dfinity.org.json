@@ -1,6 +1,6 @@
 {
   "name": "Dfinity",
-  "status": "active",
+  "status": "private",
   "description": "The DFINITY Foundation's mission is to build, promote, and maintain the Internet Computer — and by doing so, improve the world. The Internet Computer extends the functionality of the internet from connecting billions ofpeople to also providing millions of developers and entrepreneurs with a public compute platform — creating a revolutionary new way to build websites, enterprise systems and internet services within an open environment. This public software development platform is created by independent data centers around the world combining computing power using an advanced decentralized protocol called Internet Computer Protocol (ICP). This generational shift in computing aims to take on Big Tech and return the internet back to its free and open roots.",
   "describedBy": "a16z",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Serverless",
-  "status": "active",
+  "status": "private",
   "description": "Deploy APIs, scheduled tasks, workflows and event-driven apps to AWS Lambda easily with the Serverless Framework.",
   "describedBy": "serverless.com",
   "investors": [

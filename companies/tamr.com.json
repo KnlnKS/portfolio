@@ -1,6 +1,6 @@
 {
   "name": "Tamr",
-  "status": "active",
+  "status": "private",
   "description": "Next-generation platform for extracting, transforming, and loading (\"ETL\")/processing data",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current AI-native master data management products and no sale is reported."
   }
 }

@@ -5,6 +5,12 @@
   "investors": [
     "first-round"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "kentik"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Infoblox announced the acquisition of Kentik in July 2026 and completed it in August 2026."

@@ -12,7 +12,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site lists press coverage through late 2026 on its counter-drone weapons, and no sale is reported."
   }
 }

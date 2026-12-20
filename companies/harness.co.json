@@ -8,7 +8,7 @@
   "searched": "2026-12-16",
   "override": {
     "name": "Harness",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "harnesswealth.com"
     ],

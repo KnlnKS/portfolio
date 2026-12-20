@@ -1,6 +1,6 @@
 {
   "name": "Flox",
-  "status": "active",
+  "status": "private",
   "description": "Flox gives platform teams one declared environment that stays reproducible for every developer and agent, from the first commit through to production.",
   "describedBy": "flox.dev",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Materialize",
-  "status": "active",
+  "status": "private",
   "description": "Materialize is a reactive database that delivers incremental view updates and helps developers build with streaming data using standard SQL.",
   "describedBy": "redpoint",
   "investors": [

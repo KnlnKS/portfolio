@@ -1,6 +1,6 @@
 {
   "name": "Garner Health",
-  "status": "active",
+  "status": "private",
   "description": "Improving the quality of American healthcare",
   "describedBy": "kleiner-perkins",
   "investors": [
@@ -16,7 +16,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "getgarner.com"
     ],

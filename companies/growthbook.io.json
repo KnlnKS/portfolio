@@ -1,6 +1,6 @@
 {
   "name": "Growth Book",
-  "status": "active",
+  "status": "private",
   "description": "Open source feature flagging and A/B testing",
   "describedBy": "y-combinator",
   "investors": [

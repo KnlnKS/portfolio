@@ -5,5 +5,10 @@
   "describedBy": "union-square-ventures",
   "investors": [
     "union-square-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "breezy",
+    "board": "parallel-markets-inc"
+  },
+  "searched": "2026-12-20"
 }

@@ -5,5 +5,9 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and now presents Aesona as a research lab working on individual alignment, with no sale or shutdown notice."
+  }
 }

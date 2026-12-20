@@ -1,6 +1,6 @@
 {
   "name": "Translucent AI",
-  "status": "active",
+  "status": "private",
   "description": "Translucent is building an agentic AI platform to automate strategic financial planning & analysis workstreams for health systems and physician medical groups.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current healthcare finance products, and no sale or shutdown is reported."
   }
 }

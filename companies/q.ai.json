@@ -3,5 +3,9 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "fallback": "acquired",
+    "why": "Apple bought Q.ai in January 2026 for a reported $1.6 billion to $2 billion, and its roughly 100 staff joined Apple."
+  }
 }

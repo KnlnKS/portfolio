@@ -5,6 +5,11 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "roche.wd3.myworkdayjobs.com/ROG-A2O-GENE"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Genentech was acquired by Roche in 2009 and runs as a Roche member."

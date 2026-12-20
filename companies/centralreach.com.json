@@ -5,6 +5,11 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "centralreach"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Roper Technologies agreed to buy CentralReach from Insight Partners in 2025."

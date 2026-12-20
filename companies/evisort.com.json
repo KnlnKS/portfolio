@@ -5,5 +5,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "Workday bought Evisort in 2024, and its domain now lands on workday.com."
+  }
 }

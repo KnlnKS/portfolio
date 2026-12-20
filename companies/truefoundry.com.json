@@ -10,5 +10,9 @@
     "board": "truefoundry"
   },
   "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "It bought Seldon AI in June 2026, its site carries posts through November 2026, and no sale or shutdown of TrueFoundry is reported."
+  }
 }

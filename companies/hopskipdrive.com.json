@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "hopskipdrive"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with new market launches in late 2026, and no sale or shutdown is reported."
+  }
 }

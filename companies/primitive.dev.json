@@ -1,6 +1,6 @@
 {
   "name": "primitive",
-  "status": "active",
+  "status": "private",
   "description": "communication for agents",
   "describedBy": "y-combinator",
   "investors": [

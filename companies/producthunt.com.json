@@ -7,5 +7,11 @@
     "a16z",
     "y-combinator",
     "gv"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "producthunt"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

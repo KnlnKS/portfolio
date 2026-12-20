@@ -9,5 +9,9 @@
     "ats": "rippling",
     "board": "bonusly"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer and recent product launches on its press page, and no sale or shutdown is reported."
+  }
 }

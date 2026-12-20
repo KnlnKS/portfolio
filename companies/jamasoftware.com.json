@@ -7,6 +7,11 @@
     "insight-partners",
     "madrona"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "jamasoftware"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Francisco Partners acquired Jama Software in 2024."

@@ -1,6 +1,6 @@
 {
   "name": "Quora",
-  "status": "active",
+  "status": "private",
   "description": "Question-and-answer platform where users ask, answer, and follow topics they care about.",
   "describedBy": "craft-ventures",
   "investors": [

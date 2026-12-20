@@ -1,6 +1,6 @@
 {
   "name": "Assured",
-  "status": "active",
+  "status": "private",
   "description": "P&C carriers run the most widely deployed AI in claims, from First Notice of Loss to settlement. Book a demo.",
   "describedBy": "assured.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current claims AI products, and no sale or shutdown is reported."
   }
 }

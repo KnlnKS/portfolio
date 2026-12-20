@@ -7,5 +7,10 @@
     "y-combinator",
     "craft-ventures",
     "softbank-vision-fund"
-  ]
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "vendr"
+  },
+  "searched": "2026-12-20"
 }

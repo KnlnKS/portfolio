@@ -1,6 +1,6 @@
 {
   "name": "Sentrial",
-  "status": "active",
+  "status": "private",
   "description": "Turn production failures into your next improvement. Find agent issues, build regression tests, and compare changes before your next release.",
   "describedBy": "sentrial.com",
   "investors": [

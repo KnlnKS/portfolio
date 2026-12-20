@@ -1,6 +1,6 @@
 {
   "name": "Mojo Vision",
-  "status": "active",
+  "status": "private",
   "description": "Mojo Vision is the Invisible Computing Company, dedicated to developing augmented reality products and solutions that re-imagine the intersection of ideas, information and people.",
   "describedBy": "nea",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current micro-LED display pages, and no sale or shutdown is reported."
   }
 }

@@ -12,7 +12,7 @@
   "searched": "2026-12-11",
   "override": {
     "name": "Flora",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "florafauna.ai"
     ],

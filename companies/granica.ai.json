@@ -1,6 +1,6 @@
 {
   "name": "Granica",
-  "status": "active",
+  "status": "private",
   "description": "A data reduction engine that uses machine learning on cloud object stores to do deduplication, compression, tokenization, and caching.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current research and products, and no sale or shutdown is reported."
   }
 }

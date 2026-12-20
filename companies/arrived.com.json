@@ -6,7 +6,7 @@
     "neo"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "breezy",
       "board": "arrived"

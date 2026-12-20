@@ -5,5 +5,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "public",
+    "why": "Visional, the holding company of BizReach, has traded on the Tokyo Stock Exchange (4194) since April 2021."
+  }
 }

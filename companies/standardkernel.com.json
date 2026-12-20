@@ -1,6 +1,6 @@
 {
   "name": "Standard Kernel",
-  "status": "active",
+  "status": "private",
   "description": "Standard Kernel builds AI technology that makes the core software running on GPUs and other accelerators faster and more efficient.",
   "describedBy": "general-catalyst",
   "investors": [

@@ -8,7 +8,7 @@
   "searched": "2026-12-11",
   "override": {
     "name": "YO",
-    "fallback": "active",
+    "fallback": "private",
     "why": "The Exponential team launched the YO yield product in May 2025, the domain forwards to yo.xyz, and no sale or shutdown is reported. Renamed Exponential.fi to YO; exponential.fi forwards to yo.xyz."
   }
 }

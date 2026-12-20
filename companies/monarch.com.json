@@ -1,6 +1,6 @@
 {
   "name": "Monarch",
-  "status": "active",
+  "status": "private",
   "description": "Monarch is a money management platform that helps users create a financial plan, budget, and track their goals.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "monarchmoney.com"
     ],

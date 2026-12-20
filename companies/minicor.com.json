@@ -1,6 +1,6 @@
 {
   "name": "Minicor",
-  "status": "active",
+  "status": "private",
   "description": "Minicor agentically builds self-healing automations on any no-API system, then hands you an API endpoint to call.",
   "describedBy": "minicor.com",
   "investors": [

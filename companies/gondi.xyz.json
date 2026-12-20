@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "private",
+    "why": "It resumed lending and compensated users after a $230,000 contract exploit in March 2026, and no sale or shutdown is reported."
+  }
 }

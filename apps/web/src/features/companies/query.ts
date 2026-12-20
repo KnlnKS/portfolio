@@ -25,7 +25,6 @@ export class SearchCompanies extends Query.Service<SearchCompanies>()(
 export const toCompanyQuery = (
   search: (typeof CompaniesRoute.Type)["search"]
 ): CompanyQuery => ({
-  hiring: Boolean(search.hiring),
   ...investorsIn(search.inv),
   page: search.page,
   q: search.q ?? "",

@@ -1,6 +1,6 @@
 {
   "name": "Archgen Labs",
-  "status": "active",
+  "status": "private",
   "description": "Archgen Labs builds an AI agent for chip physical design. It reads timing, DRC and congestion evidence, patches the flow, and keeps every fix. Backed by YC.",
   "describedBy": "archgenlabs.com",
   "investors": [

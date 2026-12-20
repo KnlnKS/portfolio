@@ -1,6 +1,6 @@
 {
   "name": "Baz",
-  "status": "active",
+  "status": "private",
   "description": "A cloud-native control platform for managing and reviewing code.",
   "describedBy": "battery-ventures",
   "investors": [

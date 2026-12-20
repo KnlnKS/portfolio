@@ -1,6 +1,6 @@
 {
   "name": "Flock Freight",
-  "status": "active",
+  "status": "private",
   "description": "Flock Freight is using proprietary algorithms to optimize transit routes and pool multiple shipments together into one full truckload.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current services, and no sale or shutdown is reported."
   }
 }

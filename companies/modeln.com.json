@@ -7,7 +7,7 @@
     "accel"
   ],
   "override": {
-    "status": "active",
+    "status": "private",
     "board": {
       "ats": "lever",
       "board": "modeln"

@@ -1,6 +1,6 @@
 {
   "name": "Elephant Healthcare",
-  "status": "active",
+  "status": "private",
   "description": "Elephant builds the core software health systems depend on, from national health records with ElephantOS to point-of-care ultrasound programs with ElephantSono.",
   "describedBy": "elephant.healthcare",
   "investors": [

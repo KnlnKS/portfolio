@@ -1,6 +1,6 @@
 {
   "name": "Gradium",
-  "status": "active",
+  "status": "private",
   "description": "Gradium builds the technological backbone, models and infrastructure, to support all voice applications.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a current voice API product, and no sale or shutdown is reported."
   }
 }

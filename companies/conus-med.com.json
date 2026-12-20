@@ -1,6 +1,6 @@
 {
   "name": "CONUS",
-  "status": "active",
+  "status": "private",
   "description": "CONUS structures fragmented medical device information for surgeons.",
   "describedBy": "conus-med.com",
   "investors": [

@@ -13,7 +13,7 @@
   "searched": "2026-12-15",
   "override": {
     "name": "AGI, Inc.",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "multion.ai"
     ],

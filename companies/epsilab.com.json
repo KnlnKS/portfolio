@@ -1,6 +1,6 @@
 {
   "name": "Epsilab",
-  "status": "active",
+  "status": "private",
   "description": "Long horizon reinforcement learning environments from real-life data",
   "describedBy": "y-combinator",
   "investors": [

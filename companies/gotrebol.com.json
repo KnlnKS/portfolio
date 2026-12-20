@@ -1,6 +1,6 @@
 {
   "name": "Trébol",
-  "status": "active",
+  "status": "private",
   "description": "API de IA para validar documentos legales. Extrae datos de actas a JSON y cruza con SIGER/Renapo automáticamente. Tu back-office, en piloto automático.",
   "describedBy": "gotrebol.com",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "soona",
-  "status": "active",
+  "status": "private",
   "description": "Soona allows you to create, manage, and optimize product content for all your listings and channels.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

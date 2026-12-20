@@ -1,6 +1,6 @@
 {
   "name": "Adaption",
-  "status": "active",
+  "status": "private",
   "description": "Everything intelligent adapts. So should AI.",
   "describedBy": "neo",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported."
   }
 }

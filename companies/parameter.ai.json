@@ -1,6 +1,6 @@
 {
   "name": "Parameter",
-  "status": "active",
+  "status": "private",
   "description": "Autonomous AI agents that pentest like a real adversary, with continuous penetration testing across your code, cloud and dependencies, every finding proven.",
   "describedBy": "parameter.ai",
   "investors": [

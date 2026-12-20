@@ -1,6 +1,6 @@
 {
   "name": ".Wave",
-  "status": "active",
+  "status": "private",
   "description": "Dedicated inference with guaranteed latency. Streaming models for speech and conversation.",
   "describedBy": "dotwave.ai",
   "investors": [

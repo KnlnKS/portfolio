@@ -5,6 +5,11 @@
   "investors": [
     "redpoint"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "tibco.wd5.myworkdayjobs.com/Cloud_Software_Group"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by Citrix in July 2011."

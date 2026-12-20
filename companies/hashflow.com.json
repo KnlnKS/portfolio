@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "fallback": "private",
+    "why": "Its trading app and documentation are live, and neither names a buyer or a wind-down."
+  }
 }

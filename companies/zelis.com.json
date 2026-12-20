@@ -1,6 +1,6 @@
 {
   "name": "Zelis",
-  "status": "active",
+  "status": "private",
   "description": "Provider of healthcare technology solutions that bridge the gaps and align interests across payers, providers, and healthcare consumers.",
   "describedBy": "norwest",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live (it blocks automated requests), and no sale or shutdown was found."
   }
 }

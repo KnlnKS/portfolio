@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is up but blocks automated access, and Intel Capital's page shows a Series C of over 10M euros led by Samsung Ventures in February 2025 and no sale."
+  }
 }

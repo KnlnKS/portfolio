@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site responds (blocking scripts) and no sale or shutdown was found, though this could not be searched."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Lydian",
-  "status": "active",
+  "status": "private",
   "description": "Lydian is on a mission to decarbonize the aviation industry.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -12,7 +12,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "lydianlabsinc.com"
     ],

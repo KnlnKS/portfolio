@@ -1,6 +1,6 @@
 {
   "name": "Luna Park",
-  "status": "active",
+  "status": "private",
   "description": "Virtual and live interactive corporate game show platform",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-19",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The domain now shows Quinn AI at meetquinn.ai, which appears to be the same company's new name, and the site is live."
   }
 }

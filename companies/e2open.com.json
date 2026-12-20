@@ -5,6 +5,11 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "e2openllc"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "WiseTech Global acquired e2open, which had been listed on NYSE, in 2025."

@@ -1,6 +1,6 @@
 {
   "name": "Beamery",
-  "status": "active",
+  "status": "private",
   "description": "Beamery is a provider of recruiting software that transforms the way companies hire the best talent.",
   "describedBy": "index-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and 2026 reports show layoffs but no acquisition or shutdown."
   }
 }

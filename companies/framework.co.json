@@ -10,5 +10,9 @@
     "board": "framework"
   },
   "guessed": true,
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live as Framework Automation, Inc. with hiring pages updated in July 2026, and no sale or shutdown is reported."
+  }
 }

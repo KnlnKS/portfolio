@@ -22,7 +22,6 @@ import {
 import { byName, foldable, lazy, markHits, tokens } from "./text.ts";
 
 export const CompanyQuery = Schema.Struct({
-  hiring: Schema.Boolean,
   investors: Schema.Array(Schema.String),
   page: Schema.Int,
   q: Schema.String,
@@ -33,7 +32,6 @@ export const CompanyQuery = Schema.Struct({
 export type CompanyQuery = typeof CompanyQuery.Type;
 
 export const ALL_COMPANIES: CompanyQuery = {
-  hiring: false,
   investors: [],
   page: 1,
   q: "",
@@ -121,7 +119,7 @@ const rowAt = (directory: Directory, at: number): CompanyRow => ({
   logo: directory.logo[at] === 1,
   name: stringAt(directory.name, at),
   slug: stringAt(directory.slug, at),
-  status: uncode(STATUSES, directory.status[at]),
+  status: uncode(STATUSES, directory.status[at]) ?? STATUSES[0],
 });
 
 export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
@@ -148,7 +146,6 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
   for (let step = 0; step < directory.count; step += 1) {
     const at = order ? (order[step] ?? 0) : step;
     if (
-      (query.hiring && directory.jobs[at] === 0) ||
       (statuses.length > 0 && !statuses.includes(directory.status[at] ?? 0)) ||
       (backed && backed[at] !== 1) ||
       shunned?.[at] === 1 ||

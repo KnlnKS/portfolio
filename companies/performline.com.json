@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live in 2026 with no parent named, and the only acquisitions found are ones PerformLine made."
   }
 }

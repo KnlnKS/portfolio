@@ -5,5 +5,11 @@
   "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "earnest"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

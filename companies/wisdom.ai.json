@@ -1,6 +1,6 @@
 {
   "name": "Wisdom AI",
-  "status": "active",
+  "status": "private",
   "description": "The AI data analyst for the enterprise",
   "describedBy": "kleiner-perkins",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "askwisdom.ai"
     ],

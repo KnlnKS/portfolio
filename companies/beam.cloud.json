@@ -1,6 +1,6 @@
 {
   "name": "Beam",
-  "status": "active",
+  "status": "private",
   "description": "Sandboxes, VMs and GPUs for agents and models. Launch machines in half a second and only pay while your code is running.",
   "describedBy": "beam.cloud",
   "investors": [

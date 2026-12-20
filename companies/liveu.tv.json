@@ -5,5 +5,10 @@
   "describedBy": "liveu.tv",
   "investors": [
     "lightspeed"
-  ]
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "liveu/90.00c"
+  },
+  "searched": "2026-12-20"
 }

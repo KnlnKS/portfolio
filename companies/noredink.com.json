@@ -5,5 +5,10 @@
   "describedBy": "noredink.com",
   "investors": [
     "gv"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "noredink"
+  },
+  "searched": "2026-12-20"
 }

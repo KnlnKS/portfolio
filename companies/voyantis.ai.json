@@ -9,5 +9,9 @@
     "ats": "comeet",
     "board": "voyantis/86.00b"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, current customer stories and careers, and no sale or shutdown is reported."
+  }
 }

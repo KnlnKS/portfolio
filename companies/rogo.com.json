@@ -1,6 +1,6 @@
 {
   "name": "Rogo",
-  "status": "active",
+  "status": "private",
   "description": "AI built for the most ambitious firms in finance",
   "describedBy": "general-catalyst",
   "investors": [
@@ -17,7 +17,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "rogo.ai"
     ],

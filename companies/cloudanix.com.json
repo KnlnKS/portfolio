@@ -1,6 +1,6 @@
 {
   "name": "Cloudanix",
-  "status": "active",
+  "status": "private",
   "description": "Unified cloud security platform for AWS, Azure, GCP, and Kubernetes. CNAPP with CSPM, CIEM, CWPP, CDR, and JIT Access. Start your free trial now.",
   "describedBy": "cloudanix.com",
   "investors": [

@@ -5,5 +5,11 @@
   "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "slice"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

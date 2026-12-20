@@ -5,5 +5,9 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with four current shows and a 2026 Dynamo Media Group footer, and it states no sale or shutdown."
+  }
 }

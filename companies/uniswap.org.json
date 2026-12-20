@@ -15,7 +15,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "status": "active",
+    "status": "private",
     "why": "Uniswap Labs has never listed shares; firms marking it exited mean their token or stake, not the company."
   }
 }

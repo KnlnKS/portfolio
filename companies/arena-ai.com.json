@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "arena-ai.com forwards to arenaphysica.com, which announced a global deployment with Mercedes-Benz in 2026."
   }
 }

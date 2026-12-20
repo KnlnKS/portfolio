@@ -1,11 +1,17 @@
 {
   "name": "Roku",
   "status": "public",
-  "description": "Roku provides the simplest way to stream entertainment to your TV. On your terms. With more channels than any other streaming player.",
+  "description": "Roku provides the simplest way to stream entertainment to your TV. On your terms. With thousands of available channels to choose from.",
   "describedBy": "roku.com",
   "investors": [
     "menlo-ventures"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "roku"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Fox Corporation completed its roughly $22 billion cash-and-stock acquisition of Roku on 6 November 2026; Roku filed an 8-K (item 2.01), a Form 25 delisting from Nasdaq that day and a Form 15 on 16 November 2026."

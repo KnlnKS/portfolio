@@ -8,7 +8,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current positioning as physical AI for CAD and 3D data."
   }
 }

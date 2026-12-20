@@ -1,6 +1,6 @@
 {
   "name": "East River Source Control",
-  "status": "active",
+  "status": "private",
   "description": "East River Source Control is building source control for humans and machines on top of Jujutsu (jj), for modern code collaboration at any scale.",
   "describedBy": "amplify-partners",
   "investors": [

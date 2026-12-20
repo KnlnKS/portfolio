@@ -1,6 +1,6 @@
 {
   "name": "Clay",
-  "status": "active",
+  "status": "private",
   "description": "Go to market with unique data—and the ability to act on it.",
   "describedBy": "sapphire-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products and no sale or shutdown is reported."
   }
 }

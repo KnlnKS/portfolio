@@ -1,6 +1,6 @@
 {
   "name": "Maisonette",
-  "status": "active",
+  "status": "private",
   "description": "Your favorite kids brands and independent boutiques, all in one magical place. Shop Maisonette for the best in kids clothing, furniture, decor, or toys.",
   "describedBy": "maisonette.com",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its shop site is live and no sale or shutdown was found."
   }
 }

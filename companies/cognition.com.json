@@ -1,6 +1,6 @@
 {
   "name": "Cognition",
-  "status": "active",
+  "status": "private",
   "description": "Develops Devin, an autonomous AI software engineer that plans, writes, tests, and ships production code within a team’s existing codebase and development tools.",
   "describedBy": "a16z",
   "investors": [

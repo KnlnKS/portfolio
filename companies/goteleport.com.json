@@ -1,6 +1,6 @@
 {
   "name": "Teleport",
-  "status": "active",
+  "status": "private",
   "description": "Teleport unifies human, machine, and AI identities with strong identity implementation to speed up engineering, improve resiliency, and secure AI in production.",
   "describedBy": "goteleport.com",
   "investors": [

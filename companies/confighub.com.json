@@ -1,6 +1,6 @@
 {
   "name": "ConfigHub",
-  "status": "active",
+  "status": "private",
   "description": "Production change is now the bottleneck. With ConfigHub, people and agents change live systems as fast as software is written. Every change coordinated, checked and recorded.",
   "describedBy": "confighub.com",
   "investors": [

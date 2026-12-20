@@ -1,6 +1,6 @@
 {
   "name": "Devtron",
-  "status": "active",
+  "status": "private",
   "description": "Simplify Kubernetes operations with Devtron, the AI for DevOps platform that unifies application, infrastructure, and cost management with smart pipelines.",
   "describedBy": "devtron.ai",
   "investors": [

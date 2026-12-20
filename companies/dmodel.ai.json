@@ -1,6 +1,6 @@
 {
   "name": "d_model",
-  "status": "active",
+  "status": "private",
   "description": "Look inside the model",
   "describedBy": "y-combinator",
   "investors": [

@@ -9,6 +9,12 @@
     "coatue",
     "accel"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "bereal"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "aliases": [
       "bere.al"

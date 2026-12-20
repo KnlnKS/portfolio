@@ -1,6 +1,6 @@
 {
   "name": "Gritt",
-  "status": "active",
+  "status": "private",
   "description": "Gritt is an intelligent system that combines robotics and AI to build the infrastructure that pulls society forward.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current product pages, and no sale or shutdown is reported."
   }
 }

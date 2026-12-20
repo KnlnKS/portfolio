@@ -1,6 +1,6 @@
 {
   "name": "Instance",
-  "status": "active",
+  "status": "private",
   "description": "High-throughput DNA synthesis generating AI training data for biology.",
   "describedBy": "union-square-ventures",
   "investors": [

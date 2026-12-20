@@ -1,6 +1,6 @@
 {
   "name": "Root",
-  "status": "active",
+  "status": "private",
   "description": "Aikido creates CVE-free container images at an unprecedented pace, enabling you to fix vulnerabilities for all projects without risking any breakage.",
   "describedBy": "root.io",
   "investors": [

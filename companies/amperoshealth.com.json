@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "amperoshealth.com forwards to amperos.com, and Amperos raised a $16M Series A led by Bessemer in April 2026."
   }
 }

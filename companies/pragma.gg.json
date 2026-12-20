@@ -1,6 +1,6 @@
 {
   "name": "Pragma",
-  "status": "active",
+  "status": "private",
   "description": "Pragma is a backend game engine that enables multiplayer and social games while providing developers with full extensibility, visibility and scalability. The platform is made up of five interconnected applications: accounts & social, payments, player data, telemetry, and game loop. Pragma is built by engineering leaders that built platforms for some of the largest live service games like League of Legends, Valorant, Plants vs Zombies 2, and Eve Online.",
   "describedBy": "insight-partners",
   "investors": [

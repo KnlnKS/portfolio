@@ -9,5 +9,9 @@
     "ats": "breezy",
     "board": "beli"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with the current app, and no sale or shutdown is reported."
+  }
 }

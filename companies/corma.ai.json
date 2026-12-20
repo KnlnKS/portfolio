@@ -1,6 +1,6 @@
 {
   "name": "Corma",
-  "status": "active",
+  "status": "private",
   "description": "Corma is the first frontier AI lab for defensive cybersecurity, building foundation models toward superintelligence for cyber defense. AI has given attackers unprecedented speed, sophistication and scale, but it hasn’t elevated defensive security in the same way. Corma’s mission is to make sure the defenders win the intelligence race in cybersecurity—and every challenge that comes next.",
   "describedBy": "sequoia",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with its cybersecurity AI lab, and no sale or shutdown is reported."
   }
 }

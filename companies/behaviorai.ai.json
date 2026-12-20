@@ -5,5 +5,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer naming Khosla Ventures as lead investor, and a search found no sale or shutdown."
+  }
 }

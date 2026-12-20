@@ -1,6 +1,6 @@
 {
   "name": "Hoplite",
-  "status": "active",
+  "status": "private",
   "description": "Deploy a swarm of coding agents on the cloud",
   "describedBy": "y-combinator",
   "investors": [

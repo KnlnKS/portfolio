@@ -18,7 +18,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "status": "active",
+    "status": "private",
     "why": "Mirantis bought Docker Enterprise in 2019; Docker itself is independent."
   }
 }

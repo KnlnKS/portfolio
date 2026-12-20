@@ -10,5 +10,11 @@
     "coatue",
     "accel",
     "thrive-capital"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "melio-payments"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

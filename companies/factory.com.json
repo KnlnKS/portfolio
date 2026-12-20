@@ -1,6 +1,6 @@
 {
   "name": "Factory",
-  "status": "active",
+  "status": "private",
   "description": "Factory brings autonomy to software engineering with Droids that automate coding, testing, and deployment for startups and enterprises.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -18,7 +18,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "factory.ai"
     ],

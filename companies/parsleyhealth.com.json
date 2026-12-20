@@ -10,5 +10,9 @@
     "board": "parsleyhealth"
   },
   "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and enrolling members with Robin Berzin still chief executive, and no sale or shutdown is reported."
+  }
 }

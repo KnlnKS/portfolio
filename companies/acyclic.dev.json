@@ -1,6 +1,6 @@
 {
   "name": "Acyclic Labs",
-  "status": "active",
+  "status": "private",
   "description": "Benchmarks, RL envs and infra for scaling agent swarms",
   "describedBy": "y-combinator",
   "investors": [

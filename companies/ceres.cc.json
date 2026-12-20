@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live describing its photonic AI inference chips, and no sale or shutdown is reported."
   }
 }

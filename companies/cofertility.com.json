@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and it published a fertility-knowledge survey in November 2026; no sale or shutdown is reported."
   }
 }

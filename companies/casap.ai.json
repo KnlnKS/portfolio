@@ -1,6 +1,6 @@
 {
   "name": "Casap",
-  "status": "active",
+  "status": "private",
   "description": "Casap combines AI agents and financial services expertise to resolve disputes, fraud, claims, collections and more, from first signal to final outcome.",
   "describedBy": "casap.ai",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-09",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "casaphq.com"
     ],

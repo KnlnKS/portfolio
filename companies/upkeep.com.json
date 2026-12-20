@@ -9,5 +9,10 @@
     "y-combinator",
     "bain-capital-ventures",
     "emergence"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "upkeep"
+  },
+  "searched": "2026-12-20"
 }

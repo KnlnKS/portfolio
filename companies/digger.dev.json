@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Digger renamed its open-source project OpenTaco in November 2025 after a $3.6M seed led by Initialized, and its site is live."
   }
 }

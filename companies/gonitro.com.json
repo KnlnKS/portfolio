@@ -6,8 +6,13 @@
   "investors": [
     "battery-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
-    "why": "Taken private by Potentia Capital in 2023."
+    "board": {
+      "ats": "greenhouse",
+      "board": "nitrosoftwareinc"
+    },
+    "why": "Taken private by Potentia Capital in 2023. Nitro hires on its own board; its domain is not named like it."
   }
 }

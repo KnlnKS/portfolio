@@ -1,6 +1,6 @@
 {
   "name": "Orchestra",
-  "status": "active",
+  "status": "private",
   "description": "Self-optimizing neocloud that cuts LLM costs by 100x",
   "describedBy": "y-combinator",
   "investors": [

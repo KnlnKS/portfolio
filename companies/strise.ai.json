@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Strise is a funded AML startup with a live site and no reported sale or shutdown."
   }
 }

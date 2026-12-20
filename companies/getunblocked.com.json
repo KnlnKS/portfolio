@@ -1,6 +1,6 @@
 {
   "name": "Unblocked",
-  "status": "active",
+  "status": "private",
   "description": "Unblocked helps answer questions software development teams have about their applications.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current product pages, and no sale or shutdown was found."
   }
 }

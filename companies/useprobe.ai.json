@@ -1,6 +1,6 @@
 {
   "name": "Probe",
-  "status": "active",
+  "status": "private",
   "description": "An agent-native Weights & Biases alternative. Claude Code, Codex and Cursor log your training runs, metrics and decisions, so AI researchers move faster.",
   "describedBy": "useprobe.ai",
   "investors": [

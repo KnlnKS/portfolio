@@ -1,6 +1,6 @@
 {
   "name": "The Forecasting Company",
-  "status": "active",
+  "status": "private",
   "description": "Open-weights time-series forecasting foundation models (t0-gamma, Apache-2.0) and a forecasting API, from a Paris research lab backed by Y Combinator.",
   "describedBy": "theforecastingcompany.com",
   "investors": [

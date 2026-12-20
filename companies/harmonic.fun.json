@@ -1,6 +1,6 @@
 {
   "name": "Harmonic",
-  "status": "active",
+  "status": "private",
   "description": "The artificial intelligence platform leading the development of Mathematical Superintelligence (MSI).",
   "describedBy": "index-ventures",
   "investors": [
@@ -16,7 +16,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported for the mathematical AI company."
   }
 }

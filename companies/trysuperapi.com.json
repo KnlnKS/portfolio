@@ -1,6 +1,6 @@
 {
   "name": "SuperAPI",
-  "status": "active",
+  "status": "private",
   "description": "Programmable API gateway that makes APIs cacheable",
   "describedBy": "y-combinator",
   "investors": [

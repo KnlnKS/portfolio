@@ -1,6 +1,6 @@
 {
   "name": "Incorta",
-  "status": "active",
+  "status": "private",
   "description": "Incorta is the governed data and AI platform for the enterprise. Connect live, detailed data across all systems to build trusted AI solutions and agents.",
   "describedBy": "incorta.com",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current data platform pages, and no sale or shutdown is reported."
   }
 }

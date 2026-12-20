@@ -1,6 +1,6 @@
 {
   "name": "Outrider",
-  "status": "active",
+  "status": "private",
   "description": "Outrider, the pioneer in autonomous yard operations for logistics hubs, helps large enterprises improve safety and increase efficiency. The only company exclusively focused on automating all aspects of yard operations, Outrider eliminates manual tasks that are hazardous and repetitive. Outrider’s mission is to drive the rapid adoption of sustainable freight transportation by deploying zero-emission systems.",
   "describedBy": "8vc",
   "investors": [
@@ -15,7 +15,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current autonomous yard products, and no sale or shutdown is reported."
   }
 }

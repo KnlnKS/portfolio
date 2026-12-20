@@ -1,6 +1,6 @@
 {
   "name": "Truewind",
-  "status": "active",
+  "status": "private",
   "description": "AI agents that turn bank statements and workpapers into GL-ready journal entries, reconciliations and SOPs in Sage Intacct, QuickBooks and NetSuite.",
   "describedBy": "truewind.ai",
   "investors": [

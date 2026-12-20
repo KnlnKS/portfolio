@@ -1,6 +1,6 @@
 {
   "name": "Nango",
-  "status": "active",
+  "status": "private",
   "description": "Nango is the tool-calling layer for AI agents, with 27,000+ tools across 1,800+ APIs.",
   "describedBy": "nango.dev",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Atomic",
-  "status": "active",
+  "status": "private",
   "description": "API that lets companies embed investment accounts into their services",
   "describedBy": "y-combinator",
   "investors": [

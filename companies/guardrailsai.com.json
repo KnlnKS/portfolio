@@ -3,5 +3,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "fallback": "acquired",
+    "why": "Harvey bought Guardrails AI in September 2026 and its founders joined Harvey; the domain now serves a Framer 'site not found' page."
+  }
 }

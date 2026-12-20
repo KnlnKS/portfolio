@@ -5,5 +5,10 @@
   "describedBy": "norwest",
   "investors": [
     "norwest"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "srsacquiom"
+  },
+  "searched": "2026-12-20"
 }

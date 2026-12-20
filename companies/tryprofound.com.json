@@ -1,6 +1,6 @@
 {
   "name": "Profound",
-  "status": "active",
+  "status": "private",
   "description": "Profound is an AI visibility and content creation platform that helps brands monitor and optimize how they appear in AI-powered search results. As consumers increasingly turn to AI assistants for product research, Profound gives marketers the tools to control their presence in AI systems. Profound empowers businesses to win in a future where AI agents, not blue links, drive discovery.",
   "describedBy": "sequoia",
   "investors": [
@@ -17,7 +17,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

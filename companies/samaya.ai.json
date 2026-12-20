@@ -1,6 +1,6 @@
 {
   "name": "Samaya AI",
-  "status": "active",
+  "status": "private",
   "description": "Samaya AI equips finance professionals to build expert AI agents that accelerate research, streamline analysis, and enhance decision-making.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown was found."
   }
 }

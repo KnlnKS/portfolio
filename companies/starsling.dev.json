@@ -1,6 +1,6 @@
 {
   "name": "StarSling",
-  "status": "active",
+  "status": "private",
   "description": "Fast GitHub Actions runners: a drop-in replacement for ubuntu-latest, up to 10x faster, with AI agents that open CI optimization PRs on your repos.",
   "describedBy": "starsling.dev",
   "investors": [

@@ -1,0 +1,17 @@
+{
+  "name": "Akaidentity",
+  "description": "AKA embeds forward deployed security engineers with AI-first teams. The Security Factory builds the controls your environment needs and keeps them current.",
+  "describedBy": "akaidentity.io",
+  "investors": [
+    "m12"
+  ],
+  "searched": "2026-12-17",
+  "override": {
+    "name": "AKA Security",
+    "fallback": "private",
+    "aliases": [
+      "akaidentity.io"
+    ],
+    "why": "It renamed itself AKA Security: the domain redirects to akasecurity.io, which is live with a 2026 footer and names no buyer."
+  }
+}

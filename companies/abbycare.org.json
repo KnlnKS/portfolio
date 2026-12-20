@@ -8,7 +8,7 @@
     "thrive-capital"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "ashby",
       "board": "abby-care"

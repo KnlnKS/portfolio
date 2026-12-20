@@ -1,6 +1,6 @@
 {
   "name": "Vorlon",
-  "status": "active",
+  "status": "private",
   "description": "Monitor every agent action and enforce policy before transactions complete across SaaS, cloud, and homegrown systems.",
   "describedBy": "vorlon.io",
   "investors": [

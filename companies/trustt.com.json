@@ -5,5 +5,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with current banking products for Indian lenders and describes Trustt as formerly Novopay; it states no sale or shutdown."
+  }
 }

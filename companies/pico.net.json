@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "picoquantitativetrading"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "It remains backed by Golden Gate Capital after a scrapped SPAC listing in 2022, its site is live with 2026 news, and no sale or listing is reported."
+  }
 }

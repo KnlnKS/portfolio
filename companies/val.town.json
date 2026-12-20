@@ -1,6 +1,6 @@
 {
   "name": "Val Town",
-  "status": "active",
+  "status": "private",
   "description": "Val Town is a collaborative platform for writing, deploying, and running JavaScript and TypeScript code in the cloud.",
   "describedBy": "accel",
   "investors": [

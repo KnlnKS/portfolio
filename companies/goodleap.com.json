@@ -1,6 +1,6 @@
 {
   "name": "Good Leap",
-  "status": "active",
+  "status": "private",
   "description": "Mission-driven company aiming to address climate change by providing seamless, low-cost residential solar loans and home mortgages.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

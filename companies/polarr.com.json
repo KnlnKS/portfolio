@@ -8,7 +8,7 @@
     "pear-vc"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and lists current photo and video editing apps, with no sale reported."
   }
 }

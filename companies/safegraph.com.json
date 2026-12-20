@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-14",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live (copyright 2026) and no acquisition or shutdown was found."
   }
 }

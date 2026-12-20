@@ -1,6 +1,6 @@
 {
   "name": "Exla",
-  "status": "active",
+  "status": "private",
   "description": "Building agents that reads logs and fixes issues on your behalf.",
   "describedBy": "y-combinator",
   "investors": [

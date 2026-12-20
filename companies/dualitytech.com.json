@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, it announced a Capgemini partnership in June 2026, and no sale or shutdown is reported."
+  }
 }

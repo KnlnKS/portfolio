@@ -5,5 +5,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live selling its drawing apps with a 2016-2025 footer, and no sale or shutdown is reported."
+  }
 }

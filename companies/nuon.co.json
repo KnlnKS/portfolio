@@ -1,6 +1,6 @@
 {
   "name": "Nuon",
-  "status": "active",
+  "status": "private",
   "description": "Nuon helps you run your app on your customer's cloud.",
   "describedBy": "redpoint",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-18",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Reports through late 2025 show it operating after its 2024 launch with 16.5 million dollars, and no sale is reported."
   }
 }

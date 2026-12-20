@@ -8,5 +8,10 @@
     "battery-ventures",
     "felicis",
     "nea"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "scopely"
+  },
+  "searched": "2026-12-20"
 }

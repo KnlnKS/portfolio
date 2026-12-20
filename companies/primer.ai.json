@@ -1,6 +1,6 @@
 {
   "name": "PrimerAI",
-  "status": "active",
+  "status": "private",
   "description": "Primer lets organizations quickly explore and utilize the world's exponentially growing sources of text-based information.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-19",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown was found."
   }
 }

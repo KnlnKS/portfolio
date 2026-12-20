@@ -5,5 +5,10 @@
   "describedBy": "dollarshaveclub.com",
   "investors": [
     "a16z"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dollarshaveclub"
+  },
+  "searched": "2026-12-20"
 }

@@ -1,6 +1,6 @@
 {
   "name": "The Exploration Company",
-  "status": "active",
+  "status": "private",
   "description": "The Exploration Company builds Nyx, a reusable space capsule carrying cargo to and from space stations, and Storm, a high-thrust European rocket engine.",
   "describedBy": "exploration.space",
   "investors": [

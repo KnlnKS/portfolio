@@ -1,6 +1,6 @@
 {
   "name": "dari.dev",
-  "status": "active",
+  "status": "private",
   "description": "The coding agent router. Keep Claude Code, Codex, OpenCode or Pi, and Dari picks the model for each turn, aware of provider caches, behind one endpoint.",
   "describedBy": "dari.dev",
   "investors": [

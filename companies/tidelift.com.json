@@ -1,6 +1,6 @@
 {
   "name": "Tidelift",
-  "status": "active",
+  "status": "private",
   "description": "SonarQube provides advanced SAST, SCA & secrets detection to secure your SDLC. Scan 40+ languages for vulnerabilities. Start your free trial today.",
   "describedBy": "tidelift.com",
   "investors": [

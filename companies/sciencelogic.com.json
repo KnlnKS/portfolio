@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "sciencelogic"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with its current Skylar platform and a 2026 IDC report, and no sale or listing is reported."
+  }
 }

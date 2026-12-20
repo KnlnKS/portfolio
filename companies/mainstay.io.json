@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "mainstay"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "It raised $18M and bought Truelist in September 2026, and no sale or shutdown of Mainstay is reported."
+  }
 }

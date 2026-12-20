@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "freeformfuture.com"
     ],

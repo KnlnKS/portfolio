@@ -5,5 +5,10 @@
   "describedBy": "taskrabbit.com",
   "investors": [
     "lightspeed"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "taskrabbit"
+  },
+  "searched": "2026-12-20"
 }

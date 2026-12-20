@@ -1,6 +1,6 @@
 {
   "name": "Syllable",
-  "status": "active",
+  "status": "private",
   "description": "Syllable is an AI powered healthcare services company that transforms the way healthcare systems initiate and cultivate relationships with patients.",
   "describedBy": "nea",
   "investors": [
@@ -12,7 +12,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current AI agent products and no sale or shutdown is reported."
   }
 }

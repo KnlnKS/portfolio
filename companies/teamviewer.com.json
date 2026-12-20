@@ -6,5 +6,10 @@
   "investors": [
     "insight-partners",
     "bessemer"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "teamviewer.teamtailor.com"
+  },
+  "searched": "2026-12-20"
 }

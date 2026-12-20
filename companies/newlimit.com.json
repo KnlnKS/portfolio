@@ -1,6 +1,6 @@
 {
   "name": "NewLimit",
-  "status": "active",
+  "status": "private",
   "description": "NewLimit is a biotechnology company working to extend human healthspan by developing epigenetic reprogramming therapies.",
   "describedBy": "8vc",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current research and roles, and no sale is reported."
   }
 }

@@ -11,7 +11,6 @@ import {
 } from "effect/ui/html";
 import {
   ArrowDownUp,
-  BriefcaseBusiness,
   ChevronDown,
   Circle,
   CircleDot,
@@ -52,7 +51,6 @@ const written = (attrs: SVGProps): Record<string, string> =>
   );
 
 const ICONS = {
-  briefcase: BriefcaseBusiness,
   check: SquareCheck,
   chevron: ChevronDown,
   circle: Circle,

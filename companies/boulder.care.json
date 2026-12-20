@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live at boulder.care with a 2026 copyright and it raised funding in 2024; no sale is reported."
   }
 }

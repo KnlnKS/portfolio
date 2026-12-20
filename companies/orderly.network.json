@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer and it kept launching markets through 2026; it has a token but no listed shares."
+  }
 }

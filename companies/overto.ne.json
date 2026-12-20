@@ -10,5 +10,9 @@
     "board": "overtone"
   },
   "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "It was spun out of Hinge in December 2025 as an independent company, raised $18M from investors including Match Group and FirstMark, and launched in New York in 2026; no sale is reported."
+  }
 }

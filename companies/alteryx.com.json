@@ -8,6 +8,11 @@
     "iconiq",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "alteryx.wd108.myworkdayjobs.com/AlteryxCareers"
+  },
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Taken private by Clearlake and Insight Partners in 2024."

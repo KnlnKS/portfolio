@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "It announced a ChatGPT integration in June 2026 and remains independent despite a reported valuation drop."
   }
 }

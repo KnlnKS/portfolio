@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "compute-desk"
   },
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "It left stealth in November 2026 with a $45M round led by Lightspeed and publishes daily GPU price indexes; no sale or shutdown is reported."
+  }
 }

@@ -7,8 +7,13 @@
     "ribbit-capital",
     "first-round"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "kiavi"
+  },
+  "searched": "2026-12-20",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current lending products, and no sale or shutdown is reported."
   }
 }

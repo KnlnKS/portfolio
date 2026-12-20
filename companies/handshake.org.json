@@ -1,6 +1,6 @@
 {
   "name": "Handshake",
-  "status": "active",
+  "status": "private",
   "description": "Decentralized naming and certificate authority.",
   "describedBy": "greylock",
   "investors": [

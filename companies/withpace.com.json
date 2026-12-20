@@ -1,6 +1,6 @@
 {
   "name": "Pace",
-  "status": "active",
+  "status": "private",
   "description": "Pace is the AI operations partner for the world’s leading insurers. They combine AI agents with deep industry expertise to automate mission critical back-office operations.",
   "describedBy": "sequoia",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current pages, and no sale or shutdown is reported."
   }
 }

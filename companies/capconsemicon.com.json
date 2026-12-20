@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is up as a script-rendered app describing its die bonders, and a search found funding rounds but no listing, sale or shutdown."
+  }
 }

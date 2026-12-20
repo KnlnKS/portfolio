@@ -67,7 +67,7 @@ Up to four requests run at once per host, 12 per cluster and 24 across Workday. 
 - **Job boards**: `apps/sync/src/ats`, for Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover, Comeet, Workable, Workday, Breezy, SmartRecruiters, Deel, HiBob, Leapsome, Recruitee, Teamtailor and Work at a Startup. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it. A company has jobs only when a board is found.
 - **Places**: [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 
-Companies are merged by website domain. Each is `active`, `public`, `acquired` or `inactive` (shut down), or has no status when no investor says; acquired and inactive companies are listed without jobs. A correction checked by hand goes in the company's record under `override`, which discovery never changes.
+Companies are merged by website domain. An investor lists each as `private`, `public`, `acquired` or `inactive` (shut down), or says nothing. The site lists a company only while it is private, public or acquired and has open jobs; one no investor labels stays off until a person checks it and records a `fallback`. A correction checked by hand goes in the company's record under `override`, which discovery never changes.
 
 The source carries no comments. [.brain/](.brain/README.md) holds what it cannot say: how other people's sites behave, and the measurements behind its choices. [AGENTS.md](AGENTS.md) has the rules for changing the code.
 

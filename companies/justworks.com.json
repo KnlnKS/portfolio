@@ -1,6 +1,6 @@
 {
   "name": "Justworks",
-  "status": "active",
+  "status": "private",
   "description": "Justworks is an online platform that handles the payroll and payments procedure, benefits facilities, and compliance issues of its users.",
   "describedBy": "redpoint",
   "investors": [
@@ -17,7 +17,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live (behind a bot check) and no sale or shutdown could be confirmed."
   }
 }

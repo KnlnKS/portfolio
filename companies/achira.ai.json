@@ -1,6 +1,6 @@
 {
   "name": "Achira",
-  "status": "active",
+  "status": "private",
   "description": "Achira is building atomistic foundation simulation models to power the future of drug discovery.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, describing atomistic world models, and no sale is reported."
   }
 }

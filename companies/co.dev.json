@@ -1,6 +1,6 @@
 {
   "name": "co.dev",
-  "status": "active",
+  "status": "private",
   "description": "The app builder for AI agents. Copy a prompt, tell your agent what you want to make, and build and publish your next app with Codev.",
   "describedBy": "co.dev",
   "investors": [

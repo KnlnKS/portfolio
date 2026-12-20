@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "merqube"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is a live web app updated in December 2026, and no sale or shutdown is reported."
+  }
 }

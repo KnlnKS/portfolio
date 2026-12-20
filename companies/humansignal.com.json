@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "HumanSignal is independent and kept shipping Label Studio products through 2026, and bought Erud AI in 2025."
   }
 }

@@ -1,10 +1,17 @@
 {
   "name": "Hexclave",
-  "status": "active",
+  "status": "private",
   "description": "Hexclave is the open-source platform for everything user. Modular building blocks — auth, payments, emails, analytics — that fit around your product.",
   "describedBy": "hexclave.com",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "khosla-ventures"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "aliases": [
+      "stack-auth.com"
+    ],
+    "why": "stack-auth.com forwards to hexclave.com: Stack Auth renamed itself Hexclave."
+  }
 }

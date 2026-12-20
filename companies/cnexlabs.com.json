@@ -3,5 +3,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "inactive",
+    "why": "CNEX Labs filed for Chapter 7 liquidation in the Northern District of California in December 2024, and its domain now serves a host's placeholder page."
+  }
 }

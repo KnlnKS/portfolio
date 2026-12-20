@@ -10,5 +10,9 @@
     "board": "hedral"
   },
   "guessed": true,
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live as a bare landing page, one company profile says it now trades as Dusk, and no sale or shutdown is reported."
+  }
 }

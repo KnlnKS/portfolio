@@ -1,6 +1,6 @@
 {
   "name": "Glasskube",
-  "status": "active",
+  "status": "private",
   "description": "Open source registry, customer portal, licenses, Docker and Kubernetes controllers, automatic updates, logs and alerts for software your customers self-host.",
   "describedBy": "distr.sh",
   "investors": [

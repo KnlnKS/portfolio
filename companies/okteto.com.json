@@ -1,6 +1,6 @@
 {
   "name": "Okteto",
-  "status": "active",
+  "status": "private",
   "description": "Ephemeral environments on Kubernetes for every developer, coding agent and pull request, built from a single definition and free of configuration drift.",
   "describedBy": "okteto.com",
   "investors": [

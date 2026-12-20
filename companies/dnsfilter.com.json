@@ -1,6 +1,6 @@
 {
   "name": "DNSFilter",
-  "status": "active",
+  "status": "private",
   "description": "The DNS filtering service trusted by 57,000+ organizations. DNSFilter's DNS security software blocks malware, phishing, and unwanted sites in minutes.",
   "describedBy": "dnsfilter.com",
   "investors": [

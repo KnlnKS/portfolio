@@ -1,6 +1,6 @@
 {
   "name": "Mandel AI",
-  "status": "active",
+  "status": "private",
   "description": "Mandel runs sourcing and ordering from RFQ through invoice, coordinating suppliers, checking agreements, and keeping your ERP up to date.",
   "describedBy": "mandel.ai",
   "investors": [

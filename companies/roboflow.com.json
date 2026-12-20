@@ -1,6 +1,6 @@
 {
   "name": "Roboflow",
-  "status": "active",
+  "status": "private",
   "description": "Computer vision platform that helps developers label data, train models, and deploy them.",
   "describedBy": "craft-ventures",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Silmaril",
-  "status": "active",
+  "status": "private",
   "description": "Silmaril discovers where teams use AI, tests what can go wrong, and protects agents in production. Findings become tests for the next defense.",
   "describedBy": "silmaril.security",
   "investors": [

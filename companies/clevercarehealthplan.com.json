@@ -1,6 +1,6 @@
 {
   "name": "Clever Care Health Plan",
-  "status": "active",
+  "status": "private",
   "description": "A culturally attuned Medicare Advantage health plan on a mission to empower members to take an active role in achieving better health.",
   "describedBy": "norwest",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-14",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright as a health plan operator."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "InQuery",
-  "status": "active",
+  "status": "private",
   "description": "InQuery retrieves medical records and bills for personal injury law firms, then turns them into chronologies, specials, and demand drafts.",
   "describedBy": "inquery.ai",
   "investors": [

@@ -3,5 +3,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "SAS bought Hazy's principal software assets in November 2024 and folded them into SAS Data Maker; hazy.com is now offered for sale by a domain broker."
+  }
 }

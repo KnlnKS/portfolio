@@ -1,6 +1,6 @@
 {
   "name": "Redpanda",
-  "status": "active",
+  "status": "private",
   "description": "Redpanda powers an Agentic Data Plane and Data Streaming platform for real-time performance, AI innovation, and simplified operations.",
   "describedBy": "redpanda.com",
   "investors": [

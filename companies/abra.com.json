@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and its SPAC merger announced in March 2026 has not closed, so it is still private."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Multifactor",
-  "status": "active",
+  "status": "private",
   "description": "Zero-trust authentication, authorization, and auditing for AI agents",
   "describedBy": "y-combinator",
   "investors": [

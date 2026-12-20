@@ -1,6 +1,6 @@
 {
   "name": "Monte",
-  "status": "active",
+  "status": "private",
   "description": "Monte post-trains open-weight models that outperform the frontier on your work, serves them in your cloud or ours, and keeps improving them on production data.",
   "describedBy": "trymonte.ai",
   "investors": [

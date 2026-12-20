@@ -5,5 +5,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "inactive",
+    "why": "Neither sobastudios.com nor soba.xyz answers, no Soba game-making app is listed on the App Store, and a search found no news after its 2022 seed round."
+  }
 }

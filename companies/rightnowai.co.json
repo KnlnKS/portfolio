@@ -1,6 +1,6 @@
 {
   "name": "RightNow",
-  "status": "active",
+  "status": "private",
   "description": "GPU kernel optimization for any Hugging Face model",
   "describedBy": "y-combinator",
   "investors": [

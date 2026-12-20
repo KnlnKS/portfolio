@@ -5,5 +5,11 @@
   "describedBy": "felicis",
   "investors": [
     "felicis"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "osmosis"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

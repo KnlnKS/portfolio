@@ -1,6 +1,6 @@
 {
   "name": "Sculpta",
-  "status": "active",
+  "status": "private",
   "description": "Ground-truth transcriptomics for artificial cellular intelligence. BOB-seq: bioorthogonal barcode sequencing, 96 samples at a time.",
   "describedBy": "sculpta.bio",
   "investors": [

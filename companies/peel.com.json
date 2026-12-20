@@ -5,5 +5,9 @@
   "investors": [
     "redpoint"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "inactive",
+    "why": "Its remote app was pulled from Google Play in 2019, the domain serves an empty page, and its founder started another company in 2024; no sale is reported."
+  }
 }

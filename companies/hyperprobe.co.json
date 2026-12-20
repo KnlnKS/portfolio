@@ -1,6 +1,6 @@
 {
   "name": "HyperProbe",
-  "status": "active",
+  "status": "private",
   "description": "AI engineer that debugs and fixes production incidents in realtime",
   "describedBy": "y-combinator",
   "investors": [

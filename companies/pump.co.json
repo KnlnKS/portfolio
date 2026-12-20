@@ -1,6 +1,6 @@
 {
   "name": "Pump.co",
-  "status": "active",
+  "status": "private",
   "description": "Pump lowers your AWS, GCP, Azure, and AI inference bills automatically with pooled commitments and smart routing. Free to join, read-only, live in minutes.",
   "describedBy": "pump.co",
   "investors": [

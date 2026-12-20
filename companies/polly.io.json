@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and describes an AI-native capital markets platform, with no sale reported."
   }
 }

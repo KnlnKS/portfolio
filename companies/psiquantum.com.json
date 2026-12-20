@@ -1,6 +1,6 @@
 {
   "name": "PsiQuantum",
-  "status": "active",
+  "status": "private",
   "description": "PsiQuantum is building the world’s first useful quantum computer.",
   "describedBy": "redpoint",
   "investors": [
@@ -17,7 +17,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no IPO, sale or shutdown was found."
   }
 }

@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with blog posts to November 2026 and a $50m Series B, and no acquisition."
   }
 }

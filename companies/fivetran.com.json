@@ -1,6 +1,6 @@
 {
   "name": "Fivetran",
-  "status": "active",
+  "status": "private",
   "description": "Fivetran delivers automated data integration, making it easy to centralize data from various sources.",
   "describedBy": "general-catalyst",
   "investors": [

@@ -9,5 +9,10 @@
     "kleiner-perkins",
     "ivp",
     "first-round"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "superhuman%20platform%20inc"
+  },
+  "searched": "2026-12-20"
 }

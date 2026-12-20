@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "private",
+    "why": "Its app is live and it announced a $50M frxUSD investment from ATW Partners in January 2026; it has a token but no listed shares."
+  }
 }

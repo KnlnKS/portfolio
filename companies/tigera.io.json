@@ -1,6 +1,6 @@
 {
   "name": "Tigera",
-  "status": "active",
+  "status": "private",
   "description": "Lynx finds the AI agents running in your Kubernetes clusters, checks every call they make & contains agents that step out of line without any code changes.",
   "describedBy": "tigera.io",
   "investors": [

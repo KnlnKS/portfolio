@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live at seneca.com and it raised a $60M round in October 2025 for wildfire defense."
   }
 }

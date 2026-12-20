@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "bestpass"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "Bestpass-Fleetworthy, now Fleetworthy, bought Drivewyze in August 2024 and sells it as Fleetworthy Weigh Station Bypass."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Dockup",
-  "status": "active",
+  "status": "private",
   "description": "On demand ephemeral environments to run manual and automated tests.",
   "describedBy": "y-combinator",
   "investors": [

@@ -9,5 +9,9 @@
     "ats": "workable",
     "board": "eden-geopower"
   },
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with 2026 content, and no sale or shutdown is reported."
+  }
 }

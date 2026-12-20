@@ -1,6 +1,6 @@
 {
   "name": "Keeper Security",
-  "status": "active",
+  "status": "private",
   "description": "Keeper is the unified control plane for privileged access, secrets, remote connections, endpoints and databases in a single zero-trust platform.",
   "describedBy": "keepersecurity.com",
   "investors": [

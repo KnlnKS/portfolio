@@ -11,5 +11,11 @@
     "gv",
     "iconiq",
     "kleiner-perkins"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "loom"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Sierra",
-  "status": "active",
+  "status": "private",
   "description": "Elevate your customer experience with AI.",
   "describedBy": "iconiq",
   "investors": [
@@ -19,7 +19,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

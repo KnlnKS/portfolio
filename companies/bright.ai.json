@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "brightai"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "It raised $97M led by Smith Point Capital in November 2026, and no sale or shutdown is reported."
+  }
 }

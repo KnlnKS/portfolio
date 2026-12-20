@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site answers behind a bot check and no sale or shutdown of Superluminal Medicines was found."
   }
 }

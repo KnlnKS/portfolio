@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "DexCare acquired Mila Health in September 2026 and is still operating independently."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Kasten",
-  "status": "active",
+  "status": "private",
   "description": "Veeam Kasten delivers policy-driven Kubernetes backup, disaster recovery, and app mobility across OpenShift, EKS, AKS, and GKE. Try free for 60 days.",
   "describedBy": "kasten.io",
   "investors": [

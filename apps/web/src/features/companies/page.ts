@@ -14,13 +14,7 @@ import {
   goToPage,
   setFilter,
 } from "../../routes.ts";
-import {
-  IconToggle,
-  Logo,
-  Pager,
-  SearchField,
-  SortMenu,
-} from "../../ui/controls.ts";
+import { Logo, Pager, SearchField, SortMenu } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
 import { flat, menusFor, named } from "../../ui/menu.ts";
@@ -99,16 +93,6 @@ const CompaniesPageNoDeps = Html.component({
             menu("status", "Status", named(STATUSES)),
           ],
           settings: [
-            IconToggle(
-              h,
-              "Hiring now",
-              "briefcase",
-              Boolean(search.hiring),
-              CompaniesMessage.ChangedFilter({
-                name: "hiring",
-                value: search.hiring ? "" : "1",
-              })
-            ),
             SortMenu(
               h,
               SORT_NAMES,
@@ -137,10 +121,8 @@ const CompaniesPageNoDeps = Html.component({
                 )
                 .children(row.name),
               h.span.class("about", "soft").children(row.description),
-              h.span.class("status", "soft").children(titled(row.status ?? "")),
-              h.span
-                .class("end")
-                .children(row.jobs > 0 && counted(row.jobs, "job")),
+              h.span.class("status", "soft").children(titled(row.status)),
+              h.span.class("end").children(counted(row.jobs, "job")),
             ]
           ),
           Pager(h, search.page, found.total, PAGE_SIZE, companyCount, (page) =>

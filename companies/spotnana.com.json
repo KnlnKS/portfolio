@@ -1,6 +1,6 @@
 {
   "name": "Spotnana",
-  "status": "active",
+  "status": "private",
   "description": "Corporate travel management platform that offers access to an open stack of microservices that connect with any relevant third-party travel solution provider",
   "describedBy": "iconiq",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current travel platform products, and no sale or shutdown is reported."
   }
 }

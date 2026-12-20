@@ -6,7 +6,7 @@
     "contrary"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "ashby",
       "board": "FSH"

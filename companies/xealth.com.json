@@ -5,6 +5,11 @@
   "investors": [
     "threshold-ventures"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "xealth"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Samsung acquired Xealth in 2025, and its site describes it as part of Samsung's connected care vision."

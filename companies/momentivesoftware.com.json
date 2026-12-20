@@ -1,6 +1,6 @@
 {
   "name": "Momentive Software",
-  "status": "active",
+  "status": "private",
   "description": "Momentive Software offers cutting-edge software for nonprofits. Partner with us to achieve your goals and make a meaningful impact in your community.",
   "describedBy": "momentivesoftware.com",
   "investors": [
@@ -12,7 +12,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "communitybrands.com"
     ],

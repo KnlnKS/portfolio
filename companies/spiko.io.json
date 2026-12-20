@@ -1,6 +1,6 @@
 {
   "name": "Spiko",
-  "status": "active",
+  "status": "private",
   "description": "Transforming the European cash management market through tokenized infrastructure",
   "describedBy": "index-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

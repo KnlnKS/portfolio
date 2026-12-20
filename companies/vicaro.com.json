@@ -1,6 +1,6 @@
 {
   "name": "Vicaro",
-  "status": "active",
+  "status": "private",
   "description": "Deploy autonomous AI agents across Slack, Teams, and your stack. Built with enterprise governance, audit trails, and strict human-in-the-loop controls.",
   "describedBy": "vicaro.com",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Enact",
-  "status": "active",
+  "status": "private",
   "description": "Real-world RL environments for robotics models",
   "describedBy": "y-combinator",
   "investors": [

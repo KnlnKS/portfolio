@@ -7,10 +7,15 @@
     "accel",
     "felicis"
   ],
+  "searched": "2026-12-20",
   "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "c1"
+    },
     "aliases": [
       "conductorone.com"
     ],
-    "why": "conductorone.com forwards here: ConductorOne rebranded as C1; c1.ai record status 'acquired' looks wrong."
+    "why": "conductorone.com forwards here: ConductorOne rebranded as C1 in April 2026, and Workday completed buying it in November 2026. It hires on its own board, named c1 after its new name."
   }
 }

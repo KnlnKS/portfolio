@@ -1,6 +1,6 @@
 {
   "name": "Driver",
-  "status": "active",
+  "status": "private",
   "description": "Driver investigates tickets using your code and past resolutions, giving support teams clear answers and next steps.",
   "describedBy": "driver.ai",
   "investors": [

@@ -5,5 +5,10 @@
   "describedBy": "ribbon.ai",
   "investors": [
     "radical-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ribbon-ai"
+  },
+  "searched": "2026-12-20"
 }

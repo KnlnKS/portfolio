@@ -12,7 +12,7 @@
   },
   "searched": "2026-12-09",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "kenshoo.com"
     ],

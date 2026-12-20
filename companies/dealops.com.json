@@ -1,6 +1,6 @@
 {
   "name": "Dealops",
-  "status": "active",
+  "status": "private",
   "description": "Deal pricing platform for high-growth B2B companies.",
   "describedBy": "general-catalyst",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with its deal pricing platform, and no sale or shutdown is reported."
   }
 }

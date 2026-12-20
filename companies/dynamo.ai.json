@@ -1,6 +1,6 @@
 {
   "name": "Dynamo AI",
-  "status": "active",
+  "status": "private",
   "description": "Continuous evals, runtime control and compliance for every AI model, agent and harness, built on frontier research in AI safety.",
   "describedBy": "dynamo.ai",
   "investors": [

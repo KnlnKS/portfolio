@@ -1,6 +1,6 @@
 {
   "name": "s2.dev",
-  "status": "active",
+  "status": "private",
   "description": "API for unlimited, durable, real-time streams",
   "describedBy": "y-combinator",
   "investors": [

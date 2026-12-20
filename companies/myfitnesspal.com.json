@@ -6,5 +6,10 @@
   "investors": [
     "accel",
     "kleiner-perkins"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "myfitnesspal"
+  },
+  "searched": "2026-12-20"
 }

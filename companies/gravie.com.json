@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "gravie"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "General Atlantic led a new round in July 2026 that took its funding to $463M, and no sale or listing is reported."
+  }
 }

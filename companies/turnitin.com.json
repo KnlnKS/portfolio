@@ -7,6 +7,11 @@
     "insight-partners",
     "norwest"
   ],
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "turnitinllc"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Advance acquired Turnitin (iParadigms) from private-equity owners in 2019, and it is no longer independent."

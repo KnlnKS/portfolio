@@ -5,5 +5,10 @@
   "describedBy": "civitaslearning.com",
   "investors": [
     "emergence"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "civitaslearning"
+  },
+  "searched": "2026-12-20"
 }

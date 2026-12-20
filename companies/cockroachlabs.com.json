@@ -1,6 +1,6 @@
 {
   "name": "Cockroach Labs",
-  "status": "active",
+  "status": "private",
   "description": "Cockroach is the company behind CockroachDB, an open-source, distributed SQL database.",
   "describedBy": "redpoint",
   "investors": [

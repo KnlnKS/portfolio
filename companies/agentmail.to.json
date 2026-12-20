@@ -1,6 +1,6 @@
 {
   "name": "AgentMail",
-  "status": "active",
+  "status": "private",
   "description": "AgentMail provides an API-first email platform that enables AI agents to send, receive, and manage emails with automation and analytics.",
   "describedBy": "general-catalyst",
   "investors": [

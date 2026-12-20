@@ -5,5 +5,9 @@
   "investors": [
     "emergence"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "Unbounce acquired Insightly in July 2024; Insightly's own site calls it an Unbounce company."
+  }
 }

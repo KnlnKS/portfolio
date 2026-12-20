@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "synquote.com forwards to synq.xyz, a live token-trading app that still names synquote.com."
   }
 }

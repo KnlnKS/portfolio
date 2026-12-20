@@ -1,6 +1,6 @@
 {
   "name": "LlamaIndex",
-  "status": "active",
+  "status": "private",
   "description": "A simple, flexible framework for building knowledge assistants using LLMs connected to your enterprise data.",
   "describedBy": "norwest",
   "investors": [

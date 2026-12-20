@@ -16,8 +16,8 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "status": "active",
-    "fallback": "active",
+    "status": "private",
+    "fallback": "private",
     "aliases": [
       "nova.xyz"
     ],

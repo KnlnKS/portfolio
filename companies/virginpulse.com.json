@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "virginpulse.com no longer resolves because the company was renamed Personify Health, so it continues under that name."
   }
 }

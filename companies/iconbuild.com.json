@@ -1,6 +1,6 @@
 {
   "name": "ICON",
-  "status": "active",
+  "status": "private",
   "description": "ICON designs and builds architecture for humanity while creating technology to help builders work better, faster, and at lower cost. Discover more!",
   "describedBy": "iconbuild.com",
   "investors": [
@@ -9,7 +9,7 @@
     "norwest"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "greenhouse",
       "board": "iconcareers"

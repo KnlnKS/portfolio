@@ -1,6 +1,6 @@
 {
   "name": "Command Zero",
-  "status": "active",
+  "status": "private",
   "description": "AI SOC platform with autonomous and AI-assisted investigation modes. Run the full Tier-1 to Tier-3 lifecycle across identity, endpoint, cloud, and SaaS.",
   "describedBy": "commandzero.ai",
   "investors": [

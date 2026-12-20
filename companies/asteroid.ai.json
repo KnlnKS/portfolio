@@ -1,6 +1,6 @@
 {
   "name": "Asteroid",
-  "status": "active",
+  "status": "private",
   "description": "The integration layer for healthcare: EHRs, payer portals & more",
   "describedBy": "y-combinator",
   "investors": [

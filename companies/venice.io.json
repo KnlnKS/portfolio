@@ -1,6 +1,6 @@
 {
   "name": "Venice",
-  "status": "active",
+  "status": "private",
   "description": "The adaptive privileged access management (PAM) platform for the AI era.",
   "describedBy": "index-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, describing a privileged access management platform for humans, machines and AI agents."
   }
 }

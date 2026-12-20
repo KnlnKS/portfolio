@@ -1,6 +1,6 @@
 {
   "name": "Lyon",
-  "status": "active",
+  "status": "private",
   "description": "Foundation models on enterprise event data.",
   "describedBy": "y-combinator",
   "investors": [

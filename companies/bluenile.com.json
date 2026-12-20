@@ -7,6 +7,11 @@
     "lightspeed",
     "bessemer"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "signetjewelers.wd1.myworkdayjobs.com/BlueNile"
+  },
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Bain Capital and Bow Street took Blue Nile private in February 2017, and Signet Jewelers acquired it for $360 million in August 2022."

@@ -1,6 +1,6 @@
 {
   "name": "RoboDock",
-  "status": "active",
+  "status": "private",
   "description": "Robots that run autonomous depots for autonomous fleets.",
   "describedBy": "y-combinator",
   "investors": [

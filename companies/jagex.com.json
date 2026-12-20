@@ -5,6 +5,11 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "jagex-limited"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Jagex was acquired by CVC and Haveli in 2024, taking it private from its prior owner."

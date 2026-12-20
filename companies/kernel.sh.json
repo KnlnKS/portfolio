@@ -1,6 +1,6 @@
 {
   "name": "Kernel",
-  "status": "active",
+  "status": "private",
   "description": "Crazy fast, open source infra for AI agents to use the Internet",
   "describedBy": "y-combinator",
   "investors": [

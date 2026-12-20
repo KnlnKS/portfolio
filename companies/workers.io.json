@@ -1,6 +1,6 @@
 {
   "name": "Workers IO",
-  "status": "active",
+  "status": "private",
   "description": "Simulation environments for verifying mission-critical software",
   "describedBy": "y-combinator",
   "investors": [

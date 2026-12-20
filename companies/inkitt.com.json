@@ -1,6 +1,6 @@
 {
   "name": "Inkitt",
-  "status": "active",
+  "status": "private",
   "description": "Hyper-personalized stories powered by AI",
   "describedBy": "khosla-ventures",
   "investors": [
@@ -9,7 +9,7 @@
     "nea"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "lever",
       "board": "inkitt"

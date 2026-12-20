@@ -9,5 +9,10 @@
     "bain-capital-ventures",
     "accel",
     "gv"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gocardless"
+  },
+  "searched": "2026-12-20"
 }

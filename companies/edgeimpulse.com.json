@@ -1,6 +1,6 @@
 {
   "name": "Edge Impulse",
-  "status": "active",
+  "status": "private",
   "description": "From end-to-end pipelines and security to versioning and model monitoring, Edge Impulse provides native MLOps workflows for edge AI and physical AI. Develop, deploy, and manage AI solutions at scale across the edge hardware ecosystem.",
   "describedBy": "edgeimpulse.com",
   "investors": [

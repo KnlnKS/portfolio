@@ -1,6 +1,6 @@
 {
   "name": "Sail Research",
-  "status": "active",
+  "status": "private",
   "description": "Infrastructure for abundant intelligence",
   "describedBy": "kleiner-perkins",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown was found."
   }
 }

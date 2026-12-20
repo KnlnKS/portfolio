@@ -1,6 +1,6 @@
 {
   "name": "Consensys",
-  "status": "active",
+  "status": "private",
   "description": "Ethereum software company behind MetaMask, Infura and Linea.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its planned IPO was delayed in May 2026 and has not happened, and in September 2026 it announced a split into MetaMask and Consensys."
   }
 }

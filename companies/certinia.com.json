@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The site is live and Certinia is the acquirer in a current headline (Moonnox), with no sale of Certinia itself shown."
   }
 }

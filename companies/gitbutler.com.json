@@ -1,6 +1,6 @@
 {
   "name": "Gitbutler",
-  "status": "active",
+  "status": "private",
   "description": "GitButler is a Git client that manages multiple branches and supports virtual branches for efficient workflow.",
   "describedBy": "a16z",
   "investors": [

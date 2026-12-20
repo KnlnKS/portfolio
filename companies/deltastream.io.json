@@ -1,6 +1,6 @@
 {
   "name": "DeltaStream",
-  "status": "active",
+  "status": "private",
   "description": "DeltaStream provides a serverless database to manage, secure and process all streams with SQL on cloud.",
   "describedBy": "nea",
   "investors": [

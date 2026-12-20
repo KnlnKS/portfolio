@@ -1,6 +1,6 @@
 {
   "name": "Genies",
-  "status": "active",
+  "status": "private",
   "description": "Genies is culture's leading avatar technology company empowering humans to create their own avatar ecosystems.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

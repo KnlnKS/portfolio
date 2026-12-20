@@ -1,6 +1,6 @@
 {
   "name": "Isomorphic Labs",
-  "status": "active",
+  "status": "private",
   "description": "Isomorphic Labs is combining frontier AI with rigorous science to solve all disease.",
   "describedBy": "sequoia",
   "investors": [
@@ -17,7 +17,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live as an Alphabet-backed AI drug discovery company, and no sale or shutdown is reported."
   }
 }

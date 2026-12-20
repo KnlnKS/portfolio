@@ -34,7 +34,7 @@ export const madronaCompanies = (grid: string, exits: string) => {
                 .map(({ data }) => data)
                 .join(" ")
             )
-          : "active",
+          : "private",
         website: part(
           '.co_links a:not([href^="https://jobs.madrona.com"])'
         ).attr("href"),

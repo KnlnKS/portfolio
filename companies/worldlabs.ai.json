@@ -8,5 +8,11 @@
     "nventures",
     "radical-ventures",
     "nea"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "worldlabs"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

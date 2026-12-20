@@ -15,7 +15,7 @@ const claim = (
     investors,
     name,
     slug: domain,
-    status: null,
+    status: "private" as const,
   },
   guessed,
   jobs: board ? ["job"] : [],

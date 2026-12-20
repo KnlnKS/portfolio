@@ -1,6 +1,6 @@
 {
   "name": "Archive",
-  "status": "active",
+  "status": "private",
   "description": "Making it simple for innovative retail brands to launch their own secondhand resale marketplace.",
   "describedBy": "bain-capital-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "archiveresale.co"
     ],

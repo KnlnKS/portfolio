@@ -1,6 +1,6 @@
 {
   "name": "SigFig",
-  "status": "active",
+  "status": "private",
   "description": "SigFig is an investment management platform that helps investors better optimize their portfolio.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-18",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown was found."
   }
 }

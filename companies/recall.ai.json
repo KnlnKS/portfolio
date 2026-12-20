@@ -1,6 +1,6 @@
 {
   "name": "Recall AI",
-  "status": "active",
+  "status": "private",
   "description": "The API to get recordings, transcripts, and metadata from meetings",
   "describedBy": "y-combinator",
   "investors": [

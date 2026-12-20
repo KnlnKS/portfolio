@@ -5,6 +5,11 @@
   "investors": [
     "index-ventures"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "cowboy"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Rebirth took an 80% stake in Cowboy in December 2025 to rescue it from bankruptcy, and the founders left."

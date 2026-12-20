@@ -1,6 +1,6 @@
 {
   "name": "AutogenAI",
-  "status": "active",
+  "status": "private",
   "description": "Provides a Generative AI solution that assists customers in generating high-quality draft RFPs, tenders and bid proposals.",
   "describedBy": "salesforce-ventures",
   "investors": [

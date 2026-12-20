@@ -5,5 +5,10 @@
   "describedBy": "wiredscore.com",
   "investors": [
     "bessemer"
-  ]
+  ],
+  "board": {
+    "ats": "hibob",
+    "board": "wiredscore"
+  },
+  "searched": "2026-12-20"
 }

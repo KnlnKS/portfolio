@@ -1,6 +1,6 @@
 {
   "name": "Salto",
-  "status": "active",
+  "status": "private",
   "description": "Automated configuration management for enterprise applications",
   "describedBy": "accel",
   "investors": [
@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "status": "active",
+    "status": "private",
     "why": "No sale found; Salto's site is live in 2026, checked on 2026-12-16."
   }
 }

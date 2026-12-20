@@ -1,6 +1,6 @@
 {
   "name": "Granola",
-  "status": "active",
+  "status": "private",
   "description": "The AI notepad for people in back-to-back meetings",
   "describedBy": "index-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "granola.so"
     ],

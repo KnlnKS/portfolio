@@ -6,6 +6,11 @@
   "investors": [
     "battery-ventures"
   ],
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "xplor"
+  },
+  "searched": "2026-12-20",
   "override": {
     "aliases": [
       "clubessentialholdings.com"

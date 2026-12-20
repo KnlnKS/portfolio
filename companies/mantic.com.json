@@ -1,6 +1,6 @@
 {
   "name": "Mantic",
-  "status": "active",
+  "status": "private",
   "description": "Mantic is an AI research and product company, pushing the frontier of forecasting.",
   "describedBy": "radical-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported."
   }
 }

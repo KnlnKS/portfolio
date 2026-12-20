@@ -1,6 +1,6 @@
 {
   "name": "Kubit",
-  "status": "active",
+  "status": "private",
   "description": "Kubit labels every agent span, groups runs by execution path and joins them to what users did next, in Databricks, Snowflake, BigQuery or ClickHouse.",
   "describedBy": "kubit.ai",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Forma",
-  "status": "active",
+  "status": "private",
   "description": "Forma’s flexible benefits software helps companies offer competitive benefits packages while reducing costs. Select from LSA, FSA, HSA, and HRA.",
   "describedBy": "joinforma.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current employee benefits products, and no sale or shutdown is reported."
   }
 }

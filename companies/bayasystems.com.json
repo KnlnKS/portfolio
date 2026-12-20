@@ -10,5 +10,9 @@
     "board": "bayasystems"
   },
   "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with 2026 news, including joining Rapidus CORE, and no sale or shutdown is reported."
+  }
 }

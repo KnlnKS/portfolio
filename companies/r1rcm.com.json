@@ -9,5 +9,9 @@
     "ats": "workday",
     "board": "r1rcm.wd1.myworkdayjobs.com/R1RCM"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "TowerBrook and Clayton, Dubilier & Rice took R1 RCM private in November 2024 for $8.9 billion and it left Nasdaq; no later sale or listing is reported."
+  }
 }

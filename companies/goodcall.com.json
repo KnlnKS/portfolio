@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with its new Gabi agent builder, and it published a Goodcall 3 post in May 2026."
   }
 }

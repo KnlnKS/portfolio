@@ -5,6 +5,11 @@
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "graphcore"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "SoftBank Group acquired Graphcore in 2024, and it now operates as a SoftBank company."

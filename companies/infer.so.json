@@ -1,6 +1,6 @@
 {
   "name": "Infer",
-  "status": "active",
+  "status": "private",
   "description": "AI agents for insurance agencies and carriers. Infer handles the conversation, then finishes the work in your systems.",
   "describedBy": "infer.so",
   "investors": [

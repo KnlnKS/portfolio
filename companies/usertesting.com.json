@@ -6,5 +6,10 @@
   "investors": [
     "insight-partners",
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "usertesting.wd12.myworkdayjobs.com/UserTesting"
+  },
+  "searched": "2026-12-20"
 }

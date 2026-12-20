@@ -1,6 +1,6 @@
 {
   "name": "Release",
-  "status": "active",
+  "status": "private",
   "description": "An ephemeral environment with every pull request.",
   "describedBy": "crv",
   "investors": [

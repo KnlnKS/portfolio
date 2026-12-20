@@ -6,7 +6,7 @@
     "index-ventures"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "greenhouse",
       "board": "typeform"

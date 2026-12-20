@@ -1,6 +1,6 @@
 {
   "name": "Virtana",
-  "status": "active",
+  "status": "private",
   "description": "Power smarter AI agents with 25,000+ full-stack telemetry signals to reason across dependencies, pinpoint root cause, and act across your entire enterprise.",
   "describedBy": "virtana.com",
   "investors": [
@@ -8,7 +8,7 @@
   ],
   "searched": "2026-12-14",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "virtualinstruments.com"
     ],

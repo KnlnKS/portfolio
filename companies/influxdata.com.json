@@ -1,6 +1,6 @@
 {
   "name": "InfluxData",
-  "status": "active",
+  "status": "private",
   "description": "Platform for analyzing metrics and events for DevOps and IoT applications.",
   "describedBy": "norwest",
   "investors": [

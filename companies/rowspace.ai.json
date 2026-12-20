@@ -1,6 +1,6 @@
 {
   "name": "Rowspace",
-  "status": "active",
+  "status": "private",
   "description": "Developer of an AI-powered platform intended for Financial Services. The company is currently operating in Stealth Mode.",
   "describedBy": "emergence",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown was found."
   }
 }

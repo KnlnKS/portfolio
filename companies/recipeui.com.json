@@ -1,6 +1,6 @@
 {
   "name": "RecipeUI",
-  "status": "active",
+  "status": "private",
   "description": "Open source Postman alternative with type safety. Make error-free requests to ChatGPT, OpenAI, Nasa, Reddit, and more.",
   "describedBy": "recipeui.com",
   "investors": [

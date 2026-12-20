@@ -1,6 +1,6 @@
 {
   "name": "Datacurve",
-  "status": "active",
+  "status": "private",
   "description": "Frontier coding data for training and evaluating LLMs",
   "describedBy": "y-combinator",
   "investors": [

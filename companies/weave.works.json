@@ -1,6 +1,6 @@
 {
   "name": "Weaveworks",
-  "status": "active",
+  "status": "private",
   "description": "Tool for the connecting and management of containers and microservices",
   "describedBy": "accel",
   "investors": [

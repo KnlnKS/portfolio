@@ -1,6 +1,6 @@
 {
   "name": "Radical Numerics",
-  "status": "active",
+  "status": "private",
   "description": "Radical Numerics is building biological AI to understand, predict, and design biology while strengthening defenses against biological threats.",
   "describedBy": "radicalnumerics.ai",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

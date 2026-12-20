@@ -5,5 +5,10 @@
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "evry-health"
+  },
+  "searched": "2026-12-20"
 }

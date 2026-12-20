@@ -1,9 +1,14 @@
 {
   "name": "Tenex AI",
   "status": "acquired",
-  "description": "TENEX.AI is an AI-native, human-led SOC. Agentic AI triages and investigates every alert, a named analyst owns the escalated and consequential decisions, and you go live in 7 days.",
+  "description": "TENEX.AI is an AI SOC and Agentic MDR for agentic SecOps. Alert Screen goes live in as little as 7 days, backed by Forward Deployed Engineers (FDE).",
   "describedBy": "tenex.ai",
   "investors": [
     "a16z"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "tenex"
+  },
+  "searched": "2026-12-20"
 }

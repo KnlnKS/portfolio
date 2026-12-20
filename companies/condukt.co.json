@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "condukt"
   },
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and it raised $10M led by Lightspeed and MMC in November 2025 with no sale reported."
+  }
 }

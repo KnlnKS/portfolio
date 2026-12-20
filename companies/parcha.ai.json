@@ -6,7 +6,7 @@
     "initialized"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "yc",
       "board": "grep-ai"

@@ -1,6 +1,6 @@
 {
   "name": "Shape",
-  "status": "active",
+  "status": "private",
   "description": "Get data insights without writing SQL",
   "describedBy": "y-combinator",
   "investors": [

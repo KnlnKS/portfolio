@@ -1,6 +1,6 @@
 {
   "name": "E2B",
-  "status": "active",
+  "status": "private",
   "description": "E2B runs the isolated machine your agent works on. You ship the agent. We run the infrastructure. Our cloud or yours.",
   "describedBy": "insight-partners",
   "investors": [

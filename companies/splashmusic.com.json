@@ -5,5 +5,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "inactive",
+    "why": "It closed its AI music tools in 2024 to make Roblox games, its Roblox game went dark in mid-2026 without notice, and the domain is a parking page."
+  }
 }

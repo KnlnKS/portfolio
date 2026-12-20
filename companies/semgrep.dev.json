@@ -1,6 +1,6 @@
 {
   "name": "Semgrep",
-  "status": "active",
+  "status": "private",
   "description": "Semgrep is an AppSec platform for securing cloud-native apps—fast, accurate, and developer-friendly.",
   "describedBy": "menlo-ventures",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Intelligence",
-  "status": "active",
+  "status": "private",
   "description": "Intelligence is building Design Arena, the universal interface between human intent and AI, to create the real-world feedback and distribution layer for AI.",
   "describedBy": "index-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "designarena.ai"
     ],

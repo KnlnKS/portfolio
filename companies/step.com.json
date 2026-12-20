@@ -6,5 +6,11 @@
   "investors": [
     "general-catalyst",
     "coatue"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "step"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

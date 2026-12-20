@@ -1,6 +1,6 @@
 {
   "name": "Boat",
-  "status": "active",
+  "status": "private",
   "description": "high-performance clusters of cloud computers for agents",
   "describedBy": "y-combinator",
   "investors": [

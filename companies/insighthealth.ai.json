@@ -1,6 +1,6 @@
 {
   "name": "Insight Health",
-  "status": "active",
+  "status": "private",
   "description": "From the moment a referral lands, we get the patient procedure-ready. MagicDocs reads inbound referrals and records, chases missing items, and files chart-ready work into your EHR.",
   "describedBy": "insighthealth.ai",
   "investors": [

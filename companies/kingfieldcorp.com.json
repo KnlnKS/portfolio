@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, though its footer is dated 2022; no sale or shutdown is reported."
   }
 }

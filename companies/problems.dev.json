@@ -1,6 +1,6 @@
 {
   "name": "problems",
-  "status": "active",
+  "status": "private",
   "description": "Add problems.dev to your MCP server or CLI to see where agents fail, hear what they need, and let your coding agent fix it.",
   "describedBy": "problems.dev",
   "investors": [

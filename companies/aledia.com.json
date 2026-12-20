@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site carries press releases from April to June 2026, including a display partnership with AUO, and no sale or insolvency is reported."
+  }
 }

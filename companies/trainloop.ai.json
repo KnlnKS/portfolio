@@ -1,6 +1,6 @@
 {
   "name": "TrainLoop",
-  "status": "active",
+  "status": "private",
   "description": "Training infrastructure for long horizon agents",
   "describedBy": "y-combinator",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "CueBench",
-  "status": "active",
+  "status": "private",
   "description": "RL post-training for science reasoning and performance engineering",
   "describedBy": "y-combinator",
   "investors": [

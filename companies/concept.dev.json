@@ -1,6 +1,6 @@
 {
   "name": "Concept",
-  "status": "active",
+  "status": "private",
   "description": "Concept builds Operator, an AI agent that learns a company’s goals and workflows, identifies work that needs attention, and completes it across connected business tools.",
   "describedBy": "a16z",
   "investors": [

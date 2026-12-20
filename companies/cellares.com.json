@@ -6,7 +6,7 @@
     "8vc"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "lever",
       "board": "cellares"

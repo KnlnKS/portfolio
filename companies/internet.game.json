@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "private",
+    "why": "Its site serves a working production build of its games platform, and nothing on it reports a sale or shutdown."
+  }
 }

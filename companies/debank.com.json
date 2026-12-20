@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "private",
+    "why": "Its app is live and was last updated on 18 December 2026; it names no buyer."
+  }
 }

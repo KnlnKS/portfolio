@@ -1,6 +1,6 @@
 {
   "name": "Conduktor",
-  "status": "active",
+  "status": "private",
   "description": "Developers get Console and GitOps for velocity. Platform teams get a proxy and controls for reliable standards, on top of the Kafka you already run.",
   "describedBy": "conduktor.io",
   "investors": [

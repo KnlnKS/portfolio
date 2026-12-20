@@ -7,7 +7,7 @@
     "lightspeed"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a current AI gateway product, and no sale or shutdown was found."
   }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "Silent Push bought HYAS in December 2025, and hyas.com now redirects to silentpush.com."
+  }
 }

@@ -9,5 +9,10 @@
     "y-combinator",
     "gv",
     "initialized"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "clever"
+  },
+  "searched": "2026-12-20"
 }

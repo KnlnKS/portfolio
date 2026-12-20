@@ -1,6 +1,6 @@
 {
   "name": "CircleUp",
-  "status": "active",
+  "status": "private",
   "description": "CircleUp is a data insights company that uses a unique combination of data and machine learning technology to discover and accelerate the growth of the world's best businesses.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
   }
 }

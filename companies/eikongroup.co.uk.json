@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Eikon Group Limited is listed as an active London company; its site had a certificate error but no sale or closure was found."
   }
 }

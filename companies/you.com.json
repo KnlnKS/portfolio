@@ -1,6 +1,6 @@
 {
   "name": "You.com",
-  "status": "active",
+  "status": "private",
   "description": "AI-ready web search APIs, delivering advanced search capabilities to power your next product.",
   "describedBy": "norwest",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its AI search site is live with current products, and no sale or shutdown was found."
   }
 }

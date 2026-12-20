@@ -1,6 +1,6 @@
 {
   "name": "Ledgy",
-  "status": "active",
+  "status": "private",
   "description": "Ledgy is the leading equity management platform for scaling companies, helping teams take the pain out of equity and share ownership.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

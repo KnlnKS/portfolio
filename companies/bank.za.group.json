@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with current banking products, S&P rated it BBB+ in 2026, and it remains a subsidiary of its founder ZA Global with no sale or listing reported."
+  }
 }

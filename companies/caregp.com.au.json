@@ -1,6 +1,6 @@
 {
   "name": "Care GP",
-  "status": "active",
+  "status": "private",
   "description": "AI agents to run primary healthcare operations",
   "describedBy": "y-combinator",
   "investors": [

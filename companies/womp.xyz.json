@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Womp now runs at womp.com and shipped a new feature, Flow, in May 2026."
   }
 }

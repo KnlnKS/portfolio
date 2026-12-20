@@ -1,6 +1,6 @@
 {
   "name": "Testkube",
-  "status": "active",
+  "status": "private",
   "description": "Testkube is the testing platform that orchestrates any automated test, works with any CI/CD tool, and runs inside your own cloud-native infrastructure.",
   "describedBy": "testkube.io",
   "investors": [

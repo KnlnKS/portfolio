@@ -5,5 +5,10 @@
   "describedBy": "a16z",
   "investors": [
     "a16z"
-  ]
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "firefly-health"
+  },
+  "searched": "2026-12-20"
 }

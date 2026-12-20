@@ -1,6 +1,6 @@
 {
   "name": "Snowplow",
-  "status": "active",
+  "status": "private",
   "description": "A behavioral data platform built to empower data teams to capture and operationalize behavioral data at scale.",
   "describedBy": "nea",
   "investors": [

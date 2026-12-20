@@ -1,6 +1,6 @@
 {
   "name": "Manifest",
-  "status": "active",
+  "status": "private",
   "description": "The company for eval-driven development.",
   "describedBy": "manifest.sh",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Pilot",
-  "status": "active",
+  "status": "private",
   "description": "Pilot provides the most reliable accounting, CFO and tax services for startups and small businesses.",
   "describedBy": "crv",
   "investors": [
@@ -16,7 +16,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current services, and no sale or shutdown is reported."
   }
 }

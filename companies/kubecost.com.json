@@ -1,6 +1,6 @@
 {
   "name": "Kubecost",
-  "status": "active",
+  "status": "private",
   "description": "Kubecost brings Kubernetes cost and usage data into one consistent, scalable view so you can run fast and spend smart",
   "describedBy": "kubecost.com",
   "investors": [

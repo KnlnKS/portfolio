@@ -1,6 +1,6 @@
 {
   "name": "CrewAI",
-  "status": "active",
+  "status": "private",
   "description": "A framework designed to orchestrate multiple AI agents to work together as a collaborative team.",
   "describedBy": "craft-ventures",
   "investors": [

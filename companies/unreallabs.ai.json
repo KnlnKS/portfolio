@@ -5,5 +5,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with current products and a new research post on cloud agents, and it states no sale or shutdown."
+  }
 }

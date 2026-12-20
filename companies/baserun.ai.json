@@ -1,6 +1,6 @@
 {
   "name": "Baserun",
-  "status": "active",
+  "status": "private",
   "description": "Observability and evaluation platform for LLM apps.",
   "describedBy": "y-combinator",
   "investors": [

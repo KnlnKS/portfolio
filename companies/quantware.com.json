@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "quantware"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with 2026 news, and it raised a $178M Series B in May 2026 with no listing or sale reported."
+  }
 }

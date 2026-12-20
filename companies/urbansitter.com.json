@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live behind a bot check; UrbanSitter absorbed Kinside in 2025, and no sale of UrbanSitter is reported."
   }
 }

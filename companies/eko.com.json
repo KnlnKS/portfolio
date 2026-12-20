@@ -8,7 +8,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and recent coverage describes its AI capture factory in Bentonville with no sale or shutdown reported."
   }
 }

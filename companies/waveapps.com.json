@@ -5,5 +5,10 @@
   "describedBy": "crv",
   "investors": [
     "crv"
-  ]
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "waveapps"
+  },
+  "searched": "2026-12-20"
 }

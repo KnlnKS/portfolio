@@ -1,6 +1,6 @@
 {
   "name": "Oligo Security",
-  "status": "active",
+  "status": "private",
   "description": "Oligo Security is a runtime security platform that helps organizations detect, investigate, and block AI threats across cloud, code, and AI agents in real time.",
   "describedBy": "oligo.security",
   "investors": [

@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "omaze"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "It ended US operations in January 2023 and now runs prize draws from London in the UK and Germany; no sale or shutdown is reported."
+  }
 }

@@ -3,5 +3,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and announces a $44 million raise dated December 10, 2026."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Hexagon Bio",
-  "status": "active",
+  "status": "private",
   "description": "Hexagon Bio is identifying novel medicines encoded in the global metagenome and brings them to patients.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported."
   }
 }

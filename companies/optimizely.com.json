@@ -12,5 +12,10 @@
     "bain-capital-ventures",
     "gv",
     "kleiner-perkins"
-  ]
+  ],
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "optimizely"
+  },
+  "searched": "2026-12-20"
 }

@@ -5,5 +5,9 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "fallback": "inactive",
+    "why": "Its site has expired and no BigBrain trivia app is listed; its founder left in September 2026 to start another company, and no buyer is reported."
+  }
 }

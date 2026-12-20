@@ -1,6 +1,6 @@
 {
   "name": "Fractile",
-  "status": "active",
+  "status": "private",
   "description": "Building a a chip-first frontier AI company",
   "describedBy": "bain-capital-ventures",
   "investors": [
@@ -18,7 +18,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "fractile.ai"
     ],

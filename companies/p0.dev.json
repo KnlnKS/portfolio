@@ -1,6 +1,6 @@
 {
   "name": "P0 Security",
-  "status": "active",
+  "status": "private",
   "description": "P0 Security controls what AI agents, users and machines can do at runtime: identity-aware policy, just-in-time least privilege and a full audit trail.",
   "describedBy": "p0.dev",
   "investors": [

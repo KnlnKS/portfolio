@@ -1,6 +1,6 @@
 {
   "name": "Morpho",
-  "status": "active",
+  "status": "private",
   "description": "Decentralized lending protocol on Ethereum",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "morpho.xyz"
     ],

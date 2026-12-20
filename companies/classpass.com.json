@@ -7,5 +7,11 @@
     "general-catalyst",
     "gv",
     "crv"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "classpass"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

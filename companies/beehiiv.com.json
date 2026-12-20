@@ -1,6 +1,6 @@
 {
   "name": "beehiiv",
-  "status": "active",
+  "status": "private",
   "description": "beehiiv is an email newsletter platform enhancing audience engagement, growth, and monetization.",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-09",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a current newsletter platform, and no sale or shutdown is reported."
   }
 }

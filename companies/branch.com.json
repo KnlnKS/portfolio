@@ -5,6 +5,11 @@
   "investors": [
     "8vc"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "branchinsurance"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Branch, the discussion product formerly called Roundtable, was bought by Facebook in 2014; the domain now belongs to an unrelated insurer."

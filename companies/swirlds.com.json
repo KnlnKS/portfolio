@@ -1,6 +1,6 @@
 {
   "name": "Swirlds",
-  "status": "active",
+  "status": "private",
   "description": "Hashgraph is a consensus algorithm used to build and run shared worlds – fully distributed applications that harness the power of the cloud without servers.",
   "describedBy": "swirlds.com",
   "investors": [

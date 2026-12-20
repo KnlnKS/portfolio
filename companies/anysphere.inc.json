@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "It makes the Cursor code editor, and its site is live with no sale reported."
   }
 }

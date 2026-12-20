@@ -1,6 +1,6 @@
 {
   "name": "Tailscale",
-  "status": "active",
+  "status": "private",
   "description": "Zero-configuration virtual private networks (VPNs) for secure connectivity",
   "describedBy": "accel",
   "investors": [

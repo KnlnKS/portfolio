@@ -4,12 +4,14 @@ import { constTrue } from "effect/Function";
 
 import { fetchPage, isMissing } from "../http.ts";
 import { companyDomain, isWithin, squash } from "../url.ts";
+import type { ListedStatus } from "../vc/connector.ts";
 import type { BoardRef } from "./connector.ts";
 import { connectors } from "./registry.ts";
 
 interface Prospect {
   readonly domain: string;
   readonly name: string;
+  readonly status?: ListedStatus | null;
 }
 
 interface Page {
@@ -75,7 +77,10 @@ export const findBoards = (text: string): BoardRef[] => {
 
 const candidates = (prospect: Prospect, own: string, all = own) => {
   const named = (ref: BoardRef) => namedAfter(ref, prospect);
-  const unnamed = findBoards(own).filter((ref) => !named(ref));
+  const unnamed =
+    prospect.status === "acquired"
+      ? []
+      : findBoards(own).filter((ref) => !named(ref));
   return [
     ...findBoards(all).filter(named),
     ...(unnamed.length > UNNAMED_AT_MOST ? [] : unnamed),

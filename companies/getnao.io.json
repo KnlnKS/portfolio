@@ -1,6 +1,6 @@
 {
   "name": "nao Labs",
-  "status": "active",
+  "status": "private",
   "description": "nao (by nao Labs) is the open-source analytics agent your data team builds and controls. Chat with your data in Slack, Teams or Claude. Free to self-host.",
   "describedBy": "getnao.io",
   "investors": [

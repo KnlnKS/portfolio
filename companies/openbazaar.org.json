@@ -1,6 +1,6 @@
 {
   "name": "OpenBazaar",
-  "status": "active",
+  "status": "private",
   "description": "OpenBazaar is a new way to buy and sell goods and services online. By running a program on your computer, you can connect directly to other users in the OpenBazaar network and trade with them. The network isn't controlled by a company or organisation. OpenBazaar is a BitTorrent-style peer-to-peer network. This means there are no mandatory fees to pay and the network is censorship-resistant.",
   "describedBy": "a16z",
   "investors": [

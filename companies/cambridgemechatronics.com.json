@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "fallback": "private",
+    "why": "It raised over $40M in 2024 from Atlantic Bridge, Intel Capital and Sony, US patents were still being granted to it in late 2025, and no sale or listing is reported."
+  }
 }

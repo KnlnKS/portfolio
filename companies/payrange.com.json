@@ -5,5 +5,10 @@
   "describedBy": "payrange.com",
   "investors": [
     "gv"
-  ]
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "payrange"
+  },
+  "searched": "2026-12-20"
 }

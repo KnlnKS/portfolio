@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The domain forwards to rex-edge.com, a live site for power and cooling systems that appears to be the same company renamed."
   }
 }

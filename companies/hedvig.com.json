@@ -5,6 +5,11 @@
   "investors": [
     "obvious-ventures"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "hedvig.teamtailor.com"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Tryg agreed to acquire Hedvig in 2025, and the Swedish insurer now operates under it."

@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "It is a recent venture-backed startup with a live site, and no sale or shutdown is reported."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "RightHand Robotics",
-  "status": "active",
+  "status": "private",
   "description": "RightHand Robotics is building a data-driven picking platform for predictable order fulfillment.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products and a 2026 copyright, and no sale or shutdown was found."
   }
 }

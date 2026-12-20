@@ -5,5 +5,11 @@
   "describedBy": "smarterdx.com",
   "investors": [
     "bessemer"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "smarterdx"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

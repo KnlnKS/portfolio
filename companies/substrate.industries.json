@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "substrate.industries forwards to joinsubstrate.com, a live equipment-financing platform, after a seed round in October 2025."
   }
 }

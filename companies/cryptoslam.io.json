@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "acquired",
+    "why": "CryptoSlam merged with Forkast.News in January 2023 to form Forkast Labs, and still publishes NFT data under its own name."
+  }
 }

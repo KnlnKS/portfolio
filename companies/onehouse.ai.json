@@ -1,6 +1,6 @@
 {
   "name": "Onehouse",
-  "status": "active",
+  "status": "private",
   "description": "Managed cloud data lakehouse built on Apache Hudi for fast, open analytics.",
   "describedBy": "craft-ventures",
   "investors": [

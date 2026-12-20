@@ -1,6 +1,6 @@
 {
   "name": "AssemblyAI",
-  "status": "active",
+  "status": "private",
   "description": "API platform that transcribes audio data",
   "describedBy": "accel",
   "investors": [

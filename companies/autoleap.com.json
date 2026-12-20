@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live behind a bot check as shop software, and no sale or shutdown is reported."
   }
 }

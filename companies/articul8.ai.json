@@ -10,5 +10,9 @@
     "board": "articul8"
   },
   "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with 2026 content after a Series B in June 2026, and no sale or shutdown is reported."
+  }
 }

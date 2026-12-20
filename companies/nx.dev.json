@@ -1,6 +1,6 @@
 {
   "name": "NX",
-  "status": "active",
+  "status": "private",
   "description": "an open source build system to manage Javascript monorepos.",
   "describedBy": "a16z",
   "investors": [

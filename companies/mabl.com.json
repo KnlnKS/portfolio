@@ -1,6 +1,6 @@
 {
   "name": "mabl",
-  "status": "active",
+  "status": "private",
   "description": "mabl is the enterprise SaaS leader of intelligent test automation for quality engineering.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current agentic testing products, and no sale or shutdown is reported."
   }
 }

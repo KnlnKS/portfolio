@@ -5,5 +5,9 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, it closed a $26M Series B1 in December 2025, and no sale or shutdown is reported."
+  }
 }

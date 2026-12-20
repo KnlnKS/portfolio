@@ -1,6 +1,6 @@
 {
   "name": "Standard Template Labs",
-  "status": "active",
+  "status": "private",
   "description": "A context-aware, AI-native platform for enterprise service management.",
   "describedBy": "iconiq",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

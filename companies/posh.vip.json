@@ -10,5 +10,9 @@
     "board": "posh"
   },
   "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "It raised a $37M Series B led by FirstMark in March 2026, and no sale or shutdown is reported."
+  }
 }

@@ -7,5 +7,10 @@
     "general-catalyst",
     "greylock",
     "gv"
-  ]
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "modular"
+  },
+  "searched": "2026-12-20"
 }

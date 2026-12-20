@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "unrealsnacks"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its store is live with products on sale and it announced a collaboration in September 2026; no sale or shutdown is reported."
+  }
 }

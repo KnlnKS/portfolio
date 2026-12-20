@@ -1,6 +1,6 @@
 {
   "name": "Crossmint",
-  "status": "active",
+  "status": "private",
   "description": "Crossmint offers fintechs one API for stablecoin wallets, payments, onramps, offramps, and virtual accounts. Trusted by MoneyGram and Robinhood.",
   "describedBy": "crossmint.com",
   "investors": [
@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "crossmint.io"
     ],

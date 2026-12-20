@@ -8,7 +8,7 @@
     "obvious-ventures"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "onefinance.com"
     ],

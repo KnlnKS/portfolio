@@ -3,7 +3,7 @@ import type { VcConnector } from "./connector.ts";
 import { sanityCompanies } from "./sanity.ts";
 
 export const crvStatus = (latest = "") =>
-  exitIn(latest) ?? (/\bPartnered\b/u.test(latest) ? "active" : undefined);
+  exitIn(latest) ?? (/\bPartnered\b/u.test(latest) ? "private" : undefined);
 
 export const crv: VcConnector = {
   investor: investor("CRV", "https://www.crv.com"),

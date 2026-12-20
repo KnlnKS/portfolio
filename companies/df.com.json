@@ -6,7 +6,7 @@
     "obvious-ventures"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "lever",
       "board": "diamondfoundry"

@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Gradient Labs raised a $26M Series A in June 2026 and no sale or shutdown is reported."
   }
 }

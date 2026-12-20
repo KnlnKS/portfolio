@@ -1,6 +1,6 @@
 {
   "name": "Cre8tor.app",
-  "status": "active",
+  "status": "private",
   "description": "Create, Collaborate & Share with Award Winning Music Producers. All in your mobile device.",
   "describedBy": "cre8tor.app",
   "investors": [
@@ -8,7 +8,7 @@
   ],
   "searched": "2026-12-18",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "recordgram.com"
     ],

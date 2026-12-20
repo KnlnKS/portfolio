@@ -1,6 +1,6 @@
 {
   "name": "Parallel",
-  "status": "active",
+  "status": "private",
   "description": "Parallel Web Systems is the highest accuracy web search for your AI.",
   "describedBy": "sequoia",
   "investors": [
@@ -17,7 +17,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Snyk",
-  "status": "active",
+  "status": "private",
   "description": "Cloud native application security provider",
   "describedBy": "accel",
   "investors": [

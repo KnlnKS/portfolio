@@ -1,6 +1,6 @@
 {
   "name": "Sofar Ocean",
-  "status": "active",
+  "status": "private",
   "description": "Ocean sensing and data platform for industry and conservation.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -8,7 +8,7 @@
     "union-square-ventures"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "ashby",
       "board": "sofarocean"

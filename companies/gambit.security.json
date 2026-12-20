@@ -1,6 +1,6 @@
 {
   "name": "Gambit",
-  "status": "active",
+  "status": "private",
   "description": "Gambit maps your critical applications and dependencies, creating resilience intelligence that helps you anticipate, withstand and recover from disruption.",
   "describedBy": "gambit.security",
   "investors": [

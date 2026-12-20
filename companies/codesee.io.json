@@ -3,5 +3,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "acquired",
+    "why": "CodeSee closed its commercial operations in February 2024, GitKraken bought it in May 2024 and retired the product, and codesee.io no longer resolves."
+  }
 }

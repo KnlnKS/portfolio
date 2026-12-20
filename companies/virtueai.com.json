@@ -1,6 +1,6 @@
 {
   "name": "Virtue AI",
-  "status": "active",
+  "status": "private",
   "description": "FortiAIGate is a self-hosted AI gateway for AI security and governance. It protects LLMs, agentic AI, and MCP tools, enforces usage policy, and controls spend.",
   "describedBy": "virtueai.com",
   "investors": [

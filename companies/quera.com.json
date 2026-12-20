@@ -1,6 +1,6 @@
 {
   "name": "QuEra",
-  "status": "active",
+  "status": "private",
   "description": "QuEra Computing is harnessing neutral atoms to develop the world's most powerful quantum computing platforms.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current quantum computing products, and no sale or shutdown is reported."
   }
 }

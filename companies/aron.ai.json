@@ -8,7 +8,7 @@
   "searched": "2026-12-14",
   "override": {
     "name": "Aron",
-    "fallback": "active",
+    "fallback": "private",
     "description": "Aron is procurement's chief of staff: it handles sourcing, supplier chasing and invoice checks, starting from the files a team already has.",
     "aliases": [
       "negotiateai.co"

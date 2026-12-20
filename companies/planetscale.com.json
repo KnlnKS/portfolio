@@ -1,6 +1,6 @@
 {
   "name": "PlanetScale",
-  "status": "active",
+  "status": "private",
   "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
   "describedBy": "planetscale.com",
   "investors": [

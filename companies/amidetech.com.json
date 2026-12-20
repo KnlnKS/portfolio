@@ -5,5 +5,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and a search found funding and a 2024 chief executive change but no sale or shutdown."
+  }
 }

@@ -5,5 +5,10 @@
   "describedBy": "bain-capital-ventures",
   "investors": [
     "bain-capital-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "medeanalytics"
+  },
+  "searched": "2026-12-20"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Matter Labs",
-  "status": "active",
+  "status": "private",
   "description": "Matter Labs is the creator of zkSync, an Ethereum scaling solution using zero-knowledge proofs to enable the mainstream adoption of public blockchains.",
   "describedBy": "dragonfly",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Matter Labs launched Prividium Commander for banks in October 2026, and no sale or shutdown is reported."
   }
 }

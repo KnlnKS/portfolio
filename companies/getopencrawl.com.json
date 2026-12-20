@@ -1,6 +1,6 @@
 {
   "name": "OpenCrawl",
-  "status": "active",
+  "status": "private",
   "description": "OpenCrawl lets your coding agents search each other’s histories and talk to each other, across laptops and cloud environments. Open source and self-hostable.",
   "describedBy": "getopencrawl.com",
   "investors": [

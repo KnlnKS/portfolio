@@ -1,6 +1,6 @@
 {
   "name": "JupiterOne",
-  "status": "active",
+  "status": "private",
   "description": "Strengthening the foundation of security programs as the first software cloud-native security platform built on a graph data model.",
   "describedBy": "bain-capital-ventures",
   "investors": [
@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright and current products, and no sale is reported."
   }
 }

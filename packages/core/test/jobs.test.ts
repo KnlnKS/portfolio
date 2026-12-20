@@ -48,7 +48,7 @@ const companies: readonly IndexedCompany[] = [
     logo: false,
     name: "Linear",
     slug: "linear",
-    status: "active",
+    status: "private",
   },
   {
     domain: "acme.co",
@@ -56,7 +56,7 @@ const companies: readonly IndexedCompany[] = [
     logo: true,
     name: "Acme Data Co",
     slug: "acme-co",
-    status: null,
+    status: "acquired",
   },
   {
     domain: "constructor.io",
@@ -64,7 +64,7 @@ const companies: readonly IndexedCompany[] = [
     logo: false,
     name: "Constructor",
     slug: "constructor",
-    status: "active",
+    status: "private",
   },
   ...Array.from({ length: 2 * GROUPS_PER_PAGE }, (_, at) => ({
     domain: `small${at}.example`,
@@ -72,7 +72,7 @@ const companies: readonly IndexedCompany[] = [
     logo: at % 3 === 0,
     name: `Small ${at}`,
     slug: `small-${at}`,
-    status: STATUSES[at % 3] ?? null,
+    status: STATUSES[at % 3] ?? STATUSES[0],
   })),
 ];
 const BUSY = 4;

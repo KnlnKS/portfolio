@@ -1,6 +1,6 @@
 {
   "name": "DeepMark",
-  "status": "active",
+  "status": "private",
   "description": "AI-driven watermarking that embeds imperceptible identity into generated media for compliance, authentication, and trust.",
   "describedBy": "deepmark.me",
   "investors": [

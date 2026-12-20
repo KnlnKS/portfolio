@@ -1,6 +1,6 @@
 {
   "name": "/dev/fast",
-  "status": "active",
+  "status": "private",
   "description": "/dev/fast is the AI-native code forge",
   "describedBy": "y-combinator",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Firestorm",
-  "status": "active",
+  "status": "private",
   "description": "Firestorm Labs - Democratize the fight with radically-affordable, mission-adaptable power for air, land, and sea.",
   "describedBy": "launchfirestorm.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

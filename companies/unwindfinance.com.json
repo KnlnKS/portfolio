@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The domain now serves Tailshift Inc. with a 2026 copyright, so the company appears to have been renamed and is still operating."
   }
 }

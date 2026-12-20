@@ -1,6 +1,6 @@
 {
   "name": "CallSign",
-  "status": "active",
+  "status": "private",
   "description": "Mobile multi-factor authentication engine",
   "describedBy": "accel",
   "investors": [

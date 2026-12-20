@@ -6,8 +6,13 @@
   "investors": [
     "norwest"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
-    "why": "Sleep Number (formerly Select Comfort) sold substantially all its business to Sleep Country Canada through Chapter 11, closing on 31 July 2026; its Nasdaq shares were delisted."
+    "board": {
+      "ats": "workday",
+      "board": "sleepnumber.wd5.myworkdayjobs.com/sleepnumber"
+    },
+    "why": "Sleep Number (formerly Select Comfort) sold substantially all its business to Sleep Country Canada through Chapter 11, closing on 31 July 2026; its Nasdaq shares were delisted. Sleep Number hires on its own board under Sleep Country Canada; investors still list it as Select Comfort."
   }
 }

@@ -6,5 +6,10 @@
   "investors": [
     "general-catalyst",
     "contrary"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "orchard"
+  },
+  "searched": "2026-12-20"
 }

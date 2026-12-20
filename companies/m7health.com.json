@@ -5,5 +5,10 @@
   "describedBy": "first-round",
   "investors": [
     "first-round"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "m7health"
+  },
+  "searched": "2026-12-20"
 }

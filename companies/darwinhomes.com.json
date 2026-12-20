@@ -5,5 +5,10 @@
   "describedBy": "darwinhomes.com",
   "investors": [
     "pear-vc"
-  ]
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "darwin-homes"
+  },
+  "searched": "2026-12-20"
 }

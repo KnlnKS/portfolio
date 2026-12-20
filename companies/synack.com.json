@@ -8,5 +8,10 @@
     "kleiner-perkins",
     "m12",
     "intel-capital"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "synack"
+  },
+  "searched": "2026-12-20"
 }

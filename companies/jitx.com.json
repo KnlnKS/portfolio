@@ -1,6 +1,6 @@
 {
   "name": "JITX",
-  "status": "active",
+  "status": "private",
   "description": "JITX is a way to design circuit boards faster and with fewer errors. Instead of manually drafting and reviewing designs, write code to generate your hardware.",
   "describedBy": "jitx.com",
   "investors": [

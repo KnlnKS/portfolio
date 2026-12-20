@@ -5,5 +5,13 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "name": "env zero",
+    "fallback": "private",
+    "aliases": [
+      "env0.com"
+    ],
+    "why": "Renamed env zero, it absorbed CloudQuery in a merger closed in March 2026 and its site now lives at envzero.com."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "BrowserOS",
-  "status": "active",
+  "status": "private",
   "description": "Free, open-source agentic browser for AI agents. They work signed in as you, in their own tabs, while you watch. Works with Claude Code, Codex and MCP.",
   "describedBy": "browseros.com",
   "investors": [

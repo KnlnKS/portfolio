@@ -1,6 +1,6 @@
 {
   "name": "Better Auth",
-  "status": "active",
+  "status": "private",
   "description": "The authentication framework for TypeScript",
   "describedBy": "y-combinator",
   "investors": [

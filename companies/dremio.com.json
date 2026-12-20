@@ -9,5 +9,10 @@
     "redpoint",
     "norwest",
     "sapphire-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dremio"
+  },
+  "searched": "2026-12-20"
 }

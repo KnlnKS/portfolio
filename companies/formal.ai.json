@@ -1,6 +1,6 @@
 {
   "name": "Formal",
-  "status": "active",
+  "status": "private",
   "description": "Control every packet your AI agents send. Formal unifies PAM, SASE, LLM gateway, and MCP gateway into one stack that enforces least privilege inline.",
   "describedBy": "formal.ai",
   "investors": [

@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The site is live as anyGoal, a Salesforce goal-tracking product, though the name inCloud differs from the domain's brand."
   }
 }

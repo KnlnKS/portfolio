@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-19",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "JetStream Security raised a $34M seed in March 2026 and is still operating."
   }
 }

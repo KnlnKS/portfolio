@@ -1,6 +1,6 @@
 {
   "name": "Patent Watch",
-  "status": "active",
+  "status": "private",
   "description": "PatentWatch provides AI claim charting, SEP mapping, prior art and validity analysis, and patent portfolio analytics with source-grounded evidence.",
   "describedBy": "patentwatch.ai",
   "investors": [

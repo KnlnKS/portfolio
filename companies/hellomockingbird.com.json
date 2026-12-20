@@ -5,5 +5,9 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "Its store is live selling strollers and high chairs under a 2026 Baby Generation Inc. footer, and it names no buyer or parent."
+  }
 }

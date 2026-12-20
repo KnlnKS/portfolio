@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its social casino is live with a 2026 footer, operated by My Technology, Inc., and it names no buyer."
+  }
 }

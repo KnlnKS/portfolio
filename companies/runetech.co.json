@@ -5,5 +5,11 @@
   "describedBy": "runetech.co",
   "investors": [
     "a16z"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "runetech"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

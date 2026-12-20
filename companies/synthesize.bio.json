@@ -1,6 +1,6 @@
 {
   "name": "Synthesize Bio",
-  "status": "active",
+  "status": "private",
   "description": "Virtual human models that generate human biology. Use VERDICT to evaluate assets, investments, and clinical trial designs, with evidence from held-out trials.",
   "describedBy": "synthesize.bio",
   "investors": [

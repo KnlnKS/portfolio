@@ -1,6 +1,6 @@
 {
   "name": "Malga",
-  "status": "active",
+  "status": "private",
   "description": "Malga is an API to accept payments with multiple payment providers",
   "describedBy": "y-combinator",
   "investors": [

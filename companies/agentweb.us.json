@@ -1,6 +1,6 @@
 {
   "name": "AgentWeb",
-  "status": "active",
+  "status": "private",
   "description": "AgentWeb gives AI agents verified, callable actions on real websites like LinkedIn and Amazon, with 2FA and bot protection handled. Sign up free.",
   "describedBy": "agentweb.us",
   "investors": [

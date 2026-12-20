@@ -1,6 +1,6 @@
 {
   "name": "fomo",
-  "status": "active",
+  "status": "private",
   "description": "fomo is a social-first trading platform building a simpler way to access on-chain markets.",
   "describedBy": "union-square-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and it bought Mobula in August 2026, with no sale or shutdown reported."
   }
 }

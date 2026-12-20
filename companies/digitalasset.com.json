@@ -1,6 +1,6 @@
 {
   "name": "Digital Asset Holdings",
-  "status": "active",
+  "status": "private",
   "description": "Use Digital Asset (DA) to put Canton to work. As the creators of Canton Network, DA is trusted by market leaders to help bring their onchain ambitions to life.",
   "describedBy": "digitalasset.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "status": "active",
+    "status": "private",
     "why": "Digital Asset raised $355M in a round led by a16z crypto in June 2026; no sale found, checked on 2026-12-16."
   }
 }

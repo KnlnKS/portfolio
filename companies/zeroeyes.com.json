@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with outcomes reported through November 2026 and a 2026 ZeroEyes Inc. footer, and it names no buyer or parent."
+  }
 }

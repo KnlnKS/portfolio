@@ -1,6 +1,6 @@
 {
   "name": "Route",
-  "status": "active",
+  "status": "private",
   "description": "Package tracking and shipping protection app for online shoppers, integrated with ecommerce stores.",
   "describedBy": "craft-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright and current products, and no sale or shutdown was found."
   }
 }

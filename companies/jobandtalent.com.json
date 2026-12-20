@@ -1,6 +1,6 @@
 {
   "name": "Job&Talent",
-  "status": "active",
+  "status": "private",
   "description": "Job&Talent is changing the global marketplace for temporary work, improving job security and supporting a more engaged workforce.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Jobandtalent remains independent, with a minority stake taken by Kinnevik in 2026 and no sale of the company reported."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Anterior",
-  "status": "active",
+  "status": "private",
   "description": "AI co-pilot for administering US healthcare Insurance",
   "describedBy": "neo",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current healthcare AI products, and no sale or shutdown is reported."
   }
 }

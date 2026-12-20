@@ -1,6 +1,6 @@
 {
   "name": "Aledade",
-  "status": "active",
+  "status": "private",
   "description": "Partnering with independent practices, health centers, and clinics to build and lead accountable care",
   "describedBy": "ivp",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2014-2026 copyright as an independent public benefit company, and no sale is reported."
   }
 }

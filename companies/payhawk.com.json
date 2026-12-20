@@ -1,6 +1,6 @@
 {
   "name": "Payhawk",
-  "status": "active",
+  "status": "private",
   "description": "Payhawk’s AI Financial Controller chases receipts, codes expenses and reconciles transactions in Slack, Teams, ChatGPT and Claude. Get zero-touch finance.",
   "describedBy": "payhawk.com",
   "investors": [

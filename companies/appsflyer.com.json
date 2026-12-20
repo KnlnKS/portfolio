@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "appsflyer"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Sale talks with Apollo collapsed in March 2026 and it then raised about $1B from Moloco, Google, Meta and Unity in June 2026 as a minority round; it has not listed."
+  }
 }

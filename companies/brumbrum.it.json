@@ -5,5 +5,10 @@
   "describedBy": "brumbrum.it",
   "investors": [
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "brumbrumspa.teamtailor.com"
+  },
+  "searched": "2026-12-20"
 }

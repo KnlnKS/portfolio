@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "Caresyntax became insolvent in late 2026; Truspera Inc., formed by former Caresyntax executives, bought its ORI, ORION and RWE surgical-data platforms, and caresyntax.com now redirects to it."
+  }
 }

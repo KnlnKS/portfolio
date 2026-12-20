@@ -6,5 +6,10 @@
   "investors": [
     "general-catalyst",
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "rylo/d8.007"
+  },
+  "searched": "2026-12-20"
 }

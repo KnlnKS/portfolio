@@ -8,7 +8,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "Drift",
-    "fallback": "active",
+    "fallback": "private",
     "description": "Drift is an invite-only luxury travel agency that gives travel advisors in-house tools for quotes, client booking and CRM, with VIP hotel perks.",
     "aliases": [
       "safara.com"

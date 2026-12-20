@@ -1,6 +1,6 @@
 {
   "name": "VAST Data",
-  "status": "active",
+  "status": "private",
   "description": "VAST delivers the first AI Operating System, unifying storage, database, and compute to drive agentic computing and data intensive workloads. Learn more.",
   "describedBy": "vastdata.com",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no IPO or sale was found."
   }
 }

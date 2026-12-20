@@ -1,6 +1,6 @@
 {
   "name": "Tesser",
-  "status": "active",
+  "status": "private",
   "description": "Run multiple worktrees in parallel by offloading dev servers and other heavy workloads to isolated cloud machines.",
   "describedBy": "tesser.sh",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Weaviate",
-  "status": "active",
+  "status": "private",
   "description": "Weaviate is a cloud-native, real-time vector database that allows you to bring your machine-learning models to scale.",
   "describedBy": "battery-ventures",
   "investors": [

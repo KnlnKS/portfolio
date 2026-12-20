@@ -1,6 +1,6 @@
 {
   "name": "StarTree",
-  "status": "active",
+  "status": "private",
   "description": "Driving the user-facing analytics revolution with a seamless and fully managed real-time analytics cloud solution from the original developers of Apache Pinot.",
   "describedBy": "bain-capital-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

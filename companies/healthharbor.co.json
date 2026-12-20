@@ -1,6 +1,6 @@
 {
   "name": "Health Harbor",
-  "status": "active",
+  "status": "private",
   "description": "Using generative AI to call insurance for healthcare clinics",
   "describedBy": "y-combinator",
   "investors": [

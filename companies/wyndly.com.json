@@ -5,5 +5,10 @@
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "wyndly"
+  },
+  "searched": "2026-12-20"
 }

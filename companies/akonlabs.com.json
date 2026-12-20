@@ -1,6 +1,6 @@
 {
   "name": "Akon Labs",
-  "status": "active",
+  "status": "private",
   "description": "GitNexus indexes any codebase into a knowledge graph of every dependency, call chain, cluster, and execution flow, so AI agents never miss code.",
   "describedBy": "akonlabs.com",
   "investors": [

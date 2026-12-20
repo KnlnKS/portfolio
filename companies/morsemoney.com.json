@@ -1,6 +1,6 @@
 {
   "name": "Morse Money",
-  "status": "active",
+  "status": "private",
   "description": "Morse is a global money app to receive USD payments, send money abroad, spend crypto with a Visa card, earn interest, and invest. Low fees, no surprise charges.",
   "describedBy": "morsemoney.com",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-17",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "sling.money"
     ],

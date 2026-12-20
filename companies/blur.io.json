@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-15"
+  "searched": "2026-12-15",
+  "override": {
+    "fallback": "inactive",
+    "why": "The blur.io website shut down on November 12, 2026 and now only lets users withdraw Blur Pool balances and close open loans; the contracts keep running on-chain."
+  }
 }

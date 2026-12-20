@@ -1,6 +1,6 @@
 {
   "name": "Twin1",
-  "status": "active",
+  "status": "private",
   "description": "Twin-1 gives knowledge workers a digital Twin that mirrors their work context and privacy / permission preferences inside Slack and Teams.",
   "describedBy": "bessemer",
   "investors": [

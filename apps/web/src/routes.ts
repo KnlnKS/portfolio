@@ -7,7 +7,6 @@ const page = Schema.Int.check(Schema.isGreaterThanOrEqualTo(1)).pipe(
 );
 
 const companyFilters = {
-  hiring: text,
   inv: text,
   q: text,
   sort: text,

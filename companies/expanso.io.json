@@ -1,6 +1,6 @@
 {
   "name": "Expanso",
-  "status": "active",
+  "status": "private",
   "description": "Filter noise and enforce data policies before telemetry hits Snowflake or Splunk. Expanso runs pipelines on your own nodes, where the data is created.",
   "describedBy": "expanso.io",
   "investors": [

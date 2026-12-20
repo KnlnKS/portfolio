@@ -78,10 +78,9 @@ describe("toCompanyQuery", () => {
     expect(toCompanyQuery({ page: 1 })).toStrictEqual(ALL_COMPANIES);
   });
 
-  it("reads the hiring switch, the investors in and out, statuses and order picked", () => {
+  it("reads the investors in and out, statuses and order picked", () => {
     expect(
       toCompanyQuery({
-        hiring: "1",
         inv: "a16z,-sequoia",
         page: 2,
         q: "ai",
@@ -89,7 +88,6 @@ describe("toCompanyQuery", () => {
         status: "acquired,thriving,public",
       })
     ).toStrictEqual({
-      hiring: true,
       investors: ["a16z"],
       page: 2,
       q: "ai",

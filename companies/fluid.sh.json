@@ -1,6 +1,6 @@
 {
   "name": "Fluid",
-  "status": "active",
+  "status": "private",
   "description": "Portable, stateful compute for AI workloads",
   "describedBy": "y-combinator",
   "investors": [

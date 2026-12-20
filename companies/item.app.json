@@ -1,6 +1,6 @@
 {
   "name": "item",
-  "status": "active",
+  "status": "private",
   "description": "item replaces your legacy CRM. AI agents use your customer data and business context to research accounts, update records, and prepare follow-ups.",
   "describedBy": "item.app",
   "investors": [

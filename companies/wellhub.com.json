@@ -1,6 +1,6 @@
 {
   "name": "Wellhub",
-  "status": "active",
+  "status": "private",
   "description": "Wellhub is defeating inactivity through its corporate fitness platform.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live at wellhub.com as Gympass US, LLC (Wellhub) with a 2026 copyright and no sale notice."
   }
 }

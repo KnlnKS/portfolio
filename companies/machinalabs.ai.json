@@ -6,7 +6,7 @@
     "nventures"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "ashby",
       "board": "machina-labs"

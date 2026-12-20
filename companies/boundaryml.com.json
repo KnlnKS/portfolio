@@ -1,6 +1,6 @@
 {
   "name": "Boundary",
-  "status": "active",
+  "status": "private",
   "description": "BAML is one toolchain from the compiler to production. Build, test, trace, query, and alert on your code with tools that all read the same types.",
   "describedBy": "boundaryml.com",
   "investors": [

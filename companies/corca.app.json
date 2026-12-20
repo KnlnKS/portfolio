@@ -1,6 +1,6 @@
 {
   "name": "Corca",
-  "status": "active",
+  "status": "private",
   "description": "Corca is an intuitive and flexible tool for working with math",
   "describedBy": "corca.app",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with its collaborative math editor, and no sale or shutdown is reported."
   }
 }

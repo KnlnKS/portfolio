@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The NEAR Foundation added Mert Mumtaz to its council in October 2026; its NEAR token is not company shares."
   }
 }

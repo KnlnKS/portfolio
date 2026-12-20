@@ -1,6 +1,6 @@
 {
   "name": "Great Expectations",
-  "status": "active",
+  "status": "private",
   "description": "Always know what to expect from your data.",
   "describedBy": "index-ventures",
   "investors": [
@@ -10,7 +10,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "Great Expectations (GX)",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "superconductive.com"
     ],

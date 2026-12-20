@@ -1,6 +1,6 @@
 {
   "name": "Marlowe",
-  "status": "active",
+  "status": "private",
   "description": "Marlowe builds multi-silicon AI factories - purpose-built compute infrastructure designed specifically for AI inference workloads rather than model training.",
   "describedBy": "bessemer",
   "investors": [

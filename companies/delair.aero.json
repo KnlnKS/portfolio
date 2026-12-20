@@ -9,5 +9,9 @@
     "ats": "teamtailor",
     "board": "delair.teamtailor.com"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "A Tikehau aerospace fund was reported in October 2026 to be preparing to take control, which is not reported as closed and would leave it privately held; its site is live with current products."
+  }
 }

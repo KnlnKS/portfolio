@@ -1,6 +1,6 @@
 {
   "name": "Yellowbrick Data",
-  "status": "active",
+  "status": "private",
   "description": "The innovation leader in modern data warehousing for large-scale enterprises",
   "describedBy": "ivp",
   "investors": [
@@ -16,7 +16,7 @@
   "guessed": true,
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a current SQL data platform pitch, and no sale or shutdown was confirmed."
   }
 }

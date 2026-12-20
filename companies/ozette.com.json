@@ -1,6 +1,6 @@
 {
   "name": "Ozette",
-  "status": "active",
+  "status": "private",
   "description": "AI-powered flow cytometry analysis software for conventional and spectral data: Resolve takes raw FCS files to phenotyped cells and a report for every sample.",
   "describedBy": "ozette.com",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Ozette partnered with Cerba Research in April 2026 after a $26M Series A."
   }
 }

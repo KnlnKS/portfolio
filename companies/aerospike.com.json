@@ -1,6 +1,6 @@
 {
   "name": "Aerospike",
-  "status": "active",
+  "status": "private",
   "description": "Offers the only real-time NoSQL database and key value store that delivers predictable high performance for mission-critical, Web-scale applications",
   "describedBy": "nea",
   "investors": [

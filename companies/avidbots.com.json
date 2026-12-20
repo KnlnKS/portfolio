@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and a search found no acquisition or shutdown."
   }
 }

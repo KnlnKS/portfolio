@@ -1,6 +1,6 @@
 {
   "name": "Wafer",
-  "status": "active",
+  "status": "private",
   "description": "Profile, optimize, and ship GPU kernels faster, all while staying in your own editor",
   "describedBy": "khosla-ventures",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "TensorTest",
-  "status": "active",
+  "status": "private",
   "description": "AI training data, evals, and RL environments",
   "describedBy": "y-combinator",
   "investors": [

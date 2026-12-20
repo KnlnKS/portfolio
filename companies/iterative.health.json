@@ -1,6 +1,6 @@
 {
   "name": "Iterative Health",
-  "status": "active",
+  "status": "private",
   "description": "Iterative Health empowers its network of clinical research sites and sponsors to accelerate the development and delivery of novel therapies.",
   "describedBy": "iterative.health",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "iterativescopes.com"
     ],

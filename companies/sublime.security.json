@@ -1,6 +1,6 @@
 {
   "name": "Sublime Security",
-  "status": "active",
+  "status": "private",
   "description": "Agentic email security platform tailored to your organization. Stop phishing, BEC, and advanced threats with transparent detection and adaptive protection.",
   "describedBy": "sublime.security",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "sublimesecurity.com"
     ],

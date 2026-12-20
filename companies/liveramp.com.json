@@ -5,5 +5,10 @@
   "describedBy": "liveramp.com",
   "investors": [
     "felicis"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "liveramp-inc"
+  },
+  "searched": "2026-12-20"
 }

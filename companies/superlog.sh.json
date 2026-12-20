@@ -1,6 +1,6 @@
 {
   "name": "Superlog",
-  "status": "active",
+  "status": "private",
   "description": "Superlog scans your logs, finds the production issues your alerts miss, and posts each to Slack with its impact, root cause, and a suggested fix.",
   "describedBy": "superlog.sh",
   "investors": [

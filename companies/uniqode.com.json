@@ -1,6 +1,6 @@
 {
   "name": "Uniqode",
-  "status": "active",
+  "status": "private",
   "description": "Cloud-based mobile marketing platform for physical-to-digital experience management",
   "describedBy": "accel",
   "investors": [
@@ -8,7 +8,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "mobstac.com"
     ],

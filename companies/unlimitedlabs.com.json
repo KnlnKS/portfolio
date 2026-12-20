@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-18",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Unlimited Labs renamed itself B12, whose b12.io site still describes an operating AI website platform."
   }
 }

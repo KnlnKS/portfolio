@@ -5,5 +5,10 @@
   "describedBy": "sapphire-ventures",
   "investors": [
     "sapphire-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "vendavo"
+  },
+  "searched": "2026-12-20"
 }

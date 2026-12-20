@@ -1,6 +1,6 @@
 {
   "name": "Zumper",
-  "status": "active",
+  "status": "private",
   "description": "Zumper is building a next generation of home &amp; apartment rental platform, across both mobile and web",
   "describedBy": "nea",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live at zumper.com as Zumper Inc. with a 2026 copyright, describing itself as privately owned."
   }
 }

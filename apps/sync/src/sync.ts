@@ -1,5 +1,5 @@
-import { epochHour } from "@portfolio/core/domain";
-import { Array, DateTime, Effect } from "effect";
+import { CompanyStatus, epochHour } from "@portfolio/core/domain";
+import { Array, DateTime, Effect, Schema } from "effect";
 
 import {
   COMPANIES_AT_ONCE,
@@ -18,12 +18,17 @@ import type { CompanyRecord } from "./records.ts";
 import { writeSnapshot } from "./snapshot.ts";
 import { investors } from "./vc/registry.ts";
 
+const isListed = Schema.is(CompanyStatus);
+
 const listed = (records: ReadonlyMap<string, CompanyRecord>) =>
   withSlugs(
     [...records]
       .filter(([, record]) => record.investors.length > 0)
       .toSorted(([a], [b]) => a.localeCompare(b))
-      .map(([domain, record]) => ({ ...effective(record), domain }))
+      .flatMap(([domain, record]) => {
+        const { status, ...company } = effective(record);
+        return isListed(status) ? [{ ...company, domain, status }] : [];
+      })
   );
 
 export const sync = Effect.fn("sync")(function* sync(options: {
@@ -90,13 +95,11 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     ref: jobs.length > 0 ? board : null,
   }));
 
-  const results = settleClaims(found);
+  const results = settleClaims(found).filter(({ jobs }) => jobs.length > 0);
   const logos = yield* logosOf([
     ...new Set([
       ...selected.map(({ domain }) => domain),
-      ...results.flatMap(({ company, jobs }) =>
-        jobs.length > 0 ? [company.domain] : []
-      ),
+      ...results.map(({ company }) => company.domain),
     ]),
   ]);
   const written = yield* writeSnapshot(options.out, {

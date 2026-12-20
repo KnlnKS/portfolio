@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "private",
+    "why": "Its site offers its fan app, and its founder was presenting the app in November 2025; no sale or shutdown is reported."
+  }
 }

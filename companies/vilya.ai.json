@@ -1,6 +1,6 @@
 {
   "name": "Vilya",
-  "status": "active",
+  "status": "private",
   "description": "Vilya creates macrocycles using AI and synthetic biology, designing novel therapeutics inspired by nature, beyond evolution’s reach.",
   "describedBy": "vilya.ai",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "vilyatx.com"
     ],

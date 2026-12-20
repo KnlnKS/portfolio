@@ -1,6 +1,6 @@
 {
   "name": "Goldsky",
-  "status": "active",
+  "status": "private",
   "description": "Goldsky provides real-time, high performance indexing via subgraphs and data replication pipelines.",
   "describedBy": "amplify-partners",
   "investors": [

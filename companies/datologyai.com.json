@@ -1,6 +1,6 @@
 {
   "name": "DatologyAI",
-  "status": "active",
+  "status": "private",
   "description": "DatologyAI builds data curation tools to automatically select the best data on which to train GenAI models.",
   "describedBy": "amplify-partners",
   "investors": [

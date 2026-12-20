@@ -3,5 +3,9 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "fallback": "acquired",
+    "why": "Walmart Labs bought Luvocracy and wound the service down; its site still carries the notice."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "ObsessionDB",
-  "status": "active",
+  "status": "private",
   "description": "Fully managed hosting for ClickHouse software, or BYOC in your own AWS or Google Cloud account. Obsessive performance per dollar, drop-in replacement.",
   "describedBy": "obsessiondb.com",
   "investors": [

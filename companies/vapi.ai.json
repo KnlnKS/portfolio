@@ -1,6 +1,6 @@
 {
   "name": "Vapi",
-  "status": "active",
+  "status": "private",
   "description": "Vapi is a voice AI developer platform that abstracts away the complexity of building conversational voice agents on top of 3rd party AI models.",
   "describedBy": "bessemer",
   "investors": [

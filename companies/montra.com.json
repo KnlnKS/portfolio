@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-16",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live as a Mac app from Montra Interactive Inc. of Canada, with a 2026 footer."
   }
 }

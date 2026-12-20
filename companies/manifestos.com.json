@@ -1,6 +1,6 @@
 {
   "name": "Manifest o.s.",
-  "status": "active",
+  "status": "private",
   "description": "AI-native law firm replacing billable hours with fixed-fee prices",
   "describedBy": "kleiner-perkins",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live as Manifest OS and no sale or shutdown is reported."
   }
 }

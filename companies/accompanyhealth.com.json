@@ -1,6 +1,6 @@
 {
   "name": "Accompany Health",
-  "status": "active",
+  "status": "private",
   "description": "Primary, behavioral, and social care provider for low-income patients with complex needs",
   "describedBy": "ivp",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported."
   }
 }

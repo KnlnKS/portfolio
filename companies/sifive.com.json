@@ -1,6 +1,6 @@
 {
   "name": "SiFive",
-  "status": "active",
+  "status": "private",
   "description": "SiFive is the leading provider of market-ready processor core IP based on the free and open RISC-V instruction set architecture. SiFive helps SoC designers reduce time-to-market and realize cost savings with customized, open-architecture processor cores, and democratizes access to optimized silicon by enabling system designers to build customized RISC-V based semiconductors.",
   "describedBy": "intel-capital",
   "investors": [

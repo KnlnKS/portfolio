@@ -1,6 +1,6 @@
 {
   "name": "Town",
-  "status": "active",
+  "status": "private",
   "description": "Town is a personal AI assistant that manages your inbox, schedules your meetings, and handles the busywork—working quietly in the background for you.",
   "describedBy": "menlo-ventures",
   "investors": [

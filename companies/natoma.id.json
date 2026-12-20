@@ -5,7 +5,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "natoma.id no longer resolves, but Natoma, the AI agent security company, is still operating under another domain."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Honeycomb",
-  "status": "active",
+  "status": "private",
   "description": "Honeycomb is the observability platform built for AI-era software. Fast queries, unified telemetry, and LLM observability. Used by Slack, Intercom, and Dropbox.",
   "describedBy": "honeycomb.io",
   "investors": [

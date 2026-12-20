@@ -1,11 +1,17 @@
 {
   "name": "MyHeritage",
   "status": "acquired",
-  "description": "Create your family tree. Take a MyHeritage DNA test for ancestry and genetic testing. Access 43.4 billion historical records for genealogy research.",
+  "description": "Create your family tree. Take a MyHeritage DNA test for ancestry and genetic testing. Access 43.7 billion historical records for genealogy research.",
   "describedBy": "myheritage.com",
   "investors": [
     "index-ventures",
     "bessemer",
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "myheritage"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

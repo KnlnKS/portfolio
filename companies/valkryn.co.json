@@ -1,6 +1,6 @@
 {
   "name": "Valkryn",
-  "status": "active",
+  "status": "private",
   "description": "Valkryn builds the infrastructure for generating ground truth. Neutral test and evaluation infrastructure for the robotic and autonomous era.",
   "describedBy": "valkryn.co",
   "investors": [

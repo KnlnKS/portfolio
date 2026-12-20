@@ -1,6 +1,6 @@
 {
   "name": "Abstractive",
-  "status": "active",
+  "status": "private",
   "description": "Retrieve medical records nationwide, review AI medical record summaries, and get answers linked to the original notes before you see your patient.",
   "describedBy": "abstractivehealth.com",
   "investors": [

@@ -53,7 +53,7 @@ describe("mergeCompanies", () => {
         portfolio("a", [
           {
             name: "Roblox",
-            status: "active",
+            status: "private",
             website: "https://corp.roblox.com/",
           },
           {

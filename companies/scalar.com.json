@@ -1,6 +1,6 @@
 {
   "name": "Scalar",
-  "status": "active",
+  "status": "private",
   "description": "Scalar is the infrastructure layer between an API and the agents that use it. One OpenAPI document in; docs, SDKs, and a hosted MCP server out.",
   "describedBy": "scalar.com",
   "investors": [

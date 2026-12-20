@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "warrenbrasil.com forwards to the live warren.com.br site, and no sale or shutdown is reported."
   }
 }

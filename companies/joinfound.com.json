@@ -1,6 +1,6 @@
 {
   "name": "Found",
-  "status": "active",
+  "status": "private",
   "description": "A digital-first integrated weight care management company",
   "describedBy": "ivp",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current telehealth care, and no sale or shutdown is reported."
   }
 }

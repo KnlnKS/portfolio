@@ -1,6 +1,6 @@
 {
   "name": "Alder",
-  "status": "active",
+  "status": "private",
   "description": "Alder is an AI employee for order-to-cash. It submits and fixes invoices in Coupa and Ariba, chases payment and logs every action in your ERP.",
   "describedBy": "meetalder.com",
   "investors": [

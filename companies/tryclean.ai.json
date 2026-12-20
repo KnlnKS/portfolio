@@ -1,6 +1,6 @@
 {
   "name": "Clean",
-  "status": "active",
+  "status": "private",
   "description": "Predict when an agent is about to buy",
   "describedBy": "y-combinator",
   "investors": [

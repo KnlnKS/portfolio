@@ -1,6 +1,6 @@
 {
   "name": "Clockwork",
-  "status": "active",
+  "status": "private",
   "description": "Clockwork's mission is to enable time-sensitive applications everywhere by using accurate clock synchronization to transform the way distributed systems and networks are built.",
   "describedBy": "nea",
   "investors": [

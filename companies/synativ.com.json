@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Sequoia still lists Synativ as a portfolio company building geospatial AI agents, and no sale or shutdown was found."
   }
 }

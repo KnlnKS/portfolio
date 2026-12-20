@@ -1,6 +1,6 @@
 {
   "name": "HUD",
-  "status": "active",
+  "status": "private",
   "description": "Platform and marketplace for RL environments and AI data",
   "describedBy": "y-combinator",
   "investors": [

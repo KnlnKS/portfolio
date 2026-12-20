@@ -6,5 +6,10 @@
   "investors": [
     "sapphire-ventures",
     "nea"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "reltio"
+  },
+  "searched": "2026-12-20"
 }

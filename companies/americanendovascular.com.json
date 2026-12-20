@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current locations and 2026 patient reviews, and no sale is reported."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Swift Navigation",
-  "status": "active",
+  "status": "private",
   "description": "Precise GNSS solutions for autonomy, robotics, GIS & fleets. Unlock centimeter-level accuracy for navigation, mapping & tracking worldwide.",
   "describedBy": "swiftnav.com",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current positioning products and no sale or shutdown is reported."
   }
 }

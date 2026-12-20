@@ -6,6 +6,12 @@
   "investors": [
     "gv"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "onemedical"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Amazon completed its purchase of One Medical in February 2023; its board lists Amazon One Medical's jobs."

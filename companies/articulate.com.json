@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-19",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live behind a bot check and it remains a private e-learning software company, with no sale or shutdown reported."
   }
 }

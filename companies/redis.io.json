@@ -1,6 +1,6 @@
 {
   "name": "Redis",
-  "status": "active",
+  "status": "private",
   "description": "Redis is helping organizations quickly process, analyze, predict, and take action with real-time data.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "redis.com"
     ],

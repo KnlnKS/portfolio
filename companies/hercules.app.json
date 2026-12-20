@@ -1,6 +1,6 @@
 {
   "name": "Hercules",
-  "status": "active",
+  "status": "private",
   "description": "Hercules builds the custom software your business runs on. Describe it in plain words, and Hercules builds it without a developer.",
   "describedBy": "hercules.app",
   "investors": [

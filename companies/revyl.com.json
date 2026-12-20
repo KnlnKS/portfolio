@@ -1,6 +1,6 @@
 {
   "name": "Revyl",
-  "status": "active",
+  "status": "private",
   "description": "Verification infrastructure for coding agents: it tests their changes on real devices, simulators and browsers.",
   "describedBy": "felicis",
   "investors": [

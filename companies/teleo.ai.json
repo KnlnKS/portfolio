@@ -5,5 +5,10 @@
   "describedBy": "teleo.ai",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "teleo"
+  },
+  "searched": "2026-12-20"
 }

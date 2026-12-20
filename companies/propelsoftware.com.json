@@ -1,6 +1,6 @@
 {
   "name": "Propel Software",
-  "status": "active",
+  "status": "private",
   "description": "Top-ranked PLM built on the world’s top cloud platform.",
   "describedBy": "norwest",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "propelplm.com"
     ],

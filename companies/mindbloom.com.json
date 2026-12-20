@@ -1,6 +1,6 @@
 {
   "name": "Mindbloom",
-  "status": "active",
+  "status": "private",
   "description": "Neuroplasticity that works, results you can trust. The only at-home ketamine therapy with proven outcomes for depression, anxiety, and PTSD. Get started today.",
   "describedBy": "mindbloom.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-09",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current at-home therapy offerings, and no sale or shutdown is reported."
   }
 }

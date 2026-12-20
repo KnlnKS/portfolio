@@ -7,5 +7,11 @@
     "general-catalyst",
     "index-ventures",
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "deliveroo"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

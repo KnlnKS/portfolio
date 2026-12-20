@@ -8,9 +8,10 @@
 
 ## Status
 
-- When investors disagree the later of active, public, inactive, acquired wins, since sites are slow to record exits. Acquired outranks inactive because YC marks some acqui-hired startups inactive.
+- When investors disagree the later of private, public, inactive, acquired wins, since sites are slow to record exits. Acquired outranks inactive because YC marks some acqui-hired startups inactive.
 - Firms record an IPO and never the take-private or sale after it: 22 of the 203 public companies hiring in December 2026 had left the market, 13 taken private and still hiring on their own (Anaplan, Coupa, Couchbase), 8 bought (Zynga, One Medical, Despegar). Each is set by hand.
-- Investors often link a bought company to its buyer's site (Siri to apple.com), so an exit counts only on the company's own domain.
+- Investors often link a bought company to its buyer's site (Siri to apple.com), so an exit counts only on the company's own domain. A sale a person recorded on such a domain keeps the record, but it is never searched for a board: iPierian at bms.com and Digital Surgery at medtronic.com took boards named after those domains, 1,215 of their buyers' jobs between them. Four bought companies whose own domain is not named like them (C1, Galvanize Therapeutics, Nitro, Sleep Number) have their board set by hand.
+- A company no investor labels is not listed until a person records a `fallback`: Intel Capital, Khosla, Dragonfly, FirstMark and M12 say nothing of how a company stands. Of the 363 unlabelled in December 2026, 86 with a board, a hand check found 302 private, 38 acquired, 18 shut down and 5 public; 7 had moved to another domain. Each verdict was first read off the company's site and then searched for a sale, a listing or a closure: the search changed 4 of the 363 (a merger, a sale and an acqui-hire a site did not mention, and one site that answered nothing), so a live site is right about 99 times in 100. "Acquired" means bought, whatever the buyer did next; "shut down" means closed with no buyer.
 - Settling a `fallback` by hand: a domain that no longer resolves, is for sale or serves someone else's page, with no news since, reads as inactive; one that only refuses or times out is left alone. Check a quick answer against the domain: of 100 rechecked, a second look changed 16.
 - A dead homepage is weak evidence of closure. Of 265 companies shown as open whose homepage gave no answer, a search found 30 sold, 33 shut and 24 alive at another domain; 142 had no news either way and keep their investors' status.
 

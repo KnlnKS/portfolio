@@ -7,5 +7,11 @@
     "general-catalyst",
     "salesforce-ventures",
     "sapphire-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "contentful"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

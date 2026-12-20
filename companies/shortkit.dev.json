@@ -1,6 +1,6 @@
 {
   "name": "shortkit",
-  "status": "active",
+  "status": "private",
   "description": "Native SDKs and managed video infrastructure for playback, uploads, and live video. Build the experience your app needs with ShortKit.",
   "describedBy": "shortkit.dev",
   "investors": [

@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "getfibr.co no longer resolves, but fibr.ai is a live site for Fibr's adaptive web experience product."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "ParaQuery",
-  "status": "active",
+  "status": "private",
   "description": "Managed GPU-accelerated Spark + SQL at 2x speed and half the cost",
   "describedBy": "y-combinator",
   "investors": [

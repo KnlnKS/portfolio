@@ -1,6 +1,6 @@
 {
   "name": "Nyckel",
-  "status": "active",
+  "status": "private",
   "description": "Train a custom classifier in minutes, with confidence calibrated to your data. No ML pipeline, labeling tools, or infrastructure to manage.",
   "describedBy": "nyckel.com",
   "investors": [

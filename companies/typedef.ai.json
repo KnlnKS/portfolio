@@ -1,6 +1,6 @@
 {
   "name": "Typedef",
-  "status": "active",
+  "status": "private",
   "description": "A live context layer, compiled from your code, that checks every AI answer and every change before it ships.",
   "describedBy": "typedef.ai",
   "investors": [

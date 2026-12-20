@@ -1,6 +1,6 @@
 {
   "name": "Click",
-  "status": "active",
+  "status": "private",
   "description": "Managed agents, durable sessions, tools, and isolated sandboxes. One API.",
   "describedBy": "useclick.ai",
   "investors": [

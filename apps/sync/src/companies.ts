@@ -1,13 +1,12 @@
-import { STATUSES, isClosed } from "@portfolio/core/domain";
-import type { CompanyStatus } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 
 import { companyDomain, squash } from "./url.ts";
-import { exitIn, outranks } from "./vc/connector.ts";
+import { LISTED_STATUSES, exitIn, outranks } from "./vc/connector.ts";
 import type {
   ConsiderListing,
   Firm,
+  ListedStatus,
   PortfolioCompany,
 } from "./vc/connector.ts";
 
@@ -83,7 +82,7 @@ export interface Company {
   readonly investors: readonly string[];
   readonly name: string;
   readonly names: readonly string[];
-  readonly status: CompanyStatus | null;
+  readonly status: ListedStatus | null;
 }
 
 export interface Portfolio {
@@ -91,12 +90,21 @@ export interface Portfolio {
   readonly investor: Firm;
 }
 
-const rank = (status?: CompanyStatus | null) =>
-  status ? STATUSES.indexOf(status) : -1;
+const rank = (status?: ListedStatus | null) =>
+  status ? LISTED_STATUSES.indexOf(status) : -1;
+
+const hasExited = (status: ListedStatus | null) =>
+  status === "acquired" || status === "inactive";
 
 const ownSite = (name: string, domain: string) =>
   squash(domain).includes(squash(name)) ||
   squash(name).includes(squash(domain.split(".")[0] ?? ""));
+
+export const isOnOwnSite = ({
+  domain,
+  names,
+}: Pick<Company, "domain" | "names">) =>
+  names.some((name) => ownSite(name, domain));
 
 const NOTE = /^(.+?)\s*\((.+)\)$/u;
 const RENAMED =
@@ -143,7 +151,7 @@ export const mergeCompanies = (
         !domain ||
         firms.has(domain) ||
         !name ||
-        (isClosed(status) && !names.some((named) => ownSite(named, domain)))
+        (hasExited(status) && !isOnOwnSite({ domain, names }))
       ) {
         continue;
       }
@@ -209,10 +217,10 @@ export const withSlugs = <
 };
 
 export const statusCounts = (
-  companies: readonly { readonly status?: CompanyStatus | undefined }[]
+  companies: readonly { readonly status?: ListedStatus | undefined }[]
 ) =>
   Object.fromEntries(
-    STATUSES.map((status) => [
+    LISTED_STATUSES.map((status) => [
       status,
       companies.filter((company) => company.status === status).length,
     ])

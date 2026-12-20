@@ -1,6 +1,6 @@
 {
   "name": "Grammarly",
-  "status": "active",
+  "status": "private",
   "description": "An AI-powered communication assistant that helps users make their writing more impactful",
   "describedBy": "ivp",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-15",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live; the company now operates under the Superhuman name and remains independent and private."
   }
 }

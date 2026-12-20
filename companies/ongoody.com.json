@@ -1,6 +1,6 @@
 {
   "name": "Goody",
-  "status": "active",
+  "status": "private",
   "description": "Goody is the easiest way to send gifts to the people you care about in your life.",
   "describedBy": "nea",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live and no sale or shutdown is reported."
   }
 }

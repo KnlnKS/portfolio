@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is up but blocks automated access; it was reported exploring a sale in 2024 but no deal followed, and it announced a Solana partnership in 2025."
+  }
 }

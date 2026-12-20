@@ -1,6 +1,6 @@
 {
   "name": "Zania",
-  "status": "active",
+  "status": "private",
   "description": "Zania helps GRC teams collect evidence, assess controls and vendors, and follow up on findings with AI agents and human review.",
   "describedBy": "zania.ai",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current GRC agent products, and no sale or shutdown was found."
   }
 }

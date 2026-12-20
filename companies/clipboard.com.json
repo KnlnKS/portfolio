@@ -1,6 +1,6 @@
 {
   "name": "Clipboard",
-  "status": "active",
+  "status": "private",
   "description": "An online marketplace matching healthcare professionals to open shifts at healthcare facilities",
   "describedBy": "ivp",
   "investors": [
@@ -16,7 +16,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "Clipboard",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "clipboardhealth.com",
       "clipboardworks.com"

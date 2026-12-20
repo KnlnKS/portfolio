@@ -1,6 +1,6 @@
 {
   "name": "PgDog",
-  "status": "active",
+  "status": "private",
   "description": "PgDog is an open-source connection pooler, load balancer, and sharding proxy for PostgreSQL.",
   "describedBy": "pgdog.dev",
   "investors": [

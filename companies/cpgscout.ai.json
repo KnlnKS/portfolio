@@ -1,6 +1,6 @@
 {
   "name": "Scout",
-  "status": "active",
+  "status": "private",
   "description": "AI that runs CPG and retail workflows: forecasting, replenishment, ordering, and promotions, plus consulting that ships working software on your data.",
   "describedBy": "cpgscout.ai",
   "investors": [

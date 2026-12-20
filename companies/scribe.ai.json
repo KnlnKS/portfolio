@@ -5,6 +5,11 @@
   "investors": [
     "first-round"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "scribe"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Scribe became Rewind, then Limitless, which Meta acquired in December 2025; the domain now forwards to an unrelated scribe.com."

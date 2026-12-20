@@ -5,5 +5,11 @@
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "zerocater"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

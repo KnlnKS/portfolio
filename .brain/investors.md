@@ -2,7 +2,7 @@
 
 ## The record (`connector.ts`)
 
-- A company's domain is its identity, so one without a website is not indexed. An absent `status` means the site says nothing, not "active".
+- A company's domain is its identity, so one without a website is not indexed. An absent `status` means the site says nothing, not "private".
 - A firm whose site is down keeps its companies: discovery rebuilds its list from the records naming it. A cached copy of the last list, once used instead, stopped decoding and unlisted 610 of Insight's companies.
 - `exitIn` reads prose: a purchase anywhere in it is acquired, even beside a ticker ("NASDAQ: POSH; later acquired by Naver"). A stake sale ("Majority stake sold to EQT") is no status, since buyouts often leave the company hiring (Egnyte). Prose never feeds a status field: an acquired company is never asked for jobs, so a stray word would drop them silently.
 - A word saying a company exited but not how ("Exit", "IPO/Acquired") is no status; a person settles it in the record.

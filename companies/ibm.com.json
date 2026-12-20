@@ -3,5 +3,10 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "board": null,
+    "why": "IBM bought Internet Security Systems in 2006, and Kleiner Perkins links it to IBM's own site, whose jobs are not its."
+  }
 }

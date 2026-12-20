@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The live site says Tutorial Inc. renamed itself Autoro Inc. in August 2022, which is a rename and not a sale."
   }
 }

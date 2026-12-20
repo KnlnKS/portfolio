@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its safety app site is live with current content, and no sale or shutdown is reported."
   }
 }

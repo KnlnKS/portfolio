@@ -1,6 +1,6 @@
 {
   "name": "Pager",
-  "status": "active",
+  "status": "private",
   "description": "Pager simplifies the medical experience and brings care to patients when and where they need it.",
   "describedBy": "lux-capital",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "pager.com"
     ],

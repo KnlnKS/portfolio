@@ -1,6 +1,6 @@
 {
   "name": "Smooth",
-  "status": "active",
+  "status": "private",
   "description": "We handle the infra so you can focus on building agents that search, scrape, and interact with the web at scale.",
   "describedBy": "smooth.sh",
   "investors": [

@@ -9,5 +9,9 @@
     "ats": "ashby",
     "board": "what3words"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with 2026 news, Companies House shows it active, and no listing, sale or insolvency is reported."
+  }
 }

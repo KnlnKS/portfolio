@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-14",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 footer and a Series A announcement, and no sale is reported."
   }
 }

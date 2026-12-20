@@ -1,6 +1,6 @@
 {
   "name": "Copper",
-  "status": "active",
+  "status": "private",
   "description": "CRM software solutions company for service businesses.",
   "describedBy": "norwest",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with its CRM for Google Workspace, and no sale or shutdown is reported."
   }
 }

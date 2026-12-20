@@ -9,6 +9,11 @@
     "neo",
     "initialized"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "tilthq"
+  },
+  "searched": "2026-12-20",
   "override": {
     "aliases": [
       "empower.me"

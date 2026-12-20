@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-18",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live as a recruitment software and ATS provider, and no sale was found."
   }
 }

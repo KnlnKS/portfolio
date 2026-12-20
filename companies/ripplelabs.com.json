@@ -3,7 +3,7 @@
   "investors": [],
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The domain has a TLS error, but Ripple Labs (the crypto payments company, now at ripple.com) remains private and operating."
   }
 }

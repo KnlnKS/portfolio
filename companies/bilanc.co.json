@@ -1,6 +1,6 @@
 {
   "name": "Bilanc",
-  "status": "active",
+  "status": "private",
   "description": "Bilanc analyses every pull request with AI to measure engineering productivity, track AI tool ROI, and surface bottlenecks.",
   "describedBy": "bilanc.co",
   "investors": [

@@ -1,6 +1,6 @@
 {
   "name": "Recraft",
-  "status": "active",
+  "status": "private",
   "description": "Recraft is a top-ranked text-to-image model and design platform for photorealism, vector generation, custom styles, mockups, and more",
   "describedBy": "recraft.ai",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with the current AI design product, and no sale or shutdown is reported."
   }
 }

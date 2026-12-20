@@ -1,6 +1,6 @@
 {
   "name": "AIUC",
-  "status": "active",
+  "status": "private",
   "description": "Certify the world's fastest-growing AI companies’ AI security",
   "describedBy": "emergence",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright and current AI standards and insurance offerings."
   }
 }

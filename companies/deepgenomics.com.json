@@ -1,6 +1,6 @@
 {
   "name": "Deep Genomics",
-  "status": "active",
+  "status": "private",
   "description": "Deep Genomics is using AI and machine learning to program safe and effective RNA therapies for genetic diseases.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -12,7 +12,7 @@
   },
   "searched": "2026-12-18",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current updates and 2024 expansion news, and no sale or shutdown is reported."
   }
 }

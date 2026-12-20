@@ -1,6 +1,6 @@
 {
   "name": "AlphaSense",
-  "status": "active",
+  "status": "private",
   "description": "AlphaSense is helping companies remove uncertainty from decision-making through its market intelligence and search platform",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-10",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current market intelligence products, and no sale is reported."
   }
 }

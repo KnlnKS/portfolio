@@ -1,6 +1,6 @@
 {
   "name": "Wonder Workshop",
-  "status": "active",
+  "status": "private",
   "description": "Wonder Workshop is a platform that makes programming fun and accessible for children while they play.",
   "describedBy": "madrona",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-12",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site responds (bot-blocked) and no sale or shutdown was found."
   }
 }

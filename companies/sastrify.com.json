@@ -5,5 +5,9 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "acquired",
+    "why": "Deel bought Sastrify, as Deel's own announcement says, and sastrify.com now redirects to Deel's software management page."
+  }
 }

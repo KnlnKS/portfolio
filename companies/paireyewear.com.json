@@ -1,6 +1,6 @@
 {
   "name": "Pair Eyewear",
-  "status": "active",
+  "status": "private",
   "description": "Glasses that change with you. Start with one base frame and swap magnetic top frames in a snap — prescriptions from $80. 200K+ five-star reviews.",
   "describedBy": "paireyewear.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its store is live with a 2026 copyright and no closure notice."
   }
 }

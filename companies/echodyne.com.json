@@ -1,6 +1,6 @@
 {
   "name": "Echodyne",
-  "status": "active",
+  "status": "private",
   "description": "Echodyne aims to reinvent the way the world uses radar by creating the world’s lightest, smallest, and lowest-cost high-performance, electronically-scanning radar.",
   "describedBy": "lux-capital",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current radar products, and no sale or shutdown is reported."
   }
 }

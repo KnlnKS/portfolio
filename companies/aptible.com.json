@@ -6,5 +6,10 @@
   "investors": [
     "lux-capital",
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "aptible"
+  },
+  "searched": "2026-12-20"
 }

@@ -5,5 +5,10 @@
   "describedBy": "sketchdeck.com",
   "investors": [
     "y-combinator"
-  ]
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "sketchdeck"
+  },
+  "searched": "2026-12-20"
 }

@@ -12,7 +12,7 @@
   "guessed": true,
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Codex raised a $30M Series A led by Pantera in November 2026."
   }
 }

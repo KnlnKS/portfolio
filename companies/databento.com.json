@@ -1,6 +1,6 @@
 {
   "name": "Databento",
-  "status": "active",
+  "status": "private",
   "description": "Databento provides real-time and historical market data APIs. Access data for equities, futures, options, and more with one integration.",
   "describedBy": "redpoint",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Independent and raised a $100M Series C in November 2026."
   }
 }

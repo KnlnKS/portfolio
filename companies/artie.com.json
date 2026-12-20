@@ -1,6 +1,6 @@
 {
   "name": "Artie",
-  "status": "active",
+  "status": "private",
   "description": "Software that streams data from databases to warehouses in real-time",
   "describedBy": "y-combinator",
   "investors": [

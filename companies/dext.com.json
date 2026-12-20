@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "description": "Dext captures receipts and invoices, lets teams approve and pay them in one platform, and syncs with the accounting software they already use.",
     "aliases": [
       "receipt-bank.com"

@@ -5,5 +5,9 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is still up with product and careers pages, its last reported news is a September 2024 partnership with Mojo Vision, and no sale or shutdown is reported."
+  }
 }

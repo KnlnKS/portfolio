@@ -5,5 +5,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live at www.herbeast.cn with a 2021-2026 footer and current products; the bare domain has no address record."
+  }
 }

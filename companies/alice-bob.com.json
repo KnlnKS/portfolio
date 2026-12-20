@@ -4,7 +4,7 @@
     "nventures"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "lever",
       "board": "alice-bob"

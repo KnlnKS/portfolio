@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "flybydev.com forwards to flybyrobotics.com, which sells its F-11 drones, and it joined Picogrid's partners in August 2025."
   }
 }

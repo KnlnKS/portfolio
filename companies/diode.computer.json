@@ -1,6 +1,6 @@
 {
   "name": "Diode",
-  "status": "active",
+  "status": "private",
   "description": "Ship hardware, fast. Automate circuit board manufacturing, from design to delivery.",
   "describedBy": "diode.computer",
   "investors": [

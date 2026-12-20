@@ -1,6 +1,6 @@
 {
   "name": "Reevo",
-  "status": "active",
+  "status": "private",
   "description": "Reevo is the AI-native sales platform for prospecting, outreach, deal management, forecasting, coaching, and CRM powered by the full context of your business.",
   "describedBy": "reevo.ai",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with a 2026 copyright and the current sales platform."
   }
 }

@@ -5,5 +5,9 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "fallback": "private",
+    "why": "Its docs and flashbots.net are live with a 2026 Flashbots, Ltd. footer and a jobs page, and no sale or shutdown notice appears."
+  }
 }

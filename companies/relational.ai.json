@@ -1,6 +1,6 @@
 {
   "name": "RelationalAI",
-  "status": "active",
+  "status": "private",
   "description": "RelationalAI is a next-generation database system for intelligent data applications based on relational knowledge graphs.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

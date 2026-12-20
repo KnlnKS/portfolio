@@ -1,6 +1,6 @@
 {
   "name": "Clearco",
-  "status": "active",
+  "status": "private",
   "description": "Clearco is providing capital, advice, and other services to help founders grow their e-commerce businesses.",
   "describedBy": "softbank-vision-fund",
   "investors": [
@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "clearbanc.com"
     ],

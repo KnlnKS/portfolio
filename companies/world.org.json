@@ -1,6 +1,6 @@
 {
   "name": "World",
-  "status": "active",
+  "status": "private",
   "description": "Prove you're human online with World ID. World is building a more trusted internet for everyone in the age of AI.",
   "describedBy": "world.org",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "worldcoin.org"
     ],

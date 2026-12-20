@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live as a CPG product testing platform, and the LaunchDarkly deal in 2025 was for a different company (highlight.io)."
   }
 }

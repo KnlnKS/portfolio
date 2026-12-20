@@ -13,7 +13,7 @@
   "searched": "2026-12-11",
   "override": {
     "name": "DOOR",
-    "status": "active",
+    "status": "private",
     "aliases": [
       "latch.com"
     ],

@@ -8,7 +8,7 @@
   "searched": "2026-12-08",
   "override": {
     "name": "EZ Aerial",
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "easyaerial.com"
     ],

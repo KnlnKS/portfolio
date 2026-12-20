@@ -1,6 +1,6 @@
 {
   "name": "Reactor",
-  "status": "active",
+  "status": "private",
   "description": "Reactor is building the developer platform for real-time world models.",
   "describedBy": "amplify-partners",
   "investors": [
@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live describing real-time AI video infrastructure, and no sale or shutdown is reported."
   }
 }

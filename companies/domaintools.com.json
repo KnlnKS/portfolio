@@ -1,6 +1,6 @@
 {
   "name": "DomainTools",
-  "status": "active",
+  "status": "private",
   "description": "DomainTools provides DNS-based threat intelligence covering 97% of internet infrastructure. Detect, investigate & block malicious domains. Request a demo.",
   "describedBy": "domaintools.com",
   "investors": [

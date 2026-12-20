@@ -5,5 +5,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "inactive",
+    "why": "The domain is parked at Sedo, Startup Nation Central lists Kwik as non-active since October 2020, and no news of the company appears after its 2016 seed round."
+  }
 }

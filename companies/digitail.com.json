@@ -6,7 +6,7 @@
     "atomico"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "leapsome",
       "board": "digitail-inc-2"

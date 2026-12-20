@@ -1,9 +1,8 @@
-import type { CompanyStatus } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
 import { statusOf } from "./connector.ts";
-import type { PortfolioCompany } from "./connector.ts";
+import type { ListedStatus, PortfolioCompany } from "./connector.ts";
 
 const Companies = Schema.Struct({
   result: Schema.Array(
@@ -19,7 +18,7 @@ const Companies = Schema.Struct({
 export const sanityCompanies = (
   project: string,
   query: string,
-  status: (said?: string) => CompanyStatus | undefined = statusOf
+  status: (said?: string) => ListedStatus | undefined = statusOf
 ) =>
   fetchJson(
     `https://${project}.apicdn.sanity.io/v2023-08-01/data/query/production?query=${encodeURIComponent(query)}`,

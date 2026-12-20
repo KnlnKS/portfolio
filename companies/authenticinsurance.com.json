@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "authenticinsurance"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with current program-insurance products and 2026 content, and no sale or shutdown is reported."
+  }
 }

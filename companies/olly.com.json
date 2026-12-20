@@ -5,5 +5,10 @@
   "describedBy": "olly.com",
   "investors": [
     "obvious-ventures"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "olly"
+  },
+  "searched": "2026-12-20"
 }

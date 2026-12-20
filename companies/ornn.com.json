@@ -1,6 +1,6 @@
 {
   "name": "Ornn",
-  "status": "active",
+  "status": "private",
   "description": "Ornn is the market for compute: buy, sell and hedge GPU capacity, priced against OCPI, the GPU price index built from settled trades.",
   "describedBy": "ornn.com",
   "investors": [

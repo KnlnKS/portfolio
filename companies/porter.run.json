@@ -1,6 +1,6 @@
 {
   "name": "Porter",
-  "status": "active",
+  "status": "private",
   "description": "Run agents and applications in your own AWS, GCP, or Azure account. Credentials and data never leave your VPC.",
   "describedBy": "porter.run",
   "investors": [

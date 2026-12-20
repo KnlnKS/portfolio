@@ -1,6 +1,6 @@
 {
   "name": "Twelve Labs",
-  "status": "active",
+  "status": "private",
   "description": "Twelve Labs builds multimodal AI that understands video with human-like comprehension, making massive video libraries as searchable and analyzable as text.",
   "describedBy": "radical-ventures",
   "investors": [
@@ -17,7 +17,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."
   }
 }

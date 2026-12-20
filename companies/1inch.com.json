@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "It opened its Aqua shared-liquidity protocol to the public in July 2026, and no sale or shutdown is reported."
   }
 }

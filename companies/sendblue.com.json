@@ -1,6 +1,6 @@
 {
   "name": "Sendblue",
-  "status": "active",
+  "status": "private",
   "description": "Put your AI agent on iMessage. Two way threads by webhook and API. Ship with the API, MCP, CLI or Vercel Chat SDK. Free sandbox, no per message fees.",
   "describedBy": "sendblue.com",
   "investors": [

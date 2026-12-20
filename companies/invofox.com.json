@@ -1,6 +1,6 @@
 {
   "name": "Invofox",
-  "status": "active",
+  "status": "private",
   "description": "Turn invoices, payslips, contracts and any document into structured JSON via one API. +99% accuracy with continuous learning. SOC 2, GDPR, ISO 27001.",
   "describedBy": "invofox.com",
   "investors": [

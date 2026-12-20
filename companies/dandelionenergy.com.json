@@ -1,6 +1,6 @@
 {
   "name": "Dandelion Energy",
-  "status": "active",
+  "status": "private",
   "description": "Dandelion's nation-leading geothermal drilling and heat pumps provide cost-effective, renewable home heating and cooling.",
   "describedBy": "dandelionenergy.com",
   "investors": [
@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."
   }
 }

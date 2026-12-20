@@ -1,6 +1,6 @@
 {
   "name": "SpinLaunch",
-  "status": "active",
+  "status": "private",
   "description": "SpinLaunch is building mass accelerator infrastructure for the lunar economy, moving payloads from the Moon to orbit and beyond without rockets.",
   "describedBy": "spinlaunch.com",
   "investors": [
@@ -9,7 +9,7 @@
   ],
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Its site is live (the company now presents as Meridian Space), and no sale or shutdown is reported."
   }
 }

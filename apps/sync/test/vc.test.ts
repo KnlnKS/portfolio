@@ -67,10 +67,10 @@ describe("statusOf", () => {
         ].map((word) => [word, statusOf(word)])
       )
     ).toStrictEqual({
-      " Private ": "active",
+      " Private ": "private",
       Acquired: "acquired",
       "Acquired by Google": undefined,
-      Active: "active",
+      Active: "private",
       Exit: undefined,
       Exited: undefined,
       IPO: "public",
@@ -79,7 +79,7 @@ describe("statusOf", () => {
       "M&A": "acquired",
       Public: "public",
       "Series A": undefined,
-      current: "active",
+      current: "private",
       spac: "public",
     });
   });
@@ -124,7 +124,7 @@ describe("crvStatus", () => {
     readEach(crvStatus, {
       "": undefined,
       "2013  - Founded": undefined,
-      "2018  - Partnered": "active",
+      "2018  - Partnered": "private",
       "May 2018 - Acquired by Cisco": "acquired",
       "November 2021 - IPO (BRDS)": "public",
     });
@@ -148,10 +148,10 @@ describe("m12Status", () => {
   it("reads a stage as private, and says nothing of how an exited company left", () => {
     readEach(m12Status, {
       "": undefined,
-      active: "active",
-      early: "active",
+      active: "private",
+      early: "private",
       exited: undefined,
-      growth: "active",
+      growth: "private",
     });
   });
 });
@@ -179,8 +179,8 @@ describe("stageStatus", () => {
       "": undefined,
       acquired: "acquired",
       ipo: "public",
-      "pre-seed": "active",
-      "series-e": "active",
+      "pre-seed": "private",
+      "series-e": "private",
     });
   });
 });
@@ -223,7 +223,7 @@ describe("madronaCompanies", () => {
         ["sold", "acquired"],
         ["listed", "public"],
         ["quiet", undefined],
-        ["held", "active"],
+        ["held", "private"],
       ].map(([name, status]) => ({
         description: "",
         name,
@@ -243,7 +243,7 @@ describe("neaStatus", () => {
       "IPO/Acquired. Acquired by Abbott": "acquired",
       "IPO/Public. NASDAQ: ACAD": "public",
       "NASDAQ: VIRX": "public",
-      Private: "active",
+      Private: "private",
     });
   });
 });
@@ -254,7 +254,7 @@ describe("sapphireStatus", () => {
       "filter__domain filter__ma filter__ipo": "acquired",
       "filter__domain filter__region": undefined,
       "filter__ipo filter__category": "public",
-      "filter__private filter__stage": "active",
+      "filter__private filter__stage": "private",
     });
   });
 });
@@ -349,7 +349,7 @@ describe("lookedUp", () => {
         const companies = yield* lookedUp(
           investor("Firm", "https://firm.vc"),
           Effect.succeed([
-            { key: "named", name: "", status: "active" as const },
+            { key: "named", name: "", status: "private" as const },
             { key: "bare", name: "Bare" },
           ]),
           (key) =>
@@ -536,7 +536,7 @@ describe("sanityCompanies", () => {
           crvStatus
         ).pipe(Effect.provide(site.layer));
         expect(found).toStrictEqual([
-          { name: "A", status: "active" },
+          { name: "A", status: "private" },
           { name: "B", status: undefined },
         ]);
       })

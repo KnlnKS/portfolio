@@ -1,6 +1,6 @@
 {
   "name": "Horizon3.ai",
-  "status": "active",
+  "status": "private",
   "description": "Autonomous penetration testing platform that continuously finds and verifies security vulnerabilities.",
   "describedBy": "craft-ventures",
   "investors": [
@@ -14,7 +14,7 @@
   "guessed": true,
   "searched": "2026-12-08",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "Horizon3.ai raised a $250 million Series E at a valuation above $2 billion in August 2026 and remains independent."
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Orkes",
-  "status": "active",
+  "status": "private",
   "description": "Orkes Conductor is a durable execution platform for workflow orchestration and AI agent orchestration: durable workflows across AI agents, services, and people.",
   "describedBy": "orkes.io",
   "investors": [

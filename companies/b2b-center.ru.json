@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "why": "The site still resolves and Insight's portfolio lists it as Russia's procurement marketplace, with no sale or shutdown found."
   }
 }

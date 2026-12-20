@@ -8,5 +8,10 @@
     "general-catalyst",
     "accel",
     "norwest"
-  ]
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kayak"
+  },
+  "searched": "2026-12-20"
 }

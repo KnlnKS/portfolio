@@ -1,6 +1,6 @@
 {
   "name": "Stacktrace",
-  "status": "active",
+  "status": "private",
   "description": "Stacktrace steers AI agents in real time. It reads every tool call Claude Code, Codex, Cursor and Devin make, and blocks unsafe ones before they run.",
   "describedBy": "stacktrace.ai",
   "investors": [

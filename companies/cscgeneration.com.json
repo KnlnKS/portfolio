@@ -9,5 +9,9 @@
     "ats": "lever",
     "board": "cscgeneration-2"
   },
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "fallback": "private",
+    "why": "It bought Backcountry in September 2024 and later Dennis Kirk, its site lists thirteen retail brands, and no sale or bankruptcy of CSC itself is reported."
+  }
 }

@@ -7,7 +7,7 @@
   ],
   "searched": "2026-12-19",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "vitejs.dev"
     ],

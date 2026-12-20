@@ -1,6 +1,6 @@
 {
   "name": "Goodfire",
-  "status": "active",
+  "status": "private",
   "description": "Goodfire is an AI interpretability research lab focused on understanding and intentionally designing advanced AI systems.",
   "describedBy": "menlo-ventures",
   "investors": [
@@ -12,7 +12,7 @@
     "nea"
   ],
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "board": {
       "ats": "greenhouse",
       "board": "goodfire"

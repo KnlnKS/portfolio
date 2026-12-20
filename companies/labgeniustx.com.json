@@ -10,7 +10,7 @@
   ],
   "searched": "2026-12-13",
   "override": {
-    "fallback": "active",
+    "fallback": "private",
     "aliases": [
       "labgeni.us"
     ],
