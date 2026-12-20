@@ -8,5 +8,9 @@
     "y-combinator",
     "felicis"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "topkey"
+  },
+  "searched": "2026-12-20"
 }

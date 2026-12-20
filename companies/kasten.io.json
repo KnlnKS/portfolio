@@ -6,6 +6,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Acquired by Veeam in 2020; kasten.io now forwards to veeam.com."

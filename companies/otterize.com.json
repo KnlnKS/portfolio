@@ -5,6 +5,7 @@
   "investors": [
     "index-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "otterize.com now redirects to Cyera, which acquired Otterize."

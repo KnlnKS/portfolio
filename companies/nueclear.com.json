@@ -5,6 +5,7 @@
   "investors": [
     "norwest"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Nueclear is a subsidiary of Thyrocare (acquired around 2018) and its site says it is powered by Thyrocare."

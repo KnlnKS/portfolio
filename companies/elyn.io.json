@@ -5,7 +5,6 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-18",
   "override": {
     "fallback": "inactive",
     "why": "The French company registry shows Elyn SAS closed on 18 February 2026 with its founder as liquidator, and elyn.io and its dashboard no longer load."

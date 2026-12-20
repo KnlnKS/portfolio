@@ -8,7 +8,11 @@
     "y-combinator",
     "intel-capital"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "yc",
+    "board": "siphox-health"
+  },
+  "searched": "2026-12-20",
   "override": {
     "aliases": [
       "siphox.com"

@@ -5,6 +5,7 @@
   "investors": [
     "redpoint"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Ask Jeeves was acquired by IAC in 2005."

@@ -5,6 +5,7 @@
   "investors": [
     "battery-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "CloudBees acquired Launchable in 2024, and launchableinc.com now forwards to CloudBees."

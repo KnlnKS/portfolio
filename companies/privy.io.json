@@ -6,6 +6,7 @@
     "sequoia",
     "ribbit-capital"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Stripe acquired Privy in 2025."

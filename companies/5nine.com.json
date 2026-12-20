@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "5nine.com now redirects to Acronis, which acquired 5nine Software and sells it as Cloud Manager."

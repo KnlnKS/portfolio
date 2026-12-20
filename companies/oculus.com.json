@@ -8,6 +8,7 @@
     "8vc",
     "spark-capital"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Facebook (now Meta) acquired Oculus VR in 2014, and oculus.com redirects to Meta Quest."

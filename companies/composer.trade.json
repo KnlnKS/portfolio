@@ -5,6 +5,7 @@
   "investors": [
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "SoFi bought Composer in June 2026 and its site now reads Composer by SoFi."

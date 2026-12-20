@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "groundspeed.com now redirects to a Groundspeed page on insurancequantified.com, indicating Insurance Quantified took over the business."

@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "deepaware-ai-robotics-center-of-silicon-valley"
+  },
+  "searched": "2026-12-20"
 }

@@ -5,6 +5,7 @@
   "investors": [
     "bain-capital-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "oort.io redirects to a Cisco page saying Oort is part of Cisco."

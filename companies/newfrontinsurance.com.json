@@ -5,6 +5,7 @@
   "investors": [
     "index-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "newfrontinsurance.com now redirects to WTW's site, indicating Newfront was bought by WTW."

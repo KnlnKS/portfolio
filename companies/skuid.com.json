@@ -5,6 +5,7 @@
   "investors": [
     "iconiq"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Nintex acquired Skuid in 2021, and skuid.com now forwards to Nintex."

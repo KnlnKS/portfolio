@@ -5,6 +5,7 @@
   "investors": [
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "AristaMD acquired and merged with Sitka in November 2023, and the domain no longer serves a site."

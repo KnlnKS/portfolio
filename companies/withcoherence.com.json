@@ -5,7 +5,6 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-11",
   "override": {
     "fallback": "inactive",
     "why": "Its site, app and docs all refuse connections, its last public code push was in October 2025, and no news of the company appears since."

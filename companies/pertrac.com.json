@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "PerTrac, a hedge fund analytics firm, was sold to a larger financial data company; its site now fails TLS."

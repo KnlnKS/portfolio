@@ -3,7 +3,6 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16",
   "override": {
     "fallback": "inactive",
     "why": "The project's README says Bytewax the company stopped being commercially viable in May 2025 and left the code to the community; the domain no longer resolves."

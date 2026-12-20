@@ -6,5 +6,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "ashby",
+    "board": "gray%20swan%20ai"
+  },
+  "searched": "2026-12-20"
 }

@@ -5,6 +5,7 @@
   "investors": [
     "index-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Niantic acquired Ubiquity6 in 2022, and the old site is a bare leftover page."

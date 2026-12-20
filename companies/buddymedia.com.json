@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Salesforce acquired Buddy Media in 2012, and the domain now redirects to Salesforce marketing pages."

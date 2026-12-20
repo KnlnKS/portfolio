@@ -3,6 +3,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Phantom, the security orchestration company, was acquired by Splunk in 2018 (the caption is the buyer), and the domain no longer resolves."

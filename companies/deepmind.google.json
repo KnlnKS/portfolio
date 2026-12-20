@@ -5,6 +5,7 @@
   "investors": [
     "founders-fund"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "aliases": [

@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "waldo.com now forwards to Tricentis, which acquired the mobile testing company Waldo in 2024."

@@ -5,6 +5,7 @@
   "investors": [
     "felicis"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "madkudu.com now redirects to hginsights.com, consistent with HG Insights acquiring MadKudu."

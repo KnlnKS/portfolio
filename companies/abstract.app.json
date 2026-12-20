@@ -5,6 +5,7 @@
   "investors": [
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Adobe acquired Abstract Notebooks (the design version control tool) in January 2022."

@@ -5,6 +5,7 @@
   "investors": [
     "accel"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "OpenAI announced in March 2026 that it would acquire Astral, maker of uv and Ruff, and fold its team into Codex."

@@ -7,6 +7,7 @@
     "insight-partners",
     "pear-vc"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "PEAR Health Labs (formerly PEAR Sports) acquired Aaptiv in October 2021, and the app still operates."

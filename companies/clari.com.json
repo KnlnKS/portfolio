@@ -9,6 +9,7 @@
     "sapphire-ventures",
     "madrona"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Clari merged with Salesloft, completed December 2025, and clari.com now redirects to salesloft.com."

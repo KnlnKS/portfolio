@@ -1,11 +1,11 @@
 {
   "name": "Hexclave",
   "status": "private",
-  "description": "Hexclave is the open-source platform for everything user. Modular building blocks — auth, payments, emails, analytics — that fit around your product.",
-  "describedBy": "hexclave.com",
+  "description": "Stack Auth is an open-source platform for authentication and user management built for developers.",
+  "describedBy": "khosla-ventures",
   "investors": [
-    "y-combinator",
-    "khosla-ventures"
+    "khosla-ventures",
+    "y-combinator"
   ],
   "searched": "2026-12-17",
   "override": {

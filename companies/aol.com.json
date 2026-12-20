@@ -5,6 +5,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "AOL was acquired by Verizon in 2015 (later folded into Yahoo under Apollo)."

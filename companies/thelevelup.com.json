@@ -6,6 +6,7 @@
   "investors": [
     "gv"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Grubhub acquired LevelUp in 2018, and thelevelup.com forwards to grubhub.com."

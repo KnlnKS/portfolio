@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Microsoft acquired Xamarin in 2016, and xamarin.com now redirects to Microsoft's .NET site."

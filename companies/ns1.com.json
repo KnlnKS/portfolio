@@ -5,6 +5,7 @@
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by IBM in early 2023, and the domain forwards to ibm.com."

@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Okta acquired Azuqua in 2019, and its site says the product is now part of Okta Workflows."

@@ -5,6 +5,7 @@
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Xata announced that it acquired Privacy Dynamics."

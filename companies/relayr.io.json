@@ -3,6 +3,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Relayr was acquired by Munich Re (via HSB) in 2018, and the domain now redirects to an unrelated site."

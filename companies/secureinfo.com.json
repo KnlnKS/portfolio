@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Kratos Defense acquired SecureInfo in 2011, and its old domain no longer serves a working site."

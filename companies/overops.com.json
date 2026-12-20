@@ -6,6 +6,7 @@
   "investors": [
     "lightspeed"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Acquired by Harness in 2021; overops.com now forwards to harness.io."

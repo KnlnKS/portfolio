@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "acorn systems' domain now redirects to Ignite Technologies' Acorn software page, so its software was taken over."

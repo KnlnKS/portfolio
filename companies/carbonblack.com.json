@@ -3,6 +3,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Carbon Black went public as CBLK and was then acquired by VMware in 2019."

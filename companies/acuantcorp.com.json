@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "GBG (GB Group) acquired Acuant in 2021, and acuantcorp.com no longer serves a valid site."

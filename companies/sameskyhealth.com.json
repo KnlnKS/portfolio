@@ -5,6 +5,7 @@
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "SameSky Health merged into GroundGame.Health in April 2024 per Axios and the buyer's announcement; the site itself returned empty content."

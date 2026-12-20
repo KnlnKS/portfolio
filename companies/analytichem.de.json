@@ -5,6 +5,7 @@
   "investors": [
     "battery-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Battery Ventures acquired AnalytiChem in 2021, per an M&A database record; the site is live."

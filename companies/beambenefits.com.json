@@ -5,11 +5,6 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "board": {
-    "ats": "rippling",
-    "board": "beam-benefits"
-  },
-  "searched": "2026-12-20",
   "override": {
     "name": "Beam",
     "fallback": "acquired",

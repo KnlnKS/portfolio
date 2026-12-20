@@ -5,6 +5,7 @@
   "investors": [
     "bain-capital-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Akamai acquired Ondat in 2023, and ondat.io no longer resolves."

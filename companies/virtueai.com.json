@@ -6,6 +6,7 @@
   "investors": [
     "lightspeed"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Acquired by Fortinet in 2026; virtueai.com now forwards to fortinet.com."

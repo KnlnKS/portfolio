@@ -6,6 +6,7 @@
   "investors": [
     "general-catalyst"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "HiBob acquired Mosaic, and every mosaic.tech page now forwards to HiBob."

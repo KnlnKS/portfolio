@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Q2 Holdings acquired PrecisionLender in 2019, and its domain now forwards to q2.com."

@@ -3,5 +3,11 @@
   "status": "acquired",
   "investors": [
     "gv"
-  ]
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "waltzhealth"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Boris FX acquired GenArts in 2016, and genarts.com now redirects to borisfx.com."

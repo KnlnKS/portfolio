@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "symplr acquired Healthcaresource, and the domain now redirects to a symplr recruiting page."

@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Sophos acquired Astaro in 2007, and astaro.com now redirects to sophos.com."

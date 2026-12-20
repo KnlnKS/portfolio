@@ -7,7 +7,11 @@
     "kleiner-perkins",
     "nea"
   ],
-  "searched": "2026-12-14",
+  "board": {
+    "ats": "workday",
+    "board": "hpe.wd5.myworkdayjobs.com/Jobsathpe"
+  },
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Compaq merged into HP in May 2002, and the domain now belongs to Hewlett Packard Enterprise."

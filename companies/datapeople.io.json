@@ -5,6 +5,7 @@
   "investors": [
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Its own description says it is now part of Payscale."

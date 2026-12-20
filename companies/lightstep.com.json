@@ -5,6 +5,7 @@
   "investors": [
     "redpoint"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "ServiceNow acquired Lightstep in 2021."

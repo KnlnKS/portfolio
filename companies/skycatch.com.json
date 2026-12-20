@@ -6,6 +6,7 @@
   "investors": [
     "gv"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Caterpillar acquired Skycatch: skycatch.com now forwards to RPMGlobal's announcement of it, so the board found there is RPMGlobal's."

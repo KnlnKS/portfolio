@@ -5,6 +5,7 @@
   "investors": [
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Sofico acquired Vinli in June 2026 and the domain now forwards to sofico.global."

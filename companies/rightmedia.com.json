@@ -5,6 +5,7 @@
   "investors": [
     "redpoint"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Right Media was acquired by Yahoo in 2007, and the domain now redirects to a domain-sale page."

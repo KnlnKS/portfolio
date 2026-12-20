@@ -5,6 +5,7 @@
   "investors": [
     "redpoint"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Dell Technologies acquired Moogsoft in 2023."

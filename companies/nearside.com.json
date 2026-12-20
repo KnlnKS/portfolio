@@ -5,6 +5,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Plastiq acquired Nearside in 2022 and wound it down that November, and the domain now forwards to a name-sale page."

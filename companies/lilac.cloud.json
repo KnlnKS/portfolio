@@ -5,6 +5,7 @@
   "investors": [
     "8vc"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "lilac.cloud now redirects to F5's Distributed Cloud CDN page, indicating F5 absorbed Lilac Cloud."

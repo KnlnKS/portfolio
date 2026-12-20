@@ -5,6 +5,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "XLNX is a ticker; Xilinx was acquired by AMD in 2022."

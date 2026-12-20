@@ -5,6 +5,7 @@
   "investors": [
     "bain-capital-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Redis announced its acquisition of Decodable in September 2025."

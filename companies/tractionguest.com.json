@@ -5,6 +5,7 @@
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "tractionguest.com now forwards to Sign In Solutions, which absorbed the Traction Guest visitor management product."

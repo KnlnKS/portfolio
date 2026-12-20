@@ -5,6 +5,7 @@
   "investors": [
     "salesforce-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "The live site states Basiq Pty Ltd is a wholly-owned subsidiary of Cuscal Limited, so it has been bought by Cuscal."

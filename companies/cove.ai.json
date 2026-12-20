@@ -5,6 +5,7 @@
   "investors": [
     "sequoia"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Microsoft hired Cove's team in March 2026 and its service is shutting down, per TechCrunch."

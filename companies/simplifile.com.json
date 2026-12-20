@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Intercontinental Exchange acquired Simplifile in 2019, and it runs as ICE's eRecording service."

@@ -6,6 +6,7 @@
   "investors": [
     "general-catalyst"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Acquired by Sonar in 2024; tidelift.com now forwards to sonarsource.com."

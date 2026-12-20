@@ -5,6 +5,7 @@
   "investors": [
     "bain-capital-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "properly.ca now forwards to Pine's site, pine.ca, which suggests Properly was bought by or merged into Pine."

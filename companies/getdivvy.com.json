@@ -7,6 +7,7 @@
     "insight-partners",
     "nea"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Bill.com acquired Divvy in 2021, and getdivvy.com now forwards to Bill's spend and expense page."

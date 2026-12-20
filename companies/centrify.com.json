@@ -5,5 +5,10 @@
   "describedBy": "accel",
   "investors": [
     "accel"
-  ]
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "centrify.wd1.myworkdayjobs.com/External"
+  },
+  "searched": "2026-12-20"
 }

@@ -1,11 +1,11 @@
 {
   "name": "env0",
   "description": "env zero delivers the autonomous cloud control plane for the AI era. Powered by CloudQuery, the platform extracts every infrastructure source into one central data store, then a knowledge graph maps the relationships across it, so people and AI can operate the cloud deterministically and at machine speed.",
-  "describedBy": "env0.com",
+  "describedBy": "envzero.com",
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16",
+  "searched": "2026-12-20",
   "override": {
     "name": "env zero",
     "fallback": "private",

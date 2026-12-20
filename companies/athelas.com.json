@@ -7,5 +7,10 @@
     "general-catalyst",
     "y-combinator",
     "initialized"
-  ]
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "athelas"
+  },
+  "searched": "2026-12-20"
 }

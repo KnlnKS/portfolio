@@ -5,6 +5,7 @@
   "investors": [
     "iconiq"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "IBM acquired Turbonomic in 2021, and the domain now redirects to IBM's Turbonomic product page."

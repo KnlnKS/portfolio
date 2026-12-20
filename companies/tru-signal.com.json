@@ -5,6 +5,7 @@
   "investors": [
     "redpoint"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "TransUnion agreed to buy TruSignal in May 2019 per its newsroom and trade press, and the old domain only serves a mismatched hosting certificate."

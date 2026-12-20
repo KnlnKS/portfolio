@@ -3,7 +3,6 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-16",
   "override": {
     "fallback": "acquired",
     "board": null,

@@ -5,6 +5,7 @@
   "investors": [
     "battery-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Playtika acquired Upsight in 2019, and upsight.com no longer resolves."

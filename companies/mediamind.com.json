@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "MediaMind Technologies was acquired by DG (Digital Generation) in 2011, and its domain no longer resolves."

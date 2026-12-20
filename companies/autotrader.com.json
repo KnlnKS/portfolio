@@ -3,6 +3,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Autotrader.com was bought by Cox Enterprises (Cox Automotive) in 2010 and is run as part of Cox, so the caption is a buyer."

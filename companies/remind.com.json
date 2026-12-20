@@ -6,6 +6,7 @@
     "kleiner-perkins",
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by ParentSquare in late 2023, and Remind's own site now points to ParentSquare."

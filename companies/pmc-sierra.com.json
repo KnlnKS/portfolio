@@ -5,6 +5,7 @@
   "investors": [
     "lightspeed"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Microsemi acquired PMC-Sierra in January 2016, and the domain no longer resolves."

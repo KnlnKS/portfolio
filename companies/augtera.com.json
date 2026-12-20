@@ -5,6 +5,7 @@
   "investors": [
     "bain-capital-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "NVIDIA acquired Augtera Networks in December 2024, and its domain now redirects to nvidia.com."

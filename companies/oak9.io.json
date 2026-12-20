@@ -5,6 +5,7 @@
   "investors": [
     "menlo-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Drata acquired oak9, and oak9.io now redirects to drata.com."

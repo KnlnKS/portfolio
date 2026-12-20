@@ -5,6 +5,7 @@
   "investors": [
     "accel"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "DIMAAG acquired Akridata in May 2026 to build out physical AI capabilities."

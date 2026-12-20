@@ -7,5 +7,9 @@
     "general-catalyst",
     "y-combinator"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "ashby",
+    "board": "arga-labs"
+  },
+  "searched": "2026-12-20"
 }

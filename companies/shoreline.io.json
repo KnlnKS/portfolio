@@ -5,6 +5,7 @@
   "investors": [
     "insight-partners"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "NVIDIA acquired Shoreline Software in 2024, and shoreline.io no longer resolves."

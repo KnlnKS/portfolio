@@ -5,6 +5,7 @@
   "investors": [
     "redpoint"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Its site reads TraceHQ, A Paylocity Company, and says the standalone product is being sunset in early 2026 after Paylocity acquired it."

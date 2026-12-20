@@ -3,6 +3,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Avago Technologies (now Broadcom) acquired LSI Corporation in 2014."

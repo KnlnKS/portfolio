@@ -5,6 +5,7 @@
   "investors": [
     "general-catalyst"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Olive AI shut down in 2023 and sold its assets to Waystar and others, and oliveai.com now redirects to Waystar."

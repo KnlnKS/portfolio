@@ -5,6 +5,7 @@
   "investors": [
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "SoundCommerce bought the original Outlier AI team in May 2022, and the domain is now Scale AI's unrelated Outlier platform."

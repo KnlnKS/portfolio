@@ -7,9 +7,8 @@
     "y-combinator"
   ],
   "board": {
-    "ats": "ashby",
+    "ats": "yc",
     "board": "crustdata"
   },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-20"
 }

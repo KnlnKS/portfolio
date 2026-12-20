@@ -5,6 +5,12 @@
   "investors": [
     "atomico"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "lakera.ai"
+  },
+  "guessed": true,
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Check Point Software acquired Lakera in 2025."

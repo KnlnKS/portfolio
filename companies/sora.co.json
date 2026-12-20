@@ -5,6 +5,7 @@
   "investors": [
     "first-round"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "ADP announced the acquisition of Sora (Honu HR) on 3 August 2023, and the domain now forwards to adp.com."

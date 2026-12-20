@@ -5,6 +5,7 @@
   "investors": [
     "redpoint"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "zimbra.com is run by Synacor, Inc., which took Zimbra over from VMware in 2015 (Yahoo had bought it in 2007)."

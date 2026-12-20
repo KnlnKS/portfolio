@@ -5,6 +5,7 @@
   "investors": [
     "index-ventures"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "OpenAI hired the Crossing Minds team in June 2025, and the company stopped taking clients; its site no longer loads."

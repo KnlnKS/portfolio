@@ -7,5 +7,10 @@
     "bessemer",
     "greylock"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "ashby",
+    "board": "axiamatic"
+  },
+  "guessed": true,
+  "searched": "2026-12-20"
 }

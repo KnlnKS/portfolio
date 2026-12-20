@@ -8,6 +8,7 @@
     "nea",
     "emergence"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "fallback": "acquired",

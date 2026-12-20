@@ -9,10 +9,5 @@
     "accel",
     "atomico"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "raycast"
-  },
-  "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-20"
 }

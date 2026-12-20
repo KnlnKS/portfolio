@@ -5,7 +5,7 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-16",
+  "searched": "2026-12-20",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current Bazel products, docs and a 2026 footer, and it names no buyer."

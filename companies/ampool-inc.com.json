@@ -6,6 +6,7 @@
   "investors": [
     "accel"
   ],
+  "searched": "2026-12-20",
   "override": {
     "status": "acquired",
     "why": "Acquired by HPE in July 2021; ampool-inc.com no longer resolves and its www host forwards to hpe.com."

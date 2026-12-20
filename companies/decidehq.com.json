@@ -5,7 +5,6 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-18",
   "override": {
     "fallback": "inactive",
     "why": "The bare domain no longer resolves, www.decidehq.com still serves a private-beta page untouched since February 2020, and no news of the company appears anywhere."

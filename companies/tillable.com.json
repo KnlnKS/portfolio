@@ -5,7 +5,7 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-11",
+  "searched": "2026-12-20",
   "override": {
     "fallback": "private",
     "why": "Tillable renamed itself CamoAg and its app redirects to camo.ag, which is live with a 2026 footer; no sale or shutdown is reported."

@@ -5,6 +5,7 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
     "why": "Google acquired Mandiant in 2022, after FireEye had bought it in 2013."
