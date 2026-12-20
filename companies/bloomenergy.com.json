@@ -7,6 +7,10 @@
     "kleiner-perkins",
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers"
+  },
   "searched": "2026-12-14",
   "override": {
     "fallback": "public",

@@ -9,5 +9,9 @@
     "y-combinator",
     "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "rappi.wd12.myworkdayjobs.com/Rappi_jobs"
+  },
   "searched": "2026-12-13"
 }

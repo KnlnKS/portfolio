@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "bonterra.wd1.myworkdayjobs.com/bonterratech"
+  },
   "searched": "2026-12-08"
 }

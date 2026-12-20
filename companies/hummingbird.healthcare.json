@@ -5,6 +5,10 @@
   "investors": [
     "8vc"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "hummingbird.wd1.myworkdayjobs.com/hummingbird"
+  },
   "searched": "2026-12-15",
   "override": {
     "fallback": "active",

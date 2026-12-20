@@ -5,6 +5,10 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "lytx.wd1.myworkdayjobs.com/Lytx"
+  },
   "searched": "2026-12-14",
   "override": {
     "fallback": "active",

@@ -5,6 +5,10 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "shutterstock.wd1.myworkdayjobs.com/ShutterstockCareers"
+  },
   "searched": "2026-12-10",
   "override": {
     "fallback": "public",

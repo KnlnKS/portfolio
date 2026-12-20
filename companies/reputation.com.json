@@ -6,5 +6,9 @@
   "investors": [
     "bessemer"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "reputation.wd1.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-18"
 }

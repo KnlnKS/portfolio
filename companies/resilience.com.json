@@ -8,6 +8,10 @@
     "gv",
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "resilience.wd1.myworkdayjobs.com/Resilience_Careers"
+  },
   "searched": "2026-12-14",
   "override": {
     "fallback": "active",

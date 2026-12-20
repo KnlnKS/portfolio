@@ -9,5 +9,9 @@
     "kleiner-perkins",
     "crv"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "ciena.wd5.myworkdayjobs.com/careers"
+  },
   "searched": "2026-12-19"
 }

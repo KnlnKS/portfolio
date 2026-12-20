@@ -6,6 +6,10 @@
     "gv",
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "turo.wd12.myworkdayjobs.com/Turo_careers"
+  },
   "searched": "2026-12-15",
   "override": {
     "fallback": "active",

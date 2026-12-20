@@ -5,6 +5,10 @@
   "investors": [
     "index-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "applyboard.wd3.myworkdayjobs.com/ApplyBoardNH"
+  },
   "searched": "2026-12-08",
   "override": {
     "fallback": "active",

@@ -5,6 +5,10 @@
   "investors": [
     "lightspeed"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "marvell.wd1.myworkdayjobs.com/marvellcareers"
+  },
   "searched": "2026-12-18",
   "override": {
     "fallback": "public",

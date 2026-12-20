@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "sailpoint.wd1.myworkdayjobs.com/SailPoint"
+  },
   "searched": "2026-12-16"
 }

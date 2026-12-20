@@ -6,6 +6,10 @@
   "investors": [
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "echo.wd1.myworkdayjobs.com/Echo_Logistics"
+  },
   "searched": "2026-12-13",
   "override": {
     "status": "active",

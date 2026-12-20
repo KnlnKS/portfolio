@@ -8,5 +8,9 @@
     "nea",
     "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "automationanywhere.wd5.myworkdayjobs.com/automationanywherejobs"
+  },
   "searched": "2026-12-13"
 }

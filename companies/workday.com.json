@@ -7,5 +7,9 @@
     "greylock",
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "workday.wd5.myworkdayjobs.com/Workday"
+  },
   "searched": "2026-12-14"
 }

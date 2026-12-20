@@ -5,6 +5,10 @@
   "investors": [
     "iconiq"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "blackline.wd108.myworkdayjobs.com/BlackLineCareers"
+  },
   "searched": "2026-12-12",
   "override": {
     "fallback": "public",

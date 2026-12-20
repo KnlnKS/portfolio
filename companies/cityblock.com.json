@@ -10,5 +10,9 @@
     "redpoint",
     "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite"
+  },
   "searched": "2026-12-19"
 }

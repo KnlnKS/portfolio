@@ -5,6 +5,10 @@
   "investors": [
     "thrive-capital"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "collectorsuniverse.wd1.myworkdayjobs.com/collectors"
+  },
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",

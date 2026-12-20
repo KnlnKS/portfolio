@@ -5,6 +5,10 @@
   "investors": [
     "lightspeed"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "intel.wd1.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-15",
   "override": {
     "fallback": "public",

@@ -5,6 +5,10 @@
   "investors": [
     "redpoint"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "draftkings.wd1.myworkdayjobs.com/draftkings"
+  },
   "searched": "2026-12-14",
   "override": {
     "fallback": "public",

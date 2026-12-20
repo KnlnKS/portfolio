@@ -7,6 +7,10 @@
     "bain-capital-ventures",
     "norwest"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "zelis.wd115.myworkdayjobs.com/ZelisCareers"
+  },
   "searched": "2026-12-16",
   "override": {
     "fallback": "active",

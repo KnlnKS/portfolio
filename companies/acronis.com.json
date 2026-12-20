@@ -5,6 +5,10 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "acronis.wd502.myworkdayjobs.com/acronis_careers"
+  },
   "searched": "2026-12-12",
   "override": {
     "fallback": "active",

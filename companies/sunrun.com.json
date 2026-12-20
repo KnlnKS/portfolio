@@ -7,5 +7,9 @@
     "sequoia",
     "accel"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "sunrun.wd5.myworkdayjobs.com/Sunrun_Careers"
+  },
   "searched": "2026-12-08"
 }

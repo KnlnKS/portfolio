@@ -7,5 +7,9 @@
     "battery-ventures",
     "iconiq"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "sprinklr.wd1.myworkdayjobs.com/careers"
+  },
   "searched": "2026-12-16"
 }

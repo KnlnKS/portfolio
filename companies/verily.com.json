@@ -5,6 +5,10 @@
   "investors": [
     "nventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "verily.wd1.myworkdayjobs.com/Verily_Careers"
+  },
   "searched": "2026-12-12",
   "override": {
     "fallback": "active",

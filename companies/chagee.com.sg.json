@@ -6,5 +6,9 @@
   "investors": [
     "coatue"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "chagee.wd102.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-08"
 }

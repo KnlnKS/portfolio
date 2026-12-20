@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "uniphore.wd503.myworkdayjobs.com/Uniphore"
+  },
   "searched": "2026-12-13"
 }

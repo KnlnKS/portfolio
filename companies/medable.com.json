@@ -7,6 +7,10 @@
     "obvious-ventures",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "medable.wd503.myworkdayjobs.com/explore-career-opportunities"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",

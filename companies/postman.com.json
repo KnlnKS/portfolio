@@ -10,5 +10,9 @@
     "bond",
     "crv"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "postman.wd108.myworkdayjobs.com/careers"
+  },
   "searched": "2026-12-08"
 }

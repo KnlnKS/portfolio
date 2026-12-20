@@ -9,5 +9,9 @@
     "bond",
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "stord.wd503.myworkdayjobs.com/Stord_External_Career"
+  },
   "searched": "2026-12-08"
 }

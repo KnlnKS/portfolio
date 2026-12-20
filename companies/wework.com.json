@@ -6,5 +6,9 @@
   "investors": [
     "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "wework.wd1.myworkdayjobs.com/WeWork"
+  },
   "searched": "2026-12-16"
 }

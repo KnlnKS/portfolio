@@ -5,6 +5,10 @@
   "investors": [
     "bain-capital-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "vetsource.wd504.myworkdayjobs.com/vetsource_careers"
+  },
   "searched": "2026-12-13",
   "override": {
     "fallback": "active",

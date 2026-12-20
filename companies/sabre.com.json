@@ -7,5 +7,9 @@
     "battery-ventures",
     "norwest"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "sabre.wd1.myworkdayjobs.com/sabrejobs"
+  },
   "searched": "2026-12-16"
 }

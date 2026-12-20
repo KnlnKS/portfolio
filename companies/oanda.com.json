@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "oanda.wd10.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-13"
 }

@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers"
+  },
   "searched": "2026-12-14"
 }

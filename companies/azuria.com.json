@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "azuria.wd501.myworkdayjobs.com/Azuria_Careers"
+  },
   "searched": "2026-12-15"
 }

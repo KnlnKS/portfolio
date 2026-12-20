@@ -6,6 +6,10 @@
   "investors": [
     "battery-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "zayo.wd1.myworkdayjobs.com/Zayo_Careers"
+  },
   "searched": "2026-12-12",
   "override": {
     "status": "active",

@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "irhythmtech.wd5.myworkdayjobs.com/irhythm"
+  },
   "searched": "2026-12-12"
 }

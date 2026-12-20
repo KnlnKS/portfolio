@@ -5,5 +5,9 @@
   "investors": [
     "khosla-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "r1rcm.wd1.myworkdayjobs.com/R1RCM"
+  },
   "searched": "2026-12-18"
 }

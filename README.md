@@ -41,10 +41,30 @@ To read only some investors, or only the first companies, run the sync from `app
 node src/main.ts sync --only sequoia,a16z --limit 200
 ```
 
+### Workday
+
+To fill one board locally before recording it in `companies/`, pass the employer’s Workday URL or its host and site path. Localized links and trailing slashes use the same cache as the canonical board.
+
+```sh
+pnpm --filter @portfolio/sync start workday https://postman.wd108.myworkdayjobs.com/en-US/careers/
+```
+
+The local command fills `apps/sync/.cache` without changing company records or rebuilding the snapshot. It reports failures even when an older board is available. Hourly sync gives each Workday board 12 minutes and can serve its last complete result if a refresh fails.
+
+Discovery checks the first page of the public jobs search. Sync and local imports read details in batches of 100, saving progress between batches and on failure. They recheck the listing after a multi-batch import. A board is ready once every listing has a valid detail response. Blank descriptions stay out of the index. All details are reused until the title or path changes. At 2,000 results the connector tries to split the search using the board’s filters and checks the counts and job links before publishing.
+
+Workday requires system `curl` 7.84 or newer. A 403 or 429 without `Retry-After` can trigger a second attempt using the optional native client. The connector loads that client on demand. An explicit `Retry-After` skips the second attempt.
+
+Up to four requests run at once per host, 12 per cluster and 24 across Workday. Reads pause from Friday 11 p.m. to Saturday 3 a.m. Pacific for weekly maintenance.
+
+- A final 403 or 429 pauses the host for at least an hour. A 503 pauses the cluster. Throttles on other hosts leave an employer eligible.
+- During the first hour after a pause, each recovering host starts one request at a time, at least ten seconds apart. A further refusal during recovery doubles the host’s pause up to 24 hours.
+- Longer `Retry-After` deadlines take precedence. The cache preserves deadlines across runs.
+
 ## Sources
 
 - **Investors**: `apps/sync/src/vc`, one connector per firm. Each returns the firm's companies with a website and, where the firm runs a job board, links that hint at each company's applicant tracking system.
-- **Job boards**: `apps/sync/src/ats`, for Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover, Comeet, Workable, Breezy, SmartRecruiters and Deel. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it. A company has jobs only when a board is found.
+- **Job boards**: `apps/sync/src/ats`, for Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover, Comeet, Workable, Workday, Breezy, SmartRecruiters, Deel, HiBob, Leapsome, Recruitee, Teamtailor and Work at a Startup. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it. A company has jobs only when a board is found.
 - **Places**: [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 
 Companies are merged by website domain. Each is `active`, `public`, `acquired` or `inactive` (shut down), or has no status when no investor says; acquired and inactive companies are listed without jobs. A correction checked by hand goes in the company's record under `override`, which discovery never changes.

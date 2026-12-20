@@ -6,5 +6,9 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "lumeris.wd1.myworkdayjobs.com/LC"
+  },
   "searched": "2026-12-12"
 }

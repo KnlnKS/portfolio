@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "ehealthinsurance.wd5.myworkdayjobs.com/EHI"
+  },
   "searched": "2026-12-12"
 }

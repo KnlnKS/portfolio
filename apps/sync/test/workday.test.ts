@@ -1,0 +1,294 @@
+import { describe, expect, it } from "@effect/vitest";
+import { between } from "@portfolio/core/test/support";
+import { Effect, Fiber } from "effect";
+import { HttpClient } from "effect/http";
+import { TestClock } from "effect/testing";
+
+import { backfillWorkday, workday } from "../src/ats/workday.ts";
+import { memory, refuse, web } from "./support.ts";
+
+const HOST = "acme.wd108.myworkdayjobs.com";
+const BOARD = `${HOST}/US_Careers`;
+const API = `https://${HOST}/wday/cxs/acme/US_Careers`;
+const job = (i: number) => ({
+  externalPath: `/job/New-York/Engineer_R${i}`,
+  title: "Engineer",
+});
+const detail = () =>
+  Response.json({
+    jobPostingInfo: {
+      jobDescription: "<p>Build tools</p>",
+      startDate: "2026-11-12",
+      remoteType: "Hybrid",
+      location: "New York",
+      additionalLocations: ["London", "New York"],
+    },
+  });
+const boardWith = (
+  count: number,
+  answer: (path: string) => Response = detail
+) =>
+  web(({ url, body }) => {
+    if (url === `${API}/jobs`) {
+      const offset = Number(/"offset":(\d+)/u.exec(body)?.[1]);
+      return Response.json({
+        total: offset === 0 ? count : 0,
+        jobPostings: Array.from(
+          { length: Math.min(20, count - offset) },
+          (_, i) => job(i + offset)
+        ),
+      });
+    }
+    return answer(url.slice(API.length));
+  });
+
+describe("Workday", () => {
+  it("keeps tenant, shard and site across locales and ignores application infrastructure", () => {
+    expect(
+      workday.find(`https://${HOST}/en-US/US_Careers/job/Here/Role_1
+   https://${BOARD} https://wd5.myworkdaysite.com/en-US/recruiting/acme/Student-jobs
+   https://${HOST}/wday/cxs/acme/US_Careers/jobs https://${HOST}/en-US/
+   https://${HOST}.example.org/Bad`)
+    ).toStrictEqual([
+      BOARD,
+      "wd5.myworkdaysite.com/recruiting/acme/Student-jobs",
+    ]);
+  });
+  it.effect(
+    "a localized External link and the shared board use one canonical detail cache",
+    Effect.fnUntraced(function* shared() {
+      const store = memory();
+      const board = "wd5.myworkdaysite.com/recruiting/acme/External";
+      const api = "https://wd5.myworkdaysite.com/wday/cxs/acme/External";
+      const site = web(({ method }) =>
+        method === "POST"
+          ? Response.json({ total: 1, jobPostings: [job(0)] })
+          : detail()
+      );
+      const jobs = yield* backfillWorkday(
+        "https://wd5.myworkdaysite.com/en-US/recruiting/acme/External/"
+      ).pipe(Effect.provide([site.layer, store.layer]));
+      expect(jobs[0]?.url).toBe(`https://${board}${job(0).externalPath}`);
+      yield* workday
+        .postings(board)
+        .pipe(Effect.provide([site.layer, store.layer]));
+      expect(site.asked.map(({ url }) => url)).toStrictEqual([
+        `${api}/jobs`,
+        api + job(0).externalPath,
+        `${api}/jobs`,
+      ]);
+    })
+  );
+  it.effect(
+    "holds back overlapping pages and capped searches before asking for details",
+    Effect.fnUntraced(function* incomplete() {
+      for (const total of [2, 2000]) {
+        const site = web(() =>
+          Response.json({ total, jobPostings: [job(0), job(0)] })
+        );
+        yield* workday
+          .postings(BOARD)
+          .pipe(Effect.flip, Effect.provide([site.layer, memory().layer]));
+        expect(site.asked).toHaveLength(1);
+      }
+    })
+  );
+  it.effect(
+    "finishes a large first import in one sync and reuses its details later",
+    Effect.fnUntraced(function* batches() {
+      const store = memory();
+      const initial = boardWith(230);
+      const jobs = yield* workday
+        .postings(BOARD)
+        .pipe(Effect.provide([initial.layer, store.layer]));
+      expect(jobs).toHaveLength(230);
+      expect(
+        initial.asked.filter(({ method }) => method === "GET")
+      ).toHaveLength(230);
+      const next = boardWith(201);
+      const refreshed = yield* workday
+        .postings(BOARD)
+        .pipe(Effect.provide([next.layer, store.layer]));
+      expect(refreshed).toHaveLength(201);
+      expect(next.asked.every(({ method }) => method === "POST")).toBe(true);
+    })
+  );
+  it.effect(
+    "a local backfill checkpoints details and rechecks listings without restarting each batch",
+    Effect.fnUntraced(function* backfill() {
+      const store = memory();
+      const site = boardWith(230);
+      const jobs = yield* backfillWorkday(BOARD).pipe(
+        Effect.provide([site.layer, store.layer])
+      );
+      expect(jobs).toHaveLength(230);
+      expect(store.written).toHaveLength(3);
+      expect(site.asked.filter(({ method }) => method === "POST")).toHaveLength(
+        24
+      );
+      expect(site.asked.filter(({ method }) => method === "GET")).toHaveLength(
+        230
+      );
+    })
+  );
+  it.effect(
+    "a refused local backfill cannot pass on the strength of an old board",
+    Effect.fnUntraced(function* stale() {
+      const store = memory();
+      yield* workday
+        .postings(BOARD)
+        .pipe(Effect.provide([store.layer, boardWith(1).layer]));
+      const outage = boardWith(2, () => refuse(429));
+      const error = yield* backfillWorkday(BOARD).pipe(
+        Effect.flip,
+        Effect.provide([outage.layer, store.layer])
+      );
+      expect(error.status).toBe(429);
+    })
+  );
+  it.effect(
+    "keeps the detail queue after throttling and checks the full board before publishing",
+    Effect.fnUntraced(function* throttled() {
+      const store = memory();
+      const first = boardWith(210, (path) =>
+        path === job(5).externalPath ? refuse(429) : detail()
+      );
+      yield* backfillWorkday(BOARD).pipe(
+        Effect.flip,
+        Effect.provide([first.layer, store.layer])
+      );
+      const again = boardWith(210, (path) =>
+        path === job(189).externalPath ? refuse(429) : detail()
+      );
+      yield* backfillWorkday(BOARD).pipe(
+        Effect.flip,
+        Effect.provide([again.layer, store.layer])
+      );
+      expect(again.asked[0]?.url).toBe(API + job(5).externalPath);
+      expect(again.asked.every(({ method }) => method === "GET")).toBe(true);
+      const resumed = boardWith(207, (path) =>
+        path === job(207).externalPath ? refuse(404) : detail()
+      );
+      const jobs = yield* backfillWorkday(BOARD).pipe(
+        Effect.provide([resumed.layer, store.layer])
+      );
+      expect(jobs).toHaveLength(207);
+      expect(resumed.asked[0]?.url).toBe(API + job(189).externalPath);
+      expect(
+        resumed.asked.filter(({ method }) => method === "POST")
+      ).toHaveLength(11);
+    })
+  );
+  it.effect(
+    "drops a confirmed blank description without rereading it or losing other jobs",
+    Effect.fnUntraced(function* blank() {
+      const store = memory();
+      const first = boardWith(3, (path) =>
+        path === job(1).externalPath
+          ? Response.json({ jobPostingInfo: { jobDescription: " " } })
+          : detail()
+      );
+      const jobs = yield* backfillWorkday(BOARD).pipe(
+        Effect.provide([first.layer, store.layer])
+      );
+      expect(jobs.map(({ id }) => id)).toStrictEqual([
+        job(0).externalPath,
+        job(2).externalPath,
+      ]);
+      const next = boardWith(3);
+      const refreshed = yield* workday
+        .postings(BOARD)
+        .pipe(Effect.provide([next.layer, store.layer]));
+      expect(refreshed).toEqual(jobs);
+      expect(next.asked).toHaveLength(1);
+      const outage = boardWith(4, () => refuse(503));
+      expect(
+        yield* workday
+          .postings(BOARD)
+          .pipe(Effect.provide([outage.layer, store.layer]))
+      ).toEqual(jobs);
+    })
+  );
+  it.effect.prop(
+    "uses only the first total, drops closed jobs and asks for each detail once",
+    { first: between(0, 44), second: between(0, 44) },
+    Effect.fnUntraced(function* changed({ first, second }) {
+      const store = memory();
+      for (const [count, previous] of [
+        [first, 0],
+        [second, first],
+      ] as const) {
+        const site = boardWith(count);
+        const jobs = yield* workday
+          .postings(BOARD)
+          .pipe(Effect.provide([site.layer, store.layer]));
+        expect(jobs.map((x) => x.id)).toStrictEqual(
+          Array.from({ length: count }, (_, i) => job(i).externalPath)
+        );
+        expect(site.asked).toHaveLength(
+          Math.max(1, Math.ceil(count / 20)) + Math.max(0, count - previous)
+        );
+      }
+    }),
+    { arbitrary: { runs: 16 } }
+  );
+  it.effect(
+    "a timeout keeps finished details without exposing a partial refresh",
+    Effect.fnUntraced(function* timeout() {
+      const store = memory();
+      const read = (site: ReturnType<typeof web>) =>
+        workday.postings(BOARD).pipe(Effect.provide([site.layer, store.layer]));
+      const published = yield* read(boardWith(1));
+      const site = boardWith(6);
+      const last = API + job(5).externalPath;
+      const slow = HttpClient.transform(site.client, (response, request) =>
+        request.url === last ? Effect.never : response
+      );
+      const refresh = yield* workday
+        .postings(BOARD)
+        .pipe(
+          Effect.provideService(HttpClient.HttpClient, slow),
+          Effect.provide(store.layer),
+          Effect.forkChild
+        );
+      yield* TestClock.adjust("12 minutes");
+      expect(yield* Fiber.join(refresh)).toEqual(published);
+      const resumed = boardWith(6);
+      expect(yield* read(resumed)).toHaveLength(6);
+      expect(
+        resumed.asked
+          .filter(({ method }) => method === "GET")
+          .map(({ url }) => url)
+      ).toEqual([last]);
+    })
+  );
+  it.effect(
+    "resumes interrupted reads and only serves complete boards",
+    Effect.fnUntraced(function* resume() {
+      const store = memory();
+      const read = (site: ReturnType<typeof web>) =>
+        workday.postings(BOARD).pipe(Effect.provide([site.layer, store.layer]));
+      const interrupted = boardWith(3, (path) =>
+        path === job(1).externalPath ? refuse(429) : detail()
+      );
+      expect((yield* Effect.flip(read(interrupted))).status).toBe(429);
+      expect(interrupted.asked).toHaveLength(4);
+      const remaining = boardWith(3);
+      const all = yield* read(remaining);
+      expect(remaining.asked.slice(1).map((x) => x.url)).toStrictEqual([
+        API + job(1).externalPath,
+      ]);
+      expect(all[0]).toMatchObject({
+        description: "<p>Build tools</p>",
+        locations: [{ name: "New York" }, { name: "London" }],
+        workplace: "hybrid",
+        postedAt: "2026-11-12",
+        url: `https://${BOARD}${job(0).externalPath}`,
+      });
+      expect(yield* read(boardWith(4, () => refuse(503)))).toEqual(all);
+      expect((yield* Effect.flip(read(web(() => refuse(404))))).status).toBe(
+        404
+      );
+    })
+  );
+});

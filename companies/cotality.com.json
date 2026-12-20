@@ -7,5 +7,9 @@
     "insight-partners",
     "norwest"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "cotality.wd115.myworkdayjobs.com/Global"
+  },
   "searched": "2026-12-12"
 }

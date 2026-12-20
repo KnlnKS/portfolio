@@ -54,6 +54,9 @@ export interface AtsConnector {
   readonly vouching?: (
     board: string
   ) => Effect.Effect<string, SourceError, HttpClient.HttpClient>;
+  readonly hiring?: (
+    board: string
+  ) => Effect.Effect<boolean, SourceError, HttpClient.HttpClient>;
   readonly postings: (
     board: string
   ) => Effect.Effect<

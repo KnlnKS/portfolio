@@ -7,5 +7,9 @@
     "lightspeed",
     "redpoint"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "arcticwolf.wd1.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-15"
 }

@@ -6,5 +6,9 @@
   "investors": [
     "coatue"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "carislifesciences.wd12.myworkdayjobs.com/CLS"
+  },
   "searched": "2026-12-12"
 }

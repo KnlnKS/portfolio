@@ -8,6 +8,10 @@
     "felicis",
     "iconiq"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "pluralsight.wd1.myworkdayjobs.com/Careers"
+  },
   "searched": "2026-12-08",
   "override": {
     "status": "active",

@@ -5,6 +5,10 @@
   "investors": [
     "iconiq"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "kcura.wd1.myworkdayjobs.com/External_Career_Site"
+  },
   "searched": "2026-12-10",
   "override": {
     "fallback": "active",

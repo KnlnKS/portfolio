@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "tigerconnect.wd1.myworkdayjobs.com/TC"
+  },
   "searched": "2026-12-12"
 }

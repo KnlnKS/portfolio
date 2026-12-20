@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "recar.wd108.myworkdayjobs.com/SLATEcareers"
+  },
   "searched": "2026-12-08"
 }

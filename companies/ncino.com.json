@@ -8,5 +8,9 @@
     "bessemer",
     "salesforce-ventures"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ncinoinc"
+  },
   "searched": "2026-12-08"
 }

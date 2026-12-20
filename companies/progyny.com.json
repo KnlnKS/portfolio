@@ -5,6 +5,10 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "progyny.wd5.myworkdayjobs.com/progyny"
+  },
   "searched": "2026-12-19",
   "override": {
     "fallback": "public",

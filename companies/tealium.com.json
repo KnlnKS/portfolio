@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "tealium.wd1.myworkdayjobs.com/Careers"
+  },
   "searched": "2026-12-10"
 }

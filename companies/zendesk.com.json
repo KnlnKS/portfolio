@@ -8,6 +8,10 @@
     "ivp",
     "crv"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "zendesk.wd1.myworkdayjobs.com/zendesk"
+  },
   "searched": "2026-12-17",
   "override": {
     "status": "active",

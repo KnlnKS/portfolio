@@ -6,5 +6,9 @@
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers"
+  },
   "searched": "2026-12-12"
 }

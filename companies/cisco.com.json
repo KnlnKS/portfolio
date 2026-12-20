@@ -7,5 +7,9 @@
     "sequoia",
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "cisco.wd5.myworkdayjobs.com/Cisco_Careers"
+  },
   "searched": "2026-12-16"
 }

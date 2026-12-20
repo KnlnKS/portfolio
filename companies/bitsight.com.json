@@ -5,6 +5,10 @@
   "investors": [
     "menlo-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "bitsight.wd1.myworkdayjobs.com/bitsight"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "active",

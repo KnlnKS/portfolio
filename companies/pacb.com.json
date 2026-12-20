@@ -5,6 +5,10 @@
   "investors": [
     "kleiner-perkins"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "pacbio.wd12.myworkdayjobs.com/PacBio-"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "public",

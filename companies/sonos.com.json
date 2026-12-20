@@ -5,6 +5,10 @@
   "investors": [
     "redpoint"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "sonos.wd1.myworkdayjobs.com/Sonos"
+  },
   "searched": "2026-12-11",
   "override": {
     "fallback": "public",

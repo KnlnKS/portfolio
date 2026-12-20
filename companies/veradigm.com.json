@@ -6,6 +6,10 @@
   "investors": [
     "bessemer"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "veradigm.wd12.myworkdayjobs.com/VR"
+  },
   "searched": "2026-12-13",
   "override": {
     "name": "Veradigm",

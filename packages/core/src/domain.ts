@@ -10,6 +10,7 @@ export const Ats = Schema.Literals([
   "dover",
   "comeet",
   "workable",
+  "workday",
   "breezy",
   "smartrecruiters",
   "deel",

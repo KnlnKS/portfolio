@@ -6,5 +6,9 @@
   "investors": [
     "ivp"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "dataminr.wd12.myworkdayjobs.com/Dataminr"
+  },
   "searched": "2026-12-17"
 }

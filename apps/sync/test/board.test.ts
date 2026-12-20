@@ -152,6 +152,26 @@ describe("readBoard", () => {
 
 describe("findBoard", () => {
   it.effect(
+    "confirms a Workday board without reading the remaining pages or any details",
+    Effect.fnUntraced(function* probe() {
+      const board = "acme.wd5.myworkdayjobs.com/Careers";
+      const site = web(() =>
+        Response.json({
+          total: 31,
+          jobPostings: [{ title: "Engineer", externalPath: "/job/Engineer_1" }],
+        })
+      );
+      const found = yield* find(site, UNSEARCHED, {
+        ...acme,
+        hints: [`https://${board}`],
+      });
+      expect(found.board).toEqual({ ats: "workday", board });
+      expect(site.asked.map(({ url }) => url)).toStrictEqual([
+        "https://acme.wd5.myworkdayjobs.com/wday/cxs/acme/Careers/jobs",
+      ]);
+    })
+  );
+  it.effect(
     "keeps the board it recorded while that board answers, until its day if it lists no jobs",
     () =>
       Effect.gen(function* kept() {

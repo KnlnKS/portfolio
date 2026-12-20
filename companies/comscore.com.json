@@ -6,5 +6,9 @@
   "investors": [
     "accel"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "comscore.wd5.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-18"
 }

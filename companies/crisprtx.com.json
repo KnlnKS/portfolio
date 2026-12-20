@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "crisprtx.wd12.myworkdayjobs.com/careers"
+  },
   "searched": "2026-12-13"
 }

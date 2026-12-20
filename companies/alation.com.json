@@ -7,5 +7,9 @@
     "salesforce-ventures",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "alation.wd503.myworkdayjobs.com/ExternalSite"
+  },
   "searched": "2026-12-08"
 }

@@ -4,5 +4,9 @@
   "investors": [
     "gv"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "autolus.wd103.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-10"
 }

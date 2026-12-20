@@ -7,5 +7,9 @@
     "sequoia",
     "norwest"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "rackspace.wd1.myworkdayjobs.com/External"
+  },
   "searched": "2026-12-08"
 }

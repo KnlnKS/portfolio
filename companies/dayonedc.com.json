@@ -7,5 +7,9 @@
     "coatue",
     "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "dayone.wd102.myworkdayjobs.com/external"
+  },
   "searched": "2026-12-16"
 }

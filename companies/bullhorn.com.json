@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "bullhorn.wd1.myworkdayjobs.com/BullhornCareers"
+  },
   "searched": "2026-12-08"
 }

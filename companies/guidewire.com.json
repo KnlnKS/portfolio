@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "guidewire.wd5.myworkdayjobs.com/external"
+  },
   "searched": "2026-12-08"
 }

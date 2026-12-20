@@ -7,5 +7,9 @@
     "bessemer",
     "nea"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "clio.wd3.myworkdayjobs.com/ClioCareerSite"
+  },
   "searched": "2026-12-14"
 }

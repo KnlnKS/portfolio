@@ -6,5 +6,9 @@
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "cadence.wd1.myworkdayjobs.com/External_Careers"
+  },
   "searched": "2026-12-14"
 }

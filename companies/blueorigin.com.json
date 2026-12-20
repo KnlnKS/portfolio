@@ -7,5 +7,9 @@
     "khosla-ventures",
     "accel"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "blueorigin.wd5.myworkdayjobs.com/BlueOrigin"
+  },
   "searched": "2026-12-10"
 }

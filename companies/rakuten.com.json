@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "rakuten.wd1.myworkdayjobs.com/RakutenRewards"
+  },
   "searched": "2026-12-15"
 }

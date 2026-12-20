@@ -5,6 +5,10 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "risepoint.wd503.myworkdayjobs.com/Risepoint"
+  },
   "searched": "2026-12-08",
   "override": {
     "name": "Risepoint",

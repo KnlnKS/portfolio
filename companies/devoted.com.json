@@ -11,5 +11,9 @@
     "iconiq",
     "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "devoted.wd1.myworkdayjobs.com/Devoted"
+  },
   "searched": "2026-12-16"
 }

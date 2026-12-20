@@ -15,6 +15,9 @@ import {
 } from "effect/http";
 
 import { ANSWERS_WITHIN, SentAgainAfter, TOO_MANY_REQUESTS } from "./http.ts";
+import { Store } from "./store.ts";
+import { workdayRequests } from "./workday-client.ts";
+import { workdayTransport } from "./workday-transport.ts";
 
 const RETRIES = 5;
 
@@ -117,5 +120,11 @@ export const answering = (client: HttpClient.HttpClient) =>
 
 export const HttpLive = Layer.effect(
   HttpClient.HttpClient,
-  Effect.map(HttpClient.HttpClient, answering)
+  Effect.gen(function* live() {
+    return workdayRequests(
+      answering(yield* HttpClient.HttpClient),
+      yield* workdayTransport,
+      yield* Store
+    );
+  })
 ).pipe(Layer.provide(FetchHttpClient.layer));

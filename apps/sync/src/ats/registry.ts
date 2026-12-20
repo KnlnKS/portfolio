@@ -17,6 +17,7 @@ import { rippling } from "./rippling.ts";
 import { smartrecruiters } from "./smartrecruiters.ts";
 import { teamtailor } from "./teamtailor.ts";
 import { workable } from "./workable.ts";
+import { workday } from "./workday.ts";
 import { yc } from "./yc.ts";
 
 export const connectors: Readonly<Record<Ats, AtsConnector>> = {
@@ -36,5 +37,6 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   smartrecruiters,
   teamtailor,
   workable,
+  workday,
   yc,
 };

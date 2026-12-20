@@ -12,6 +12,10 @@
     "nea",
     "spark-capital"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "wd1.myworkdaysite.com/recruiting/snapchat/snap"
+  },
   "searched": "2026-12-15",
   "override": {
     "aliases": [

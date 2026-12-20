@@ -8,5 +8,9 @@
     "iconiq",
     "ivp"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
+  },
   "searched": "2026-12-16"
 }

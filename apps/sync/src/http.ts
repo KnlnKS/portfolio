@@ -24,6 +24,7 @@ const REVALIDATION_ANSWERS_WITHIN = "2 seconds";
 const REDIRECTION = 300;
 const NOT_MODIFIED = 304;
 const BAD_REQUEST = 400;
+export const FORBIDDEN = 403;
 const NOT_FOUND = 404;
 const GONE = 410;
 export const TOO_MANY_REQUESTS = 429;
@@ -45,6 +46,11 @@ export const SentAgainAfter = Context.Reference<Duration.Input | null>(
 
 export const isMissing = (error: SourceError) =>
   error.status === NOT_FOUND || error.status === GONE;
+
+export const sourceFailure = ({ status, cause }: SourceError) =>
+  status === null && typeof cause === "string"
+    ? cause
+    : `answered ${status ?? "nothing"}`;
 
 const isUnavailable = ({ status }: SourceError) =>
   status === TOO_MANY_REQUESTS || (status !== null && status >= SERVER_ERROR);

@@ -1,0 +1,224 @@
+import { classifyWorkplace } from "@portfolio/core/classify";
+import { Effect, Schema } from "effect";
+
+import { broken, fetchJson, isMissing, maybe, sourceFailure } from "../http.ts";
+import { Store } from "../store.ts";
+import { Posting, unaddressed } from "./connector.ts";
+import type { AtsConnector } from "./connector.ts";
+import { Listed, workdaySearch } from "./workday-search.ts";
+
+const LOCALE = String.raw`(?:[a-z]{2}-[a-z]{2}/)?`;
+const TENANT = String.raw`([\w-]+)\.(wd\d+\.myworkdayjobs\.com)/${LOCALE}`;
+const SHARED = String.raw`(wd\d+\.myworkdaysite\.com)/${LOCALE}recruiting/([\w-]+)/`;
+const SITE = String.raw`(?!wday\b|job\b|[a-z]{2}-[a-z]{2}\b)([\w-]+)(?![\w.-])`;
+const BOARD = new RegExp(
+  String.raw`(?<![\w.-])(?:${TENANT}|${SHARED})${SITE}`,
+  "giu"
+);
+const BATCH_SIZE = 100;
+
+const boardsIn = (html: string) => {
+  if (!/\.myworkday/iu.test(html)) {
+    return [];
+  }
+  const boards = new Map<string, { board: string; api: string }>();
+  for (const [, tenant, region, shared, company, site] of html.matchAll(
+    BOARD
+  )) {
+    const host = (shared ?? `${tenant}.${region}`).toLowerCase();
+    const board = shared
+      ? `${host}/recruiting/${company}/${site}`
+      : `${host}/${site}`;
+    boards.set(board.toLowerCase(), {
+      board,
+      api: `https://${host}/wday/cxs/${tenant ?? company}/${site}`,
+    });
+  }
+  return [...boards.values()];
+};
+
+const Detail = Schema.Struct({
+  jobPostingInfo: Schema.Struct({
+    jobDescription: Schema.String,
+    location: maybe(Schema.String),
+    additionalLocations: maybe(Schema.Array(Schema.String)),
+    startDate: maybe(Schema.String),
+    remoteType: maybe(Schema.String),
+  }),
+});
+const Saved = Schema.Struct({
+  published: Schema.Array(Posting),
+  excluded: Schema.optionalKey(Schema.Array(Posting)),
+  pending: Schema.Array(Posting),
+  queue: Schema.optionalKey(Schema.Array(Listed)),
+});
+
+const open = Effect.fn("workday.open")(function* open(address: string) {
+  const link = URL.parse(
+    /^https:\/\//iu.test(address) ? address : `https://${address}`
+  );
+  const [site] = link ? boardsIn(link.host + link.pathname) : [];
+  if (!link || !site?.board.startsWith(`${link.host}/`)) {
+    return yield* broken(address, "Invalid Workday board");
+  }
+  const { api, board } = site;
+  const detail = Effect.fn("workday.detail")(function* detail({
+    externalPath: id,
+    title,
+  }: typeof Listed.Type) {
+    const url = `https://${board}${id}`;
+    const endpoint = `${api}${id}`;
+    const { jobPostingInfo: job } = yield* fetchJson(endpoint, Detail);
+    const locations = [
+      job.location ?? "",
+      ...(job.additionalLocations ?? []),
+    ].filter(Boolean);
+    return {
+      department: "",
+      description: job.jobDescription,
+      id,
+      locations: [...new Set(locations)].map(unaddressed),
+      pay: [],
+      postedAt: job.startDate,
+      title,
+      url,
+      workplace: classifyWorkplace(job.remoteType ?? ""),
+    } satisfies Posting;
+  });
+  return { ...workdaySearch(`${api}/jobs`), board, detail };
+});
+
+const refresh = Effect.fn("workday.refresh")(function* refresh(
+  address: string,
+  mode: "sync" | "backfill"
+) {
+  const { board, first, list, detail } = yield* open(address);
+  const store = yield* Store;
+  const file = `postings/workday/${encodeURIComponent(board)}.json`;
+  const saved = yield* store.read(file, Saved);
+  const { published = [], excluded = [] } = saved ?? {};
+  const complete = new Map(
+    [...published, ...excluded].map((job) => [job.id, job])
+  );
+  const pending = new Map(saved?.pending.map((job) => [job.id, job]));
+  const lookup = (id: string) => pending.get(id) ?? complete.get(id);
+  const missing = ({ externalPath, title }: typeof Listed.Type) =>
+    lookup(externalPath)?.title !== title;
+  let queue = saved?.queue ?? [];
+  const checkpoint = (remaining: typeof queue) =>
+    store.write(file, {
+      published,
+      excluded,
+      pending: [...pending.values()],
+      queue: remaining,
+    });
+  const publish = Effect.fnUntraced(function* publish(jobs: typeof queue) {
+    const openJobs: Posting[] = [];
+    const blank: Posting[] = [];
+    for (const { externalPath } of jobs) {
+      const job = lookup(externalPath);
+      if (!job) {
+        return yield* broken(
+          board,
+          `Missing Workday detail for ${externalPath}`
+        );
+      }
+      (job.description.trim() ? openJobs : blank).push(job);
+    }
+    if (
+      pending.size ||
+      saved?.queue?.length ||
+      published.length !== openJobs.length ||
+      excluded.length !== blank.length
+    ) {
+      yield* store.write(file, {
+        published: openJobs,
+        excluded: blank,
+        pending: [],
+      });
+    }
+    return openJobs;
+  });
+  const fetchDetail = Effect.fnUntraced(function* fetchDetail(
+    job: typeof Listed.Type
+  ) {
+    const posting = yield* detail(job);
+    pending.set(posting.id, posting);
+  });
+  const read = Effect.gen(function* read() {
+    if (
+      mode === "sync" &&
+      (queue.length <= BATCH_SIZE || !(yield* first).total)
+    ) {
+      queue = [];
+    }
+    while (true) {
+      const listing = queue.length ? undefined : yield* list;
+      if (listing) {
+        queue = listing.filter(missing);
+      }
+      const [, [failure]] = yield* Effect.partition(
+        queue.slice(0, BATCH_SIZE),
+        fetchDetail,
+        { concurrency: 4 }
+      );
+      if (failure) {
+        if (!isMissing(failure)) {
+          return yield* failure;
+        }
+        queue = [];
+        if (listing) {
+          return yield* broken(failure.url, failure);
+        }
+        continue;
+      }
+      queue = queue.slice(BATCH_SIZE);
+      if (queue.length) {
+        yield* checkpoint(queue);
+        yield* Effect.logInfo(
+          board,
+          `${queue.length} details left before rechecking listings`
+        );
+      } else if (listing) {
+        return yield* publish(listing);
+      }
+    }
+  });
+  const save = () =>
+    pending.size || queue.length || saved?.queue?.length
+      ? checkpoint(queue.filter(missing))
+      : Effect.void;
+  if (mode === "backfill") {
+    return yield* read.pipe(Effect.onError(save));
+  }
+  return yield* read.pipe(
+    Effect.timeoutOrElse({
+      duration: "12 minutes",
+      orElse: () => Effect.fail(broken(board, "Workday refresh timed out")),
+    }),
+    Effect.onError(save),
+    Effect.catchIf(
+      (error) => !isMissing(error) && published.length > 0,
+      (error) =>
+        Effect.as(
+          Effect.logWarning(
+            `${board} ${sourceFailure(error)}. Keeping its last complete board`
+          ),
+          published
+        )
+    )
+  );
+});
+
+export const backfillWorkday = (board: string) => refresh(board, "backfill");
+
+export const workday: AtsConnector = {
+  ats: "workday",
+  find: (html) => boardsIn(html).map(({ board }) => board),
+  hiring: (board) =>
+    open(board).pipe(
+      Effect.flatMap(({ first }) => first),
+      Effect.map(({ total }) => total > 0)
+    ),
+  postings: (board) => refresh(board, "sync"),
+};

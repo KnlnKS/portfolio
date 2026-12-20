@@ -7,5 +7,9 @@
     "coatue",
     "intel-capital"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "sifive.wd1.myworkdayjobs.com/sifivecareers"
+  },
   "searched": "2026-12-15"
 }

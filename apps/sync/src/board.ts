@@ -5,7 +5,7 @@ import type { BoardRef } from "./ats/connector.ts";
 import { detect, hinted } from "./ats/detect.ts";
 import { connectors } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
-import { isMissing } from "./http.ts";
+import { isMissing, sourceFailure } from "./http.ts";
 import type { SourceError } from "./http.ts";
 import type { Finding } from "./records.ts";
 import { considerHints } from "./vc/consider.ts";
@@ -36,7 +36,7 @@ export const warnUnread = (
     `${name}: ${ats} board ${board} ${
       isMissing(error)
         ? "is gone; discovery looks for another"
-        : `answered ${error.status ?? "nothing"}`
+        : sourceFailure(error)
     }`
   );
 
@@ -73,9 +73,14 @@ const firstLive = Effect.fn("firstLive")(function* firstLive(
 ) {
   let quiet: Live | undefined;
   for (const board of boards) {
-    const result = yield* Effect.result(readBoard(board));
+    const { hiring } = connectors[board.ats];
+    const result = yield* Effect.result(
+      hiring
+        ? (yield* Reading).withPermits(1)(hiring(board.board))
+        : Effect.map(readBoard(board), (jobs) => jobs.length > 0)
+    );
     if (Result.isSuccess(result)) {
-      if (result.success.length > 0) {
+      if (result.success) {
         return { board, guessed, hiring: true } satisfies Live;
       }
     } else if (isMissing(result.failure)) {

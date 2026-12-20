@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "tricentis.wd1.myworkdayjobs.com/Tricentis_Careers"
+  },
   "searched": "2026-12-08"
 }

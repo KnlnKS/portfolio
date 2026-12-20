@@ -4,5 +4,6 @@ packages:
 
 allowBuilds:
   esbuild: true
+  koffi: true
   lefthook: true
   workerd: true
