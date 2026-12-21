@@ -51,7 +51,9 @@ Measured on 200 domains in December 2026, of which Google had no icon for 10. Th
 - Google is asked for 64px, the most a row draws at 2x: shrinking its 128px icon gave 1,205 B a logo against 703 B, and a fifth of domains have no icon that large anyway.
 - Each icon is encoded lossy and lossless and the smaller kept. Lossy alone averaged 935 B, more than Google's own PNG (843 B). An icon under 64px is not enlarged, since the browser scales it as well.
 - Google answers 404 for a domain it has no icon for: 57 of 4,125 in December 2026. A logo drawn by hand for such a domain goes in `apps/sync/logos/`, already the 64px WebP the site serves, and Google is never asked for it. Encoding 56 hand-drawn files on every sync took 7 s, which timed out the test under the gate.
-- Where a site had no square icon, the hand-drawn logo came from its YC or investor page, or its header: the symbol beside the wordmark where there is one, otherwise the wordmark's first letter on the brand's own background. Google has icons for `www.foundation-industries.com` and `www.zensors.com` but not for the bare domains, whose sites fail.
+- Where a site had no square icon, the hand-drawn logo came from its YC or investor page, or its header: the symbol beside the wordmark where there is one, otherwise the wordmark's first letter on the brand's own background.
+- Google can have an icon for `www.` and none for the bare domain (paloaltonetworks.com, computedesk.com, foundation-industries.com, zensors.com), so `www.` is asked second.
+- Google serves some sites' icon for dark pages, white on transparent, which cannot be seen on the site's white. Drawn over white, 11 of 4,528 logos were blank in December 2026 (Cradle, Glydways, Overland AI, Q-CTRL, Stack AI and six more), GOAT's was solid black and Vetcove's nearly white; all are drawn by hand. Achira's flat orange square is its own icon. sharp's `stats()` reads the input, not the flattened image, so it cannot find these.
 
 ## Fetching (`http.ts`, `client.ts`)
 

@@ -18,17 +18,19 @@ const square = (size: number) =>
 
 describe("logos", () => {
   it.effect(
-    "keep a WebP of at most 64px for each icon Google has, none for a domain it has no icon for, and a hand-drawn logo without asking Google, then reuse them",
+    "keep a WebP of at most 64px for each icon Google has, under www where the bare domain has none, none for a domain it has no icon for, and a hand-drawn logo without asking Google, then reuse them",
     () =>
       Effect.gen(function* logos() {
         const icon = yield* square(200);
         const google = web(({ url }) =>
-          url.includes("domain=ramp.com&")
+          url.includes("domain=ramp.com&") ||
+          url.includes("domain=www.paloaltonetworks.com&")
             ? new Response(Uint8Array.from(icon))
             : refuse(404)
         );
         const run = logosOf([
           "ramp.com",
+          "paloaltonetworks.com",
           "gone.example",
           "conviction.com",
         ]).pipe(
@@ -41,15 +43,19 @@ describe("logos", () => {
           sharp(first.get("ramp.com")).metadata()
         );
 
-        expect([...first.keys()]).toStrictEqual(["ramp.com", "conviction.com"]);
+        expect([...first.keys()]).toStrictEqual([
+          "ramp.com",
+          "paloaltonetworks.com",
+          "conviction.com",
+        ]);
         expect([meta.format, meta.width, meta.height]).toStrictEqual([
           "webp",
           64,
           64,
         ]);
-        expect(google.asked).toHaveLength(2);
+        expect(google.asked).toHaveLength(5);
         expect(yield* run).toStrictEqual(first);
-        expect(google.asked).toHaveLength(2);
+        expect(google.asked).toHaveLength(5);
       })
   );
 
@@ -60,7 +66,7 @@ describe("logos", () => {
       const store = memory();
       yield* Effect.provide(
         Effect.flatMap(Store, ({ write }) =>
-          write("remembered/logos.json", {
+          write("remembered/icons.json", {
             "ramp.com": { read: 0, value: icon.toString("base64") },
           })
         ),

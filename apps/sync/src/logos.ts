@@ -44,13 +44,16 @@ const webp = (bytes: ArrayBuffer | Uint8Array) => {
   );
 };
 
-const fromGoogle = (domain: string) =>
+const iconOf = (host: string) =>
   fetchBytes(
-    `https://www.google.com/s2/favicons?domain=${domain}&sz=${LOGO_SIZE}`
+    `https://www.google.com/s2/favicons?domain=${host}&sz=${LOGO_SIZE}`
   ).pipe(
-    Effect.flatMap((bytes) =>
-      Effect.orElseSucceed(webp(bytes), constUndefined)
-    ),
+    Effect.flatMap((bytes) => Effect.orElseSucceed(webp(bytes), constUndefined))
+  );
+
+const fromGoogle = (domain: string) =>
+  iconOf(domain).pipe(
+    Effect.catchIf(isMissing, () => iconOf(`www.${domain}`)),
     Effect.catchIf(isMissing, () => Effect.undefined)
   );
 
@@ -74,7 +77,7 @@ export const logosOf = Effect.fn("logosOf")(function* logosOf(
 ) {
   const byHand = yield* drawnByHand;
   const fromIcons = yield* remembered(
-    "logos",
+    "icons",
     domains.filter((domain) => !byHand.has(domain)),
     Webp,
     fromGoogle,
