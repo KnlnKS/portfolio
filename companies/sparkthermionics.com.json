@@ -5,7 +5,11 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "workable",
+    "board": "spark-thermionics-inc"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "why": "Spark Thermionics is a funded startup with no reported sale or shutdown."

@@ -5,7 +5,7 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-20",
+  "searched": "2026-12-21",
   "override": {
     "fallback": "acquired",
     "why": "VMware acquired Nyansa in 2019, and its old site no longer loads."

@@ -5,7 +5,7 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-19",
+  "searched": "2026-12-21",
   "override": {
     "fallback": "acquired",
     "why": "OVO bought Bonnet; the site now redirects to OVO's Charge Anywhere page, whose app link still carries the Bonnet name."

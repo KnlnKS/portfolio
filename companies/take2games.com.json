@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "greenhouse",
+    "board": "t2earlycareers"
+  },
+  "searched": "2026-12-21"
 }

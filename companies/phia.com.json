@@ -7,7 +7,12 @@
     "khosla-ventures",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "ashby",
+    "board": "phia"
+  },
+  "guessed": true,
+  "searched": "2026-12-21",
   "override": {
     "aliases": [
       "gophia.com"

@@ -9,5 +9,9 @@
     "crv",
     "softbank-vision-fund"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "standard-ai"
+  },
+  "searched": "2026-12-21"
 }

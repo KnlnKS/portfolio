@@ -5,7 +5,7 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-08",
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "why": "Its marketplace site is live (behind a bot check), and no shutdown was found."

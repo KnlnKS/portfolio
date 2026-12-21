@@ -7,5 +7,9 @@
     "y-combinator",
     "crv"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "juxta"
+  },
+  "searched": "2026-12-21"
 }

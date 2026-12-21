@@ -5,7 +5,7 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-20",
+  "searched": "2026-12-21",
   "override": {
     "fallback": "acquired",
     "why": "Optimizely acquired Zaius in 2021, and zaius.com now redirects to Optimizely's data platform page."

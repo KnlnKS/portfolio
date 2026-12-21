@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "workday",
+    "board": "globe.wd3.myworkdayjobs.com/Mynt"
+  },
+  "searched": "2026-12-21"
 }
