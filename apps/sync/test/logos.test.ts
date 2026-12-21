@@ -18,7 +18,7 @@ const square = (size: number) =>
 
 describe("logos", () => {
   it.effect(
-    "keep a WebP of at most 64px for each icon Google has, under www where the bare domain has none, none for a domain it has no icon for, and a hand-drawn logo without asking Google, then reuse them",
+    "keep a WebP of at most 64px for each icon Google has, under www where the bare domain has none, none for a domain it has no icon for, and a hand-drawn logo without asking Google, then reuse them and ask again only for the one it had none for",
     () =>
       Effect.gen(function* logos() {
         const icon = yield* square(200);
@@ -55,7 +55,10 @@ describe("logos", () => {
         ]);
         expect(google.asked).toHaveLength(5);
         expect(yield* run).toStrictEqual(first);
-        expect(google.asked).toHaveLength(5);
+        expect(google.asked.slice(5).map(({ url }) => url)).toStrictEqual([
+          expect.stringContaining("domain=gone.example&"),
+          expect.stringContaining("domain=www.gone.example&"),
+        ]);
       })
   );
 
@@ -66,7 +69,7 @@ describe("logos", () => {
       const store = memory();
       yield* Effect.provide(
         Effect.flatMap(Store, ({ write }) =>
-          write("remembered/icons.json", {
+          write("remembered/favicons.json", {
             "ramp.com": { read: 0, value: icon.toString("base64") },
           })
         ),

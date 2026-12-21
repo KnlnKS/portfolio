@@ -52,10 +52,7 @@ const iconOf = (host: string) =>
   );
 
 const fromGoogle = (domain: string) =>
-  iconOf(domain).pipe(
-    Effect.catchIf(isMissing, () => iconOf(`www.${domain}`)),
-    Effect.catchIf(isMissing, () => Effect.undefined)
-  );
+  iconOf(domain).pipe(Effect.catchIf(isMissing, () => iconOf(`www.${domain}`)));
 
 export const HAND_DRAWN = new URL("../logos", import.meta.url);
 
@@ -77,7 +74,7 @@ export const logosOf = Effect.fn("logosOf")(function* logosOf(
 ) {
   const byHand = yield* drawnByHand;
   const fromIcons = yield* remembered(
-    "icons",
+    "favicons",
     domains.filter((domain) => !byHand.has(domain)),
     Webp,
     fromGoogle,
