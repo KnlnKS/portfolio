@@ -1,7 +1,7 @@
 {
   "name": "CTGT",
   "status": "private",
-  "description": "The deterministic layer for frontier intelligence",
+  "description": "Applied interpretability lab for AI that has to follow rules",
   "describedBy": "y-combinator",
   "investors": [
     "general-catalyst",

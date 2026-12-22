@@ -6,7 +6,11 @@
     "bain-capital-ventures",
     "nventures"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "teamtailor",
+    "board": "vention.na.teamtailor.com"
+  },
+  "searched": "2026-12-22",
   "override": {
     "fallback": "private",
     "aliases": [

@@ -1,14 +1,15 @@
 {
   "name": "Runway",
   "status": "private",
-  "description": "Runway is building the next generation of creative tools.",
-  "describedBy": "lux-capital",
+  "description": "Runway is a next generation video editing solution powered by machine learning.",
+  "describedBy": "amplify-partners",
   "investors": [
     "salesforce-ventures",
     "lux-capital",
     "coatue",
     "nventures",
     "felicis",
+    "amplify-partners",
     "madrona",
     "softbank-vision-fund"
   ],

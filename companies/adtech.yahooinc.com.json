@@ -1,6 +1,8 @@
 {
   "name": "JumpTap",
   "status": "public",
+  "description": "Yahoo, the trusted guide for millions globally with iconic products for 30+ years—offers advertisers omnichannel solutions and powerful data to deliver results.",
+  "describedBy": "adtech.yahooinc.com",
   "investors": [
     "general-catalyst"
   ],

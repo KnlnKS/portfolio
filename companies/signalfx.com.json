@@ -1,8 +1,8 @@
 {
   "name": "SignalFx",
   "status": "acquired",
-  "description": "SignalFx is a cloud monitoring platform for infrastructure, microservices, and applications. The platform discovers and collects metrics across every component in your cloud environment, replacing traditional point tools and providing real-time predictive analytics. The massively scalable SignalFx architecture is optimized for cloud infrastructureand microservices-based applications and provides powerful visualization, proactive alerting, and collaborative triage capabilities for organizations of all sizes.",
-  "describedBy": "a16z",
+  "description": "Splunk and SignalFx Combine Forces to Usher In New Era of APM; Joint Offering Helps Customers Monitor and Observe Data at Any Stage of their Cloud Journey",
+  "describedBy": "signalfx.com",
   "investors": [
     "a16z"
   ],

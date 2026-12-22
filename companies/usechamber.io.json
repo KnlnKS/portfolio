@@ -1,7 +1,7 @@
 {
   "name": "Chamber",
   "status": "private",
-  "description": "The AIOps Agent for ML Teams",
+  "description": "Building the infra layer that makes fragmented GPU resources feel…",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"

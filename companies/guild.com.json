@@ -1,15 +1,15 @@
 {
-  "name": "Guild Education",
+  "name": "Guild",
   "status": "private",
-  "description": "Guild is an education benefits platform that helps employers fill critical roles, improve retention, increase internal mobility, and prove measurable ROI.",
-  "describedBy": "guild.com",
+  "description": "Guild Education's lifelong learning platform offers classes, programs, and degrees for working adults.",
+  "describedBy": "bessemer",
   "investors": [
     "general-catalyst",
     "bessemer",
     "salesforce-ventures",
+    "felicis",
     "iconiq",
-    "redpoint",
-    "felicis"
+    "redpoint"
   ],
   "board": {
     "ats": "greenhouse",

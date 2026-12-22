@@ -7,5 +7,9 @@
     "y-combinator",
     "firstmark"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "lago"
+  },
+  "searched": "2026-12-22"
 }
