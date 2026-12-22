@@ -1,8 +1,14 @@
 import { describe, expect, it } from "@effect/vitest";
 import type { Place } from "@portfolio/core/places";
+import { Schema } from "effect";
 
 import type { Posting } from "../src/ats/connector.ts";
-import { isPlaceholder, placed, prepare } from "../src/normalize.ts";
+import {
+  isPlaceholder,
+  newestOfEach,
+  placed,
+  prepare,
+} from "../src/normalize.ts";
 
 const posted = (posting: Partial<Posting>): Posting => ({
   department: "",
@@ -42,19 +48,26 @@ const PORTLAND = ["North America", "United States", "Oregon", "Portland, OR"];
 describe("isPlaceholder", () => {
   it("knows a posting that only stands in for one, and no job named after testing or samples", () => {
     expect(
-      ["Sample Job", "test", " Dummy  Posting ", "Placeholder"].map(
-        isPlaceholder
-      )
-    ).toStrictEqual([true, true, true, true]);
+      [
+        "Sample Job",
+        "test",
+        " Dummy  Posting ",
+        "Placeholder",
+        "Sales Associate (Template)",
+        "India Job Template",
+        "Default TemplateWire Engineer",
+      ].every(isPlaceholder)
+    ).toBe(true);
     expect(
       [
         "Test Engineer",
+        "Product Specialist, Models & Templates",
         "Sample Coordinator",
         "Job Sample",
         "General Application",
         "<insert your dream job here>",
-      ].map(isPlaceholder)
-    ).toStrictEqual([false, false, false, false, false]);
+      ].some(isPlaceholder)
+    ).toBe(false);
   });
 });
 
@@ -98,7 +111,7 @@ describe("normalize", () => {
     expect(jobs.map(({ level }) => level)).toStrictEqual(["senior", "senior"]);
   });
 
-  it("takes a job's workplace from its board, then its places, then its title, then its description, then whether it names only whole countries, else on-site", () => {
+  it("takes a job's workplace from its board, then its places, then its title, then its description, then whether it names only whole countries and is no trade, else on-site", () => {
     const hybrid = "<p>You will spend three days a week in our office.</p>";
     expect(
       [
@@ -116,6 +129,11 @@ describe("normalize", () => {
         normalized({ title: "Senior Distributed Systems Engineer" }),
         normalized({ description: "<p>This is not a remote role.</p>" }),
         normalized({}, [["North America", "United States"]], true),
+        normalized(
+          { title: "Field Service Technician" },
+          [["North America", "United States"]],
+          true
+        ),
         normalized({ locations: [{ address: "", name: "Berlin" }] }),
       ].map((job) => job?.workplace)
     ).toStrictEqual([
@@ -127,6 +145,7 @@ describe("normalize", () => {
       "onsite",
       "onsite",
       "remote",
+      "onsite",
       "onsite",
     ]);
   });
@@ -152,4 +171,51 @@ describe("normalize", () => {
       expect(named).not.toBe(plain);
     }
   });
+});
+
+describe("newestOfEach", () => {
+  it.prop(
+    "keeps one row for each title and set of places, the newest posted",
+    {
+      rows: Schema.Array(
+        Schema.Struct({
+          backwards: Schema.Boolean,
+          both: Schema.Boolean,
+          postedAt: Schema.NullOr(Schema.Literals([1, 2, 3])),
+          title: Schema.Literals(["Engineer", "engineer", "Designer"]),
+        })
+      ),
+    },
+    ({ rows }) => {
+      const jobs = rows.map(({ backwards, both, postedAt, title }, id) => {
+        const two = backwards ? [PERTH, PORTLAND] : [PORTLAND, PERTH];
+        const [job] = prepare([posted({ id: String(id), title })], 0).map(
+          (one) =>
+            placed(one, {
+              countrywide: false,
+              currencies: [],
+              places: both ? two : [PERTH],
+            })
+        );
+        return job ? [{ ...job, postedAtMillis: postedAt }] : [];
+      });
+      const same = (a: number, b: number) =>
+        rows[a]?.title.toLowerCase() === rows[b]?.title.toLowerCase() &&
+        rows[a]?.both === rows[b]?.both;
+      const when = (id: number) => rows[id]?.postedAt ?? 0;
+      const newest = rows.flatMap((_, id) =>
+        rows.some(
+          (__, other) =>
+            same(id, other) &&
+            (when(other) > when(id) || (when(other) === when(id) && other > id))
+        )
+          ? []
+          : [String(id)]
+      );
+      expect(
+        new Set(newestOfEach(jobs.flat()).map(({ posting }) => posting))
+      ).toStrictEqual(new Set(newest));
+    },
+    { arbitrary: { size: 12 } }
+  );
 });

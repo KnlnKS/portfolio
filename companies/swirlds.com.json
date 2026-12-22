@@ -6,5 +6,11 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-19"
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "hashgraph"
+    },
+    "why": "Swirlds moved its team to Swirlds Labs, now Hashgraph, which hires on the Ashby board hashgraph."
+  }
 }

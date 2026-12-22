@@ -6,5 +6,9 @@
   "investors": [
     "softbank-vision-fund"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "lever",
+    "board": "EnergyVault"
+  },
+  "searched": "2026-12-21"
 }

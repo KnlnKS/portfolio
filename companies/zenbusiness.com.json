@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "zenbusiness"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "status": "acquired",
+    "why": "ADP completed its purchase of ZenBusiness on 19 November 2026."
+  }
 }

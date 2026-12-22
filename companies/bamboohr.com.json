@@ -6,7 +6,11 @@
     "8vc",
     "iconiq"
   ],
-  "searched": "2026-12-13",
+  "board": {
+    "ats": "greenhouse",
+    "board": "bamboohr17"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "why": "Its site is live, it launched a services arm in March 2026, and no sale or IPO was found."

@@ -10,5 +10,9 @@
     "ats": "lever",
     "board": "world-view-enterprises-inc."
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Ondas completed its purchase of World View on 1 April 2026."
+  }
 }

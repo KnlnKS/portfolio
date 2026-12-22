@@ -7,5 +7,8 @@
     "a16z",
     "union-square-ventures"
   ],
-  "searched": "2026-12-10"
+  "override": {
+    "board": null,
+    "why": "Its careers page lists the jobs of Catalina, which Infillion also owns; none is at Foursquare. Infillion agreed to buy Foursquare in September 2026, and no closing was found."
+  }
 }

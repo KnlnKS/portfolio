@@ -10,5 +10,9 @@
     "ats": "breezy",
     "board": "bitdeer"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "status": "public",
+    "why": "Listed on a US exchange as BTDR, in the SEC's list of tickers on 2026-12-21."
+  }
 }

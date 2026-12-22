@@ -5,7 +5,11 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-20",
+  "board": {
+    "ats": "ashby",
+    "board": "withcherry"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "why": "Its site is live at withcherry.com as Cherry Technologies Inc. with a 2026 copyright and no sale notice."

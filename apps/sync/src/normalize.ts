@@ -8,17 +8,17 @@ import type { Workplace } from "@portfolio/core/domain";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
-import type { Salary } from "@portfolio/core/salary";
 import { oneLine } from "@portfolio/core/text";
 import { Array, DateTime, Option } from "effect";
 
-import type { Posting } from "./ats/connector.ts";
+import type { Pay, Posting } from "./ats/connector.ts";
+import { describedPay } from "./described-pay.ts";
 import { plainText } from "./description.ts";
 import { salaryOf } from "./pay.ts";
 import type { Located } from "./places.ts";
 
 const PLACEHOLDER =
-  /^(?:sample|test|dummy|placeholder|example)(?: (?:job|posting|position|role|opening))?$/iu;
+  /^(?:(?:sample|test|dummy|placeholder|example|template)(?: (?:job|posting|position|role|opening))?$|default template)|\bjob template$|\(template\)$/iu;
 
 export const isPlaceholder = (title: string) =>
   PLACEHOLDER.test(oneLine(title));
@@ -47,7 +47,7 @@ export interface Prepared extends Omit<
   "places" | "role" | "salary" | "workplace"
 > {
   readonly department: string;
-  readonly pay: readonly Salary[];
+  readonly pay: readonly Pay[];
   readonly workplace: Workplace | null;
 }
 
@@ -77,7 +77,7 @@ export const prepare = (
         department,
         fn: classifyFunction(title, oneLine(posting.team ?? ""), department),
         level,
-        pay: posting.pay,
+        pay: posting.pay.length > 0 ? posting.pay : describedPay(description),
         postedAtMillis: postedBy(posting.postedAt, now),
         posting: posting.id,
         title,
@@ -100,9 +100,24 @@ export const placed = (
 ): NormalizedJob => ({
   ...job,
   places,
-  workplace: job.workplace ?? (countrywide ? "remote" : UNSAID_WORKPLACE),
+  workplace:
+    job.workplace ??
+    (countrywide && job.fn !== "trades" ? "remote" : UNSAID_WORKPLACE),
   role: [unplaced(job.title, places), department, job.level]
     .join("\t")
     .toLowerCase(),
-  salary: salaryOf(pay, currencies),
+  salary: salaryOf(pay, { currencies, places }),
 });
+
+const rowOf = ({ places, title }: NormalizedJob) =>
+  [
+    title.toLowerCase(),
+    ...places.map((place) => place.join("\t")).toSorted(),
+  ].join("\n");
+
+export const newestOfEach = (jobs: readonly NormalizedJob[]) => {
+  const oldestFirst = jobs.toSorted(
+    (a, b) => (a.postedAtMillis ?? 0) - (b.postedAtMillis ?? 0)
+  );
+  return [...new Map(oldestFirst.map((job) => [rowOf(job), job])).values()];
+};

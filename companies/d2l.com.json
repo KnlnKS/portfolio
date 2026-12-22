@@ -11,5 +11,9 @@
     "board": "d2l"
   },
   "guessed": true,
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "name": "D2L",
+    "why": "Desire2Learn has called itself D2L since 2014."
+  }
 }

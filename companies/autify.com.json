@@ -6,5 +6,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "lever",
+    "board": "Autify"
+  },
+  "searched": "2026-12-21"
 }

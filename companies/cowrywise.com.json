@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
+  "board": {
+    "ats": "breezy",
+    "board": "cowrywise"
+  },
   "searched": "2026-12-21"
 }

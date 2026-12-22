@@ -42,10 +42,48 @@ describe("yc", () => {
       expect(posting).toMatchObject({
         description: "<p>Build & ship</p>",
         id: "7",
-        locations: [{ name: "San Francisco, CA, US" }, { name: "Remote (US)" }],
+        locations: [
+          { name: "San Francisco, CA, United States" },
+          { name: "Remote (United States)" },
+        ],
         pay: [{ currency: "USD", max: 180_000, min: 120_000 }],
         url: `${SITE}/jobs/7`,
       });
+    })
+  );
+
+  it.effect(
+    "spells out the country codes a place ends with, which are also states'",
+    Effect.fnUntraced(function* places() {
+      const [posting] = yield* yc.postings("acme").pipe(
+        Effect.provide([
+          web(({ url }) =>
+            url === `${SITE}/companies/acme`
+              ? page({
+                  company: {
+                    jobs: [
+                      {
+                        id: 7,
+                        location:
+                          "Gurugram, HR, IN / DL, IN / Munich, Bavaria, DE / IN / Remote (US; CA) / San Jose, CA",
+                        title: "Engineer",
+                      },
+                    ],
+                  },
+                })
+              : page({ job: {} })
+          ).layer,
+          memory().layer,
+        ])
+      );
+      expect(posting?.locations.map(({ name }) => name)).toStrictEqual([
+        "Gurugram, India",
+        "India",
+        "Munich, Bavaria, Germany",
+        "India",
+        "Remote (United States; Canada)",
+        "San Jose, CA",
+      ]);
     })
   );
 

@@ -69,7 +69,7 @@ export const lever: AtsConnector = {
     matches(
       html,
       /(?:jobs|api)\.(eu\.)?lever\.co\/(?:v0\/postings\/)?([a-z0-9][\w.-]*)/giu,
-      ([, eu, site = ""]) => `${eu ? "eu:" : ""}${site.toLowerCase()}`
+      ([, eu, site = ""]) => `${eu ? "eu:" : ""}${site}`
     ),
   postings: (board) =>
     fetchJsonCached(endpoint(board), Postings).pipe(

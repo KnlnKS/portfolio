@@ -30,10 +30,12 @@ const Job = Schema.Struct({
 const Account = Schema.Struct({ jobs: Schema.Array(Job) });
 
 const placesOf = (job: typeof Job.Type) =>
-  (job.locations?.length
-    ? job.locations.filter(({ hidden }) => hidden !== true)
-    : [{ city: job.city, country: job.country, region: job.state }]
-  ).map(({ city, country, region }) => locatedAt(city, region, country));
+  Arr.match(job.locations?.filter(({ hidden }) => hidden !== true) ?? [], {
+    onEmpty: () => [
+      { city: job.city, country: job.country, region: job.state },
+    ],
+    onNonEmpty: (shown) => shown,
+  }).map(({ city, country, region }) => locatedAt(city, region, country));
 
 export const workable: AtsConnector = {
   ats: "workable",

@@ -12,7 +12,7 @@
   },
   "searched": "2026-12-20",
   "override": {
-    "fallback": "acquired",
-    "why": "Generation Tux acquired The Black Tux in 2021, and the brand still operates under it."
+    "fallback": "private",
+    "why": "Its site is live and it hires, and no sale was found on 2026-12-21; Generation Tux bought Menguin, not The Black Tux."
   }
 }

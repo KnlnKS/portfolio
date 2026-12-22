@@ -6,7 +6,11 @@
     "index-ventures",
     "bond"
   ],
-  "searched": "2026-12-13",
+  "board": {
+    "ats": "hibob",
+    "board": "otrium"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "why": "Its site is live as an online fashion outlet, and no sale or shutdown is reported."

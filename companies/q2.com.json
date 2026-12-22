@@ -10,5 +10,9 @@
     "ats": "workday",
     "board": "q2ebanking.wd5.myworkdayjobs.com/Q2"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Q2",
+    "why": "Q2ebanking now calls itself Q2; it is listed on the NYSE as QTWO."
+  }
 }

@@ -11,5 +11,10 @@
     "ats": "teamtailor",
     "board": "teamviewer.teamtailor.com"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "status": "public",
+    "description": "TeamViewer makes software for remote access, remote support and online collaboration.",
+    "why": "Permira bought TeamViewer in 2014 and listed it in Frankfurt in 2019 as TMV."
+  }
 }

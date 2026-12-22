@@ -6,5 +6,9 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "workday",
+    "board": "doubleverify.wd5.myworkdayjobs.com/DV_Careers"
+  },
+  "searched": "2026-12-21"
 }

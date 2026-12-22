@@ -10,5 +10,9 @@
     "ats": "workday",
     "board": "chagee.wd102.myworkdayjobs.com/External"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "public",
+    "why": "Listed on a US exchange as CHA, in the SEC's list of tickers on 2026-12-21."
+  }
 }

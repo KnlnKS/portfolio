@@ -7,5 +7,9 @@
     "insight-partners",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "lever",
+    "board": "CesiumAstro"
+  },
+  "searched": "2026-12-21"
 }

@@ -10,5 +10,9 @@
     "ats": "workday",
     "board": "integralads.wd1.myworkdayjobs.com/IAScareers"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "description": "Integral Ad Science measures and optimises digital advertising.",
+    "why": "The listed description names a past sale rather than what the company does."
+  }
 }

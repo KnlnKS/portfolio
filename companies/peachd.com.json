@@ -10,5 +10,10 @@
     "ats": "workable",
     "board": "fooda-careers"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "acquired",
+    "description": "Peach delivered restaurant lunches to offices, and is now part of Fooda.",
+    "why": "Fooda bought Peach in 2025; peachd.com says so, and its jobs are Fooda's."
+  }
 }

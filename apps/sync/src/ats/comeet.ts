@@ -2,7 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { capture, fetchStaying, maybe, missing, parseJson } from "../http.ts";
-import { unaddressed } from "./connector.ts";
+import { placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const HOSTED = "https://www.comeet.com/jobs";
@@ -35,8 +35,11 @@ const Positions = Schema.Array(
     department: maybe(Schema.String),
     location: maybe(
       Schema.Struct({
+        city: maybe(Schema.String),
+        country: maybe(Schema.String),
         is_remote: maybe(Schema.Boolean),
         name: maybe(Schema.String),
+        state: maybe(Schema.String),
       })
     ),
     name: Schema.String,
@@ -79,7 +82,16 @@ export const comeet: AtsConnector = {
             .map(({ name, value }) => `<h3>${name ?? ""}</h3>${value ?? ""}`)
             .join(""),
           id: position.uid,
-          locations: [unaddressed(position.location?.name ?? "")],
+          locations: [
+            {
+              address: placeName(
+                position.location?.city,
+                position.location?.state,
+                position.location?.country
+              ),
+              name: position.location?.name ?? "",
+            },
+          ],
           pay: [],
           title: position.name,
           url:

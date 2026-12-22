@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "hut8"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "public",
+    "why": "Listed on a US exchange as HUT, in the SEC's list of tickers on 2026-12-21."
+  }
 }

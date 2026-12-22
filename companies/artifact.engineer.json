@@ -6,9 +6,8 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "antares"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "board": null,
+    "why": "The site links the Ashby board antares, which is a customer's; Artifact names no board of its own."
+  }
 }

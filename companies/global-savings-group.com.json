@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "greenhouse",
+    "board": "atolls"
+  },
+  "searched": "2026-12-21"
 }

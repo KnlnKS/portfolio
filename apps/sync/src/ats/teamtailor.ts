@@ -66,7 +66,10 @@ const read = (url: string) =>
 export const teamtailor: AtsConnector = {
   ats: "teamtailor",
   find: (html) => [
-    ...matches(html, /(?<![\w.-])([a-z0-9][\w-]*)\.teamtailor\.com\b/giu)
+    ...matches(
+      html,
+      /(?<![\w.-])([a-z0-9][\w-]*(?:\.na)?)\.teamtailor\.com\b/giu
+    )
       .filter((company) => !NOT_COMPANIES.has(company))
       .map((company) => `${company}.teamtailor.com`),
     ...(html.includes("teamtailor")

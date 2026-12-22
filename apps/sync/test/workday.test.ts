@@ -20,6 +20,7 @@ const detail = () =>
       jobDescription: "<p>Build tools</p>",
       startDate: "2026-11-12",
       remoteType: "Hybrid",
+      country: { alpha2Code: "US" },
       location: "New York",
       additionalLocations: ["London", "New York"],
     },
@@ -280,7 +281,7 @@ describe("Workday", () => {
       ]);
       expect(all[0]).toMatchObject({
         description: "<p>Build tools</p>",
-        locations: [{ name: "New York" }, { name: "London" }],
+        locations: [{ country: "US", name: "New York" }, { name: "London" }],
         workplace: "hybrid",
         postedAt: "2026-11-12",
         url: `https://${BOARD}${job(0).externalPath}`,

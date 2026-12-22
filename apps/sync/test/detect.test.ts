@@ -20,7 +20,7 @@ describe("findBoards", () => {
         <a href="https://job-boards.greenhouse.io/figma/jobs/123">Apply</a>
         <script src="https://boards.greenhouse.io/embed/job_board/js?for=Vercel"></script>
         <a href="https://jobs.lever.co/palantir/abc">Role</a>
-        <a href="https://jobs.eu.lever.co/pigment">Role</a>
+        <a href="https://jobs.eu.lever.co/Pigment">Role</a>
         <iframe src="https://jobs.ashbyhq.com/mistral.ai/embed"></iframe>
         <a href="https://ats.rippling.com/en-US/tixr/jobs/1">Role</a>
         <a href="https://jobs.gem.com/ultra/am9icG9z">Role</a>
@@ -43,7 +43,7 @@ describe("findBoards", () => {
       "greenhouse:vercel",
       "greenhouse:figma",
       "lever:palantir",
-      "lever:eu:pigment",
+      "lever:eu:Pigment",
       "rippling:tixr",
     ]);
   });
@@ -244,7 +244,7 @@ const naming = (...ids: readonly string[]) =>
 const ashby = (website: string) =>
   detected(
     site({
-      "https://jobs.ashbyhq.com/acme": `"organization":{"organizationId":"1","name":"Acme","publicWebsite":"${website}"}`,
+      "https://jobs.ashbyhq.com/acme": `window.__appData = {"organization":{"publicWebsite":"${website}"}};`,
     })
   );
 const greenhouse = (

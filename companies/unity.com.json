@@ -6,5 +6,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "workday",
+    "board": "unitytech.wd1.myworkdayjobs.com/Unity"
+  },
+  "searched": "2026-12-21"
 }

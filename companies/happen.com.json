@@ -9,7 +9,11 @@
     "union-square-ventures",
     "norwest"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "workday",
+    "board": "happen.wd1.myworkdayjobs.com/External"
+  },
+  "searched": "2026-12-21",
   "override": {
     "name": "Happen Bank",
     "fallback": "public",

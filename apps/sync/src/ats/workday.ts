@@ -40,6 +40,7 @@ const boardsIn = (html: string) => {
 const Detail = Schema.Struct({
   jobPostingInfo: Schema.Struct({
     jobDescription: Schema.String,
+    country: maybe(Schema.Struct({ alpha2Code: maybe(Schema.String) })),
     location: maybe(Schema.String),
     additionalLocations: maybe(Schema.Array(Schema.String)),
     startDate: maybe(Schema.String),
@@ -69,15 +70,17 @@ const open = Effect.fn("workday.open")(function* open(address: string) {
     const url = `https://${board}${id}`;
     const endpoint = `${api}${id}`;
     const { jobPostingInfo: job } = yield* fetchJson(endpoint, Detail);
-    const locations = [
-      job.location ?? "",
-      ...(job.additionalLocations ?? []),
-    ].filter(Boolean);
+    const country = job.country?.alpha2Code;
     return {
       department: "",
       description: job.jobDescription,
       id,
-      locations: [...new Set(locations)].map(unaddressed),
+      locations: [
+        { ...unaddressed(job.location ?? ""), ...(country && { country }) },
+        ...(job.additionalLocations ?? [])
+          .filter((name) => name !== job.location)
+          .map(unaddressed),
+      ],
       pay: [],
       postedAt: job.startDate,
       title,

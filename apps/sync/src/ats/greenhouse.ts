@@ -1,5 +1,5 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
 import { fetchJson, fetchJsonCached, fetchText, maybe } from "../http.ts";
@@ -52,14 +52,14 @@ const SENT_WHOLE = new Set(["HUF", "JPY"]);
 const payOf = ({ pay_input_ranges }: Job) =>
   (pay_input_ranges ?? []).flatMap((range) => {
     const unit = SENT_WHOLE.has(range.currency_type ?? "") ? 1 : 100;
-    return Arr.fromNullishOr(
-      annual(
-        (range.min_cents ?? 0) / unit,
-        (range.max_cents ?? 0) / unit,
-        range.currency_type,
-        range.title
-      )
+    const label = range.title ?? "";
+    const pay = annual(
+      (range.min_cents ?? 0) / unit,
+      (range.max_cents ?? 0) / unit,
+      range.currency_type,
+      label
     );
+    return pay ? [{ ...pay, label }] : [];
   });
 
 const NAMES_ONLY_A_WORKPLACE =
@@ -73,12 +73,18 @@ const locationsOf = ({ location, offices }: Job) => {
   return placed.map((place) => unaddressed(place));
 };
 
-const workplaceOf = ({ metadata }: Job) => {
-  const type = metadata?.find(({ name }) =>
-    /location type|workplace/iu.test(name)
+const NAMES_A_WORKPLACE =
+  /^(?:\d-)?(?:fully )?(?:remote|hybrid|on[- ]?site|in[- ]office)(?: ?[,(].*)?$/iu;
+
+const workplaceOf = ({ metadata }: Job) =>
+  classifyWorkplace(
+    (metadata ?? [])
+      .flatMap(({ value }) => value)
+      .filter(
+        (value) => typeof value === "string" && NAMES_A_WORKPLACE.test(value)
+      )
+      .join(" ")
   );
-  return typeof type?.value === "string" ? classifyWorkplace(type.value) : null;
-};
 
 export const greenhouse: AtsConnector = {
   ats: "greenhouse",

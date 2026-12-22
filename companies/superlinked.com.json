@@ -5,13 +5,12 @@
   "investors": [
     "index-ventures"
   ],
-  "board": {
-    "ats": "teamtailor",
-    "board": "moto.teamtailor.com"
-  },
-  "searched": "2026-12-16",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "board": {
+      "ats": "teamtailor",
+      "board": "jobs.superlinked.com"
+    },
+    "why": "Its site is live with current products, and no sale or shutdown is reported. moto.teamtailor.com is another company's board; Superlinked's own is at jobs.superlinked.com."
   }
 }

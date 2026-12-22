@@ -6,5 +6,9 @@
   "investors": [
     "greylock"
   ],
-  "searched": "2026-12-12"
+  "board": {
+    "ats": "hibob",
+    "board": "entrepreneursfirst"
+  },
+  "searched": "2026-12-21"
 }

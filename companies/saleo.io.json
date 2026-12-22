@@ -10,5 +10,9 @@
     "ats": "rippling",
     "board": "consensus"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "status": "acquired",
+    "why": "Consensus announced its purchase of Saleo on 9 June 2026, and the site says so."
+  }
 }

@@ -11,7 +11,8 @@
   },
   "searched": "2026-12-12",
   "override": {
+    "name": "BlackLine",
     "fallback": "public",
-    "why": "Listed on NASDAQ as BL; SAP's 2025 takeover approach was reportedly rejected and no completed sale was found."
+    "why": "Listed on NASDAQ as BL; SAP's 2025 takeover approach was reportedly rejected and no completed sale was found. The company writes its name BlackLine."
   }
 }

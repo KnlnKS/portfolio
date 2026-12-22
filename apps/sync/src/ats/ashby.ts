@@ -1,15 +1,24 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 
 import {
   capture,
   fetchJsonCached,
   fetchText,
+  isMissing,
   maybe,
+  missing,
   parseJson,
 } from "../http.ts";
-import { annual, matches, placeName } from "./connector.ts";
+import {
+  annual,
+  incremental,
+  matches,
+  placeName,
+  unaddressed,
+} from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { JobPosting, jobPostingIn, stated } from "./structured.ts";
 
 const Components = Schema.Array(
   Schema.Struct({
@@ -41,9 +50,11 @@ const Board = Schema.Struct({
       compensation: maybe(
         Schema.Struct({
           compensationTiers: Schema.Array(
-            Schema.Struct({ components: maybe(Components) })
+            Schema.Struct({
+              components: maybe(Components),
+              title: maybe(Schema.String),
+            })
           ),
-          summaryComponents: maybe(Components),
         })
       ),
       department: maybe(Schema.String),
@@ -61,33 +72,43 @@ const Board = Schema.Struct({
   ),
 });
 
-const Organization = Schema.Struct({
-  organization: Schema.Struct({ publicWebsite: maybe(Schema.String) }),
+const Page = Schema.Struct({
+  jobBoard: maybe(
+    Schema.Struct({
+      jobPostings: Schema.Array(
+        Schema.Struct({
+          id: Schema.String,
+          locationName: maybe(Schema.String),
+          secondaryLocations: maybe(
+            Schema.Array(Schema.Struct({ locationName: maybe(Schema.String) }))
+          ),
+          title: Schema.String,
+          workplaceType: maybe(Schema.String),
+        })
+      ),
+    })
+  ),
+  organization: maybe(Schema.Struct({ publicWebsite: maybe(Schema.String) })),
 });
-const ORGANIZATION =
-  /("organization":\{"organizationId":.*?"publicWebsite":(?:null|"[^"]*"))/u;
+const PAGE_DATA = /window\.__appData = (\{.*\});$/mu;
 
 type Job = (typeof Board.Type)["jobs"][number];
 
 const payOf = ({ compensation }: Job) =>
-  [
-    compensation?.summaryComponents,
-    ...(compensation?.compensationTiers ?? []).map(
-      ({ components }) => components
-    ),
-  ].flatMap((components) => {
-    const salary = components?.find(
-      ({ compensationType }) => compensationType === "Salary"
-    );
-    return Arr.fromNullishOr(
-      annual(
+  (compensation?.compensationTiers ?? []).flatMap(
+    ({ components, title: label = "" }) => {
+      const salary = components?.find(
+        ({ compensationType }) => compensationType === "Salary"
+      );
+      const pay = annual(
         salary?.minValue,
         salary?.maxValue,
         salary?.currencyCode,
         salary?.interval
-      )
-    );
-  });
+      );
+      return pay ? [{ ...pay, label }] : [];
+    }
+  );
 
 const locationOf = ({ address, location }: typeof Spot.Type) => {
   const postal = address?.postalAddress;
@@ -104,6 +125,45 @@ const locationOf = ({ address, location }: typeof Spot.Type) => {
 const workplaceOf = ({ isRemote, workplaceType }: Job) =>
   classifyWorkplace(workplaceType ?? "") ?? (isRemote ? "remote" : null);
 
+const siteOf = (board: string) => `https://jobs.ashbyhq.com/${board}`;
+
+const pageOf = (board: string) => {
+  const url = siteOf(board);
+  return fetchText(url).pipe(
+    Effect.flatMap((html) => capture(url, html, PAGE_DATA)),
+    Effect.flatMap(parseJson(url, Page))
+  );
+};
+
+const onPage = incremental(
+  "ashby",
+  (board) =>
+    pageOf(board).pipe(
+      Effect.flatMap(({ jobBoard }) =>
+        jobBoard
+          ? Effect.succeed(jobBoard.jobPostings)
+          : Effect.fail(missing(siteOf(board), "No such job board"))
+      )
+    ),
+  (board, job) => {
+    const url = `${siteOf(board)}/${job.id}`;
+    return fetchText(url).pipe(
+      Effect.flatMap(jobPostingIn(url, JobPosting)),
+      Effect.map((posted) => ({
+        ...stated(posted),
+        department: "",
+        id: job.id,
+        locations: [job, ...(job.secondaryLocations ?? [])].map(
+          ({ locationName }) => unaddressed(locationName ?? "")
+        ),
+        title: job.title,
+        url,
+        workplace: classifyWorkplace(job.workplaceType ?? ""),
+      }))
+    );
+  }
+);
+
 export const ashby: AtsConnector = {
   ats: "ashby",
   find: (html) =>
@@ -111,14 +171,10 @@ export const ashby: AtsConnector = {
       html,
       /(?:jobs\.ashbyhq\.com|api\.ashbyhq\.com\/posting-api\/job-board)\/(?!api\/)((?:[\w.-]|%20)+)/giu
     ),
-  vouching: (board) => {
-    const url = `https://jobs.ashbyhq.com/${board}`;
-    return fetchText(url).pipe(
-      Effect.flatMap((html) => capture(url, html, ORGANIZATION)),
-      Effect.flatMap((found) => parseJson(url, Organization)(`{${found}}}`)),
-      Effect.map(({ organization }) => organization.publicWebsite ?? "")
-    );
-  },
+  vouching: (board) =>
+    pageOf(board).pipe(
+      Effect.map(({ organization }) => organization?.publicWebsite ?? "")
+    ),
   postings: (board) =>
     fetchJsonCached(
       `https://api.ashbyhq.com/posting-api/job-board/${board}?includeCompensation=true`,
@@ -139,6 +195,7 @@ export const ashby: AtsConnector = {
             url: job.jobUrl,
             workplace: workplaceOf(job),
           }))
-      )
+      ),
+      Effect.catchIf(isMissing, () => onPage(board))
     ),
 };

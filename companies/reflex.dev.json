@@ -7,5 +7,9 @@
     "lux-capital",
     "y-combinator"
   ],
-  "searched": "2026-12-11"
+  "board": {
+    "ats": "yc",
+    "board": "reflex"
+  },
+  "searched": "2026-12-21"
 }

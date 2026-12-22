@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "blackduck"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "description": "Black Duck finds vulnerabilities and licence risks in software and its open source parts.",
+    "why": "The listed description names a past sale rather than what the company does."
+  }
 }

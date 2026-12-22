@@ -5,7 +5,11 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-08",
+  "board": {
+    "ats": "lever",
+    "board": "BreezeBio"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "aliases": [

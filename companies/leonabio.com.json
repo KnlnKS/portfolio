@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "leonabio"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "status": "public",
+    "why": "Listed on a US exchange as LONA, in the SEC's list of tickers on 2026-12-21."
+  }
 }

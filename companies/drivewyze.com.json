@@ -5,13 +5,9 @@
   "investors": [
     "emergence"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "bestpass"
-  },
-  "searched": "2026-12-16",
   "override": {
     "fallback": "acquired",
-    "why": "Bestpass-Fleetworthy, now Fleetworthy, bought Drivewyze in August 2024 and sells it as Fleetworthy Weigh Station Bypass."
+    "board": null,
+    "why": "Bestpass-Fleetworthy, now Fleetworthy, bought Drivewyze in August 2024 and sells it as Fleetworthy Weigh Station Bypass. The Greenhouse board bestpass is Fleetworthy's, which is listed itself."
   }
 }

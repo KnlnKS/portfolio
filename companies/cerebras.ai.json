@@ -13,9 +13,10 @@
   "searched": "2026-12-08",
   "override": {
     "name": "Cerebras",
+    "status": "public",
     "aliases": [
       "cerebras.net"
     ],
-    "why": "Renamed Cerebras Systems to Cerebras; cerebras.net forwards to cerebras.ai."
+    "why": "Renamed Cerebras Systems to Cerebras; cerebras.net forwards to cerebras.ai. Listed on a US exchange as CBRS, in the SEC's list of tickers on 2026-12-21."
   }
 }

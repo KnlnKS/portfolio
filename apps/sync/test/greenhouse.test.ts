@@ -49,6 +49,39 @@ describe("greenhouse", () => {
   );
 
   it.effect(
+    "reads a workplace from whatever field a board keeps it in",
+    Effect.fnUntraced(function* runs() {
+      const fields = [
+        { name: "Work Arrangement", value: ["Hybrid"] },
+        { name: "Job Type", value: "On-Site" },
+        { name: "Working Model", value: ["3-Fully Remote"] },
+        { name: "Location Category", value: "Remote, US" },
+        { name: "Business Title", value: "Customer Support, Remote" },
+      ];
+      const postings = yield* greenhouse.postings("acme").pipe(
+        Effect.provide([
+          serving({
+            [BOARD]: {
+              jobs: fields.map((field, id) => ({
+                ...job(id, "Austin"),
+                metadata: [{ name: "Level", value: 3 }, field],
+              })),
+            },
+          }).layer,
+          memory().layer,
+        ])
+      );
+      expect(postings.map(({ workplace }) => workplace)).toStrictEqual([
+        "hybrid",
+        "onsite",
+        "remote",
+        "remote",
+        null,
+      ]);
+    })
+  );
+
+  it.effect(
     "reads pay in cents, but yen and forints as whole units as Greenhouse sends them",
     Effect.fnUntraced(function* runs() {
       const postings = yield* greenhouse.postings("acme").pipe(

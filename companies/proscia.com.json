@@ -11,5 +11,9 @@
     "ats": "bamboohr",
     "board": "proscia"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "status": "acquired",
+    "why": "Agilent completed its purchase of Proscia on 4 November 2026."
+  }
 }

@@ -10,5 +10,9 @@
     "ats": "workday",
     "board": "carislifesciences.wd12.myworkdayjobs.com/CLS"
   },
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "status": "public",
+    "why": "Listed on a US exchange as CAI, in the SEC's list of tickers on 2026-12-21."
+  }
 }

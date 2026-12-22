@@ -212,6 +212,34 @@ describe("locator", () => {
     expect(countrywide("Remote")).toBe(false);
   });
 
+  it("reads the address a board gives only when no name says where, and only its country when the job is remote", () => {
+    expect(addressed("Acme HQ", "Austin, Texas, United States")).toStrictEqual([
+      "Austin, TX",
+    ]);
+    expect(addressed("Remote", "Austin, Texas, United States")).toStrictEqual([
+      "United States",
+    ]);
+    expect(addressed("Anywhere", "Austin, Texas, United States")).toStrictEqual(
+      []
+    );
+    expect(
+      lastOf(
+        onBoard([
+          { address: "Austin, Texas, United States", name: "Remote" },
+          unaddressed("Berlin"),
+        ])
+      )
+    ).toStrictEqual(["Berlin, Germany"]);
+    const coded = onBoard([{ address: "", country: "PH", name: "17F Tower" }]);
+    expect(lastOf(coded)).toStrictEqual(["Philippines"]);
+    expect(coded.countrywide).toBe(false);
+  });
+
+  it("reads codes joined by dots", () => {
+    expect(labels("USA.TX.Austin")).toStrictEqual(["Austin, TX"]);
+    expect(labels("U.S.A.")).toStrictEqual(["United States"]);
+  });
+
   it("lets a qualifier pick between cities of the same name", () => {
     expect(labels("Bastrop, TX")).toStrictEqual(["Bastrop, TX"]);
     expect(labels("Bastrop, LA")).toStrictEqual(["Bastrop, LA"]);

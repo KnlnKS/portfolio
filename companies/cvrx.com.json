@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "lever",
+    "board": "CVRx"
+  },
+  "searched": "2026-12-21"
 }

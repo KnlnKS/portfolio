@@ -44,6 +44,7 @@ export const FUNCTIONS = [
   "people",
   "legal",
   "clinical",
+  "general",
 ] as const;
 export const JobFunction = Schema.Literals(FUNCTIONS);
 export type JobFunction = typeof JobFunction.Type;

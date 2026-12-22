@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "hibob",
+    "board": "wint"
+  },
+  "searched": "2026-12-21"
 }

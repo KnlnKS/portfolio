@@ -1,3 +1,4 @@
+import { classifyWorkplace } from "@portfolio/core/classify";
 import type { Place } from "@portfolio/core/places";
 import { searchable } from "@portfolio/core/text";
 
@@ -40,6 +41,9 @@ const NOISE = new Set(
 
 const SUBDIVIDED =
   /([^/;|•]+?)\s*\/\s*(\p{Lu}{2,4})\s*\/\s*([^/;|•]*[^/;|•\s])/gu;
+const CODE_BEFORE_DOT = /(?<=(?<!\p{L})\p{Lu}{2,3})\.(?=\p{Lu})/gu;
+const EVERYWHERE =
+  /\b(?:any|anywhere|global(?:ly)?|international|worldwide)\b/iu;
 const PIECES = /[/;|•&]|(?<=[\p{L}),]) (?:or|and) (?=[\p{L}(])/iu;
 const WORDS = /[\p{L}\p{N}][\p{L}\p{N}.'’]*|,/gu;
 const CODE = /^[A-Z]{2,3}$/u;
@@ -61,10 +65,13 @@ interface Noise {
   readonly length: number;
 }
 
-interface Named {
+interface Resolved {
   readonly area: Area;
   readonly certain: boolean;
-  readonly place: Place;
+  readonly given?: true;
+}
+
+interface Named extends Resolved {
   readonly span: Span;
 }
 
@@ -398,7 +405,6 @@ const resolvePiece = (
     found.push({
       area,
       certain: choice.certain || town !== undefined,
-      place: pathOf(area),
       span,
     });
     open = open.filter(
@@ -419,9 +425,11 @@ const NOWHERE: Board = {
   places: new Set(),
 };
 
-const mostSpecific = (named: readonly Named[]) => {
+const mostSpecific = (resolved: readonly Resolved[]) => {
   const unique = [
-    ...new Map(named.map((one) => [one.place.join("\n"), one])).values(),
+    ...new Map(
+      resolved.map((one) => [pathOf(one.area).join("\n"), one])
+    ).values(),
   ];
   return unique.filter(
     ({ area }) => !unique.some((other) => within(other.area, area))
@@ -433,24 +441,26 @@ const currencyOf = ({ currencies }: Gazetteer, area: Area) => {
   return country && currencies.get(country);
 };
 
-const unslashed = (index: Gazetteer, name: string) =>
-  name.replaceAll(
-    SUBDIVIDED,
-    (whole, place: string, code: string, country: string) =>
-      isCountry(index.names.get(searchable(country))) &&
-      !countryCoded(index, code)
-        ? `${place}, ${country}`
-        : whole
-  );
+const separated = (index: Gazetteer, name: string) =>
+  name
+    .replaceAll(CODE_BEFORE_DOT, ", ")
+    .replaceAll(
+      SUBDIVIDED,
+      (whole, place: string, code: string, country: string) =>
+        isCountry(index.names.get(searchable(country))) &&
+        !countryCoded(index, code)
+          ? `${place}, ${country}`
+          : whole
+    );
 
 const certainIn = (
-  read: (location: Location) => readonly Named[],
+  read: (location: Location) => readonly Resolved[],
   postings: readonly (readonly Location[])[]
 ) =>
   postings
     .flat()
     .flatMap((location) => read(location))
-    .filter((named) => named.certain)
+    .filter(({ certain }) => certain)
     .map(({ area }) => area);
 
 export interface Located {
@@ -459,28 +469,47 @@ export interface Located {
   readonly places: readonly Place[];
 }
 
-const isCountrywide = ({ cityStates }: Gazetteer, named: readonly Named[]) =>
+const isCountrywide = ({ cityStates }: Gazetteer, named: readonly Resolved[]) =>
   named.length > 0 &&
   named.every(
-    ({ area }) =>
-      area.kind === "region" ||
-      (area.kind === "country" && !cityStates.has(area))
+    ({ area, given }) =>
+      !given &&
+      (area.kind === "region" ||
+        (area.kind === "country" && !cityStates.has(area)))
   );
 
 export const locator = (geography: Geography) => {
   const index = gazetteer(geography);
   const reader = (board: Board) => {
-    const resolved = new Map<string, readonly Named[]>();
+    const resolved = new Map<string, readonly Resolved[]>();
     const namedIn = (phrase: string, given: Given) =>
       phrase
         .split(PIECES)
         .flatMap((piece) => resolvePiece(index, piece, board, given));
-    const placesIn = ({ address, country = "", name }: Location) => {
-      const named = namedIn(unslashed(index, name), {
-        address: namedIn(address, UNGIVEN).map(({ area }) => area),
-        country: countryCoded(index, country),
+    const placesIn = ({
+      address,
+      country = "",
+      name,
+    }: Location): readonly Resolved[] => {
+      const at = namedIn(address, UNGIVEN).map(({ area }) => area);
+      const nation = countryCoded(index, country);
+      const named = namedIn(separated(index, name), {
+        address: at,
+        country: nation,
       });
-      return named.length > 1 ? named.filter(({ span }) => !span.zone) : named;
+      if (named.length > 0) {
+        return named.length > 1
+          ? named.filter(({ span }) => !span.zone)
+          : named;
+      }
+      if (EVERYWHERE.test(name)) {
+        return [];
+      }
+      const away = classifyWorkplace(name) === "remote";
+      return [...at, nation]
+        .map((area) => (away && area ? countryOf(area) : area))
+        .filter((area) => area !== undefined)
+        .map((area) => ({ area, certain: false, given: true }));
     };
     return (location: Location) => {
       const key = `${location.name}\n${location.address}\n${location.country ?? ""}`;
@@ -508,15 +537,15 @@ export const locator = (geography: Geography) => {
         places: new Set(certain),
       });
       return postings.map((locations) => {
-        const named = mostSpecific(
-          locations.flatMap((location) => read(location))
-        );
+        const resolved = locations.flatMap((location) => read(location));
+        const byName = resolved.filter(({ given }) => !given);
+        const named = mostSpecific(byName.length > 0 ? byName : resolved);
         return {
           countrywide: isCountrywide(index, named),
           currencies: named
             .map(({ area }) => currencyOf(index, area))
             .filter((currency) => currency !== undefined),
-          places: named.map(({ place }) => place),
+          places: named.map(({ area }) => pathOf(area)),
         };
       });
     };

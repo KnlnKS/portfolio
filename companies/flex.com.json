@@ -10,5 +10,10 @@
     "ats": "workday",
     "board": "flextronics.wd1.myworkdayjobs.com/Careers"
   },
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "name": "Flex",
+    "description": "Flex designs, builds and services products for other companies, from first design to end of life.",
+    "why": "Flextronics renamed itself Flex in 2015."
+  }
 }

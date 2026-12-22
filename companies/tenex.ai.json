@@ -10,5 +10,9 @@
     "ats": "ashby",
     "board": "tenex"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "status": "private",
+    "why": "No sale found; it raised a $250M Series B in March 2026."
+  }
 }

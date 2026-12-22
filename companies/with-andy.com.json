@@ -7,5 +7,9 @@
     "y-combinator",
     "south-park-commons"
   ],
-  "searched": "2026-12-08"
+  "board": {
+    "ats": "yc",
+    "board": "andy-ai"
+  },
+  "searched": "2026-12-21"
 }

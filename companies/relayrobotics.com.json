@@ -11,6 +11,7 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "Relay Robotics",
     "fallback": "private",
     "aliases": [
       "savioke.com"

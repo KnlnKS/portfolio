@@ -6,7 +6,11 @@
     "general-catalyst",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "workday",
+    "board": "teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "public",
     "aliases": [

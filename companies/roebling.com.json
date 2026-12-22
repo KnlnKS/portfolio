@@ -6,5 +6,9 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-17"
+  "board": {
+    "ats": "ashby",
+    "board": "roebling"
+  },
+  "searched": "2026-12-21"
 }

@@ -14,6 +14,7 @@
   "searched": "2026-12-16",
   "override": {
     "status": "private",
-    "why": "Thoma Bravo took Ping Identity private in 2022 and merged ForgeRock into it; it runs and hires on its own."
+    "description": "Ping Identity makes identity and access management software for businesses.",
+    "why": "Thoma Bravo took Ping Identity private in 2022 and merged ForgeRock into it; it runs and hires on its own. The listed description names a past sale rather than what the company does."
   }
 }

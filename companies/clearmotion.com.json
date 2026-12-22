@@ -7,5 +7,9 @@
     "nea",
     "m12"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "hibob",
+    "board": "clearmotioninc"
+  },
+  "searched": "2026-12-21"
 }

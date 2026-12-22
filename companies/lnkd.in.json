@@ -10,5 +10,9 @@
     "ats": "yc",
     "board": "posturehealth-inc"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "description": "Posture correction software.",
+    "why": "Y Combinator links Zen, which makes posture software, through a LinkedIn short link, whose page describes LinkedIn."
+  }
 }

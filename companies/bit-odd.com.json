@@ -5,7 +5,11 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-12",
+  "board": {
+    "ats": "hibob",
+    "board": "bitoddoy"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "why": "Its site is live and no sale or shutdown was found."

@@ -13,7 +13,8 @@
   },
   "searched": "2026-12-20",
   "override": {
-    "fallback": "acquired",
-    "why": "Compaq merged into HP in May 2002, and the domain now belongs to Hewlett Packard Enterprise."
+    "name": "Hewlett Packard Enterprise",
+    "description": "Hewlett Packard Enterprise sells servers, storage, networking and hybrid cloud services to businesses.",
+    "why": "Compaq merged into HP in May 2002, and the domain and its jobs belong to Hewlett Packard Enterprise, listed on the NYSE as HPE."
   }
 }

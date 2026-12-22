@@ -18,6 +18,11 @@ const site = (pages: Readonly<Record<string, string>>) =>
       : refuse(404)
   );
 
+const landedOnSite = (html: string) =>
+  Object.defineProperty(new Response(html), "url", {
+    value: "https://acme.com/jobs",
+  });
+
 describe("deel", () => {
   it.effect(
     "lists the jobs a board's structured data names and reads each job's posting",
@@ -50,6 +55,35 @@ describe("deel", () => {
           pay: [{ currency: "GBP", max: 90_000, min: 70_000 }],
         },
       ]);
+    })
+  );
+
+  it.effect(
+    "reads a board that forwards to the company's own page of its jobs, and none that forwards elsewhere",
+    Effect.fnUntraced(function* forwarded() {
+      const read = (html: string) =>
+        deel.postings("acme").pipe(
+          Effect.provide([
+            web(({ url }) =>
+              url === BOARD
+                ? landedOnSite(html)
+                : new Response(
+                    described({
+                      "@type": "JobPosting",
+                      title: "Engineer",
+                      url: JOB_PAGE,
+                    })
+                  )
+            ).layer,
+            memory().layer,
+          ])
+        );
+      const postings = yield* read(
+        `{"external_link":"${BOARD}/job-details/${JOB}/application"}`
+      );
+      expect(postings.map(({ id }) => id)).toStrictEqual([JOB]);
+      const error = yield* Effect.flip(read("<h1>Work with us</h1>"));
+      expect(error.status).toBe(404);
     })
   );
 

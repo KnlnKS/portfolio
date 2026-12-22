@@ -11,7 +11,8 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "Koah",
     "fallback": "private",
-    "why": "Its site is live with current products, and no sale or shutdown is reported."
+    "why": "Its site is live with current products, and no sale or shutdown is reported. The site calls the company Koah."
   }
 }

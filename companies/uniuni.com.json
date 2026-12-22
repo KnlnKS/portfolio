@@ -6,9 +6,8 @@
   "investors": [
     "bessemer"
   ],
-  "board": {
-    "ats": "rippling",
-    "board": "boompop"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "board": null,
+    "why": "The Rippling board boompop belongs to Boompop; UniUni names no board of its own."
+  }
 }

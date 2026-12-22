@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "lever",
+    "board": "LyraCollective"
+  },
   "searched": "2026-12-21"
 }

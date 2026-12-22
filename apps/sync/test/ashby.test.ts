@@ -2,7 +2,7 @@ import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
 import { ashby } from "../src/ats/ashby.ts";
-import { memory, serving } from "./support.ts";
+import { memory, refuse, serving, web } from "./support.ts";
 
 const BOARD =
   "https://api.ashbyhq.com/posting-api/job-board/acme?includeCompensation=true";
@@ -47,6 +47,63 @@ describe("ashby", () => {
         { address: "San Jose, CA, United States", name: "San Jose" },
         { address: "Singapore", name: "Bulim Square" },
         { address: "", name: "Remote" },
+      ]);
+    })
+  );
+
+  it.effect(
+    "reads a board its API does not serve from the page people see",
+    Effect.fnUntraced(function* hosted() {
+      const PAGE = "https://jobs.ashbyhq.com/acme";
+      const pages: Readonly<Record<string, string>> = {
+        [PAGE]: `<script>window.__appData = ${JSON.stringify({
+          jobBoard: {
+            jobPostings: [
+              {
+                id: "1",
+                locationName: "Berlin",
+                secondaryLocations: [{ locationName: "Toronto" }],
+                title: "Engineer",
+                workplaceType: "Hybrid",
+              },
+            ],
+          },
+        })};\n</script>`,
+        [`${PAGE}/1`]: `<script type="application/ld+json">${JSON.stringify({
+          "@type": "JobPosting",
+          baseSalary: {
+            currency: "USD",
+            value: { maxValue: 180_000, minValue: 160_000, unitText: "YEAR" },
+          },
+          datePosted: "2026-11-12",
+          description: "Build",
+        })}</script>`,
+      };
+      const postings = yield* ashby
+        .postings("acme")
+        .pipe(
+          Effect.provide([
+            web(({ url }) =>
+              url in pages ? new Response(pages[url]) : refuse(404)
+            ).layer,
+            memory().layer,
+          ])
+        );
+      expect(postings).toStrictEqual([
+        {
+          department: "",
+          description: "Build",
+          id: "1",
+          locations: [
+            { address: "", name: "Berlin" },
+            { address: "", name: "Toronto" },
+          ],
+          pay: [{ currency: "USD", max: 180_000, min: 160_000 }],
+          postedAt: "2026-11-12",
+          title: "Engineer",
+          url: `${PAGE}/1`,
+          workplace: "hybrid",
+        },
       ]);
     })
   );

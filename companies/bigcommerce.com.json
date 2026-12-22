@@ -10,5 +10,10 @@
     "ats": "workday",
     "board": "bigcommerce.wd12.myworkdayjobs.com/Commerce"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Commerce",
+    "status": "public",
+    "why": "BigCommerce renamed itself Commerce in 2025; it is listed on NASDAQ as CMRC."
+  }
 }

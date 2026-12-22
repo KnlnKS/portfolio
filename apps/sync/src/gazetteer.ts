@@ -13,13 +13,22 @@ const REGIONS: Readonly<Record<string, readonly string[]>> = {
     "Americas",
     "AMER",
     "LATAM",
+    "América Latina",
     "Latin America",
     "NAMER",
     "North America",
     "South America",
   ],
-  "Asia-Pacific": ["Asia-Pacific", "APAC", "Asia", "Oceania"],
-  Europe: ["Europe", "EMEA", "EU", "European Union"],
+  "Asia-Pacific": ["Asia-Pacific", "ANZ", "APAC", "Asia", "Oceania"],
+  Europe: [
+    "Europe",
+    "Benelux",
+    "DACH",
+    "EMEA",
+    "EU",
+    "European Union",
+    "Nordics",
+  ],
   "Middle East & Africa": [
     "Middle East & Africa",
     "Africa",
@@ -57,8 +66,9 @@ const COUNTRY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
   GB: ["Britain", "Great Britain", "UK"],
   KR: ["Korea"],
   NL: ["Holland"],
+  SA: ["KSA"],
   TR: ["Türkiye"],
-  US: ["America", "United States of America"],
+  US: ["America", "East Coast", "United States of America", "West Coast"],
 };
 
 const CANADIAN_PROVINCES: Readonly<Record<string, string>> = {
@@ -90,6 +100,7 @@ const CITY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
     "SF Bay Area",
     "Silicon Valley",
   ],
+  "Tel Aviv, Israel": ["TLV"],
 };
 
 type Kind = keyof typeof DEPTH;

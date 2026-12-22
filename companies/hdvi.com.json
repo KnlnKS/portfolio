@@ -5,7 +5,11 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-20",
+  "board": {
+    "ats": "lever",
+    "board": "HDVI"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "aliases": [

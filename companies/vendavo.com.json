@@ -10,5 +10,9 @@
     "ats": "lever",
     "board": "vendavo"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "description": "Vendavo makes pricing, quoting and rebate software for manufacturers and distributors.",
+    "why": "The listed description names a past sale rather than what the company does."
+  }
 }

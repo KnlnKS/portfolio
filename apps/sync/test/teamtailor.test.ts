@@ -89,9 +89,13 @@ describe("teamtailor", () => {
   it("finds a career site by its jobs feed or its Teamtailor address, but not Teamtailor's own", () => {
     expect(
       teamtailor.find(
-        '<link rel="alternate" type="application/rss+xml" href="https://careers.acme.com/jobs.rss"> https://beta.teamtailor.com/jobs https://app.teamtailor.com/companies/x https://api.teamtailor.com/v1'
+        '<link rel="alternate" type="application/rss+xml" href="https://careers.acme.com/jobs.rss"> https://beta.teamtailor.com/jobs https://gamma.na.teamtailor.com/jobs https://app.teamtailor.com/companies/x https://api.teamtailor.com/v1'
       )
-    ).toStrictEqual(["beta.teamtailor.com", "careers.acme.com"]);
+    ).toStrictEqual([
+      "beta.teamtailor.com",
+      "gamma.na.teamtailor.com",
+      "careers.acme.com",
+    ]);
   });
 
   it("takes no jobs feed from a page that never mentions Teamtailor", () => {

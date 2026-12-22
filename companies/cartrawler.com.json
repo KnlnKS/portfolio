@@ -6,11 +6,11 @@
     "insight-partners"
   ],
   "override": {
-    "fallback": "private",
+    "fallback": "acquired",
     "board": {
       "ats": "lever",
       "board": "cartrawler"
     },
-    "why": "The Lever board cartrawler is Cartrawler, checked by hand: its postings name CarTrawler, the travel tech company, and list Dublin. cartrawler.com links no board that discovery could find or confirm. Cartrawler is a privately held travel technology company still operating, with no sale reported."
+    "why": "The Lever board cartrawler is Cartrawler, checked by hand: its postings name CarTrawler, the travel tech company, and list Dublin. cartrawler.com links no board that discovery could find or confirm. Expedia completed its purchase of CarTrawler in September 2026."
   }
 }

@@ -6,5 +6,9 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "lever",
+    "board": "JourneyClinical"
+  },
+  "searched": "2026-12-21"
 }

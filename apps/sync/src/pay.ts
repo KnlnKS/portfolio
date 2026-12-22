@@ -1,5 +1,11 @@
+import { DEPTH } from "@portfolio/core/places";
+import type { Place } from "@portfolio/core/places";
 import { usdRate } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
+
+import type { Pay } from "./ats/connector.ts";
+import { SOME_DOLLAR } from "./described-pay.ts";
+import type { Located } from "./places.ts";
 
 const LOWEST_ANNUAL_PAY = 5000;
 const HIGHEST_ANNUAL_PAY_USD = 2_000_000;
@@ -8,6 +14,34 @@ const MEDIAN_PAY_USD = 180_000;
 const MOST_A_RANGE_SPANS = 4;
 const MOST_A_MISTYPED_RANGE_SPANS = 2;
 const A_DIGIT = 10;
+const LOWEST_MONTHLY_PAY_USD = 2000;
+const HIGHEST_MONTHLY_PAY_USD = 12_500;
+const MONTHS_A_YEAR = 12;
+const PAID_MORE_THAN_THAT_A_YEAR = new Set([
+  "CAD",
+  "CZK",
+  "EUR",
+  "GBP",
+  "PLN",
+  "USD",
+]);
+const MOST_ALIKE_DIFFER = 2;
+
+const DOLLARS = ["USD", "CAD", "AUD", "NZD", "SGD", "HKD"];
+const TOTAL =
+  /\b(?:on[- ]target|ote|total (?:annual|cash|comp\w*|earnings|on|pay)|target(?:ed)? (?:cash|earnings|variable))\b/iu;
+const EXTRA = /\b(?:bonus|commissions?|equity|sign-?on|variable)\b/iu;
+const BASE = /\b(?:base|salary)\b/iu;
+const ELSEWHERE =
+  /\b(?:ex|except|excluding|non|not in|other|outside(?: of)?)\b[^);]*/giu;
+const ALSO_CALLED: Readonly<Record<string, string>> = {
+  "Los Angeles, CA": "LA",
+  "New York, NY": "NYC|NY",
+  "San Francisco, CA": "SF|Bay Area",
+  "United Kingdom": "UK",
+  "United States": "US|USA",
+  "Washington, DC": "DC",
+};
 
 const worth = ({ currency, max }: Salary) => max * usdRate(currency);
 
@@ -16,7 +50,7 @@ const offMedian = ({ currency, max, min }: Salary) =>
     Math.log((Math.sqrt(min * max) * usdRate(currency)) / MEDIAN_PAY_USD)
   );
 
-const repaired = (pay: Salary): Salary => {
+const repaired = (pay: Pay): Pay => {
   const min = Math.min(pay.min, pay.max);
   const max = Math.max(pay.min, pay.max);
   if (max <= min * MOST_A_RANGE_SPANS) {
@@ -36,12 +70,18 @@ const repaired = (pay: Salary): Salary => {
     : gainedADigit;
 };
 
-const isAYearsPay = (pay: Salary) =>
+const isAMonthsPay = (pay: Pay, currencies: readonly string[]) =>
+  PAID_MORE_THAN_THAT_A_YEAR.has(pay.currency) &&
+  currencies.includes(pay.currency) &&
+  worth(pay) >= LOWEST_MONTHLY_PAY_USD &&
+  worth(pay) <= HIGHEST_MONTHLY_PAY_USD;
+
+const isAYearsPay = (pay: Pay) =>
   usdRate(pay.currency) > 0
     ? worth(pay) >= LOWEST_ANNUAL_PAY && worth(pay) <= HIGHEST_ANNUAL_PAY_USD
     : pay.max >= LOWEST_ANNUAL_PAY;
 
-const agreeing = (pay: readonly Salary[]) => {
+const agreeing = (pay: readonly Pay[]) => {
   const tops = new Map<string, number>();
   for (const one of pay.filter((each) => worth(each) > 0)) {
     tops.set(one.currency, Math.max(tops.get(one.currency) ?? 0, worth(one)));
@@ -51,12 +91,85 @@ const agreeing = (pay: readonly Salary[]) => {
   return highest > lowest * MOST_CURRENCIES_DIFFER ? [] : pay;
 };
 
+const isBasePay = ({ label = "" }: Pay) =>
+  !TOTAL.test(label) && (BASE.test(label) || !EXTRA.test(label));
+
+const preferring = (pay: readonly Pay[], wanted: (one: Pay) => boolean) => {
+  const kept = pay.filter(wanted);
+  return kept.length > 0 ? kept : pay;
+};
+
+const nameIn = (place: Place, depth: number) => {
+  const name = place[depth] ?? "";
+  const other =
+    depth === DEPTH.state
+      ? place[DEPTH.city]?.split(", ")[1]
+      : ALSO_CALLED[name];
+  return [name.split(", ")[0], other].filter(Boolean).join("|");
+};
+
+const payAt = (pay: readonly Pay[], place: Place) => {
+  for (const depth of [DEPTH.city, DEPTH.state, DEPTH.country]) {
+    const name = nameIn(place, depth);
+    const named = new RegExp(String.raw`\b(?:${name})\b`, "u");
+    const here = pay.filter(({ label = "" }) =>
+      named.test(label.replaceAll(ELSEWHERE, ""))
+    );
+    if (name && here.length > 0) {
+      return here;
+    }
+  }
+  return pay;
+};
+
+const spanning = (pay: readonly Pay[]): Salary | null => {
+  const [first] = pay;
+  if (!first) {
+    return null;
+  }
+  const alike = pay.filter(
+    ({ currency, max }) =>
+      currency === first.currency &&
+      max * MOST_ALIKE_DIFFER >= first.max &&
+      max <= first.max * MOST_ALIKE_DIFFER
+  );
+  return {
+    currency: first.currency,
+    max: Math.max(...alike.map(({ max }) => max)),
+    min: Math.min(...alike.map(({ min }) => min)),
+  };
+};
+
 export const salaryOf = (
-  stated: readonly Salary[],
-  currencies: readonly string[]
+  stated: readonly Pay[],
+  { currencies, places }: Pick<Located, "currencies" | "places">
 ) => {
-  const pay = agreeing(stated.map(repaired).filter(isAYearsPay));
-  return (
-    pay.find(({ currency }) => currencies.includes(currency)) ?? pay[0] ?? null
+  const dollar = DOLLARS.find((code) => currencies.includes(code)) ?? "USD";
+  const pay = agreeing(
+    stated
+      .map((one) =>
+        repaired(
+          one.currency === SOME_DOLLAR ? { ...one, currency: dollar } : one
+        )
+      )
+      .map((one) =>
+        isAMonthsPay(one, currencies)
+          ? {
+              ...one,
+              max: one.max * MONTHS_A_YEAR,
+              min: one.min * MONTHS_A_YEAR,
+            }
+          : one
+      )
+      .filter(isAYearsPay)
+  );
+  const base = preferring(
+    preferring(pay, ({ currency }) => currencies.includes(currency)),
+    isBasePay
+  );
+  return spanning(
+    base.length > 1 && places.length > 0
+      ? places.flatMap((place) => payAt(base, place))
+      : base
   );
 };

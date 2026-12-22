@@ -38,7 +38,13 @@ describe("workable", () => {
                   shortcode: "DEF",
                   state: "Berlin",
                 }),
-                job({ locations: [{ city: "Paris", country: "France" }] }),
+                job({
+                  city: "Paris",
+                  country: "France",
+                  locations: [
+                    { city: "Paris", country: "France", hidden: true },
+                  ],
+                }),
               ],
             },
           }).layer,

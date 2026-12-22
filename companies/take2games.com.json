@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "t2earlycareers"
   },
-  "searched": "2026-12-21"
+  "searched": "2026-12-21",
+  "override": {
+    "status": "public",
+    "why": "Listed on a US exchange as TTWO, in the SEC's list of tickers on 2026-12-21."
+  }
 }

@@ -5,13 +5,12 @@
   "investors": [
     "index-ventures"
   ],
-  "board": {
-    "ats": "comeet",
-    "board": "team8/61.003"
-  },
-  "searched": "2026-12-09",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."
+    "board": {
+      "ats": "comeet",
+      "board": "astelia/3B.003"
+    },
+    "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported. team8/61.003 is the board of its investor Team8; Astelia's careers page reads 3B.003."
   }
 }

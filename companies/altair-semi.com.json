@@ -6,5 +6,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-20"
+  "board": {
+    "ats": "comeet",
+    "board": "altair-semi/88.003"
+  },
+  "searched": "2026-12-21"
 }

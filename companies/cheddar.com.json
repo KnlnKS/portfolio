@@ -5,10 +5,11 @@
   ],
   "override": {
     "fallback": "acquired",
+    "description": "Cheddar is a live and on-demand video news network covering business, technology and markets.",
     "board": {
       "ats": "greenhouse",
       "board": "cheddar"
     },
-    "why": "The Greenhouse board cheddar is Cheddar News, hiring reporters in New York and Washington, checked by hand. It never names cheddar.com, so a guess at it cannot be confirmed. Altice USA bought Cheddar in 2019 for about $200 million."
+    "why": "The Greenhouse board cheddar is Cheddar News, hiring reporters in New York and Washington, checked by hand. It never names cheddar.com, so a guess at it cannot be confirmed. Altice USA bought Cheddar in 2019 for about $200 million. No investor describes it."
   }
 }

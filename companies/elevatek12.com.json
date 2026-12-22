@@ -10,5 +10,9 @@
     "ats": "workable",
     "board": "fullmind"
   },
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "status": "acquired",
+    "why": "Fullmind announced its purchase of Elevate K-12 on 12 March 2026, and the site says so."
+  }
 }

@@ -6,7 +6,11 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "workday",
+    "board": "avalara.wd1.myworkdayjobs.com/avalara_careers"
+  },
+  "searched": "2026-12-21",
   "override": {
     "status": "private",
     "why": "Vista Equity Partners took Avalara private in October 2022 (Form 15 filed 31 October 2022), and EDGAR shows no later IPO filing."

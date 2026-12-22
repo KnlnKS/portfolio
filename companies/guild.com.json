@@ -4,7 +4,11 @@
   "description": "Guild is an education benefits platform that helps employers fill critical roles, improve retention, increase internal mobility, and prove measurable ROI.",
   "describedBy": "guild.com",
   "investors": [
+    "general-catalyst",
     "bessemer",
+    "salesforce-ventures",
+    "iconiq",
+    "redpoint",
     "felicis"
   ],
   "board": {
@@ -12,5 +16,12 @@
     "board": "guild"
   },
   "guessed": true,
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "name": "Guild",
+    "aliases": [
+      "guildeducation.com"
+    ],
+    "why": "Guild Education calls itself Guild, and guildeducation.com is its old address."
+  }
 }

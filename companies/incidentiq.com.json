@@ -5,9 +5,12 @@
   "investors": [
     "iconiq"
   ],
-  "searched": "2026-12-15",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current K-12 products, and no sale or shutdown is reported."
+    "board": {
+      "ats": "greenhouse",
+      "board": "incidentiq"
+    },
+    "why": "Its site is live with current K-12 products, and no sale or shutdown is reported. Its careers page links the Greenhouse board incidentiq, which discovery does not read from it."
   }
 }

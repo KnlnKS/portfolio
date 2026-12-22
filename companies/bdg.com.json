@@ -5,7 +5,11 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-18",
+  "board": {
+    "ats": "lever",
+    "board": "BDG"
+  },
+  "searched": "2026-12-21",
   "override": {
     "fallback": "private",
     "why": "Its site shows a 2026 copyright and the company reported rising revenue in 2025, with no sale reported."

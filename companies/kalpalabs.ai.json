@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-11"
+  "board": {
+    "ats": "yc",
+    "board": "kalpa-labs"
+  },
+  "searched": "2026-12-21"
 }

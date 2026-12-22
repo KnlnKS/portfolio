@@ -30,8 +30,16 @@
 
 ## Workplace (`classify.ts`)
 
-- 40,272 of 93,628 jobs (December 2026) had no workplace from their board, title or places. Read against 31,225 Ashby jobs that state one, a description's plain statements were right 93% of the time for on-site (3,089), 89% for remote (732) and 77% for hybrid (1,411); most hybrid misses ask for three days a week in the office under a board that says on-site. Denials ("not a remote role") are struck first. What none of these settles is on-site.
+- 40,272 of 93,628 jobs (December 2026) had no workplace from their board, title or places, so their description is read. Checked against 32,713 Ashby jobs that state one, its phrases with on-site for the rest agree with 61%, and on-site alone would with 44%. By phrase: a role called remote 98%, "fully remote" and "remote-first" 89%, a role called hybrid 88%, a number of days in the office 77%, a hybrid policy 67% (most of the rest are remote). "Work from home", "working remotely" and "hybrid" standing alone are perks or other senses too often (32%, 53% and 47%) and are not read. Denials ("not a remote role") are struck first. What none of these settles is on-site.
+- A job naming only a whole country is remote, except a trade's: of 2,484 such jobs about 400 were on-site, and technicians and warehouse staff are the ones a function picks out.
 - Places are read for a workplace before the title: of 89,174 cached Greenhouse, Lever and Ashby jobs, that changed three, each for the better ("Manager, Remote Rider Assistance" in "Ann Arbor, MI - Onsite"; "Product Director (Hybrid Casual)" in "Remote Europe"), where reading them as one phrase let the title's word win (December 2026).
+
+## Functions (`classify.ts`)
+
+- "Analyst" names no function: of 1,171 titles filed under data for that word alone, 390 were operations, 145 finance, 102 engineering and 77 people (December 2026). Only an analyst of data, insights or reporting is data; any other takes its topic's function, or its department's.
+- Some words settle a title only when nothing else in it does ("risk", "product", "store"), so they are tried after the whole title. That named 3,372 of 7,790 jobs that had no function. Teachers, tutors and coaches fit none of the functions and keep none.
+- Forward-deployed engineers are sales by choice: boards file about half under engineering or product and 9% under sales.
+- Talent pools and open applications (813 at 568 companies) are kept, as "general", whatever team they name.
 
 ## Levels (`level.ts`)
 

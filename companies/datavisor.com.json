@@ -10,5 +10,9 @@
     "ats": "workable",
     "board": "56790"
   },
-  "searched": "2026-12-13"
+  "searched": "2026-12-13",
+  "override": {
+    "description": "DataVisor makes a platform for managing fraud and risk.",
+    "why": "The listed description is of an older product."
+  }
 }

@@ -32,12 +32,18 @@ export const locatedAt = (
   return { address: name, name };
 };
 
+export const Pay = Schema.Struct({
+  ...Salary.fields,
+  label: Schema.optionalKey(Schema.String),
+});
+export type Pay = typeof Pay.Type;
+
 export const Posting = Schema.Struct({
   department: Schema.String,
   description: Schema.String,
   id: Schema.String,
   locations: Schema.Array(Location),
-  pay: Schema.Array(Salary),
+  pay: Schema.Array(Pay),
   postedAt: Schema.optional(Schema.Union([Schema.String, Schema.Number])),
   team: Schema.optional(Schema.String),
   title: Schema.String,
@@ -140,18 +146,24 @@ const CURRENCIES: Readonly<Record<string, string>> = {
     Object.entries(CURRENCY_SYMBOLS).map(([code, symbol]) => [symbol, code])
   ),
   A$: "AUD",
+  AU$: "AUD",
   C$: "CAD",
+  S$: "SGD",
+  US$: "USD",
 };
 const MAGNITUDES: Readonly<Record<string, number>> = { K: 1e3, M: 1e6 };
 const STATED_PAY =
-  /([^\d\s,.]{1,3})\s?([\d,.]+)([KM])?\+?(?:\s*[–-]\s*[^\d\s,.]{0,3}\s?([\d,.]+)([KM])?)?(?:\s+([A-Z]{3})\b)?\s*(?:\/\s*(\w+))?/u;
+  /(?<sign>[^\d\s,.]{1,3})\s?(?<low>[\d,.]+)(?<lowMagnitude>[KM])?\+?(?:\s*[–-]\s*[^\d\s,.]{0,3}\s?(?<high>[\d,.]+)(?<highMagnitude>[KM])?)?(?:\s+(?<code>[A-Z]{3})\b)?\s*(?:\/\s*(?<period>\w+))?/u;
 
 const SHORTEST_WHOLE_AMOUNT = 1000;
+
+const THOUSANDS = /[,.](?=\d{3}(?!\d))/gu;
 
 const amount = (digits: string | undefined, magnitude = "") =>
   digits === undefined
     ? null
-    : Number(digits.replaceAll(",", "")) * (MAGNITUDES[magnitude] ?? 1);
+    : Number(digits.replaceAll(THOUSANDS, "")) *
+      (MAGNITUDES[magnitude.toUpperCase()] ?? 1);
 
 const bottomOf = (
   digits: string | undefined,
@@ -166,17 +178,21 @@ const bottomOf = (
     : written;
 };
 
-export const statedPay = (text: string) => {
-  const [, sign = "", low, lowMagnitude, high, highMagnitude, code, period] =
-    STATED_PAY.exec(text) ?? [];
-  const currency =
-    code ?? CURRENCIES[sign] ?? (/^[A-Z]{3}$/u.test(sign) ? sign : null);
-  return Arr.fromNullishOr(
-    annual(
-      bottomOf(low, lowMagnitude, highMagnitude),
-      amount(high, highMagnitude),
-      currency,
-      period
-    )
+export const written = ({
+  code,
+  high,
+  highMagnitude,
+  low,
+  lowMagnitude,
+  period,
+  sign = "",
+}: Readonly<Record<string, string | undefined>>) =>
+  annual(
+    bottomOf(low, lowMagnitude, highMagnitude),
+    amount(high, highMagnitude),
+    code ?? CURRENCIES[sign] ?? (/^[A-Z]{3}$/u.test(sign) ? sign : null),
+    period
   );
-};
+
+export const statedPay = (text: string) =>
+  Arr.fromNullishOr(written(STATED_PAY.exec(text)?.groups ?? {}));

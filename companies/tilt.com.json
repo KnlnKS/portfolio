@@ -15,9 +15,11 @@
   },
   "searched": "2026-12-20",
   "override": {
+    "status": "private",
+    "description": "Tilt offers cash advances and credit cards based on income and spending rather than credit score alone.",
     "aliases": [
       "empower.me"
     ],
-    "why": "Empower renamed itself Tilt in August 2025; empower.me no longer resolves, and tilt.com is live."
+    "why": "Empower renamed itself Tilt in August 2025; empower.me no longer resolves, and tilt.com is live. The Tilt that Airbnb bought in 2017 is another company; this one is private."
   }
 }

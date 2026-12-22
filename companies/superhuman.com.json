@@ -14,5 +14,9 @@
     "ats": "ashby",
     "board": "superhuman%20platform%20inc"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "status": "private",
+    "why": "Grammarly bought Superhuman in 2025 and took its name; the company at superhuman.com is that one, and is private."
+  }
 }

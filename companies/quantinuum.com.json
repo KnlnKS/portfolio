@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "private",
-    "why": "Its site is live with a 2026 copyright and no listing or sale notice was found."
+    "fallback": "public",
+    "why": "Listed on a US exchange as QNT, in the SEC's list of tickers on 2026-12-21."
   }
 }

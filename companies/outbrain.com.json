@@ -11,5 +11,9 @@
     "ats": "greenhouse",
     "board": "teads1"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "name": "Teads",
+    "why": "Outbrain bought Teads in February 2025 and took its name; it is listed on NASDAQ as TEAD."
+  }
 }

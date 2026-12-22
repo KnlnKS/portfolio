@@ -11,5 +11,10 @@
     "ats": "comeet",
     "board": "rylo/d8.007"
   },
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "status": "private",
+    "description": "Rylo captions phone calls and conversations for deaf and hard-of-hearing people.",
+    "why": "Nagish renamed itself Rylo in June 2026 and is private. The camera maker that Accel lists as Rylo is another company."
+  }
 }

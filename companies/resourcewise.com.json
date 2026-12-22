@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-11"
+  "board": {
+    "ats": "rippling",
+    "board": "resourcewise"
+  },
+  "searched": "2026-12-21"
 }

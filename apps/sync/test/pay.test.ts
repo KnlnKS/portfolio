@@ -1,16 +1,47 @@
 import { describe, expect, it } from "@effect/vitest";
+import type { Place } from "@portfolio/core/places";
 import { formatSalary } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 import { Schema } from "effect";
 
+import type { Pay } from "../src/ats/connector.ts";
+import { SOME_DOLLAR } from "../src/described-pay.ts";
 import { salaryOf } from "../src/pay.ts";
 
-const shown = (pay: readonly Salary[], ...currencies: readonly string[]) => {
-  const salary = salaryOf(pay, currencies);
+const shownAt = (
+  pay: readonly Pay[],
+  places: readonly Place[],
+  ...currencies: readonly string[]
+) => {
+  const salary = salaryOf(pay, { currencies, places });
   return salary
     ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
     : "";
 };
+
+const shown = (pay: readonly Pay[], ...currencies: readonly string[]) =>
+  shownAt(pay, [], ...currencies);
+
+const labelled = (label: string, min: number, max: number): Pay => ({
+  currency: "USD",
+  label,
+  max: max * 1000,
+  min: min * 1000,
+});
+
+const NEW_YORK: Place = [
+  "North America",
+  "United States",
+  "New York",
+  "New York, NY",
+];
+const DENVER: Place = [
+  "North America",
+  "United States",
+  "Colorado",
+  "Denver, CO",
+];
+const UNITED_STATES: Place = ["North America", "United States"];
 
 const flat = (max: number, currency = "USD"): Salary => ({
   currency,
@@ -34,7 +65,10 @@ describe("salaryOf", () => {
     ({ currency, max, min }) => {
       const bottom = Math.min(min, max);
       const top = Math.max(min, max);
-      const salary = salaryOf([{ currency, max, min }], []);
+      const salary = salaryOf([{ currency, max, min }], {
+        currencies: [],
+        places: [],
+      });
       if (salary && top <= bottom * 4) {
         expect(salary).toStrictEqual({ currency, max: top, min: bottom });
       }
@@ -86,11 +120,64 @@ describe("salaryOf", () => {
     expect(shown([flat(400_000_000, "VND")])).toBe("VND 400M");
   });
 
-  it("shows the first pay a board states in the money of a country the posting is in", () => {
+  it("shows the pay a board states in the money of a country the posting is in, from the lowest to the highest", () => {
     const pay = [flat(160_000), flat(90_000, "GBP"), flat(110_000, "GBP")];
-    expect(shown(pay, "GBP")).toBe("£90k");
-    expect(shown(pay, "EUR", "GBP")).toBe("£90k");
+    expect(shown(pay, "GBP")).toBe("£90–110k");
+    expect(shown(pay, "EUR", "GBP")).toBe("£90–110k");
     expect(shown(pay, "GBP", "USD")).toBe("$160k");
+  });
+
+  it("shows the ranges that name a place the posting is in, and every range when none does", () => {
+    const zones = [
+      labelled("Zone 1 (San Francisco; New York, NY)", 180, 220),
+      labelled("Zone 2 (Denver, CO)", 160, 190),
+      labelled("US outside of New York and Denver", 140, 170),
+    ];
+    expect(shownAt(zones, [NEW_YORK], "USD")).toBe("$180–220k");
+    expect(shownAt(zones, [DENVER], "USD")).toBe("$160–190k");
+    expect(shownAt(zones, [DENVER, NEW_YORK], "USD")).toBe("$160–220k");
+    expect(
+      shownAt(
+        [labelled("Zone A", 180, 220), labelled("Zone B", 140, 170)],
+        [NEW_YORK]
+      )
+    ).toBe("$140–220k");
+    expect(
+      shownAt(
+        [labelled("Seattle", 150, 180), labelled("US", 120, 160)],
+        [UNITED_STATES]
+      )
+    ).toBe("$120–160k");
+    expect(
+      shownAt(
+        [labelled("SF", 150, 180), labelled("All other US offices", 120, 160)],
+        [UNITED_STATES]
+      )
+    ).toBe("$120–180k");
+  });
+
+  it("shows base pay where a board also states what bonuses or equity bring it to", () => {
+    const base = labelled("Base Salary", 130, 160);
+    expect(
+      shown([labelled("Total Compensation (base and equity)", 170, 210), base])
+    ).toBe("$130–160k");
+    expect(shown([base, labelled("On-target earnings", 200, 250)])).toBe(
+      "$130–160k"
+    );
+    expect(shown([labelled("OTE", 200, 250)])).toBe("$200–250k");
+  });
+
+  it("reads a year's pay too low for the country it is in as a month's", () => {
+    expect(shown([flat(5000, "EUR")], "EUR")).toBe("€60k");
+    expect(shown([flat(15_000, "EUR")], "EUR")).toBe("€15k");
+    expect(shown([flat(8000)], "PHP")).toBe("$8k");
+    expect(shown([flat(1000)], "USD")).toBe("");
+  });
+
+  it("reads a dollar sign alone as the dollar of the posting's country", () => {
+    const pay = [flat(120_000, SOME_DOLLAR)];
+    expect(shown(pay, "CAD")).toBe("CA$120k");
+    expect(shown(pay, "EUR")).toBe("$120k");
   });
 
   it("shows no pay when what a board states in one currency is worth many times what it states in another", () => {
@@ -108,7 +195,7 @@ describe("salaryOf", () => {
     );
   });
 
-  it("shows the first pay a board states when none is in the money of the posting's countries", () => {
+  it("shows the first currency a board states when none is the money of the posting's countries", () => {
     const pay = [flat(160_000), flat(90_000, "GBP")];
     expect(shown(pay)).toBe("$160k");
     expect(shown(pay, "CHF")).toBe("$160k");
