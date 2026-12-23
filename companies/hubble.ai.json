@@ -1,8 +1,8 @@
 {
   "name": "Hubble",
   "status": "private",
-  "description": "AI-native retrieval engine for medical records",
-  "describedBy": "y-combinator",
+  "description": "AI-native medical record retrieval. A more complete patient record across EHRs and payers. HIPAA-compliant. Backed by Y Combinator.",
+  "describedBy": "hubble.ai",
   "investors": [
     "y-combinator"
   ],

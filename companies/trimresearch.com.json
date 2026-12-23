@@ -1,7 +1,7 @@
 {
   "name": "Trim",
   "status": "private",
-  "description": "A foundation model for physics.",
+  "description": "Looped transformers for physical world models",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"

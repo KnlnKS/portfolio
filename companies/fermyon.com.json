@@ -7,7 +7,7 @@
     "insight-partners",
     "amplify-partners"
   ],
-  "searched": "2026-12-20",
+  "searched": "2026-12-23",
   "override": {
     "fallback": "acquired",
     "why": "Akamai acquired Fermyon on December 1, 2025, and its site now forwards to Akamai."

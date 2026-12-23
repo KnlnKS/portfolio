@@ -6,5 +6,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "workable",
+    "board": "crystalknows"
+  },
+  "searched": "2026-12-23"
 }

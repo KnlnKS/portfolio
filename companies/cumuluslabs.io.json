@@ -1,8 +1,8 @@
 {
   "name": "Cumulus Labs",
   "status": "private",
-  "description": "GPU orchestration, model inference, and an agent platform. Adopt Paladin, Ion, or Talos independently, or connect the full Cumulus stack.",
-  "describedBy": "cumuluslabs.io",
+  "description": "GPU cloud for inference and rentals, from rack to token",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],
