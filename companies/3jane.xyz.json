@@ -1,0 +1,17 @@
+{
+  "name": "3Jane",
+  "description": "Credit-backed yieldcoin protocol",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "3jane"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live, its protocol held $105M in December 2026, and no sale or shutdown is reported."
+  }
+}

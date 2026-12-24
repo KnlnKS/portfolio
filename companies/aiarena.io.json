@@ -1,0 +1,13 @@
+{
+  "name": "AI Arena",
+  "description": "AI Arena is on a mission to foster AI intuition and literacy for all, through a fun and competitive gaming experience.",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its maker ArenaX Labs has a live site selling evaluation tools for robotics, and no sale or shutdown of it was found; the separate foundation behind the game's NRN token dissolved in July 2026."
+  }
+}

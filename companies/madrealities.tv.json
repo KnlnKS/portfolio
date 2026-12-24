@@ -1,0 +1,13 @@
+{
+  "name": "Mad Realities",
+  "description": "Decentralized entertainment network",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer and 2026 press, and no sale or shutdown is reported."
+  }
+}

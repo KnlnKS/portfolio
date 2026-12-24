@@ -1,0 +1,15 @@
+{
+  "name": "Category Labs",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "category-labs"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Formerly Monad Labs; its site is live and no sale or shutdown is reported."
+  }
+}

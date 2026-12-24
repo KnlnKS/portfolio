@@ -1,0 +1,13 @@
+{
+  "name": "Fractal",
+  "description": "Gaming NFT marketplace",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Fractal renamed itself Stash in 2024 and sells web shops to game makers at stash.gg; fractal.is still serves its games site without forwarding, and no sale is reported."
+  }
+}

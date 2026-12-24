@@ -1,0 +1,13 @@
+{
+  "name": "M1X Global",
+  "description": "Blockchain-based sovereign financial infrastructure",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and Paradigm led its $5.5M seed round in July 2026."
+  }
+}

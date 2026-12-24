@@ -1,0 +1,13 @@
+{
+  "name": "Blowfish",
+  "description": "Wallet transaction security APIs",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "acquired",
+    "why": "Phantom acquired Blowfish in November 2024 and closed its standalone service."
+  }
+}

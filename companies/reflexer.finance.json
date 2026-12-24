@@ -1,0 +1,13 @@
+{
+  "name": "Reflexer Labs",
+  "description": "Stablecoin protocol",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It wound down its RAI stablecoin in June 2025, but its site is live with a 2026 footer and new products."
+  }
+}

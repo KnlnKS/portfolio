@@ -1,0 +1,13 @@
+{
+  "name": "Limit Break",
+  "description": "We combine the power of Web3 and creativity to build experiences that connect people from all corners of the globe.",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site refuses scripts, but it was updating its public code in March 2026 and no sale or shutdown was found."
+  }
+}

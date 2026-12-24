@@ -1,0 +1,13 @@
+{
+  "name": "Kuru",
+  "description": "At Kuru Labs, we are building the foundation for global markets with a focus on speed, composability, and security. We’re also passionate about crafting a modern, intuitive trading experience designed for on-chain trading.",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its exchange is live on Monad, Paradigm led its $11.6M Series A in July 2025, and no sale or shutdown is reported."
+  }
+}

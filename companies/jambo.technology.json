@@ -1,0 +1,13 @@
+{
+  "name": "Jambo",
+  "description": "Mobile network for emerging markets",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its www site is live, it announced a new phone in February 2026, and no sale or shutdown was found."
+  }
+}

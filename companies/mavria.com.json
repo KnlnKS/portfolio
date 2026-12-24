@@ -1,0 +1,17 @@
+{
+  "name": "Mavria",
+  "description": "Factory-built data centers",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mavria"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It came out of stealth in November 2026 with $130M raised, and is hiring."
+  }
+}

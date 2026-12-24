@@ -1,0 +1,13 @@
+{
+  "name": "Utopia Labs",
+  "description": "Crypto payments & treasury management",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "acquired",
+    "why": "Coinbase acquired Utopia Labs' team in November 2024 and its product closed; utopialabs.com now belongs to a maker of flying machines."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Spacemesh",
+  "description": "Blockmesh operating system",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "inactive",
+    "why": "Its operating company declared bankruptcy in May 2025, a former employee reports the network stopped, and spacemesh.io no longer resolves."
+  }
+}

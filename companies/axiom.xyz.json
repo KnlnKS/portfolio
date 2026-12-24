@@ -1,0 +1,13 @@
+{
+  "name": "Axiom",
+  "description": "Axiom is building the infrastructure for zero-knowledge proofs powered by OpenVM. With $20M raised led by Paradigm and Standard Crypto, Axiom's technologies power applications from rollups to decentralized exchanges.",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its blog has posts from October 2026 on OpenVM, and no announcement of a sale was found; CB Insights alone marks it acquired in August 2025, naming no buyer."
+  }
+}

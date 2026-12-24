@@ -1,0 +1,13 @@
+{
+  "name": "GTE",
+  "description": "GTE is the world’s fastest decentralized trading venue. Backed by top-tier market makers, venture capitalists, and angels.\nBuilt by industry veterans.",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its exchange is live at app.gte.xyz, Paradigm led its $15M Series A in June 2025, and no sale or shutdown is reported."
+  }
+}

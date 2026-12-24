@@ -1,0 +1,17 @@
+{
+  "name": "Noise",
+  "description": "Prediction market for trends",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "noise-labs"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It raised a $7.1M seed round in January 2026 and its board lists an opening; its site refuses scripts, and no sale or shutdown is reported."
+  }
+}

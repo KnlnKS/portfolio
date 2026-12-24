@@ -1,0 +1,17 @@
+{
+  "name": "D3",
+  "description": "Onchain domain infrastructure",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "d3"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and hiring, it launched a product in April 2026, and no sale or shutdown is reported."
+  }
+}

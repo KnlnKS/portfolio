@@ -1,0 +1,17 @@
+{
+  "name": "Antares",
+  "description": "Factory-produced nuclear microreactors",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "antares"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It raised $465M at a $4B valuation in December 2026, and is hiring."
+  }
+}

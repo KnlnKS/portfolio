@@ -1,0 +1,13 @@
+{
+  "name": "Gitcoin",
+  "description": "Gitcoin is a DAO whose mission is to empower communities to fund their shared needs.",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It closed its software arm, Gitcoin Labs, in 2025, but its site is live with a 2026 footer and its DAO passed a 2026 budget."
+  }
+}

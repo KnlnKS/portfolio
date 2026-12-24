@@ -1,0 +1,17 @@
+{
+  "name": "Divine",
+  "description": "Blockchain-based unsecured lending",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "divineresearch"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

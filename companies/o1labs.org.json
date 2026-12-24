@@ -1,0 +1,17 @@
+{
+  "name": "O(1) Labs",
+  "description": "Crypto computing system",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "o1-labs-operating-corporation"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and no sale or shutdown is reported."
+  }
+}

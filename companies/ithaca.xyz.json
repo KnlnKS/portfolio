@@ -1,0 +1,13 @@
+{
+  "name": "Ithaca",
+  "description": "Open-source crypto development",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "acquired",
+    "why": "Tempo acquired Ithaca in October 2025 and its team joined Tempo; ithaca.xyz now forwards to its GitHub page."
+  }
+}

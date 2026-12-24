@@ -1,0 +1,13 @@
+{
+  "name": "Crown",
+  "description": "Redefining digital money in emerging markets. Issuer of BRLV, a BRL-backed stablecoin built for safety, liquidity, and compliance.\n",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, Paradigm led its $13.5M Series A in December 2025, and no sale is reported."
+  }
+}

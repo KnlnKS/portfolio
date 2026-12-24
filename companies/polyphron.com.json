@@ -1,0 +1,17 @@
+{
+  "name": "Polyphron",
+  "description": "AI-built, lab-grown human tissue for testing therapies",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "polyphron"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It raised an $81.5M Series A in December 2026, and is hiring."
+  }
+}

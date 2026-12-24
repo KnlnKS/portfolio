@@ -1,0 +1,13 @@
+{
+  "name": "Synthetix",
+  "description": "Synthetix is a derivatives liquidity protocol providing the backbone for derivatives trading in DeFi.\n",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Noble",
+  "description": "Purpose-built for digital dollars. Optimizing for the modern rewards economy. ",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 NASD Inc. footer, it launched its own chain in March 2026, and no sale is reported."
+  }
+}

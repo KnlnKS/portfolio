@@ -1,0 +1,17 @@
+{
+  "name": "Andromeda",
+  "description": "AI compute marketplace",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "andromeda"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It raised from Paradigm at a $1.5B valuation in March 2026, and is hiring."
+  }
+}

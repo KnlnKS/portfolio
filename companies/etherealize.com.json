@@ -1,0 +1,13 @@
+{
+  "name": "Etherealize",
+  "description": "Ethereum institutional finance platform",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with news from November 2026, and no sale or shutdown is reported."
+  }
+}

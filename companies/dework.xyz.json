@@ -1,0 +1,13 @@
+{
+  "name": "Dework",
+  "description": "Work and bounty platform",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "acquired",
+    "why": "Thrive Protocol acquired Dework in mid-2025, as Dework announced; one later report calls it a purchase of certain assets."
+  }
+}

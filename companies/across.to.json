@@ -1,0 +1,17 @@
+{
+  "name": "Across",
+  "description": "Intent-based crosschain bridge",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "risklabs"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live; its holders voted in 2026 to turn the DAO into a US company, AcrossCo, and no sale or shutdown is reported."
+  }
+}

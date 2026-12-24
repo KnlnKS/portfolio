@@ -1,0 +1,17 @@
+{
+  "name": "Zcash Open Development Lab",
+  "description": "Zcash developers",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "zodl"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Formed by the former Electric Coin Company team; it raised a $25M seed round in March 2026."
+  }
+}

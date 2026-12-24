@@ -1,0 +1,17 @@
+{
+  "name": "fab2",
+  "description": "Chip manufacturing infrastructure",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "fab2"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Formerly Atomic Semi; it raised a $500M Series A in September 2026."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Trade[XYZ]",
+  "description": "Decentralized trading platform",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live, and in October 2026 ICE agreed to operate its perpetuals in the US without buying the company."
+  }
+}

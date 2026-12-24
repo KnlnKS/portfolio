@@ -1,0 +1,17 @@
+{
+  "name": "Hyperliquid",
+  "description": "Financial trading platform",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "hyperliquid%20labs"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Hyperliquid Labs is self-funded and hiring; the listed Hyperliquid Strategies is a separate company that holds its token."
+  }
+}

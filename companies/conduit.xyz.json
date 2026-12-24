@@ -1,0 +1,15 @@
+{
+  "name": "Conduit",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "conduit"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and no sale or shutdown is reported; the Conduit that ServiceTitan bought in March 2026 is another company."
+  }
+}

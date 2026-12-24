@@ -1,0 +1,17 @@
+{
+  "name": "Succinct",
+  "description": "Zero-knowledge infrastructure",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "succinct"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Coinbase's Base adopted its proofs in May 2026, and no sale or shutdown is reported."
+  }
+}

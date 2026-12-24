@@ -1,0 +1,13 @@
+{
+  "name": "Rain",
+  "description": "Rain is a cryptocurrency brokerage and custodian servicing the Middle East, Turkey, and North Africa.",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and in March 2026 it bought Digital Ma'arefa; no sale of Rain itself is reported."
+  }
+}

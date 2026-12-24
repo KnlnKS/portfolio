@@ -1,0 +1,13 @@
+{
+  "name": "Matrixport",
+  "description": "Crypto financial services platform",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Matrixport renamed itself BIT in March 2026 and matrixport.com forwards to bit.com; it is weighing a US listing but has not listed, and no sale is reported."
+  }
+}

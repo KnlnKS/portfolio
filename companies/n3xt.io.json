@@ -1,0 +1,17 @@
+{
+  "name": "N3XT",
+  "description": "Crypto-enabled narrow bank",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "n3xt-jobs"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live, it joined Clear Markets' network as a dollar custodian in October 2026, and no sale or shutdown is reported."
+  }
+}

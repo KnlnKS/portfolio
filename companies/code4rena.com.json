@@ -1,0 +1,13 @@
+{
+  "name": "Code4rena",
+  "description": "Competitive smart contract audits",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "acquired",
+    "why": "Zellic acquired Code4rena in August 2024 and closed it in 2026."
+  }
+}

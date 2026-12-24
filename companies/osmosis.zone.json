@@ -1,0 +1,13 @@
+{
+  "name": "Osmosis",
+  "description": "Cross-chain AMM protocol",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer; Cosmos Hub voted down a merger in April 2026 and Osmosis said it would stay independent."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Euler",
+  "description": "Modular DeFi lending protocol",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer; Euler Technologies took over from Euler Labs as the protocol's service provider in November 2026, and no sale is reported."
+  }
+}

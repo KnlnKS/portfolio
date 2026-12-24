@@ -1,0 +1,15 @@
+{
+  "name": "Symbiotic",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "symbiotic"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "It launched Core V2 in July 2026, and no sale or shutdown is reported."
+  }
+}

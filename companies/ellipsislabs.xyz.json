@@ -1,0 +1,17 @@
+{
+  "name": "Ellipsis Labs",
+  "description": "Onchain exchange infrastructure",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "ellipsislabs"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and hiring, and no sale or shutdown is reported."
+  }
+}

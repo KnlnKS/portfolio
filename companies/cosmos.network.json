@@ -1,0 +1,17 @@
+{
+  "name": "Cosmos",
+  "description": "Interoperable blockchain ecosystem",
+  "describedBy": "paradigm",
+  "investors": [
+    "paradigm"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "cosmoslabs"
+  },
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Cosmos Labs, owned by the Interchain Foundation, runs it; its site is live and no sale or shutdown is reported."
+  }
+}
