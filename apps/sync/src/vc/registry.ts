@@ -7,6 +7,7 @@ import { battery } from "./battery.ts";
 import { bedrock } from "./bedrock.ts";
 import { bessemer } from "./bessemer.ts";
 import { bond } from "./bond.ts";
+import { capitalg } from "./capitalg.ts";
 import { coatue } from "./coatue.ts";
 import type { VcConnector } from "./connector.ts";
 import { contrary } from "./contrary.ts";
@@ -41,6 +42,7 @@ import { neo } from "./neo.ts";
 import { norwest } from "./norwest.ts";
 import { nventures } from "./nventures.ts";
 import { obvious } from "./obvious.ts";
+import { paradigm } from "./paradigm.ts";
 import { pear } from "./pear.ts";
 import { radical } from "./radical.ts";
 import { redpoint } from "./redpoint.ts";
@@ -117,4 +119,6 @@ export const investors: readonly VcConnector[] = [
   intelCapital,
   emergence,
   firstmark,
+  capitalg,
+  paradigm,
 ];

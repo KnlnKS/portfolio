@@ -34,6 +34,7 @@ Only what a connector cannot show.
 - **Battery**: websites appear only on company pages. The site answers about 40 pages a minute, then a Cloudflare 429; at 36 a minute all 100 were answered, so it is asked every 1.65 s. Its robots.txt asks a 600 s crawl delay (a day and a half a run), which is not kept.
 - **Bedrock**: companies are named only by logo alt text; Bitcoin is listed and is not a company. The site names five companies in all (December 2026).
 - **BOND**: `investments_kp` lists the partners' earlier Kleiner deals, which BOND did not make.
+- **CapitalG**: only exits (and new deals) carry a badge, so a company without one is held; companies bought out since (Coupa, New Relic, Ping Identity) carry none either.
 - **Coatue**, **Insight**, **Kleiner Perkins**: their only non-active status ("Exit", "Prior Investment", "Prior") covers IPOs and sales alike, so it is no status.
 - **Contrary**: Prismic holds 42 `portco` documents, and the `investments` list (48 rows) leaves out any company that has not agreed to be named (December 2026).
 - **CRV**: jobs.crv.com points at a Consider board that is gone.
@@ -50,6 +51,7 @@ Only what a connector cannot show.
 - **M12**: `stage-exited` means M12 left, not that the company did. Of the 30 checked in December 2026, 18 were sold (SGNL, Moondream, Arize, Guardrails, Wallaroo, Split, Prevedere, NextBillion.ai, HYAS, GroundTruth, Fordefi, Evisort; for parts, Tact.ai, Nautilus Labs, Hazy, Directly, CognitiveScale, CodeSee), 3 closed (Voodle, CNEX Labs, Bytewax), 7 run on (Webee, RapidSOS, Pickit, Mental Canvas, MedMe, env zero, Aqua) and Scuba and Artificial went quiet. Fourteen posts have no stage. The REST API has no websites; the grid's pages do.
 - **NEA**: statamic.nea.com and careers.nea.com answer scripts with a Cloudflare challenge. Its list files a SPAC listing or reverse merger under "IPO/Acquired", the shell named as the buyer ("Acquired by Social Capital Hedosophia II" for Opendoor), the same words as a later sale (3Com, Tableau). Of its 83 such entries, Opendoor, Wheels Up and Korro Bio were still listed under their own names in December 2026; they are set by hand.
 - **Neo**: its job board needs a login.
+- **Paradigm**: any page is also served as Markdown at its address plus `.md`, which gives every website; the HTML links some companies to a page of its own. It says nothing of how a company stands, but leaves out those it wrote off. `stage` in its page data is the round invested at.
 - **Radical**: the REST API keeps two companies the grid hides, so the grid decides who is listed.
 - **Redpoint**: the site hides 56 old exits (`display: false`), and `stage` is the round invested at, so nothing says who exited.
 - **Ribbit**, **Sequoia**: the data's URL is hashed and changes every deploy.

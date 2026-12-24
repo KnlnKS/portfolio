@@ -4,6 +4,7 @@ import { TestClock } from "effect/testing";
 
 import { DESCRIBED_BEST_BY, OWN_SITE } from "../src/companies.ts";
 import { WEBSITES } from "../src/overrides.ts";
+import { capitalgCompanies } from "../src/vc/capitalg.ts";
 import {
   exitIn,
   investor,
@@ -22,6 +23,7 @@ import { formOf, m12Status } from "../src/vc/m12.ts";
 import { madronaCompanies } from "../src/vc/madrona.ts";
 import { neaStatus } from "../src/vc/nea.ts";
 import { nextList } from "../src/vc/next.ts";
+import { paradigmCompanies } from "../src/vc/paradigm.ts";
 import { investors } from "../src/vc/registry.ts";
 import { sanityCompanies } from "../src/vc/sanity.ts";
 import { sapphireStatus } from "../src/vc/sapphire.ts";
@@ -195,6 +197,69 @@ describe("initializedStatus", () => {
         undefined,
       "Shopkick, a rewards app, was acquired by SK Telecom.": undefined,
     });
+  });
+});
+
+const capitalgCard = (name: string, href: string, badge = "") => `
+  <li><a class="card_4kO2y" href="${href}" aria-label="${name}">
+    ${badge && `<span class="badge_wlGpb size:tag">${badge}</span>`}
+    <span data-slot="find-name">${name}</span>
+  </a></li>`;
+
+describe("capitalgCompanies", () => {
+  it("lists a featured company once, and takes one as private unless its badge says how it left", () => {
+    const grid = [
+      capitalgCard("Stripe", "/portfolio/stripe/"),
+      capitalgCard("Mecka", "/portfolio/mecka/", "NEW"),
+      capitalgCard("Duolingo", "/portfolio/duolingo/", "IPO"),
+      capitalgCard("Looker", "https://cloud.google.com/looker", "ACQUIRED"),
+      capitalgCard("Vague", "https://vague.com/", "EXITED"),
+      capitalgCard("Stripe", "/portfolio/stripe/"),
+      '<a href="/insights/stripe/">Our investment in Stripe</a>',
+    ].join("");
+
+    expect(
+      capitalgCompanies(grid).map(({ key, name, status }) => [
+        name,
+        key,
+        status,
+      ])
+    ).toStrictEqual([
+      ["Stripe", "https://capitalg.com/portfolio/stripe/", "private"],
+      ["Mecka", "https://capitalg.com/portfolio/mecka/", "private"],
+      ["Duolingo", "https://capitalg.com/portfolio/duolingo/", "public"],
+      ["Looker", "https://cloud.google.com/looker", "acquired"],
+      ["Vague", "https://vague.com/", undefined],
+    ]);
+  });
+});
+
+describe("paradigmCompanies", () => {
+  it("reads each entry once by its website, without the token a name ends in", () => {
+    const page = [
+      "# Investments",
+      "- [Hyperliquid (HYPE)](https://app.hyperliquid.xyz/) — Trading platform",
+      "- [Trade[XYZ]](https://trade.xyz/) — Trading — onchain",
+      "- [Harmonic](https://harmonic.fun) — Reasoning lab",
+      "- [Harmonic](https://harmonic.gg/) — Block building",
+      "- [Ventuals (formerly Shadow)](http://ventuals.com/)",
+      "- [Hyperliquid (HYPE)](https://app.hyperliquid.xyz/) — Trading platform",
+      "[All Careers](/careers)",
+    ].join("\n");
+
+    expect(
+      paradigmCompanies(page).map(({ description, name, website }) => [
+        name,
+        website,
+        description,
+      ])
+    ).toStrictEqual([
+      ["Hyperliquid", "https://app.hyperliquid.xyz/", "Trading platform"],
+      ["Trade[XYZ]", "https://trade.xyz/", "Trading — onchain"],
+      ["Harmonic", "https://harmonic.fun", "Reasoning lab"],
+      ["Harmonic", "https://harmonic.gg/", "Block building"],
+      ["Ventuals (formerly Shadow)", "http://ventuals.com/", undefined],
+    ]);
   });
 });
 
