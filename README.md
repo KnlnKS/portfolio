@@ -64,7 +64,7 @@ Up to four requests run at once per host, 12 per cluster and 24 across Workday. 
 ## Sources
 
 - **Investors**: `apps/sync/src/vc`, one connector per firm. Two firms name no company on their sites (Benchmark, Tiger Global), so theirs are lists checked by hand. Each returns the firm's companies with a website and, where the firm runs a job board, links that hint at each company's applicant tracking system.
-- **Job boards**: `apps/sync/src/ats`, for Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover, Comeet, Workable, Workday, Breezy, SmartRecruiters, Deel, HiBob, Leapsome, Recruitee, Teamtailor and Work at a Startup. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it. A company has jobs only when a board is found.
+- **Job boards**: `apps/sync/src/ats`, for Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover, Comeet, Workable, Workday, Breezy, SmartRecruiters, Deel, HiBob, Leapsome, Recruitee, Teamtailor and Work at a Startup. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it. A company has jobs only when a board is found. A board that stops answering keeps its last jobs for a week.
 - **Places**: [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 
 Companies are merged by website domain. An investor lists each as `private`, `public`, `acquired` or `inactive` (shut down), or says nothing. The site lists a company only while it is private, public or acquired and has open jobs; one no investor labels stays off until a person checks it and records a `fallback`. A correction checked by hand goes in the company's record under `override`, which discovery never changes.
@@ -80,7 +80,7 @@ pnpm --filter @portfolio/web run plan      # preview
 pnpm run deploy                            # build and deploy
 ```
 
-In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records, failing when a firm’s page no longer reads as its connector expects, `sync.yml` runs the sync and deploys hourly and on every push to `main`, and `ci.yml` runs the gate on every push to `main` and every pull request. The sync needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
+In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records, failing when a firm’s page no longer reads as its connector expects, `sync.yml` runs the sync and deploys hourly and on every push to `main`, failing after the deploy when most boards on one system did not answer, and `ci.yml` runs the gate on every push to `main` and every pull request. The sync needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
 
 ```sh
 pnpm --filter @portfolio/web exec alchemy profile edit --add Cloudflare   # sign in to Cloudflare

@@ -55,6 +55,7 @@ export type Posting = typeof Posting.Type;
 export interface AtsConnector {
   readonly ats: Ats;
   readonly backup?: true;
+  readonly keepsLast?: true;
   readonly find: (html: string) => readonly string[];
   readonly leads?: (html: string) => readonly string[];
   readonly vouching?: (
@@ -72,6 +73,9 @@ export interface AtsConnector {
   >;
 }
 
+export const postingsFile = ({ ats, board }: BoardRef) =>
+  `postings/${ats}/${encodeURIComponent(board)}.json`;
+
 export const incremental = <Item extends { readonly id: string }, R>(
   ats: Ats,
   list: (board: string) => Effect.Effect<readonly Item[], SourceError, R>,
@@ -79,7 +83,7 @@ export const incremental = <Item extends { readonly id: string }, R>(
 ) =>
   Effect.fn(`${ats}.postings`)(function* postings(board: string) {
     const store = yield* Store;
-    const file = `postings/${ats}/${encodeURIComponent(board)}.json`;
+    const file = postingsFile({ ats, board });
     const fetched = new Map(
       ((yield* store.read(file, Schema.Array(Posting))) ?? []).map(
         (posting) => [posting.id, posting]

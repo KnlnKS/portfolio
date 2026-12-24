@@ -65,14 +65,14 @@ describe("fetchJson", () => {
 });
 
 const Revision = Schema.Struct({
-  answers: Schema.Literals([200, 200, 404, 429, 503]),
+  answers: Schema.Literals([200, 200, 403, 404, 429, 503]),
   pet: Schema.Literals(["rex", "tom"]),
   version: Schema.Literals(["v1", "v2", "v3"]),
 });
 
 describe("fetchJsonCached", () => {
   it.effect.prop(
-    "downloads an answer only when its ETag has changed, and keeps the last one while the source is busy or down",
+    "downloads an answer only when its ETag has changed, and keeps the last one until the source says there is none",
     { revisions: Schema.Array(Revision) },
     Effect.fnUntraced(function* runs({ revisions }) {
       const store = memory();
@@ -102,7 +102,6 @@ describe("fetchJsonCached", () => {
         current.set(url, { answers, version });
         const before = downloads;
         const last = kept.get(pet);
-        const unavailable = answers === 429 || answers === 503;
 
         const found = yield* Effect.match(fetchJsonCached(url, Pet), {
           onFailure: ({ status }) => status,
@@ -114,7 +113,7 @@ describe("fetchJsonCached", () => {
           expect(downloads - before).toBe(last === version ? 0 : 1);
           kept.set(pet, version);
         } else {
-          expect(found).toBe(unavailable && last ? last : answers);
+          expect(found).toBe(answers !== 404 && last ? last : answers);
         }
       }
     })

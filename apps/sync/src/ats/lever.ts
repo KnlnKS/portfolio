@@ -65,6 +65,7 @@ const endpoint = (board: string) => {
 
 export const lever: AtsConnector = {
   ats: "lever",
+  keepsLast: true,
   find: (html) =>
     matches(
       html,

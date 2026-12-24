@@ -44,6 +44,20 @@ export const SentAgainAfter = Context.Reference<Duration.Input | null>(
   { defaultValue: () => null }
 );
 
+export const OnLastAnswer = Context.Reference<Effect.Effect<void>>(
+  "OnLastAnswer",
+  { defaultValue: () => Effect.void }
+);
+
+export const usingLast = Effect.fnUntraced(function* usingLast<A>(
+  last: A,
+  warning: string
+) {
+  yield* Effect.logWarning(warning);
+  yield* yield* OnLastAnswer;
+  return last;
+});
+
 export const isMissing = (error: SourceError) =>
   error.status === NOT_FOUND || error.status === GONE;
 
@@ -226,11 +240,13 @@ export const fetchJsonCached = Effect.fn("fetchJsonCached")(function* cached<A>(
       ({ status }) => status === NOT_MODIFIED,
       () => Effect.succeed(kept.answer)
     ),
-    Effect.catchIf(isUnavailable, ({ status }) =>
-      Effect.as(
-        Effect.logWarning(`${url} answered ${status}; using its last answer`),
-        kept.answer
-      )
+    Effect.catchIf(
+      (error) => !isMissing(error),
+      (error) =>
+        usingLast(
+          kept.answer,
+          `${url} ${sourceFailure(error)}; using its last answer`
+        )
     )
   );
 });

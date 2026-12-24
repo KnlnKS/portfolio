@@ -88,6 +88,7 @@ const workplaceOf = ({ metadata }: Job) =>
 
 export const greenhouse: AtsConnector = {
   ats: "greenhouse",
+  keepsLast: true,
   find: (html) => [
     ...matches(
       html,

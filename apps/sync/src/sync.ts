@@ -1,15 +1,11 @@
-import { CompanyStatus, epochHour } from "@portfolio/core/domain";
+import { CompanyStatus, epochDay, epochHour } from "@portfolio/core/domain";
 import { Array, DateTime, Effect, Schema } from "effect";
 
-import {
-  COMPANIES_AT_ONCE,
-  countByAts,
-  readBoard,
-  warnUnread,
-} from "./board.ts";
+import { COMPANIES_AT_ONCE, countByAts } from "./board.ts";
 import { settleClaims } from "./claims.ts";
 import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
+import { failIfDown, openBoards } from "./last-read.ts";
 import { logosOf } from "./logos.ts";
 import { isPlaceholder, newestOfEach, placed, prepare } from "./normalize.ts";
 import { locator } from "./places.ts";
@@ -54,6 +50,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     .slice(0, options.limit);
   yield* Effect.logInfo(`${companies.length} companies to index`);
 
+  const boards = yield* openBoards(epochDay(millis));
   const read = yield* Effect.forEach(
     companies,
     Effect.fnUntraced(function* index({
@@ -66,16 +63,9 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       const postings =
         board === null
           ? []
-          : yield* readBoard(board).pipe(
-              Effect.map((all) =>
-                all.filter(
-                  ({ department, title }) =>
-                    owns(department) && !isPlaceholder(title)
-                )
-              ),
-              Effect.catch((error) =>
-                warnUnread(company.name, board, error).pipe(Effect.as([]))
-              )
+          : (yield* boards.read(company.name, board)).filter(
+              ({ department, title }) =>
+                owns(department) && !isPlaceholder(title)
             );
       return {
         board,
@@ -87,6 +77,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     }),
     { concurrency: COMPANIES_AT_ONCE }
   );
+  yield* boards.save;
   const onBoardOf = locate(read.flatMap(({ locations }) => locations));
   const found = read.map(({ board, company, guessed, jobs, locations }) => ({
     company,
@@ -115,4 +106,5 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     `Snapshot: ${written.jobs} jobs at ${written.companies} companies`,
     countByAts(results.map(({ ref }) => ref))
   );
+  yield* failIfDown(boards.down());
 });

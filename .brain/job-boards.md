@@ -19,7 +19,7 @@ Measured over 13,704 figures from some 1,250 boards (December 2026).
 
 ## Downloading only what changed (`http.ts`)
 
-- Greenhouse, Ashby and Lever answer `If-None-Match` with a 304; none can list jobs changed since a date. A kept answer also stands in when a board answers 429 or 5xx after retries, since Greenhouse refuses a dozen or so boards when syncs run close together; never for 404 or 410, which is how a board is known gone.
+- Greenhouse, Ashby and Lever answer `If-None-Match` with a 304; none can list jobs changed since a date. A kept answer also stands in when a board fails after retries, since Greenhouse refuses a dozen or so boards when syncs run close together; never for 404 or 410, which is how a board is known gone.
 - Node's fetch adds `Cache-Control: no-cache` to any `If-None-Match` request, and Lever then sends the whole board in 2 to 8 s. Sending `Cache-Control: max-age=0` gets a 304 in 0.15 s. One Lever request in fifteen still stalls 1 to 13 s, so a revalidation silent for 2 s is sent again.
 - A schema requires a field only when every answer carries it (Ashby's `compensationTiers`, all 16,432; `address`, all 34,804 jobs), so cached answers from before it was read stop decoding and are fetched again.
 

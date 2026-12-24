@@ -44,6 +44,12 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 - A board's answer is kept as its schema decoded it, which is 1.34 to 2.4 times smaller than the raw answer (n8n's Ashby board 1.15 MB against 1.91 MB, December 2026), so the file records the schema's shape and a schema that reads more fields fetches it again. Naming the file after the shape instead left every older shape's file behind: one worktree's cache reached 7,626 files and 2.0 GB, against 3,387 and 832 MB.
 - Homepages are read again after 30 days, a thirtieth of them a run: kept forever, an early read outlived the site. dragonfly.xyz stayed a Dragonfly portfolio company after it began forwarding to the firm's own dragonfly.com, and a homepage that once refused a script was never asked again.
 
+## A board that does not answer (`last-read.ts`)
+
+- Gem's API answered every board with a 503 from 18:07 UTC on 24 December 2026. The sync read that as 107 boards with no jobs: 97 companies and about 1,250 jobs left the site, their pages answered 404 with `noindex`, and the run was green. So a board's last jobs are shown until it is gone, for a week at most.
+- One board failing says little: in the 59 syncs before it, two Workday boards refused every time and one HiBob board once. Most of a system failing at once is an outage or a changed API, so that fails the run, after the deploy.
+- Greenhouse, Ashby, Lever and Workday keep their own last answers. Keeping their postings as well would store most of the cache (870 MB of answers) twice.
+
 ## Logos (`logos.ts`)
 
 Measured on 200 domains in December 2026, of which Google had no icon for 10. The first full run asked for 4,125 icons, found none for 57 and wrote 4,070 logos, 569 B each on average (2.3 MB), within the three minutes the sync already took.

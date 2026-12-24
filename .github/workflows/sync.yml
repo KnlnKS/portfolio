@@ -50,4 +50,6 @@ jobs:
           path: apps/sync/.cache
           key: sync-${{ github.run_id }}
 
-      - run: pnpm run deploy --yes --no-input
+      - name: Deploy the snapshot, even of a sync that failed after writing it
+        if: ${{ !cancelled() && hashFiles('apps/web/public/data/overview.json') != '' }}
+        run: pnpm run deploy --yes --no-input

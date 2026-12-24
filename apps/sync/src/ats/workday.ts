@@ -1,8 +1,18 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Effect, Schema } from "effect";
+import { Clock, Effect, Schema } from "effect";
 
-import { broken, fetchJson, isMissing, maybe, sourceFailure } from "../http.ts";
+import {
+  OnLastAnswer,
+  broken,
+  fetchJson,
+  isMissing,
+  maybe,
+  sourceFailure,
+  usingLast,
+} from "../http.ts";
+import type { SourceError } from "../http.ts";
 import { Store } from "../store.ts";
+import { isMaintenance } from "../workday-client.ts";
 import { Posting, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { Listed, workdaySearch } from "./workday-search.ts";
@@ -202,13 +212,15 @@ const refresh = Effect.fn("workday.refresh")(function* refresh(
     Effect.onError(save),
     Effect.catchIf(
       (error) => !isMissing(error) && published.length > 0,
-      (error) =>
-        Effect.as(
-          Effect.logWarning(
-            `${board} ${sourceFailure(error)}. Keeping its last complete board`
-          ),
-          published
-        )
+      Effect.fnUntraced(function* keepLast(error: SourceError) {
+        const last = usingLast(
+          published,
+          `${board} ${sourceFailure(error)}. Keeping its last complete board`
+        );
+        return yield* isMaintenance(yield* Clock.currentTimeMillis)
+          ? Effect.provideService(last, OnLastAnswer, Effect.void)
+          : last;
+      })
     )
   );
 });
@@ -217,6 +229,7 @@ export const backfillWorkday = (board: string) => refresh(board, "backfill");
 
 export const workday: AtsConnector = {
   ats: "workday",
+  keepsLast: true,
   find: (html) => boardsIn(html).map(({ board }) => board),
   hiring: (board) =>
     open(board).pipe(

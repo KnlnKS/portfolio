@@ -24,7 +24,7 @@ const GLOBAL_CONCURRENCY = 24;
 const MAX_PAUSE = 15 * 60_000;
 const PACIFIC = DateTime.zoneMakeNamedUnsafe("America/Los_Angeles");
 
-const maintenance = (time: number) => {
+export const isMaintenance = (time: number) => {
   const { weekDay, hour } = DateTime.toParts(
     DateTime.setZone(DateTime.makeUnsafe(time), PACIFIC)
   );
@@ -137,7 +137,7 @@ export const workdayRequests = (
       if (deadline(limits, host) > now) {
         return defer(TOO_MANY_REQUESTS);
       }
-      if (maintenance(now)) {
+      if (isMaintenance(now)) {
         return defer(UNAVAILABLE);
       }
       turns.next = now + RECOVERY_INTERVAL;
