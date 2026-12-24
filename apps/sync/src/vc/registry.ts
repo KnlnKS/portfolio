@@ -5,9 +5,11 @@ import { atomico } from "./atomico.ts";
 import { bainCapitalVentures } from "./bain-capital-ventures.ts";
 import { battery } from "./battery.ts";
 import { bedrock } from "./bedrock.ts";
+import { benchmark } from "./benchmark.ts";
 import { bessemer } from "./bessemer.ts";
 import { bond } from "./bond.ts";
 import { capitalg } from "./capitalg.ts";
+import { ciscoInvestments } from "./cisco-investments.ts";
 import { coatue } from "./coatue.ts";
 import type { VcConnector } from "./connector.ts";
 import { contrary } from "./contrary.ts";
@@ -21,6 +23,7 @@ import { felicis } from "./felicis.ts";
 import { firstRound } from "./first-round.ts";
 import { firstmark } from "./firstmark.ts";
 import { foundersFund } from "./founders-fund.ts";
+import { generalAtlantic } from "./general-atlantic.ts";
 import { generalCatalyst } from "./general-catalyst.ts";
 import { greylock } from "./greylock.ts";
 import { gv } from "./gv.ts";
@@ -36,6 +39,7 @@ import { lightspeed } from "./lightspeed.ts";
 import { lux } from "./lux.ts";
 import { m12 } from "./m12.ts";
 import { madrona } from "./madrona.ts";
+import { matrix } from "./matrix.ts";
 import { menlo } from "./menlo.ts";
 import { nea } from "./nea.ts";
 import { neo } from "./neo.ts";
@@ -44,6 +48,7 @@ import { nventures } from "./nventures.ts";
 import { obvious } from "./obvious.ts";
 import { paradigm } from "./paradigm.ts";
 import { pear } from "./pear.ts";
+import { qualcommVentures } from "./qualcomm-ventures.ts";
 import { radical } from "./radical.ts";
 import { redpoint } from "./redpoint.ts";
 import { ribbit } from "./ribbit.ts";
@@ -56,6 +61,7 @@ import { southParkCommons } from "./south-park-commons.ts";
 import { spark } from "./spark.ts";
 import { threshold } from "./threshold.ts";
 import { thrive } from "./thrive.ts";
+import { tigerGlobal } from "./tiger-global.ts";
 import { unionSquareVentures } from "./union-square-ventures.ts";
 import { yCombinator } from "./y-combinator.ts";
 import { zeev } from "./zeev.ts";
@@ -121,4 +127,10 @@ export const investors: readonly VcConnector[] = [
   firstmark,
   capitalg,
   paradigm,
+  generalAtlantic,
+  ciscoInvestments,
+  qualcommVentures,
+  matrix,
+  benchmark,
+  tigerGlobal,
 ];

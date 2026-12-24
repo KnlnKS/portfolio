@@ -151,7 +151,8 @@ export const mergeCompanies = (
         !domain ||
         firms.has(domain) ||
         !name ||
-        (hasExited(status) && !isOnOwnSite({ domain, names }))
+        ((listed.exited || hasExited(status)) &&
+          !isOnOwnSite({ domain, names }))
       ) {
         continue;
       }

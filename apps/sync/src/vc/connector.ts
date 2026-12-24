@@ -35,6 +35,7 @@ export const PortfolioCompany = Schema.Struct({
   consider: Schema.optional(ConsiderListing),
   copy: Schema.optional(Schema.Literals(["getro", "consider"])),
   description: Schema.optional(Schema.String),
+  exited: Schema.optional(Schema.Boolean),
   hints: Schema.optional(Schema.Array(Schema.String)),
   name: Schema.String,
   status: Schema.optional(ListedStatus),
@@ -62,6 +63,12 @@ export const investor = (name: string, url: string): Firm => {
   }
   return { domain, name, slug: slugify(name), url };
 };
+
+export const checkedByHand = (websites: Readonly<Record<string, string>>) =>
+  Object.entries(websites).map(([name, website]): PortfolioCompany => ({
+    name,
+    website,
+  }));
 
 const FITS = { least: 40, most: 160 };
 const CUT = /(?:…|\.\.\.)$/u;
@@ -112,6 +119,7 @@ type Sourced<A, R> = Effect.Effect<A, SourceError, R>;
 
 export interface Listed {
   readonly description?: string | undefined;
+  readonly exited?: boolean | undefined;
   readonly key: string;
   readonly name: string;
   readonly status?: ListedStatus | undefined;

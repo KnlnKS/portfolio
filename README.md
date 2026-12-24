@@ -1,6 +1,6 @@
 # Portfolio
 
-A job board for venture-backed companies. It reads the portfolios of 52 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
+A job board for venture-backed companies. It reads the portfolios of 66 venture firms, finds each company's own job board, and indexes every open role into one fast, searchable list.
 
 ## How it works
 
@@ -63,7 +63,7 @@ Up to four requests run at once per host, 12 per cluster and 24 across Workday. 
 
 ## Sources
 
-- **Investors**: `apps/sync/src/vc`, one connector per firm. Each returns the firm's companies with a website and, where the firm runs a job board, links that hint at each company's applicant tracking system.
+- **Investors**: `apps/sync/src/vc`, one connector per firm. Two firms name no company on their sites (Benchmark, Tiger Global), so theirs are lists checked by hand. Each returns the firm's companies with a website and, where the firm runs a job board, links that hint at each company's applicant tracking system.
 - **Job boards**: `apps/sync/src/ats`, for Greenhouse, Lever, Ashby, Rippling, Gem, BambooHR, Dover, Comeet, Workable, Workday, Breezy, SmartRecruiters, Deel, HiBob, Leapsome, Recruitee, Teamtailor and Work at a Startup. `detect.ts` finds a company's board from those hints, then its website, then by guessing a board id and checking who owns it. A company has jobs only when a board is found.
 - **Places**: [GeoNames](https://www.geonames.org/) (CC BY 4.0). `apps/sync/src/places.ts` reads each job's free-text location against it, so every spelling of a city is one place, filed under its state, country and region.
 

@@ -6,8 +6,13 @@ import { Reading } from "../src/board.ts";
 import { discover } from "../src/discover.ts";
 import { Records, UNSEARCHED } from "../src/records.ts";
 import type { CompanyRecord } from "../src/records.ts";
+import { accel } from "../src/vc/accel.ts";
 import { ConsiderBoards } from "../src/vc/consider.ts";
+import { insight } from "../src/vc/insight.ts";
+import { southParkCommons } from "../src/vc/south-park-commons.ts";
 import { memory, refuse, web } from "./support.ts";
+
+const FIRMS = [insight, southParkCommons, accel];
 
 const ACME: CompanyRecord = {
   ...UNSEARCHED,
@@ -49,7 +54,7 @@ const discovered = (
         records.write(domain, record)
       );
       const ended = yield* Effect.exit(
-        Effect.repeat(discover(), { times: runs - 1 })
+        Effect.repeat(discover(FIRMS), { times: runs - 1 })
       );
       return { exit: ended, kept: yield* records.read };
     }).pipe(

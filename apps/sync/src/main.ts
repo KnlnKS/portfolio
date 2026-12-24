@@ -10,6 +10,7 @@ import { Records } from "./records.ts";
 import { Store } from "./store.ts";
 import { sync } from "./sync.ts";
 import { ConsiderBoards } from "./vc/consider.ts";
+import { investors } from "./vc/registry.ts";
 
 const run = Command.make(
   "sync",
@@ -54,7 +55,7 @@ const backfill = Command.make(
   )
 );
 
-const find = Command.make("discover", {}, () => discover()).pipe(
+const find = Command.make("discover", {}, () => discover(investors)).pipe(
   Command.withDescription(
     "Read every investor's portfolio and record each company and its board"
   )

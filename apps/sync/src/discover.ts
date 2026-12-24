@@ -25,7 +25,6 @@ import type { CompanyRecord } from "./records.ts";
 import { remembered } from "./store.ts";
 import { domainOf } from "./url.ts";
 import type { PortfolioCompany, VcConnector } from "./vc/connector.ts";
-import { investors } from "./vc/registry.ts";
 
 const PROGRESS_EVERY = 500;
 const HOMEPAGE_DAYS = 30;
@@ -160,7 +159,9 @@ const failIfChanged = (firms: readonly string[]) =>
         `The pages of ${firms.join(", ")} no longer read as their connectors expect. Every record is written, but these firms' new companies and exits are missed until they are read again. Fix: match each firm's connector in apps/sync/src/vc to its pages.`
       );
 
-export const discover = Effect.fn("discover")(function* discover() {
+export const discover = Effect.fn("discover")(function* discover(
+  investors: readonly VcConnector[]
+) {
   const records = yield* Records;
   const today = epochDay(DateTime.toEpochMillis(yield* DateTime.now));
   const known = yield* records.read;

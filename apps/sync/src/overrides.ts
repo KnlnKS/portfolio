@@ -1,6 +1,24 @@
 export const WEBSITES: Readonly<
   Record<string, Readonly<Record<string, string>>>
 > = {
+  "cisco-investments": {
+    "https://www.ciscoinvestments.com/portfolio/actioniq": "actioniq.com",
+    "https://www.ciscoinvestments.com/portfolio/anthropic": "anthropic.com",
+    "https://www.ciscoinvestments.com/portfolio/blind": "teamblind.com",
+    "https://www.ciscoinvestments.com/portfolio/corellium": "corellium.com",
+    "https://www.ciscoinvestments.com/portfolio/dremio": "dremio.com",
+    "https://www.ciscoinvestments.com/portfolio/edge-delta": "edgedelta.com",
+    "https://www.ciscoinvestments.com/portfolio/hashicorp": "hashicorp.com",
+    "https://www.ciscoinvestments.com/portfolio/hunters": "hunters.security",
+    "https://www.ciscoinvestments.com/portfolio/kumu-networks":
+      "kumunetworks.com",
+    "https://www.ciscoinvestments.com/portfolio/qunnect": "qunnect.inc",
+    "https://www.ciscoinvestments.com/portfolio/rangeforce": "rangeforce.com",
+    "https://www.ciscoinvestments.com/portfolio/sgnl": "sgnl.ai",
+    "https://www.ciscoinvestments.com/portfolio/strongdm": "strongdm.com",
+    "https://www.ciscoinvestments.com/portfolio/theta-lake": "thetalake.com",
+    "https://www.ciscoinvestments.com/portfolio/wabbi": "wabbisoft.com",
+  },
   emergence: {
     "https://www.emcap.com/portfolio/bill": "bill.com",
     "https://www.emcap.com/portfolio/bland": "bland.ai",

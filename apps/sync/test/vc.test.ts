@@ -4,7 +4,10 @@ import { TestClock } from "effect/testing";
 
 import { DESCRIBED_BEST_BY, OWN_SITE } from "../src/companies.ts";
 import { WEBSITES } from "../src/overrides.ts";
+import { companyDomain } from "../src/url.ts";
+import { benchmark } from "../src/vc/benchmark.ts";
 import { capitalgCompanies } from "../src/vc/capitalg.ts";
+import { ciscoCompanies } from "../src/vc/cisco-investments.ts";
 import {
   exitIn,
   investor,
@@ -14,20 +17,28 @@ import {
   text,
   withBoard,
 } from "../src/vc/connector.ts";
-import type { PortfolioCompany } from "../src/vc/connector.ts";
+import type { PortfolioCompany, VcConnector } from "../src/vc/connector.ts";
 import { ConsiderBoards, consider, considerHints } from "../src/vc/consider.ts";
 import { crvStatus } from "../src/vc/crv.ts";
+import { generalAtlantic } from "../src/vc/general-atlantic.ts";
 import { gvStatus } from "../src/vc/gv.ts";
 import { initializedStatus } from "../src/vc/initialized.ts";
 import { formOf, m12Status } from "../src/vc/m12.ts";
 import { madronaCompanies } from "../src/vc/madrona.ts";
+import { matrix } from "../src/vc/matrix.ts";
 import { neaStatus } from "../src/vc/nea.ts";
 import { nextList } from "../src/vc/next.ts";
 import { paradigmCompanies } from "../src/vc/paradigm.ts";
+import {
+  qualcommStatus,
+  qualcommVentures,
+  qualcommWebsite,
+} from "../src/vc/qualcomm-ventures.ts";
 import { investors } from "../src/vc/registry.ts";
 import { sanityCompanies } from "../src/vc/sanity.ts";
 import { sapphireStatus } from "../src/vc/sapphire.ts";
 import { southParkCommons } from "../src/vc/south-park-commons.ts";
+import { tigerGlobal } from "../src/vc/tiger-global.ts";
 import { webflow } from "../src/vc/webflow.ts";
 import { wordpress } from "../src/vc/wordpress.ts";
 import {
@@ -262,6 +273,228 @@ describe("paradigmCompanies", () => {
       ["Ventuals (formerly Shadow)", "http://ventuals.com/", undefined],
     ]);
   });
+});
+
+const portfolioFrom = (
+  { portfolio }: VcConnector,
+  pages: Record<string, string>
+) => {
+  const site = web(({ url }) => {
+    const page = pages[url];
+    return page === undefined ? refuse(404) : new Response(page);
+  });
+  return portfolio.pipe(
+    Effect.provide([site.layer, memory().layer, ConsiderBoards.layer])
+  );
+};
+
+const generalAtlanticItem = (name: string, website: string, exit: string) => `
+  <div class="investments-item">
+    <figure class="investments-item__company"><img alt="${name}"></figure>
+    <p class="investments-item__description">${name} builds.<br>
+      <a class="view-site" href="${website}">View Site</a></p>
+    <p class="investments-item__exit">${exit}</p>
+  </div>`;
+
+describe("generalAtlantic", () => {
+  it.effect(
+    "follows the page numbers to the last, and takes an exit in 1970 as none and a later one as no status",
+    () =>
+      Effect.gen(function* everyPage() {
+        const page = "https://www.generalatlantic.com/investments/?pg=";
+        const companies = yield* portfolioFrom(generalAtlantic, {
+          [`${page}1`]: `${generalAtlanticItem("Starian", " https://starian.com.br/", "1970")}
+            <div class="pagination"><a data-page="2">Load More</a></div>`,
+          [`${page}2`]: generalAtlanticItem(
+            "Torex Retail",
+            "https://www.oracle.com/hospitality",
+            "2012"
+          ),
+        });
+        expect(
+          companies.map(({ description, ...company }) => ({
+            ...company,
+            description: text(description ?? ""),
+          }))
+        ).toStrictEqual([
+          {
+            description: "Starian builds.",
+            exited: false,
+            name: "Starian",
+            status: "private",
+            website: "https://starian.com.br/",
+          },
+          {
+            description: "Torex Retail builds.",
+            exited: true,
+            name: "Torex Retail",
+            status: undefined,
+            website: "https://www.oracle.com/hospitality",
+          },
+        ]);
+      })
+  );
+});
+
+const ciscoCard = (name: string, type: string, standing: string) => `
+  <div class="portfolio-card" data-investment_type="${type}" data-investment_status="${standing}">
+    <a href="/portfolio/${name}"><img alt="${name} logo"></a>
+  </div>`;
+
+describe("ciscoCompanies", () => {
+  it("leaves out the funds Cisco backs, however they are filed, and takes an exit as no status", () => {
+    const grid = [
+      ciscoCard("Cohere", "direct_investment", "active"),
+      ciscoCard("Elastica", "direct_investment", "exit"),
+      ciscoCard("Lyra Fund II", "vc_fund", "active"),
+      ciscoCard("Walden International", "direct_investment", "active"),
+    ].join("");
+
+    expect(ciscoCompanies(grid)).toStrictEqual([
+      {
+        exited: false,
+        key: "https://www.ciscoinvestments.com/portfolio/Cohere",
+        name: "Cohere",
+        status: "private",
+      },
+      {
+        exited: true,
+        key: "https://www.ciscoinvestments.com/portfolio/Elastica",
+        name: "Elastica",
+        status: undefined,
+      },
+    ]);
+  });
+});
+
+describe("qualcommStatus", () => {
+  it("takes the latest of the statuses a company is filed under, in either order", () => {
+    const active = "company-status-active";
+    expect(
+      [
+        [active],
+        [active, "company-status-ipo"],
+        ["company-status-ipo", active],
+        ["company-status-ipo", "company-status-acquired"],
+        ["company-sector-ai"],
+      ].map(qualcommStatus)
+    ).toStrictEqual(["private", "public", "public", "acquired", undefined]);
+  });
+});
+
+const websitePrintedAs = (address: string) =>
+  qualcommWebsite(
+    `<h2>Orbital</h2><p>${address}</p><p><a href="https://news.com">News</a></p>`
+  );
+
+describe("qualcommWebsite", () => {
+  it("takes the address's own link, not the ones the site's editor made of its letters", () => {
+    expect(
+      websitePrintedAs(
+        '<a href="http://www.ring.com">ww</a><a href="http://orbital.cn/">w.orbital.com</a>'
+      )
+    ).toBe("http://orbital.cn/");
+  });
+
+  it("takes the address as printed when no link leads to a company", () => {
+    expect(
+      [
+        '<a href="https://zoom.us/">www. orbital.co m</a>',
+        '<a href="https://https://www.orbital.com/">www.orbital.com</a>',
+        '<a href="https://www.crunchbase.com/organization/orbital">www.orbital.com</a>',
+      ].map(websitePrintedAs)
+    ).toStrictEqual(Array.from({ length: 3 }, () => "www.orbital.com"));
+  });
+
+  it("gives none when no address follows the name", () => {
+    expect(
+      qualcommWebsite("<h2>Orbital</h2><ul><li>Active</li></ul>")
+    ).toBeUndefined();
+  });
+});
+
+describe("qualcommVentures", () => {
+  it.effect("reads a post whose description is missing", () =>
+    Effect.gen(function* bare() {
+      const site = web(() =>
+        Response.json([
+          {
+            class_list: ["company-status-active"],
+            content: { rendered: "<h2>Orbital</h2><p>www.orbital.com</p>" },
+            title: { rendered: "Orbital" },
+            yoast_head_json: [],
+          },
+        ])
+      );
+      const companies = yield* qualcommVentures.portfolio.pipe(
+        Effect.provide([site.layer, memory().layer, ConsiderBoards.layer])
+      );
+      expect(companies).toStrictEqual([
+        {
+          description: undefined,
+          name: "Orbital",
+          status: "private",
+          website: "www.orbital.com",
+        },
+      ]);
+    })
+  );
+});
+
+const matrixRow = (name: string, website: string, categories: string[]) => `
+  <div data-item="all">
+    <a class="text-size-large" href="${website}">${name}</a>
+    ${categories.map((category) => `<div fs-list-field="category">${category}</div>`).join("")}
+  </div>`;
+
+describe("matrix", () => {
+  it.effect(
+    "reads how a company left from its categories, and one that has not as private",
+    () =>
+      Effect.gen(function* exits() {
+        const companies = yield* portfolioFrom(matrix, {
+          "https://matrix.vc/": `<div><div class="main-investments-list" data-list="all">
+            ${matrixRow("Canva", "https://www.canva.com/", ["B2B", "AI"])}
+            ${matrixRow("Veritas", "https://www.fool.com/veritas", ["Infrastructure", "IPO"])}
+            ${matrixRow("JBoss", "https://www.redhat.com/", ["Acquired", "B2B"])}
+          </div></div>`,
+        });
+        expect(companies).toStrictEqual([
+          {
+            exited: false,
+            name: "Canva",
+            status: "private",
+            website: "https://www.canva.com/",
+          },
+          {
+            exited: true,
+            name: "Veritas",
+            status: "public",
+            website: "https://www.fool.com/veritas",
+          },
+          {
+            exited: true,
+            name: "JBoss",
+            status: "acquired",
+            website: "https://www.redhat.com/",
+          },
+        ]);
+      })
+  );
+});
+
+describe("the firms whose companies are checked by hand", () => {
+  it.effect("give each company once, by a domain that can identify it", () =>
+    Effect.gen(function* domains() {
+      for (const firm of [benchmark, tigerGlobal]) {
+        const websites = (yield* portfolioFrom(firm, {})).map(
+          ({ website }) => website
+        );
+        expect(websites.map(companyDomain)).toStrictEqual(websites);
+        expect(new Set(websites).size).toBe(websites.length);
+      }
+    })
+  );
 });
 
 const madronaCard = (name: string, journey: string) => `

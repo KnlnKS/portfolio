@@ -34,8 +34,10 @@ Only what a connector cannot show.
 - **Bain Capital Ventures**: more companies load through a server action whose id changes every deploy. Its board is all of Bain Capital's; private equity holdings are tagged `bain-pe` and left out, and asking for `bain-ventures` alone returns one company.
 - **Battery**: websites appear only on company pages. The site answers about 40 pages a minute, then a Cloudflare 429; at 36 a minute all 100 were answered, so it is asked every 1.65 s. Its robots.txt asks a 600 s crawl delay (a day and a half a run), which is not kept.
 - **Bedrock**: companies are named only by logo alt text; Bitcoin is listed and is not a company. The site names five companies in all (December 2026).
+- **Benchmark**, **Tiger Global**: neither names a company on its site or its `jobs.`, `careers.` and `talent.` subdomains, so both are lists made by hand on 24 December 2026, partial and dated: a new deal shows only when someone adds it. A company is on one because it says so itself (its job ads, site or press releases) or because an SEC filing does: a Form D naming a partner as director while at the firm, or an S-1 or F-1 listing the firm's funds as holders. No aggregator was used. Companies sold or shut were left out unless another firm here lists them. PR Newswire's robots.txt closes its search, so releases were found by web search. A partner's filings follow the person: Fixel's are Tiger's only before 2020, and Puttagunta's before 2018 are NEA's.
 - **BOND**: `investments_kp` lists the partners' earlier Kleiner deals, which BOND did not make.
 - **CapitalG**: only exits (and new deals) carry a badge, so a company without one is held; companies bought out since (Coupa, New Relic, Ping Identity) carry none either.
+- **Cisco Investments**: "exit" covers sales and listings alike, and Anthropic and Dremio carry it too, so it is no status. The page marks 36 entries as funds and files three more (Capnamic, Monk's Hill, Walden) as companies. Four company pages write their link as `https://%20www…` and others link nothing; those websites are checked by hand (December 2026).
 - **Coatue**, **Insight**, **Kleiner Perkins**: their only non-active status ("Exit", "Prior Investment", "Prior") covers IPOs and sales alike, so it is no status.
 - **Contrary**: Prismic holds 42 `portco` documents, and the `investments` list (48 rows) leaves out any company that has not agreed to be named (December 2026).
 - **CRV**: jobs.crv.com points at a Consider board that is gone.
@@ -44,15 +46,18 @@ Only what a connector cannot show.
 - **First Round**: its Consider board forwards to a sign-in, but the page still carries the session the search accepts without an account (December 2026). If that closes, the firm reads as down.
 - **FirstMark**: firstmark.com answers every script, robots.txt included, with a Cloudflare challenge (403); read from its Getro board.
 - **Founders Fund**: WordPress holds 64 companies; the three without a website link are not indexed (December 2026).
+- **General Atlantic**: an exit year of 1970 means it still holds the company. A later year says General Atlantic left, not how, so it is no status, and a held company may be public (ATOSS, Alkami, Riskified); those with a job board were set by hand in December 2026. The REST API has no websites; the listing pages do. Some exits link to the buyer (Torex to Oracle, Patni to Capgemini).
 - **GV**: `acquiredBy` may name the company's own purchase ("NASDAQ: RVMD, Acquired EQRx 2023"), which `gvStatus` sets aside, or a buyer with no verb, which is no status.
 - **ICONIQ**, **Initialized**: some sold companies link to their buyer.
 - **Index**: the slot after a name mixes tickers, acquirers and former names, so only a ticker is trusted.
 - **Intel Capital**: a company's website and words come only from the `portfolio_modal` admin-ajax call, which answers "Direct access not allowed" with a 200 unless it carries both the `X-Requested-With` and `Referer` its page script sends. The portfolio lists only current holdings.
 - **Insight**: the server fixes 12 a page, about 160 requests a run. Cloudflare answers bursts with a 429 and refuses everything for about ten minutes; one request every 1.5 s got all 170. Responses are JSON encoded inside a JSON string, and `/wp-json/` answers with a page asking automated tools to stop.
 - **M12**: `stage-exited` means M12 left, not that the company did. Of the 30 checked in December 2026, 18 were sold (SGNL, Moondream, Arize, Guardrails, Wallaroo, Split, Prevedere, NextBillion.ai, HYAS, GroundTruth, Fordefi, Evisort; for parts, Tact.ai, Nautilus Labs, Hazy, Directly, CognitiveScale, CodeSee), 3 closed (Voodle, CNEX Labs, Bytewax), 7 run on (Webee, RapidSOS, Pickit, Mental Canvas, MedMe, env zero, Aqua) and Scuba and Artificial went quiet. Fourteen posts have no stage. The REST API has no websites; the grid's pages do.
+- **Matrix**: most exits link to a news story or the buyer, so 50 of the 147 listed are dropped (December 2026). A company with no mark is held, though Hashboard was sold in 2025, and "IPO" stays after a later sale (Markforged).
 - **NEA**: statamic.nea.com and careers.nea.com answer scripts with a Cloudflare challenge. Its list files a SPAC listing or reverse merger under "IPO/Acquired", the shell named as the buyer ("Acquired by Social Capital Hedosophia II" for Opendoor), the same words as a later sale (3Com, Tableau). Of its 83 such entries, Opendoor, Wheels Up and Korro Bio were still listed under their own names in December 2026; they are set by hand.
 - **Neo**: its job board needs a login.
 - **Paradigm**: any page is also served as Markdown at its address plus `.md`, which gives every website; the HTML links some companies to a page of its own. It says nothing of how a company stands, but leaves out those it wrote off. `stage` in its page data is the round invested at.
+- **Qualcomm Ventures**: a company's website is the address printed under its name. The editor turned letters inside some addresses into links to ring.com and zoom.us, so those two are never taken. Two posts carry two statuses, 16 of 256 have no website, and a post without a description sends `yoast_head_json` as an empty list (December 2026).
 - **Radical**: the REST API keeps two companies the grid hides, so the grid decides who is listed.
 - **Redpoint**: the site hides 56 old exits (`display: false`), and `stage` is the round invested at, so nothing says who exited.
 - **Ribbit**, **Sequoia**: the data's URL is hashed and changes every deploy.
@@ -67,4 +72,4 @@ Only what a connector cannot show.
 
 ## Firms checked and not read (December 2026)
 
-Tiger Global, Sutter Hill Ventures and Benchmark name no company on their sites or `jobs.`, `careers.` and `talent.` subdomains. The OpenAI Startup Fund names four, in news posts last updated December 2023.
+Sutter Hill Ventures names no company on its site or its `jobs.`, `careers.` and `talent.` subdomains. The OpenAI Startup Fund names four, in news posts last updated December 2023.

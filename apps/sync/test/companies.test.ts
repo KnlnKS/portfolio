@@ -166,6 +166,31 @@ describe("mergeCompanies", () => {
     ]);
   });
 
+  it("lists a company its investor has left only when the link is to its own site", () => {
+    const merged = mergeCompanies(
+      [
+        portfolio("a", [
+          { exited: true, name: "Elastica", website: "symantec.com" },
+          {
+            exited: true,
+            name: "Airvana",
+            status: "public",
+            website: "commscope.com",
+          },
+          { exited: true, name: "SAIC", website: "saic.com" },
+          { exited: false, name: "Luma AI", website: "lumalabs.ai" },
+          { name: "Lightforce", website: "lf.co" },
+        ]),
+      ],
+      NO_ALIASES
+    );
+    expect(merged.map(({ domain }) => domain).toSorted()).toStrictEqual([
+      "lf.co",
+      "lumalabs.ai",
+      "saic.com",
+    ]);
+  });
+
   it("lists no investor as a portfolio company", () => {
     const merged = mergeCompanies(
       [
