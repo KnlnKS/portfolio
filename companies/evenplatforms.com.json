@@ -5,5 +5,9 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-23"
+  "searched": "2026-12-23",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live, takes quote requests for machined parts and invites applications by email, and no sale or closure is reported. The Ashby board even belongs to EVEN, a music company."
+  }
 }

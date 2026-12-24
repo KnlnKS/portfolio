@@ -5,5 +5,9 @@
   "investors": [
     "ribbit-capital"
   ],
-  "searched": "2026-12-22"
+  "searched": "2026-12-22",
+  "override": {
+    "fallback": "private",
+    "why": "It announced a $100 million Series B led by Ribbit in December 2026, and its site lists open roles on its own pages."
+  }
 }

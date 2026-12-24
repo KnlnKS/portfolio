@@ -5,5 +5,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-20"
+  "searched": "2026-12-20",
+  "override": {
+    "fallback": "private",
+    "why": "AstraZeneca bought only its affiliate TeneoTwo in 2022; Ancora kept TeneoFour and TeneoTen, and a paper of October 2025 says it still owns TeneoFour's antibody TNB-738. Its site is up but has no news since August 2022, and no sale or closure of Ancora itself is reported."
+  }
 }
