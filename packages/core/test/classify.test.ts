@@ -1,6 +1,10 @@
 import { describe, expect, it } from "@effect/vitest";
 
-import { classifyFunction, describedWorkplace } from "../src/classify.ts";
+import {
+  classifyFunction,
+  describedWorkplace,
+  settledWorkplace,
+} from "../src/classify.ts";
 
 describe("classifyFunction", () => {
   it.each([
@@ -134,8 +138,11 @@ describe("describedWorkplace", () => {
         "We are a remote-first company.",
         "Our team is fully distributed.",
         "This role can be held from one of our US hubs or remotely in the United States.",
+        "A remote opportunity for nurses.",
+        "This opportunity is remote.",
+        "The position can be performed remotely.",
       ].map(describedWorkplace)
-    ).toStrictEqual(Array.from({ length: 4 }, () => "remote"));
+    ).toStrictEqual(Array.from({ length: 7 }, () => "remote"));
   });
 
   it("says nothing of a perk, a denial or another sense of the words", () => {
@@ -147,5 +154,104 @@ describe("describedWorkplace", () => {
         "Support people working remotely.",
       ].map(describedWorkplace)
     ).toStrictEqual(Array.from({ length: 4 }, () => null));
+  });
+
+  it("reads a count of office days however it is written, and in German or French", () => {
+    expect(
+      [
+        "You will be in the office 3x a week.",
+        "Three to five days/week in our London office",
+        "We ask for 4 days onsite.",
+        "3 days per week at our San Francisco office",
+        "#LI_Hybrid",
+        "New York City · Hybrid · Full-time",
+        "Hybrid in Clarksburg, MD",
+        "This is a hybrid, full-time position based in San Francisco.",
+        "Hybrides Arbeiten: 3 Tage Office, 2 Tage Homeoffice",
+        "Ce poste suit un calendrier hybride.",
+        "You will be in our Pune office for 3 days in a week.",
+        "Based in our SoHo office at least three days (Tue–Thu) per week",
+        "Austin, TX (Hybrid/Flexible)",
+        "Paris, 1 to 2 days WFH",
+        "On average one day of remote work per week",
+        "This is a hybrid job in Austin.",
+      ].map(describedWorkplace)
+    ).toStrictEqual(Array.from({ length: 16 }, () => "hybrid"));
+  });
+
+  it("reads five days or more in the office as on-site", () => {
+    expect(
+      [
+        "Commitment: 5 days in-person",
+        "This role is 5 days in office in SF.",
+        "We work in person in San Francisco, 6 days a week.",
+        "On-site 5 days, full time, permanent.",
+        "In person at our Rincon Hill office, typically 5–6 days a week.",
+        "An on-site role with a small team.",
+        "Schedule: five days per week.",
+        "Schedule: 5 days/week",
+        "This role is in-person.",
+        "The team is fully onsite.",
+      ].map(describedWorkplace)
+    ).toStrictEqual(Array.from({ length: 10 }, () => "onsite"));
+  });
+
+  it("reads no workplace from lunches, trials, interviews, products, a monthly visit or a mix of duties", () => {
+    expect(
+      [
+        "Catered on-site lunches (3x per week)",
+        "Enjoy your lunch 3 times/week at the office",
+        "Round 4: onsite paid work trial for three days",
+        "We decide 2-3 days after the on-site interview.",
+        "Skills: hybrid/multi-cloud networking",
+        "Hybrid-electric propulsion",
+        "In-office catering 3x per week",
+        "Technical screen, then a one-day onsite in San Francisco",
+        "Work from our Manhattan office 6 days a month.",
+        "2 days in the office per month",
+        "Then a paid three-day remote work trial in our codebase.",
+        "This is a hybrid role that blends sales and engineering.",
+        "This is a hybrid role: part engineer, part problem solver.",
+      ].map(describedWorkplace)
+    ).toStrictEqual(Array.from({ length: 13 }, () => null));
+  });
+});
+
+describe("settledWorkplace", () => {
+  it("reads an on-site job as hybrid when its description asks for fewer than five days", () => {
+    expect(
+      [
+        "Working in the office, at least three days a week, is essential.",
+        "Location-based hybrid policy: we expect staff in an office at least 25% of the time.",
+        "This position requires a hybrid work schedule.",
+        "This is a hybrid role based in our New York City office.",
+        "Our team follows a hybrid model.",
+      ].map((description) => settledWorkplace("onsite", description))
+    ).toStrictEqual(Array.from({ length: 5 }, () => "hybrid"));
+  });
+
+  it("leaves an on-site job alone when its description is vague or agrees", () => {
+    expect(
+      [
+        "We de-risk vulnerabilities across your hybrid environment.",
+        "Perks: hybrid work options and flexibility",
+        "This may not suit you if you need a remote or hybrid schedule.",
+        "Hybrid model of care, five days a week in our clinic",
+        "Patients are seen in a hybrid model of care.",
+        "We are a remote-first company.",
+        "",
+      ].map((description) => settledWorkplace("onsite", description))
+    ).toStrictEqual(Array.from({ length: 7 }, () => "onsite"));
+  });
+
+  it("keeps any other stated workplace, and reads the description without one", () => {
+    const hybrid = "This is a hybrid role.";
+    expect(settledWorkplace("remote", hybrid)).toBe("remote");
+    expect(settledWorkplace("hybrid", "This role is fully onsite.")).toBe(
+      "hybrid"
+    );
+    expect(settledWorkplace(null, hybrid)).toBe("hybrid");
+    expect(settledWorkplace(null, "Hybrid team, great snacks")).toBe("hybrid");
+    expect(settledWorkplace(null, "Great snacks")).toBeNull();
   });
 });

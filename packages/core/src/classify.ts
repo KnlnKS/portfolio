@@ -207,14 +207,36 @@ export const classifyFunction = (
   return null;
 };
 
-const DAYS = String.raw`(?:\d|one|two|three|four|five)\+?(?:\s*(?:-|–|to|or)\s*(?:\d|two|three|four|five))?(?:\+| or more)?\s*days?`;
 const ROLE = String.raw`(?:role|position|job|opportunity)`;
 const SITE = String.raw`(?:on[- ]?site|in[- ]person|in[- ]office)`;
+const DAYS = String.raw`[ -]?(?:days?|times|x)\b(?: ?\([^)]{0,40}\))?`;
+const SOME_DAYS = String.raw`\b(?<![\d.]|\d ?[–-] ?|> ?)(?:[1-4]|one|two|three|four)\+?(?: ?(?:-|–|to|or) ?(?:[2-5]|two|three|four|five))?(?:\+| or more)?${DAYS}`;
+const EVERY_DAY = String.raw`\b(?:[56]|five|six)(?<!(?:[1-4]|two|three|four)\+? ?(?:-|–|to|or) ?\w+)(?: ?(?:-|–|to|or) ?(?:[67]|six|seven))?${DAYS}`;
+const A_WEEK = String.raw`(?: ?/ ?| (?:in )?(?:a |per |each |every )?)?(?:week(?:ly)?|wk)\b`;
+const PRESENT = String.raw`(?:\b(?:in|at|from|on)[- ](?:the |our |an? |your )?(?:[\w'’-]+ ){0,3}(?:offices?|hub|site|hq|headquarters|person)|\bonsite)\b`;
+const PLACE_OF_WORK = String.raw`\b(?:offices?|on-?site|in[- ]person|hub|hq|headquarters)\b`;
+const NOT_A_PERK = String.raw`(?<!\b(?:lunch|dinner|meal|snack|breakfast|cater|travel|trial|interview)[^.\n]{0,80})`;
+
+const NOT_A_MONTH = String.raw`(?! (?:a|per|each|every) (?:month|quarter|year)| interview)`;
+
+const attending = (days: string) => [
+  String.raw`${days}${A_WEEK}${NOT_A_PERK}[^.\n]{0,25}${PRESENT}(?! interview)`,
+  String.raw`${days}(?<!\b(?:one|1)-day)${NOT_A_PERK} (?:of )?(?:work(?:ing)? )?${PRESENT}${NOT_A_MONTH}`,
+];
+const attended = (days: string) =>
+  String.raw`${PLACE_OF_WORK}[^.\n]{0,40}${days}${A_WEEK}${NOT_A_PERK}`;
+
+const NOT_A_MIX = String.raw`(?!,?:? (?:(?:that|which) (?:blend|bridge|combine|mix|sit|span)|(?:blend|bridg|combin|spann)ing|at the (?:seam|intersection)|across|equal|half|part ))`;
 
 const DISCLAIMED =
   /\b(?:not|never|no|non)[- ](?:a |an |considering |offer(?:ing)? )?(?:fully |100% )?(?:remote|hybrid)\b|\b(?:remote|hybrid)(?: (?:or|and|\/) (?:remote|hybrid))?(?: work| roles?| candidates| applicants| options?)? (?:will|is|are|can)(?: not|n['’]t)\b/gu;
 
-const DESCRIBED: readonly (readonly [Workplace, readonly string[]])[] = [
+type Phrases = readonly (readonly [Workplace, readonly string[]])[];
+
+const SAID: Phrases = [
+  ...WORKPLACES.map(
+    (workplace) => [workplace, [String.raw`#li[-_ ]?${workplace}\b`]] as const
+  ),
   [
     "onsite",
     [
@@ -223,16 +245,22 @@ const DESCRIBED: readonly (readonly [Workplace, readonly string[]])[] = [
       String.raw`\b5 days ?/ ?week\b`,
       String.raw`\bthis ${ROLE} is (?:based )?(?:fully |100% )?${SITE}\b`,
       String.raw`\b(?:fully|100%) ${SITE}\b`,
+      ...attending(EVERY_DAY),
+      String.raw`${PLACE_OF_WORK},? ${EVERY_DAY}${NOT_A_MONTH}`,
+      attended(EVERY_DAY),
     ],
   ],
   [
     "hybrid",
     [
-      String.raw`\bhybrid(?:[ -]remote)? (?:role|position)\b`,
-      String.raw`\b(?:is a|this) hybrid ${ROLE}\b`,
+      String.raw`\bhybrid(?:[ -]remote)? (?:role|position)\b${NOT_A_MIX}`,
+      String.raw`\bhybrid,? (?:(?:full|part)[- ]time|${SITE}|[\w]+-based|internship)(?:,? \w+){0,2} ${ROLE}\b`,
+      String.raw`\b(?:is a|this) hybrid ${ROLE}\b${NOT_A_MIX}`,
       String.raw`\b${ROLE}(?: is|:)? (?:\w+ ){0,2}hybrid(?= ?(?:[.,;:(/|–-]|(?:and|at|based|from|in|or|out|with|work)\b|$))`,
-      String.raw`[(:|] ?hybrid\b(?! [a-z])`,
-      String.raw`\b${DAYS} ?(?:(?:a|per|each|/) ?week|weekly)?[^.\n]{0,25}\b(?:in|at|from|on)[- ](?:the |our |an? |your )?(?:\w+ ){0,2}(?:office|hub|site|hq|headquarters|person)\b`,
+      String.raw`(?:[(:|·] ?|[–—-] |\n|^)hybrid\b(?!-(?!based)|(?:,? (?:& )?|/)(?:multi|cloud|on-prem|edge)| (?!(?:in|at|from|based|out of)\b)[a-z])`,
+      ...attending(SOME_DAYS),
+      String.raw`${SOME_DAYS}(?:${A_WEEK})? (?:of )?(?:work(?:ing)?[ -])?(?:from home|wfh)\b${NOT_A_MONTH}`,
+      String.raw`${SOME_DAYS}(?:${A_WEEK} remote(?:ly)?\b| (?:of )?remote(?:ly)?(?: work)?${A_WEEK})`,
     ],
   ],
   [
@@ -249,26 +277,45 @@ const DESCRIBED: readonly (readonly [Workplace, readonly string[]])[] = [
   [
     "hybrid",
     [
-      String.raw`\bhybrid (?:work(?:place|ing)?|model|set-?up|arrangement|policy|culture|environment|office|team|basis|approach|structure|format|schedule)\b`,
-      String.raw`\b(?:office|on-?site|in[- ]person|hub|hq)\b[^.\n]{0,40}\b${DAYS}\b`,
+      String.raw`(?<!\bremote(?: and| or|/| /) ?)\bhybrid (?:work(?:place|ing)?\b(?!-| (?:options?|opportunit|flexib|workforce|can|may))|(?:policy|(?:in-office )?schedules?|set-?up|arrangements?|basis|office|way of working)\b)`,
+      String.raw`\b(?:in|on|with|offers?|our|follows?) (?:a |our )?hybrid model\b(?! (?:of|serving|combining))|\bhybrid model based\b`,
+      String.raw`\bhybrides? arbeit|\b(?:travail|mode|poste|calendrier|organisation) hybride\b`,
+      attended(SOME_DAYS),
     ],
   ],
   ["remote", [String.raw`\b(?:based|or) remotely (?:with)?in\b`]],
 ];
 
-const STATED = [
-  ...WORKPLACES.map(
-    (workplace) => [workplace, new RegExp(`#li-${workplace}\\b`, "u")] as const
-  ),
-  ...DESCRIBED.map(
-    ([workplace, phrases]) =>
-      [workplace, new RegExp(phrases.join("|"), "u")] as const
-  ),
+const HINTED: Phrases = [
+  [
+    "hybrid",
+    [
+      String.raw`\bhybrid (?:work(?:place|ing)?|model|culture|environment|team|approach|structure|format)\b`,
+    ],
+  ],
 ];
 
-export const describedWorkplace = (description: string) => {
-  const said = description.toLowerCase().replaceAll(DISCLAIMED, " ");
-  return STATED.find(([, pattern]) => pattern.test(said))?.[0] ?? null;
+const reading = (phrases: Phrases) => {
+  const patterns = phrases.map(
+    ([workplace, said]) => [workplace, new RegExp(said.join("|"), "u")] as const
+  );
+  return (description: string) => {
+    const said = description.toLowerCase().replaceAll(DISCLAIMED, " ");
+    return patterns.find(([, pattern]) => pattern.test(said))?.[0] ?? null;
+  };
+};
+
+const saidWorkplace = reading(SAID);
+export const describedWorkplace = reading([...SAID, ...HINTED]);
+
+export const settledWorkplace = (
+  stated: Workplace | null,
+  description: string
+) => {
+  if (stated === "onsite") {
+    return saidWorkplace(description) === "hybrid" ? "hybrid" : stated;
+  }
+  return stated ?? describedWorkplace(description);
 };
 
 const NAMES_NO_WORKPLACE =

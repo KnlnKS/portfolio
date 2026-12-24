@@ -111,7 +111,7 @@ describe("normalize", () => {
     expect(jobs.map(({ level }) => level)).toStrictEqual(["senior", "senior"]);
   });
 
-  it("takes a job's workplace from its board, then its places, then its title, then its description, then whether it names only whole countries and is no trade, else on-site", () => {
+  it("takes a job's workplace from its board, then its places, then its title, then its description, then whether it names only whole countries and is no trade, else on-site, and an on-site one from a description of a hybrid week too", () => {
     const hybrid = "<p>You will spend three days a week in our office.</p>";
     expect(
       [
@@ -135,6 +135,11 @@ describe("normalize", () => {
           true
         ),
         normalized({ locations: [{ address: "", name: "Berlin" }] }),
+        normalized({ description: hybrid, workplace: "onsite" }),
+        normalized({
+          description: hybrid,
+          locations: [{ address: "", name: "Ann Arbor, MI - Onsite" }],
+        }),
       ].map((job) => job?.workplace)
     ).toStrictEqual([
       "remote",
@@ -147,6 +152,8 @@ describe("normalize", () => {
       "remote",
       "onsite",
       "onsite",
+      "hybrid",
+      "hybrid",
     ]);
   });
 
