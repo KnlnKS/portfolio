@@ -1,6 +1,6 @@
 import { NodeServices } from "@effect/platform-node";
 import { describe, expect, it } from "@effect/vitest";
-import { Effect, FileSystem, Layer } from "effect";
+import { Cause, Effect, Exit, FileSystem, Layer } from "effect";
 
 import { Reading } from "../src/board.ts";
 import { discover } from "../src/discover.ts";
@@ -43,13 +43,15 @@ const discovered = (
     const fs = yield* FileSystem.FileSystem;
     const root = yield* fs.makeTempDirectoryScoped();
     const scripted = web(answer);
-    const kept = yield* Effect.gen(function* discovering() {
+    const { exit, kept } = yield* Effect.gen(function* discovering() {
       const records = yield* Records;
       yield* Effect.forEach(recorded, ([domain, record]) =>
         records.write(domain, record)
       );
-      yield* Effect.repeat(discover(), { times: runs - 1 });
-      return yield* records.read;
+      const ended = yield* Effect.exit(
+        Effect.repeat(discover(), { times: runs - 1 })
+      );
+      return { exit: ended, kept: yield* records.read };
     }).pipe(
       Effect.provide(
         Layer.mergeAll(
@@ -60,7 +62,7 @@ const discovered = (
         ).pipe(Layer.provideMerge(scripted.layer))
       )
     );
-    return { asked: scripted.asked.map(({ url }) => url), kept };
+    return { asked: scripted.asked.map(({ url }) => url), exit, kept };
   }).pipe(Effect.provide(NodeServices.layer));
 
 const landingOn = (url: string) => {
@@ -74,7 +76,24 @@ describe("discover", () => {
     "keeps every company recorded for a firm whose portfolio cannot be read",
     () =>
       Effect.gen(function* down() {
-        const { kept } = yield* discovered(RECORDED, () => refuse(503));
+        const { exit, kept } = yield* discovered(RECORDED, () => refuse(503));
+        expect(Exit.isSuccess(exit)).toBe(true);
+        expect(kept).toStrictEqual(RECORDED);
+      })
+  );
+
+  it.effect(
+    "fails once every record is written when a firm answers with a page its connector cannot read",
+    () =>
+      Effect.gen(function* changed() {
+        const { exit, kept } = yield* discovered(RECORDED, ({ url }) =>
+          url === "https://www.southparkcommons.com/companies"
+            ? new Response('<script id="company-data">[{}]</script>')
+            : refuse(503)
+        );
+        expect(Exit.isFailure(exit) && Cause.pretty(exit.cause)).toContain(
+          "The pages of South Park Commons no longer"
+        );
         expect(kept).toStrictEqual(RECORDED);
       })
   );

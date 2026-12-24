@@ -47,6 +47,9 @@ export const SentAgainAfter = Context.Reference<Duration.Input | null>(
 export const isMissing = (error: SourceError) =>
   error.status === NOT_FOUND || error.status === GONE;
 
+export const isUnreadable = ({ cause, status }: SourceError) =>
+  status === null && (typeof cause === "string" || Schema.isSchemaError(cause));
+
 export const sourceFailure = ({ status, cause }: SourceError) =>
   status === null && typeof cause === "string"
     ? cause

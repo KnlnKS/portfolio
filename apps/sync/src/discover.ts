@@ -13,7 +13,7 @@ import {
   statusCounts,
 } from "./companies.ts";
 import type { Company, Portfolio } from "./companies.ts";
-import { broken, fetchPage, isRefusal } from "./http.ts";
+import { broken, fetchPage, isRefusal, isUnreadable } from "./http.ts";
 import {
   Records,
   UNSEARCHED,
@@ -131,14 +131,18 @@ const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf(
   { investor, portfolio }: VcConnector,
   known: ReadonlyMap<string, CompanyRecord>
 ) {
-  const companies = yield* portfolio.pipe(
+  const { changed, companies } = yield* portfolio.pipe(
+    Effect.map((listed) => ({ changed: false, companies: listed })),
     Effect.catch((error) =>
       Effect.as(
         Effect.logWarning(
           `${investor.name} failed, keeping the companies recorded for it`,
           error
         ),
-        recordedFor(investor.slug, known)
+        {
+          changed: isUnreadable(error),
+          companies: recordedFor(investor.slug, known),
+        }
       )
     )
   );
@@ -146,8 +150,15 @@ const portfolioOf = Effect.fn("portfolioOf")(function* portfolioOf(
     `${investor.name}: ${companies.length} companies`,
     statusCounts(companies)
   );
-  return { companies, investor };
+  return { changed, companies, investor };
 });
+
+const failIfChanged = (firms: readonly string[]) =>
+  firms.length === 0
+    ? Effect.void
+    : Effect.die(
+        `The pages of ${firms.join(", ")} no longer read as their connectors expect. Every record is written, but these firms' new companies and exits are missed until they are read again. Fix: match each firm's connector in apps/sync/src/vc to its pages.`
+      );
 
 export const discover = Effect.fn("discover")(function* discover() {
   const records = yield* Records;
@@ -217,5 +228,10 @@ export const discover = Effect.fn("discover")(function* discover() {
   yield* Effect.logInfo(
     `${found.length} companies recorded, ${unlisted.length} no longer listed`,
     countByAts(found.map(({ board }) => board))
+  );
+  yield* failIfChanged(
+    portfolios
+      .filter(({ changed }) => changed)
+      .map(({ investor }) => investor.name)
   );
 });

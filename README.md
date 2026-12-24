@@ -80,7 +80,7 @@ pnpm --filter @portfolio/web run plan      # preview
 pnpm run deploy                            # build and deploy
 ```
 
-In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records, `sync.yml` runs the sync and deploys hourly and on every push to `main`, and `ci.yml` runs the gate on every push to `main` and every pull request. The sync needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
+In `.github/workflows/`, `discover.yml` runs discovery daily and commits the records, failing when a firm’s page no longer reads as its connector expects, `sync.yml` runs the sync and deploys hourly and on every push to `main`, and `ci.yml` runs the gate on every push to `main` and every pull request. The sync needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; to make them:
 
 ```sh
 pnpm --filter @portfolio/web exec alchemy profile edit --add Cloudflare   # sign in to Cloudflare
