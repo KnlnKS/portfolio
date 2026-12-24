@@ -57,6 +57,7 @@ Only what a connector cannot show.
 - **Ribbit**, **Sequoia**: the data's URL is hashed and changes every deploy.
 - **Salesforce Ventures**: a company page links a website even when it has none. The class list's `company_status` lags the page's Status (The Browser Company still `active` after Atlassian bought it, December 2026), so the page decides.
 - **Scale**: System Initiative is left out: systeminit.com no longer resolves, and nothing public says Swamp is the same company.
+- **South Park Commons**: since 18 December 2026 the list gives a company's stage as a number, `stageRank`, where it gave a word. 8 is acquired: all 17 companies an archived page calls Acquired have it, as do Tezi, Lica and Convogo, bought in 2026, and Flowstate, whose sale nothing else reports. 9 is Meesho alone, which is public, and one case is too few to read. The rest are funding stages, and companies that shut down keep theirs (Rooted, Partyhat, Blackwing), so they are no status.
 - **Spark**: the "all companies" list names 46, and the sector lists below it repeat them (December 2026).
 - **Threshold**: threshold.vc answers scripts with a Cloudflare challenge (403); read from its Consider board.
 - **Thrive**: thrivecap.com names no company; read from its Getro board, which leaves some holdings out. Ethos went offline in April 2025, Thrive One needs a login, and 13F filings list only public holdings.

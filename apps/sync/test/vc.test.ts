@@ -27,6 +27,7 @@ import { paradigmCompanies } from "../src/vc/paradigm.ts";
 import { investors } from "../src/vc/registry.ts";
 import { sanityCompanies } from "../src/vc/sanity.ts";
 import { sapphireStatus } from "../src/vc/sapphire.ts";
+import { southParkCommons } from "../src/vc/south-park-commons.ts";
 import { webflow } from "../src/vc/webflow.ts";
 import { wordpress } from "../src/vc/wordpress.ts";
 import {
@@ -322,6 +323,58 @@ describe("sapphireStatus", () => {
       "filter__private filter__stage": "private",
     });
   });
+});
+
+const inline = (id: string, value: unknown) =>
+  `<script id="${id}">${JSON.stringify(value)}</script>`;
+
+const atStage = (slug: string, stageRank: number) => ({
+  bio: "",
+  name: slug,
+  slug,
+  stageRank,
+});
+
+describe("southParkCommons", () => {
+  it.effect(
+    "takes only the acquired stage as a status, and a website from a company's jobs before its page",
+    () =>
+      Effect.gen(function* stages() {
+        const pages: Readonly<Record<string, string>> = {
+          "/companies": inline("company-data", [
+            atStage("growing", 1),
+            atStage("sold", 8),
+            atStage("listed", 9),
+          ]),
+          "/companies/listed": "<p>No links</p>",
+          "/companies/sold":
+            '<section data-section="company-hero"><a href="https://sold.com">Website</a></section>',
+          "/jobs": inline("jobs-data", [
+            {
+              companyDomain: "growing.com",
+              companySlug: "growing",
+              url: "https://jobs.lever.co/growing/1",
+            },
+          ]),
+        };
+        const site = web(({ url }) => {
+          const page = pages[new URL(url).pathname];
+          return page === undefined ? refuse(404) : new Response(page);
+        });
+
+        const companies = yield* southParkCommons.portfolio.pipe(
+          Effect.provide([site.layer, memory().layer, ConsiderBoards.layer])
+        );
+
+        expect(
+          companies.map(({ name, status, website }) => [name, status, website])
+        ).toStrictEqual([
+          ["growing", undefined, "growing.com"],
+          ["sold", "acquired", "https://sold.com"],
+          ["listed", undefined, undefined],
+        ]);
+      })
+  );
 });
 
 describe("withBoard", () => {

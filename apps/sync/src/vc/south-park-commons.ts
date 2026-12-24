@@ -3,17 +3,18 @@ import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchText, inlined } from "../http.ts";
 import { remembered } from "../store.ts";
-import { hintsOf, investor, statusOf } from "./connector.ts";
+import { hintsOf, investor } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const SITE = "https://www.southparkcommons.com";
+const ACQUIRED = 8;
 
 const Companies = Schema.Array(
   Schema.Struct({
     bio: Schema.String,
     name: Schema.String,
     slug: Schema.String,
-    status: Schema.String,
+    stageRank: Schema.Int,
   })
 );
 const Jobs = Schema.Array(
@@ -53,11 +54,11 @@ export const southParkCommons: VcConnector = {
       Schema.String,
       website
     );
-    return companies.map(({ bio, name, slug, status }) => ({
+    return companies.map(({ bio, name, slug, stageRank }) => ({
       description: bio,
       hints: hintsOf(hiring[slug]),
       name,
-      status: statusOf(status),
+      status: stageRank === ACQUIRED ? "acquired" : undefined,
       website:
         hiring[slug]?.[0].companyDomain ?? websites.get(slug) ?? undefined,
     }));
