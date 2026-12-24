@@ -179,6 +179,109 @@ const LAST_RESORTS: Rules = [
   ["clinical", /\b(?:medical|patient|physiotherap\w*|ultrasound)\b/u],
 ];
 
+const WITHOUT_A_DEPARTMENT: Rules = [
+  [
+    "general",
+    /\b(?:(?:create|build) your (?:own )?role|create your own|pitch us|wildcard|opportunistic|speculative|future mission assignments|stay on our radar|always look(?:ing)? for)\b|인재풀|オープンポジション/u,
+  ],
+  [
+    "sales",
+    /\b(?:(?:therapeutic|rare disease|oncology|prevention|field activation) specialist|(?:loan|mortgage) (?:officer|originator|broker)s?|(?:solutions?|value|domain) consult(?:ing|ants?)|solutions architects)\b/u,
+  ],
+  [
+    "clinical",
+    /psy(?:ch|[ck])olog|psykiat|psiquiat|sköterska|läkar|allmänspecialist|(?:gynek|endokrin|neur)olog\b|enfermer|infirmi|krankenpfleg|pflegefach|verpleeg/u,
+  ],
+  [
+    "clinical",
+    /\b(?:prn|cardiolog\w*|hospice|social work|peer (?:support|recovery|counselor)|health aide|crisis (?:helpline|counselor|clinician)|histolog\w*|cytolog\w*|x-ray tech\w*|rad tech|msl|molecular technologist|specimen|oncology case manager|advanced? practice|(?:advanced|mental health) provider|primary care|prescrib\w+|science liaison)\b/u,
+  ],
+  ["engineering", /\b(?:red team|incidents?|dfir|mdr|threat|vulnerability)\b/u],
+  [
+    "operations",
+    /\b(?:operators?|(?:test|uas|uav|drone) pilots?|flight attendant|mission control|shipping|shippers?|receiving|receiver|dockworker|sanitation|porter)\b|produktionsmitarbeiter/u,
+  ],
+  [
+    "trades",
+    /\b(?:handym[ae]n|install(?:ers?|ations?)|helpers?|labou?rers?|foreperson|groomers?|movers?|drivers?|sealer|fitter|bender|laminator|cabling|assembly)\b|elektroniker|mechatroniker|monteur/u,
+  ],
+  [
+    "retail",
+    /\b(?:stylists?|jewelers?|shoppers?|caf[eé]|coffee|food services?|bartender)\b/u,
+  ],
+  [
+    "legal",
+    /\b(?:contracts|contract (?:manager|specialist|administrator|analyst|negotiator)|court reporter|juriste?|patents?|fincrime|money laundering|government relations)\b|컴플라이언스|변호사/u,
+  ],
+  [
+    "people",
+    /\b(?:people|labou?r relations|employee (?:relations?|experience|engagement|recognition|mobility|programs)|learning (?:(?:and|&) development|business partner)|workforce development|global mobility|internal mobility|candidate experience|rewards manager|early careers (?:lead|manager))\b/u,
+  ],
+  [
+    "finance",
+    /\b(?:corporate development|m&a|capital (?:markets|solutions)|lending|loans?|mortgage|wealth|(?:area |lending )?collections? (?:manager|executive|intern)|lending collections|rcm|escrow|teller|finops|costing|stock plan|reconciliation|accounts receivables)\b|contab|comptab|buchhalt|steuer|経理|회계/u,
+  ],
+  [
+    "research",
+    /\b(?:\w*biology|bioengineer|chemistry|pharmacology|toxicology|genomics?|immunology|translational|post-?doc\w*|theorist|geologist|(?<!mission )formulation|materials science|computational sciences)\b/u,
+  ],
+  ["clinical", /\bmedicine\b/u],
+  [
+    "engineering",
+    /\b(?:avionics|electrical|mechanical|mechatronics|thermal|embedded|rf|asic|fpga|pcb|analog|photonics|silicon|signal integrity|sign-?off|drafter|cad|simulation|robotics|automation|spacecraft|power systems|vehicles?|propulsion|structur(?:al|es)|fluids?|gn&?c|flight (?:test|controls?|dynamics|guidance|termination|support)|comsec)\b/u,
+  ],
+  [
+    "engineering",
+    /\b(?:(?<!value )architects|compiler|middleware|back-?end|front-?end|hpc|databases?|dba|data cent(?:er|re)|test (?:specialist|lead|manager)|integration (?:&|and) test|technology officer|eng|scrum master|perception|tooling|technical (?:project|program) lead|mts|fae)\b/u,
+  ],
+  [
+    "engineering",
+    /développeu|entwickler|desarrollador|desenvolvedor|ingenier|engenheir|ing[eé]nieur|ingenjör|工程师|エンジニア|개발/u,
+  ],
+  [
+    "it",
+    /\b(?:(?:salesforce|network|cloud|systems?|platform|crm|sap|applications?|dc) (?:[\w&]+ ){0,2}admin(?:istrator)?|servicedesk)\b/u,
+  ],
+  ["design", /\b(?:art|animation)\b/u],
+  [
+    "data",
+    /\b(?:(?:head|vp|director) of data|data (?:lead|intern|analysis|quality|governance)|statistical programming)\b/u,
+  ],
+  [
+    "product",
+    /\b(?:(?:agent|ai) pm|programme manager|(?<!t[eé]cnico de )producto)\b|产品/u,
+  ],
+  [
+    "sales",
+    /\b(?:appointment setter|territory|regional (?:business )?(?:director|manager|vp|vice president)|area (?:vice president|vp)|rvp|country (?:manager|lead|director)|market manager|client (?:partner|executive|director|advisor)|(?:key|major|named|strategic|national) accounts?|accounts? (?:exec|technical strategist|strategist|representative|specialist)|(?:enterprise|business) development representative|bdrs|sdrs|lead generation|fde)\b/u,
+  ],
+  [
+    "sales",
+    /\b(?:pre-?sales|enablement|proposals?|rfps?|capture|bid manager|channel|commercial(?! fit)|solutions? (?:lead|specialist|architecture|director|executive|expert)|relationship manager|partner (?:success|business|associate|specialist|executive|lead)|kam|founding ae|outcomes (?:manager|leads?|associate)|broker)\b/u,
+  ],
+  ["sales", /\bvend(?:as|edor)|\bventas?\b|vertrieb|\bcomercial\b|영업|営業/u],
+  [
+    "marketing",
+    /\b(?:demand gen\w*|paid (?:media|social|search|acquisition)|media|crm|social|influencer|affiliates? manager|lifecycle(?! management)|campaigns?|editorial|storyteller|user acquisition|livestream)\b/u,
+  ],
+  [
+    "customer",
+    /\b(?:customer|(?<!mission )success|cx|support|(?:service|solutions?|technical|partner) delivery|delivery manager|member (?:services?|advocate)|consultants?|consulting|engagement lead|concierge)\b|kundenservice|atendimento|atención a/u,
+  ],
+  ["trades", /t[eé]cnico|technicien|techniker/u],
+  [
+    "operations",
+    /\b(?:production|quality|materials?|coordinat(?:or|ion)|supervisor|schedul(?:er|ing)|fleet|travel|category|suppliers?|vendor|purchasing|customs|document control|(?:area|site|shift|project|projects) (?:manager|lead|leader|director)|program administrator|estimator|commissioning|dispatch\w*|property manager)\b/u,
+  ],
+  [
+    "operations",
+    /\b(?:front desk|receptionist|administrat(?:ive|or|ion)|office (?:administrator|associate)|(?:special|strategic) (?:projects?|initiatives)|founder['’]?s['’]? (?:office|associate)|office of the ceo|ceo office|chief operating officer|operational excellence|process|asset manage(?:r|ment)|change management|export|distribution|facility|control tower|pmo|bizops|s&op|eh&s|annotat\w+)\b|운영|물류/u,
+  ],
+];
+
+const TEACHES =
+  /\b(?:coach|teacher|tutor|instructor|educator|trainer|mentor|faculty)\b/u;
+
 const TITLE_RULES = [...COMPOUNDS, ...TOPICS];
 const GROUP_RULES = [...TITLE_RULES, ...LAST_RESORTS];
 
@@ -197,6 +300,12 @@ export const classifyFunction = (
     [lower, TITLE_RULES],
     [lower, LAST_RESORTS],
     ...groups.map((group) => [group.toLowerCase(), GROUP_RULES] as const),
+    ...(TEACHES.test(lower)
+      ? []
+      : ([
+          [leadPhrase(lower), WITHOUT_A_DEPARTMENT],
+          [lower, WITHOUT_A_DEPARTMENT],
+        ] as const)),
   ];
   for (const [text, rules] of readings) {
     const rule = rules.find(([, pattern]) => pattern.test(text));

@@ -100,13 +100,96 @@ describe("classifyFunction", () => {
     expect(classifyFunction("Wizard")).toBeNull();
   });
 
+  it.each([
+    ["All Future Mission Assignments - Propulsion", "general"],
+    ["We always look for great people!", "general"],
+    ["쿠팡 인재풀 등록 (CS/CX 분야)", "general"],
+    ["Field Activation Specialist, HIV Prevention - Boston", "sales"],
+    ["Mortgage Loan Officer", "sales"],
+    ["Director, Solutions Consulting", "sales"],
+    ["Neuropsychologist - Contract (1099)", "clinical"],
+    ["Distriktssköterska till Kry Vårdcentral", "clinical"],
+    ["PRN APP Charlotte Network", "clinical"],
+    ["Crisis Helpline Responder (Laos)", "clinical"],
+    ["Incident Response Senior Consultant", "engineering"],
+    ["Senior Red Team Operator", "engineering"],
+    ["Machine Operator", "operations"],
+    ["Flight Test Pilot / EW", "operations"],
+    ["Electrical Foreperson", "trades"],
+    ["Lead Solar Installer", "trades"],
+    ["Mechatroniker für Kälte- und Klimatechnik", "trades"],
+    ["Personal Jeweler - Blue Nile", "retail"],
+    ["Commercial Contracts Associate", "legal"],
+    ["Money Laundering Reporting Officer", "legal"],
+    ["Senior Employee Relations Partner", "people"],
+    ["Learning & Development Manager", "people"],
+    ["Director of Corporate Development", "finance"],
+    ["Manager, Payments & Reconciliation", "finance"],
+    ["連結経理（リーダー候補）", "finance"],
+    ["Computational Biology and Medicine Intern", "research"],
+    ["Associate Director, Precision Medicine", "clinical"],
+    ["CAD Drafter II", "engineering"],
+    ["Avionics Production Lead", "engineering"],
+    ["Senior PostgreSQL DBA", "engineering"],
+    ["Ingénieur d'essais en vol H/F", "engineering"],
+    ["Salesforce Administrator", "it"],
+    ["Senior Animation OS Lead", "design"],
+    ["Associate Director, Statistical Programming", "data"],
+    ["Senior Technical Programme Manager", "product"],
+    ["Solar Appointment Setter", "sales"],
+    ["Regional Vice President, Central", "sales"],
+    ["Senior Proposal Manager II", "sales"],
+    ["Manager, AI Outcomes Leads (Tech, Media & Telecom)", "sales"],
+    ["Consultor de Vendas - Jundiaí Shopping", "sales"],
+    ["VP, Demand Generation", "marketing"],
+    ["Principal Technical Customer Manager", "customer"],
+    ["Director, Customer Value Architects", "customer"],
+    ["Technicien Support Logiciel et Systèmes", "customer"],
+    ["Técnico de Producto", "trades"],
+    ["Especialista de Producto", "product"],
+    ["Power Systems Distribution Specialist", "engineering"],
+    ["Production Supervisor - 2nd Shift", "operations"],
+    ["Strategic Projects Lead", "operations"],
+    ["Front Desk Associate", "operations"],
+    ["Production Manager, Avionics", "operations"],
+  ])("names %s %s when no department does", (title, fn) => {
+    expect(classifyFunction(title)).toBe(fn);
+    expect(classifyFunction(title, "Wizardry")).toBe(fn);
+    expect(classifyFunction(title, "Product Management")).toBe("product");
+  });
+
+  it.each([
+    "Art Coach",
+    "Part-Time Production Teacher",
+    "Customer Relations Trainer",
+    "Virtual Biology Educator",
+    "Lending Mentor",
+    "Science Faculty Member; Chemistry",
+  ])("names no function for teaching: %s", (title) => {
+    expect(classifyFunction(title)).toBeNull();
+  });
+
+  it.each([
+    "Director",
+    "Vice President, Public Sector",
+    "Senior Associate",
+    "Mission Manager",
+    "Head of Mission Success",
+    "Staff Mission Formulation Lead",
+    "Senior Manager, Lifecycle Management",
+    "Commercial Fit-Out Manager",
+    "Manager, Upstream Pilot Plant",
+    "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+    "Employee Referral",
+  ])("leaves %s without a function", (title) => {
+    expect(classifyFunction(title)).toBeNull();
+  });
+
   it("reads AI in a title or department as no function of its own", () => {
     expect(classifyFunction("AI Strategist", "Customer Experience")).toBe(
       "customer"
     );
-    expect(
-      classifyFunction("Strategic Projects Lead", "Handshake AI")
-    ).toBeNull();
+    expect(classifyFunction("Wizard", "Handshake AI")).toBeNull();
   });
 
   it("reads an economist as research before an AI department", () => {
