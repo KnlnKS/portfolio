@@ -2,7 +2,8 @@ import { describe, expect, it } from "@effect/vitest";
 import { decodeDirectory, encodeDirectory } from "@portfolio/core/companies";
 import { Effect } from "effect";
 
-import { SITE, sitemapOf } from "../sitemap.ts";
+import { sitemapOf } from "../sitemap.ts";
+import { SITE } from "../src/routes.ts";
 
 const company = (slug: string, newestHour: number) => ({
   description: "",

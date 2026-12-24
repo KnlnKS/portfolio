@@ -1,11 +1,13 @@
+import type { CompanyRow } from "@portfolio/core/domain";
+import { logoPath } from "@portfolio/core/snapshot";
 import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
-import { Html } from "effect/ui/html";
+import { Html, HtmlHead } from "effect/ui/html";
 
-import { GetCompany, nameOf } from "../../company.ts";
+import { GetCompany } from "../../company.ts";
 import { PrefsEvent } from "../../prefs.ts";
-import { AppRoute } from "../../routes.ts";
+import { AppRoute, SITE } from "../../routes.ts";
 import { ExternalLink, Logo, TextButton } from "../../ui/controls.ts";
 import { count, titled } from "../../ui/format.ts";
 import { InvestorMarks, JobRows } from "../../ui/lists.ts";
@@ -17,6 +19,21 @@ const CompanyMessage = UiSchema.TaggedEnum({
 });
 
 const BRIEF = 160;
+
+const sharedCompany = ({ description, domain, logo }: CompanyRow) => [
+  ...(description
+    ? [HtmlHead.meta({ content: description, name: "description" })]
+    : []),
+  ...(logo
+    ? [
+        HtmlHead.meta({
+          content: `${SITE}/${logoPath(domain)}`,
+          property: "og:image",
+        }),
+        HtmlHead.meta({ content: "summary", name: "twitter:card" }),
+      ]
+    : []),
+];
 
 const CompanyPageNoDeps = Html.component({
   events: PrefsEvent,
@@ -33,7 +50,14 @@ const CompanyPageNoDeps = Html.component({
     detail: { args: ({ props }) => ({ slug: props.slug }), query: GetCompany },
   },
 }).make({
-  head: ({ queries }) => [Head.title(nameOf(queries.detail, "Company"))],
+  head: ({ queries: { detail } }) => {
+    const company = AsyncResult.isSuccess(detail)
+      ? detail.value?.company
+      : undefined;
+    return company
+      ? [Head.title(company.name), ...sharedCompany(company)]
+      : [Head.title("Company")];
+  },
   init: () => ({ more: false }),
   update: {
     ClickedMore: ($) => $.evolve({ more: !$.model.more }),

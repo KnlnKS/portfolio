@@ -73,7 +73,7 @@ The source carries no comments. [.brain/](.brain/README.md) holds what it cannot
 
 ## Deploying
 
-`apps/web/alchemy.run.ts` declares the site: one Worker with the built client and the snapshot as its static assets. The deploy also writes `sitemap.xml` and `robots.txt`; the address they name is `SITE` in `apps/web/sitemap.ts`, to be changed with the domain.
+`apps/web/alchemy.run.ts` declares the site: one Worker with the built client and the snapshot as its static assets. The deploy also writes `sitemap.xml` and `robots.txt`; the address they name is `SITE` in `apps/web/src/routes.ts`, which shared links use too, to be changed with the domain.
 
 ```sh
 pnpm --filter @portfolio/web run plan      # preview

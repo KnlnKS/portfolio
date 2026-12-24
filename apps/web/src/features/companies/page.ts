@@ -3,7 +3,7 @@ import { COMPANY_SORTS, PAGE_SIZE, STATUSES } from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
-import { Html } from "effect/ui/html";
+import { Html, HtmlHead } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
@@ -54,7 +54,14 @@ const CompaniesPageNoDeps = Html.component({
     overview: { args: () => ({}), query: GetOverview },
   },
 }).make({
-  head: () => [Head.title("Companies")],
+  head: () => [
+    Head.title("Companies"),
+    HtmlHead.meta({
+      content:
+        "Every company backed by top venture firms, with the jobs each has open.",
+      name: "description",
+    }),
+  ],
   init: () => ({}),
   update: {
     ChangedFilter: ($, { name, value }) =>

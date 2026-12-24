@@ -30,6 +30,8 @@ const jobFilters = {
 export const COMPANY_FILTERS = Struct.keys(companyFilters);
 export const JOB_FILTERS = Struct.keys(jobFilters);
 
+export const SITE = "https://portfolio.kunalan-k-subagaran.workers.dev";
+
 export const AppRoute = Route.union({
   Companies: Route.make("/companies", { search: { ...companyFilters, page } }),
   Company: Route.make("/companies/:slug", {

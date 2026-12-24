@@ -5,9 +5,8 @@ import { DateTime, Effect } from "effect";
 import { ErrorLevel, SitemapStream, streamToPromise } from "sitemap";
 
 import { PRERENDERED } from "./src/pages.ts";
-import { AppRoute } from "./src/routes.ts";
+import { AppRoute, SITE } from "./src/routes.ts";
 
-export const SITE = "https://portfolio.kunalan-k-subagaran.workers.dev";
 export const SITEMAP = "/sitemap.xml";
 
 export const ROBOTS = `User-agent: *\nAllow: /\n\nSitemap: ${SITE}${SITEMAP}\n`;

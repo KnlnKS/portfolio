@@ -2,13 +2,14 @@ import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
+import { reduce as derivedHead } from "effect/ui/html/HtmlHead";
 
 import { CompaniesPage } from "./features/companies/page.ts";
 import { CompanyPage } from "./features/company/page.ts";
 import { JobsPage } from "./features/jobs/page.ts";
 import { CurrentHour, RereadHour, hourLayer } from "./hour.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
-import { AppRoute, toggled } from "./routes.ts";
+import { AppRoute, SITE, toggled } from "./routes.ts";
 import { IconSprite } from "./ui/controls.ts";
 import { Missing } from "./ui/page.ts";
 
@@ -20,6 +21,19 @@ const AppMessage = UiSchema.TaggedEnum({
 
 const changedPrefs = (event: typeof PrefsEvent.Type) =>
   AppMessage.ChangedPrefs({ event });
+
+const sharedAsTitled = derivedHead((below) => ({
+  ...below,
+  meta: [
+    ...below.meta,
+    ...below.meta.flatMap(({ content, name }) =>
+      name === "description"
+        ? [HtmlHead.meta({ content, property: "og:description" })]
+        : []
+    ),
+    HtmlHead.meta({ content: below.title ?? "", property: "og:title" }),
+  ],
+}));
 
 const AppNoDeps = Html.component({
   message: AppMessage,
@@ -33,7 +47,7 @@ const AppNoDeps = Html.component({
   props: Schema.Struct({ route: AppRoute }),
   queries: { hour: { args: () => ({}), query: CurrentHour } },
 }).make({
-  head: () => [
+  head: ({ model }) => [
     Head.titleTemplate((title) => `${title} · Portfolio`),
     HtmlHead.lang("en"),
     HtmlHead.meta({
@@ -41,6 +55,13 @@ const AppNoDeps = Html.component({
         "Every open job at the companies backed by top venture firms, in one fast list.",
       name: "description",
     }),
+    HtmlHead.meta({ content: `${SITE}/card.png`, property: "og:image" }),
+    HtmlHead.meta({ content: "summary_large_image", name: "twitter:card" }),
+    HtmlHead.meta({
+      content: SITE + AppRoute.print(model.route),
+      property: "og:url",
+    }),
+    sharedAsTitled,
   ],
   init: ($) =>
     $.set({
