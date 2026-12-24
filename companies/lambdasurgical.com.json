@@ -5,7 +5,7 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-10",
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "why": "Its site fails to load over TLS, but no shutdown or sale was found for this young company."

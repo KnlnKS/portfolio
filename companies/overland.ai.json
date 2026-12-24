@@ -1,9 +1,10 @@
 {
   "name": "Overland AI",
-  "description": "Autonomous ground vehicles and off-road autonomy for every ground mission. ULTRA, SPARK, and OverWatch put one operator in command of many AGVs on any terrain.",
-  "describedBy": "overland.ai",
+  "description": "Autonomous ground vehicles and the software that powers them",
+  "describedBy": "paradigm",
   "investors": [
-    "8vc"
+    "8vc",
+    "paradigm"
   ],
   "board": {
     "ats": "rippling",

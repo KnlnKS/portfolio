@@ -1,9 +1,10 @@
 {
   "name": "Genesis Digital Assets",
-  "description": "Global leader in industrial-scale digital infrastructure. Resilience and growth for more than a decade in the high-performance computing industry. We are ready for what’s next.",
-  "describedBy": "genesisdigitalassets.com",
+  "description": "Bitcoin mining company",
+  "describedBy": "paradigm",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "paradigm"
   ],
   "searched": "2026-12-22",
   "override": {

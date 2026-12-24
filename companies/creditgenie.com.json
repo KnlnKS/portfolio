@@ -5,11 +5,7 @@
   "investors": [
     "khosla-ventures"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "creditgenie"
-  },
-  "searched": "2026-12-08",
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "why": "Its site is live and the US Credit Genie app still operates, with no sale or shutdown reported."

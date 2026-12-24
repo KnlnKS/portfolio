@@ -1,8 +1,8 @@
 {
   "name": "Control Seat",
   "status": "private",
-  "description": "Catch developing equipment problems, understand likely causes, and know what to check with Control Seat sensors, existing plant data, or both.",
-  "describedBy": "controlseat.com",
+  "description": "Predictive maintenance on your plant data and sensors.",
+  "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],

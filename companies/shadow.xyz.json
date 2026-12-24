@@ -1,11 +1,10 @@
 {
   "name": "Shadow",
-  "description": "Shadow unlocks deeper data coverage, cheaper smart contracts, and faster product iteration for builders in crypto.\n\nWe provide drop in production-grade infrastructure for shadow events – get custom onchain data for any smart contract in minutes, with just a few lines of code.",
+  "description": "Shadow unlocks deeper data coverage, cheaper smart contracts, and faster product iteration for builders in crypto. We provide drop in production-grade infrastructure for shadow events – get custom onchain data for any smart contract in minutes, with just a few lines of code.",
   "describedBy": "paradigm",
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
   "override": {
     "fallback": "inactive",
     "why": "Its founders left the data platform to build Ventuals and joined Phantom in 2026; shadow.xyz fails its secure connection, and no buyer was found."

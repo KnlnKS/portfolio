@@ -1,6 +1,6 @@
 {
   "name": "Noto",
-  "description": "Noto makes software for schools and other lesson-based businesses to manage registration, scheduling, payments and communication with students and parents.",
+  "description": "The back office for lesson-based businesses",
   "describedBy": "south-park-commons",
   "investors": [
     "lightspeed",

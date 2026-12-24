@@ -4,7 +4,8 @@
   "description": "Onchain media marketplace and creator tools",
   "describedBy": "union-square-ventures",
   "investors": [
-    "union-square-ventures"
+    "union-square-ventures",
+    "paradigm"
   ],
   "searched": "2026-12-12",
   "override": {

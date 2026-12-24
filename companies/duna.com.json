@@ -1,9 +1,11 @@
 {
   "name": "Duna",
+  "status": "private",
   "description": "Duna is the AI-native business identity platform for KYB, KYC, AML, and lifecycle compliance. Used by enterprises like Plaid, Moss, bol, and more.",
   "describedBy": "duna.com",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "capitalg"
   ],
   "board": {
     "ats": "ashby",

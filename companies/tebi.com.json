@@ -1,9 +1,11 @@
 {
   "name": "Tebi",
-  "description": "Tebi intelligently connects your daily operations to your back-office admin so you can run smoother service and plan with confidence.",
-  "describedBy": "tebi.com",
+  "status": "private",
+  "description": "Tebi is an all-in-one financial operating system for independent hospitality businesses.",
+  "describedBy": "capitalg",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "capitalg"
   ],
   "board": {
     "ats": "ashby",

@@ -3,7 +3,8 @@
   "description": "Building the communication layer between AI models.",
   "describedBy": "general-catalyst",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "south-park-commons"
   ],
   "searched": "2026-12-11",
   "override": {

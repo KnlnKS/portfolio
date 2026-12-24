@@ -2,9 +2,7 @@
   "name": "Particle",
   "description": "Permissionless leverage for any asset",
   "describedBy": "south-park-commons",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "override": {
     "fallback": "inactive",
     "why": "particle.trade no longer resolves, and no successor or announcement was found."

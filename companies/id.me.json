@@ -1,7 +1,11 @@
 {
   "name": "ID.me",
+  "status": "private",
+  "description": "ID.me is building the identity layer of the internet.",
+  "describedBy": "capitalg",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "capitalg"
   ],
   "board": {
     "ats": "greenhouse",

@@ -1,7 +1,7 @@
 {
   "name": "Comun",
-  "description": "Comun makes a mobile money app for Latinos in the US, with a US checking account, a debit card and money transfers to Latin America.",
-  "describedBy": "south-park-commons",
+  "description": "Cuenta bancaria sin comisiones ni saldo mínimo. Envía dinero a LATAM, obtén tu tarjeta Visa. Sin SSN requerido. Abre tu cuenta hoy.",
+  "describedBy": "comun.app",
   "investors": [
     "south-park-commons",
     "redpoint"

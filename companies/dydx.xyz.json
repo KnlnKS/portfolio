@@ -6,9 +6,14 @@
   "investors": [
     "a16z",
     "bain-capital-ventures",
-    "dragonfly"
+    "dragonfly",
+    "paradigm"
   ],
-  "searched": "2026-12-10",
+  "board": {
+    "ats": "gem",
+    "board": "arcus"
+  },
+  "searched": "2026-12-24",
   "override": {
     "aliases": [
       "dydx.exchange"

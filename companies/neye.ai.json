@@ -1,8 +1,12 @@
 {
-  "name": "nEye Systems",
+  "name": "nEye",
+  "status": "private",
+  "description": "nEye Systems is an optical switch startup founded in 2020 by UC Berkeley researchers to revolutionize the future of data centers.",
+  "describedBy": "capitalg",
   "investors": [
     "nventures",
-    "m12"
+    "m12",
+    "capitalg"
   ],
   "searched": "2026-12-11",
   "override": {

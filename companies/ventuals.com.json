@@ -1,11 +1,10 @@
 {
   "name": "Ventuals",
-  "description": "At Ventuals, we’re building onchain markets that enable anyone to get exposure to technological progress and adoption — starting with perpetual futures for pre-IPO companies.\n\nPrivate equities are a $13+ trillion asset class that retail has been locked out of for too long. Top startups have stayed private for longer than ever, leaving no way for everyday investors to participate in their growth.\n\nVentuals makes private markets public — enabling anyone to trade top private companies like OpenAI, SpaceX, Anthropic, and Stripe.\n\nWe’re building on Hyperliquid, and have had amazing testnet traction in the 2 months since launch, with ~10,000 weekly active traders and >1M cumulative trades, and zero marketing spend.\n\nOur seed round was led by Paradigm, with additional angels from Coinbase Ventures, Electric Capital, Ethereum Foundation, Uniswap, and Flashbots.\n\nOur small, world-class team is mostly based in New York, and we often work out of a beautiful office in Soho with other early-stage Paradigm portfolio companies.",
+  "description": "Perps for private company valuations",
   "describedBy": "paradigm",
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
   "override": {
     "fallback": "inactive",
     "why": "Ventuals wound down in June 2026; Phantom hired its founders without buying the company or its product."

@@ -1,11 +1,11 @@
 {
   "name": "Code4rena",
-  "description": "Competitive smart contract audits",
-  "describedBy": "paradigm",
+  "description": "After 5 years of securing DeFi, Code4rena is closing its doors. Active competitions and bounties are being seen through to completion.",
+  "describedBy": "code4rena.com",
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
+  "searched": "2026-12-24",
   "override": {
     "fallback": "acquired",
     "why": "Zellic acquired Code4rena in August 2024 and closed it in 2026."

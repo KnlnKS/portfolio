@@ -1,11 +1,10 @@
 {
   "name": "Blast",
-  "description": "Ethereum L2 with native yield",
-  "describedBy": "paradigm",
+  "description": "Claim ETH and DAI owed to accounts that held funds on Blast.",
+  "describedBy": "blast.io",
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
   "override": {
     "fallback": "inactive",
     "why": "Blast announced in October 2026 that it was winding down its network, and blast.io now serves only a fund recovery page."

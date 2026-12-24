@@ -1,0 +1,14 @@
+{
+  "name": "Mayter",
+  "status": "private",
+  "description": "Mayter is a San Francisco auto repair shop open late for drivers and fleets. Our mechanics service cars while we develop robots for routine maintenance.",
+  "describedBy": "mayter.ai",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "mayter"
+  },
+  "searched": "2026-12-24"
+}

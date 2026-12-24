@@ -2,9 +2,7 @@
   "name": "Notch",
   "description": "Max is an AI growth marketer that reads your ad performance, spots winning trends, creates new ads, and ships them to Meta and TikTok — on its own.",
   "describedBy": "usenotch.ai",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "searched": "2026-12-19",
   "override": {
     "fallback": "private",

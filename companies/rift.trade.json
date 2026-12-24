@@ -1,7 +1,7 @@
 {
   "name": "Rift",
-  "description": "Onchain trading protocol",
-  "describedBy": "paradigm",
+  "description": "Rift executes any cross chain route at the best price, in one click, with 0 added fees.",
+  "describedBy": "rift.trade",
   "investors": [
     "paradigm"
   ],

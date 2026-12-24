@@ -1,10 +1,9 @@
 {
   "name": "Beanstalk",
-  "status": "private",
+  "status": "inactive",
   "description": "Great tasting produce, farmed around the corner",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ],
-  "searched": "2026-12-19"
+  ]
 }

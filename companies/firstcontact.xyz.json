@@ -2,9 +2,7 @@
   "name": "First Contact",
   "description": "Giving robots a sense of touch",
   "describedBy": "south-park-commons",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "searched": "2026-12-17",
   "override": {
     "fallback": "private",

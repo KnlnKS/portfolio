@@ -1,11 +1,12 @@
 {
   "name": "Bitso",
   "status": "private",
-  "description": "Invest in crypto, bitcoin, ethereum, and global stocks. Earn yields, send, and receive money securely with Bitso. Join millions, growing their money with one powerful app.",
-  "describedBy": "bitso.com",
+  "description": "Latin American crypto financial platform",
+  "describedBy": "paradigm",
   "investors": [
     "coatue",
-    "bond"
+    "bond",
+    "paradigm"
   ],
   "board": {
     "ats": "bamboohr",

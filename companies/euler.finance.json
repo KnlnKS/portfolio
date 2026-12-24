@@ -1,7 +1,7 @@
 {
   "name": "Euler",
-  "description": "Modular DeFi lending protocol",
-  "describedBy": "paradigm",
+  "description": "Euler is modular lending infrastructure for using, launching and integrating lending markets. Lend, borrow or launch your own market.",
+  "describedBy": "euler.finance",
   "investors": [
     "paradigm"
   ],

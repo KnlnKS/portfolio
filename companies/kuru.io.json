@@ -1,7 +1,7 @@
 {
   "name": "Kuru",
-  "description": "At Kuru Labs, we are building the foundation for global markets with a focus on speed, composability, and security. We’re also passionate about crafting a modern, intuitive trading experience designed for on-chain trading.",
-  "describedBy": "paradigm",
+  "description": "Trade tokenized stocks, ETFs, gold and crypto on Kuru, a decentralized exchange built on Monad",
+  "describedBy": "kuru.io",
   "investors": [
     "paradigm"
   ],

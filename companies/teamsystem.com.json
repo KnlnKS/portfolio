@@ -1,0 +1,14 @@
+{
+  "name": "TeamSystem",
+  "status": "private",
+  "description": "Il gruppo TeamSystem è leader in Italia nei software gestionali e nei servizi di formazione per Azienda, Imprese, Artigiani e Microimprese, Professionisti, Associazioni, Palestre, Centri Benessere e Impianti Sportivi.",
+  "describedBy": "teamsystem.com",
+  "investors": [
+    "capitalg"
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "teamsystem.wd103.myworkdayjobs.com/TeamSystem"
+  },
+  "searched": "2026-12-24"
+}

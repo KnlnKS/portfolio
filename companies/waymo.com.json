@@ -8,7 +8,8 @@
     "a16z",
     "bessemer",
     "gv",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "capitalg"
   ],
   "override": {
     "board": {

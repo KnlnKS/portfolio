@@ -1,9 +1,10 @@
 {
   "name": "Flashbots",
-  "description": "MEV infrastructure and research",
-  "describedBy": "paradigm",
+  "description": "A research and development organization mitigating the negative externalities posed by MEV.",
+  "describedBy": "flashbots.net",
   "investors": [
-    "paradigm"
+    "paradigm",
+    "dragonfly"
   ],
   "searched": "2026-12-23",
   "override": {

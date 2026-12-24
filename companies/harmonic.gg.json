@@ -1,7 +1,7 @@
 {
   "name": "Harmonic",
-  "description": "Solana block-building infrastructure",
-  "describedBy": "paradigm",
+  "description": "Harmonic is configurable block building for Solana validators. Choose how your blocks are built, keep 100% of tips, and never miss a slot.",
+  "describedBy": "harmonic.gg",
   "investors": [
     "paradigm"
   ],

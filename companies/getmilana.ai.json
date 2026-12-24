@@ -2,9 +2,7 @@
   "name": "Milana",
   "description": "The AI product engineer that understands your users, finds what to fix, and ships improvements automatically.",
   "describedBy": "getmilana.ai",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "searched": "2026-12-18",
   "override": {
     "fallback": "private",

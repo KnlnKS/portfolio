@@ -6,7 +6,8 @@
   "investors": [
     "coatue",
     "thrive-capital",
-    "nea"
+    "nea",
+    "paradigm"
   ],
   "override": {
     "name": "MoonPay",

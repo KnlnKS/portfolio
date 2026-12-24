@@ -9,7 +9,8 @@
     "gv",
     "redpoint",
     "ivp",
-    "crv"
+    "crv",
+    "capitalg"
   ],
   "board": {
     "ats": "ashby",

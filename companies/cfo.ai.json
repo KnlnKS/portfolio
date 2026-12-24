@@ -1,11 +1,12 @@
 {
   "name": "CFO.ai",
   "status": "private",
-  "description": "We're building a consumer-grade social product that reinvents how business financials are presented through modern design and engineering. By bringing clarity, power, and speed to financial data, we help every team become more aligned on the entire business so they can collaborate to make better decisions, faster.",
-  "describedBy": "lightspeed",
+  "description": "Runway is a next generation video editing solution powered by machine learning.",
+  "describedBy": "amplify-partners",
   "investors": [
     "a16z",
     "lightspeed",
+    "amplify-partners",
     "initialized"
   ],
   "board": {

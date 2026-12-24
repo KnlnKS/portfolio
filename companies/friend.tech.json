@@ -5,7 +5,6 @@
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
   "override": {
     "fallback": "inactive",
     "why": "Its team gave up control of its contracts in September 2024, and friend.tech now forwards to a contract page on a block explorer instead of an app; no buyer was found."

@@ -5,7 +5,8 @@
   "describedBy": "battery-ventures",
   "investors": [
     "battery-ventures",
-    "iconiq"
+    "iconiq",
+    "capitalg"
   ],
   "override": {
     "status": "private",

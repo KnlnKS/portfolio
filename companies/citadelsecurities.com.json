@@ -3,7 +3,8 @@
   "description": "Citadel Securities is a leading global market maker that provides both institutional and retail investors with the liquidity they need to execute transactions across a broad array of equity and fixed income products. The firm has been at the forefront of the modernization of markets and market structures, which has delivered enormous benefits to investors globally. The talent of its extraordinary market making team, combined with its powerful risk management techniques, advanced predictive analytics and superior software engineering have transformed the client experience in the many markets it serves.",
   "describedBy": "sequoia",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "paradigm"
   ],
   "searched": "2026-12-13",
   "override": {

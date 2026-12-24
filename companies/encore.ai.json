@@ -2,9 +2,7 @@
   "name": "Convogo",
   "description": "Leadership insight, automatically",
   "describedBy": "south-park-commons",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "override": {
     "fallback": "acquired",
     "why": "OpenAI hired the Convogo team in January 2026 and wound down the product; encore.ai now belongs to an unrelated AI sales company."

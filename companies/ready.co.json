@@ -1,9 +1,10 @@
 {
-  "name": "Argent",
+  "name": "Ready",
   "description": "The most simple and secure smart wallet for crypto.",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "paradigm"
   ],
   "searched": "2026-12-14",
   "override": {

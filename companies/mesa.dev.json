@@ -2,9 +2,7 @@
   "name": "Mesa",
   "description": "Connect agents to the files they need, run parallel agent swarms on instant branches, and track every change through one API with sub-50ms reads and writes.",
   "describedBy": "mesa.dev",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "searched": "2026-12-21",
   "override": {
     "fallback": "private",

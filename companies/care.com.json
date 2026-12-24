@@ -1,11 +1,12 @@
 {
   "name": "Care.com",
-  "status": "public",
+  "status": "acquired",
   "description": "The largest online care destination in the world",
   "describedBy": "ivp",
   "investors": [
     "ivp",
-    "nea"
+    "nea",
+    "capitalg"
   ],
   "searched": "2026-12-20",
   "override": {

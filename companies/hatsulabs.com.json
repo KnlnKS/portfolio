@@ -2,9 +2,7 @@
   "name": "Hatsu Labs",
   "description": "AI-powered games",
   "describedBy": "south-park-commons",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "board": {
     "ats": "dover",
     "board": "hatsulabs"

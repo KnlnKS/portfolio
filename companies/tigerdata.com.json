@@ -7,7 +7,12 @@
     "redpoint",
     "nea"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "ashby",
+    "board": "tigerdata"
+  },
+  "guessed": true,
+  "searched": "2026-12-24",
   "override": {
     "name": "Tiger Data",
     "fallback": "private",

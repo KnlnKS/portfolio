@@ -5,7 +5,6 @@
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
   "override": {
     "fallback": "inactive",
     "why": "Ribbon merged into its own exchange Aevo in 2023, which trades on under that name; its last vaults were closed after a December 2025 exploit, and ribbon.finance serves no site."

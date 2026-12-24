@@ -5,7 +5,6 @@
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
   "override": {
     "fallback": "inactive",
     "why": "Yield Protocol closed at the end of 2023, and its site now reads 'Site Closed'."

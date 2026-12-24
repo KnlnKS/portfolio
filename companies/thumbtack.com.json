@@ -1,9 +1,11 @@
 {
   "name": "Thumbtack",
+  "status": "private",
   "description": "Find local pros, compare prices and book home services in a few simple steps. Thumbtack makes caring for your home easier.",
   "describedBy": "thumbtack.com",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "capitalg"
   ],
   "board": {
     "ats": "ashby",

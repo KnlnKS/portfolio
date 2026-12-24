@@ -1,7 +1,7 @@
 {
   "name": "fab2",
-  "description": "Chip manufacturing infrastructure",
-  "describedBy": "paradigm",
+  "description": "fab2 builds the hardware and software needed to make chips, fabs, tools, and components.",
+  "describedBy": "fab2.com",
   "investors": [
     "paradigm"
   ],

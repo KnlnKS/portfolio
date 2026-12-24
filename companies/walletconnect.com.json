@@ -6,7 +6,11 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "workable",
+    "board": "walletconnect"
+  },
+  "searched": "2026-12-24",
   "override": {
     "aliases": [
       "walletconnect.network"

@@ -7,12 +7,7 @@
     "kleiner-perkins",
     "nea"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "coursera"
-  },
-  "guessed": true,
-  "searched": "2026-12-11",
+  "searched": "2026-12-24",
   "override": {
     "fallback": "public",
     "why": "Trades on the NYSE as COUR and completed its merger with Udemy in May 2026 as the surviving company."

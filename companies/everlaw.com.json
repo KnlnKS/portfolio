@@ -1,11 +1,12 @@
 {
   "name": "Everlaw",
   "status": "private",
-  "description": "Transform your approach to litigation and investigations. Everlaw powers your legal teams and the AI tools they use.",
-  "describedBy": "everlaw.com",
+  "description": "Everlaw is evolving the way legal teams work worldwide.",
+  "describedBy": "capitalg",
   "investors": [
     "a16z",
-    "menlo-ventures"
+    "menlo-ventures",
+    "capitalg"
   ],
   "board": {
     "ats": "greenhouse",

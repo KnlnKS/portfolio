@@ -8,7 +8,11 @@
     "sapphire-ventures",
     "intel-capital"
   ],
-  "searched": "2026-12-10",
+  "board": {
+    "ats": "workable",
+    "board": "667508"
+  },
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright and current products, and no sale is reported."

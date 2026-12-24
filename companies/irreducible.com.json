@@ -1,11 +1,10 @@
 {
   "name": "Irreducible",
-  "description": "Hardware Acceleration Platform for the Next-Gen Blockchain",
-  "describedBy": "paradigm",
+  "description": "Irreducible is turning decades of advanced cryptography into simple solutions for sovereignty, privacy, and a verifiable internet.",
+  "describedBy": "irreducible.com",
   "investors": [
     "paradigm"
   ],
-  "searched": "2026-12-23",
   "override": {
     "fallback": "inactive",
     "why": "Its own blog announced in November 2025 that it was shutting down, and its founders said they would return the remaining money to investors."

@@ -2,9 +2,7 @@
   "name": "Breezy",
   "description": "The AI front office for home services",
   "describedBy": "south-park-commons",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "override": {
     "fallback": "inactive",
     "why": "A competing Breezy site says Socratic Systems' Breezy at getbreezy.app announced a wind-down of its product, and no later activity was found."

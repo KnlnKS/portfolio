@@ -1,11 +1,11 @@
 {
   "name": "Vamana AI",
-  "description": "We build and optimize video models and workflows, and the stack that runs them.",
-  "describedBy": "vamana.ai",
+  "description": "Video compute platform for video and robotics AI",
+  "describedBy": "south-park-commons",
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-10",
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and no sale or shutdown was found."

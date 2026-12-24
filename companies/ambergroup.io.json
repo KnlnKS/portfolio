@@ -3,7 +3,8 @@
   "description": "Amber Group is a one-stop crypto finance service provider that provides liquidity provision, trading and asset management services 24/7.",
   "describedBy": "dragonfly",
   "investors": [
-    "dragonfly"
+    "dragonfly",
+    "paradigm"
   ],
   "searched": "2026-12-14",
   "override": {

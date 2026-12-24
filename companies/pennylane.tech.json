@@ -1,9 +1,11 @@
 {
   "name": "Pennylane",
+  "status": "private",
   "description": "Nos clients, startups et TPE/PMEs, savent que leur compta est bien tenue et peuvent accéder à une vue pilotage customisée mise à jour en temps réel.",
   "describedBy": "pennylane.tech",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "capitalg"
   ],
   "board": {
     "ats": "ashby",

@@ -1,0 +1,15 @@
+{
+  "name": "FanDuel",
+  "status": "acquired",
+  "description": "FanDuel brings Prediction Markets to all 50 states, along with Daily Fantasy, Sports Betting, and Casino available in select states. Sign up today.",
+  "describedBy": "fanduel.com",
+  "investors": [
+    "capitalg"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fanduel"
+  },
+  "guessed": true,
+  "searched": "2026-12-24"
+}

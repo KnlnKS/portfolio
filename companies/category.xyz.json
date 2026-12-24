@@ -1,5 +1,7 @@
 {
   "name": "Category Labs",
+  "description": "Born from high-frequency trading, low-level experts, and C/C++ standards pioneers, our team builds high-performance solutions where nanoseconds can make or break success.",
+  "describedBy": "category.xyz",
   "investors": [
     "paradigm"
   ],

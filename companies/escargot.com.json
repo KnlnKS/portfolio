@@ -2,9 +2,7 @@
   "name": "Escargot",
   "description": "Choose or create a card. Write your message. We print and mail it by the next business day. Unique cards by independent artists.",
   "describedBy": "escargot.com",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "searched": "2026-12-21",
   "override": {
     "fallback": "private",

@@ -3,7 +3,8 @@
   "description": "Mesh is a crypto payments network enabling instant transfers, deposits, and payments across wallets and exchanges.",
   "describedBy": "dragonfly",
   "investors": [
-    "dragonfly"
+    "dragonfly",
+    "paradigm"
   ],
   "board": {
     "ats": "greenhouse",

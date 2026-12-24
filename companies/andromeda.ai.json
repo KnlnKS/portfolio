@@ -1,7 +1,7 @@
 {
   "name": "Andromeda",
-  "description": "AI compute marketplace",
-  "describedBy": "paradigm",
+  "description": "Andromeda connects AI teams with high-performance compute fast, at scale, and on terms that work. Buy, sell, and operate gpu clusters without complexity.",
+  "describedBy": "andromeda.ai",
   "investors": [
     "paradigm"
   ],

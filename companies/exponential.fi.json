@@ -1,11 +1,12 @@
 {
   "name": "Exponential.fi",
-  "description": "YO, short for Yield Optimizer, connects capital to the best yield across 50+ DeFi protocols while balancing risk and reward through its novel risk-adjusted approach. With over 100 integrations and more on the way, YO delivers unmatched diversification while continuously reallocating assets across all of DeFi to maximize yield. With simple yoETH, yoBTC, yoEUR and yoUSD tokens, users get access to the best of DeFi yield in a single deposit. YO isn’t just another vault, it's the only vault you’ll ever need. Exponential is now a product under YO. YO uses Exponential.fi’s trusted ratings to generate optimized yield by balancing risk and reward.",
-  "describedBy": "norwest",
+  "description": "DeFi investment platform",
+  "describedBy": "paradigm",
   "investors": [
-    "norwest"
+    "norwest",
+    "paradigm"
   ],
-  "searched": "2026-12-11",
+  "searched": "2026-12-24",
   "override": {
     "name": "YO",
     "fallback": "private",

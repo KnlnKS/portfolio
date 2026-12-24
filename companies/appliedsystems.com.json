@@ -1,0 +1,15 @@
+{
+  "name": "Applied Systems",
+  "status": "private",
+  "description": "Applied Systems is the leading global provider of cloud-based software that powers the business of insurance.",
+  "describedBy": "capitalg",
+  "investors": [
+    "capitalg"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "applied-systems"
+  },
+  "guessed": true,
+  "searched": "2026-12-24"
+}

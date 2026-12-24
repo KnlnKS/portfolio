@@ -1,7 +1,7 @@
 {
   "name": "Axiom",
-  "description": "Axiom is building the infrastructure for zero-knowledge proofs powered by OpenVM. With $20M raised led by Paradigm and Standard Crypto, Axiom's technologies power applications from rollups to decentralized exchanges.",
-  "describedBy": "paradigm",
+  "description": "Deploy zero-knowledge apps fast with OpenVM and the Axiom Proving API. Modular, efficient, and scalable ZK infrastructure to verify any program—no custom stack needed.",
+  "describedBy": "axiom.xyz",
   "investors": [
     "paradigm"
   ],

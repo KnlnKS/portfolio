@@ -7,5 +7,9 @@
     "y-combinator",
     "felicis"
   ],
-  "searched": "2026-12-10"
+  "board": {
+    "ats": "yc",
+    "board": "deeptrace"
+  },
+  "searched": "2026-12-24"
 }

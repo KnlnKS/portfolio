@@ -2,9 +2,7 @@
   "name": "Flashbots",
   "description": "Flashbots is a research and development organization working on mitigating the negative externalities of current Maximal Extractable Value (MEV) extraction techniques and avoiding the existential risks MEV could cause to state-rich blockchains like Ethereum.",
   "describedBy": "dragonfly",
-  "investors": [
-    "dragonfly"
-  ],
+  "investors": [],
   "searched": "2026-12-22",
   "override": {
     "fallback": "private",

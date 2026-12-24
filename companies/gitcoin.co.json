@@ -1,7 +1,7 @@
 {
   "name": "Gitcoin",
-  "description": "Gitcoin is a DAO whose mission is to empower communities to fund their shared needs.",
-  "describedBy": "paradigm",
+  "description": "The trusted directory and reference library for Ethereum public goods funding. Discover funding mechanisms, platforms, and learn what works.",
+  "describedBy": "gitcoin.co",
   "investors": [
     "paradigm"
   ],

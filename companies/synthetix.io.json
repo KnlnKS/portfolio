@@ -1,7 +1,7 @@
 {
   "name": "Synthetix",
-  "description": "Synthetix is a derivatives liquidity protocol providing the backbone for derivatives trading in DeFi.\n",
-  "describedBy": "paradigm",
+  "description": "Onchain custody. Offchain performance. Perpetual futures that don't make you choose between security and speed.",
+  "describedBy": "synthetix.io",
   "investors": [
     "paradigm"
   ],
