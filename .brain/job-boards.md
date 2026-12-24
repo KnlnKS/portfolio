@@ -15,7 +15,7 @@ Measured over 13,704 figures from some 1,250 boards (December 2026).
 - Half the boards' postings state pay only in their text, and seven systems (Workable, Workday, Gem, BambooHR, Comeet, SmartRecruiters, Teamtailor) have no field for it. Read from the text, 19,761 more of 94,646 postings have pay. On 17,817 postings that state it both ways, the text gave the field's figures for 17,136 and overlapped them for 607 more.
 - Money in the text that is not pay is funding, revenue, deal sizes, quotas and stipends, so a range counts only near a word about pay and away from those.
 - Relocation is not one of those words: it stands in the label of 142 Skydio salaries. What made €130k of Helsing's "up to €2,500 and 4 weeks temporary accommodation" on 99 postings was the count of weeks, so a count of time never ends a range (December 2026).
-- Sales postings name base pay and on-target earnings on either side of the figure ("$160,000 - $175,000 USD Base ($320,000 - $350,000 OTE)"), so both sides are read; before that 62 of 110,304 postings showed the two as one range, or the wrong one (December 2026).
+- Sales postings name base pay and on-target earnings on either side of the figure ("$160,000 - $175,000 USD Base ($320,000 - $350,000 OTE)"), so both sides are read; before that 67 of 110,304 postings showed the two as one range, or the wrong one, and 83 whose only word for pay follows the figure ("$140k–$240k base") showed none (December 2026).
 
 ## Downloading only what changed (`http.ts`)
 

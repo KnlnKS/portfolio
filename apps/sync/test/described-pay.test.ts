@@ -111,6 +111,28 @@ describe("describedPay", () => {
     ).toStrictEqual(Array.from({ length: 10 }, () => "130000-140000"));
   });
 
+  it("reads a range that only the word after it says is pay", () => {
+    expect(
+      [
+        "$130,000 - $140,000 base and $260,000 - $280,000 USD OTE, based on experience",
+        "$130k - $140k base + commission ($260k - $280k OTE)",
+        "San Francisco, CA • $130K – $140K base",
+      ].map((line) => shown(line))
+    ).toStrictEqual(Array.from({ length: 3 }, () => "130000-140000"));
+    expect(
+      shown(
+        "Wellness and learning stipends",
+        "$130,000 - $140,000 base and $260,000 - $280,000 OTE"
+      )
+    ).toBe("130000-140000");
+    expect(
+      ranges(
+        "Grow accounts of $130,000 - $140,000 based on usage",
+        "Close deals of $130,000 - $140,000 base value"
+      )
+    ).toStrictEqual([]);
+  });
+
   it("keeps a total that names the base pay in it a total", () => {
     expect(
       shown(

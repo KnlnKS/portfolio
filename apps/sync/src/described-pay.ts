@@ -56,11 +56,9 @@ const codeOf = (
   DOLLAR_CODE.exec(sign)?.[0] ??
   (sign === SOME_DOLLAR ? lastCode : undefined);
 
-const labelled = (before: string, rest: string) => {
-  const name = NAMED_AFTER.exec(rest)?.[0].trim() ?? "";
+const labelled = (named: string, rest: string) => {
   const where = WHERE.exec(rest)?.[0] ?? "";
-  const named = `${before} ${name}`.replace(BASE_WITHIN_A_TOTAL, "").trim();
-  return `${named} ${where}`.trim();
+  return `${named.replace(BASE_WITHIN_A_TOTAL, "").trim()} ${where}`.trim();
 };
 
 const read = (
@@ -98,12 +96,18 @@ export const describedPay = (description: string) => {
       const label =
         before.length < SHORTEST_LABEL ? `${heading} ${before}` : before;
       end = index + range.length;
-      ofPay ||= OF_PAY.test(`${label} ${groups.period ?? ""}`);
+      const rest = line.slice(end);
+      const name = NAMED_AFTER.exec(rest)?.[0] ?? "";
+      const named = `${label} ${name}`;
+      ofPay ||= OF_PAY.test(`${named} ${groups.period ?? ""}`);
       code = codeOf(groups, code);
-      const pay = ofPay && !NOT_OF_PAY.test(label) && read(groups, code, label);
+      const pay =
+        ofPay &&
+        !NOT_OF_PAY.test(name ? before : label) &&
+        read(groups, code, label);
       if (pay) {
         headingHadPay = true;
-        found.push({ ...pay, label: labelled(label, line.slice(end)) });
+        found.push({ ...pay, label: labelled(named, rest) });
       }
     }
     heading = line.slice(0, LONGEST_LABEL);
