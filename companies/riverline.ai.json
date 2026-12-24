@@ -1,0 +1,13 @@
+{
+  "name": "Riverline",
+  "description": "Bring your app to your customers on WhatsApp. Riverline builds natural conversations that connect to your product, your CRM, and your business.",
+  "describedBy": "riverline.ai",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer and a new WhatsApp product, and no sale or shutdown is reported."
+  }
+}

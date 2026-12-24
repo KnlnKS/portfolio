@@ -1,0 +1,13 @@
+{
+  "name": "General Biotechnologies",
+  "description": "General Biotechnologies programs biology. Oral GLP-1 Regenesis, oral peptide platform, portable bioreactors, and frontier applications.",
+  "describedBy": "general.bio",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live, and Axios reported in July 2026 that it was raising a larger round. No sale or shutdown is reported."
+  }
+}

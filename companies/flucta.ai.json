@@ -1,0 +1,13 @@
+{
+  "name": "Flucta",
+  "description": "Probabilistic processors for large AI models",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, a data provider lists a seed round in July 2026, and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Neander",
+  "description": "Build SaaS clones using open-weight models. Start with ready-made templates for CRM, payments, and support. Customize with AI and deploy in a click.",
+  "describedBy": "neander.ai",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, a job site lists funding from April 2026, and no sale or shutdown is reported."
+  }
+}

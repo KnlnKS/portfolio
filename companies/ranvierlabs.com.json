@@ -1,0 +1,13 @@
+{
+  "name": "Ranvier Systems",
+  "description": "Neuromorphic hardware for training foundation models",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Thin evidence: its site is a placeholder with only its name, last changed in March 2026. South Park Commons still lists it, and no sale or shutdown was found."
+  }
+}

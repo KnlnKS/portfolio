@@ -1,0 +1,13 @@
+{
+  "name": "Instant Bio",
+  "description": "Engineering human biology to predict better medicines for patients",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live, Cornell Tech lists it in a 2026 startup cohort, and no sale or shutdown was found."
+  }
+}

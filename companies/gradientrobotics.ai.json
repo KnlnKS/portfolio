@@ -1,0 +1,17 @@
+{
+  "name": "Gradient Robotics",
+  "description": "The robot workforce for the data center buildout.",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "gradientrobotics"
+  },
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a careers page, and no sale or shutdown is reported."
+  }
+}

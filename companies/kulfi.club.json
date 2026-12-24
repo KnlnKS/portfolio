@@ -1,0 +1,17 @@
+{
+  "name": "Kulfi Club",
+  "description": "Games made for two. Live multiplayer, daily questions, real banter. The app for couples who want to actually connect.",
+  "describedBy": "kulfi.club",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "dover",
+    "board": "kulfi"
+  },
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its app was updated in December 2026 and its site is hiring. Razorpay's startup directory calls it shut down, which these contradict."
+  }
+}

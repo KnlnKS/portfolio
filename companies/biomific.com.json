@@ -1,0 +1,13 @@
+{
+  "name": "Biomific",
+  "description": "Flipping wastewater from toxic burden to clean resource.",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, it joined South Park Commons' autumn 2026 fellowship, and no sale or shutdown was found."
+  }
+}

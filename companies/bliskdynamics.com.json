@@ -1,0 +1,17 @@
+{
+  "name": "Blisk Dynamics",
+  "description": "The future of propulsion and energy generation is taking shape, built for smarter, simpler systems.",
+  "describedBy": "bliskdynamics.com",
+  "investors": [
+    "south-park-commons"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "bliskdynamics"
+  },
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and links to its job board, and no sale or shutdown is reported."
+  }
+}

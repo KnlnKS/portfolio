@@ -1,0 +1,13 @@
+{
+  "name": "Aule Space",
+  "description": "In-orbit servicing for satellites",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site carries news from September 2026, it raised $2 million in January 2026, and no sale or shutdown is reported."
+  }
+}

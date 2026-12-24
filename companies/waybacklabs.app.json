@@ -1,0 +1,13 @@
+{
+  "name": "Wayback Labs",
+  "description": "AI tools for your camera roll",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site still says coming soon, but it updated two iPhone apps in December 2026, and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Morae Bio",
+  "description": "Morae Bio is developing extrahepatic intracellular delivery to access high-value targets, starting with RNAi.",
+  "describedBy": "morae.bio",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and no sale or shutdown was found."
+  }
+}

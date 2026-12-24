@@ -1,0 +1,13 @@
+{
+  "name": "BetterStory",
+  "description": "BetterStory is a story app where your choices decide the next scene. Finished stories, written by professionals. Download the Android app.",
+  "describedBy": "betterstory.cc",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer and links to its Android app, and no sale or shutdown was found."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Propensity Labs",
+  "description": "Enable humans to harness the full power of machine intelligence",
+  "describedBy": "south-park-commons",
+  "investors": [
+    "south-park-commons"
+  ],
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live with a 2026 footer, and no sale or shutdown is reported."
+  }
+}

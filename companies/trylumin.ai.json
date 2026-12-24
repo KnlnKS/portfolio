@@ -1,0 +1,12 @@
+{
+  "name": "luminade, Inc.",
+  "description": "Read Sriram's message about Lumin shutting down, including account availability, data deletion, and alternative voice products.",
+  "describedBy": "trylumin.ai",
+  "investors": [
+    "south-park-commons"
+  ],
+  "override": {
+    "fallback": "inactive",
+    "why": "Its homepage says the team shut down Lumin, its only product, and that the app stopped working on 1 December 2026."
+  }
+}
