@@ -1,0 +1,14 @@
+{
+  "name": "Gruve",
+  "status": "private",
+  "description": "Gruve delivers AI-native infrastructure & managed AI cybersecurity services built for enterprise workloads — with speed, governance, and measurable outcomes.",
+  "describedBy": "gruve.ai",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gruve"
+  },
+  "searched": "2026-12-24"
+}

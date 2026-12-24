@@ -1,0 +1,14 @@
+{
+  "name": "CorPower Ocean AB",
+  "status": "private",
+  "description": "Provider of wave energy technology enabling reliable and cost-effective harvesting of electricity from ocean waves. Technology based on clusters of floating buoys that harness/amplify the motion of ocean waves to generate electricity.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.corpoweroceanjobs.com"
+  },
+  "searched": "2026-12-24"
+}

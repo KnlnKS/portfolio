@@ -4,7 +4,8 @@
   "description": "CTERA is a storage service platform for enterprises and cloud providers.",
   "describedBy": "bessemer",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "cisco-investments"
   ],
   "board": {
     "ats": "comeet",

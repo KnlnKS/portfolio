@@ -1,7 +1,11 @@
 {
   "name": "CNEXLabs",
+  "status": "private",
+  "description": "CNEX is a privately held company founded in 2013 and funded by venture capital and strategic investments from Fortune 500 companies in storage and networking. CNEX is chartered to deliver innovative storage system solutions in the form of semiconductors and software. CNEX teamed with solid-state storage manufacturers and data center customers to develop revolutionary PCIe SSD controller ASICs that deliver high-performance with low and predictable latency, and flexibility for software-defined-storage. CNEX controller products are key to accelerating the capabilities of big data compute and analytics for the next generation of cloud, hyperscale and enterprise data centers.",
+  "describedBy": "cisco-investments",
   "investors": [
-    "m12"
+    "m12",
+    "cisco-investments"
   ],
   "override": {
     "status": "inactive",

@@ -1,9 +1,11 @@
 {
   "name": "Maven AGI",
+  "status": "private",
   "description": "Maven AGI is transforming enterprise customer support through the power of Generative AI.",
   "describedBy": "lux-capital",
   "investors": [
-    "lux-capital"
+    "lux-capital",
+    "cisco-investments"
   ],
   "board": {
     "ats": "ashby",

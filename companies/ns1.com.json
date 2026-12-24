@@ -3,7 +3,8 @@
   "description": "IBM NS1 Connect provides managed authoritative DNS with anycast routing and automated failover to reduce latency, improve resilience and keep apps available.",
   "describedBy": "ns1.com",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "cisco-investments"
   ],
   "searched": "2026-12-20",
   "override": {

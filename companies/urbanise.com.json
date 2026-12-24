@@ -1,8 +1,15 @@
 {
   "name": "Urbanise",
+  "description": "Urbanise is the first cloud-based Building Service Delivery platform. With remote asset monitoring, dynamic workforce management, property accounting and an e-commerce portal for building occupants, the Urbanise platform completely transforms the traditional approach to building operations. Its disruptive technology seamlessly outperforms conventional building management solutions and offers service providers real time visibility and control, reduced costs and new revenue streams.",
+  "describedBy": "cisco-investments",
   "investors": [
     "cisco-investments"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "urbanise"
+  },
+  "searched": "2026-12-24",
   "override": {
     "fallback": "public",
     "why": "Listed on the ASX as UBN; it published the results of its annual meeting on 17 November 2026."

@@ -1,0 +1,10 @@
+{
+  "name": "Query",
+  "status": "private",
+  "description": "Query is a federated search platform for security data providing expanded data visibility without centralization.",
+  "describedBy": "query.ai",
+  "investors": [
+    "cisco-investments"
+  ],
+  "searched": "2026-12-24"
+}

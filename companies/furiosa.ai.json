@@ -1,0 +1,14 @@
+{
+  "name": "Furiosa AI",
+  "status": "private",
+  "description": "FuriosaAI designs high-performance, power-efficient AI accelerators (NPUs) used in data centers for computer vision, GenAI, LLMs, and demanding workloads.",
+  "describedBy": "furiosa.ai",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "furiosaai"
+  },
+  "searched": "2026-12-24"
+}

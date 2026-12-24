@@ -4,7 +4,8 @@
   "description": "NetBox Labs helps companies build and manage complex networks.",
   "describedBy": "salesforce-ventures",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "ashby",

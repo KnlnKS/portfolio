@@ -3,7 +3,8 @@
   "description": "Secure every identity with Continuous Identity. Verify trust, enforce risk-based access, and stop breaches across human, non-human, and AI identities.",
   "describedBy": "sgnl.ai",
   "investors": [
-    "m12"
+    "m12",
+    "cisco-investments"
   ],
   "searched": "2026-12-20",
   "override": {

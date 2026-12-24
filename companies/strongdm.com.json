@@ -3,7 +3,8 @@
   "description": "Delinea and StrongDM will empower ephemeral and credential-based access models, enabling continuous, context-aware, policy-based authorization",
   "describedBy": "strongdm.com",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "cisco-investments"
   ],
   "board": {
     "ats": "ashby",

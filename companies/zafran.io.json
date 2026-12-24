@@ -1,10 +1,12 @@
 {
   "name": "Zafran",
+  "status": "private",
   "description": "Zafran Security is the first AI-native, end-to-end Threat Exposure Management platform to help security teams stop vulnerability exploitation everywhere.",
   "describedBy": "menlo-ventures",
   "investors": [
     "sequoia",
-    "menlo-ventures"
+    "menlo-ventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "ashby",

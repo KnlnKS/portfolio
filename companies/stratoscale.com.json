@@ -3,7 +3,8 @@
   "description": "Stratoscale is developing new virtualization technology to dramatically improve the performance and efficiency of large data centers.",
   "describedBy": "battery-ventures",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "cisco-investments"
   ],
   "override": {
     "fallback": "inactive",

@@ -1,8 +1,11 @@
 {
   "name": "Skyport Systems",
   "status": "acquired",
+  "description": "Skyport Systems helps innovative companies gain the control and confidence to securely run their critical applications. The company offers the award-winning SkySecure solution, the industry’s first hyperconverged system that simplifies the deployment, management and security of today’s complex data centers. With security built-in from the ground up, SkySecure offers the protections of an on-premises solution with the flexibility and agility of a fully managed cloud-based infrastructure. By combining compute, virtualization, networking and storage into a single platform, IT departments can streamline and automate their daily operations and maintenance, saving time and resources, without sacrificing security or performance. Cisco acquired Skyport in 2018.",
+  "describedBy": "cisco-investments",
   "investors": [
-    "gv"
+    "gv",
+    "cisco-investments"
   ],
   "searched": "2026-12-20"
 }

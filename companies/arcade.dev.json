@@ -1,0 +1,14 @@
+{
+  "name": "Arcade",
+  "status": "private",
+  "description": "Arcade controls AI agents in your business systems. It applies your security policies to each tool call and blocks the ones that don't pass. Try it free.",
+  "describedBy": "arcade.dev",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "arcadeai"
+  },
+  "searched": "2026-12-24"
+}

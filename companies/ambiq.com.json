@@ -1,9 +1,11 @@
 {
   "name": "Ambiq",
+  "status": "private",
   "description": "Ambiq – Ambient Intelligence. Ambiq is the industry leader in ultra-low power semiconductor platforms and solutions for battery-powered edge AI devices.",
   "describedBy": "ambiq.com",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "cisco-investments"
   ],
   "board": {
     "ats": "greenhouse",

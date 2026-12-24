@@ -1,9 +1,11 @@
 {
   "name": "Oran Development Company",
+  "status": "private",
   "description": "ORAN Development Company provides open network, cloud, and silicon solutions for a flexible and scalable open radio network ecosystem.",
   "describedBy": "orandevco.com",
   "investors": [
-    "nventures"
+    "nventures",
+    "cisco-investments"
   ],
   "searched": "2026-12-12",
   "override": {

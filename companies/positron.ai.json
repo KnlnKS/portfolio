@@ -1,10 +1,11 @@
 {
-  "name": "Positron AI",
+  "name": "Positron",
   "status": "private",
   "description": "Positron AI builds hardware and software to make AI inference dramatically cheaper and more energy efficient.",
   "describedBy": "nea",
   "investors": [
-    "nea"
+    "nea",
+    "cisco-investments"
   ],
   "board": {
     "ats": "rippling",

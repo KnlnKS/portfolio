@@ -3,7 +3,8 @@
   "description": "Springpath is hyperconvergence software that turns standard servers of choice into a single pool of compute and storage resources.",
   "describedBy": "redpoint",
   "investors": [
-    "redpoint"
+    "redpoint",
+    "cisco-investments"
   ],
   "searched": "2026-12-23",
   "override": {

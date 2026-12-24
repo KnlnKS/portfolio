@@ -1,8 +1,15 @@
 {
   "name": "Groq",
+  "description": "Groq is the developer of LPUs and provides vertically integrated full-stack AI inference solutions that address the industry’s demands of computing speed, performance, and energy efficiency. Groq offers a comprehensive suite of AI solutions including Groq Cloud for scalable cloud-based AI workloads, the LPU for high-performance inference, and a robust compiler and ML runtime for optimized machine learning execution. Additionally, their Management & Orchestration (M&O) tools, along with custom rack solutions, ensure seamless integration and efficient deployment across enterprise environments.",
+  "describedBy": "cisco-investments",
   "investors": [
     "cisco-investments"
   ],
+  "board": {
+    "ats": "gem",
+    "board": "groq"
+  },
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "why": "It raised $650M in June 2026 and $350M that August. Nvidia licensed its technology and hired its founder in December 2025, but did not buy the company."

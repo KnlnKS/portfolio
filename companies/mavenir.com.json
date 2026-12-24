@@ -1,8 +1,15 @@
 {
   "name": "Mavenir",
+  "description": "Mavenir combines unrivalled telco domain expertise with open, scalable, cloud-native software to enhance mobile networks with solutions that are AI-by-design.",
+  "describedBy": "mavenir.com",
   "investors": [
     "cisco-investments"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "mavenir.wd1.myworkdayjobs.com/Mavenir_Careers"
+  },
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "why": "Siris kept control in the July 2025 recapitalization; it runs and hires on its own."

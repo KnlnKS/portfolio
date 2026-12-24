@@ -1,7 +1,11 @@
 {
   "name": "Xscape Photonics",
+  "status": "private",
+  "description": "Xscape Photonics develops photonic platform solutions designed for ultra-high bandwidth connections inside data centers to power Gen AI systems. The company's proprietary platform targets scaling of AI computing performance in an environmentally sustainable manner and is optimized for power, cost, scale and reliability.",
+  "describedBy": "cisco-investments",
   "investors": [
-    "nventures"
+    "nventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "greenhouse",

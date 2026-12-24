@@ -1,9 +1,11 @@
 {
   "name": "HYCU",
+  "status": "private",
   "description": "Pioneering enterprise Data Protection as a Service to seamlessly manage, protect and recover data across all environments.",
   "describedBy": "bain-capital-ventures",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "bamboohr",

@@ -4,7 +4,8 @@
   "description": "Aquantia is a Silicon Valley-based semiconductor startup. Through a disruptive architecture and focus in turning technology innovation into business success, Aquantia established itself as a notable player in High-Speed interconnects for Cloud Computing and large-scale Data Centers. Its solutions are currently deployed in Tier-1 OEM’s Ethernet switches and servers.",
   "describedBy": "lightspeed",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "cisco-investments"
   ],
   "searched": "2026-12-20",
   "override": {

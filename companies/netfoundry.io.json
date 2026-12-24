@@ -1,0 +1,10 @@
+{
+  "name": "NetFoundry",
+  "status": "private",
+  "description": "NetFoundry’s Identity-First Overlays™ serve innovators everywhere, including 2 of the largest 5 companies in the USA. Businesses use NetFoundry’s cloud services to instantly spin up secure by design overlays, or use NetFoundry’s platform to instantiate self-hosted overlays, including at air-gapped sites. Software providers use NetFoundry to add zero trust connectivity to their products, including in white-label models. NetFoundry is the inventor and maintainer of the world’s most used open source zero trust software, OpenZiti.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "searched": "2026-12-24"
+}

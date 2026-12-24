@@ -1,0 +1,14 @@
+{
+  "name": "Deepwatch",
+  "status": "private",
+  "description": "The Leading Managed Security Platform for the Cyber Resilient Enterprise™, providing advanced threat detection & response capabilities backed by experts.",
+  "describedBy": "deepwatch.com",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "deepwatchinc"
+  },
+  "searched": "2026-12-24"
+}

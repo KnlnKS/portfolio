@@ -1,7 +1,10 @@
 {
   "name": "Relayr",
+  "description": "Relayr is the Industrial Internet of Things (IIoT) powerhouse delivering the most-complete solution for risk-free digital transformations. We unleash data insights from existing equipment, machines and production lines to improve our customers' business outcomes. We enable industrial companies to shift from CAPEX to OPEX-based offerings to their respective markets, providing a unique combination of first-class IIoT technology and its delivery with powerful financial and insurance offerings — all from a single source trusted by hundreds of companies worldwide. With relayr, manufacturers, operators, and service companies for industrial equipment are empowered to implement fully interoperable IIoT solutions guaranteed to achieve their target business outcomes. RelayR was acquired by Munich RE in September 2018.",
+  "describedBy": "cisco-investments",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "cisco-investments"
   ],
   "searched": "2026-12-20",
   "override": {

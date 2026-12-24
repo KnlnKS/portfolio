@@ -1,0 +1,10 @@
+{
+  "name": "Wabbi",
+  "status": "private",
+  "description": "To meet the ever-escalating demands of deploying application security in today’s development pipelines, Wabbi’s Continuous Security platform allows organizations to confidently ship code that meets their application specific security standards, without sacrificing agility or velocity. By orchestrating each enterprise’s unique application security program, security teams capture centralized, automated governance, while development teams are empowered to manage security as part of their day-to-day workflows, unifying processes between Development, Security & Operations teams. With Wabbi, there is no beginning, no end - only Continuous Security.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "searched": "2026-12-24"
+}

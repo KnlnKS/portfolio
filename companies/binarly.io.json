@@ -1,0 +1,14 @@
+{
+  "name": "Binarly",
+  "status": "private",
+  "description": "Binarly is a global firmware and software supply chain security company founded in 2021. The company’s flagship Binarly Transparency Platform is an enterprise-class, AI-powered solution used by device manufacturers, OEMs, IBVs and product security teams to identify known and unknown vulnerabilities, misconfigurations and signs of malicious code implantation. Binarly’s validated remediation playbooks have significantly reduced the cost and time to respond to security exposures. Based in Los Angeles, California, Binarly brings decades of research and program analysis expertise to build solutions to protect businesses, critical infrastructure, and consumers around the world.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "binarly"
+  },
+  "searched": "2026-12-24"
+}

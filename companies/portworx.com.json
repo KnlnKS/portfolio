@@ -4,7 +4,8 @@
   "description": "Automate, protect, and unify Kubernetes storage and data services across cloud and on-prem environments. Try Portworx or explore the platform.",
   "describedBy": "portworx.com",
   "investors": [
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "cisco-investments"
   ],
   "searched": "2026-12-22"
 }

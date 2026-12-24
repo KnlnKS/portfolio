@@ -1,0 +1,9 @@
+{
+  "name": "VCE",
+  "description": "Provider of build, operate, transfer (BOT) services for vBlock architecture.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "searched": "2026-12-24"
+}

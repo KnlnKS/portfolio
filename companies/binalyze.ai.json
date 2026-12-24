@@ -1,0 +1,14 @@
+{
+  "name": "Binalyze",
+  "status": "private",
+  "description": "Binalyze is the creator of the world’s fastest and most comprehensive DFIR solution, AIR.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "binalyze"
+  },
+  "searched": "2026-12-24"
+}

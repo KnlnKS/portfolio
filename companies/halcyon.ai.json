@@ -1,9 +1,11 @@
 {
   "name": "Halcyon",
+  "status": "private",
   "description": "Stopping ransomware attacks with an automated defensive platform.",
   "describedBy": "bain-capital-ventures",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "greenhouse",

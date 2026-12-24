@@ -1,10 +1,11 @@
 {
   "name": "Belly",
   "status": "acquired",
-  "description": "As the leading loyalty platform in the country, Belly revolutionizes traditional loyalty concepts and works with each business to design a customized, unique rewards suite their customers actually want",
-  "describedBy": "nea",
+  "description": "In November 2018, Mobivity completed its acquisition of Belly.",
+  "describedBy": "cisco-investments",
   "investors": [
-    "nea"
+    "nea",
+    "cisco-investments"
   ],
   "searched": "2026-12-20"
 }

@@ -1,14 +1,15 @@
 {
   "name": "xAI",
   "status": "acquired",
-  "description": "xAI is an AI platform for accelerating human scientific discovery. Its Grok foundation model serves the AI research community and the general public with tools for information retrieval, knowledge acquisition and understanding.",
-  "describedBy": "sequoia",
+  "description": "xAI is an AI company with the mission of advancing scientific discovery and gaining a deeper understanding of our universe.",
+  "describedBy": "cisco-investments",
   "investors": [
     "sequoia",
     "a16z",
     "lightspeed",
     "8vc",
-    "coatue"
+    "coatue",
+    "cisco-investments"
   ],
   "searched": "2026-12-20"
 }

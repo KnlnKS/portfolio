@@ -1,0 +1,14 @@
+{
+  "name": "Mitiga",
+  "status": "private",
+  "description": "Your agents already have the keys. Mitiga watches what they do with them across cloud, SaaS, and identity, and stops rogue or hijacked agents in runtime.",
+  "describedBy": "mitiga.io",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "mitiga/26.00b"
+  },
+  "searched": "2026-12-24"
+}

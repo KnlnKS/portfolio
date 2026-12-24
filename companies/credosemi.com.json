@@ -1,8 +1,15 @@
 {
   "name": "Credo",
+  "description": "Credo delivers high-speed, energy-efficient connectivity solutions powering AI, cloud computing, and hyperscale networks up to 1.6T.",
+  "describedBy": "credosemi.com",
   "investors": [
     "cisco-investments"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "credo"
+  },
+  "searched": "2026-12-24",
   "override": {
     "fallback": "public",
     "why": "Trades as CRDO and filed a report with the SEC on 2 December 2026."

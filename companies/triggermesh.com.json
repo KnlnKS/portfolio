@@ -1,0 +1,9 @@
+{
+  "name": "TriggerMesh",
+  "description": "TriggerMesh simplifies building event-driven applications using data and events from any platform and cloud service. Applying the concepts of \"infrastructure as code\" to application integration, cloud operators and DevOps practitioners use TriggerMesh to build event-driven integrations. TriggerMesh accelerates time to value, codifies application and data flows in an enterprise platform, and supports the move to an event-driven enterprise.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "searched": "2026-12-24"
+}

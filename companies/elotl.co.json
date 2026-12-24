@@ -1,0 +1,10 @@
+{
+  "name": "Elotl",
+  "status": "private",
+  "description": "Elotl's Nodeless Kubernetes platform enables you to run applications on public cloud in a secure, simple, cost-effective, cloud-agnostic manner without managing servers or clusters.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "searched": "2026-12-24"
+}

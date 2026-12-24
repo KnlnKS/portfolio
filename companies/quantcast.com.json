@@ -1,0 +1,15 @@
+{
+  "name": "Quantcast",
+  "status": "private",
+  "description": "The Quantcast Platform simplifies digital advertising by connecting brands to their audiences using real-time data from over 100M destinations.",
+  "describedBy": "quantcast.com",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "quantcast"
+  },
+  "guessed": true,
+  "searched": "2026-12-24"
+}

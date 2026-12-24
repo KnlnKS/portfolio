@@ -3,7 +3,8 @@
   "description": "Moogsoft is a pioneer and leading provider of AIOps solutions that help IT teams work faster and smarter.",
   "describedBy": "redpoint",
   "investors": [
-    "redpoint"
+    "redpoint",
+    "cisco-investments"
   ],
   "searched": "2026-12-20",
   "override": {

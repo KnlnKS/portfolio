@@ -1,11 +1,12 @@
 {
   "name": "Starcloud",
   "status": "private",
-  "description": "Explore Starcloud's pioneering data centers in space, offering 90% lower electricity costs and 24/7 solar-powered efficiency. Join us today & learn more!",
+  "description": "Starcloud builds high-power data centers in space to scale SI for Earth",
   "describedBy": "starcloud.com",
   "investors": [
     "y-combinator",
-    "nventures"
+    "nventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "yc",

@@ -1,0 +1,10 @@
+{
+  "name": "Fleak",
+  "status": "private",
+  "description": "Fleak provides an AI-enabled data translation and transformation solution for machine data (e.g. logs, telemetry) that enables universal data unification across systems, sources and formats - with intelligent data mapping + an adaptive feedback loop.",
+  "describedBy": "cisco-investments",
+  "investors": [
+    "cisco-investments"
+  ],
+  "searched": "2026-12-24"
+}

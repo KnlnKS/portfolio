@@ -1,0 +1,14 @@
+{
+  "name": "6WIND",
+  "status": "private",
+  "description": "6WIND delivers Virtualized & Secure networking software. Trusted by CSPs, MNOs, NHPs, Cloud AI Providers, NaaS Providers worldwide.",
+  "describedBy": "6wind.com",
+  "investors": [
+    "cisco-investments"
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "careers.6wind.com"
+  },
+  "searched": "2026-12-24"
+}

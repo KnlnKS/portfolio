@@ -1,9 +1,11 @@
 {
   "name": "Edge Delta",
+  "status": "private",
   "description": "Edge Delta is an automated observability platform that gives enterprises distributed stream processing, federated machine learning, and intelligent data pipeline capabilities.",
   "describedBy": "menlo-ventures",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "rippling",

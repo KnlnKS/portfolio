@@ -1,9 +1,11 @@
 {
   "name": "Noeri",
+  "status": "private",
   "description": "Noeri is building AI that improves itself at every layer, from data and tools to the models themselves, with every experiment run in production.",
   "describedBy": "menlo-ventures",
   "investors": [
-    "menlo-ventures"
+    "menlo-ventures",
+    "cisco-investments"
   ],
   "board": {
     "ats": "ashby",

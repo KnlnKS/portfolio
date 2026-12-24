@@ -1,8 +1,15 @@
 {
   "name": "Flashpoint",
+  "description": "Flashpoint's industry-leading threat intelligence platform is trusted for physical security, fraud prevention, operational intel, and more.",
+  "describedBy": "flashpoint.io",
   "investors": [
     "cisco-investments"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "flashpoint.io"
+  },
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "aliases": [

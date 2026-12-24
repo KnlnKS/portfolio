@@ -1,8 +1,15 @@
 {
   "name": "Luma Health",
+  "description": "Transform patient journeys with Luma's AI, enhancing scheduling, communication, and revenue collection while seamlessly integrating with your EHR.",
+  "describedBy": "lumahealth.io",
   "investors": [
     "cisco-investments"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "lumahealth"
+  },
+  "searched": "2026-12-24",
   "override": {
     "fallback": "private",
     "why": "Its CEO spoke in 2026 of making acquisitions and of weighing its options in 2027; it is hiring, and no sale or shutdown is reported."

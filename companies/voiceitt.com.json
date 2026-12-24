@@ -1,10 +1,11 @@
 {
   "name": "Voiceitt",
   "status": "private",
-  "description": "Voiceitt has developed speech recognition for non-standard speech: opening the world of voice technology for people with speech disabilities, aging adults, and accented speakers.",
-  "describedBy": "voiceitt.com",
+  "description": "Voiceitt's mission is to help people with disabilities live more connected, independent lives. The proprietary automatic speech recognition (ASR) enables people with speech disabilities to access mainstream voice technologies, communicate by voice — and be understood. Voiceitt has been highlighted in international media, including Forbes, Amazon Science, BBC, and The New York Times. Investors include the Amazon Alexa Fund, AARP, and Microsoft's M12. Voiceitt was founded in 2012 and is headquartered in Tel Aviv with a subsidiary in Stamford, CT.",
+  "describedBy": "cisco-investments",
   "investors": [
-    "m12"
+    "m12",
+    "cisco-investments"
   ],
   "searched": "2026-12-20"
 }

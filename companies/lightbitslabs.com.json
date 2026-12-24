@@ -1,9 +1,11 @@
 {
   "name": "Lightbits",
+  "status": "private",
   "description": "Explore Lightbits Labs software solutions for AI inference acceleration and high-performance software-defined block storage.",
   "describedBy": "lightbitslabs.com",
   "investors": [
-    "intel-capital"
+    "intel-capital",
+    "cisco-investments"
   ],
   "searched": "2026-12-19",
   "override": {

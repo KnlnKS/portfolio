@@ -3,7 +3,8 @@
   "description": "Application resource management platform that ensures applications always get the compute, storage, and network they need to perform",
   "describedBy": "iconiq",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "cisco-investments"
   ],
   "searched": "2026-12-20",
   "override": {

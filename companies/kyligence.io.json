@@ -1,8 +1,11 @@
 {
   "name": "Kyligence",
   "status": "private",
+  "description": "Founded by the creators of Apache Kylin, Kyligence Cloud provides an intelligent analytics performance layer that sits between data sources and BI tools. Kyligence features an AI-Augmented learning engine to ensure peak performance and vastly simplified data modeling. The result is sub-second query response time for BI, SQL, OLAP, and Excel users even against petabytes of data. Kyligence is headquartered in San Jose, CA and Shanghai, China. Ventured-backed by Redpoint Ventures, Cisco, China Broadband Capital, Shunwei Capital, and Eight Roads Ventures (the proprietary investment arm of Fidelity International Limited) and Coatue Management, Kyligence serves a global customer base that includes UBS, AppZen, Xactly, SPD Bank, Pingan Bank, Bank of Ningbo, China Pacific Insurance (Group) Co Ltd, China Continent Insurance, China UnionPay, VIVO, SAIC Motor, China FAW Group Corporation, and ANTA.",
+  "describedBy": "cisco-investments",
   "investors": [
-    "coatue"
+    "coatue",
+    "cisco-investments"
   ],
   "searched": "2026-12-13"
 }
