@@ -1,6 +1,15 @@
 import { describe, expect, it } from "@effect/vitest";
 
 import { describedPay } from "../src/described-pay.ts";
+import { salaryOf } from "../src/pay.ts";
+
+const shown = (...lines: readonly string[]) => {
+  const salary = salaryOf(describedPay(lines.join("\n")), {
+    currencies: ["USD"],
+    places: [],
+  });
+  return salary && `${salary.min}-${salary.max}`;
+};
 
 const ranges = (...lines: readonly string[]) =>
   describedPay(lines.join("\n")).map(
@@ -50,6 +59,68 @@ describe("describedPay", () => {
         "Compensation includes a stipend of $1,000 - $2,000"
       )
     ).toStrictEqual([]);
+  });
+
+  it("does not read a count of weeks, months or years as the top of a range", () => {
+    expect(
+      ranges(
+        "Competitive salary",
+        "Relocation support: up to €2,500 and 4 weeks of accommodation",
+        "Paid leave: $1,000 and 12 months off",
+        "Base pay: $2,000 and 10 days of training"
+      )
+    ).toStrictEqual([]);
+    expect(
+      ranges("Relocation is paid. The base pay is $20 - $30 an hour")
+    ).toStrictEqual(["$ 41600-62400"]);
+  });
+
+  it("reads the currency written after a range over the dollar sign before it", () => {
+    expect(
+      ranges(
+        "Compensation: $360,000 - $540,000 MXN annually",
+        "Base salary: $43,500 - $45,000 PLN gross per month"
+      )
+    ).toStrictEqual(["MXN 360000-540000", "PLN 43500-45000"]);
+    expect(
+      ranges(
+        "Pay: $264,000 - $351,000 MXN annually ($22,000 - $29,250 monthly)",
+        "Pay in Denver: $100,000 - $120,000"
+      )
+    ).toStrictEqual([
+      "MXN 264000-351000",
+      "MXN 264000-351000",
+      "$ 100000-120000",
+    ]);
+  });
+
+  it("tells base pay from what commission brings it to, on whichever side of the range it is named", () => {
+    expect(
+      [
+        "Our salary is $130,000 - $140,000 base per year $260,000 - $280,000 OTE.",
+        "The pay range is $130,000 - $140,000 USD Base ($260,000 - $280,000 OTE).",
+        "$260,000 - $280,000 OTE ($130,000 - $140,000 base salary depending on experience)",
+        "Salary: $130,000 - $140,000 (OTE $260,000 - $280,000)",
+        "Salary: $130,000 - $140,000 ($260,000 - $280,000 uncapped OTE)",
+        "Salary: $130,000 - $140,000 and eligible for $260,000 - $280,000 on-target-earnings (OTE).",
+        "Pay: $260,000 - $280,000 USD per year (on-target earnings), $130,000 - $140,000 base",
+        "Salary: $260K-280k OTE potential total on target earnings ($130K-$140k base + commission)",
+        "The On-Target Earnings (OTE) range is $260,000 - $280,000. The total OTE includes a base salary range of $130,000 - $140,000",
+        "The base wage is $130,000 - $140,000 in our Austin office, and competitive On-Target Earnings, inclusive of incentive compensation, of *$260,000 - $280,000.",
+      ].map((line) => shown(line))
+    ).toStrictEqual(Array.from({ length: 10 }, () => "130000-140000"));
+  });
+
+  it("keeps a total that names the base pay in it a total", () => {
+    expect(
+      shown(
+        "Salary: $130,000 - $140,000",
+        "OTE (base salary + commission): $260,000 - $280,000"
+      )
+    ).toBe("130000-140000");
+    expect(shown("Salary range: $260,000 - $280,000 OTE")).toBe(
+      "260000-280000"
+    );
   });
 
   it("labels a range with the words around it, which name its place", () => {

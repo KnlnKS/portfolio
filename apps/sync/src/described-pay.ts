@@ -1,3 +1,5 @@
+import { CONVERTIBLE } from "@portfolio/core/salary";
+
 import { written } from "./ats/connector.ts";
 import type { Pay } from "./ats/connector.ts";
 
@@ -5,7 +7,9 @@ export const SOME_DOLLAR = "$";
 
 const CODES = "USD|CAD|AUD|NZD|SGD|EUR|GBP|CHF|INR";
 const SIGN = String.raw`(?:(?:USD|CAD|AUD|NZD|SGD)\s?\$|(?:US|CA|AU|C|A|S)?\$|[€£₹]|(?:${CODES})\b)`;
+const CODES_AFTER = CONVERTIBLE.join("|");
 const PERIOD = "hour|hr|day|week|month|year|yr|annum|annual";
+const NOT_A_COUNT_OF_TIME = String.raw`(?![\d.,]*\s?(?:${PERIOD})s\b)`;
 const amount = (name: string) =>
   String.raw`(?<${name}>\d+(?:[,.]\d+)*)\s?(?<${name}Magnitude>[KkMm]\b)?`;
 
@@ -15,7 +19,7 @@ const RANGE = new RegExp(
     String.raw`(?<sign>${SIGN})\s?${amount("low")}`,
     String.raw`(?:\s?(?:\/|per|an?)\s?(?:${PERIOD})\b)?(?:\s?(?:${CODES}))?`,
     String.raw`\s*(?:[-–—]|to\b|and\b)\s*`,
-    String.raw`${SIGN}?\s?${amount("high")}(?:\s?(?<code>${CODES})\b)?`,
+    String.raw`${SIGN}?\s?${amount("high")}${NOT_A_COUNT_OF_TIME}(?:\s?(?<code>${CODES_AFTER})\b)?`,
     String.raw`(?:\s?(?:\/|per|an?)?\s?(?<period>${PERIOD}))?`,
   ].join(""),
   "gu"
@@ -27,15 +31,44 @@ const OF_PAY =
 const NOT_OF_PAY =
   /\b(?:revenue|arr|acv|aum|raised|funding|deals?|quotas?|budgets?|contracts?|valuation|series [a-e]|stipends?|reimburse\w*|allowance|referral|sign-?on|bonus of|loans?|assets|transactions?|customers?|clients?)\b/iu;
 const RATE = /\b(?:hourly|weekly|monthly)\b/iu;
-const WHERE =
-  /^\s*(?:annually|per year|\/year|yearly|USD|CAD)?\s*(?:\([^)]*\)|(?:in|for|if) [^.;]{0,60})/iu;
+const ON_TARGET = String.raw`(?:ote|on[- ]target)\b`;
+const WHERE = new RegExp(
+  String.raw`^\s*(?:annually|per year|\/year|yearly|USD|CAD)?\s*(?:\([^)$€£]*\)|(?:in|for|if) (?:(?!\b${ON_TARGET})[^.;]){0,60})`,
+  "iu"
+);
+const NAMED_AFTER = new RegExp(
+  String.raw`^\s*(?:uncapped )?(?:base|${ON_TARGET})\b`,
+  "iu"
+);
+const BASE_WITHIN_A_TOTAL = new RegExp(
+  String.raw`^.*\b${ON_TARGET}(?=.*\bbase\b(?!.*(?:\+|\b(?:and|plus)\b)))`,
+  "iu"
+);
 
 const LONGEST_LABEL = 120;
 const SHORTEST_LABEL = 3;
 
-const read = (groups: Readonly<Record<string, string>>, label: string) => {
-  const { period, sign = "" } = groups;
-  const code = groups.code ?? DOLLAR_CODE.exec(sign)?.[0];
+const codeOf = (
+  { code, sign = "" }: Readonly<Record<string, string>>,
+  lastCode: string | undefined
+) =>
+  code ??
+  DOLLAR_CODE.exec(sign)?.[0] ??
+  (sign === SOME_DOLLAR ? lastCode : undefined);
+
+const labelled = (before: string, rest: string) => {
+  const name = NAMED_AFTER.exec(rest)?.[0].trim() ?? "";
+  const where = WHERE.exec(rest)?.[0] ?? "";
+  const named = `${before} ${name}`.replace(BASE_WITHIN_A_TOTAL, "").trim();
+  return `${named} ${where}`.trim();
+};
+
+const read = (
+  groups: Readonly<Record<string, string>>,
+  code: string | undefined,
+  label: string
+) => {
+  const { period, sign } = groups;
   const pay = written({
     ...groups,
     code,
@@ -57,6 +90,7 @@ export const describedPay = (description: string) => {
     ? description.split("\n")
     : []) {
     let end = 0;
+    let code: string | undefined;
     let ofPay = headingHadPay || OF_PAY.test(heading);
     headingHadPay = false;
     for (const { 0: range, groups = {}, index } of line.matchAll(RANGE)) {
@@ -65,11 +99,11 @@ export const describedPay = (description: string) => {
         before.length < SHORTEST_LABEL ? `${heading} ${before}` : before;
       end = index + range.length;
       ofPay ||= OF_PAY.test(`${label} ${groups.period ?? ""}`);
-      const pay = ofPay && !NOT_OF_PAY.test(label) && read(groups, label);
+      code = codeOf(groups, code);
+      const pay = ofPay && !NOT_OF_PAY.test(label) && read(groups, code, label);
       if (pay) {
         headingHadPay = true;
-        const where = WHERE.exec(line.slice(end))?.[0] ?? "";
-        found.push({ ...pay, label: `${label} ${where}`.trim() });
+        found.push({ ...pay, label: labelled(label, line.slice(end)) });
       }
     }
     heading = line.slice(0, LONGEST_LABEL);

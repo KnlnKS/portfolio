@@ -53,6 +53,8 @@ const USD_RATES: Readonly<Record<string, number>> = {
   ZAR: 0.055,
 };
 
+export const CONVERTIBLE = Object.keys(USD_RATES);
+
 export const usdRate = (currency: string) => USD_RATES[currency] ?? 0;
 
 const compact = (thousands: number) =>
