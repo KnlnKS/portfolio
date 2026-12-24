@@ -2,6 +2,7 @@ import {
   FUNCTIONS,
   JobGroups,
   LEVELS,
+  PAY_FLOORS,
   SORTS,
   STATUSES,
   WORKPLACES,
@@ -25,9 +26,12 @@ export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
   static readonly layer = this.toLayer(Effect.map(Catalog, ({ jobs }) => jobs));
 }
 
-const PREF_LISTS = Struct.keys(Prefs.fields);
+export const PREF_LISTS = Struct.keys(Prefs.fields);
 
-const int = (value?: string) => Math.trunc(Number(value)) || 0;
+export const POSTED_DAYS = [30, 7, 3, 1] as const;
+
+const stepOf = <A extends number>(steps: readonly A[], value?: string) =>
+  steps.find((step) => `${step}` === value) ?? 0;
 
 type JobSearch = (typeof JobsRoute.Type)["search"];
 
@@ -54,12 +58,12 @@ export const toJobQuery = (
   const [only] = among(PREF_LISTS, search.only);
   return {
     company: search.company ?? "",
-    days: int(search.days),
+    days: stepOf(POSTED_DAYS, search.days),
     fn: among(FUNCTIONS, search.fn),
     hide: only === "hidden" ? [] : prefs.hidden,
     ...investorsIn(search.inv),
     level: among(LEVELS, search.level),
-    minSalary: int(search.pay),
+    minSalary: stepOf(PAY_FLOORS, search.pay),
     only: only ? prefs[only] : null,
     page: search.page,
     places: list(search.loc),

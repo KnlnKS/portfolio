@@ -12,6 +12,7 @@ import {
   LEVELS,
   Level,
   PAGE_SIZE,
+  PAY_FLOORS,
   STATUSES,
   Sort,
   UNSAID_WORKPLACE,
@@ -47,7 +48,7 @@ export const JobQuery = Schema.Struct({
   hide: Schema.Array(Schema.String),
   investors: Schema.Array(Schema.String),
   level: Schema.Array(Level),
-  minSalary: Schema.Int,
+  minSalary: Schema.Literals([0, ...PAY_FLOORS]),
   only: Schema.NullOr(Schema.Array(Schema.String)),
   page: Schema.Int,
   places: Schema.Array(Schema.String),
@@ -182,12 +183,26 @@ export const encodeJobIndex = (input: {
   );
 };
 
+const inUsd = (
+  { currencies }: Overview,
+  currency: Uint8Array,
+  amounts: Uint32Array,
+  otherwise: Uint32Array
+) => {
+  const rates = currencies.map(usdRate);
+  return (at: number) =>
+    (amounts[at] || otherwise[at] || 0) * (rates[currency[at] ?? 0] ?? 0);
+};
+
 export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, Overview);
   const title = strings(table, "title");
   const posting = strings(table, "posting");
   const companyName = strings(table, "companyName");
   const companySlug = strings(table, "companySlug");
+  const currency = u8(table, "currency");
+  const salaryMax = u32(table, "salaryMax");
+  const salaryMin = u32(table, "salaryMin");
 
   return {
     company: u16(table, "company"),
@@ -208,7 +223,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     companySlug,
     companyStatus: u8(table, "companyStatus"),
     count: title.count,
-    currency: u8(table, "currency"),
+    currency,
     fn: u8(table, "fn"),
     id: lazy(() =>
       Uint32Array.from({ length: posting.count }, (_, at) =>
@@ -218,11 +233,24 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     level: u8(table, "level"),
     location: u32(table, "location"),
     meta: table.meta,
+    payFloor: lazy(() => {
+      const most = inUsd(table.meta, currency, salaryMax, salaryMin);
+      const reached = new Uint8Array(currency.length);
+      for (let at = 0; at < reached.length; at += 1) {
+        const pay = most(at);
+        let floors = 0;
+        while (pay >= (PAY_FLOORS[floors] ?? Infinity)) {
+          floors += 1;
+        }
+        reached[at] = floors;
+      }
+      return reached;
+    }),
     places: decodePlaces(table),
     posted: u32(table, "posted"),
     posting,
-    salaryMax: u32(table, "salaryMax"),
-    salaryMin: u32(table, "salaryMin"),
+    salaryMax,
+    salaryMin,
     title,
     titleLower: lazy(() => title.text.toLowerCase()),
     url: u32(table, "url"),
@@ -298,6 +326,13 @@ const facetsOf = (index: JobIndex, query: JobQuery) => {
       markBacked(index.meta.investors, index.companyInvestors, query.investors)
     ),
     level: ofJob(index.level, LEVELS, query.level),
+    pay: ofJob(
+      index.payFloor(),
+      PAY_FLOORS,
+      query.minSalary === 0
+        ? []
+        : PAY_FLOORS.filter((floor) => floor >= query.minSalary)
+    ),
     status: ofCompany(
       status && index.companyStatus.map((kind) => status[kind] ?? 0)
     ),
@@ -311,6 +346,14 @@ const tally = ({ codes, counts }: Facet, at: number) => {
 };
 
 const counted = (counts: Uint32Array) => [...counts.subarray(1)];
+
+const countedFrom = (counts: Uint32Array) => {
+  const sums = [...counts];
+  for (let at = sums.length - 2; at >= 0; at -= 1) {
+    sums[at] = (sums[at] ?? 0) + (sums[at + 1] ?? 0);
+  }
+  return sums;
+};
 
 const countedBy = (codes: Uint8Array, amounts: Uint32Array, kinds: number) => {
   const sums = new Uint32Array(kinds + 1);
@@ -331,13 +374,6 @@ const packKeys = (index: JobIndex, keys: readonly string[]) =>
       return owner === undefined ? [] : [pack(owner, id)];
     })
   );
-
-const usdFloor = (index: JobIndex) => {
-  const rates = index.meta.currencies.map(usdRate);
-  return (at: number) =>
-    (index.salaryMin[at] || index.salaryMax[at] || 0) *
-    (rates[index.currency[at] ?? 0] ?? 0);
-};
 
 interface Word {
   readonly names: Uint8Array;
@@ -375,10 +411,6 @@ const checksFor = (
   if (shunned) {
     checks.push((_, owner) => shunned[owner] !== 1);
   }
-  if (query.minSalary > 0) {
-    const floor = usdFloor(index);
-    checks.push((at) => floor(at) >= query.minSalary);
-  }
   if (query.places.length > 0) {
     const hits = setsIn(index.places, index.meta.places, query.places);
     checks.push((at) => hits[index.location[at] ?? 0] === 1);
@@ -406,8 +438,9 @@ const scoreFor = (
   words: readonly Word[]
 ): Score | undefined => {
   if (query.sort === "salary") {
-    const floor = usdFloor(index);
-    return (at) => Math.round(floor(at));
+    const { currency, meta, salaryMax, salaryMin } = index;
+    const least = inUsd(meta, currency, salaryMin, salaryMax);
+    return (at) => Math.round(least(at));
   }
   const [only] = words;
   if (query.sort === "newest" || !only) {
@@ -437,7 +470,7 @@ const matched = (
   checks: readonly Check[],
   facets: ReturnType<typeof facetsOf>
 ) => {
-  const ofJobs = [facets.fn, facets.level, facets.workplace];
+  const ofJobs = [facets.fn, facets.level, facets.pay, facets.workplace];
   const ofCompanies = [facets.investors, facets.status];
   const narrowing = [...ofJobs, ...ofCompanies].filter(
     ({ passing }) => passing !== undefined
@@ -550,6 +583,7 @@ export const searchJobs = (
         facets.investors.counts
       ),
       level: counted(facets.level.counts),
+      pay: countedFrom(facets.pay.counts),
       status: countedBy(
         index.companyStatus,
         facets.status.counts,

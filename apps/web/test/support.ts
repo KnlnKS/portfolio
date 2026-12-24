@@ -33,7 +33,14 @@ export const KEY = "ramp-1";
 
 export const found: JobGroups = {
   companies: 1,
-  counts: { fn: [], investors: [], level: [], status: [], workplace: [] },
+  counts: {
+    fn: [],
+    investors: [],
+    level: [],
+    pay: [],
+    status: [],
+    workplace: [],
+  },
   groups: [
     {
       company: {

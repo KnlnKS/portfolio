@@ -1,8 +1,8 @@
 import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
-import { UiSchema } from "effect/ui";
+import { Head, UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
-import { Html } from "effect/ui/html";
+import { Html, HtmlHead } from "effect/ui/html";
 
 import { ListRoute, clearFilters, filtered } from "../routes.ts";
 import { Icon } from "./controls.ts";
@@ -21,6 +21,33 @@ export const Heading = <M>(
   title: string,
   ...line: View.Children<M, never>
 ) => Band(h, [h.h1(title)], h.p.class("line").children(line));
+
+export const Missing = Html.component({
+  message: Schema.Never,
+  model: Schema.Struct({}),
+  name: "Missing",
+  props: Schema.Struct({
+    href: Schema.String,
+    instead: Schema.String,
+    title: Schema.String,
+  }),
+}).make({
+  head: ({ props }) => [
+    Head.title(props.title),
+    HtmlHead.meta({ content: "noindex", name: "robots" }),
+  ],
+  init: () => ({}),
+  update: ($) => $.model,
+  view: (h) =>
+    Heading(
+      h,
+      h.props.title,
+      h.a.attr("href", h.props.href).children(h.props.instead)
+    ),
+});
+
+export const statusOf = ({ head }: { readonly head: string }) =>
+  /<meta [^>]*"noindex"/u.test(head) ? 404 : 200;
 
 const FilterMessage = UiSchema.TaggedEnum({ ClickedClear: {} });
 

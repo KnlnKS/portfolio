@@ -23,14 +23,20 @@ const answer = () => {
 
 const hydrate = () => load().then((app) => app.hydrate(answer));
 
+const link = (to: Partial<HTMLLinkElement>) =>
+  Object.assign(document.createElement("link"), to);
+
 const prefetch = () => {
   const state = document.querySelector<HTMLElement>("#state")?.dataset.src;
   for (const href of state ? [url, state] : [url]) {
-    const link = document.createElement("link");
-    link.rel = "prefetch";
-    link.href = href;
-    document.head.append(link);
+    document.head.append(link({ href, rel: "prefetch" }));
   }
+};
+
+const preload = () => {
+  document.head.append(
+    link({ as: "script", crossOrigin: "anonymous", href: url, rel: "preload" })
+  );
 };
 
 const hydrateOnInput = () => {
@@ -46,10 +52,22 @@ const hydrateOnInput = () => {
       signal: reached.signal,
     });
   }
-  requestIdleCallback(prefetch);
+  if (link({}).relList.supports("prefetch")) {
+    requestIdleCallback(prefetch);
+  } else {
+    addEventListener("load", preload);
+  }
 };
 
-if (location.search) {
+const remembersJobs = () => {
+  try {
+    return localStorage.length > 0;
+  } catch {
+    return false;
+  }
+};
+
+if (location.search || remembersJobs()) {
   void hydrate();
 } else {
   hydrateOnInput();

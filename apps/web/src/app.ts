@@ -10,7 +10,7 @@ import { CurrentHour, RereadHour, hourLayer } from "./hour.ts";
 import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
 import { AppRoute, toggled } from "./routes.ts";
 import { IconSprite } from "./ui/controls.ts";
-import { Heading } from "./ui/page.ts";
+import { Missing } from "./ui/page.ts";
 
 const AppMessage = UiSchema.TaggedEnum({
   ChangedPrefs: { event: PrefsEvent },
@@ -120,11 +120,13 @@ const AppNoDeps = Html.component({
           }),
         NotFound: () =>
           h.main(
-            Heading(
-              h,
-              "Page not found",
-              h.a.attr("href", AppRoute.Jobs.href()).children("All jobs")
-            )
+            Missing(h, {
+              props: {
+                href: AppRoute.Jobs.href(),
+                instead: "All jobs",
+                title: "Page not found",
+              },
+            })
           ),
       })
     );

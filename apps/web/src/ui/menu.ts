@@ -6,8 +6,8 @@ import { Html, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 import { ListNavigation } from "effect/ui/kit";
 
 import { cycled, excluding, list as listed, toggled } from "../routes.ts";
-import { Icon, Logo, Pick, Popover, focus } from "./controls.ts";
-import { count, titled } from "./format.ts";
+import { Icon, Logo, Pick, Popover, Tally, focus } from "./controls.ts";
+import { titled } from "./format.ts";
 
 const Option = Schema.Struct({
   ...Choice.fields,
@@ -107,6 +107,19 @@ export const uniqueName = (list: readonly Choice[], at: number) => {
   return above && list.some((other, row) => row !== at && other.name === name)
     ? `${name} (${above.name})`
     : name;
+};
+
+export const pickedIn = (
+  list: readonly Choice[],
+  picked: readonly string[]
+) => {
+  const chosen = new Set(picked);
+  return list.flatMap(({ slug }, at) => {
+    const excluded = chosen.has(excluding(slug));
+    return excluded || chosen.has(slug)
+      ? [{ excluded, name: uniqueName(list, at) }]
+      : [];
+  });
 };
 
 const CHECKS = {
@@ -224,14 +237,8 @@ export const Menu = Html.component({
     const rows =
       wanted === "" ? unfolded(list, opened) : matching(list, wanted);
     const chosen = new Set(picked);
-    const names = list.flatMap(({ slug }, at) =>
-      chosen.has(slug) || chosen.has(excluding(slug))
-        ? [
-            chosen.has(slug)
-              ? uniqueName(list, at)
-              : Excluded(h, uniqueName(list, at)),
-          ]
-        : []
+    const names = pickedIn(list, picked).map(({ excluded, name }) =>
+      excluded ? Excluded(h, name) : name
     );
     const label =
       names.length > 2
@@ -336,7 +343,7 @@ export const Menu = Html.component({
                         checked === "excluded" ? Excluded(h, name) : name,
                         left !== undefined &&
                           checked !== "excluded" &&
-                          h.span.class("tally").children(count(left))
+                          Tally(h, left)
                       ),
                     folds &&
                       h.button

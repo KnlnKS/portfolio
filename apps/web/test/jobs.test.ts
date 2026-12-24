@@ -1,5 +1,6 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
+import { Router } from "effect/ui";
 import { HtmlCommand } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 
@@ -28,6 +29,34 @@ describe("JobsPage", () => {
       scene.props((props) => ({ ...props, live: true }));
       expect(buttons()).toStrictEqual([1, 1]);
     })
+  );
+
+  it.effect(
+    "opens the saved jobs only once there are some, with a button that takes a click before that is known",
+    () =>
+      Effect.gen(function* starred() {
+        const scene = yield* HtmlScene.make(JobsPage, {
+          hour: 0,
+          live: false,
+          prefs: { hidden: [], saved: [] },
+          route: AppRoute.Jobs(),
+          visit: 0,
+        });
+        scene.keepPending("overview").loaded("jobs", found);
+        const none = HtmlLocator.role("button", { name: "No saved jobs yet" });
+        scene
+          .expect(none)
+          .toBeDisabled(false)
+          .click(none)
+          .expectIgnored()
+          .props((props) => ({
+            ...props,
+            live: true,
+            prefs: { hidden: [], saved: [KEY] },
+          }))
+          .click(HtmlLocator.role("button", { name: "Toggle saved jobs" }))
+          .resolve(Router.PatchSearch, "navigated");
+      })
   );
 
   it.effect(

@@ -12,7 +12,7 @@
 - A job's id is a hash of the board's id for the posting, worked out in the browser: kept as a column it was 365 KB gzip, and hashing every row takes 7 to 9 ms on a laptop, only once a search filters by saved or hidden jobs. No two postings of a company share a hash.
 - The largest company has 3,376 open jobs, so a company's rows are asked for a page at a time.
 - The location menu keeps countries with 25 jobs or more and cities with 250 or more (63 and 46 in December 2026; at 100 it was 93 cities). States are left out: beside their largest city they were the same choice twice ("New York" and "New York, NY").
-- `minSalary` is compared with the bottom of a range: compared with the top, `$150k+` kept a job paying $120-180k.
+- `minSalary` is compared with the top of a range, since the question is whether a job could pay that much and each row prints its range. Compared with the bottom, `$200k+` left out 19,789 jobs whose range reaches it and kept 12,244 (December 2026). The salary sort still reads the bottom.
 - Search times over 83,306 jobs on a laptop: 1.9 ms unfiltered, 5.6 ms for `engineer`, 3.7 ms by salary; sorting every match took 5.5, 12.6 and 13.1. A row is tested against the page before indexing, since indexing an array at -1 is a named-property lookup and cost 2.2 ms of each unfiltered search. Company menus are tallied once per company, not per row (0.35 ms). What is left of a word search is finding the word, 3.5 ms.
 
 ## Companies (`companies.ts`, `mask.ts`)

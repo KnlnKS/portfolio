@@ -96,14 +96,16 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   }));
 
   const results = settleClaims(found).filter(({ jobs }) => jobs.length > 0);
+  const backing = new Set(results.flatMap(({ company }) => company.investors));
+  const backers = selected.filter(({ slug }) => backing.has(slug));
   const logos = yield* logosOf([
     ...new Set([
-      ...selected.map(({ domain }) => domain),
+      ...backers.map(({ domain }) => domain),
       ...results.map(({ company }) => company.domain),
     ]),
   ]);
   const written = yield* writeSnapshot(options.out, {
-    investors: selected,
+    investors: backers,
     logos,
     results,
     syncedAt: DateTime.formatIso(now),

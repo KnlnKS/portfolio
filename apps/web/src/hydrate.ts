@@ -1,4 +1,4 @@
-import { Effect, Layer, Schema } from "effect";
+import { Effect, Function, Layer, Schema } from "effect";
 import { FetchHttpClient, HttpClient } from "effect/http";
 import { Router } from "effect/ui";
 import { BrowserRouter, HtmlHydrate } from "effect/ui/html";
@@ -21,7 +21,7 @@ const readState = (script: HTMLElement) =>
 
 const inATaskOfItsOwn = Effect.yieldNow;
 
-export const hydrate = (adopted: () => void) => {
+export const hydrate = (awake: () => void) => {
   const root = document.querySelector("#app");
   const script = document.querySelector<HTMLElement>("#state");
   return root && script
@@ -32,8 +32,16 @@ export const hydrate = (adopted: () => void) => {
           Effect.flatMap((state) =>
             HtmlHydrate.hydrateEffect(App, Router.props(AppRoute), root, state)
           ),
-          Effect.flatMap((app) => app.adopted),
-          Effect.andThen(Effect.sync(adopted))
+          Effect.tap((app) => app.adopted),
+          Effect.flatMap((app) =>
+            Effect.whileLoop({
+              body: () => inATaskOfItsOwn,
+              step: Function.constVoid,
+              while: () => app.model()?.live !== true,
+            })
+          ),
+          Effect.andThen(inATaskOfItsOwn),
+          Effect.andThen(Effect.sync(awake))
         )
       ).pipe(
         Layer.provide(Catalog.layerIndex),

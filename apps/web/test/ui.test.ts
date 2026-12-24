@@ -24,6 +24,7 @@ const UNIT_HOURS = new Map([
   ["day", 24],
   ["week", 168],
   ["month", 720],
+  ["year", 8760],
 ]);
 
 const spanOf = (label: string) => {
@@ -35,11 +36,11 @@ const spanOf = (label: string) => {
     };
   }
   const [, amount, unit = ""] =
-    /^(\d+) (hour|day|week|month)s? ago$/u.exec(label) ?? [];
+    /^(\d+) (hour|day|week|month|year)s? ago$/u.exec(label) ?? [];
   return {
     amount: Number(amount),
     unit: UNIT_HOURS.get(unit) ?? Number.NaN,
-    worded: amount === "1" && unit === "hour",
+    worded: amount === "1" && (unit === "hour" || unit === "year"),
   };
 };
 
@@ -50,7 +51,7 @@ const hoursSaid = (hours: number) => {
 
 describe("ago", () => {
   it.prop(
-    "counts whole units since the posting hour, at least two of any it numbers, and never overstates",
+    "counts whole units since the posting hour, at least two of any but an hour or a year, and never overstates",
     { hours: between(0, 96_000), posted: between(0, 500_000) },
     ({ hours, posted }) => {
       const { amount, unit, worded } = spanOf(ago(posted, posted + hours));

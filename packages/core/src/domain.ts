@@ -65,6 +65,8 @@ export const STATUSES = ["private", "public", "acquired"] as const;
 export const CompanyStatus = Schema.Literals(STATUSES);
 export type CompanyStatus = typeof CompanyStatus.Type;
 
+export const PAY_FLOORS = [100, 150, 200, 250, 300, 400] as const;
+
 export const SORTS = ["newest", "relevance", "salary"] as const;
 export const Sort = Schema.Literals(SORTS);
 export type Sort = typeof Sort.Type;
@@ -133,6 +135,7 @@ export const JobGroups = Schema.Struct({
     fn: Counts,
     investors: Counts,
     level: Counts,
+    pay: Counts,
     status: Counts,
     workplace: Counts,
   }),

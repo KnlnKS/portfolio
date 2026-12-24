@@ -97,8 +97,9 @@ const CompaniesPageNoDeps = Html.component({
               h,
               SORT_NAMES,
               COMPANY_SORTS,
-              toCompanyQuery(search).sort,
               ALL_COMPANIES.sort,
+              search.sort,
+              live,
               set("sort")
             ),
           ],

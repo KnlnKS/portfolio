@@ -7,6 +7,7 @@ import { App } from "./app.ts";
 import { Catalog } from "./catalog.ts";
 import { Data } from "./data.ts";
 import { AppRoute } from "./routes.ts";
+import { statusOf } from "./ui/page.ts";
 
 const requestedSite = Effect.map(
   Effect.serviceOption(HttpServerRequest.HttpServerRequest),
@@ -17,6 +18,7 @@ export default layerHttp(App, {
   budget: "3 seconds",
   document,
   routes: AppRoute,
+  status: (_, rendered) => statusOf(rendered),
 }).pipe(
   Layer.provide(Catalog.layerFirstPage),
   Layer.provide(Data.layer(requestedSite)),

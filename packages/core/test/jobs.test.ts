@@ -10,6 +10,7 @@ import {
   LEVELS,
   Level,
   PAGE_SIZE,
+  PAY_FLOORS,
   STATUSES,
   WORKPLACES,
   Workplace,
@@ -134,7 +135,7 @@ const Filters = Schema.Struct({
   investors: oneTo(2, InvestorSlug),
   level: oneTo(2, Level),
   withoutInvestors: oneTo(2, InvestorSlug),
-  minSalary: Schema.Literals([100, 250]),
+  minSalary: Schema.Literals(PAY_FLOORS),
   only: upTo(6, Key),
   page: between(1, 3),
   places: oneTo(
@@ -187,6 +188,11 @@ const floorOf = ({ salary }: Listed) =>
   (thousands(salary?.min) || thousands(salary?.max)) *
   usdRate(salary?.currency ?? "");
 
+const reaches = ({ salary }: Listed, floor: number) =>
+  (thousands(salary?.max) || thousands(salary?.min)) *
+    usdRate(salary?.currency ?? "") >=
+  floor;
+
 const NAMED_DEPTHS = [0, 1, 3];
 
 const slugOf = (label = "") => label.toLowerCase().replaceAll(/[^a-z]+/gu, "-");
@@ -231,7 +237,7 @@ const matches = (
       known.some((slug) => company.investors.includes(slug)),
     !query.withoutInvestors.some((slug) => company.investors.includes(slug)),
     among(query.status, company.status),
-    floorOf(job) >= query.minSalary,
+    reaches(job, query.minSalary),
     located(job, query, listed),
     query.only === null || query.only.includes(key),
     !query.hide.includes(key),
@@ -322,6 +328,11 @@ const groupedBy = (
         LEVELS,
         matching({ ...query, level: [] }),
         (job, level) => job.level === level
+      ),
+      pay: tallied(
+        [0, ...PAY_FLOORS],
+        matching({ ...query, minSalary: 0 }),
+        reaches
       ),
       status: tallied(
         STATUSES,

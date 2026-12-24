@@ -28,7 +28,10 @@ export const ago = (posted: number | null, hour: number | null) => {
   if (days < 14) {
     return `${days} days ago`;
   }
-  return days < 60
-    ? `${Math.floor(days / 7)} weeks ago`
-    : `${Math.floor(days / 30)} months ago`;
+  if (days < 60) {
+    return `${Math.floor(days / 7)} weeks ago`;
+  }
+  return days < 365
+    ? `${Math.floor(days / 30)} months ago`
+    : `${counted(Math.floor(days / 365), "year")} ago`;
 };

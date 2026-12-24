@@ -3,18 +3,20 @@ import {
   GROUPS_PER_PAGE,
   LEVELS,
   PAGE_SIZE,
+  PAY_FLOORS,
   STATUSES,
   WORKPLACES,
 } from "@portfolio/core/domain";
 import type { JobGroups } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
-import { Layer, Schema } from "effect";
+import type { Overview } from "@portfolio/core/jobs";
+import { Layer, Schema, Struct } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
-import { GetCompany } from "../../company.ts";
+import { GetCompany, nameOf } from "../../company.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
 import { Prefs, PrefsEvent } from "../../prefs.ts";
 import {
@@ -27,8 +29,8 @@ import {
 import {
   IconToggle,
   Pager,
+  RadioMenu,
   SearchField,
-  Slider,
   SortMenu,
   TextButton,
   Toggle,
@@ -37,24 +39,67 @@ import {
 import type { IconName } from "../../ui/controls.ts";
 import { companyCount, count, counted } from "../../ui/format.ts";
 import { CompanyGroup, JobRows, JobTitle, JobUndo } from "../../ui/lists.ts";
-import { flat, menusFor, named } from "../../ui/menu.ts";
+import { flat, menusFor, named, pickedIn } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
-import { SearchJobs, sorting, toJobQuery } from "./query.ts";
+import {
+  POSTED_DAYS,
+  PREF_LISTS,
+  SearchJobs,
+  sorting,
+  toJobQuery,
+} from "./query.ts";
 
 const PAY = [
-  ["", "Any salary"],
-  ...[100, 150, 200, 250, 300, 400].map(
-    (floor) => [`${floor}`, `$${floor}k+`] as const
-  ),
-] as const;
+  { name: "Any salary", slug: "" },
+  ...PAY_FLOORS.map((floor) => ({ name: `$${floor}k+`, slug: `${floor}` })),
+];
+
+const SINCE = {
+  1: "Past day",
+  3: "Past 3 days",
+  7: "Past week",
+  30: "Past month",
+} as const;
 
 const POSTED = [
-  ["", "Any time"],
-  ["30", "Past month"],
-  ["7", "Past week"],
-  ["3", "Past 3 days"],
-  ["1", "Past day"],
-] as const;
+  { name: "Any time", slug: "" },
+  ...POSTED_DAYS.map((days) => ({ name: SINCE[days], slug: `${days}` })),
+];
+
+const choicesOf = <E>(
+  overview: AsyncResult.AsyncResult<Overview, E>,
+  counts?: JobGroups["counts"]
+) => ({
+  only: named(PREF_LISTS),
+  loc: listedIn(overview, ({ places }) => places),
+  inv: flat(
+    listedIn(overview, ({ investors }) => investors),
+    counts?.investors
+  ),
+  wp: named(WORKPLACES, counts?.workplace),
+  fn: named(FUNCTIONS, counts?.fn),
+  level: named(LEVELS, counts?.level),
+  pay: flat(PAY, counts?.pay),
+  days: flat(POSTED),
+  status: named(STATUSES, counts?.status),
+});
+
+const titleOf = (
+  search: (typeof JobsRoute.Type)["search"],
+  employer: string,
+  choices: ReturnType<typeof choicesOf>
+) =>
+  [
+    search.q,
+    employer,
+    ...Struct.keys(choices).flatMap((name) =>
+      pickedIn(choices[name], list(search[name])).map((pick) =>
+        pick.excluded ? `not ${pick.name}` : pick.name
+      )
+    ),
+  ]
+    .filter(Boolean)
+    .join(", ") || "Jobs at venture-backed companies";
 
 const SORT_NAMES = {
   newest: "Newest first",
@@ -136,8 +181,14 @@ const JobsPageNoDeps = Html.component({
     overview: { args: () => ({}), query: GetOverview },
   },
 }).make({
-  head: ($) => [
-    Head.title($.props.route.search.q ?? "Jobs at venture-backed companies"),
+  head: ({ props: { route }, queries }) => [
+    Head.title(
+      titleOf(
+        route.search,
+        nameOf(queries.company, route.search.company ?? ""),
+        choicesOf(queries.overview)
+      )
+    ),
   ],
   init: ($) => ({
     hovered: "",
@@ -172,17 +223,16 @@ const JobsPageNoDeps = Html.component({
     const described = AsyncResult.isSuccess(about)
       ? about.value?.company
       : undefined;
-    const employer =
-      (AsyncResult.isSuccess(h.queries.company) &&
-        h.queries.company.value?.company.name) ||
-      search.company;
     const investors = listedIn(
       h.queries.overview,
       (loaded) => loaded.investors
     );
-    const counts = AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined;
+    const choices = choicesOf(
+      h.queries.overview,
+      AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined
+    );
     const menu = menusFor(h, search, set, live);
-    const { fallback, orders, sort } = sorting(search);
+    const { fallback, orders } = sorting(search);
     const only = (pick: keyof Prefs, icon: IconName, ...kinds: string[]) => {
       const on = search.only === pick;
       const none = prefs[pick].length === 0 && !on;
@@ -191,9 +241,9 @@ const JobsPageNoDeps = Html.component({
         none ? `No ${pick} jobs yet` : `Toggle ${pick} jobs`,
         on && pick === "hidden" ? "hide" : icon,
         on,
-        JobsMessage.ChangedFilter({ name: "only", value: on ? "" : pick }),
+        none ? undefined : set("only")({ value: on ? "" : pick }),
         ...kinds
-      ).disabled(none);
+      ).attr("aria-disabled", `${none}`);
     };
 
     return h.main(
@@ -215,26 +265,33 @@ const JobsPageNoDeps = Html.component({
           }),
           menus: [
             search.company &&
-              Toggle(h, `At ${employer}`, search.company, set("company")),
-            menu(
-              "loc",
-              "Location",
-              listedIn(h.queries.overview, (loaded) => loaded.places),
-              { search: true }
-            ),
-            menu("inv", "Investor", flat(investors, counts?.investors), {
+              Toggle(
+                h,
+                `At ${nameOf(h.queries.company, search.company)}`,
+                search.company,
+                set("company")
+              ),
+            menu("loc", "Location", choices.loc, { search: true }),
+            menu("inv", "Investor", choices.inv, {
               excludes: true,
               search: true,
             }),
-            menu("wp", "Workplace", named(WORKPLACES, counts?.workplace)),
-            menu("fn", "Function", named(FUNCTIONS, counts?.fn)),
-            menu("level", "Level", named(LEVELS, counts?.level)),
-            Slider(h, "Salary", PAY, search.pay, set("pay")),
-            Slider(h, "Date posted", POSTED, search.days, set("days")),
+            menu("wp", "Workplace", choices.wp),
+            menu("fn", "Function", choices.fn),
+            menu("level", "Level", choices.level),
+            RadioMenu(h, "Salary", choices.pay, search.pay, live, set("pay")),
+            RadioMenu(
+              h,
+              "Date posted",
+              choices.days,
+              search.days,
+              live,
+              set("days")
+            ),
             menu(
               "status",
               "Status",
-              named(STATUSES, counts?.status).filter(
+              choices.status.filter(
                 ({ count: left, slug }) =>
                   left !== 0 || list(search.status).includes(slug)
               )
@@ -243,7 +300,15 @@ const JobsPageNoDeps = Html.component({
           settings: [
             only("saved", "star", "save"),
             only("hidden", "eye"),
-            SortMenu(h, SORT_NAMES, orders, sort, fallback, set("sort")),
+            SortMenu(
+              h,
+              SORT_NAMES,
+              orders,
+              fallback,
+              search.sort,
+              live,
+              set("sort")
+            ),
           ],
         },
       }),

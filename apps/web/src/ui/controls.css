@@ -172,7 +172,7 @@
   color: var(--surface);
 }
 
-.settings .icon-button:disabled {
+.settings [aria-disabled="true"] {
   opacity: 0.4;
   cursor: default;
 }
@@ -369,18 +369,6 @@ main:has(.options:popover-open) > .body {
 
 .options [data-depth="2"] {
   padding-inline-start: 3em;
-}
-
-.slider {
-  display: grid;
-  gap: var(--space-2);
-  padding: var(--space-1);
-  font-weight: 500;
-}
-
-.slider input {
-  accent-color: var(--blue);
-  cursor: pointer;
 }
 
 .options .implied {

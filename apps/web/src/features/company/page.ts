@@ -3,13 +3,13 @@ import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
-import { GetCompany } from "../../company.ts";
+import { GetCompany, nameOf } from "../../company.ts";
 import { PrefsEvent } from "../../prefs.ts";
 import { AppRoute } from "../../routes.ts";
 import { ExternalLink, Logo, TextButton } from "../../ui/controls.ts";
 import { count, titled } from "../../ui/format.ts";
 import { InvestorMarks, JobRows } from "../../ui/lists.ts";
-import { Heading } from "../../ui/page.ts";
+import { Heading, Missing } from "../../ui/page.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
   ClickedMore: {},
@@ -33,13 +33,7 @@ const CompanyPageNoDeps = Html.component({
     detail: { args: ({ props }) => ({ slug: props.slug }), query: GetCompany },
   },
 }).make({
-  head: ({ queries }) => [
-    Head.title(
-      (AsyncResult.isSuccess(queries.detail) &&
-        queries.detail.value?.company.name) ||
-        "Company"
-    ),
-  ],
+  head: ({ queries }) => [Head.title(nameOf(queries.detail, "Company"))],
   init: () => ({ more: false }),
   update: {
     ClickedMore: ($) => $.evolve({ more: !$.model.more }),
@@ -52,13 +46,13 @@ const CompanyPageNoDeps = Html.component({
         onInitial: () => h.section.class("band").attr("aria-busy", "true"),
         onSuccess: ({ value }) => {
           if (value === null) {
-            return Heading(
-              h,
-              "No such company",
-              h.a
-                .attr("href", AppRoute.Companies.href())
-                .children("All companies")
-            );
+            return Missing(h, {
+              props: {
+                href: AppRoute.Companies.href(),
+                instead: "All companies",
+                title: "No such company",
+              },
+            });
           }
           const { company, describedBy, investors, jobs } = value;
           const long = company.description.length > BRIEF;

@@ -94,7 +94,7 @@
 }
 
 .job-row {
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) 7.5rem 7rem;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) 7.5rem 7.5rem;
 }
 
 .company-row {

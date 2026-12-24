@@ -95,7 +95,7 @@ export const IconToggle = <M>(
   label: string,
   icon: IconName,
   pressed: boolean,
-  message: M,
+  message: M | undefined,
   ...kinds: readonly string[]
 ) =>
   h.button
@@ -105,7 +105,7 @@ export const IconToggle = <M>(
       "aria-pressed": `${pressed}`,
       type: "button",
     })
-    .on("click", message)
+    .on("click", () => message)
     .children(Icon(h, icon));
 
 export const Logo = <M>(
@@ -262,72 +262,82 @@ export const Popover = <M>(
     );
 };
 
+interface RadioChoice {
+  readonly count?: number | undefined;
+  readonly name: string;
+  readonly slug: string;
+}
+
+export const Tally = <M>(h: Html.H<M>, amount: number) =>
+  h.span.class("tally").children(count(amount));
+
+export const RadioMenu = <M>(
+  h: Html.H<M>,
+  title: string,
+  choices: readonly RadioChoice[],
+  value: string | undefined,
+  live: boolean,
+  set: (change: Change) => M,
+  trigger = (picked = title) => Pick(h, picked)
+) => {
+  const picked = choices.find(({ slug }) => slug !== "" && slug === value);
+  return Popover(
+    h,
+    title,
+    picked !== undefined,
+    trigger(picked?.name),
+    live
+      ? [
+          h.div.attrs({ "aria-label": title, role: "radiogroup" }).children(
+            choices.map(({ count: left, name, slug }) => {
+              const on = slug === (picked?.slug ?? "");
+              return h.button
+                .key(slug)
+                .attrs({
+                  "aria-checked": `${on}`,
+                  popovertarget: menuId(title),
+                  popovertargetaction: "hide",
+                  role: "radio",
+                  type: "button",
+                })
+                .on("click", set({ value: slug }))
+                .children(
+                  Icon(h, on ? "dot" : "circle"),
+                  name,
+                  left !== undefined && Tally(h, left)
+                );
+            })
+          ),
+        ]
+      : []
+  );
+};
+
 export const SortMenu = <M, A extends string>(
   h: Html.H<M>,
   names: Readonly<Record<A, string>>,
   orders: readonly A[],
-  value: A,
   fallback: A,
+  value: string | undefined,
+  live: boolean,
   set: (change: Change) => M
-) => {
-  const name = (order: A): string => names[order];
-  return Popover(
+) =>
+  RadioMenu(
     h,
     "Sort",
-    value !== fallback,
-    h.button
-      .class("icon-button")
-      .attr("aria-label", `Sort: ${name(value)}`)
-      .children(Icon(h, "sort")),
-    [
-      h.div.attrs({ "aria-label": "Sort", role: "radiogroup" }).children(
-        orders.map((order) =>
-          h.button
-            .key(order)
-            .attrs({
-              "aria-checked": `${order === value}`,
-              popovertarget: menuId("Sort"),
-              popovertargetaction: "hide",
-              role: "radio",
-              type: "button",
-            })
-            .on("click", set({ value: order === fallback ? "" : order }))
-            .children(Icon(h, order === value ? "dot" : "circle"), name(order))
-        )
-      ),
-    ]
+    orders.map((order) => ({
+      name: names[order],
+      slug: order === fallback ? "" : order,
+    })),
+    value,
+    live,
+    set,
+    (picked = names[fallback]) =>
+      h.button
+        .class("icon-button")
+        .attr("aria-label", `Sort: ${picked}`)
+        .children(Icon(h, "sort"))
   );
-};
-
-export const Slider = <M>(
-  h: Html.H<M>,
-  title: string,
-  stops: readonly (readonly [value: string, name: string])[],
-  value: string | undefined,
-  set: (change: Change) => M
-) => {
-  const at = Math.max(
-    0,
-    stops.findIndex(([stop]) => stop === value)
-  );
-  const name = stops[at]?.[1] ?? title;
-  return Popover(h, title, at > 0, Pick(h, at > 0 ? name : title), [
-    h.label.class("slider").children(
-      name,
-      h.input
-        .attrs({
-          "aria-valuetext": name,
-          max: `${stops.length - 1}`,
-          min: "0",
-          type: "range",
-        })
-        .value(`${at}`)
-        .on("input", ({ value: stop }) =>
-          set({ value: stops[Number(stop)]?.[0] ?? "" })
-        )
-    ),
-  ]);
-};
 
 export const Pager = <M>(
   h: Html.H<M>,
