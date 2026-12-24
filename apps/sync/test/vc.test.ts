@@ -585,7 +585,7 @@ describe("consider", () => {
         ]);
         expect(
           site.asked.map(({ url }) => url.split("/").at(-1))
-        ).toStrictEqual(["jobs", "search-companies"]);
+        ).toStrictEqual(["companies", "search-companies"]);
         expect(site.asked[1]?.headers).toMatchObject({
           cookie: "session=abc",
           "x-csrf-token": "t0k3n",
@@ -664,7 +664,7 @@ describe("considerHints", () => {
       );
 
       expect(site.asked.map(({ url }) => url.split("/").at(-1))).toStrictEqual([
-        "jobs",
+        "companies",
         "search-companies",
         "search-jobs",
       ]);

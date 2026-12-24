@@ -64,7 +64,7 @@ export const CONSIDER = "https://jobs.firm.vc";
 
 export const signedIn = (answer: (url: string) => Response) =>
   web(({ url }) =>
-    url === `${CONSIDER}/jobs`
+    url === `${CONSIDER}/companies`
       ? new Response('{"csrfToken":"t0k3n"}', {
           headers: { "set-cookie": "session=abc; Path=/" },
         })

@@ -18,7 +18,7 @@ A firm's hosted board (Getro or Consider) covers more companies and gives websit
 ## Hosts several firms share
 
 - **Getro**: the server fixes the page size, whatever `hitsPerPage` asks.
-- **Consider**: every board is one service (a CNAME of boards.consider.com) that answers ten requests at once per address and refuses the eleventh with a 405, so all boards share eight turns. Its search answers only a session that loaded the board page (412 otherwise). Walking every job for ATS hints took 43 s for Lightspeed, so `considerHints` asks for one company's jobs only when it is searched for a board.
+- **Consider**: every board is one service (a CNAME of boards.consider.com) that answers ten requests at once per address and refuses the eleventh with a 405, so all boards share eight turns. Its search answers only a session that loaded the board page (412 otherwise). That page is `/companies`: `/jobs` forwards to the firm's own site on Paradigm's board, and every other board answers both (December 2026). Walking every job for ATS hints took 43 s for Lightspeed, so `considerHints` asks for one company's jobs only when it is searched for a board.
 - **WordPress**: the page after an exactly full last page is a 400, not an empty list.
 - **Webflow**: the page parameter is named by a list-specific id, so "next" links are followed, not built.
 - **Next.js**: App Router data arrives as `self.__next_f.push` chunks; rendered elements are lists too, so `nextList` passes over lists holding anything but objects.

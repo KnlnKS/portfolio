@@ -30,7 +30,7 @@ interface Session {
 }
 
 const signIn = Effect.fn("consider.signIn")(function* signIn(origin: string) {
-  const { cookie, html } = yield* fetchPage(`${origin}/jobs`);
+  const { cookie, html } = yield* fetchPage(`${origin}/companies`);
   const token = yield* capture(origin, html, /"csrfToken":"([^"]+)"/u);
   return { cookie, token } satisfies Session;
 });
