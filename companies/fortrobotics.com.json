@@ -1,0 +1,10 @@
+{
+  "name": "FORT Robotics",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "It agreed in August 2026 to list by merging with Newbury Street II, and had not closed by 2026-12-24."
+  }
+}

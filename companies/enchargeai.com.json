@@ -1,0 +1,10 @@
+{
+  "name": "EnCharge AI",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Tiger Global led its Series B in February 2025; it is hiring, and no sale or shutdown is reported."
+  }
+}

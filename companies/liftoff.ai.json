@@ -1,0 +1,13 @@
+{
+  "name": "Liftoff",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "status": "public",
+    "aliases": [
+      "liftoff.io"
+    ],
+    "why": "Listed on Nasdaq as LFTO in June 2026; liftoff.io forwards to liftoff.ai."
+  }
+}

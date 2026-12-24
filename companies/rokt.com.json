@@ -1,0 +1,10 @@
+{
+  "name": "Rokt",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "It was preparing to list in 2026, and no listing or sale is reported by 2026-12-24."
+  }
+}

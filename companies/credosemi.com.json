@@ -1,0 +1,10 @@
+{
+  "name": "Credo",
+  "investors": [
+    "cisco-investments"
+  ],
+  "override": {
+    "fallback": "public",
+    "why": "Trades as CRDO and filed a report with the SEC on 2 December 2026."
+  }
+}

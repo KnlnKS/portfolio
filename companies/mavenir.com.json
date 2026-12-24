@@ -1,0 +1,10 @@
+{
+  "name": "Mavenir",
+  "investors": [
+    "cisco-investments"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Siris kept control in the July 2025 recapitalization; it runs and hires on its own."
+  }
+}

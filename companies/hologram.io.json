@@ -1,0 +1,10 @@
+{
+  "name": "Hologram",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "It launched a product in April 2026 and is hiring, and no sale or shutdown is reported."
+  }
+}

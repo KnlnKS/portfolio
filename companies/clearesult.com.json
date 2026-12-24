@@ -1,0 +1,10 @@
+{
+  "name": "CLEAResult",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "TPG bought it from General Atlantic in 2018; it runs and hires on its own."
+  }
+}

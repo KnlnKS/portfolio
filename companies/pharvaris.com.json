@@ -1,0 +1,10 @@
+{
+  "name": "Pharvaris",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "status": "public",
+    "why": "Trades as PHVS and filed a report with the SEC on 2 April 2026."
+  }
+}

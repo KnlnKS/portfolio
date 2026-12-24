@@ -1,0 +1,10 @@
+{
+  "name": "Harry's",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Its parent renamed itself Mammoth Brands in 2025 and was weighing a listing in 2026; none is reported by 2026-12-24."
+  }
+}

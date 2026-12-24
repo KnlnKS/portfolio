@@ -1,0 +1,10 @@
+{
+  "name": "Alkami Technology",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "status": "public",
+    "why": "Trades as ALKT and filed a report with the SEC on 29 October 2026."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Flashpoint",
+  "investors": [
+    "cisco-investments"
+  ],
+  "override": {
+    "fallback": "private",
+    "aliases": [
+      "flashpoint-intel.com"
+    ],
+    "why": "Audax Private Equity has owned it since 2021; it runs on its own, launched products in November 2026 and hires. flashpoint-intel.com forwards to flashpoint.io."
+  }
+}

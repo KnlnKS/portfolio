@@ -1,0 +1,10 @@
+{
+  "name": "Way",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "It launched new products in January 2026 and is hiring, and no sale or shutdown is reported."
+  }
+}

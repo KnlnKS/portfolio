@@ -1,0 +1,10 @@
+{
+  "name": "Hashboard",
+  "investors": [
+    "matrix"
+  ],
+  "override": {
+    "status": "acquired",
+    "why": "Hex bought Hashboard in April 2025, and hashboard.com forwards to hex.tech."
+  }
+}

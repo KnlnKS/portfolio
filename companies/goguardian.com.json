@@ -1,0 +1,10 @@
+{
+  "name": "GoGuardian",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Sumeru Equity Partners bought it in 2018 and Tiger Global invested in 2021; it runs on its own and won a Kentucky contract in September 2026."
+  }
+}

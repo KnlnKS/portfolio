@@ -11,7 +11,7 @@
   },
   "searched": "2026-12-11",
   "override": {
-    "fallback": "public",
+    "status": "public",
     "why": "Ambiq Micro listed on the NYSE in 2025 and trades as AMBQ."
   }
 }

@@ -1,0 +1,10 @@
+{
+  "name": "Minerva Project",
+  "investors": [
+    "benchmark"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Its site has news from August 2026, and no sale or shutdown is reported."
+  }
+}

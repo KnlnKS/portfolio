@@ -1,0 +1,10 @@
+{
+  "name": "Carrum Health",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Included Health chose it as a partner in August 2026, and no sale is reported."
+  }
+}

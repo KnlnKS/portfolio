@@ -1,0 +1,10 @@
+{
+  "name": "VTEX",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "public",
+    "why": "Trades on the NYSE as VTEX and filed its annual report with the SEC on 26 February 2026."
+  }
+}

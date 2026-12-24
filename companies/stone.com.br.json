@@ -1,0 +1,10 @@
+{
+  "name": "Stone",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "public",
+    "why": "Its parent, StoneCo, trades on Nasdaq as STNE."
+  }
+}

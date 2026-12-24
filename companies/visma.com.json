@@ -1,0 +1,10 @@
+{
+  "name": "Visma",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Its London listing was put off to 2027, as reported in March 2026, and none is reported since."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Riskified",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "status": "public",
+    "why": "Trades as RSKD and filed a report with the SEC on 6 March 2026."
+  }
+}

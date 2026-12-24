@@ -1,0 +1,10 @@
+{
+  "name": "FNZ",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "It raised $450M from its existing shareholders in September 2026."
+  }
+}

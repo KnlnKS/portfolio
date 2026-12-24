@@ -1,0 +1,10 @@
+{
+  "name": "Alumis",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "public",
+    "why": "Trades as ALMS and filed a report with the SEC on 12 November 2026."
+  }
+}

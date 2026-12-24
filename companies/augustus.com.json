@@ -1,0 +1,10 @@
+{
+  "name": "Augustus",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Formerly Ivy; Tiger Global led its $180M Series B in July 2026."
+  }
+}

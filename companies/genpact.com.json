@@ -1,0 +1,10 @@
+{
+  "name": "Genpact",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "public",
+    "why": "Trades as G and filed a report with the SEC on 6 November 2026."
+  }
+}

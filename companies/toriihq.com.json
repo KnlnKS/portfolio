@@ -1,0 +1,10 @@
+{
+  "name": "Torii",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Freshworks agreed to buy it in October 2026, and no closing was found by 2026-12-24."
+  }
+}

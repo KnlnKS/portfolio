@@ -1,0 +1,10 @@
+{
+  "name": "ATOSS",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "status": "public",
+    "why": "ATOSS Software SE is in Germany's SDAX and TecDAX indices, and General Atlantic holds about 21.6% of it, checked on 2026-12-24."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Hive",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "The fulfilment company, hiring in Berlin in August 2026; no sale or shutdown is reported."
+  }
+}

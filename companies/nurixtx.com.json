@@ -1,0 +1,10 @@
+{
+  "name": "Nurix Therapeutics",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "status": "public",
+    "why": "Trades as NRIX and filed a report with the SEC on 13 October 2026."
+  }
+}

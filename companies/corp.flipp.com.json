@@ -1,0 +1,10 @@
+{
+  "name": "Flipp",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "It named a new measurement partner in March 2026 and is hiring, and no sale or shutdown is reported."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Wise Systems",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Its site has posts from May 2026 and it is hiring, and no sale or shutdown is reported."
+  }
+}

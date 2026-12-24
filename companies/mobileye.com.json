@@ -1,0 +1,10 @@
+{
+  "name": "Mobileye",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "public",
+    "why": "Trades as MBLY and filed a report with the SEC on 29 October 2026."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Markforged",
+  "investors": [
+    "matrix"
+  ],
+  "override": {
+    "status": "acquired",
+    "why": "Nano Dimension owns Markforged; a sale to Stratasys agreed in May 2026 was called off that November."
+  }
+}

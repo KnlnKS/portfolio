@@ -1,0 +1,10 @@
+{
+  "name": "Groq",
+  "investors": [
+    "cisco-investments"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "It raised $650M in June 2026 and $350M that August. Nvidia licensed its technology and hired its founder in December 2025, but did not buy the company."
+  }
+}

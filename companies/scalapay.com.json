@@ -1,0 +1,10 @@
+{
+  "name": "Scalapay",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and it is hiring, and no sale or shutdown is reported."
+  }
+}

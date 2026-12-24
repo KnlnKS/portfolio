@@ -1,0 +1,10 @@
+{
+  "name": "Lifebit",
+  "investors": [
+    "tiger-global"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Boehringer Ingelheim renewed with it for three years in September 2026, and no sale is reported."
+  }
+}

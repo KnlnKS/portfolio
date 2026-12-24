@@ -1,0 +1,13 @@
+{
+  "name": "QTS",
+  "investors": [
+    "general-atlantic"
+  ],
+  "override": {
+    "fallback": "private",
+    "aliases": [
+      "qtsdatacenters.com"
+    ],
+    "why": "Blackstone took QTS private in 2021; it runs and hires on its own. qtsdatacenters.com forwards to q.com."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Luma Health",
+  "investors": [
+    "cisco-investments"
+  ],
+  "override": {
+    "fallback": "private",
+    "why": "Its CEO spoke in 2026 of making acquisitions and of weighing its options in 2027; it is hiring, and no sale or shutdown is reported."
+  }
+}

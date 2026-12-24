@@ -1,0 +1,10 @@
+{
+  "name": "Urbanise",
+  "investors": [
+    "cisco-investments"
+  ],
+  "override": {
+    "fallback": "public",
+    "why": "Listed on the ASX as UBN; it published the results of its annual meeting on 17 November 2026."
+  }
+}
