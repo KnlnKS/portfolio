@@ -1,8 +1,15 @@
 import { NodeRuntime, NodeServices } from "@effect/platform-node";
+import { decodeDirectory } from "@portfolio/core/companies";
+import {
+  COMPANY_DIRECTORY,
+  SNAPSHOT_DIRECTORY,
+  gunzip,
+} from "@portfolio/core/snapshot";
 import { Context, Effect, FileSystem, Path } from "effect";
 import { FetchHttpClient } from "effect/http";
 
 import { dispose, handler } from "./dist/server/index.js";
+import { ROBOTS, SITEMAP, sitemapOf } from "./sitemap.ts";
 import { PRERENDERED, prerenderedFile } from "./src/pages.ts";
 
 const ORIGIN = "http://prerender.invalid";
@@ -64,7 +71,20 @@ const prerender = Effect.gen(function* prerender() {
   });
   yield* Effect.forEach(PRERENDERED, write, { discard: true });
   yield* Effect.promise(dispose);
-  yield* Effect.logInfo(`Prerendered ${PRERENDERED.join(", ")}`);
+  const zipped = yield* fs.readFile(
+    path.join(client, SNAPSHOT_DIRECTORY, COMPANY_DIRECTORY)
+  );
+  const directory = decodeDirectory(
+    yield* gunzip(new Uint8Array(zipped).buffer)
+  );
+  yield* fs.writeFileString(
+    path.join(client, SITEMAP),
+    yield* sitemapOf(directory)
+  );
+  yield* fs.writeFileString(path.join(client, "robots.txt"), ROBOTS);
+  yield* Effect.logInfo(
+    `Prerendered ${PRERENDERED.join(", ")} and mapped ${directory.count} companies`
+  );
 });
 
 NodeRuntime.runMain(prerender.pipe(Effect.provide(NodeServices.layer)));

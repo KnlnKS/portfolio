@@ -93,6 +93,7 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     meta: table.meta,
     name,
     nameLower: lazy(() => name.text.toLowerCase()),
+    newestHour,
     orders: {
       name: lazy(() => {
         const names = Array.from(rows(), (at) => stringAt(name, at));

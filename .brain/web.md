@@ -57,3 +57,4 @@
 - The two list pages are prerendered at deploy: 105 to 120 ms to first byte against 170 to 360 ms rendered in the Worker, for the same page, since the snapshot changes only on deploy. `pnpm gate` builds without prerendering.
 - The assets binding answers any hostname; only the path matters.
 - The Worker's cron starts the sync each hour through `workflow_dispatch` (`dispatch.ts`). GitHub's own `schedule` for `7 * * * *` started it five times on 18 December 2026, from 02:03 to 23:31 UTC and never at :07: GitHub delays scheduled runs under load and drops some. A dispatched run is queued instead. `SYNC_DISPATCH_TOKEN` is a fine-grained token with Actions write on this repository, an Actions secret the deploy binds to the Worker.
+- A site without a `robots.txt` still answers one: Cloudflare serves its own notice about content signals there, with a 200 and no sitemap line (December 2026).
