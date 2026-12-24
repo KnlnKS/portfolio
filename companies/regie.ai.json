@@ -8,11 +8,5 @@
     "south-park-commons",
     "scale-venture-partners"
   ],
-  "override": {
-    "board": {
-      "ats": "greenhouse",
-      "board": "regie"
-    },
-    "why": "The Greenhouse board regie is Regie.ai, hiring in Bellevue, checked by hand. It never names regie.ai, so a guess at it cannot be confirmed."
-  }
+  "searched": "2026-12-24"
 }
