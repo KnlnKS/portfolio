@@ -1,10 +1,11 @@
 {
   "name": "ICEYE",
   "status": "private",
-  "description": "ICEYE is the world leader in sovereign intelligence from space.",
-  "describedBy": "iceye.com",
+  "description": "ICEYE owns and operates one of the world’s largest and most advanced Synthetic Aperture Radar (SAR) satellite constellation.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "general-atlantic"
   ],
   "board": {
     "ats": "ashby",

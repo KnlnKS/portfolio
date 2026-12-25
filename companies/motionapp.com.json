@@ -9,7 +9,7 @@
     "ats": "gem",
     "board": "motion"
   },
-  "searched": "2026-12-10",
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current product pages, and no sale or shutdown was found."

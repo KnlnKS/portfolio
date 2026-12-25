@@ -4,7 +4,8 @@
   "description": "Provides enterprise marketing software for advertisers.",
   "describedBy": "sapphire-ventures",
   "investors": [
-    "sapphire-ventures"
+    "sapphire-ventures",
+    "benchmark"
   ],
   "searched": "2026-12-19",
   "override": {

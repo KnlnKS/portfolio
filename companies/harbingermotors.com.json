@@ -1,0 +1,14 @@
+{
+  "name": "Harbinger",
+  "description": "Familiar form. Revolutionary foundation. Harbinger Motors is a EV manufacturer focused on commercial vehicles.",
+  "describedBy": "harbingermotors.com",
+  "investors": [
+    "tiger-global"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "harbingermotors"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

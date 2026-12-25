@@ -1,11 +1,13 @@
 {
   "name": "StockX",
   "status": "private",
-  "description": "StockX is an authentication marketplace focused on the resale sneaker and streetwear categories, matching buyers and sellers of new “dead-stock” goods and authenticating these products.",
-  "describedBy": "battery-ventures",
+  "description": "StockX is an online marketplace for buying and selling limited edition and high demand sneakers, streetwear and accessories.",
+  "describedBy": "general-atlantic",
   "investors": [
     "battery-ventures",
-    "gv"
+    "gv",
+    "general-atlantic",
+    "tiger-global"
   ],
   "board": {
     "ats": "greenhouse",

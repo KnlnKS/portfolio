@@ -1,8 +1,15 @@
 {
   "name": "Flipp",
+  "description": "Flipp is a mobile consumer marketplace that brings retailers and consumers together through digital circular content.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "flipp"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "It named a new measurement partner in March 2026 and is hiring, and no sale or shutdown is reported."

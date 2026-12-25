@@ -1,11 +1,12 @@
 {
   "name": "thatgamecompany",
   "status": "private",
-  "description": "thatgamecompany is a game studio dedicated to creating timeless interactive entertainment that inspires human connection worldwide. Critically acclaimed games Journey, Flower and flOw.",
-  "describedBy": "thatgamecompany.com",
+  "description": "thatgamecompany is a game studio dedicated to creating timeless interactive entertainment that inspires human connection.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "sequoia",
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "ashby",

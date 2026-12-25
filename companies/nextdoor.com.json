@@ -11,7 +11,9 @@
     "bond",
     "kleiner-perkins",
     "redpoint",
-    "ivp"
+    "ivp",
+    "benchmark",
+    "tiger-global"
   ],
   "board": {
     "ats": "greenhouse",

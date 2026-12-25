@@ -4,7 +4,8 @@
   "description": "Run coding agents in isolated cloud sandboxes with Conductor Cloud.",
   "describedBy": "conductor.build",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "matrix"
   ],
   "searched": "2026-12-20"
 }

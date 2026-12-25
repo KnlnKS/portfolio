@@ -1,11 +1,12 @@
 {
   "name": "Augury",
   "status": "private",
-  "description": "Predictive maintenance and agentic AI for manufacturing, grounded in a contextgraph of your plant data. Prevent failures and keep production running.",
-  "describedBy": "augury.com",
+  "description": "Enabling Digital Transformation through machine health and performance insights for industrial and commercial applications.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "insight-partners",
-    "first-round"
+    "first-round",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "greenhouse",

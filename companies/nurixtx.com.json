@@ -1,8 +1,16 @@
 {
   "name": "Nurix Therapeutics",
+  "status": "private",
+  "description": "Nurix Therapeutics is a clinical stage biotechnology company developing protein degraders in large oncology and immunology indications.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "nurix"
+  },
+  "searched": "2026-12-25",
   "override": {
     "status": "public",
     "why": "Trades as NRIX and filed a report with the SEC on 13 October 2026."

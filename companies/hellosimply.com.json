@@ -1,11 +1,12 @@
 {
   "name": "Simply",
   "status": "private",
-  "description": "Feel the joy of playing piano and guitar, or discovering your singing voice, with Simply. The best apps for learning musical instruments.",
-  "describedBy": "hellosimply.com",
+  "description": "Simply, a music instrument teaching app, empowers millions to experience meaningful, active time together.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "insight-partners",
-    "gv"
+    "gv",
+    "qualcomm-ventures"
   ],
   "override": {
     "board": {

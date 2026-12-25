@@ -1,10 +1,11 @@
 {
   "name": "Vox Media",
   "status": "private",
-  "description": "Digital media company",
-  "describedBy": "accel",
+  "description": "Vox Media is a tech-enabled digital media company.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "accel"
+    "accel",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

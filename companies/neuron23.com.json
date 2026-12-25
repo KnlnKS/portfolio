@@ -7,7 +7,11 @@
     "kleiner-perkins",
     "softbank-vision-fund"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "workable",
+    "board": "neuron23"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright and June 2026 news, describing an independent company with its own investors."

@@ -1,9 +1,11 @@
 {
   "name": "Nothing",
-  "description": "Here at Nothing, we’re building a world where tech is fun again. Remember a time when every new product made you excited? We’re bringing that back.",
-  "describedBy": "nothing.tech",
+  "status": "private",
+  "description": "Nothing is a London-based consumer electronics company that is making tech fun again.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "gv"
+    "gv",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-13",
   "override": {

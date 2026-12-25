@@ -4,7 +4,8 @@
   "description": "Get up and running with large language models.",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "benchmark"
   ],
   "board": {
     "ats": "ashby",

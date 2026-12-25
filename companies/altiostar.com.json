@@ -1,9 +1,11 @@
 {
   "name": "Altiostar Networks",
+  "status": "acquired",
   "description": "Altiostar provides 4G and 5G open virtualized RAN (Open vRAN) software that supports open interfaces and virtualizes the baseband unit to build a disaggregated multi-vendor, web-scale, cloud-native mobile network. Operators can add intelligence, quickly adapt the network for different services and automate operations to rapidly scale the network and reduce Total Cost of Ownership (TCO). Altiostar collaborates with a growing ecosystem of partners to support a diverse Open RAN supply chain. The Altiostar O-RAN compliant Open vRAN solution has been deployed globally, including the world’s first cloud-native commercial-scale mobile network with Rakuten Mobile in Japan.",
   "describedBy": "cisco-investments",
   "investors": [
-    "cisco-investments"
+    "cisco-investments",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-24"
 }

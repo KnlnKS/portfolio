@@ -1,8 +1,11 @@
 {
   "name": "QTS",
+  "description": "QTS Realty Trust is a provider of secure, compliant data center, hybrid cloud, and managed services.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "aliases": [

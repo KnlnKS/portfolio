@@ -4,7 +4,8 @@
   "description": "Team8 is a cybersecurity think tank and venture creation foundry.",
   "describedBy": "bessemer",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "qualcomm-ventures"
   ],
   "override": {
     "board": null,

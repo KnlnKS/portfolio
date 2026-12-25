@@ -4,7 +4,8 @@
   "description": "Convenient health care booking and cost transparency app.",
   "describedBy": "greylock",
   "investors": [
-    "greylock"
+    "greylock",
+    "benchmark"
   ],
   "board": {
     "ats": "rippling",

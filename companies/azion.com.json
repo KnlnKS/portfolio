@@ -1,0 +1,10 @@
+{
+  "name": "Azion",
+  "status": "private",
+  "description": "Provider of edge computing solutions enabling users to build and run serverless applications at the edge of the network or their own premises.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "searched": "2026-12-25"
+}

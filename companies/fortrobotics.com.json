@@ -1,8 +1,15 @@
 {
   "name": "FORT Robotics",
+  "description": "FORT makes it possible to build and operate physical AI and robotic systems that are safe, secure, and reliable enough to deploy at scale.",
+  "describedBy": "fortrobotics.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "fortrobotics"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "It agreed in August 2026 to list by merging with Newbury Street II, and had not closed by 2026-12-24."

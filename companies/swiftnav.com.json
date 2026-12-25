@@ -1,12 +1,13 @@
 {
   "name": "Swift Navigation",
   "status": "private",
-  "description": "Precise GNSS solutions for autonomy, robotics, GIS & fleets. Unlock centimeter-level accuracy for navigation, mapping & tracking worldwide.",
-  "describedBy": "swiftnav.com",
+  "description": "Swift Navigation provides precise positioning solutions for automotive, autonomous vehicle, mobile and mass market applications.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "felicis",
     "first-round",
-    "nea"
+    "nea",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "bamboohr",

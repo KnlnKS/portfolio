@@ -1,0 +1,15 @@
+{
+  "name": "WelbeHealth",
+  "status": "private",
+  "description": "WelbeHealth is an integrated payer-provider covering medical, behavioral and social needs for nursing-home-eligible individuals.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "welbehealth"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

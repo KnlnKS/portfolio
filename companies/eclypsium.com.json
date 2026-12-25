@@ -1,12 +1,13 @@
 {
   "name": "Eclypsium",
   "status": "private",
-  "description": "Eclypsium’s infrastructure assurance platform protects mission critical hardware and detects compromised devices in enterprises and government agencies.",
-  "describedBy": "eclypsium.com",
+  "description": "Eclypsium is a leader in infrastructure supply chain security.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "a16z",
     "madrona",
-    "intel-capital"
+    "intel-capital",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-22"
 }

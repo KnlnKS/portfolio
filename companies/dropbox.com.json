@@ -10,7 +10,8 @@
     "greylock",
     "accel",
     "ivp",
-    "crv"
+    "crv",
+    "benchmark"
   ],
   "board": {
     "ats": "greenhouse",

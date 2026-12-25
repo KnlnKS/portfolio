@@ -1,12 +1,13 @@
 {
   "name": "Ring",
   "status": "acquired",
-  "description": "Protect your home & watch over what's important from your phone with video doorbells, security cameras, alarms, smart lighting & more.",
-  "describedBy": "ring.com",
+  "description": "Developer of smart home security products, as well as the Neighbors app, providing users affordable whole-home and neighborhood security.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "felicis",
     "kleiner-perkins",
-    "crv"
+    "crv",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-23"
 }

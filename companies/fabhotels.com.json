@@ -1,9 +1,11 @@
 {
   "name": "FabHotels",
-  "description": "FabHotels provides its clients with a budget hotel chain in India. It partners with smaller hotels for providing standardized services to budget travelers.",
-  "describedBy": "accel",
+  "status": "private",
+  "description": "FabHotels is a new-gen tech-driven budget hospitality brand in India.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "accel"
+    "accel",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-15",
   "override": {

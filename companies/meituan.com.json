@@ -1,7 +1,10 @@
 {
   "name": "Mei tuan",
+  "description": "Meituan is one of the largest local services e-commerce marketplaces in China.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "coatue"
+    "coatue",
+    "general-atlantic"
   ],
   "searched": "2026-12-20",
   "override": {

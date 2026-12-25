@@ -8,7 +8,11 @@
     "first-round",
     "pear-vc"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "teamtailor",
+    "board": "crossmint.na.teamtailor.com"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "aliases": [

@@ -3,7 +3,8 @@
   "description": "Post-training research lab",
   "describedBy": "south-park-commons",
   "investors": [
-    "south-park-commons"
+    "south-park-commons",
+    "benchmark"
   ],
   "searched": "2026-12-22",
   "override": {

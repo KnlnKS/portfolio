@@ -1,10 +1,11 @@
 {
   "name": "Blank Street",
   "status": "private",
-  "description": "Fresh coffee, and matcha drinks from Blank Street. Order ahead in the app, join our Rewards program, and find your nearest coffee store in New York and beyond.",
-  "describedBy": "blankstreet.com",
+  "description": "Blank Street is a matcha and coffee concept known for its differentiated and elevated drinks menu.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "general-catalyst"
+    "general-catalyst",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

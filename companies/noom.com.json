@@ -1,9 +1,11 @@
 {
   "name": "Noom",
+  "status": "private",
   "description": "Noom is the world’s leading behavior change company focused on disrupting the weight loss and healthcare industries. Combining the power of AI, mobile tech and psychology with empathetic personal coaches, Noom helps people live healthier lives by changing their long-term habits.",
   "describedBy": "sequoia",
   "investors": [
-    "sequoia"
+    "sequoia",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "ashby",

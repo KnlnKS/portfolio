@@ -1,9 +1,11 @@
 {
   "name": "AliveCor",
+  "status": "private",
   "description": "Transforming cardiologic care using deep learning",
   "describedBy": "khosla-ventures",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-12",
   "override": {

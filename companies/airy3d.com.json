@@ -5,7 +5,7 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16",
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site carries a 2026 footer, though the origin server was erroring when checked, and it announced Smart Eye, Lattice and MediaTek work through May 2026 with no sale or shutdown reported."

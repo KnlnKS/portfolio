@@ -6,7 +6,9 @@
   "investors": [
     "sequoia",
     "insight-partners",
-    "accel"
+    "accel",
+    "general-atlantic",
+    "tiger-global"
   ],
   "override": {
     "status": "acquired",

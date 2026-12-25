@@ -4,7 +4,8 @@
   "description": "WeWork is revolutionizing the way people and companies work.",
   "describedBy": "softbank-vision-fund",
   "investors": [
-    "softbank-vision-fund"
+    "softbank-vision-fund",
+    "benchmark"
   ],
   "board": {
     "ats": "workday",

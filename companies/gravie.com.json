@@ -1,9 +1,11 @@
 {
   "name": "Gravie",
-  "description": "Innovative plan designs, flexible benefits and world-class support for small and midsize employers. Welcome to the future of healthcare.",
-  "describedBy": "gravie.com",
+  "status": "private",
+  "description": "Gravie is an employer-sponsored health benefits platform focused on improving the way people purchase and access healthcare.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "firstmark"
+    "firstmark",
+    "general-atlantic"
   ],
   "board": {
     "ats": "ashby",

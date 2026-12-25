@@ -1,11 +1,12 @@
 {
   "name": "Squarespace",
   "status": "acquired",
-  "description": "Create a website and grow your business with a free Squarespace trial. Start with customizable website templates, AI website builder tools, or a domain name.",
-  "describedBy": "squarespace.com",
+  "description": "Squarespace is a cloud-based content management system which allows individuals and businesses to create and maintain websites and blogs.",
+  "describedBy": "general-atlantic",
   "investors": [
     "index-ventures",
-    "accel"
+    "accel",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

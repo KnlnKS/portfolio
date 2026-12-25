@@ -1,11 +1,12 @@
 {
   "name": "Parabilis Medicines",
   "status": "public",
-  "description": "Parabilis Medicines is a biopharmaceutical company in the clinical stage that focuses on developing exceptional medications targeting challenging protein structures previously deemed undruggable. Utilizing more than ten years of exclusive data, innovative laboratory techniques, and algorithms based on AI and physics, the company has introduced a novel category of stabilized, cell-penetrating alpha-helical peptides known as Helicons™. These peptides can modulate intracellular proteins that traditional drug modalities cannot reach.",
-  "describedBy": "general-catalyst",
+  "description": "Parabilis Medicines is a clinical-stage biotech developing peptide therapies for previously undruggable intracellular cancer targets.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-catalyst",
-    "gv"
+    "gv",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

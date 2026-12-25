@@ -1,0 +1,14 @@
+{
+  "name": "Authentic Brands Group",
+  "status": "private",
+  "description": "ABG is a brand development, management, and licensing business with a portfolio of brands across lifestyle and entertainment.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "authenticbrandsgroup"
+  },
+  "searched": "2026-12-25"
+}

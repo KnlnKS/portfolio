@@ -1,10 +1,11 @@
 {
   "name": "AnyDesk",
   "status": "private",
-  "description": "AnyDesk was founded in Germany in 2014. AnyDesk is one of the 50 fastest-growing businesses in Germany and its technology is trusted by millions of people and more than 25,000 companies in 173 countries, including leading Fortune 500 brands. The software is based on the company’s unique proprietary codec, DeskRT, which allows for virtually latency-free collaboration, no matter where users are located around the world.",
-  "describedBy": "insight-partners",
+  "description": "AnyDesk is a leading platform for remote support and access software.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

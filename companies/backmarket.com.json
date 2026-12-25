@@ -1,0 +1,14 @@
+{
+  "name": "Back Market",
+  "status": "private",
+  "description": "Back Market is a global marketplace for refurbished consumer electronics.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "backmarket"
+  },
+  "searched": "2026-12-25"
+}

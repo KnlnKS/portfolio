@@ -1,9 +1,11 @@
 {
   "name": "Waze",
+  "status": "acquired",
   "description": "Get driving directions, a live traffic map &amp; road alerts. Download the GPS traffic app, powered by community.",
   "describedBy": "waze.com",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-20",
   "override": {

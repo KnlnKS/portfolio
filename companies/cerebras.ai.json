@@ -1,10 +1,12 @@
 {
-  "name": "Cerebras Systems",
-  "status": "private",
-  "description": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
-  "describedBy": "cerebras.ai",
+  "name": "Cerebras",
+  "status": "public",
+  "description": "Hugging Face is democratizing AI through open source and open science by developing tools for building applications using machine learning.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "coatue"
+    "coatue",
+    "qualcomm-ventures",
+    "benchmark"
   ],
   "board": {
     "ats": "ashby",

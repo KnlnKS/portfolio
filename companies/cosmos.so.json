@@ -1,9 +1,11 @@
 {
   "name": "Cosmos",
+  "status": "private",
   "description": "Your space for inspiration",
   "describedBy": "cosmos.so",
   "investors": [
-    "gv"
+    "gv",
+    "matrix"
   ],
   "board": {
     "ats": "ashby",

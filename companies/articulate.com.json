@@ -1,9 +1,11 @@
 {
   "name": "Articulate",
+  "status": "private",
   "description": "Course authoring and content creation platform for e-learning professionals",
   "describedBy": "iconiq",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "general-atlantic"
   ],
   "searched": "2026-12-19",
   "override": {

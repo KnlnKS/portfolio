@@ -1,0 +1,14 @@
+{
+  "name": "Strike",
+  "status": "private",
+  "description": "Strike is a global money app that provides fast, secure payments with bitcoin.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "strike"
+  },
+  "searched": "2026-12-25"
+}

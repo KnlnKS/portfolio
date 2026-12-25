@@ -1,8 +1,15 @@
 {
   "name": "Alumis",
+  "description": "Alumis is a late-stage biopharma company developing targeted therapies for patient with immune-mediated diseases.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "alumis"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "public",
     "why": "Trades as ALMS and filed a report with the SEC on 12 November 2026."

@@ -1,0 +1,13 @@
+{
+  "name": "Centessa Pharmaceuticals",
+  "description": "Centessa Pharmaceuticals is a next-gen biopharmaceutical company reshaping traditional drug development with its asset-centric R&D model.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "centessapharmaceuticalsinc"
+  },
+  "searched": "2026-12-25"
+}

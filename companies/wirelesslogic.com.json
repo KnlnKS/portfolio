@@ -1,0 +1,14 @@
+{
+  "name": "Wireless Logic",
+  "status": "private",
+  "description": "Wireless Logic is a global Internet of Things (IoT) connectivity platform that delivers secure, scalable, and independent solutions.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "wirelesslogic"
+  },
+  "searched": "2026-12-25"
+}

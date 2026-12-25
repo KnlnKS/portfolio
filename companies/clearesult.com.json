@@ -1,8 +1,15 @@
 {
   "name": "CLEAResult",
+  "description": "CLEAResult is a provider of outsourced energy efficiency and demand management programs in North America.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "TPG bought it from General Atlantic in 2018; it runs and hires on its own."

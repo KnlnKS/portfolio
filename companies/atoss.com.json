@@ -1,8 +1,16 @@
 {
   "name": "ATOSS",
+  "status": "private",
+  "description": "ATOSS is a provider of workforce management solutions.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "atosssoftwarese"
+  },
+  "searched": "2026-12-25",
   "override": {
     "status": "public",
     "why": "ATOSS Software SE is in Germany's SDAX and TecDAX indices, and General Atlantic holds about 21.6% of it, checked on 2026-12-24."

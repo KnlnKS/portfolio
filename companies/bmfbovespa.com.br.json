@@ -1,0 +1,9 @@
+{
+  "name": "BM&F Bovespa",
+  "description": "The B3, formerly known as BM&F Bovespa, is the primary stock exchange in Latin America.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "searched": "2026-12-25"
+}

@@ -4,7 +4,8 @@
   "description": "Ampersand is a declarative integration runtime that enables AI agents to read from, write to, and subscribe to events in their customers' systems of record.",
   "describedBy": "bessemer",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "matrix"
   ],
   "board": {
     "ats": "ashby",

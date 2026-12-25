@@ -1,0 +1,14 @@
+{
+  "name": "SpotDraft",
+  "status": "private",
+  "description": "Building the future of legal work with an AI-powered contracting platform",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "spotdraft"
+  },
+  "searched": "2026-12-25"
+}

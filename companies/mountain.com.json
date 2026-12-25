@@ -1,0 +1,14 @@
+{
+  "name": "MNTN Digital",
+  "status": "public",
+  "description": "SteelHouse provides AI-driven, self-service advertising software for brands to reach their audience across Connected TV, web, and mobile.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "mntn"
+  },
+  "searched": "2026-12-25"
+}

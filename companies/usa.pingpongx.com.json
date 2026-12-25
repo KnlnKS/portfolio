@@ -1,0 +1,11 @@
+{
+  "name": "PingPong",
+  "status": "private",
+  "description": "PingPong is a payment service provider for outbound e-commerce merchants in China and globally.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic",
+    "coatue"
+  ],
+  "searched": "2026-12-25"
+}

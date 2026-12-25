@@ -1,0 +1,10 @@
+{
+  "name": "99",
+  "status": "acquired",
+  "description": "Provider of an application to request and book taxis.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "searched": "2026-12-25"
+}

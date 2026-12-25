@@ -1,8 +1,11 @@
 {
   "name": "Ant Group",
   "status": "private",
+  "description": "Ant Group is a technology company that serves consumers and financial institutions globally through a tech-driven open platform.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "coatue"
+    "coatue",
+    "general-atlantic"
   ],
   "searched": "2026-12-17"
 }

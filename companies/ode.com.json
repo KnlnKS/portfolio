@@ -1,0 +1,15 @@
+{
+  "name": "Ode with Anthropic",
+  "status": "private",
+  "description": "Ode with Anthropic is an AI services company that builds and deploys Claude-powered agents and applications for enterprise and mid-market businesses.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "odewithanthropic"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

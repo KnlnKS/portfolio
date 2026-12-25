@@ -1,10 +1,11 @@
 {
   "name": "Bazaarvoice",
   "status": "public",
-  "description": "Bazaarvoice helps source, display, and amplify UGC. Turn authentic reviews, ratings, and photos into sales across websites, retail channels, and AI search.",
-  "describedBy": "bazaarvoice.com",
+  "description": "Bazaarvoice is a software company that helps brands and retailers collect, curate, and display customer-generated content.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "battery-ventures"
+    "battery-ventures",
+    "general-atlantic"
   ],
   "board": {
     "ats": "lever",

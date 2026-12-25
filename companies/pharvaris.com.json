@@ -1,8 +1,16 @@
 {
   "name": "Pharvaris",
+  "status": "private",
+  "description": "Pharvaris is a clinical-stage company focused on the discovery and development of treatments for hereditary angioedema.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "pharvaris"
+  },
+  "searched": "2026-12-25",
   "override": {
     "status": "public",
     "why": "Trades as PHVS and filed a report with the SEC on 2 April 2026."

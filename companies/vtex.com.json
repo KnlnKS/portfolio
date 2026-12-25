@@ -1,8 +1,15 @@
 {
   "name": "VTEX",
+  "description": "Modernize your stack and drive operational results with an AI-Native unified commerce solution.",
+  "describedBy": "vtex.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "vtex"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "public",
     "why": "Trades on the NYSE as VTEX and filed its annual report with the SEC on 26 February 2026."

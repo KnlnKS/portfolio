@@ -1,0 +1,14 @@
+{
+  "name": "AiFi",
+  "status": "private",
+  "description": "AiFi is an AI technology company automating the world’s stores for retailers and brands of all sizes, from small footprint pop-up stores to supermarkets.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "aifi"
+  },
+  "searched": "2026-12-25"
+}

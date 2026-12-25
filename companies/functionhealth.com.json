@@ -12,8 +12,9 @@
     "firstmark"
   ],
   "board": {
-    "ats": "gem",
+    "ats": "ashby",
     "board": "function-health"
   },
-  "searched": "2026-12-16"
+  "guessed": true,
+  "searched": "2026-12-25"
 }

@@ -1,7 +1,10 @@
 {
   "name": "SessionM",
+  "description": "SessionM is a customer data and engagement platform, enabling businesses to deliver multi-channel communications to audiences in real-time.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "general-atlantic"
   ],
   "searched": "2026-12-20",
   "override": {

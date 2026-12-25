@@ -6,7 +6,8 @@
   "investors": [
     "menlo-ventures",
     "y-combinator",
-    "initialized"
+    "initialized",
+    "benchmark"
   ],
   "override": {
     "board": {

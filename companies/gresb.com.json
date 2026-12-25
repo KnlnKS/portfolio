@@ -1,0 +1,14 @@
+{
+  "name": "GRESB",
+  "status": "private",
+  "description": "GRESB is a global provider of sustainability standards and benchmarks for real assets.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "266456"
+  },
+  "searched": "2026-12-25"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "FedEx",
+  "status": "public",
+  "description": "Welcome to FedEx.com - Select your location to find services for shipping your package, package tracking, shipping rates, and tools to support shippers and small businesses",
+  "describedBy": "fedex.com",
+  "investors": [
+    "matrix"
+  ],
+  "searched": "2026-12-25"
+}

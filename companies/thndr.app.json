@@ -4,7 +4,8 @@
   "description": "Investment platform for MENA individuals",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "tiger-global"
   ],
   "board": {
     "ats": "ashby",

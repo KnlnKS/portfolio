@@ -1,0 +1,14 @@
+{
+  "name": "Tango",
+  "status": "private",
+  "description": "Tango is your free video chat and live streaming platform to meet new people, stream live, and connect in real time, anytime. Join now and start chatting.",
+  "describedBy": "tango.me",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "tango/b7.007"
+  },
+  "searched": "2026-12-25"
+}

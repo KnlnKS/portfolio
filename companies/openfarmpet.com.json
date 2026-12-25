@@ -1,0 +1,14 @@
+{
+  "name": "Open Farm",
+  "status": "private",
+  "description": "Open Farm is a premium pet food brand that provides high-quality, ethically-sourced nutrition for pets.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "openfarminc"
+  },
+  "searched": "2026-12-25"
+}

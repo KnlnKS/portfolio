@@ -1,0 +1,14 @@
+{
+  "name": "SPAN",
+  "status": "private",
+  "description": "SPAN enables homes to get clean energy faster, cheaper and more easily through their smart electrical panel.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "span"
+  },
+  "searched": "2026-12-25"
+}

@@ -4,7 +4,8 @@
   "description": "Integrated payroll and HR management software",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "general-atlantic"
   ],
   "board": {
     "ats": "teamtailor",

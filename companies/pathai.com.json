@@ -1,11 +1,12 @@
 {
   "name": "PathAI",
   "status": "private",
-  "description": "PathAI's mission is to improve patient outcomes with AI-powered pathology. Their platform promises substantial improvements to the accuracy of diagnosis and the efficacy of treatment of diseases like cancer, leveraging modern approaches in machine learning.",
-  "describedBy": "8vc",
+  "description": "PathAI is a leading provider of AI-powered research tools and services for pathology.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-catalyst",
-    "8vc"
+    "8vc",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

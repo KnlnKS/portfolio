@@ -1,0 +1,14 @@
+{
+  "name": "Owl Labs",
+  "status": "private",
+  "description": "Discover Owl Labs, the leader in hybrid work tech. 360-degree video conferencing with crystal clear audio and video for remote meetings that feel in-person.",
+  "describedBy": "owllabs.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "owllabs"
+  },
+  "searched": "2026-12-25"
+}

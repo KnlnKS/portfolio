@@ -7,8 +7,8 @@
     "y-combinator"
   ],
   "board": {
-    "ats": "gem",
-    "board": "-joinforage"
+    "ats": "yc",
+    "board": "forage-2"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-25"
 }

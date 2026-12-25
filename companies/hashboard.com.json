@@ -1,8 +1,12 @@
 {
   "name": "Hashboard",
+  "status": "private",
+  "description": "Rethinking BI Conversational analytics and Context management for the agentic era.",
+  "describedBy": "hashboard.com",
   "investors": [
     "matrix"
   ],
+  "searched": "2026-12-25",
   "override": {
     "status": "acquired",
     "why": "Hex bought Hashboard in April 2025, and hashboard.com forwards to hex.tech."

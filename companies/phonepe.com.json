@@ -1,9 +1,11 @@
 {
   "name": "PhonePe",
-  "description": "PhonePe is a Digital Wallet & Online Payment App that allows you to make instant Money Transfers with UPI. Recharge Mobile, DTH, Pay Utility Bills, Buy/Invest in Gold, Mutual Funds, Insurance & much more.",
-  "describedBy": "phonepe.com",
+  "status": "private",
+  "description": "PhonePe is an Indian digital payments and financial technology platform.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "ribbit-capital"
+    "ribbit-capital",
+    "general-atlantic"
   ],
   "searched": "2026-12-24",
   "override": {

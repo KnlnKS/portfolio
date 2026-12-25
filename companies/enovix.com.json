@@ -1,0 +1,14 @@
+{
+  "name": "Enovix",
+  "status": "public",
+  "description": "Enovix develops and manufactures 100% active silicon and blended Si-C & graphite batteries for consumer electronics, defense, drones, industrial, and edge-AI.",
+  "describedBy": "enovix.com",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "enovix.wd12.myworkdayjobs.com/External"
+  },
+  "searched": "2026-12-25"
+}

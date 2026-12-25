@@ -3,7 +3,8 @@
   "description": "Precision health technology platform that combines sensors, machine learning, and medical science to reverse and prevent chronic metabolic diseases",
   "describedBy": "iconiq",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "benchmark"
   ],
   "board": {
     "ats": "greenhouse",

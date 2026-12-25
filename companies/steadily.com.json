@@ -1,0 +1,14 @@
+{
+  "name": "Steadily",
+  "status": "private",
+  "description": "Fast, affordable landlord insurance for rental property owners and investors. Covers property damage, liability and loss of rent. Get a quote in minutes.",
+  "describedBy": "steadily.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "steadily"
+  },
+  "searched": "2026-12-25"
+}

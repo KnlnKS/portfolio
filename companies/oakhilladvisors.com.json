@@ -1,0 +1,14 @@
+{
+  "name": "Oak Hill Advisors",
+  "description": "Oak Hill Advisors is a global investment advisor specializing in non-investment grade and alternative credit.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "oakhilladvisors"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

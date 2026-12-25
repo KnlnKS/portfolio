@@ -1,8 +1,16 @@
 {
   "name": "Stone",
+  "description": "Todos os jeitos de vender, crédito, controle do caixa e dos funcionários em uma mesma Conta PJ",
+  "describedBy": "stone.com.br",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "stone"
+  },
+  "guessed": true,
+  "searched": "2026-12-25",
   "override": {
     "fallback": "public",
     "why": "Its parent, StoneCo, trades on Nasdaq as STNE."

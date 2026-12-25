@@ -1,0 +1,14 @@
+{
+  "name": "Stellar Health",
+  "status": "private",
+  "description": "Stellar Health is a healthcare technology company focused on enabling success across the value-based care continuum.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "stellar-health"
+  },
+  "searched": "2026-12-25"
+}

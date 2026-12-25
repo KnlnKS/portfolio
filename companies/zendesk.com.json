@@ -6,7 +6,9 @@
   "investors": [
     "redpoint",
     "ivp",
-    "crv"
+    "crv",
+    "matrix",
+    "benchmark"
   ],
   "board": {
     "ats": "workday",

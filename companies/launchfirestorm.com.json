@@ -11,7 +11,7 @@
     "ats": "gem",
     "board": "firestorm"
   },
-  "searched": "2026-12-11",
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

@@ -1,10 +1,11 @@
 {
   "name": "Doctolib",
   "status": "private",
-  "description": "Digital health platform",
-  "describedBy": "accel",
+  "description": "Doctolib is a digital healthcare platform in Europe, connecting physicians and patients.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "accel"
+    "accel",
+    "general-atlantic"
   ],
   "override": {
     "board": {

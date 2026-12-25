@@ -1,0 +1,15 @@
+{
+  "name": "Gymshark",
+  "status": "private",
+  "description": "Gymshark is a multinational, direct-to-consumer, community-based athletic apparel retailer.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "gymshark"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

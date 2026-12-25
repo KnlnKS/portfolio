@@ -1,0 +1,14 @@
+{
+  "name": "Spectro Cloud",
+  "status": "private",
+  "description": "Enabling organizations to manage Kubernetes in production and at scale",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "spectrocloud"
+  },
+  "searched": "2026-12-25"
+}

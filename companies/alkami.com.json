@@ -1,8 +1,16 @@
 {
   "name": "Alkami Technology",
+  "status": "private",
+  "description": "Alkami Technology is a provider of digital banking solutions to credit unions and banks.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "alkami.wd12.myworkdayjobs.com/Alkami"
+  },
+  "searched": "2026-12-25",
   "override": {
     "status": "public",
     "why": "Trades as ALKT and filed a report with the SEC on 29 October 2026."

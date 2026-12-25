@@ -1,8 +1,15 @@
 {
   "name": "EnCharge AI",
+  "description": "EnCharge AI makes AI inference chips built on analog in-memory computing: the accuracy of digital at a fraction of the power.",
+  "describedBy": "enchargeai.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "enchargeai36"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Tiger Global led its Series B in February 2025; it is hiring, and no sale or shutdown is reported."

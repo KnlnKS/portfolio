@@ -6,11 +6,7 @@
     "sequoia",
     "menlo-ventures"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "delphi"
-  },
-  "searched": "2026-12-08",
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "aliases": [

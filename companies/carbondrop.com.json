@@ -3,7 +3,8 @@
   "description": "CarbonDrop | The most ambitious CO2 removal idea yet conceived.",
   "describedBy": "carbondrop.com",
   "investors": [
-    "khosla-ventures"
+    "khosla-ventures",
+    "benchmark"
   ],
   "searched": "2026-12-18",
   "override": {

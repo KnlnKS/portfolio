@@ -1,8 +1,8 @@
 {
   "name": "Yezza",
   "status": "private",
-  "description": "Storefronts on WhatsApp in Southeast Asia",
-  "describedBy": "y-combinator",
+  "description": "Cloud clinic management system used by 700+ Malaysian clinics: registration, queue, EMR, billing, panel claims, LHDN e-invoice and appointments.",
+  "describedBy": "yezza.com",
   "investors": [
     "y-combinator"
   ],

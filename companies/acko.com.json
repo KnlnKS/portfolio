@@ -1,11 +1,12 @@
 {
   "name": "Acko",
   "status": "private",
-  "description": "Buy Car, Bike, Health, Term & Travel Insurance online on ACKO. Zero commission, cashless claims, and more. Trusted by Millions",
-  "describedBy": "acko.com",
+  "description": "Acko is a digital insurance platform for policy providers.",
+  "describedBy": "general-atlantic",
   "investors": [
     "lightspeed",
-    "accel"
+    "accel",
+    "general-atlantic"
   ],
   "searched": "2026-12-21"
 }

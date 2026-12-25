@@ -1,0 +1,15 @@
+{
+  "name": "Jobber",
+  "status": "private",
+  "description": "Jobber is an operations management platform for small and medium-sized home service businesses.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "jobber"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Mollie",
+  "status": "private",
+  "description": "Mollie is a payment services provider in Europe enabling effortless payments and money management.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "mollie"
+  },
+  "searched": "2026-12-25"
+}

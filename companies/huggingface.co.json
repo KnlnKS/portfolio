@@ -1,6 +1,6 @@
 {
   "name": "Hugging Face",
-  "status": "private",
+  "status": "acquired",
   "description": "Hugging Face is on a mission to advance and democratize Natural Language Processing.",
   "describedBy": "lux-capital",
   "investors": [
@@ -8,7 +8,8 @@
     "salesforce-ventures",
     "lux-capital",
     "coatue",
-    "intel-capital"
+    "intel-capital",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "workable",

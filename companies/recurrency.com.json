@@ -8,5 +8,9 @@
     "y-combinator",
     "contrary"
   ],
-  "searched": "2026-12-11"
+  "board": {
+    "ats": "yc",
+    "board": "recurrency"
+  },
+  "searched": "2026-12-25"
 }

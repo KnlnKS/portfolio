@@ -1,9 +1,11 @@
 {
   "name": "Typeform",
+  "status": "private",
   "description": "Typeform has reimagined forms and surveys for the smartphone era.",
   "describedBy": "index-ventures",
   "investors": [
-    "index-ventures"
+    "index-ventures",
+    "general-atlantic"
   ],
   "override": {
     "fallback": "private",

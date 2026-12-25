@@ -1,0 +1,14 @@
+{
+  "name": "ApartmentList",
+  "status": "private",
+  "description": "Apartment List is a free service that helps you find the perfect apartment. Click to view move-in specials, photos, floorplans, rates, amenities and more...",
+  "describedBy": "apartmentlist.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "gem",
+    "board": "apartment-list"
+  },
+  "searched": "2026-12-25"
+}

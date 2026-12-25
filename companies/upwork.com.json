@@ -4,7 +4,8 @@
   "description": "Software solutions for services procurement and management (SPM)",
   "describedBy": "nea",
   "investors": [
-    "nea"
+    "nea",
+    "benchmark"
   ],
   "board": {
     "ats": "greenhouse",

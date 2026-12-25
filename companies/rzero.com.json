@@ -1,0 +1,14 @@
+{
+  "name": "R-Zero",
+  "status": "private",
+  "description": "R-Zero is the first biosafety technology company dedicated to making our shared indoor spaces safer and more efficient.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "rzero"
+  },
+  "searched": "2026-12-25"
+}

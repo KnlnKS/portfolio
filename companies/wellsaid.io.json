@@ -1,0 +1,14 @@
+{
+  "name": "WellSaid Labs",
+  "status": "private",
+  "description": "WellSaid Labs is a leading AI text-to-speech technology company.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "wellsaidlabs"
+  },
+  "searched": "2026-12-25"
+}

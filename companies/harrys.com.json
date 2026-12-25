@@ -1,8 +1,15 @@
 {
   "name": "Harry's",
+  "description": "Get everything you need for a smooth shave in our starter set at an even sweeter price.",
+  "describedBy": "harrys.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "harrys"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its parent renamed itself Mammoth Brands in 2025 and was weighing a listing in 2026; none is reported by 2026-12-24."

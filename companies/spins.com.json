@@ -1,0 +1,15 @@
+{
+  "name": "SPINS",
+  "status": "private",
+  "description": "SPINS is a provider of data, analytics and technology for health and wellness-focused consumer packaged goods brands and retailers.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "spins"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

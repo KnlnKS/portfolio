@@ -1,8 +1,16 @@
 {
   "name": "Seaport Therapeutics",
+  "status": "private",
+  "description": "Seaport Therapeutics is a clinical-stage biopharmaceutical company developing neuropsychiatric medicines in areas of unmet patient needs.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "seaporttherapeutics"
+  },
+  "searched": "2026-12-25",
   "override": {
     "status": "public",
     "why": "Trades as SPTX and filed a report with the SEC on 2 November 2026."

@@ -1,0 +1,10 @@
+{
+  "name": "Airspan",
+  "status": "public",
+  "description": "A 4G and 5G end-to-end, fully virtualized, cloud-native OpenRAN hardware and software vendor.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "searched": "2026-12-25"
+}

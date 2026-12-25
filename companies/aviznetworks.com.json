@@ -1,10 +1,11 @@
 {
   "name": "Aviz Networks",
   "status": "private",
-  "description": "AI-optimised, vendor-agnostic networking solutions for AI factories. Automate networks, enable multi-tenancy, and simplify operations with Aviz Networks.",
-  "describedBy": "aviznetworks.com",
+  "description": "A leader in AI-driven networking solutions.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "cisco-investments"
+    "cisco-investments",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-24"
 }

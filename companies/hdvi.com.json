@@ -1,9 +1,11 @@
 {
   "name": "HDVI",
-  "description": "HDVI commercial trucking insurance for smart, safe fleets—the leader in commercial insurance technology and product innovation.",
-  "describedBy": "hdvi.com",
+  "status": "private",
+  "description": "HDVI is the next-generation commercial auto insurance business.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "8vc"
+    "8vc",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "lever",

@@ -1,8 +1,11 @@
 {
   "name": "Mafengwo",
   "status": "private",
+  "description": "Mafengwo is a travel platform that aggregates user-generated reviews, provides advice, and supports online booking for travelers in China.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "coatue"
+    "coatue",
+    "general-atlantic"
   ],
   "searched": "2026-12-17"
 }

@@ -1,10 +1,11 @@
 {
   "name": "CLEAR",
   "status": "public",
-  "description": "CLEAR’s identity verification platform makes experiences safer and easier—both physically and digitally. Skip long lines with CLEAR in airports and more.",
-  "describedBy": "clearme.com",
+  "description": "Clear is a biometrics identify verification platform that streamlines authentication and security.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "bond"
+    "bond",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

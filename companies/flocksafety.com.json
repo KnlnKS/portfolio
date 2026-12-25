@@ -11,7 +11,9 @@
     "coatue",
     "kleiner-perkins",
     "initialized",
-    "crv"
+    "crv",
+    "matrix",
+    "tiger-global"
   ],
   "board": {
     "ats": "ashby",

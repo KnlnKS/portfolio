@@ -1,10 +1,11 @@
 {
   "name": "Third Wave Automation",
   "status": "private",
-  "description": "Third Wave Automation builds shared-autonomy forklifts and ArmadaFMS fleet software that boost warehouse throughput, safety, and uptime.",
-  "describedBy": "thirdwave.ai",
+  "description": "Third Wave Automation™ (TWA) was founded to alleviate increasing supply chain stress using intelligent automation products and services.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "norwest"
+    "norwest",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "greenhouse",

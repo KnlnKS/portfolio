@@ -1,8 +1,16 @@
 {
   "name": "Augustus",
+  "description": "Dollar and euro accounts for global fintechs and banks.",
+  "describedBy": "augustus.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "augustus"
+  },
+  "guessed": true,
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Formerly Ivy; Tiger Global led its $180M Series B in July 2026."

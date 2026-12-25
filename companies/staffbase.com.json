@@ -1,10 +1,11 @@
 {
   "name": "Staffbase",
   "status": "private",
-  "description": "Staffbase is the world's first communication-centered employee experience platform. It enables employers to securely reach their people —whether they’re in an office, on the factory floor, or out on the road and creates a front door and single place to go for employees to access information and services around their job.",
-  "describedBy": "insight-partners",
+  "description": "Staffbase is a provider of digital solutions for internal communications.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

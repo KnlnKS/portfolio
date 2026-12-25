@@ -1,10 +1,11 @@
 {
   "name": "Portea",
   "status": "private",
-  "description": "In-home healthcare services",
-  "describedBy": "accel",
+  "description": "With Portea, you can be sure that you will receive hospital-quality healthcare in the comfort of your home.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "accel"
+    "accel",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-12"
 }

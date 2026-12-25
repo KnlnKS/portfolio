@@ -1,12 +1,13 @@
 {
   "name": "VAST Data",
   "status": "private",
-  "description": "VAST delivers the first AI Operating System, unifying storage, database, and compute to drive agentic computing and data intensive workloads. Learn more.",
-  "describedBy": "vastdata.com",
+  "description": "VAST Data provides AI infrastructure to power deep learning and GPU-accelerated data centers and clouds.",
+  "describedBy": "general-atlantic",
   "investors": [
     "bond",
     "norwest",
-    "nea"
+    "nea",
+    "general-atlantic"
   ],
   "board": {
     "ats": "comeet",

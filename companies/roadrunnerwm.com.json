@@ -1,0 +1,14 @@
+{
+  "name": "RoadRunner",
+  "status": "private",
+  "description": "RoadRunner Recycling is a technology-enabled marketplace for commercial recycling and waste removal.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "roadrunner"
+  },
+  "searched": "2026-12-25"
+}

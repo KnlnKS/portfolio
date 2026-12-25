@@ -1,10 +1,11 @@
 {
   "name": "Marathon Health",
   "status": "private",
-  "description": "Marathon Health helps organizations lower healthcare costs with advanced primary care at onsite, nearsite, or network health centers and virtually nationwide.",
-  "describedBy": "marathon.health",
+  "description": "Marathon Health is a provider of primary care and population health management solutions for U.S. employers.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "nea"
+    "nea",
+    "general-atlantic"
   ],
   "board": {
     "ats": "workday",

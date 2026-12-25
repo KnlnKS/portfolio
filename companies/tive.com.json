@@ -1,0 +1,14 @@
+{
+  "name": "Tive",
+  "status": "private",
+  "description": "Track shipment location and condition in real time with Tive trackers, AI-driven alerts and 24/7 expert monitoring. Deliver on time and in full.",
+  "describedBy": "tive.com",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "rippling",
+    "board": "tive-careers"
+  },
+  "searched": "2026-12-25"
+}

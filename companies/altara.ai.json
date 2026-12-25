@@ -11,7 +11,7 @@
     "ats": "gem",
     "board": "altara"
   },
-  "searched": "2026-12-13",
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and it announced a $7M seed round led by Greylock in May 2026."

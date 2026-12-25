@@ -1,9 +1,11 @@
 {
   "name": "Resolution Games",
-  "description": "Resolution Games is a Stockholm based studio focused on creating virtual reality (VR) and augmented reality (AR) immersive experiences for all.",
-  "describedBy": "resolutiongames.com",
+  "status": "private",
+  "description": "A VR game studio delivering superior live games and mobile experiences.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "gv"
+    "gv",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "teamtailor",

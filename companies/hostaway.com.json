@@ -1,0 +1,14 @@
+{
+  "name": "Hostaway",
+  "status": "private",
+  "description": "Hostaway is an all-in-one vacation rental software that enables short-term rental owners and managers to automate and simplify property management.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "recruitee",
+    "board": "hostaway"
+  },
+  "searched": "2026-12-25"
+}

@@ -1,10 +1,12 @@
 {
   "name": "Survios",
+  "status": "private",
   "description": "Survios is creating mind-blowing virtual reality (VR) technology that creates a visceral, full-body, shared experience where anything is possible.",
   "describedBy": "lux-capital",
   "investors": [
     "lux-capital",
-    "felicis"
+    "felicis",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-14",
   "override": {

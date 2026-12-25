@@ -1,11 +1,14 @@
 {
   "name": "sentinelone",
+  "status": "public",
   "description": "SentinelOne delivers autonomous endpoint protection that prevents, detects, and responds to attacks across all major vectors.",
   "describedBy": "redpoint",
   "investors": [
     "insight-partners",
     "accel",
-    "redpoint"
+    "redpoint",
+    "qualcomm-ventures",
+    "tiger-global"
   ],
   "searched": "2026-12-13",
   "override": {

@@ -1,0 +1,14 @@
+{
+  "name": "OneStream",
+  "status": "private",
+  "description": "OneStream is a unified finance platform connecting financial and operational data to enhance planning, reporting, and forecasting.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "onestream"
+  },
+  "searched": "2026-12-25"
+}

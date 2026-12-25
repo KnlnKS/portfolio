@@ -1,0 +1,14 @@
+{
+  "name": "Baselane",
+  "status": "private",
+  "description": "Real estate banking, bookkeeping and rent collection that removes the mental overhead of managing rental finances for multi-property owners like landlords, real estate investors, short term rental operators and hosts. Sign up with Baselane for free!",
+  "describedBy": "baselane.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "baselane"
+  },
+  "searched": "2026-12-25"
+}

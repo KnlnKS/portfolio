@@ -4,7 +4,8 @@
   "description": "Cloudbees connects and governs everything after code, so essential software can move safely from creation to the real world at AI speed.",
   "describedBy": "cloudbees.com",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "matrix"
   ],
   "board": {
     "ats": "ashby",

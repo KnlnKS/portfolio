@@ -1,8 +1,15 @@
 {
   "name": "Way",
+  "description": "Discover the Way experiential ecosystem, designed to unlock the power of experiences for consumer brands with technology, data, and partnerships.",
+  "describedBy": "way.co",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "lever",
+    "board": "Way"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "It launched new products in January 2026 and is hiring, and no sale or shutdown is reported."

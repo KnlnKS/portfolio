@@ -1,0 +1,14 @@
+{
+  "name": "Brevo",
+  "status": "private",
+  "description": "Brevo is the most intuitive all-in-one customer engagement platform: email and SMS marketing, automation, CRM, live chat, and transactional email. Try it free.",
+  "describedBy": "brevo.com",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "brevo"
+  },
+  "searched": "2026-12-25"
+}

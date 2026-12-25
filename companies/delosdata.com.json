@@ -1,0 +1,14 @@
+{
+  "name": "Delos Data",
+  "status": "private",
+  "description": "Delos Data delivers Delos Nonstop AI™—low-latency, high-bandwidth interconnect architecture built for scaling Agentic AI and inference workloads.",
+  "describedBy": "delosdata.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "delos-data"
+  },
+  "searched": "2026-12-25"
+}

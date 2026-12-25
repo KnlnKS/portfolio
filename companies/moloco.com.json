@@ -1,0 +1,14 @@
+{
+  "name": "Moloco",
+  "description": "Moloco’s AI advertising platform bids into a trillion auctions a day so apps and retailers can find, convert, and grow customers at global scale.",
+  "describedBy": "moloco.com",
+  "investors": [
+    "tiger-global"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "moloco"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

@@ -5,7 +5,9 @@
   "describedBy": "salesforce-ventures",
   "investors": [
     "salesforce-ventures",
-    "intel-capital"
+    "intel-capital",
+    "qualcomm-ventures",
+    "tiger-global"
   ],
   "override": {
     "board": {

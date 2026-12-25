@@ -1,11 +1,12 @@
 {
   "name": "Quantum Machines",
   "status": "private",
-  "description": "Quantum Machines (QM) is working to build the first generation of quantum controllers. QM is developing the systems which allow the realization of the potential of quantum computers. They are building the operation and control systems of quantum computers - hardware and software.",
-  "describedBy": "battery-ventures",
+  "description": "Quantum Machines is on a mission to accelerate the realization of useful quantum computers that are ubiquitous across all industries.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "battery-ventures",
-    "intel-capital"
+    "intel-capital",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-20"
 }

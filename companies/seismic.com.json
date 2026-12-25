@@ -1,9 +1,10 @@
 {
   "name": "Seismic",
-  "description": "Learn how Seismic’s AI-powered enablement, training, and coaching solution enables sales and marketing teams to engage buyers and grow revenue",
-  "describedBy": "seismic.com",
+  "description": "Seismic is an enterprise sales enablement and content management software helping sales and marketing teams reach clients.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "lightspeed"
+    "lightspeed",
+    "general-atlantic"
   ],
   "searched": "2026-12-22",
   "override": {

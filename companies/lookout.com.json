@@ -1,13 +1,14 @@
 {
   "name": "Lookout",
   "status": "private",
-  "description": "As smart-phones go global and tablets overtake PCs, Lookout harnesses the power of millions of users across 400 networks in 170 countries to be at the cutting edge of cross-platform, cloud-connected device security for the post-desktop era.",
-  "describedBy": "index-ventures",
+  "description": "Lookout is a cybersecurity company that predicts and stops mobile attacks before harm is done to an individual or an enterprise.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "a16z",
     "khosla-ventures",
     "index-ventures",
-    "accel"
+    "accel",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "greenhouse",

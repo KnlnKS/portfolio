@@ -1,6 +1,6 @@
 {
-  "name": "akitahealth.com",
-  "description": "Akitashiftsthebalancebyconnectingclinicalandfinancialsignalsinrealtime,enablingpreciseclaimsandcareinterventionsthatreduceunnecessaryspendandimprovepatientoutcomes.",
+  "name": "Akita Health",
+  "description": "Akita Health develops software for health plans that supports claims decisions, care management, and member administrative workflows.",
   "describedBy": "thrive-capital",
   "investors": [
     "thrive-capital"
@@ -10,7 +10,7 @@
     "board": "akitahealth"
   },
   "guessed": true,
-  "searched": "2026-12-16",
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright, and no sale or shutdown is reported."

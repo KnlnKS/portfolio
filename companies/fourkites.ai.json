@@ -1,9 +1,11 @@
 {
   "name": "FourKites",
+  "status": "private",
   "description": "Making the supply chain intelligent, with real-time visibility and execution.",
   "describedBy": "bain-capital-ventures",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "greenhouse",

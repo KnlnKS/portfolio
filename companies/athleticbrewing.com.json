@@ -1,0 +1,14 @@
+{
+  "name": "Athletic Brewing Company",
+  "status": "private",
+  "description": "Athletic Brewing Company is a manufacturer of non-alcoholic craft beer and sparkling hop water.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "athleticbrewing.wd108.myworkdayjobs.com/NABREW"
+  },
+  "searched": "2026-12-25"
+}

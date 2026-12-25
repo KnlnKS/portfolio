@@ -1,9 +1,11 @@
 {
   "name": "AppsFlyer",
-  "description": "AppsFlyer helps brands make good choices for their business and their customers through innovative, privacy-preserving measurement, analytics, fraud protection, and engagement technologies. Built on the idea that brands can increase customer privacy while providing exceptional experiences, AppsFlyer empowers thousands of creators and 8,000+technology partners to create better, more meaningful customer relationships.",
-  "describedBy": "salesforce-ventures",
+  "status": "private",
+  "description": "AppsFlyer is a provider of mobile marketing analytics and attribution software for mobile marketers.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

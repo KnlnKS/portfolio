@@ -1,8 +1,11 @@
 {
   "name": "Sierra Space",
   "status": "private",
+  "description": "Sierra Space is a commercial space company focused on creating a more accessible space economy.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "coatue"
+    "coatue",
+    "general-atlantic"
   ],
   "board": {
     "ats": "workday",

@@ -4,7 +4,8 @@
   "description": "High-quality video, audio, image, and interaction data for frontier AI.",
   "describedBy": "sieve.ai",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "matrix"
   ],
   "board": {
     "ats": "ashby",

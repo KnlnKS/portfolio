@@ -1,0 +1,14 @@
+{
+  "name": "Mable",
+  "status": "private",
+  "description": "Mable is a profit-for-purpose health technology company offering an alternative to traditional aged care and disability services models.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "mable"
+  },
+  "searched": "2026-12-25"
+}

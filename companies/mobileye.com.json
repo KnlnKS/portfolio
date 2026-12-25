@@ -1,8 +1,15 @@
 {
   "name": "Mobileye",
+  "description": "Mobileye develops and deploys advanced driver-assistance systems and autonomous driving technologies and solutions.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "lever",
+    "board": "eu:mobileye"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "public",
     "why": "Trades as MBLY and filed a report with the SEC on 29 October 2026."

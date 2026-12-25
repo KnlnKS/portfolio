@@ -4,7 +4,8 @@
   "description": "Wayve is redefining autonomous driving with end-to-end AI solutions that provide adaptable, scalable autonomy across the world.",
   "describedBy": "softbank-vision-fund",
   "investors": [
-    "softbank-vision-fund"
+    "softbank-vision-fund",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "ashby",

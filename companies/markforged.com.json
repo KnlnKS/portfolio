@@ -1,8 +1,16 @@
 {
   "name": "Markforged",
+  "status": "public",
+  "description": "Markforged produces the leading additive manufacturing platform for manufacturing and factory floors. Our best-in-class industrial carbon fiber and metal…",
+  "describedBy": "markforged.com",
   "investors": [
     "matrix"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "markforged"
+  },
+  "searched": "2026-12-25",
   "override": {
     "status": "acquired",
     "why": "Nano Dimension owns Markforged; a sale to Stratasys agreed in May 2026 was called off that November."

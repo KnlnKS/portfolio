@@ -1,0 +1,14 @@
+{
+  "name": "Headlight",
+  "status": "private",
+  "description": "Headlight provides range of online therapy services that help you understand, overcome your mental health challenges, and learn healthy coping skills.",
+  "describedBy": "headlight.health",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "headlight.health"
+  },
+  "searched": "2026-12-25"
+}

@@ -1,8 +1,15 @@
 {
   "name": "Visma",
+  "description": "Visma is a European provider of mission-critical enterprise resource planning software and services operating in the Nordics and Benelux.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "vismacc.teamtailor.com"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its London listing was put off to 2027, as reported in March 2026, and none is reported since."

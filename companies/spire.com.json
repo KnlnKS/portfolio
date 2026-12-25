@@ -4,7 +4,8 @@
   "description": "Spire Global delivers space-based intelligence for government, weather and climate, and aviation - helping organisations make faster, more confident decisions.",
   "describedBy": "spire.com",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "greenhouse",

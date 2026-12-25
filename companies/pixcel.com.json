@@ -1,0 +1,14 @@
+{
+  "name": "Pixcel",
+  "status": "private",
+  "description": "Explore PIXCEL Inc.'s silicon photonics solutions and career opportunities. Contact us to learn more about our innovative optical technology offerings.",
+  "describedBy": "pixcel.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "pixcel"
+  },
+  "searched": "2026-12-25"
+}

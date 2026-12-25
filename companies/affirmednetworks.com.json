@@ -1,12 +1,14 @@
 {
   "name": "Affirmed Networks",
   "status": "acquired",
-  "description": "Affirmed Networks develops mobile network solutions with gateway functionality, rich application and content delivery services. In March 2020, Affirmed Networks was acquired by Microsoft.",
-  "describedBy": "bessemer",
+  "description": "A pioneer in delivering fully virtualized, cloud-native, 5G-ready mobile core solution.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "lightspeed",
     "bessemer",
-    "crv"
+    "crv",
+    "qualcomm-ventures",
+    "matrix"
   ],
   "searched": "2026-12-24"
 }

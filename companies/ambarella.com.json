@@ -1,0 +1,14 @@
+{
+  "name": "Ambarella",
+  "status": "public",
+  "description": "Ambarella's advanced imaging solutions make cameras smarter by extracting valuable data from high-resolution video streams.",
+  "describedBy": "ambarella.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "ambarella.wd108.myworkdayjobs.com/Ambarella"
+  },
+  "searched": "2026-12-25"
+}

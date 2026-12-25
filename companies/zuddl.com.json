@@ -1,10 +1,11 @@
 {
   "name": "Zuddl",
   "status": "private",
-  "description": "Zuddl is a modular platform for events and webinars that helps event…",
-  "describedBy": "y-combinator",
+  "description": "The events platform company which helps enterprises manage and execute virtual and hybrid events effortlessly.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-12"
 }

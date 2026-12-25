@@ -1,0 +1,10 @@
+{
+  "name": "Hookdeck",
+  "status": "private",
+  "description": "From webhooks to external event streams, Hookdeck ensures every event is received, processed, and monitored reliably at scale, giving you complete visibility and control.",
+  "describedBy": "hookdeck.com",
+  "investors": [
+    "matrix"
+  ],
+  "searched": "2026-12-25"
+}

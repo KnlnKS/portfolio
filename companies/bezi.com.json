@@ -3,7 +3,8 @@
   "description": "The AI assistant built for Unity and Unreal Engine developers. Get instant help with debugging, code generation, shader creation, and prototyping. Integrates with the engine and works with your actual project, not generic answers.",
   "describedBy": "bezi.com",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "benchmark"
   ],
   "searched": "2026-12-17",
   "override": {

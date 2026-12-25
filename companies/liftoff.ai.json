@@ -1,8 +1,16 @@
 {
   "name": "Liftoff",
+  "status": "private",
+  "description": "Liftoff is an AI-enabled end-to-end platform that enables mobile developers to build, drive discovery of, and monetize their apps.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "liftoff"
+  },
+  "searched": "2026-12-25",
   "override": {
     "status": "public",
     "aliases": [

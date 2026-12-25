@@ -1,0 +1,14 @@
+{
+  "name": "Benevity, Inc.",
+  "status": "private",
+  "description": "Benevity is a provider of workplace giving, volunteering & grantmaking software to increase employee engagement and impact.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "benevity"
+  },
+  "searched": "2026-12-25"
+}

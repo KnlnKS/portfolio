@@ -1,0 +1,14 @@
+{
+  "name": "Arable",
+  "status": "private",
+  "description": "Arable helps the most innovative companies in agriculture to optimize decisions and understand crop outcomes through better data.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "arable"
+  },
+  "searched": "2026-12-25"
+}

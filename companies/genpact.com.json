@@ -1,8 +1,15 @@
 {
   "name": "Genpact",
+  "description": "Genpact is a global provider of outsourced business and technology services for companies around the world.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "genpact.wd108.myworkdayjobs.com/External_Careers"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "public",
     "why": "Trades as G and filed a report with the SEC on 6 November 2026."

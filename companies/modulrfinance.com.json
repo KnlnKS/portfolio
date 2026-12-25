@@ -1,0 +1,14 @@
+{
+  "name": "Modulr",
+  "status": "private",
+  "description": "Modulr is an embedded payments platform for digital businesses.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "modulrfinance"
+  },
+  "searched": "2026-12-25"
+}

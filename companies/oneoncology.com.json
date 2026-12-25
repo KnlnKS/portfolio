@@ -1,0 +1,13 @@
+{
+  "name": "OneOncology",
+  "description": "OneOncology empowers oncology practices with advanced tools and capabilities to help physicians deliver higher-quality care to patients.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "oneoncology"
+  },
+  "searched": "2026-12-25"
+}

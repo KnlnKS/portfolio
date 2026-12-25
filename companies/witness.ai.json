@@ -1,9 +1,11 @@
 {
   "name": "Witness AI",
-  "description": "WitnessAI is the AI security and governance platform with network visibility, intent-based controls & runtime defense to secure every employee, model, application & agent.",
-  "describedBy": "witness.ai",
+  "status": "private",
+  "description": "A unified AI security and governance platform enterprises trust to govern and protect all AI activity.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "gv"
+    "gv",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "ashby",

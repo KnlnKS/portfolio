@@ -1,0 +1,14 @@
+{
+  "name": "Howden Group Holdings",
+  "status": "private",
+  "description": "Howden is a global insurance group with employee ownership at our heart. We're experts helping clients adapt and thrive in a changing world.",
+  "describedBy": "howdengroupholdings.com",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "workday",
+    "board": "hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External"
+  },
+  "searched": "2026-12-25"
+}

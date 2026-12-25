@@ -1,0 +1,14 @@
+{
+  "name": "Justo",
+  "status": "private",
+  "description": "Jüsto is a vertically-integrated online grocery platform in Mexico.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "justo"
+  },
+  "searched": "2026-12-25"
+}

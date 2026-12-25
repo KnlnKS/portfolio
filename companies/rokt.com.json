@@ -1,8 +1,15 @@
 {
   "name": "Rokt",
+  "description": "The global leader in ecommerce, powering relevant offers and upsells in the Transaction Moment™. Projected to power 13B+ transactions in FY27 for 56K+ clients in 17 markets.",
+  "describedBy": "rokt.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "workable",
+    "board": "157387"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "It was preparing to list in 2026, and no listing or sale is reported by 2026-12-24."

@@ -1,9 +1,11 @@
 {
   "name": "Parabola",
+  "status": "private",
   "description": "Prowork (formerly Parabola) helps finance and operations teams automate and document complex reconciliations, audits, and reports.",
   "describedBy": "prowork.ai",
   "investors": [
-    "thrive-capital"
+    "thrive-capital",
+    "matrix"
   ],
   "board": {
     "ats": "ashby",

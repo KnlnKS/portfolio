@@ -4,7 +4,8 @@
   "description": "Healthcare outcomes management platform.",
   "describedBy": "greylock",
   "investors": [
-    "greylock"
+    "greylock",
+    "general-atlantic"
   ],
   "override": {
     "board": {

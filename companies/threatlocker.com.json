@@ -1,0 +1,10 @@
+{
+  "name": "ThreatLocker",
+  "status": "private",
+  "description": "ThreatLocker is a zero trust endpoint security platform.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "searched": "2026-12-25"
+}

@@ -1,8 +1,16 @@
 {
   "name": "Carrum Health",
+  "description": "Carrum Health helps employers lower specialty care costs with value-based Centers of Excellence for surgery, cancer care and substance use treatment.",
+  "describedBy": "carrumhealth.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "carrum-health"
+  },
+  "guessed": true,
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Included Health chose it as a partner in August 2026, and no sale is reported."

@@ -1,0 +1,14 @@
+{
+  "name": "15Five",
+  "status": "private",
+  "description": "15Five is the performance management platform that creates effective managers, highly engaged employees, and top-performing organizations.",
+  "describedBy": "15five.com",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "15five"
+  },
+  "searched": "2026-12-25"
+}

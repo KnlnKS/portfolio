@@ -1,8 +1,15 @@
 {
   "name": "ServiceUp",
+  "description": "ServiceUp automates fleet repair and maintenance from intake to payment, across your existing systems and a shop network built around your fleet.",
+  "describedBy": "serviceup.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "rippling",
+    "board": "serviceupcareers"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "It announced a Stellantis partnership in August 2026 and is hiring, and no sale or shutdown is reported."

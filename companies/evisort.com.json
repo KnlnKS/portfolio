@@ -1,9 +1,10 @@
 {
   "name": "Evisort",
-  "description": "Experience a new way to work with Sana and agentic AI from Workday.",
-  "describedBy": "evisort.com",
+  "description": "Evisort is an intelligent contract management platform that leverages proprietary AI to drive enterprise business growth.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "m12"
+    "m12",
+    "general-atlantic"
   ],
   "searched": "2026-12-16",
   "override": {

@@ -4,11 +4,12 @@
   "description": "11x AI sales agents answer every inbound lead in under a minute, work your full outbound territory, and ask customers about growth. Reps own the deal.",
   "describedBy": "11x.ai",
   "investors": [
-    "a16z"
+    "a16z",
+    "benchmark"
   ],
   "board": {
     "ats": "gem",
     "board": "11x-ai"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-25"
 }

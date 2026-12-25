@@ -1,0 +1,14 @@
+{
+  "name": "AKQA",
+  "description": "Acquired by WPP, AKQA is a global digital agency that specializes in creating digital services and products for the world’s leading brands.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "akqa"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

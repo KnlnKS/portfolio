@@ -4,7 +4,8 @@
   "description": "Payment Platform for LatAm Micro and Small Businesses",
   "describedBy": "y-combinator",
   "investors": [
-    "y-combinator"
+    "y-combinator",
+    "tiger-global"
   ],
   "override": {
     "board": {

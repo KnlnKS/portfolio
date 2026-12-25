@@ -1,9 +1,11 @@
 {
   "name": "Red Ventures",
+  "status": "private",
   "description": "Digital media company that owns and operates a number of brands across a range of sectors such as financial services, health, travel, and more",
   "describedBy": "iconiq",
   "investors": [
-    "iconiq"
+    "iconiq",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

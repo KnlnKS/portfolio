@@ -1,8 +1,15 @@
 {
   "name": "GoGuardian",
+  "description": "GoGuardian empowers K-12 leaders with effective tools to create safe and engaging learning for every student.",
+  "describedBy": "goguardian.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "goguardian"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Sumeru Equity Partners bought it in 2018 and Tiger Global invested in 2021; it runs on its own and won a Kentucky contract in September 2026."

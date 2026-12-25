@@ -4,7 +4,8 @@
   "description": "Electric 2-wheeler manufacturer and rental service provider",
   "describedBy": "accel",
   "investors": [
-    "accel"
+    "accel",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-13"
 }

@@ -4,7 +4,8 @@
   "description": "Splitwise is a free tool for friends and roommates to track bills and other shared expenses, so that everyone gets paid back. On the web, iPhone, and Android!",
   "describedBy": "splitwise.com",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "matrix"
   ],
   "board": {
     "ats": "ashby",

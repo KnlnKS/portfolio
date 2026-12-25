@@ -1,0 +1,15 @@
+{
+  "name": "Kiwi.com",
+  "status": "private",
+  "description": "Kiwi.com is an online travel booking platform working to make travel accessible and affordable.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "ashby",
+    "board": "kiwi-com"
+  },
+  "guessed": true,
+  "searched": "2026-12-25"
+}

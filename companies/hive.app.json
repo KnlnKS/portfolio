@@ -1,8 +1,15 @@
 {
   "name": "Hive",
+  "description": "Hive powers D2C and B2B operations on one platform. Trusted by 500+ ecommerce brands for seamless expansion, scale-ready fulfillment and profitable growth.",
+  "describedBy": "hive.app",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "ashby",
+    "board": "hive.app"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "The fulfilment company, hiring in Berlin in August 2026; no sale or shutdown is reported."

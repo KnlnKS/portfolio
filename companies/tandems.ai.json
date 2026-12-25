@@ -1,9 +1,11 @@
 {
   "name": "Tandems",
+  "status": "private",
   "description": "Finance with intelligence—moving beyond basic services into a new era of personalized financial solutions, smart insights, and modern digital infrastructure.",
   "describedBy": "tandems.ai",
   "investors": [
-    "bain-capital-ventures"
+    "bain-capital-ventures",
+    "general-atlantic"
   ],
   "board": {
     "ats": "lever",

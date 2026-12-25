@@ -1,10 +1,11 @@
 {
   "name": "Transmit Security",
   "status": "private",
-  "description": "Customer Identity and Access Management with Fraud Prevention in one powerful enterprise-grade platform.",
-  "describedBy": "transmitsecurity.com",
+  "description": "Transmit Security is an identity access management vendor offering identity orchestration and authentication products.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "insight-partners"
+    "insight-partners",
+    "general-atlantic"
   ],
   "board": {
     "ats": "greenhouse",

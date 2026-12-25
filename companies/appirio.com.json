@@ -1,9 +1,10 @@
 {
   "name": "Appirio",
-  "description": "Appirio is a global services company that helps customers create next-generation Worker & Customer Experiences using the latest cloud technologies. Our free-thinking consultants deliver unmatched customer value by creating actionable strategies that deliver results quickly and help organizations adapt to a new experience-driven era. We do this by harnessing the power of one of the",
-  "describedBy": "salesforce-ventures",
+  "description": "Acquired by Wipro, Appirio is a global cloud based software firm that helps organizations adopt, build, and manage their applications.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "general-atlantic"
   ],
   "searched": "2026-12-21",
   "override": {

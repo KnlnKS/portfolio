@@ -1,8 +1,15 @@
 {
   "name": "FNZ",
+  "description": "FNZ is a provider of technology and administration services to the wealth management industry.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "fnz.wd3.myworkdayjobs.com/fnz_careers"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "It raised $450M from its existing shareholders in September 2026."

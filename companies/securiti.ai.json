@@ -1,7 +1,7 @@
 {
   "name": "Securiti",
-  "description": "Securiti is the pioneer of the DataAI Command Center, a centralized platform that enables the safe use of data and GenAI. It provides unified data intelligence, controls, and orchestration across hybrid multicloud environments. Large global enterprises rely on Securiti's Data Command Center for data security, privacy, governance, and compliance. Securiti has been recognized with numerous industry and analyst awards, including \"Most Innovative Startup\" by RSA, \"Top 25 Machine Learning Startups\" by Forbes, \"Most Innovative AI Companies\" by CB Insights, \"Cool Vendor in Data Security\" by Gartner, and \"Privacy Management Wave Leader\" by Forrester. For more information, please follow us on LinkedIn and visit Securiti.ai.",
-  "describedBy": "general-catalyst",
+  "description": "Data brings with it significant opportunities as well as significant obligations for enterprise companies. They must keep their data secure, use it responsibly, and comply with data privacy and regulations. Meeting these obligations can be challenging, especially against a backdrop of explosive data growth and increasingly complex regulatory requirements. Securiti is the leader in multicloud data protection, privacy and governance that global organizations rely on to secure and govern data systems and apps, meet and stay compliant with global privacy regulations.",
+  "describedBy": "cisco-investments",
   "investors": [
     "general-catalyst",
     "cisco-investments"

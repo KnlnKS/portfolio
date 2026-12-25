@@ -1,10 +1,12 @@
 {
   "name": "Lightmatter",
+  "status": "private",
   "description": "Lightmatter combines electronics, photonics, and new algorithms to create a next-generation computing platform purpose-built for artificial intelligence.",
   "describedBy": "spark-capital",
   "investors": [
     "gv",
-    "spark-capital"
+    "spark-capital",
+    "matrix"
   ],
   "board": {
     "ats": "greenhouse",

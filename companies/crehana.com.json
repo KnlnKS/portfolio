@@ -1,10 +1,11 @@
 {
   "name": "Crehana",
   "status": "private",
-  "description": "Software de recursos humanos que unifica desempeño, nómina, capacitación y talento. Gestiona tu equipo desde una sola plataforma con IA. Agenda tu demo.",
-  "describedBy": "crehana.com",
+  "description": "Crehana is an ed-tech platform focused on closing the reskilling and upskilling gap in Latin America.",
+  "describedBy": "general-atlantic",
   "investors": [
-    "salesforce-ventures"
+    "salesforce-ventures",
+    "general-atlantic"
   ],
   "searched": "2026-12-21"
 }

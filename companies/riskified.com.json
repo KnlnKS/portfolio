@@ -1,8 +1,17 @@
 {
   "name": "Riskified",
+  "status": "private",
+  "description": "Riskified is an AI-powered fraud management solution.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "riskified"
+  },
+  "guessed": true,
+  "searched": "2026-12-25",
   "override": {
     "status": "public",
     "why": "Trades as RSKD and filed a report with the SEC on 6 March 2026."

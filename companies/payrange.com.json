@@ -4,7 +4,8 @@
   "description": "PayRange offers end-to-end technology solutions to enable seamless cashless payment, identity verification, and connected solutions for unattended retail.",
   "describedBy": "payrange.com",
   "investors": [
-    "gv"
+    "gv",
+    "matrix"
   ],
   "board": {
     "ats": "bamboohr",

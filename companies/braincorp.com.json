@@ -4,7 +4,8 @@
   "description": "Brain Corp is developing intelligent, autonomous navigation systems for everyday machines.",
   "describedBy": "softbank-vision-fund",
   "investors": [
-    "softbank-vision-fund"
+    "softbank-vision-fund",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "greenhouse",

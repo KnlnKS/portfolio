@@ -1,0 +1,13 @@
+{
+  "name": "A-Max",
+  "description": "AMAX is a global solutions provider specializing in efficient, next generation server and rack-integrated computing platforms.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "amax-1"
+  },
+  "searched": "2026-12-25"
+}

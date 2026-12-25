@@ -1,8 +1,15 @@
 {
   "name": "Lifebit",
+  "description": "Sovereign AI for federated health data. Health discoveries & decisions proven at 275M+ patient scale. Nothing moves. Everything works.",
+  "describedBy": "lifebit.ai",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "lifebit"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Boehringer Ingelheim renewed with it for three years in September 2026, and no sale is reported."

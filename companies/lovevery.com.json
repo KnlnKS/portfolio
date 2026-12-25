@@ -5,7 +5,11 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "breezy",
+    "board": "lovevery"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current Play Kit products, and no sale or shutdown is reported."

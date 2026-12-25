@@ -4,7 +4,8 @@
   "description": "LightForce delivers 3D printed patient-specific braces. Generated from a digital orthodontic treatment plan. Made for one. Born from light.",
   "describedBy": "lf.co",
   "investors": [
-    "kleiner-perkins"
+    "kleiner-perkins",
+    "matrix"
   ],
   "board": {
     "ats": "greenhouse",

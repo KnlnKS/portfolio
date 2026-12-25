@@ -1,0 +1,14 @@
+{
+  "name": "Formula E",
+  "status": "private",
+  "description": "Formula E is Change.Accelerated. Get the latest news, video highlights, race results, calendar, team & driver profiles for the all-electric racing series.",
+  "describedBy": "fiaformulae.com",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "teamtailor",
+    "board": "formulae.teamtailor.com"
+  },
+  "searched": "2026-12-25"
+}

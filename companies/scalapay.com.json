@@ -1,8 +1,15 @@
 {
   "name": "Scalapay",
+  "description": "Receive your order now. Enjoy it and take your time to pay little by little.",
+  "describedBy": "scalapay.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "scalapaysrl"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live and it is hiring, and no sale or shutdown is reported."

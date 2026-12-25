@@ -1,10 +1,11 @@
 {
   "name": "Cynet",
   "status": "private",
-  "description": "Holistic security simplified.",
-  "describedBy": "norwest",
+  "description": "Cynet provides an autonomous cybersecurity platform for enterprises.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "norwest"
+    "norwest",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "comeet",

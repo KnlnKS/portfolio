@@ -1,0 +1,14 @@
+{
+  "name": "Incode",
+  "status": "private",
+  "description": "Incode is a digital identity authentication and biometrics company.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "incode"
+  },
+  "searched": "2026-12-25"
+}

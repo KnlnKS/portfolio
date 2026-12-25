@@ -1,0 +1,14 @@
+{
+  "name": "EcoVadis",
+  "status": "private",
+  "description": "EcoVadis is a provider of globally trusted business sustainability ratings.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "smartrecruiters",
+    "board": "ecovadis"
+  },
+  "searched": "2026-12-25"
+}

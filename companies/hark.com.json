@@ -1,0 +1,14 @@
+{
+  "name": "Hark",
+  "status": "private",
+  "description": "An artificial intelligence lab building the most advanced personal intelligence in the world",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hark"
+  },
+  "searched": "2026-12-25"
+}

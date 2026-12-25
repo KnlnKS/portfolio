@@ -1,0 +1,14 @@
+{
+  "name": "Shopic",
+  "status": "private",
+  "description": "Discover Shopic’s item-level AI platform for retail. Recognize products, reduce checkout interruptions, and understand store activity with ShopWatch.",
+  "describedBy": "shopic.co",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "comeet",
+    "board": "shopic/e6.002"
+  },
+  "searched": "2026-12-25"
+}

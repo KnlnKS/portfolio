@@ -1,8 +1,15 @@
 {
   "name": "Hologram",
+  "description": "Connect, manage, and scale your devices effortlessly with Hologram—the most reliable and flexible global IoT solution for seamless, always-on connectivity.",
+  "describedBy": "hologram.io",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "hologram"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "It launched a product in April 2026 and is hiring, and no sale or shutdown is reported."

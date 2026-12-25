@@ -1,0 +1,14 @@
+{
+  "name": "GoodVets",
+  "status": "private",
+  "description": "GoodVets is a veterinary care platform that partners with veterinarians to help build and operate high-quality care facilities.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "goodvets"
+  },
+  "searched": "2026-12-25"
+}

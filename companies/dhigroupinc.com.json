@@ -1,8 +1,15 @@
 {
   "name": "DHI Group",
+  "description": "DHI Group, formerly known as Dice, is a provider of specialized career websites and related services.",
+  "describedBy": "general-atlantic",
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "dhigroupinc"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "public",
     "why": "Trades as DHX and filed a report with the SEC on 4 November 2026."

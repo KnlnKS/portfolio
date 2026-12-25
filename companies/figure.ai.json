@@ -1,11 +1,12 @@
 {
   "name": "Figure AI",
   "status": "private",
-  "description": "Figure is the first-of-its-kind AI robotics company bringing a general purpose humanoid to life.",
-  "describedBy": "figure.ai",
+  "description": "Figure is an AI robotics company building autonomous general-purpose humanoid robots.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "coatue",
-    "intel-capital"
+    "intel-capital",
+    "qualcomm-ventures"
   ],
   "board": {
     "ats": "greenhouse",

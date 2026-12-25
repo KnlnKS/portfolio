@@ -15,7 +15,8 @@
     "bond",
     "redpoint",
     "ivp",
-    "firstmark"
+    "firstmark",
+    "benchmark"
   ],
   "board": {
     "ats": "ashby",

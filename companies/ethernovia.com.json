@@ -1,0 +1,14 @@
+{
+  "name": "Ethernovia",
+  "status": "private",
+  "description": "Ethernovia is developing the future of Ethernet-based networks to realize the full potential of autonomous vehicles, robotics and more.",
+  "describedBy": "qualcomm-ventures",
+  "investors": [
+    "qualcomm-ventures"
+  ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "ethernovia"
+  },
+  "searched": "2026-12-25"
+}

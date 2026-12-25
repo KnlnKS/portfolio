@@ -1,12 +1,14 @@
 {
   "name": "Cresta",
   "status": "private",
-  "description": "Save money, increase revenue, and build customer loyalty with the AI operating system for customer experience.",
-  "describedBy": "cresta.com",
+  "description": "The unified platform for human and AI agents for CX.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
     "sequoia",
     "a16z",
-    "greylock"
+    "greylock",
+    "qualcomm-ventures",
+    "tiger-global"
   ],
   "board": {
     "ats": "greenhouse",

@@ -4,7 +4,8 @@
   "description": "Prefect is a data workflow management system, designed for modern infrastructure.",
   "describedBy": "bessemer",
   "investors": [
-    "bessemer"
+    "bessemer",
+    "tiger-global"
   ],
   "board": {
     "ats": "ashby",

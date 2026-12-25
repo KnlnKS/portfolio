@@ -1,10 +1,11 @@
 {
   "name": "inVia Robotics",
   "status": "private",
-  "description": "Increase productivity 5x with inVia’s patented, award-winning Goods-to-Person warehouse automation solution.",
-  "describedBy": "inviarobotics.com",
+  "description": "inVia Robotics provides next-generation robotics warehouse automation solutions for e-commerce distribution centers and supply chains.",
+  "describedBy": "qualcomm-ventures",
   "investors": [
-    "m12"
+    "m12",
+    "qualcomm-ventures"
   ],
   "searched": "2026-12-17"
 }

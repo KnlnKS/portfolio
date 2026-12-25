@@ -3,6 +3,12 @@
   "investors": [
     "benchmark"
   ],
+  "board": {
+    "ats": "greenhouse",
+    "board": "stitchfix"
+  },
+  "guessed": true,
+  "searched": "2026-12-25",
   "override": {
     "fallback": "public",
     "why": "Trades as SFIX and filed a report with the SEC on 10 December 2026."

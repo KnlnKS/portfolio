@@ -1,8 +1,15 @@
 {
   "name": "Minerva Project",
+  "description": "Minerva Project partners with visionary leaders to create new academic programs and build entirely new institutions. Together, we are transforming higher education for the future of humankind.",
+  "describedBy": "minervaproject.com",
   "investors": [
     "benchmark"
   ],
+  "board": {
+    "ats": "breezy",
+    "board": "minerva-project"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site has news from August 2026, and no sale or shutdown is reported."

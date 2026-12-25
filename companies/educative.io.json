@@ -1,0 +1,14 @@
+{
+  "name": "Educative",
+  "status": "private",
+  "description": "Prep smarter for every interview loop. Practice coding, System Design, and AI mock interviews, and build the AI skills top companies hire for.",
+  "describedBy": "educative.io",
+  "investors": [
+    "matrix"
+  ],
+  "board": {
+    "ats": "lever",
+    "board": "educative"
+  },
+  "searched": "2026-12-25"
+}

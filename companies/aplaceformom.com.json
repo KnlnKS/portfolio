@@ -1,11 +1,12 @@
 {
   "name": "A Place for Mom",
   "status": "acquired",
-  "description": "A Place for Mom, Inc. (APFM) is the nation's largest senior-living referral service providing resources and personalized assistance in finding senior living services.",
-  "describedBy": "battery-ventures",
+  "description": "A Place for Mom is a North America based senior services network providing families assistance in finding senior living options.",
+  "describedBy": "general-atlantic",
   "investors": [
     "insight-partners",
-    "battery-ventures"
+    "battery-ventures",
+    "general-atlantic"
   ],
   "board": {
     "ats": "ashby",

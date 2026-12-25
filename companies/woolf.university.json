@@ -5,7 +5,11 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-11",
+  "board": {
+    "ats": "workable",
+    "board": "woolf"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site is live at woolf.university with enrollments open and a 2026 copyright, and no sale notice."

@@ -1,11 +1,12 @@
 {
   "name": "dLocal",
   "status": "public",
-  "description": "Simplify cross-border payments in emerging markets. Send and receive funds via one API. Scale in LATAM, Asia, and Africa with secure, unlimited transactions.",
-  "describedBy": "dlocal.com",
+  "description": "dLocal is an international payment facilitator focused on emerging markets.",
+  "describedBy": "general-atlantic",
   "investors": [
     "zeev-ventures",
-    "bond"
+    "bond",
+    "general-atlantic"
   ],
   "searched": "2026-12-24"
 }

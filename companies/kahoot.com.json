@@ -1,0 +1,14 @@
+{
+  "name": "Kahoot!",
+  "status": "private",
+  "description": "Kahoot! is a global learning and engagement platform.",
+  "describedBy": "general-atlantic",
+  "investors": [
+    "general-atlantic"
+  ],
+  "board": {
+    "ats": "workable",
+    "board": "kahoot"
+  },
+  "searched": "2026-12-25"
+}

@@ -1,8 +1,15 @@
 {
   "name": "Wise Systems",
+  "description": "Wise Systems provides the best in fleet management software for delivery and route optimization. Schedule a demo today.",
+  "describedBy": "wisesystems.com",
   "investors": [
     "tiger-global"
   ],
+  "board": {
+    "ats": "bamboohr",
+    "board": "wisesystems"
+  },
+  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "why": "Its site has posts from May 2026 and it is hiring, and no sale or shutdown is reported."
