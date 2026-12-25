@@ -1,5 +1,6 @@
 {
   "name": "Warp",
+  "slug": "warp-dev",
   "description": "Warp is the first Agentic Development Environment, built for coding with multiple agents.",
   "describedBy": "sequoia",
   "investors": [

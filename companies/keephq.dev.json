@@ -1,5 +1,6 @@
 {
   "name": "Keep",
+  "slug": "keephq-dev",
   "status": "acquired",
   "description": "The open-source AIOps (AI for IT operations) and alert management platform.",
   "describedBy": "keephq.dev",

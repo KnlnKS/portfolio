@@ -1,5 +1,6 @@
 {
   "name": "Neon",
+  "slug": "neon-com",
   "status": "acquired",
   "description": "Neon is a multi-cloud Serverless Postgres provider that is purpose-built to address modern workloads oriented around edge computing and AI.",
   "describedBy": "menlo-ventures",

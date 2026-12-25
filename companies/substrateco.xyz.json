@@ -1,5 +1,6 @@
 {
   "name": "Substrate",
+  "slug": "substrateco-xyz",
   "status": "private",
   "description": "Open-source agentic Slack: a workspace for you and your agents",
   "describedBy": "y-combinator",

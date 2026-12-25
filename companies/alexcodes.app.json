@@ -1,5 +1,6 @@
 {
   "name": "Alex",
+  "slug": "alexcodes-app",
   "status": "private",
   "description": "The Cursor for Xcode",
   "describedBy": "y-combinator",

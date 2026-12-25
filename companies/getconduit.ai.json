@@ -1,5 +1,6 @@
 {
   "name": "Conduit",
+  "slug": "getconduit-ai",
   "status": "private",
   "description": "The operating system for shipping and receiving.",
   "describedBy": "y-combinator",

@@ -1,5 +1,6 @@
 {
   "name": "Particle",
+  "slug": "particle-trade",
   "description": "Permissionless leverage for any asset",
   "describedBy": "south-park-commons",
   "investors": [],

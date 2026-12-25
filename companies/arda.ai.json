@@ -1,5 +1,6 @@
 {
   "name": "Arda Industries",
+  "slug": "arda",
   "status": "private",
   "description": "AI software for manufacturing operations",
   "describedBy": "accel",

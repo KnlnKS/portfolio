@@ -1,5 +1,6 @@
 {
   "name": "Relay",
+  "slug": "relay-app",
   "status": "private",
   "description": "Relay.app lets you automate workflows across apps that need a Human in the Loop through features like manual approvals and decisions.",
   "describedBy": "a16z",

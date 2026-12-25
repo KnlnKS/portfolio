@@ -1,5 +1,6 @@
 {
   "name": "Manifold Freight",
+  "slug": "manifold",
   "status": "private",
   "description": "Aggregating Spot Freight Opportunities for Carriers",
   "describedBy": "y-combinator",

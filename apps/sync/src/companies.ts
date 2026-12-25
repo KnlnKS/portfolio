@@ -1,4 +1,4 @@
-import { slugify } from "@portfolio/core/ids";
+import { hash32, slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 
 import { companyDomain, squash } from "./url.ts";
@@ -204,14 +204,27 @@ export const namedAsOnHomepage = (company: Company, title: string): Company => {
 };
 
 export const withSlugs = <
-  Named extends { readonly domain: string; readonly name: string },
+  Named extends {
+    readonly domain: string;
+    readonly name: string;
+    readonly slug: string | null;
+  },
 >(
-  companies: readonly Named[]
+  companies: readonly Named[],
+  held: Iterable<string> = []
 ) => {
-  const taken = new Set<string>();
+  const taken = new Set([
+    ...held,
+    ...companies.flatMap(({ slug }) => slug ?? []),
+  ]);
   return companies.map((company) => {
-    const named = slugify(company.name);
-    const slug = named && !taken.has(named) ? named : slugify(company.domain);
+    const byDomain = slugify(company.domain);
+    const slug =
+      company.slug ??
+      [slugify(company.name), byDomain].find(
+        (wanted) => wanted && !taken.has(wanted)
+      ) ??
+      `${byDomain}-${hash32(company.domain)}`;
     taken.add(slug);
     return { ...company, slug };
   });

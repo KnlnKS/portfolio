@@ -1,5 +1,6 @@
 {
   "name": "Atomic",
+  "slug": "atomicvest-com",
   "status": "private",
   "description": "API that lets companies embed investment accounts into their services",
   "describedBy": "y-combinator",

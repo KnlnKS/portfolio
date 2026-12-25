@@ -1,5 +1,6 @@
 {
   "name": "Firebase",
+  "slug": "firebase-google-com",
   "status": "acquired",
   "description": "A real-time backend that lets developers build real-time apps very quickly without managing servers or worrying about scaling",
   "describedBy": "nea",

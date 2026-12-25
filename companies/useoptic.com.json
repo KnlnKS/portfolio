@@ -1,5 +1,6 @@
 {
   "name": "Optic",
+  "slug": "useoptic-com",
   "status": "acquired",
   "description": "OpenAPI linting, diffing and testing. Optic helps prevent breaking changes, publish accurate documentation and improve the design of your APIs. - opticdev/optic",
   "describedBy": "useoptic.com",

@@ -1,5 +1,6 @@
 {
   "name": "FamPay",
+  "slug": "famapp",
   "status": "private",
   "description": "Lightning fast UPI payments with bank & wallet. Get your own UPI ID and card, and pay anywhere with FamApp. Trusted by 2 Cr+ users. Open for ages 11+",
   "describedBy": "famapp.in",

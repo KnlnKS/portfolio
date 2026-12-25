@@ -317,13 +317,38 @@ describe("hasMovedTo", () => {
   });
 });
 
+const Named = Schema.Struct({
+  domain: Schema.Literals(["alta.com", "alta.io", "al-ta.io", "al.ta.io"]),
+  name: Schema.Literals(["Alta", "Alta IO", "Al Ta IO", "\u30A2\u30EB\u30BF"]),
+});
+
 describe("withSlugs", () => {
   it("names a company by its domain when another took its name first", () => {
     expect(
       withSlugs([
-        { domain: "alta.com", name: "Alta" },
-        { domain: "alta.io", name: "Alta" },
+        { domain: "alta.com", name: "Alta", slug: null },
+        { domain: "alta.io", name: "Alta", slug: null },
       ]).map(({ slug }) => slug)
     ).toStrictEqual(["alta", "alta-io"]);
   });
+
+  it.prop(
+    "keeps every company at its first address, whoever comes later and whatever it is called then",
+    { days: Schema.Array(Schema.Array(Named)) },
+    ({ days }) => {
+      const held = new Map<string, string>();
+      for (const day of days) {
+        const listed = [
+          ...new Map(day.map((one) => [one.domain, one])).values(),
+        ].map((one) => ({ ...one, slug: held.get(one.domain) ?? null }));
+        for (const { domain, slug } of withSlugs(listed, held.values())) {
+          expect(slug).toBe(held.get(domain) ?? slug);
+          expect(slug).not.toBe("");
+          held.set(domain, slug);
+        }
+        expect(new Set(held.values()).size).toBe(held.size);
+      }
+    },
+    { arbitrary: { runs: 400, size: 12 } }
+  );
 });

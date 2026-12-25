@@ -1,5 +1,6 @@
 {
   "name": "Cora",
+  "slug": "corahealth-app",
   "status": "private",
   "description": "Cora uses compatible health data and available goals, plans, logs, preferences, and relevant history to help you decide what to do next.",
   "describedBy": "corahealth.app",

@@ -1,5 +1,6 @@
 {
   "name": "Alloy",
+  "slug": "alloy-com",
   "status": "private",
   "description": "Platform for identity verification used to detect fraud",
   "describedBy": "felicis",

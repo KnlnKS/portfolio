@@ -1,5 +1,6 @@
 {
   "name": "Asimov",
+  "slug": "tryasimov-ai",
   "status": "private",
   "description": "Real-world human movement data for humanoid robots",
   "describedBy": "y-combinator",

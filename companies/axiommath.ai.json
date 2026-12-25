@@ -1,5 +1,6 @@
 {
   "name": "Axiom",
+  "slug": "axiommath-ai",
   "status": "private",
   "description": "Axiom is building a self-improving, superintelligent reasoner, starting with an AI mathematician.",
   "describedBy": "menlo-ventures",

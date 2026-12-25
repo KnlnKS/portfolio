@@ -1,5 +1,6 @@
 {
   "name": "Pager",
+  "slug": "pager-xyz",
   "investors": [],
   "override": {
     "fallback": "inactive",

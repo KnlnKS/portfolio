@@ -1,5 +1,6 @@
 {
   "name": "Kite",
+  "slug": "kite-video",
   "status": "private",
   "description": "Screen recorder for stunning product demo videos",
   "describedBy": "y-combinator",

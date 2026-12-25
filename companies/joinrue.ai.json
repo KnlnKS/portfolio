@@ -1,5 +1,6 @@
 {
   "name": "Rue Four",
+  "slug": "rue",
   "description": "AI Procurement, Inventory and AP for multi-location healthcare groups. POs, receiving, 3-way match and approvals across every location. Contract pricing enforced on every order. Purchasing, inventory, and finance, finally connected. Rue AI agents anticipate demand and help your team buy smarter, so every location stays ready for care.",
   "describedBy": "joinrue.ai",
   "investors": [

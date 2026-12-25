@@ -1,5 +1,6 @@
 {
   "name": "Fin",
+  "slug": "fin-com",
   "status": "private",
   "description": "Fin.com is cross-border payments infrastructure for fintechs, marketplaces and enterprises: one API for pay-ins, payouts, virtual accounts and wallets.",
   "describedBy": "fin.com",

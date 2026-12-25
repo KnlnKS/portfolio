@@ -1,5 +1,6 @@
 {
   "name": "Paragon",
+  "slug": "useparagon-com",
   "status": "private",
   "description": "The embedded integration platform for SaaS apps.",
   "describedBy": "y-combinator",

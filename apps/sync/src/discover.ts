@@ -1,4 +1,5 @@
 import { epochDay } from "@portfolio/core/domain";
+import { slugify } from "@portfolio/core/ids";
 import { load } from "cheerio";
 import { DateTime, Effect, Schema } from "effect";
 
@@ -11,12 +12,14 @@ import {
   mergeCompanies,
   namedAsOnHomepage,
   statusCounts,
+  withSlugs,
 } from "./companies.ts";
 import type { Company, Portfolio } from "./companies.ts";
 import { broken, fetchPage, isRefusal, isUnreadable } from "./http.ts";
 import {
   Records,
   UNSEARCHED,
+  addressed,
   aliasesIn,
   corrected,
   isSearchable,
@@ -172,11 +175,24 @@ export const discover = Effect.fn("discover")(function* discover(
   );
   const { companies, movedFrom } = yield* asOnHomepages(portfolios, known);
   yield* Effect.logInfo(`${companies.length} companies to look over`);
+  const held = new Map(
+    addressed(known).map(({ domain, slug }) => [domain, slug])
+  );
+  const atAddresses = withSlugs(
+    companies.map((company) => ({
+      ...company,
+      slug:
+        held.get(company.domain) ??
+        held.get(movedFrom.get(company.domain) ?? "") ??
+        null,
+    })),
+    held.values()
+  );
 
   let done = 0;
   let unanswered = 0;
   const found = yield* Effect.forEach(
-    companies,
+    atAddresses,
     Effect.fnUntraced(function* record(listed) {
       const previous =
         known.get(listed.domain) ??
@@ -198,6 +214,7 @@ export const discover = Effect.fn("discover")(function* discover(
         investors: listed.investors,
         name: listed.name,
         override,
+        slug: listed.slug === slugify(listed.name) ? null : listed.slug,
         status: listed.status,
       };
       yield* records.write(listed.domain, next);

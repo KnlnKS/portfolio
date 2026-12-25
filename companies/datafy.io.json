@@ -1,5 +1,6 @@
 {
   "name": "Datafy",
+  "slug": "datafy-io",
   "status": "private",
   "description": "Optimize cloud storage costs with Datafy. Our solution auto-scales your EBS storage so you only pay for the storage you use saving you up to 50%.",
   "describedBy": "datafy.io",

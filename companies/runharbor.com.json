@@ -1,5 +1,6 @@
 {
   "name": "Harbor",
+  "slug": "runharbor-com",
   "status": "private",
   "description": "AI-native CRO for clinical trial operations",
   "describedBy": "y-combinator",

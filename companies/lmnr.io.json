@@ -1,5 +1,6 @@
 {
   "name": "Laminar",
+  "slug": "lmnr-io",
   "description": "Laminar’s Cloud Data Security Platform allows you to Discover and Classify continuously for complete visibility, Secure and Control to improve risk posture and Detect Leaks and Remediate without interrupting data flow. Complete data observability for everything running in your public cloud accounts. Both agentless and asynchronous monitoring of datastores, compute as well as data egress channels allows sanctioned data movements and alerts when something’s wrong. Data protection teams can reduce the attack surface, detect real-time data leaks and put you back in control of your data. Founded in 2020 by a brilliant team of award winning Israeli red team experts, Laminar is proudly backed by Insight Partners, TLV Partners, and SentinelOne.",
   "describedBy": "insight-partners",
   "investors": [

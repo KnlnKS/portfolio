@@ -1,5 +1,6 @@
 {
   "name": "Quill",
+  "slug": "quill-co",
   "status": "private",
   "description": "Fullstack API and management platform for dashboards and reporting",
   "describedBy": "y-combinator",

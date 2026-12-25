@@ -1,5 +1,6 @@
 {
   "name": "Nines",
+  "slug": "ninesrobotics-ai",
   "status": "private",
   "description": "Nines builds robots for the physical maintenance of data center infrastructure.",
   "describedBy": "ninesrobotics.ai",

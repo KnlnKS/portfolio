@@ -1,5 +1,6 @@
 {
   "name": "Litmus Automation",
+  "slug": "litmus",
   "status": "private",
   "description": "Litmus is the modern industrial data platform that connects machines, structures operational data, and enables analytics and AI across manufacturing operations.",
   "describedBy": "litmus.io",

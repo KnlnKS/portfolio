@@ -1,5 +1,6 @@
 {
   "name": "Scout",
+  "slug": "scout-ml",
   "status": "inactive",
   "description": "Dead simple CI/CD for ML teams",
   "describedBy": "y-combinator",

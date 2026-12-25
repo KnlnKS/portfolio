@@ -1,5 +1,6 @@
 {
   "name": "Venice",
+  "slug": "venice-io",
   "status": "private",
   "description": "The adaptive privileged access management (PAM) platform for the AI era.",
   "describedBy": "index-ventures",

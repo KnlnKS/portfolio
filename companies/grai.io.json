@@ -1,5 +1,6 @@
 {
   "name": "Grai",
+  "slug": "grai-io",
   "status": "inactive",
   "description": "Open source version control for metadata",
   "describedBy": "y-combinator",

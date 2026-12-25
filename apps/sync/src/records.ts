@@ -13,13 +13,14 @@ import {
 } from "effect";
 
 import { BoardRef } from "./ats/connector.ts";
-import { isOnOwnSite } from "./companies.ts";
+import { isOnOwnSite, withSlugs } from "./companies.ts";
 import type { Company } from "./companies.ts";
 import { ListedStatus } from "./vc/connector.ts";
 
 const FILES_AT_ONCE = 64;
 const KEY_ORDER = [
   "name",
+  "slug",
   "status",
   "fallback",
   "description",
@@ -83,6 +84,7 @@ export const CompanyRecord = Schema.Struct({
   name: Schema.String,
   override: Schema.optional(Override),
   searched: unlessEmpty(Schema.NullOr(IsoDay), null),
+  slug: unlessEmpty(Schema.NullOr(Schema.NonEmptyString), null),
   status: unlessEmpty(Schema.NullOr(ListedStatus), null),
 });
 export type CompanyRecord = typeof CompanyRecord.Type;
@@ -122,6 +124,18 @@ export const aliasesIn = (records: ReadonlyMap<string, CompanyRecord>) =>
     [...records].flatMap(([domain, { override }]) =>
       (override?.aliases ?? []).map((alias) => [alias, domain] as const)
     )
+  );
+
+export const addressed = (records: ReadonlyMap<string, CompanyRecord>) =>
+  withSlugs(
+    [...records]
+      .toSorted(([a], [b]) => a.localeCompare(b))
+      .map(([domain, record]) => ({
+        domain,
+        name: record.name,
+        record,
+        slug: record.slug,
+      }))
   );
 
 export const effective = ({ override, ...record }: CompanyRecord) => {

@@ -69,6 +69,8 @@ Up to four requests run at once per host, 12 per cluster and 24 across Workday. 
 
 Companies are merged by website domain. An investor lists each as `private`, `public`, `acquired` or `inactive` (shut down), or says nothing. The site lists a company only while it is private, public or acquired and has open jobs; one no investor labels stays off until a person checks it and records a `fallback`. A correction checked by hand goes in the company's record under `override`, which discovery never changes.
 
+A company's page is addressed by its name, or by its domain when another company already has that name. Discovery gives the address once and keeps it through a new name or domain, since job links and saved jobs are built on it too. The record holds it under `slug` when it is not simply the name.
+
 The source carries no comments. [.brain/](.brain/README.md) holds what it cannot say: how other people's sites behave, and the measurements behind its choices. [AGENTS.md](AGENTS.md) has the rules for changing the code.
 
 ## Deploying

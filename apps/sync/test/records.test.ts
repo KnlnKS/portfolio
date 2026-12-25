@@ -7,6 +7,7 @@ import {
   CompanyRecord,
   Records,
   UNSEARCHED,
+  addressed,
   effective,
   isSearchable,
   recordText,
@@ -18,6 +19,7 @@ const ACME: CompanyRecord = {
   description: "",
   investors: [],
   name: "Acme",
+  slug: null,
   status: null,
 };
 
@@ -124,6 +126,26 @@ describe("Records", () => {
       })
     )
   );
+});
+
+describe("addressed", () => {
+  it("gives a name's own address to the company no record sends elsewhere", () => {
+    expect(
+      addressed(
+        new Map([
+          ["acme.com", ACME],
+          ["acme.ai", { ...ACME, slug: "acme-ai" }],
+          ["old.com", { ...ACME, name: "New", slug: "old" }],
+          ["byhand.com", { ...ACME, name: "Old" }],
+        ])
+      ).map(({ domain, slug }) => [domain, slug])
+    ).toStrictEqual([
+      ["acme.ai", "acme-ai"],
+      ["acme.com", "acme"],
+      ["byhand.com", "byhand-com"],
+      ["old.com", "old"],
+    ]);
+  });
 });
 
 describe("isSearchable", () => {

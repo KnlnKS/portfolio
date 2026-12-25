@@ -1,5 +1,6 @@
 {
   "name": "Hive",
+  "slug": "thehive-ai",
   "status": "private",
   "description": "Hive offers AI-based solutions for content moderation, visual search, and other applications.",
   "describedBy": "general-catalyst",

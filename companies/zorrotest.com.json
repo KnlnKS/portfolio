@@ -1,5 +1,6 @@
 {
   "name": "Narrative",
+  "slug": "zorro",
   "status": "private",
   "description": "AI agents for end-to-end testing",
   "describedBy": "y-combinator",

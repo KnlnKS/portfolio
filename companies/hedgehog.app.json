@@ -1,5 +1,6 @@
 {
   "name": "Hedgehog",
+  "slug": "hedgehog-app",
   "status": "inactive",
   "description": "Cryptocurrency Robo-adviser. Buy. Balance. Relax.",
   "describedBy": "y-combinator",

@@ -1,5 +1,6 @@
 {
   "name": "Axiom",
+  "slug": "axiom-xyz",
   "description": "Deploy zero-knowledge apps fast with OpenVM and the Axiom Proving API. Modular, efficient, and scalable ZK infrastructure to verify any program—no custom stack needed.",
   "describedBy": "axiom.xyz",
   "investors": [

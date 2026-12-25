@@ -1,5 +1,6 @@
 {
   "name": "Balance",
+  "slug": "getbalance-com",
   "status": "private",
   "description": "Balance is the financial infrastructure for B2B trade, combining financial services and AI to scale revenue without increasing operational overhead or risk.",
   "describedBy": "salesforce-ventures",

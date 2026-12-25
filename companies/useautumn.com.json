@@ -1,5 +1,6 @@
 {
   "name": "Autumn",
+  "slug": "useautumn-com",
   "status": "private",
   "description": "Drop-in billing for AI startups. Stop rebuilding usage limits, credits, and subscription logic. Autumn keeps payments, webhooks, and usage in sync.",
   "describedBy": "useautumn.com",

@@ -1,5 +1,6 @@
 {
   "name": "Parrot",
+  "slug": "useparrot-com",
   "status": "private",
   "description": "Agentic operating system for auto repair shops",
   "describedBy": "y-combinator",

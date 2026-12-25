@@ -1,5 +1,6 @@
 {
   "name": "Swan",
+  "slug": "swan-tech",
   "status": "private",
   "description": "A modular autonomy platform built for real-world operations.",
   "describedBy": "swan.tech",

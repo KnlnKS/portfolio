@@ -1,5 +1,6 @@
 {
   "name": "Maven",
+  "slug": "trymaven-com",
   "status": "private",
   "description": "Payments for Conversational Agents",
   "describedBy": "y-combinator",

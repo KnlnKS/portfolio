@@ -1,5 +1,6 @@
 {
   "name": "Canvas",
+  "slug": "canvas-inc",
   "status": "inactive",
   "description": "Building AI systems that improve from experience.",
   "describedBy": "y-combinator",

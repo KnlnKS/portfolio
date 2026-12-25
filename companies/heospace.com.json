@@ -1,5 +1,6 @@
 {
   "name": "HEO Robotics",
+  "slug": "heo",
   "status": "private",
   "description": "We visually monitor space objects for governments and defense",
   "describedBy": "y-combinator",

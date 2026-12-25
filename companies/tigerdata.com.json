@@ -1,5 +1,6 @@
 {
   "name": "Timescale",
+  "slug": "tiger-data",
   "status": "private",
   "description": "Timescale is a leading relational database for time-series, supercharging PostgreSQL for fast, scalable, easy analytics.",
   "describedBy": "redpoint",

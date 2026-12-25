@@ -3,13 +3,12 @@ import { Array, DateTime, Effect, Schema } from "effect";
 
 import { COMPANIES_AT_ONCE, countByAts } from "./board.ts";
 import { settleClaims } from "./claims.ts";
-import { withSlugs } from "./companies.ts";
 import { geography } from "./geonames.ts";
 import { failIfDown, openBoards } from "./last-read.ts";
 import { logosOf } from "./logos.ts";
 import { isPlaceholder, newestOfEach, placed, prepare } from "./normalize.ts";
 import { locator } from "./places.ts";
-import { Records, effective } from "./records.ts";
+import { Records, addressed, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { writeSnapshot } from "./snapshot.ts";
 import { investors } from "./vc/registry.ts";
@@ -17,15 +16,12 @@ import { investors } from "./vc/registry.ts";
 const isListed = Schema.is(CompanyStatus);
 
 const listed = (records: ReadonlyMap<string, CompanyRecord>) =>
-  withSlugs(
-    [...records]
-      .filter(([, record]) => record.investors.length > 0)
-      .toSorted(([a], [b]) => a.localeCompare(b))
-      .flatMap(([domain, record]) => {
-        const { status, ...company } = effective(record);
-        return isListed(status) ? [{ ...company, domain, status }] : [];
-      })
-  );
+  addressed(records)
+    .filter(({ record }) => record.investors.length > 0)
+    .flatMap(({ domain, record, slug }) => {
+      const { status, ...company } = effective(record);
+      return isListed(status) ? [{ ...company, domain, slug, status }] : [];
+    });
 
 export const sync = Effect.fn("sync")(function* sync(options: {
   readonly limit: number | undefined;

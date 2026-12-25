@@ -1,5 +1,6 @@
 {
   "name": "Sonar",
+  "slug": "sonar-app",
   "status": "inactive",
   "description": "Minecraft meets Discord",
   "describedBy": "y-combinator",

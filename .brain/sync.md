@@ -20,6 +20,7 @@
 - `fallback` yields once a site gives a status: kept as `status`, a hand check would hide a later sale and keep the company's jobs.
 - Two domains under one name are one company (`aliases`) only when one forwards to the other: of 450 names under several domains, 57 did, and the rest were namesakes.
 - `departments` exists for boards carrying others' jobs: Current files 94 of 107 under partner firms, and Weekday's five own jobs sat beside 1,419 of its clients', making it the fourth-most-hiring company on the site.
+- `slug` exists because names are shared: 114 names among 243 companies with a board (December 2026). The sync used to work out every address afresh, in order of domain, so recording Cisco Investments' companies gave Arcade's page to a namesake and moved Positron's when its name lost a word.
 - A record that does not decode stops the run, since it may hold a person's work. Records are kept out of the formatter: there are 12,000 and the sync rewrites them anyway.
 
 ## Where a job is (`places.ts`, `gazetteer.ts`)

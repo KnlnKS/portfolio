@@ -1,5 +1,6 @@
 {
   "name": "Foresight",
+  "slug": "foresight-tt",
   "status": "private",
   "description": "Consumer simulations for CPG market research",
   "describedBy": "y-combinator",

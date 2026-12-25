@@ -1,5 +1,6 @@
 {
   "name": "ShotSpotter",
+  "slug": "soundthinking",
   "status": "public",
   "description": "Gunfire detection and location technology.",
   "describedBy": "norwest",

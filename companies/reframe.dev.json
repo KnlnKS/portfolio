@@ -1,5 +1,6 @@
 {
   "name": "Reframe",
+  "slug": "reframe-dev",
   "status": "inactive",
   "description": "Model and visualize codebase architecture",
   "describedBy": "y-combinator",

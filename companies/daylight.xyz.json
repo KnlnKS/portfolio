@@ -1,5 +1,6 @@
 {
   "name": "Daylight",
+  "slug": "daylight-xyz",
   "status": "private",
   "description": "Personalized, onchain transaction recommendation engine",
   "describedBy": "union-square-ventures",

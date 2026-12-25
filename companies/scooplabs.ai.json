@@ -1,5 +1,6 @@
 {
   "name": "Scoop",
+  "slug": "scooplabs-ai",
   "status": "private",
   "description": "Automating regulatory submissions for life sciences",
   "describedBy": "y-combinator",

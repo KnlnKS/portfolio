@@ -1,5 +1,6 @@
 {
   "name": "Magic",
+  "slug": "magic-dev",
   "status": "private",
   "description": "Magic is building a true AI colleague for software engineering.",
   "describedBy": "amplify-partners",

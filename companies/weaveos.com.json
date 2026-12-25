@@ -1,5 +1,6 @@
 {
   "name": "Weave",
+  "slug": "weaveos-com",
   "status": "private",
   "description": "Weave builds models to observe and route token spend for engineering.",
   "describedBy": "y-combinator",

@@ -1,5 +1,6 @@
 {
   "name": "Great Expectations",
+  "slug": "great-expectations-gx",
   "status": "private",
   "description": "Always know what to expect from your data.",
   "describedBy": "index-ventures",

@@ -1,5 +1,6 @@
 {
   "name": "Manifold",
+  "slug": "manifoldindustries-ai",
   "status": "private",
   "description": "Drop-in robotic labor that works on Day 1",
   "describedBy": "y-combinator",

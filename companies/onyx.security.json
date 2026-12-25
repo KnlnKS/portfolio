@@ -1,5 +1,6 @@
 {
   "name": "Onyx",
+  "slug": "onyx-security",
   "status": "private",
   "description": "Onyx is a cybersecurity company building an enterprise control plane for AI agents.",
   "describedBy": "bessemer",

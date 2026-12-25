@@ -1,5 +1,6 @@
 {
   "name": "Prism",
+  "slug": "prisminference-com",
   "status": "inactive",
   "description": "OpenAI- and Anthropic-compatible inference for coding agents. Call DeepSeek-V4.1-Flash and Gemma 4 31B with zero data retention.",
   "describedBy": "prisminference.com",

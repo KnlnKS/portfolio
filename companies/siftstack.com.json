@@ -1,5 +1,6 @@
 {
   "name": "Sift",
+  "slug": "siftstack-com",
   "description": "Sift is the unified observability platform for mission-critical hardware—ingest, store, and analyze telemetry at scale across aerospace, defense, and robotics.",
   "describedBy": "siftstack.com",
   "investors": [

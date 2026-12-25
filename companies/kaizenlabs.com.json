@@ -1,5 +1,6 @@
 {
   "name": "Kaizen",
+  "slug": "kaizenlabs-com",
   "status": "private",
   "description": "Application layer for America's mission-critical services",
   "describedBy": "accel",

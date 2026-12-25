@@ -1,5 +1,6 @@
 {
   "name": "Moss",
+  "slug": "moss-dev",
   "status": "private",
   "description": "Real-time semantic search for Conversational AI",
   "describedBy": "y-combinator",

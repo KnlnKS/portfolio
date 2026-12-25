@@ -1,5 +1,6 @@
 {
   "name": "Tesseract",
+  "slug": "tesseract-space",
   "status": "private",
   "description": "Tesseract builds better thrusters for modern satellites",
   "describedBy": "y-combinator",

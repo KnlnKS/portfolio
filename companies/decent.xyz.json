@@ -1,5 +1,6 @@
 {
   "name": "Decent",
+  "slug": "decent-xyz",
   "status": "acquired",
   "description": "DeFi's liquidity layer. Cross-chain trades, stablecoin routing, and gasless execution in a single headless API.",
   "describedBy": "decent.xyz",

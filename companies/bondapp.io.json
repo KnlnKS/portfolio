@@ -1,5 +1,6 @@
 {
   "name": "Bond",
+  "slug": "bondapp-io",
   "status": "private",
   "description": "Bond reads your email, Slack and calendar, and tells you what you'd otherwise forget.",
   "describedBy": "bondapp.io",

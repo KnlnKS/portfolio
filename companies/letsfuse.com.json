@@ -1,5 +1,6 @@
 {
   "name": "Fuse",
+  "slug": "letsfuse-com",
   "status": "inactive",
   "description": "Unified API for financial data aggregators.",
   "describedBy": "y-combinator",

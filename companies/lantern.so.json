@@ -1,5 +1,6 @@
 {
   "name": "Lantern",
+  "slug": "lantern-so",
   "status": "inactive",
   "description": "User behavior monitoring for modern product teams",
   "describedBy": "y-combinator",

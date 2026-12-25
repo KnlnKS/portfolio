@@ -1,5 +1,6 @@
 {
   "name": "Harmonic",
+  "slug": "harmonic-gg",
   "description": "Harmonic is configurable block building for Solana validators. Choose how your blocks are built, keep 100% of tips, and never miss a slot.",
   "describedBy": "harmonic.gg",
   "investors": [

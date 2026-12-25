@@ -1,5 +1,6 @@
 {
   "name": "Terminal",
+  "slug": "withterminal-com",
   "status": "private",
   "description": "Terminal provides a universal API and data infrastructure for telematics data applications in insurance, commercial trucking, and logistics.",
   "describedBy": "battery-ventures",

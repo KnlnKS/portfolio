@@ -1,5 +1,6 @@
 {
   "name": "Positron",
+  "slug": "positron-ai",
   "status": "private",
   "description": "Positron AI builds hardware and software to make AI inference dramatically cheaper and more energy efficient.",
   "describedBy": "nea",

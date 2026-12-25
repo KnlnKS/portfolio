@@ -1,5 +1,6 @@
 {
   "name": "Freestyle",
+  "slug": "freestyle-sh",
   "status": "private",
   "description": "The most powerful sandboxes for AI Agents",
   "describedBy": "y-combinator",

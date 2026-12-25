@@ -1,5 +1,6 @@
 {
   "name": "Sage Care",
+  "slug": "sagecare-ai",
   "status": "private",
   "description": "Automating home care agency operations with AI",
   "describedBy": "y-combinator",

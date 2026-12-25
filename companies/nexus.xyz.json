@@ -1,5 +1,6 @@
 {
   "name": "Nexus",
+  "slug": "nexus-xyz",
   "status": "private",
   "description": "Powers verifiable computation at scale, building trust, enforcing accountability, and protecting identities online.",
   "describedBy": "dragonfly",

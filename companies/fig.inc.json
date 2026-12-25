@@ -1,5 +1,6 @@
 {
   "name": "Metarch",
+  "slug": "fig",
   "description": "Fig is a frontier AI lab pioneering systems capable of continual learning and autonomous action across complex, open-ended environments.",
   "describedBy": "fig.inc",
   "investors": [

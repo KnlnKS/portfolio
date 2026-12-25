@@ -1,5 +1,6 @@
 {
   "name": "Mayhem",
+  "slug": "mayhem-security",
   "status": "acquired",
   "description": "Tailored for developers, Mayhem rapidly produces thousands of tests, offering actionable insights and seamless integration.",
   "describedBy": "mayhem.security",

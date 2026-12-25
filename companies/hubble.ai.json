@@ -1,5 +1,6 @@
 {
   "name": "Hubble",
+  "slug": "hubble-ai",
   "status": "private",
   "description": "AI-native medical record retrieval. A more complete patient record across EHRs and payers. HIPAA-compliant. Backed by Y Combinator.",
   "describedBy": "hubble.ai",

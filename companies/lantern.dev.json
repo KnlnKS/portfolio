@@ -1,5 +1,6 @@
 {
   "name": "Lantern",
+  "slug": "lantern-dev",
   "status": "inactive",
   "description": "Postgres vector database extension to build AI applications",
   "describedBy": "y-combinator",

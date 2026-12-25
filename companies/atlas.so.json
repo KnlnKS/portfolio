@@ -1,5 +1,6 @@
 {
   "name": "Atlas",
+  "slug": "atlas-so",
   "status": "inactive",
   "description": "Modern customer support platform replacement for Intercom and Zendesk",
   "describedBy": "y-combinator",

@@ -1,5 +1,6 @@
 {
   "name": "Conduit",
+  "slug": "conduitpay-com",
   "description": "Conduit connects domestic payment rails around the world to a unified onchain payments layer.",
   "describedBy": "dragonfly",
   "investors": [

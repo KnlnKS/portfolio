@@ -1,5 +1,6 @@
 {
   "name": "Fauna",
+  "slug": "fauna-com",
   "description": "Fauna is a global, serverless database that gives ubiquitous, low latency access to application data.",
   "describedBy": "madrona",
   "investors": [

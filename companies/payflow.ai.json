@@ -1,5 +1,6 @@
 {
   "name": "Payflow",
+  "slug": "payflow-ai",
   "status": "inactive",
   "description": "AI FP&A Agent for insights, reports, planning and forecasting.",
   "describedBy": "y-combinator",

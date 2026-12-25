@@ -21,6 +21,7 @@ const ACME: CompanyRecord = {
   investors: ["insight-partners", "accel"],
   name: "Acme",
   searched: 0,
+  slug: null,
   status: "public",
 };
 
@@ -31,6 +32,7 @@ const SOLO: CompanyRecord = {
   investors: ["insight-partners"],
   name: "Solo",
   searched: 0,
+  slug: null,
   status: null,
 };
 
@@ -75,6 +77,33 @@ const landingOn = (url: string) => {
   Object.defineProperty(response, "url", { value: url });
   return response;
 };
+
+const southParkListing =
+  (
+    companies: readonly { readonly domain: string; readonly name: string }[]
+  ): Parameters<typeof web>[0] =>
+  ({ url }) =>
+    ({
+      "https://www.southparkcommons.com/companies": new Response(
+        `<script id="company-data">${JSON.stringify(
+          companies.map(({ domain, name }) => ({
+            bio: "",
+            name,
+            slug: domain,
+            stageRank: 1,
+          }))
+        )}</script>`
+      ),
+      "https://www.southparkcommons.com/jobs": new Response(
+        `<script id="jobs-data">${JSON.stringify(
+          companies.map(({ domain }) => ({
+            companyDomain: domain,
+            companySlug: domain,
+            url: "",
+          }))
+        )}</script>`
+      ),
+    })[url] ?? refuse(503);
 
 describe("discover", () => {
   it.effect(
@@ -123,6 +152,42 @@ describe("discover", () => {
           "solo.io",
         ]);
         expect(kept.get("acmeworks.com")).toStrictEqual(ACME);
+      })
+  );
+
+  it.effect(
+    "keeps a company's address when it is renamed or another arrives under its name",
+    () =>
+      Effect.gen(function* arrivals() {
+        const { kept } = yield* discovered(
+          new Map([
+            ["acme.com", ACME],
+            ["solo.io", { ...SOLO, investors: ["south-park-commons"] }],
+            [
+              "unlisted.com",
+              {
+                ...SOLO,
+                investors: ["south-park-commons"],
+                name: "Unlisted",
+                override: { why: "Checked" },
+              },
+            ],
+          ]),
+          southParkListing([
+            { domain: "acme.ai", name: "Acme" },
+            { domain: "solo.io", name: "Solo Labs" },
+            { domain: "unlisted.ai", name: "Unlisted" },
+          ])
+        );
+        expect(
+          [...kept].map(([domain, { name, slug }]) => [domain, name, slug])
+        ).toStrictEqual([
+          ["acme.ai", "Acme", "acme-ai"],
+          ["acme.com", "Acme", null],
+          ["solo.io", "Solo Labs", "solo"],
+          ["unlisted.ai", "Unlisted", "unlisted-ai"],
+          ["unlisted.com", "Unlisted", null],
+        ]);
       })
   );
 

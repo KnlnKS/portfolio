@@ -1,5 +1,6 @@
 {
   "name": "Sequin",
+  "slug": "sequin-io",
   "description": "Get a real-time, bidirectional sync between APIs and your database. Skip query params, rate limits, and webhooks. Build using all the power of Postgres and SQL instead.",
   "describedBy": "sequin.io",
   "investors": [

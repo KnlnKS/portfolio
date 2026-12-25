@@ -1,5 +1,6 @@
 {
   "name": "Haven",
+  "slug": "starthaven-com",
   "description": "Haven detects phishing links, verifies banking sites, and blocks hidden browser threats in real time. A free Chrome extension that runs silently in the background.",
   "describedBy": "starthaven.com",
   "investors": [

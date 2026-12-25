@@ -1,5 +1,6 @@
 {
   "name": "EigenLayer",
+  "slug": "eigencloud",
   "status": "private",
   "description": "EigenLayer is a restaking protocol on Ethereum that allows staked ETH to be restaked to simultaneously secure multiple protocols via a shared security marketplace.",
   "describedBy": "dragonfly",

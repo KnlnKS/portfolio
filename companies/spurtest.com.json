@@ -1,5 +1,6 @@
 {
   "name": "Spur",
+  "slug": "spurtest-com",
   "status": "private",
   "description": "Spur is the validation infrastructure enterprises use to ship at the…",
   "describedBy": "y-combinator",

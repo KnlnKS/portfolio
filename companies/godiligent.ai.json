@@ -1,5 +1,6 @@
 {
   "name": "Diligent",
+  "slug": "godiligent-ai",
   "status": "private",
   "description": "AI agents for fintech risk and compliance operations",
   "describedBy": "y-combinator",

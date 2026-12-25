@@ -1,5 +1,6 @@
 {
   "name": "Kyber",
+  "slug": "kyber-tech",
   "description": "Kyber is real-time infrastructure for machine control. Robots, drones, vehicles. Remote desktops. Immersive environments.",
   "describedBy": "kyber.tech",
   "investors": [

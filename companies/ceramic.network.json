@@ -1,5 +1,6 @@
 {
   "name": "Ceramic",
+  "slug": "ceramic-network",
   "status": "private",
   "description": "Decentralized network for composable web3 data",
   "describedBy": "union-square-ventures",

@@ -1,5 +1,6 @@
 {
   "name": "Mend",
+  "slug": "mend-io",
   "status": "private",
   "description": "Traditional application security misses AI risk. Standalone AI security tools miss your code. Mend.io closes the gap with unified security for AppSec and AI.",
   "describedBy": "mend.io",

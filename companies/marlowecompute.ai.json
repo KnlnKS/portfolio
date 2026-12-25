@@ -1,5 +1,6 @@
 {
   "name": "Marlowe",
+  "slug": "marlowecompute-ai",
   "status": "private",
   "description": "Vertically integrated cloud infrastructure for AI inference workloads",
   "describedBy": "accel",

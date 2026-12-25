@@ -1,5 +1,6 @@
 {
   "name": "Method",
+  "slug": "withmethod-ai",
   "status": "private",
   "description": "Method turns production logs into benchmark data, so every change to your AI agent is tested before you ship.",
   "describedBy": "withmethod.ai",

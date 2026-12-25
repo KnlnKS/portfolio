@@ -1,5 +1,6 @@
 {
   "name": "sieve",
+  "slug": "usesieve-com",
   "status": "private",
   "description": "AI + human review to solve data cleaning - accessible via API or Excel",
   "describedBy": "y-combinator",

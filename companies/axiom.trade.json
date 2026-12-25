@@ -1,5 +1,6 @@
 {
   "name": "Axiom",
+  "slug": "axiom-trade",
   "status": "private",
   "description": "Trade memecoins, perpetuals, and earn yield.",
   "describedBy": "y-combinator",

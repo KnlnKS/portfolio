@@ -1,5 +1,6 @@
 {
   "name": "Tempo",
+  "slug": "tempo-new",
   "status": "private",
   "description": "The only canvas that works directly with production code",
   "describedBy": "y-combinator",

@@ -1,5 +1,6 @@
 {
   "name": "Origin",
+  "slug": "originhq-com",
   "status": "private",
   "description": "Monitor the agents working across your organization. Follow their actions and investigate unexpected behavior in the traces they leave.",
   "describedBy": "originhq.com",

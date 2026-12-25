@@ -1,5 +1,6 @@
 {
   "name": "Harness",
+  "slug": "harness-io",
   "status": "private",
   "description": "Intelligent CI/CD and software delivery platform.",
   "describedBy": "norwest",

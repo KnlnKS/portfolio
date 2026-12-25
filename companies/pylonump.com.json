@@ -1,5 +1,6 @@
 {
   "name": "Pylon",
+  "slug": "pylonump-com",
   "status": "private",
   "description": "Infrastructure management software for water & electricity companies",
   "describedBy": "y-combinator",

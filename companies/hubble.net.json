@@ -1,5 +1,6 @@
 {
   "name": "Hubble",
+  "slug": "hubble-net",
   "status": "acquired",
   "description": "Asset intelligence platform",
   "describedBy": "accel",

@@ -1,5 +1,6 @@
 {
   "name": "Airbase",
+  "slug": "airbase-us",
   "status": "private",
   "description": "Airbase builds the unified software infrastructure for radio-frequency spectrum licensing, coordination, and intelligence.",
   "describedBy": "a16z",

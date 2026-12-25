@@ -1,5 +1,6 @@
 {
   "name": "Sapien",
+  "slug": "sapien-ai",
   "status": "private",
   "description": "Intelligence to run company finance, operations, and analytics",
   "describedBy": "neo",
