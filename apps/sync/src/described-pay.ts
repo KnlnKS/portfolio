@@ -8,7 +8,8 @@ export const SOME_DOLLAR = "$";
 const CODES = CONVERTIBLE.join("|");
 const SIGN = String.raw`(?:(?:USD|CAD|AUD|NZD|SGD|MXN)\s?\$|(?:US|CA|AU|C|A|S)?\$|[€£₹¥₩₡]|zł|kr|(?:${CODES})\b)`;
 const SIGN_AFTER = String.raw`(?:(?:${CODES})\b|[€£]|zł|\$(?!\s?\d))`;
-const PERIOD = "hour|hr|day|week|month|year|yr|annum|annual";
+const PERIOD =
+  "[Hh]our|[Hh]r|[Dd]ay|[Ww]eek|[Mm]onth|[Yy]ear|[Yy]r|[Aa]nnum|[Aa]nnual";
 const NOT_A_COUNT_OF_TIME = String.raw`(?![\d.,]*\s?(?:${PERIOD})s\b)`;
 const DIGITS = String.raw`(?:\d{1,3}(?:\s\d{3})+(?:[,.]\d{2})?(?![\dKk%])|\d+(?:[,.]\d+)*)`;
 const amount = (name: string) =>
@@ -44,7 +45,7 @@ const DOLLAR_CODE = /^[A-Z]{3}(?=\s?\$)/u;
 const CODE = /^[A-Z]{3}$/u;
 
 const OF_PAY =
-  /\b(?:salar(?:y|ies)|pays?|paid|comp(?:ensation)?|remuneration|wages?|base|cash|earn(?:ings)?|ote|hourly|hour|hrs?|salaried|hiring range|expect to make|(?:ranges?|target) for this (?:[\w-]+ ){0,3}(?:role|position|job)|(?:tier|zone) [\da-d])\b|💰\s*$|gehalt|vergütung|salaire|rémunération|salari[os]|retribuzione|compensaci[oó]n/iu;
+  /\b(?:salar(?:y|ies)|pays?|paid|comp(?:ensation)?|remuneration|wages?|base|cash|earn(?:ings)?|ote|hourly|hour|hrs?|salaried|(?:estimated|hiring) range|range offered|expect to make|(?:ranges?|target) for this (?:[\w-]+ ){0,3}(?:role|position|job)|(?:tier|zone) [\da-d])\b|💰\s*$|gehalt|vergütung|salaire|rémunération|salari[os]|retribuzione|compensaci[oó]n/iu;
 const SURELY_OF_PAY =
   /\b(?:(?:base|starting|annual|hourly) (?:pay|rate|salary|wage|compensation)|(?:pay|salary|compensation|hiring) (?:range|rate))\b|\b(?:pay|salary|compensation): ?$|💰\s*$/iu;
 const BY_THE_YEAR = /^(?:year|yr|annum|annual)$/u;
@@ -92,6 +93,7 @@ const signed = ({
   code,
   highSign,
   lowCode,
+  period,
   sign,
   ...groups
 }: Groups): Groups => {
@@ -100,6 +102,7 @@ const signed = ({
   return {
     ...groups,
     code: named ? after : undefined,
+    period: period?.toLowerCase(),
     sign: sign ?? highSign ?? (named ? "" : after),
   };
 };

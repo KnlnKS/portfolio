@@ -27,6 +27,9 @@ describe("describedPay", () => {
         "Monthly base pay: £4,000-£5,000",
         "Pay: $153,000 - $213,000 CAD",
         "Pay: $100,000/year - $150,000/year",
+        "$19.00/ Hour - $23.00/ Hour",
+        "For this role, the estimated range is $250,000 - $330,000",
+        "The range offered for this role is $110,000 - $135,000",
       ].flatMap((line) => ranges(line))
     ).toStrictEqual([
       "$ 92000-116000",
@@ -36,6 +39,9 @@ describe("describedPay", () => {
       "GBP 48000-60000",
       "CAD 153000-213000",
       "$ 100000-150000",
+      "$ 39520-47840",
+      "$ 250000-330000",
+      "$ 110000-135000",
     ]);
   });
 
@@ -207,6 +213,7 @@ describe("describedPay", () => {
         "Pay: up to $90/hr",
         "Miami, FL: $15.80 per hour",
         "Hourly Rate: $24.75",
+        "$150/Hr",
         "£34,000 per year",
         "The salary range is estimated to be $8,500/month",
         "Base salary of 95,000,000 COP",
@@ -217,6 +224,7 @@ describe("describedPay", () => {
       "$ 187200-187200",
       "$ 32864-32864",
       "$ 51480-51480",
+      "$ 312000-312000",
       "GBP 34000-34000",
       "$ 102000-102000",
       "COP 95000000-95000000",
