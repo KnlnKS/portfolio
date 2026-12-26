@@ -237,11 +237,19 @@ describe("salaryOf", () => {
     expect(shown([flat(249_999, SOME_DOLLAR)], "MXN")).toBe("$250k");
   });
 
+  it("reads a million or more dollars as the money of the posting's own country", () => {
+    const million = { ...flat(1_500_000), min: 1_000_000 };
+    expect(shown([million], "INR")).toBe("₹1–1.5M");
+    expect(shown([million], "INR", "USD")).toBe("$1–1.5M");
+    expect(shown([million])).toBe("$1–1.5M");
+    expect(shown([{ ...million, max: 999_000 }], "INR")).toBe("$999k–1M");
+  });
+
   it("shows no pay when what a board states in one currency is worth many times what it states in another", () => {
     expect(shown([flat(500_000), flat(100_000, "EUR")])).toBe("$500k");
     expect(shown([flat(800_000), flat(100_000, "EUR")])).toBe("");
     expect(shown([flat(100_000, "EUR"), flat(800_000)], "EUR")).toBe("");
-    expect(shown([flat(1_400_000), flat(230_000_000, "COP")], "MXN")).toBe("");
+    expect(shown([flat(1_400_000), flat(230_000_000, "COP")])).toBe("");
   });
 
   it("lets pay in one currency differ, and pay it cannot convert", () => {

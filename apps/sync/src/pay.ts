@@ -32,6 +32,7 @@ const MOST_ALIKE_DIFFER = 2;
 const DOLLARS = ["USD", "CAD", "AUD", "NZD", "SGD", "HKD"];
 const PESO = "MXN";
 const FEWEST_PESOS_A_YEAR = 250_000;
+const FEWEST_THAT_ARE_NO_DOLLARS = 1_000_000;
 const ON_TARGET =
   /\b(?:on[- ]target|ote|target(?:ed)? (?:cash|earnings|variable))\b/iu;
 const TOTAL =
@@ -177,6 +178,17 @@ const dollarOf = ({ max }: Pay, currencies: readonly string[]) =>
   DOLLARS.find((code) => currencies.includes(code)) ??
   (currencies.includes(PESO) && max >= FEWEST_PESOS_A_YEAR ? PESO : "USD");
 
+const moneyOf = (pay: Pay, currencies: readonly string[]) => {
+  if (pay.currency === SOME_DOLLAR) {
+    return dollarOf(pay, currencies);
+  }
+  const isTheirOwn =
+    pay.currency === "USD" &&
+    pay.max >= FEWEST_THAT_ARE_NO_DOLLARS &&
+    !currencies.includes("USD");
+  return (isTheirOwn && currencies[0]) || pay.currency;
+};
+
 export const casually = (
   pay: readonly Pay[],
   title: string,
@@ -197,13 +209,7 @@ export const salaryOf = (
 ) => {
   const pay = agreeing(
     stated
-      .map((one) =>
-        repaired(
-          one.currency === SOME_DOLLAR
-            ? { ...one, currency: dollarOf(one, currencies) }
-            : one
-        )
-      )
+      .map((one) => repaired({ ...one, currency: moneyOf(one, currencies) }))
       .map((one) =>
         isAMonthsPay(one, currencies)
           ? {
