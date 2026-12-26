@@ -19,7 +19,17 @@ const REGIONS: Readonly<Record<string, readonly string[]>> = {
     "North America",
     "South America",
   ],
-  "Asia-Pacific": ["Asia-Pacific", "ANZ", "APAC", "Asia", "Oceania"],
+  "Asia-Pacific": [
+    "Asia-Pacific",
+    "ANZ",
+    "APAC",
+    "APJ",
+    "ASEAN",
+    "Asia",
+    "Oceania",
+    "South East Asia",
+    "Southeast Asia",
+  ],
   Europe: [
     "Europe",
     "Benelux",
@@ -71,6 +81,10 @@ const COUNTRY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
   US: ["America", "East Coast", "United States of America", "West Coast"],
 };
 
+const STATE_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
+  "PH.NCR": ["Metro Manila", "NCR"],
+};
+
 const STATE_CODES: Readonly<Record<string, string>> = {
   "AU.01": "ACT",
   "AU.02": "NSW",
@@ -101,7 +115,9 @@ const RENAMED: Readonly<Record<string, string>> = {
 
 const CITY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
   "Bengaluru, India": ["BLR"],
+  "Durham, NC": ["DUR"],
   "New York, NY": ["Manhattan", "New York", "NYC"],
+  "Pune, India": ["PUN"],
   "San Jose, CA": ["San Jose"],
   "San Francisco, CA": [
     "Bay Area",
@@ -133,6 +149,7 @@ export interface Gazetteer {
   readonly codes: Map<string, Reading[]>;
   readonly currencies: Map<Area, string>;
   readonly names: Map<string, Reading[]>;
+  readonly northAmerica: readonly Area[];
 }
 
 export const weighed = ({ area, name }: Reading) =>
@@ -252,7 +269,9 @@ const addStates = (
       );
       states.set(key, state);
       add(names, searchable(name), state);
-      add(names, searchable(ascii), state);
+      for (const nickname of [ascii, ...(STATE_NICKNAMES[key] ?? [])]) {
+        add(names, searchable(nickname), state);
+      }
       const abbreviation = american ? short : STATE_CODES[key];
       if (abbreviation) {
         add(codes, abbreviation, state, code === "AU" ? "own" : "favourite");
@@ -316,13 +335,17 @@ export const gazetteer = ({
   countries,
   regions,
 }: Geography): Gazetteer => {
-  const index: Gazetteer = {
-    cityStates: new Set(),
-    codes: new Map(),
-    currencies: new Map(),
-    names: new Map(),
+  const index = {
+    cityStates: new Set<Area>(),
+    codes: new Map<string, Reading[]>(),
+    currencies: new Map<Area, string>(),
+    names: new Map<string, Reading[]>(),
+    northAmerica: [],
   };
   const nations = addCountries(index, countries, addRegions(index));
   addCities(index, cities, nations, addStates(index, regions, nations));
-  return index;
+  return {
+    ...index,
+    northAmerica: ["US", "CA"].flatMap((code) => nations.get(code) ?? []),
+  };
 };

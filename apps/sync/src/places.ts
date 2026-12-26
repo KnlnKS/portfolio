@@ -17,6 +17,7 @@ import type { Geography } from "./geonames.ts";
 
 const LONE_CITY_POPULATION = 10_000;
 const EXTRA_PLACE_POPULATION = 100_000;
+const OBSCURE_CODE_WEIGHT = 0.01;
 const HOME_WEIGHT = 3;
 const NAMED_ELSEWHERE_WEIGHT = 3;
 const FEWEST_NAMINGS_ELSEWHERE = 10;
@@ -26,10 +27,10 @@ const FEWEST_COUNTRIES_IN_A_LIST = 3;
 
 const NOISE = new Set(
   [
-    "across all and any anywhere area avenue ave based bay blvd boulevard campus",
+    "across all and any anywhere area avenue ave based bay bei blvd boulevard campus",
     "central coast commonwealth drive floor level rd road street suite",
-    "distributed east eastern field flexible friendly global greater headquarters",
-    "home hq hub hybrid in international location locations metro midwest mountain",
+    "distributed east eastern field first flexible friendly global greater headquarters",
+    "home hq hub hybrid in international location locations metro metroplex metropolitan midwest mountain",
     "multiple national nationwide north northeast northern northwest of office offices on",
     "onsite only open opportunity or other pacific position region remote select site",
     "south southeast southern southwest the time to travel various virtual",
@@ -39,26 +40,40 @@ const NOISE = new Set(
     .split(" ")
 );
 
-const NAMES_NO_PLACE = new Set(["center", "centre", "lakes", "perm"]);
+const NAMES_NO_PLACE = new Set(["center", "centre", "lakes", "model", "perm"]);
 const SITES = new Set(["campus", "headquarters", "hq", "office", "offices"]);
 
 const SUBDIVIDED =
   /([^/;|•]+?)\s*\/\s*(\p{Lu}{2,4})\s*\/\s*([^/;|•]*[^/;|•\s])/gu;
 const CODE_BEFORE_DOT = /(?<=(?<!\p{L})\p{Lu}{2,3})\.(?=\p{Lu})/gu;
+const STATE_FIRST = /^(\p{Lu}{2})(?:\s*[-–]\s*|,\s*)(\p{L}[^,;|/&]*)$/u;
+const NORTH_AMERICA = /\b(?:north america|n?amer)\b/iu;
+const REMOTE_RUN_ON = /\bREMOTE(?=\p{Lu}{2,3}\b)/gu;
+const SAYS_NO_PLACE = /\bEST\b|\b[Ee]xc(?:ept|luding)\b[^)]*/gu;
 const EVERYWHERE =
   /\b(?:any|anywhere|global(?:ly)?|international|worldwide)\b/iu;
 const PIECES = /[/;|•&]|(?<=[\p{L}),]) (?:or|and) (?=[\p{L}(])/iu;
 const WORDS = /[\p{L}\p{N}][\p{L}\p{N}.'’]*|,/gu;
+const RUNS_ON = /[\p{L}\p{N}.'’]\s+$/u;
 const CODE = /^[A-Z]{2,3}$/u;
-const TIME_ZONES = new Set(["CT", "EST", "ET", "MT", "PT"]);
+const PLAIN_CODES = new Set(["GB", "UAE", "UK", "US", "USA"]);
+const TIME_ZONES = new Set(["CT", "ET", "MT", "PT"]);
 const CAPITALIZED = /^\p{Lu}/u;
 const HOUSE_NUMBER = /^\d+$/u;
-const STREET = /^(?:ave|avenue|blvd|dr|drive|lane|rd|road|st|street|way)\.?$/iu;
+const STREET =
+  /^(?:ave|avenue|blvd|dr|drive|lane|plaza|rd|road|st|street|way)\.?$/iu;
+
+interface Phrase {
+  readonly runsOn: readonly boolean[];
+  readonly words: readonly string[];
+}
 
 interface Span {
   readonly kind: "place";
   readonly at: number;
+  readonly code: boolean;
   readonly length: number;
+  readonly part: boolean;
   readonly readings: readonly Reading[];
   readonly zone: boolean;
 }
@@ -90,17 +105,42 @@ interface Choice {
   readonly certain: boolean;
   readonly echoed: boolean;
   readonly favoured: boolean;
+  readonly inState: boolean;
   readonly span: Span;
   readonly support: number;
   readonly weight: number;
 }
 
+const phraseOf = (text: string): Phrase => {
+  const tokens = [...text.matchAll(WORDS)];
+  return {
+    runsOn: tokens.map(
+      ({ 0: word, index }) =>
+        word !== "," && RUNS_ON.test(text.slice(Math.max(0, index - 3), index))
+    ),
+    words: tokens.map(([word]) => word),
+  };
+};
+
+const isNoise = (word = "") => NOISE.has(searchable(word));
+
+const isStreet = ({ runsOn, words }: Phrase, at: number, length: number) =>
+  STREET.test(words[at + length] ?? "") &&
+  runsOn.slice(at + 1, at + length + 1).every(Boolean) &&
+  !words.slice(at, at + length).some((word) => HOUSE_NUMBER.test(word)) &&
+  (HOUSE_NUMBER.test(words[at - 1] ?? "") || !runsOn[at + length + 1]);
+
+const isPart = ({ runsOn, words }: Phrase, at: number, length: number) =>
+  (runsOn[at] === true && !isNoise(words[at - 1])) ||
+  (runsOn[at + length] === true && !isNoise(words[at + length]));
+
 const spanAt = (
   { codes, names }: Gazetteer,
-  words: readonly string[],
+  phrase: Phrase,
   at: number,
   end: number
 ): Span | Noise | undefined => {
+  const { words } = phrase;
   for (let length = Math.min(LONGEST_NAME, end - at); length > 0; length -= 1) {
     const key = searchable(words.slice(at, at + length).join(" "));
     const abbreviation = (words[at] ?? "").replaceAll(".", "");
@@ -109,10 +149,7 @@ const spanAt = (
         ? codes.get(abbreviation)
         : undefined) ?? [];
     const noise = length === 1 && NOISE.has(key) && coded.length === 0;
-    const street =
-      HOUSE_NUMBER.test(words[at - 1] ?? "") &&
-      STREET.test(words[at + length] ?? "");
-    if (noise || street) {
+    if (noise || isStreet(phrase, at, length)) {
       return { kind: "noise", length };
     }
     if (length === 1 && NAMES_NO_PLACE.has(key)) {
@@ -122,8 +159,10 @@ const spanAt = (
     if (readings.length > 0) {
       return {
         at,
+        code: coded.length > 0 && !PLAIN_CODES.has(abbreviation),
         kind: "place",
         length,
+        part: isPart(phrase, at, length),
         readings,
         zone: TIME_ZONES.has(abbreviation),
       };
@@ -132,12 +171,13 @@ const spanAt = (
   return undefined;
 };
 
-const spansOf = (index: Gazetteer, words: readonly string[]) => {
+const spansOf = (index: Gazetteer, phrase: Phrase) => {
+  const { words } = phrase;
   const spans: Span[] = [];
   const unknown = new Set<number>();
   for (let at = 0; at < words.length;) {
     const comma = words.indexOf(",", at);
-    const read = spanAt(index, words, at, comma === -1 ? words.length : comma);
+    const read = spanAt(index, phrase, at, comma === -1 ? words.length : comma);
     if (read?.kind === "place") {
       spans.push(read);
     } else if (read === undefined && words[at] !== ",") {
@@ -203,6 +243,7 @@ const townBefore = (
 
 const outranks = (a: Choice, b: Choice) =>
   (a.support - b.support ||
+    Number(a.inState) - Number(b.inState) ||
     Number(a.echoed) - Number(b.echoed) ||
     Number(a.favoured) - Number(b.favoured) ||
     a.weight - b.weight) > 0;
@@ -220,7 +261,7 @@ const follows = (words: readonly string[], { at, length }: Span, other: Span) =>
   other.at >= at + length &&
   words
     .slice(at + length, other.at)
-    .every((word) => word === "," || NOISE.has(searchable(word)));
+    .every((word) => word === "," || isNoise(word));
 
 const backs = (words: readonly string[], span: Span, other: Span) =>
   follows(words, span, other) &&
@@ -228,9 +269,17 @@ const backs = (words: readonly string[], span: Span, other: Span) =>
     ({ area, name }) => name === "favourite" && area.kind === "city"
   );
 
-const smallestAlone = ({ kind }: Area) =>
-  kind === "city" ? LONE_CITY_POPULATION : 0;
-const smallestExtra = () => EXTRA_PLACE_POPULATION;
+const isObscureCode = ({ code }: Span, { name }: Reading) =>
+  code && name !== "favourite";
+
+const smallestAlone = (span: Span, reading: Reading) => {
+  if (span.part && isObscureCode(span, reading)) {
+    return Infinity;
+  }
+  return reading.area.kind === "city" ? LONE_CITY_POPULATION : 0;
+};
+const smallestExtra = (span: Span, reading: Reading) =>
+  isObscureCode(span, reading) ? Infinity : EXTRA_PLACE_POPULATION;
 
 const liesBy = (area: Area, address: Area) => {
   const home = (address.kind === "city" && address.parent) || address;
@@ -305,11 +354,17 @@ const mostNamedElsewhere = ({ readings }: Span, board: Board) => {
     : undefined;
 };
 
+const isInCodedState = ({ parent }: Area, spans: readonly Span[]) =>
+  parent?.kind === "state" &&
+  spans.some(
+    ({ code, readings }) => code && readings.some(({ area }) => area === parent)
+  );
+
 const best = (
   words: readonly string[],
   open: readonly Span[],
   board: Board,
-  smallest: (area: Area) => number
+  smallest: (span: Span, reading: Reading) => number
 ) => {
   let top: Choice | undefined;
   for (const span of open) {
@@ -332,7 +387,7 @@ const best = (
       const backed = support > 0 || echoed || favoured;
       const guess =
         !backed &&
-        area.weight < smallest(area) &&
+        area.weight < smallest(span, reading) &&
         !board.places.has(area) &&
         area !== known;
       const choice: Choice = {
@@ -340,10 +395,12 @@ const best = (
         certain: backed || (area.kind !== "city" && span.readings.length === 1),
         echoed,
         favoured,
+        inState: !dwarfed(reading) && isInCodedState(area, rest),
         span,
         support,
         weight:
           weighed(reading) *
+          (isObscureCode(span, reading) ? OBSCURE_CODE_WEIGHT : 1) *
           (isHome(area, board) ? HOME_WEIGHT : 1) *
           (area === known ? NAMED_ELSEWHERE_WEIGHT : 1),
       };
@@ -407,12 +464,19 @@ const inNamedCountry = (
     : spans;
 };
 
-const strays = ({ area, echoed, support }: Choice, address: readonly Area[]) =>
-  area.kind === "city" &&
-  address.length > 0 &&
-  support === 0 &&
-  !echoed &&
-  !address.some((at) => countryOf(at) === countryOf(area));
+const strays = (
+  { area, echoed, span, support }: Choice,
+  spans: readonly Span[],
+  address: readonly Area[]
+) => {
+  const partOfAName = span.part && enclosing(area, spans) === 0;
+  const farAway =
+    area.kind === "city" &&
+    address.length > 0 &&
+    support === 0 &&
+    !address.some((at) => countryOf(at) === countryOf(area));
+  return !echoed && (partOfAName || farAway);
+};
 
 interface Given {
   readonly address: readonly Area[];
@@ -427,8 +491,9 @@ const resolvePiece = (
   board: Board,
   { address, country }: Given
 ) => {
-  const words = piece.match(WORDS) ?? [];
-  const { spans, unknown } = spansOf(index, words);
+  const phrase = phraseOf(piece);
+  const { words } = phrase;
+  const { spans, unknown } = spansOf(index, phrase);
   const there = inNamedCountry(words, inCountry(spans, country));
   const starts = new Set(there.map(({ at }) => at));
   const unread = new Set([
@@ -442,25 +507,25 @@ const resolvePiece = (
     choice;
     choice = best(words, open, board, smallestExtra)
   ) {
-    if (found.length > 0 && strays(choice, address)) {
-      break;
-    }
     const { area: chosen, span } = choice;
-    const town = townBefore(words, unread, open, span, chosen);
-    const area = town?.area ?? chosen;
-    found.push({
-      area,
-      certain: choice.certain || town !== undefined,
-      span,
-    });
-    open = open.filter(
-      (other) =>
-        other !== span &&
-        !town?.spans.includes(other) &&
-        !other.readings.some(
-          ({ area: outer }) => outer === chosen || within(chosen, outer)
-        )
-    );
+    if (found.length > 0 && strays(choice, spans, address)) {
+      open = open.filter((other) => other !== span);
+    } else {
+      const town = townBefore(words, unread, open, span, chosen);
+      found.push({
+        area: town?.area ?? chosen,
+        certain: choice.certain || town !== undefined,
+        span,
+      });
+      open = open.filter(
+        (other) =>
+          other !== span &&
+          !town?.spans.includes(other) &&
+          !other.readings.some(
+            ({ area: outer }) => outer === chosen || within(chosen, outer)
+          )
+      );
+    }
   }
   const site =
     unread.size > 0 || words.some((word) => SITES.has(searchable(word)));
@@ -491,14 +556,23 @@ const currencyOf = ({ currencies }: Gazetteer, area: Area) => {
   return country && currencies.get(country);
 };
 
+const isState = ({ codes }: Gazetteer, code: string) =>
+  codes.get(code)?.some(({ area }) => area.kind === "state") ?? false;
+
 const separated = (index: Gazetteer, name: string) =>
   name
+    .trim()
+    .replaceAll(SAYS_NO_PLACE, "")
+    .replaceAll(REMOTE_RUN_ON, "REMOTE ")
+    .replace(STATE_FIRST, (whole, code: string, town: string) =>
+      isState(index, code) ? `${town}, ${code}` : whole
+    )
     .replaceAll(CODE_BEFORE_DOT, ", ")
     .replaceAll(
       SUBDIVIDED,
       (whole, place: string, code: string, country: string) =>
         isCountry(index.names.get(searchable(country))) &&
-        !countryCoded(index, code)
+        !PLAIN_CODES.has(code)
           ? `${place}, ${country}`
           : whole
     );
@@ -549,9 +623,16 @@ export const locator = (geography: Geography) => {
         country: nation,
       });
       if (named.length > 0) {
-        return named.length > 1
-          ? named.filter(({ span }) => !span.zone)
-          : named;
+        const northAmerican =
+          NORTH_AMERICA.test(name) &&
+          named.every(({ area }) => area.kind === "region");
+        return (
+          named.length > 1 ? named.filter(({ span }) => !span.zone) : named
+        ).flatMap((one) =>
+          northAmerican && one.area === index.northAmerica[0]?.parent
+            ? index.northAmerica.map((area) => ({ ...one, area }))
+            : [one]
+        );
       }
       if (EVERYWHERE.test(name)) {
         return [];

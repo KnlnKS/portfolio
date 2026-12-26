@@ -113,6 +113,7 @@ const geography: Geography = {
     ["AU.08", "Western Australia", "Western Australia"],
     ["BF.03", "Centre", "Centre"],
     ["CR.08", "San José", "San Jose"],
+    ["PH.NCR", "National Capital Region", "National Capital Region"],
     ["SS.06", "Lakes", "Lakes"],
   ],
 };
@@ -325,14 +326,89 @@ describe("locator", () => {
   });
 
   it("reads the regions companies hire across as the four the site groups places in", () => {
-    expect(labels("EMEA", "Remote, AMER", "NAMER", "LATAM")).toStrictEqual([
-      "Europe",
-      "Americas",
-    ]);
+    expect(labels("EMEA", "LATAM")).toStrictEqual(["Europe", "Americas"]);
     expect(labels("Asia Pacific", "Middle East")).toStrictEqual([
       "Asia-Pacific",
       "Middle East & Africa",
     ]);
+  });
+
+  it("reads North America as the United States and Canada, unless a country beside it says which", () => {
+    for (const name of ["Remote, AMER", "NAMER", "North America (Remote)"]) {
+      expect(labels(name)).toStrictEqual(["United States", "Canada"]);
+    }
+    expect(labels("Remote, Any, United States, AMER")).toStrictEqual([
+      "United States",
+    ]);
+    expect(labels("South America, North America")).toStrictEqual([
+      "United States",
+      "Canada",
+    ]);
+  });
+
+  it.each([
+    ["MA-Boston", ["Boston, MA"]],
+    ["CA, Norwalk", ["Norwalk, CA"]],
+    ["VA-Perth", ["Perth, VA"]],
+    ["DE - Berlin", ["Berlin, Germany"]],
+    ["CA-Toronto", ["Toronto, Canada"]],
+    ["CA - Toronto, Vancouver", ["Toronto, Canada", "Vancouver, Canada"]],
+  ])("reads a code written before its town: %s", (name, places) => {
+    expect(labels(name)).toStrictEqual(places);
+  });
+
+  it("reads a code that is a state's and a country's as the state when the town is in both", () => {
+    expect(labels("Ontario, CA")).toStrictEqual(["Ontario, CA"]);
+    expect(labels("London, CA")).toStrictEqual(["London, Canada"]);
+  });
+
+  it("reads a country's code inside a longer name, or after another place, as no country", () => {
+    expect(labels("LS Tower")).toStrictEqual([]);
+    expect(labels("LS - Remote")).toStrictEqual(["Lesotho"]);
+    expect(labels("Office - Bangalore IT/BF Park")).toStrictEqual([
+      "Bengaluru, India",
+    ]);
+    expect(labels("Amsterdam, SS")).toStrictEqual(["Amsterdam, Netherlands"]);
+    expect(labels("Amsterdam, UK")).toStrictEqual([
+      "Amsterdam, Netherlands",
+      "United Kingdom",
+    ]);
+  });
+
+  it("takes no second place from part of a longer name", () => {
+    expect(labels("India - Bangalore (Perth Commerzone)")).toStrictEqual([
+      "Bengaluru, India",
+    ]);
+    expect(labels("B16 - Lakes Perth Boston, MA")).toStrictEqual([
+      "Boston, MA",
+    ]);
+    expect(labels("Toronto Canada, Perth, Boston MA")).toStrictEqual([
+      "Toronto, Canada",
+      "Perth, Australia",
+      "Boston, MA",
+    ]);
+  });
+
+  it("reads no place in what a location leaves out, nor in Eastern Standard Time", () => {
+    expect(labels("United States (Excluding LA, CO)")).toStrictEqual([
+      "United States",
+    ]);
+    expect(labels("Remote - EST")).toStrictEqual([]);
+  });
+
+  it("reads a code run on to the word remote", () => {
+    expect(labels("REMOTENY", "REMOTEDEU")).toStrictEqual([
+      "New York",
+      "Germany",
+    ]);
+  });
+
+  it("reads Manila's region by the names boards give it", () => {
+    for (const name of ["NCR - WGC", "Metro Manila"]) {
+      expect(labels(name)).toStrictEqual([
+        "National Capital Region, Philippines",
+      ]);
+    }
   });
 
   it("keeps the most specific of a job's places, once each", () => {
@@ -622,6 +698,12 @@ describe("locator", () => {
         "NZ: Auckland (96 Bay Rd)"
       )
     ).toStrictEqual(["Manchester, UK"]);
+    expect(
+      labels("Toronto - Boston Dr", "1 Oregon Plaza, Austin, TX")
+    ).toStrictEqual(["Toronto, Canada", "Austin, TX"]);
+    expect(
+      labels("Toronto - 45 Church Street", "Toronto 624 Perth Ave")
+    ).toStrictEqual(["Toronto, Canada"]);
   });
 
   it("drops what names no place", () => {
