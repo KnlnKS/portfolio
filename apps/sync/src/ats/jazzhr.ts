@@ -3,13 +3,11 @@ import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchStaying, fetchText, missing } from "../http.ts";
-import { incremental, matches, unaddressed } from "./connector.ts";
+import { companiesAt, incremental, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { jobPostingsIn, stated } from "./structured.ts";
 
 const INACTIVE = /<title>\s*JazzHR - Inactive Career Page/u;
-const NOT_COMPANIES = new Set(["app", "www"]);
-
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const url = `https://${board}.applytojob.com/apply`;
   const html = yield* fetchStaying(url, url);
@@ -36,10 +34,7 @@ const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
 
 export const jazzhr: AtsConnector = {
   ats: "jazzhr",
-  find: (html) =>
-    matches(html, /(?<![\w.-])([a-z0-9][\w-]*)\.applytojob\.com\b/giu).filter(
-      (company) => !NOT_COMPANIES.has(company)
-    ),
+  find: companiesAt(String.raw`applytojob\.com`),
   postings: incremental(
     "jazzhr",
     jobsOn,

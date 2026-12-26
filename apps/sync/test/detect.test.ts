@@ -209,6 +209,7 @@ describe("findBoards", () => {
         https://boards.greenhouse.io/embed/job_app?token=1
         https://jobs.ashbyhq.com/api/non-user-graphql
         https://api.lever.co/v0/postings/
+        https://careers.breezy.hr/ https://static.eu.breezy.hr/app.js
       `)
     ).toStrictEqual([]);
   });

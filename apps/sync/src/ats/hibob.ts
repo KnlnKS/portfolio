@@ -2,7 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, missing } from "../http.ts";
-import { annual, matches, placeName, unaddressed } from "./connector.ts";
+import { annual, companiesAt, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const UNKNOWN_COMPANY = 401;
@@ -28,8 +28,7 @@ const Ads = Schema.Struct({
 
 export const hibob: AtsConnector = {
   ats: "hibob",
-  find: (html) =>
-    matches(html, /(?<![\w.-])([a-z0-9][\w-]*)\.careers\.hibob\.com\b/giu),
+  find: companiesAt(String.raw`careers\.hibob\.com`),
   postings: (board) => {
     const site = `https://${board}.careers.hibob.com`;
     const url = `${site}/api/job-ad`;
