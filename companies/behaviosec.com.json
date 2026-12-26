@@ -5,9 +5,9 @@
   "investors": [
     "cisco-investments"
   ],
-  "board": {
-    "ats": "workday",
-    "board": "relx.wd3.myworkdayjobs.com/RiskSolutions"
-  },
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "acquired",
+    "why": "LexisNexis Risk Solutions bought BehavioSec in 2022, and its site links the board of RELX."
+  }
 }

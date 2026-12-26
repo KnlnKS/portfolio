@@ -10,5 +10,9 @@
     "board": "akqa"
   },
   "guessed": true,
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "acquired",
+    "why": "WPP bought AKQA in 2012; it still hires under its own name."
+  }
 }

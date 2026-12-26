@@ -6,7 +6,11 @@
     "gv",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "jobvite",
+    "board": "egnyte"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "GI Partners and TA Associates took a majority stake in February 2025, with the founders keeping a large share; Egnyte still runs on its own and hires. GV's exit text names the buyers of the stake, not of the company. Checked 2026-12-10."

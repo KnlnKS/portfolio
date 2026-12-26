@@ -9,5 +9,9 @@
     "ats": "workable",
     "board": "amax-1"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "public",
+    "why": "AMAX Holding has been listed in Taiwan as AMAX-KY (6933) since 8 November 2023."
+  }
 }

@@ -6,5 +6,12 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-18"
+  "searched": "2026-12-18",
+  "override": {
+    "board": {
+      "ats": "jobvite",
+      "board": "ardelyx"
+    },
+    "why": "The board carries its name and its jobs, but the pages the search reads do not link it."
+  }
 }

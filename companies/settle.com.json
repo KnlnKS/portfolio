@@ -6,7 +6,11 @@
     "ribbit-capital",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "jazzhr",
+    "board": "settle"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

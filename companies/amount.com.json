@@ -5,9 +5,9 @@
   "investors": [
     "general-atlantic"
   ],
-  "board": {
-    "ats": "workday",
-    "board": "fis.wd5.myworkdayjobs.com/SearchJobs"
-  },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "acquired",
+    "why": "FIS bought Amount in 2025, and its site links the board of FIS."
+  }
 }

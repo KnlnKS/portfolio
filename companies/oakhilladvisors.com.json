@@ -10,5 +10,9 @@
     "board": "oakhilladvisors"
   },
   "guessed": true,
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "acquired",
+    "why": "T. Rowe Price bought Oak Hill Advisors in December 2021; it still hires under its own name."
+  }
 }

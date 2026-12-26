@@ -7,7 +7,11 @@
     "khosla-ventures",
     "pear-vc"
   ],
-  "searched": "2026-12-13",
+  "board": {
+    "ats": "jazzhr",
+    "board": "herthametals"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its server answers but rejects automated requests, and no sale or shutdown was found."

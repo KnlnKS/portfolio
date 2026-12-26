@@ -7,11 +7,18 @@
     "insight-partners",
     "y-combinator",
     "union-square-ventures",
-    "first-round"
+    "first-round",
+    "initialized"
   ],
   "board": {
     "ats": "ashby",
     "board": "sift"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "siftscience.com"
+    ],
+    "why": "siftscience.com forwards here: Sift Science renamed itself Sift."
+  }
 }

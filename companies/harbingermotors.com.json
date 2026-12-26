@@ -10,5 +10,9 @@
     "board": "harbingermotors"
   },
   "guessed": true,
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "private",
+    "why": "It raised a $240 million Series D in November 2026."
+  }
 }

@@ -5,7 +5,8 @@
   "describedBy": "weekend.com",
   "investors": [
     "lightspeed",
-    "y-combinator"
+    "y-combinator",
+    "m12"
   ],
   "board": {
     "ats": "ashby",
@@ -14,8 +15,9 @@
   "searched": "2026-12-08",
   "override": {
     "aliases": [
-      "volleythat.com"
+      "volleythat.com",
+      "volleygames.com"
     ],
-    "why": "volleythat.com forwards here: Volley renamed Weekend."
+    "why": "volleythat.com forwards here: Volley renamed Weekend. volleygames.com forwards here too."
   }
 }

@@ -10,6 +10,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "private",
-    "why": "Jobandtalent remains independent, with a minority stake taken by Kinnevik in 2026 and no sale of the company reported."
+    "board": {
+      "ats": "lever",
+      "board": "jobandtalent"
+    },
+    "why": "Jobandtalent remains independent, with a minority stake taken by Kinnevik in 2026 and no sale of the company reported. The board carries its name and its jobs, but the pages the search reads do not link it."
   }
 }

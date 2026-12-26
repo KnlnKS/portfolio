@@ -11,9 +11,13 @@
   ],
   "searched": "2026-12-17",
   "override": {
+    "board": {
+      "ats": "smartrecruiters",
+      "board": "wise"
+    },
     "aliases": [
       "transferwise.com"
     ],
-    "why": "transferwise.com forwards here: TransferWise renamed Wise 2021."
+    "why": "transferwise.com forwards here: TransferWise renamed Wise 2021. The board carries its name and its jobs, but the pages the search reads do not link it."
   }
 }
