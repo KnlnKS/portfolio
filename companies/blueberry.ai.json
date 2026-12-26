@@ -10,5 +10,11 @@
     "ats": "ashby",
     "board": "pear-vc"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "departments": [
+      "Blueberry"
+    ],
+    "why": "The Ashby board pear-vc is Pear VC's, with a department for each company it backs; \"Blueberry\" holds this company's jobs."
+  }
 }

@@ -7,7 +7,8 @@ const claim = (
   domain: string,
   investors: string[],
   board?: string,
-  guessed = false
+  guessed = false,
+  { part = "", url = "https://jobs.example/1" } = {}
 ) => ({
   company: {
     description: "",
@@ -18,7 +19,8 @@ const claim = (
     status: "private" as const,
   },
   guessed,
-  jobs: board ? ["job"] : [],
+  jobs: board ? [{ url }] : [],
+  part,
   ref: board ? { ats: "ashby" as const, board } : null,
 });
 
@@ -52,6 +54,39 @@ describe("settleClaims", () => {
     ).toStrictEqual([
       ["bird.com", "a+b", 0],
       ["bird.co", "c", 1],
+    ]);
+  });
+
+  it("gives a board two namesakes claim to the one whose site its jobs link to, whoever has more investors", () => {
+    const url = "https://www.tempo.energy/careers?job=1";
+    expect(
+      settled(
+        claim("Tempo", "tempo.fit", ["a", "b"], "tempo", false, { url }),
+        claim("Tempo Energy", "tempo.energy", ["c"], "tempo", true, { url })
+      )
+    ).toStrictEqual([
+      ["tempo.fit", "a+b", 0],
+      ["tempo.energy", "c", 1],
+    ]);
+  });
+
+  it("gives each company the part of a shared board that is its own, and settles only claims to the same part", () => {
+    expect(
+      settled(
+        claim("Gryps", "gryps.io", ["a"], "firm", false, { part: "Gryps" }),
+        claim("Blueberry", "blueberry.ai", ["a"], "firm", false, {
+          part: "Blueberry",
+        }),
+        claim("Berry", "berry.com", ["b"], "firm", false, {
+          part: "Blueberry",
+        }),
+        claim("Other", "other.com", ["b"], "firm")
+      )
+    ).toStrictEqual([
+      ["gryps.io", "a", 1],
+      ["blueberry.ai", "a", 0],
+      ["berry.com", "b", 0],
+      ["other.com", "b", 1],
     ]);
   });
 

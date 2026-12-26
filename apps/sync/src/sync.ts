@@ -58,6 +58,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       board,
       guessed,
       owns,
+      part,
       searched,
       ...company
     }) {
@@ -73,6 +74,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         company,
         guessed,
         jobs: prepare(postings, millis),
+        part,
         locations: postings.map(({ locations }) => locations),
       };
     }),
@@ -80,14 +82,17 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   );
   yield* boards.save;
   const onBoardOf = locate(read.flatMap(({ locations }) => locations));
-  const found = read.map(({ board, company, guessed, jobs, locations }) => ({
-    company,
-    guessed,
-    jobs: newestOfEach(
-      Array.zipWith(jobs, locatedBy(onBoardOf, jobs, locations), placed)
-    ),
-    ref: jobs.length > 0 ? board : null,
-  }));
+  const found = read.map(
+    ({ board, company, guessed, jobs, locations, part }) => ({
+      company,
+      guessed,
+      part,
+      jobs: newestOfEach(
+        Array.zipWith(jobs, locatedBy(onBoardOf, jobs, locations), placed)
+      ),
+      ref: jobs.length > 0 ? board : null,
+    })
+  );
 
   const results = settleClaims(found).filter(({ jobs }) => jobs.length > 0);
   const backing = new Set(results.flatMap(({ company }) => company.investors));

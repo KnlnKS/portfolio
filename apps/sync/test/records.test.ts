@@ -216,6 +216,16 @@ describe("effective", () => {
     });
   });
 
+  it("has a part of its board to itself only where a person names departments to keep", () => {
+    expect(
+      [[], ["Our Team", "-Clients"], ["-Clients"]].map(
+        (departments) =>
+          effective({ ...found, override: { departments, why: "checked" } })
+            .part
+      )
+    ).toStrictEqual(["", "Our Team", ""]);
+  });
+
   it("owns every department of its board but those a person drops, or only those a person names", () => {
     const owners = [[], ["Our Team"], ["-Clients"]].map(
       (departments) =>

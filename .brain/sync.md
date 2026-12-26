@@ -21,6 +21,8 @@
 - Two domains under one name are one company (`aliases`) only when one forwards to the other: of 450 names under several domains, 57 did, and the rest were namesakes.
 - `departments` exists for boards carrying others' jobs: Current files 94 of 107 under partner firms, and Weekday's five own jobs sat beside 1,419 of its clients', making it the fourth-most-hiring company on the site.
 - `slug` exists because names are shared: 114 names among 243 companies with a board (December 2026). The sync used to work out every address afresh, in order of domain, so recording Cisco Investments' companies gave Arcade's page to a namesake and moved Positron's when its name lost a word.
+- A board shared by many companies with a department for each (Pear VC's Ashby board, 110 jobs) was claimed by seven and given to none, since it is named after no claimant. Companies whose records name different `departments` do not contest it.
+- Namesakes contest a board by whose site its jobs link to before who has more investors: Tempo the energy company lost its board to Tempo the home gym, whose careers page still links it.
 - A record that does not decode stops the run, since it may hold a person's work. Records are kept out of the formatter: there are 12,000 and the sync rewrites them anyway.
 
 ## Where a job is (`places.ts`, `gazetteer.ts`)

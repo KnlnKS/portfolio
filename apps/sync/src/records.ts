@@ -137,6 +137,7 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
         (kept.length === 0 || kept.includes(name))
       );
     },
+    part: kept.join("\n"),
   };
   const board = override?.board;
   return board === undefined ? company : { ...company, board, guessed: false };
