@@ -179,16 +179,15 @@ export const discover = Effect.fn("discover")(function* discover(
   );
   const { companies, movedFrom } = yield* asOnHomepages(portfolios, known);
   yield* Effect.logInfo(`${companies.length} companies to look over`);
+  const recordedAt = (domain: string) =>
+    known.has(domain) ? domain : (movedFrom.get(domain) ?? domain);
   const held = new Map(
     addressed(known).map(({ domain, slug }) => [domain, slug])
   );
   const atAddresses = withSlugs(
     companies.map((company) => ({
       ...company,
-      slug:
-        held.get(company.domain) ??
-        held.get(movedFrom.get(company.domain) ?? "") ??
-        null,
+      slug: held.get(recordedAt(company.domain)) ?? null,
     })),
     held.values()
   );
@@ -198,9 +197,7 @@ export const discover = Effect.fn("discover")(function* discover(
   const found = yield* Effect.forEach(
     atAddresses,
     Effect.fnUntraced(function* record(listed) {
-      const previous =
-        known.get(listed.domain) ??
-        known.get(movedFrom.get(listed.domain) ?? "");
+      const previous = known.get(recordedAt(listed.domain));
       const override = previous?.override;
       const company = corrected(listed, override);
       const finding = isSearchable(company, override)
