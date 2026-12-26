@@ -111,7 +111,6 @@ export interface AtsConnector {
   readonly keepsLast?: true;
   readonly readWithin?: `${number} minutes`;
   readonly find: (html: string) => readonly string[];
-  readonly listedOn?: (page: Page) => number;
   readonly leads?: (html: string) => readonly string[];
   readonly vouching?: (
     board: string

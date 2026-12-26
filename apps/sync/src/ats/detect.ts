@@ -5,6 +5,7 @@ import { constTrue } from "effect/Function";
 import { fetchPage, isMissing } from "../http.ts";
 import { companyDomain, isWithin, squash } from "../url.ts";
 import type { ListedStatus } from "../vc/connector.ts";
+import { careersListings } from "./careers.ts";
 import type { BoardRef, Page } from "./connector.ts";
 import { connectors, isBackup } from "./registry.ts";
 
@@ -52,7 +53,6 @@ const HOPS = [3, 2];
 const UNNAMED_AT_MOST = 3;
 const LEADS_AT_MOST = 3;
 const SCRIPTS_AT_MOST = 8;
-const LISTINGS_AT_MOST = 3;
 const SCRIPT = /<script\b[^>]*?\bsrc=["']([^"']+)["']/giu;
 
 const ESCAPES: Readonly<Record<string, string>> = {
@@ -174,20 +174,6 @@ const scriptsIn = ({ html, url }: Page) => [
   ),
 ];
 
-const listingsAmong = (pages: readonly Page[]) => {
-  const landed = new Map(pages.map((page) => [page.url, page]));
-  return Object.values(connectors).flatMap(({ ats, listedOn }) =>
-    listedOn
-      ? [...landed.values()]
-          .map((page) => ({ ats, board: page.url, jobs: listedOn(page) }))
-          .filter(({ jobs }) => jobs > 0)
-          .toSorted((a, b) => b.jobs - a.jobs)
-          .slice(0, LISTINGS_AT_MOST)
-          .map(({ board }) => ({ ats, board }))
-      : []
-  );
-};
-
 const SPEAKS_OF_JOBS = new RegExp(
   `${CAREERS.source}|(?<![a-z])(?:${Object.keys(connectors).join("|")})(?![a-z])`,
   "iu"
@@ -248,7 +234,9 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
     backups.push(...found);
   }
   const allButScripts = read.slice(0, -1).flat();
-  const listings = listingsAmong(allButScripts.filter(({ url }) => ours(url)));
+  const listings = careersListings(
+    allButScripts.filter(({ url }) => ours(url))
+  );
   return { backups: [...backups, ...listings], found: [], sites };
 });
 
