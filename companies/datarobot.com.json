@@ -11,5 +11,9 @@
     "intel-capital",
     "cisco-investments"
   ],
+  "board": {
+    "ats": "workday",
+    "board": "datarobot.wd1.myworkdayjobs.com/DataRobot_External_Careers"
+  },
   "searched": "2026-12-13"
 }
