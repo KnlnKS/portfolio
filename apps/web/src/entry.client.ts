@@ -11,6 +11,12 @@ addEventListener("focusin", ({ target }) => {
   }
 });
 
+const search = document.querySelector<HTMLInputElement>(".search[autofocus]");
+if (search?.value) {
+  search.focus();
+  search.setSelectionRange(search.value.length, search.value.length);
+}
+
 const adopting = new AbortController();
 let unanswered: HTMLElement | null = null;
 
