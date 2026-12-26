@@ -5,6 +5,7 @@ import {
   LEVELS,
   PAGE_SIZE,
   PAY_FLOORS,
+  POSTED_DAYS,
   STATUSES,
   WORKPLACES,
 } from "@portfolio/core/domain";
@@ -41,15 +42,9 @@ import {
 import type { IconName } from "../../ui/controls.ts";
 import { companyCount, count, counted } from "../../ui/format.ts";
 import { CompanyGroup, JobRows, JobTitle, JobUndo } from "../../ui/lists.ts";
-import { flat, menusFor, named, pickedIn } from "../../ui/menu.ts";
+import { counting, flat, menusFor, named, pickedIn } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
-import {
-  POSTED_DAYS,
-  PREF_LISTS,
-  SearchJobs,
-  sorting,
-  toJobQuery,
-} from "./query.ts";
+import { PREF_LISTS, SearchJobs, sorting, toJobQuery } from "./query.ts";
 
 const PAY = [
   { name: "Any salary", slug: "" },
@@ -73,7 +68,10 @@ const choicesOf = <E>(
   counts?: JobGroups["counts"]
 ) => ({
   only: named(PREF_LISTS),
-  loc: listedIn(overview, ({ places }) => places),
+  loc: counting(
+    listedIn(overview, ({ places }) => places),
+    counts?.places
+  ),
   inv: flat(
     listedIn(overview, ({ investors }) => investors),
     counts?.investors
@@ -82,7 +80,7 @@ const choicesOf = <E>(
   fn: named(FUNCTIONS, counts?.fn),
   level: named(LEVELS, counts?.level),
   pay: flat(PAY, counts?.pay),
-  days: flat(POSTED),
+  days: flat(POSTED, counts?.days),
   status: named(STATUSES, counts?.status),
 });
 
@@ -284,14 +282,7 @@ const JobsPageNoDeps = Html.component({
               set("days")
             ),
             menu("inv", "Investor", choices.inv, { search: true }),
-            menu(
-              "status",
-              "Status",
-              choices.status.filter(
-                ({ count: left, slug }) =>
-                  left !== 0 || list(search.status).includes(slug)
-              )
-            ),
+            menu("status", "Status", choices.status),
           ],
         },
       }),

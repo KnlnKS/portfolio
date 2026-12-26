@@ -176,7 +176,7 @@ interface RadioChoice {
 }
 
 export const Tally = <M>(h: Html.H<M>, amount: number) =>
-  h.span.class("tally").children(count(amount));
+  h.span.class("tally", amount === 0 && "zero").children(count(amount));
 
 export const RadioMenu = <M>(
   h: Html.H<M>,

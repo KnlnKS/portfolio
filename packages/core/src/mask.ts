@@ -1,4 +1,5 @@
 import type { Investor } from "./domain.ts";
+import { countsOf } from "./facet.ts";
 
 type Firms = readonly Pick<Investor, "slug">[];
 
@@ -63,10 +64,10 @@ export const markBacked = (
 
 const lowestBit = (word: number) => 31 - Math.clz32(word & -word);
 
-export const sumBacked = (
+export const countBacked = (
   investors: Firms,
   masks: Uint32Array,
-  amounts: Uint32Array
+  amounts: ArrayLike<number>
 ) => {
   const words = wordsFor(investors);
   const sums = investors.map(() => 0);
@@ -79,5 +80,8 @@ export const sumBacked = (
       rest &= rest - 1;
     }
   }
-  return sums;
+  return countsOf(
+    investors.map(({ slug }) => slug),
+    sums
+  );
 };

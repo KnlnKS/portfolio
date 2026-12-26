@@ -298,6 +298,14 @@ main:has(.options:popover-open) > .body {
   font-variant-numeric: tabular-nums;
 }
 
+.options .zero {
+  color: inherit;
+}
+
+.options button:has(> .zero) {
+  opacity: 0.6;
+}
+
 .choice .logo {
   align-self: center;
   width: 1.25em;

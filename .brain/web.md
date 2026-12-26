@@ -26,6 +26,7 @@
 - While a menu is open the results take no pointer events: a click that dismisses a popover still lands on the links under it.
 - A menu closes when focus lands outside it, from the loader: a native popover stays open when Tab leaves it, and the same few lines as an Effect UI mount on each menu added 2.8 KB gzip to the chunk against 60 B here.
 - A menu's filter box takes focus on open only where the pointer is fine, since on a phone it raises the keyboard over the list.
+- A choice nothing matches stays in its menu, dimmed, so the menu keeps its shape as filters change: for senior engineers at $200k and up, 61 of 174 locations are empty, and a menu without them would answer a search for one with "Nothing matches".
 - The result count is a line above the results, which is also the live status: in the search placeholder it vanished on the first keystroke, just when it changes. The sort and toggles share that line, so the filter row has the window's width: at 393px three filters show whole where one and a half did.
 - A company chip takes its name from the company's shard: the search names a company only while one of its jobs matches.
 - A company's description reaches the jobs list only when its name or logo is hovered, from its shard (4.6 KB gzip on average): carried in the index, the 3,368 hiring companies' descriptions were 134 KB gzip on a 2.9 MB download, and 1.2 KB brotli on the first page's 4.7 KB. The fetch waits 150 ms, so a sweep down the list asks for the shard of the company the pointer stops on, not of every company it crosses.

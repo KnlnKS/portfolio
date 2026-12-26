@@ -7,8 +7,14 @@ import {
   PAGE_SIZE,
   STATUSES,
 } from "./domain.ts";
-import type { CompanyRow } from "./domain.ts";
-import { investorMasks, investorSlugs, markBacked } from "./mask.ts";
+import type { CompanyList, CompanyRow } from "./domain.ts";
+import { countedBy, wantedIn } from "./facet.ts";
+import {
+  countBacked,
+  investorMasks,
+  investorSlugs,
+  markBacked,
+} from "./mask.ts";
 import {
   code,
   decodeTable,
@@ -115,14 +121,19 @@ const rowAt = (directory: Directory, at: number): CompanyRow => ({
   status: uncode(STATUSES, directory.status[at]) ?? STATUSES[0],
 });
 
-export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
+export const searchCompanies = (
+  directory: Directory,
+  query: CompanyQuery
+): CompanyList => {
   const words = markWords(query.q, { names: directory.nameFolded() });
   const backed = markBacked(
     directory.meta.investors,
     directory.investors,
     query.investors
   );
-  const statuses = query.status.map((status) => code(STATUSES, status));
+  const wanted = wantedIn(STATUSES, query.status);
+  const inStatus = new Uint8Array(directory.count);
+  const inBacked = new Uint8Array(directory.count);
   const order =
     query.sort === "jobs" ? undefined : directory.orders[query.sort]();
   const first = Math.max(0, query.page - 1) * PAGE_SIZE;
@@ -131,18 +142,29 @@ export const searchCompanies = (directory: Directory, query: CompanyQuery) => {
 
   for (let step = 0; step < directory.count; step += 1) {
     const at = order ? (order[step] ?? 0) : step;
-    if (
-      (statuses.length > 0 && !statuses.includes(directory.status[at] ?? 0)) ||
-      (backed && backed[at] !== 1) ||
-      words.some(({ names }) => names[at] === 0)
-    ) {
+    if (words.some(({ names }) => names[at] === 0)) {
       continue;
     }
-    if (total >= first && rows.length < PAGE_SIZE) {
-      rows.push(rowAt(directory, at));
+    inStatus[at] = wanted ? (wanted[directory.status[at] ?? 0] ?? 0) : 1;
+    inBacked[at] = backed ? (backed[at] ?? 0) : 1;
+    if (inStatus[at] === 1 && inBacked[at] === 1) {
+      if (total >= first && rows.length < PAGE_SIZE) {
+        rows.push(rowAt(directory, at));
+      }
+      total += 1;
     }
-    total += 1;
   }
 
-  return { rows, total };
+  return {
+    counts: {
+      investors: countBacked(
+        directory.meta.investors,
+        directory.investors,
+        inStatus
+      ),
+      status: countedBy(STATUSES, directory.status, inBacked),
+    },
+    rows,
+    total,
+  };
 };

@@ -1,3 +1,4 @@
+import { countsOf } from "./facet.ts";
 import { dictionary, i32, stringAt, strings, u32 } from "./table.ts";
 import type { Table } from "./table.ts";
 import { lazy, searchable } from "./text.ts";
@@ -124,22 +125,52 @@ const ADDRESSABLE: ReadonlySet<number> = new Set([
   DEPTH.city,
 ]);
 
-export const decodePlaces = (table: Table<unknown>) => {
+const menuRowsOf = (
+  menu: readonly Choice[],
+  bySlug: ReadonlyMap<string, number>,
+  parent: Int32Array,
+  depth: Uint8Array
+) => {
+  const rows = new Int32Array(parent.length).fill(ROOT);
+  const more = new Map<number, number>();
+  for (const [row, choice] of menu.entries()) {
+    const place = bySlug.get(choice.slug);
+    if (place === undefined) {
+      more.set(choice.parent, row);
+    } else {
+      rows[place] = row;
+    }
+  }
+  for (let at = 0; at < rows.length; at += 1) {
+    if (rows[at] === ROOT) {
+      const above = rows[parent[at] ?? ROOT] ?? ROOT;
+      rows[at] = depth[at] === DEPTH.city ? (more.get(above) ?? above) : above;
+    }
+  }
+  return rows;
+};
+
+export const decodePlaces = (
+  table: Table<{ readonly places: readonly Choice[] }>
+) => {
+  const menu = table.meta.places;
   const label = strings(table, "place");
   const parent = i32(table, "placeParent");
   const depth = lazy(() => depthsOf(parent));
+  const bySlug = lazy(
+    () =>
+      new Map(
+        Array.from({ length: label.count }, (_, at) => at)
+          .filter((at) => ADDRESSABLE.has(depth()[at] ?? 0))
+          .map((at) => [slugOf(stringAt(label, at)), at])
+      )
+  );
   return {
-    bySlug: lazy(
-      () =>
-        new Map(
-          Array.from({ length: label.count }, (_, at) => at)
-            .filter((at) => ADDRESSABLE.has(depth()[at] ?? 0))
-            .map((at) => [slugOf(stringAt(label, at)), at])
-        )
-    ),
-    depth,
+    bySlug,
     label,
     members: u32(table, "setMembers"),
+    menu,
+    menuRows: lazy(() => menuRowsOf(menu, bySlug(), parent, depth())),
     parent,
     start: u32(table, "setStart"),
   };
@@ -161,48 +192,44 @@ export const locationOf = (places: Places, set: number) => {
   ].join(" · ");
 };
 
-const unlistedCities = (
-  places: Places,
-  menu: readonly Choice[],
-  countries: ReadonlySet<number>,
-  picked: Uint8Array
-) => {
-  const listed = new Set(menu.map(({ slug }) => places.bySlug().get(slug)));
-  const depth = places.depth();
-  for (let at = 0; at < picked.length; at += 1) {
-    if (
-      depth[at] === DEPTH.city &&
-      countries.has(ancestorAt(places.parent, depth, at, DEPTH.country)) &&
-      !listed.has(at)
-    ) {
-      picked[at] = 1;
-    }
-  }
-};
-
-export const setsIn = (
-  places: Places,
-  menu: readonly Choice[],
-  slugs: readonly string[]
-) => {
-  const picked = new Uint8Array(places.parent.length);
-  const more = new Set<number>();
+export const setsIn = (places: Places, slugs: readonly string[]) => {
+  const wanted = new Set(slugs);
+  const picked = Uint8Array.from(places.menuRows(), (row) =>
+    Number(wanted.has(places.menu[row]?.slug ?? ""))
+  );
   for (const slug of slugs) {
-    const country = slug.endsWith(MORE)
-      ? places.bySlug().get(slug.slice(0, -MORE.length))
-      : undefined;
     const at = places.bySlug().get(slug);
-    if (country !== undefined) {
-      more.add(country);
-    } else if (at !== undefined) {
+    if (at !== undefined) {
       picked[at] = 1;
     }
-  }
-  if (more.size > 0) {
-    unlistedCities(places, menu, more, picked);
   }
   markDescendants(places.parent, picked);
   return Uint8Array.from({ length: places.start.length - 1 }, (_, set) =>
     membersOf(places, set).some((place) => picked[place] === 1) ? 1 : 0
+  );
+};
+
+export const countPlaced = (places: Places, amounts: Uint32Array) => {
+  const { menu } = places;
+  const menuRows = places.menuRows();
+  const sums = new Uint32Array(menu.length);
+  const reachedBy = new Int32Array(menu.length).fill(-1);
+  for (const [set, amount] of amounts.entries()) {
+    if (amount > 0) {
+      for (const place of membersOf(places, set)) {
+        for (
+          let row = menuRows[place] ?? ROOT;
+          row !== ROOT && reachedBy[row] !== set;
+          row = menu[row]?.parent ?? ROOT
+        ) {
+          reachedBy[row] = set;
+          sums[row] = (sums[row] ?? 0) + amount;
+        }
+      }
+    }
+  }
+  return countsOf(
+    menu.map(({ slug }) => slug),
+    sums
   );
 };

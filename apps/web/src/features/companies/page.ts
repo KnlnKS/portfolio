@@ -6,6 +6,7 @@ import {
   STATUSES,
 } from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
+import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
 
@@ -84,6 +85,9 @@ const CompaniesPageNoDeps = Html.component({
     const { live, reached, route } = h.props;
     const { search } = route;
     const { companies } = h.queries;
+    const counts = AsyncResult.isSuccess(companies)
+      ? companies.value.counts
+      : undefined;
     const menu = menusFor(h, search, set, live);
     return h.main(
       FilterBand(h, {
@@ -99,10 +103,13 @@ const CompaniesPageNoDeps = Html.component({
             menu(
               "inv",
               "Investor",
-              flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
+              flat(
+                listedIn(h.queries.overview, (loaded) => loaded.investors),
+                counts?.investors
+              ),
               { search: true }
             ),
-            menu("status", "Status", named(STATUSES)),
+            menu("status", "Status", named(STATUSES, counts?.status)),
           ],
         },
       }),

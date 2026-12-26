@@ -1,10 +1,10 @@
 import { describe, expect, it } from "@effect/vitest";
 
 import {
+  countBacked,
   investorMasks,
   investorSlugs,
   markBacked,
-  sumBacked,
 } from "../src/mask.ts";
 import { between, upTo } from "./support.ts";
 
@@ -66,18 +66,21 @@ describe("investor masks", () => {
       const investors = named(count);
       const held = rows.map((_, row) => amounts[row] ?? 0);
       expect(
-        sumBacked(
+        countBacked(
           investors,
           investorMasks(investors, rows.map(slugsOf)),
           Uint32Array.from(held)
         )
       ).toStrictEqual(
-        investors.map((_, at) =>
-          rows.reduce(
-            (sum, picked, row) =>
-              sum + (picked.includes(at) ? (held[row] ?? 0) : 0),
-            0
-          )
+        Object.fromEntries(
+          investors.map(({ slug }, at) => [
+            slug,
+            rows.reduce(
+              (sum, picked, row) =>
+                sum + (picked.includes(at) ? (held[row] ?? 0) : 0),
+              0
+            ),
+          ])
         )
       );
     },

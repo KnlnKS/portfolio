@@ -8,7 +8,12 @@ import {
   searchCompanies,
 } from "../src/companies.ts";
 import type { CompanyQuery, DirectoryCompany } from "../src/companies.ts";
-import { CompanySort, CompanyStatus, PAGE_SIZE } from "../src/domain.ts";
+import {
+  CompanySort,
+  CompanyStatus,
+  PAGE_SIZE,
+  STATUSES,
+} from "../src/domain.ts";
 import type { CompanyRow } from "../src/domain.ts";
 import { byName } from "../src/text.ts";
 import {
@@ -20,6 +25,7 @@ import {
   startsAWord,
   upTo,
   wordsOf,
+  tallied,
 } from "./support.ts";
 
 const Company = Schema.Struct({
@@ -66,7 +72,7 @@ const matches = (company: CompanyRow, query: CompanyQuery) => {
 
 describe("searchCompanies", () => {
   it.prop(
-    "answers any query as a plain filter would, most-hiring, newest-hiring or alphabetical first",
+    "answers any query as a plain filter would, most-hiring, newest-hiring or alphabetical first, counting what each menu choice would leave",
     {
       companies: upTo(130, Company),
       filters: Filters,
@@ -86,11 +92,23 @@ describe("searchCompanies", () => {
         name: byJobs.toSorted((a, b) => byName(a.name, b.name)),
         newest: byJobs.toSorted((a, b) => b.newestHour - a.newestHour),
       }[query.sort];
-      const expected = ordered
-        .filter((company) => matches(company, query))
-        .map(({ newestHour: _, ...row }) => row);
+      const matching = (asked: CompanyQuery) =>
+        ordered.filter((company) => matches(company, asked));
+      const expected = matching(query).map(({ newestHour: _, ...row }) => row);
       const first = (query.page - 1) * PAGE_SIZE;
       expect(searchCompanies(directory, query)).toStrictEqual({
+        counts: {
+          investors: tallied(
+            investors.map(({ slug }) => slug),
+            matching({ ...query, investors: [] }),
+            (company, slug) => company.investors.includes(slug)
+          ),
+          status: tallied(
+            STATUSES,
+            matching({ ...query, status: [] }),
+            (company, status) => company.status === status
+          ),
+        },
         rows: expected.slice(first, first + PAGE_SIZE),
         total: expected.length,
       });

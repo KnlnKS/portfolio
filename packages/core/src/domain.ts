@@ -45,6 +45,8 @@ export type CompanyStatus = typeof CompanyStatus.Type;
 
 export const PAY_FLOORS = [100, 150, 200, 250, 300, 400] as const;
 
+export const POSTED_DAYS = [30, 7, 3, 1] as const;
+
 export const SORTS = ["newest", "relevance", "salary"] as const;
 export const Sort = Schema.Literals(SORTS);
 
@@ -101,18 +103,24 @@ export const GROUP_ROWS = 3;
 const paged = <S extends Schema.Top>(row: S) =>
   Schema.Struct({ rows: Schema.Array(row), total: Schema.Int });
 
-export const CompanyList = paged(CompanyRow);
-export type CompanyList = typeof CompanyList.Type;
+const Counts = Schema.Record(Schema.String, Schema.Int);
+export type Counts = typeof Counts.Type;
 
-const Counts = Schema.Array(Schema.Int);
+export const CompanyList = Schema.Struct({
+  ...paged(CompanyRow).fields,
+  counts: Schema.Struct({ investors: Counts, status: Counts }),
+});
+export type CompanyList = typeof CompanyList.Type;
 
 export const JobGroups = Schema.Struct({
   companies: Schema.Int,
   counts: Schema.Struct({
+    days: Counts,
     fn: Counts,
     investors: Counts,
     level: Counts,
     pay: Counts,
+    places: Counts,
     status: Counts,
     workplace: Counts,
   }),

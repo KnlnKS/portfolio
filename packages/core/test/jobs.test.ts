@@ -11,6 +11,7 @@ import {
   Level,
   PAGE_SIZE,
   PAY_FLOORS,
+  POSTED_DAYS,
   STATUSES,
   WORKPLACES,
   Workplace,
@@ -36,6 +37,7 @@ import {
   startsAWord,
   upTo,
   wordsOf,
+  tallied,
 } from "./support.ts";
 
 const DAY = 86_400_000;
@@ -99,6 +101,7 @@ const PLACES: readonly Place[] = [
   ["", "Antarctica"],
 ];
 const PAY = [0, 100_000, 180_000, 250_000, 400_000];
+const POSTED = Array.from({ length: 40 }, (_, at) => (at + 1) * DAY + at);
 
 const Job = Schema.Struct({
   company: between(0, 2 * SMALL - 1),
@@ -106,7 +109,7 @@ const Job = Schema.Struct({
   level: Schema.NullOr(Level),
   places: upTo(5, between(0, PLACES.length - 1)),
   posting: Schema.Literals(POSTINGS),
-  postedAtMillis: Schema.NullOr(between(DAY, 120 * DAY)),
+  postedAtMillis: Schema.NullOr(Schema.Literals(POSTED)),
   salary: Schema.NullOr(
     Schema.Struct({
       currency: Schema.Literals(["USD", "EUR", "JPY"]),
@@ -136,7 +139,7 @@ const Key = Schema.Literals([
 
 const Filters = Schema.Struct({
   company: Schema.Literals(["ramp", "linear", "acme-co", "nobody"]),
-  days: between(1, 130),
+  days: Schema.Literals(POSTED_DAYS),
   fn: oneTo(2, JobFunction),
   hide: oneTo(4, Key),
   investors: oneTo(2, InvestorSlug),
@@ -205,25 +208,34 @@ const slugOf = (label = "") => label.toLowerCase().replaceAll(/[^a-z]+/gu, "-");
 
 const located = (
   { places }: Listed,
-  query: JobQuery,
-  listed: readonly string[]
+  picked: readonly string[],
+  menu: readonly string[]
 ) =>
-  query.places.length === 0 ||
-  places.some(
-    (path) =>
-      NAMED_DEPTHS.some((depth) =>
-        query.places.includes(slugOf(path[depth]))
-      ) ||
+  places.some((path) => {
+    const more = `${slugOf(path[1])}.more`;
+    return (
+      NAMED_DEPTHS.some((depth) => picked.includes(slugOf(path[depth]))) ||
       (path[3] !== undefined &&
-        query.places.includes(`${slugOf(path[1])}.more`) &&
-        !listed.includes(slugOf(path[3])))
-  );
+        picked.includes(more) &&
+        menu.includes(more) &&
+        !menu.includes(slugOf(path[3])))
+    );
+  });
+
+const postedWithin = (
+  { postedAtMillis }: Listed,
+  days: number,
+  today: number
+) =>
+  days === 0 ||
+  (postedAtMillis !== null &&
+    epochHour(postedAtMillis) >= today - days * HOURS_PER_DAY);
 
 const matches = (
   job: Listed,
   query: JobQuery,
   today: number,
-  listed: readonly string[]
+  menu: readonly string[]
 ) => {
   const company = companyOf(job);
   const key = jobKey(company.slug, hash32(job.posting));
@@ -231,9 +243,7 @@ const matches = (
     investors.some((investor) => investor.slug === slug)
   );
   return [
-    query.days === 0 ||
-      (job.postedAtMillis !== null &&
-        epochHour(job.postedAtMillis) >= today - query.days * HOURS_PER_DAY),
+    postedWithin(job, query.days, today),
     among(query.workplace, job.workplace),
     among(query.fn, job.fn),
     among(query.level, job.level),
@@ -242,7 +252,7 @@ const matches = (
       known.some((slug) => company.investors.includes(slug)),
     among(query.status, company.status),
     reaches(job, query.minSalary),
-    located(job, query, listed),
+    query.places.length === 0 || located(job, query.places, menu),
     query.only === null || query.only.includes(key),
     !query.hide.includes(key),
     wordsOf(query.q).every((word) =>
@@ -300,12 +310,6 @@ const bestFirst = (expected: readonly Listed[], query: JobQuery) =>
     return otherRank - rank || otherNear - near;
   });
 
-const tallied = <A>(
-  values: readonly A[],
-  jobs: readonly Listed[],
-  has: (job: Listed, value: A) => boolean
-) => values.map((value) => jobs.filter((job) => has(job, value)).length);
-
 const groupedBy = (
   listed: readonly Listed[],
   query: JobQuery,
@@ -320,15 +324,20 @@ const groupedBy = (
   return {
     companies: hiring.length,
     counts: {
+      days: tallied(
+        ["", ...POSTED_DAYS],
+        matching({ ...query, days: 0 }),
+        (job, days) => postedWithin(job, Number(days), today)
+      ),
       fn: tallied(
         FUNCTIONS,
         matching({ ...query, fn: [] }),
         (job, fn) => job.fn === fn
       ),
       investors: tallied(
-        investors,
+        investors.map(({ slug }) => slug),
         matching({ ...query, investors: [] }),
-        (job, { slug }) => companyOf(job).investors.includes(slug)
+        (job, slug) => companyOf(job).investors.includes(slug)
       ),
       level: tallied(
         LEVELS,
@@ -336,9 +345,12 @@ const groupedBy = (
         (job, level) => job.level === level
       ),
       pay: tallied(
-        [0, ...PAY_FLOORS],
+        ["", ...PAY_FLOORS],
         matching({ ...query, minSalary: 0 }),
-        reaches
+        (job, floor) => reaches(job, Number(floor))
+      ),
+      places: tallied(menu, matching({ ...query, places: [] }), (job, slug) =>
+        located(job, [slug], menu)
       ),
       status: tallied(
         STATUSES,
@@ -410,7 +422,7 @@ describe("searchJobs", () => {
     {
       filters: Filters,
       jobs: upTo(130, Job),
-      today: between(0, 140 * HOURS_PER_DAY),
+      today: between(0, 45 * HOURS_PER_DAY),
       used: oneTo(3, Schema.Literals(Struct.keys(Filters.fields))),
     },
     ({ filters, jobs, today, used }) => {
@@ -423,7 +435,7 @@ describe("searchJobs", () => {
     { arbitrary: { runs: 300, size: 130 } }
   );
 
-  it("lists regions, then their countries with 25 jobs, then those countries' cities with 250 and the rest as more cities, busiest first and each job counted once", () => {
+  it("lists regions, then their countries with 25 jobs, then those countries' cities with 250 and the rest as more cities, busiest first, each choice counting once every job it leaves", () => {
     const sf: Place = [
       "Americas",
       "United States",
@@ -464,9 +476,26 @@ describe("searchJobs", () => {
       { name: "Asia-Pacific", parent: -1, slug: "asia-pacific" },
       { name: "Japan", parent: 7, slug: "japan" },
     ]);
+    const counted = {
+      americas: 280,
+      "united-states": 280,
+      "san-francisco-ca": 250,
+      "united-states.more": 150,
+      europe: 274,
+      "united-kingdom": 250,
+      "london-uk": 250,
+      "asia-pacific": 25,
+      japan: 25,
+    };
+    expect(searchJobs(index, ALL_JOBS, 0).counts.places).toStrictEqual(counted);
     expect(
-      searchJobs(index, { ...ALL_JOBS, places: ["united-states.more"] }, 0).jobs
-    ).toBe(150);
+      Object.fromEntries(
+        Struct.keys(counted).map((slug) => [
+          slug,
+          searchJobs(index, { ...ALL_JOBS, places: [slug] }, 0).jobs,
+        ])
+      )
+    ).toStrictEqual(counted);
   });
 
   it("puts a title that holds the words side by side above one that scatters them, whole words above longer ones, a shorter title above a longer, and a match on the company's name last", () => {

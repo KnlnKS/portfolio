@@ -31,3 +31,12 @@ export const wordsOf = (query: string) =>
 
 export const startsAWord = (text: string, word: string) =>
   wordsOf(text).some((own) => own.startsWith(word));
+
+export const tallied = <A extends number | string, Row>(
+  values: readonly A[],
+  rows: readonly Row[],
+  has: (row: Row, value: A) => boolean
+) =>
+  Object.fromEntries(
+    values.map((value) => [value, rows.filter((row) => has(row, value)).length])
+  );

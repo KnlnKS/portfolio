@@ -1,3 +1,4 @@
+import type { Counts } from "@portfolio/core/domain";
 import { searchable } from "@portfolio/core/text";
 import { Choice, ROOT, depthsOf, markDescendants } from "@portfolio/core/tree";
 import { Schema } from "effect";
@@ -17,17 +18,24 @@ const Option = Schema.Struct({
 });
 type Option = typeof Option.Type;
 
+export const counting = (
+  options: readonly Option[],
+  counts: Counts | undefined
+): readonly Option[] =>
+  counts
+    ? options.map((option) => ({ ...option, count: counts[option.slug] ?? 0 }))
+    : options;
+
 export const flat = (
   options: readonly Omit<Option, "parent">[],
-  counts?: readonly number[]
-): readonly Option[] =>
-  options.map((option, at) => ({
-    ...option,
-    ...(counts && { count: counts[at] ?? 0 }),
-    parent: ROOT,
-  }));
+  counts?: Counts
+) =>
+  counting(
+    options.map((option) => ({ ...option, parent: ROOT })),
+    counts
+  );
 
-export const named = (values: readonly string[], counts?: readonly number[]) =>
+export const named = (values: readonly string[], counts?: Counts) =>
   flat(
     values.map((slug) => ({ name: titled(slug), slug })),
     counts

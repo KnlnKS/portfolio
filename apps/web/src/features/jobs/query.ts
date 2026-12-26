@@ -3,6 +3,7 @@ import {
   JobGroups,
   LEVELS,
   PAY_FLOORS,
+  POSTED_DAYS,
   SORTS,
   STATUSES,
   WORKPLACES,
@@ -27,8 +28,6 @@ export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
 }
 
 export const PREF_LISTS = Struct.keys(Prefs.fields);
-
-export const POSTED_DAYS = [30, 7, 3, 1] as const;
 
 const stepOf = <A extends number>(steps: readonly A[], value?: string) =>
   steps.find((step) => `${step}` === value) ?? 0;

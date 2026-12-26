@@ -36,12 +36,14 @@ export const listing = (
 ): JobGroups => ({
   companies: 1,
   counts: {
-    fn: [],
-    investors: [],
-    level: [],
-    pay: [],
-    status: [],
-    workplace: [],
+    days: {},
+    fn: {},
+    investors: {},
+    level: {},
+    pay: {},
+    places: {},
+    status: {},
+    workplace: {},
   },
   groups: [
     {

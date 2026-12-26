@@ -13,6 +13,7 @@ import {
   Level,
   PAGE_SIZE,
   PAY_FLOORS,
+  POSTED_DAYS,
   STATUSES,
   Sort,
   UNSAID_WORKPLACE,
@@ -20,9 +21,21 @@ import {
   Workplace,
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
+import { counted, countedBy, countsOf, wantedIn } from "./facet.ts";
 import { hash32, jobKey, parseJobKey } from "./ids.ts";
-import { investorMasks, investorSlugs, markBacked, sumBacked } from "./mask.ts";
-import { decodePlaces, encodePlaces, locationOf, setsIn } from "./places.ts";
+import {
+  countBacked,
+  investorMasks,
+  investorSlugs,
+  markBacked,
+} from "./mask.ts";
+import {
+  countPlaced,
+  decodePlaces,
+  encodePlaces,
+  locationOf,
+  setsIn,
+} from "./places.ts";
 import type { Place } from "./places.ts";
 import { formatSalary, usdRate } from "./salary.ts";
 import type { Salary } from "./salary.ts";
@@ -50,7 +63,7 @@ import { Choice } from "./tree.ts";
 
 export const JobQuery = Schema.Struct({
   company: Schema.String,
-  days: Schema.Int,
+  days: Schema.Literals([0, ...POSTED_DAYS]),
   fn: Schema.Array(JobFunction),
   hide: Schema.Array(Schema.String),
   investors: Schema.Array(Schema.String),
@@ -296,24 +309,33 @@ interface Facet {
   readonly passing: Uint8Array | undefined;
 }
 
-const wantedIn = <A>(values: readonly A[], selected: readonly A[]) =>
-  selected.length === 0
-    ? undefined
-    : Uint8Array.from([
-        0,
-        ...values.map((value) => Number(selected.includes(value))),
-      ]);
+const postedWithin = (posted: Uint32Array, hour: number) => {
+  const reached = new Uint8Array(posted.length);
+  let steps: number = POSTED_DAYS.length;
+  for (let at = 0; at < posted.length; at += 1) {
+    const age = hour - (posted[at] || -Infinity);
+    while (age > (POSTED_DAYS[steps - 1] ?? Infinity) * HOURS_PER_DAY) {
+      steps -= 1;
+    }
+    if (steps === 0) {
+      break;
+    }
+    reached[at] = steps;
+  }
+  return reached;
+};
 
-const facetsOf = (index: JobIndex, query: JobQuery) => {
-  const ofJob = <A>(
-    codes: Uint8Array,
-    values: readonly A[],
-    selected: readonly A[]
-  ): Facet => ({
-    codes,
-    counts: new Uint32Array(values.length + 1),
-    passing: wantedIn(values, selected),
-  });
+const ofJob = <A>(
+  codes: Uint8Array,
+  values: readonly A[],
+  selected: readonly A[]
+): Facet => ({
+  codes,
+  counts: new Uint32Array(values.length + 1),
+  passing: wantedIn(values, selected),
+});
+
+const facetsOf = (index: JobIndex, query: JobQuery, hour: number) => {
   const ofCompany = (passing: Uint8Array | undefined): Facet => ({
     codes: index.company,
     counts: new Uint32Array(index.companySlug.count),
@@ -321,6 +343,11 @@ const facetsOf = (index: JobIndex, query: JobQuery) => {
   });
   const status = wantedIn(STATUSES, query.status);
   return {
+    days: ofJob(
+      postedWithin(index.posted, hour),
+      POSTED_DAYS,
+      POSTED_DAYS.filter((days) => days <= query.days)
+    ),
     fn: ofJob(index.fn, FUNCTIONS, query.fn),
     investors: ofCompany(
       markBacked(index.meta.investors, index.companyInvestors, query.investors)
@@ -333,6 +360,14 @@ const facetsOf = (index: JobIndex, query: JobQuery) => {
         ? []
         : PAY_FLOORS.filter((floor) => floor >= query.minSalary)
     ),
+    places: {
+      codes: index.location,
+      counts: new Uint32Array(index.places.start.length - 1),
+      passing:
+        query.places.length > 0
+          ? setsIn(index.places, query.places)
+          : undefined,
+    },
     status: ofCompany(
       status && index.companyStatus.map((kind) => status[kind] ?? 0)
     ),
@@ -345,23 +380,12 @@ const tally = ({ codes, counts }: Facet, at: number) => {
   counts[slot] = (counts[slot] ?? 0) + 1;
 };
 
-const counted = (counts: Uint32Array) => [...counts.subarray(1)];
-
-const countedFrom = (counts: Uint32Array) => {
+const countedFrom = (steps: readonly number[], counts: Uint32Array) => {
   const sums = [...counts];
   for (let at = sums.length - 2; at >= 0; at -= 1) {
     sums[at] = (sums[at] ?? 0) + (sums[at + 1] ?? 0);
   }
-  return sums;
-};
-
-const countedBy = (codes: Uint8Array, amounts: Uint32Array, kinds: number) => {
-  const sums = new Uint32Array(kinds + 1);
-  for (const [row, amount] of amounts.entries()) {
-    const slot = codes[row] ?? 0;
-    sums[slot] = (sums[slot] ?? 0) + amount;
-  }
-  return counted(sums);
+  return countsOf(["", ...steps], sums);
 };
 
 const pack = (owner: number, id: number) => owner * 2 ** 32 + id;
@@ -392,10 +416,6 @@ const checksFor = (index: JobIndex, query: JobQuery, words: Words): Check[] => {
   if (query.company) {
     const company = index.companyIndex().get(query.company);
     checks.push((_, owner) => owner === company);
-  }
-  if (query.places.length > 0) {
-    const hits = setsIn(index.places, index.meta.places, query.places);
-    checks.push((at) => hits[index.location[at] ?? 0] === 1);
   }
   if (query.only) {
     const only = packKeys(index, query.only);
@@ -443,11 +463,17 @@ const scoreFor = (
 
 const matched = (
   index: JobIndex,
-  oldest: number | null,
   checks: readonly Check[],
   facets: ReturnType<typeof facetsOf>
 ) => {
-  const ofJobs = [facets.fn, facets.level, facets.pay, facets.workplace];
+  const ofJobs = [
+    facets.days,
+    facets.fn,
+    facets.level,
+    facets.pay,
+    facets.places,
+    facets.workplace,
+  ];
   const ofCompanies = [facets.investors, facets.status];
   const narrowing = [...ofJobs, ...ofCompanies].filter(
     ({ passing }) => passing !== undefined
@@ -458,9 +484,6 @@ const matched = (
   let found = 0;
 
   for (let at = 0; at < index.count; at += 1) {
-    if (oldest !== null && (index.posted[at] || -Infinity) < oldest) {
-      break;
-    }
     const owner = index.company[at] ?? 0;
     if (checks.every((check) => check(at, owner))) {
       let missed: Facet | undefined;
@@ -523,10 +546,9 @@ export const searchJobs = (
   hour: number
 ): JobGroups => {
   const words = wordsIn(index, query);
-  const facets = facetsOf(index, query);
+  const facets = facetsOf(index, query, hour);
   const { hiring, hits, totals } = matched(
     index,
-    query.days > 0 ? hour - query.days * HOURS_PER_DAY : null,
     checksFor(index, query, words),
     facets
   );
@@ -553,20 +575,18 @@ export const searchJobs = (
   return {
     companies: hiring.length,
     counts: {
-      fn: counted(facets.fn.counts),
-      investors: sumBacked(
+      days: countedFrom(POSTED_DAYS, facets.days.counts),
+      fn: counted(FUNCTIONS, facets.fn.counts),
+      investors: countBacked(
         index.meta.investors,
         index.companyInvestors,
         facets.investors.counts
       ),
-      level: counted(facets.level.counts),
-      pay: countedFrom(facets.pay.counts),
-      status: countedBy(
-        index.companyStatus,
-        facets.status.counts,
-        STATUSES.length
-      ),
-      workplace: counted(facets.workplace.counts),
+      level: counted(LEVELS, facets.level.counts),
+      pay: countedFrom(PAY_FLOORS, facets.pay.counts),
+      places: countPlaced(index.places, facets.places.counts),
+      status: countedBy(STATUSES, index.companyStatus, facets.status.counts),
+      workplace: counted(WORKPLACES, facets.workplace.counts),
     },
     groups: page.map((owner, place) => {
       const company = companyAt(index, owner);
