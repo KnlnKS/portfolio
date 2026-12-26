@@ -1,14 +1,11 @@
-import {
-  classifyFunction,
-  namedWorkplace,
-  settledWorkplace,
-} from "@portfolio/core/classify";
 import { UNSAID_WORKPLACE } from "@portfolio/core/domain";
 import type { Workplace } from "@portfolio/core/domain";
+import { classifyFunction } from "@portfolio/core/function";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
 import { oneLine } from "@portfolio/core/text";
+import { namedWorkplace, settledWorkplace } from "@portfolio/core/workplace";
 import { Array, DateTime, Option } from "effect";
 import { decodeHTML } from "entities";
 

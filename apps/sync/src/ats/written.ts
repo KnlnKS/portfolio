@@ -1,4 +1,4 @@
-import { classifyFunction } from "@portfolio/core/classify";
+import { classifyFunction } from "@portfolio/core/function";
 import { oneLine } from "@portfolio/core/text";
 import { load } from "cheerio";
 

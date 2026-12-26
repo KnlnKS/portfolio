@@ -1,6 +1,6 @@
-import { leadPhrase } from "./classify.ts";
 import { LEVELS } from "./domain.ts";
 import type { Level } from "./domain.ts";
+import { leadPhrase } from "./function.ts";
 
 const NAMES_NO_LEVEL: readonly RegExp[] = [
   /\s(?:to|for|supporting)\s(?:the |our )?(?:ceo|c[a-z]{1,3}o|chief|co-?founders?|founders?|president|vp|svp|evp|vice president|head of|general manager|executives?|leadership)\b[^,(|–—]*/gu,

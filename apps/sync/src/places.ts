@@ -1,6 +1,6 @@
-import { classifyWorkplace } from "@portfolio/core/classify";
 import type { Place } from "@portfolio/core/places";
 import { searchable } from "@portfolio/core/text";
+import { classifyWorkplace } from "@portfolio/core/workplace";
 
 import type { Location } from "./ats/connector.ts";
 import {

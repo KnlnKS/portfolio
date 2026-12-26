@@ -1,4 +1,4 @@
-import { classifyWorkplace } from "@portfolio/core/classify";
+import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
