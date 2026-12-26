@@ -1,3 +1,4 @@
+import { expect } from "@effect/vitest";
 import { Effect, Layer, Schema } from "effect";
 import { HttpClient, HttpClientResponse } from "effect/http";
 
@@ -111,4 +112,15 @@ export const memory = () => {
     ),
     written,
   };
+};
+
+export const readEach = (
+  read: (prose: string) => string | undefined,
+  answers: Readonly<Record<string, string | undefined>>
+) => {
+  expect(
+    Object.fromEntries(
+      Object.keys(answers).map((prose) => [prose, read(prose)])
+    )
+  ).toStrictEqual(answers);
 };
