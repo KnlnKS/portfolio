@@ -126,18 +126,36 @@ describe("careers", () => {
     ["Location: Oslo, Norway", "Oslo, Norway"],
     ["Location — Oslo", "Oslo"],
     ["Location</p><p>Oslo", "Oslo"],
-    ["Location and How to Apply", ""],
+    ["Location and How to Apply"],
     ["Location, Hours and Travel</p><p>Location: Oslo", "Oslo"],
-  ] as const)("reads the place in %s", ([text, place]) =>
+    ["Oslo, Norway · Full-time", "Oslo, Norway"],
+    [
+      "Engineering | Oslo or Bergen | Remote",
+      "Engineering",
+      "Oslo or Bergen",
+      "Remote",
+    ],
+    ["Hybrid (Oslo)", "Hybrid", "(Oslo)"],
+    ["Fulltime</p><p>UK</p><p>5 Years", "UK"],
+    ["New Grad</p><p>Spring Internship</p><p>Oslo", "Oslo"],
+    ["Rocket Engineer</p><p>View Open Roles</p><p>Oslo", "Oslo"],
+    ["Rockets fly from Oslo"],
+    ["Rockets Fly High!</p><p>Oslo", "Oslo"],
+    ["Locations Available:</p><p>Oslo", "Oslo"],
+    [
+      "We fly.</p><p>We land.</p><p>We dock.</p><p>We sail.</p><p>We moor.</p><p>Oslo",
+    ],
+    [`${"Rocket ".repeat(13)}Oslo`],
+  ] as const)("reads the place in %s", ([text, ...places]) =>
     Effect.gen(function* placed() {
       const [job] = yield* reading({
         [BOARD]: links("/careers/engineer"),
         [`${CAREERS}/engineer`]: page(
           "Rocket Engineer",
-          `Your role needs years of skills. Apply.</p><p>${text}`
+          `${text}</p><p>Your role needs years of skills. Apply.`
         ),
       });
-      expect(job?.locations).toStrictEqual([{ address: "", name: place }]);
+      expect(job?.locations.map(({ name }) => name)).toStrictEqual(places);
     })
   );
 

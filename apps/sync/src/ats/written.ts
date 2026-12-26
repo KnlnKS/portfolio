@@ -4,8 +4,8 @@ import { load } from "cheerio";
 
 import { textOf } from "../description.ts";
 import { isOpening } from "../openings.ts";
-import { unaddressed } from "./connector.ts";
 import type { Page, Posting } from "./connector.ts";
+import { placesWritten } from "./written-place.ts";
 
 const ROLE =
   /\b(?:\p{L}{2,}(?:er|or|ist|yst|ant|ian|ive)|associate|chief|c[eoftm]o|head|intern|lead|nurse|president|staff|svp|vp)s?\b/iu;
@@ -21,8 +21,6 @@ const SPEAKS_OF_A_JOB = [
   /\bapply(?:ing)?\b|\bapplication\b|\bcv\b|\bresume\b|\brésumé\b/iu,
 ];
 const UNWRITTEN = /\bplaceholder text\b|\blorem ipsum\b/iu;
-const PLACE =
-  /^(?:job )?locations?\s*[:—–-]?\s*(?!,|(?:and|is|type)\b)(\S.{1,80}(?<!:))$/imu;
 const PRINTED_TWICE = /^(.{4,})\1$/u;
 
 interface Written {
@@ -63,7 +61,7 @@ export const jobIn = ({ heading, text }: Written): Told | null =>
   !UNWRITTEN.test(text)
     ? {
         department: "",
-        locations: [unaddressed(PLACE.exec(text)?.[1] ?? "")],
+        locations: placesWritten(heading, text),
         pay: [],
         title: heading,
         workplace: null,
