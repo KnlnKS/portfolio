@@ -180,7 +180,7 @@ describe("yc", () => {
           { name: "San Francisco, CA, United States" },
           { name: "Remote (United States)" },
         ],
-        pay: [{ currency: "USD", max: 180_000, min: 120_000 }],
+        pay: [{ currency: "USD", kind: "yearly", max: 180_000, min: 120_000 }],
         url: `${SITE}/jobs/7`,
       });
     })

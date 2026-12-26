@@ -94,7 +94,7 @@ const top = (...stated: Parameters<typeof annual>) => annual(...stated)[0]?.max;
 describe("annual", () => {
   it("turns pay by the hour, week or month into pay by the year, however the board spells it", () => {
     expect(annual(50, 60, "usd", "per-hour-wage")).toStrictEqual([
-      { currency: "USD", max: 124_800, min: 104_000 },
+      { currency: "USD", kind: "hourly", max: 124_800, min: 104_000 },
     ]);
     expect(top(1000, 2000, "EUR", "WEEKLY")).toBe(104_000);
     expect(top(5000, 6000, "GBP", "1 MONTH")).toBe(72_000);
@@ -104,7 +104,7 @@ describe("annual", () => {
 
   it("takes a rate that would come to more than any rate pays as a year's pay", () => {
     expect(annual(251_000, 310_000, "USD", "Hourly PhD Pay")).toStrictEqual([
-      { currency: "USD", max: 310_000, min: 251_000 },
+      { currency: "USD", kind: "yearly", max: 310_000, min: 251_000 },
     ]);
     expect(top(140_000, 180_000, "USD", "per-month-salary")).toBe(180_000);
     expect(top(240, 240, "USD", "1 HOUR")).toBe(499_200);
@@ -120,7 +120,9 @@ describe("annual", () => {
   });
 
   it("takes a single figure as both ends of the range", () => {
-    const flat = [{ currency: "USD", max: 90_000, min: 90_000 }];
+    const flat = [
+      { currency: "USD", kind: "yearly", max: 90_000, min: 90_000 },
+    ];
     expect(annual(null, 90_000, "USD")).toStrictEqual(flat);
     expect(annual(90_000, undefined, "USD")).toStrictEqual(flat);
   });
@@ -139,22 +141,24 @@ describe("annual", () => {
         "$150,000K - $180,000K",
       ].map(statedPay)
     ).toStrictEqual([
-      [{ currency: "USD", max: 220_000, min: 100_000 }],
-      [{ currency: "USD", max: 200_000, min: 130_000 }],
-      [{ currency: "CAD", max: 160_000, min: 130_000 }],
-      [{ currency: "INR", max: 3_000_000, min: 1_800_000 }],
-      [{ currency: "EUR", max: 84_000, min: 36_000 }],
-      [{ currency: "USD", max: 114_400, min: 62_400 }],
-      [{ currency: "USD", max: 120_000, min: 72_000 }],
-      [{ currency: "USD", max: 30_000, min: 9000 }],
-      [{ currency: "USD", max: 180_000, min: 150_000 }],
+      [{ currency: "USD", kind: "yearly", max: 220_000, min: 100_000 }],
+      [{ currency: "USD", kind: "yearly", max: 200_000, min: 130_000 }],
+      [{ currency: "CAD", kind: "yearly", max: 160_000, min: 130_000 }],
+      [{ currency: "INR", kind: "yearly", max: 3_000_000, min: 1_800_000 }],
+      [{ currency: "EUR", kind: "yearly", max: 84_000, min: 36_000 }],
+      [{ currency: "USD", kind: "hourly", max: 114_400, min: 62_400 }],
+      [{ currency: "USD", kind: "yearly", max: 120_000, min: 72_000 }],
+      [{ currency: "USD", kind: "yearly", max: 30_000, min: 9000 }],
+      [{ currency: "USD", kind: "yearly", max: 180_000, min: 150_000 }],
     ]);
   });
 
   it("reads cents after a comma, and no pay from separators that contradict each other", () => {
     expect(
       written({ high: "62.230,50", low: "49.770,25", sign: "€" })
-    ).toStrictEqual([{ currency: "EUR", max: 62_230.5, min: 49_770.25 }]);
+    ).toStrictEqual([
+      { currency: "EUR", kind: "yearly", max: 62_230.5, min: 49_770.25 },
+    ]);
     expect(
       written({ high: "277,3275.50", low: "213,000", sign: "$" })
     ).toStrictEqual([]);

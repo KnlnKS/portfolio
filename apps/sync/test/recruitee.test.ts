@@ -31,6 +31,7 @@ describe("recruitee", () => {
                   remote: true,
                   salary: {
                     currency: "EUR",
+                    kind: "yearly",
                     max: "5250",
                     min: "3750",
                     period: "month",
@@ -51,7 +52,7 @@ describe("recruitee", () => {
         }))
       ).toStrictEqual([
         {
-          pay: [{ currency: "EUR", max: 63_000, min: 45_000 }],
+          pay: [{ currency: "EUR", kind: "yearly", max: 63_000, min: 45_000 }],
           places: ["Amsterdam, Netherlands", "Berlin, Germany"],
           workplace: "hybrid",
         },

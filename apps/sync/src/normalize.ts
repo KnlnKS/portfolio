@@ -16,7 +16,7 @@ import type { Location, Pay, Posting } from "./ats/connector.ts";
 import { describedCountry } from "./described-country.ts";
 import { describedPay } from "./described-pay.ts";
 import { plainText } from "./description.ts";
-import { salaryOf } from "./pay.ts";
+import { casually, salaryOf } from "./pay.ts";
 import type { Located } from "./places.ts";
 
 const PLACEHOLDER =
@@ -81,7 +81,11 @@ export const prepare = (
         department,
         fn: classifyFunction(title, oneLine(posting.team ?? ""), department),
         level,
-        pay: posting.pay.length > 0 ? posting.pay : describedPay(description),
+        pay: casually(
+          posting.pay.length > 0 ? posting.pay : describedPay(description),
+          title,
+          description
+        ),
         postedAtMillis: postedBy(posting.postedAt, now),
         posting: posting.id,
         title,

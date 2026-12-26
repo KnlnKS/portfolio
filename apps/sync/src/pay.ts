@@ -36,6 +36,15 @@ const TOTAL =
   /\b(?:on[- ]target|ote|total (?:annual|cash|comp\w*|earnings|on|pay)|target(?:ed)? (?:cash|earnings|variable))\b/iu;
 const EXTRA = /\b(?:bonus|commissions?|equity|sign-?on|variable)\b/iu;
 const BASE = /\b(?:base|salary)\b/iu;
+const NOT_ALL_YEAR = String.raw`(?:part[- ]?time|per[- ]diem|prn|1099|contract(?:or)?(?! (?:manag|admin|specialist|manufact))|seasonal|temp(?:orary)?|on[- ]call|casual|fixed[- ]term|freelance|locums?|substitute)\b`;
+const NAMED_CASUAL = new RegExp(
+  String.raw`^(?!.*\bfull[- ]?time\b).*\b${NOT_ALL_YEAR}`,
+  "iu"
+);
+const DESCRIBED_CASUAL = new RegExp(
+  String.raw`\b(?:(?:type|status|schedule|classification)\s?[:–-]\s?${NOT_ALL_YEAR}(?![^.\n]{0,20}\bfull\b)|(?:1099|independent contractor) (?:position|role|opportunity|basis))`,
+  "iu"
+);
 const ELSEWHERE =
   /\b(?:ex|except|excluding|non|not in|other|outside(?: of)?)\b[^);]*/giu;
 const ALSO_CALLED: Readonly<Record<string, string>> = {
@@ -84,6 +93,7 @@ const repaired = (pay: Pay): Pay => {
 };
 
 const isAMonthsPay = (pay: Pay, currencies: readonly string[]) =>
+  pay.kind === "yearly" &&
   PAID_MORE_THAN_THAT_A_YEAR.has(pay.currency) &&
   currencies.includes(pay.currency) &&
   worth(pay) >= LOWEST_MONTHLY_PAY_USD &&
@@ -142,13 +152,15 @@ const spanning = (pay: readonly Pay[]): Salary | null => {
     return null;
   }
   const alike = pay.filter(
-    ({ currency, max }) =>
+    ({ currency, kind, max }) =>
       currency === first.currency &&
+      kind === first.kind &&
       max * MOST_ALIKE_DIFFER >= first.max &&
       max <= first.max * MOST_ALIKE_DIFFER
   );
   return {
     currency: first.currency,
+    kind: first.kind,
     max: Math.max(...alike.map(({ max }) => max)),
     min: Math.min(...alike.map(({ min }) => min)),
   };
@@ -157,6 +169,20 @@ const spanning = (pay: readonly Pay[]): Salary | null => {
 const dollarOf = ({ max }: Pay, currencies: readonly string[]) =>
   DOLLARS.find((code) => currencies.includes(code)) ??
   (currencies.includes(PESO) && max >= FEWEST_PESOS_A_YEAR ? PESO : "USD");
+
+export const casually = (
+  pay: readonly Pay[],
+  title: string,
+  description: string
+): readonly Pay[] =>
+  pay.map((one) =>
+    one.kind === "hourly" &&
+    (NAMED_CASUAL.test(title) ||
+      NAMED_CASUAL.test(one.label ?? "") ||
+      DESCRIBED_CASUAL.test(description))
+      ? { ...one, kind: "casual" }
+      : one
+  );
 
 export const salaryOf = (
   stated: readonly Pay[],

@@ -13,7 +13,6 @@ import { statusOf } from "../src/ui/page.ts";
 import { found, site } from "./support.ts";
 
 const overview = {
-  currencies: [],
   investors: [
     {
       domain: "sequoiacap.com",
@@ -22,6 +21,7 @@ const overview = {
       slug: "sequoia",
     },
   ],
+  payUnits: [],
   places: [{ name: "London", parent: ROOT, slug: "london" }],
 };
 

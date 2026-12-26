@@ -39,12 +39,22 @@ export const code = <A>(values: readonly A[], value: A | null) =>
 export const uncode = <A>(values: readonly A[], stored: number | undefined) =>
   values[(stored ?? 0) - 1] ?? null;
 
-export const dictionary = () => {
-  const ids = new Map<string, number>();
+export const dictionary = <A = string>(
+  keyOf: (value: A) => unknown = (value) => value
+) => {
+  const ids = new Map<unknown, number>();
+  const values: A[] = [];
   return {
-    id: (value: string) =>
-      ids.get(value) ?? ids.set(value, ids.size).get(value) ?? 0,
-    values: () => [...ids.keys()],
+    id: (value: A) => {
+      const key = keyOf(value);
+      const id = ids.get(key) ?? values.length;
+      if (id === values.length) {
+        ids.set(key, id);
+        values.push(value);
+      }
+      return id;
+    },
+    values,
   };
 };
 

@@ -27,6 +27,7 @@
 ## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
 
 - A job's age is worded from the hour posted: a written UTC date read as tomorrow's west of Greenwich in the evening.
+- Pay by the hour is shown as a rate, and compared by what 2,080 hours come to. That is not a year's pay for a part-time, per diem, 1099, contract or seasonal job: 1,876 of 8,099 hourly jobs, mostly by title (Marathon Health's PRN nurses, gopuff's seasonal shops, Loula's 122 doulas at $100–134 an hour, who topped the salary sort as $208–279k). They show the rate and count as stating no pay when filtered or sorted (December 2026).
 - USD conversion is rough and only compares salaries. Its rates were last set on 26 December 2026; the ones before had drifted by up to an eighth. A currency without a rate is worth nothing, so its jobs sort last and pass any ceiling.
 - U+0130 (İ) is the one BMP character whose lowercase is longer, so it is folded before storing to keep `toLowerCase()` aligned with column offsets.
 

@@ -33,9 +33,9 @@ describe("breezy", () => {
         ].map((salary) => position({ salary }))
       );
       expect(postings.map((posting) => posting.pay)).toStrictEqual([
-        [{ currency: "EUR", max: 105_000, min: 85_000 }],
-        [{ currency: "USD", max: 24_000, min: 24_000 }],
-        [{ currency: "AUD", max: 114_400, min: 114_400 }],
+        [{ currency: "EUR", kind: "yearly", max: 105_000, min: 85_000 }],
+        [{ currency: "USD", kind: "yearly", max: 24_000, min: 24_000 }],
+        [{ currency: "AUD", kind: "hourly", max: 114_400, min: 114_400 }],
         [],
       ]);
     })

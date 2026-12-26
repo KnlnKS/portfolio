@@ -55,7 +55,7 @@ describe("leapsome", () => {
       expect(read).toMatchObject({
         description: "<p>Our mission</p><p>The role</p><p>Apply</p>",
         locations: [{ address: "Toronto, Ontario, CA", name: "Toronto" }],
-        pay: [{ currency: "CAD", max: 127_000, min: 97_000 }],
+        pay: [{ currency: "CAD", kind: "yearly", max: 127_000, min: 97_000 }],
         url: "https://jobs.leapsome.com/acme/jobs/people-partner-2",
         workplace: "hybrid",
       });

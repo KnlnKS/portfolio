@@ -98,7 +98,7 @@ describe("workable", () => {
         postings.map(({ pay, workplace }) => ({ pay, workplace }))
       ).toStrictEqual([
         {
-          pay: [{ currency: "EUR", max: 80_000, min: 60_000 }],
+          pay: [{ currency: "EUR", kind: "yearly", max: 80_000, min: 60_000 }],
           workplace: "hybrid",
         },
         { pay: [], workplace: "onsite" },

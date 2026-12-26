@@ -1,5 +1,10 @@
 import { Workplace } from "@portfolio/core/domain";
-import { CURRENCY_SYMBOLS, Salary, usdRate } from "@portfolio/core/salary";
+import {
+  CURRENCY_SYMBOLS,
+  HOURS_A_YEAR,
+  Salary,
+  usdRate,
+} from "@portfolio/core/salary";
 import { Array as Arr, Clock, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
@@ -172,7 +177,6 @@ export const linked = (...patterns: readonly string[]) => {
   ];
 };
 
-const HOURS_A_YEAR = 2080;
 const RATES = [
   ["hour", HOURS_A_YEAR],
   ["week", 52],
@@ -201,7 +205,14 @@ export const annual = (
   }
   const code = currency.toUpperCase();
   const times = timesAYear(period ?? "", high, usdRate(code));
-  return [{ currency: code, max: high * times, min: (min ?? high) * times }];
+  return [
+    {
+      currency: code,
+      kind: times === HOURS_A_YEAR ? "hourly" : "yearly",
+      max: high * times,
+      min: (min ?? high) * times,
+    },
+  ];
 };
 
 const CURRENCIES: Readonly<Record<string, string>> = {

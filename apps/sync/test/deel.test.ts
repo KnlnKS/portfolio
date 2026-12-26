@@ -52,7 +52,7 @@ describe("deel", () => {
         {
           id: JOB,
           locations: [{ address: "", name: "Remote" }],
-          pay: [{ currency: "GBP", max: 90_000, min: 70_000 }],
+          pay: [{ currency: "GBP", kind: "yearly", max: 90_000, min: 70_000 }],
         },
       ]);
     })
