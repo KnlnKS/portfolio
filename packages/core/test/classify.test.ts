@@ -1,11 +1,21 @@
 import { describe, expect, it } from "@effect/vitest";
+import { Schema } from "effect";
 
 import {
   classifyFunction,
   classifyWorkplace,
   describedWorkplace,
+  namedWorkplace,
   settledWorkplace,
 } from "../src/classify.ts";
+
+const WEEKDAYS = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+] as const;
 
 describe("classifyFunction", () => {
   it.each([
@@ -353,6 +363,44 @@ describe("describedWorkplace", () => {
     ).toStrictEqual(Array.from({ length: 16 }, () => "hybrid"));
   });
 
+  it.prop(
+    "reads two to four weekdays in the office as hybrid, however they are listed, and all five as no hybrid week",
+    {
+      days: Schema.Array(Schema.Literals(WEEKDAYS)).check(
+        Schema.isMinLength(2),
+        Schema.isUnique()
+      ),
+      joined: Schema.Literals([", ", "/", " & ", " and ", ", and "]),
+      letters: Schema.Literals([3, 9]),
+      sentence: Schema.Literals([
+        "We are in the office on _.",
+        "In person _ in Boston",
+        "We work _ in our SoHo office.",
+        "Schedule: _ onsite",
+      ]),
+    },
+    ({ days, joined, letters, sentence }) => {
+      const listed = days.map((day) => day.slice(0, letters)).join(joined);
+      expect(describedWorkplace(sentence.replace("_", listed))).toBe(
+        days.length < WEEKDAYS.length ? "hybrid" : null
+      );
+    }
+  );
+
+  it("reads a span of weekdays in the office as hybrid unless it is the whole week, a shift or lunch", () => {
+    expect(
+      [
+        "Based in our London office Monday to Thursday",
+        "In office: Tue\u2013Thurs",
+        "We spend at least half of our time each quarter in the office.",
+        "On-site hours: Monday through Friday",
+        "On site Monday - Thursday, 6:00am to 4:30pm",
+        "On-site Wednesday, Thursday, Friday, Saturday",
+        "Dinner in the office Monday - Thursday",
+      ].map(describedWorkplace)
+    ).toStrictEqual(["hybrid", "hybrid", "hybrid", null, null, null, null]);
+  });
+
   it("reads five days or more in the office as on-site", () => {
     expect(
       [
@@ -442,5 +490,20 @@ describe("classifyWorkplace", () => {
         "Homewood, AL",
       ].map(classifyWorkplace)
     ).toStrictEqual(["remote", "remote", "remote", "remote", null, null]);
+  });
+});
+
+describe("namedWorkplace", () => {
+  it("takes the places' word over the title's, unless the title notes a hybrid job or splits its week", () => {
+    expect(
+      [
+        ["Manager, Remote Rider Assistance", "Ann Arbor, MI - Onsite"],
+        ["Product Director (Hybrid Casual)", "Remote Europe"],
+        ["Analyst I (Hybrid, Austin)", "USA - Remote"],
+        ["Account Executive - Hybrid", "Remote (United States)"],
+        ["Family Physician - 4 days in clinic, 1 day remote", "Boston, MA"],
+        ["Zero Day Engineer", "Austin, TX"],
+      ].map(([title = "", places = ""]) => namedWorkplace(title, places))
+    ).toStrictEqual(["onsite", "remote", "hybrid", "hybrid", "hybrid", null]);
   });
 });

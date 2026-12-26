@@ -1,6 +1,6 @@
 import {
   classifyFunction,
-  classifyWorkplace,
+  namedWorkplace,
   settledWorkplace,
 } from "@portfolio/core/classify";
 import { UNSAID_WORKPLACE } from "@portfolio/core/domain";
@@ -88,10 +88,10 @@ export const prepare = (
         url: posting.url,
         workplace: settledWorkplace(
           posting.workplace ??
-            classifyWorkplace(
+            namedWorkplace(
+              title,
               posting.locations.map(({ name }) => name).join(" ")
-            ) ??
-            classifyWorkplace(title),
+            ),
           description
         ),
       };

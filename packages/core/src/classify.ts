@@ -336,6 +336,9 @@ const A_WEEK = String.raw`(?: ?/ ?| (?:in )?(?:a |per |each |every )?)?(?:week(?
 const PRESENT = String.raw`(?:\b(?:in|at|from|on)[- ](?:the |our |an? |your )?(?:[\w'’-]+ ){0,3}(?:offices?|hub|site|hq|headquarters|person)|\bonsite)\b`;
 const PLACE_OF_WORK = String.raw`\b(?:offices?|on-?site|in[- ]person|hub|hq|headquarters)\b`;
 const NOT_A_PERK = String.raw`(?<!\b(?:lunch|dinner|meal|snack|breakfast|cater|travel|trial|interview)[^.\n]{0,80})`;
+const WEEKDAY = String.raw`(?:mon|tues?|wed(?:nes)?|thu(?:rs?)?|fri)(?:days?\b|\b\.?)`;
+const NEXT_WEEKDAY = String.raw`(?: ?(?:,|&|/|-|–|—|\+)(?: (?:and|&|or))? ?| (?:and|or|to|through|thru) )`;
+const SOME_WEEKDAYS = String.raw`\b(?=[mtwf])(?<!${WEEKDAY}${NEXT_WEEKDAY})(?!mon\w*\.? ?(?:-|–|—|to|through|thru) ?fri)${WEEKDAY}(?:${NEXT_WEEKDAY}${WEEKDAY}){1,3}(?!${NEXT_WEEKDAY}(?:${WEEKDAY}|s(?:at|un)))(?![^.\n]{0,12}\d ?(?:[ap]\.?m|:))`;
 
 const NOT_A_MONTH = String.raw`(?! (?:a|per|each|every) (?:month|quarter|year)| interview)`;
 
@@ -344,7 +347,7 @@ const attending = (days: string) => [
   String.raw`${days}(?<!\b(?:one|1)-day)${NOT_A_PERK} (?:of )?(?:work(?:ing)? )?${PRESENT}${NOT_A_MONTH}`,
 ];
 const attended = (days: string) =>
-  String.raw`${PLACE_OF_WORK}[^.\n]{0,40}${days}${A_WEEK}${NOT_A_PERK}`;
+  String.raw`${PLACE_OF_WORK}[^.\n]{0,40}${days}${NOT_A_PERK}`;
 
 const NOT_A_MIX = String.raw`(?!,?:? (?:(?:that|which) (?:blend|bridge|combine|mix|sit|span)|(?:blend|bridg|combin|spann)ing|at the (?:seam|intersection)|across|equal|half|part ))`;
 
@@ -379,7 +382,7 @@ const SAID: Phrases = [
       String.raw`\b(?:fully|100%) ${SITE}\b`,
       ...attending(EVERY_DAY),
       String.raw`${PLACE_OF_WORK},? ${EVERY_DAY}${NOT_A_MONTH}`,
-      attended(EVERY_DAY),
+      attended(`${EVERY_DAY}${A_WEEK}`),
     ],
   ],
   [
@@ -391,6 +394,9 @@ const SAID: Phrases = [
       String.raw`\b${ROLE}(?: is|:)? (?:\w+ ){0,2}hybrid(?= ?(?:[.,;:(/|–-]|(?:and|at|based|from|in|or|out|with|work)\b|$))`,
       String.raw`(?:[(:|·] ?|[–—-] |\n|^)hybrid\b(?!-(?!based)|(?:,? (?:& )?|/)(?:multi|cloud|on-prem|edge)| (?!(?:in|at|from|based|out of)\b)[a-z])`,
       ...attending(SOME_DAYS),
+      attended(SOME_WEEKDAYS),
+      String.raw`${SOME_WEEKDAYS}${NOT_A_PERK}[^.\n]{0,40}${PRESENT}`,
+      String.raw`\b(?:half|[2-8]0 ?%\)?) of (?:our|their|your) time\b[^.\n]{0,40}\bin (?:the |our |an )?office\b`,
       String.raw`${SOME_DAYS}(?:${A_WEEK})? (?:of )?(?:work(?:ing)?[ -])?(?:from home|wfh)\b${NOT_A_MONTH}`,
       String.raw`${SOME_DAYS}(?:${A_WEEK} remote(?:ly)?\b| (?:of )?remote(?:ly)?(?: work)?${A_WEEK})`,
     ],
@@ -412,7 +418,7 @@ const SAID: Phrases = [
       String.raw`(?<!\bremote(?: and| or|/| /) ?)\bhybrid (?:work(?:place|ing)?\b(?!-| (?:options?|opportunit|flexib|workforce|can|may))|(?:policy|(?:in-office )?schedules?|set-?up|arrangements?|basis|office|way of working)\b)`,
       String.raw`\b(?:in|on|with|offers?|our|follows?) (?:a |our )?hybrid model\b(?! (?:of|serving|combining))|\bhybrid model based\b`,
       String.raw`\bhybrides? arbeit|\b(?:travail|mode|poste|calendrier|organisation) hybride\b`,
-      attended(SOME_DAYS),
+      attended(`${SOME_DAYS}${A_WEEK}`),
     ],
   ],
   ["remote", [String.raw`\b(?:based|or) remotely (?:with)?in\b`]],
@@ -453,9 +459,14 @@ export const settledWorkplace = (
 const NAMES_NO_WORKPLACE =
   /\b(?:remote|hybrid|distributed) (?:sensing|cloud|systems?|computing|storage|ledgers?|generation|energy|teleoperation)\b/gu;
 
+const SPLIT_WEEK = new RegExp(
+  String.raw`${SOME_DAYS}(?:${A_WEEK})? (?:in|on)[- ]`,
+  "u"
+);
+
 export const classifyWorkplace = (text: string): Workplace | null => {
   const lower = text.toLowerCase().replaceAll(NAMES_NO_WORKPLACE, "");
-  if (lower.includes("hybrid")) {
+  if (lower.includes("hybrid") || SPLIT_WEEK.test(lower)) {
     return "hybrid";
   }
   if (/\bremote\b|works? from home|\bhome office\b|distributed/u.test(lower)) {
@@ -463,3 +474,10 @@ export const classifyWorkplace = (text: string): Workplace | null => {
   }
   return /\b(?:on[-_ ]?site|in[- ]office)\b/u.test(lower) ? "onsite" : null;
 };
+
+const NOTED_HYBRID = /(?:[(,]|\s[-–—])\s*hybrid(?=\s*(?:[),–—-]|$))/iu;
+
+export const namedWorkplace = (title: string, locations: string) =>
+  NOTED_HYBRID.test(title)
+    ? "hybrid"
+    : (classifyWorkplace(locations) ?? classifyWorkplace(title));
