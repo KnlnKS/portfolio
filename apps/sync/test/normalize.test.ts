@@ -135,6 +135,12 @@ describe("normalize", () => {
     );
   });
 
+  it("reads a title a board escaped as the title it stands for", () => {
+    expect(normalized({ title: "R&amp;D Lead &#8211; EMEA" })?.title).toBe(
+      "R&D Lead – EMEA"
+    );
+  });
+
   it("dates a posting only by what its board says, and never after now", () => {
     expect(
       [undefined, "not a date", "1970-01-01T05:00:00Z", 1e12].map(

@@ -10,6 +10,7 @@ import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
 import { oneLine } from "@portfolio/core/text";
 import { Array, DateTime, Option } from "effect";
+import { decodeHTML } from "entities";
 
 import { unaddressed } from "./ats/connector.ts";
 import type { Location, Pay, Posting } from "./ats/connector.ts";
@@ -74,7 +75,7 @@ export const prepare = (
   const read = postings.map((posting) => ({
     description: plainText(posting.description),
     posting,
-    title: oneLine(posting.title).replaceAll(COPIED, ""),
+    title: oneLine(decodeHTML(posting.title)).replaceAll(COPIED, ""),
   }));
   return Array.zipWith(
     read,
