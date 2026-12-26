@@ -1,6 +1,6 @@
 import { Effect, Schema } from "effect";
 
-import { capture, fetchJson, fetchText, maybe, parseJson } from "../http.ts";
+import { fetchJson, inlined, maybe } from "../http.ts";
 import { incremental, matches, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -55,10 +55,7 @@ export const ukg: AtsConnector = {
       ),
     Effect.fnUntraced(function* detail(board, job) {
       const url = `https://${board}/OpportunityDetail?opportunityId=${job.id}`;
-      const { Description } = yield* fetchText(url).pipe(
-        Effect.flatMap((html) => capture(url, html, OPPORTUNITY)),
-        Effect.flatMap(parseJson(url, Opportunity))
-      );
+      const { Description } = yield* inlined(url, OPPORTUNITY, Opportunity);
       return {
         department: job.JobCategoryName ?? "",
         description: Description ?? "",

@@ -16,7 +16,7 @@ const page = (from: number, to: number, total: number) => `
   </div>`;
 
 const JOB_PAGE = `
-  <script type="application/ld+json">{"datePosted": "2026-11-05"}</script>
+  <script type="application/ld+json">{"@type": "JobPosting", "datePosted": "2026-11-05"}</script>
   <h2 class="jv-header">
     Account Executive
   </h2>

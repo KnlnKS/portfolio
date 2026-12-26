@@ -11,11 +11,11 @@ import {
   unaddressed,
 } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { jobPostingsIn } from "./structured.ts";
 
 const HOST = "https://jobs.jobvite.com";
 const JOBS_A_PAGE = 50;
 const TOTAL = /jv-pagination-text">\s*\d+-\d+ of (\d+)/u;
-const POSTED = /"datePosted":\s*"([^"]+)"/u;
 
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const site = `${HOST}/${board}/`;
@@ -47,7 +47,7 @@ export const jobvite: AtsConnector = {
         id,
         locations: places.map((place) => unaddressed(place)),
         pay: [],
-        postedAt: POSTED.exec(html)?.[1],
+        postedAt: jobPostingsIn(html)[0]?.datePosted,
         title: oneLine($(".jv-header").first().text()),
         url,
         workplace: null,
