@@ -32,6 +32,7 @@ export const Ats = Schema.Literals([
   "leapsome",
   "recruitee",
   "teamtailor",
+  "careers",
   "yc",
 ]);
 export type Ats = typeof Ats.Type;
@@ -81,12 +82,18 @@ export const Posting = Schema.Struct({
 });
 export type Posting = typeof Posting.Type;
 
+export interface Page {
+  readonly html: string;
+  readonly url: string;
+}
+
 export interface AtsConnector {
   readonly ats: Ats;
   readonly backup?: true;
   readonly keepsLast?: true;
   readonly readWithin?: `${number} minutes`;
   readonly find: (html: string) => readonly string[];
+  readonly listedOn?: (page: Page) => number;
   readonly leads?: (html: string) => readonly string[];
   readonly vouching?: (
     board: string

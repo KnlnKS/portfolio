@@ -1,8 +1,9 @@
 import { ashby } from "./ashby.ts";
 import { bamboohr } from "./bamboohr.ts";
 import { breezy } from "./breezy.ts";
+import { careers } from "./careers.ts";
 import { comeet } from "./comeet.ts";
-import type { Ats, AtsConnector } from "./connector.ts";
+import type { Ats, AtsConnector, BoardRef } from "./connector.ts";
 import { deel } from "./deel.ts";
 import { dover } from "./dover.ts";
 import { gem } from "./gem.ts";
@@ -24,6 +25,7 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   ashby,
   bamboohr,
   breezy,
+  careers,
   comeet,
   deel,
   dover,
@@ -42,3 +44,5 @@ export const connectors: Readonly<Record<Ats, AtsConnector>> = {
   workday,
   yc,
 };
+
+export const isBackup = ({ ats }: BoardRef) => connectors[ats].backup === true;

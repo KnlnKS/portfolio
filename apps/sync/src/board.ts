@@ -3,7 +3,7 @@ import { Context, Effect, Fiber, Layer, Result, Semaphore } from "effect";
 
 import type { BoardRef } from "./ats/connector.ts";
 import { detect, hinted } from "./ats/detect.ts";
-import { connectors } from "./ats/registry.ts";
+import { connectors, isBackup } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
 import { broken, isMissing, sourceFailure } from "./http.ts";
 import type { SourceError } from "./http.ts";
@@ -82,8 +82,6 @@ const daysSinceItsTurn = (domain: string, today: number) =>
 
 export const isDue = (searched: number | null, today: number, domain: string) =>
   searched === null || today - searched > daysSinceItsTurn(domain, today);
-
-const isBackup = ({ ats }: BoardRef) => connectors[ats].backup === true;
 
 const ownAndBackups = (boards: readonly BoardRef[]) =>
   [boards.filter((ref) => !isBackup(ref)), boards.filter(isBackup)] as const;

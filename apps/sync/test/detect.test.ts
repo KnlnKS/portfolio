@@ -403,7 +403,7 @@ describe("detect", () => {
       });
       expect(yield* naming("one", "two", "three", "four")).toStrictEqual({
         boards: [],
-        guessed: true,
+        guessed: false,
       });
       expect(
         yield* naming("one", "two", "three", "four", "acme")
@@ -429,7 +429,7 @@ describe("detect", () => {
   it.effect("guesses a board only when its owner is the company", () =>
     Effect.gen(function* guessed() {
       const found = { boards: ["ashby:acme"], guessed: true };
-      const nothing = { boards: [], guessed: true };
+      const nothing = { boards: [], guessed: false };
       expect(yield* ashby("https://careers.acme.com/")).toStrictEqual(found);
       expect(yield* ashby("https://notacme.com/")).toStrictEqual(nothing);
       expect(yield* ashby("https://acme.com.example.org/")).toStrictEqual(
@@ -443,7 +443,7 @@ describe("detect", () => {
     () =>
       Effect.gen(function* named() {
         const found = { boards: ["greenhouse:acme"], guessed: true };
-        const nothing = { boards: [], guessed: true };
+        const nothing = { boards: [], guessed: false };
         expect(yield* greenhouse({})).toStrictEqual(nothing);
         expect(
           yield* greenhouse({
@@ -538,7 +538,7 @@ describe("detect", () => {
           }
         )
       );
-      expect(found).toStrictEqual({ boards: [], guessed: true });
+      expect(found).toStrictEqual({ boards: [], guessed: false });
     })
   );
 
@@ -595,7 +595,7 @@ describe("detect", () => {
           [HOME]: link("/careers"),
         })
       );
-      expect(found).toStrictEqual({ boards: [], guessed: true });
+      expect(found).toStrictEqual({ boards: [], guessed: false });
     })
   );
 
@@ -619,6 +619,49 @@ describe("detect", () => {
           "https://apply.workable.com/j/1A",
           "https://boards.greenhouse.io/embed/job_app?token=3",
         ]);
+      })
+  );
+
+  it.effect(
+    "takes the company's own pages that list jobs, most first, only when no other board is found or guessed",
+    () =>
+      Effect.gen(function* listing() {
+        const roles = (...slugs: readonly string[]) =>
+          slugs.map((slug) => link(`/careers/${slug}`)).join("");
+        const pages = {
+          [HOME]: `${link("/careers")}${roles("pilot")}${link("https://elsewhere.com/jobs")}`,
+          [CAREERS]: roles("pilot", "welder"),
+          "https://acme.com/careers/pilot": roles("welder"),
+          "https://elsewhere.com/jobs": roles("a", "b", "c"),
+        };
+        expect(yield* detected(site(pages))).toStrictEqual({
+          boards: [
+            `careers:${CAREERS}`,
+            `careers:${HOME}`,
+            "careers:https://acme.com/careers/pilot",
+          ],
+          guessed: false,
+        });
+        expect(
+          yield* detected(
+            site({
+              ...pages,
+              [HOME]: `${pages[HOME]}<a href="https://www.ycombinator.com/companies/acme/jobs">Jobs</a>`,
+            })
+          )
+        ).toMatchObject({
+          boards: [
+            "yc:acme",
+            `careers:${CAREERS}`,
+            `careers:${HOME}`,
+            expect.any(String),
+          ],
+        });
+        expect(
+          yield* detected(
+            site({ ...pages, [CAREERS]: roles("pilot") + lever("acme") })
+          )
+        ).toStrictEqual({ boards: ["lever:acme"], guessed: false });
       })
   );
 });

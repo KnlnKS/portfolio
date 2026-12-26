@@ -1,0 +1,55 @@
+import { classifyFunction } from "@portfolio/core/classify";
+import { oneLine } from "@portfolio/core/text";
+import { load } from "cheerio";
+
+import { textOf } from "../description.ts";
+import { unaddressed } from "./connector.ts";
+import type { Page, Posting } from "./connector.ts";
+
+const ROLE =
+  /\b(?:\p{L}{2,}(?:er|or|ist|yst|ant|ian|ive)|associate|chief|c[eoftm]o|head|intern|lead|nurse|president|staff|svp|vp)s?\b/iu;
+const NOT_A_TITLE =
+  /^(?:become|find|get|hire|how|learn|meet|what|why)\b|[!?]/iu;
+const LONGEST_TITLE = 100;
+const SPEAKS_OF_A_JOB = [
+  /responsibilit|\b(?:the|your) (?:mission|role|tasks)\b|\bwhat you(?:['’]ll| will)\b|\byou(?:['’]ll| will) (?:be|build|lead|own|work)\b|\bday[- ]to[- ]day\b/iu,
+  /requirement|qualification|\bwho you are\b|\byou have\b|\byour profile\b|\blooking for\b|\byears\b|\bmust[- ]have|\bnice to have\b|\bskills\b/iu,
+  /\bapply(?:ing)?\b|\bapplication\b|\bcv\b|\bresume\b|\brésumé\b/iu,
+];
+const PLACE = /^(?:job )?locations?\s*:?\s*(\S.{1,80}(?<!:))$/imu;
+
+interface Written {
+  readonly heading: string;
+  readonly text: string;
+}
+
+export const writtenOn = ({ html }: Page): Written => {
+  const $ = load(html);
+  const heading = ["h1", "h2, h3"]
+    .map((level) => oneLine($(level).first().text()))
+    .find(Boolean);
+  $("nav, header, footer").remove();
+  return {
+    heading: heading ?? "",
+    text: textOf($.root().contents().toArray()),
+  };
+};
+
+export type Told = Omit<Posting, "description" | "id" | "url">;
+
+const isRole = (title: string) =>
+  title.length <= LONGEST_TITLE &&
+  ROLE.test(title) &&
+  !NOT_A_TITLE.test(title) &&
+  classifyFunction(title) !== null;
+
+export const jobIn = ({ heading, text }: Written): Told | null =>
+  isRole(heading) && SPEAKS_OF_A_JOB.every((said) => said.test(text))
+    ? {
+        department: "",
+        locations: [unaddressed(PLACE.exec(text)?.[1] ?? "")],
+        pay: [],
+        title: heading,
+        workplace: null,
+      }
+    : null;
