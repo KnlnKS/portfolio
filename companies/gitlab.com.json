@@ -7,10 +7,10 @@
     "general-catalyst",
     "y-combinator",
     "coatue",
-    "gv",
     "iconiq",
     "tiger-global",
-    "khosla-ventures"
+    "khosla-ventures",
+    "gv"
   ],
   "override": {
     "board": {

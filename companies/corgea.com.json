@@ -1,7 +1,7 @@
 {
   "name": "Corgea",
   "status": "private",
-  "description": "Corgea finds, and fixes insecure code and packages autonomously.",
+  "description": "Finds, validates, and fixes vulnerabilities in code and packages",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"

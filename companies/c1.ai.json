@@ -1,11 +1,10 @@
 {
   "name": "ConductorOne",
-  "status": "acquired",
+  "status": "private",
   "description": "Cloud permission management and governance",
   "describedBy": "accel",
   "investors": [
-    "accel",
-    "felicis"
+    "accel"
   ],
   "override": {
     "board": {
