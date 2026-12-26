@@ -5,13 +5,9 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "board": {
-    "ats": "workable",
-    "board": "157387"
-  },
-  "searched": "2026-12-17",
   "override": {
     "fallback": "acquired",
-    "why": "Rokt bought mParticle; mparticle.com now redirects to the Rokt mParticle product page on rokt.com."
+    "board": null,
+    "why": "Rokt bought mParticle; mparticle.com now redirects to the Rokt mParticle product page on rokt.com. The Workable board 157387 is Rokt's, which is listed itself."
   }
 }

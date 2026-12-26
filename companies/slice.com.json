@@ -7,10 +7,8 @@
   "investors": [
     "lightspeed"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "slice"
-  },
-  "guessed": true,
-  "searched": "2026-12-20"
+  "override": {
+    "board": null,
+    "why": "The Greenhouse board slice belongs to the pizza-ordering Slice (slice.careers), not to this shopping app, which Rakuten bought in 2014."
+  }
 }

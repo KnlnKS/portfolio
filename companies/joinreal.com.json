@@ -10,5 +10,9 @@
     "ats": "ashby",
     "board": "realremaxgroup"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "public",
+    "why": "The Real Brokerage trades on Nasdaq as REAX, and still did when it completed its takeover of RE/MAX on 24 August 2026."
+  }
 }

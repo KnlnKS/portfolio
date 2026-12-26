@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "implicit"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "name": "Implicit",
+    "why": "agolo.com forwards to implicit.cloud: Agolo now calls itself Implicit, and its board is named after that."
+  }
 }

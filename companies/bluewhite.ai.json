@@ -10,5 +10,9 @@
     "ats": "comeet",
     "board": "bluewhite/d5.00d"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "status": "acquired",
+    "why": "FUSE, a unit of Elbit Systems, acquired all of Blue White Robotics on 27 May 2026. It still hires on its own board."
+  }
 }

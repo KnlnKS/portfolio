@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "biomechanicsconsultingandresearchllc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Exos announced on 30 October 2025 that it had acquired Infinite Athlete with its subsidiary Biocore. The board biomechanicsconsultingandresearchllc is Biocore's, and Infinite Athlete's own careers page shows it."
+  }
 }

@@ -6,9 +6,9 @@
   "investors": [
     "nea"
   ],
-  "board": {
-    "ats": "workday",
-    "board": "magnitudesoftware.wd1.myworkdayjobs.com/External"
-  },
-  "searched": "2026-12-21"
+  "override": {
+    "status": "acquired",
+    "board": null,
+    "why": "Logi Analytics bought Zoomdata in June 2019 and insightsoftware bought Logi in April 2021. NEA links Zoomdata to insightsoftware's site, whose jobs are not its."
+  }
 }

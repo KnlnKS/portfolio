@@ -10,9 +10,8 @@
     "norwest",
     "softbank-vision-fund"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "tempo"
-  },
-  "searched": "2026-12-08"
+  "override": {
+    "board": null,
+    "why": "Its careers page still links the Greenhouse board tempo, whose four jobs are now those of Tempo the energy company (tempoenergy.com)."
+  }
 }

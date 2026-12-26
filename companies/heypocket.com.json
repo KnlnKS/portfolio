@@ -13,5 +13,9 @@
     "board": "pocket"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "description": "A small AI device that turns what you say and hear into notes, action items and search.",
+    "why": "Accel describes it as a community for local handmade crafts; its site and its job postings are for an AI recorder."
+  }
 }

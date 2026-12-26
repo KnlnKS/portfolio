@@ -6,9 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "nice"
-  },
-  "searched": "2026-12-17"
+  "override": {
+    "status": "acquired",
+    "board": null,
+    "why": "NICE closed its purchase of Cognigy on 8 September 2025. The Greenhouse board nice is NICE's: 15 of its 160 jobs mention Cognigy, and no department holds them alone."
+  }
 }

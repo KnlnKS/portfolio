@@ -11,5 +11,9 @@
     "ats": "lever",
     "board": "tonkean"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "Coupa announced it had acquired Tonkean on 21 May 2026. It still hires on its own board."
+  }
 }

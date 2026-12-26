@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "valimail"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "status": "acquired",
+    "why": "DigiCert announced it had acquired Valimail on 16 September 2025. It still hires on its own board."
+  }
 }

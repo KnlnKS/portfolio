@@ -10,5 +10,9 @@
     "ats": "workday",
     "board": "globe.wd3.myworkdayjobs.com/Mynt"
   },
-  "searched": "2026-12-21"
+  "searched": "2026-12-21",
+  "override": {
+    "status": "public",
+    "why": "Mynt, the company behind GCash, listed on the Philippine Stock Exchange on 20 October 2026."
+  }
 }

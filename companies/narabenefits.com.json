@@ -14,9 +14,10 @@
   "override": {
     "name": "Nara",
     "fallback": "private",
+    "description": "AI health benefits platform.",
     "aliases": [
       "avanthealth.ai"
     ],
-    "why": "The domain now forwards to Nara Health, an AI health benefits platform that raised $14M in September 2026, so it appears to be a rebrand. Renamed Avant Health to Nara; avanthealth.ai forwards to narabenefits.com."
+    "why": "The domain now forwards to Nara Health, an AI health benefits platform that raised $14M in September 2026, so it appears to be a rebrand. Renamed Avant Health to Nara; avanthealth.ai forwards to narabenefits.com. Its site describes itself with placeholder text."
   }
 }
