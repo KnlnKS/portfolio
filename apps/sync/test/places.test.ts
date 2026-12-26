@@ -36,6 +36,8 @@ const geography: Geography = {
     ["San Mateo", "San Mateo", "", "US", "CA", 105_000],
     ["San Mateo", "San Mateo", "", "PH", "40", 270_000],
     ["Tokyo", "Tokyo", "", "JP", "40", 8_300_000],
+    ["Kochi", "Kochi", "Cochin", "IN", "13", 634_000],
+    ["Kochi", "Kochi", "", "JP", "20", 332_000],
     ["Hachioji", "Hachioji", "", "JP", "40", 580_000],
     ["Boston", "Boston", "", "US", "MA", 650_000],
     ["Boston", "Boston", "", "US", "NY", 8000],
@@ -110,6 +112,8 @@ const geography: Geography = {
     ["DE.16", "State of Berlin", "State of Berlin"],
     ["DE.02", "Bavaria", "Bavaria"],
     ["JP.40", "Tokyo", "Tokyo"],
+    ["JP.20", "Kochi", "Kochi"],
+    ["IN.13", "Kerala", "Kerala"],
     ["PH.40", "Calabarzon", "Calabarzon"],
     ["NL.07", "North Holland", "North Holland"],
     ["AU.05", "South Australia", "South Australia"],
@@ -669,6 +673,11 @@ describe("locator", () => {
       "South Australia, Australia",
     ]);
     expect(labels("Remote, WA")).toStrictEqual(["Washington"]);
+  });
+
+  it("reads Kochi as India's, not as the smaller city a Japanese prefecture is named after, unless Japan is named", () => {
+    expect(labels("Kochi")).toStrictEqual(["Kochi, India"]);
+    expect(labels("Kochi, Japan")).toStrictEqual(["Kochi, Japan"]);
   });
 
   it("reads San Jose as California's unless Costa Rica is named", () => {

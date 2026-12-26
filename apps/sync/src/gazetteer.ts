@@ -118,6 +118,7 @@ const RENAMED: Readonly<Record<string, string>> = {
 const CITY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
   "Bengaluru, India": ["BLR"],
   "Durham, NC": ["DUR"],
+  "Kochi, India": ["Kochi"],
   "New York, NY": ["Manhattan", "New York", "NYC"],
   "Pune, India": ["PUN"],
   "San Jose, CA": ["San Jose"],
