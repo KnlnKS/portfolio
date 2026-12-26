@@ -113,7 +113,7 @@ const Job = Schema.Struct({
   salary: Schema.NullOr(
     Schema.Struct({
       currency: Schema.Literals(["USD", "EUR", "JPY"]),
-      kind: Schema.Literals(["yearly", "hourly", "casual"]),
+      kind: Schema.Literals(["yearly", "onTarget", "hourly", "casual"]),
       max: Schema.Literals(PAY),
       min: Schema.Literals(PAY),
     })
@@ -190,7 +190,7 @@ type Listed = ReturnType<typeof titled>;
 const companyOf = ({ company }: Listed) => companies[company] ?? ramp;
 
 const stepOf = ({ salary }: Listed) =>
-  salary?.kind === "yearly" ? 1000 : 20.8;
+  salary?.kind === "hourly" || salary?.kind === "casual" ? 20.8 : 1000;
 
 const stepsOf = (job: Listed, end: "max" | "min") =>
   Math.round((job.salary?.[end] ?? 0) / stepOf(job));

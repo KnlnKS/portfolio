@@ -1,6 +1,6 @@
 import { Schema } from "effect";
 
-const PayKind = Schema.Literals(["yearly", "hourly", "casual"]);
+const PayKind = Schema.Literals(["yearly", "onTarget", "hourly", "casual"]);
 type PayKind = typeof PayKind.Type;
 
 export const PayUnit = Schema.Struct({
@@ -70,7 +70,7 @@ const THOUSAND = 1000;
 export const HOURS_A_YEAR = 2080;
 const CENTS = 100;
 
-const isRate = (kind: PayKind) => kind !== "yearly";
+const isRate = (kind: PayKind) => kind === "hourly" || kind === "casual";
 
 const stepOf = (kind: PayKind) =>
   isRate(kind) ? HOURS_A_YEAR / CENTS : THOUSAND;
@@ -112,5 +112,5 @@ export const formatSalary = (
   const low = min || high;
   return isRate(kind)
     ? `${symbol}${between(rate(low), rate(high))}/hr`
-    : `${symbol}${between(compact(low), compact(high))}`;
+    : `${symbol}${between(compact(low), compact(high))}${kind === "onTarget" ? " OTE" : ""}`;
 };

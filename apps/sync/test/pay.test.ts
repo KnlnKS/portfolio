@@ -198,7 +198,22 @@ describe("salaryOf", () => {
     expect(shown([base, labelled("On-target earnings", 200, 250)])).toBe(
       "$130–160k"
     );
-    expect(shown([labelled("OTE", 200, 250)])).toBe("$200–250k");
+  });
+
+  it("says so when a year's pay is what meeting a target would bring", () => {
+    expect(
+      [
+        [labelled("Total Targeted Cash", 200, 250)],
+        [labelled("Annual OTE Salary", 200, 250)],
+        [labelled("On-target earnings or base salary", 200, 250)],
+        [labelled("Total compensation", 200, 250)],
+      ].map((pay) => shown(pay))
+    ).toStrictEqual([
+      "$200–250k OTE",
+      "$200–250k OTE",
+      "$200–250k",
+      "$200–250k",
+    ]);
   });
 
   it("reads a year's pay too low for the country it is in as a month's", () => {

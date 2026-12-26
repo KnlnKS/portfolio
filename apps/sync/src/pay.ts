@@ -32,8 +32,9 @@ const MOST_ALIKE_DIFFER = 2;
 const DOLLARS = ["USD", "CAD", "AUD", "NZD", "SGD", "HKD"];
 const PESO = "MXN";
 const FEWEST_PESOS_A_YEAR = 250_000;
-const TOTAL =
-  /\b(?:on[- ]target|ote|total (?:annual|cash|comp\w*|earnings|on|pay)|target(?:ed)? (?:cash|earnings|variable))\b/iu;
+const ON_TARGET =
+  /\b(?:on[- ]target|ote|target(?:ed)? (?:cash|earnings|variable))\b/iu;
+const TOTAL = /\btotal (?:annual|cash|comp\w*|earnings|on|pay)\b/iu;
 const EXTRA = /\b(?:bonus|commissions?|equity|sign-?on|variable)\b/iu;
 const BASE = /\b(?:base|salary)\b/iu;
 const NOT_ALL_YEAR = String.raw`(?:part[- ]?time|per[- ]diem|prn|1099|contract(?:or)?(?! (?:manag|admin|specialist|manufact))|seasonal|temp(?:orary)?|on[- ]call|casual|fixed[- ]term|freelance|locums?|substitute)\b`;
@@ -116,7 +117,12 @@ const agreeing = (pay: readonly Pay[]) => {
 };
 
 const isBasePay = ({ label = "" }: Pay) =>
-  !TOTAL.test(label) && (BASE.test(label) || !EXTRA.test(label));
+  !ON_TARGET.test(label) &&
+  !TOTAL.test(label) &&
+  (BASE.test(label) || !EXTRA.test(label));
+
+const isOnTarget = ({ kind, label = "" }: Pay) =>
+  kind === "yearly" && ON_TARGET.test(label) && !/\bbase\b/iu.test(label);
 
 const preferring = (pay: readonly Pay[], wanted: (one: Pay) => boolean) => {
   const kept = pay.filter(wanted);
@@ -207,6 +213,7 @@ export const salaryOf = (
           : one
       )
       .filter(isAYearsPay)
+      .map((one): Pay => (isOnTarget(one) ? { ...one, kind: "onTarget" } : one))
   );
   const base = preferring(
     preferring(pay, ({ currency }) => currencies.includes(currency)),

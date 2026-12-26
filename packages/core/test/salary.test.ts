@@ -17,6 +17,12 @@ describe("formatSalary", () => {
     expect(formatSalary(min, max, { currency, kind: "yearly" })).toBe(shown);
   });
 
+  it("marks pay that takes meeting a target", () => {
+    expect(formatSalary(200, 250, { currency: "USD", kind: "onTarget" })).toBe(
+      "$200–250k OTE"
+    );
+  });
+
   it.each([
     [2238, 2542, "$22.38–25.42/hr"],
     [2000, 2550, "$20–25.50/hr"],
