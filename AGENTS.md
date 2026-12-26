@@ -34,7 +34,7 @@ The commit hook and CI run `pnpm gate`. Nothing merges or deploys without it. A 
 | A logo Google has no icon for, or one that cannot be seen on white | `apps/sync/logos/<domain>.webp` |
 | Anything the sync writes and the site reads | `packages/core` |
 
-Before writing a helper, look for it in `vc/connector.ts`, `ats/connector.ts`, `http.ts` and `packages/core/src/text.ts`.
+Before writing a helper, look for it in `vc/connector.ts`, `ats/connector.ts`, `ats/stated-pay.ts`, `http.ts` and `packages/core/src/text.ts`.
 
 ## Tests
 
