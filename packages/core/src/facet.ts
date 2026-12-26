@@ -4,7 +4,7 @@ import type { Counts } from "./domain.ts";
 import { membersOf } from "./lists.ts";
 import type { Lists } from "./lists.ts";
 
-export interface Facet {
+interface Facet {
   readonly codes: ArrayLike<number>;
   readonly counts: Uint32Array;
   readonly named: (counts: Uint32Array) => Counts;
