@@ -8,28 +8,31 @@ const BLOCKS =
 const HIDDEN =
   /^(?:button|form|head|iframe|img|input|noscript|script|style|svg|title)$/u;
 
-const linesOf = (nodes: readonly ChildNode[], lines: string[]) => {
-  for (const node of nodes) {
-    if (isText(node) || (isTag(node) && node.name === "br")) {
+const LINE_END = null;
+
+export const textOf = (roots: readonly ChildNode[]) => {
+  const lines: string[] = [];
+  const unread: (ChildNode | typeof LINE_END)[] = roots.toReversed();
+  while (unread.length > 0) {
+    const node = unread.pop() ?? LINE_END;
+    if (node === LINE_END) {
+      lines.push("");
+    } else if (isText(node) || (isTag(node) && node.name === "br")) {
       lines.push(`${lines.pop() ?? ""}${isText(node) ? node.data : " "}`);
     } else if (isTag(node) && !HIDDEN.test(node.name)) {
-      const block = BLOCKS.test(node.name);
-      if (block) {
+      if (BLOCKS.test(node.name)) {
         lines.push("");
+        unread.push(LINE_END);
       }
-      linesOf(node.children, lines);
-      if (block) {
-        lines.push("");
+      for (const child of node.children.toReversed()) {
+        unread.push(child);
       }
     }
   }
-  return lines;
+  return lines.map(oneLine).filter(Boolean).join("\n");
 };
 
 const ESCAPED_TWICE = "&amp;#xa;";
 
 export const plainText = (html: string) =>
-  linesOf(parseDocument(html.replaceAll(ESCAPED_TWICE, "<p>")).children, [])
-    .map(oneLine)
-    .filter(Boolean)
-    .join("\n");
+  textOf(parseDocument(html.replaceAll(ESCAPED_TWICE, "<p>")).children);

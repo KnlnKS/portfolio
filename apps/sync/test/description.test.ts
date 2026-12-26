@@ -34,4 +34,11 @@ describe("plainText", () => {
       `)
     ).toBe("We build rockets & software.\nOutro");
   });
+
+  it("reads a page nested deeper than calls can go", () => {
+    const deep = 20_000;
+    expect(
+      plainText(`${"<div>".repeat(deep)}Deep${"</div>".repeat(deep)}`)
+    ).toBe("Deep");
+  });
 });
