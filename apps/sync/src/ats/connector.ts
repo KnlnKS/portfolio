@@ -193,7 +193,7 @@ const timesAYear = (period: string, high: number, usd: number) => {
   return high * times * usd > MOST_A_RATE_PAYS_USD ? 1 : times;
 };
 
-export const annual = (
+const byTheYear = (
   min: number | null | undefined,
   max: number | null | undefined,
   currency: string | null | undefined,
@@ -214,6 +214,21 @@ export const annual = (
     },
   ];
 };
+
+const FEWEST_THOUSANDS_A_YEAR = 50;
+const MOST_THOUSANDS_A_YEAR = 500;
+
+const withThousands = (pay: readonly Salary[]) =>
+  pay.map((one) =>
+    one.min >= FEWEST_THOUSANDS_A_YEAR &&
+    one.min < one.max &&
+    one.max <= MOST_THOUSANDS_A_YEAR
+      ? { ...one, max: one.max * 1000, min: one.min * 1000 }
+      : one
+  );
+
+export const annual = (...stated: Parameters<typeof byTheYear>) =>
+  withThousands(byTheYear(...stated));
 
 const CURRENCIES: Readonly<Record<string, string>> = {
   ...Object.fromEntries(
@@ -275,7 +290,7 @@ export const written = ({
   if (Number.isNaN(top) || Number.isNaN(bottom)) {
     return [];
   }
-  return annual(
+  return byTheYear(
     bottom,
     top,
     code ?? CURRENCIES[sign] ?? (/^[A-Z]{3}$/u.test(sign) ? sign : null),
@@ -284,4 +299,4 @@ export const written = ({
 };
 
 export const statedPay = (text: string) =>
-  written(STATED_PAY.exec(text)?.groups ?? {});
+  withThousands(written(STATED_PAY.exec(text)?.groups ?? {}));

@@ -167,6 +167,18 @@ describe("annual", () => {
     ).toStrictEqual([]);
   });
 
+  it("reads a board's range of a few hundred as thousands, but no rate, single figure or range from the text", () => {
+    const thousands = [
+      { currency: "USD", kind: "yearly", max: 350_000, min: 230_000 },
+    ];
+    expect(annual(230, 350, "USD", "1 YEAR")).toStrictEqual(thousands);
+    expect(statedPay("$230 - $350")).toStrictEqual(thousands);
+    expect(top(600, 600, "USD")).toBe(600);
+    expect(top(1, 100, "USD")).toBe(100);
+    expect(top(150, 180, "USD", "1 HOUR")).toBe(374_400);
+    expect(written({ high: "350", low: "230", sign: "$" })[0]?.max).toBe(350);
+  });
+
   it("has no salary without a currency or an amount", () => {
     expect(annual(80_000, 90_000, null)).toStrictEqual([]);
     expect(annual(0, 0, "USD")).toStrictEqual([]);
