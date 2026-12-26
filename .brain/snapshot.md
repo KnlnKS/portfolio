@@ -25,7 +25,7 @@
 ## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
 
 - A job's age is worded from the hour posted: a written UTC date read as tomorrow's west of Greenwich in the evening.
-- USD conversion is rough and only compares salaries. A currency without a rate is worth nothing, so its jobs sort last and pass any ceiling.
+- USD conversion is rough and only compares salaries. Its rates were last set on 26 December 2026; the ones before had drifted by up to an eighth. A currency without a rate is worth nothing, so its jobs sort last and pass any ceiling.
 - U+0130 (İ) is the one BMP character whose lowercase is longer, so it is folded before storing to keep `toLowerCase()` aligned with column offsets.
 
 ## Workplace (`classify.ts`)
