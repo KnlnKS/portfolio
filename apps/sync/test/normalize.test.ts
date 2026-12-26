@@ -100,6 +100,61 @@ describe("locatedBy", () => {
   });
 });
 
+const placesOf = (title: string, ...names: readonly string[]) => {
+  const postings = [
+    posted({ title, locations: names.map((name) => unaddressed(name)) }),
+  ];
+  return locatedBy(
+    (everywhere) =>
+      everywhere.map((locations) => ({
+        countrywide: false,
+        currencies: [],
+        places: locations.map(({ name }) => name.split(" › ")),
+      })),
+    prepare(postings, 0, "Fallback"),
+    postings.map(({ locations }) => locations)
+  ).flatMap(({ places }) => places.map((place) => place.join(" › ")));
+};
+
+describe("locatedBy its title", () => {
+  it.each([
+    ["Analyst (Madrid based)", "Madrid"],
+    ["Analyst - Madrid based", "Madrid"],
+    ["Analyst (Remote, based in Madrid)", "Madrid"],
+    ["Analyst (Relocation to Madrid)", "Madrid"],
+  ])(
+    "places %s where its title says, not where its board does",
+    (title, at) => {
+      expect(placesOf(title, "Rome")).toStrictEqual([at]);
+    }
+  );
+
+  it.each([
+    "Value-Based Care Lead",
+    "Engineer, Model-Based Design",
+    "Account Based Marketing Lead",
+  ])("reads no place in %s", (title) => {
+    expect(placesOf(title, "Rome")).toStrictEqual(["Rome"]);
+  });
+
+  it("tells two countries of one region apart", () => {
+    expect(
+      placesOf("Analyst (Europe › Spain based)", "Europe › Italy")
+    ).toStrictEqual(["Europe › Spain"]);
+  });
+
+  it("keeps a board's place inside the one its title names", () => {
+    expect(placesOf("Analyst (Spain based)", "Spain › Madrid")).toStrictEqual([
+      "Spain › Madrid",
+    ]);
+  });
+
+  it("takes the place given for the company when neither says", () => {
+    expect(placesOf("Analyst")).toStrictEqual(["Fallback"]);
+    expect(placesOf("Analyst", "Rome")).toStrictEqual(["Rome"]);
+  });
+});
+
 describe("normalize", () => {
   it("dates a posting only by what its board says, and never after now", () => {
     expect(

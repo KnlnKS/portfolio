@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "paypay"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "place": "Tokyo, Japan",
+    "why": "Its board names no place, only \"Hybrid\"; its office is in Tokyo."
+  }
 }

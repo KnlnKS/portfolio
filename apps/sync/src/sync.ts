@@ -59,6 +59,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       guessed,
       owns,
       part,
+      place,
       searched,
       ...company
     }) {
@@ -73,7 +74,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         board,
         company,
         guessed,
-        jobs: prepare(postings, millis),
+        jobs: prepare(postings, millis, place),
         part,
         locations: postings.map(({ locations }) => locations),
       };

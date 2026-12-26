@@ -53,6 +53,7 @@ const Override = Schema.Struct({
   board: Schema.optional(Schema.NullOr(BoardRef)),
   aliases: Schema.optional(Schema.Array(Schema.String)),
   departments: Schema.optional(Schema.Array(Schema.String)),
+  place: Schema.optional(Schema.String),
   why: Schema.String,
 });
 
@@ -138,6 +139,7 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
       );
     },
     part: kept.join("\n"),
+    place: override?.place ?? null,
   };
   const board = override?.board;
   return board === undefined ? company : { ...company, board, guessed: false };
