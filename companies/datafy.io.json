@@ -7,5 +7,12 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "board": {
+      "ats": "comeet",
+      "board": "datafy/4a.007"
+    },
+    "why": "Its careers page draws its jobs with Comeet's plugin, which gives the company's id but not the name its hosted page needs."
+  }
 }

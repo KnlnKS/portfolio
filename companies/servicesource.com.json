@@ -5,5 +5,10 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "status": "acquired",
+    "board": null,
+    "why": "Concentrix bought ServiceSource in July 2022, and its address forwards to Concentrix, whose Workday board lists the buyer's jobs."
+  }
 }

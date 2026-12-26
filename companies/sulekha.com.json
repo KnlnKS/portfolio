@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "board": null,
+    "why": "Its /job-training pages sell courses; none is an opening at Sulekha."
+  }
 }

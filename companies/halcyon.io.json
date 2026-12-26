@@ -9,9 +9,10 @@
   "searched": "2026-12-13",
   "override": {
     "fallback": "private",
+    "board": null,
     "aliases": [
       "halcyon.eco"
     ],
-    "why": "The domain forwards to halcyon.io, a live AI platform for energy professionals."
+    "why": "The domain forwards to halcyon.io, a live AI platform for energy professionals. Its careers page links one job, \"Product Designer TEST\", whose place and team are marked as samples."
   }
 }

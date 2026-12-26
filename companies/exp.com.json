@@ -5,5 +5,13 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "oracle",
+    "board": "elcn.fa.us2.oraclecloud.com/CX"
+  },
+  "searched": "2026-12-26",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and hiring, and no listing or sale is reported."
+  }
 }

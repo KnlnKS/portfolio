@@ -6,5 +6,12 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-19"
+  "searched": "2026-12-19",
+  "override": {
+    "board": {
+      "ats": "comeet",
+      "board": "stampli/f6.007"
+    },
+    "why": "Its careers page draws its jobs with Comeet's plugin, which gives the company's id but not the name its hosted page needs."
+  }
 }
