@@ -53,7 +53,7 @@ const INDIVIDUAL_RULES: readonly (readonly [Level, RegExp])[] = [
   ["mid", /\b(?:mid[- ]level|intermediate)\b/u],
   [
     "junior",
-    /\b(?:junior|jr|associate|entry[- ]level|(?:new|university|recent|college) grad\w*|graduate|(?:early|emerging) (?:careers?|talent)|trainee|fellow(?:ship)?|residency|resident|post-?doc\w*)\b/u,
+    /\b(?:junior|jr|associate|entry[- ]level|(?:new|university|recent|college) grad\w*|graduate|(?:early|emerging) (?:careers?|talent)|trainee|fellow(?:ship)?|residency|resident(?! (?:\w+ ){0,3}(?:architect|chef|consultant|engineer|manager)\b)|post-?doc\w*)\b/u,
   ],
 ];
 
@@ -82,11 +82,13 @@ const COUNTED = "zero one two three four five six seven eight nine ten".split(
 );
 const UNDER_TWENTY = String.raw`1?\d`;
 const FIGURE = String.raw`(?<figure>${UNDER_TWENTY}|${COUNTED.join("|")})\s*(?:\(\d+\)\s*)?`;
-const YEAR = String.raw`(?:years?|yrs?)\b(?!\s+(?:of\s+age|old|ago)\b)`;
+const OF_SOMETHING_ELSE = String.raw`\s+(?:(?:of\s+(?:age|college|residen(?:ce|cy)|runway|tenure)|olds?|ago|ahead|out(?!\s+of))\b|in\s+business\b(?!\s+[\w&]))`;
+const YEAR = String.raw`(?:years?|yrs?)\b(?!${OF_SOMETHING_ELSE})`;
+const NOT_LIVED_OR_TO_COME = String.raw`(?<!\b(?:next|every|cover the past)\s+|\b(?:lived|resid(?:ed|ing)|held|residen\w+ in the u\w+)\b[^.;:]{0,60})`;
 const OR_MORE = String.raw`(?:\+|plus\b|or more\b|(?:-|–|—|to\b)\s*\w+\s*\+?)\s*${YEAR}`;
 const OF_EXPERIENCE = String.raw`years?['’]?\s*\+?\s+(?:of\s+)?(?:[\w-]+\s+){0,4}?experience`;
 const YEARS_ASKED = new RegExp(
-  String.raw`\b(?:at least|minimum(?: of)?)\s+${FIGURE}${YEAR}|\b${FIGURE}(?:${OR_MORE}|${OF_EXPERIENCE})`,
+  String.raw`${NOT_LIVED_OR_TO_COME}\b(?:at least|minimum(?: of)?)\s+${FIGURE}${YEAR}|${NOT_LIVED_OR_TO_COME}\b${FIGURE}(?:${OR_MORE}|${OF_EXPERIENCE})`,
   "iu"
 );
 const YEAR_WORD = /(?:years?|yrs?)\b/giu;

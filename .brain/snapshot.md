@@ -52,7 +52,7 @@
 Measured on the December 2026 snapshot of 91,798 jobs, of which 39,280 titles name no level.
 
 - A levelless title is placed by the first years figure its description asks for. The first is five or more in 83% of senior- and staff-titled postings, the fewest in 39%; the most also reads half the "II" titles as senior.
-- Bare figures are mostly company history, and "18+ years of age" is no experience (167 hourly jobs read senior before), so a figure counts only as a floor, a span or followed by "experience". That took senior-titled postings read as senior from 49% to 68%.
+- Bare figures are mostly company history, and "18+ years of age" is no experience (167 hourly jobs read senior before), so a figure counts only as a floor, a span or followed by "experience". Nor is it experience when it is a term to come ("over the next 5 years") or a residency ("lived in the UK for 5 years"), which decided 136 postings' figure. That took senior-titled postings read as senior from 49% to 68%.
 - A range of levels takes the lowest, the bar to get in: the highest filed 461 titles under staff.
 - SDR and BDR are junior: of their postings stating years, 58% ask one or fewer, 3% five or more.
 - "Manager" mostly names what someone runs, not whom: wording about reports appears in 59% of Engineering Manager postings and 1–4% of product, program, account and marketing managers'. So only titles whose words lead people are the manager level, chosen by that rate (94% District, 74% Engineering, 69% Tech Lead, against 11–15%). "<X> Manager, Engineering" stays out: all 12 managed a programme or product. Wider wording ("direct reports" anywhere) mostly added the opposite ("you won't have direct reports").
