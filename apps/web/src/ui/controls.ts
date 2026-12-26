@@ -1,14 +1,9 @@
 import type { CompanyRef } from "@portfolio/core/domain";
 import { logoPath } from "@portfolio/core/snapshot";
-import { Schema } from "effect";
-import { Component, UiSchema } from "effect/ui";
+import { Component } from "effect/ui";
 import type { Renderer, View } from "effect/ui";
-import {
-  Html,
-  HtmlCommand,
-  HtmlKeyboard,
-  HtmlSubscription,
-} from "effect/ui/html";
+import type { Html } from "effect/ui/html";
+import { HtmlCommand } from "effect/ui/html";
 import {
   ArrowDownUp,
   ChevronDown,
@@ -20,7 +15,6 @@ import {
   Square,
   SquareCheck,
   SquareMinus,
-  SquareX,
   Star,
   X,
 } from "lucide";
@@ -40,7 +34,6 @@ const ICONS = {
   chevron: ChevronDown,
   circle: Circle,
   dot: CircleDot,
-  excluded: SquareX,
   external: ExternalIcon,
   eye: Eye,
   hide: EyeOff,
@@ -92,10 +85,11 @@ export const IconToggle = <M>(
 export const Logo = <M>(
   h: Html.H<M>,
   { domain, logo, name }: Pick<CompanyRef, "domain" | "logo" | "name">,
-  size: 24 | 32 | 48 | 64
+  size: 24 | 32 | 48 | 64,
+  carried = false
 ) =>
   logo
-    ? h.img.class("logo").attrs({
+    ? h.img.class("logo", carried && "carried").attrs({
         alt: "",
         decoding: "async",
         fetchpriority: "low",
@@ -105,7 +99,7 @@ export const Logo = <M>(
         width: `${size}`,
       })
     : h.span
-        .class("logo", "monogram")
+        .class("logo", "monogram", carried && "carried")
         .attrs({ "aria-hidden": "true", "data-initial": name.charAt(0) })
         .style({ "--size": `${size}px` });
 
@@ -126,69 +120,6 @@ export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>
 interface Change {
   readonly value: string;
 }
-
-const SearchMessage = UiSchema.TaggedEnum({
-  PressedEscape: {},
-  PressedSlash: {},
-  Typed: { value: Schema.String },
-});
-
-const SearchEvent = UiSchema.TaggedEnum({ Changed: { value: Schema.String } });
-
-const Search = Html.ref("Search", "input");
-
-export const SearchField = Html.component({
-  events: SearchEvent,
-  message: SearchMessage,
-  model: Schema.Struct({}),
-  name: "SearchField",
-  props: Schema.Struct({
-    autofocus: Schema.Boolean,
-    hint: Schema.String,
-    title: Schema.String,
-    value: Schema.String,
-  }),
-}).make({
-  init: () => ({}),
-  subscriptions: () => [
-    HtmlSubscription.shortcuts([
-      { key: "/", message: SearchMessage.PressedSlash() },
-    ]),
-  ],
-  update: {
-    PressedEscape: ($) => $.emit(SearchEvent.Changed({ value: "" })),
-    PressedSlash: ($) => $.run(focus(Search)),
-    Typed: ($, { value }) => $.emit(SearchEvent.Changed({ value })),
-  },
-  view: (h) =>
-    h.input
-      .class("search")
-      .ref(Search)
-      .attrs({
-        "aria-keyshortcuts": "/",
-        "aria-label": h.props.title,
-        autofocus: h.props.autofocus ? "" : undefined,
-        placeholder: h.props.hint,
-        type: "search",
-      })
-      .value(h.props.value)
-      .on("input", ({ value }) => SearchMessage.Typed({ value }))
-      .on(
-        "keydown",
-        HtmlKeyboard.shortcuts(
-          h.props.value === ""
-            ? []
-            : [
-                {
-                  key: "Escape",
-                  message: SearchMessage.PressedEscape(),
-                  whileTyping: true,
-                },
-              ]
-        ),
-        { preventDefault: true }
-      ),
-});
 
 export const TextButton = <M>(
   h: Html.H<M>,

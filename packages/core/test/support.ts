@@ -25,3 +25,9 @@ export const InvestorSlug = Schema.Literals([
 
 export const backedBy = (picked: readonly string[]) =>
   investors.flatMap(({ slug }) => (picked.includes(slug) ? [slug] : []));
+
+export const wordsOf = (query: string) =>
+  query.toLowerCase().split(/\s+/u).filter(Boolean);
+
+export const startsAWord = (text: string, word: string) =>
+  wordsOf(text).some((own) => own.startsWith(word));

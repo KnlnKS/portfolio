@@ -50,7 +50,6 @@ describe("a page", () => {
     ["/", 200, "Jobs at venture-backed companies"],
     ["/?fn=design&pay=200&wp=remote", 200, "Remote, Design, $200k+"],
     ["/?inv=sequoia&loc=london&q=designer", 200, "designer, London, Sequoia"],
-    ["/?inv=-sequoia&level=senior", 200, "not Sequoia, Senior"],
     ["/?days=5&fn=astrology", 200, "Jobs at venture-backed companies"],
     ["/?q=noindex", 200, "noindex"],
     ["/companies/nobody", 404, "No such company"],

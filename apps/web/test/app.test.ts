@@ -2,7 +2,7 @@
 import { describe, expect, it } from "@effect/vitest";
 import { Effect, Layer, Schema } from "effect";
 import { Router } from "effect/ui";
-import { ssr } from "effect/ui/html/testing";
+import { HtmlLocator, HtmlPlay, ssr } from "effect/ui/html/testing";
 import { TestHost } from "effect/ui/testing";
 
 import { App } from "../src/app.ts";
@@ -94,7 +94,59 @@ describe("a shared link", () => {
   );
 });
 
+const visiting = (url: string) =>
+  Layer.mergeAll(
+    Router.memory({ routes: AppRoute, url }),
+    Catalog.layerFirstPage.pipe(Layer.provide(served.layer)),
+    served.layer
+  ).pipe(Layer.provideMerge(TestHost.layer()));
+
 describe("App", () => {
+  it.effect(
+    "goes back one pick or one search at a time, and returns each tab to the search it was left with",
+    () =>
+      Effect.gen(function* kept() {
+        const router = yield* Router.Router;
+        const play = yield* HtmlPlay.make(App, { route: AppRoute.Jobs() });
+        const click = (role: "button" | "checkbox", name: string) =>
+          play.click(HtmlLocator.role(role, { name }));
+        const follow = (name: string, href: string) =>
+          play
+            .expect(HtmlLocator.role("link", { name }))
+            .toHaveAttribute("href", href)
+            .pipe(
+              Effect.andThen(router.navigate(href)),
+              Effect.andThen(TestHost.settle)
+            );
+        const type = (value: string) =>
+          play.type(HtmlLocator.role("searchbox"), value);
+
+        yield* type("a");
+        yield* type("ai");
+        yield* click("button", "Workplace");
+        yield* click("checkbox", "Remote0");
+        yield* follow("Companies", "/companies");
+        yield* type("bio");
+        yield* follow("Jobs", "/?q=ai&wp=remote");
+        yield* follow("Companies", "/companies?q=bio");
+
+        const left: string[] = [];
+        for (let step = 0; step < 6; step += 1) {
+          yield* router.back;
+          yield* TestHost.settle;
+          left.push(router.location().url);
+        }
+        expect(left).toStrictEqual([
+          "/?q=ai&wp=remote",
+          "/companies?q=bio",
+          "/companies",
+          "/?q=ai&wp=remote",
+          "/?q=ai",
+          "/",
+        ]);
+      }).pipe(Effect.provide(visiting(AppRoute.Jobs.href())))
+  );
+
   it.effect(
     "rewords a job's age from the browser's clock when it wakes, however long ago the page was rendered",
     () =>
@@ -104,14 +156,6 @@ describe("App", () => {
         });
         expect(html).toContain("Just now");
         expect(ages(container)).toStrictEqual(["5 hours ago"]);
-      }).pipe(
-        Effect.provide(
-          Layer.mergeAll(
-            Router.memory({ routes: AppRoute, url: AppRoute.Jobs.href() }),
-            Catalog.layerFirstPage.pipe(Layer.provide(served.layer)),
-            served.layer
-          ).pipe(Layer.provideMerge(TestHost.layer()))
-        )
-      )
+      }).pipe(Effect.provide(visiting(AppRoute.Jobs.href())))
   );
 });

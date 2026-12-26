@@ -1,4 +1,5 @@
 import {
+  CompanyRef,
   FUNCTIONS,
   GROUPS_PER_PAGE,
   LEVELS,
@@ -17,11 +18,13 @@ import { Html } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
 import { GetCompany, nameOf } from "../../company.ts";
+import { PageEvent } from "../../events.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
-import { Prefs, PrefsEvent } from "../../prefs.ts";
+import { Prefs } from "../../prefs.ts";
 import {
   JOB_FILTERS,
   JobsRoute,
+  backedBy,
   goToPage,
   list,
   setFilter,
@@ -31,7 +34,6 @@ import {
   IconToggle,
   Pager,
   RadioMenu,
-  SearchField,
   SortMenu,
   TextButton,
   focus,
@@ -93,9 +95,7 @@ const titleOf = (
     search.q,
     employer,
     ...Struct.keys(choices).flatMap((name) =>
-      pickedIn(choices[name], list(search[name])).map((pick) =>
-        pick.excluded ? `not ${pick.name}` : pick.name
-      )
+      pickedIn(choices[name], list(search[name]))
     ),
   ]
     .filter(Boolean)
@@ -121,10 +121,11 @@ const undoable = ({ keys, visit }: typeof Undo.Type, now: number) =>
 const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
   ClickedMore: { rows: Schema.Int, slug: Schema.String },
+  ClickedOthers: { key: Schema.String, next: Schema.String },
   ClickedPage: { page: Schema.Int },
   ClickedSave: { key: Schema.String },
-  Hovered: { slug: Schema.String },
-  ToggledHidden: { key: Schema.String },
+  Reached: { company: CompanyRef },
+  ToggledHidden: { keys: Schema.Array(Schema.String) },
 });
 
 const set =
@@ -133,10 +134,10 @@ const set =
     JobsMessage.ChangedFilter({ name, value });
 
 const JobsPageNoDeps = Html.component({
-  events: PrefsEvent,
+  events: PageEvent,
   message: JobsMessage,
   model: Schema.Struct({
-    hovered: Schema.String,
+    opened: Schema.Array(Schema.String),
     shown: Schema.Record(Schema.String, Schema.Int),
     undo: Undo,
   }),
@@ -145,13 +146,14 @@ const JobsPageNoDeps = Html.component({
     hour: Schema.NullOr(Schema.Int),
     live: Schema.Boolean,
     prefs: Prefs,
+    reached: Schema.NullOr(CompanyRef),
     route: JobsRoute,
     visit: Schema.Int,
   }),
   queries: {
     about: {
-      args: ({ model: { hovered } }) =>
-        hovered ? { slug: hovered } : undefined,
+      args: ({ props: { reached } }) =>
+        reached ? { slug: reached.slug } : undefined,
       debounce: "150 millis",
       query: GetCompany,
     },
@@ -191,7 +193,7 @@ const JobsPageNoDeps = Html.component({
     ),
   ],
   init: ($) => ({
-    hovered: "",
+    opened: [],
     shown: {},
     undo: { keys: [], visit: $.props.visit },
   }),
@@ -200,24 +202,29 @@ const JobsPageNoDeps = Html.component({
       $.run(setFilter($.props.route, name, value)),
     ClickedMore: ($, { rows, slug }) =>
       $.evolve({ shown: { ...$.model.shown, [slug]: rows } }),
+    ClickedOthers: ($, { key, next }) =>
+      $.evolve({ opened: [...$.model.opened, key] }).run(
+        focus(JobTitle.at(next))
+      ),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
-    ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
-    Hovered: ($, { slug }) => $.evolve({ hovered: slug }),
-    ToggledHidden: ($, { key }) => {
+    ClickedSave: ($, { key }) => $.emit(PageEvent.ToggledSaved({ key })),
+    Reached: ($, { company }) => $.emit(PageEvent.ReachedCompany({ company })),
+    ToggledHidden: ($, { keys }) => {
       const { prefs, visit } = $.props;
+      const [key = ""] = keys;
       const kept = undoable($.model.undo, visit).filter(
-        (other) => other !== key
+        (other) => !keys.includes(other)
       );
       const hiding = !prefs.hidden.includes(key);
       return $.evolve({
-        undo: { keys: hiding ? [...kept, key] : kept, visit },
+        undo: { keys: hiding ? [...kept, ...keys] : kept, visit },
       })
-        .emit(PrefsEvent.ToggledHidden({ key }))
+        .emit(PageEvent.ToggledHidden({ keys }))
         .run(hiding ? focus(JobUndo.at(key)) : focus(JobTitle.at(key)));
     },
   },
-  view: (h, { undo }) => {
-    const { hour, live, prefs, route, visit } = h.props;
+  view: (h, { opened, undo }) => {
+    const { hour, live, prefs, reached, route, visit } = h.props;
     const { search } = route;
     const { about, jobs } = h.queries;
     const described = AsyncResult.isSuccess(about)
@@ -249,20 +256,13 @@ const JobsPageNoDeps = Html.component({
     return h.main(
       FilterBand(h, {
         key: "filters",
-        props: { route },
+        props: {
+          autofocus: true,
+          hint: "Search jobs",
+          route,
+          title: "Search titles and companies",
+        },
         slots: {
-          search: SearchField(h, {
-            onEmit: set("q"),
-            props: {
-              autofocus: true,
-              hint:
-                AsyncResult.isSuccess(jobs) && jobs.value.jobs > 0
-                  ? `Search ${tally(jobs.value)}`
-                  : "Search jobs",
-              title: "Search titles and companies",
-              value: search.q ?? "",
-            },
-          }),
           menus: [
             search.company &&
               Applied(
@@ -271,10 +271,6 @@ const JobsPageNoDeps = Html.component({
                 set("company")({ value: "" })
               ),
             menu("loc", "Location", choices.loc, { search: true }),
-            menu("inv", "Investor", choices.inv, {
-              excludes: true,
-              search: true,
-            }),
             menu("wp", "Workplace", choices.wp),
             menu("fn", "Function", choices.fn),
             menu("level", "Level", choices.level),
@@ -287,6 +283,7 @@ const JobsPageNoDeps = Html.component({
               live,
               set("days")
             ),
+            menu("inv", "Investor", choices.inv, { search: true }),
             menu(
               "status",
               "Status",
@@ -294,19 +291,6 @@ const JobsPageNoDeps = Html.component({
                 ({ count: left, slug }) =>
                   left !== 0 || list(search.status).includes(slug)
               )
-            ),
-          ],
-          settings: [
-            only("saved", "star", "save"),
-            only("hidden", "eye"),
-            SortMenu(
-              h,
-              SORT_NAMES,
-              orders,
-              fallback,
-              search.sort,
-              live,
-              set("sort")
             ),
           ],
         },
@@ -319,24 +303,29 @@ const JobsPageNoDeps = Html.component({
               return CompanyGroup(
                 h,
                 {
+                  backedBy: (slug) => backedBy(route, slug),
                   company,
                   description:
                     described?.slug === company.slug
                       ? described.description
                       : undefined,
                   investors,
-                  onHover: JobsMessage.Hovered({ slug: company.slug }),
+                  onReach: JobsMessage.Reached({ company }),
+                  reached: reached?.slug === company.slug,
                 },
                 [
                   JobRows(h, {
                     hiding: {
                       hidden: prefs.hidden,
-                      onToggle: (key) => JobsMessage.ToggledHidden({ key }),
+                      onToggle: (keys) => JobsMessage.ToggledHidden({ keys }),
                       undo: undoable(undo, visit),
                     },
                     hour,
                     live,
+                    onOpen: (key, next) =>
+                      JobsMessage.ClickedOthers({ key, next }),
                     onSave: (key) => JobsMessage.ClickedSave({ key }),
+                    opened,
                     rows,
                     saved: prefs.saved,
                   }),
@@ -361,6 +350,19 @@ const JobsPageNoDeps = Html.component({
             GROUPS_PER_PAGE,
             companyCount,
             (page) => JobsMessage.ClickedPage({ page })
+          ),
+        ],
+        settings: [
+          only("saved", "star", "save"),
+          only("hidden", "eye"),
+          SortMenu(
+            h,
+            SORT_NAMES,
+            orders,
+            fallback,
+            search.sort,
+            live,
+            set("sort")
           ),
         ],
         tally,

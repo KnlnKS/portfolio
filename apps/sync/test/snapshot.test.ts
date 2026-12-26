@@ -67,7 +67,7 @@ describe("writeSnapshot", () => {
             shardRecord(new TextDecoder().decode(shard), slug) ?? ""
           );
           expect(jobs.total).toBe(count);
-          expect(jobs.rows.map(({ title }) => title)).toStrictEqual(
+          expect(jobs.rows.flat().map(({ title }) => title)).toStrictEqual(
             Array.from(
               { length: Math.min(count, PAGE_SIZE) },
               (_, at) => `${slug} ${at}`

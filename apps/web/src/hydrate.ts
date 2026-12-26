@@ -21,7 +21,28 @@ const readState = (script: HTMLElement) =>
 
 const inATaskOfItsOwn = Effect.yieldNow;
 
-export const hydrate = (awake: () => void) => {
+const listAt = new Map<string, keyof typeof Catalog.Service>([
+  [AppRoute.Companies.href(), "companies"],
+  [AppRoute.Jobs.href(), "jobs"],
+]);
+
+const listTouched = (touched: AbortSignal) => {
+  const list = listAt.get(location.pathname);
+  return list === undefined || navigator.connection?.saveData
+    ? Effect.never
+    : Effect.callback<typeof list>((resume) => {
+        const answer = () => {
+          resume(Effect.succeed(list));
+        };
+        if (touched.aborted) {
+          answer();
+        } else {
+          touched.addEventListener("abort", answer);
+        }
+      });
+};
+
+export const hydrate = (awake: () => void, touched: AbortSignal) => {
   const root = document.querySelector("#app");
   const script = document.querySelector<HTMLElement>("#state");
   return root && script
@@ -44,7 +65,7 @@ export const hydrate = (awake: () => void) => {
           awake();
         })
       ).pipe(
-        Layer.provide(Catalog.layerIndex),
+        Layer.provide(Catalog.layerIndex(listTouched(touched))),
         Layer.provide(Data.layer(FetchHttpClient.Fetch)),
         Layer.provide(BrowserRouter.layer({ routes: AppRoute })),
         Layer.launch,

@@ -2,10 +2,10 @@ import { Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Head, UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
-import { Html, HtmlHead } from "effect/ui/html";
+import { Html, HtmlHead, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 
-import { ListRoute, clearFilters, filtered } from "../routes.ts";
-import { Icon } from "./controls.ts";
+import { ListRoute, clearFilters, filtered, setFilter } from "../routes.ts";
+import { Icon, focus } from "./controls.ts";
 
 const Band = <M>(
   h: Html.H<M>,
@@ -49,54 +49,109 @@ export const Missing = Html.component({
 export const statusOf = ({ head }: { readonly head: string }) =>
   /<meta [^>]*"noindex"/u.test(head) ? 404 : 200;
 
-const FilterMessage = UiSchema.TaggedEnum({ ClickedClear: {} });
+const FilterMessage = UiSchema.TaggedEnum({
+  ClickedClear: { byTouch: Schema.Boolean },
+  PressedSlash: {},
+  Typed: { value: Schema.String },
+});
+
+const Search = Html.ref("Search", "input");
 
 export const FilterBand = Html.component({
   message: FilterMessage,
   model: Schema.Struct({}),
   name: "FilterBand",
-  props: Schema.Struct({ route: ListRoute }),
-  slots: ["search", "menus", "settings"],
+  props: Schema.Struct({
+    autofocus: Schema.Boolean,
+    hint: Schema.String,
+    route: ListRoute,
+    title: Schema.String,
+  }),
+  slots: ["menus"],
 }).make({
   init: () => ({}),
+  subscriptions: () => [
+    HtmlSubscription.shortcuts([
+      { key: "/", message: FilterMessage.PressedSlash() },
+    ]),
+  ],
   update: {
-    ClickedClear: ($) => $.run(clearFilters($.props.route)),
+    ClickedClear: ($, { byTouch }) => {
+      const cleared = $.run(clearFilters($.props.route));
+      return byTouch ? cleared : cleared.run(focus(Search));
+    },
+    PressedSlash: ($) => $.run(focus(Search)),
+    Typed: ($, { value }) => $.run(setFilter($.props.route, "q", value)),
   },
-  view: (h) =>
-    Band(
+  view: (h) => {
+    const { autofocus, hint, route, title } = h.props;
+    const { q = "" } = route.search;
+    return Band(
       h,
       [
-        h.slots.search,
-        filtered(h.props.route) &&
-          h.span
-            .class("tips", "flush")
-            .children(
-              h.button
-                .class("clear-button")
-                .attrs({ "aria-label": "Clear filters", type: "button" })
-                .on("click", FilterMessage.ClickedClear())
-                .children(Icon(h, "x"))
+        h.input
+          .class("search")
+          .ref(Search)
+          .attrs({
+            "aria-keyshortcuts": "/",
+            "aria-label": title,
+            autofocus: autofocus ? "" : undefined,
+            placeholder: hint,
+            type: "search",
+          })
+          .value(q)
+          .on("input", ({ value }) => FilterMessage.Typed({ value }))
+          .on(
+            "keydown",
+            HtmlKeyboard.shortcuts(
+              q === ""
+                ? []
+                : [
+                    {
+                      key: "Escape",
+                      message: FilterMessage.Typed({ value: "" }),
+                      whileTyping: true,
+                    },
+                  ]
             ),
+            { preventDefault: true }
+          ),
+        filtered(route) &&
+          h.span.class("tips", "flush").children(
+            h.button
+              .class("clear-button")
+              .attrs({ "aria-label": "Clear filters", type: "button" })
+              .on("click", ({ pointerType }) =>
+                FilterMessage.ClickedClear({
+                  byTouch: pointerType === "touch",
+                })
+              )
+              .children(Icon(h, "x"))
+          ),
       ],
-      h.div
-        .class("filters")
-        .children(
-          h.div.class("line").children(h.slots.menus),
-          h.span.class("tips", "flush", "settings").children(h.slots.settings)
-        )
-    ).attr("role", "search"),
+      h.div.class("line").children(h.slots.menus)
+    ).attr("role", "search");
+  },
 });
 
-export const Results = <M, A, E, C extends View.Children<M>>(
+export const Results = <
+  M,
+  A,
+  E,
+  C extends View.Children<M>,
+  S extends View.Children<M>,
+>(
   h: Html.H<M>,
   result: AsyncResult.AsyncResult<A, E>,
   options: {
     readonly list: (found: A) => C;
+    readonly settings: S;
     readonly tally: (found: A) => string;
     readonly things: string;
     readonly total: (found: A) => number;
   }
 ) => {
+  const searching = `Searching all ${options.things}…`;
   const found =
     AsyncResult.isSuccess(result) && options.total(result.value) > 0
       ? result.value
@@ -105,20 +160,23 @@ export const Results = <M, A, E, C extends View.Children<M>>(
     .class("body")
     .attr("aria-busy", `${result.waiting}`)
     .children(
-      h.p
-        .class("summary", found !== undefined && "sr-only")
-        .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
-        .children(
-          AsyncResult.match(result, {
-            onFailure: () =>
-              `The ${options.things} did not load. Reload to try again.`,
-            onInitial: () => `Loading ${options.things}`,
-            onSuccess: () =>
-              found
-                ? options.tally(found)
-                : `No ${options.things} match. Try fewer words or fewer filters.`,
-          })
-        ),
+      h.div.class("summary").children(
+        h.p
+          .attr("role", AsyncResult.isFailure(result) ? "alert" : "status")
+          .children(
+            AsyncResult.match(result, {
+              onFailure: () =>
+                `The ${options.things} did not load. Reload to try again.`,
+              onInitial: () => searching,
+              onSuccess: () =>
+                found
+                  ? options.tally(found)
+                  : `No ${options.things} match. Try fewer words or fewer filters.`,
+            }),
+            result.waiting && h.span.class("searching").children(searching)
+          ),
+        h.span.class("tips", "flush", "settings").children(options.settings)
+      ),
       found && options.list(found)
     );
 };

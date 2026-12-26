@@ -4,6 +4,13 @@ const INPUT = ["click", "keydown", "pointerdown", "pointerover", "touchstart"];
 
 const SCRIPTED = "button:not([popovertarget], [type=submit])";
 
+addEventListener("focusin", ({ target }) => {
+  const menu = document.querySelector<HTMLElement>(".menu > :popover-open");
+  if (target instanceof Node && !menu?.parentElement?.contains(target)) {
+    menu?.hidePopover();
+  }
+});
+
 const adopting = new AbortController();
 let unanswered: HTMLElement | null = null;
 
@@ -21,7 +28,21 @@ const answer = () => {
   unanswered?.click();
 };
 
-const hydrate = () => load().then((app) => app.hydrate(answer));
+const touched = new AbortController();
+const touch = () => {
+  touched.abort();
+};
+for (const type of INPUT) {
+  addEventListener(type, touch, {
+    capture: true,
+    passive: true,
+    signal: touched.signal,
+  });
+}
+
+const hydrate = () => {
+  void load().then((app) => app.hydrate(answer, touched.signal));
+};
 
 const link = (to: Partial<HTMLLinkElement>) =>
   Object.assign(document.createElement("link"), to);
@@ -40,18 +61,7 @@ const preload = () => {
 };
 
 const hydrateOnInput = () => {
-  const reached = new AbortController();
-  const start = () => {
-    reached.abort();
-    void hydrate();
-  };
-  for (const type of INPUT) {
-    addEventListener(type, start, {
-      capture: true,
-      passive: true,
-      signal: reached.signal,
-    });
-  }
+  touched.signal.addEventListener("abort", hydrate);
   if (link({}).relList.supports("prefetch")) {
     requestIdleCallback(prefetch);
   } else {
@@ -68,7 +78,7 @@ const remembersJobs = () => {
 };
 
 if (location.search || remembersJobs()) {
-  void hydrate();
+  hydrate();
 } else {
   hydrateOnInput();
 }

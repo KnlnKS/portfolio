@@ -77,7 +77,7 @@
   --outline-room: 6px;
 
   display: flex;
-  gap: var(--space-5);
+  gap: clamp(20px, 2.4vw, var(--space-5));
   align-items: center;
   height: calc(1.8em + 2 * var(--outline-room));
   margin: calc(var(--space-4) - var(--outline-room))
@@ -134,26 +134,15 @@
   }
 }
 
-.filters {
-  --outline-room: 6px;
-
-  display: flex;
-  gap: var(--space-4);
-  align-items: center;
-  margin-top: calc(var(--space-4) - var(--outline-room));
-}
-
-.filters > .line {
-  flex: 1;
-  margin-top: 0;
-}
-
 .settings {
+  --pad: 6px;
+
+  margin-right: calc(-1 * var(--pad));
   font-size: var(--text-l);
 }
 
 .settings .icon-button {
-  padding: 0.3em;
+  padding: var(--pad);
   border-radius: 999px;
   transition:
     background-color 150ms var(--ease-out),
@@ -164,8 +153,8 @@
 
 .settings .on > .icon-button,
 .settings .icon-button[aria-pressed="true"] {
-  background: var(--on-blue);
-  color: var(--blue);
+  background: var(--blue);
+  color: var(--on-blue);
 }
 
 .settings [aria-disabled="true"] {
@@ -255,6 +244,10 @@ main:has(.options:popover-open) > .body {
   pointer-events: none;
 }
 
+.body > .summary {
+  pointer-events: auto;
+}
+
 .options .filter {
   position: sticky;
   top: calc(-1 * var(--space-1));
@@ -335,7 +328,7 @@ main:has(.options:popover-open) > .body {
   font-weight: 500;
 }
 
-.options:has([data-depth="1"]) [data-depth="0"]:not(:first-child) {
+.options:has([data-depth="1"]) .choice ~ [data-depth="0"] {
   margin-top: var(--space-1);
   border-top: 1px solid var(--rule);
   padding-top: var(--space-1);
@@ -405,50 +398,50 @@ main:has(.options:popover-open) > .body {
   position: relative;
 }
 
-.tips :is(a, button):is([aria-label], [aria-description])::after {
-  position: absolute;
-  top: calc(100% + var(--space-1));
-  left: 50%;
-  z-index: 2;
-  padding: 0.2em 0.5em;
-  border-radius: 4px;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: var(--text-s);
-  font-weight: 400;
-  line-height: 1.3;
-  white-space: nowrap;
-  content: attr(aria-label);
-  pointer-events: none;
-  opacity: 0;
-  translate: -50% 0;
-  scale: 0.97;
-  transition:
-    opacity 125ms var(--ease-out),
-    scale 125ms var(--ease-out);
-}
-
-.tips :is(a, button):is([aria-label], [aria-description]):hover {
-  z-index: 2;
-}
-
-.tips a[aria-description]::after {
-  left: 0;
-  width: max-content;
-  max-width: min(24rem, 80vw);
-  letter-spacing: normal;
-  white-space: normal;
-  content: attr(aria-description);
-  translate: none;
-}
-
-.tips.flush :is(a, button)[aria-label]::after {
-  right: 0;
-  left: auto;
-  translate: none;
-}
-
 @media (hover: hover) and (pointer: fine) {
+  .tips :is(a, button):is([aria-label], [aria-description])::after {
+    position: absolute;
+    top: calc(100% + var(--space-1));
+    left: 50%;
+    z-index: 2;
+    padding: 0.2em 0.5em;
+    border-radius: 4px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: var(--text-s);
+    font-weight: 400;
+    line-height: 1.3;
+    white-space: nowrap;
+    content: attr(aria-label);
+    pointer-events: none;
+    opacity: 0;
+    translate: -50% 0;
+    scale: 0.97;
+    transition:
+      opacity 125ms var(--ease-out),
+      scale 125ms var(--ease-out);
+  }
+
+  .tips :is(a, button):is([aria-label], [aria-description]):hover {
+    z-index: 2;
+  }
+
+  .tips a[aria-description]::after {
+    left: 0;
+    width: max-content;
+    max-width: min(24rem, 80vw);
+    letter-spacing: normal;
+    white-space: normal;
+    content: attr(aria-description);
+    translate: none;
+  }
+
+  .tips.flush :is(a, button)[aria-label]::after {
+    right: 0;
+    left: auto;
+    translate: none;
+  }
+
   .clear-button:hover {
     color: var(--on-blue);
   }
@@ -482,7 +475,19 @@ main:has(.options:popover-open) > .body {
   visibility: hidden;
 }
 
+@media (pointer: coarse) {
+  .settings .icon-button::before {
+    position: absolute;
+    inset: calc(-1 * var(--pad));
+    content: "";
+  }
+}
+
 @media (hover: hover) and (pointer: fine) {
+  .settings .icon-button[aria-pressed="false"]:hover {
+    color: var(--ink);
+  }
+
   .options button:hover {
     background: var(--rule);
   }
@@ -510,16 +515,22 @@ main:has(.options:popover-open) > .body {
 
 @media (max-width: 760px) {
   .line {
-    gap: var(--space-4);
+    font-size: var(--text-m);
   }
 
-  .filters {
-    anchor-name: --filters;
+  .pager .text-button {
+    padding-block: 10px;
+  }
+
+  .line,
+  .summary {
+    anchor-name: --row;
+    anchor-scope: --row;
   }
 
   .options {
     position: absolute;
-    inset: anchor(--filters bottom) var(--gutter) auto;
+    inset: anchor(--row bottom) var(--gutter) auto;
     width: auto;
     margin: 0;
     position-area: none;

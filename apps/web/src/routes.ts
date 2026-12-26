@@ -52,44 +52,40 @@ export const list = (value: string | undefined) =>
 export const among = <A extends string>(values: readonly A[], value?: string) =>
   values.filter((known) => list(value).includes(known));
 
-export const toggled = (keys: readonly string[], key: string) =>
-  keys.includes(key) ? keys.filter((kept) => kept !== key) : [...keys, key];
-
-const EXCLUDED = "-";
-
-export const excluding = (key: string) => `${EXCLUDED}${key}`;
-
-export const cycled = (keys: readonly string[], key: string) => {
-  if (keys.includes(key)) {
-    return keys.map((kept) => (kept === key ? excluding(key) : kept));
-  }
-  return keys.includes(excluding(key))
-    ? keys.filter((kept) => kept !== excluding(key))
-    : [...keys, key];
-};
-
-export const investorsIn = (value: string | undefined) => {
-  const keys = list(value);
-  return {
-    investors: keys.filter((key) => !key.startsWith(EXCLUDED)),
-    withoutInvestors: keys.flatMap((key) =>
-      key.startsWith(EXCLUDED) ? [key.slice(EXCLUDED.length)] : []
-    ),
-  };
-};
+export const toggled = (keys: readonly string[], ...flipped: string[]) => [
+  ...keys.filter((key) => !flipped.includes(key)),
+  ...flipped.filter((key) => !keys.includes(key)),
+];
 
 const FIRST_PAGE: Record<string, undefined> = { page: undefined };
 
 const patchFilters = (
   route: ListRoute,
-  values: Record<string, string | undefined>
+  values: Record<string, string | undefined>,
+  history: "push" | "replace"
 ) =>
-  Router.patchSearch(AppRoute, route, { ...values, ...FIRST_PAGE }).pipe(
-    Command.asNoop
-  );
+  Router.patchSearch(
+    AppRoute,
+    route,
+    { ...values, ...FIRST_PAGE },
+    { history }
+  ).pipe(Command.asNoop);
 
 export const setFilter = (route: ListRoute, name: string, value: string) =>
-  patchFilters(route, { [name]: value || undefined });
+  patchFilters(
+    route,
+    { [name]: value || undefined },
+    name === "q" && route.search.q ? "replace" : "push"
+  );
+
+export const backedBy = ({ search }: typeof JobsRoute.Type, slug: string) =>
+  AppRoute.Jobs.href({
+    search: {
+      ...search,
+      inv: [...new Set([...list(search.inv), slug])].join(","),
+      page: 1,
+    },
+  });
 
 const active = (route: ListRoute) =>
   Object.entries<unknown>(route.search).filter(
@@ -99,7 +95,8 @@ const active = (route: ListRoute) =>
 export const clearFilters = (route: ListRoute) =>
   patchFilters(
     route,
-    Object.fromEntries(active(route).map(([name]) => [name, undefined]))
+    Object.fromEntries(active(route).map(([name]) => [name, undefined])),
+    "push"
   );
 
 export const filtered = (route: ListRoute) => active(route).length > 0;

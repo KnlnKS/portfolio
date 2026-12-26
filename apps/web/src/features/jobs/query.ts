@@ -14,7 +14,7 @@ import { Query } from "effect/ui";
 import { Catalog } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
 import { Prefs } from "../../prefs.ts";
-import { among, investorsIn, list } from "../../routes.ts";
+import { among, list } from "../../routes.ts";
 import type { JobsRoute } from "../../routes.ts";
 
 export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
@@ -61,7 +61,7 @@ export const toJobQuery = (
     days: stepOf(POSTED_DAYS, search.days),
     fn: among(FUNCTIONS, search.fn),
     hide: only === "hidden" ? [] : prefs.hidden,
-    ...investorsIn(search.inv),
+    investors: list(search.inv),
     level: among(LEVELS, search.level),
     minSalary: stepOf(PAY_FLOORS, search.pay),
     only: only ? prefs[only] : null,

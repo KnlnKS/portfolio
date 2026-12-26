@@ -79,6 +79,9 @@ export const JobRow = Schema.Struct({
 });
 export type JobRow = typeof JobRow.Type;
 
+export const Postings = Schema.NonEmptyArray(JobRow);
+export type Postings = typeof Postings.Type;
+
 export const CompanyRow = Schema.Struct({
   description: Schema.String,
   domain: Schema.String,
@@ -114,7 +117,7 @@ export const JobGroups = Schema.Struct({
     workplace: Counts,
   }),
   groups: Schema.Array(
-    Schema.Struct({ company: CompanyRef, ...paged(JobRow).fields })
+    Schema.Struct({ company: CompanyRef, ...paged(Postings).fields })
   ),
   jobs: Schema.Int,
 });
@@ -124,7 +127,7 @@ export const CompanyDetail = Schema.Struct({
   company: CompanyRow,
   describedBy: Schema.String,
   investors: Schema.Array(Investor),
-  jobs: paged(JobRow),
+  jobs: paged(Postings),
 });
 export type CompanyDetail = typeof CompanyDetail.Type;
 

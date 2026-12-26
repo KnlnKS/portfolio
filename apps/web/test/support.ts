@@ -1,4 +1,4 @@
-import type { JobGroups } from "@portfolio/core/domain";
+import type { JobGroups, JobRow } from "@portfolio/core/domain";
 import { Effect } from "effect";
 
 import { Data } from "../src/data.ts";
@@ -20,7 +20,20 @@ export const site = (files: Readonly<Record<string, BodyInit>>) => {
 
 export const KEY = "ramp-1";
 
-export const found: JobGroups = {
+const posting = (key: string): JobRow => ({
+  key,
+  location: "",
+  posted: 0,
+  salary: "",
+  title: "Engineer",
+  url: `https://jobs.ashbyhq.com/ramp/${key}`,
+  workplace: "onsite",
+});
+
+export const listing = (
+  key: string,
+  ...others: readonly string[]
+): JobGroups => ({
   companies: 1,
   counts: {
     fn: [],
@@ -39,19 +52,11 @@ export const found: JobGroups = {
         name: "Ramp",
         slug: "ramp",
       },
-      rows: [
-        {
-          key: KEY,
-          location: "",
-          posted: 0,
-          salary: "",
-          title: "Engineer",
-          url: "https://jobs.ashbyhq.com/ramp/1",
-          workplace: "onsite",
-        },
-      ],
+      rows: [[posting(key), ...others.map(posting)]],
       total: 1,
     },
   ],
-  jobs: 1,
-};
+  jobs: 1 + others.length,
+});
+
+export const found = listing(KEY);

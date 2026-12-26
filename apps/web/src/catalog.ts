@@ -30,26 +30,35 @@ export class Catalog extends Context.Service<
     readonly jobs: (query: JobQuery) => Effect.Effect<JobGroups, DataError>;
   }
 >()("web/Catalog") {
-  static readonly layerIndex = Layer.effect(
-    Catalog,
-    Effect.gen(function* layerIndex() {
-      const data = yield* Data;
-      const open = <A>(file: string, decode: (buffer: ArrayBuffer) => A) =>
-        Effect.cachedWithTTL(Effect.map(data.unzipped(file), decode), (exit) =>
-          Exit.isSuccess(exit) ? Duration.infinity : Duration.zero
-        );
-      const index = yield* open(JOB_INDEX, decodeJobIndex);
-      const directory = yield* open(COMPANY_DIRECTORY, decodeDirectory);
-      return Catalog.of({
-        companies: (query) =>
-          Effect.map(directory, (rows) => searchCompanies(rows, query)),
-        jobs: (query) =>
-          Effect.zipWith(index, Clock.currentTimeMillis, (rows, now) =>
-            searchJobs(rows, query, epochHour(now))
+  static readonly layerIndex = (touched: Effect.Effect<"companies" | "jobs">) =>
+    Layer.effect(
+      Catalog,
+      Effect.gen(function* layerIndex() {
+        const data = yield* Data;
+        const open = <A>(file: string, decode: (buffer: ArrayBuffer) => A) =>
+          Effect.cachedWithTTL(
+            Effect.map(data.unzipped(file), decode),
+            (exit) => (Exit.isSuccess(exit) ? Duration.infinity : Duration.zero)
+          );
+        const jobs = yield* open(JOB_INDEX, decodeJobIndex);
+        const companies = yield* open(COMPANY_DIRECTORY, decodeDirectory);
+        yield* touched.pipe(
+          Effect.flatMap((list): Effect.Effect<unknown, DataError> =>
+            list === "jobs" ? jobs : companies
           ),
-      });
-    })
-  );
+          Effect.ignore,
+          Effect.forkScoped
+        );
+        return Catalog.of({
+          companies: (query) =>
+            Effect.map(companies, (rows) => searchCompanies(rows, query)),
+          jobs: (query) =>
+            Effect.zipWith(jobs, Clock.currentTimeMillis, (rows, now) =>
+              searchJobs(rows, query, epochHour(now))
+            ),
+        });
+      })
+    );
 
   static readonly layerFirstPage = Layer.effect(
     Catalog,

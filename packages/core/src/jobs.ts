@@ -1,4 +1,4 @@
-import { Schema } from "effect";
+import { Array as Arr, Schema } from "effect";
 
 import {
   CompanyStatus,
@@ -38,7 +38,14 @@ import {
   u8,
   uncode,
 } from "./table.ts";
-import { foldable, lazy, markHits, tokens } from "./text.ts";
+import {
+  HIT,
+  foldable,
+  foldedRows,
+  lazy,
+  markPhrase,
+  markWords,
+} from "./text.ts";
 import { Choice } from "./tree.ts";
 
 export const JobQuery = Schema.Struct({
@@ -56,7 +63,6 @@ export const JobQuery = Schema.Struct({
   shown: Schema.Record(Schema.String, Schema.Int),
   sort: Sort,
   status: Schema.Array(CompanyStatus),
-  withoutInvestors: Schema.Array(Schema.String),
   workplace: Schema.Array(Workplace),
 });
 export type JobQuery = typeof JobQuery.Type;
@@ -76,7 +82,6 @@ export const ALL_JOBS: JobQuery = {
   shown: {},
   sort: "newest",
   status: [],
-  withoutInvestors: [],
   workplace: [],
 };
 
@@ -215,7 +220,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     ),
     companyInvestors: u32(table, "companyInvestors"),
     companyName,
-    companyNameLower: lazy(() => companyName.text.toLowerCase()),
+    companyNameFolded: foldedRows(companyName),
     companyLogo: u8(table, "companyLogo"),
     companySlug,
     companyStatus: u8(table, "companyStatus"),
@@ -249,7 +254,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
     salaryMax,
     salaryMin,
     title,
-    titleLower: lazy(() => title.text.toLowerCase()),
+    titleFolded: foldedRows(title),
     url: u32(table, "url"),
     urlTemplate: strings(table, "urlTemplate"),
     workplace: u8(table, "workplace"),
@@ -370,41 +375,23 @@ const packKeys = (index: JobIndex, keys: readonly string[]) =>
     })
   );
 
-interface Word {
-  readonly names: Uint8Array;
-  readonly needle: string;
-  readonly titles: Uint8Array;
-}
+const wordsIn = (index: JobIndex, query: JobQuery) =>
+  markWords(query.q, {
+    names: index.companyNameFolded(),
+    titles: index.titleFolded(),
+  });
+type Words = ReturnType<typeof wordsIn>;
 
-const wordsIn = (index: JobIndex, query: JobQuery): Word[] =>
-  tokens(query.q).map((needle) => ({
-    names: markHits(index.companyNameLower(), index.companyName, needle),
-    needle,
-    titles: markHits(index.titleLower(), index.title, needle),
-  }));
-
-const checksFor = (
-  index: JobIndex,
-  query: JobQuery,
-  words: readonly Word[]
-): Check[] => {
+const checksFor = (index: JobIndex, query: JobQuery, words: Words): Check[] => {
   const checks: Check[] = words.map(
     ({ names, titles }) =>
       (at, owner) =>
-        titles[at] === 1 || names[owner] === 1
+        titles[at] !== 0 || names[owner] !== 0
   );
 
   if (query.company) {
     const company = index.companyIndex().get(query.company);
     checks.push((_, owner) => owner === company);
-  }
-  const shunned = markBacked(
-    index.meta.investors,
-    index.companyInvestors,
-    query.withoutInvestors
-  );
-  if (shunned) {
-    checks.push((_, owner) => shunned[owner] !== 1);
   }
   if (query.places.length > 0) {
     const hits = setsIn(index.places, index.meta.places, query.places);
@@ -430,32 +417,27 @@ const RANK = 2 ** 20;
 const scoreFor = (
   index: JobIndex,
   query: JobQuery,
-  words: readonly Word[]
+  words: Words
 ): Score | undefined => {
   if (query.sort === "salary") {
     const { currency, meta, salaryMax, salaryMin } = index;
     const least = inUsd(meta, currency, salaryMin, salaryMax);
     return (at) => Math.round(least(at));
   }
-  const [only] = words;
-  if (query.sort === "newest" || !only) {
+  if (query.sort === "newest" || words.length === 0) {
     return undefined;
   }
   const { offsets } = index.title;
   const phrase =
-    words.length === 1
-      ? only.titles
-      : markHits(
-          index.titleLower(),
-          index.title,
-          words.map(({ needle }) => needle).join(" ")
-        );
+    words.length > 1 ? markPhrase(index.titleFolded(), query.q) : undefined;
   return (at) => {
-    if (words.some(({ titles }) => titles[at] !== 1)) {
+    if (words.some(({ titles }) => titles[at] === 0)) {
       return RANK;
     }
+    const together = phrase?.[at] ? 2 : 0;
+    const whole = words.every(({ titles }) => titles[at] === HIT.whole) ? 1 : 0;
     const length = (offsets[at + 1] ?? 0) - (offsets[at] ?? 0);
-    return (phrase[at] === 1 ? 3 : 2) * RANK - Math.min(RANK - 1, length);
+    return (2 + together + whole) * RANK - Math.min(RANK - 1, length);
   };
 };
 
@@ -590,15 +572,19 @@ export const searchJobs = (
       const company = companyAt(index, owner);
       const { slug } = company;
       const own = rows[place] ?? [];
+      const titles = Map.groupBy(order ? own.toSorted(order.rows) : own, (at) =>
+        stringAt(index.title, at)
+      );
       return {
         company,
-        rows: (order ? own.toSorted(order.rows) : own)
+        rows: [...titles.values()]
+          .filter(Arr.isArrayNonEmpty)
           .slice(
             0,
             shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS)
           )
-          .map((at) => rowAt(index, at, slug)),
-        total: totals[owner] ?? 0,
+          .map(Arr.map((at) => rowAt(index, at, slug))),
+        total: titles.size,
       };
     }),
     jobs: hits.length,

@@ -18,7 +18,7 @@ describe("toJobQuery", () => {
           company: "ramp",
           days: "5",
           fn: "design,astrology,engineering",
-          inv: "sequoia,,-a16z,gv",
+          inv: "sequoia,,gv",
           level: "",
           loc: "new-york-ny,,london-uk",
           page: 3,
@@ -46,7 +46,6 @@ describe("toJobQuery", () => {
       shown: {},
       sort: "salary",
       status: ["public"],
-      withoutInvestors: ["a16z"],
       workplace: ["remote"],
     });
   });
@@ -78,10 +77,10 @@ describe("toCompanyQuery", () => {
     expect(toCompanyQuery({ page: 1 })).toStrictEqual(ALL_COMPANIES);
   });
 
-  it("reads the investors in and out, statuses and order picked", () => {
+  it("reads the investors, statuses and order picked", () => {
     expect(
       toCompanyQuery({
-        inv: "a16z,-sequoia",
+        inv: "a16z",
         page: 2,
         q: "ai",
         sort: "newest",
@@ -93,7 +92,6 @@ describe("toCompanyQuery", () => {
       q: "ai",
       sort: "newest",
       status: ["public", "acquired"],
-      withoutInvestors: ["sequoia"],
     });
   });
 });

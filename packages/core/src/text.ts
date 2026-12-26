@@ -1,3 +1,5 @@
+import { Record } from "effect";
+
 import type { Strings } from "./table.ts";
 
 export const lazy = <A>(make: () => A) => {
@@ -22,29 +24,111 @@ export const searchable = (value: string) =>
 
 export const oneLine = (value: string) => value.replaceAll(/\s+/gu, " ").trim();
 
-export const tokens = (query: string) =>
-  query.toLowerCase().split(/\s+/u).filter(Boolean);
+const folded = (value: string) =>
+  value
+    .toLowerCase()
+    .replaceAll(/[-–—/]/gu, " ")
+    .replaceAll(/[À-ɏḀ-ỿ]/gu, (letter) => letter.normalize("NFD").charAt(0));
 
-export const markHits = (
-  lower: string,
-  { count, offsets }: Strings,
-  needle: string
+export const foldedRows = (rows: Strings) =>
+  lazy((): Strings => ({ ...rows, text: folded(rows.text) }));
+
+const SPELLINGS = [
+  ["account executive", "ae"],
+  ["backend", "back end"],
+  ["devops", "dev ops"],
+  ["frontend", "front end"],
+  ["fullstack", "full stack"],
+  ["go to market", "gtm"],
+  ["junior", "jr"],
+  ["machine learning", "ml"],
+  ["quality assurance", "qa"],
+  ["senior", "sr"],
+  ["site reliability engineer", "sre"],
+  ["software engineer", "swe"],
+  ["vice president", "vp"],
+];
+
+const otherSpellings = new Map(
+  SPELLINGS.flatMap((same) =>
+    same.map((typed) => [typed, same.filter((other) => other !== typed)])
+  )
+);
+
+const WORD = new RegExp(
+  `(?:${[...otherSpellings.keys()].join("|")})(?!\\S)|\\S+`,
+  "gu"
+);
+
+const wordsIn = (query: string) =>
+  [
+    ...folded(query)
+      .replaceAll(/(?:[,\s]|\.(?!\S))+/gu, " ")
+      .matchAll(WORD),
+  ].map(([word]) => word);
+
+export const HIT = { inside: 1, starts: 2, whole: 3 } as const;
+
+const FIRST_UNSPACED_SCRIPT = 0x20_00;
+
+const joins = (code = 0) =>
+  (code >= 97 && code <= 122) ||
+  (code >= 48 && code <= 57) ||
+  (code >= 0xc0 && code < FIRST_UNSPACED_SCRIPT);
+
+const splits = (text: string, at: number) =>
+  !(joins(text.codePointAt(at - 1)) && joins(text.codePointAt(at)));
+
+const markHits = (
+  { count, offsets, text }: Strings,
+  needle: string,
+  least: number,
+  hits = new Uint8Array(count)
 ) => {
-  const hits = new Uint8Array(count);
   let row = 0;
-  let position = lower.indexOf(needle);
+  let position = text.indexOf(needle);
 
   while (position !== -1) {
     while ((offsets[row + 1] ?? Infinity) <= position) {
       row += 1;
     }
     const end = offsets[row + 1] ?? 0;
-    if (position + needle.length <= end) {
-      hits[row] = 1;
-      position = lower.indexOf(needle, end);
-    } else {
-      position = lower.indexOf(needle, position + 1);
+    const after = position + needle.length;
+    let hit = 0;
+    if (after <= end) {
+      hit = HIT.inside;
+      if (position === offsets[row] || splits(text, position)) {
+        hit = after === end || splits(text, after) ? HIT.whole : HIT.starts;
+      }
     }
+    if (hit >= least) {
+      hits[row] = Math.max(hits[row] ?? 0, hit);
+    }
+    position = text.indexOf(needle, hit === HIT.whole ? end : position + 1);
   }
   return hits;
 };
+
+export const markPhrase = (rows: Strings, query: string) =>
+  markHits(rows, wordsIn(query).join(" "), HIT.starts);
+
+export const markWords = <Name extends string>(
+  query: string,
+  columns: Readonly<Record<Name, Strings>>
+) =>
+  wordsIn(query).map((typed) => {
+    const mark = (least: number) =>
+      Record.map(columns, (rows) => {
+        const found = markHits(rows, typed, least);
+        for (const other of otherSpellings.get(typed) ?? []) {
+          markHits(rows, other, HIT.whole, found);
+        }
+        return found;
+      });
+    const starting = mark(HIT.starts);
+    return Object.values<Uint8Array>(starting).some((found) =>
+      found.some(Boolean)
+    )
+      ? starting
+      : mark(HIT.inside);
+  });

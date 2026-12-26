@@ -10,14 +10,16 @@ import {
 import type { CompanyQuery, DirectoryCompany } from "../src/companies.ts";
 import { CompanySort, CompanyStatus, PAGE_SIZE } from "../src/domain.ts";
 import type { CompanyRow } from "../src/domain.ts";
-import { byName, tokens } from "../src/text.ts";
+import { byName } from "../src/text.ts";
 import {
   InvestorSlug,
   backedBy,
   between,
   investors,
   oneTo,
+  startsAWord,
   upTo,
+  wordsOf,
 } from "./support.ts";
 
 const Company = Schema.Struct({
@@ -39,7 +41,6 @@ const Filters = Schema.Struct({
   q: Schema.Literals(["ramp", "LABS ai", "data  linear", "zzz"]),
   sort: CompanySort,
   status: oneTo(2, CompanyStatus),
-  withoutInvestors: oneTo(2, InvestorSlug),
 });
 
 const listed = (
@@ -59,8 +60,7 @@ const matches = (company: CompanyRow, query: CompanyQuery) => {
     (query.status.length === 0 || query.status.includes(company.status)) &&
     (known.length === 0 ||
       known.some((slug) => company.investors.includes(slug))) &&
-    !query.withoutInvestors.some((slug) => company.investors.includes(slug)) &&
-    tokens(query.q).every((token) => company.name.toLowerCase().includes(token))
+    wordsOf(query.q).every((word) => startsAWord(company.name, word))
   );
 };
 

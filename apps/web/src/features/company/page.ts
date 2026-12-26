@@ -1,3 +1,4 @@
+import { CompanyRef } from "@portfolio/core/domain";
 import type { CompanyRow } from "@portfolio/core/domain";
 import { logoPath } from "@portfolio/core/snapshot";
 import { Schema } from "effect";
@@ -6,15 +7,16 @@ import { Component, Head, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
 
 import { GetCompany } from "../../company.ts";
-import { PrefsEvent } from "../../prefs.ts";
+import { PageEvent } from "../../events.ts";
 import { AppRoute, SITE } from "../../routes.ts";
-import { ExternalLink, Logo, TextButton } from "../../ui/controls.ts";
+import { ExternalLink, Logo, TextButton, focus } from "../../ui/controls.ts";
 import { count, titled } from "../../ui/format.ts";
-import { InvestorMarks, JobRows } from "../../ui/lists.ts";
+import { InvestorMarks, JobRows, JobTitle } from "../../ui/lists.ts";
 import { Heading, Missing } from "../../ui/page.ts";
 
 const CompanyMessage = UiSchema.TaggedEnum({
   ClickedMore: {},
+  ClickedOthers: { key: Schema.String, next: Schema.String },
   ClickedSave: { key: Schema.String },
 });
 
@@ -35,13 +37,20 @@ const sharedCompany = ({ description, domain, logo }: CompanyRow) => [
     : []),
 ];
 
+const companiesBackedBy = (inv: string) =>
+  AppRoute.Companies.href({ search: { inv } });
+
 const CompanyPageNoDeps = Html.component({
-  events: PrefsEvent,
+  events: PageEvent,
   message: CompanyMessage,
-  model: Schema.Struct({ more: Schema.Boolean }),
+  model: Schema.Struct({
+    more: Schema.Boolean,
+    opened: Schema.Array(Schema.String),
+  }),
   name: "CompanyPage",
   props: Schema.Struct({
     hour: Schema.NullOr(Schema.Int),
+    known: Schema.NullOr(CompanyRef),
     live: Schema.Boolean,
     saved: Schema.Array(Schema.String),
     slug: Schema.String,
@@ -58,16 +67,27 @@ const CompanyPageNoDeps = Html.component({
       ? [Head.title(company.name), ...sharedCompany(company)]
       : [Head.title("Company")];
   },
-  init: () => ({ more: false }),
+  init: () => ({ more: false, opened: [] }),
   update: {
     ClickedMore: ($) => $.evolve({ more: !$.model.more }),
-    ClickedSave: ($, { key }) => $.emit(PrefsEvent.ToggledSaved({ key })),
+    ClickedOthers: ($, { key, next }) =>
+      $.evolve({ opened: [...$.model.opened, key] }).run(
+        focus(JobTitle.at(next))
+      ),
+    ClickedSave: ($, { key }) => $.emit(PageEvent.ToggledSaved({ key })),
   },
-  view: (h, { more }) =>
-    h.main(
+  view: (h, { more, opened }) => {
+    const { known } = h.props;
+    const name = (company: CompanyRef) =>
+      h.h1(Logo(h, company, 64, true), company.name);
+    return h.main(
       AsyncResult.match(h.queries.detail, {
         onFailure: () => Heading(h, "This company did not load"),
-        onInitial: () => h.section.class("band").attr("aria-busy", "true"),
+        onInitial: () =>
+          h.section
+            .class("band")
+            .attr("aria-busy", "true")
+            .children(known && name(known)),
         onSuccess: ({ value }) => {
           if (value === null) {
             return Missing(h, {
@@ -90,7 +110,7 @@ const CompanyPageNoDeps = Html.component({
             h.section
               .class("band")
               .children(
-                h.h1(Logo(h, company, 64), company.name),
+                name(company),
                 h.p
                   .class("lede", long && !more && "clamped")
                   .children(company.description),
@@ -115,14 +135,17 @@ const CompanyPageNoDeps = Html.component({
                       `https://${company.domain}`,
                       company.domain
                     ),
-                    InvestorMarks(h, investors, "Companies")
+                    InvestorMarks(h, investors, companiesBackedBy)
                   )
               ),
             h.div.class("body").children(
               JobRows(h, {
                 hour: h.props.hour,
                 live: h.props.live,
+                onOpen: (key, next) =>
+                  CompanyMessage.ClickedOthers({ key, next }),
                 onSave: (key) => CompanyMessage.ClickedSave({ key }),
+                opened,
                 rows: jobs.rows,
                 saved: h.props.saved,
               }),
@@ -138,7 +161,8 @@ const CompanyPageNoDeps = Html.component({
           ];
         },
       })
-    ),
+    );
+  },
 });
 
 export const CompanyPage = CompanyPageNoDeps.pipe(

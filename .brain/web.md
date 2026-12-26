@@ -3,6 +3,7 @@
 ## Loading (`catalog.ts`, `entry.client.ts`, `hydrate.ts`, `vite.config.ts`)
 
 - `index.bin` is not preloaded: a 2 MB preload shares the first round trips with the HTML, CSS and fonts, and took PageSpeed's mobile LCP from 1.2 s to 11.6 s.
+- The first touch asks for the list's index too, not the first search: at 9 Mbps the 4.2 MB took 3.5 s after the last key, and 0.07 s when the page was touched 4 s earlier. A browser asking to save data, and a visitor on a company's page, wait for a search.
 - The app's script waits for the visitor's first click, key, pointer or touch. Run at idle, evaluating it (120 to 150 ms on PageSpeed's mobile CPU) and hydrating (135 ms) cost 35 to 50 ms of Total Blocking Time. The loader uses `prefetch`, not `modulepreload`, which compiled the chunk on the main thread (190 ms).
 - WebKit has neither `requestIdleCallback` nor `prefetch` (`relList.supports` says no, and the link asks for nothing), so there the loader preloads the chunk after `load`, as a script with `crossorigin`: the import then reuses it, where a low-priority `fetch` of it was downloaded a second time. The state file is not preloaded, since WebKit fetched it again: it is served `must-revalidate` (Playwright's WebKit 1.64, December 2026).
 - Hydration starts in a task of its own, after the one that evaluates the app's script. On a link with a query the script runs at once, and the two were one task of 170 to 190 ms at 4x CPU: Lighthouse's blocking time there was 73 to 91 ms together and 29 to 59 ms apart. A split saves 50 ms at most, and with the CPU slowed twice as far, nearer PageSpeed's machine, the same link read 217 ms and 203 ms. What is left is the two tasks themselves, about 80 ms evaluating and 90 ms hydrating; inflating the index (35 ms), decoding and searching it (20 ms) and drawing the rows (40 ms) never make a task of 50 ms.
@@ -23,10 +24,10 @@
 - A menu opened before it has choices stays hidden until they arrive: empty, its panel flashed for the 0.2 s a mid-range phone takes to wake.
 - Hiding a job leaves an Undo line in its place and holds every row still until the address changes: one mis-click used to cost the row.
 - While a menu is open the results take no pointer events: a click that dismisses a popover still lands on the links under it.
+- A menu closes when focus lands outside it, from the loader: a native popover stays open when Tab leaves it, and the same few lines as an Effect UI mount on each menu added 2.8 KB gzip to the chunk against 60 B here.
 - A menu's filter box takes focus on open only where the pointer is fine, since on a phone it raises the keyboard over the list.
-- The result count lives in the results' `.summary` line, which is also the live status: the search placeholder that held it vanishes on the first keystroke, just when the count changes. The sort and toggles sit there too, since the filter row has no room for them at 1024px.
+- The result count is a line above the results, which is also the live status: in the search placeholder it vanished on the first keystroke, just when it changes. The sort and toggles share that line, so the filter row has the window's width: at 393px three filters show whole where one and a half did.
 - A company chip takes its name from the company's shard: the search names a company only while one of its jobs matches.
-- Only Investor can be excluded: no one asked to exclude anything else, and excluding a country would raise what happens to its cities.
 - A company's description reaches the jobs list only when its name or logo is hovered, from its shard (4.6 KB gzip on average): carried in the index, the 3,368 hiring companies' descriptions were 134 KB gzip on a 2.9 MB download, and 1.2 KB brotli on the first page's 4.7 KB. The fetch waits 150 ms, so a sweep down the list asks for the shard of the company the pointer stops on, not of every company it crosses.
 - A keystroke reaches the page in 5 to 11 ms with the index loaded (73,866 jobs), so the list is rendered whole without memoising.
 
@@ -49,7 +50,10 @@
 ## Moving between pages (`app.ts`, `ui/base.css`)
 
 - After hydration the router catches link clicks, so cross-document view transitions never fire and the app runs same-document ones, for path changes only.
+- The old page stays opaque while the new one fades in over it. Fading both at once left them near transparent together, and the white root showed for 100 to 217 ms in 3 of 6 navigations.
 - The band has its own `view-transition-name` with a blue group: faded with the root, the old and new bands were near 10% and 70% opaque 70 ms in, and the white page flashed through.
+- A company's logo is named only while a transition of type `company` runs: named all the time, one that was merely hovered hung over the next tab as it faded.
+- Chromium drops a transition when the page is wider than the phone on either side of it ("Viewport size changed"), so a sideways overflow shows up as missing motion.
 
 ## Deployment (`alchemy.run.ts`, `worker.ts`)
 

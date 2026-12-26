@@ -4,24 +4,51 @@ import { Router } from "effect/ui";
 import { HtmlCommand } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 
+import { PageEvent } from "../src/events.ts";
 import { JobsPage } from "../src/features/jobs/page.ts";
-import { PrefsEvent } from "../src/prefs.ts";
 import { AppRoute } from "../src/routes.ts";
-import { KEY, found } from "./support.ts";
+import { KEY, found, listing } from "./support.ts";
 
-const opened = (live: boolean) =>
-  Effect.map(
-    HtmlScene.make(JobsPage, {
-      hour: 0,
-      live,
-      prefs: { hidden: [], saved: [] },
-      route: AppRoute.Jobs(),
-      visit: 0,
-    }),
-    (scene) => scene.keepPending("overview").loaded("jobs", found)
+const browsing = {
+  hour: 0,
+  live: true,
+  prefs: { hidden: [], saved: [] },
+  reached: null,
+  route: AppRoute.Jobs(),
+  visit: 0,
+};
+
+const FOLDED = ["ramp-1", "ramp-2", "ramp-3"] as const;
+
+const opened = (live: boolean, jobs = found) =>
+  Effect.map(HtmlScene.make(JobsPage, { ...browsing, live }), (scene) =>
+    scene.keepPending("overview").loaded("jobs", jobs)
   );
 
 describe("JobsPage", () => {
+  it.effect(
+    "stands one row for every posting of a title, hides them all with it, and lists each on its own once opened",
+    () =>
+      Effect.gen(function* folded() {
+        const scene = yield* opened(true, listing(...FOLDED));
+        const titles = () =>
+          scene.all(HtmlLocator.role("link", { name: "Engineer" })).length;
+        expect(titles()).toBe(1);
+        const toggle = (name: string, hidden: readonly string[]) =>
+          scene
+            .click(HtmlLocator.role("button", { name }))
+            .emitted(PageEvent.ToggledHidden({ keys: FOLDED }))
+            .resolve(HtmlCommand.Focus, { found: true })
+            .props((props) => ({ ...props, prefs: { hidden, saved: [] } }));
+        toggle("Hide", FOLDED);
+        toggle("Undo", []);
+        scene
+          .click(HtmlLocator.role("button", { name: "+2 more" }))
+          .resolve(HtmlCommand.Focus, { found: true });
+        expect(titles()).toBe(3);
+      })
+  );
+
   it.effect("draws the rows without their buttons until the app is live", () =>
     Effect.gen(function* asleep() {
       const scene = yield* opened(false);
@@ -68,7 +95,7 @@ describe("JobsPage", () => {
             .flatMap(({ args, name }) => (name === "jobs" ? [args] : []));
         scene
           .click(HtmlLocator.role("button", { name: "Hide" }))
-          .emitted(PrefsEvent.ToggledHidden({ key: KEY }))
+          .emitted(PageEvent.ToggledHidden({ keys: [KEY] }))
           .resolve(HtmlCommand.Focus, { found: true })
           .props((props) => ({
             ...props,

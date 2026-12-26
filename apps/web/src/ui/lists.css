@@ -37,6 +37,10 @@
   border-bottom: 1px solid var(--ink);
 }
 
+.group:first-child {
+  padding-top: var(--space-4);
+}
+
 .group:last-child {
   border-bottom: 0;
 }
@@ -111,6 +115,7 @@
   display: flex;
   gap: var(--space-1);
   align-items: center;
+  overflow: visible;
 }
 
 .row .title {
@@ -127,9 +132,14 @@
 }
 
 .job-row .title > span,
-.undo > span {
+.undo > span,
+.where > span {
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.job-row .title:visited {
+  color: var(--ink-soft);
 }
 
 .job-row .title .icon {
@@ -157,9 +167,21 @@
   display: flex;
   grid-column: 1 / -1;
   gap: var(--space-3);
+  transition: opacity 120ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+  }
 }
 
-.undo .text-button {
+.job-row .where {
+  display: flex;
+  gap: 0 var(--space-1);
+  overflow: visible;
+}
+
+.row .text-button {
+  flex: none;
   color: var(--blue);
 }
 
@@ -172,7 +194,8 @@
   text-align: right;
 }
 
-.row .icon-button {
+.row .icon-button,
+.where .text-button {
   position: relative;
   z-index: 1;
 }
@@ -215,7 +238,8 @@
     margin-left: auto;
   }
 
-  .row .icon-button::before {
+  .row .icon-button::before,
+  .where .text-button::before {
     position: absolute;
     inset: -13px;
     content: "";
@@ -250,6 +274,7 @@
       "name name name"
       "where pay age" / minmax(0, 1fr) auto auto;
     gap: 0 var(--space-2);
+    align-items: baseline;
     padding-block: var(--space-2);
   }
 
@@ -264,6 +289,7 @@
   }
 
   .job-row .where {
+    flex-wrap: wrap;
     grid-area: where;
   }
 
@@ -305,7 +331,8 @@
     scrollbar-width: none;
   }
 
-  .group-head .marks a::after {
+  .group-head .marks a::after,
+  .name .tips button::after {
     content: none;
   }
 }

@@ -1,5 +1,5 @@
 import { Effect, Schema } from "effect";
-import { Command, UiSchema } from "effect/ui";
+import { Command } from "effect/ui";
 
 const KEY = "portfolio:prefs";
 
@@ -10,11 +10,6 @@ export const Prefs = Schema.Struct({
 export type Prefs = typeof Prefs.Type;
 
 export const NO_PREFS: Prefs = { hidden: [], saved: [] };
-
-export const PrefsEvent = UiSchema.TaggedEnum({
-  ToggledHidden: { key: Schema.String },
-  ToggledSaved: { key: Schema.String },
-});
 
 const Stored = Schema.fromJsonString(Prefs);
 

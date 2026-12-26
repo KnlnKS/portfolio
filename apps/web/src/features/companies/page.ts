@@ -1,11 +1,16 @@
 import { ALL_COMPANIES } from "@portfolio/core/companies";
-import { COMPANY_SORTS, PAGE_SIZE, STATUSES } from "@portfolio/core/domain";
+import {
+  COMPANY_SORTS,
+  CompanyRef,
+  PAGE_SIZE,
+  STATUSES,
+} from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
-import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
+import { PageEvent } from "../../events.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
 import {
   AppRoute,
@@ -14,7 +19,7 @@ import {
   goToPage,
   setFilter,
 } from "../../routes.ts";
-import { Logo, Pager, SearchField, SortMenu } from "../../ui/controls.ts";
+import { Logo, Pager, SortMenu } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
 import { flat, menusFor, named } from "../../ui/menu.ts";
@@ -33,6 +38,7 @@ const CompaniesMessage = UiSchema.TaggedEnum({
     value: Schema.String,
   },
   ClickedPage: { page: Schema.Int },
+  Reached: { company: CompanyRef },
 });
 
 const set =
@@ -41,10 +47,15 @@ const set =
     CompaniesMessage.ChangedFilter({ name, value });
 
 const CompaniesPageNoDeps = Html.component({
+  events: PageEvent,
   message: CompaniesMessage,
   model: Schema.Struct({}),
   name: "CompaniesPage",
-  props: Schema.Struct({ live: Schema.Boolean, route: CompaniesRoute }),
+  props: Schema.Struct({
+    live: Schema.Boolean,
+    reached: Schema.NullOr(CompanyRef),
+    route: CompaniesRoute,
+  }),
   queries: {
     companies: {
       args: ({ props: { live, route } }) =>
@@ -67,48 +78,31 @@ const CompaniesPageNoDeps = Html.component({
     ChangedFilter: ($, { name, value }) =>
       $.run(setFilter($.props.route, name, value)),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
+    Reached: ($, { company }) => $.emit(PageEvent.ReachedCompany({ company })),
   },
   view: (h) => {
-    const { live, route } = h.props;
+    const { live, reached, route } = h.props;
     const { search } = route;
     const { companies } = h.queries;
     const menu = menusFor(h, search, set, live);
     return h.main(
       FilterBand(h, {
         key: "filters",
-        props: { route },
+        props: {
+          autofocus: false,
+          hint: "Search companies",
+          route,
+          title: "Search companies",
+        },
         slots: {
-          search: SearchField(h, {
-            onEmit: set("q"),
-            props: {
-              autofocus: false,
-              hint:
-                AsyncResult.isSuccess(companies) && companies.value.total > 0
-                  ? `Search ${companyCount(companies.value.total)}`
-                  : "Search companies",
-              title: "Search companies",
-              value: search.q ?? "",
-            },
-          }),
           menus: [
             menu(
               "inv",
               "Investor",
               flat(listedIn(h.queries.overview, (loaded) => loaded.investors)),
-              { excludes: true, search: true }
+              { search: true }
             ),
             menu("status", "Status", named(STATUSES)),
-          ],
-          settings: [
-            SortMenu(
-              h,
-              SORT_NAMES,
-              COMPANY_SORTS,
-              ALL_COMPANIES.sort,
-              search.sort,
-              live,
-              set("sort")
-            ),
           ],
         },
       }),
@@ -120,9 +114,11 @@ const CompaniesPageNoDeps = Html.component({
             found.rows,
             (row) => row.slug,
             (row) => [
-              Logo(h, row, 32),
+              Logo(h, row, 32, reached?.slug === row.slug),
               h.a
                 .class("title")
+                .on("focus", CompaniesMessage.Reached({ company: row }))
+                .on("pointerdown", CompaniesMessage.Reached({ company: row }))
                 .attr(
                   "href",
                   AppRoute.Company.href({ params: { slug: row.slug } })
@@ -135,6 +131,17 @@ const CompaniesPageNoDeps = Html.component({
           ),
           Pager(h, search.page, found.total, PAGE_SIZE, companyCount, (page) =>
             CompaniesMessage.ClickedPage({ page })
+          ),
+        ],
+        settings: [
+          SortMenu(
+            h,
+            SORT_NAMES,
+            COMPANY_SORTS,
+            ALL_COMPANIES.sort,
+            search.sort,
+            live,
+            set("sort")
           ),
         ],
         tally: (found) => companyCount(found.total),

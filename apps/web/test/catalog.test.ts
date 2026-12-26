@@ -3,7 +3,7 @@ import { ALL_COMPANIES, encodeDirectory } from "@portfolio/core/companies";
 import { ALL_JOBS, encodeJobIndex } from "@portfolio/core/jobs";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { gzip } from "@portfolio/core/snapshot";
-import { Effect, Layer } from "effect";
+import { Context, Deferred, Effect, Layer } from "effect";
 
 import { Catalog, answerable } from "../src/catalog.ts";
 import { site } from "./support.ts";
@@ -57,14 +57,14 @@ const indexes = Effect.all({
   ),
 });
 
-const searching = (files: Readonly<Record<string, BodyInit>>) => {
+const searching = (
+  files: Readonly<Record<string, BodyInit>>,
+  touched: Effect.Effect<"companies" | "jobs"> = Effect.never
+) => {
   const served = site(files);
   return Effect.map(
-    Effect.provide(
-      Catalog,
-      Catalog.layerIndex.pipe(Layer.provide(served.layer))
-    ),
-    (catalog) => ({ asked: served.asked, catalog })
+    Layer.build(Catalog.layerIndex(touched).pipe(Layer.provide(served.layer))),
+    (built) => ({ asked: served.asked, catalog: Context.get(built, Catalog) })
   );
 };
 
@@ -79,7 +79,7 @@ describe("Catalog.layerIndex", () => {
       expect([jobs.jobs, designers.jobs]).toStrictEqual([2, 1]);
       expect(designers.groups[0]).toMatchObject({
         company: ramp,
-        rows: [{ title: "Designer" }],
+        rows: [[{ title: "Designer" }]],
       });
       expect(asked).toStrictEqual(["index.bin"]);
 
@@ -89,6 +89,25 @@ describe("Catalog.layerIndex", () => {
         "linear",
       ]);
       expect(asked).toStrictEqual(["index.bin", "companies.bin"]);
+    })
+  );
+
+  it.effect("downloads the index of a list once it is touched", () =>
+    Effect.gen(function* early() {
+      const touched = yield* Deferred.make<"companies" | "jobs">();
+      const { asked, catalog } = yield* searching(
+        yield* indexes,
+        Deferred.await(touched)
+      );
+      yield* Effect.yieldNow;
+      expect(asked).toStrictEqual([]);
+
+      yield* Deferred.succeed(touched, "companies");
+      yield* Effect.yieldNow;
+      expect(asked).toStrictEqual(["companies.bin"]);
+
+      yield* catalog.companies(ALL_COMPANIES);
+      expect(asked).toStrictEqual(["companies.bin"]);
     })
   );
 

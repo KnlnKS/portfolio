@@ -7,7 +7,6 @@ import { Html } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
 import { Locator } from "effect/ui/testing";
 
-import { cycled } from "../src/routes.ts";
 import { Pager } from "../src/ui/controls.ts";
 import { ago, counted } from "../src/ui/format.ts";
 import {
@@ -144,18 +143,6 @@ const treeOf = (parents: readonly number[]) =>
     slug: `${at}`,
   }));
 
-describe("cycled", () => {
-  it("includes a choice, then excludes it, then drops it, leaving the others where they were", () => {
-    const included = cycled(["b", "-c"], "a");
-    const excluded = cycled(included, "a");
-    expect([included, excluded, cycled(excluded, "a")]).toStrictEqual([
-      ["b", "-c", "a"],
-      ["b", "-c", "-a"],
-      ["b", "-c"],
-    ]);
-  });
-});
-
 describe("toggledIn", () => {
   it.prop(
     "flips what was clicked and everything under it, leaves every other leaf alone, and keeps the fewest picks that say so",
@@ -270,7 +257,6 @@ describe("Menu", () => {
     Effect.fnUntraced(function* folded({ clicks, live, parents }) {
       const tree = treeOf(parents);
       const scene = yield* HtmlScene.make(Menu, {
-        excludes: false,
         list: tree,
         live,
         picked: [],
@@ -307,7 +293,6 @@ describe("Menu", () => {
     Effect.fnUntraced(function* filtered({ names, text }) {
       const places = [...new Set(names)];
       const scene = yield* HtmlScene.make(Menu, {
-        excludes: false,
         list: flat(places.map((name) => ({ name, slug: name }))),
         live: true,
         picked: [],

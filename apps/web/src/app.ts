@@ -1,26 +1,28 @@
+import { CompanyRef } from "@portfolio/core/domain";
 import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Command, Component, Head, Router, UiSchema } from "effect/ui";
 import { Html, HtmlHead } from "effect/ui/html";
 import { reduce as derivedHead } from "effect/ui/html/HtmlHead";
 
+import { PageEvent } from "./events.ts";
 import { CompaniesPage } from "./features/companies/page.ts";
 import { CompanyPage } from "./features/company/page.ts";
 import { JobsPage } from "./features/jobs/page.ts";
 import { CurrentHour, RereadHour, hourLayer } from "./hour.ts";
-import { LoadPrefs, NO_PREFS, Prefs, PrefsEvent, StorePrefs } from "./prefs.ts";
+import { LoadPrefs, NO_PREFS, Prefs, StorePrefs } from "./prefs.ts";
 import { AppRoute, SITE, toggled } from "./routes.ts";
 import { IconSprite } from "./ui/controls.ts";
 import { Missing } from "./ui/page.ts";
 
 const AppMessage = UiSchema.TaggedEnum({
-  ChangedPrefs: { event: PrefsEvent },
   ChangedRoute: { route: AppRoute },
+  HeardPage: { event: PageEvent },
   LoadedPrefs: Prefs.fields,
 });
 
-const changedPrefs = (event: typeof PrefsEvent.Type) =>
-  AppMessage.ChangedPrefs({ event });
+const heardPage = (event: typeof PageEvent.Type) =>
+  AppMessage.HeardPage({ event });
 
 const sharedAsTitled = derivedHead((below) => ({
   ...below,
@@ -35,11 +37,20 @@ const sharedAsTitled = derivedHead((below) => ({
   ],
 }));
 
+const Lists = Schema.Struct({ Companies: Schema.String, Jobs: Schema.String });
+
+const visited = (lists: typeof Lists.Type, route: typeof AppRoute.Type) =>
+  route._tag in lists
+    ? { ...lists, [route._tag]: AppRoute.print(route) }
+    : lists;
+
 const AppNoDeps = Html.component({
   message: AppMessage,
   model: Schema.Struct({
+    lists: Lists,
     live: Schema.Boolean,
     prefs: Prefs,
+    reached: Schema.NullOr(CompanyRef),
     route: AppRoute,
     visit: Schema.Int,
   }),
@@ -65,8 +76,13 @@ const AppNoDeps = Html.component({
   ],
   init: ($) =>
     $.set({
+      lists: visited(
+        { Companies: AppRoute.Companies.href(), Jobs: AppRoute.Jobs.href() },
+        $.props.route
+      ),
       live: false,
       prefs: NO_PREFS,
+      reached: null,
       route: $.props.route,
       visit: 0,
     })
@@ -78,25 +94,34 @@ const AppNoDeps = Html.component({
     ),
   ],
   update: {
-    ChangedPrefs: ($, { event }) => {
-      const { hidden, saved } = $.model.prefs;
-      const prefs = PrefsEvent.match(event, {
-        ToggledHidden: ({ key }) => ({ hidden: toggled(hidden, key), saved }),
-        ToggledSaved: ({ key }) => ({ hidden, saved: toggled(saved, key) }),
-      });
-      return $.evolve({ prefs }).run(
-        StorePrefs.make(prefs).pipe(Command.asNoop)
-      );
-    },
     ChangedRoute: ($, { route }) => {
-      const next = $.evolve({ route, visit: $.model.visit + 1 });
+      const next = $.evolve({
+        lists: visited($.model.lists, route),
+        route,
+        visit: $.model.visit + 1,
+      });
       return AppRoute.printPath(route) === AppRoute.printPath($.model.route)
         ? next
-        : next.viewTransition(["page"]);
+        : next.viewTransition(
+            [route, $.model.route].some(({ _tag }) => _tag === "Company")
+              ? ["company"]
+              : []
+          );
+    },
+    HeardPage: ($, { event }) => {
+      const { hidden, saved } = $.model.prefs;
+      const keep = (prefs: Prefs) =>
+        $.evolve({ prefs }).run(StorePrefs.make(prefs).pipe(Command.asNoop));
+      return PageEvent.match(event, {
+        ReachedCompany: ({ company }) => $.evolve({ reached: company }),
+        ToggledHidden: ({ keys }) =>
+          keep({ hidden: toggled(hidden, ...keys), saved }),
+        ToggledSaved: ({ key }) => keep({ hidden, saved: toggled(saved, key) }),
+      });
     },
     LoadedPrefs: ($, prefs) => $.evolve({ live: true, prefs }),
   },
-  view: (h, { live, prefs, route, visit }) => {
+  view: (h, { lists, live, prefs, reached, route, visit }) => {
     const tab = (href: string, text: string, current: boolean) =>
       h.a
         .attrs({ "aria-current": current ? "page" : undefined, href })
@@ -116,9 +141,9 @@ const AppNoDeps = Html.component({
           h.nav
             .attr("aria-label", "Sections")
             .children(
-              tab(AppRoute.Jobs.href(), "Jobs", route._tag === "Jobs"),
+              tab(lists.Jobs, "Jobs", route._tag === "Jobs"),
               tab(
-                AppRoute.Companies.href(),
+                lists.Companies,
                 "Companies",
                 route._tag === "Companies" || route._tag === "Company"
               )
@@ -126,18 +151,28 @@ const AppNoDeps = Html.component({
         ),
       AppRoute.match(route, {
         Companies: (companies) =>
-          CompaniesPage(h, { key, props: { live, route: companies } }),
+          CompaniesPage(h, {
+            key,
+            onEmit: heardPage,
+            props: { live, reached, route: companies },
+          }),
         Company: ({ params }) =>
           CompanyPage(h, {
             key,
-            onEmit: changedPrefs,
-            props: { hour, live, saved: prefs.saved, slug: params.slug },
+            onEmit: heardPage,
+            props: {
+              hour,
+              known: reached?.slug === params.slug ? reached : null,
+              live,
+              saved: prefs.saved,
+              slug: params.slug,
+            },
           }),
         Jobs: (jobs) =>
           JobsPage(h, {
             key,
-            onEmit: changedPrefs,
-            props: { hour, live, prefs, route: jobs, visit },
+            onEmit: heardPage,
+            props: { hour, live, prefs, reached, route: jobs, visit },
           }),
         NotFound: () =>
           h.main(

@@ -248,24 +248,47 @@ main {
   padding-bottom: var(--space-6);
 }
 
-.note,
-.summary {
+.note {
   padding-block: var(--space-4);
   color: var(--ink-soft);
 }
 
-.sr-only {
+.summary {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+  padding-block: var(--space-3) var(--space-1);
+  color: var(--ink-soft);
+  font-size: var(--text-s);
+}
+
+.summary > p {
+  position: relative;
+  flex: 1;
+}
+
+.searching {
   position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
+  inset: 0;
+  background: var(--paper);
+  animation: 0s 400ms backwards appear;
+}
+
+@keyframes appear {
+  from {
+    visibility: hidden;
+  }
+}
+
+.body > .groups,
+.body > .rows {
+  transition: opacity 120ms ease;
 }
 
 [aria-busy="true"] > .groups,
 [aria-busy="true"] > .rows {
   opacity: 0.6;
+  transition-delay: 200ms;
 }
 
 @media (max-width: 760px) {
@@ -277,6 +300,10 @@ main {
     gap: var(--space-2);
     font-size: var(--text-s);
   }
+
+  .top nav a {
+    padding-block: 12px;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -287,38 +314,40 @@ main {
 
 ::view-transition-old(root),
 ::view-transition-old(band) {
-  animation: 120ms var(--ease-out) both fade-out;
+  animation: none;
 }
 
-::view-transition-new(root) {
-  animation: 220ms var(--ease-out) both rise-in;
+::view-transition-new(root),
+::view-transition-new(band) {
+  mix-blend-mode: normal;
+  animation: 160ms var(--ease-out) both fade-in;
 }
 
 ::view-transition-group(band) {
+  overflow: clip;
   background: var(--blue);
   animation-duration: 220ms;
   animation-timing-function: var(--ease-out);
 }
 
-::view-transition-new(band) {
-  animation: 220ms var(--ease-out) both fade-in;
+:active-view-transition-type(company) .carried {
+  view-transition-name: logo;
 }
 
-@keyframes fade-out {
-  to {
-    opacity: 0;
-  }
+::view-transition-group(logo) {
+  animation-duration: 220ms;
+  animation-timing-function: var(--ease-out);
+}
+
+::view-transition-new(band) {
+  height: 100%;
+  background: var(--blue);
+  object-fit: none;
+  object-position: top;
 }
 
 @keyframes fade-in {
   from {
     opacity: 0;
-  }
-}
-
-@keyframes rise-in {
-  from {
-    opacity: 0;
-    translate: 0 0.5rem;
   }
 }

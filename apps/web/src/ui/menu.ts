@@ -5,7 +5,7 @@ import { UiSchema } from "effect/ui";
 import { Html, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 import { ListNavigation } from "effect/ui/kit";
 
-import { cycled, excluding, list as listed, toggled } from "../routes.ts";
+import { list as listed, toggled } from "../routes.ts";
 import { Icon, Logo, Pick, Popover, Tally, focus } from "./controls.ts";
 import { titled } from "./format.ts";
 
@@ -114,16 +114,12 @@ export const pickedIn = (
   picked: readonly string[]
 ) => {
   const chosen = new Set(picked);
-  return list.flatMap(({ slug }, at) => {
-    const excluded = chosen.has(excluding(slug));
-    return excluded || chosen.has(slug)
-      ? [{ excluded, name: uniqueName(list, at) }]
-      : [];
-  });
+  return list.flatMap(({ slug }, at) =>
+    chosen.has(slug) ? [uniqueName(list, at)] : []
+  );
 };
 
 const CHECKS = {
-  excluded: "excluded",
   false: "unchecked",
   mixed: "mixed",
   true: "check",
@@ -135,9 +131,6 @@ const checkedAt = (ticked: Uint8Array, mixed: Uint8Array, at: number) => {
   }
   return mixed[at] === 1 ? "mixed" : "false";
 };
-
-const Excluded = <M>(h: Html.H<M>, name: string) =>
-  h.s.children(h.span.class("sr-only").children("Not "), name);
 
 const Filter = Html.ref("MenuFilter", "input");
 const Item = Html.ref("MenuItem", "button");
@@ -185,7 +178,6 @@ export const Menu = Html.component({
   }),
   name: "Menu",
   props: Schema.Struct({
-    excludes: Schema.Boolean,
     list: Schema.Array(Option),
     live: Schema.Boolean,
     picked: Schema.Array(Schema.String),
@@ -204,14 +196,9 @@ export const Menu = Html.component({
   update: {
     ChangedPointer: ($, { fine }) => $.evolve({ fine }),
     ClickedChoice: ($, { at }) => {
-      const { excludes, list, picked } = $.props;
+      const { list, picked } = $.props;
       return $.emit(
-        MenuEvent.Picked({
-          value: (excludes
-            ? cycled(picked, list[at]?.slug ?? "")
-            : toggledIn(list, picked, at)
-          ).join(","),
-        })
+        MenuEvent.Picked({ value: toggledIn(list, picked, at).join(",") })
       );
     },
     ClickedFold: ($, { slug }) =>
@@ -237,13 +224,9 @@ export const Menu = Html.component({
     const rows =
       wanted === "" ? unfolded(list, opened) : matching(list, wanted);
     const chosen = new Set(picked);
-    const names = pickedIn(list, picked).map(({ excluded, name }) =>
-      excluded ? Excluded(h, name) : name
-    );
+    const names = pickedIn(list, picked);
     const label =
-      names.length > 2
-        ? [`${title}: ${names.length}`]
-        : names.flatMap((name, at) => (at === 0 ? [name] : [", ", name]));
+      names.length > 2 ? `${title}: ${names.length}` : names.join(", ");
     const stops = [...(search ? [null] : []), ...rows.map(({ slug }) => slug)];
     const [first] = rows;
     const moved = (from: string) => (event: Html.KeyPayload) => {
@@ -261,7 +244,7 @@ export const Menu = Html.component({
       h,
       title,
       names.length > 0,
-      Pick(h, ...(label.length > 0 ? label : [title]))
+      Pick(h, label || title)
         .on("click", MenuMessage.ClickedPick())
         .on(
           "keydown",
@@ -315,9 +298,7 @@ export const Menu = Html.component({
               h.p.class("none").children("Nothing matches"),
             ...rows.map(
               ({ at, count: left, depth, domain, folds, logo, name, slug }) => {
-                const checked = chosen.has(excluding(slug))
-                  ? "excluded"
-                  : checkedAt(ticked, mixed, at);
+                const checked = checkedAt(ticked, mixed, at);
                 return h.div
                   .key(slug)
                   .class(
@@ -329,8 +310,7 @@ export const Menu = Html.component({
                     h.button
                       .ref(Item.at(slug))
                       .attrs({
-                        "aria-checked":
-                          checked === "excluded" ? "false" : checked,
+                        "aria-checked": checked,
                         role: "checkbox",
                         type: "button",
                       })
@@ -340,10 +320,8 @@ export const Menu = Html.component({
                         Icon(h, CHECKS[checked]),
                         domain !== undefined &&
                           Logo(h, { domain, logo: logo === true, name }, 24),
-                        checked === "excluded" ? Excluded(h, name) : name,
-                        left !== undefined &&
-                          checked !== "excluded" &&
-                          Tally(h, left)
+                        name,
+                        left !== undefined && Tally(h, left)
                       ),
                     folds &&
                       h.button
@@ -371,17 +349,11 @@ export const menusFor =
     set: (name: N) => (change: { readonly value: string }) => M,
     live: boolean
   ) =>
-  (
-    name: N,
-    title: string,
-    list: readonly Option[],
-    { excludes = false, search = false } = {}
-  ) =>
+  (name: N, title: string, list: readonly Option[], { search = false } = {}) =>
     Menu(h, {
       key: name,
       onEmit: set(name),
       props: {
-        excludes,
         list,
         live,
         picked: listed(picks[name]),

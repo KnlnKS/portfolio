@@ -28,8 +28,15 @@ import {
 } from "../src/jobs.ts";
 import type { Place } from "../src/places.ts";
 import { formatSalary, usdRate } from "../src/salary.ts";
-import { tokens } from "../src/text.ts";
-import { InvestorSlug, between, investors, oneTo, upTo } from "./support.ts";
+import {
+  InvestorSlug,
+  between,
+  investors,
+  oneTo,
+  startsAWord,
+  upTo,
+  wordsOf,
+} from "./support.ts";
 
 const DAY = 86_400_000;
 
@@ -134,7 +141,6 @@ const Filters = Schema.Struct({
   hide: oneTo(4, Key),
   investors: oneTo(2, InvestorSlug),
   level: oneTo(2, Level),
-  withoutInvestors: oneTo(2, InvestorSlug),
   minSalary: Schema.Literals(PAY_FLOORS),
   only: upTo(6, Key),
   page: between(1, 3),
@@ -159,7 +165,7 @@ const Filters = Schema.Struct({
       "nowhere",
     ])
   ),
-  q: Schema.Literals(["engineer", "LINEAR", "acme data", "staff  ramp"]),
+  q: Schema.Literals(["eng", "LINEAR", "acme data", "staff  ramp"]),
   shown: Schema.Record(
     Schema.Literals(["ramp", "constructor", "small-1"]),
     between(0, 12)
@@ -224,7 +230,6 @@ const matches = (
   const known = query.investors.filter((slug) =>
     investors.some((investor) => investor.slug === slug)
   );
-  const words = [job.title, company.name].map((text) => text.toLowerCase());
   return [
     query.days === 0 ||
       (job.postedAtMillis !== null &&
@@ -235,14 +240,13 @@ const matches = (
     query.company === "" || query.company === company.slug,
     known.length === 0 ||
       known.some((slug) => company.investors.includes(slug)),
-    !query.withoutInvestors.some((slug) => company.investors.includes(slug)),
     among(query.status, company.status),
     reaches(job, query.minSalary),
     located(job, query, listed),
     query.only === null || query.only.includes(key),
     !query.hide.includes(key),
-    tokens(query.q).every((token) =>
-      words.some((text) => text.includes(token))
+    wordsOf(query.q).every((word) =>
+      [job.title, company.name].some((text) => startsAWord(text, word))
     ),
   ].every(Boolean);
 };
@@ -268,19 +272,23 @@ const rowOf = (job: Listed): JobRow => ({
 });
 
 const closeness = (job: Listed, query: JobQuery) => {
-  const words = tokens(query.q);
-  const title = job.title.toLowerCase();
-  if (!words.every((word) => title.includes(word))) {
+  const words = wordsOf(query.q);
+  const own = wordsOf(job.title);
+  if (!words.every((word) => startsAWord(job.title, word))) {
     return [1, 0];
   }
-  return [title.includes(words.join(" ")) ? 3 : 2, -title.length];
+  const together = own.some((_, at) =>
+    own.slice(at).join(" ").startsWith(words.join(" "))
+  );
+  const whole = words.every((word) => own.includes(word));
+  return [2 + 2 * Number(together) + Number(whole), -job.title.length];
 };
 
 const scoreOf = (job: Listed, query: JobQuery) => {
   if (query.sort === "salary") {
     return [Math.round(floorOf(job)), 0];
   }
-  return query.sort === "newest" || tokens(query.q).length === 0
+  return query.sort === "newest" || query.q === ""
     ? [0, 0]
     : closeness(job, query);
 };
@@ -345,14 +353,17 @@ const groupedBy = (
     },
     groups: hiring.slice(first, first + GROUPS_PER_PAGE).map((company) => {
       const own = expected.filter((job) => companyOf(job) === company);
+      const titles = [...new Set(own.map(({ title }) => title))];
       const opened = company.slug === query.company ? PAGE_SIZE : GROUP_ROWS;
       const shown = Object.hasOwn(query.shown, company.slug)
         ? query.shown[company.slug]
         : opened;
       return {
         company: Struct.omit(company, ["status"]),
-        rows: own.slice(0, shown).map(rowOf),
-        total: own.length,
+        rows: titles
+          .slice(0, shown)
+          .map((title) => own.filter((job) => job.title === title).map(rowOf)),
+        total: titles.length,
       };
     }),
     jobs: expected.length,
@@ -458,11 +469,13 @@ describe("searchJobs", () => {
     ).toBe(150);
   });
 
-  it("puts a title that holds the words side by side above one that scatters them, a shorter title above a longer, and a match on the company's name last", () => {
+  it("puts a title that holds the words side by side above one that scatters them, whole words above longer ones, a shorter title above a longer, and a match on the company's name last", () => {
     const closest = [
       "Staff Ramp",
       "Staff Ramp Engineer",
+      "Staff Ramps",
       "Ramp Staff",
+      "Ramps Staff",
       "Staff",
     ];
     const index = decodeJobIndex(
@@ -487,7 +500,7 @@ describe("searchJobs", () => {
       },
       0
     ).groups;
-    expect(found?.rows.map(({ title }) => title)).toStrictEqual(closest);
+    expect(found?.rows.map(([{ title }]) => title)).toStrictEqual(closest);
   });
 
   it("refuses more hiring companies than the company column can number", () => {
