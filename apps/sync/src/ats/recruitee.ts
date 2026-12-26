@@ -1,7 +1,7 @@
 import type { Workplace } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
-import { fetchJsonCached, maybe } from "../http.ts";
+import { fetchJson, maybe } from "../http.ts";
 import { companiesAt, locatedAt } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { annual } from "./stated-pay.ts";
@@ -61,7 +61,7 @@ export const recruitee: AtsConnector = {
   ats: "recruitee",
   find: companiesAt(String.raw`recruitee\.com`),
   postings: (board) =>
-    fetchJsonCached(`https://${board}.recruitee.com/api/offers/`, Offers).pipe(
+    fetchJson(`https://${board}.recruitee.com/api/offers/`, Offers).pipe(
       Effect.map(({ offers }) =>
         offers.map((offer) => ({
           department: offer.department ?? "",
