@@ -2,6 +2,7 @@ import { describe, expect, it } from "@effect/vitest";
 
 import {
   classifyFunction,
+  classifyWorkplace,
   describedWorkplace,
   settledWorkplace,
 } from "../src/classify.ts";
@@ -290,8 +291,43 @@ describe("describedWorkplace", () => {
         "Hybrid or remote work will not be considered.",
         "This position requires a hybrid mastery of Linux and hardware.",
         "Support people working remotely.",
+        "This is not a remote or hybrid position and will require relocation.",
+        "This role is not eligible for remote/hybrid work.",
+        "If this role is remote, the range covers every location.",
+        "Or, if the role can be performed remote, the range for your location.",
+        "Home Office Stipend: an allowance for fully remote and hybrid employees",
+        "Before applying to a remote role, check the states listed above.",
+        "Certain roles are located fully on-site.",
+        "Everyone contributes, whether they are in a hybrid model or fully remote.",
+        "We are not considering fully remote candidates.",
+        "We do not offer fully remote roles.",
+        "There is no remote role here.",
+        "This is a non-remote role.",
+        "The team is never fully remote.",
+        "A remote role isn't possible.",
+        "Fully remote is not possible.",
       ].map(describedWorkplace)
-    ).toStrictEqual(Array.from({ length: 4 }, () => null));
+    ).toStrictEqual(Array.from({ length: 19 }, () => null));
+  });
+
+  it("reads what a job is past what it is not, or what other jobs are", () => {
+    expect(
+      [
+        "This is not a remote role, but a hybrid role.",
+        "If this role is remote, the range is wider. Work from the office 3+ days a week.",
+        "Go into the office 3 days per week. Specific positions may require onsite attendance 5 days per week.",
+        "Three days on-site is the rule. Certain lab positions are located fully on-site.",
+        "This remote role is open to some of our employees; it is fully remote.",
+        "Work beside some of the best teams in a hybrid role.",
+      ].map(describedWorkplace)
+    ).toStrictEqual([
+      "hybrid",
+      "hybrid",
+      "hybrid",
+      "hybrid",
+      "remote",
+      "hybrid",
+    ]);
   });
 
   it("reads a count of office days however it is written, and in German or French", () => {
@@ -391,5 +427,20 @@ describe("settledWorkplace", () => {
     expect(settledWorkplace(null, hybrid)).toBe("hybrid");
     expect(settledWorkplace(null, "Hybrid team, great snacks")).toBe("hybrid");
     expect(settledWorkplace(null, "Great snacks")).toBeNull();
+  });
+});
+
+describe("classifyWorkplace", () => {
+  it("reads a home as remote where a location or a title names it", () => {
+    expect(
+      [
+        "Home Office - US",
+        "IND.BLR.Home Office",
+        "Work from Home, Texas",
+        "Works from home",
+        "Office of Homeland Security",
+        "Homewood, AL",
+      ].map(classifyWorkplace)
+    ).toStrictEqual(["remote", "remote", "remote", "remote", null, null]);
   });
 });

@@ -348,8 +348,20 @@ const attended = (days: string) =>
 
 const NOT_A_MIX = String.raw`(?!,?:? (?:(?:that|which) (?:blend|bridge|combine|mix|sit|span)|(?:blend|bridg|combin|spann)ing|at the (?:seam|intersection)|across|equal|half|part ))`;
 
-const DISCLAIMED =
-  /\b(?:not|never|no|non)[- ](?:a |an |considering |offer(?:ing)? )?(?:fully |100% )?(?:remote|hybrid)\b|\b(?:remote|hybrid)(?: (?:or|and|\/) (?:remote|hybrid))?(?: work| roles?| candidates| applicants| options?)? (?:will|is|are|can)(?: not|n['’]t)\b/gu;
+const ELSEWHERE = String.raw`(?:fully |100% )?(?:remote|hybrid)`;
+const EITHER = String.raw`${ELSEWHERE}(?:(?:,? (?:or|nor|and|&) | ?/ ?)${ELSEWHERE})?`;
+const NOT_THIS_JOB = new RegExp(
+  [
+    String.raw`\b(?:not|never|no|non)[- ](?:a |an |considering |eligible for |offer(?:ing)? )?${EITHER}\b`,
+    String.raw`\b(?:remote|hybrid)(?: (?:or|and|/) (?:remote|hybrid))?(?: work| roles?| candidates| applicants| options?)? (?:will|is|are|can)(?: not|n['’]t)\b`,
+    String.raw`\bif (?:this|the|your) ${ROLE} (?:is|can be) (?:performed |done |based )?${EITHER}(?:ly)?\b`,
+    String.raw`\b(?:for|to) (?:all |our )?${EITHER} (?:employees|staff|team ?mates|team ?members|workers)\b`,
+    String.raw`\bbefore applying (?:for|to) an? ${EITHER} ${ROLE}\b`,
+    String.raw`\b(?:certain|some|specific) (?!of )[^.\n]{0,60}\b(?:employees|positions|roles|teams)\b[^.\n]*`,
+    String.raw`\bwhether (?:it|they|we|you)\b[^.\n]{0,40}\b(?:hybrid|office|on-?site|remote(?:ly)?)\b[^.\n]*`,
+  ].join("|"),
+  "gu"
+);
 
 type Phrases = readonly (readonly [Workplace, readonly string[]])[];
 
@@ -420,7 +432,7 @@ const reading = (phrases: Phrases) => {
     ([workplace, said]) => [workplace, new RegExp(said.join("|"), "u")] as const
   );
   return (description: string) => {
-    const said = description.toLowerCase().replaceAll(DISCLAIMED, " ");
+    const said = description.toLowerCase().replaceAll(NOT_THIS_JOB, " ");
     return patterns.find(([, pattern]) => pattern.test(said))?.[0] ?? null;
   };
 };
@@ -446,7 +458,7 @@ export const classifyWorkplace = (text: string): Workplace | null => {
   if (lower.includes("hybrid")) {
     return "hybrid";
   }
-  if (/\bremote\b|work from home|distributed/u.test(lower)) {
+  if (/\bremote\b|works? from home|\bhome office\b|distributed/u.test(lower)) {
     return "remote";
   }
   return /\b(?:on[-_ ]?site|in[- ]office)\b/u.test(lower) ? "onsite" : null;
