@@ -19,8 +19,9 @@ There is no database. `discover` keeps one record per company in `companies/` (n
 | `jobs.json`, `companies.json` | The unfiltered first pages, for server rendering |
 | `overview.json` | Filter options |
 | `companies/*.bin` | Company records, sharded by slug |
+| `links/*.bin` | Where each company's jobs are posted, sharded the same way |
 
-The Worker renders first pages and company pages from those files and never opens an index. In the browser each index is downloaded once and every search and filter runs locally.
+The Worker renders first pages and company pages from those files and never opens an index. In the browser each index is downloaded once and every search and filter runs locally; the links of the jobs on a page follow, a small file for each company.
 
 A job links straight to its posting on the company's board; a company lives at `/companies/<company>`.
 

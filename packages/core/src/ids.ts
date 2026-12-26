@@ -1,4 +1,6 @@
-export const SHARDS = 1024;
+export const SHARDS = 2048;
+
+export type ShardFolder = "companies" | "links";
 
 export const hash32 = (value: string) => {
   let hash = 0x81_1c_9d_c5;
@@ -11,21 +13,16 @@ export const hash32 = (value: string) => {
 export const jobKey = (companySlug: string, id: number) =>
   `${companySlug}-${id.toString(36)}`;
 
-export const parseJobKey = (key: string) => {
-  const dash = key.lastIndexOf("-");
-  return {
-    companySlug: key.slice(0, dash),
-    id: Number.parseInt(key.slice(dash + 1), 36) >>> 0,
-  };
-};
+export const companyOfKey = (key: string) => key.slice(0, key.lastIndexOf("-"));
 
-const pathOf = (shard: number) =>
-  `companies/${shard.toString(16).padStart(4, "0")}.bin`;
+const pathOf = (folder: ShardFolder, shard: number) =>
+  `${folder}/${shard.toString(16).padStart(4, "0")}.bin`;
 
-export const shardPath = (key: string) => pathOf(hash32(key) % SHARDS);
+export const shardPath = (folder: ShardFolder, key: string) =>
+  pathOf(folder, hash32(key) % SHARDS);
 
-export const shardPaths = () =>
-  Array.from({ length: SHARDS }, (_, shard) => pathOf(shard));
+export const shardPaths = (folder: ShardFolder) =>
+  Array.from({ length: SHARDS }, (_, shard) => pathOf(folder, shard));
 
 export const shardLine = (key: string, record: unknown) =>
   `\n${key}\t${JSON.stringify(record)}`;

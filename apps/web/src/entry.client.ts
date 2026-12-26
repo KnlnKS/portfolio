@@ -1,6 +1,13 @@
 import { load, url } from "virtual:app";
 
-const INPUT = ["click", "keydown", "pointerdown", "pointerover", "touchstart"];
+const INPUT = [
+  "click",
+  "input",
+  "keydown",
+  "pointerdown",
+  "pointerover",
+  "touchstart",
+];
 
 const SCRIPTED = "button:not([popovertarget], [type=submit])";
 
@@ -46,6 +53,21 @@ for (const type of INPUT) {
   });
 }
 
+const started = new Map<string, Promise<Response>>();
+const { promise: indexStarted, resolve: announce } =
+  Promise.withResolvers<string>();
+const results = document.querySelector<HTMLElement>("[data-index]");
+const startIndex = () => {
+  const index = results?.dataset.index;
+  if (index) {
+    // @effect-diagnostics-next-line globalFetch:off -- the loader runs before Effect is downloaded
+    const download = fetch(index);
+    started.set(index, download);
+    download.catch(() => started.delete(index));
+    announce(index);
+  }
+};
+
 const failAsThisScriptWould = () => {
   document
     .querySelector("script[type=module]")
@@ -54,7 +76,7 @@ const failAsThisScriptWould = () => {
 
 const hydrate = () => {
   const loading = load();
-  void loading.then((app) => app.hydrate(answer, touched.signal));
+  void loading.then((app) => app.hydrate(answer, indexStarted, started));
   loading.catch(failAsThisScriptWould);
 };
 
@@ -90,6 +112,12 @@ const remembersJobs = () => {
     return false;
   }
 };
+
+if (results?.ariaBusy === "true") {
+  startIndex();
+} else if (!navigator.connection?.saveData) {
+  touched.signal.addEventListener("abort", startIndex);
+}
 
 if (location.search || remembersJobs()) {
   hydrate();

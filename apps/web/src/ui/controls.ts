@@ -105,13 +105,13 @@ export const Logo = <M>(
 
 export const ExternalLink = <M>(
   h: Html.H<M>,
-  href: string,
+  href: string | null,
   text: string,
   ...kinds: readonly string[]
 ) =>
   h.a
     .class("external", ...kinds)
-    .attrs({ href, rel: "noopener", target: "_blank" })
+    .attrs({ href: href ?? undefined, rel: "noopener", target: "_blank" })
     .children(h.span(text), Icon(h, "external"));
 
 export const focus = <N extends HTMLElement>(ref: Renderer.Ref<N>) =>

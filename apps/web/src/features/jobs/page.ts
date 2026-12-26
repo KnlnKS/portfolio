@@ -8,21 +8,24 @@ import {
   POSTED_DAYS,
   STATUSES,
   WORKPLACES,
+  linked,
 } from "@portfolio/core/domain";
 import type { JobGroups } from "@portfolio/core/domain";
 import { ALL_JOBS } from "@portfolio/core/jobs";
 import type { Overview } from "@portfolio/core/jobs";
-import { Layer, Schema, Struct } from "effect";
+import { JOB_INDEX } from "@portfolio/core/snapshot";
+import { Layer, Option, Schema, Struct } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
 import { Html } from "effect/ui/html";
 
 import { answerable } from "../../catalog.ts";
-import { GetCompany, nameOf } from "../../company.ts";
+import { GetCompany, GetLinks, nameOf } from "../../company.ts";
 import { PageEvent } from "../../events.ts";
 import { GetOverview, listedIn } from "../../overview.ts";
 import { Prefs } from "../../prefs.ts";
 import {
+  AppRoute,
   JOB_FILTERS,
   JobsRoute,
   backedBy,
@@ -108,6 +111,12 @@ const SORT_NAMES = {
 const tally = (found: JobGroups) =>
   `${counted(found.jobs, "job")} at ${companyCount(found.companies)}`;
 
+const unlinked = <E>(jobs: AsyncResult.AsyncResult<JobGroups, E>) =>
+  (AsyncResult.isSuccess(jobs) ? jobs.value.groups : []).flatMap(
+    ({ company: { slug }, rows }) =>
+      rows.flat().some(({ url }) => url === null) ? [{ slug }] : []
+  );
+
 const Undo = Schema.Struct({
   keys: Schema.Array(Schema.String),
   visit: Schema.Int,
@@ -178,6 +187,11 @@ const JobsPageNoDeps = Html.component({
       },
       query: SearchJobs,
     },
+    links: {
+      args: ({ queries: { jobs } }) => unlinked(jobs),
+      debounce: "150 millis",
+      queryMany: GetLinks,
+    },
     overview: { args: () => ({}), query: GetOverview },
   },
 }).make({
@@ -236,6 +250,15 @@ const JobsPageNoDeps = Html.component({
       h.queries.overview,
       AsyncResult.isSuccess(jobs) ? jobs.value.counts : undefined
     );
+    const linkOf = (slug: string) => (key: string) =>
+      Option.match(h.queries.links.get({ slug }), {
+        onNone: () => null,
+        onSome: ({ result }) =>
+          AsyncResult.isInitial(result)
+            ? null
+            : (AsyncResult.getOrElse(result, () => null)?.[key] ??
+              AppRoute.Company.href({ params: { slug } })),
+      });
     const menu = menusFor(h, search, set, live);
     const { fallback, orders } = sorting(search);
     const only = (pick: keyof Prefs, icon: IconName, ...kinds: string[]) => {
@@ -287,6 +310,7 @@ const JobsPageNoDeps = Html.component({
         },
       }),
       Results(h, jobs, {
+        index: JOB_INDEX,
         list: (found) => [
           h.div.class("groups").children(
             found.groups.map(({ company, rows, total }) => {
@@ -317,7 +341,7 @@ const JobsPageNoDeps = Html.component({
                       JobsMessage.ClickedOthers({ key, next }),
                     onSave: (key) => JobsMessage.ClickedSave({ key }),
                     opened,
-                    rows,
+                    rows: linked(rows, linkOf(company.slug)),
                     saved: prefs.saved,
                   }),
                   more > 0 &&
@@ -366,6 +390,11 @@ const JobsPageNoDeps = Html.component({
 
 export const JobsPage = JobsPageNoDeps.pipe(
   Component.provide(
-    Layer.mergeAll(GetCompany.layer, GetOverview.layer, SearchJobs.layer)
+    Layer.mergeAll(
+      GetCompany.layer,
+      GetLinks.layer,
+      GetOverview.layer,
+      SearchJobs.layer
+    )
   )
 );

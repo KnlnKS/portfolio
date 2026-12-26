@@ -1,5 +1,6 @@
 import type { Investor } from "./domain.ts";
 import { countsOf } from "./facet.ts";
+import type { Numbers } from "./table.ts";
 
 type Firms = readonly Pick<Investor, "slug">[];
 
@@ -31,7 +32,7 @@ export const investorMasks = (
 
 export const investorSlugs = (
   investors: Firms,
-  masks: Uint32Array,
+  masks: Numbers,
   row: number
 ) => {
   const first = row * wordsFor(investors);
@@ -40,7 +41,7 @@ export const investorSlugs = (
   );
 };
 
-const overlapping = (masks: Uint32Array, wanted: Uint32Array) => {
+const overlapping = (masks: Numbers, wanted: Uint32Array) => {
   const words = wanted.length;
   const backed = new Uint8Array(masks.length / words);
   for (let at = 0; at < masks.length; at += 1) {
@@ -53,7 +54,7 @@ const overlapping = (masks: Uint32Array, wanted: Uint32Array) => {
 
 export const markBacked = (
   investors: Firms,
-  masks: Uint32Array,
+  masks: Numbers,
   slugs: readonly string[]
 ) => {
   const wanted = investorMasks(investors, [slugs]);
@@ -66,7 +67,7 @@ const lowestBit = (word: number) => 31 - Math.clz32(word & -word);
 
 export const countBacked = (
   investors: Firms,
-  masks: Uint32Array,
+  masks: Numbers,
   amounts: ArrayLike<number>
 ) => {
   const words = wordsFor(investors);

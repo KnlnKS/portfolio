@@ -1,9 +1,12 @@
 import { describe, expect, it } from "@effect/vitest";
-import { Effect } from "effect";
+import type { JobGroups } from "@portfolio/core/domain";
+import { Array as Arr, Effect } from "effect";
 import { Router } from "effect/ui";
 import { HtmlCommand } from "effect/ui/html";
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing";
+import { Locator } from "effect/ui/testing";
 
+import { DataError } from "../src/data.ts";
 import { PageEvent } from "../src/events.ts";
 import { JobsPage } from "../src/features/jobs/page.ts";
 import { AppRoute } from "../src/routes.ts";
@@ -24,6 +27,14 @@ const opened = (live: boolean, jobs = found) =>
   Effect.map(HtmlScene.make(JobsPage, { ...browsing, live }), (scene) =>
     scene.keepPending("overview").loaded("jobs", jobs)
   );
+
+const unlinked = (jobs: JobGroups): JobGroups => ({
+  ...jobs,
+  groups: jobs.groups.map((group) => ({
+    ...group,
+    rows: group.rows.map(Arr.map((row) => ({ ...row, url: null }))),
+  })),
+});
 
 describe("JobsPage", () => {
   it.effect(
@@ -46,6 +57,42 @@ describe("JobsPage", () => {
           .click(HtmlLocator.role("button", { name: "+2 more" }))
           .resolve(HtmlCommand.Focus, { found: true });
         expect(titles()).toBe(3);
+      })
+  );
+
+  it.effect(
+    "lists a job at once and links it when its company's links arrive",
+    () =>
+      Effect.gen(function* linking() {
+        const scene = yield* opened(true, unlinked(found));
+        const linked = () =>
+          scene.all(HtmlLocator.role("link", { name: "Engineer" })).length;
+        scene.expect(Locator.text("Engineer")).toExist();
+        expect(linked()).toBe(0);
+        scene.loaded("links", { slug: "ramp" }, { [KEY]: "https://a.co/1" });
+        scene
+          .expect(HtmlLocator.role("link", { name: "Engineer" }))
+          .toHaveAttribute("href", "https://a.co/1");
+      })
+  );
+
+  it.effect(
+    "opens the company of a job whose link is gone or did not load",
+    () =>
+      Effect.gen(function* unanswered() {
+        const scene = yield* opened(true, unlinked(found));
+        const toCompany = () =>
+          scene
+            .expect(HtmlLocator.role("link", { name: "Engineer" }))
+            .toHaveAttribute("href", "/companies/ramp");
+        scene.loaded("links", { slug: "ramp" }, {});
+        toCompany();
+        scene.loadFailed(
+          "links",
+          { slug: "ramp" },
+          new DataError({ path: "links/0000.bin" })
+        );
+        toCompany();
       })
   );
 

@@ -3,9 +3,10 @@ import { ALL_COMPANIES, encodeDirectory } from "@portfolio/core/companies";
 import { ALL_JOBS, encodeJobIndex } from "@portfolio/core/jobs";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { gzip } from "@portfolio/core/snapshot";
-import { Context, Deferred, Effect, Layer } from "effect";
+import { Context, Deferred, Effect, Fiber, Layer } from "effect";
 
 import { Catalog, answerable } from "../src/catalog.ts";
+import { dataUrl } from "../src/data.ts";
 import { site } from "./support.ts";
 
 const ramp = {
@@ -30,11 +31,9 @@ const job = (company: number, title: string): IndexedJob => ({
   fn: null,
   level: null,
   places: [],
-  posting: title,
   postedAtMillis: 0,
   salary: null,
   title,
-  url: "",
   workplace: "onsite",
 });
 
@@ -59,11 +58,11 @@ const indexes = Effect.all({
 
 const searching = (
   files: Readonly<Record<string, BodyInit>>,
-  touched: Effect.Effect<"companies" | "jobs"> = Effect.never
+  started: Effect.Effect<string> = Effect.never
 ) => {
   const served = site(files);
   return Effect.map(
-    Layer.build(Catalog.layerIndex(touched).pipe(Layer.provide(served.layer))),
+    Layer.build(Catalog.layerIndex(started).pipe(Layer.provide(served.layer))),
     (built) => ({ asked: served.asked, catalog: Context.get(built, Catalog) })
   );
 };
@@ -92,23 +91,38 @@ describe("Catalog.layerIndex", () => {
     })
   );
 
-  it.effect("downloads the index of a list once it is touched", () =>
+  it.effect("opens an index once the loader has started it", () =>
     Effect.gen(function* early() {
-      const touched = yield* Deferred.make<"companies" | "jobs">();
+      const started = yield* Deferred.make<string>();
       const { asked, catalog } = yield* searching(
         yield* indexes,
-        Deferred.await(touched)
+        Deferred.await(started)
       );
       yield* Effect.yieldNow;
       expect(asked).toStrictEqual([]);
 
-      yield* Deferred.succeed(touched, "companies");
+      yield* Deferred.succeed(started, dataUrl("companies.bin"));
       yield* Effect.yieldNow;
       expect(asked).toStrictEqual(["companies.bin"]);
 
       yield* catalog.companies(ALL_COMPANIES);
       expect(asked).toStrictEqual(["companies.bin"]);
     })
+  );
+
+  it.effect(
+    "downloads an index once though typing drops the first search",
+    () =>
+      Effect.gen(function* typing() {
+        const { asked, catalog } = yield* searching(yield* indexes);
+        const dropped = yield* Effect.forkChild(catalog.jobs(ALL_JOBS));
+        yield* Effect.yieldNow;
+        expect(asked).toStrictEqual(["index.bin"]);
+
+        yield* Fiber.interrupt(dropped);
+        yield* catalog.jobs(ALL_JOBS);
+        expect(asked).toStrictEqual(["index.bin"]);
+      })
   );
 
   it.effect("downloads an index again after a download failed", () =>

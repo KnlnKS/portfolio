@@ -22,7 +22,7 @@ import {
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
 import { counted, countedBy, countsOf, wantedIn } from "./facet.ts";
-import { hash32, jobKey, parseJobKey } from "./ids.ts";
+import { companyOfKey, hash32, jobKey } from "./ids.ts";
 import {
   countBacked,
   investorMasks,
@@ -33,6 +33,8 @@ import {
   countPlaced,
   decodePlaces,
   encodePlaces,
+  labelOf,
+  labelsOf,
   locationOf,
   setsIn,
 } from "./places.ts";
@@ -44,17 +46,17 @@ import {
   decodeTable,
   dictionary,
   encodeTable,
+  numbers,
   stringAt,
   strings,
-  u16,
-  u32,
-  u8,
   uncode,
 } from "./table.ts";
+import type { Numbers } from "./table.ts";
 import {
   HIT,
   foldable,
   foldedRows,
+  latest,
   lazy,
   markPhrase,
   markWords,
@@ -114,69 +116,69 @@ export interface IndexedJob {
   readonly fn: JobFunction | null;
   readonly level: Level | null;
   readonly places: readonly Place[];
-  readonly posting: string;
   readonly postedAtMillis: number | null;
   readonly salary: Salary | null;
   readonly title: string;
-  readonly url: string;
   readonly workplace: Workplace;
 }
 
-const MAX_COMPANIES = 2 ** 16;
 const UNDATED = 0;
-const POSTING = "\0";
 
-const encodeUrls = (jobs: readonly IndexedJob[]) => {
-  const templates = dictionary();
-  return {
-    posting: jobs.map(({ posting }) => posting),
-    url: Uint32Array.from(jobs, ({ posting, url }) =>
-      templates.id(posting === "" ? url : url.replaceAll(posting, POSTING))
-    ),
-    urlTemplate: templates.values(),
-  };
-};
+const keyOf = (companySlug: string, title: string, places: readonly string[]) =>
+  jobKey(companySlug, hash32([title, ...places.toSorted()].join("\n")));
+
+export const keyOfJob = (
+  companySlug: string,
+  { places, title }: Pick<IndexedJob, "places" | "title">
+) => keyOf(companySlug, foldable(title), places.map(labelOf));
+
+const hourOf = ({ postedAtMillis }: IndexedJob) =>
+  postedAtMillis === null ? UNDATED : epochHour(postedAtMillis);
 
 export const encodeJobIndex = (input: {
   readonly companies: readonly IndexedCompany[];
   readonly investors: readonly Investor[];
   readonly jobs: readonly IndexedJob[];
 }) => {
-  if (input.companies.length > MAX_COMPANIES) {
-    throw new RangeError(
-      `${input.companies.length} hiring companies do not fit the 16-bit company column. Larger indexes wrap onto the first companies. Fix: widen the column to 32 bits.`
-    );
-  }
   const jobs = input.jobs.toSorted(
-    (a, b) => (b.postedAtMillis ?? -1) - (a.postedAtMillis ?? -1)
+    (a, b) =>
+      a.company - b.company ||
+      (b.postedAtMillis ?? -1) - (a.postedAtMillis ?? -1)
   );
+  const companyJobs = new Uint32Array(input.companies.length);
+  for (const { company } of jobs) {
+    companyJobs[company] = (companyJobs[company] ?? 0) + 1;
+  }
   const currencies = dictionary();
   const places = encodePlaces(jobs);
 
   const columns = {
-    company: Uint16Array.from(jobs, (job) => job.company),
     companyDomain: input.companies.map((company) => company.domain),
     companyInvestors: investorMasks(
       input.investors,
       input.companies.map((company) => company.investors)
     ),
-    companyLogo: Uint8Array.from(input.companies, (company) =>
+    companyJobs,
+    companyLogo: Uint32Array.from(input.companies, (company) =>
       Number(company.logo)
     ),
     companyName: input.companies.map((company) => foldable(company.name)),
     companySlug: input.companies.map((company) => company.slug),
-    companyStatus: Uint8Array.from(input.companies, (company) =>
+    companyStatus: Uint32Array.from(input.companies, (company) =>
       code(STATUSES, company.status)
     ),
-    currency: Uint8Array.from(jobs, (job) =>
+    currency: Uint32Array.from(jobs, (job) =>
       job.salary ? currencies.id(job.salary.currency) : 0
     ),
-    fn: Uint8Array.from(jobs, (job) => code(FUNCTIONS, job.fn)),
-    level: Uint8Array.from(jobs, (job) => code(LEVELS, job.level)),
+    fn: Uint32Array.from(jobs, (job) => code(FUNCTIONS, job.fn)),
+    level: Uint32Array.from(jobs, (job) => code(LEVELS, job.level)),
     location: places.location,
-    posted: Uint32Array.from(jobs, ({ postedAtMillis }) =>
-      postedAtMillis === null ? UNDATED : epochHour(postedAtMillis)
-    ),
+    postedGap: Uint32Array.from(jobs, (job, at) => {
+      const newer = jobs[at - 1];
+      return newer?.company === job.company
+        ? hourOf(newer) - hourOf(job)
+        : hourOf(job);
+    }),
     salaryMax: Uint32Array.from(jobs, (job) =>
       Math.round((job.salary?.max ?? 0) / 1000)
     ),
@@ -184,8 +186,7 @@ export const encodeJobIndex = (input: {
       Math.round((job.salary?.min ?? 0) / 1000)
     ),
     title: jobs.map((job) => foldable(job.title)),
-    workplace: Uint8Array.from(jobs, (job) => code(WORKPLACES, job.workplace)),
-    ...encodeUrls(jobs),
+    workplace: Uint32Array.from(jobs, (job) => code(WORKPLACES, job.workplace)),
   };
 
   return encodeTable(
@@ -200,27 +201,59 @@ export const encodeJobIndex = (input: {
 
 const inUsd = (
   { currencies }: Overview,
-  currency: Uint8Array,
-  amounts: Uint32Array,
-  otherwise: Uint32Array
+  currency: Numbers,
+  amounts: Numbers,
+  otherwise: Numbers
 ) => {
   const rates = currencies.map(usdRate);
   return (at: number) =>
     (amounts[at] || otherwise[at] || 0) * (rates[currency[at] ?? 0] ?? 0);
 };
 
+const byCompany = (companyJobs: Numbers, postedGap: Numbers) => {
+  const company = new Uint32Array(postedGap.length);
+  const posted = Uint32Array.from(postedGap);
+  let first = 0;
+  for (const [owner, jobs] of companyJobs.entries()) {
+    const end = first + jobs;
+    company.fill(owner, first, end);
+    for (let at = first + 1; at < end; at += 1) {
+      posted[at] = (posted[at - 1] ?? 0) - (posted[at] ?? 0);
+    }
+    first = end;
+  }
+  return { company, posted };
+};
+
+const postedWithin = (posted: Uint32Array, hour: number) => {
+  const reached = new Uint8Array(posted.length);
+  for (let at = 0; at < posted.length; at += 1) {
+    const age = hour - (posted[at] || -Infinity);
+    let steps: number = POSTED_DAYS.length;
+    while (age > (POSTED_DAYS[steps - 1] ?? Infinity) * HOURS_PER_DAY) {
+      steps -= 1;
+    }
+    reached[at] = steps;
+  }
+  return reached;
+};
+
 export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, Overview);
   const title = strings(table, "title");
-  const posting = strings(table, "posting");
   const companyName = strings(table, "companyName");
   const companySlug = strings(table, "companySlug");
-  const currency = u8(table, "currency");
-  const salaryMax = u32(table, "salaryMax");
-  const salaryMin = u32(table, "salaryMin");
+  const currency = numbers(table, "currency");
+  const salaryMax = numbers(table, "salaryMax");
+  const salaryMin = numbers(table, "salaryMin");
+
+  const { company, posted } = byCompany(
+    numbers(table, "companyJobs"),
+    numbers(table, "postedGap")
+  );
 
   return {
-    company: u16(table, "company"),
+    company,
     companyDomain: strings(table, "companyDomain"),
     companyIndex: lazy(
       () =>
@@ -231,22 +264,17 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
           ])
         )
     ),
-    companyInvestors: u32(table, "companyInvestors"),
+    companyInvestors: numbers(table, "companyInvestors"),
     companyName,
     companyNameFolded: foldedRows(companyName),
-    companyLogo: u8(table, "companyLogo"),
+    companyLogo: numbers(table, "companyLogo"),
     companySlug,
-    companyStatus: u8(table, "companyStatus"),
+    companyStatus: numbers(table, "companyStatus"),
     count: title.count,
     currency,
-    fn: u8(table, "fn"),
-    id: lazy(() =>
-      Uint32Array.from({ length: posting.count }, (_, at) =>
-        hash32(stringAt(posting, at))
-      )
-    ),
-    level: u8(table, "level"),
-    location: u32(table, "location"),
+    fn: numbers(table, "fn"),
+    level: numbers(table, "level"),
+    location: numbers(table, "location"),
     meta: table.meta,
     payFloor: lazy(() => {
       const most = inUsd(table.meta, currency, salaryMax, salaryMin);
@@ -262,15 +290,13 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
       return reached;
     }),
     places: decodePlaces(table),
-    posted: u32(table, "posted"),
-    posting,
+    posted,
+    postedWithin: latest((hour: number) => postedWithin(posted, hour)),
     salaryMax,
     salaryMin,
     title,
     titleFolded: foldedRows(title),
-    url: u32(table, "url"),
-    urlTemplate: strings(table, "urlTemplate"),
-    workplace: u8(table, "workplace"),
+    workplace: numbers(table, "workplace"),
   };
 };
 
@@ -284,22 +310,28 @@ const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   slug: stringAt(index.companySlug, at),
 });
 
-const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => ({
-  key: jobKey(companySlug, hash32(stringAt(index.posting, at))),
-  location: locationOf(index.places, index.location[at] ?? 0),
-  posted: index.posted[at] || null,
-  salary: formatSalary(
-    index.salaryMin[at] ?? 0,
-    index.salaryMax[at] ?? 0,
-    index.meta.currencies[index.currency[at] ?? 0] ?? ""
-  ),
-  title: stringAt(index.title, at),
-  url: stringAt(index.urlTemplate, index.url[at] ?? 0).replaceAll(
-    POSTING,
-    stringAt(index.posting, at)
-  ),
-  workplace: uncode(WORKPLACES, index.workplace[at]) ?? UNSAID_WORKPLACE,
-});
+const namedAt = (index: JobIndex, at: number, companySlug: string) => {
+  const title = stringAt(index.title, at);
+  const places = labelsOf(index.places, index.location[at] ?? 0);
+  return { key: keyOf(companySlug, title, places), places, title };
+};
+
+const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => {
+  const { key, places, title } = namedAt(index, at, companySlug);
+  return {
+    key,
+    location: locationOf(places),
+    posted: index.posted[at] || null,
+    salary: formatSalary(
+      index.salaryMin[at] ?? 0,
+      index.salaryMax[at] ?? 0,
+      index.meta.currencies[index.currency[at] ?? 0] ?? ""
+    ),
+    title,
+    url: null,
+    workplace: uncode(WORKPLACES, index.workplace[at]) ?? UNSAID_WORKPLACE,
+  };
+};
 
 type Check = (at: number, owner: number) => boolean;
 
@@ -309,24 +341,8 @@ interface Facet {
   readonly passing: Uint8Array | undefined;
 }
 
-const postedWithin = (posted: Uint32Array, hour: number) => {
-  const reached = new Uint8Array(posted.length);
-  let steps: number = POSTED_DAYS.length;
-  for (let at = 0; at < posted.length; at += 1) {
-    const age = hour - (posted[at] || -Infinity);
-    while (age > (POSTED_DAYS[steps - 1] ?? Infinity) * HOURS_PER_DAY) {
-      steps -= 1;
-    }
-    if (steps === 0) {
-      break;
-    }
-    reached[at] = steps;
-  }
-  return reached;
-};
-
 const ofJob = <A>(
-  codes: Uint8Array,
+  codes: Numbers,
   values: readonly A[],
   selected: readonly A[]
 ): Facet => ({
@@ -344,7 +360,7 @@ const facetsOf = (index: JobIndex, query: JobQuery, hour: number) => {
   const status = wantedIn(STATUSES, query.status);
   return {
     days: ofJob(
-      postedWithin(index.posted, hour),
+      index.postedWithin(hour),
       POSTED_DAYS,
       POSTED_DAYS.filter((days) => days <= query.days)
     ),
@@ -369,7 +385,8 @@ const facetsOf = (index: JobIndex, query: JobQuery, hour: number) => {
           : undefined,
     },
     status: ofCompany(
-      status && index.companyStatus.map((kind) => status[kind] ?? 0)
+      status &&
+        Uint8Array.from(index.companyStatus, (kind) => status[kind] ?? 0)
     ),
     workplace: ofJob(index.workplace, WORKPLACES, query.workplace),
   };
@@ -388,16 +405,16 @@ const countedFrom = (steps: readonly number[], counts: Uint32Array) => {
   return countsOf(["", ...steps], sums);
 };
 
-const pack = (owner: number, id: number) => owner * 2 ** 32 + id;
-
-const packKeys = (index: JobIndex, keys: readonly string[]) =>
-  new Set(
-    keys.flatMap((key) => {
-      const { companySlug, id } = parseJobKey(key);
-      const owner = index.companyIndex().get(companySlug);
-      return owner === undefined ? [] : [pack(owner, id)];
-    })
+const keyedIn = (index: JobIndex, keys: readonly string[]): Check => {
+  const wanted = new Set(keys);
+  const slugs = new Map(
+    keys.map(companyOfKey).map((slug) => [index.companyIndex().get(slug), slug])
   );
+  return (at, owner) => {
+    const slug = slugs.get(owner);
+    return slug !== undefined && wanted.has(namedAt(index, at, slug).key);
+  };
+};
 
 const wordsIn = (index: JobIndex, query: JobQuery) =>
   markWords(query.q, {
@@ -418,14 +435,11 @@ const checksFor = (index: JobIndex, query: JobQuery, words: Words): Check[] => {
     checks.push((_, owner) => owner === company);
   }
   if (query.only) {
-    const only = packKeys(index, query.only);
-    const ids = index.id();
-    checks.push((at, owner) => only.has(pack(owner, ids[at] ?? 0)));
+    checks.push(keyedIn(index, query.only));
   }
   if (query.hide.length > 0) {
-    const hide = packKeys(index, query.hide);
-    const ids = index.id();
-    checks.push((at, owner) => !hide.has(pack(owner, ids[at] ?? 0)));
+    const hidden = keyedIn(index, query.hide);
+    checks.push((at, owner) => !hidden(at, owner));
   }
   return checks;
 };
@@ -480,6 +494,7 @@ const matched = (
   );
   const hiring: number[] = [];
   const hits = new Uint32Array(index.count);
+  const newest = new Uint32Array(index.companySlug.count);
   const totals = new Uint32Array(index.companySlug.count);
   let found = 0;
 
@@ -499,6 +514,7 @@ const matched = (
         found += 1;
         if (totals[owner] === 0) {
           hiring.push(owner);
+          newest[owner] = at;
         }
         totals[owner] = (totals[owner] ?? 0) + 1;
         for (const facet of ofJobs) {
@@ -514,8 +530,14 @@ const matched = (
       counts[owner] = (counts[owner] ?? 0) + total;
     }
   }
-  return { hiring, hits: hits.subarray(0, found), totals };
+  return { hiring, hits: hits.subarray(0, found), newest, totals };
 };
+
+const newestFirst =
+  ({ posted }: JobIndex, jobs: Uint32Array) =>
+  (one: number, other: number) =>
+    (posted[jobs[other] ?? 0] ?? 0) - (posted[jobs[one] ?? 0] ?? 0) ||
+    one - other;
 
 const ranked = (index: JobIndex, hits: Uint32Array, score: Score) => {
   const companies = index.companySlug.count;
@@ -531,10 +553,10 @@ const ranked = (index: JobIndex, hits: Uint32Array, score: Score) => {
       best[owner] = at;
     }
   }
+  const newer = newestFirst(index, best);
   return {
     companies: (one: number, other: number) =>
-      (highest[other] ?? 0) - (highest[one] ?? 0) ||
-      (best[one] ?? 0) - (best[other] ?? 0),
+      (highest[other] ?? 0) - (highest[one] ?? 0) || newer(one, other),
     rows: (one: number, other: number) =>
       (scores[other] ?? 0) - (scores[one] ?? 0),
   };
@@ -547,7 +569,7 @@ export const searchJobs = (
 ): JobGroups => {
   const words = wordsIn(index, query);
   const facets = facetsOf(index, query, hour);
-  const { hiring, hits, totals } = matched(
+  const { hiring, hits, newest, totals } = matched(
     index,
     checksFor(index, query, words),
     facets
@@ -555,10 +577,9 @@ export const searchJobs = (
   const score = scoreFor(index, query, words);
   const order = score && ranked(index, hits, score);
   const first = Math.max(0, query.page - 1) * GROUPS_PER_PAGE;
-  const page = (order ? hiring.toSorted(order.companies) : hiring).slice(
-    first,
-    first + GROUPS_PER_PAGE
-  );
+  const page = hiring
+    .toSorted(order?.companies ?? newestFirst(index, newest))
+    .slice(first, first + GROUPS_PER_PAGE);
   const placed = new Int32Array(totals.length).fill(-1);
   for (const [place, owner] of page.entries()) {
     placed[owner] = place;

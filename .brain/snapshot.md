@@ -3,18 +3,21 @@
 ## Files (`table.ts`, `ids.ts`)
 
 - The indexes are columnar binary, not JSON, so opening a 100,000-row table costs microseconds.
+- The folder carries the format's number (`FORMAT`), which goes up when any file in it changes shape. A browser keeps these files 10 minutes and a tab outlives a deploy, so at one address the two shapes meet: with the old index the new app went blank, and a tab left open called 7 of 12 companies missing once there were more shards (Chrome and WebKit, December 2026).
 - No file is named `.gz`: servers decompress such files in transit, and the reader would then unzip plain bytes.
 - Every shard is written, even an empty one: a missing file reads as a failed download, not as a company that is gone.
 
 ## Jobs (`jobs.ts`)
 
-- A posting's URL is kept as its board's pattern with the posting's own id cut out (5,180 patterns for 91,388 jobs, December 2026): whole URLs added 2.1 MB gzip to the index, patterns 1.6 MB.
-- A job's id is a hash of the board's id for the posting, worked out in the browser: kept as a column it was 365 KB gzip, and hashing every row takes 7 to 9 ms on a laptop, only once a search filters by saved or hidden jobs. No two postings of a company share a hash.
+- Jobs are grouped by company, newest first in each. Sorted by date across companies, as they were, the index was 0.3 MB larger: a company's titles, places and pay resemble each other, and which company a job belongs to comes from a count per company instead of a column (170 KB gzip).
+- A posting's URL is not in the index: ids and URL patterns were 2.0 of its 4.05 MB gzip, and a search reads none of it. Each company has its links in a shard instead, and a page of results asks for the 25 it shows, 60 to 160 KB with 2,048 shards. With 1,024 a page took a quarter more. One file of every link would have been 1.7 MB.
+- Links are found by a job's key, never by its place in the index: a tab outlives the deploy its index came from, and rows move at every sync.
+- A job's key is a hash of its title and places, which the sync already keeps unique within a company (`newestOfEach`); none of 124,545 jobs shared one (December 2026). The board's own id was 1.7 MB gzip of the index and tied a saved job to one posting: posted again under a new id, the job was lost.
 - The largest company has 3,376 open jobs, so a company's rows are asked for a page at a time.
 - The location menu keeps countries with 25 jobs or more and cities with 250 or more (63 and 46 in December 2026; at 100 it was 93 cities). States are left out: beside their largest city they were the same choice twice ("New York" and "New York, NY").
 - A menu's counts are keyed by choice, not by position: the menu comes from `overview.json`, read again after an hour, and the counts from `index.bin`, read once, so a tab left open across a sync holds one of each. Locations are listed busiest first, an order that moves.
 - `minSalary` is compared with the top of a range, since the question is whether a job could pay that much and each row prints its range. Compared with the bottom, `$200k+` left out 19,789 jobs whose range reaches it and kept 12,244 (December 2026). The salary sort still reads the bottom.
-- Search times over 83,306 jobs on a laptop: 1.9 ms unfiltered, 5.6 ms for `engineer`, 3.7 ms by salary; sorting every match took 5.5, 12.6 and 13.1. A row is tested against the page before indexing, since indexing an array at -1 is a named-property lookup and cost 2.2 ms of each unfiltered search. Company menus are tallied once per company, not per row (0.35 ms). What is left of a word search is finding the word, 3.5 ms.
+- Search times over 83,306 jobs on a laptop: 1.9 ms unfiltered, 5.6 ms for `engineer`, 3.7 ms by salary; sorting every match took 5.5, 12.6 and 13.1. Over 124,545: 5.4, 9.2 and 7.4 ms. The newest sort scores no job, since a company's first match is its newest, and the ages are worked out once an hour: done on every search the two cost 4.5 ms. A row is tested against the page before indexing, since indexing an array at -1 is a named-property lookup and cost 2.2 ms of each unfiltered search. Company menus are tallied once per company, not per row (0.35 ms). What is left of a word search is finding the word, 3.5 ms.
 - Counting locations and dates adds 1.5 ms to an unfiltered search over 124,545 jobs (4.1 to 5.6 ms, December 2026), and takes one for the past day from 0.2 to 1.8 ms, since counting the dates not picked reads past the day asked for. Tallying each menu in a loop of its own and leaving a row at its second miss saved 0.6 ms at most.
 
 ## Companies (`companies.ts`, `mask.ts`)

@@ -1,12 +1,12 @@
 import type { JobGroups, JobRow } from "@portfolio/core/domain";
 import { Effect } from "effect";
 
-import { Data } from "../src/data.ts";
+import { Data, dataUrl } from "../src/data.ts";
 
 export const site = (files: Readonly<Record<string, BodyInit>>) => {
   const asked: string[] = [];
   const send = (url: string) => {
-    const path = url.replace("/data/", "");
+    const path = url.replace(dataUrl(""), "");
     const file = files[path];
     asked.push(path);
     return Promise.resolve(

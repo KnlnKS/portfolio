@@ -7,6 +7,16 @@ export const lazy = <A>(make: () => A) => {
   return () => (value ??= { current: make() }).current;
 };
 
+export const latest = <Key, A>(make: (key: Key) => A) => {
+  let kept: { readonly key: Key; readonly value: A } | undefined;
+  return (key: Key) => {
+    if (kept === undefined || kept.key !== key) {
+      kept = { key, value: make(key) };
+    }
+    return kept.value;
+  };
+};
+
 export const { compare: byName } = new Intl.Collator(undefined, {
   ignorePunctuation: true,
   numeric: true,
@@ -92,19 +102,17 @@ const markHits = (
     while ((offsets[row + 1] ?? Infinity) <= position) {
       row += 1;
     }
-    const end = offsets[row + 1] ?? 0;
-    const after = position + needle.length;
-    let hit = 0;
-    if (after <= end) {
-      hit = HIT.inside;
-      if (position === offsets[row] || splits(text, position)) {
-        hit = after === end || splits(text, after) ? HIT.whole : HIT.starts;
-      }
+    let hit: number = HIT.inside;
+    if (splits(text, position)) {
+      hit = splits(text, position + needle.length) ? HIT.whole : HIT.starts;
     }
     if (hit >= least) {
       hits[row] = Math.max(hits[row] ?? 0, hit);
     }
-    position = text.indexOf(needle, hit === HIT.whole ? end : position + 1);
+    position = text.indexOf(
+      needle,
+      hit === HIT.whole ? offsets[row + 1] : position + 1
+    );
   }
   return hits;
 };

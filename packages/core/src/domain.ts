@@ -1,4 +1,4 @@
-import { Schema } from "effect";
+import { Array as Arr, Schema } from "effect";
 
 export const WORKPLACES = ["remote", "hybrid", "onsite"] as const;
 export const Workplace = Schema.Literals(WORKPLACES);
@@ -76,13 +76,21 @@ export const JobRow = Schema.Struct({
   posted: Schema.NullOr(Schema.Int),
   salary: Schema.String,
   title: Schema.String,
-  url: Schema.String,
+  url: Schema.NullOr(Schema.String),
   workplace: Workplace,
 });
 export type JobRow = typeof JobRow.Type;
 
+export const JobLinks = Schema.Record(Schema.String, Schema.String);
+export type JobLinks = typeof JobLinks.Type;
+
 export const Postings = Schema.NonEmptyArray(JobRow);
 export type Postings = typeof Postings.Type;
+
+export const linked = (
+  rows: readonly Postings[],
+  urlOf: (key: string) => string | null
+) => rows.map(Arr.map((row) => ({ ...row, url: row.url ?? urlOf(row.key) })));
 
 export const CompanyRow = Schema.Struct({
   description: Schema.String,

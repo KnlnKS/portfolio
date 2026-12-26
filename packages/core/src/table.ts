@@ -1,14 +1,12 @@
 import { Schema } from "effect";
 
 const KINDS = {
-  i32: Int32Array,
   u16: Uint16Array,
   u32: Uint32Array,
   u8: Uint8Array,
 } as const;
 
-type NumericKind = keyof typeof KINDS;
-type Numeric = Int32Array | Uint8Array | Uint16Array | Uint32Array;
+export type Numbers = Uint8Array | Uint16Array | Uint32Array;
 
 export interface Strings {
   readonly count: number;
@@ -16,11 +14,14 @@ export interface Strings {
   readonly text: string;
 }
 
-type Column = Numeric | Strings;
+type Column = Numbers | Strings;
+
+const Kind = Schema.Literals(["str", "u8", "u16", "u32"]);
+type Kind = typeof Kind.Type;
 
 const Section = Schema.Struct({
   count: Schema.Int,
-  kind: Schema.Literals(["i32", "u8", "u16", "u32", "str"]),
+  kind: Kind,
   name: Schema.String,
   offset: Schema.Int,
   size: Schema.Int,
@@ -48,59 +49,59 @@ export const dictionary = () => {
   };
 };
 
-const kindOf = (column: Numeric): NumericKind => {
-  if (column instanceof Int32Array) {
-    return "i32";
+const SEPARATOR = "\n";
+
+const narrowest = (values: Uint32Array) => {
+  let most = 0;
+  for (const value of values) {
+    most = Math.max(most, value);
   }
-  if (column instanceof Uint8Array) {
+  if (most < 2 ** 8) {
     return "u8";
   }
-  return column instanceof Uint16Array ? "u16" : "u32";
+  return most < 2 ** 16 ? "u16" : "u32";
 };
 
-const bytesOf = (column: Numeric) =>
-  new Uint8Array(column.buffer, column.byteOffset, column.byteLength);
+export const stringAt = ({ offsets, text }: Strings, index: number) =>
+  text.slice(offsets[index], (offsets[index + 1] ?? 0) - SEPARATOR.length);
 
-export const stringAt = (strings: Strings, index: number) =>
-  strings.text.slice(strings.offsets[index], strings.offsets[index + 1]);
+const encoder = new TextEncoder();
+
+type Written = Uint32Array | readonly string[];
+
+const packed = (
+  column: Written
+): { readonly bytes: Uint8Array; readonly kind: Kind } => {
+  if (column instanceof Uint32Array) {
+    const kind = narrowest(column);
+    return { bytes: new Uint8Array(KINDS[kind].from(column).buffer), kind };
+  }
+  const lines = column.map((text) => text.replaceAll(SEPARATOR, " "));
+  return {
+    bytes: encoder.encode(lines.map((line) => line + SEPARATOR).join("")),
+    kind: "str",
+  };
+};
 
 export const encodeTable = (
   meta: unknown,
-  columns: Readonly<Record<string, Numeric | readonly string[]>>
+  columns: Readonly<Record<string, Written>>
 ) => {
-  const encoder = new TextEncoder();
   const sections: (typeof Section.Type)[] = [];
   const chunks: Uint8Array[] = [];
   let offset = 0;
 
-  const push = (bytes: Uint8Array) => {
-    const start = offset;
-    chunks.push(bytes, new Uint8Array(align(bytes.length) - bytes.length));
-    offset += align(bytes.length);
-    return start;
-  };
-
   for (const [name, column] of Object.entries(columns)) {
-    if (ArrayBuffer.isView(column)) {
-      sections.push({
-        count: column.length,
-        kind: kindOf(column),
-        name,
-        offset: push(bytesOf(column)),
-        size: column.byteLength,
-      });
-      continue;
-    }
-
-    const text = encoder.encode(column.join(""));
+    const { bytes, kind } = packed(column);
     sections.push({
       count: column.length,
-      kind: "str",
+      kind,
       name,
-      offset: push(text),
-      size: text.length,
+      offset,
+      size: bytes.length,
     });
-    push(bytesOf(Uint32Array.from(column, (value) => value.length)));
+    chunks.push(bytes, new Uint8Array(align(bytes.length) - bytes.length));
+    offset += align(bytes.length);
   }
 
   const header = encoder.encode(JSON.stringify({ meta, sections }));
@@ -117,10 +118,10 @@ export const encodeTable = (
   return out;
 };
 
-const offsetsOf = (lengths: Uint32Array) => {
-  const offsets = new Uint32Array(lengths.length + 1);
-  for (const [index, length] of lengths.entries()) {
-    offsets[index + 1] = (offsets[index] ?? 0) + length;
+const offsetsOf = (text: string, count: number) => {
+  const offsets = new Uint32Array(count + 1);
+  for (let row = 0; row < count; row += 1) {
+    offsets[row + 1] = text.indexOf(SEPARATOR, offsets[row]) + 1;
   }
   return offsets;
 };
@@ -140,18 +141,15 @@ export const decodeTable = <Meta>(
 
   return {
     columns: new Map(
-      sections.map(({ count, kind, name, offset, size }): [string, Column] => [
-        name,
-        kind === "str"
-          ? {
-              count,
-              offsets: offsetsOf(
-                new Uint32Array(buffer, base + offset + align(size), count)
-              ),
-              text: decoder.decode(new Uint8Array(buffer, base + offset, size)),
-            }
-          : new KINDS[kind](buffer, base + offset, count),
-      ])
+      sections.map(({ count, kind, name, offset, size }): [string, Column] => {
+        if (kind !== "str") {
+          return [name, new KINDS[kind](buffer, base + offset, count)];
+        }
+        const text = decoder.decode(
+          new Uint8Array(buffer, base + offset, size)
+        );
+        return [name, { count, offsets: offsetsOf(text, count), text }];
+      })
     ),
     meta,
   };
@@ -167,10 +165,10 @@ const column =
     return value;
   };
 
-export const i32 = column((v) => v instanceof Int32Array, "i32");
-export const u8 = column((v) => v instanceof Uint8Array, "u8");
-export const u16 = column((v) => v instanceof Uint16Array, "u16");
-export const u32 = column((v) => v instanceof Uint32Array, "u32");
+export const numbers = column(
+  (v): v is Numbers => ArrayBuffer.isView(v),
+  "numbers"
+);
 export const strings = column(
   (v): v is Strings => !ArrayBuffer.isView(v),
   "strings"

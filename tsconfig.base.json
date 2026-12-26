@@ -46,6 +46,7 @@
           "cryptoRandomUUIDInEffect": "error",
           "nodeBuiltinImport": "error",
           "unstableApiUsage": "off",
+          "experimentalApiUsage": "off",
           "schemaNumber": "off",
           "schemaClassMissingBrand": "off",
           "lazyEffect": "off"

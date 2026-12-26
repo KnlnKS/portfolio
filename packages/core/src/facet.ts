@@ -1,4 +1,5 @@
 import type { Counts } from "./domain.ts";
+import type { Numbers } from "./table.ts";
 
 export const wantedIn = <A>(values: readonly A[], selected: readonly A[]) =>
   selected.length === 0
@@ -19,7 +20,7 @@ export const counted = (values: readonly string[], sums: Uint32Array) =>
 
 export const countedBy = (
   values: readonly string[],
-  codes: Uint8Array,
+  codes: Numbers,
   amounts: ArrayLike<number>
 ) => {
   const sums = new Uint32Array(values.length + 1);

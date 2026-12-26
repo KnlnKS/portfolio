@@ -4,11 +4,9 @@ import { Schema } from "effect";
 import {
   decodeTable,
   encodeTable,
+  numbers,
   stringAt,
   strings,
-  u16,
-  u32,
-  u8,
 } from "../src/table.ts";
 import { between, upTo } from "./support.ts";
 
@@ -27,32 +25,39 @@ const roundTrip = (
   meta = UNLABELLED
 ) => decodeTable(encodeTable(meta, columns).buffer, Meta);
 
+const WIDTHS = [2 ** 8, 2 ** 16, 2 ** 32];
+
 describe("table", () => {
   it.prop(
-    "gives back the meta and every column it was given",
+    "gives back the meta and every column it was given, each string on one line and each number whole at any size",
     {
-      bytes: upTo(40, between(0, 2 ** 8 - 1)),
-      longs: upTo(40, between(0, 2 ** 32 - 1)),
       meta: Meta,
+      numbered: upTo(
+        4,
+        upTo(20, Schema.Literals([0, 1, ...WIDTHS.map((width) => width - 1)]))
+      ),
       text: upTo(40, Schema.String),
-      shorts: upTo(40, between(0, 2 ** 16 - 1)),
+      widened: upTo(3, Schema.Literals(WIDTHS.slice(0, -1))),
     },
-    ({ bytes, longs, meta, shorts, text }) => {
+    ({ meta, numbered, text, widened }) => {
       const names = text.map((name) => name.toWellFormed());
+      const columns = [...numbered, widened];
       const table = roundTrip(
         {
-          bytes: Uint8Array.from(bytes),
-          longs: Uint32Array.from(longs),
+          ...Object.fromEntries(
+            columns.map((column, at) => [`${at}`, Uint32Array.from(column)])
+          ),
           names,
-          shorts: Uint16Array.from(shorts),
         },
         meta
       );
       expect(table.meta).toEqual(meta);
-      expect([...u8(table, "bytes")]).toStrictEqual(bytes);
-      expect([...u16(table, "shorts")]).toStrictEqual(shorts);
-      expect([...u32(table, "longs")]).toStrictEqual(longs);
-      expect(texts(strings(table, "names"))).toStrictEqual(names);
+      expect(
+        columns.map((_, at) => [...numbers(table, `${at}`)])
+      ).toStrictEqual(columns);
+      expect(texts(strings(table, "names"))).toStrictEqual(
+        names.map((name) => name.replaceAll("\n", " "))
+      );
     }
   );
 
@@ -62,9 +67,9 @@ describe("table", () => {
   });
 
   it("refuses a column read as the wrong kind", () => {
-    const table = roundTrip({ bytes: Uint8Array.of(1), names: ["a"] });
-    expect(() => u32(table, "bytes")).toThrow(TypeError);
+    const table = roundTrip({ bytes: Uint32Array.of(1), names: ["a"] });
+    expect(() => numbers(table, "names")).toThrow(TypeError);
     expect(() => strings(table, "bytes")).toThrow(TypeError);
-    expect(() => u8(table, "absent")).toThrow(TypeError);
+    expect(() => numbers(table, "absent")).toThrow(TypeError);
   });
 });

@@ -10,9 +10,18 @@ import {
   FIRST_JOBS,
   JOB_INDEX,
 } from "@portfolio/core/snapshot";
-import { Clock, Context, Duration, Effect, Equal, Exit, Layer } from "effect";
+import {
+  Clock,
+  Context,
+  Duration,
+  Effect,
+  Equal,
+  Exit,
+  Fiber,
+  Layer,
+} from "effect";
 
-import { Data } from "./data.ts";
+import { Data, dataUrl } from "./data.ts";
 import type { DataError } from "./data.ts";
 
 export const answerable = <Query>(
@@ -30,21 +39,27 @@ export class Catalog extends Context.Service<
     readonly jobs: (query: JobQuery) => Effect.Effect<JobGroups, DataError>;
   }
 >()("web/Catalog") {
-  static readonly layerIndex = (touched: Effect.Effect<"companies" | "jobs">) =>
+  static readonly layerIndex = (started: Effect.Effect<string>) =>
     Layer.effect(
       Catalog,
       Effect.gen(function* layerIndex() {
         const data = yield* Data;
+        const page = yield* Effect.scope;
         const open = <A>(file: string, decode: (buffer: ArrayBuffer) => A) =>
-          Effect.cachedWithTTL(
-            Effect.map(data.unzipped(file), decode),
-            (exit) => (Exit.isSuccess(exit) ? Duration.infinity : Duration.zero)
+          Effect.cachedWithTTL(data.index(file, decode), (exit) =>
+            Exit.isSuccess(exit) ? Duration.infinity : Duration.zero
+          ).pipe(
+            Effect.map((index) =>
+              Effect.forkIn(index, page, { startImmediately: true }).pipe(
+                Effect.flatMap(Fiber.join)
+              )
+            )
           );
         const jobs = yield* open(JOB_INDEX, decodeJobIndex);
         const companies = yield* open(COMPANY_DIRECTORY, decodeDirectory);
-        yield* touched.pipe(
-          Effect.flatMap((list): Effect.Effect<unknown, DataError> =>
-            list === "jobs" ? jobs : companies
+        yield* started.pipe(
+          Effect.flatMap((url): Effect.Effect<unknown, DataError> =>
+            url === dataUrl(JOB_INDEX) ? jobs : companies
           ),
           Effect.ignore,
           Effect.forkScoped

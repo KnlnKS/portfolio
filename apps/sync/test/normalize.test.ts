@@ -225,7 +225,7 @@ describe("newestOfEach", () => {
     ({ rows }) => {
       const jobs = rows.map(({ backwards, both, postedAt, title }, id) => {
         const two = backwards ? [PERTH, PORTLAND] : [PORTLAND, PERTH];
-        const [job] = prepare([posted({ id: String(id), title })], 0).map(
+        const [job] = prepare([posted({ title, url: String(id) })], 0).map(
           (one) =>
             placed(one, {
               countrywide: false,
@@ -249,7 +249,7 @@ describe("newestOfEach", () => {
           : [String(id)]
       );
       expect(
-        new Set(newestOfEach(jobs.flat()).map(({ posting }) => posting))
+        new Set(newestOfEach(jobs.flat()).map(({ url }) => url))
       ).toStrictEqual(new Set(newest));
     },
     { arbitrary: { size: 12 } }

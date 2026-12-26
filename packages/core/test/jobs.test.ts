@@ -19,12 +19,12 @@ import {
   epochHour,
 } from "../src/domain.ts";
 import type { JobRow } from "../src/domain.ts";
-import { hash32, jobKey } from "../src/ids.ts";
 import type { IndexedCompany, IndexedJob, JobQuery } from "../src/jobs.ts";
 import {
   ALL_JOBS,
   decodeJobIndex,
   encodeJobIndex,
+  keyOfJob,
   searchJobs,
 } from "../src/jobs.ts";
 import type { Place } from "../src/places.ts";
@@ -88,7 +88,6 @@ const companies: readonly IndexedCompany[] = [
 const BUSY = 4;
 const SMALL = companies.length - BUSY;
 
-const POSTINGS = ["", "1", "7", "a-1"];
 const PLACES: readonly Place[] = [
   ["Americas", "United States", "New York", "New York, NY"],
   ["Americas", "United States", "Georgia", "Atlanta, GA"],
@@ -108,7 +107,6 @@ const Job = Schema.Struct({
   fn: Schema.NullOr(JobFunction),
   level: Schema.NullOr(Level),
   places: upTo(5, between(0, PLACES.length - 1)),
-  posting: Schema.Literals(POSTINGS),
   postedAtMillis: Schema.NullOr(Schema.Literals(POSTED)),
   salary: Schema.NullOr(
     Schema.Struct({
@@ -117,12 +115,6 @@ const Job = Schema.Struct({
       min: Schema.Literals(PAY),
     })
   ),
-  url: Schema.Literals([
-    "",
-    "https://a.co/jobs/1",
-    "https://a.co/jobs/a-1?gh_jid=a-1",
-    "https://b1.co/7/1",
-  ]),
   words: upTo(
     3,
     Schema.Literals(["Staff", "Data", "Engineer", "Designer", "Ramp"])
@@ -130,22 +122,15 @@ const Job = Schema.Struct({
   workplace: Workplace,
 });
 
-const Key = Schema.Literals([
-  ...companies.flatMap(({ slug }) =>
-    POSTINGS.map((posting) => jobKey(slug, hash32(posting)))
-  ),
-  "gone-zz",
-]);
-
 const Filters = Schema.Struct({
   company: Schema.Literals(["ramp", "linear", "acme-co", "nobody"]),
   days: Schema.Literals(POSTED_DAYS),
   fn: oneTo(2, JobFunction),
-  hide: oneTo(4, Key),
+  hide: oneTo(40, between(0, 129)),
   investors: oneTo(2, InvestorSlug),
   level: oneTo(2, Level),
   minSalary: Schema.Literals(PAY_FLOORS),
-  only: upTo(6, Key),
+  only: upTo(40, between(0, 129)),
   page: between(1, 3),
   places: oneTo(
     2,
@@ -187,6 +172,11 @@ const titled = ({ company, words, ...job }: typeof Job.Type) => ({
 type Listed = ReturnType<typeof titled>;
 
 const companyOf = ({ company }: Listed) => companies[company] ?? ramp;
+
+const keyed = (job: Listed) => keyOfJob(companyOf(job).slug, job);
+
+const rampKey = (title: string, places: readonly Place[]) =>
+  keyOfJob(ramp.slug, { places, title });
 
 const thousands = (amount = 0) => Math.round(amount / 1000);
 
@@ -238,7 +228,7 @@ const matches = (
   menu: readonly string[]
 ) => {
   const company = companyOf(job);
-  const key = jobKey(company.slug, hash32(job.posting));
+  const key = keyed(job);
   const known = query.investors.filter((slug) =>
     investors.some((investor) => investor.slug === slug)
   );
@@ -268,7 +258,7 @@ const locationOf = ({ places }: Listed) =>
   ].join(" · ");
 
 const rowOf = (job: Listed): JobRow => ({
-  key: jobKey(companyOf(job).slug, hash32(job.posting)),
+  key: keyed(job),
   location: locationOf(job),
   posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
   salary: formatSalary(
@@ -277,7 +267,7 @@ const rowOf = (job: Listed): JobRow => ({
     job.salary?.currency ?? ""
   ),
   title: job.title,
-  url: job.url,
+  url: null,
   workplace: job.workplace,
 });
 
@@ -387,29 +377,25 @@ const placedJob = (places: readonly Place[]): IndexedJob => ({
   fn: null,
   level: null,
   places,
-  posting: "",
   postedAtMillis: 0,
   salary: null,
   title: "",
-  url: "",
   workplace: "onsite",
 });
 
 const expectSearched = (
-  jobs: readonly (typeof Job.Type)[],
+  jobs: readonly Listed[],
   query: JobQuery,
   today: number
 ) => {
   const index = decodeJobIndex(
-    encodeJobIndex({
-      companies,
-      investors,
-      jobs: jobs.map(titled),
-    }).buffer
+    encodeJobIndex({ companies, investors, jobs }).buffer
   );
-  const listed = jobs
-    .map(titled)
-    .toSorted((a, b) => (b.postedAtMillis ?? -1) - (a.postedAtMillis ?? -1));
+  const listed = jobs.toSorted(
+    (a, b) =>
+      (b.postedAtMillis ?? -1) - (a.postedAtMillis ?? -1) ||
+      a.company - b.company
+  );
   const menu = index.meta.places.map(({ slug }) => slug);
   expect(searchJobs(index, query, today)).toStrictEqual(
     groupedBy(listed, query, today, menu)
@@ -426,9 +412,20 @@ describe("searchJobs", () => {
       used: oneTo(3, Schema.Literals(Struct.keys(Filters.fields))),
     },
     ({ filters, jobs, today, used }) => {
+      const listed = jobs.map(titled);
+      const keysAt = (rows: readonly number[]) =>
+        rows.map((at) => {
+          const job = listed[at];
+          return job ? keyed(job) : "gone-zz";
+        });
+      const asked = {
+        ...filters,
+        hide: keysAt(filters.hide),
+        only: keysAt(filters.only),
+      };
       expectSearched(
-        jobs,
-        { ...ALL_JOBS, ...Struct.pick(filters, used) },
+        listed,
+        { ...ALL_JOBS, ...Struct.pick(asked, used) },
         today
       );
     },
@@ -498,6 +495,20 @@ describe("searchJobs", () => {
     ).toStrictEqual(counted);
   });
 
+  it("knows a job by its title and places, in whatever order its board lists them", () => {
+    const both = PLACES.slice(0, 2);
+    expect(rampKey("Engineer", both)).toBe(
+      rampKey("Engineer", both.toReversed())
+    );
+    expect(
+      new Set([
+        rampKey("Engineer", both),
+        rampKey("Engineer", both.slice(1)),
+        rampKey("Designer", both),
+      ]).size
+    ).toBe(3);
+  });
+
   it("puts a title that holds the words side by side above one that scatters them, whole words above longer ones, a shorter title above a longer, and a match on the company's name last", () => {
     const closest = [
       "Staff Ramp",
@@ -513,7 +524,6 @@ describe("searchJobs", () => {
         investors,
         jobs: closest.map((title, id) => ({
           ...placedJob([]),
-          posting: String(id),
           postedAtMillis: id * DAY,
           title,
         })),
@@ -530,15 +540,5 @@ describe("searchJobs", () => {
       0
     ).groups;
     expect(found?.rows.map(([{ title }]) => title)).toStrictEqual(closest);
-  });
-
-  it("refuses more hiring companies than the company column can number", () => {
-    expect(() =>
-      encodeJobIndex({
-        companies: Array.from({ length: 2 ** 16 + 1 }, () => ramp),
-        investors,
-        jobs: [],
-      })
-    ).toThrow(RangeError);
   });
 });

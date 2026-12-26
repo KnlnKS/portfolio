@@ -5,7 +5,7 @@ import { BrowserRouter, HtmlHydrate } from "effect/ui/html";
 
 import { App } from "./app.ts";
 import { Catalog } from "./catalog.ts";
-import { Data, download } from "./data.ts";
+import { Data, download, startedOr } from "./data.ts";
 import { AppRoute } from "./routes.ts";
 
 const decodeState = Schema.decodeEffect(
@@ -21,28 +21,11 @@ const readState = (script: HTMLElement) =>
 
 const inATaskOfItsOwn = Effect.yieldNow;
 
-const listAt = new Map<string, keyof typeof Catalog.Service>([
-  [AppRoute.Companies.href(), "companies"],
-  [AppRoute.Jobs.href(), "jobs"],
-]);
-
-const listTouched = (touched: AbortSignal) => {
-  const list = listAt.get(location.pathname);
-  return list === undefined || navigator.connection?.saveData
-    ? Effect.never
-    : Effect.callback<typeof list>((resume) => {
-        const answer = () => {
-          resume(Effect.succeed(list));
-        };
-        if (touched.aborted) {
-          answer();
-        } else {
-          touched.addEventListener("abort", answer);
-        }
-      });
-};
-
-export const hydrate = (awake: () => void, touched: AbortSignal) => {
+export const hydrate = (
+  awake: () => void,
+  indexStarted: Promise<string>,
+  started: Map<string, Promise<Response>>
+) => {
   const root = document.querySelector("#app");
   const script = document.querySelector<HTMLElement>("#state");
   return root && script
@@ -65,8 +48,8 @@ export const hydrate = (awake: () => void, touched: AbortSignal) => {
           awake();
         })
       ).pipe(
-        Layer.provide(Catalog.layerIndex(listTouched(touched))),
-        Layer.provide(Data.layer(FetchHttpClient.Fetch)),
+        Layer.provide(Catalog.layerIndex(Effect.promise(() => indexStarted))),
+        Layer.provide(Data.layer(startedOr(started, FetchHttpClient.Fetch))),
         Layer.provide(BrowserRouter.layer({ routes: AppRoute })),
         Layer.launch,
         Effect.runFork

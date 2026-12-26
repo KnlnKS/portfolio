@@ -4,7 +4,10 @@ import { Effect } from "effect";
 import { CompanyList, JobGroups } from "./domain.ts";
 import { Overview } from "./jobs.ts";
 
-export const SNAPSHOT_DIRECTORY = "data";
+const FORMAT = 2;
+
+export const DATA_DIRECTORY = "data";
+export const SNAPSHOT_DIRECTORY = `${DATA_DIRECTORY}/${FORMAT}`;
 export const LOGO_DIRECTORY = "logos";
 
 export const logoPath = (domain: string) => `${LOGO_DIRECTORY}/${domain}.webp`;

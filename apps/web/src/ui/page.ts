@@ -4,6 +4,7 @@ import { Head, UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
 import { Html, HtmlHead, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 
+import { dataUrl } from "../data.ts";
 import { ListRoute, clearFilters, filtered, setFilter } from "../routes.ts";
 import { Icon, focus } from "./controls.ts";
 
@@ -144,6 +145,7 @@ export const Results = <
   h: Html.H<M>,
   result: AsyncResult.AsyncResult<A, E>,
   options: {
+    readonly index: string;
     readonly list: (found: A) => C;
     readonly settings: S;
     readonly tally: (found: A) => string;
@@ -158,7 +160,10 @@ export const Results = <
       : undefined;
   return h.div
     .class("body")
-    .attr("aria-busy", `${result.waiting}`)
+    .attrs({
+      "aria-busy": `${result.waiting || AsyncResult.isInitial(result)}`,
+      "data-index": dataUrl(options.index),
+    })
     .children(
       h.div.class("summary").children(
         h.p

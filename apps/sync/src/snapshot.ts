@@ -4,17 +4,29 @@ import {
   decodeDirectory,
   searchCompanies,
 } from "@portfolio/core/companies";
-import { GROUPS_PER_PAGE, PAGE_SIZE, epochHour } from "@portfolio/core/domain";
-import type { CompanyDetail } from "@portfolio/core/domain";
+import {
+  GROUPS_PER_PAGE,
+  PAGE_SIZE,
+  epochHour,
+  linked,
+} from "@portfolio/core/domain";
+import type {
+  CompanyDetail,
+  JobGroups,
+  JobLinks,
+} from "@portfolio/core/domain";
 import { shardLine, shardPath, shardPaths } from "@portfolio/core/ids";
+import type { ShardFolder } from "@portfolio/core/ids";
 import {
   ALL_JOBS,
   decodeJobIndex,
   encodeJobIndex,
+  keyOfJob,
   searchJobs,
 } from "@portfolio/core/jobs";
 import {
   COMPANY_DIRECTORY,
+  DATA_DIRECTORY,
   FIRST_COMPANIES,
   FIRST_JOBS,
   JOB_INDEX,
@@ -35,6 +47,17 @@ import type { Firm } from "./vc/connector.ts";
 const FILES_AT_ONCE = 32;
 
 const encoder = new TextEncoder();
+
+const sharded = (
+  folder: ShardFolder,
+  records: ReadonlyMap<string, unknown>
+) => {
+  const shards = new Map(shardPaths(folder).map((file) => [file, [""]]));
+  for (const [slug, record] of records) {
+    shards.get(shardPath(folder, slug))?.push(shardLine(slug, record));
+  }
+  return [...shards];
+};
 
 export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   root: string,
@@ -92,6 +115,23 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   );
   const directory = decodeDirectory(directoryBytes.buffer);
 
+  const links = new Map(
+    companies.map(({ company: { slug }, postings }): [string, JobLinks] => [
+      slug,
+      Object.fromEntries(postings.map((job) => [keyOfJob(slug, job), job.url])),
+    ])
+  );
+  const withLinks = (found: JobGroups): JobGroups => ({
+    ...found,
+    groups: found.groups.map((group) => ({
+      ...group,
+      rows: linked(
+        group.rows,
+        (key) => links.get(group.company.slug)?.[key] ?? null
+      ),
+    })),
+  });
+
   const shown = Object.fromEntries(
     companies.map(({ company }) => [company.slug, PAGE_SIZE])
   );
@@ -99,37 +139,39 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
     Array.from(
       { length: Math.ceil(companies.length / GROUPS_PER_PAGE) },
       (_, page) =>
-        searchJobs(index, { ...ALL_JOBS, page: page + 1, shown }, input.hour)
-          .groups
+        withLinks(
+          searchJobs(index, { ...ALL_JOBS, page: page + 1, shown }, input.hour)
+        ).groups
     )
       .flat()
       .map(({ company, rows, total }) => [company.slug, { rows, total }])
   );
-  const shards = new Map(shardPaths().map((file) => [file, [""]]));
-  for (const { company, describedBy } of companies) {
-    const detail: CompanyDetail = {
-      company,
-      describedBy,
-      investors: investors.filter(({ slug }) =>
-        company.investors.includes(slug)
-      ),
-      jobs: open.get(company.slug) ?? { rows: [], total: 0 },
-    };
-    shards.get(shardPath(company.slug))?.push(shardLine(company.slug, detail));
-  }
+  const details = new Map(
+    companies.map(({ company, describedBy }): [string, CompanyDetail] => [
+      company.slug,
+      {
+        company,
+        describedBy,
+        investors: investors.filter(({ slug }) =>
+          company.investors.includes(slug)
+        ),
+        jobs: open.get(company.slug) ?? { rows: [], total: 0 },
+      },
+    ])
+  );
 
   yield* Effect.forEach(
-    [data, logos],
+    [path.join(root, DATA_DIRECTORY), logos],
     (folder) => fs.remove(folder, { force: true, recursive: true }),
     { discard: true }
   );
   yield* Effect.forEach(
-    [path.join(data, "companies"), logos],
+    [path.join(data, "companies"), path.join(data, "links"), logos],
     (folder) => fs.makeDirectory(folder, { recursive: true }),
     { discard: true }
   );
   yield* Effect.forEach(
-    shards,
+    [...sharded("companies", details), ...sharded("links", links)],
     ([file, lines]) =>
       gzip(encoder.encode(lines.join(""))).pipe(
         Effect.flatMap((zipped) => fs.writeFile(path.join(data, file), zipped))
@@ -150,7 +192,7 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
         yield* gzip(directoryBytes)
       ),
       writeJson(FIRST_COMPANIES, searchCompanies(directory, ALL_COMPANIES)),
-      writeJson(FIRST_JOBS, searchJobs(index, ALL_JOBS, input.hour)),
+      writeJson(FIRST_JOBS, withLinks(searchJobs(index, ALL_JOBS, input.hour))),
       writeJson(OVERVIEW, index.meta),
     ],
     { discard: true }

@@ -5,6 +5,7 @@ import {
   PAGE_SIZE,
   STATUSES,
 } from "@portfolio/core/domain";
+import { COMPANY_DIRECTORY } from "@portfolio/core/snapshot";
 import { Layer, Schema } from "effect";
 import { AsyncResult } from "effect/reactivity";
 import { Component, Head, UiSchema } from "effect/ui";
@@ -114,6 +115,7 @@ const CompaniesPageNoDeps = Html.component({
         },
       }),
       Results(h, companies, {
+        index: COMPANY_DIRECTORY,
         list: (found) => [
           Rows(
             h,

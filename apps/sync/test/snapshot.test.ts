@@ -3,10 +3,12 @@ import { describe, expect, it } from "@effect/vitest";
 import {
   CompanyDetail,
   GROUPS_PER_PAGE,
+  JobLinks,
   PAGE_SIZE,
 } from "@portfolio/core/domain";
 import { shardPath, shardRecord } from "@portfolio/core/ids";
-import { gunzip } from "@portfolio/core/snapshot";
+import type { ShardFolder } from "@portfolio/core/ids";
+import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
 import { Effect, FileSystem, Schema } from "effect";
 
 import type { NormalizedJob } from "../src/normalize.ts";
@@ -14,16 +16,17 @@ import { writeSnapshot } from "../src/snapshot.ts";
 
 const LARGEST = PAGE_SIZE + GROUPS_PER_PAGE + 1;
 
-const job = (posting: string): NormalizedJob => ({
+const addressOf = (title: string) => `https://jobs.example/${title}`;
+
+const job = (title: string): NormalizedJob => ({
   fn: null,
   level: null,
   places: [],
-  posting,
   postedAtMillis: 0,
-  role: posting,
+  role: title,
   salary: null,
-  title: posting,
-  url: "",
+  title,
+  url: addressOf(title),
   workplace: "onsite",
 });
 
@@ -43,11 +46,9 @@ const hiring = (count: number) => {
   };
 };
 
-const decode = Schema.decodeEffect(Schema.fromJsonString(CompanyDetail));
-
 describe("writeSnapshot", () => {
   it.effect(
-    "gives every company's page its own jobs, a page of them at most, and counts them all",
+    "gives every company's page its own jobs, a page of them at most, counts them all and keeps the address of each",
     () =>
       Effect.gen(function* written() {
         const fs = yield* FileSystem.FileSystem;
@@ -59,13 +60,34 @@ describe("writeSnapshot", () => {
           logos: new Map(),
           results: counts.map(hiring),
         });
-        for (const count of counts) {
-          const slug = `hires-${count}`;
-          const zipped = yield* fs.readFile(`${root}/data/${shardPath(slug)}`);
+        const record = Effect.fnUntraced(function* record<A>(
+          folder: ShardFolder,
+          slug: string,
+          schema: Schema.Codec<A, unknown>
+        ) {
+          const zipped = yield* fs.readFile(
+            `${root}/${SNAPSHOT_DIRECTORY}/${shardPath(folder, slug)}`
+          );
           const shard = yield* gunzip(new Uint8Array(zipped).buffer);
-          const { jobs } = yield* decode(
+          return yield* Schema.decodeEffect(Schema.fromJsonString(schema))(
             shardRecord(new TextDecoder().decode(shard), slug) ?? ""
           );
+        });
+        for (const count of counts) {
+          const slug = `hires-${count}`;
+          const { jobs } = yield* record("companies", slug, CompanyDetail);
+          const links = yield* record("links", slug, JobLinks);
+          expect(Object.values(links).toSorted()).toStrictEqual(
+            Array.from({ length: count }, (_, at) =>
+              addressOf(`${slug} ${at}`)
+            ).toSorted()
+          );
+          for (const { key, title, url } of jobs.rows.flat()) {
+            expect([url, links[key]]).toStrictEqual([
+              addressOf(title),
+              addressOf(title),
+            ]);
+          }
           expect(jobs.total).toBe(count);
           expect(jobs.rows.flat().map(({ title }) => title)).toStrictEqual(
             Array.from(

@@ -1,6 +1,6 @@
 import { countsOf } from "./facet.ts";
-import { dictionary, i32, stringAt, strings, u32 } from "./table.ts";
-import type { Table } from "./table.ts";
+import { dictionary, numbers, stringAt, strings } from "./table.ts";
+import type { Numbers, Table } from "./table.ts";
 import { lazy, searchable } from "./text.ts";
 import { ROOT, ancestorAt, depthsOf, markDescendants } from "./tree.ts";
 import type { Choice } from "./tree.ts";
@@ -13,6 +13,8 @@ const SHOWN_PLACES = 3;
 export const DEPTH = { city: 3, country: 1, region: 0, state: 2 } as const;
 
 export type Place = readonly string[];
+
+export const labelOf = (place: Place) => place.at(-1) ?? "";
 
 const slugOf = (label: string) => searchable(label).replaceAll(" ", "-");
 
@@ -88,19 +90,19 @@ export const encodePlaces = (
     const above = path.length > 1 ? placeOf(path.slice(0, -1)) : ROOT;
     const at = paths.id(path.join("\n"));
     if (at === label.length) {
-      label.push(path.at(-1) ?? "");
+      label.push(labelOf(path));
       parent.push(above);
     }
     return at;
   };
   const sets = dictionary();
-  const start = [0];
+  const sizes: number[] = [];
   const members: number[] = [];
   const setOf = (set: readonly number[]) => {
     const at = sets.id(set.join(","));
-    if (at === start.length - 1) {
+    if (at === sizes.length) {
       members.push(...set);
-      start.push(members.length);
+      sizes.push(set.length);
     }
     return at;
   };
@@ -110,9 +112,9 @@ export const encodePlaces = (
   return {
     columns: {
       place: label,
-      placeParent: Int32Array.from(parent),
+      placeParent: Uint32Array.from(parent, (above) => above - ROOT),
       setMembers: Uint32Array.from(members),
-      setStart: Uint32Array.from(start),
+      setSize: Uint32Array.from(sizes),
     },
     location,
     menu: menuOf(label, parent, placed),
@@ -150,12 +152,23 @@ const menuRowsOf = (
   return rows;
 };
 
+const startsOf = (sizes: Numbers) => {
+  const starts = new Uint32Array(sizes.length + 1);
+  for (const [at, size] of sizes.entries()) {
+    starts[at + 1] = (starts[at] ?? 0) + size;
+  }
+  return starts;
+};
+
 export const decodePlaces = (
   table: Table<{ readonly places: readonly Choice[] }>
 ) => {
   const menu = table.meta.places;
   const label = strings(table, "place");
-  const parent = i32(table, "placeParent");
+  const parent = Int32Array.from(
+    numbers(table, "placeParent"),
+    (above) => above + ROOT
+  );
   const depth = lazy(() => depthsOf(parent));
   const bySlug = lazy(
     () =>
@@ -168,11 +181,11 @@ export const decodePlaces = (
   return {
     bySlug,
     label,
-    members: u32(table, "setMembers"),
+    members: numbers(table, "setMembers"),
     menu,
     menuRows: lazy(() => menuRowsOf(menu, bySlug(), parent, depth())),
     parent,
-    start: u32(table, "setStart"),
+    start: startsOf(numbers(table, "setSize")),
   };
 };
 
@@ -181,10 +194,10 @@ type Places = ReturnType<typeof decodePlaces>;
 const membersOf = (places: Places, set: number) =>
   places.members.subarray(places.start[set], places.start[set + 1]);
 
-export const locationOf = (places: Places, set: number) => {
-  const labels = [...membersOf(places, set)].map((place) =>
-    stringAt(places.label, place)
-  );
+export const labelsOf = (places: Places, set: number) =>
+  Array.from(membersOf(places, set), (place) => stringAt(places.label, place));
+
+export const locationOf = (labels: readonly string[]) => {
   const more = labels.length - SHOWN_PLACES;
   return [
     ...labels.slice(0, SHOWN_PLACES),

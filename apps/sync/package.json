@@ -9,11 +9,11 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@effect/platform-node": "4.2.0",
+    "@effect/platform-node": "4.2.2",
     "@portfolio/core": "workspace:*",
     "cheerio": "1.2.0",
     "domhandler": "5.0.3",
-    "effect": "4.2.0",
+    "effect": "4.2.2",
     "entities": "9.0.0",
     "htmlparser2": "10.1.0",
     "impers": "0.1.6",

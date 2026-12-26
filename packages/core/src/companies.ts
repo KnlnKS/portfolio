@@ -19,10 +19,9 @@ import {
   code,
   decodeTable,
   encodeTable,
+  numbers,
   stringAt,
   strings,
-  u32,
-  u8,
   uncode,
 } from "./table.ts";
 import { byName, foldable, foldedRows, lazy, markWords } from "./text.ts";
@@ -72,18 +71,18 @@ export const encodeDirectory = (
       rows.map((row) => row.investors)
     ),
     jobs: Uint32Array.from(rows, (row) => row.jobs),
-    logo: Uint8Array.from(rows, (row) => Number(row.logo)),
+    logo: Uint32Array.from(rows, (row) => Number(row.logo)),
     name: rows.map((row) => foldable(row.name)),
     newestHour: Uint32Array.from(rows, (row) => row.newestHour),
     slug: rows.map((row) => row.slug),
-    status: Uint8Array.from(rows, ({ status }) => code(STATUSES, status)),
+    status: Uint32Array.from(rows, ({ status }) => code(STATUSES, status)),
   });
 };
 
 export const decodeDirectory = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, DirectoryMeta);
   const name = strings(table, "name");
-  const newestHour = u32(table, "newestHour");
+  const newestHour = numbers(table, "newestHour");
   const inOrder = (compare: (a: number, b: number) => number) =>
     lazy(() =>
       Uint32Array.from({ length: name.count }, (_, at) => at).toSorted(compare)
@@ -92,9 +91,9 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     count: name.count,
     description: strings(table, "description"),
     domain: strings(table, "domain"),
-    investors: u32(table, "investors"),
-    jobs: u32(table, "jobs"),
-    logo: u8(table, "logo"),
+    investors: numbers(table, "investors"),
+    jobs: numbers(table, "jobs"),
+    logo: numbers(table, "logo"),
     meta: table.meta,
     name,
     nameFolded: foldedRows(name),
@@ -104,7 +103,7 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
       newest: inOrder((a, b) => (newestHour[b] ?? 0) - (newestHour[a] ?? 0)),
     },
     slug: strings(table, "slug"),
-    status: u8(table, "status"),
+    status: numbers(table, "status"),
   };
 };
 

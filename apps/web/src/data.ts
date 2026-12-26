@@ -1,4 +1,5 @@
 import { shardPath, shardRecord } from "@portfolio/core/ids";
+import type { ShardFolder } from "@portfolio/core/ids";
 import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { Context, Effect, Layer, Schema } from "effect";
@@ -25,17 +26,33 @@ export const download = <A>(
     Effect.tryPromise((signal) => send(url, { signal }).then(read))
   );
 
+export const startedOr = (
+  started: Map<string, Promise<Response>>,
+  sender: Effect.Effect<Send>
+) =>
+  Effect.map(sender, (send): Send => (url, init) => {
+    const response = started.get(url);
+    started.delete(url);
+    return response ?? send(url, init);
+  });
+
+export const dataUrl = (path: string) => `/${SNAPSHOT_DIRECTORY}/${path}`;
+
 const bytes = (response: Response) => response.arrayBuffer();
 
 export class Data extends Context.Service<
   Data,
   {
+    readonly index: <A>(
+      path: string,
+      open: (buffer: ArrayBuffer) => A
+    ) => Effect.Effect<A, DataError>;
     readonly read: <A>(file: SnapshotFile<A>) => Effect.Effect<A, DataError>;
     readonly record: <A>(
+      folder: ShardFolder,
       key: string,
       schema: Schema.Codec<A, unknown>
     ) => Effect.Effect<A | null, DataError>;
-    readonly unzipped: (path: string) => Effect.Effect<ArrayBuffer, DataError>;
   }
 >()("web/Data") {
   static readonly layer = (sender: Effect.Effect<Send>) => {
@@ -44,18 +61,24 @@ export class Data extends Context.Service<
       read: (response: Response) => Promise<A>,
       use: (body: A) => Effect.Effect<B, E>
     ) =>
-      download(sender, `/${SNAPSHOT_DIRECTORY}/${path}`, read).pipe(
+      download(sender, dataUrl(path), read).pipe(
         Effect.flatMap(use),
         Effect.mapError(() => new DataError({ path }))
       );
     return Layer.succeed(
       Data,
       Data.of({
+        index: (path, open) =>
+          get(path, bytes, (zipped) =>
+            Effect.flatMap(gunzip(zipped), (buffer) =>
+              Effect.try(() => open(buffer))
+            )
+          ),
         read: ({ path, schema }) =>
           get(path, (response) => response.text(), decode(schema)),
-        record: (key, schema) =>
+        record: (folder, key, schema) =>
           get(
-            shardPath(key),
+            shardPath(folder, key),
             bytes,
             Effect.fnUntraced(function* record(zipped) {
               const shard = decoder.decode(yield* gunzip(zipped));
@@ -63,7 +86,6 @@ export class Data extends Context.Service<
               return json === undefined ? null : yield* decode(schema)(json);
             })
           ),
-        unzipped: (path) => get(path, bytes, gunzip),
       })
     );
   };

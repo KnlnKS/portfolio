@@ -42,6 +42,7 @@ const unplaced = (title: string, places: readonly Place[]) => {
 
 export interface NormalizedJob extends Omit<IndexedJob, "company"> {
   readonly role: string;
+  readonly url: string;
 }
 
 interface Prepared extends Omit<
@@ -83,7 +84,6 @@ export const prepare = (
         level,
         pay: posting.pay.length > 0 ? posting.pay : describedPay(description),
         postedAtMillis: postedBy(posting.postedAt, now),
-        posting: posting.id,
         title,
         url: posting.url,
         workplace: settledWorkplace(
