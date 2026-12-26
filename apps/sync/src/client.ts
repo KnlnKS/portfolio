@@ -40,6 +40,7 @@ export const sendingAgain = (client: HttpClient.HttpClient) =>
 
 const A_MINUTE = 60_000;
 const MILLIS_APART: Readonly<Record<string, number>> = {
+  "apply.workable.com": 50,
   "boards-api.greenhouse.io": 66,
   "jobs.ashbyhq.com": 20,
   "www.battery.com": 1650,
