@@ -23,7 +23,8 @@ type Read = readonly (readonly Loaded[])[];
 const NOT_BOARDS = new Set(["api", "embed", "jobs", "v0", "v1"]);
 const CAREERS =
   /career|jobs?\b|join[-_ ]?(?:us|the|our)|work[-_ ]?(?:with|at|for)[-_ ]?us|hiring|open[-_ ]?(?:roles|positions)|positions|vacanc/iu;
-const ANCHOR = /<a\b[^>]*?href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/giu;
+const ANCHOR =
+  /<a\b[^>]*?href=["']([^"'#]+)(?:#[^"']*)?["'][^>]*>([\s\S]*?)<\/a>/giu;
 const HOPS = [3, 2];
 const UNNAMED_AT_MOST = 3;
 const LEADS_AT_MOST = 3;
@@ -100,7 +101,7 @@ const careerLinks = ({ html, url: base }: Page) => {
 
   return [...anchors.map(({ href }) => href), "/careers", "/jobs"].flatMap(
     (href) => {
-      const url = URL.parse(href, base);
+      const url = URL.parse(unescape(href), base);
       return url?.protocol.startsWith("http") ? [url.href] : [];
     }
   );

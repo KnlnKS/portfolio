@@ -368,6 +368,18 @@ describe("hinted", () => {
 });
 
 describe("detect", () => {
+  it.effect.each([
+    ["/team#careers", "https://acme.com/team"],
+    ["/work?a=1&amp;tab=careers", "https://acme.com/work?a=1&tab=careers"],
+  ] as const)("follows a careers link written %s", ([href, page]) =>
+    Effect.gen(function* followed() {
+      const found = yield* detected(
+        site({ [HOME]: link(href), [page]: lever("acme") })
+      );
+      expect(found.boards).toStrictEqual(["lever:acme"]);
+    })
+  );
+
   it.effect("takes only its namesake from a page on somebody else's site", () =>
     Effect.gen(function* elsewhere() {
       const found = yield* detected(
