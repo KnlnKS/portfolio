@@ -2,8 +2,9 @@ import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, missing } from "../http.ts";
-import { annual, companiesAt, placeName, unaddressed } from "./connector.ts";
+import { companiesAt, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const UNKNOWN_COMPANY = 401;
 

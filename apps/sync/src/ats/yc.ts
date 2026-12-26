@@ -5,14 +5,9 @@ import { decodeHTML } from "entities";
 
 import { capture, fetchStaying, fetchText, maybe, parseJson } from "../http.ts";
 import type { SourceError } from "../http.ts";
-import {
-  BOARD_SLUG,
-  incremental,
-  linked,
-  statedPay,
-  unaddressed,
-} from "./connector.ts";
+import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector, Posting } from "./connector.ts";
+import { statedPay } from "./stated-pay.ts";
 
 const SITE = "https://www.workatastartup.com";
 const PROFILES = "https://www.ycombinator.com/companies";

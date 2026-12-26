@@ -4,8 +4,9 @@ import { decodeHTML } from "entities";
 
 import { fetchJson, fetchJsonCached, fetchText, maybe } from "../http.ts";
 import type { SourceError } from "../http.ts";
-import { BOARD_SLUG, annual, linked, unaddressed } from "./connector.ts";
+import { BOARD_SLUG, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
 const PAGE_WITHHELD = 403;

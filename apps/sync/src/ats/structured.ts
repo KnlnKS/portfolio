@@ -2,7 +2,8 @@ import { Effect, Option, Predicate, Schema } from "effect";
 import { decodeHTML } from "entities";
 
 import { broken } from "../http.ts";
-import { annual, locatedAt, unaddressed } from "./connector.ts";
+import { locatedAt, unaddressed } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const SCRIPTS =
   /<script[^>]*type=["']?application\/ld\+json["']?[^>]*>([\s\S]*?)<\/script>/giu;

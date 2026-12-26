@@ -2,8 +2,9 @@ import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import { annual, incremental, linked, unaddressed } from "./connector.ts";
+import { incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const API = "https://jobs.dover.com/api/v1";
 

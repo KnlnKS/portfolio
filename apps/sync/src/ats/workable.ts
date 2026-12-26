@@ -2,14 +2,9 @@ import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJson, fetchPage, fetchText, maybe } from "../http.ts";
-import {
-  BOARD_SLUG,
-  incremental,
-  linked,
-  locatedAt,
-  statedPay,
-} from "./connector.ts";
+import { BOARD_SLUG, incremental, linked, locatedAt } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { statedPay } from "./stated-pay.ts";
 
 const NOT_ACCOUNTS = new Set(["apply", "www", "jobs", "resources"]);
 

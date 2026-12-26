@@ -1,8 +1,9 @@
 import { Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { annual, locatedAt, matches } from "./connector.ts";
+import { locatedAt, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const SITE = "https://www.careers-page.com";
 

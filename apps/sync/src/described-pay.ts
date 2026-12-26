@@ -1,7 +1,7 @@
 import { CONVERTIBLE } from "@portfolio/core/salary";
 
-import { written } from "./ats/connector.ts";
 import type { Pay } from "./ats/connector.ts";
+import { written } from "./ats/stated-pay.ts";
 
 export const SOME_DOLLAR = "$";
 

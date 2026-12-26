@@ -2,8 +2,9 @@ import type { Workplace } from "@portfolio/core/domain";
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
-import { companiesAt, placeName, statedPay, unaddressed } from "./connector.ts";
+import { companiesAt, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { statedPay } from "./stated-pay.ts";
 
 const Named = Schema.Struct({ name: maybe(Schema.String) });
 

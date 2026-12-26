@@ -1,8 +1,9 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { annual, incremental, matches, placeName } from "./connector.ts";
+import { incremental, matches, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const SITE = "https://workforcenow.adp.com/mascsr/default";
 const API = `${SITE}/careercenter/public/events/staffing/v1/job-requisitions`;

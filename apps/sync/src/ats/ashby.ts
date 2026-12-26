@@ -9,14 +9,9 @@ import {
   maybe,
   missing,
 } from "../http.ts";
-import {
-  annual,
-  incremental,
-  matches,
-  placeName,
-  unaddressed,
-} from "./connector.ts";
+import { incremental, matches, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 import { jobPostingIn, stated } from "./structured.ts";
 
 const Components = Schema.Array(

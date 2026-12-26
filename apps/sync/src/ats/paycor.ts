@@ -4,14 +4,9 @@ import { Effect } from "effect";
 import { decodeHTML } from "entities";
 
 import { fetchText } from "../http.ts";
-import {
-  incremental,
-  linked,
-  matches,
-  statedPay,
-  unaddressed,
-} from "./connector.ts";
+import { incremental, linked, matches, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { statedPay } from "./stated-pay.ts";
 
 const SITE = "https://recruitingbypaycor.com/career";
 const JOB = /JobIntroduction\.action\?clientId=\w+&id=(\w+)/gu;
