@@ -56,7 +56,7 @@ const Amount = Schema.Literals([
 
 describe("salaryOf", () => {
   it.prop(
-    "keeps a range within four times its bottom, and reads a wider one as a range inside it that is not",
+    "keeps a range within four times its bottom, and reads a wider one as it stands or as a range inside it that is not",
     {
       currency: Schema.Literals(["USD", "GBP", "VND"]),
       max: Amount,
@@ -75,7 +75,10 @@ describe("salaryOf", () => {
       if (salary) {
         expect(salary.min).toBeGreaterThanOrEqual(bottom);
         expect(salary.max).toBeLessThanOrEqual(top);
-        expect(salary.max).toBeLessThanOrEqual(salary.min * 4);
+        expect(
+          salary.max <= salary.min * 4 ||
+            (salary.min === bottom && salary.max === top)
+        ).toBe(true);
       }
     }
   );
@@ -89,13 +92,26 @@ describe("salaryOf", () => {
     );
   });
 
-  it("reads a range wider than a mistyped digit explains, or in money it cannot convert, as its top alone", () => {
-    expect(shown([{ currency: "USD", max: 300_000, min: 50_000 }])).toBe(
-      "$300k"
+  it("reads a bottom with its thousands left off as thousands", () => {
+    expect(shown([{ currency: "USD", max: 210_000, min: 134 }])).toBe(
+      "$134–210k"
     );
-    expect(shown([{ currency: "USD", max: 300_000, min: 12_000 }])).toBe(
-      "$300k"
+    expect(shown([{ currency: "VND", max: 90_000, min: 70 }])).toBe(
+      "VND 70–90k"
     );
+  });
+
+  it("keeps a range wider than a mistyped digit explains when its bottom is a year's pay", () => {
+    expect(shown([{ currency: "USD", max: 1_000_000, min: 200_000 }])).toBe(
+      "$200k–1M"
+    );
+    expect(shown([{ currency: "USD", max: 350_000, min: 35_000 }])).toBe(
+      "$35–350k"
+    );
+  });
+
+  it("reads such a range as its top alone when its bottom is no year's pay, or in money it cannot convert", () => {
+    expect(shown([{ currency: "USD", max: 100_000, min: 1200 }])).toBe("$100k");
     expect(shown([{ currency: "VND", max: 124_400, min: 8300 }])).toBe(
       "VND 124k"
     );
@@ -107,6 +123,11 @@ describe("salaryOf", () => {
     expect(shown([flat(100_000, "CLP")])).toBe("");
     expect(shown([flat(4999, "VND")])).toBe("");
     expect(shown([flat(5000, "VND")])).toBe("VND 5k");
+  });
+
+  it("shows a year's pay in India that would be too low elsewhere", () => {
+    expect(shown([flat(300_000, "INR")])).toBe("₹300k");
+    expect(shown([flat(200_000, "INR")])).toBe("");
   });
 
   it("shows no pay above what a year of work pays anyone", () => {
@@ -178,6 +199,14 @@ describe("salaryOf", () => {
     const pay = [flat(120_000, SOME_DOLLAR)];
     expect(shown(pay, "CAD")).toBe("CA$120k");
     expect(shown(pay, "EUR")).toBe("$120k");
+  });
+
+  it("reads a dollar sign alone in Mexico as pesos once it is too much to be dollars", () => {
+    const pay = [flat(340_000, SOME_DOLLAR)];
+    expect(shown(pay, "MXN")).toBe("MXN 340k");
+    expect(shown(pay, "MXN", "USD")).toBe("$340k");
+    expect(shown(pay, "EUR")).toBe("$340k");
+    expect(shown([flat(249_999, SOME_DOLLAR)], "MXN")).toBe("$250k");
   });
 
   it("shows no pay when what a board states in one currency is worth many times what it states in another", () => {

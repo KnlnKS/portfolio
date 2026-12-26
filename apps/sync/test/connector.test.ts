@@ -6,6 +6,7 @@ import {
   incremental,
   matches,
   statedPay,
+  written,
 } from "../src/ats/connector.ts";
 import type { Posting } from "../src/ats/connector.ts";
 import { broken, missing } from "../src/http.ts";
@@ -134,6 +135,8 @@ describe("annual", () => {
         "€3K - €7K EUR / monthly",
         "$30 - $55 / hourly",
         "$72000 - $120K",
+        "$750 - $2.5K / monthly",
+        "$150,000K - $180,000K",
       ].map(statedPay)
     ).toStrictEqual([
       [{ currency: "USD", max: 220_000, min: 100_000 }],
@@ -143,7 +146,21 @@ describe("annual", () => {
       [{ currency: "EUR", max: 84_000, min: 36_000 }],
       [{ currency: "USD", max: 114_400, min: 62_400 }],
       [{ currency: "USD", max: 120_000, min: 72_000 }],
+      [{ currency: "USD", max: 30_000, min: 9000 }],
+      [{ currency: "USD", max: 180_000, min: 150_000 }],
     ]);
+  });
+
+  it("reads cents after a comma, and no pay from separators that contradict each other", () => {
+    expect(
+      written({ high: "62.230,50", low: "49.770,25", sign: "€" })
+    ).toStrictEqual([{ currency: "EUR", max: 62_230.5, min: 49_770.25 }]);
+    expect(
+      written({ high: "277,3275.50", low: "213,000", sign: "$" })
+    ).toStrictEqual([]);
+    expect(
+      written({ high: "277,000", low: "213,3275.50", sign: "$" })
+    ).toStrictEqual([]);
   });
 
   it("has no salary without a currency or an amount", () => {

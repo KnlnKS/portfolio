@@ -8,12 +8,14 @@ import { SOME_DOLLAR } from "./described-pay.ts";
 import type { Located } from "./places.ts";
 
 const LOWEST_ANNUAL_PAY = 5000;
+const LOWEST_ANNUAL_PAY_IN_INDIA = 2500;
 const HIGHEST_ANNUAL_PAY_USD = 2_000_000;
 const MOST_CURRENCIES_DIFFER = 6;
 const MEDIAN_PAY_USD = 180_000;
 const MOST_A_RANGE_SPANS = 4;
 const MOST_A_MISTYPED_RANGE_SPANS = 2;
 const A_DIGIT = 10;
+const THOUSAND = 1000;
 const LOWEST_MONTHLY_PAY_USD = 2000;
 const HIGHEST_MONTHLY_PAY_USD = 12_500;
 const MONTHS_A_YEAR = 12;
@@ -28,6 +30,8 @@ const PAID_MORE_THAN_THAT_A_YEAR = new Set([
 const MOST_ALIKE_DIFFER = 2;
 
 const DOLLARS = ["USD", "CAD", "AUD", "NZD", "SGD", "HKD"];
+const PESO = "MXN";
+const FEWEST_PESOS_A_YEAR = 250_000;
 const TOTAL =
   /\b(?:on[- ]target|ote|total (?:annual|cash|comp\w*|earnings|on|pay)|target(?:ed)? (?:cash|earnings|variable))\b/iu;
 const EXTRA = /\b(?:bonus|commissions?|equity|sign-?on|variable)\b/iu;
@@ -50,20 +54,29 @@ const offMedian = ({ currency, max, min }: Salary) =>
     Math.log((Math.sqrt(min * max) * usdRate(currency)) / MEDIAN_PAY_USD)
   );
 
+const lowestPayIn = (currency: string) =>
+  currency === "INR" ? LOWEST_ANNUAL_PAY_IN_INDIA : LOWEST_ANNUAL_PAY;
+
 const repaired = (pay: Pay): Pay => {
   const min = Math.min(pay.min, pay.max);
   const max = Math.max(pay.min, pay.max);
   if (max <= min * MOST_A_RANGE_SPANS) {
     return { ...pay, max, min };
   }
+  const inThousands = min * THOUSAND;
+  if (inThousands <= max && max <= inThousands * MOST_A_RANGE_SPANS) {
+    return { ...pay, max, min: inThousands };
+  }
   const lostADigit = { ...pay, max, min: min * A_DIGIT };
   const gainedADigit = { ...pay, max: max / A_DIGIT, min };
   const mistyped =
     usdRate(pay.currency) > 0 &&
-    lostADigit.min <= max &&
+    lostADigit.min < max &&
     max <= lostADigit.min * MOST_A_MISTYPED_RANGE_SPANS;
   if (!mistyped) {
-    return { ...pay, max, min: max };
+    const bottomIsAYearsPay =
+      min * usdRate(pay.currency) >= lowestPayIn(pay.currency);
+    return { ...pay, max, min: bottomIsAYearsPay ? min : max };
   }
   return offMedian(lostADigit) <= offMedian(gainedADigit)
     ? lostADigit
@@ -78,7 +91,8 @@ const isAMonthsPay = (pay: Pay, currencies: readonly string[]) =>
 
 const isAYearsPay = (pay: Pay) =>
   usdRate(pay.currency) > 0
-    ? worth(pay) >= LOWEST_ANNUAL_PAY && worth(pay) <= HIGHEST_ANNUAL_PAY_USD
+    ? worth(pay) >= lowestPayIn(pay.currency) &&
+      worth(pay) <= HIGHEST_ANNUAL_PAY_USD
     : pay.max >= LOWEST_ANNUAL_PAY;
 
 const agreeing = (pay: readonly Pay[]) => {
@@ -140,16 +154,21 @@ const spanning = (pay: readonly Pay[]): Salary | null => {
   };
 };
 
+const dollarOf = ({ max }: Pay, currencies: readonly string[]) =>
+  DOLLARS.find((code) => currencies.includes(code)) ??
+  (currencies.includes(PESO) && max >= FEWEST_PESOS_A_YEAR ? PESO : "USD");
+
 export const salaryOf = (
   stated: readonly Pay[],
   { currencies, places }: Pick<Located, "currencies" | "places">
 ) => {
-  const dollar = DOLLARS.find((code) => currencies.includes(code)) ?? "USD";
   const pay = agreeing(
     stated
       .map((one) =>
         repaired(
-          one.currency === SOME_DOLLAR ? { ...one, currency: dollar } : one
+          one.currency === SOME_DOLLAR
+            ? { ...one, currency: dollarOf(one, currencies) }
+            : one
         )
       )
       .map((one) =>

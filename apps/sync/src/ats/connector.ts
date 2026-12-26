@@ -184,6 +184,7 @@ const CURRENCIES: Readonly<Record<string, string>> = {
   C$: "CAD",
   S$: "SGD",
   US$: "USD",
+  zł: "PLN",
 };
 const MAGNITUDES: Readonly<Record<string, number>> = { K: 1e3, M: 1e6 };
 const STATED_PAY =
@@ -191,25 +192,31 @@ const STATED_PAY =
 
 const SHORTEST_WHOLE_AMOUNT = 1000;
 
-const THOUSANDS = /[,.](?=\d{3}(?!\d))/gu;
+const THOUSANDS = /[,.\s](?=\d{3}(?!\d))/gu;
+const DECIMAL_COMMA = /,(?=\d{1,2}$)/u;
 
-const amount = (digits: string | undefined, magnitude = "") =>
-  digits === undefined
-    ? null
-    : Number(digits.replaceAll(THOUSANDS, "")) *
-      (MAGNITUDES[magnitude.toUpperCase()] ?? 1);
+const amount = (digits: string | undefined, magnitude = "") => {
+  if (digits === undefined) {
+    return null;
+  }
+  const figure = Number(
+    digits.replaceAll(THOUSANDS, "").replace(DECIMAL_COMMA, ".")
+  );
+  return figure < SHORTEST_WHOLE_AMOUNT
+    ? figure * (MAGNITUDES[magnitude.toUpperCase()] ?? 1)
+    : figure;
+};
 
 const bottomOf = (
   digits: string | undefined,
   magnitude: string | undefined,
-  topMagnitude: string | undefined
+  topMagnitude: string | undefined,
+  top: number | null
 ) => {
-  const written = amount(digits, magnitude);
-  return magnitude === undefined &&
-    written !== null &&
-    written < SHORTEST_WHOLE_AMOUNT
-    ? amount(digits, topMagnitude)
-    : written;
+  const alike = amount(digits, magnitude ?? topMagnitude);
+  return alike !== null && top !== null && alike > top
+    ? amount(digits, magnitude)
+    : alike;
 };
 
 export const written = ({
@@ -220,13 +227,19 @@ export const written = ({
   lowMagnitude,
   period,
   sign = "",
-}: Readonly<Record<string, string | undefined>>) =>
-  annual(
-    bottomOf(low, lowMagnitude, highMagnitude),
-    amount(high, highMagnitude),
+}: Readonly<Record<string, string | undefined>>) => {
+  const top = amount(high, highMagnitude);
+  const bottom = bottomOf(low, lowMagnitude, highMagnitude, top);
+  if (Number.isNaN(top) || Number.isNaN(bottom)) {
+    return [];
+  }
+  return annual(
+    bottom,
+    top,
     code ?? CURRENCIES[sign] ?? (/^[A-Z]{3}$/u.test(sign) ? sign : null),
     period
   );
+};
 
 export const statedPay = (text: string) =>
   written(STATED_PAY.exec(text)?.groups ?? {});
