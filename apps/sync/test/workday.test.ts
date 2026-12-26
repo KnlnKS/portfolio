@@ -28,6 +28,10 @@ const detail = () =>
       additionalLocations: ["London", "New York"],
     },
   });
+const nowhere = () =>
+  Response.json({
+    jobPostingInfo: { jobDescription: "<p>Build</p>", location: "York" },
+  });
 const boardWith = (
   count: number,
   answer: (path: string) => Response = detail
@@ -261,6 +265,30 @@ describe("Workday", () => {
       const resumed = yield* sync(6);
       expect(resumed.jobs).toHaveLength(6);
       expect(resumed.details).toEqual([job(5).externalPath]);
+    })
+  );
+  it.effect(
+    "reads a saved posting again once when it was saved without its country, though its job names none",
+    Effect.fnUntraced(function* countries() {
+      const store = memory();
+      const read = (site: ReturnType<typeof web>) =>
+        workday.postings(BOARD).pipe(Effect.provide([site.layer, store.layer]));
+      yield* read(boardWith(2, nowhere));
+      const again = boardWith(2);
+      yield* read(again);
+      expect(again.asked.every(({ method }) => method === "POST")).toBe(true);
+      for (const [file, saved] of store.files) {
+        store.files.set(file, saved.replaceAll(/,"country":"[^"]*"/gu, ""));
+      }
+      const healed = boardWith(2);
+      const jobs = yield* read(healed);
+      expect(
+        healed.asked.filter(({ method }) => method === "GET")
+      ).toHaveLength(2);
+      expect(jobs.map(({ locations }) => locations[0]?.country)).toStrictEqual([
+        "US",
+        "US",
+      ]);
     })
   );
   it.effect(

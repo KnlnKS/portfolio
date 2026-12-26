@@ -92,6 +92,7 @@ export const memory = () => {
   const files = new Map<string, string>();
   const written: string[] = [];
   return {
+    files,
     layer: Layer.succeed(
       Store,
       Store.of({

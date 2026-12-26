@@ -80,13 +80,13 @@ const open = Effect.fn("workday.open")(function* open(address: string) {
     const url = `https://${board}${id}`;
     const endpoint = `${api}${id}`;
     const { jobPostingInfo: job } = yield* fetchJson(endpoint, Detail);
-    const country = job.country?.alpha2Code;
+    const country = job.country?.alpha2Code ?? "";
     return {
       department: "",
       description: job.jobDescription,
       id,
       locations: [
-        { ...unaddressed(job.location ?? ""), ...(country && { country }) },
+        { ...unaddressed(job.location ?? ""), country },
         ...(job.additionalLocations ?? [])
           .filter((name) => name !== job.location)
           .map(unaddressed),
@@ -115,8 +115,10 @@ const refresh = Effect.fn("workday.refresh")(function* refresh(
   );
   const pending = new Map(saved?.pending.map((job) => [job.id, job]));
   const lookup = (id: string) => pending.get(id) ?? complete.get(id);
-  const missing = ({ externalPath, title }: typeof Listed.Type) =>
-    lookup(externalPath)?.title !== title;
+  const missing = ({ externalPath, title }: typeof Listed.Type) => {
+    const last = lookup(externalPath);
+    return last?.title !== title || last.locations[0]?.country === undefined;
+  };
   let queue = saved?.queue ?? [];
   const checkpoint = (remaining: typeof queue) =>
     store.write(file, {
