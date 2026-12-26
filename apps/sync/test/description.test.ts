@@ -19,6 +19,12 @@ describe("plainText", () => {
     ).toBe("Requirements\n7+ years\nSaaS");
   });
 
+  it("starts a line at a line break escaped twice, as Workday sends some", () => {
+    expect(plainText("Pay ranges.&amp;#xa;&amp;#xa;NY: $69,800")).toBe(
+      "Pay ranges.\nNY: $69,800"
+    );
+  });
+
   it("drops scripts, styles and empty blocks, and folds whitespace", () => {
     expect(
       plainText(`

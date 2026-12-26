@@ -225,6 +225,8 @@ const CURRENCIES: Readonly<Record<string, string>> = {
   S$: "SGD",
   US$: "USD",
   zł: "PLN",
+  "₡": "CRC",
+  "₩": "KRW",
 };
 const MAGNITUDES: Readonly<Record<string, number>> = { K: 1e3, M: 1e6 };
 const STATED_PAY =

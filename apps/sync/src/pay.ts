@@ -34,7 +34,8 @@ const PESO = "MXN";
 const FEWEST_PESOS_A_YEAR = 250_000;
 const ON_TARGET =
   /\b(?:on[- ]target|ote|target(?:ed)? (?:cash|earnings|variable))\b/iu;
-const TOTAL = /\btotal (?:annual|cash|comp\w*|earnings|on|pay)\b/iu;
+const TOTAL =
+  /\b(?:ttcc?|total (?:annual|cash|comp\w*|earnings|on|pay|target))\b/iu;
 const EXTRA = /\b(?:bonus|commissions?|equity|sign-?on|variable)\b/iu;
 const BASE = /\b(?:base|salary)\b/iu;
 const NOT_ALL_YEAR = String.raw`(?:part[- ]?time|per[- ]diem|prn|1099|contract(?:or)?(?! (?:manag|admin|specialist|manufact))|seasonal|temp(?:orary)?|on[- ]call|casual|fixed[- ]term|freelance|locums?|substitute)\b`;

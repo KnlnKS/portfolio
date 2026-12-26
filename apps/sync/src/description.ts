@@ -26,8 +26,10 @@ const linesOf = (nodes: readonly ChildNode[], lines: string[]) => {
   return lines;
 };
 
+const ESCAPED_TWICE = "&amp;#xa;";
+
 export const plainText = (html: string) =>
-  linesOf(parseDocument(html).children, [])
+  linesOf(parseDocument(html.replaceAll(ESCAPED_TWICE, "<p>")).children, [])
     .map(oneLine)
     .filter(Boolean)
     .join("\n");

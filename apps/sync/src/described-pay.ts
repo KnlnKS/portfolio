@@ -6,14 +6,15 @@ import type { Pay } from "./ats/connector.ts";
 export const SOME_DOLLAR = "$";
 
 const CODES = CONVERTIBLE.join("|");
-const SIGN = String.raw`(?:(?:USD|CAD|AUD|NZD|SGD|MXN)\s?\$|(?:US|CA|AU|C|A|S)?\$|[€£₹¥]|zł|kr|(?:${CODES})\b)`;
+const SIGN = String.raw`(?:(?:USD|CAD|AUD|NZD|SGD|MXN)\s?\$|(?:US|CA|AU|C|A|S)?\$|[€£₹¥₩₡]|zł|kr|(?:${CODES})\b)`;
 const SIGN_AFTER = String.raw`(?:(?:${CODES})\b|[€£]|zł|\$(?!\s?\d))`;
 const PERIOD = "hour|hr|day|week|month|year|yr|annum|annual";
 const NOT_A_COUNT_OF_TIME = String.raw`(?![\d.,]*\s?(?:${PERIOD})s\b)`;
 const DIGITS = String.raw`(?:\d{1,3}(?:\s\d{3})+(?:[,.]\d{2})?(?![\dKk%])|\d+(?:[,.]\d+)*)`;
 const amount = (name: string) =>
-  String.raw`(?<![\d.,])(?<${name}>${DIGITS})\s?(?<${name}Magnitude>[KkMm]\b)?`;
+  String.raw`(?<![\d.,])(?<${name}>${DIGITS})(?:\s?(?<${name}Magnitude>[KkMm]\b))?`;
 const A_PERIOD = String.raw`(?:\s?(?:\/|per|an?)?\s?(?:${PERIOD})\b)?`;
+const BEFORE_TAX = String.raw`(?:\s?\b(?:gross|nett?|brutto)(?: \+ VAT)?)?`;
 const IN_THE_LOWEST_MARKET = String.raw`(?:\s\[?(?:minimum \w+ )?in our lowest [\w ]+\]?)?`;
 
 const HAS_MONEY = new RegExp(
@@ -26,15 +27,15 @@ const RANGE = new RegExp(
     String.raw`${amount("low")},?`,
     String.raw`${A_PERIOD}(?:\s?(?<lowCode>${SIGN_AFTER}))?${A_PERIOD}${IN_THE_LOWEST_MARKET}`,
     String.raw`(?:\s*(?:[-–—]{1,2}|(?:to|TO|and)\b)\s*(?:up to\s)?|\s(?=${SIGN}\d{2,3},\d{3}))`,
-    String.raw`(?:(?<highSign>${SIGN})\s?)?${amount("high")}${NOT_A_COUNT_OF_TIME}(?:\s?(?<code>${SIGN_AFTER}))?`,
+    String.raw`(?:(?<highSign>${SIGN})\s?)?${amount("high")}${NOT_A_COUNT_OF_TIME}(?:\s?(?<code>${SIGN_AFTER}))?${BEFORE_TAX}`,
     String.raw`(?:\s?(?:\/|per|an?)?\s?(?<period>${PERIOD}))?`,
   ].join(""),
   "gu"
 );
 const FIGURE = new RegExp(
   [
-    String.raw`(?<![-–—]\s?|\d[\d.,\s]*)(?:(?<sign>${SIGN})\s?)?${amount("low")}\+?`,
-    String.raw`(?:\s?(?<code>${SIGN_AFTER}))?(?:\s(?:gross|base|brutto))?`,
+    String.raw`(?<!\d[KkMm]?\s?[-–—]\s?|\d[\d.,\s]*)(?:(?<sign>${SIGN})\s?)?${amount("low")}\+?`,
+    String.raw`(?:\s?(?<code>${SIGN_AFTER}))?${BEFORE_TAX}`,
     String.raw`(?:\s?(?:\/|per|an?)?\s?(?<period>${PERIOD}))?`,
   ].join(""),
   "gu"
@@ -43,7 +44,9 @@ const DOLLAR_CODE = /^[A-Z]{3}(?=\s?\$)/u;
 const CODE = /^[A-Z]{3}$/u;
 
 const OF_PAY =
-  /\b(?:salar(?:y|ies)|pays?|paid|comp(?:ensation)?|remuneration|wages?|base|cash|earn(?:ings)?|ote|hourly|hour)\b|gehalt|vergütung|salaire|rémunération|salario/iu;
+  /\b(?:salar(?:y|ies)|pays?|paid|comp(?:ensation)?|remuneration|wages?|base|cash|earn(?:ings)?|ote|hourly|hour|hrs?|salaried|hiring range|expect to make|(?:ranges?|target) for this (?:[\w-]+ ){0,3}(?:role|position|job)|(?:tier|zone) [\da-d])\b|💰\s*$|gehalt|vergütung|salaire|rémunération|salari[os]|retribuzione|compensaci[oó]n/iu;
+const SURELY_OF_PAY =
+  /\b(?:(?:base|starting|annual|hourly) (?:pay|rate|salary|wage|compensation)|(?:pay|salary|compensation|hiring) (?:range|rate))\b|\b(?:pay|salary|compensation): ?$|💰\s*$/iu;
 const BY_THE_YEAR = /^(?:year|yr|annum|annual)$/u;
 const NOT_OF_PAY =
   /\b(?:revenue|arr|acv|aum|raised|funding|deals?|quotas?|budgets?|contracts?|valuation|series [a-e]|stipends?|reimburse\w*|allowance|referral|sign-?on|bonus of|loans?|assets|transactions?|customers?|clients?)\b/iu;
@@ -54,7 +57,7 @@ const WHERE = new RegExp(
   "iu"
 );
 const NAMED_AFTER = new RegExp(
-  String.raw`^\s*(?:uncapped )?(?:base|${ON_TARGET})\b`,
+  String.raw`^\s*(?:(?:uncapped|annual|total|cash) )*(?:base|comp(?:ensation)?|salary|${ON_TARGET})\b`,
   "iu"
 );
 const BASE_WITHIN_A_TOTAL = new RegExp(
@@ -63,11 +66,18 @@ const BASE_WITHIN_A_TOTAL = new RegExp(
 );
 
 const EXTRA_BEFORE =
-  /\b(?:bonus(?:es)?|commissions?|equity|grants?|variable|perks?|learning|lunch(?:es)?|meals?|benefits?|insurance|coverage|match|contribut\w*|eligible pay|manag(?:e|ed|ing)|gift|relocation|leave|earn|award|spend|save|premium|commuter|phone|internet|tuition|donat\w*|worth|fees?|401)\b/iu;
+  /\b(?:bonus(?:es)?|commissions?|equity|grants?|variable|perks?|learning|lunch(?:es)?|meals?|benefits?|insurance|coverage|match|contribut\w*|eligible pay|manag(?:e|ed|ing)|gift|relocation|leave|earn|award|spend|save|premium|commuter|phone|internet|tuition|donat\w*|worth|fees?|performers exceed|401)\b/iu;
+const FOR_SOMETHING = /^\s*(?:in|of|for|to|worth of|towards?)\b/iu;
 const EXTRA_AFTER =
-  /^\s*(?:[-–—]\s?\d|%|million|billion|(?:in|of|for|to|worth of|towards?)\b|(?:[\w-]+\s){0,2}(?:bonus\w*|commissions?|variable|equity|stipends?|grants?|benefits?|sign-?on|allowance|credits?|budget|insurance|deductible|match|perks?|spend)\b|(?:\/|per|an?|every|each)\s?(?:bi-?weekly|session|visit|shift|day|credit|class|lesson|consult|patient|mile|lead|call|report|article|video|post|referral|child|student|employee|person)\w*)/iu;
+  /^\s*(?:[-–—]\s?\d|%|million|billion|(?:(?!(?:and|before|or|plus|with)\b)[\w-]+\s){0,2}(?:bonus\w*|commissions?|variable|equity|stipends?|grants?|benefits?|sign-?on|allowance|credits?|budget|insurance|deductible|match|perks?|spend)\b)/iu;
+const FOR_A_PIECE =
+  /^\s*(?:\/|(?:per|an?|every|each)\b)\s?(?:[\w-]+ ){0,2}(?:bi-?weekly|session|visit|shift|day|credit|class|lesson|consult|patient|mile|lead|call|report|article|video|post|referral|child|student|employee|person)/iu;
 const BY_THE_HOUR =
   /\b(?:hour|hourly|hr|hrs|pay range|pay rate|salary range|hourly rate|level \d)\b|\/\s?hr?\b/iu;
+const A_RANGE_ALONE = new RegExp(
+  String.raw`^(?:[^:|$€£₹]{0,60}[:|])*\W{0,3}(?:${SIGN})?\s?\d{2,3}(?:,\d{3}(?:\.00)?|\.?\d*\s?[Kk])?\s?(?:${SIGN_AFTER})?\s?[-–—]\s?(?:${SIGN})?\s?\d{2,3}(?:,\d{3}(?:\.00)?|\.?\d*\s?[Kk])\s?(?:${SIGN_AFTER})?\s?(?:\W*$|\+|(?:salary|base|total|depending|based|annual|DOE)\b|(?:\/|per|an?)\s?(?:${PERIOD})\b)`,
+  "iu"
+);
 const OPENS_WITH_MONEY = new RegExp(String.raw`^\W{0,3}${SIGN}?\s?\d`, "u");
 const CLOSE_BY = 70;
 const SHORTEST_SENTENCE = 45;
@@ -101,7 +111,7 @@ const codeOf = ({ code, sign = "" }: Groups, lastCode: string | undefined) =>
 
 const labelled = (named: string, rest: string) => {
   const where = WHERE.exec(rest)?.[0] ?? "";
-  return `${named.replace(BASE_WITHIN_A_TOTAL, "").trim()} ${where}`.trim();
+  return `${named.replace(BASE_WITHIN_A_TOTAL, "").trim()}${where}`.trim();
 };
 
 const read = (groups: Groups, code: string | undefined, label: string) => {
@@ -127,16 +137,29 @@ interface Said {
   readonly rest: string;
 }
 
+const lastSentence = (text: string) => text.split(/[.;!?]\s/u).at(-1) ?? "";
+
+const isOfSomethingElse = (text: string) =>
+  NOT_OF_PAY.test(text) && !SURELY_OF_PAY.test(lastSentence(text));
+
 const isAFigureOfPay = ({ groups, label, line, name, rest }: Said) => {
   const { low, lowMagnitude, period = "" } = groups;
-  const sentence = (label.split(/[.;!?]\s/u).at(-1) ?? "").slice(-CLOSE_BY);
-  const alone = line.length < SHORTEST_SENTENCE && OPENS_WITH_MONEY.test(line);
+  const sentence = lastSentence(label).slice(-CLOSE_BY);
+  const sure = SURELY_OF_PAY.test(sentence);
+  const alone =
+    period !== "" &&
+    line.length < SHORTEST_SENTENCE &&
+    OPENS_WITH_MONEY.test(line);
+  const isRate = period.startsWith("h") && (alone || sure);
   const small = !lowMagnitude && Number(low) < MOST_AN_HOUR_PAYS;
   return (
-    !EXTRA_BEFORE.test(sentence) &&
-    !EXTRA_AFTER.test(rest) &&
-    (OF_PAY.test(`${sentence} ${name} ${period}`) ||
-      (alone && period !== "")) &&
+    (name !== "" ||
+      isRate ||
+      (!EXTRA_BEFORE.test(sentence.split(SURELY_OF_PAY).at(-1) ?? "") &&
+        !EXTRA_AFTER.test(rest))) &&
+    !FOR_A_PIECE.test(rest) &&
+    (sure || period !== "" || !FOR_SOMETHING.test(rest)) &&
+    (alone || OF_PAY.test(`${sentence} ${name} ${period}`)) &&
     (!small ||
       BY_THE_HOUR.test(`${sentence} ${period} ${rest.slice(0, CLOSE_BY)}`))
   );
@@ -157,6 +180,9 @@ const payIn = (
     headingHadPay = false;
     for (const match of HAS_MONEY.test(line) ? line.matchAll(pattern) : []) {
       const groups = signed(match.groups ?? {});
+      if (!groups.sign && !groups.code) {
+        continue;
+      }
       const before = line.slice(end, match.index).slice(-LONGEST_LABEL).trim();
       const label =
         before.length < SHORTEST_LABEL ? `${heading} ${before}` : before;
@@ -167,11 +193,12 @@ const payIn = (
       const { period = "" } = groups;
       ofPay ||=
         OF_PAY.test(`${heading} ${named} ${period}`) ||
-        BY_THE_YEAR.test(period);
+        BY_THE_YEAR.test(period) ||
+        (A_RANGE_ALONE.test(line) && !NOT_OF_PAY.test(line));
       code = codeOf(groups, code);
       const pay =
         ofPay &&
-        !NOT_OF_PAY.test(name ? before : label) &&
+        !isOfSomethingElse(name ? lastSentence(before) : label) &&
         isPay({ groups, label, line, name, rest }) &&
         read(groups, code, label);
       if (pay) {
@@ -179,7 +206,7 @@ const payIn = (
         found.push({ ...pay, label: labelled(named, rest) });
       }
     }
-    heading = line.slice(0, LONGEST_LABEL);
+    heading = line;
   }
   return found;
 };
@@ -188,7 +215,11 @@ export const describedPay = (description: string) => {
   if (!HAS_MONEY.test(description)) {
     return [];
   }
-  const ranges = payIn(description, RANGE, () => true);
+  const ranges = payIn(
+    description,
+    RANGE,
+    ({ rest }) => !FOR_A_PIECE.test(rest)
+  );
   return ranges.length > 0
     ? ranges
     : payIn(description, FIGURE, isAFigureOfPay);

@@ -83,7 +83,7 @@ describe("describedPay", () => {
         "Compensation: $360,000 - $540,000 MXN annually",
         "Base salary: $43,500 - $45,000 PLN gross per month"
       )
-    ).toStrictEqual(["MXN 360000-540000", "PLN 43500-45000"]);
+    ).toStrictEqual(["MXN 360000-540000", "PLN 522000-540000"]);
     expect(
       ranges(
         "Pay: $264,000 - $351,000 MXN annually ($22,000 - $29,250 monthly)",
@@ -250,5 +250,70 @@ describe("describedPay", () => {
         "Salary in Denver is $100,000 - $120,000, and $130,000 - $150,000 (New York)"
       ).map(({ label }) => label)
     ).toStrictEqual(["Salary in Denver is", ", and (New York)"]);
+  });
+
+  it("reads a range under a paragraph that ends by announcing it, after what is not pay, or before the line that calls it pay", () => {
+    const paragraph =
+      "We consider experience, knowledge, skills and where in the world a person lives before we make anybody an offer to join the team.";
+    expect(
+      [
+        [
+          `${paragraph} The salary ranges are:`,
+          "In San Francisco it is $210,000 - $266,000 and up",
+        ],
+        ["Tuition reimbursement. Our base pay range is $95,000 - $143,750."],
+        [
+          "Meet our customers.",
+          "Pay range: Client Partner: $90,000 - $120,000",
+        ],
+        ["Travel for clients", "CHI: $85,000-$120,000", "The range may vary."],
+        ["Remote | Full-Time | $220,000 - $250,000"],
+        ["What we offer", "$180k - $250k + equity"],
+        ["Zone A: ($155,000 - $233,000) Zone B: ($144,000 - $216,000)"],
+      ].flatMap((lines) => ranges(...lines))
+    ).toStrictEqual([
+      "$ 210000-266000",
+      "$ 95000-143750",
+      "$ 90000-120000",
+      "$ 85000-120000",
+      "$ 220000-250000",
+      "$ 180000-250000",
+      "$ 155000-233000",
+      "$ 144000-216000",
+    ]);
+  });
+
+  it("reads one figure past the label, the extras or the dash beside it", () => {
+    expect(
+      [
+        ["Bellevue, WA: $18.25/hr"],
+        ["The base pay for this role is: S1: $32/hr S2: $35/hr"],
+        ["Benefits & Perks", "$21.25/hour plus tips"],
+        ["Competitive Hourly Rate - $26.00/hour"],
+        ["The annual base salary is $140,000 plus commission."],
+        ["Besides equity and benefits, the base salary is $150,000."],
+        ["Starting salary at level 1: $65,000"],
+        ["The hourly rate is $47/hr for undergraduates"],
+        ["$55k base salary with uncapped commissions ($100k+ OTE)"],
+      ].map((lines) => shown(...lines))
+    ).toStrictEqual([
+      "37960-37960",
+      "66560-72800",
+      "44200-44200",
+      "54080-54080",
+      "140000-140000",
+      "150000-150000",
+      "65000-65000",
+      "97760-97760",
+      "55000-55000",
+    ]);
+  });
+
+  it("reads no pay from a range that is for a piece of work or for a sale", () => {
+    expect([
+      ...ranges("Pay: $75 - $95 per completed clinical session"),
+      ...ranges("Month 9: $700k - $800k+ closed ARR"),
+      ...ranges("Typical deal size: $50,000 - $200,000"),
+    ]).toStrictEqual([]);
   });
 });
