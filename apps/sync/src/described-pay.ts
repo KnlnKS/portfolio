@@ -51,6 +51,8 @@ const SURELY_OF_PAY =
 const BY_THE_YEAR = /^(?:year|yr|annum|annual)$/u;
 const NOT_OF_PAY =
   /\b(?:revenue|arr|acv|aum|raised|funding|deals?|quotas?|budgets?|contracts?|valuation|series [a-e]|stipends?|reimburse\w*|allowance|referral|sign-?on|bonus of|loans?|assets|transactions?|customers?|clients?)\b/iu;
+const WHAT_A_SELLER_BRINGS_IN =
+  /^(?:ly)?\s*(?:(?:annual|contract|new|recurring|sales|yearly)\s)*(?:arr|acv|bookings|budgets?|quotas?|revenues?|sales|value)\b/iu;
 const RATE = /\b(?:hourly|weekly|monthly)\b/iu;
 const ON_TARGET = String.raw`(?:ote|on[- ]target)\b`;
 const WHERE = new RegExp(
@@ -142,8 +144,9 @@ interface Said {
 
 const lastSentence = (text: string) => text.split(/[.;!?]\s/u).at(-1) ?? "";
 
-const isOfSomethingElse = (text: string) =>
-  NOT_OF_PAY.test(text) && !SURELY_OF_PAY.test(lastSentence(text));
+const isOfSomethingElse = (before: string, after: string) =>
+  WHAT_A_SELLER_BRINGS_IN.test(after) ||
+  (NOT_OF_PAY.test(before) && !SURELY_OF_PAY.test(lastSentence(before)));
 
 const isAFigureOfPay = ({ groups, label, line, name, rest }: Said) => {
   const { low, lowMagnitude, period = "" } = groups;
@@ -201,7 +204,7 @@ const payIn = (
       code = codeOf(groups, code);
       const pay =
         ofPay &&
-        !isOfSomethingElse(name ? lastSentence(before) : label) &&
+        !isOfSomethingElse(name ? lastSentence(before) : label, rest) &&
         isPay({ groups, label, line, name, rest }) &&
         read(groups, code, label);
       if (pay) {

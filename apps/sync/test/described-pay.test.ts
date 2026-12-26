@@ -322,6 +322,13 @@ describe("describedPay", () => {
       ...ranges("Pay: $75 - $95 per completed clinical session"),
       ...ranges("Month 9: $700k - $800k+ closed ARR"),
       ...ranges("Typical deal size: $50,000 - $200,000"),
+      ...ranges(
+        "Managing accounts ($20K–$200K Annual Recurring Revenue) over a base"
+      ),
+      ...ranges("Range of $600-$900K Yearly Quota"),
     ]).toStrictEqual([]);
+    expect(
+      ranges("A base of $90K-$120K a year", "Closing logos at $100K-$300K ACV")
+    ).toStrictEqual(["$ 90000-120000"]);
   });
 });
