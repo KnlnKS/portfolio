@@ -100,15 +100,13 @@ const southParkListing =
           }))
         )}</script>`
       ),
-      "https://www.southparkcommons.com/jobs": new Response(
-        `<script id="jobs-data">${JSON.stringify(
-          companies.map(({ domain }) => ({
-            companyDomain: domain,
-            companySlug: domain,
-            url: "",
-          }))
-        )}</script>`
-      ),
+      "https://www.southparkcommons.com/jobs-data.json": Response.json({
+        companies: companies.map(({ domain }) => ({
+          companyDomain: domain,
+          companySlug: domain,
+        })),
+        jobs: [],
+      }),
     })[url] ?? refuse(503);
 
 describe("discover", () => {
@@ -127,7 +125,7 @@ describe("discover", () => {
     () =>
       Effect.gen(function* changed() {
         const { exit, kept } = yield* discovered(RECORDED, ({ url }) =>
-          url === "https://www.southparkcommons.com/companies"
+          url.startsWith("https://www.southparkcommons.com/")
             ? new Response('<script id="company-data">[{}]</script>')
             : refuse(503)
         );

@@ -564,21 +564,31 @@ describe("southParkCommons", () => {
           [`${site}/companies/listed`]: "<p>No links</p>",
           [`${site}/companies/sold`]:
             '<section data-section="company-hero"><a href="https://sold.com">Website</a></section>',
-          [`${site}/jobs`]: inline("jobs-data", [
-            {
-              companyDomain: "growing.com",
-              companySlug: "growing",
-              url: "https://jobs.lever.co/growing/1",
-            },
-          ]),
+          [`${site}/jobs-data.json`]: JSON.stringify({
+            companies: [
+              { companyDomain: "another.com", companySlug: "another" },
+              { companyDomain: "growing.com", companySlug: "growing" },
+            ],
+            jobs: [{ company: 1, url: "https://jobs.lever.co/growing/1" }],
+          }),
         });
 
         expect(
-          companies.map(({ name, status, website }) => [name, status, website])
+          companies.map(({ hints, name, status, website }) => [
+            name,
+            status,
+            website,
+            hints,
+          ])
         ).toStrictEqual([
-          ["growing", undefined, "growing.com"],
-          ["sold", "acquired", "https://sold.com"],
-          ["listed", undefined, undefined],
+          [
+            "growing",
+            undefined,
+            "growing.com",
+            ["https://jobs.lever.co/growing/1"],
+          ],
+          ["sold", "acquired", "https://sold.com", undefined],
+          ["listed", undefined, undefined, undefined],
         ]);
       })
   );

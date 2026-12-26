@@ -122,7 +122,7 @@ type Sourced<A, R> = Effect.Effect<A, SourceError, R>;
 
 export interface Listed extends Pick<
   PortfolioCompany,
-  "description" | "exited" | "name" | "status"
+  "description" | "exited" | "hints" | "name" | "status" | "website"
 > {
   readonly key: string;
 }
@@ -207,7 +207,7 @@ export const lookedUp = Effect.fn("lookedUp")(function* lookedUp<R1, R2>(
   const listed = yield* site;
   const profiles = yield* remembered(
     firm.slug,
-    listed.map(({ key }) => key),
+    listed.flatMap(({ key, website }) => (website ? [] : [key])),
     Profile,
     profile
   );
@@ -218,7 +218,7 @@ export const lookedUp = Effect.fn("lookedUp")(function* lookedUp<R1, R2>(
       description: company.description || found?.description,
       name: found?.name ?? company.name,
       status: found?.status ?? company.status,
-      website: checked[key] ?? found?.website,
+      website: checked[key] ?? company.website ?? found?.website,
     };
   });
 });
