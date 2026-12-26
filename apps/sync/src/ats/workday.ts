@@ -205,10 +205,6 @@ const refresh = Effect.fn("workday.refresh")(function* refresh(
     return yield* read.pipe(Effect.onError(save));
   }
   return yield* read.pipe(
-    Effect.timeoutOrElse({
-      duration: "12 minutes",
-      orElse: () => Effect.fail(broken(board, "Workday refresh timed out")),
-    }),
     Effect.onError(save),
     Effect.catchIf(
       (error) => !isMissing(error) && published.length > 0,
@@ -230,6 +226,7 @@ export const backfillWorkday = (board: string) => refresh(board, "backfill");
 export const workday: AtsConnector = {
   ats: "workday",
   keepsLast: true,
+  readWithin: "12 minutes",
   find: (html) => boardsIn(html).map(({ board }) => board),
   hiring: (board) =>
     open(board).pipe(

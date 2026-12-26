@@ -1,12 +1,12 @@
 import { describe, expect, it } from "@effect/vitest";
 import { between } from "@portfolio/core/test/support";
-import { Effect, Schema } from "effect";
+import { Effect, Fiber, Schema } from "effect";
 import { TestClock } from "effect/testing";
 
 import type { BoardRef } from "../src/ats/connector.ts";
 import { Reading } from "../src/board.ts";
 import { SHOWN_FOR_DAYS, openBoards } from "../src/last-read.ts";
-import { memory, refuse, web } from "./support.ts";
+import { memory, refuse, stuck, web } from "./support.ts";
 
 const TODAY = 20_000;
 
@@ -32,13 +32,20 @@ const listedAt = (url: string) =>
 
 const Day = Schema.Struct({
   after: Schema.Literals([0, 1, SHOWN_FOR_DAYS, SHOWN_FOR_DAYS + 1]),
-  answers: Schema.Literals(["jobs", "jobs", "gone", "down", "garbled"]),
+  answers: Schema.Literals([
+    "jobs",
+    "jobs",
+    "gone",
+    "down",
+    "garbled",
+    "stuck",
+  ]),
 });
 
 const readOn = (
   day: number,
   refs: readonly BoardRef[],
-  site: ReturnType<typeof web>,
+  site: Pick<ReturnType<typeof web>, "layer">,
   store = memory()
 ) =>
   Effect.gen(function* oneSync() {
@@ -65,25 +72,30 @@ describe("openBoards", () => {
       for (const [at, { after, answers }] of week.entries()) {
         day += after;
         const id = `${at}`;
-        const site = web(() => {
-          if (answers === "jobs") {
-            return LISTED[ats](id);
-          }
-          return answers === "garbled"
-            ? new Response("<html>")
-            : refuse(answers === "gone" ? 404 : 503);
-        });
+        const site =
+          answers === "stuck"
+            ? stuck(
+                () => true,
+                () => refuse(503)
+              )
+            : web(() => {
+                if (answers === "jobs") {
+                  return LISTED[ats](id);
+                }
+                return answers === "garbled"
+                  ? new Response("<html>")
+                  : refuse(answers === "gone" ? 404 : 503);
+              });
         if (answers === "jobs") {
           last = { day, id };
         } else if (answers === "gone") {
           last = undefined;
         }
-        const { ids } = yield* readOn(
-          day,
-          [{ ats, board: "acme" }],
-          site,
-          store
+        const reading = yield* Effect.forkChild(
+          readOn(day, [{ ats, board: "acme" }], site, store)
         );
+        yield* TestClock.adjust("95 seconds");
+        const { ids } = yield* Fiber.join(reading);
         expect(ids).toStrictEqual([
           last && day - last.day <= SHOWN_FOR_DAYS ? [last.id] : [],
         ]);

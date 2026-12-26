@@ -1,17 +1,18 @@
 import { hash32 } from "@portfolio/core/ids";
-import { Context, Effect, Layer, Result, Semaphore } from "effect";
+import { Context, Effect, Fiber, Layer, Result, Semaphore } from "effect";
 
 import type { BoardRef } from "./ats/connector.ts";
 import { detect, hinted } from "./ats/detect.ts";
 import { connectors } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
-import { isMissing, sourceFailure } from "./http.ts";
+import { broken, isMissing, sourceFailure } from "./http.ts";
 import type { SourceError } from "./http.ts";
 import type { Finding } from "./records.ts";
 import { considerHints } from "./vc/consider.ts";
 
 const LOOKS_AGAIN_EVERY_DAYS = 14;
 export const COMPANIES_AT_ONCE = 256;
+const STOPS_WITHIN = "5 seconds";
 
 export class Reading extends Context.Service<Reading, Semaphore.Semaphore>()(
   "sync/Reading"
@@ -19,13 +20,40 @@ export class Reading extends Context.Service<Reading, Semaphore.Semaphore>()(
   static readonly layer = Layer.effect(Reading, Semaphore.make(16));
 }
 
-export const readBoard = Effect.fn("readBoard")(function* readBoard({
-  ats,
-  board,
-}: BoardRef) {
-  const reading = yield* Reading;
-  return yield* reading.withPermits(1)(connectors[ats].postings(board));
+const abandonedWhenLate = Effect.fnUntraced(function* abandonedWhenLate<A, R>(
+  { ats, board }: BoardRef,
+  read: Effect.Effect<A, SourceError, R>
+) {
+  const { readWithin = "90 seconds" } = connectors[ats];
+  const reader = yield* Effect.forkDetach(read);
+  return yield* Fiber.join(reader).pipe(
+    Effect.timeoutOrElse({
+      duration: readWithin,
+      orElse: () =>
+        Fiber.interrupt(reader).pipe(
+          Effect.timeoutOption(STOPS_WITHIN),
+          Effect.andThen(
+            Effect.fail(
+              broken(`${ats}/${board}`, `was not read within ${readWithin}`)
+            )
+          )
+        ),
+    }),
+    Effect.ensuring(Effect.forkDetach(Fiber.interrupt(reader)))
+  );
 });
+
+const inTurn = Effect.fnUntraced(function* inTurn<A, R>(
+  ref: BoardRef,
+  read: Effect.Effect<A, SourceError, R>
+) {
+  const reading = yield* Reading;
+  return yield* reading.withPermits(1)(abandonedWhenLate(ref, read));
+});
+
+export const readBoard = Effect.fn("readBoard")((ref: BoardRef) =>
+  inTurn(ref, connectors[ref.ats].postings(ref.board))
+);
 
 export const warnUnread = (
   name: string,
@@ -76,7 +104,7 @@ const firstLive = Effect.fn("firstLive")(function* firstLive(
     const { hiring } = connectors[board.ats];
     const result = yield* Effect.result(
       hiring
-        ? (yield* Reading).withPermits(1)(hiring(board.board))
+        ? inTurn(board, hiring(board.board))
         : Effect.map(readBoard(board), (jobs) => jobs.length > 0)
     );
     if (Result.isSuccess(result)) {

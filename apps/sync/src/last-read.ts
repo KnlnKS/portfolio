@@ -1,4 +1,5 @@
 import { Array as Arr, Effect, Schema } from "effect";
+import { HttpClient, HttpClientError } from "effect/http";
 
 import { Posting, postingsFile } from "./ats/connector.ts";
 import type { BoardRef } from "./ats/connector.ts";
@@ -12,21 +13,38 @@ const GONE = 0;
 const FILE = "last-read.json";
 const Days = Schema.Record(Schema.String, Schema.Int);
 
+const answeringNothing = HttpClient.make((request) =>
+  Effect.fail(
+    new HttpClientError.HttpClientError({
+      reason: new HttpClientError.TransportError({ request }),
+    })
+  )
+);
+
+const keptBySystem = (ref: BoardRef) =>
+  readBoard(ref).pipe(
+    Effect.provideService(HttpClient.HttpClient, answeringNothing),
+    Effect.orElseSucceed(() => null)
+  );
+
 const orLast = Effect.fnUntraced(function* orLast(ref: BoardRef) {
-  if (connectors[ref.ats].keepsLast) {
-    return yield* readBoard(ref);
-  }
   const store = yield* Store;
   const file = postingsFile(ref);
+  const { keepsLast } = connectors[ref.ats];
+  const last = keepsLast
+    ? keptBySystem(ref)
+    : store.read(file, Schema.Array(Posting));
   return yield* readBoard(ref).pipe(
-    Effect.tap((postings) => store.write(file, postings)),
+    Effect.tap((postings) =>
+      keepsLast ? Effect.void : store.write(file, postings)
+    ),
     Effect.catchIf(
       (error) => !isMissing(error),
       (error) =>
-        Effect.flatMap(store.read(file, Schema.Array(Posting)), (last) =>
-          last
+        Effect.flatMap(last, (postings) =>
+          postings
             ? usingLast(
-                last,
+                postings,
                 `${ref.ats} board ${ref.board} ${sourceFailure(error)}; using its last jobs`
               )
             : Effect.fail(error)

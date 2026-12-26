@@ -58,6 +58,20 @@ export const slow = (answer: () => Response) => {
   };
 };
 
+export const stuck = (
+  isStuck: (url: string) => boolean,
+  answer: () => Response
+) => ({
+  layer: Layer.succeed(
+    HttpClient.HttpClient,
+    HttpClient.make((request, url) =>
+      isStuck(url.href)
+        ? Effect.onInterrupt(Effect.never, () => Effect.never)
+        : Effect.sync(() => HttpClientResponse.fromWeb(request, answer()))
+    )
+  ),
+});
+
 export const refuse = (status: number) => new Response(null, { status });
 
 export const CONSIDER = "https://jobs.firm.vc";

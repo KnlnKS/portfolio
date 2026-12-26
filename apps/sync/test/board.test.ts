@@ -5,6 +5,7 @@ import { TestClock } from "effect/testing";
 
 import { Reading, findBoard, isDue, readBoard } from "../src/board.ts";
 import type { Company } from "../src/companies.ts";
+import { sourceFailure } from "../src/http.ts";
 import { UNSEARCHED } from "../src/records.ts";
 import type { Finding } from "../src/records.ts";
 import { ConsiderBoards } from "../src/vc/consider.ts";
@@ -15,6 +16,7 @@ import {
   serving,
   signedIn,
   slow,
+  stuck,
   web,
 } from "./support.ts";
 
@@ -146,6 +148,36 @@ describe("readBoard", () => {
         yield* TestClock.adjust("1 minute");
         expect(yield* Fiber.join(boards)).toHaveLength(40);
         expect(site.atOnce.most).toBe(16);
+      })
+  );
+
+  it.effect(
+    "gives up on boards that never finish, even when they cannot be stopped, and reads those waiting behind them",
+    () =>
+      Effect.gen(function* late() {
+        const site = stuck(
+          (url) => url.includes("/stuck-"),
+          () => Response.json([ROLE])
+        );
+        const boards = yield* Effect.forEach(
+          Array.from({ length: 20 }, (_, at) =>
+            onLever(`${at < 16 ? "stuck" : "good"}-${at}`)
+          ),
+          (ref) =>
+            readBoard(ref).pipe(
+              Effect.map((jobs) => jobs.length),
+              Effect.catch((error) => Effect.succeed(sourceFailure(error)))
+            ),
+          { concurrency: "unbounded" }
+        ).pipe(
+          Effect.provide([site.layer, memory().layer, Reading.layer]),
+          Effect.forkChild
+        );
+        yield* TestClock.adjust("95 seconds");
+        expect(yield* Fiber.join(boards)).toStrictEqual([
+          ...Array.from({ length: 16 }, () => "was not read within 90 seconds"),
+          ...Array.from({ length: 4 }, () => 1),
+        ]);
       })
   );
 });

@@ -1,10 +1,13 @@
 import { describe, expect, it } from "@effect/vitest";
 import { between } from "@portfolio/core/test/support";
-import { Effect, Fiber } from "effect";
+import { Effect, Fiber, Layer } from "effect";
 import { HttpClient } from "effect/http";
 import { TestClock } from "effect/testing";
 
 import { backfillWorkday, workday } from "../src/ats/workday.ts";
+import { Reading } from "../src/board.ts";
+import { openBoards } from "../src/last-read.ts";
+import { Store } from "../src/store.ts";
 import { memory, refuse, web } from "./support.ts";
 
 const HOST = "acme.wd108.myworkdayjobs.com";
@@ -234,33 +237,63 @@ describe("Workday", () => {
     { arbitrary: { runs: 16 } }
   );
   it.effect(
-    "a timeout keeps finished details without exposing a partial refresh",
-    Effect.fnUntraced(function* timeout() {
-      const store = memory();
-      const read = (site: ReturnType<typeof web>) =>
-        workday.postings(BOARD).pipe(Effect.provide([site.layer, store.layer]));
-      const published = yield* read(boardWith(1));
-      const site = boardWith(6);
-      const last = API + job(5).externalPath;
-      const slow = HttpClient.transform(site.client, (response, request) =>
-        request.url === last ? Effect.never : response
-      );
-      const refresh = yield* workday
-        .postings(BOARD)
-        .pipe(
-          Effect.provideService(HttpClient.HttpClient, slow),
-          Effect.provide(store.layer),
+    "has twelve minutes, then shows its last complete board and keeps the details each late read finished",
+    Effect.fnUntraced(function* late() {
+      const unhurried = Layer.effect(
+        Store,
+        Effect.map(Store, (store) =>
+          Store.of({
+            ...store,
+            write: (file, value) =>
+              Effect.delay(store.write(file, value), "1 second"),
+          })
+        )
+      ).pipe(Layer.provide(memory().layer));
+      const kept = yield* Layer.build(unhurried);
+      const sync = Effect.fnUntraced(function* sync(
+        count: number,
+        unanswered: readonly number[] = []
+      ) {
+        const site = boardWith(count);
+        const silent = new Set(
+          unanswered.map((i) => API + job(i).externalPath)
+        );
+        const reading = yield* Effect.gen(function* read() {
+          const boards = yield* openBoards(20_000);
+          return yield* boards.read("Acme", { ats: "workday", board: BOARD });
+        }).pipe(
+          Effect.provideService(
+            HttpClient.HttpClient,
+            HttpClient.transform(site.client, (response, request) =>
+              silent.has(request.url) ? Effect.never : response
+            )
+          ),
+          Effect.provide(Reading.layer),
+          Effect.provideContext(kept),
           Effect.forkChild
         );
-      yield* TestClock.adjust("12 minutes");
-      expect(yield* Fiber.join(refresh)).toEqual(published);
-      const resumed = boardWith(6);
-      expect(yield* read(resumed)).toHaveLength(6);
-      expect(
-        resumed.asked
-          .filter(({ method }) => method === "GET")
-          .map(({ url }) => url)
-      ).toEqual([last]);
+        yield* TestClock.adjust("719 seconds");
+        const inTime = reading.pollUnsafe() !== undefined;
+        yield* TestClock.adjust("10 seconds");
+        return {
+          details: site.asked
+            .filter(({ method }) => method === "GET")
+            .map(({ url }) => url.slice(API.length)),
+          inTime,
+          jobs: yield* Fiber.join(reading),
+        };
+      });
+      const { inTime, jobs: published } = yield* sync(1);
+      expect(inTime).toBe(true);
+      for (const unanswered of [[4, 5], [5]]) {
+        expect(yield* sync(6, unanswered)).toMatchObject({
+          inTime: false,
+          jobs: published,
+        });
+      }
+      const resumed = yield* sync(6);
+      expect(resumed.jobs).toHaveLength(6);
+      expect(resumed.details).toEqual([job(5).externalPath]);
     })
   );
   it.effect(

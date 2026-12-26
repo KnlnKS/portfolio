@@ -56,6 +56,7 @@ export interface AtsConnector {
   readonly ats: Ats;
   readonly backup?: true;
   readonly keepsLast?: true;
+  readonly readWithin?: `${number} minutes`;
   readonly find: (html: string) => readonly string[];
   readonly leads?: (html: string) => readonly string[];
   readonly vouching?: (

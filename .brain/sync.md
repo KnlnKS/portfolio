@@ -50,6 +50,9 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 - Gem's API answered every board with a 503 from 18:07 UTC on 24 December 2026. The sync read that as 107 boards with no jobs: 97 companies and about 1,250 jobs left the site, their pages answered 404 with `noindex`, and the run was green. So a board's last jobs are shown until it is gone, for a week at most.
 - One board failing says little: in the 59 syncs before it, two Workday boards refused every time and one HiBob board once. Most of a system failing at once is an outage or a changed API, so that fails the run, after the deploy.
 - Greenhouse, Ashby, Lever and Workday keep their own last answers. Keeping their postings as well would store most of the cache (870 MB of answers) twice.
+- Five syncs in a row, from 05:07 to 09:07 UTC on 25 December 2026, read every board they named within 286 s (198 to 223 s in twelve healthy runs), then logged nothing until the step's 45 minutes ran out, and deployed nothing. Which boards were stuck, and on what, is not known. So a board is given up on after 90 s, over the minute a refusal pauses Greenhouse for, and Workday's after 12 minutes, since a large one is read a detail at a time and keeps what it finished.
+- With nothing cached but Workday's boards, all were read in time: half within 0.1 s, all but two within 21 s. The two were Dover's, at 33 and 49 s, which answers 429 when many of its jobs are asked for at once; with its jobs cached it is not asked (December 2026).
+- An Effect timeout asks its work to stop and waits for the cleanup, so work whose cleanup is stuck outlives it. Neither Workday's 12 minutes nor a request's 60 s logged anything in those runs. A board is therefore read in a detached fiber, which has 5 s to save what it read when it is late and is then left behind.
 
 ## Logos (`logos.ts`)
 
