@@ -18,6 +18,7 @@ const isJob = (link: URL, listing: URL) => {
 export const careers: AtsConnector = {
   ats: "careers",
   backup: true,
+  readWithin: "5 minutes",
   find: () => [],
   listedOn: (page) => jobsListedOn([page], isJob).length,
   postings: jobPages("careers", (board) => board, isJob),

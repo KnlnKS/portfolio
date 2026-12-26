@@ -30,6 +30,7 @@ const listingOf = (board: string) =>
 
 export const hosted: AtsConnector = {
   ats: "hosted",
+  readWithin: "5 minutes",
   find: (html) => listings(html).filter((board) => !NOT_COMPANIES.test(board)),
   postings: jobPages("hosted", listingOf, isJob),
 };
