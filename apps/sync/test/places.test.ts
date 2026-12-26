@@ -55,6 +55,7 @@ const geography: Geography = {
     ["Perth", "Perth", "", "AU", "08", 2_100_000],
     ["Perm", "Perm", "", "RU", "", 1_000_000],
     ["Center", "Center", "", "US", "TX", 5000],
+    ["Continental", "Continental", "", "US", "OH", 1100],
   ],
   countries: [
     ["US", "USA", "United States", 331_000_000, "NA", "USD"],
@@ -97,6 +98,7 @@ const geography: Geography = {
     ["US.CT", "Connecticut", "Connecticut"],
     ["US.IA", "Iowa", "Iowa"],
     ["US.NH", "New Hampshire", "New Hampshire"],
+    ["US.OH", "Ohio", "Ohio"],
     ["US.WA", "Washington", "Washington"],
     ["US.VA", "Virginia", "Virginia"],
     ["GB.ENG", "England", "England"],
@@ -685,6 +687,9 @@ describe("locator", () => {
       "United States",
     ]);
     expect(labels("PERM - N/A", "Midwest / Great Lakes")).toStrictEqual([]);
+    expect(labels("Anywhere in the Continental US")).toStrictEqual([
+      "United States",
+    ]);
   });
 
   it("takes no second city from one name outside its address's country, though other countries it lists", () => {

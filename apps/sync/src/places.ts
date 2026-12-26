@@ -28,7 +28,7 @@ const FEWEST_COUNTRIES_IN_A_LIST = 3;
 const NOISE = new Set(
   [
     "across all and any anywhere area avenue ave based bay bei blvd boulevard campus",
-    "central coast commonwealth drive floor level rd road street suite",
+    "central coast commonwealth continental drive floor level rd road street suite",
     "distributed east eastern field first flexible friendly global greater headquarters",
     "home hq hub hybrid in international location locations metro metroplex metropolitan midwest mountain",
     "multiple national nationwide north northeast northern northwest of office offices on",
