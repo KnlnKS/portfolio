@@ -11,7 +11,9 @@ import type { Place } from "@portfolio/core/places";
 import { oneLine } from "@portfolio/core/text";
 import { Array, DateTime, Option } from "effect";
 
-import type { Pay, Posting } from "./ats/connector.ts";
+import { unaddressed } from "./ats/connector.ts";
+import type { Location, Pay, Posting } from "./ats/connector.ts";
+import { describedCountry } from "./described-country.ts";
 import { describedPay } from "./described-pay.ts";
 import { plainText } from "./description.ts";
 import { salaryOf } from "./pay.ts";
@@ -46,6 +48,7 @@ interface Prepared extends Omit<
   NormalizedJob,
   "places" | "role" | "salary" | "workplace"
 > {
+  readonly country: string | null;
   readonly department: string;
   readonly pay: readonly Pay[];
   readonly workplace: Workplace | null;
@@ -74,6 +77,7 @@ export const prepare = (
     ({ description, posting, title }, level) => {
       const department = oneLine(posting.department);
       return {
+        country: describedCountry(description),
         department,
         fn: classifyFunction(title, oneLine(posting.team ?? ""), department),
         level,
@@ -95,8 +99,22 @@ export const prepare = (
   );
 };
 
+export const locatedBy = (
+  locate: (postings: readonly (readonly Location[])[]) => readonly Located[],
+  jobs: readonly Pick<Prepared, "country">[],
+  locations: readonly (readonly Location[])[]
+) =>
+  Array.zipWith(
+    locate(locations),
+    locate(jobs.map(({ country }) => (country ? [unaddressed(country)] : []))),
+    (named, described) =>
+      named.places.length > 0
+        ? named
+        : { ...described, countrywide: named.countrywide }
+  );
+
 export const placed = (
-  { department, pay, ...job }: Prepared,
+  { country: _, department, pay, ...job }: Prepared,
   { countrywide, currencies, places }: Located
 ): NormalizedJob => ({
   ...job,

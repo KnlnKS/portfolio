@@ -6,7 +6,13 @@ import { settleClaims } from "./claims.ts";
 import { geography } from "./geonames.ts";
 import { failIfDown, openBoards } from "./last-read.ts";
 import { logosOf } from "./logos.ts";
-import { isPlaceholder, newestOfEach, placed, prepare } from "./normalize.ts";
+import {
+  isPlaceholder,
+  locatedBy,
+  newestOfEach,
+  placed,
+  prepare,
+} from "./normalize.ts";
 import { locator } from "./places.ts";
 import { Records, addressed, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
@@ -77,7 +83,9 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   const found = read.map(({ board, company, guessed, jobs, locations }) => ({
     company,
     guessed,
-    jobs: newestOfEach(Array.zipWith(jobs, onBoardOf(locations), placed)),
+    jobs: newestOfEach(
+      Array.zipWith(jobs, locatedBy(onBoardOf, jobs, locations), placed)
+    ),
     ref: jobs.length > 0 ? board : null,
   }));
 

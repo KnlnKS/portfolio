@@ -2,9 +2,11 @@ import { describe, expect, it } from "@effect/vitest";
 import type { Place } from "@portfolio/core/places";
 import { Schema } from "effect";
 
+import { unaddressed } from "../src/ats/connector.ts";
 import type { Posting } from "../src/ats/connector.ts";
 import {
   isPlaceholder,
+  locatedBy,
   newestOfEach,
   placed,
   prepare,
@@ -68,6 +70,33 @@ describe("isPlaceholder", () => {
         "<insert your dream job here>",
       ].some(isPlaceholder)
     ).toBe(false);
+  });
+});
+
+describe("locatedBy", () => {
+  it("places a posting in the country its description hires in only when its locations name no place, and never as countrywide for it", () => {
+    const hires = "<p>Candidates must be based in the United States.</p>";
+    const postings = [
+      posted({ description: hires, locations: [unaddressed("Perth")] }),
+      posted({ description: hires }),
+      posted({}),
+    ];
+    expect(
+      locatedBy(
+        (everywhere) =>
+          everywhere.map((locations) => ({
+            countrywide: locations.length > 0,
+            currencies: [],
+            places: locations.map(({ name }) => [name]),
+          })),
+        prepare(postings, 0),
+        postings.map(({ locations }) => locations)
+      ).map(({ countrywide, places }) => [places, countrywide])
+    ).toStrictEqual([
+      [[["Perth"]], true],
+      [[["United States"]], false],
+      [[], false],
+    ]);
   });
 });
 
