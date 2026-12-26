@@ -645,6 +645,7 @@ describe("locator", () => {
     ]);
     expect(labels("Perth, WA, Australia")).toStrictEqual(["Perth, Australia"]);
     expect(labels("Berlin, MA, Germany")).toStrictEqual(["Berlin, Germany"]);
+    expect(labels("Berlin, LA, Germany")).toStrictEqual(["Berlin, Germany"]);
     expect(labels("Berlin, Boston, Germany")).toStrictEqual([
       "Berlin, Germany",
       "Boston, MA",

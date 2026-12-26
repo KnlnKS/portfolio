@@ -469,13 +469,13 @@ const inNamedCountry = (
         (span) =>
           span === named ||
           liesThere(span) ||
-          span.readings.some(({ area }) => area.kind === "city")
+          (!span.code && span.readings.some(({ area }) => area.kind === "city"))
       )
     : spans;
 };
 
 const strays = (
-  { area, echoed, span, support }: Choice,
+  { area, span, support }: Choice,
   spans: readonly Span[],
   address: readonly Area[]
 ) => {
@@ -485,7 +485,7 @@ const strays = (
     address.length > 0 &&
     support === 0 &&
     !address.some((at) => countryOf(at) === countryOf(area));
-  return !echoed && (partOfAName || farAway);
+  return partOfAName || farAway;
 };
 
 interface Given {
@@ -522,7 +522,7 @@ const resolvePiece = (
       const town = townBefore(words, unread, open, span, chosen);
       found.push({
         area: town?.area ?? chosen,
-        certain: choice.certain || town !== undefined,
+        certain: choice.certain,
         span,
       });
       open = open.filter(
