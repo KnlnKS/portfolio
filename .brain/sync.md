@@ -18,6 +18,7 @@
 ## Records (`records.ts`, `companies/`)
 
 - `fallback` yields once a site gives a status: kept as `status`, a hand check would hide a later sale and keep the company's jobs.
+- `notBackedBy` exists because firms list a bought company at its buyer's site without saying it was sold: ICONIQ's Twistlock and Accel's Demisto (whose own domain forwards there) at Palo Alto Networks, Kleiner Perkins' Cerent at Cisco. No rule on names tells these from a rename: of 39 credits in December 2026 under a name unlike the site's, 30 were right (Square at block.xyz, Captions at mirage.app).
 - Two domains under one name are one company (`aliases`) only when one forwards to the other: of 450 names under several domains, 57 did, and the rest were namesakes.
 - `departments` exists for boards carrying others' jobs: Current files 94 of 107 under partner firms, and Weekday's five own jobs sat beside 1,419 of its clients', making it the fourth-most-hiring company on the site.
 - `slug` exists because names are shared: 114 names among 243 companies with a board (December 2026). The sync used to work out every address afresh, in order of domain, so recording Cisco Investments' companies gave Arcade's page to a namesake and moved Positron's when its name lost a word.

@@ -23,6 +23,7 @@ import {
   aliasesIn,
   corrected,
   isSearchable,
+  notBackedByIn,
 } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { remembered } from "./store.ts";
@@ -100,7 +101,8 @@ const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
   known: ReadonlyMap<string, CompanyRecord>
 ) {
   const aliases = aliasesIn(known);
-  const listed = mergeCompanies(portfolios, aliases);
+  const notBackedBy = notBackedByIn(known);
+  const listed = mergeCompanies(portfolios, aliases, notBackedBy);
   const pages = yield* remembered(
     "homepages",
     listed.map(({ domain }) => domain),
@@ -122,9 +124,11 @@ const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
     [...pages].map(([domain, page]) => [moves.get(domain) ?? domain, page])
   );
   return {
-    companies: mergeCompanies(portfolios, new Map([...moves, ...aliases])).map(
-      (company) => asOnHomepage(company, pageAt.get(company.domain))
-    ),
+    companies: mergeCompanies(
+      portfolios,
+      new Map([...moves, ...aliases]),
+      notBackedBy
+    ).map((company) => asOnHomepage(company, pageAt.get(company.domain))),
     movedFrom: new Map([...moves].map(([from, to]) => [to, from])),
   };
 });

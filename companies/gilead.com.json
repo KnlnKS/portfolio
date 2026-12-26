@@ -4,12 +4,17 @@
   "description": "Gilead is a research-based biopharmaceutical company that discovers, develops, and commercializes innovative medicines in areas of unmet medical need.",
   "describedBy": "menlo-ventures",
   "investors": [
-    "menlo-ventures",
-    "kleiner-perkins"
+    "menlo-ventures"
   ],
   "board": {
     "ats": "workday",
     "board": "gilead.wd1.myworkdayjobs.com/gileadcareers"
   },
-  "searched": "2026-12-10"
+  "searched": "2026-12-10",
+  "override": {
+    "notBackedBy": [
+      "kleiner-perkins"
+    ],
+    "why": "Kleiner Perkins backed Arresto Biosciences and Cell Design Labs, which Gilead and its Kite bought, and lists them at this site."
+  }
 }

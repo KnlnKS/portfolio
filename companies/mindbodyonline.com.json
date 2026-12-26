@@ -5,7 +5,6 @@
   "describedBy": "ivp",
   "investors": [
     "bessemer",
-    "bain-capital-ventures",
     "ivp"
   ],
   "board": {
@@ -16,6 +15,9 @@
   "searched": "2026-12-16",
   "override": {
     "status": "private",
-    "why": "Vista took Mindbody private in February 2019; it runs on its own, checked on 2026-12-16."
+    "notBackedBy": [
+      "bain-capital-ventures"
+    ],
+    "why": "Vista took Mindbody private in February 2019; it runs on its own, checked on 2026-12-16. Bain Capital Ventures backed Booker, which Mindbody bought in 2018, and lists it at this site."
   }
 }

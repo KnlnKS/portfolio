@@ -1,12 +1,10 @@
 {
   "name": "Tilt",
   "slug": "tilt-com",
-  "status": "acquired",
-  "description": "Kickstarter for group purchases, Tilt allows users to pool funds for objectives in a simple, social, and frictionless way online.",
-  "describedBy": "a16z",
+  "description": "Tilt helps consumers access cash and credit by looking at real-time income and spending, not just credit scores, to see their potential.",
+  "describedBy": "sequoia",
   "investors": [
     "sequoia",
-    "a16z",
     "neo",
     "initialized"
   ],
@@ -21,6 +19,9 @@
     "aliases": [
       "empower.me"
     ],
-    "why": "Empower renamed itself Tilt in August 2025; empower.me no longer resolves, and tilt.com is live. The Tilt that Airbnb bought in 2017 is another company; this one is private."
+    "notBackedBy": [
+      "a16z"
+    ],
+    "why": "Empower renamed itself Tilt in August 2025; empower.me no longer resolves, and tilt.com is live. The Tilt that Andreessen Horowitz lists, which Airbnb bought in 2017, is another company; this one is private."
   }
 }

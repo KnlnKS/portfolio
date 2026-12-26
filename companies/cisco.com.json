@@ -4,12 +4,17 @@
   "description": "Cisco is a worldwide technology leader powering an inclusive future for all. Learn more about our products, services, solutions, and innovations.",
   "describedBy": "cisco.com",
   "investors": [
-    "sequoia",
-    "kleiner-perkins"
+    "sequoia"
   ],
   "board": {
     "ats": "workday",
     "board": "cisco.wd5.myworkdayjobs.com/Cisco_Careers"
   },
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "notBackedBy": [
+      "kleiner-perkins"
+    ],
+    "why": "Kleiner Perkins backed Cerent, which Cisco bought in 1999, and lists it at this site."
+  }
 }

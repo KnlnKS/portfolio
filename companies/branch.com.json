@@ -2,9 +2,7 @@
   "name": "Branch",
   "description": "Home and auto insurance made easy! See your price and purchase within seconds with just your name and address.",
   "describedBy": "branch.com",
-  "investors": [
-    "8vc"
-  ],
+  "investors": [],
   "board": {
     "ats": "ashby",
     "board": "branchinsurance"
@@ -12,6 +10,9 @@
   "searched": "2026-12-20",
   "override": {
     "fallback": "acquired",
-    "why": "Branch, the discussion product formerly called Roundtable, was bought by Facebook in 2014; the domain now belongs to an unrelated insurer."
+    "notBackedBy": [
+      "8vc"
+    ],
+    "why": "Branch, the discussion product formerly called Roundtable, was bought by Facebook in 2014; the domain now belongs to an unrelated insurer. 8VC backed Roundtable, not the insurer."
   }
 }

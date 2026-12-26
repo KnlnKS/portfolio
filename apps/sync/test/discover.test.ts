@@ -192,6 +192,31 @@ describe("discover", () => {
   );
 
   it.effect(
+    "takes nothing from a firm that lists another company at the site, or at one forwarding there",
+    () =>
+      Effect.gen(function* mistaken() {
+        const { kept } = yield* discovered(
+          new Map([
+            [
+              "acme.com",
+              { ...ACME, override: { notBackedBy: ["accel"], why: "Checked" } },
+            ],
+            ["oldacme.com", { ...ACME, investors: ["accel"] }],
+          ]),
+          ({ url }) =>
+            url === "https://oldacme.com/"
+              ? landingOn("https://acme.com/")
+              : refuse(503)
+        );
+        expect([...kept.keys()]).toStrictEqual(["acme.com"]);
+        expect(kept.get("acme.com")).toMatchObject({
+          description: "",
+          investors: ["insight-partners"],
+        });
+      })
+  );
+
+  it.effect(
     "asks a homepage that refused once, and one that was down again next run",
     () =>
       Effect.gen(function* refused() {
