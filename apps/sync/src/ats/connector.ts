@@ -176,22 +176,5 @@ export const linked = (...patterns: readonly string[]) => {
   ];
 };
 
-const NOT_COMPANIES = new Set([
-  "api",
-  "app",
-  "assets",
-  "attachments",
-  "careers",
-  "careers-analytics",
-  "cdn",
-  "developers",
-  "files",
-  "help",
-  "www",
-]);
-
-export const companiesAt = (host: string) => {
-  const subdomains = linked(String.raw`(?<![\w.-])([a-z0-9][\w-]*)\.${host}\b`);
-  return (html: string) =>
-    subdomains(html).filter((name) => !NOT_COMPANIES.has(name));
-};
+export const companiesAt = (host: string) =>
+  linked(String.raw`(?<![\w.-])([a-z0-9][\w-]*)\.${host}\b`);

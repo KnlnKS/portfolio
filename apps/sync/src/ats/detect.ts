@@ -20,7 +20,30 @@ interface Loaded extends Page {
 
 type Read = readonly (readonly Loaded[])[];
 
-const NOT_BOARDS = new Set(["api", "embed", "jobs", "v0", "v1"]);
+const NOT_BOARDS = new Set([
+  "__assets__",
+  "_next",
+  "api",
+  "app",
+  "assets",
+  "attachments",
+  "careers",
+  "careers-analytics",
+  "cdn",
+  "developers",
+  "embed",
+  "files",
+  "help",
+  "job-boards",
+  "jobs",
+  "oneclick-ui",
+  "sr-jobs",
+  "support",
+  "ui",
+  "v0",
+  "v1",
+  "www",
+]);
 const CAREERS =
   /career|jobs?\b|join[-_ ]?(?:us|the|our)|work[-_ ]?(?:with|at|for)[-_ ]?us|hiring|open[-_ ]?(?:roles|positions)|positions|vacanc/iu;
 const ANCHOR =

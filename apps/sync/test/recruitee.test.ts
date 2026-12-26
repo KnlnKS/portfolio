@@ -60,12 +60,4 @@ describe("recruitee", () => {
       ]);
     })
   );
-
-  it("finds a company's Recruitee site but not Recruitee's own hosts", () => {
-    expect(
-      recruitee.find(
-        '<script src="https://acme.recruitee.com/api/offers/"></script><img src="https://app.recruitee.com/x.png"><script src="https://careers-analytics.recruitee.com/t.js"></script>'
-      )
-    ).toStrictEqual(["acme"]);
-  });
 });

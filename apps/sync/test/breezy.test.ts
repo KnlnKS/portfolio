@@ -62,12 +62,4 @@ describe("breezy", () => {
       ]);
     })
   );
-
-  it("finds a company's Breezy site but not Breezy's own hosts", () => {
-    expect(
-      breezy.find(
-        '<a href="https://acme-labs.breezy.hr/">Jobs</a><img src="https://app.breezy.hr/x.png">'
-      )
-    ).toStrictEqual(["acme-labs"]);
-  });
 });

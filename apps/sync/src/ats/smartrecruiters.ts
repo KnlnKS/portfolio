@@ -7,7 +7,6 @@ import type { AtsConnector } from "./connector.ts";
 
 const API = "https://api.smartrecruiters.com/v1/companies";
 const PAGE_SIZE = 100;
-const NOT_COMPANIES = new Set(["oneclick-ui", "sr-jobs", "ui"]);
 
 const Labelled = Schema.Struct({ label: maybe(Schema.String) });
 
@@ -56,14 +55,11 @@ const workplaceOf = ({ location }: Opening): Workplace | null => {
   return location?.hybrid === true ? "hybrid" : null;
 };
 
-const companiesIn = linked(
-  String.raw`(?:(?:careers|jobs)\.smartrecruiters\.com|api\.smartrecruiters\.com/v1/companies)/${BOARD_SLUG}`
-);
-
 export const smartrecruiters: AtsConnector = {
   ats: "smartrecruiters",
-  find: (html) =>
-    companiesIn(html).filter((board) => !NOT_COMPANIES.has(board)),
+  find: linked(
+    String.raw`(?:(?:careers|jobs)\.smartrecruiters\.com|api\.smartrecruiters\.com/v1/companies)/${BOARD_SLUG}`
+  ),
   postings: incremental(
     "smartrecruiters",
     (board) =>

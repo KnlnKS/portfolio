@@ -182,7 +182,7 @@ describe("findBoards", () => {
     ]);
   });
 
-  it("reads JazzHR's and Jobvite's hosted pages, not their own", () => {
+  it("reads the hosted pages of JazzHR, Jobvite, Breezy and Recruitee, not their own", () => {
     expect(
       boards(`
         <a href="https://acme.applytojob.com/apply/BlyfTc8gcT/Analyst">Role</a>
@@ -190,8 +190,16 @@ describe("findBoards", () => {
         <a href="https://jobs.jobvite.com/careers/nlight/jobs?error=404">Careers</a>
         <a href="https://jobs.jobvite.com/egnyte/job/oV43Afwm">Role</a>
         <a href="https://jobs.jobvite.com/support/job-seeker-support">Help</a>
+        <a href="https://acme.breezy.hr/p/1-analyst">Role</a> <img src="https://attachments.breezy.hr/x.png"> <a href="https://app.breezy.hr/signin">Sign in</a>
+        <script src="https://acme.recruitee.com/api/offers/"></script> <script src="https://careers-analytics.recruitee.com/t.js"></script>
       `)
-    ).toStrictEqual(["jazzhr:acme", "jobvite:nlight", "jobvite:egnyte"]);
+    ).toStrictEqual([
+      "breezy:acme",
+      "jazzhr:acme",
+      "jobvite:nlight",
+      "jobvite:egnyte",
+      "recruitee:acme",
+    ]);
   });
 
   it("reads the pages and feeds of the systems that serve a few dozen companies each, not their own sites", () => {

@@ -16,11 +16,6 @@ const HOST = "https://jobs.jobvite.com";
 const JOBS_A_PAGE = 50;
 const TOTAL = /jv-pagination-text">\s*\d+-\d+ of (\d+)/u;
 const POSTED = /"datePosted":\s*"([^"]+)"/u;
-const NOT_COMPANIES = new Set(["__assets__", "api", "support"]);
-
-const boardsIn = linked(
-  String.raw`jobs\.jobvite\.com/(?:careers/)?${BOARD_SLUG}`
-);
 
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const site = `${HOST}/${board}/`;
@@ -35,7 +30,7 @@ const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
 
 export const jobvite: AtsConnector = {
   ats: "jobvite",
-  find: (html) => boardsIn(html).filter((board) => !NOT_COMPANIES.has(board)),
+  find: linked(String.raw`jobs\.jobvite\.com/(?:careers/)?${BOARD_SLUG}`),
   postings: incremental(
     "jobvite",
     jobsOn,
