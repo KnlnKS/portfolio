@@ -7,5 +7,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "careers",
+    "board": "https://withkairos.co/careers"
+  },
+  "searched": "2026-12-26"
 }

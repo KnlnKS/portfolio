@@ -5,7 +5,11 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-14",
+  "board": {
+    "ats": "polymer",
+    "board": "remark"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Remark raised a $16M Series A led by Inspired Capital in July 2025, and its site lists open roles."

@@ -5,7 +5,11 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "careers",
+    "board": "https://day.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with its AI CRM product, and no sale or shutdown is reported."

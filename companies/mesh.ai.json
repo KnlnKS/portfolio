@@ -7,5 +7,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "hosted",
+    "board": "mesh.freshteam.com/jobs"
+  },
+  "searched": "2026-12-26"
 }

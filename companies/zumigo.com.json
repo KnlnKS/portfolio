@@ -5,7 +5,11 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "careers",
+    "board": "https://zumigo.com/careers/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 footer and press releases up to October 2026, and it does not mention a sale."

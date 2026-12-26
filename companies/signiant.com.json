@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "paylocity",
+    "board": "2d4c79d4-b82f-466c-b78a-1ddfd627e707"
+  },
+  "searched": "2026-12-26"
 }

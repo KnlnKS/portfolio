@@ -5,7 +5,11 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-18",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.decimal.app/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current support-agent products and a 2026 footer, and it states no sale or shutdown."

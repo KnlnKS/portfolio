@@ -8,5 +8,9 @@
     "salesforce-ventures",
     "accel"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "pinpoint",
+    "board": "carto"
+  },
+  "searched": "2026-12-26"
 }

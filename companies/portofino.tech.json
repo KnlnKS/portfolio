@@ -6,5 +6,9 @@
   "investors": [
     "coatue"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.portofino.tech/careers"
+  },
+  "searched": "2026-12-26"
 }

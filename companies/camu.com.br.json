@@ -6,5 +6,9 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "careers",
+    "board": "https://camu.com.br/pt/careers"
+  },
+  "searched": "2026-12-26"
 }

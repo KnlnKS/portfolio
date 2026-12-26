@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-20"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.conifer.build/careers/"
+  },
+  "searched": "2026-12-26"
 }

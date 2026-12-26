@@ -5,7 +5,11 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-24",
+  "board": {
+    "ats": "careers",
+    "board": "https://ceres.cc/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live describing its photonic AI inference chips, and no sale or shutdown is reported."

@@ -6,5 +6,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.ox.security/careers/"
+  },
+  "searched": "2026-12-26"
 }

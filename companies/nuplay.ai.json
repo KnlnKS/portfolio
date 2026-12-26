@@ -8,7 +8,11 @@
     "general-catalyst",
     "accel"
   ],
-  "searched": "2026-12-13",
+  "board": {
+    "ats": "keka",
+    "board": "nurix"
+  },
+  "searched": "2026-12-26",
   "override": {
     "name": "NuPlay AI",
     "aliases": [

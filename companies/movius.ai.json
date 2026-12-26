@@ -6,7 +6,11 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "paycor",
+    "board": "8a7883d06e8c9499016e8ebf4a980028"
+  },
+  "searched": "2026-12-26",
   "override": {
     "aliases": [
       "moviuscorp.com"

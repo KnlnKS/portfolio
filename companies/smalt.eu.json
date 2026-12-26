@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-21"
+  "board": {
+    "ats": "personio",
+    "board": "blueocean-technologies-gmbh"
+  },
+  "searched": "2026-12-26"
 }

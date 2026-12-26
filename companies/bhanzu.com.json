@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "keka",
+    "board": "exploringinfinities"
+  },
+  "searched": "2026-12-26"
 }

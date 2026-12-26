@@ -6,5 +6,9 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "personio",
+    "board": "juna-ai"
+  },
+  "searched": "2026-12-26"
 }

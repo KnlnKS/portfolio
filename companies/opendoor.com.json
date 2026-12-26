@@ -15,7 +15,11 @@
     "softbank-vision-fund",
     "general-atlantic"
   ],
-  "searched": "2026-12-21",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.opendoor.com/careers/open-positions"
+  },
+  "searched": "2026-12-26",
   "override": {
     "status": "public",
     "why": "NEA writes its 2020 SPAC listing as \"Acquired by Social Capital Hedosophia II\". Opendoor is still listed on Nasdaq, checked on 2026-12-16."

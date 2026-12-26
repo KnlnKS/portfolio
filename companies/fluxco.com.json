@@ -5,7 +5,11 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-24",
+  "board": {
+    "ats": "careers",
+    "board": "https://fluxco.com/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

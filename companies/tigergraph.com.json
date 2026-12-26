@@ -6,5 +6,9 @@
   "investors": [
     "softbank-vision-fund"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/tigergraph"
+  },
+  "searched": "2026-12-26"
 }

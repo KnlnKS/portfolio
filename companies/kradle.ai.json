@@ -5,7 +5,11 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.kradle.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a benchmark leaderboard and posts from November 2026, and it names no buyer."

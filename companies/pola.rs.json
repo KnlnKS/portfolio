@@ -7,5 +7,9 @@
     "bain-capital-ventures",
     "accel"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "careers",
+    "board": "https://hiring.polars.io/o/platform-engineer-rust"
+  },
+  "searched": "2026-12-26"
 }

@@ -6,5 +6,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "paylocity",
+    "board": "5fd96e4a-76a5-4518-b73a-9d6e5d8b6d80"
+  },
+  "searched": "2026-12-26"
 }

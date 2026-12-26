@@ -6,5 +6,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "careers",
+    "board": "https://work.folk.app/"
+  },
+  "searched": "2026-12-26"
 }

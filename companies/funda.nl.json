@@ -6,5 +6,9 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "careers",
+    "board": "https://jobs.funda.nl/l/nl/vacancies"
+  },
+  "searched": "2026-12-26"
 }

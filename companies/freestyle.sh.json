@@ -7,5 +7,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-12"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.freestyle.sh/careers"
+  },
+  "searched": "2026-12-26"
 }

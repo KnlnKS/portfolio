@@ -3,7 +3,11 @@
   "description": "Daye is setting a new standard in period care and gynae health. We offer period products, vaginal microbiome screenings, and a period pain clinic.",
   "describedBy": "yourdaye.com",
   "investors": [],
-  "searched": "2026-12-17",
+  "board": {
+    "ats": "manatal",
+    "board": "daye"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright and current products, and no sale or shutdown was found."

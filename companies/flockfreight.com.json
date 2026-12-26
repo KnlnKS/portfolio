@@ -7,7 +7,11 @@
     "gv",
     "softbank-vision-fund"
   ],
-  "searched": "2026-12-21",
+  "board": {
+    "ats": "ukg",
+    "board": "recruiting2.ultipro.com/flo1013flfr/jobboard/acc64946-b33a-4b6e-b62d-bf9a497ef7b1"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current services, and no sale or shutdown is reported."

@@ -7,5 +7,9 @@
     "y-combinator",
     "initialized"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "lever",
+    "board": "Termius"
+  },
+  "searched": "2026-12-26"
 }

@@ -6,5 +6,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "paylocity",
+    "board": "a54ace5e-adaf-47f4-b60a-3255ecb52746"
+  },
+  "searched": "2026-12-26"
 }

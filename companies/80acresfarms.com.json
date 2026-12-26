@@ -5,5 +5,9 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "adp",
+    "board": "e3f7ddd0-3b05-44b2-8172-16d19c7f63cb/19000101_000001"
+  },
+  "searched": "2026-12-26"
 }

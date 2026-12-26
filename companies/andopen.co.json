@@ -5,7 +5,11 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "personio",
+    "board": "open"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and no sale of &Open is reported."

@@ -6,7 +6,11 @@
   "investors": [
     "obvious-ventures"
   ],
-  "searched": "2026-12-14",
+  "board": {
+    "ats": "jazzhr",
+    "board": "beamorganics"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "aliases": [

@@ -5,7 +5,11 @@
   "investors": [
     "contrary"
   ],
-  "searched": "2026-12-13",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/maev"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Maev launched on Amazon in June 2026 and released a fish-based food in July 2026."

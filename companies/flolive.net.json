@@ -6,5 +6,9 @@
   "investors": [
     "qualcomm-ventures"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "careers",
+    "board": "https://flolive.net/careers/"
+  },
+  "searched": "2026-12-26"
 }

@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.getontop.com/open-roles"
+  },
+  "searched": "2026-12-26"
 }

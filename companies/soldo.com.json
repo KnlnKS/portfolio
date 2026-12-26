@@ -7,5 +7,9 @@
     "battery-ventures",
     "accel"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "zoho",
+    "board": "soldo.zohorecruit.eu/jobs/Careers"
+  },
+  "searched": "2026-12-26"
 }

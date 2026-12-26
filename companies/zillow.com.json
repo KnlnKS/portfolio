@@ -3,7 +3,11 @@
   "investors": [
     "benchmark"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "workday",
+    "board": "zillow.wd5.myworkdayjobs.com/Zillow_Group_External"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "public",
     "why": "Trades as Z and ZG and filed a report with the SEC on 4 November 2026."

@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.elisity.com/careers"
+  },
+  "searched": "2026-12-26"
 }

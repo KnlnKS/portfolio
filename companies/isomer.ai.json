@@ -5,7 +5,11 @@
   "investors": [
     "emergence"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "careers",
+    "board": "https://isomer.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with its claims-risk product and a 2026 footer, and it names no buyer or parent."

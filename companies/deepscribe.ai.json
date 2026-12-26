@@ -5,7 +5,11 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-24",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/deepscribe"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

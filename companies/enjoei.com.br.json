@@ -6,5 +6,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "inhire",
+    "board": "enjoei"
+  },
+  "searched": "2026-12-26"
 }

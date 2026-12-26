@@ -6,5 +6,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "careers",
+    "board": "https://qizsecurity.com/careers/"
+  },
+  "searched": "2026-12-26"
 }

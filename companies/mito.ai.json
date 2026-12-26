@@ -5,7 +5,11 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "careers",
+    "board": "https://mito.ai/careers/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright and current product pages, and no sale or shutdown is reported."

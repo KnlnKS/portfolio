@@ -6,7 +6,11 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "pinpoint",
+    "board": "enablemedicine"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and it launched a spatial proteomics atlas with Akoya in April 2025."

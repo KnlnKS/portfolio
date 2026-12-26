@@ -6,5 +6,9 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "adp",
+    "board": "4216857b-b67f-4b35-bea7-b30f194f5496/19000101_000001"
+  },
+  "searched": "2026-12-26"
 }

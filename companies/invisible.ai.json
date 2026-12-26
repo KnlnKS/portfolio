@@ -5,7 +5,11 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.invisible.ai/careers/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current manufacturing vision products, and no sale or shutdown was found."

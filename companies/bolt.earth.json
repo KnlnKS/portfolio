@@ -6,5 +6,9 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "keka",
+    "board": "bolt"
+  },
+  "searched": "2026-12-26"
 }

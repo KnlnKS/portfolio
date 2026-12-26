@@ -5,7 +5,11 @@
   "investors": [
     "initialized"
   ],
-  "searched": "2026-12-13",
+  "board": {
+    "ats": "careers",
+    "board": "https://vibebio.com/careers/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright, now selling its VibeOne platform to biopharma."

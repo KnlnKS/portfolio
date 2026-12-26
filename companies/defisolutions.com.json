@@ -5,7 +5,11 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "adp",
+    "board": "f218e7f2-6ec8-49f7-9b36-b73b5a6c9007/19000101_000001"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

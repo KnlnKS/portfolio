@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.databahn.ai/careers"
+  },
+  "searched": "2026-12-26"
 }

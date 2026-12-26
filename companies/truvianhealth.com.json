@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "jazzhr",
+    "board": "truvianhealth"
+  },
+  "searched": "2026-12-26"
 }

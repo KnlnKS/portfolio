@@ -5,7 +5,11 @@
   "investors": [
     "khosla-ventures"
   ],
-  "searched": "2026-12-17",
+  "board": {
+    "ats": "adp",
+    "board": "d290c04e-0230-4cd9-8bf0-f116bfab1405/19000101_000003"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current brain-computer interface work and no sale or shutdown is reported."

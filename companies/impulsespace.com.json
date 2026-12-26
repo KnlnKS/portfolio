@@ -6,7 +6,11 @@
     "founders-fund",
     "lux-capital"
   ],
-  "searched": "2026-12-24",
+  "board": {
+    "ats": "pinpoint",
+    "board": "impulsespace"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current space transport missions, and no sale or shutdown is reported."

@@ -5,7 +5,11 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.ellis.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Ellis, an AI platform for private credit, emerged from stealth in July 2026 with a $10M seed led by First Round, and its site is live at ellis.ai."

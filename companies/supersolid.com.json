@@ -5,7 +5,11 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "careers",
+    "board": "https://supersolid.com/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live showing its games and no sale or shutdown is reported."

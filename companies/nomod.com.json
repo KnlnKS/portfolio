@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "careers",
+    "board": "https://nomod.com/en-ae/careers"
+  },
+  "searched": "2026-12-26"
 }

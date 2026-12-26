@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-12"
+  "board": {
+    "ats": "careers",
+    "board": "https://avantgardehealth.com/careers/"
+  },
+  "searched": "2026-12-26"
 }

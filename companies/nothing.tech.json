@@ -7,7 +7,11 @@
     "gv",
     "qualcomm-ventures"
   ],
-  "searched": "2026-12-13",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/nothing"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live selling current devices, and it remains private."

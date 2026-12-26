@@ -7,5 +7,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.trellistech.com/careers"
+  },
+  "searched": "2026-12-26"
 }

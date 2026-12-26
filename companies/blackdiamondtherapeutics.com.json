@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-21"
+  "board": {
+    "ats": "paylocity",
+    "board": "415a1581-f909-4dda-8c2d-531a947e6b2d"
+  },
+  "searched": "2026-12-26"
 }

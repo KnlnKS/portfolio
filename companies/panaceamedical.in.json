@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.panaceamedical.in/join-us/"
+  },
+  "searched": "2026-12-26"
 }

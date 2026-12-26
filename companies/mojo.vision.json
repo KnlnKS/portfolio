@@ -7,7 +7,11 @@
     "8vc",
     "nea"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.mojo.vision/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current micro-LED display pages, and no sale or shutdown is reported."

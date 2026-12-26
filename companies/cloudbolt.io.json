@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "paylocity",
+    "board": "b2ce6674-32ef-49aa-a47a-61ed07d6690b"
+  },
+  "searched": "2026-12-26"
 }

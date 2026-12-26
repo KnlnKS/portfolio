@@ -5,7 +5,11 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-24",
+  "board": {
+    "ats": "careers",
+    "board": "https://oxide.computer/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with blog posts through December 2026 and carries no notice of a sale or shutdown."

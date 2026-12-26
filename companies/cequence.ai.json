@@ -5,7 +5,11 @@
   "investors": [
     "menlo-ventures"
   ],
-  "searched": "2026-12-21",
+  "board": {
+    "ats": "paylocity",
+    "board": "83e6aeca-9d43-4e7f-9a79-d1da7020ce08"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site shows a 2026 copyright and June 2026 coverage reports a record quarter, with no acquisition found."

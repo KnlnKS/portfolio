@@ -9,5 +9,9 @@
     "crv",
     "tiger-global"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "careers",
+    "board": "https://careers.factorial.com/"
+  },
+  "searched": "2026-12-26"
 }

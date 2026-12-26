@@ -6,5 +6,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "zoho",
+    "board": "cancapital.zohorecruit.com/jobs/Careers"
+  },
+  "searched": "2026-12-26"
 }

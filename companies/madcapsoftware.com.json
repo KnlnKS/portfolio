@@ -7,5 +7,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.madcapsoftware.com/company/careers/"
+  },
+  "searched": "2026-12-26"
 }

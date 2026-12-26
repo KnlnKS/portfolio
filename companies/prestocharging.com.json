@@ -7,5 +7,9 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.prestocharging.com/careers"
+  },
+  "searched": "2026-12-26"
 }

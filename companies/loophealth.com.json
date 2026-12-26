@@ -8,5 +8,9 @@
     "general-catalyst",
     "y-combinator"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "keka",
+    "board": "loop"
+  },
+  "searched": "2026-12-26"
 }

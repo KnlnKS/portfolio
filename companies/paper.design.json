@@ -8,5 +8,9 @@
     "accel",
     "iconiq"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "careers",
+    "board": "https://paper.design/careers"
+  },
+  "searched": "2026-12-26"
 }

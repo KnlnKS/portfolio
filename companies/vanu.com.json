@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.vanu.com/about/careers/us-opportunities/"
+  },
+  "searched": "2026-12-26"
 }

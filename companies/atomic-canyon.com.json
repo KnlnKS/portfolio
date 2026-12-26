@@ -5,7 +5,11 @@
   "investors": [
     "nventures"
   ],
-  "searched": "2026-12-23",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.atomic-canyon.com/careers/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current nuclear AI products, and no sale or shutdown is reported."

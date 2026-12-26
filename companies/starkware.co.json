@@ -10,5 +10,9 @@
     "dragonfly",
     "paradigm"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "careers",
+    "board": "https://starkware.co/careers/"
+  },
+  "searched": "2026-12-26"
 }

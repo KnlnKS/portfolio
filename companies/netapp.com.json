@@ -6,5 +6,9 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "careers",
+    "board": "https://careers.netapp.com/saved-jobs"
+  },
+  "searched": "2026-12-26"
 }

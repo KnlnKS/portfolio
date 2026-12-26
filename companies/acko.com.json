@@ -8,5 +8,9 @@
     "accel",
     "general-atlantic"
   ],
-  "searched": "2026-12-21"
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/acko"
+  },
+  "searched": "2026-12-26"
 }

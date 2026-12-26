@@ -6,7 +6,11 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.getnoded.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "aliases": [
       "noded.so"

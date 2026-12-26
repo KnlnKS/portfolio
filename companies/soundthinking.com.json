@@ -7,7 +7,11 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "hosted",
+    "board": "app.trinethire.com/companies/32876-soundthinking-inc/jobs"
+  },
+  "searched": "2026-12-26",
   "override": {
     "name": "SoundThinking",
     "status": "private",

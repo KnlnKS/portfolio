@@ -5,7 +5,11 @@
   "investors": [
     "south-park-commons"
   ],
-  "searched": "2026-12-21",
+  "board": {
+    "ats": "careers",
+    "board": "https://cadel.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."

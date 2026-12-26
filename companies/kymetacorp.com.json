@@ -5,7 +5,11 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "jobvite",
+    "board": "kymetacorp"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "aliases": [

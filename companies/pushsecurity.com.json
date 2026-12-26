@@ -6,7 +6,11 @@
     "gv",
     "redpoint"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/push-security"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

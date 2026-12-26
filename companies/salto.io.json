@@ -8,7 +8,11 @@
     "salesforce-ventures",
     "accel"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.salto.io/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "status": "private",
     "why": "No sale found; Salto's site is live in 2026, checked on 2026-12-16."

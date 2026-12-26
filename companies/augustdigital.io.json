@@ -6,7 +6,11 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "gem",
+    "board": "augustdigital"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 footer, it raised a Series A led by Dragonfly in 2025, and no sale or shutdown was found."

@@ -6,5 +6,9 @@
   "investors": [
     "crv"
   ],
-  "searched": "2026-12-20"
+  "board": {
+    "ats": "lever",
+    "board": "kapwing"
+  },
+  "searched": "2026-12-26"
 }

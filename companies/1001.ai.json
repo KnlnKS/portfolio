@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-12"
+  "board": {
+    "ats": "careers",
+    "board": "https://careers.1001.ai/"
+  },
+  "searched": "2026-12-26"
 }

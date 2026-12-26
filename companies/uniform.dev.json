@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.uniform.dev/careers"
+  },
+  "searched": "2026-12-26"
 }

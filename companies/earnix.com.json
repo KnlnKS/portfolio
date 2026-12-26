@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "careers",
+    "board": "https://earnix.com/our-story/careers/"
+  },
+  "searched": "2026-12-26"
 }

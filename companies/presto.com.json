@@ -6,7 +6,11 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "manatal",
+    "board": "presto-phoenix-inc"
+  },
+  "searched": "2026-12-26",
   "override": {
     "status": "private",
     "why": "Presto still operates, selling a voice-AI drive-thru product under the name Presto Phoenix Inc., and announced a $10 million private funding round on 28 September 2026; it is no longer a listed company."
