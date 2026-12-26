@@ -182,6 +182,18 @@ describe("findBoards", () => {
     ]);
   });
 
+  it("reads JazzHR's and Jobvite's hosted pages, not their own", () => {
+    expect(
+      boards(`
+        <a href="https://acme.applytojob.com/apply/BlyfTc8gcT/Analyst">Role</a>
+        <a href="https://app.applytojob.com/login">Sign in</a>
+        <a href="https://jobs.jobvite.com/careers/nlight/jobs?error=404">Careers</a>
+        <a href="https://jobs.jobvite.com/egnyte/job/oV43Afwm">Role</a>
+        <a href="https://jobs.jobvite.com/support/job-seeker-support">Help</a>
+      `)
+    ).toStrictEqual(["jazzhr:acme", "jobvite:nlight", "jobvite:egnyte"]);
+  });
+
   it("reads the board Gem's embed names, not the script that embeds it", () => {
     expect(
       boards(`

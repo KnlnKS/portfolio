@@ -27,6 +27,8 @@ export const Ats = Schema.Literals([
   "smartrecruiters",
   "deel",
   "hibob",
+  "jazzhr",
+  "jobvite",
   "leapsome",
   "recruitee",
   "teamtailor",
