@@ -63,16 +63,14 @@ export class Store extends Context.Service<
 }
 
 const LOOKUPS_AT_ONCE = 6;
+const REREAD_AFTER_DAYS = 30;
 
 export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   name: string,
   keys: readonly string[],
   schema: Schema.Codec<A, unknown>,
   lookup: (key: string) => Effect.Effect<A | undefined, SourceError, R>,
-  {
-    concurrency = LOOKUPS_AT_ONCE,
-    keepFor = Infinity,
-  }: { readonly concurrency?: number; readonly keepFor?: number } = {}
+  concurrency = LOOKUPS_AT_ONCE
 ) {
   const store = yield* Store;
   const today = epochDay(DateTime.toEpochMillis(yield* DateTime.now));
@@ -84,9 +82,9 @@ export const remembered = Effect.fn("remembered")(function* remembered<A, R>(
   const known = new Map(Object.entries((yield* store.read(file, Known)) ?? {}));
   const readOn = (key: string) => known.get(key)?.read ?? today;
   const stale = keys
-    .filter((key) => today - readOn(key) >= keepFor)
+    .filter((key) => today - readOn(key) >= REREAD_AFTER_DAYS)
     .toSorted((a, b) => readOn(a) - readOn(b) || a.localeCompare(b))
-    .slice(0, Math.ceil(keys.length / keepFor));
+    .slice(0, Math.ceil(keys.length / REREAD_AFTER_DAYS));
   const unknown = [...keys.filter((key) => !known.has(key)), ...stale];
   const looked = yield* Effect.forEach(
     unknown,

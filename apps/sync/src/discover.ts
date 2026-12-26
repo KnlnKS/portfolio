@@ -32,7 +32,6 @@ import { domainOf } from "./url.ts";
 import type { PortfolioCompany, VcConnector } from "./vc/connector.ts";
 
 const PROGRESS_EVERY = 500;
-const HOMEPAGE_DAYS = 30;
 
 const recordedFor = (
   slug: string,
@@ -109,7 +108,7 @@ const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
     listed.map(({ domain }) => domain),
     Homepage,
     homepage,
-    { concurrency: COMPANIES_AT_ONCE, keepFor: HOMEPAGE_DAYS }
+    COMPANIES_AT_ONCE
   );
   const moves = new Map(
     listed.flatMap((company): [string, string][] => {
