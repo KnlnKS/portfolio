@@ -7,6 +7,7 @@ import { locatedAt, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const FEED_NAMESPACE = "https://teamtailor.com/locations";
+const MOST_JOBS = 1000;
 const NOT_COMPANIES = new Set(["api", "app", "assets", "career", "tt", "www"]);
 const WORKPLACES: Readonly<Record<string, Workplace>> = {
   fully: "remote",
@@ -68,7 +69,7 @@ export const teamtailor: AtsConnector = {
       : []),
   ],
   postings: Effect.fnUntraced(function* postings(board) {
-    const url = `https://${board}/jobs.rss`;
+    const url = `https://${board}/jobs.rss?per_page=${MOST_JOBS}`;
     const xml = yield* fetchText(url);
     if (!xml.includes(FEED_NAMESPACE)) {
       return yield* missing(url, "Nothing here: it is no Teamtailor feed");
