@@ -14,5 +14,9 @@
     "board": "groupon"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "name": "Groupon",
+    "why": "An investor lists it by its legal name; its site and its job postings say \"Groupon\"."
+  }
 }

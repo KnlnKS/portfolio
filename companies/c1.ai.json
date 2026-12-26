@@ -8,6 +8,7 @@
     "felicis"
   ],
   "override": {
+    "name": "C1",
     "board": {
       "ats": "ashby",
       "board": "c1"
