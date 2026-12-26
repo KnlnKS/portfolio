@@ -4,13 +4,7 @@ import { Schema } from "effect";
 
 import { unaddressed } from "../src/ats/connector.ts";
 import type { Posting } from "../src/ats/connector.ts";
-import {
-  isPlaceholder,
-  locatedBy,
-  newestOfEach,
-  placed,
-  prepare,
-} from "../src/normalize.ts";
+import { locatedBy, newestOfEach, placed, prepare } from "../src/normalize.ts";
 
 const posted = (posting: Partial<Posting>): Posting => ({
   department: "",
@@ -46,32 +40,6 @@ const teamed = (team?: string) =>
 const PERTH = ["Oceania", "Australia", "Western Australia", "Perth, Australia"];
 const KOLKATA = ["Asia", "India", "West Bengal", "Kolkata, India"];
 const PORTLAND = ["North America", "United States", "Oregon", "Portland, OR"];
-
-describe("isPlaceholder", () => {
-  it("knows a posting that only stands in for one, and no job named after testing or samples", () => {
-    expect(
-      [
-        "Sample Job",
-        "test",
-        " Dummy  Posting ",
-        "Placeholder",
-        "Sales Associate (Template)",
-        "India Job Template",
-        "Default TemplateWire Engineer",
-      ].every(isPlaceholder)
-    ).toBe(true);
-    expect(
-      [
-        "Test Engineer",
-        "Product Specialist, Models & Templates",
-        "Sample Coordinator",
-        "Job Sample",
-        "General Application",
-        "<insert your dream job here>",
-      ].some(isPlaceholder)
-    ).toBe(false);
-  });
-});
 
 describe("locatedBy", () => {
   it("places a posting in the country its description hires in only when its locations name no place, and never as countrywide for it", () => {
@@ -156,6 +124,17 @@ describe("locatedBy its title", () => {
 });
 
 describe("normalize", () => {
+  it("takes off a title what the board added in copying the posting", () => {
+    expect(
+      ["Copy of Copy Lead", "Copy Lead (copy)", "Copy Lead"].map(
+        (title) => normalized({ title })?.title
+      )
+    ).toStrictEqual(["Copy Lead", "Copy Lead", "Copy Lead"]);
+    expect(normalized({ title: "Director, Brand (Copy)" })?.title).toBe(
+      "Director, Brand (Copy)"
+    );
+  });
+
   it("dates a posting only by what its board says, and never after now", () => {
     expect(
       [undefined, "not a date", "1970-01-01T05:00:00Z", 1e12].map(

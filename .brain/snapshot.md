@@ -52,9 +52,9 @@
 - A designer of chips, boards, harnesses, pipes or plants is an engineer, and one of courses belongs with people: 160 of 2,368 design jobs. In a department's name, design behind another team ("Engineering, Product, and Design") says nothing.
 - A legal engineer (139, mostly Harvey's and Legora's) sets a law firm up with software, as a forward-deployed engineer does, and is sales with them: 70 of them are filed under go to market.
 - Two words together often mean another function than either alone: "business developer" is sales, "engineering technician" a trade, "research nurse" clinical, "tax compliance" finance. Reading such pairs first moved about 330 jobs, and titles in Spanish, Portuguese and French with other missing words named 200 more (December 2026).
-- The 1,655 still without one, of 130,374, are mostly a bare rank ("Director", "Senior Manager"), coaching and teaching, or a call for anyone (December 2026).
+- The 1,655 still without one, of 130,374, are mostly a bare rank ("Director", "Senior Manager"), coaching and teaching, or a product's name (December 2026).
 - Forward-deployed engineers are sales by choice: boards file about half under engineering or product and 9% under sales.
-- Talent pools and open applications (813 at 568 companies) are kept, as "general", whatever team they name.
+- Talent pools, open applications and test postings are not openings, so the sync drops them by title: 1,049 at 695 companies. "Evergreen" and "waitlist" postings hire, so they stay (December 2026).
 
 ## Levels (`level.ts`)
 

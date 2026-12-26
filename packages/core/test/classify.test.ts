@@ -122,24 +122,6 @@ describe("classifyFunction", () => {
   });
 
   it.each([
-    "Talent Pool",
-    "Engineering Talent Community",
-    "Software Engineer - Open Application",
-    "Sales Development Representative (Future Opportunities)",
-    "Future Engineering Opportunities",
-    "General Interest Form",
-    "Don’t See Your Role?",
-    "Didn't find your dream position ?!",
-    "Not seeing a role that fits you?",
-    "Expression of Interest: Sales Representative",
-    "Join our team!",
-    "Banco de Talentos | Estágio",
-    "Initiativbewerbung (m/w/d)",
-  ])("reads %s as an open call, whatever its department", (title) => {
-    expect(classifyFunction(title, "Engineering")).toBe("general");
-  });
-
-  it.each([
     ["Release Manager", "Release & Compliance", "engineering"],
     ["Senior Proposal Specialist", "Government Affairs", "sales"],
     ["Manager, Proposals and Capture", "Legal and Business Affairs", "sales"],
@@ -199,9 +181,6 @@ describe("classifyFunction", () => {
   });
 
   it.each([
-    ["All Future Mission Assignments - Propulsion", "general"],
-    ["We always look for great people!", "general"],
-    ["쿠팡 인재풀 등록 (CS/CX 분야)", "general"],
     ["Field Activation Specialist, HIV Prevention - Boston", "sales"],
     ["Mortgage Loan Officer", "sales"],
     ["Director, Solutions Consulting", "sales"],

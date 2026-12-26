@@ -3,30 +3,6 @@ import type { JobFunction, Workplace } from "./domain.ts";
 
 type Rules = readonly (readonly [JobFunction, RegExp])[];
 
-const OPEN_CALLS: Rules = [
-  ["general", /^(?:join\b|open (?:position|role)s?$)/u],
-  [
-    "general",
-    /(?<!\b(?:of|director,|manager,) )\btalent (?:communit(?:y|ies)|network|pipeline|pool)\b(?! (?:manage|lead))/u,
-  ],
-  [
-    "general",
-    /\b(?:general|open|speculative|spontaneous|unsolicited) applications?\b|\bgeneral (?:consideration|inquir(?:y|ies)|interest|opportunit(?:y|ies)|roles|submissions?)\b/u,
-  ],
-  [
-    "general",
-    /\bfuture (?:[\w-]+ ){0,2}(?:considerations?|openings?|opportunit(?:y|ies)|positions?|roles?)\b/u,
-  ],
-  [
-    "general",
-    /\b(?:can|did|do)n?['’]?t (?:find|see)\b|\bnot seeing\b|\bdream job\b|\bin touch\b|\b(?:expressions? of|express your|register your) interest\b/u,
-  ],
-  [
-    "general",
-    /\bbancos? de talentos\b|\binitiativbewerbung\b|\bcandidature spontanée/u,
-  ],
-];
-
 const COMPOUNDS: Rules = [
   [
     "clinical",
@@ -207,10 +183,6 @@ const LAST_RESORTS: Rules = [
 
 const WITHOUT_A_DEPARTMENT: Rules = [
   [
-    "general",
-    /\b(?:(?:create|build) your (?:own )?role|create your own|pitch us|wildcard|opportunistic|speculative|future mission assignments|stay on our radar|always look(?:ing)? for)\b|인재풀|オープンポジション/u,
-  ],
-  [
     "sales",
     /\b(?:(?:therapeutic|rare disease|oncology|prevention|field activation) specialist|(?:loan|mortgage) (?:officer|originator|broker)s?|(?:solutions?|value|domain) consult(?:ing|ants?)|solutions architects)\b/u,
   ],
@@ -388,7 +360,6 @@ export const classifyFunction = (
   );
   const inTeams = (rules: Rules) => teams.map((team) => [team, rules] as const);
   const readings: readonly (readonly [string, Rules])[] = [
-    [lower, OPEN_CALLS],
     [lead, TITLE_RULES],
     [lower, TITLE_RULES],
     [lower, LAST_RESORTS],

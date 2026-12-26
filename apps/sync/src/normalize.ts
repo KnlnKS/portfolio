@@ -19,12 +19,7 @@ import { plainText } from "./description.ts";
 import { casually, salaryOf } from "./pay.ts";
 import type { Located } from "./places.ts";
 
-const PLACEHOLDER =
-  /^(?:(?:sample|test|dummy|placeholder|example|template)(?: (?:job|posting|position|role|opening))?$|default template)|\bjob template$|\(template\)$/iu;
-
-export const isPlaceholder = (title: string) =>
-  PLACEHOLDER.test(oneLine(title));
-
+const COPIED = /^Copy of | \(copy\)$/gu;
 const SEAT =
   /\b(?:[Rr]elocat\w+ to|[Bb]ased in)(?: the)? (\p{Lu}[^()–,;|]*)|(?:[(|–]| -) ?(\p{Lu}[^()–,;|]*?)[ ‑-][Bb]ased\b/u;
 
@@ -79,7 +74,7 @@ export const prepare = (
   const read = postings.map((posting) => ({
     description: plainText(posting.description),
     posting,
-    title: oneLine(posting.title),
+    title: oneLine(posting.title).replaceAll(COPIED, ""),
   }));
   return Array.zipWith(
     read,

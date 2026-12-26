@@ -6,13 +6,8 @@ import { settleClaims } from "./claims.ts";
 import { geography } from "./geonames.ts";
 import { failIfDown, openBoards } from "./last-read.ts";
 import { logosOf } from "./logos.ts";
-import {
-  isPlaceholder,
-  locatedBy,
-  newestOfEach,
-  placed,
-  prepare,
-} from "./normalize.ts";
+import { locatedBy, newestOfEach, placed, prepare } from "./normalize.ts";
+import { isOpening } from "./openings.ts";
 import { locator } from "./places.ts";
 import { Records, addressed, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
@@ -67,8 +62,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         board === null
           ? []
           : (yield* boards.read(company.name, board)).filter(
-              ({ department, title }) =>
-                owns(department) && !isPlaceholder(title)
+              ({ department, title }) => owns(department) && isOpening(title)
             );
       return {
         board,
