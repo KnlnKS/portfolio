@@ -80,7 +80,7 @@ export const teamtailor: AtsConnector = {
       description: item.description,
       id: item.id,
       locations: item.locations.map(({ city, country }) =>
-        locatedAt(city, country)
+        locatedAt(city, undefined, country)
       ),
       pay: [],
       postedAt: item.postedAt,

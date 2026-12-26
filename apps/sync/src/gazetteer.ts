@@ -109,6 +109,8 @@ const STATE_CODES: Readonly<Record<string, string>> = {
   "CA.14": "NU",
 };
 
+const A_COUNTRY_BEFORE_A_PROVINCE = new Set(["CA.05", "CA.09", "CA.11"]);
+
 const RENAMED: Readonly<Record<string, string>> = {
   "New York City": "New York",
 };
@@ -274,7 +276,8 @@ const addStates = (
       }
       const abbreviation = american ? short : STATE_CODES[key];
       if (abbreviation) {
-        add(codes, abbreviation, state, code === "AU" ? "own" : "favourite");
+        const first = code !== "AU" && !A_COUNTRY_BEFORE_A_PROVINCE.has(key);
+        add(codes, abbreviation, state, first ? "favourite" : "own");
       }
     }
   }

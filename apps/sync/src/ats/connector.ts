@@ -68,11 +68,19 @@ export const unaddressed = (name: string): Location => ({ address: "", name });
 export const placeName = (...parts: readonly (string | undefined)[]) =>
   Arr.dedupe(parts.flatMap((part) => part || [])).join(", ");
 
+const COUNTRY_CODE = /^[A-Z]{2}$/u;
+
 export const locatedAt = (
-  ...parts: readonly (string | undefined)[]
+  city: string | undefined,
+  region: string | undefined,
+  country: string | undefined
 ): Location => {
-  const name = placeName(...parts);
-  return { address: name, name };
+  const name = placeName(city, region, country);
+  if (!country || !COUNTRY_CODE.test(country)) {
+    return { address: name, name };
+  }
+  const said = city || region ? name : "";
+  return { address: said, country, name: said };
 };
 
 export const Pay = Schema.Struct({

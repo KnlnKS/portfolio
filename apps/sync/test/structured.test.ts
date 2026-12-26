@@ -14,6 +14,9 @@ const read = (posting: object) => {
 
 const job = (title: string) => ({ "@type": "JobPosting", title });
 
+const placed = (address: object) =>
+  read({ jobLocation: { address } }).locations;
+
 const names = (jobLocation: unknown) =>
   read({ jobLocation }).locations.map(({ name }) => name);
 
@@ -66,6 +69,17 @@ describe("stated", () => {
     expect(names([berlin, { address: "Remote, US" }])).toStrictEqual([
       "Berlin, Germany",
       "Remote, US",
+    ]);
+  });
+
+  it("keeps a country's code apart from the name, and is not named by a code alone", () => {
+    expect(
+      placed({ addressCountry: "IL", addressLocality: "Haifa" })
+    ).toStrictEqual([
+      { address: "Haifa, IL", country: "IL", name: "Haifa, IL" },
+    ]);
+    expect(placed({ addressCountry: "IL" })).toStrictEqual([
+      { address: "", country: "IL", name: "" },
     ]);
   });
 

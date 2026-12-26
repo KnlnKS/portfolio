@@ -24,6 +24,8 @@ const Jobs = Schema.Array(
   })
 );
 
+const INDIA = "IN";
+
 export const keka: AtsConnector = {
   ats: "keka",
   find: companiesAt(String.raw`keka\.com`),
@@ -40,7 +42,7 @@ export const keka: AtsConnector = {
           id: String(job.id),
           locations: (job.jobLocations ?? []).map(
             ({ city, countryName, name, state }) =>
-              locatedAt(city ?? name, state, countryName)
+              locatedAt(city ?? name, state, countryName ?? INDIA)
           ),
           pay: [],
           postedAt: job.publishedOn,

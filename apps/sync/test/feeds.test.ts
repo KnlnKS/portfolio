@@ -64,6 +64,14 @@ describe("adp", () => {
             nameCode: { shortName: "HQ, Solon, OH, US" },
           },
           { nameCode: { shortName: "Remote US" } },
+          { nameCode: { shortName: "Mumbai, IN" } },
+          { nameCode: { shortName: "US" } },
+          {
+            address: {
+              cityName: "Oakland",
+              countrySubdivisionLevel1: { codeValue: "CA" },
+            },
+          },
         ],
         requisitionTitle: "Printer",
       };
@@ -81,8 +89,11 @@ describe("adp", () => {
       expect(job).toMatchObject({
         description: "<p>Print</p>",
         locations: [
-          { address: "Solon, OH", name: "HQ, Solon, OH, US" },
+          { address: "Solon, OH", country: "US", name: "HQ, Solon, OH, US" },
           { address: "", name: "Remote US" },
+          { address: "", country: "IN", name: "Mumbai, IN" },
+          { address: "", country: "US", name: "" },
+          { address: "Oakland, CA", name: "Oakland, CA" },
         ],
         pay: [{ currency: "USD", kind: "hourly" }],
         url: "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c1&ccId=9_2&lang=en_US&jobId=599",
@@ -338,6 +349,31 @@ describe("ukg", () => {
       );
       expect(jobs).toMatchObject([
         { description: "Build (fast);", locations: [{ name: "Field" }] },
+      ]);
+    })
+  );
+});
+
+describe("keka", () => {
+  it.effect(
+    "takes a place that names no country to be in India",
+    Effect.fnUntraced(function* india() {
+      const jobs = yield* reading(keka, "acme", () => [
+        {
+          id: 7,
+          jobLocations: [
+            { city: "Bhopal", state: "MP" },
+            { city: "Leeds", countryName: "United Kingdom" },
+          ],
+          title: "Engineer",
+        },
+      ]);
+      expect(jobs[0]?.locations).toStrictEqual([
+        { address: "Bhopal, MP, IN", country: "IN", name: "Bhopal, MP, IN" },
+        {
+          address: "Leeds, United Kingdom",
+          name: "Leeds, United Kingdom",
+        },
       ]);
     })
   );

@@ -103,6 +103,7 @@ const geography: Geography = {
     ["CA.08", "Ontario", "Ontario"],
     ["CA.01", "Alberta", "Alberta"],
     ["CA.02", "British Columbia", "British Columbia"],
+    ["CA.05", "Newfoundland and Labrador", "Newfoundland and Labrador"],
     ["IN.19", "Karnataka", "Karnataka"],
     ["DE.16", "State of Berlin", "State of Berlin"],
     ["DE.02", "Bavaria", "Bavaria"],
@@ -621,8 +622,15 @@ describe("locator", () => {
       "Bengaluru, India",
     ]);
     expect(inCountry("Boston Tower", "IN")).toStrictEqual(["India"]);
+    expect(inCountry("El Salvador", "MX")).toStrictEqual(["Mexico"]);
+    expect(
+      lastOf(onBoard([{ address: "London", country: "CA", name: "HQ" }]))
+    ).toStrictEqual(["London, Canada"]);
     expect(inCountry("Toronto, TX", "US")).toStrictEqual(["Toronto, TX"]);
     expect(inCountry("Europe", "DE")).toStrictEqual(["Europe"]);
+    expect(inCountry("Berlin, DE", "DE")).toStrictEqual(["Berlin, Germany"]);
+    expect(inCountry("Toronto, CA", "CA")).toStrictEqual(["Toronto, Canada"]);
+    expect(inCountry("Rome, Italy", "GB")).toStrictEqual(["Rome, Italy"]);
     expect(
       onBoard([{ address: "", country: "IN", name: "India, Boston" }])
         .countrywide
@@ -649,6 +657,12 @@ describe("locator", () => {
     expect(labels("Boston, USA Norwalk, NY")).toContain("Norwalk, NY");
     expect(labels("Berlin Norwalk, NY")).not.toContain("Norwalk, NY");
     expect(labels("USA, NY")).toStrictEqual(["New York"]);
+  });
+
+  it("reads a code two countries use as the country's before the Canadian province's", () => {
+    expect(labels("Amsterdam, NL")).toStrictEqual(["Amsterdam, Netherlands"]);
+    expect(labels("NL")).toStrictEqual(["Netherlands"]);
+    expect(labels("Remote, AB")).toStrictEqual(["Alberta, Canada"]);
   });
 
   it("reads the codes of Australia's states where Australia is named, and only there", () => {

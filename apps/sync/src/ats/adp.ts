@@ -59,6 +59,8 @@ const centerOf = (board: string) => {
   return `cid=${client}&ccId=${center}&lang=en_US`;
 };
 
+const ENDS_IN_ITS_COUNTRY = /(?:^|, )([A-Z]{2})$/u;
+
 export const adp: AtsConnector = {
   ats: "adp",
   find: (html) =>
@@ -105,7 +107,13 @@ export const adp: AtsConnector = {
               address?.cityName,
               address?.countrySubdivisionLevel1?.codeValue
             );
-            return { address: place, name: nameCode?.shortName ?? place };
+            const name = nameCode?.shortName?.trim() ?? "";
+            const country = ENDS_IN_ITS_COUNTRY.exec(name)?.[1];
+            return {
+              address: place,
+              ...(country && { country }),
+              name: name === country ? "" : name || place,
+            };
           }
         ),
         pay: annual(

@@ -415,6 +415,11 @@ const best = (
 const isCountry = (readings: readonly Reading[] | undefined) =>
   readings?.some(({ area }) => area.kind === "country") ?? false;
 
+const namesACountry = (
+  words: readonly string[],
+  { at, length, readings }: Span
+) => isCountry(readings) && !(length === 1 && CODE.test(words[at] ?? ""));
+
 const asCountries = (spans: readonly Span[]): readonly Span[] =>
   spans.length >= FEWEST_COUNTRIES_IN_A_LIST &&
   spans.every(({ readings }) => isCountry(readings))
@@ -425,29 +430,34 @@ const asCountries = (spans: readonly Span[]): readonly Span[] =>
     : spans;
 
 const inCountry = (
+  words: readonly string[],
   spans: readonly Span[],
   country: Area | undefined
-): readonly Span[] =>
-  country
+): readonly Span[] => {
+  if (!country) {
+    return spans;
+  }
+  const inside = spans.map((span) => ({
+    ...span,
+    readings: span.readings.filter(
+      ({ area }) =>
+        area === country || within(area, country) || within(country, area)
+    ),
+  }));
+  const namesAnother = spans.some(
+    (span, at) =>
+      inside[at]?.readings.length === 0 && namesACountry(words, span)
+  );
+  return namesAnother
     ? spans
-        .map((span) => ({
-          ...span,
-          readings: span.readings.filter(
-            ({ area }) =>
-              area === country || within(area, country) || within(country, area)
-          ),
-        }))
-        .filter(({ readings }) => readings.length > 0)
-    : spans;
+    : inside.filter(({ readings }) => readings.length > 0);
+};
 
 const inNamedCountry = (
   words: readonly string[],
   spans: readonly Span[]
 ): readonly Span[] => {
-  const [named, ...others] = spans.filter(
-    ({ at, length, readings }) =>
-      isCountry(readings) && !(length === 1 && CODE.test(words[at] ?? ""))
-  );
+  const [named, ...others] = spans.filter((span) => namesACountry(words, span));
   const country = named?.readings.find(({ area }) => area.kind === "country");
   if (!country || others.length > 0) {
     return spans;
@@ -483,8 +493,6 @@ interface Given {
   readonly country: Area | undefined;
 }
 
-const UNGIVEN: Given = { address: [], country: undefined };
-
 const resolvePiece = (
   index: Gazetteer,
   piece: string,
@@ -494,7 +502,7 @@ const resolvePiece = (
   const phrase = phraseOf(piece);
   const { words } = phrase;
   const { spans, unknown } = spansOf(index, phrase);
-  const there = inNamedCountry(words, inCountry(spans, country));
+  const there = inNamedCountry(words, inCountry(words, spans, country));
   const starts = new Set(there.map(({ at }) => at));
   const unread = new Set([
     ...unknown,
@@ -616,8 +624,10 @@ export const locator = (geography: Geography) => {
       country = "",
       name,
     }: Location): readonly Resolved[] => {
-      const at = namedIn(address, UNGIVEN).map(({ area }) => area);
       const nation = countryCoded(index, country);
+      const at = namedIn(address, { address: [], country: nation }).map(
+        ({ area }) => area
+      );
       const named = namedIn(separated(index, name), {
         address: at,
         country: nation,
