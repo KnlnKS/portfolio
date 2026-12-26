@@ -1,6 +1,6 @@
 import { Effect, Schema } from "effect";
 
-import { fetchJson, isUnreadable, maybe, missing } from "../http.ts";
+import { fetchText, maybe, missing, parseJson } from "../http.ts";
 import { companiesAt, locatedAt } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
@@ -31,10 +31,13 @@ export const keka: AtsConnector = {
   find: companiesAt(String.raw`keka\.com`),
   postings: (board) => {
     const site = `https://${board}.keka.com/careers`;
-    return fetchJson(`${site}/api/jobs/default/active`, Jobs).pipe(
-      Effect.catchIf(isUnreadable, () =>
-        Effect.fail(missing(site, "No such company"))
+    const url = `${site}/api/jobs/default/active`;
+    return fetchText(url).pipe(
+      Effect.filterOrFail(
+        (text) => !text.startsWith("<"),
+        () => missing(site, "No such company")
       ),
+      Effect.flatMap(parseJson(url, Jobs)),
       Effect.map((jobs) =>
         jobs.map((job) => ({
           department: job.departmentName ?? "",

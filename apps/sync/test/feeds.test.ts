@@ -379,6 +379,18 @@ describe("keka", () => {
   );
 });
 
+describe("a board it cannot read", () => {
+  it.effect(
+    "is not taken for a missing one",
+    Effect.fnUntraced(function* changed() {
+      const failure = yield* Effect.flip(
+        reading(keka, "acme", () => [{ id: 1, title: null }])
+      );
+      expect(isMissing(failure)).toBe(false);
+    })
+  );
+});
+
 describe("an unknown company", () => {
   it.effect.each([
     ["keka", keka, () => new Response("<!DOCTYPE html>")],
