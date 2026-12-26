@@ -47,6 +47,8 @@ const DENVER: Place = [
   "Denver, CO",
 ];
 const UNITED_STATES: Place = ["North America", "United States"];
+const FLORIDA = [...UNITED_STATES, "Florida"];
+const TEXAS = [...UNITED_STATES, "Texas"];
 
 const flat = (max: number, currency = "USD"): Salary => ({
   currency,
@@ -189,6 +191,22 @@ describe("salaryOf", () => {
       )
     ).toBe("$120–180k");
   });
+
+  it.each([
+    ["Malmö", "Malm", ["Europe", "Sweden", "", "Malmö"]],
+    ["ADK (Complexe", "Complex", ["Africa", "Mali", "", "ADK (Complexe"]],
+    ["St Petersburg", "St Paul", [...FLORIDA, "St. Petersburg, FL"]],
+    ["Allen", "McAllen", [...TEXAS, "Allen, TX"]],
+    ["Allen", "Allentown", [...TEXAS, "Allen, TX"]],
+    ["TX, FL", "CO", [...TEXAS, "Allen, TX"]],
+    ["NYC", "SF", NEW_YORK],
+  ])(
+    "takes the range for %j over the one for %j in %j",
+    (here, other, place) => {
+      const pay = [labelled(other, 80, 90), labelled(here, 50, 60)];
+      expect(shownAt(pay, [place])).toBe("$50–60k");
+    }
+  );
 
   it("shows base pay where a board also states what bonuses or equity bring it to", () => {
     const base = labelled("Base Salary", 130, 160);

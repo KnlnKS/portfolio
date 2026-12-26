@@ -50,13 +50,13 @@ const DESCRIBED_CASUAL = new RegExp(
 );
 const ELSEWHERE =
   /\b(?:ex|except|excluding|non|not in|other|outside(?: of)?)\b[^);]*/giu;
-const ALSO_CALLED: Readonly<Record<string, string>> = {
-  "Los Angeles, CA": "LA",
-  "New York, NY": "NYC|NY",
-  "San Francisco, CA": "SF|Bay Area",
-  "United Kingdom": "UK",
-  "United States": "US|USA",
-  "Washington, DC": "DC",
+const ALSO_CALLED: Readonly<Record<string, readonly string[]>> = {
+  "Los Angeles, CA": ["LA"],
+  "New York, NY": ["NYC", "NY"],
+  "San Francisco, CA": ["SF", "Bay Area"],
+  "United Kingdom": ["UK"],
+  "United States": ["US", "USA"],
+  "Washington, DC": ["DC"],
 };
 
 const worth = ({ currency, max }: Salary) => max * usdRate(currency);
@@ -131,23 +131,27 @@ const preferring = (pay: readonly Pay[], wanted: (one: Pay) => boolean) => {
   return kept.length > 0 ? kept : pay;
 };
 
-const nameIn = (place: Place, depth: number) => {
-  const name = place[depth] ?? "";
-  const other =
-    depth === DEPTH.state
-      ? place[DEPTH.city]?.split(", ")[1]
-      : ALSO_CALLED[name];
-  return [name.split(", ")[0], other].filter(Boolean).join("|");
+const wordsOf = (text: string) =>
+  ` ${text.replaceAll(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+
+const namesIn = (place: Place, depth: number) => {
+  const label = place[depth] ?? "";
+  const [name = ""] = label.split(", ");
+  const stateCode =
+    depth === DEPTH.state ? place[DEPTH.city]?.split(", ")[1] : undefined;
+  return [name, stateCode ?? "", ...(ALSO_CALLED[label] ?? [])]
+    .filter(Boolean)
+    .map(wordsOf);
 };
 
 const payAt = (pay: readonly Pay[], place: Place) => {
   for (const depth of [DEPTH.city, DEPTH.state, DEPTH.country]) {
-    const name = nameIn(place, depth);
-    const named = new RegExp(String.raw`\b(?:${name})\b`, "u");
-    const here = pay.filter(({ label = "" }) =>
-      named.test(label.replaceAll(ELSEWHERE, ""))
-    );
-    if (name && here.length > 0) {
+    const names = namesIn(place, depth);
+    const here = pay.filter(({ label = "" }) => {
+      const words = wordsOf(label.replaceAll(ELSEWHERE, ""));
+      return names.some((name) => words.includes(name));
+    });
+    if (here.length > 0) {
       return here;
     }
   }
