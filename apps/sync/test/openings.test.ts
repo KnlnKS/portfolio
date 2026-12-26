@@ -10,6 +10,10 @@ describe("isOpening", () => {
     "Sales Associate (Template)",
     "India Job Template",
     "Default TemplateWire Engineer",
+    "Test Job 3",
+    "Position 244-08",
+    "Canada New hire - UPDATE TITLE",
+    "Software Engineer Testtt",
   ])("refuses a posting that stands in for one: %s", (title) => {
     expect(isOpening(title)).toBe(false);
   });
@@ -40,6 +44,12 @@ describe("isOpening", () => {
     "Initiativbewerbung (m/w/d)",
     "쿠팡 인재풀 등록 (CS/CX 분야)",
     "オープンエントリー(日本)",
+    "【カジュアル面談エントリー】",
+    "🧡 Trabaja con Nosotros",
+    "Are you interested in joining Acme (Auckland, NZ)?",
+    "Send Us Your CV (human)",
+    "Career Opportunities at [Acme]",
+    "Initiative application",
   ])("refuses a call for anyone: %s", (title) => {
     expect(isOpening(title)).toBe(false);
   });
@@ -57,6 +67,8 @@ describe("isOpening", () => {
     "NDT Technician - EVERGREEN",
     "Director of Futures & Prediction Markets",
     "Career Coach",
+    "SALES job opportunities for GERMAN-speaking talent",
+    "Position Controls Engineer",
   ])("keeps a job: %s", (title) => {
     expect(isOpening(title)).toBe(true);
   });
