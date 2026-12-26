@@ -587,10 +587,9 @@ const separated = (index: Gazetteer, name: string) =>
 
 const certainIn = (
   read: (location: Location) => readonly Resolved[],
-  postings: readonly (readonly Location[])[]
+  locations: readonly Location[]
 ) =>
-  postings
-    .flat()
+  locations
     .flatMap((location) => read(location))
     .filter(({ certain }) => certain)
     .map(({ area }) => area);
@@ -661,14 +660,14 @@ export const locator = (geography: Geography) => {
     };
   };
   const plainly = reader(NOWHERE);
-  return (everywhere: readonly (readonly Location[])[]) => {
+  return (everywhere: readonly Location[]) => {
     const elsewhere = new Map<Area, number>();
     for (const area of certainIn(plainly, everywhere)) {
       elsewhere.set(area, (elsewhere.get(area) ?? 0) + 1);
     }
     const alone = reader({ ...NOWHERE, elsewhere });
-    return (postings: readonly (readonly Location[])[]): Located[] => {
-      const certain = certainIn(alone, postings);
+    return (onBoard: readonly Location[]) => {
+      const certain = certainIn(alone, onBoard);
       const read = reader({
         countries: new Set(
           certain
@@ -678,7 +677,7 @@ export const locator = (geography: Geography) => {
         elsewhere,
         places: new Set(certain),
       });
-      return postings.map((locations) => {
+      return (locations: readonly Location[]): Located => {
         const resolved = locations.flatMap((location) => read(location));
         const byName = resolved.filter(({ given }) => !given);
         const named = mostSpecific(byName.length > 0 ? byName : resolved);
@@ -689,7 +688,7 @@ export const locator = (geography: Geography) => {
             .filter((currency) => currency !== undefined),
           places: named.map(({ area }) => pathOf(area)),
         };
-      });
+      };
     };
   };
 };

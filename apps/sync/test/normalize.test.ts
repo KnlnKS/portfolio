@@ -4,7 +4,7 @@ import { Schema } from "effect";
 
 import { unaddressed } from "../src/ats/connector.ts";
 import type { Posting } from "../src/ats/connector.ts";
-import { locatedBy, newestOfEach, placed, prepare } from "../src/normalize.ts";
+import { newestOfEach, placed, prepare } from "../src/normalize.ts";
 
 const posted = (posting: Partial<Posting>): Posting => ({
   department: "",
@@ -24,7 +24,7 @@ const normalized = (
   countrywide = false
 ) =>
   prepare([posted(posting)], 0).map((job) =>
-    placed(job, { countrywide, currencies: [], places })
+    placed(() => ({ countrywide, currencies: [], places }), job)
   )[0];
 
 const role = (title: string, department = "", ...places: Place[]) =>
@@ -41,50 +41,52 @@ const PERTH = ["Oceania", "Australia", "Western Australia", "Perth, Australia"];
 const KOLKATA = ["Asia", "India", "West Bengal", "Kolkata, India"];
 const PORTLAND = ["North America", "United States", "Oregon", "Portland, OR"];
 
-describe("locatedBy", () => {
-  it("places a posting in the country its description hires in only when its locations name no place, and never as countrywide for it", () => {
-    const hires = "<p>Candidates must be based in the United States.</p>";
-    const postings = [
-      posted({ description: hires, locations: [unaddressed("Perth")] }),
-      posted({ description: hires }),
-      posted({}),
-    ];
-    expect(
-      locatedBy(
-        (everywhere) =>
-          everywhere.map((locations) => ({
-            countrywide: locations.length > 0,
-            currencies: [],
-            places: locations.map(({ name }) => [name]),
-          })),
-        prepare(postings, 0),
-        postings.map(({ locations }) => locations)
-      ).map(({ countrywide, places }) => [places, countrywide])
-    ).toStrictEqual([
-      [[["Perth"]], true],
-      [[["United States"]], false],
-      [[], false],
-    ]);
-  });
-});
-
-const placesOf = (title: string, ...names: readonly string[]) => {
-  const postings = [
-    posted({ title, locations: names.map((name) => unaddressed(name)) }),
-  ];
-  return locatedBy(
-    (everywhere) =>
-      everywhere.map((locations) => ({
+const placesOf = (title: string, ...names: readonly string[]) =>
+  prepare(
+    [posted({ title, locations: names.map((name) => unaddressed(name)) })],
+    0,
+    "Fallback"
+  ).flatMap((job) =>
+    placed(
+      (locations) => ({
         countrywide: false,
         currencies: [],
         places: locations.map(({ name }) => name.split(" › ")),
-      })),
-    prepare(postings, 0, "Fallback"),
-    postings.map(({ locations }) => locations)
-  ).flatMap(({ places }) => places.map((place) => place.join(" › ")));
-};
+      }),
+      job
+    ).places.map((place) => place.join(" › "))
+  );
 
-describe("locatedBy its title", () => {
+describe("placed", () => {
+  it("places a posting in the country its description hires in only when its locations name no place, and never as countrywide for it", () => {
+    const hires = "<p>Candidates must be based in the United States.</p>";
+    expect(
+      prepare(
+        [
+          posted({ description: hires, locations: [unaddressed("Perth")] }),
+          posted({ description: hires }),
+          posted({}),
+        ],
+        0
+      )
+        .map((job) =>
+          placed(
+            (locations) => ({
+              countrywide: locations.length > 0,
+              currencies: [],
+              places: locations.map(({ name }) => [name]),
+            }),
+            job
+          )
+        )
+        .map(({ places, workplace }) => [places, workplace])
+    ).toStrictEqual([
+      [[["Perth"]], "remote"],
+      [[["United States"]], "onsite"],
+      [[], "onsite"],
+    ]);
+  });
+
   it.each([
     ["Analyst (Madrid based)", "Madrid"],
     ["Analyst - Madrid based", "Madrid"],
@@ -177,7 +179,10 @@ describe("normalize", () => {
       ],
       0
     );
-    expect(jobs.map(({ level }) => level)).toStrictEqual(["senior", "senior"]);
+    expect(jobs.map(({ job }) => job.level)).toStrictEqual([
+      "senior",
+      "senior",
+    ]);
   });
 
   it("takes a job's workplace from its board, then its places, then its title, then its description, then whether it names only whole countries and is no trade, else on-site, and an on-site one from a description of a hybrid week too", () => {
@@ -267,11 +272,14 @@ describe("newestOfEach", () => {
         const two = backwards ? [PERTH, PORTLAND] : [PORTLAND, PERTH];
         const [job] = prepare([posted({ id: String(id), title })], 0).map(
           (one) =>
-            placed(one, {
-              countrywide: false,
-              currencies: [],
-              places: both ? two : [PERTH],
-            })
+            placed(
+              () => ({
+                countrywide: false,
+                currencies: [],
+                places: both ? two : [PERTH],
+              }),
+              one
+            )
         );
         return job ? [{ ...job, postedAtMillis: postedAt }] : [];
       });

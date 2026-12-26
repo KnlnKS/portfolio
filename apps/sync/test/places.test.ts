@@ -125,13 +125,9 @@ const bare = (names: readonly string[]) =>
   names.map((name) => unaddressed(name));
 
 const seen = (...everywhere: readonly (readonly string[])[]) => {
-  const onBoard = locator(geography)(everywhere.map(bare));
+  const onBoardWith = locator(geography)(everywhere.flatMap(bare));
   return (...postings: readonly (readonly Location[])[]) =>
-    onBoard(postings).at(-1) ?? {
-      countrywide: false,
-      currencies: [],
-      places: [],
-    };
+    onBoardWith(postings.flat())(postings.at(-1) ?? []);
 };
 
 const onBoard = seen();

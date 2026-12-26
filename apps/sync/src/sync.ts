@@ -1,12 +1,12 @@
 import { CompanyStatus, epochDay, epochHour } from "@portfolio/core/domain";
-import { Array, Clock, Effect, Schema } from "effect";
+import { Clock, Effect, Schema } from "effect";
 
 import { COMPANIES_AT_ONCE, countByAts } from "./board.ts";
 import { settleClaims } from "./claims.ts";
 import { geography } from "./geonames.ts";
 import { failIfDown, openBoards } from "./last-read.ts";
 import { logosOf } from "./logos.ts";
-import { locatedBy, newestOfEach, placed, prepare } from "./normalize.ts";
+import { newestOfEach, placed, prepare } from "./normalize.ts";
 import { isOpening } from "./openings.ts";
 import { locator } from "./places.ts";
 import { Records, addressed, effective } from "./records.ts";
@@ -70,24 +70,24 @@ export const sync = Effect.fn("sync")(function* sync(options: {
         guessed,
         jobs: prepare(postings, millis, place),
         part,
-        locations: postings.map(({ locations }) => locations),
       };
     }),
     { concurrency: COMPANIES_AT_ONCE }
   );
   yield* boards.save;
-  const onBoardOf = locate(read.flatMap(({ locations }) => locations));
-  const found = read.map(
-    ({ board, company, guessed, jobs, locations, part }) => ({
+  const onBoardWith = locate(
+    read.flatMap(({ jobs }) => jobs.flatMap(({ locations }) => locations))
+  );
+  const found = read.map(({ board, company, guessed, jobs, part }) => {
+    const onBoard = onBoardWith(jobs.flatMap(({ locations }) => locations));
+    return {
       company,
       guessed,
       part,
-      jobs: newestOfEach(
-        Array.zipWith(jobs, locatedBy(onBoardOf, jobs, locations), placed)
-      ),
+      jobs: newestOfEach(jobs.map((job) => placed(onBoard, job))),
       ref: jobs.length > 0 ? board : null,
-    })
-  );
+    };
+  });
 
   const results = settleClaims(found).filter(({ jobs }) => jobs.length > 0);
   const backing = new Set(results.flatMap(({ company }) => company.investors));
