@@ -22,6 +22,7 @@ import {
   addressed,
   aliasesIn,
   corrected,
+  effective,
   isSearchable,
   notBackedByIn,
 } from "./records.ts";
@@ -245,6 +246,15 @@ export const discover = Effect.fn("discover")(function* discover(
   if (unanswered > 0) {
     yield* Effect.logWarning(
       `${unanswered} companies got no answer about their board; looking again next run`
+    );
+  }
+  const unlabelled = found
+    .map(effective)
+    .filter(({ board, status }) => board !== null && status === null)
+    .map(({ name }) => name);
+  if (unlabelled.length > 0) {
+    yield* Effect.logWarning(
+      `No investor gives a status for these companies, so the site leaves out the jobs on their boards: ${unlabelled.join(", ")}. Fix: record a fallback for each in companies/.`
     );
   }
   yield* Effect.logInfo(
