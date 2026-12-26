@@ -2,7 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { capture, fetchStaying, maybe, missing, parseJson } from "../http.ts";
-import { placeName } from "./connector.ts";
+import { datedOnceSeen, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const HOSTED = "https://www.comeet.com/jobs";
@@ -74,7 +74,7 @@ export const comeet: AtsConnector = {
     }
     const data = yield* capture(url, html, POSITIONS);
     const positions = yield* parseJson(url, Positions)(data);
-    return positions.map((position) => ({
+    const open = positions.map((position) => ({
       department: position.department ?? "",
       description: (position.custom_fields?.details ?? [])
         .map(({ name, value }) => `<h3>${name ?? ""}</h3>${value ?? ""}`)
@@ -97,5 +97,6 @@ export const comeet: AtsConnector = {
         classifyWorkplace(position.workplace_type ?? "") ??
         (position.location?.is_remote ? "remote" : null),
     }));
+    return yield* datedOnceSeen({ ats: "comeet", board }, open);
   }),
 };

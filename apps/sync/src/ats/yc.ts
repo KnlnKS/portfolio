@@ -1,7 +1,10 @@
-import { Effect, Schema } from "effect";
+import { epochHour } from "@portfolio/core/domain";
+import { hash32 } from "@portfolio/core/ids";
+import { Clock, Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
-import { capture, fetchStaying, maybe, parseJson } from "../http.ts";
+import { capture, fetchStaying, fetchText, maybe, parseJson } from "../http.ts";
+import type { SourceError } from "../http.ts";
 import {
   BOARD_SLUG,
   incremental,
@@ -9,9 +12,11 @@ import {
   statedPay,
   unaddressed,
 } from "./connector.ts";
-import type { AtsConnector } from "./connector.ts";
+import type { AtsConnector, Posting } from "./connector.ts";
 
 const SITE = "https://www.workatastartup.com";
+const PROFILES = "https://www.ycombinator.com/companies";
+const ACCEPTS_HTML = { headers: { accept: "text/html" } };
 const PAGE_DATA = /data-page="([^"]*)"/u;
 
 const Company = Schema.Struct({
@@ -35,15 +40,81 @@ const Job = Schema.Struct({
   }),
 });
 
-const pageData = Effect.fnUntraced(function* pageData<A>(
+const Profile = Schema.Struct({
+  props: Schema.Struct({
+    jobPostings: Schema.Array(
+      Schema.Struct({ createdAt: Schema.String, id: Schema.Number })
+    ),
+  }),
+});
+
+const pageData = Effect.fnUntraced(function* pageData<A, R>(
   url: string,
-  schema: Schema.Codec<A, unknown>
+  schema: Schema.Codec<A, unknown>,
+  fetched: Effect.Effect<string, SourceError, R>
 ) {
-  const html = yield* fetchStaying(url, url, {
-    headers: { accept: "text/html" },
-  });
+  const html = yield* fetched;
   const data = yield* capture(url, html, PAGE_DATA);
   return yield* parseJson(url, schema)(decodeHTML(data));
+});
+
+const listing = <A>(url: string, schema: Schema.Codec<A, unknown>) =>
+  pageData(url, schema, fetchStaying(url, url, ACCEPTS_HTML));
+
+const AGE =
+  /^(?:(?<lean>about|almost|less than|over) )?(?<count>\d+|a) (?<unit>minute|hour|day|month|year)s?$/u;
+const A_DAY = 24 * 60 * 60 * 1000;
+const UNITS: Readonly<Record<string, number>> = {
+  minute: A_DAY / 24 / 60,
+  hour: A_DAY / 24,
+  day: A_DAY,
+  month: (A_DAY * 365) / 12,
+  year: A_DAY * 365,
+};
+const LEANS: Readonly<Record<string, number>> = { almost: -1 / 8, over: 1 / 2 };
+
+const millisIn = (age: string) => {
+  const { lean = "", count, unit = "" } = AGE.exec(age)?.groups ?? {};
+  const length = UNITS[unit];
+  return length === undefined
+    ? undefined
+    : ((count === "a" ? 1 : Number(count)) + (LEANS[lean] ?? 0)) * length;
+};
+
+const HOURS_BETWEEN_TURNS = 24;
+const DATED_WITHIN = "20 seconds";
+
+const hasItsTurn = (board: string, now: number) =>
+  (epochHour(now) + hash32(board)) % HOURS_BETWEEN_TURNS === 0;
+
+const datedByProfile = Effect.fnUntraced(function* datedByProfile(
+  board: string,
+  open: readonly Posting[],
+  hasNew: boolean
+) {
+  const now = yield* Clock.currentTimeMillis;
+  if (
+    open.every(({ postedAt }) => postedAt !== undefined) ||
+    !(hasNew || hasItsTurn(board, now))
+  ) {
+    return open;
+  }
+  const url = `${PROFILES}/${board}/jobs`;
+  const ages = yield* pageData(url, Profile, fetchText(url, ACCEPTS_HTML)).pipe(
+    Effect.map(({ props }) => props.jobPostings),
+    Effect.timeout(DATED_WITHIN),
+    Effect.orElseSucceed(() => [])
+  );
+  const posted = new Map(
+    ages.flatMap(({ createdAt, id }) => {
+      const age = millisIn(createdAt);
+      return age === undefined ? [] : [[String(id), now - age] as const];
+    })
+  );
+  return open.map((posting) => ({
+    ...posting,
+    postedAt: posting.postedAt ?? posted.get(posting.id),
+  }));
 });
 
 const COUNTRY_NAMES = new Intl.DisplayNames(["en"], { type: "region" });
@@ -75,14 +146,14 @@ type Listed = (typeof Company.Type)["props"]["company"]["jobs"][number];
 const postings = incremental(
   "yc",
   (board) =>
-    pageData(`${SITE}/companies/${board}`, Company).pipe(
+    listing(`${SITE}/companies/${board}`, Company).pipe(
       Effect.map(({ props }) =>
         props.company.jobs.map((job) => ({ ...job, id: String(job.id) }))
       )
     ),
   (_board, job: Omit<Listed, "id"> & { readonly id: string }) => {
     const url = `${SITE}/jobs/${job.id}`;
-    return pageData(url, Job).pipe(
+    return listing(url, Job).pipe(
       Effect.map(({ props }) => ({
         department: "",
         description: props.job.descriptionHtml ?? "",
@@ -94,7 +165,8 @@ const postings = incremental(
         workplace: null,
       }))
     );
-  }
+  },
+  datedByProfile
 );
 
 export const yc: AtsConnector = {

@@ -44,6 +44,7 @@ const MILLIS_APART: Readonly<Record<string, number>> = {
   "jobs.ashbyhq.com": 20,
   "www.battery.com": 1650,
   "www.insightpartners.com": 1500,
+  "www.ycombinator.com": 400,
 };
 
 const turnsEvery = (apart: number) => {

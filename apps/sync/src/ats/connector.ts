@@ -1,6 +1,6 @@
 import { Workplace } from "@portfolio/core/domain";
 import { CURRENCY_SYMBOLS, Salary, usdRate } from "@portfolio/core/salary";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Array as Arr, Clock, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
 import { isMissing } from "../http.ts";
@@ -102,7 +102,13 @@ export const postingsFile = ({ ats, board }: BoardRef) =>
 export const incremental = <Item extends { readonly id: string }, R>(
   ats: Ats,
   list: (board: string) => Effect.Effect<readonly Item[], SourceError, R>,
-  detail: (board: string, item: Item) => Effect.Effect<Posting, SourceError, R>
+  detail: (board: string, item: Item) => Effect.Effect<Posting, SourceError, R>,
+  dated: (
+    board: string,
+    open: readonly Posting[],
+    hasNew: boolean
+  ) => Effect.Effect<readonly Posting[], never, R> = (_board, open) =>
+    Effect.succeed(open)
 ) =>
   Effect.fn(`${ats}.postings`)(function* postings(board: string) {
     const store = yield* Store;
@@ -124,11 +130,34 @@ export const incremental = <Item extends { readonly id: string }, R>(
       },
       { concurrency: DETAILS_AT_ONCE }
     );
-    const open = read.filter((posting) => posting !== null);
+    const listed = read.filter((posting) => posting !== null);
+    const open = yield* dated(
+      board,
+      listed,
+      fetched.size > 0 && listed.some(({ id }) => !fetched.has(id))
+    );
     yield* store.write(file, open);
     const [failure] = failed;
     return failure ? yield* failure : open;
   });
+
+export const datedOnceSeen = Effect.fnUntraced(function* datedOnceSeen(
+  ref: BoardRef,
+  open: readonly Posting[]
+) {
+  const store = yield* Store;
+  const file = postingsFile(ref);
+  const last = yield* store.read(file, Schema.Array(Posting));
+  const seen = new Map(last?.map(({ id, postedAt }) => [id, postedAt]));
+  const now = yield* Clock.currentTimeMillis;
+  const dated = open.map((posting) => ({
+    ...posting,
+    postedAt:
+      last === null || seen.has(posting.id) ? seen.get(posting.id) : now,
+  }));
+  yield* store.write(file, dated);
+  return dated;
+});
 
 export const matches = (
   html: string,
