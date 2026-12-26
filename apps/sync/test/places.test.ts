@@ -229,6 +229,27 @@ describe("locator", () => {
     expect(countrywide("Remote")).toBe(false);
   });
 
+  it("does not take a country for the whole of it when the name goes on to an office, a town or a site there", () => {
+    expect(
+      [
+        "US Headquarters",
+        "Canada Office",
+        "India - Mphil 3",
+        "Tydal, Italy",
+      ].map((name) => [lastOf(onBoard(bare([name]))), countrywide(name)])
+    ).toStrictEqual([
+      [["United States"], false],
+      [["Canada"], false],
+      [["India"], false],
+      [["Italy"], false],
+    ]);
+    expect(
+      ["UK with travel", "US - National", "Remote across Canada"].every(
+        (name) => countrywide(name)
+      )
+    ).toBe(true);
+  });
+
   it("reads the address a board gives only when no name says where, and only its country when the job is remote", () => {
     expect(addressed("Acme HQ", "Austin, Texas, United States")).toStrictEqual([
       "Austin, TX",
@@ -526,6 +547,10 @@ describe("locator", () => {
     expect(inCountry("Boston Tower", "IN")).toStrictEqual(["India"]);
     expect(inCountry("Toronto, TX", "US")).toStrictEqual(["Toronto, TX"]);
     expect(inCountry("Europe", "DE")).toStrictEqual(["Europe"]);
+    expect(
+      onBoard([{ address: "", country: "IN", name: "India, Boston" }])
+        .countrywide
+    ).toBe(false);
   });
 
   it("reads a code as a part of the country named beside it, not as what it means elsewhere", () => {

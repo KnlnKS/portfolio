@@ -26,20 +26,21 @@ const FEWEST_COUNTRIES_IN_A_LIST = 3;
 
 const NOISE = new Set(
   [
-    "all and any anywhere area avenue ave based bay blvd boulevard campus",
+    "across all and any anywhere area avenue ave based bay blvd boulevard campus",
     "central coast commonwealth drive floor level rd road street suite",
     "distributed east eastern field flexible friendly global greater headquarters",
     "home hq hub hybrid in international location locations metro midwest mountain",
-    "multiple north northeast northern northwest of office offices on",
+    "multiple national nationwide north northeast northern northwest of office offices on",
     "onsite only open opportunity or other pacific position region remote select site",
     "south southeast southern southwest the time to travel various virtual",
-    "west western within work worldwide zone zones",
+    "west western with within work worldwide zone zones",
   ]
     .join(" ")
     .split(" ")
 );
 
 const NAMES_NO_PLACE = new Set(["center", "centre", "lakes", "perm"]);
+const SITES = new Set(["campus", "headquarters", "hq", "office", "offices"]);
 
 const SUBDIVIDED =
   /([^/;|•]+?)\s*\/\s*(\p{Lu}{2,4})\s*\/\s*([^/;|•]*[^/;|•\s])/gu;
@@ -71,6 +72,7 @@ interface Resolved {
   readonly area: Area;
   readonly certain: boolean;
   readonly given?: true;
+  readonly site?: boolean;
 }
 
 interface Named extends Resolved {
@@ -460,7 +462,11 @@ const resolvePiece = (
         )
     );
   }
-  return found.toSorted((a, b) => a.span.at - b.span.at);
+  const site =
+    unread.size > 0 || words.some((word) => SITES.has(searchable(word)));
+  return found
+    .toSorted((a, b) => a.span.at - b.span.at)
+    .map((named) => ({ ...named, site }));
 };
 
 const NOWHERE: Board = {
@@ -516,8 +522,9 @@ export interface Located {
 const isCountrywide = ({ cityStates }: Gazetteer, named: readonly Resolved[]) =>
   named.length > 0 &&
   named.every(
-    ({ area, given }) =>
+    ({ area, given, site }) =>
       !given &&
+      !site &&
       (area.kind === "region" ||
         (area.kind === "country" && !cityStates.has(area)))
   );
