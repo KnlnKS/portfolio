@@ -1,10 +1,15 @@
 {
-  "name": "Time is Ltd",
+  "name": "Time is",
+  "slug": "time-is-ltd",
   "status": "private",
   "description": "Enhance employee engagement and experience with Time is Ltd. Reduce turnover, increase productivity, enhance collaboration, and improve your bottom line.",
   "describedBy": "timeisltd.com",
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "name": "Time is Ltd",
+    "why": "The legal form is a pun and part of the name."
+  }
 }

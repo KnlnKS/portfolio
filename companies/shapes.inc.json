@@ -1,5 +1,6 @@
 {
-  "name": "Shapes Inc",
+  "name": "Shapes",
+  "slug": "shapes-inc",
   "status": "private",
   "description": "Shapes Inc is enabling social interactions with AGI. Shapes are general purpose social agents that blend into your social lives.",
   "describedBy": "lightspeed",

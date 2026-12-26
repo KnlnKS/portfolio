@@ -1,5 +1,6 @@
 {
-  "name": "Degla Inc",
+  "name": "Degla",
+  "slug": "degla-inc",
   "status": "private",
   "description": "Your intent. Onboard autonomous execution.",
   "describedBy": "y-combinator",

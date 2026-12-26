@@ -1,5 +1,6 @@
 {
-  "name": "Aril Inc",
+  "name": "Aril",
+  "slug": "aril-inc",
   "status": "private",
   "description": "A stealth mode startup in Silicon Valley",
   "describedBy": "lightspeed",

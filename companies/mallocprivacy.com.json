@@ -1,5 +1,6 @@
 {
-  "name": "Malloc Inc",
+  "name": "Malloc",
+  "slug": "malloc-inc",
   "status": "private",
   "description": "AI-driven mobile cybersecurity",
   "describedBy": "y-combinator",

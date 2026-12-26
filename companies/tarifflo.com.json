@@ -1,5 +1,6 @@
 {
-  "name": "Tarifflo Inc.",
+  "name": "Tarifflo",
+  "slug": "tarifflo-inc",
   "status": "private",
   "description": "API-first ABI customs software for brokers, importers and AI agents",
   "describedBy": "y-combinator",

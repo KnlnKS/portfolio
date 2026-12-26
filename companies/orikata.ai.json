@@ -1,5 +1,6 @@
 {
-  "name": "Orikata Bio PBC",
+  "name": "Orikata Bio",
+  "slug": "orikata-bio-pbc",
   "status": "private",
   "description": "A multiplayer discovery workspace for human and agentic scientists",
   "describedBy": "y-combinator",

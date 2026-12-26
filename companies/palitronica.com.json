@@ -1,5 +1,6 @@
 {
-  "name": "Palitronica Inc",
+  "name": "Palitronica",
+  "slug": "palitronica-inc",
   "status": "private",
   "description": "Detect cyber attacks on critical physical infrastructure",
   "describedBy": "y-combinator",

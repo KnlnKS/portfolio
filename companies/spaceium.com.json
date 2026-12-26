@@ -1,5 +1,6 @@
 {
-  "name": "Spaceium Inc",
+  "name": "Spaceium",
+  "slug": "spaceium-inc",
   "status": "private",
   "description": "Spaceium is building in-space refueling stations to power the space superhighway.",
   "describedBy": "initialized",

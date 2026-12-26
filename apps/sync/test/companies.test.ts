@@ -46,6 +46,12 @@ const unfit = (text: string) => {
   return text.length >= 40 && text.length <= 160 && !text.endsWith("…") ? 0 : 1;
 };
 
+const nameListed = (name: string) =>
+  mergeCompanies(
+    [portfolio("a", [{ name, website: "acme.com" }])],
+    NO_ALIASES
+  )[0]?.name;
+
 describe("mergeCompanies", () => {
   it("keeps one company per site, with every investor and the furthest status", () => {
     const merged = mergeCompanies(
@@ -119,6 +125,17 @@ describe("mergeCompanies", () => {
     },
     { arbitrary: { runs: 300 } }
   );
+
+  it("takes the legal form off a listed name, but no word a company is known by", () => {
+    expect(
+      ["Acme, Inc.", "Acme LLC", "Axross Pte Ltd", "Acme Inc (acquired)"].map(
+        nameListed
+      )
+    ).toStrictEqual(["Acme", "Acme", "Axross", "Acme"]);
+    for (const name of ["The Bot Company", "Brain Co.", "Incode", "Inc"]) {
+      expect(nameListed(name)).toBe(name);
+    }
+  });
 
   it("reads a bracket after a listed name as a note: a former name is one more name, an exit word the status, a buyer nothing", () => {
     const merged = mergeCompanies(

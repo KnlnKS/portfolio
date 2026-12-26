@@ -110,9 +110,12 @@ const NOTE = /^(.+?)\s*\((.+)\)$/u;
 const RENAMED =
   /^(?:formerly|previously|prev|prior|was|is now|[af]\.?k\.?a\.?|dba)\b\W*(\w.*)/iu;
 
+const LEGAL_FORM = /(?:,?\s+(?:inc|llc|ltd|pte|plc|gmbh|pbc)\.?)+$/iu;
+
 const asListed = (listed: PortfolioCompany) => {
   const named = listed.name.trim();
-  const [, name = named, note = ""] = NOTE.exec(named) ?? [];
+  const [, titled = named, note = ""] = NOTE.exec(named) ?? [];
+  const name = titled.replace(LEGAL_FORM, "");
   const [, renamed] = RENAMED.exec(note) ?? [];
   return {
     name,

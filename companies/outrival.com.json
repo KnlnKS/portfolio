@@ -1,5 +1,6 @@
 {
-  "name": "OutRival, Inc.",
+  "name": "OutRival",
+  "slug": "outrival-inc",
   "status": "private",
   "description": "AI agents that own the student relationship for universities",
   "describedBy": "y-combinator",

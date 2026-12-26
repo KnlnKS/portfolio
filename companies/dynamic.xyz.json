@@ -1,5 +1,6 @@
 {
-  "name": "Dynamic Labs, Inc.",
+  "name": "Dynamic Labs",
+  "slug": "dynamic-labs-inc",
   "status": "private",
   "description": "Dynamic is multi-chain wallet-based authentication and authorization platform.",
   "describedBy": "a16z",
