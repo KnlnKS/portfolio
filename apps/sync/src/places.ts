@@ -39,6 +39,8 @@ const NOISE = new Set(
     .split(" ")
 );
 
+const NAMES_NO_PLACE = new Set(["center", "centre", "lakes", "perm"]);
+
 const SUBDIVIDED =
   /([^/;|•]+?)\s*\/\s*(\p{Lu}{2,4})\s*\/\s*([^/;|•]*[^/;|•\s])/gu;
 const CODE_BEFORE_DOT = /(?<=(?<!\p{L})\p{Lu}{2,3})\.(?=\p{Lu})/gu;
@@ -111,6 +113,9 @@ const spanAt = (
     if (noise || street) {
       return { kind: "noise", length };
     }
+    if (length === 1 && NAMES_NO_PLACE.has(key)) {
+      return undefined;
+    }
     const readings = [...(names.get(key) ?? []), ...coded];
     if (readings.length > 0) {
       return {
@@ -141,6 +146,9 @@ const spansOf = (index: Gazetteer, words: readonly string[]) => {
   return { spans, unknown };
 };
 
+const wordsOf = ({ at, length }: Span) =>
+  Array.from({ length }, (_, offset) => at + offset);
+
 const townBefore = (
   words: readonly string[],
   unknown: ReadonlySet<number>,
@@ -148,18 +156,21 @@ const townBefore = (
   { at: after }: Span,
   state: Area
 ) => {
-  const start = words.lastIndexOf(",", after - 2) + 1;
+  const country = countryOf(state);
+  const opening = words.lastIndexOf(",", after - 2) + 1;
+  const itsCountry = open.find(
+    ({ at, readings }) =>
+      at === opening && readings.some(({ area }) => area === country)
+  );
+  const start = opening + (itsCountry?.length ?? 0);
   const end = after - 1;
   const spans = open.filter(({ at }) => at >= start && at < end);
   const covered = new Set(unknown);
-  for (const { at, length } of spans) {
-    for (let offset = 0; offset < length; offset += 1) {
-      covered.add(at + offset);
-    }
+  for (const at of spans.flatMap(wordsOf)) {
+    covered.add(at);
   }
   const town = words.slice(start, end);
   const first = town[0] ?? "";
-  const country = countryOf(state);
   const named =
     state.kind === "state" &&
     words[end] === "," &&
@@ -359,13 +370,40 @@ const inCountry = (
   country: Area | undefined
 ): readonly Span[] =>
   country
-    ? spans.map((span) => {
-        const there = span.readings.filter(
-          ({ area }) => area === country || within(area, country)
-        );
-        return there.length > 0 ? { ...span, readings: there } : span;
-      })
+    ? spans
+        .map((span) => ({
+          ...span,
+          readings: span.readings.filter(
+            ({ area }) =>
+              area === country || within(area, country) || within(country, area)
+          ),
+        }))
+        .filter(({ readings }) => readings.length > 0)
     : spans;
+
+const inNamedCountry = (
+  words: readonly string[],
+  spans: readonly Span[]
+): readonly Span[] => {
+  const [named, ...others] = spans.filter(
+    ({ at, length, readings }) =>
+      isCountry(readings) && !(length === 1 && CODE.test(words[at] ?? ""))
+  );
+  const country = named?.readings.find(({ area }) => area.kind === "country");
+  if (!country || others.length > 0) {
+    return spans;
+  }
+  const liesThere = ({ readings }: Span) =>
+    readings.some(({ area }) => within(area, country.area));
+  return spans.some(liesThere)
+    ? spans.filter(
+        (span) =>
+          span === named ||
+          liesThere(span) ||
+          span.readings.some(({ area }) => area.kind === "city")
+      )
+    : spans;
+};
 
 const strays = ({ area, echoed, support }: Choice, address: readonly Area[]) =>
   area.kind === "city" &&
@@ -389,8 +427,14 @@ const resolvePiece = (
 ) => {
   const words = piece.match(WORDS) ?? [];
   const { spans, unknown } = spansOf(index, words);
+  const there = inNamedCountry(words, inCountry(spans, country));
+  const starts = new Set(there.map(({ at }) => at));
+  const unread = new Set([
+    ...unknown,
+    ...spans.filter(({ at }) => !starts.has(at)).flatMap(wordsOf),
+  ]);
   const found: Named[] = [];
-  let open = addressed(asCountries(inCountry(spans, country)), address);
+  let open = addressed(asCountries(there), address);
   for (
     let choice = best(words, open, board, smallestAlone);
     choice;
@@ -400,7 +444,7 @@ const resolvePiece = (
       break;
     }
     const { area: chosen, span } = choice;
-    const town = townBefore(words, unknown, open, span, chosen);
+    const town = townBefore(words, unread, open, span, chosen);
     const area = town?.area ?? chosen;
     found.push({
       area,

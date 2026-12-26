@@ -71,7 +71,15 @@ const COUNTRY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
   US: ["America", "East Coast", "United States of America", "West Coast"],
 };
 
-const CANADIAN_PROVINCES: Readonly<Record<string, string>> = {
+const STATE_CODES: Readonly<Record<string, string>> = {
+  "AU.01": "ACT",
+  "AU.02": "NSW",
+  "AU.03": "NT",
+  "AU.04": "QLD",
+  "AU.05": "SA",
+  "AU.06": "TAS",
+  "AU.07": "VIC",
+  "AU.08": "WA",
   "CA.01": "AB",
   "CA.02": "BC",
   "CA.03": "MB",
@@ -92,7 +100,9 @@ const RENAMED: Readonly<Record<string, string>> = {
 };
 
 const CITY_NICKNAMES: Readonly<Record<string, readonly string[]>> = {
+  "Bengaluru, India": ["BLR"],
   "New York, NY": ["Manhattan", "New York", "NYC"],
+  "San Jose, CA": ["San Jose"],
   "San Francisco, CA": [
     "Bay Area",
     "San Francisco Bay Area",
@@ -243,9 +253,9 @@ const addStates = (
       states.set(key, state);
       add(names, searchable(name), state);
       add(names, searchable(ascii), state);
-      const abbreviation = american ? short : CANADIAN_PROVINCES[key];
+      const abbreviation = american ? short : STATE_CODES[key];
       if (abbreviation) {
-        add(codes, abbreviation, state, "favourite");
+        add(codes, abbreviation, state, code === "AU" ? "own" : "favourite");
       }
     }
   }

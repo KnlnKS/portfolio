@@ -48,12 +48,14 @@ const descriptionOf = (posting: (typeof Postings.Type)[number]) =>
     posting.additional ?? "",
   ].join("");
 
+const LISTS_PLACES = /[/;&]|\b(?:and|or)\b/iu;
+
 const locationsOf = ({
   categories,
   country,
 }: (typeof Postings.Type)[number]): readonly Location[] => {
   const names = categories?.allLocations ?? [categories?.location ?? ""];
-  return names.length === 1 && country
+  return names.length === 1 && country && !LISTS_PLACES.test(names[0] ?? "")
     ? names.map((name) => ({ address: "", country, name }))
     : names.map((name) => unaddressed(name));
 };
