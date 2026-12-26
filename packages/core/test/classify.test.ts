@@ -497,6 +497,17 @@ describe("settledWorkplace", () => {
     ).toStrictEqual(Array.from({ length: 5 }, () => "hybrid"));
   });
 
+  it("reads an on-site job as remote when its description says so of this very job", () => {
+    expect(
+      [
+        "This is a remote position, open to candidates in Atlanta.",
+        "This role is remote-first, from anywhere in Germany.",
+        "This is a fully remote role based in LATAM",
+        "Perks and snacks. #LI-Remote",
+      ].map((description) => settledWorkplace("onsite", description))
+    ).toStrictEqual(Array.from({ length: 4 }, () => "remote"));
+  });
+
   it("leaves an on-site job alone when its description is vague or agrees", () => {
     expect(
       [
@@ -506,9 +517,11 @@ describe("settledWorkplace", () => {
         "Hybrid model of care, five days a week in our clinic",
         "Patients are seen in a hybrid model of care.",
         "We are a remote-first company.",
+        "Remote roles: staff must be based in the US.",
+        "This role is remote optional outside of the Bay Area.",
         "",
       ].map((description) => settledWorkplace("onsite", description))
-    ).toStrictEqual(Array.from({ length: 7 }, () => "onsite"));
+    ).toStrictEqual(Array.from({ length: 9 }, () => "onsite"));
   });
 
   it("keeps any other stated workplace, and reads the description without one", () => {

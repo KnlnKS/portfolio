@@ -422,6 +422,13 @@ const NOT_THIS_JOB = new RegExp(
   "gu"
 );
 
+const REMOTE = String.raw`(?:fully[- ]|100% |entirely )?remote`;
+const THIS_JOB_IS_REMOTE = [
+  String.raw`#li[-_ ]?remote\b`,
+  String.raw`\bthis is an? (?:\w+[- ]){0,2}?${REMOTE}(?:[- ]first)? ${ROLE}\b`,
+  String.raw`\bthis ${ROLE} is (?:a )?${REMOTE}\b(?! (?:or|and|optional)\b| ?/)`,
+];
+
 type Phrases = readonly (readonly [Workplace, readonly string[]])[];
 
 const SAID: Phrases = [
@@ -461,7 +468,7 @@ const SAID: Phrases = [
     "remote",
     [
       String.raw`\bremote[- ]${ROLE}\b`,
-      String.raw`\bthis (?:is a )?${ROLE}(?: is)? (?:fully |100% )?remote\b`,
+      ...THIS_JOB_IS_REMOTE,
       String.raw`\b(?:role|position|job) (?:is|can be) (?:performed |done |based )?(?:fully |100% )?remote(?:ly)?\b`,
       String.raw`\b(?:location|workplace|work type)[:\s–-]{1,4}(?:\w+ ){0,2}remote\b`,
       String.raw`\b(?:fully|100%|completely|entirely|primarily) (?:remote|distributed)\b(?!,| or | work| option)`,
@@ -502,12 +509,18 @@ const reading = (phrases: Phrases) => {
 const saidWorkplace = reading(SAID);
 export const describedWorkplace = reading([...SAID, ...HINTED]);
 
+const saysThisJobIsRemote = new RegExp(THIS_JOB_IS_REMOTE.join("|"), "iu");
+
 export const settledWorkplace = (
   stated: Workplace | null,
   description: string
 ) => {
   if (stated === "onsite") {
-    return saidWorkplace(description) === "hybrid" ? "hybrid" : stated;
+    const said = saidWorkplace(description);
+    return said === "hybrid" ||
+      (said === "remote" && saysThisJobIsRemote.test(description))
+      ? said
+      : stated;
   }
   return stated ?? describedWorkplace(description);
 };
