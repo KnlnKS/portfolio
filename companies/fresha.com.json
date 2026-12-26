@@ -10,5 +10,9 @@
     "ats": "careers",
     "board": "https://www.fresha.com/careers"
   },
-  "searched": "2026-12-26"
+  "searched": "2026-12-26",
+  "override": {
+    "name": "Fresha",
+    "why": "General Atlantic misspells it as \"Frehsa\"."
+  }
 }

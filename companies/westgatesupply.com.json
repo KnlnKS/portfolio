@@ -4,11 +4,18 @@
   "description": "Westgate Supply is an ai-native industrial distributor.",
   "describedBy": "y-combinator",
   "investors": [
+    "general-catalyst",
     "y-combinator"
   ],
   "board": {
     "ats": "yc",
     "board": "westgate"
   },
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "aliases": [
+      "soff.ai"
+    ],
+    "why": "It started as Soff, which General Catalyst still lists at soff.ai; its jobs say so."
+  }
 }

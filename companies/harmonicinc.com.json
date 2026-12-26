@@ -11,7 +11,8 @@
   },
   "searched": "2026-12-26",
   "override": {
+    "name": "Harmonic",
     "fallback": "public",
-    "why": "Harmonic Lightwaves is now Harmonic Inc, which trades on Nasdaq as HLIT."
+    "why": "Harmonic Lightwaves took the name Harmonic in March 1999."
   }
 }

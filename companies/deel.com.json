@@ -9,11 +9,18 @@
     "general-catalyst",
     "y-combinator",
     "coatue",
-    "neo"
+    "neo",
+    "spark-capital"
   ],
   "board": {
-    "ats": "yc",
+    "ats": "deel",
     "board": "deel"
   },
-  "searched": "2026-12-19"
+  "searched": "2026-12-26",
+  "override": {
+    "aliases": [
+      "letsdeel.com"
+    ],
+    "why": "Spark Capital links Deel at letsdeel.com, which forwards to deel.com."
+  }
 }
