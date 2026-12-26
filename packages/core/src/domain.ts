@@ -84,13 +84,9 @@ export const Postings = Schema.NonEmptyArray(JobRow);
 export type Postings = typeof Postings.Type;
 
 export const CompanyRow = Schema.Struct({
+  ...CompanyRef.fields,
   description: Schema.String,
-  domain: Schema.String,
-  investors: Schema.Array(Schema.String),
   jobs: Schema.Int,
-  logo: Schema.Boolean,
-  name: Schema.String,
-  slug: Schema.String,
   status: CompanyStatus,
 });
 export type CompanyRow = typeof CompanyRow.Type;
