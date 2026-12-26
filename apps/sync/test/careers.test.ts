@@ -90,6 +90,8 @@ describe("careers", () => {
     ["Rocket Engineer career map", JOB],
     ["Applicant and Contractor Privacy Notice", JOB],
     ["Scale your Engineer skills", JOB],
+    ["Future Rocket Engineer roles", JOB],
+    ["Product Manager", `This is placeholder text. ${JOB}`],
   ] as const)(
     "takes no page for a job when it is headed %s",
     ([heading, text]) =>
@@ -101,6 +103,42 @@ describe("careers", () => {
           })
         ).toStrictEqual([]);
       })
+  );
+
+  it.effect(
+    "takes the title a page without a main heading gives itself, once",
+    Effect.fnUntraced(function* titled() {
+      const other = "<h2>Welder</h2>";
+      expect(
+        yield* reading({
+          [BOARD]: links("/careers/pilot", "/careers/cook"),
+          [`${CAREERS}/cook`]: `<title>Acme</title>${page("<b>Ship Engineer</b><i>Ship Engineer</i>", JOB, 2)}${other}`,
+          [`${CAREERS}/pilot`]: `<title>Rocket Engineer | Acme</title>${other}${page("Rocket Engineer", JOB, 2)}`,
+        })
+      ).toMatchObject([
+        { title: "Rocket Engineer" },
+        { title: "Ship Engineer" },
+      ]);
+    })
+  );
+
+  it.effect.each([
+    ["Location: Oslo, Norway", "Oslo, Norway"],
+    ["Location — Oslo", "Oslo"],
+    ["Location</p><p>Oslo", "Oslo"],
+    ["Location and How to Apply", ""],
+    ["Location, Hours and Travel</p><p>Location: Oslo", "Oslo"],
+  ] as const)("reads the place in %s", ([text, place]) =>
+    Effect.gen(function* placed() {
+      const [job] = yield* reading({
+        [BOARD]: links("/careers/engineer"),
+        [`${CAREERS}/engineer`]: page(
+          "Rocket Engineer",
+          `Your role needs years of skills. Apply.</p><p>${text}`
+        ),
+      });
+      expect(job?.locations).toStrictEqual([{ address: "", name: place }]);
+    })
   );
 
   it.effect(

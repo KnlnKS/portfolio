@@ -30,6 +30,7 @@ describe("isOpening", () => {
     "Expression of Interest: Sales Representative",
     "Interested in Engineering?",
     "Join our team!",
+    "Únete al equipo de Sofía",
     "Careers@Example",
     "Open Role",
     "Pitch Your Own Role",

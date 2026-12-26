@@ -3,6 +3,7 @@ import { oneLine } from "@portfolio/core/text";
 import { load } from "cheerio";
 
 import { textOf } from "../description.ts";
+import { isOpening } from "../openings.ts";
 import { unaddressed } from "./connector.ts";
 import type { Page, Posting } from "./connector.ts";
 
@@ -19,7 +20,10 @@ const SPEAKS_OF_A_JOB = [
   /requirement|qualification|\bwho you are\b|\byou have\b|\byour profile\b|\blooking for\b|\byears\b|\bmust[- ]have|\bnice to have\b|\bskills\b/iu,
   /\bapply(?:ing)?\b|\bapplication\b|\bcv\b|\bresume\b|\brésumé\b/iu,
 ];
-const PLACE = /^(?:job )?locations?\s*:?\s*(\S.{1,80}(?<!:))$/imu;
+const UNWRITTEN = /\bplaceholder text\b|\blorem ipsum\b/iu;
+const PLACE =
+  /^(?:job )?locations?\s*[:—–-]?\s*(?!,|(?:and|is|type)\b)(\S.{1,80}(?<!:))$/imu;
+const PRINTED_TWICE = /^(.{4,})\1$/u;
 
 interface Written {
   readonly heading: string;
@@ -28,9 +32,15 @@ interface Written {
 
 export const writtenOn = ({ html }: Page): Written => {
   const $ = load(html);
-  const heading = ["h1", "h2, h3"]
-    .map((level) => oneLine($(level).first().text()))
-    .find(Boolean);
+  const headings = (level: string) =>
+    $(level)
+      .toArray()
+      .map((heading) => oneLine($(heading).text()).replace(PRINTED_TWICE, "$1"))
+      .filter(Boolean);
+  const title = oneLine($("title").first().text());
+  const lower = headings("h2, h3");
+  const heading =
+    headings("h1")[0] ?? lower.find((said) => title.includes(said)) ?? lower[0];
   $("nav, header, footer").remove();
   return {
     heading: heading ?? "",
@@ -44,10 +54,13 @@ const isRole = (title: string) =>
   title.length <= LONGEST_TITLE &&
   ROLE.test(title) &&
   !NOT_A_TITLE.some((other) => other.test(title)) &&
-  classifyFunction(title) !== null;
+  classifyFunction(title) !== null &&
+  isOpening(title);
 
 export const jobIn = ({ heading, text }: Written): Told | null =>
-  isRole(heading) && SPEAKS_OF_A_JOB.every((said) => said.test(text))
+  isRole(heading) &&
+  SPEAKS_OF_A_JOB.every((said) => said.test(text)) &&
+  !UNWRITTEN.test(text)
     ? {
         department: "",
         locations: [unaddressed(PLACE.exec(text)?.[1] ?? "")],

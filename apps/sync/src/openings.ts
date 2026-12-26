@@ -2,7 +2,7 @@ import { oneLine } from "@portfolio/core/text";
 
 const NO_OPENINGS = [
   /^(?:(?:sample|test|dummy|placeholder|example|template)(?: (?:job|posting|position|role|opening))?$|default template)|\bjob template$|\(template\)$/u,
-  /^(?:join\b|open (?:position|role)s?$|(?:all )?other (?:position|role)s$|something else$|wildcard\b|opportunistic\b|resume drop\b|careers?(?: at\b|@))/u,
+  /^(?:(?:join|únete)\b|open (?:position|role)s?$|(?:all )?other (?:position|role)s$|something else$|wildcard\b|opportunistic\b|resume drop\b|careers?(?: at\b|@))/u,
   /(?<!\b(?:of|director,|manager,) )\btalent (?:communit(?:y|ies)|network|pipeline|pool)\b(?! (?:manage|lead))|\btalent database\b|\bjoin our (?:bench|community)\b/u,
   /\b(?:general|open|speculative|spontaneous|unsolicited|opportunistic)(?: job)? applications?\b|\bgeneral (?:appl(?:y|icants?)|consideration|inquir(?:y|ies)|interest|opportunit(?:y|ies)|roles|submissions?)\b/u,
   /\bfuture (?:[\w-]+ ){0,2}(?:considerations?|openings?|opportunit(?:y|ies)|positions?|roles?)\b|\bfuture mission assignments\b/u,
