@@ -405,7 +405,7 @@ const attending = (days: string) => [
 const attended = (days: string) =>
   String.raw`${PLACE_OF_WORK}[^.\n]{0,40}${days}${NOT_A_PERK}`;
 
-const NOT_A_MIX = String.raw`(?!,?:? (?:(?:that|which) (?:blend|bridge|combine|mix|sit|span)|(?:blend|bridg|combin|spann)ing|at the (?:seam|intersection)|across|equal|half|part ))`;
+const NOT_A_MIX = String.raw`(?!,?:? (?:(?:that|which) (?:blend|bridge|combine|mix|sit|span)|(?:blend|bridg|combin|spann)ing|at the (?:seam|intersection)|across|equal|half|part |split))`;
 
 const ELSEWHERE = String.raw`(?:fully |100% )?(?:remote|hybrid)`;
 const EITHER = String.raw`${ELSEWHERE}(?:(?:,? (?:or|nor|and|&) | ?/ ?)${ELSEWHERE})?`;
@@ -425,7 +425,7 @@ const NOT_THIS_JOB = new RegExp(
 const REMOTE = String.raw`(?:fully[- ]|100% |entirely )?remote`;
 const THIS_JOB_IS_REMOTE = [
   String.raw`#li[-_ ]?remote\b`,
-  String.raw`\bthis is an? (?:\w+[- ]){0,2}?${REMOTE}(?:[- ]first)? ${ROLE}\b`,
+  String.raw`\bthis is an? (?:\w+[- ]){0,2}?${REMOTE}(?:[- ]first|(?:, [\w-]+){1,2})? ${ROLE}\b`,
   String.raw`\bthis ${ROLE} is (?:a )?${REMOTE}\b(?! (?:or|and|optional)\b| ?/)`,
 ];
 

@@ -478,9 +478,10 @@ describe("describedWorkplace", () => {
         "2 days in the office per month",
         "Then a paid three-day remote work trial in our codebase.",
         "This is a hybrid role that blends sales and engineering.",
+        "This is a hybrid role split equally between sales and support.",
         "This is a hybrid role: part engineer, part problem solver.",
       ].map(describedWorkplace)
-    ).toStrictEqual(Array.from({ length: 13 }, () => null));
+    ).toStrictEqual(Array.from({ length: 14 }, () => null));
   });
 });
 
@@ -504,8 +505,10 @@ describe("settledWorkplace", () => {
         "This role is remote-first, from anywhere in Germany.",
         "This is a fully remote role based in LATAM",
         "Perks and snacks. #LI-Remote",
+        "This is a remote, seller-facing role.",
+        "This is a remote, fulltime, field role.",
       ].map((description) => settledWorkplace("onsite", description))
-    ).toStrictEqual(Array.from({ length: 4 }, () => "remote"));
+    ).toStrictEqual(Array.from({ length: 6 }, () => "remote"));
   });
 
   it("leaves an on-site job alone when its description is vague or agrees", () => {
