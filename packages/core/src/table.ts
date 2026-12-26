@@ -127,7 +127,7 @@ export const encodeTable = (
   return out;
 };
 
-const offsetsOf = (lengths: Uint32Array) => {
+export const offsetsOf = (lengths: Uint16Array | Uint32Array) => {
   const offsets = new Uint32Array(lengths.length + 1);
   for (const [index, length] of lengths.entries()) {
     offsets[index + 1] = (offsets[index] ?? 0) + length;

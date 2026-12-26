@@ -1,5 +1,12 @@
-import { countsOf } from "./facet.ts";
-import { dictionary, i32, stringAt, strings, u32 } from "./table.ts";
+import { inLists } from "./facet.ts";
+import {
+  holding,
+  listColumns,
+  listsFrom,
+  listsOf,
+  membersOf,
+} from "./lists.ts";
+import { dictionary, i32, stringAt, strings } from "./table.ts";
 import type { Table } from "./table.ts";
 import { lazy, searchable } from "./text.ts";
 import { ROOT, ancestorAt, depthsOf, markDescendants } from "./tree.ts";
@@ -81,38 +88,25 @@ const menuOf = (
 export const encodePlaces = (
   jobs: readonly { readonly places: readonly Place[] }[]
 ) => {
-  const paths = dictionary();
-  const label: string[] = [];
-  const parent: number[] = [];
+  const paths = dictionary((path: Place) => path.join("\n"));
   const placeOf = (path: Place): number => {
-    const above = path.length > 1 ? placeOf(path.slice(0, -1)) : ROOT;
-    const at = paths.id(path.join("\n"));
-    if (at === label.length) {
-      label.push(path.at(-1) ?? "");
-      parent.push(above);
+    if (path.length > 1) {
+      placeOf(path.slice(0, -1));
     }
-    return at;
+    return paths.id(path);
   };
-  const sets = dictionary();
-  const start = [0];
-  const members: number[] = [];
-  const setOf = (set: readonly number[]) => {
-    const at = sets.id(set.join(","));
-    if (at === start.length - 1) {
-      members.push(...set);
-      start.push(members.length);
-    }
-    return at;
-  };
-
   const placed = jobs.map(({ places }) => places.map(placeOf));
-  const location = Uint32Array.from(placed, setOf);
+  const label = paths.values.map((path) => path.at(-1) ?? "");
+  const parent = paths.values.map((path) =>
+    path.length > 1 ? paths.id(path.slice(0, -1)) : ROOT
+  );
+  const sets = dictionary((set: readonly number[]) => set.join(","));
+  const location = Uint32Array.from(placed, (set) => sets.id(set));
   return {
     columns: {
       place: label,
       placeParent: Int32Array.from(parent),
-      setMembers: Uint32Array.from(members),
-      setStart: Uint32Array.from(start),
+      ...listColumns("sets", sets.values),
     },
     location,
     menu: menuOf(label, parent, placed),
@@ -165,24 +159,36 @@ export const decodePlaces = (
           .map((at) => [slugOf(stringAt(label, at)), at])
       )
   );
+  const sets = listsFrom(table, "sets");
+  const menuRows = lazy(() => menuRowsOf(menu, bySlug(), parent, depth()));
   return {
     bySlug,
     label,
-    members: u32(table, "setMembers"),
     menu,
-    menuRows: lazy(() => menuRowsOf(menu, bySlug(), parent, depth())),
+    menuRows,
     parent,
-    start: u32(table, "setStart"),
+    reached: lazy(() => {
+      const above = menu.map((choice) => choice.parent);
+      return listsOf(
+        Array.from({ length: sets.start.length - 1 }, (_, set) => [
+          ...withAncestors(
+            above,
+            Array.from(
+              membersOf(sets, set),
+              (place) => menuRows()[place] ?? ROOT
+            )
+          ),
+        ])
+      );
+    }),
+    sets,
   };
 };
 
 type Places = ReturnType<typeof decodePlaces>;
 
-const membersOf = (places: Places, set: number) =>
-  places.members.subarray(places.start[set], places.start[set + 1]);
-
 export const locationOf = (places: Places, set: number) => {
-  const labels = [...membersOf(places, set)].map((place) =>
+  const labels = Array.from(membersOf(places.sets, set), (place) =>
     stringAt(places.label, place)
   );
   const more = labels.length - SHOWN_PLACES;
@@ -192,7 +198,7 @@ export const locationOf = (places: Places, set: number) => {
   ].join(" · ");
 };
 
-export const setsIn = (places: Places, slugs: readonly string[]) => {
+const setsIn = (places: Places, slugs: readonly string[]) => {
   const wanted = new Set(slugs);
   const picked = Uint8Array.from(places.menuRows(), (row) =>
     Number(wanted.has(places.menu[row]?.slug ?? ""))
@@ -203,33 +209,17 @@ export const setsIn = (places: Places, slugs: readonly string[]) => {
       picked[at] = 1;
     }
   }
-  markDescendants(places.parent, picked);
-  return Uint8Array.from({ length: places.start.length - 1 }, (_, set) =>
-    membersOf(places, set).some((place) => picked[place] === 1) ? 1 : 0
-  );
+  return holding(places.sets, markDescendants(places.parent, picked));
 };
 
-export const countPlaced = (places: Places, amounts: Uint32Array) => {
-  const { menu } = places;
-  const menuRows = places.menuRows();
-  const sums = new Uint32Array(menu.length);
-  const reachedBy = new Int32Array(menu.length).fill(-1);
-  for (const [set, amount] of amounts.entries()) {
-    if (amount > 0) {
-      for (const place of membersOf(places, set)) {
-        for (
-          let row = menuRows[place] ?? ROOT;
-          row !== ROOT && reachedBy[row] !== set;
-          row = menu[row]?.parent ?? ROOT
-        ) {
-          reachedBy[row] = set;
-          sums[row] = (sums[row] ?? 0) + amount;
-        }
-      }
-    }
-  }
-  return countsOf(
-    menu.map(({ slug }) => slug),
-    sums
+export const placedIn = (
+  location: Uint32Array,
+  places: Places,
+  slugs: readonly string[]
+) =>
+  inLists(
+    location,
+    places.reached(),
+    places.menu,
+    slugs.length > 0 ? setsIn(places, slugs) : undefined
   );
-};

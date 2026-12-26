@@ -8,13 +8,9 @@ import {
   STATUSES,
 } from "./domain.ts";
 import type { CompanyList, CompanyRow } from "./domain.ts";
-import { countedBy, wantedIn } from "./facet.ts";
-import {
-  countBacked,
-  investorMasks,
-  investorSlugs,
-  markBacked,
-} from "./mask.ts";
+import { countsIn, oneOf, sift, tally } from "./facet.ts";
+import { backedBy, investorColumns, investorsOf } from "./investors.ts";
+import { listsFrom } from "./lists.ts";
 import {
   code,
   decodeTable,
@@ -65,12 +61,9 @@ export const encodeDirectory = (
     (a, b) => b.jobs - a.jobs || byName(a.name, b.name)
   );
   return encodeTable({ investors } satisfies typeof DirectoryMeta.Type, {
+    ...investorColumns(investors, rows),
     description: rows.map((row) => rowText(row.description)),
     domain: rows.map((row) => row.domain),
-    investors: investorMasks(
-      investors,
-      rows.map((row) => row.investors)
-    ),
     jobs: Uint32Array.from(rows, (row) => row.jobs),
     logo: Uint8Array.from(rows, (row) => Number(row.logo)),
     name: rows.map((row) => foldable(row.name)),
@@ -89,10 +82,10 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
       Uint32Array.from({ length: name.count }, (_, at) => at).toSorted(compare)
     );
   return {
+    backers: listsFrom(table, "investors"),
     count: name.count,
     description: strings(table, "description"),
     domain: strings(table, "domain"),
-    investors: u32(table, "investors"),
     jobs: u32(table, "jobs"),
     logo: u8(table, "logo"),
     meta: table.meta,
@@ -100,6 +93,7 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     nameFolded: foldedRows(name),
     newestHour,
     orders: {
+      jobs: inOrder((a, b) => a - b),
       name: inOrder((a, b) => byName(stringAt(name, a), stringAt(name, b))),
       newest: inOrder((a, b) => (newestHour[b] ?? 0) - (newestHour[a] ?? 0)),
     },
@@ -113,7 +107,7 @@ type Directory = ReturnType<typeof decodeDirectory>;
 const rowAt = (directory: Directory, at: number): CompanyRow => ({
   description: stringAt(directory.description, at),
   domain: stringAt(directory.domain, at),
-  investors: investorSlugs(directory.meta.investors, directory.investors, at),
+  investors: investorsOf(directory.meta.investors, directory.backers, at),
   jobs: directory.jobs[at] ?? 0,
   logo: directory.logo[at] === 1,
   name: stringAt(directory.name, at),
@@ -126,45 +120,38 @@ export const searchCompanies = (
   query: CompanyQuery
 ): CompanyList => {
   const words = markWords(query.q, { names: directory.nameFolded() });
-  const backed = markBacked(
-    directory.meta.investors,
-    directory.investors,
-    query.investors
-  );
-  const wanted = wantedIn(STATUSES, query.status);
-  const inStatus = new Uint8Array(directory.count);
-  const inBacked = new Uint8Array(directory.count);
-  const order =
-    query.sort === "jobs" ? undefined : directory.orders[query.sort]();
-  const first = Math.max(0, query.page - 1) * PAGE_SIZE;
-  const rows: CompanyRow[] = [];
+  const { backers, count, meta, orders } = directory;
+  const facets = {
+    investors: backedBy(
+      orders.jobs(),
+      backers,
+      meta.investors,
+      query.investors
+    ),
+    status: oneOf(directory.status, STATUSES, query.status),
+  };
+  const found = new Uint8Array(count);
   let total = 0;
-
-  for (let step = 0; step < directory.count; step += 1) {
-    const at = order ? (order[step] ?? 0) : step;
-    if (words.some(({ names }) => names[at] === 0)) {
-      continue;
-    }
-    inStatus[at] = wanted ? (wanted[directory.status[at] ?? 0] ?? 0) : 1;
-    inBacked[at] = backed ? (backed[at] ?? 0) : 1;
-    if (inStatus[at] === 1 && inBacked[at] === 1) {
-      if (total >= first && rows.length < PAGE_SIZE) {
-        rows.push(rowAt(directory, at));
-      }
+  sift(
+    count,
+    (at) => words.every(({ names }) => names[at] !== 0),
+    Object.values(facets),
+    (at) => {
+      found[at] = 1;
       total += 1;
+      tally(facets.investors, at);
+      tally(facets.status, at);
     }
-  }
-
+  );
+  const first = Math.max(0, query.page - 1) * PAGE_SIZE;
   return {
-    counts: {
-      investors: countBacked(
-        directory.meta.investors,
-        directory.investors,
-        inStatus
-      ),
-      status: countedBy(STATUSES, directory.status, inBacked),
-    },
-    rows,
+    counts: countsIn(facets),
+    rows: Array.from(
+      orders[query.sort]()
+        .filter((at) => found[at] === 1)
+        .subarray(first, first + PAGE_SIZE),
+      (at) => rowAt(directory, at)
+    ),
     total,
   };
 };

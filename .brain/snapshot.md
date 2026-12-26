@@ -17,11 +17,11 @@
 - Search times over 83,306 jobs on a laptop: 1.9 ms unfiltered, 5.6 ms for `engineer`, 3.7 ms by salary; sorting every match took 5.5, 12.6 and 13.1. A row is tested against the page before indexing, since indexing an array at -1 is a named-property lookup and cost 2.2 ms of each unfiltered search. Company menus are tallied once per company, not per row (0.35 ms). What is left of a word search is finding the word, 3.5 ms.
 - Counting locations and dates adds 1.5 ms to an unfiltered search over 124,545 jobs (4.1 to 5.6 ms, December 2026), and takes one for the past day from 0.2 to 1.8 ms, since counting the dates not picked reads past the day asked for. Tallying each menu in a loop of its own and leaving a row at its second miss saved 0.6 ms at most.
 
-## Companies (`companies.ts`, `mask.ts`)
+## Companies (`companies.ts`, `investors.ts`)
 
 - A company's job count is its roles, not its postings: 91,359 postings are 78,210 roles (Loula's 122 doula postings are 3). A title's last part is set aside when every word names one of the posting's own places, as 327 companies write them.
 - Newest posting is kept as an hour, which also ties every company with an undated posting, stamped with the sync's time; ties keep the most-jobs order.
-- Investors are a bitmask of one 32-bit word per 32 investors; one word a company broke every sync at the 33rd.
+- Investors are a list of numbers per company, held as places are. A bitmask of them saved nothing: one word a company broke every sync at the 33rd investor, and the lists are 20 KB smaller gzipped (December 2026).
 - An investor carries its bare domain so the browser does not parse the same 25 URLs on every render to draw logos.
 
 ## Dates, pay and text (`domain.ts`, `salary.ts`, `text.ts`)
