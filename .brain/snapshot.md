@@ -42,7 +42,8 @@
 - Some words settle a title only when nothing else in it does ("risk", "product", "store"), so they are tried after the whole title. That named 3,372 of 7,790 jobs that had no function. Teachers, trainers, tutors, coaches and mentors fit none of the functions and keep none.
 - Words too weak to outrank a department ("operator", "consultant", "commercial", "quality") are read only when no department names a function, so they cannot change a job that has one. They named 3,646 of the 6,357 live jobs without a function (December 2026). Workday's 2,317 were the largest share, since it gives no department.
 - Those words were chosen by where companies file titles holding them: of 3,411 such titles whose department names a function, 64% agree. The rest are mostly neighbours: a production lead filed under engineering, a consultant under sales. Operators and production staff are operations because the departments of 205 of 279 such titles say so. Words with no majority are left out: "transformation", "deal", "R&D", "mission manager", "integration".
-- The 2,711 still without one are mostly a bare rank ("Director", "Senior Manager"), coaching and teaching, or a product's name.
+- Two words together often mean another function than either alone: "business developer" is sales, "engineering technician" a trade, "research nurse" clinical, "tax compliance" finance. Reading such pairs first moved about 330 jobs, and titles in Spanish, Portuguese and French with other missing words named 200 more (December 2026).
+- The 2,683 still without one are mostly a bare rank ("Director", "Senior Manager"), coaching and teaching, or a product's name.
 - Forward-deployed engineers are sales by choice: boards file about half under engineering or product and 9% under sales.
 - Talent pools and open applications (813 at 568 companies) are kept, as "general", whatever team they name.
 

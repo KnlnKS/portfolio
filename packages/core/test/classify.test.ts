@@ -73,6 +73,22 @@ describe("classifyFunction", () => {
     ["Talent Community Manager", "people"],
     ["Director, Talent Network", "people"],
     ["Software Engineer, Data Pipelines", "engineering"],
+    ["Business Developer - Orléans (x/f/m)", "sales"],
+    ["Per Diem Clinical Research Nurse - Home Visits", "clinical"],
+    ["R&D Engineering Technician", "trades"],
+    ["EMEA Tax Compliance Lead", "finance"],
+    ["Sr. Analyst, Tax & Compliance - Backfiling", "finance"],
+    ["Senior Growth Product Manager", "product"],
+    ["Senior IT Product Manager, Accounting", "product"],
+    ["Forward Deployed Product Manager", "sales"],
+    ["Sales Account Manager: Financial Services", "sales"],
+    ["Director, Financial Planning", "finance"],
+    ["People Onboarding Specialist", "people"],
+    ["Technical New Hire Onboarding Facilitator", "people"],
+    ["Senior Client Onboarding Specialist", "customer"],
+    ["Site Reliability Internship - Summer 2027", "engineering"],
+    ["Java Team Lead", "engineering"],
+    ["Fullstack Senior", "engineering"],
   ])("%s → %s", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
   });
@@ -93,6 +109,22 @@ describe("classifyFunction", () => {
     "Initiativbewerbung (m/w/d)",
   ])("reads %s as an open call, whatever its department", (title) => {
     expect(classifyFunction(title, "Engineering")).toBe("general");
+  });
+
+  it.each([
+    ["Release Manager", "Release & Compliance", "engineering"],
+    ["Senior Proposal Specialist", "Government Affairs", "sales"],
+    ["Manager, Proposals and Capture", "Legal and Business Affairs", "sales"],
+    ["Director, Deals Desk", "Finance", "sales"],
+    [
+      "Support Lead / Chef(fe) d’équipe Support",
+      "Customer Success",
+      "customer",
+    ],
+    ["Chef de produit principal", "Sales", "sales"],
+    ["Executive Chef", "Operations", "retail"],
+  ])("reads %s over its department, %s → %s", (title, department, fn) => {
+    expect(classifyFunction(title, department)).toBe(fn);
   });
 
   it("falls back to the department", () => {
@@ -138,7 +170,6 @@ describe("classifyFunction", () => {
     ["Senior Technical Programme Manager", "product"],
     ["Solar Appointment Setter", "sales"],
     ["Regional Vice President, Central", "sales"],
-    ["Senior Proposal Manager II", "sales"],
     ["Manager, AI Outcomes Leads (Tech, Media & Telecom)", "sales"],
     ["Consultor de Vendas - Jundiaí Shopping", "sales"],
     ["VP, Demand Generation", "marketing"],
@@ -152,6 +183,30 @@ describe("classifyFunction", () => {
     ["Strategic Projects Lead", "operations"],
     ["Front Desk Associate", "operations"],
     ["Production Manager, Avionics", "operations"],
+    ["Pediatrician (Contractor)", "clinical"],
+    ["Médico/a Urgencias - Barcelona", "clinical"],
+    ["Médecin du travail", "clinical"],
+    ["Agente Stone - Executivo(a) de Contas Externo", "sales"],
+    ["Ejecutivo de Cuentas Corporativas", "sales"],
+    ["Accounts Executive", "sales"],
+    ["Insurance Advisor", "sales"],
+    ["Field Access Manager, Miami", "sales"],
+    ["Networking Presales Consultant", "sales"],
+    ["Networking Intern", "engineering"],
+    ["Flight Sciences Lead - Fixed Wing", "engineering"],
+    ["Manager, Sustaining System Test", "engineering"],
+    ["Senior Associate, Corporate Governance", "legal"],
+    ["Vice President, Corporate Treasurer", "finance"],
+    ["Financial Services Representative", "finance"],
+    ["2028 Summer Assurance Intern", "finance"],
+    ["Valuation Lead", "finance"],
+    ["Senior Evaluation Lead", null],
+    ["Principal Epidemiologist", "research"],
+    ["Manager, Organizational Development", "people"],
+    ["Chargée RH et Relation Agences (M/F/X)", "people"],
+    ["PR Manager", "marketing"],
+    ["Senior Manager, Workforce Management", "operations"],
+    ["Fulfilment Associate", "operations"],
   ])("names %s %s when no department does", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
     expect(classifyFunction(title, "Wizardry")).toBe(fn);
