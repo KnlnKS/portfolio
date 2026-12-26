@@ -17,7 +17,7 @@ import {
   unaddressed,
 } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
-import { JobPosting, jobPostingIn, stated } from "./structured.ts";
+import { jobPostingIn, stated } from "./structured.ts";
 
 const Components = Schema.Array(
   Schema.Struct({
@@ -140,7 +140,7 @@ const onPage = incremental(
   Effect.fnUntraced(function* detail(board, job) {
     const url = `${siteOf(board)}/${job.id}`;
     const html = yield* fetchText(url);
-    const posted = yield* jobPostingIn(url, html, JobPosting);
+    const posted = yield* jobPostingIn(url, html);
     return {
       ...stated(posted),
       department: "",

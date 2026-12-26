@@ -1,28 +1,13 @@
-import { Effect, Schema } from "effect";
+import { Effect } from "effect";
 
-import { fetchPage, fetchStaying, maybe, missing } from "../http.ts";
-import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
+import { fetchPage, fetchStaying, missing } from "../http.ts";
+import { BOARD_SLUG, incremental, linked } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
-import { JobPosting, jobPostingIn, stated } from "./structured.ts";
+import { jobPostingIn, stated } from "./structured.ts";
 
 const HOST = "https://jobs.deel.com";
 const NOT_FOUND = /<title>\s*Job Board Not Found/iu;
 const NOT_BOARDS = new Set(["_next", "api", "job-boards"]);
-
-const Posted = Schema.Struct({
-  ...JobPosting.fields,
-  jobLocation: maybe(
-    Schema.Array(
-      Schema.Struct({
-        address: maybe(
-          Schema.Struct({ addressLocality: maybe(Schema.String) })
-        ),
-      })
-    )
-  ),
-  title: Schema.String,
-  url: Schema.String,
-});
 
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const site = `${HOST}/${board}`;
@@ -49,17 +34,13 @@ export const deel: AtsConnector = {
     Effect.fnUntraced(function* detail(board, { id }) {
       const url = `${HOST}/${board}/job-details/${id}/overview`;
       const html = yield* fetchStaying(url, `${HOST}/${board}/`);
-      const posted = yield* jobPostingIn(url, html, Posted);
+      const posted = yield* jobPostingIn(url, html);
       return {
         ...stated(posted),
         department: "",
         id,
-        locations: (posted.jobLocation ?? [])
-          .flatMap(({ address }) => address?.addressLocality ?? [])
-          .map((place) => unaddressed(place)),
-        title: posted.title,
-        url: posted.url,
-        workplace: null,
+        title: posted.title ?? "",
+        url: posted.url ?? url,
       };
     })
   ),

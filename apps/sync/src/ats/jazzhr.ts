@@ -1,19 +1,14 @@
 import { oneLine } from "@portfolio/core/text";
 import { load } from "cheerio";
-import { Effect, Schema } from "effect";
+import { Effect } from "effect";
 
-import { fetchStaying, fetchText, maybe, missing } from "../http.ts";
+import { fetchStaying, fetchText, missing } from "../http.ts";
 import { incremental, matches, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
-import { JobPosting, jobPostingIn, stated } from "./structured.ts";
+import { jobPostingsIn, stated } from "./structured.ts";
 
 const INACTIVE = /<title>\s*JazzHR - Inactive Career Page/u;
 const NOT_COMPANIES = new Set(["app", "www"]);
-
-const Posted = Schema.Struct({
-  ...JobPosting.fields,
-  jobLocationType: maybe(Schema.String),
-});
 
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const url = `https://${board}.applytojob.com/apply`;
@@ -50,16 +45,10 @@ export const jazzhr: AtsConnector = {
     jobsOn,
     Effect.fnUntraced(function* detail(_board, job) {
       const html = yield* fetchText(job.url);
-      const posted = yield* jobPostingIn(job.url, html, Posted).pipe(
-        Effect.orElseSucceed((): typeof Posted.Type => ({
-          "@type": "JobPosting",
-        }))
-      );
       return {
+        ...stated(jobPostingsIn(html)[0] ?? {}),
         ...job,
-        ...stated(posted),
         description: load(html)("#job-description").html() ?? "",
-        workplace: posted.jobLocationType === "TELECOMMUTE" ? "remote" : null,
       };
     })
   ),

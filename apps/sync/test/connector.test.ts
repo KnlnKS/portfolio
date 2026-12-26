@@ -179,6 +179,12 @@ describe("annual", () => {
     expect(written({ high: "350", low: "230", sign: "$" })[0]?.max).toBe(350);
   });
 
+  it("takes a range from nothing as its top alone", () => {
+    expect(annual(0, 90_000, "USD")).toMatchObject([
+      { max: 90_000, min: 90_000 },
+    ]);
+  });
+
   it("has no salary without a currency or an amount", () => {
     expect(annual(80_000, 90_000, null)).toStrictEqual([]);
     expect(annual(0, 0, "USD")).toStrictEqual([]);

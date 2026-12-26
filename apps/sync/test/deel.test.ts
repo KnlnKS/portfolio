@@ -51,7 +51,7 @@ describe("deel", () => {
       expect(postings).toMatchObject([
         {
           id: JOB,
-          locations: [{ address: "", name: "Remote" }],
+          locations: [{ address: "Remote", name: "Remote" }],
           pay: [{ currency: "GBP", kind: "yearly", max: 90_000, min: 70_000 }],
         },
       ]);

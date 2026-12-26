@@ -212,7 +212,7 @@ const byTheYear = (
       currency: code,
       kind: times === HOURS_A_YEAR ? "hourly" : "yearly",
       max: high * times,
-      min: (min ?? high) * times,
+      min: (min || high) * times,
     },
   ];
 };
