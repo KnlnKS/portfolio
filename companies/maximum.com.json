@@ -9,5 +9,9 @@
     "board": "maximum"
   },
   "guessed": true,
-  "searched": "2026-12-16"
+  "searched": "2026-12-16",
+  "override": {
+    "description": "Maximum builds AI infrastructure that automates how banks operate.",
+    "why": "Its postings say so; no investor describes it."
+  }
 }

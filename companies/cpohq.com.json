@@ -17,9 +17,10 @@
   "searched": "2026-12-08",
   "override": {
     "name": "CPOHQ",
+    "description": "CPOHQ runs a private community, an AI chief of staff and AI agents for chief people officers.",
     "aliases": [
       "knoetic.com"
     ],
-    "why": "Renamed Knoetic to CPOHQ; knoetic.com forwards to cpohq.com."
+    "why": "Renamed Knoetic to CPOHQ; knoetic.com forwards to cpohq.com. Its site on 2026-12-26 says so; Contrary's description is of Knoetic, its former name."
   }
 }

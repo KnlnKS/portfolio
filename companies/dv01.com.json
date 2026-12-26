@@ -5,10 +5,11 @@
   ],
   "override": {
     "fallback": "acquired",
+    "description": "dv01 provides loan-level data, reporting and analytics for lending and structured finance markets.",
     "board": {
       "ats": "greenhouse",
       "board": "dv01"
     },
-    "why": "The Greenhouse board dv01 is dv01, the loan data company, hiring in New York, checked by hand. It never names dv01.com, so a guess at it cannot be confirmed. Fitch Group acquired a majority stake in dv01 in September 2022."
+    "why": "The Greenhouse board dv01 is dv01, the loan data company, hiring in New York, checked by hand. It never names dv01.com, so a guess at it cannot be confirmed. Fitch Group acquired a majority stake in dv01 in September 2022. Its site on 2026-12-26 says so; no investor describes it."
   }
 }

@@ -14,7 +14,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "acquired",
-    "why": "Synthego went through a 2025 bankruptcy sale of its assets, and its site now presents a CRISPR and molecular diagnostics guide under new ownership."
+    "status": "acquired",
+    "why": "Synthego went through a 2025 bankruptcy sale of its assets, and its site now presents a CRISPR and molecular diagnostics guide under new ownership. It still hires under its own name."
   }
 }

@@ -11,5 +11,9 @@
     "ats": "bamboohr",
     "board": "bettermode"
   },
-  "searched": "2026-12-09"
+  "searched": "2026-12-09",
+  "override": {
+    "description": "Bettermode is a platform for building customer communities.",
+    "why": "Its site on 2026-12-26 says so; Bessemer's description is of Tribe, its former name."
+  }
 }

@@ -15,7 +15,7 @@
   },
   "searched": "2026-12-08",
   "override": {
-    "fallback": "private",
-    "why": "Its site is live with current products, and no sale or shutdown was found."
+    "status": "private",
+    "why": "Its site is live with current products, and no sale or shutdown was found. A traded token is no listing: Polygon Labs is private, though an investor says public."
   }
 }

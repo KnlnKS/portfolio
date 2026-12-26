@@ -11,5 +11,9 @@
     "ats": "workday",
     "board": "cotality.wd115.myworkdayjobs.com/Global"
   },
-  "searched": "2026-12-12"
+  "searched": "2026-12-12",
+  "override": {
+    "description": "Cotality provides property data, analytics and workflow software to lenders, insurers and real estate professionals.",
+    "why": "Its site on 2026-12-26 says so; Insight Partners' description is of CoreLogic, its former name."
+  }
 }

@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "pistontechnologies"
   },
-  "searched": "2026-12-21"
+  "searched": "2026-12-21",
+  "override": {
+    "description": "Piston runs a cardless fuel payment platform that prevents fraud for commercial fleets.",
+    "why": "Its site on 2026-12-26 says so; no investor describes it."
+  }
 }

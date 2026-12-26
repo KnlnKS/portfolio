@@ -13,9 +13,10 @@
   },
   "searched": "2026-12-17",
   "override": {
+    "description": "Poly is a cloud file browser that searches and organizes personal files with AI.",
     "aliases": [
       "withpoly.com"
     ],
-    "why": "withpoly.com forwards to poly.app, the same company's site, checked on 2026-12-09."
+    "why": "withpoly.com forwards to poly.app, the same company's site, checked on 2026-12-09. Its site on 2026-12-26 says so; Felicis' description, of 3D design assets, is of what it was before."
   }
 }

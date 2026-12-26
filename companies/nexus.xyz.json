@@ -12,5 +12,9 @@
     "ats": "ashby",
     "board": "nexus.xyz"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "description": "Nexus is a research and development lab focused on frontier computation.",
+    "why": "Its site on 2026-12-26 says so; Dragonfly's description never says what it is."
+  }
 }

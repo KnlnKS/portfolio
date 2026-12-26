@@ -18,9 +18,10 @@
   "override": {
     "name": "Tiger Data",
     "fallback": "private",
+    "description": "Tiger Data, the creator of TimescaleDB, runs a PostgreSQL platform for time-series data and real-time analytics.",
     "aliases": [
       "timescale.com"
     ],
-    "why": "The domain forwards to tigerdata.com, which presents itself as from the creators of TimescaleDB, with no acquisition mentioned. Renamed Timescale to Tiger Data; timescale.com forwards to tigerdata.com."
+    "why": "The domain forwards to tigerdata.com, which presents itself as from the creators of TimescaleDB, with no acquisition mentioned. Renamed Timescale to Tiger Data; timescale.com forwards to tigerdata.com. Its site on 2026-12-26 says so; Redpoint's description is of Timescale, its former name."
   }
 }

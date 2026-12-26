@@ -10,5 +10,10 @@
     "ats": "yc",
     "board": "spenmo"
   },
-  "searched": "2026-12-23"
+  "searched": "2026-12-23",
+  "override": {
+    "name": "Summit",
+    "status": "inactive",
+    "why": "Its site says Summit, formerly Spenmo, ceased operations on 30 September 2026."
+  }
 }

@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-20",
   "override": {
-    "fallback": "private",
+    "status": "private",
     "why": "GumGum is still an independent private ad company that bought JustPremium and Playground xyz in 2021, with no later sale reported."
   }
 }
