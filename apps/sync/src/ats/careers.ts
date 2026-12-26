@@ -19,6 +19,6 @@ export const careers: AtsConnector = {
   ats: "careers",
   backup: true,
   find: () => [],
-  listedOn: (page) => jobsListedOn(page, isJob).length,
+  listedOn: (page) => jobsListedOn([page], isJob).length,
   postings: jobPages("careers", (board) => board, isJob),
 };

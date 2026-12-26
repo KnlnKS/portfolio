@@ -1,13 +1,13 @@
 import { Effect, Schema } from "effect";
 
-import { fetchJson, maybe } from "../http.ts";
+import { fetchJson, maybe, paged } from "../http.ts";
 import { annual, incremental, matches, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const SITE = "https://workforcenow.adp.com/mascsr/default";
 const API = `${SITE}/careercenter/public/events/staffing/v1/job-requisitions`;
 const FIRST_CENTER = "19000101_000001";
-const MOST_JOBS = 1000;
+const JOBS_A_PAGE = 20;
 
 const Rate = maybe(
   Schema.Struct({
@@ -51,6 +51,7 @@ const Requisition = Schema.Struct({
 
 const Requisitions = Schema.Struct({
   jobRequisitions: Schema.Array(Requisition),
+  meta: Schema.Struct({ totalNumber: Schema.Int }),
 });
 
 const centerOf = (board: string) => {
@@ -70,12 +71,18 @@ export const adp: AtsConnector = {
   postings: incremental(
     "adp",
     (board) =>
-      fetchJson(
-        `${API}?${centerOf(board)}&$top=${MOST_JOBS}`,
-        Requisitions
+      paged(
+        (page) =>
+          fetchJson(
+            `${API}?${centerOf(board)}&$skip=${page * JOBS_A_PAGE + 1}`,
+            Requisitions
+          ),
+        ({ meta }) => meta.totalNumber / JOBS_A_PAGE
       ).pipe(
-        Effect.map(({ jobRequisitions }) =>
-          jobRequisitions.map((job) => ({ ...job, id: job.itemID }))
+        Effect.map((pages) =>
+          pages.flatMap(({ jobRequisitions }) =>
+            jobRequisitions.map((job) => ({ ...job, id: job.itemID }))
+          )
         )
       ),
     Effect.fnUntraced(function* detail(board, job) {

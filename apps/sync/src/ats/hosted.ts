@@ -4,6 +4,7 @@ import { jobPages } from "./pages.ts";
 
 const NOT_COMPANIES =
   /^(?:api|app(?!\.trinethire)|(?:[\w-]*-)?(?:assets|attachments)|cdn|help|portal|suporte-candidatos|support|www)\./u;
+const MOST_JOBS = 500;
 const COMPANY = String.raw`[a-z0-9][\w-]*`;
 
 const listings = linked(
@@ -22,8 +23,13 @@ const isJob = (link: URL, listing: URL) =>
   link.pathname.startsWith(`${listing.pathname.replace(/\/$/u, "")}/`) &&
   link.pathname.length > 1;
 
+const listingOf = (board: string) =>
+  board.endsWith("trakstar.com")
+    ? `https://${board}/?limit=${MOST_JOBS}`
+    : `https://${board}`;
+
 export const hosted: AtsConnector = {
   ats: "hosted",
   find: (html) => listings(html).filter((board) => !NOT_COMPANIES.test(board)),
-  postings: jobPages("hosted", (board) => `https://${board}`, isJob),
+  postings: jobPages("hosted", listingOf, isJob),
 };

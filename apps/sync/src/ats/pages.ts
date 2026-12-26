@@ -10,7 +10,9 @@ import { jobIn, writtenOn } from "./written.ts";
 import type { Told } from "./written.ts";
 
 const HREF = /<a\b[^>]*?\bhref=["']?([^"'\s>]+)/giu;
+const NUMBERED = /\/page\/\d+\/?$/u;
 const SHORTEST_DESCRIPTION = 500;
+const MOST_PAGES = 50;
 
 const linksOn = ({ html, url: base }: Page) =>
   Array.from(html.matchAll(HREF), ([, href = ""]) =>
@@ -18,18 +20,20 @@ const linksOn = ({ html, url: base }: Page) =>
   ).filter((link) => link !== null);
 
 const withoutFragment = ({ href }: URL) => href.replace(/#.*$/u, "");
+const withoutSlash = ({ pathname }: URL) => pathname.replace(/\/$/u, "");
 
 const statedOn = ({ html, url }: Page): readonly Posting[] =>
   jobPostingsIn(html).flatMap((posted) => {
     const title = oneLine(decodeHTML(posted.title ?? ""));
+    const own = URL.parse(posted.url ?? "")?.href;
     return title
       ? [
           {
             ...stated(posted),
             department: "",
-            id: title,
+            id: own ?? title,
             title,
-            url: URL.parse(posted.url ?? "")?.href ?? url,
+            url: own ?? url,
           },
         ]
       : [];
@@ -37,18 +41,40 @@ const statedOn = ({ html, url }: Page): readonly Posting[] =>
 
 type Links = (link: URL, listing: URL) => boolean;
 
-export const jobsListedOn = (page: Page, isJob: Links) => {
-  const listing = new URL(page.url);
-  const linked = new Set(
-    linksOn(page)
-      .filter((link) => isJob(link, listing))
-      .map(withoutFragment)
-  );
-  return [
-    ...[...linked].map((id) => ({ id })),
-    ...statedOn(page).filter(({ url }) => !linked.has(url)),
-  ];
+export const jobsListedOn = (pages: readonly Page[], isJob: Links) => {
+  const listed = pages.flatMap((page) => {
+    const listing = new URL(page.url);
+    const linked = linksOn(page)
+      .filter((link) => isJob(link, listing) && !NUMBERED.test(link.pathname))
+      .map((link) => ({ id: withoutFragment(link) }));
+    return [...statedOn(page), ...linked];
+  });
+  return [...new Map(listed.map((job) => [job.id, job])).values()];
 };
+
+const nextAfter = (page: Page, listing: URL, number: number) =>
+  linksOn(page).find((link) => {
+    const path = withoutSlash(link);
+    const start = withoutSlash(listing);
+    return (
+      link.origin === listing.origin &&
+      (path === `${start}/page/${number}` ||
+        (path === start && link.searchParams.get("page") === String(number)))
+    );
+  });
+
+const pagesOf = Effect.fnUntraced(function* pagesOf(url: string) {
+  const first = yield* fetchPage(url);
+  const listing = new URL(first.url);
+  const pages = [first];
+  let next = nextAfter(first, listing, 2);
+  while (next && pages.length < MOST_PAGES) {
+    const page = yield* fetchPage(next.href);
+    pages.push(page);
+    next = nextAfter(page, listing, pages.length + 1);
+  }
+  return pages;
+});
 
 const NO_JOB: Told = {
   department: "",
@@ -66,8 +92,8 @@ export const jobPages = (
   const read = incremental(
     ats,
     (board) =>
-      Effect.map(fetchPage(listing(board)), (page) =>
-        jobsListedOn(page, isJob)
+      Effect.map(pagesOf(listing(board)), (pages) =>
+        jobsListedOn(pages, isJob)
       ),
     Effect.fnUntraced(function* detail(_board, job) {
       if ("title" in job) {

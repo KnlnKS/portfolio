@@ -3,6 +3,7 @@ import { Effect } from "effect";
 
 import { adp } from "../src/ats/adp.ts";
 import type { AtsConnector } from "../src/ats/connector.ts";
+import { hosted } from "../src/ats/hosted.ts";
 import { inhire } from "../src/ats/inhire.ts";
 import { keka } from "../src/ats/keka.ts";
 import { manatal } from "../src/ats/manatal.ts";
@@ -41,8 +42,8 @@ const escaped = (json: object) => JSON.stringify(json).replaceAll('"', "&#34;");
 
 describe("adp", () => {
   it.effect(
-    "links each job by the id its page goes by, and reads its places and pay from the list",
-    Effect.fnUntraced(function* jobs() {
+    "reads every page of jobs, and links each by the id its page goes by",
+    Effect.fnUntraced(function* everyPage() {
       const listed = {
         customFieldGroup: {
           stringFields: [
@@ -66,11 +67,17 @@ describe("adp", () => {
         ],
         requisitionTitle: "Printer",
       };
-      const [job] = yield* reading(adp, "c1/9_2", ({ url }) =>
-        url.includes("/job-requisitions/9_1?cid=c1&ccId=9_2")
-          ? { ...listed, requisitionDescription: "<p>Print</p>" }
-          : { jobRequisitions: [listed] }
-      );
+      const jobs = yield* reading(adp, "c1/9_2", ({ url }) => {
+        const from = /\?cid=c1&ccId=9_2&.*\$skip=(\d+)$/u.exec(url)?.[1];
+        return from
+          ? {
+              jobRequisitions: [{ ...listed, itemID: `from ${from}` }],
+              meta: { totalNumber: 21 },
+            }
+          : { ...listed, requisitionDescription: "<p>Print</p>" };
+      });
+      expect(jobs.map(({ id }) => id)).toStrictEqual(["from 1", "from 21"]);
+      const [job] = jobs;
       expect(job).toMatchObject({
         description: "<p>Print</p>",
         locations: [
@@ -242,6 +249,20 @@ describe("manatal", () => {
         })),
       }));
       expect(jobs.map(({ id }) => id)).toStrictEqual(["a", "b", "c"]);
+    })
+  );
+});
+
+describe("hosted", () => {
+  it.effect(
+    "asks Trakstar for more than the 25 jobs it lists unasked",
+    Effect.fnUntraced(function* everyJob() {
+      const jobs = yield* reading(hosted, "acme.hire.trakstar.com", ({ url }) =>
+        url.includes("/jobs/")
+          ? `<script type="application/ld+json">{"@type":"JobPosting","title":"${url.at(-1)}"}</script>`
+          : `<a href="/jobs/a">Role</a>${url.endsWith("/?limit=500") ? '<a href="/jobs/b">Role</a>' : ""}`
+      );
+      expect(jobs.map(({ title }) => title)).toStrictEqual(["a", "b"]);
     })
   );
 });

@@ -169,6 +169,36 @@ describe("careers", () => {
   );
 
   it.effect(
+    "goes on to each next page of its own listing",
+    Effect.fnUntraced(function* paged() {
+      const { asked, layer } = site({
+        [BOARD]: links(
+          "/careers/pilot",
+          "https://jobs.other.com/careers/openings?page=2",
+          "?page=2",
+          "?page=9",
+          "/blog?page=2"
+        ),
+        [`${BOARD}/page/3/`]: links("/careers/welder", "?page=1"),
+        [`${BOARD}?page=2`]: links(
+          "/careers/pilot",
+          "/careers/openings/page/3/"
+        ),
+      });
+      yield* careers
+        .postings(BOARD)
+        .pipe(Effect.provide([layer, memory().layer]));
+      expect(asked.map(({ url }) => url)).toStrictEqual([
+        BOARD,
+        `${BOARD}?page=2`,
+        `${BOARD}/page/3/`,
+        `${CAREERS}/pilot`,
+        `${CAREERS}/welder`,
+      ]);
+    })
+  );
+
+  it.effect(
     "leaves out a job whose page is refused, and fails when a page is out of order",
     Effect.fnUntraced(function* refused() {
       expect(yield* answering(403)).toMatchObject([
