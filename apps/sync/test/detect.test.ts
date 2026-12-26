@@ -194,6 +194,48 @@ describe("findBoards", () => {
     ).toStrictEqual(["jazzhr:acme", "jobvite:nlight", "jobvite:egnyte"]);
   });
 
+  it("reads the pages and feeds of the systems that serve a few dozen companies each, not their own sites", () => {
+    const id = "3ecffcba-6b5a-4a7e-b71b-bbb54a4527ab";
+    expect(
+      boards(`
+        <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=${id}&#038;ccId=9200_2&#038;lang=en_US">Jobs</a>
+        <a href="https://workforcenow.adp.com/jobs/apply/posting.html?cid=${id}">Jobs</a>
+        <a href="https://careers.kula.ai/acme/1-engineer">Role</a>
+        <a href="https://acme.freshteam.com/jobs">Jobs</a> <a href="https://www.freshteam.com/jobs">Freshteam</a>
+        <a href="https://app.trinethire.com/companies/1-acme/jobs/2-engineer">Role</a>
+        <a href="https://acme.inhire.app/vagas">Jobs</a> fetch("https://api.inhire.app/job-posts")
+        <a href="https://acme.keka.com/careers">Jobs</a> <script src="https://cdn.keka.com/app.js"></script>
+        <a href="https://www.careers-page.com/acme/job/7X73">Role</a>
+        <a href="https://acme.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Acme-Jobs/job/1">Role</a>
+        <iframe src="https://recruitingbypaycor.com/career/iframe.action?clientId=8a78"></iframe>
+        <a href="https://recruiting.paylocity.com/recruiting/jobs/All/${id}/Acme">Jobs</a>
+        <a href="https://acme.jobs.personio.com/job/1">Role</a>
+        <a href="https://acme.pinpointhq.com/postings/1">Role</a>
+        <a href="https://jobs.polymer.co/acme/1">Role</a>
+        <a href="https://recruiting2.ultipro.com/ACM1/JobBoard/${id}/?q=">Jobs</a>
+        <a href="https://acme.zohorecruit.in/jobs/People/1">Role</a> <a href="https://other.zohorecruit.com">Jobs</a>
+      `)
+    ).toStrictEqual([
+      `adp:${id}/9200_2`,
+      `adp:${id}/19000101_000001`,
+      "hosted:careers.kula.ai/acme",
+      "hosted:acme.freshteam.com/jobs",
+      "hosted:app.trinethire.com/companies/1-acme/jobs",
+      "inhire:acme",
+      "keka:acme",
+      "manatal:acme",
+      "oracle:acme.fa.us2.oraclecloud.com/Acme-Jobs",
+      "paycor:8a78",
+      `paylocity:${id}`,
+      "personio:acme",
+      "pinpoint:acme",
+      "polymer:acme",
+      `ukg:recruiting2.ultipro.com/acm1/jobboard/${id}`,
+      "zoho:acme.zohorecruit.in/jobs/People",
+      "zoho:other.zohorecruit.com/jobs/Careers",
+    ]);
+  });
+
   it("reads the board Gem's embed names, not the script that embeds it", () => {
     expect(
       boards(`
