@@ -45,6 +45,18 @@ describe("describedWorkplace", () => {
     ).toStrictEqual(Array.from({ length: 7 }, () => "remote"));
   });
 
+  it("finds the line that says so wherever it stands in the description", () => {
+    for (const [said, workplace] of [
+      ["Location:\nRemote", "remote"],
+      ["Work two days from home.", "hybrid"],
+      ["Spend three days at our hub.", "hybrid"],
+      ["Spend five days at our HQ.", "onsite"],
+      ["Spend 3 days at our headquarters.", "hybrid"],
+    ] as const) {
+      expect(describedWorkplace(`About us\n${said}\nBenefits`)).toBe(workplace);
+    }
+  });
+
   it("says nothing of a perk, a denial or another sense of the words", () => {
     expect(
       [

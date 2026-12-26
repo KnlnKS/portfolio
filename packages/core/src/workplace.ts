@@ -114,12 +114,24 @@ const HINTED: Phrases = [
   ],
 ];
 
+const NAMES_A_WORKPLACE =
+  /hybrid|remote|office|distributed|headquarters|\bhq\b|\bhub\b|in[- ]person|\bsite\b|onsite|from home|\bwfh\b|days (?:a|per|each) week|days ?\/ ?week/u;
+
+const likelyLines = (text: string) => {
+  const lines = text.split("\n");
+  const likely = lines.map((line) => NAMES_A_WORKPLACE.test(line));
+  return lines.filter((_, at) => likely[at] || likely[at + 1]).join("\n");
+};
+
 const reading = (phrases: Phrases) => {
   const patterns = phrases.map(
     ([workplace, said]) => [workplace, new RegExp(said.join("|"), "u")] as const
   );
   return (description: string) => {
-    const said = description.toLowerCase().replaceAll(NOT_THIS_JOB, " ");
+    const said = likelyLines(description.toLowerCase()).replaceAll(
+      NOT_THIS_JOB,
+      " "
+    );
     return patterns.find(([, pattern]) => pattern.test(said))?.[0] ?? null;
   };
 };
