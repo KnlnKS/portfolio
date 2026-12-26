@@ -2,7 +2,7 @@ import type { Workplace } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { BOARD_SLUG, incremental, matches, unaddressed } from "./connector.ts";
+import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://api.smartrecruiters.com/v1/companies";
@@ -56,16 +56,14 @@ const workplaceOf = ({ location }: Opening): Workplace | null => {
   return location?.hybrid === true ? "hybrid" : null;
 };
 
+const companiesIn = linked(
+  String.raw`(?:(?:careers|jobs)\.smartrecruiters\.com|api\.smartrecruiters\.com/v1/companies)/${BOARD_SLUG}`
+);
+
 export const smartrecruiters: AtsConnector = {
   ats: "smartrecruiters",
   find: (html) =>
-    matches(
-      html,
-      new RegExp(
-        String.raw`(?:(?:careers|jobs)\.smartrecruiters\.com|api\.smartrecruiters\.com/v1/companies)/${BOARD_SLUG}`,
-        "giu"
-      )
-    ).filter((board) => !NOT_COMPANIES.has(board)),
+    companiesIn(html).filter((board) => !NOT_COMPANIES.has(board)),
   postings: incremental(
     "smartrecruiters",
     (board) =>

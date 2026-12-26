@@ -1,8 +1,13 @@
-import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
-import { investor, lookedUp, profileOn, statusOf } from "./connector.ts";
+import {
+  cardsIn,
+  investor,
+  lookedUp,
+  profileOn,
+  statusOf,
+} from "./connector.ts";
 import type { Listed, VcConnector } from "./connector.ts";
 
 const SITE = "https://www.ciscoinvestments.com";
@@ -13,21 +18,20 @@ const FUNDS_FILED_AS_COMPANIES = new Set([
 ]);
 const firm = investor("Cisco Investments", SITE);
 
-export const ciscoCompanies = (html: string) => {
-  const $ = load(html);
-  return $('.portfolio-card[data-investment_type="direct_investment"]')
-    .toArray()
-    .map((card): Listed => {
-      const standing = $(card).attr("data-investment_status");
+export const ciscoCompanies = (html: string) =>
+  cardsIn(
+    html,
+    '.portfolio-card[data-investment_type="direct_investment"]',
+    (card): Listed => {
+      const standing = card.attr("data-investment_status");
       return {
         exited: standing === "exit",
-        key: new URL($(card).find("a").attr("href") ?? "", SITE).href,
-        name: ($(card).find("img").attr("alt") ?? "").replace(/\s+logo$/iu, ""),
+        key: new URL(card.find("a").attr("href") ?? "", SITE).href,
+        name: (card.find("img").attr("alt") ?? "").replace(/\s+logo$/iu, ""),
         status: statusOf(standing),
       };
-    })
-    .filter(({ name }) => !FUNDS_FILED_AS_COMPANIES.has(name));
-};
+    }
+  ).filter(({ name }) => !FUNDS_FILED_AS_COMPANIES.has(name));
 
 export const ciscoInvestments: VcConnector = {
   investor: firm,

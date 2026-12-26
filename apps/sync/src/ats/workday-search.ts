@@ -158,28 +158,22 @@ export const workdaySearch = (url: string) => {
       }
       const before = jobs.size;
       let offset = 0;
-      const collect = (current: Page, at: number) => {
-        for (const job of current.jobPostings) {
-          jobs.set(job.externalPath, job);
+      let pages: readonly Page[] = [start];
+      while (pages.length > 0) {
+        for (const { jobPostings } of pages) {
+          offset += PAGE_SIZE;
+          for (const job of jobPostings) {
+            jobs.set(job.externalPath, job);
+          }
+          if (jobs.size - before !== Math.min(offset, total)) {
+            return yield* broken(url, "Workday results changed while paging");
+          }
         }
-        return jobs.size - before === Math.min(at, total);
-      };
-      offset += PAGE_SIZE;
-      if (!collect(start, offset)) {
-        return yield* broken(url, "Workday results changed while paging");
-      }
-      while (offset < total) {
-        const pages = yield* Effect.forEach(
+        pages = yield* Effect.forEach(
           pageOffsets(offset, total),
           (at) => page(at, filters),
           { concurrency: 8 }
         );
-        for (const current of pages) {
-          offset += PAGE_SIZE;
-          if (!collect(current, offset)) {
-            return yield* broken(url, "Workday results changed while paging");
-          }
-        }
       }
     }
     if ([...samples].some((path) => !jobs.has(path))) {

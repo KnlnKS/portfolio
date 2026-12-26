@@ -455,10 +455,16 @@ describe("locator", () => {
   });
 
   it("reads one name apart at each of its addresses", () => {
-    expect([
-      addressed("San Mateo", ""),
-      addressed("San Mateo", "San Mateo, California, United States"),
-    ]).toStrictEqual([["San Mateo, Philippines"], ["San Mateo, CA"]]);
+    expect(
+      lastOf(
+        onBoard(bare(["San Mateo"]), [
+          {
+            address: "San Mateo, California, United States",
+            name: "San Mateo",
+          },
+        ])
+      )
+    ).toStrictEqual(["San Mateo, CA"]);
   });
 
   it("keeps what a name says when its address is elsewhere or only near a dwarfed namesake", () => {

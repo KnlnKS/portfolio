@@ -1,5 +1,5 @@
 import type { Workplace } from "@portfolio/core/domain";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
 import { annual, locatedAt, matches } from "./connector.ts";
@@ -79,13 +79,11 @@ export const recruitee: AtsConnector = {
           description: `${offer.description ?? ""}${offer.requirements ?? ""}`,
           id: String(offer.id),
           locations: placesOf(offer),
-          pay: Arr.fromNullishOr(
-            annual(
-              offer.salary?.min,
-              offer.salary?.max,
-              offer.salary?.currency,
-              offer.salary?.period
-            )
+          pay: annual(
+            offer.salary?.min,
+            offer.salary?.max,
+            offer.salary?.currency,
+            offer.salary?.period
           ),
           postedAt: offer.published_at,
           title: offer.title,

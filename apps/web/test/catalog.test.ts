@@ -6,7 +6,7 @@ import { gzip } from "@portfolio/core/snapshot";
 import { Effect, Layer } from "effect";
 
 import { Catalog, answerable } from "../src/catalog.ts";
-import { found, site } from "./support.ts";
+import { site } from "./support.ts";
 
 const ramp = {
   domain: "ramp.com",
@@ -53,7 +53,6 @@ const indexes = Effect.all({
       companies: [ramp, linear].map((company) => ({ ...company, ...PRIVATE })),
       investors: [],
       jobs: [job(0, "Engineer"), job(0, "Designer")],
-      syncedAt: "2026-01-01",
     })
   ),
 });
@@ -102,26 +101,6 @@ describe("Catalog.layerIndex", () => {
 
       Object.assign(files, yield* indexes);
       expect((yield* catalog.jobs(ALL_JOBS)).jobs).toBe(2);
-    })
-  );
-});
-
-describe("Catalog.layerFirstPage", () => {
-  it.effect("answers with the first page the sync wrote", () =>
-    Effect.gen(function* firstPage() {
-      const served = site({
-        "companies.json": '{"rows":[],"total":7}',
-        "jobs.json": JSON.stringify(found),
-      });
-      const catalog = yield* Effect.provide(
-        Catalog,
-        Catalog.layerFirstPage.pipe(Layer.provide(served.layer))
-      );
-      expect(yield* catalog.jobs(ALL_JOBS)).toStrictEqual(found);
-      expect(yield* catalog.companies(ALL_COMPANIES)).toStrictEqual({
-        rows: [],
-        total: 7,
-      });
     })
   );
 });

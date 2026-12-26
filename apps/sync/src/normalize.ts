@@ -42,7 +42,7 @@ export interface NormalizedJob extends Omit<IndexedJob, "company"> {
   readonly role: string;
 }
 
-export interface Prepared extends Omit<
+interface Prepared extends Omit<
   NormalizedJob,
   "places" | "role" | "salary" | "workplace"
 > {

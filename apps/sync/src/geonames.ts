@@ -39,7 +39,7 @@ const table =
 const END_OF_DIRECTORY = 22;
 
 const unzipOnlyFile = (url: string, zip: ArrayBuffer) =>
-  Effect.try({
+  Effect.tryPromise({
     catch: (cause) => broken(url, cause),
     try: () => {
       const view = new DataView(zip);
@@ -49,24 +49,20 @@ const unzipOnlyFile = (url: string, zip: ArrayBuffer) =>
       );
       const size = view.getUint32(entry + 20, true);
       const start = 30 + view.getUint16(26, true) + view.getUint16(28, true);
-      return new Uint8Array(zip, start, size);
+      return piped(
+        new Uint8Array(zip, start, size),
+        new DecompressionStream("deflate-raw")
+      ).text();
     },
-  }).pipe(
-    Effect.flatMap((deflated) =>
-      Effect.tryPromise({
-        catch: (cause) => broken(url, cause),
-        try: () =>
-          piped(deflated, new DecompressionStream("deflate-raw")).text(),
-      })
-    )
-  );
+  });
 
 export const geography = Effect.all(
   {
-    cities: fetchBytes(CITIES).pipe(
-      Effect.flatMap((zip) => unzipOnlyFile(CITIES, zip)),
-      Effect.flatMap(table(CITIES, CITY_COLUMNS, City))
-    ),
+    cities: Effect.gen(function* cities() {
+      const zip = yield* fetchBytes(CITIES);
+      const text = yield* unzipOnlyFile(CITIES, zip);
+      return yield* table(CITIES, CITY_COLUMNS, City)(text);
+    }),
     countries: fetchText(COUNTRIES).pipe(
       Effect.flatMap(table(COUNTRIES, COUNTRY_COLUMNS, Country))
     ),

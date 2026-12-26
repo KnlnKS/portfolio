@@ -1,5 +1,5 @@
 import { CompanyStatus, epochDay, epochHour } from "@portfolio/core/domain";
-import { Array, DateTime, Effect, Schema } from "effect";
+import { Array, Clock, Effect, Schema } from "effect";
 
 import { COMPANIES_AT_ONCE, countByAts } from "./board.ts";
 import { settleClaims } from "./claims.ts";
@@ -28,8 +28,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   readonly only: readonly string[];
   readonly out: string;
 }) {
-  const now = yield* DateTime.now;
-  const millis = DateTime.toEpochMillis(now);
+  const millis = yield* Clock.currentTimeMillis;
   const records = yield* Records;
   const { known, locate } = yield* Effect.all(
     { known: records.read, locate: Effect.map(geography, locator) },
@@ -95,7 +94,6 @@ export const sync = Effect.fn("sync")(function* sync(options: {
     investors: backers,
     logos,
     results,
-    syncedAt: DateTime.formatIso(now),
     hour: epochHour(millis),
   });
   yield* Effect.logInfo(

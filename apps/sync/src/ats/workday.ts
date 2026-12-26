@@ -13,7 +13,7 @@ import {
 import type { SourceError } from "../http.ts";
 import { Store } from "../store.ts";
 import { isMaintenance } from "../workday-client.ts";
-import { Posting, unaddressed } from "./connector.ts";
+import { Posting, postingsFile, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { Listed, workdaySearch } from "./workday-search.ts";
 
@@ -107,7 +107,7 @@ const refresh = Effect.fn("workday.refresh")(function* refresh(
 ) {
   const { board, first, list, detail } = yield* open(address);
   const store = yield* Store;
-  const file = `postings/workday/${encodeURIComponent(board)}.json`;
+  const file = postingsFile({ ats: "workday", board });
   const saved = yield* store.read(file, Saved);
   const { published = [], excluded = [] } = saved ?? {};
   const complete = new Map(
@@ -228,10 +228,10 @@ export const workday: AtsConnector = {
   keepsLast: true,
   readWithin: "12 minutes",
   find: (html) => boardsIn(html).map(({ board }) => board),
-  hiring: (board) =>
-    open(board).pipe(
-      Effect.flatMap(({ first }) => first),
-      Effect.map(({ total }) => total > 0)
-    ),
+  hiring: Effect.fnUntraced(function* hiring(board) {
+    const { first } = yield* open(board);
+    const { total } = yield* first;
+    return total > 0;
+  }),
   postings: (board) => refresh(board, "sync"),
 };

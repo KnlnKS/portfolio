@@ -2,7 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import { BOARD_SLUG, matches, unaddressed } from "./connector.ts";
+import { BOARD_SLUG, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const Place = maybe(Schema.Struct({ name: maybe(Schema.String) }));
@@ -34,14 +34,9 @@ const placesOf = ({ location, offices }: Post) => {
 
 export const gem: AtsConnector = {
   ats: "gem",
-  find: (html) =>
-    matches(
-      html,
-      new RegExp(
-        String.raw`(?:jobs\.gem\.com|api\.gem\.com/job_board/v0)/(?!gem/embed\b)${BOARD_SLUG}`,
-        "giu"
-      )
-    ),
+  find: linked(
+    String.raw`(?:jobs\.gem\.com|api\.gem\.com/job_board/v0)/(?!gem/embed\b)${BOARD_SLUG}`
+  ),
   postings: (board) =>
     fetchJson(
       `https://api.gem.com/job_board/v0/${board}/job_posts/`,

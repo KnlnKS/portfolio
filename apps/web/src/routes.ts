@@ -45,7 +45,6 @@ export const CompaniesRoute = AppRoute.subset(["Companies"]);
 export const JobsRoute = AppRoute.subset(["Jobs"]);
 export const ListRoute = AppRoute.subset(["Companies", "Jobs"]);
 type ListRoute = typeof ListRoute.Type;
-type PagedRoute = typeof CompaniesRoute.Type | typeof JobsRoute.Type;
 
 export const list = (value: string | undefined) =>
   value?.split(",").filter(Boolean) ?? [];
@@ -105,7 +104,7 @@ export const clearFilters = (route: ListRoute) =>
 
 export const filtered = (route: ListRoute) => active(route).length > 0;
 
-export const goToPage = (route: PagedRoute, to: number) =>
+export const goToPage = (route: ListRoute, to: number) =>
   Router.patchSearch(
     AppRoute,
     route,

@@ -1,4 +1,4 @@
-import { Ats, Workplace } from "@portfolio/core/domain";
+import { Workplace } from "@portfolio/core/domain";
 import { CURRENCY_SYMBOLS, Salary, usdRate } from "@portfolio/core/salary";
 import { Array as Arr, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
@@ -6,6 +6,28 @@ import type { HttpClient } from "effect/http";
 import { isMissing } from "../http.ts";
 import type { SourceError } from "../http.ts";
 import { Store } from "../store.ts";
+
+export const Ats = Schema.Literals([
+  "greenhouse",
+  "lever",
+  "ashby",
+  "rippling",
+  "gem",
+  "bamboohr",
+  "dover",
+  "comeet",
+  "workable",
+  "workday",
+  "breezy",
+  "smartrecruiters",
+  "deel",
+  "hibob",
+  "leapsome",
+  "recruitee",
+  "teamtailor",
+  "yc",
+]);
+export type Ats = typeof Ats.Type;
 
 export const BoardRef = Schema.Struct({ ats: Ats, board: Schema.String });
 export type BoardRef = typeof BoardRef.Type;
@@ -114,6 +136,13 @@ export const matches = (
   board = (match: RegExpExecArray) => (match[1] ?? "").toLowerCase()
 ) => [...new Set(Array.from(html.matchAll(pattern), board))];
 
+export const linked = (...patterns: readonly string[]) => {
+  const compiled = patterns.map((pattern) => new RegExp(pattern, "giu"));
+  return (html: string) => [
+    ...new Set(compiled.flatMap((pattern) => matches(html, pattern))),
+  ];
+};
+
 const HOURS_A_YEAR = 2080;
 const RATES = [
   ["hour", HOURS_A_YEAR],
@@ -136,14 +165,14 @@ export const annual = (
   max: number | null | undefined,
   currency: string | null | undefined,
   period?: string | null
-): Salary | null => {
+): readonly Salary[] => {
   const high = max ?? min ?? 0;
   if (!currency || high <= 0) {
-    return null;
+    return [];
   }
   const code = currency.toUpperCase();
   const times = timesAYear(period ?? "", high, usdRate(code));
-  return { currency: code, max: high * times, min: (min ?? high) * times };
+  return [{ currency: code, max: high * times, min: (min ?? high) * times }];
 };
 
 const CURRENCIES: Readonly<Record<string, string>> = {
@@ -200,4 +229,4 @@ export const written = ({
   );
 
 export const statedPay = (text: string) =>
-  Arr.fromNullishOr(written(STATED_PAY.exec(text)?.groups ?? {}));
+  written(STATED_PAY.exec(text)?.groups ?? {});

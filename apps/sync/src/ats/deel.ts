@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { fetchPage, fetchStaying, maybe, missing } from "../http.ts";
-import { BOARD_SLUG, incremental, matches, unaddressed } from "./connector.ts";
+import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 import { JobPosting, jobPostingIn, stated } from "./structured.ts";
 
@@ -27,34 +27,30 @@ const Posted = Schema.Struct({
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const site = `${HOST}/${board}`;
   const { html, url } = yield* fetchPage(site);
-  const jobs = matches(
-    html,
-    new RegExp(
-      String.raw`jobs\.deel\.com/${board}/job-details/([\da-f-]{36})\b`,
-      "giu"
-    )
-  ).map((id) => ({ id }));
+  const jobs = linked(
+    String.raw`jobs\.deel\.com/${board}/job-details/([\da-f-]{36})\b`
+  )(html).map((id) => ({ id }));
   const isBoard = url.startsWith(site) && !NOT_FOUND.test(html);
   return jobs.length > 0 || isBoard
     ? jobs
     : yield* missing(site, "No such job board");
 });
 
+const boardsIn = linked(
+  String.raw`jobs\.deel\.com/(?:job-boards/)?${BOARD_SLUG}`
+);
+
 export const deel: AtsConnector = {
   ats: "deel",
-  find: (html) =>
-    matches(
-      html,
-      new RegExp(
-        String.raw`jobs\.deel\.com/(?:job-boards/)?${BOARD_SLUG}`,
-        "giu"
-      )
-    ).filter((board) => !NOT_BOARDS.has(board)),
-  postings: incremental("deel", jobsOn, (board, { id }) => {
-    const url = `${HOST}/${board}/job-details/${id}/overview`;
-    return fetchStaying(url, `${HOST}/${board}/`).pipe(
-      Effect.flatMap(jobPostingIn(url, Posted)),
-      Effect.map((posted) => ({
+  find: (html) => boardsIn(html).filter((board) => !NOT_BOARDS.has(board)),
+  postings: incremental(
+    "deel",
+    jobsOn,
+    Effect.fnUntraced(function* detail(board, { id }) {
+      const url = `${HOST}/${board}/job-details/${id}/overview`;
+      const html = yield* fetchStaying(url, `${HOST}/${board}/`);
+      const posted = yield* jobPostingIn(url, html, Posted);
+      return {
         ...stated(posted),
         department: "",
         id,
@@ -64,7 +60,7 @@ export const deel: AtsConnector = {
         title: posted.title,
         url: posted.url,
         workplace: null,
-      }))
-    );
-  }),
+      };
+    })
+  ),
 };

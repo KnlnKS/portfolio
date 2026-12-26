@@ -22,23 +22,21 @@ const paid = (currency_type: string, cents: number) => ({
   ],
 });
 
+const read = (jobs: readonly object[]) =>
+  greenhouse
+    .postings("acme")
+    .pipe(
+      Effect.provide([serving({ [BOARD]: { jobs } }).layer, memory().layer])
+    );
+
 describe("greenhouse", () => {
   it.effect(
     "takes a job's offices as its places only when its location names just a workplace",
     Effect.fnUntraced(function* runs() {
-      const postings = yield* greenhouse.postings("acme").pipe(
-        Effect.provide([
-          serving({
-            [BOARD]: {
-              jobs: [
-                job(1, "Hybrid", "Lisbon, Portugal", "London, UK"),
-                job(2, "Austin | Remote", "San Francisco, CA"),
-              ],
-            },
-          }).layer,
-          memory().layer,
-        ])
-      );
+      const postings = yield* read([
+        job(1, "Hybrid", "Lisbon, Portugal", "London, UK"),
+        job(2, "Austin | Remote", "San Francisco, CA"),
+      ]);
       expect(
         postings.map(({ locations }) => locations.map(({ name }) => name))
       ).toStrictEqual([
@@ -58,18 +56,11 @@ describe("greenhouse", () => {
         { name: "Location Category", value: "Remote, US" },
         { name: "Business Title", value: "Customer Support, Remote" },
       ];
-      const postings = yield* greenhouse.postings("acme").pipe(
-        Effect.provide([
-          serving({
-            [BOARD]: {
-              jobs: fields.map((field, id) => ({
-                ...job(id, "Austin"),
-                metadata: [{ name: "Level", value: 3 }, field],
-              })),
-            },
-          }).layer,
-          memory().layer,
-        ])
+      const postings = yield* read(
+        fields.map((field, id) => ({
+          ...job(id, "Austin"),
+          metadata: [{ name: "Level", value: 3 }, field],
+        }))
       );
       expect(postings.map(({ workplace }) => workplace)).toStrictEqual([
         "hybrid",
@@ -84,20 +75,11 @@ describe("greenhouse", () => {
   it.effect(
     "reads pay in cents, but yen and forints as whole units as Greenhouse sends them",
     Effect.fnUntraced(function* runs() {
-      const postings = yield* greenhouse.postings("acme").pipe(
-        Effect.provide([
-          serving({
-            [BOARD]: {
-              jobs: [
-                paid("USD", 15_000_000),
-                paid("JPY", 7_000_000),
-                paid("HUF", 15_805_300),
-              ],
-            },
-          }).layer,
-          memory().layer,
-        ])
-      );
+      const postings = yield* read([
+        paid("USD", 15_000_000),
+        paid("JPY", 7_000_000),
+        paid("HUF", 15_805_300),
+      ]);
       expect(postings.map(({ pay }) => pay[0]?.max)).toStrictEqual([
         150_000, 7_000_000, 15_805_300,
       ]);

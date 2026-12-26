@@ -1,6 +1,6 @@
 import { Effect } from "effect";
 
-import { capture, fetchText } from "../http.ts";
+import { fetchMatch, fetchText } from "../http.ts";
 import { investor } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
@@ -10,9 +10,8 @@ const PAGE = `${SITE}/rebels`;
 export const ribbit: VcConnector = {
   investor: investor("Ribbit Capital", SITE),
   portfolio: Effect.gen(function* portfolio() {
-    const script = yield* capture(
+    const script = yield* fetchMatch(
       PAGE,
-      yield* fetchText(PAGE),
       /(static\/chunks\/app\/rebels\/page-[a-f0-9]+\.js)/u
     );
     const source = yield* fetchText(`${SITE}/_next/${script}`);

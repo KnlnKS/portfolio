@@ -84,55 +84,22 @@ describe("Workday", () => {
     })
   );
   it.effect(
-    "holds back overlapping pages and capped searches before asking for details",
-    Effect.fnUntraced(function* incomplete() {
-      for (const total of [2, 2000]) {
-        const site = web(() =>
-          Response.json({ total, jobPostings: [job(0), job(0)] })
-        );
-        yield* workday
-          .postings(BOARD)
-          .pipe(Effect.flip, Effect.provide([site.layer, memory().layer]));
-        expect(site.asked).toHaveLength(1);
-      }
-    })
-  );
-  it.effect(
-    "finishes a large first import in one sync and reuses its details later",
+    "finishes a large first import in one run, saving each batch and rechecking the listing once, as a sync or a backfill",
     Effect.fnUntraced(function* batches() {
-      const store = memory();
-      const initial = boardWith(230);
-      const jobs = yield* workday
-        .postings(BOARD)
-        .pipe(Effect.provide([initial.layer, store.layer]));
-      expect(jobs).toHaveLength(230);
-      expect(
-        initial.asked.filter(({ method }) => method === "GET")
-      ).toHaveLength(230);
-      const next = boardWith(201);
-      const refreshed = yield* workday
-        .postings(BOARD)
-        .pipe(Effect.provide([next.layer, store.layer]));
-      expect(refreshed).toHaveLength(201);
-      expect(next.asked.every(({ method }) => method === "POST")).toBe(true);
-    })
-  );
-  it.effect(
-    "a local backfill checkpoints details and rechecks listings without restarting each batch",
-    Effect.fnUntraced(function* backfill() {
-      const store = memory();
-      const site = boardWith(230);
-      const jobs = yield* backfillWorkday(BOARD).pipe(
-        Effect.provide([site.layer, store.layer])
-      );
-      expect(jobs).toHaveLength(230);
-      expect(store.written).toHaveLength(3);
-      expect(site.asked.filter(({ method }) => method === "POST")).toHaveLength(
-        24
-      );
-      expect(site.asked.filter(({ method }) => method === "GET")).toHaveLength(
-        230
-      );
+      for (const read of [workday.postings, backfillWorkday]) {
+        const store = memory();
+        const site = boardWith(230);
+        const jobs = yield* read(BOARD).pipe(
+          Effect.provide([site.layer, store.layer])
+        );
+        expect(jobs).toHaveLength(230);
+        expect(store.written).toHaveLength(3);
+        expect(
+          ["POST", "GET"].map(
+            (sent) => site.asked.filter(({ method }) => method === sent).length
+          )
+        ).toStrictEqual([24, 230]);
+      }
     })
   );
   it.effect(

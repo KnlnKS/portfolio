@@ -1,12 +1,12 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
 import {
   BOARD_SLUG,
   annual,
   incremental,
-  matches,
+  linked,
   placeName,
 } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
@@ -77,9 +77,7 @@ const detail = (board: string, listed: Item) =>
           },
         ],
         pay: (listed.compensationTiers ?? []).flatMap((tier) =>
-          Arr.fromNullishOr(
-            annual(tier.min, tier.max, tier.currency, tier.interval)
-          )
+          annual(tier.min, tier.max, tier.currency, tier.interval)
         ),
         postedAt: listed.publishedAt,
         title: listed.externalTitle,
@@ -91,14 +89,7 @@ const detail = (board: string, listed: Item) =>
 
 export const leapsome: AtsConnector = {
   ats: "leapsome",
-  find: (html) =>
-    matches(
-      html,
-      new RegExp(
-        String.raw`jobs\.leapsome\.com/(?!api/|app/|img/)${BOARD_SLUG}`,
-        "giu"
-      )
-    ),
+  find: linked(String.raw`jobs\.leapsome\.com/(?!api/|app/|img/)${BOARD_SLUG}`),
   postings: incremental(
     "leapsome",
     (board) =>

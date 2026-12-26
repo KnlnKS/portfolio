@@ -115,8 +115,7 @@ p {
 }
 
 button,
-input,
-select {
+input {
   color: inherit;
   font: inherit;
 }
@@ -154,12 +153,8 @@ select {
 
 .top,
 .band {
-  --surface: var(--blue);
-  --on-surface: var(--on-blue);
-  --on-surface-soft: var(--on-blue-soft);
-
-  background: var(--surface);
-  color: var(--on-surface);
+  background: var(--blue);
+  color: var(--on-blue);
 }
 
 .top {
@@ -237,7 +232,7 @@ main {
   display: flex;
   gap: var(--space-1) var(--space-3);
   margin-top: var(--space-1);
-  color: var(--on-surface-soft);
+  color: var(--on-blue-soft);
   font-size: var(--text-s);
 }
 
@@ -290,7 +285,8 @@ main {
   }
 }
 
-::view-transition-old(root) {
+::view-transition-old(root),
+::view-transition-old(band) {
   animation: 120ms var(--ease-out) both fade-out;
 }
 
@@ -302,10 +298,6 @@ main {
   background: var(--blue);
   animation-duration: 220ms;
   animation-timing-function: var(--ease-out);
-}
-
-::view-transition-old(band) {
-  animation: 120ms var(--ease-out) both fade-out;
 }
 
 ::view-transition-new(band) {

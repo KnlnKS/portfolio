@@ -83,7 +83,6 @@ export const ALL_JOBS: JobQuery = {
 export const Overview = Schema.Struct({
   currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
-  syncedAt: Schema.String,
   places: Schema.Array(Choice),
 });
 export type Overview = typeof Overview.Type;
@@ -124,7 +123,6 @@ export const encodeJobIndex = (input: {
   readonly companies: readonly IndexedCompany[];
   readonly investors: readonly Investor[];
   readonly jobs: readonly IndexedJob[];
-  readonly syncedAt: string;
 }) => {
   if (input.companies.length > MAX_COMPANIES) {
     throw new RangeError(
@@ -176,7 +174,6 @@ export const encodeJobIndex = (input: {
     {
       currencies: currencies.values(),
       investors: input.investors,
-      syncedAt: input.syncedAt,
       places: places.menu,
     } satisfies Overview,
     { ...columns, ...places.columns }
@@ -270,9 +267,7 @@ const companyAt = (index: JobIndex, at: number): CompanyRef => ({
 });
 
 const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => ({
-  fn: uncode(FUNCTIONS, index.fn[at]),
   key: jobKey(companySlug, hash32(stringAt(index.posting, at))),
-  level: uncode(LEVELS, index.level[at]),
   location: locationOf(index.places, index.location[at] ?? 0),
   posted: index.posted[at] || null,
   salary: formatSalary(

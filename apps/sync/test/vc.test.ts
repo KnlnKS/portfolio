@@ -51,6 +51,17 @@ import {
   web,
 } from "./support.ts";
 
+const readEach = (
+  read: (prose: string) => string | undefined,
+  answers: Readonly<Record<string, string | undefined>>
+) => {
+  expect(
+    Object.fromEntries(
+      Object.keys(answers).map((prose) => [prose, read(prose)])
+    )
+  ).toStrictEqual(answers);
+};
+
 describe("text", () => {
   it("reads markup as one line of plain words", () => {
     expect(text("<p>Tom &amp; Jerry</p>\n<p>build&nbsp;rockets</p>")).toBe(
@@ -61,26 +72,7 @@ describe("text", () => {
 
 describe("statusOf", () => {
   it("reads the word in a status field, and nothing longer or vaguer", () => {
-    expect(
-      Object.fromEntries(
-        [
-          "Active",
-          "current",
-          " Private ",
-          "Inactive",
-          "IPO",
-          "Public",
-          "spac",
-          "Acquired",
-          "M&A",
-          "Exit",
-          "Exited",
-          "IPO/Acquired",
-          "Series A",
-          "Acquired by Google",
-        ].map((word) => [word, statusOf(word)])
-      )
-    ).toStrictEqual({
+    readEach(statusOf, {
       " Private ": "private",
       Acquired: "acquired",
       "Acquired by Google": undefined,
@@ -98,17 +90,6 @@ describe("statusOf", () => {
     });
   });
 });
-
-const readEach = (
-  read: (prose: string) => string | undefined,
-  answers: Readonly<Record<string, string | undefined>>
-) => {
-  expect(
-    Object.fromEntries(
-      Object.keys(answers).map((prose) => [prose, read(prose)])
-    )
-  ).toStrictEqual(answers);
-};
 
 describe("exitIn", () => {
   it("finds how a company was absorbed or listed, worded anywhere in a line, or a ticker at its start", () => {
@@ -573,31 +554,24 @@ describe("southParkCommons", () => {
     "takes only the acquired stage as a status, and a website from a company's jobs before its page",
     () =>
       Effect.gen(function* stages() {
-        const pages: Readonly<Record<string, string>> = {
-          "/companies": inline("company-data", [
+        const site = "https://www.southparkcommons.com";
+        const companies = yield* portfolioFrom(southParkCommons, {
+          [`${site}/companies`]: inline("company-data", [
             atStage("growing", 1),
             atStage("sold", 8),
             atStage("listed", 9),
           ]),
-          "/companies/listed": "<p>No links</p>",
-          "/companies/sold":
+          [`${site}/companies/listed`]: "<p>No links</p>",
+          [`${site}/companies/sold`]:
             '<section data-section="company-hero"><a href="https://sold.com">Website</a></section>',
-          "/jobs": inline("jobs-data", [
+          [`${site}/jobs`]: inline("jobs-data", [
             {
               companyDomain: "growing.com",
               companySlug: "growing",
               url: "https://jobs.lever.co/growing/1",
             },
           ]),
-        };
-        const site = web(({ url }) => {
-          const page = pages[new URL(url).pathname];
-          return page === undefined ? refuse(404) : new Response(page);
         });
-
-        const companies = yield* southParkCommons.portfolio.pipe(
-          Effect.provide([site.layer, memory().layer, ConsiderBoards.layer])
-        );
 
         expect(
           companies.map(({ name, status, website }) => [name, status, website])
@@ -902,19 +876,29 @@ const listedAt = (company: string) => ({
 
 describe("consider", () => {
   it.effect(
-    "signs its search and notes where each company's jobs are listed",
+    "signs its search and notes where each company's jobs are listed, leaving out those of a fund the firm shares its board with",
     () =>
       Effect.gen(function* board() {
         const site = signedIn(() =>
           Response.json({
             companies: [
-              { domain: "acme.com", id: "Acme Inc", name: "Acme" },
+              {
+                domain: "acme.com",
+                id: "Acme Inc",
+                investorSlugs: ["firm"],
+                name: "Acme",
+              },
+              {
+                id: "Buyout",
+                investorSlugs: ["firm", "firm-pe"],
+                name: "Buyout",
+              },
               { id: "Stealth", name: "Stealth" },
             ],
           })
         );
 
-        const companies = yield* consider(CONSIDER, "firm").pipe(
+        const companies = yield* consider(CONSIDER, "firm", ["firm-pe"]).pipe(
           Effect.provide([site.layer, ConsiderBoards.layer])
         );
 
@@ -945,35 +929,6 @@ describe("consider", () => {
   );
 
   it.effect(
-    "leaves out companies held by a fund the firm shares its board with",
-    () =>
-      Effect.gen(function* board() {
-        const site = signedIn(() =>
-          Response.json({
-            companies: [
-              { id: "Acme", investorSlugs: ["firm"], name: "Acme" },
-              {
-                id: "Buyout",
-                investorSlugs: ["firm", "firm-pe"],
-                name: "Buyout",
-              },
-              { id: "Untagged", name: "Untagged" },
-            ],
-          })
-        );
-
-        const companies = yield* consider(CONSIDER, "firm", ["firm-pe"]).pipe(
-          Effect.provide([site.layer, ConsiderBoards.layer])
-        );
-
-        expect(companies.map(({ name }) => name)).toStrictEqual([
-          "Acme",
-          "Untagged",
-        ]);
-      })
-  );
-
-  it.effect(
     "asks for eight things at once, however many firms' boards are read",
     () =>
       Effect.gen(function* burst() {
@@ -997,31 +952,6 @@ describe("consider", () => {
 });
 
 describe("considerHints", () => {
-  it.effect("asks with the session the board's companies were read with", () =>
-    Effect.gen(function* shared() {
-      const site = signedIn((url) =>
-        Response.json(
-          url.endsWith("search-jobs")
-            ? { jobs: [] }
-            : { companies: [{ id: "Acme", name: "Acme" }] }
-        )
-      );
-
-      yield* consider(CONSIDER, "firm").pipe(
-        Effect.flatMap((companies) =>
-          considerHints(companies.flatMap(({ consider: at }) => at ?? []))
-        ),
-        Effect.provide([site.layer, ConsiderBoards.layer])
-      );
-
-      expect(site.asked.map(({ url }) => url.split("/").at(-1))).toStrictEqual([
-        "companies",
-        "search-companies",
-        "search-jobs",
-      ]);
-    })
-  );
-
   it.effect("signs in once per board and asks for each company's jobs", () =>
     Effect.gen(function* hints() {
       const site = signedIn(() =>
@@ -1039,15 +969,18 @@ describe("considerHints", () => {
         "https://jobs.lever.co/acme/1",
         "https://jobs.lever.co/acme/1",
       ]);
-      expect(site.asked.map(({ body }) => body)).toStrictEqual([
-        "",
-        ...["Acme", "Orbit"].map((company) =>
+      expect(
+        site.asked.map(({ body, url }) => [url.split("/").at(-1), body])
+      ).toStrictEqual([
+        ["companies", ""],
+        ...["Acme", "Orbit"].map((company) => [
+          "search-jobs",
           JSON.stringify({
             board: { id: "firm", isParent: true },
             meta: { size: 5 },
             query: { companies: [company] },
-          })
-        ),
+          }),
+        ]),
       ]);
     })
   );

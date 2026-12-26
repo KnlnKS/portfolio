@@ -254,9 +254,7 @@ const locationOf = ({ places }: Listed) =>
   ].join(" · ");
 
 const rowOf = (job: Listed): JobRow => ({
-  fn: job.fn,
   key: jobKey(companyOf(job).slug, hash32(job.posting)),
-  level: job.level,
   location: locationOf(job),
   posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
   salary: formatSalary(
@@ -384,7 +382,6 @@ const expectSearched = (
       companies,
       investors,
       jobs: jobs.map(titled),
-      syncedAt: "",
     }).buffer
   );
   const listed = jobs
@@ -443,7 +440,7 @@ describe("searchJobs", () => {
       ...Array.from({ length: 200 }, () => placedJob([["", "Antarctica"]])),
     ];
     const index = decodeJobIndex(
-      encodeJobIndex({ companies, investors, jobs, syncedAt: "" }).buffer
+      encodeJobIndex({ companies, investors, jobs }).buffer
     );
     expect(index.meta.places).toStrictEqual([
       { name: "Americas", parent: -1, slug: "americas" },
@@ -478,7 +475,6 @@ describe("searchJobs", () => {
           postedAtMillis: id * DAY,
           title,
         })),
-        syncedAt: "",
       }).buffer
     );
     const [found] = searchJobs(
@@ -500,7 +496,6 @@ describe("searchJobs", () => {
         companies: Array.from({ length: 2 ** 16 + 1 }, () => ramp),
         investors,
         jobs: [],
-        syncedAt: "",
       })
     ).toThrow(RangeError);
   });

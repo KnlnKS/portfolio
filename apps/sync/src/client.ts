@@ -71,12 +71,14 @@ const takingTurns = (client: HttpClient.HttpClient) => {
   return HttpClient.transform(client, (response, request) => {
     const host = hosts.get(URL.parse(request.url)?.host ?? "");
     return host
-      ? host.turn.pipe(
-          Effect.andThen(response),
-          Effect.tap(({ status }) =>
-            status === TOO_MANY_REQUESTS ? host.refused : Effect.void
-          )
-        )
+      ? Effect.gen(function* inTurn() {
+          yield* host.turn;
+          const answer = yield* response;
+          if (answer.status === TOO_MANY_REQUESTS) {
+            yield* host.refused;
+          }
+          return answer;
+        })
       : response;
   });
 };

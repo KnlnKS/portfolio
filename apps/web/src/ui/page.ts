@@ -7,7 +7,7 @@ import { Html, HtmlHead } from "effect/ui/html";
 import { ListRoute, clearFilters, filtered } from "../routes.ts";
 import { Icon } from "./controls.ts";
 
-export const Band = <M>(
+const Band = <M>(
   h: Html.H<M>,
   headline: View.Children<M, never>,
   ...rest: View.Children<M, never>

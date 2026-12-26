@@ -1,8 +1,6 @@
-import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
-import { fetchText } from "../http.ts";
-import { investor, lookedUp, statusOf, text } from "./connector.ts";
+import { investor, lookedUp, readPage, statusOf, text } from "./connector.ts";
 import type { Profile, VcConnector } from "./connector.ts";
 import { termIn, wordpress } from "./wordpress.ts";
 
@@ -17,17 +15,14 @@ const Company = Schema.Struct({
 });
 
 const profile = (slug: string) =>
-  fetchText(`${SITE}/companies/${slug}/`).pipe(
-    Effect.map((html): Profile => {
-      const $ = load(html);
-      const fact = (title: string) =>
-        $(`.profile-more-info-subtitle:contains("${title}")`).next().text();
-      return {
-        status: fact("Acquired By") ? "acquired" : statusOf(fact("Status")),
-        website: $("a.profile__link").attr("href") || undefined,
-      };
-    })
-  );
+  readPage(`${SITE}/companies/${slug}/`, ($): Profile => {
+    const fact = (title: string) =>
+      $(`.profile-more-info-subtitle:contains("${title}")`).next().text();
+    return {
+      status: fact("Acquired By") ? "acquired" : statusOf(fact("Status")),
+      website: $("a.profile__link").attr("href") || undefined,
+    };
+  });
 
 const listed = wordpress(
   SITE,

@@ -13,7 +13,7 @@ import type { PortfolioCompany } from "../src/vc/connector.ts";
 
 const portfolio = (slug: string, companies: PortfolioCompany[]) => ({
   companies,
-  investor: { domain: "", name: slug, slug, url: "" },
+  investor: { domain: "", name: slug, slug },
 });
 
 const NO_ALIASES = new Map<string, string>();
@@ -323,15 +323,6 @@ const Named = Schema.Struct({
 });
 
 describe("withSlugs", () => {
-  it("names a company by its domain when another took its name first", () => {
-    expect(
-      withSlugs([
-        { domain: "alta.com", name: "Alta", slug: null },
-        { domain: "alta.io", name: "Alta", slug: null },
-      ]).map(({ slug }) => slug)
-    ).toStrictEqual(["alta", "alta-io"]);
-  });
-
   it.prop(
     "keeps every company at its first address, whoever comes later and whatever it is called then",
     { days: Schema.Array(Schema.Array(Named)) },

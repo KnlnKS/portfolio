@@ -1,8 +1,8 @@
-import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
 import {
+  cardsIn,
   investor,
   lookedUp,
   profileOn,
@@ -17,18 +17,15 @@ const PORTFOLIO = `${SITE}/portfolio/`;
 const NAME = '[data-slot="find-name"]';
 const firm = investor("CapitalG", SITE);
 
-export const capitalgStatus = (badge: string) =>
+const capitalgStatus = (badge: string) =>
   badge === "" || badge === "NEW" ? "private" : statusOf(badge);
 
 export const capitalgCompanies = (html: string) => {
-  const $ = load(html);
-  const cards = $(`a:has(${NAME})`)
-    .toArray()
-    .map((card): Listed => ({
-      key: new URL($(card).attr("href") ?? "", PORTFOLIO).href,
-      name: $(card).find(NAME).text().trim(),
-      status: capitalgStatus($(card).find('[class^="badge_"]').text().trim()),
-    }));
+  const cards = cardsIn(html, `a:has(${NAME})`, (card): Listed => ({
+    key: new URL(card.attr("href") ?? "", PORTFOLIO).href,
+    name: card.find(NAME).text().trim(),
+    status: capitalgStatus(card.find('[class^="badge_"]').text().trim()),
+  }));
   return [...new Map(cards.map((card) => [card.key, card])).values()];
 };
 

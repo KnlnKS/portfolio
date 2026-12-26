@@ -10,62 +10,48 @@ import { memory } from "./support.ts";
 
 const Counts = Schema.Record(Schema.String, Schema.Int);
 
-const onDisk = <A, E>(
+const onDisk = Effect.fnUntraced(function* onDisk<A, E>(
   use: (
     store: Store["Service"],
     root: string,
     fs: FileSystem.FileSystem
   ) => Effect.Effect<A, E>
-) =>
-  Effect.gen(function* inFolder() {
-    const fs = yield* FileSystem.FileSystem;
-    const root = yield* fs.makeTempDirectoryScoped();
-    const store = yield* Effect.provide(Store, Store.layer(root));
-    return yield* use(store, root, fs);
-  }).pipe(Effect.provide(NodeServices.layer));
+) {
+  const fs = yield* FileSystem.FileSystem;
+  const root = yield* fs.makeTempDirectoryScoped();
+  const store = yield* Effect.provide(Store, Store.layer(root));
+  return yield* use(store, root, fs);
+}, Effect.provide(NodeServices.layer));
 
 describe("Store", () => {
-  it.effect("reads back what it wrote into folders that did not exist", () =>
-    onDisk(
-      Effect.fnUntraced(function* roundTrip(store) {
-        yield* store.write("deep/down/counts.json", { jobs: 3 });
-        expect(
-          yield* store.read("deep/down/counts.json", Counts)
-        ).toStrictEqual({ jobs: 3 });
-      })
-    )
+  it.effect(
+    "starts over from a file it cannot read, or that nobody wrote",
+    () =>
+      onDisk(
+        Effect.fnUntraced(function* unreadable(store, root, fs) {
+          yield* store.write("shape.json", { jobs: "three" });
+          yield* fs.writeFileString(`${root}/cut.json`, '{"jobs":');
+          for (const file of ["shape.json", "cut.json", "never.json"]) {
+            expect(yield* store.read(file, Counts)).toBeNull();
+          }
+        })
+      )
   );
 
-  it.effect("has nothing for a file nobody wrote", () =>
-    onDisk(
-      Effect.fnUntraced(function* missing(store) {
-        expect(yield* store.read("counts.json", Counts)).toBeNull();
-      })
-    )
-  );
-
-  it.effect("starts over from a file it can no longer read", () =>
-    onDisk(
-      Effect.fnUntraced(function* unreadable(store, root, fs) {
-        yield* store.write("shape.json", { jobs: "three" });
-        yield* fs.writeFileString(`${root}/cut.json`, '{"jobs":');
-        expect(yield* store.read("shape.json", Counts)).toBeNull();
-        expect(yield* store.read("cut.json", Counts)).toBeNull();
-      })
-    )
-  );
-
-  it.effect("replaces a file without leaving a draft beside it", () =>
-    onDisk(
-      Effect.fnUntraced(function* replaced(store, root, fs) {
-        yield* store.write("counts.json", { jobs: 1 });
-        yield* store.write("counts.json", { jobs: 2 });
-        expect(yield* fs.readDirectory(root)).toStrictEqual(["counts.json"]);
-        expect(yield* store.read("counts.json", Counts)).toStrictEqual({
-          jobs: 2,
-        });
-      })
-    )
+  it.effect(
+    "replaces a file, in folders that did not exist, without leaving a draft beside it",
+    () =>
+      onDisk(
+        Effect.fnUntraced(function* replaced(store, root, fs) {
+          const file = "deep/down/counts.json";
+          yield* store.write(file, { jobs: 1 });
+          yield* store.write(file, { jobs: 2 });
+          expect(yield* fs.readDirectory(`${root}/deep/down`)).toStrictEqual([
+            "counts.json",
+          ]);
+          expect(yield* store.read(file, Counts)).toStrictEqual({ jobs: 2 });
+        })
+      )
   );
 });
 

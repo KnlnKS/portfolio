@@ -9,9 +9,13 @@ import { Data } from "./data.ts";
 import { AppRoute } from "./routes.ts";
 import { statusOf } from "./ui/page.ts";
 
-const requestedSite = Effect.map(
+const fromRequestedSite = Effect.zipWith(
   Effect.serviceOption(HttpServerRequest.HttpServerRequest),
-  (request) => new URL(Option.getOrThrow(request).originalUrl).origin
+  FetchHttpClient.Fetch,
+  (request, send) => {
+    const { origin } = new URL(Option.getOrThrow(request).originalUrl);
+    return (path: string, init: RequestInit) => send(`${origin}${path}`, init);
+  }
 );
 
 export default layerHttp(App, {
@@ -21,8 +25,8 @@ export default layerHttp(App, {
   status: (_, rendered) => statusOf(rendered),
 }).pipe(
   Layer.provide(Catalog.layerFirstPage),
-  Layer.provide(Data.layer(requestedSite)),
-  Layer.provide([FetchHttpClient.layer, HttpRouter.disableLogger])
+  Layer.provide(Data.layer(fromRequestedSite)),
+  Layer.provide(HttpRouter.disableLogger)
 );
 
 export const prerender: readonly string[] = [];

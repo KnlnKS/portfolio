@@ -22,15 +22,6 @@ const pet = (files: Readonly<Record<string, BodyInit>>, key: string) =>
   );
 
 describe("Data.read", () => {
-  it.effect("reads a snapshot file from the site it was given", () =>
-    Effect.gen(function* read() {
-      const served = site({ "pets.json": '{"name":"Rex"}' });
-      const data = yield* Effect.provide(Data, served.layer);
-      expect(yield* data.read(PETS)).toStrictEqual({ name: "Rex" });
-      expect(served.asked).toStrictEqual(["pets.json"]);
-    })
-  );
-
   it.effect("fails naming the file that is missing or malformed", () =>
     Effect.gen(function* unreadable() {
       const failures = yield* Effect.forEach(

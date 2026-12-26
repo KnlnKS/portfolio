@@ -20,11 +20,9 @@ const overview = {
       logo: false,
       name: "Sequoia",
       slug: "sequoia",
-      url: "https://sequoiacap.com",
     },
   ],
   places: [{ name: "London", parent: ROOT, slug: "london" }],
-  syncedAt: "",
 };
 
 const answered = Effect.fnUntraced(function* answered(url: string) {

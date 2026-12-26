@@ -44,20 +44,19 @@ export class Store extends Context.Service<
               ),
               Effect.orElseSucceed(() => null)
             ),
-          write: (file, value) => {
-            const target = path.join(root, file);
-            const draft = `${target}.tmp`;
-            return fs
-              .makeDirectory(path.dirname(target), { recursive: true })
-              .pipe(
-                Effect.andThen(
-                  fs.writeFileString(draft, JSON.stringify(value))
-                ),
-                Effect.andThen(fs.rename(draft, target)),
-                writing.withPermits(1),
-                Effect.orDie
-              );
-          },
+          write: Effect.fnUntraced(
+            function* write(file, value) {
+              const target = path.join(root, file);
+              const draft = `${target}.tmp`;
+              yield* fs.makeDirectory(path.dirname(target), {
+                recursive: true,
+              });
+              yield* fs.writeFileString(draft, JSON.stringify(value));
+              yield* fs.rename(draft, target);
+            },
+            writing.withPermits(1),
+            Effect.orDie
+          ),
         });
       })
     );

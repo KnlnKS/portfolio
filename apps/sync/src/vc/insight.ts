@@ -9,10 +9,7 @@ import { getro } from "./getro.ts";
 const API = "https://www.insightpartners.com/wp-json/insight/v1";
 const PAGE = 12;
 
-const twice = <A>(schema: Schema.Codec<A, unknown>) =>
-  Schema.fromJsonString(schema);
-
-const List = twice(
+const List = Schema.fromJsonString(
   Schema.Struct({
     max: Schema.Number,
     rows: Schema.Array(
@@ -20,7 +17,7 @@ const List = twice(
     ),
   })
 );
-const Detail = twice(Schema.Struct({ content: Schema.String }));
+const Detail = Schema.fromJsonString(Schema.Struct({ content: Schema.String }));
 
 const companies = (filter = "") =>
   paged(

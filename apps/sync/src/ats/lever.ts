@@ -1,5 +1,5 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
 import { annual, matches, unaddressed } from "./connector.ts";
@@ -81,13 +81,11 @@ export const lever: AtsConnector = {
           description: descriptionOf(posting),
           id: posting.id,
           locations: locationsOf(posting),
-          pay: Arr.fromNullishOr(
-            annual(
-              posting.salaryRange?.min,
-              posting.salaryRange?.max,
-              posting.salaryRange?.currency,
-              posting.salaryRange?.interval
-            )
+          pay: annual(
+            posting.salaryRange?.min,
+            posting.salaryRange?.max,
+            posting.salaryRange?.currency,
+            posting.salaryRange?.interval
           ),
           postedAt: posting.createdAt,
           team: posting.categories?.team,

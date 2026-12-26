@@ -1,5 +1,5 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, missing } from "../http.ts";
 import { annual, matches, placeName, unaddressed } from "./connector.ts";
@@ -44,13 +44,11 @@ export const hibob: AtsConnector = {
           description: ad.description ?? "",
           id: ad.id,
           locations: [unaddressed(placeName(ad.site, ad.country))],
-          pay: Arr.fromNullishOr(
-            annual(
-              ad.payTransparencyMinSalary,
-              ad.payTransparencyMaxSalary,
-              ad.payTransparencySalaryCurrency,
-              ad.payTransparencySalaryPayPeriod
-            )
+          pay: annual(
+            ad.payTransparencyMinSalary,
+            ad.payTransparencyMaxSalary,
+            ad.payTransparencySalaryCurrency,
+            ad.payTransparencySalaryPayPeriod
           ),
           postedAt: ad.publishedAt,
           title: ad.title,

@@ -28,21 +28,6 @@ import type { IconNode, SVGProps } from "lucide";
 
 import { count } from "./format.ts";
 
-const SHAPES = [
-  "circle",
-  "ellipse",
-  "line",
-  "path",
-  "polygon",
-  "polyline",
-  "rect",
-] as const;
-
-type Shape = (typeof SHAPES)[number];
-
-const isShape = (tag: string): tag is Shape =>
-  SHAPES.some((shape) => shape === tag);
-
 const written = (attrs: SVGProps): Record<string, string> =>
   Object.fromEntries(
     Object.entries(attrs).flatMap(([name, value]) =>
@@ -76,11 +61,7 @@ export const IconSprite = <M>(h: Html.H<M>) =>
       Object.entries(ICONS).map(([name, node]) =>
         h.symbol
           .attrs({ id: `icon-${name}`, viewBox: "0 0 24 24" })
-          .children(
-            node.flatMap(([tag, attrs]) =>
-              isShape(tag) ? [h[tag].attrs(written(attrs))] : []
-            )
-          )
+          .children(node.map(([tag, attrs]) => h.el(tag).attrs(written(attrs))))
       )
     );
 
@@ -224,16 +205,11 @@ export const TextButton = <M>(
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
   IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message, "save");
 
-export const Toggle = <M>(
-  h: Html.H<M>,
-  title: string,
-  value: string | undefined,
-  set: (change: Change) => M
-) =>
+export const Applied = <M>(h: Html.H<M>, title: string, remove: M) =>
   h.button
-    .class("toggle")
-    .attrs({ "aria-pressed": `${Boolean(value)}`, type: "button" })
-    .on("click", set({ value: value ? "" : "1" }))
+    .class("applied")
+    .attrs({ "aria-pressed": "true", type: "button" })
+    .on("click", remove)
     .children(title);
 
 type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;

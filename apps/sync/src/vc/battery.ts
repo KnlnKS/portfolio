@@ -1,8 +1,8 @@
-import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson } from "../http.ts";
 import {
+  cardsIn,
   exitIn,
   investor,
   lookedUp,
@@ -27,16 +27,13 @@ const listed = fetchJson(
     form: { action: "loadbatterycompanieswithFilter", allCompany: "1" },
   }
 ).pipe(
-  Effect.map(({ htmls }) => {
-    const $ = load(htmls);
-    return $("a.inv-logo-card")
-      .toArray()
-      .map((card) => ({
-        key: $(card).attr("href") ?? "",
-        name: $(card).find("img").attr("alt") ?? "",
-        status: status($(card).find(".logo-meta div").contents().last().text()),
-      }));
-  })
+  Effect.map(({ htmls }) =>
+    cardsIn(htmls, "a.inv-logo-card", (card) => ({
+      key: card.attr("href") ?? "",
+      name: card.find("img").attr("alt") ?? "",
+      status: status(card.find(".logo-meta div").contents().last().text()),
+    }))
+  )
 );
 
 const firm = investor("Battery Ventures", "https://www.battery.com");

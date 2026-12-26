@@ -4,7 +4,7 @@ import {
   decodeDirectory,
   searchCompanies,
 } from "@portfolio/core/companies";
-import { epochHour } from "@portfolio/core/domain";
+import { GROUPS_PER_PAGE, PAGE_SIZE, epochHour } from "@portfolio/core/domain";
 import type { CompanyDetail } from "@portfolio/core/domain";
 import { shardLine, shardPath, shardPaths } from "@portfolio/core/ids";
 import {
@@ -45,7 +45,6 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
       readonly company: Listed & { readonly describedBy: string };
       readonly jobs: readonly NormalizedJob[];
     }[];
-    readonly syncedAt: string;
     readonly hour: number;
   }
 ) {
@@ -85,7 +84,6 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
     jobs: companies.flatMap(({ postings }, company) =>
       postings.map((job) => ({ ...job, company }))
     ),
-    syncedAt: input.syncedAt,
   });
   const index = decodeJobIndex(indexBytes.buffer);
   const directoryBytes = encodeDirectory(
@@ -94,20 +92,28 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   );
   const directory = decodeDirectory(directoryBytes.buffer);
 
+  const shown = Object.fromEntries(
+    companies.map(({ company }) => [company.slug, PAGE_SIZE])
+  );
+  const open = new Map(
+    Array.from(
+      { length: Math.ceil(companies.length / GROUPS_PER_PAGE) },
+      (_, page) =>
+        searchJobs(index, { ...ALL_JOBS, page: page + 1, shown }, input.hour)
+          .groups
+    )
+      .flat()
+      .map(({ company, rows, total }) => [company.slug, { rows, total }])
+  );
   const shards = new Map(shardPaths().map((file) => [file, [""]]));
   for (const { company, describedBy } of companies) {
-    const [open] = searchJobs(
-      index,
-      { ...ALL_JOBS, company: company.slug },
-      input.hour
-    ).groups;
     const detail: CompanyDetail = {
       company,
       describedBy,
       investors: investors.filter(({ slug }) =>
         company.investors.includes(slug)
       ),
-      jobs: { rows: open?.rows ?? [], total: open?.total ?? 0 },
+      jobs: open.get(company.slug) ?? { rows: [], total: 0 },
     };
     shards.get(shardPath(company.slug))?.push(shardLine(company.slug, detail));
   }

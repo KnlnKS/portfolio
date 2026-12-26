@@ -54,15 +54,6 @@ const itemsIn = (xml: string) => {
     });
 };
 
-const read = (url: string) =>
-  fetchText(url).pipe(
-    Effect.flatMap((xml) =>
-      xml.includes(FEED_NAMESPACE)
-        ? decodeFrom(url, Feed)(itemsIn(xml))
-        : Effect.fail(missing(url, "Nothing here: it is no Teamtailor feed"))
-    )
-  );
-
 export const teamtailor: AtsConnector = {
   ats: "teamtailor",
   find: (html) => [
@@ -76,22 +67,25 @@ export const teamtailor: AtsConnector = {
       ? matches(html, /https:\/\/([a-z0-9][\w.-]*)\/jobs\.rss\b/giu)
       : []),
   ],
-  postings: (board) =>
-    read(`https://${board}/jobs.rss`).pipe(
-      Effect.map((items) =>
-        items.map((item) => ({
-          department: item.department,
-          description: item.description,
-          id: item.id,
-          locations: item.locations.map(({ city, country }) =>
-            locatedAt(city, country)
-          ),
-          pay: [],
-          postedAt: item.postedAt,
-          title: item.title,
-          url: item.url,
-          workplace: WORKPLACES[item.remote] ?? null,
-        }))
-      )
-    ),
+  postings: Effect.fnUntraced(function* postings(board) {
+    const url = `https://${board}/jobs.rss`;
+    const xml = yield* fetchText(url);
+    if (!xml.includes(FEED_NAMESPACE)) {
+      return yield* missing(url, "Nothing here: it is no Teamtailor feed");
+    }
+    const items = yield* decodeFrom(url, Feed)(itemsIn(xml));
+    return items.map((item) => ({
+      department: item.department,
+      description: item.description,
+      id: item.id,
+      locations: item.locations.map(({ city, country }) =>
+        locatedAt(city, country)
+      ),
+      pay: [],
+      postedAt: item.postedAt,
+      title: item.title,
+      url: item.url,
+      workplace: WORKPLACES[item.remote] ?? null,
+    }));
+  }),
 };

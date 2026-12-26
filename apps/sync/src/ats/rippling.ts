@@ -1,12 +1,12 @@
 import { classifyWorkplace } from "@portfolio/core/classify";
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
 import {
   BOARD_SLUG,
   annual,
   incremental,
-  matches,
+  linked,
   unaddressed,
 } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
@@ -58,29 +58,11 @@ const page = (board: string, number: number) =>
 
 export const rippling: AtsConnector = {
   ats: "rippling",
-  find: (html) => [
-    ...matches(
-      html,
-      new RegExp(
-        `ats\\.rippling\\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?:embed/|api/v\\d/board/)?(?!api/|embed/)${BOARD_SLUG}/jobs`,
-        "giu"
-      )
-    ),
-    ...matches(
-      html,
-      new RegExp(
-        `boardId\\s*=\\s*['"]${BOARD_SLUG}['"](?=[\\s\\S]{0,1500}ats\\.rippling\\.com/embed/)`,
-        "giu"
-      )
-    ),
-    ...matches(
-      html,
-      new RegExp(
-        String.raw`<\w+(?=[^>]*\bid=["']rr-job-board["'])[^>]*\bdata-job-board-id=["']${BOARD_SLUG}["']`,
-        "giu"
-      )
-    ),
-  ],
+  find: linked(
+    `ats\\.rippling\\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?:embed/|api/v\\d/board/)?(?!api/|embed/)${BOARD_SLUG}/jobs`,
+    `boardId\\s*=\\s*['"]${BOARD_SLUG}['"](?=[\\s\\S]{0,1500}ats\\.rippling\\.com/embed/)`,
+    String.raw`<\w+(?=[^>]*\bid=["']rr-job-board["'])[^>]*\bdata-job-board-id=["']${BOARD_SLUG}["']`
+  ),
   postings: incremental(
     "rippling",
     (board) =>
@@ -98,13 +80,11 @@ export const rippling: AtsConnector = {
             unaddressed(name ?? "")
           ),
           pay: (detail.payRangeDetails ?? []).flatMap((range) =>
-            Arr.fromNullishOr(
-              annual(
-                range.rangeStart,
-                range.rangeEnd,
-                range.currency,
-                range.frequency
-              )
+            annual(
+              range.rangeStart,
+              range.rangeEnd,
+              range.currency,
+              range.frequency
             )
           ),
           postedAt: detail.createdOn,

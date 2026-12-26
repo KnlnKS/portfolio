@@ -1,3 +1,4 @@
+import { oneLine } from "@portfolio/core/text";
 import { isTag, isText } from "domhandler";
 import type { ChildNode } from "domhandler";
 import { parseDocument } from "htmlparser2";
@@ -27,6 +28,6 @@ const linesOf = (nodes: readonly ChildNode[], lines: string[]) => {
 
 export const plainText = (html: string) =>
   linesOf(parseDocument(html).children, [])
-    .map((line) => line.replaceAll(/\s+/gu, " ").trim())
+    .map(oneLine)
     .filter(Boolean)
     .join("\n");

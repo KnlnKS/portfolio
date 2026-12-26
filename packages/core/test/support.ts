@@ -14,7 +14,6 @@ export const investors = ["alpha", "beta", "gamma"].map((slug) => ({
   logo: slug !== "beta",
   name: slug.toUpperCase(),
   slug,
-  url: `https://${slug}.vc`,
 }));
 
 export const InvestorSlug = Schema.Literals([

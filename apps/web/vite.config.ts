@@ -51,5 +51,4 @@ export default defineConfig({
     inlineCss(),
     plugin({ entry: "/src/entry.server.ts", serverOutDir: "dist/server" }),
   ],
-  ssr: { noExternal: ["@portfolio/core"] },
 });

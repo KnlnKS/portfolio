@@ -126,7 +126,8 @@
   align-items: center;
 }
 
-.job-row .title > span {
+.job-row .title > span,
+.undo > span {
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -156,12 +157,6 @@
   display: flex;
   grid-column: 1 / -1;
   gap: var(--space-3);
-  margin: 0;
-}
-
-.undo > span {
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .undo .text-button {
@@ -242,12 +237,8 @@
     opacity: 1;
   }
 
-  .row .icon-button:hover {
+  .row .icon-button[aria-pressed="false"]:hover {
     color: var(--ink);
-  }
-
-  .row [aria-pressed="true"]:hover {
-    color: var(--blue);
   }
 }
 

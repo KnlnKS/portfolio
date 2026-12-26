@@ -1,5 +1,3 @@
-import { Effect } from "effect";
-
 import { checkedByHand, investor } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
@@ -183,5 +181,5 @@ const WEBSITES = {
 
 export const tigerGlobal: VcConnector = {
   investor: investor("Tiger Global", "https://www.tigerglobal.com"),
-  portfolio: Effect.succeed(checkedByHand(WEBSITES)),
+  portfolio: checkedByHand(WEBSITES),
 };

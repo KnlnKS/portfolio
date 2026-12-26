@@ -27,13 +27,13 @@ import {
   setFilter,
 } from "../../routes.ts";
 import {
+  Applied,
   IconToggle,
   Pager,
   RadioMenu,
   SearchField,
   SortMenu,
   TextButton,
-  Toggle,
   focus,
 } from "../../ui/controls.ts";
 import type { IconName } from "../../ui/controls.ts";
@@ -265,11 +265,10 @@ const JobsPageNoDeps = Html.component({
           }),
           menus: [
             search.company &&
-              Toggle(
+              Applied(
                 h,
                 `At ${nameOf(h.queries.company, search.company)}`,
-                search.company,
-                set("company")
+                set("company")({ value: "" })
               ),
             menu("loc", "Location", choices.loc, { search: true }),
             menu("inv", "Investor", choices.inv, {

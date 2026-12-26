@@ -1,7 +1,7 @@
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import { BOARD_SLUG, locatedAt, matches } from "./connector.ts";
+import { BOARD_SLUG, linked, locatedAt } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const NOT_ACCOUNTS = new Set(["apply", "www", "jobs", "resources"]);
@@ -37,23 +37,15 @@ const placesOf = (job: typeof Job.Type) =>
     onNonEmpty: (shown) => shown,
   }).map(({ city, country, region }) => locatedAt(city, region, country));
 
+const accountsIn = linked(
+  String.raw`apply\.workable\.com/(?:api/v\d/(?:widget/)?accounts/)?(?!j/|api/)${BOARD_SLUG}`,
+  String.raw`\b${BOARD_SLUG}\.workable\.com`,
+  String.raw`\bwhr_embed\(\s*(\d+)`
+);
+
 export const workable: AtsConnector = {
   ats: "workable",
-  find: (html) =>
-    [
-      ...matches(
-        html,
-        new RegExp(
-          String.raw`apply\.workable\.com/(?:api/v\d/(?:widget/)?accounts/)?(?!j/|api/)${BOARD_SLUG}`,
-          "giu"
-        )
-      ),
-      ...matches(
-        html,
-        new RegExp(String.raw`\b${BOARD_SLUG}\.workable\.com`, "giu")
-      ),
-      ...matches(html, /\bwhr_embed\(\s*(\d+)/gu),
-    ].filter((board) => !NOT_ACCOUNTS.has(board)),
+  find: (html) => accountsIn(html).filter((board) => !NOT_ACCOUNTS.has(board)),
   leads: (html) =>
     Array.from(
       html.matchAll(/apply\.workable\.com\/j\/([\dA-F]+)\b/giu),

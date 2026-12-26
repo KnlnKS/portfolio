@@ -80,9 +80,10 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
   const table = decodeTable(buffer, DirectoryMeta);
   const name = strings(table, "name");
   const newestHour = u32(table, "newestHour");
-  const rows = lazy(() =>
-    Uint32Array.from({ length: name.count }, (_, at) => at)
-  );
+  const inOrder = (compare: (a: number, b: number) => number) =>
+    lazy(() =>
+      Uint32Array.from({ length: name.count }, (_, at) => at).toSorted(compare)
+    );
   return {
     count: name.count,
     description: strings(table, "description"),
@@ -95,15 +96,8 @@ export const decodeDirectory = (buffer: ArrayBuffer) => {
     nameLower: lazy(() => name.text.toLowerCase()),
     newestHour,
     orders: {
-      name: lazy(() => {
-        const names = Array.from(rows(), (at) => stringAt(name, at));
-        return rows().toSorted((a, b) =>
-          byName(names[a] ?? "", names[b] ?? "")
-        );
-      }),
-      newest: lazy(() =>
-        rows().toSorted((a, b) => (newestHour[b] ?? 0) - (newestHour[a] ?? 0))
-      ),
+      name: inOrder((a, b) => byName(stringAt(name, a), stringAt(name, b))),
+      newest: inOrder((a, b) => (newestHour[b] ?? 0) - (newestHour[a] ?? 0)),
     },
     slug: strings(table, "slug"),
     status: u8(table, "status"),

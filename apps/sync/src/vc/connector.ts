@@ -2,7 +2,8 @@ import type { Investor } from "@portfolio/core/domain";
 import { slugify } from "@portfolio/core/ids";
 import { oneLine } from "@portfolio/core/text";
 import { load } from "cheerio";
-import type { CheerioAPI } from "cheerio";
+import type { Cheerio, CheerioAPI } from "cheerio";
+import type { Element } from "domhandler";
 import { Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 import { decodeHTML } from "entities";
@@ -15,12 +16,11 @@ import type { Store } from "../store.ts";
 import { domainOf, squash } from "../url.ts";
 import type { ConsiderBoards } from "./consider.ts";
 
-export const ConsiderListing = Schema.Struct({
-  board: Schema.String,
-  company: Schema.String,
-  origin: Schema.String,
-});
-export type ConsiderListing = typeof ConsiderListing.Type;
+export interface ConsiderListing {
+  readonly board: string;
+  readonly company: string;
+  readonly origin: string;
+}
 
 export const LISTED_STATUSES = [
   "private",
@@ -31,17 +31,21 @@ export const LISTED_STATUSES = [
 export const ListedStatus = Schema.Literals(LISTED_STATUSES);
 export type ListedStatus = typeof ListedStatus.Type;
 
-export const PortfolioCompany = Schema.Struct({
-  consider: Schema.optional(ConsiderListing),
-  copy: Schema.optional(Schema.Literals(["getro", "consider"])),
+export const Profile = Schema.Struct({
   description: Schema.optional(Schema.String),
-  exited: Schema.optional(Schema.Boolean),
-  hints: Schema.optional(Schema.Array(Schema.String)),
-  name: Schema.String,
+  name: Schema.optional(Schema.String),
   status: Schema.optional(ListedStatus),
   website: Schema.optional(Schema.String),
 });
-export type PortfolioCompany = typeof PortfolioCompany.Type;
+export type Profile = typeof Profile.Type;
+
+export interface PortfolioCompany extends Profile {
+  readonly consider?: ConsiderListing | undefined;
+  readonly copy?: "getro" | "consider" | undefined;
+  readonly exited?: boolean | undefined;
+  readonly hints?: readonly string[] | undefined;
+  readonly name: string;
+}
 
 export type Firm = Omit<Investor, "logo">;
 
@@ -61,19 +65,18 @@ export const investor = (name: string, url: string): Firm => {
       `${name}'s address "${url}" is not a URL, so its own site could not be told from its companies'. Fix: give investor() an absolute URL.`
     );
   }
-  return { domain, name, slug: slugify(name), url };
+  return { domain, name, slug: slugify(name) };
 };
 
 export const checkedByHand = (websites: Readonly<Record<string, string>>) =>
-  Object.entries(websites).map(([name, website]): PortfolioCompany => ({
-    name,
-    website,
-  }));
+  Effect.succeed(
+    Object.entries(websites).map(([name, website]) => ({ name, website }))
+  );
 
 const FITS = { least: 40, most: 160 };
 const CUT = /(?:…|\.\.\.)$/u;
 
-export const fits = (description = "") =>
+const fits = (description = "") =>
   description.length >= FITS.least &&
   description.length <= FITS.most &&
   !CUT.test(description);
@@ -117,12 +120,11 @@ export const hintsOf = (postings?: readonly { readonly url: string }[]) =>
 
 type Sourced<A, R> = Effect.Effect<A, SourceError, R>;
 
-export interface Listed {
-  readonly description?: string | undefined;
-  readonly exited?: boolean | undefined;
+export interface Listed extends Pick<
+  PortfolioCompany,
+  "description" | "exited" | "name" | "status"
+> {
   readonly key: string;
-  readonly name: string;
-  readonly status?: ListedStatus | undefined;
 }
 
 export const withBoard = <R1, R2>(
@@ -158,16 +160,28 @@ export const withBoard = <R1, R2>(
     { concurrent: true }
   );
 
+export const readPage = <A>(url: string, read: ($: CheerioAPI) => A) =>
+  Effect.map(fetchText(url), (html) => read(load(html)));
+
+export const cardsIn = <A>(
+  html: string,
+  selector: string,
+  read: (card: Cheerio<Element>) => A
+) => {
+  const $ = load(html);
+  return $<Element, string>(selector)
+    .toArray()
+    .map((card) => read($(card)));
+};
+
+export const cardsOn = <A>(
+  url: string,
+  selector: string,
+  read: (card: Cheerio<Element>) => A
+) => Effect.map(fetchText(url), (html) => cardsIn(html, selector, read));
+
 export const LINKED_DATA =
   /<script type="application\/ld\+json">(.*?)<\/script>/su;
-
-export const Profile = Schema.Struct({
-  description: Schema.optional(Schema.String),
-  name: Schema.optional(Schema.String),
-  status: Schema.optional(ListedStatus),
-  website: Schema.optional(Schema.String),
-});
-export type Profile = typeof Profile.Type;
 
 export const profileIn =
   (link: string, about?: (page: CheerioAPI) => string | undefined) =>

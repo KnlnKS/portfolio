@@ -1,6 +1,6 @@
 import { Array as Arr, Effect, Schema } from "effect";
 
-import { capture, fetchJson, fetchText, maybe } from "../http.ts";
+import { fetchJson, fetchMatch, maybe } from "../http.ts";
 import { investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
@@ -44,9 +44,8 @@ const search = (key: string, queries: readonly object[]) =>
 export const yCombinator: VcConnector = {
   investor: investor("Y Combinator", "https://www.ycombinator.com"),
   portfolio: Effect.gen(function* portfolio() {
-    const key = yield* capture(
+    const key = yield* fetchMatch(
       PAGE,
-      yield* fetchText(PAGE),
       /AlgoliaOpts = \{[^}]*"key":"([^"]+)"/u
     );
     const directory = yield* search(key, [

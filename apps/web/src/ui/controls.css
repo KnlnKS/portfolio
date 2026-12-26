@@ -1,6 +1,6 @@
 .search,
 .pick,
-.toggle,
+.applied,
 .text-button,
 .icon-button,
 .clear-button {
@@ -71,10 +71,6 @@
 .clear-button .icon {
   width: 1.6em;
   height: 1.6em;
-}
-
-.clear-button:active {
-  transform: scale(0.97);
 }
 
 .line {
@@ -168,8 +164,8 @@
 
 .settings .on > .icon-button,
 .settings .icon-button[aria-pressed="true"] {
-  background: var(--on-surface);
-  color: var(--surface);
+  background: var(--on-blue);
+  color: var(--blue);
 }
 
 .settings [aria-disabled="true"] {
@@ -178,7 +174,7 @@
 }
 
 .pick,
-.toggle {
+.applied {
   cursor: pointer;
   user-select: none;
 }
@@ -192,10 +188,6 @@
   transition: transform 160ms var(--ease-out);
 }
 
-.pick:active {
-  transform: scale(0.97);
-}
-
 .pick .icon {
   width: 0.8em;
   height: 0.8em;
@@ -205,25 +197,14 @@
   font-weight: 500;
 }
 
-.toggle {
+.applied {
   padding: 0.1em 0.75em 0.15em;
-  border: 1px solid var(--on-surface-soft);
+  border: 1px solid var(--on-blue);
   border-radius: 999px;
-  transition:
-    background-color 150ms var(--ease-out),
-    color 150ms var(--ease-out),
-    transform 160ms var(--ease-out);
-}
-
-.toggle:active {
-  transform: scale(0.97);
-}
-
-.toggle[aria-pressed="true"] {
-  border-color: var(--on-surface);
-  background: var(--on-surface);
-  color: var(--surface);
+  background: var(--on-blue);
+  color: var(--blue);
   font-weight: 500;
+  transition: transform 160ms var(--ease-out);
 }
 
 .menu {
@@ -285,7 +266,6 @@ main:has(.options:popover-open) > .body {
   border-radius: 0;
   outline: none;
   background: var(--paper);
-  font: inherit;
   appearance: none;
 }
 
@@ -294,7 +274,6 @@ main:has(.options:popover-open) > .body {
 }
 
 .options .none {
-  margin: 0;
   padding: var(--space-1);
   color: var(--ink-soft);
 }
@@ -310,7 +289,6 @@ main:has(.options:popover-open) > .body {
   padding: var(--space-1);
   border: 0;
   background: none;
-  font: inherit;
   text-align: start;
   white-space: nowrap;
   cursor: pointer;
@@ -387,7 +365,6 @@ main:has(.options:popover-open) > .body {
 
 .icon-button {
   display: inline-flex;
-  color: inherit;
   cursor: pointer;
 }
 
@@ -396,7 +373,10 @@ main:has(.options:popover-open) > .body {
   transition: transform 160ms var(--ease-out);
 }
 
-.text-button:active {
+.pick:active,
+.applied:active,
+.text-button:active,
+.clear-button:active {
   transform: scale(0.97);
 }
 
@@ -511,27 +491,20 @@ main:has(.options:popover-open) > .body {
   .text-button:hover {
     text-decoration-thickness: 2px;
   }
-
-  .toggle[aria-pressed="false"]:hover {
-    border-color: var(--on-surface);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .pick,
-  .toggle,
+  .applied,
   .text-button,
   .icon-button,
-  .clear-button {
+  .clear-button,
+  .fold .icon {
     transition: none;
   }
 
   .options {
     transition-property: opacity, visibility;
-  }
-
-  .fold .icon {
-    transition: none;
   }
 }
 

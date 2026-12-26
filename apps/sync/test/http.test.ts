@@ -7,7 +7,6 @@ import {
   capture,
   fetchJson,
   fetchJsonCached,
-  fetchPage,
   fetchStaying,
   fetchText,
   fetchUnforwarded,
@@ -161,25 +160,6 @@ describe("fetchText", () => {
         ["POST", '{"page":1}'],
         ["POST", "kind=dog&q=a+b"],
       ]);
-    })
-  );
-});
-
-describe("fetchPage", () => {
-  it.effect("keeps the cookies a page set, ready to send back", () =>
-    Effect.gen(function* cookies() {
-      const site = web(
-        () =>
-          new Response("<p>hi</p>", {
-            headers: { "set-cookie": "session=abc; Path=/; HttpOnly" },
-          })
-      );
-      const page = yield* fetchPage(URL).pipe(Effect.provide(site.layer));
-      expect(page).toStrictEqual({
-        cookie: "session=abc",
-        html: "<p>hi</p>",
-        url: URL,
-      });
     })
   );
 });

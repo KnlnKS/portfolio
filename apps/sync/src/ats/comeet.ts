@@ -66,41 +66,36 @@ export const comeet: AtsConnector = {
       }).filter(Boolean),
     ]),
   ],
-  postings: (board) => {
+  postings: Effect.fnUntraced(function* postings(board) {
     const url = `${HOSTED}/${board}`;
-    return fetchStaying(url, url).pipe(
-      Effect.filterOrFail(
-        (html) => !DEACTIVATED.test(html),
-        () => missing(url, "The account is deactivated")
-      ),
-      Effect.flatMap((html) => capture(url, html, POSITIONS)),
-      Effect.flatMap(parseJson(url, Positions)),
-      Effect.map((positions) =>
-        positions.map((position) => ({
-          department: position.department ?? "",
-          description: (position.custom_fields?.details ?? [])
-            .map(({ name, value }) => `<h3>${name ?? ""}</h3>${value ?? ""}`)
-            .join(""),
-          id: position.uid,
-          locations: [
-            {
-              address: placeName(
-                position.location?.city,
-                position.location?.state,
-                position.location?.country
-              ),
-              name: position.location?.name ?? "",
-            },
-          ],
-          pay: [],
-          title: position.name,
-          url:
-            position.url_active_page ?? position.url_comeet_hosted_page ?? url,
-          workplace:
-            classifyWorkplace(position.workplace_type ?? "") ??
-            (position.location?.is_remote ? "remote" : null),
-        }))
-      )
-    );
-  },
+    const html = yield* fetchStaying(url, url);
+    if (DEACTIVATED.test(html)) {
+      return yield* missing(url, "The account is deactivated");
+    }
+    const data = yield* capture(url, html, POSITIONS);
+    const positions = yield* parseJson(url, Positions)(data);
+    return positions.map((position) => ({
+      department: position.department ?? "",
+      description: (position.custom_fields?.details ?? [])
+        .map(({ name, value }) => `<h3>${name ?? ""}</h3>${value ?? ""}`)
+        .join(""),
+      id: position.uid,
+      locations: [
+        {
+          address: placeName(
+            position.location?.city,
+            position.location?.state,
+            position.location?.country
+          ),
+          name: position.location?.name ?? "",
+        },
+      ],
+      pay: [],
+      title: position.name,
+      url: position.url_active_page ?? position.url_comeet_hosted_page ?? url,
+      workplace:
+        classifyWorkplace(position.workplace_type ?? "") ??
+        (position.location?.is_remote ? "remote" : null),
+    }));
+  }),
 };

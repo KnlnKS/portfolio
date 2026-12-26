@@ -11,7 +11,7 @@ import { Data } from "../src/data.ts";
 import { AppRoute, SITE } from "../src/routes.ts";
 import { found, site } from "./support.ts";
 
-const overview = { currencies: [], investors: [], places: [], syncedAt: "" };
+const overview = { currencies: [], investors: [], places: [] };
 
 const served = site({
   "jobs.json": JSON.stringify(found),
@@ -46,7 +46,7 @@ const sharedAs = Effect.fnUntraced(function* sharedAs(company: typeof RAMP) {
       Data.of({
         ...reads,
         record: (_, schema) =>
-          Schema.decodeUnknownEffect(schema)(detail).pipe(Effect.orDie),
+          Schema.decodeEffect(schema)(detail).pipe(Effect.orDie),
       })
     )
   ).pipe(Layer.provide(served.layer));

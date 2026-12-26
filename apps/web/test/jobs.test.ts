@@ -9,17 +9,22 @@ import { PrefsEvent } from "../src/prefs.ts";
 import { AppRoute } from "../src/routes.ts";
 import { KEY, found } from "./support.ts";
 
+const opened = (live: boolean) =>
+  Effect.map(
+    HtmlScene.make(JobsPage, {
+      hour: 0,
+      live,
+      prefs: { hidden: [], saved: [] },
+      route: AppRoute.Jobs(),
+      visit: 0,
+    }),
+    (scene) => scene.keepPending("overview").loaded("jobs", found)
+  );
+
 describe("JobsPage", () => {
   it.effect("draws the rows without their buttons until the app is live", () =>
     Effect.gen(function* asleep() {
-      const scene = yield* HtmlScene.make(JobsPage, {
-        hour: 0,
-        live: false,
-        prefs: { hidden: [], saved: [] },
-        route: AppRoute.Jobs(),
-        visit: 0,
-      });
-      scene.keepPending("overview").loaded("jobs", found);
+      const scene = yield* opened(false);
       scene.expect(HtmlLocator.role("link", { name: "Engineer" })).toExist();
       const buttons = () =>
         ["Save", "Hide"].map(
@@ -35,14 +40,7 @@ describe("JobsPage", () => {
     "opens the saved jobs only once there are some, with a button that takes a click before that is known",
     () =>
       Effect.gen(function* starred() {
-        const scene = yield* HtmlScene.make(JobsPage, {
-          hour: 0,
-          live: false,
-          prefs: { hidden: [], saved: [] },
-          route: AppRoute.Jobs(),
-          visit: 0,
-        });
-        scene.keepPending("overview").loaded("jobs", found);
+        const scene = yield* opened(false);
         const none = HtmlLocator.role("button", { name: "No saved jobs yet" });
         scene
           .expect(none)
@@ -63,20 +61,12 @@ describe("JobsPage", () => {
     "keeps a job hidden a moment ago in the list, with an Undo, until the address changes",
     () =>
       Effect.gen(function* undone() {
-        const scene = yield* HtmlScene.make(JobsPage, {
-          hour: 0,
-          live: true,
-          prefs: { hidden: [], saved: [] },
-          route: AppRoute.Jobs(),
-          visit: 0,
-        });
+        const scene = yield* opened(true);
         const hidden = () =>
           scene.current
             .queryInfo()
             .flatMap(({ args, name }) => (name === "jobs" ? [args] : []));
         scene
-          .keepPending("overview")
-          .loaded("jobs", found)
           .click(HtmlLocator.role("button", { name: "Hide" }))
           .emitted(PrefsEvent.ToggledHidden({ key: KEY }))
           .resolve(HtmlCommand.Focus, { found: true })

@@ -126,7 +126,7 @@ export const fetchPage = (url: string, options: RequestOptions = {}) =>
     Effect.map(response.text, (html) => ({
       cookie: Cookies.toCookieHeader(response.cookies),
       html,
-      url: response.url || url,
+      url: response.url,
     }))
   );
 
@@ -208,29 +208,30 @@ export const fetchJsonCached = Effect.fn("fetchJsonCached")(function* cached<A>(
       answer: schema,
     })
   );
-  const fresh = send(
-    url,
-    {
-      headers: {
-        accept: "application/json",
-        ...(kept && {
-          "cache-control": "max-age=0",
-          "if-none-match": kept.etag,
-        }),
+  const fresh = Effect.gen(function* fresh() {
+    const { etag, text } = yield* send(
+      url,
+      {
+        headers: {
+          accept: "application/json",
+          ...(kept && {
+            "cache-control": "max-age=0",
+            "if-none-match": kept.etag,
+          }),
+        },
       },
-    },
-    (response) =>
-      Effect.map(response.text, (text) => ({
-        etag: response.headers.etag,
-        text,
-      }))
-  ).pipe(
-    Effect.flatMap(({ etag, text }) =>
-      Effect.tap(parseJson(url, schema)(text), (answer) =>
-        etag ? store.write(file, { answer, etag, shape }) : Effect.void
-      )
-    )
-  );
+      (response) =>
+        Effect.map(response.text, (body) => ({
+          etag: response.headers.etag,
+          text: body,
+        }))
+    );
+    const answer = yield* parseJson(url, schema)(text);
+    if (etag) {
+      yield* store.write(file, { answer, etag, shape });
+    }
+    return answer;
+  });
   if (!kept) {
     return yield* fresh;
   }
@@ -258,29 +259,27 @@ export const capture = (url: string, text: string, pattern: RegExp) => {
     : Effect.succeed(found);
 };
 
+export const fetchMatch = (url: string, pattern: RegExp) =>
+  Effect.flatMap(fetchText(url), (html) => capture(url, html, pattern));
+
 export const inlined = <A>(
   url: string,
   script: RegExp,
   schema: Schema.Codec<A, unknown>
-) =>
-  fetchText(url).pipe(
-    Effect.flatMap((html) => capture(url, html, script)),
-    Effect.flatMap(parseJson(url, schema))
-  );
+) => fetchMatch(url, script).pipe(Effect.flatMap(parseJson(url, schema)));
 
-export const paged = <A, E, R>(
+export const paged = Effect.fnUntraced(function* paged<A, E, R>(
   fetch: (page: number) => Effect.Effect<A, E, R>,
   pages: (first: A) => number
-) =>
-  Effect.gen(function* fetchAll() {
-    const first = yield* fetch(0);
-    const rest = yield* Effect.forEach(
-      Array.from({ length: Math.ceil(pages(first)) - 1 }, (_, at) => at + 1),
-      fetch,
-      { concurrency: 4 }
-    );
-    return [first, ...rest];
-  });
+) {
+  const first = yield* fetch(0);
+  const rest = yield* Effect.forEach(
+    Array.from({ length: Math.ceil(pages(first)) - 1 }, (_, at) => at + 1),
+    fetch,
+    { concurrency: 4 }
+  );
+  return [first, ...rest];
+});
 
 export const maybe = <S extends Schema.Top>(schema: S) =>
   Schema.optionalKey(Schema.NullOr(schema)).pipe(

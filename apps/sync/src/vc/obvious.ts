@@ -1,8 +1,7 @@
-import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
-import { investor, statusOf } from "./connector.ts";
+import { cardsIn, investor, statusOf } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const PAGE = 30;
@@ -23,20 +22,21 @@ export const obvious: VcConnector = {
       }),
     (first) => first.data.total_posts / PAGE
   ).pipe(
-    Effect.map((pages) => {
-      const $ = load(pages.map(({ data }) => data.articles).join(""));
-      return $(".list-secondary__item")
-        .toArray()
-        .map((item) => ({
-          description: $(item).find(".list-secondary__text").text().trim(),
-          name: $(item).find(".list-secondary__title strong").text().trim(),
+    Effect.map((pages) =>
+      cardsIn(
+        pages.map(({ data }) => data.articles).join(""),
+        ".list-secondary__item",
+        (item) => ({
+          description: item.find(".list-secondary__text").text().trim(),
+          name: item.find(".list-secondary__title strong").text().trim(),
           status: statusOf(
-            $(item)
+            item
               .find('.list-secondary__meta div:contains("Status:") strong')
               .text()
           ),
-          website: $(item).find("a.list-secondary__link").attr("href"),
-        }));
-    })
+          website: item.find("a.list-secondary__link").attr("href"),
+        })
+      )
+    )
   ),
 };

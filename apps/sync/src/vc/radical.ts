@@ -1,8 +1,8 @@
-import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchText, maybe } from "../http.ts";
 import {
+  cardsIn,
   investor,
   lookedUp,
   profileOn,
@@ -26,14 +26,11 @@ const listed = Effect.zipWith(
   fetchText(`${SITE}/portfolio/`),
   wordpress(SITE, "company", "link,title,yoast_head_json.description", Company),
   (grid, companies) => {
-    const $ = load(grid);
     const shown = new Map(
-      $("a.portfolio-item")
-        .toArray()
-        .map((card) => [
-          $(card).attr("href"),
-          statusOf($(card).find(".exited-tag").text()),
-        ])
+      cardsIn(grid, "a.portfolio-item", (card) => [
+        card.attr("href"),
+        statusOf(card.find(".exited-tag").text()),
+      ])
     );
     return companies
       .filter(({ link }) => shown.has(link))

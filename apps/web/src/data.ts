@@ -2,8 +2,6 @@ import { shardPath, shardRecord } from "@portfolio/core/ids";
 import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { Context, Effect, Layer, Schema } from "effect";
-import { HttpClient } from "effect/http";
-import type { HttpClientResponse } from "effect/http";
 
 export class DataError extends Schema.TaggedError<DataError>()("DataError", {
   path: Schema.String,
@@ -13,16 +11,21 @@ export const staleTime = "1 hour";
 
 const decoder = new TextDecoder();
 
-const failed = (path: string) => () => new DataError({ path });
+const decode = <A>(schema: Schema.Codec<A, unknown>) =>
+  Schema.decodeEffect(Schema.fromJsonString(schema));
 
-const parsed = <A>(
-  path: string,
-  schema: Schema.Codec<A, unknown>,
-  json: string
+type Send = (url: string, init: RequestInit) => Promise<Response>;
+
+export const download = <A>(
+  sender: Effect.Effect<Send>,
+  url: string,
+  read: (response: Response) => Promise<A>
 ) =>
-  Schema.decodeEffect(Schema.fromJsonString(schema))(json).pipe(
-    Effect.mapError(failed(path))
+  Effect.flatMap(sender, (send) =>
+    Effect.tryPromise((signal) => send(url, { signal }).then(read))
   );
+
+const bytes = (response: Response) => response.arrayBuffer();
 
 export class Data extends Context.Service<
   Data,
@@ -35,47 +38,33 @@ export class Data extends Context.Service<
     readonly unzipped: (path: string) => Effect.Effect<ArrayBuffer, DataError>;
   }
 >()("web/Data") {
-  static readonly layer = (site: Effect.Effect<string>) =>
-    Layer.effect(
+  static readonly layer = (sender: Effect.Effect<Send>) => {
+    const get = <A, B, E>(
+      path: string,
+      read: (response: Response) => Promise<A>,
+      use: (body: A) => Effect.Effect<B, E>
+    ) =>
+      download(sender, `/${SNAPSHOT_DIRECTORY}/${path}`, read).pipe(
+        Effect.flatMap(use),
+        Effect.mapError(() => new DataError({ path }))
+      );
+    return Layer.succeed(
       Data,
-      Effect.gen(function* layer() {
-        const client = yield* HttpClient.HttpClient;
-        const get = <A, E>(
-          path: string,
-          read: (
-            response: HttpClientResponse.HttpClientResponse
-          ) => Effect.Effect<A, E>
-        ) =>
-          site.pipe(
-            Effect.flatMap((origin) =>
-              client.get(`${origin}/${SNAPSHOT_DIRECTORY}/${path}`)
-            ),
-            Effect.flatMap(read),
-            Effect.mapError(failed(path))
-          );
-        const unzipped = (path: string) =>
-          get(path, (response) => response.arrayBuffer).pipe(
-            Effect.flatMap(gunzip),
-            Effect.mapError(failed(path))
-          );
-        return Data.of({
-          read: ({ path, schema }) =>
-            get(path, (response) => response.text).pipe(
-              Effect.flatMap((json) => parsed(path, schema, json))
-            ),
-          record: (key, schema) => {
-            const path = shardPath(key);
-            return unzipped(path).pipe(
-              Effect.flatMap((shard) => {
-                const json = shardRecord(decoder.decode(shard), key);
-                return json === undefined
-                  ? Effect.succeed(null)
-                  : parsed(path, schema, json);
-              })
-            );
-          },
-          unzipped,
-        });
+      Data.of({
+        read: ({ path, schema }) =>
+          get(path, (response) => response.text(), decode(schema)),
+        record: (key, schema) =>
+          get(
+            shardPath(key),
+            bytes,
+            Effect.fnUntraced(function* record(zipped) {
+              const shard = decoder.decode(yield* gunzip(zipped));
+              const json = shardRecord(shard, key);
+              return json === undefined ? null : yield* decode(schema)(json);
+            })
+          ),
+        unzipped: (path) => get(path, bytes, gunzip),
       })
     );
+  };
 }

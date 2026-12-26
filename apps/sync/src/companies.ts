@@ -54,7 +54,7 @@ export const DESCRIBED_BEST_BY = [
 const UNRANKED = DESCRIBED_BEST_BY.indexOf("getro") - 0.5;
 const INVISIBLE = /[\u200B-\u200D\uFEFF]/gu;
 
-export interface About {
+interface About {
   readonly by: string;
   readonly rank: number;
   readonly text: string;

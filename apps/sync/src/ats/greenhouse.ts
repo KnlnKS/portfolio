@@ -4,7 +4,7 @@ import { decodeHTML } from "entities";
 
 import { fetchJson, fetchJsonCached, fetchText, maybe } from "../http.ts";
 import type { SourceError } from "../http.ts";
-import { BOARD_SLUG, annual, matches, unaddressed } from "./connector.ts";
+import { BOARD_SLUG, annual, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const API = "https://boards-api.greenhouse.io/v1/boards";
@@ -53,13 +53,12 @@ const payOf = ({ pay_input_ranges }: Job) =>
   (pay_input_ranges ?? []).flatMap((range) => {
     const unit = SENT_WHOLE.has(range.currency_type ?? "") ? 1 : 100;
     const label = range.title ?? "";
-    const pay = annual(
+    return annual(
       (range.min_cents ?? 0) / unit,
       (range.max_cents ?? 0) / unit,
       range.currency_type,
       label
-    );
-    return pay ? [{ ...pay, label }] : [];
+    ).map((pay) => ({ ...pay, label }));
   });
 
 const NAMES_ONLY_A_WORKPLACE =
@@ -89,33 +88,12 @@ const workplaceOf = ({ metadata }: Job) =>
 export const greenhouse: AtsConnector = {
   ats: "greenhouse",
   keepsLast: true,
-  find: (html) => [
-    ...matches(
-      html,
-      new RegExp(
-        `${HOSTED}/embed/job_(?:board|app)[^"'\\s<>]*?[?&]for=${BOARD_SLUG}`,
-        "giu"
-      )
-    ),
-    ...matches(
-      html,
-      new RegExp(
-        `${HOSTED}/(?!embed\\b|v1\\b)${BOARD_SLUG}(?=[/?"'\\s<>#\\\\]|$)`,
-        "giu"
-      )
-    ),
-    ...matches(
-      html,
-      new RegExp(`boards-api\\.greenhouse\\.io/v1/boards/${BOARD_SLUG}`, "giu")
-    ),
-    ...matches(
-      html,
-      new RegExp(
-        `greenhouse[_-]?board(?:[_-]?(?:token|id|name))?["']?\\s*[:=]\\s*["']${BOARD_SLUG}["']`,
-        "giu"
-      )
-    ),
-  ],
+  find: linked(
+    `${HOSTED}/embed/job_(?:board|app)[^"'\\s<>]*?[?&]for=${BOARD_SLUG}`,
+    `${HOSTED}/(?!embed\\b|v1\\b)${BOARD_SLUG}(?=[/?"'\\s<>#\\\\]|$)`,
+    `boards-api\\.greenhouse\\.io/v1/boards/${BOARD_SLUG}`,
+    `greenhouse[_-]?board(?:[_-]?(?:token|id|name))?["']?\\s*[:=]\\s*["']${BOARD_SLUG}["']`
+  ),
   leads: (html) =>
     Array.from(
       html.matchAll(/[?&]gh_jid=(\d+)/gu),

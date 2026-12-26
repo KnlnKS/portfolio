@@ -1,4 +1,4 @@
-import { Effect, Option, Schema } from "effect";
+import { Effect, Schema } from "effect";
 import { Command, UiSchema } from "effect/ui";
 
 const KEY = "portfolio:prefs";
@@ -25,8 +25,7 @@ export class LoadPrefs extends Command.Service<LoadPrefs>()("LoadPrefs", {
   static readonly layer = this.toLayer(
     Effect.succeed(() =>
       Effect.try(() => localStorage.getItem(KEY) ?? "").pipe(
-        Effect.map(Schema.decodeOption(Stored)),
-        Effect.map(Option.getOrElse(() => NO_PREFS)),
+        Effect.flatMap(Schema.decodeEffect(Stored)),
         Effect.orElseSucceed(() => NO_PREFS)
       )
     )

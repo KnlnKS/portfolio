@@ -1,6 +1,6 @@
 import { Effect } from "effect";
 
-import { capture, fetchText } from "../http.ts";
+import { fetchMatch, fetchText } from "../http.ts";
 import { investor, statusOf, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
@@ -14,9 +14,8 @@ const LAST = /"last":\["(\d+)","([^"]+)"\]/u;
 const PRIVATE_EQUITY = "bain-pe";
 
 const listed = Effect.gen(function* listed() {
-  const action = yield* capture(
+  const action = yield* fetchMatch(
     PAGE,
-    yield* fetchText(PAGE),
     /\\"id\\":\\"([0-9a-f]+)\\",\\"bound\\"/u
   );
   let flight = "";

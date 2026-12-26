@@ -27,17 +27,17 @@ const transport = <E>(
   ) => Effect.Effect<typeof Reply.Type, E>
 ) =>
   HttpClient.make((request, url) =>
-    send(request, url).pipe(
-      Effect.flatMap(Schema.decodeEffect(Reply)),
-      Effect.map(({ body, status, retry }) =>
-        HttpClientResponse.fromWeb(
-          request,
-          new Response(body || null, {
-            status,
-            headers: { "retry-after": retry },
-          })
-        )
-      ),
+    Effect.gen(function* exchange() {
+      const reply = yield* send(request, url);
+      const { body, status, retry } = yield* Schema.decodeEffect(Reply)(reply);
+      return HttpClientResponse.fromWeb(
+        request,
+        new Response(body || null, {
+          status,
+          headers: { "retry-after": retry },
+        })
+      );
+    }).pipe(
       Effect.mapError(
         (cause) =>
           new HttpClientError.HttpClientError({
@@ -73,50 +73,51 @@ const curl = Effect.map(ChildProcessSpawner.ChildProcessSpawner, (processes) =>
   })
 );
 
-const browser = (impersonate: "chrome" | "safari") =>
-  Effect.gen(function* browserClient() {
-    const scope = yield* Effect.scope;
-    const session = yield* Effect.cached(
-      Effect.gen(function* openSession() {
-        const { Session } = yield* Effect.tryPromise(() => import("impers"));
-        return yield* Effect.acquireRelease(
-          Effect.sync(
-            () => new Session({ impersonate, timeout: 20, maxConnections: 24 })
-          ),
-          (client) => Effect.promise(() => client.close())
-        );
-      }).pipe(Effect.provideService(Scope.Scope, scope))
-    );
-    return transport(
-      Effect.fnUntraced(function* browserRequest(request, url) {
-        const client = yield* session;
-        const body = content(request);
-        const reply = yield* Effect.tryPromise((signal) =>
-          client.request(request.method, url.href, {
-            signal,
-            headers: {
-              ...Headers.remove(request.headers, "user-agent"),
-              ...(body !== undefined && { "content-type": "application/json" }),
-            },
-            ...(body !== undefined && { content: body }),
-          })
-        );
-        return {
-          status: reply.status,
-          retry: reply.headers.get("retry-after") ?? "",
-          body: reply.text,
-        };
-      })
-    );
-  });
+const browser = Effect.fnUntraced(function* browser(
+  impersonate: "chrome" | "safari"
+) {
+  const scope = yield* Effect.scope;
+  const session = yield* Effect.cached(
+    Effect.gen(function* openSession() {
+      const { Session } = yield* Effect.tryPromise(() => import("impers"));
+      return yield* Effect.acquireRelease(
+        Effect.sync(
+          () => new Session({ impersonate, timeout: 20, maxConnections: 24 })
+        ),
+        (client) => Effect.promise(() => client.close())
+      );
+    }).pipe(Effect.provideService(Scope.Scope, scope))
+  );
+  return transport(
+    Effect.fnUntraced(function* browserRequest(request, url) {
+      const client = yield* session;
+      const body = content(request);
+      const reply = yield* Effect.tryPromise((signal) =>
+        client.request(request.method, url.href, {
+          signal,
+          headers: {
+            ...Headers.remove(request.headers, "user-agent"),
+            ...(body !== undefined && { "content-type": "application/json" }),
+          },
+          ...(body !== undefined && { content: body }),
+        })
+      );
+      return {
+        status: reply.status,
+        retry: reply.headers.get("retry-after") ?? "",
+        body: reply.text,
+      };
+    })
+  );
+});
 
 export const withFallback = (
   ordinary: HttpClient.HttpClient,
   fallback: HttpClient.HttpClient
 ) => {
   const preferred = new Map<string, boolean>();
-  return HttpClient.make((request, url) =>
-    Effect.gen(function* choose() {
+  return HttpClient.make(
+    Effect.fnUntraced(function* choose(request, url) {
       const switched = preferred.get(url.host) ?? false;
       const first = switched ? fallback : ordinary;
       const second = switched ? ordinary : fallback;

@@ -47,19 +47,6 @@ const leadsATeam = "Manage a team of five engineers.";
 
 describe("classifyLevels", () => {
   it.each([
-    ["Senior Software Engineer, Payments", "senior"],
-    ["Solutions Engineer", "mid"],
-    ["Product Manager, Growth", "mid"],
-    ["Engineering Manager", "manager"],
-    ["VP of Marketing", "executive"],
-    ["Data Scientist Intern", "intern"],
-    ["Staff Product Designer", "staff"],
-    ["General Counsel", "mid"],
-  ])("reads %s → %s", (title, level) => {
-    expect(classifyLevel(title)).toBe(level);
-  });
-
-  it.each([
     ["Executive Assistant to the CEO", "mid"],
     ["CEO Office Associate", "junior"],
     ["Chief of Staff, CFO", "senior"],
@@ -82,6 +69,7 @@ describe("classifyLevels", () => {
     ["Chief Engineer, Maritime", "staff"],
     ["Field CTO, EMEA", "staff"],
     ["RVP, Enterprise Sales", "executive"],
+    ["VP of Marketing", "executive"],
     ["Director of Sales", "executive"],
     ["Software Engineer, Emerging Talent", "junior"],
     ["Sales Development Representative, DACH", "junior"],
@@ -93,6 +81,7 @@ describe("classifyLevels", () => {
     ["Emerging Talent & Onboarding Program Manager", "mid"],
     ["Senior Member of Technical Staff", "senior"],
     ["Staff Accountant", "mid"],
+    ["General Counsel", "mid"],
     ["Associate General Counsel", "senior"],
     ["Associate Counsel, Corporate", "mid"],
     ["Strategic Account Director, Financial Services", "senior"],
@@ -161,6 +150,7 @@ describe("classifyLevels", () => {
     expect(classifyLevel("Manager, Customer Success")).toBe("manager");
     expect(classifyLevel("Technical Program Manager, Engineering")).toBe("mid");
     for (const title of [
+      "Engineering Manager",
       "Store Manager",
       "Production Supervisor (2nd Shift)",
       "Foreman, Welding",

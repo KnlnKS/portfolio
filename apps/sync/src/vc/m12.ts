@@ -2,7 +2,7 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, fetchText, parseJson } from "../http.ts";
-import { investor, stageStatus } from "./connector.ts";
+import { cardsIn, investor, stageStatus } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 import { termIn, wordpress } from "./wordpress.ts";
 
@@ -35,16 +35,12 @@ export const formOf = (values: Schema.JsonObject) =>
     Object.entries(values).flatMap(([key, value]) => fields(value, key))
   );
 
-const cards = (html: string) => {
-  const $ = load(html);
-  return $(".jet-listing-grid__item")
-    .toArray()
-    .map((card) => ({
-      id: Number($(card).attr("data-post-id")),
-      name: $(card).find(".elementor-heading-title").first().text().trim(),
-      website: $(card).find('a:contains("Visit website")').attr("href"),
-    }));
-};
+const cards = (html: string) =>
+  cardsIn(html, ".jet-listing-grid__item", (card) => ({
+    id: Number(card.attr("data-post-id")),
+    name: card.find(".elementor-heading-title").first().text().trim(),
+    website: card.find('a:contains("Visit website")').attr("href"),
+  }));
 
 const grid = Effect.gen(function* grid() {
   const $ = load(yield* fetchText(GRID));

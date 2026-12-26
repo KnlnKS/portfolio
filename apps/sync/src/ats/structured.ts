@@ -1,4 +1,4 @@
-import { Array as Arr, Effect, Schema } from "effect";
+import { Effect, Option, Schema } from "effect";
 
 import { broken, maybe, parseJson } from "../http.ts";
 import { annual } from "./connector.ts";
@@ -24,19 +24,19 @@ export const JobPosting = Schema.Struct({
   description: maybe(Schema.String),
 });
 
-export const jobPostingIn =
-  <A>(url: string, schema: Schema.Codec<A, unknown>) =>
-  (html: string) =>
-    Effect.forEach([...html.matchAll(SCRIPTS)], ([, json = ""]) =>
-      parseJson(url, schema)(json).pipe(Effect.option)
-    ).pipe(
-      Effect.map(Arr.getSomes),
-      Effect.flatMap(([posting]) =>
-        posting
-          ? Effect.succeed(posting)
-          : Effect.fail(broken(url, "The job page describes no job"))
-      )
-    );
+export const jobPostingIn = Effect.fnUntraced(function* jobPostingIn<A>(
+  url: string,
+  html: string,
+  schema: Schema.Codec<A, unknown>
+) {
+  for (const [, json = ""] of html.matchAll(SCRIPTS)) {
+    const posting = yield* Effect.option(parseJson(url, schema)(json));
+    if (Option.isSome(posting)) {
+      return posting.value;
+    }
+  }
+  return yield* broken(url, "The job page describes no job");
+});
 
 export const stated = ({
   baseSalary,
@@ -44,13 +44,11 @@ export const stated = ({
   description = "",
 }: typeof JobPosting.Type) => ({
   description,
-  pay: Arr.fromNullishOr(
-    annual(
-      baseSalary?.value?.minValue,
-      baseSalary?.value?.maxValue,
-      baseSalary?.currency,
-      baseSalary?.value?.unitText
-    )
+  pay: annual(
+    baseSalary?.value?.minValue,
+    baseSalary?.value?.maxValue,
+    baseSalary?.currency,
+    baseSalary?.value?.unitText
   ),
   postedAt: datePosted,
 });

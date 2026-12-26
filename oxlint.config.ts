@@ -3,11 +3,7 @@ import core from "ultracite/oxlint/core";
 
 export default defineConfig({
   extends: [core],
-  ignorePatterns: [
-    ...(core.ignorePatterns ?? []),
-    "**/dist/**",
-    "**/public/data/**",
-  ],
+  ignorePatterns: core.ignorePatterns ?? [],
   jsPlugins: ["./lint/no-comments.ts", "./lint/effect-tests.ts"],
   options: { typeAware: true },
   overrides: [

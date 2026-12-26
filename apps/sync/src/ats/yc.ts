@@ -5,7 +5,7 @@ import { capture, fetchStaying, maybe, parseJson } from "../http.ts";
 import {
   BOARD_SLUG,
   incremental,
-  matches,
+  linked,
   statedPay,
   unaddressed,
 } from "./connector.ts";
@@ -35,11 +35,16 @@ const Job = Schema.Struct({
   }),
 });
 
-const pageData = <A>(url: string, schema: Schema.Codec<A, unknown>) =>
-  fetchStaying(url, url, { headers: { accept: "text/html" } }).pipe(
-    Effect.flatMap((html) => capture(url, html, PAGE_DATA)),
-    Effect.flatMap((data) => parseJson(url, schema)(decodeHTML(data)))
-  );
+const pageData = Effect.fnUntraced(function* pageData<A>(
+  url: string,
+  schema: Schema.Codec<A, unknown>
+) {
+  const html = yield* fetchStaying(url, url, {
+    headers: { accept: "text/html" },
+  });
+  const data = yield* capture(url, html, PAGE_DATA);
+  return yield* parseJson(url, schema)(decodeHTML(data));
+});
 
 const COUNTRY_NAMES = new Intl.DisplayNames(["en"], { type: "region" });
 const COUNTRY_CODES = /^[A-Z]{2}$|(?<=\()[A-Z]{2}(?:; [A-Z]{2})*(?=\)$)/u;
@@ -95,24 +100,10 @@ const postings = incremental(
 export const yc: AtsConnector = {
   ats: "yc",
   backup: true,
-  find: (html) => [
-    ...new Set([
-      ...matches(
-        html,
-        new RegExp(
-          String.raw`workatastartup\.com/companies/${BOARD_SLUG}`,
-          "giu"
-        )
-      ),
-      ...matches(
-        html,
-        new RegExp(
-          String.raw`ycombinator\.com/companies/${BOARD_SLUG}/jobs\b`,
-          "giu"
-        )
-      ),
-    ]),
-  ],
+  find: linked(
+    String.raw`workatastartup\.com/companies/${BOARD_SLUG}`,
+    String.raw`ycombinator\.com/companies/${BOARD_SLUG}/jobs\b`
+  ),
   postings: (board) =>
     postings(board).pipe(
       Effect.map((read) =>

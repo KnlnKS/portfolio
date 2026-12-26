@@ -1,6 +1,6 @@
 import { Effect, Schema } from "effect";
 
-import { capture, decodeFrom, fetchText } from "../http.ts";
+import { decodeFrom, fetchMatch } from "../http.ts";
 import { investor } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
@@ -24,17 +24,13 @@ const Widget = Schema.StringFromBase64.pipe(
 
 export const zeev: VcConnector = {
   investor: investor("Zeev Ventures", SITE),
-  portfolio: fetchText(SITE).pipe(
-    Effect.flatMap((html) =>
-      capture(SITE, html, /data-widget-config="([^"]+)"/u)
-    ),
-    Effect.flatMap(decodeFrom(SITE, Widget)),
-    Effect.map(({ companies }) =>
-      companies.map(({ exited, name, website }): PortfolioCompany => ({
-        name,
-        status: exited ? undefined : "private",
-        website,
-      }))
-    )
-  ),
+  portfolio: Effect.gen(function* portfolio() {
+    const config = yield* fetchMatch(SITE, /data-widget-config="([^"]+)"/u);
+    const { companies } = yield* decodeFrom(SITE, Widget)(config);
+    return companies.map(({ exited, name, website }): PortfolioCompany => ({
+      name,
+      status: exited ? undefined : "private",
+      website,
+    }));
+  }),
 };

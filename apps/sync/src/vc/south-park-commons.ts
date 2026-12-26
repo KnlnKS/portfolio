@@ -1,9 +1,8 @@
-import { load } from "cheerio";
 import { Array as Arr, Effect, Schema } from "effect";
 
-import { fetchText, inlined } from "../http.ts";
+import { inlined } from "../http.ts";
 import { remembered } from "../store.ts";
-import { hintsOf, investor } from "./connector.ts";
+import { hintsOf, investor, readPage } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 
 const SITE = "https://www.southparkcommons.com";
@@ -26,12 +25,8 @@ const Jobs = Schema.Array(
 );
 
 const website = (slug: string) =>
-  fetchText(`${SITE}/companies/${slug}`).pipe(
-    Effect.map((html) =>
-      load(html)('[data-section="company-hero"] a:contains("Website")').attr(
-        "href"
-      )
-    )
+  readPage(`${SITE}/companies/${slug}`, ($) =>
+    $('[data-section="company-hero"] a:contains("Website")').attr("href")
   );
 
 export const southParkCommons: VcConnector = {

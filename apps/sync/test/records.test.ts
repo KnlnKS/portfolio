@@ -33,24 +33,19 @@ const REDDIT: CompanyRecord = {
   status: "public",
 };
 
-const inFolder = <A, E>(
+const inFolder = Effect.fnUntraced(function* inFolder<A, E>(
   use: (
     records: Records["Service"],
     file: (domain: string) => string,
     fs: FileSystem.FileSystem
   ) => Effect.Effect<A, E>
-) =>
-  Effect.gen(function* folder() {
-    const fs = yield* FileSystem.FileSystem;
-    const path = yield* Path.Path;
-    const root = yield* fs.makeTempDirectoryScoped();
-    const records = yield* Effect.provide(Records, Records.layer(root));
-    return yield* use(
-      records,
-      (domain) => path.join(root, `${domain}.json`),
-      fs
-    );
-  }).pipe(Effect.provide(NodeServices.layer));
+) {
+  const fs = yield* FileSystem.FileSystem;
+  const path = yield* Path.Path;
+  const root = yield* fs.makeTempDirectoryScoped();
+  const records = yield* Effect.provide(Records, Records.layer(root));
+  return yield* use(records, (domain) => path.join(root, `${domain}.json`), fs);
+}, Effect.provide(NodeServices.layer));
 
 describe("Records", () => {
   it("writes a record with its name first and its search as a date", () => {
@@ -112,17 +107,6 @@ describe("Records", () => {
         const exit = yield* Effect.exit(records.read);
         expect(Exit.isFailure(exit)).toBe(true);
         expect(String(exit)).toContain("acme.com.json is not a company record");
-      })
-    )
-  );
-
-  it.effect("forgets a company it was told to remove", () =>
-    inFolder(
-      Effect.fnUntraced(function* removed(records) {
-        yield* records.write("reddit.com", REDDIT);
-        yield* records.write("acme.com", ACME);
-        yield* records.remove("acme.com");
-        expect([...(yield* records.read).keys()]).toStrictEqual(["reddit.com"]);
       })
     )
   );

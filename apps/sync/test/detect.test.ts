@@ -313,15 +313,6 @@ describe("hinted", () => {
 });
 
 describe("detect", () => {
-  it.effect("takes whatever board the company's own careers page names", () =>
-    Effect.gen(function* ownPage() {
-      const found = yield* detected(
-        site({ [CAREERS]: lever("trueml"), [HOME]: link("/careers") })
-      );
-      expect(found).toStrictEqual({ boards: ["lever:trueml"], guessed: false });
-    })
-  );
-
   it.effect("takes only its namesake from a page on somebody else's site", () =>
     Effect.gen(function* elsewhere() {
       const found = yield* detected(
@@ -408,6 +399,21 @@ describe("detect", () => {
     })
   );
 
+  it.effect("counts a board once however many ways a page names it", () =>
+    Effect.gen(function* repeated() {
+      const page = [
+        "https://boards.greenhouse.io/trueml",
+        "https://boards.greenhouse.io/embed/job_board?for=trueml",
+        "https://boards-api.greenhouse.io/v1/boards/trueml/jobs",
+        'greenhouse_board: "trueml"',
+      ].join("\n");
+      expect(yield* detected(site({ [HOME]: page }))).toStrictEqual({
+        boards: ["greenhouse:trueml"],
+        guessed: false,
+      });
+    })
+  );
+
   it.effect("guesses a board only when its owner is the company", () =>
     Effect.gen(function* guessed() {
       const found = { boards: ["ashby:acme"], guessed: true };
@@ -479,48 +485,30 @@ describe("detect", () => {
       })
   );
 
-  it.effect(
-    "follows a Greenhouse job id on its own page to the board it belongs to",
-    () =>
-      Effect.gen(function* jobId() {
+  it.effect.each([
+    [
+      "a Greenhouse job id",
+      `<a href="/careers/apply/?gh_jid=8352717">Designer</a>`,
+      "https://boards.greenhouse.io/embed/job_app?token=8352717",
+      "https://job-boards.greenhouse.io/embed/job_app?for=dibs&token=8352717",
+      "greenhouse:dibs",
+    ],
+    [
+      "a Workable job's short link",
+      `<a href="https://apply.workable.com/j/96D3C67C3E">Role</a>`,
+      "https://apply.workable.com/j/96D3C67C3E",
+      "https://apply.workable.com/panorama-education/j/96D3C67C3E",
+      "workable:panorama-education",
+    ],
+  ] as const)(
+    "follows %s on its own page to the board it belongs to",
+    ([, page, job, landsOn, board]) =>
+      Effect.gen(function* followed() {
         const found = yield* detected(
-          site(
-            {
-              [HOME]: `<a href="/careers/apply/?gh_jid=8352717">Designer</a>`,
-              "https://boards.greenhouse.io/embed/job_app?token=8352717": "",
-            },
-            {
-              "https://boards.greenhouse.io/embed/job_app?token=8352717":
-                "https://job-boards.greenhouse.io/embed/job_app?for=dibs&token=8352717",
-            }
-          )
+          site({ [HOME]: page, [job]: "" }, { [job]: landsOn })
         );
-        expect(found).toStrictEqual({
-          boards: ["greenhouse:dibs"],
-          guessed: false,
-        });
+        expect(found).toStrictEqual({ boards: [board], guessed: false });
       })
-  );
-
-  it.effect("follows a Workable job's short link to its account", () =>
-    Effect.gen(function* shortLink() {
-      const found = yield* detected(
-        site(
-          {
-            [HOME]: `<a href="https://apply.workable.com/j/96D3C67C3E">Role</a>`,
-            "https://apply.workable.com/j/96D3C67C3E": "",
-          },
-          {
-            "https://apply.workable.com/j/96D3C67C3E":
-              "https://apply.workable.com/panorama-education/j/96D3C67C3E",
-          }
-        )
-      );
-      expect(found).toStrictEqual({
-        boards: ["workable:panorama-education"],
-        guessed: false,
-      });
-    })
   );
 
   it.effect("follows no job that a page on somebody else's site names", () =>

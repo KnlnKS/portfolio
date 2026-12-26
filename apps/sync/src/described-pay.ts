@@ -67,7 +67,7 @@ const read = (
   label: string
 ) => {
   const { period, sign } = groups;
-  const pay = written({
+  const [pay] = written({
     ...groups,
     code,
     period:
@@ -84,14 +84,13 @@ export const describedPay = (description: string) => {
   const found: Pay[] = [];
   let heading = "";
   let headingHadPay = false;
-  for (const line of HAS_MONEY.test(description)
-    ? description.split("\n")
-    : []) {
+  for (const line of description.split("\n")) {
     let end = 0;
     let code: string | undefined;
-    let ofPay = headingHadPay || OF_PAY.test(heading);
+    let ofPay = headingHadPay;
     headingHadPay = false;
-    for (const { 0: range, groups = {}, index } of line.matchAll(RANGE)) {
+    const ranges = HAS_MONEY.test(line) ? line.matchAll(RANGE) : [];
+    for (const { 0: range, groups = {}, index } of ranges) {
       const before = line.slice(end, index).slice(-LONGEST_LABEL).trim();
       const label =
         before.length < SHORTEST_LABEL ? `${heading} ${before}` : before;
@@ -99,7 +98,7 @@ export const describedPay = (description: string) => {
       const rest = line.slice(end);
       const name = NAMED_AFTER.exec(rest)?.[0] ?? "";
       const named = `${label} ${name}`;
-      ofPay ||= OF_PAY.test(`${named} ${groups.period ?? ""}`);
+      ofPay ||= OF_PAY.test(`${heading} ${named} ${groups.period ?? ""}`);
       code = codeOf(groups, code);
       const pay =
         ofPay &&

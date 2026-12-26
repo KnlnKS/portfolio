@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
-import { capture, fetchText, maybe, parseJson } from "../http.ts";
+import { fetchMatch, maybe, parseJson } from "../http.ts";
 import { investor, statusOf } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 
@@ -21,11 +21,7 @@ const Companies = Schema.Array(
 export const a16z: VcConnector = {
   investor: investor("a16z", "https://a16z.com"),
   portfolio: Effect.gen(function* portfolio() {
-    const json = yield* capture(
-      PAGE,
-      yield* fetchText(PAGE),
-      /data-companies="([^"]+)"/u
-    );
+    const json = yield* fetchMatch(PAGE, /data-companies="([^"]+)"/u);
     const companies = yield* parseJson(PAGE, Companies)(decodeHTML(json));
     return companies.map((company): PortfolioCompany => ({
       description: company.website_description,

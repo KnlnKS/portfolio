@@ -2,7 +2,6 @@ import { describe, expect, it } from "@effect/vitest";
 import { Schema } from "effect";
 
 import {
-  code,
   decodeTable,
   encodeTable,
   stringAt,
@@ -10,7 +9,6 @@ import {
   u16,
   u32,
   u8,
-  uncode,
 } from "../src/table.ts";
 import { between, upTo } from "./support.ts";
 
@@ -69,14 +67,4 @@ describe("table", () => {
     expect(() => strings(table, "bytes")).toThrow(TypeError);
     expect(() => u8(table, "absent")).toThrow(TypeError);
   });
-
-  it.prop(
-    "stores a value among known ones, or its absence, as one small number",
-    { at: between(-1, 3) },
-    ({ at }) => {
-      const values = ["a", "b", "c", "d"];
-      const value = values[at] ?? null;
-      expect(uncode(values, code(values, value))).toBe(value);
-    }
-  );
 });

@@ -2,13 +2,12 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import {
-  capture,
   fetchJsonCached,
   fetchText,
+  inlined,
   isMissing,
   maybe,
   missing,
-  parseJson,
 } from "../http.ts";
 import {
   annual,
@@ -100,13 +99,12 @@ const payOf = ({ compensation }: Job) =>
       const salary = components?.find(
         ({ compensationType }) => compensationType === "Salary"
       );
-      const pay = annual(
+      return annual(
         salary?.minValue,
         salary?.maxValue,
         salary?.currencyCode,
         salary?.interval
-      );
-      return pay ? [{ ...pay, label }] : [];
+      ).map((pay) => ({ ...pay, label }));
     }
   );
 
@@ -127,13 +125,7 @@ const workplaceOf = ({ isRemote, workplaceType }: Job) =>
 
 const siteOf = (board: string) => `https://jobs.ashbyhq.com/${board}`;
 
-const pageOf = (board: string) => {
-  const url = siteOf(board);
-  return fetchText(url).pipe(
-    Effect.flatMap((html) => capture(url, html, PAGE_DATA)),
-    Effect.flatMap(parseJson(url, Page))
-  );
-};
+const pageOf = (board: string) => inlined(siteOf(board), PAGE_DATA, Page);
 
 const onPage = incremental(
   "ashby",
@@ -145,23 +137,22 @@ const onPage = incremental(
           : Effect.fail(missing(siteOf(board), "No such job board"))
       )
     ),
-  (board, job) => {
+  Effect.fnUntraced(function* detail(board, job) {
     const url = `${siteOf(board)}/${job.id}`;
-    return fetchText(url).pipe(
-      Effect.flatMap(jobPostingIn(url, JobPosting)),
-      Effect.map((posted) => ({
-        ...stated(posted),
-        department: "",
-        id: job.id,
-        locations: [job, ...(job.secondaryLocations ?? [])].map(
-          ({ locationName }) => unaddressed(locationName ?? "")
-        ),
-        title: job.title,
-        url,
-        workplace: classifyWorkplace(job.workplaceType ?? ""),
-      }))
-    );
-  }
+    const html = yield* fetchText(url);
+    const posted = yield* jobPostingIn(url, html, JobPosting);
+    return {
+      ...stated(posted),
+      department: "",
+      id: job.id,
+      locations: [job, ...(job.secondaryLocations ?? [])].map(
+        ({ locationName }) => unaddressed(locationName ?? "")
+      ),
+      title: job.title,
+      url,
+      workplace: classifyWorkplace(job.workplaceType ?? ""),
+    };
+  })
 );
 
 export const ashby: AtsConnector = {

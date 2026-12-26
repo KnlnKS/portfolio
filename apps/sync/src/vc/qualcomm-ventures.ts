@@ -2,12 +2,8 @@ import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
 import { companyDomain, isWithin } from "../url.ts";
-import { investor, text } from "./connector.ts";
-import type {
-  ListedStatus,
-  PortfolioCompany,
-  VcConnector,
-} from "./connector.ts";
+import { investor, statusOf, text } from "./connector.ts";
+import type { PortfolioCompany, VcConnector } from "./connector.ts";
 import { wordpress } from "./wordpress.ts";
 
 const SITE = "https://www.qualcommventures.com";
@@ -23,13 +19,12 @@ const Post = Schema.Struct({
   ]),
 });
 
-export const qualcommStatus = (
-  classes: readonly string[]
-): ListedStatus | undefined =>
-  (classes.includes("company-status-acquired") && "acquired") ||
-  (classes.includes("company-status-ipo") && "public") ||
-  (classes.includes("company-status-active") && "private") ||
-  undefined;
+export const qualcommStatus = (classes: readonly string[]) =>
+  statusOf(
+    ["acquired", "ipo", "active"].find((status) =>
+      classes.includes(`company-status-${status}`)
+    )
+  );
 
 export const qualcommWebsite = (content: string) => {
   const $ = load(content);

@@ -88,44 +88,38 @@ describe("incremental", () => {
   );
 });
 
+const top = (...stated: Parameters<typeof annual>) => annual(...stated)[0]?.max;
+
 describe("annual", () => {
   it("turns pay by the hour, week or month into pay by the year, however the board spells it", () => {
-    expect(annual(50, 60, "usd", "per-hour-wage")).toStrictEqual({
-      currency: "USD",
-      max: 124_800,
-      min: 104_000,
-    });
-    expect(annual(1000, 2000, "EUR", "WEEKLY")?.max).toBe(104_000);
-    expect(annual(5000, 6000, "GBP", "1 MONTH")?.min).toBe(60_000);
-    expect(annual(85, 85, "USD", "Hourly PhD Pay")?.max).toBe(176_800);
-    expect(annual(90_000, 120_000, "USD", "1 YEAR")?.max).toBe(120_000);
+    expect(annual(50, 60, "usd", "per-hour-wage")).toStrictEqual([
+      { currency: "USD", max: 124_800, min: 104_000 },
+    ]);
+    expect(top(1000, 2000, "EUR", "WEEKLY")).toBe(104_000);
+    expect(top(5000, 6000, "GBP", "1 MONTH")).toBe(72_000);
+    expect(top(85, 85, "USD", "Hourly PhD Pay")).toBe(176_800);
+    expect(top(90_000, 120_000, "USD", "1 YEAR")).toBe(120_000);
   });
 
   it("takes a rate that would come to more than any rate pays as a year's pay", () => {
-    expect(annual(251_000, 310_000, "USD", "Hourly PhD Pay")).toStrictEqual({
-      currency: "USD",
-      max: 310_000,
-      min: 251_000,
-    });
-    expect(annual(140_000, 180_000, "USD", "per-month-salary")?.max).toBe(
-      180_000
-    );
-    expect(annual(240, 240, "USD", "1 HOUR")?.max).toBe(499_200);
-    expect(annual(241, 241, "USD", "1 HOUR")?.max).toBe(241);
-    expect(annual(50_000, 50_000, "BRL", "1 MONTH")?.max).toBe(600_000);
-    expect(annual(100_000, 120_000, "PKR", "per-month-salary")?.max).toBe(
-      1_440_000
-    );
+    expect(annual(251_000, 310_000, "USD", "Hourly PhD Pay")).toStrictEqual([
+      { currency: "USD", max: 310_000, min: 251_000 },
+    ]);
+    expect(top(140_000, 180_000, "USD", "per-month-salary")).toBe(180_000);
+    expect(top(240, 240, "USD", "1 HOUR")).toBe(499_200);
+    expect(top(241, 241, "USD", "1 HOUR")).toBe(241);
+    expect(top(50_000, 50_000, "BRL", "1 MONTH")).toBe(600_000);
+    expect(top(100_000, 120_000, "PKR", "per-month-salary")).toBe(1_440_000);
   });
 
   it("takes a figure too small for a year, with no period named, as an hour's pay", () => {
-    expect(annual(23, 25, "USD", "1 YEAR")?.max).toBe(52_000);
-    expect(annual(99, 99, "USD")?.max).toBe(205_920);
-    expect(annual(100, 100, "USD", "Pay Range")?.max).toBe(100);
+    expect(top(23, 25, "USD", "1 YEAR")).toBe(52_000);
+    expect(top(99, 99, "USD")).toBe(205_920);
+    expect(top(100, 100, "USD", "Pay Range")).toBe(100);
   });
 
   it("takes a single figure as both ends of the range", () => {
-    const flat = { currency: "USD", max: 90_000, min: 90_000 };
+    const flat = [{ currency: "USD", max: 90_000, min: 90_000 }];
     expect(annual(null, 90_000, "USD")).toStrictEqual(flat);
     expect(annual(90_000, undefined, "USD")).toStrictEqual(flat);
   });
@@ -153,9 +147,9 @@ describe("annual", () => {
   });
 
   it("has no salary without a currency or an amount", () => {
-    expect(annual(80_000, 90_000, null)).toBeNull();
-    expect(annual(0, 0, "USD")).toBeNull();
-    expect(annual(null, null, "USD")).toBeNull();
+    expect(annual(80_000, 90_000, null)).toStrictEqual([]);
+    expect(annual(0, 0, "USD")).toStrictEqual([]);
+    expect(annual(null, null, "USD")).toStrictEqual([]);
   });
 });
 

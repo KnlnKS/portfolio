@@ -1,43 +1,39 @@
-import { load } from "cheerio";
 import { Effect } from "effect";
 
 import { fetchText } from "../http.ts";
-import { remembered } from "../store.ts";
-import { exitIn, investor, PortfolioCompany, withBoard } from "./connector.ts";
-import type { VcConnector } from "./connector.ts";
+import {
+  exitIn,
+  investor,
+  lookedUp,
+  readPage,
+  withBoard,
+} from "./connector.ts";
+import type { Profile, VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
-const SITEMAP = "https://www.craftventures.com/sitemap.xml";
+const SITE = "https://www.craftventures.com";
+const firm = investor("Craft Ventures", SITE);
 
-const company = (url: string) =>
-  fetchText(url).pipe(
-    Effect.map((html): PortfolioCompany => {
-      const $ = load(html);
-      return {
-        description: $(".lockup-internal > p").text().trim(),
-        name: $("h1").text().trim(),
-        status: exitIn(
-          $('.portfolio-details-title:contains("Exit")').next().text()
-        ),
-        website: $('a.button:contains("Visit Website")').attr("href"),
-      };
-    })
-  );
+const listed = fetchText(`${SITE}/sitemap.xml`).pipe(
+  Effect.map((sitemap) =>
+    Array.from(
+      sitemap.matchAll(/(?<=<loc>)[^<]+\/portfolio\/[^<]+/gu),
+      ([key]) => ({ key, name: "" })
+    )
+  )
+);
 
-const listed = Effect.gen(function* listed() {
-  const urls =
-    (yield* fetchText(SITEMAP)).match(/(?<=<loc>)[^<]+\/portfolio\/[^<]+/gu) ??
-    [];
-  const pages = yield* remembered(
-    "craft-companies",
-    urls,
-    PortfolioCompany,
-    company
-  );
-  return urls.flatMap((url) => pages.get(url) ?? []);
-});
+const page = (url: string) =>
+  readPage(url, ($): Profile => ({
+    description: $(".lockup-internal > p").text().trim(),
+    name: $("h1").text().trim(),
+    status: exitIn(
+      $('.portfolio-details-title:contains("Exit")').next().text()
+    ),
+    website: $('a.button:contains("Visit Website")').attr("href"),
+  }));
 
 export const craft: VcConnector = {
-  investor: investor("Craft Ventures", "https://www.craftventures.com"),
-  portfolio: withBoard(listed, getro(340)),
+  investor: firm,
+  portfolio: withBoard(lookedUp(firm, listed, page), getro(340)),
 };

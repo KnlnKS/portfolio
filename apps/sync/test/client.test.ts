@@ -90,22 +90,21 @@ describe("sendingAgain", () => {
   );
 });
 
-const asking = (
+const asking = Effect.fnUntraced(function* asking(
   url: string,
   answer: (times: number) => Effect.Effect<Response, Unreachable>
-) =>
-  Effect.gen(function* asked() {
-    const { client, sent } = scripted(answer);
-    const failure = yield* Effect.flip(fetchText(url)).pipe(
-      Effect.provide(Layer.succeed(HttpClient.HttpClient, answering(client))),
-      Effect.forkChild
-    );
-    yield* TestClock.adjust("10 minutes");
-    return {
-      status: (yield* Fiber.join(failure)).status,
-      times: sent.get(url),
-    };
-  });
+) {
+  const { client, sent } = scripted(answer);
+  const failure = yield* Effect.flip(fetchText(url)).pipe(
+    Effect.provide(Layer.succeed(HttpClient.HttpClient, answering(client))),
+    Effect.forkChild
+  );
+  yield* TestClock.adjust("10 minutes");
+  return {
+    status: (yield* Fiber.join(failure)).status,
+    times: sent.get(url),
+  };
+});
 
 const busy = () => Effect.succeed(refuse(429));
 

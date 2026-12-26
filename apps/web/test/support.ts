@@ -1,32 +1,21 @@
 import type { JobGroups } from "@portfolio/core/domain";
-import { Effect, Layer } from "effect";
-import { HttpClient, HttpClientResponse } from "effect/http";
+import { Effect } from "effect";
 
 import { Data } from "../src/data.ts";
 
-const ORIGIN = "https://site.example";
-
 export const site = (files: Readonly<Record<string, BodyInit>>) => {
   const asked: string[] = [];
-  const client = HttpClient.make((request, url) =>
-    Effect.sync(() => {
-      const path = url.href.replace(`${ORIGIN}/data/`, "");
-      const file = files[path];
-      asked.push(path);
-      return HttpClientResponse.fromWeb(
-        request,
-        file === undefined
-          ? new Response(null, { status: 404 })
-          : new Response(file)
-      );
-    })
-  );
-  return {
-    asked,
-    layer: Data.layer(Effect.succeed(ORIGIN)).pipe(
-      Layer.provide(Layer.succeed(HttpClient.HttpClient, client))
-    ),
+  const send = (url: string) => {
+    const path = url.replace("/data/", "");
+    const file = files[path];
+    asked.push(path);
+    return Promise.resolve(
+      file === undefined
+        ? new Response(null, { status: 404 })
+        : new Response(file)
+    );
   };
+  return { asked, layer: Data.layer(Effect.succeed(send)) };
 };
 
 export const KEY = "ramp-1";
@@ -52,9 +41,7 @@ export const found: JobGroups = {
       },
       rows: [
         {
-          fn: null,
           key: KEY,
-          level: null,
           location: "",
           posted: 0,
           salary: "",

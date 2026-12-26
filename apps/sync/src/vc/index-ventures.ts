@@ -1,8 +1,13 @@
-import { load } from "cheerio";
 import { Effect, Schema } from "effect";
 
-import { fetchText, inlined, maybe } from "../http.ts";
-import { LINKED_DATA, exitIn, investor, lookedUp } from "./connector.ts";
+import { inlined, maybe } from "../http.ts";
+import {
+  LINKED_DATA,
+  cardsOn,
+  exitIn,
+  investor,
+  lookedUp,
+} from "./connector.ts";
 import type { Profile, VcConnector } from "./connector.ts";
 
 const SITE = "https://www.indexventures.com";
@@ -30,18 +35,11 @@ const profile = (path: string) =>
     })
   );
 
-const listed = fetchText(`${SITE}/companies/`).pipe(
-  Effect.map((html) => {
-    const $ = load(html);
-    return $("li.js-company a")
-      .toArray()
-      .map((link) => ({
-        key: $(link).attr("href") ?? "",
-        name: $(link).contents().first().text().trim(),
-        status: exitIn($(link).find(".ticker-symbol").text()),
-      }));
-  })
-);
+const listed = cardsOn(`${SITE}/companies/`, "li.js-company a", (link) => ({
+  key: link.attr("href") ?? "",
+  name: link.contents().first().text().trim(),
+  status: exitIn(link.find(".ticker-symbol").text()),
+}));
 
 const firm = investor("Index Ventures", SITE);
 

@@ -18,23 +18,6 @@ import type { Company } from "./companies.ts";
 import { ListedStatus } from "./vc/connector.ts";
 
 const FILES_AT_ONCE = 64;
-const KEY_ORDER = [
-  "name",
-  "slug",
-  "status",
-  "fallback",
-  "description",
-  "describedBy",
-  "investors",
-  "ats",
-  "board",
-  "guessed",
-  "searched",
-  "override",
-  "aliases",
-  "departments",
-  "why",
-];
 
 const IsoDay = Schema.String.pipe(
   Schema.check(
@@ -62,30 +45,30 @@ const unlessEmpty = <S extends Schema.Top>(schema: S, empty: S["Type"]) =>
     )
   );
 
-export const Override = Schema.Struct({
-  aliases: Schema.optional(Schema.Array(Schema.String)),
-  board: Schema.optional(Schema.NullOr(BoardRef)),
-  departments: Schema.optional(Schema.Array(Schema.String)),
-  description: Schema.optional(Schema.String),
-  fallback: Schema.optional(ListedStatus),
+const Override = Schema.Struct({
   name: Schema.optional(Schema.String),
   status: Schema.optional(ListedStatus),
+  fallback: Schema.optional(ListedStatus),
+  description: Schema.optional(Schema.String),
+  board: Schema.optional(Schema.NullOr(BoardRef)),
+  aliases: Schema.optional(Schema.Array(Schema.String)),
+  departments: Schema.optional(Schema.Array(Schema.String)),
   why: Schema.String,
 });
 
 type Override = typeof Override.Type;
 
 export const CompanyRecord = Schema.Struct({
-  board: unlessEmpty(Schema.NullOr(BoardRef), null),
-  describedBy: unlessEmpty(Schema.String, ""),
-  description: unlessEmpty(Schema.String, ""),
-  guessed: unlessEmpty(Schema.Boolean, false),
-  investors: Schema.Array(Schema.String),
   name: Schema.String,
-  override: Schema.optional(Override),
-  searched: unlessEmpty(Schema.NullOr(IsoDay), null),
   slug: unlessEmpty(Schema.NullOr(Schema.NonEmptyString), null),
   status: unlessEmpty(Schema.NullOr(ListedStatus), null),
+  description: unlessEmpty(Schema.String, ""),
+  describedBy: unlessEmpty(Schema.String, ""),
+  investors: Schema.Array(Schema.String),
+  board: unlessEmpty(Schema.NullOr(BoardRef), null),
+  guessed: unlessEmpty(Schema.Boolean, false),
+  searched: unlessEmpty(Schema.NullOr(IsoDay), null),
+  override: Schema.optional(Override),
 });
 export type CompanyRecord = typeof CompanyRecord.Type;
 
@@ -163,7 +146,7 @@ const decodeRecord = Schema.decodeEffect(Schema.fromJsonString(CompanyRecord));
 const encodeRecord = Schema.encodeSync(CompanyRecord);
 
 export const recordText = (record: CompanyRecord) =>
-  `${JSON.stringify(encodeRecord(record), KEY_ORDER, 2)}\n`;
+  `${JSON.stringify(encodeRecord(record), null, 2)}\n`;
 
 export class Records extends Context.Service<
   Records,
@@ -216,21 +199,14 @@ export class Records extends Context.Service<
           read,
           remove: (domain) =>
             fs.remove(fileOf(domain), { force: true }).pipe(Effect.orDie),
-          write: (domain, record) => {
+          write: Effect.fnUntraced(function* write(domain, record) {
             const text = recordText(record);
-            return textOf(domain).pipe(
-              Effect.flatMap((current) =>
-                current === text
-                  ? Effect.void
-                  : fs
-                      .makeDirectory(root, { recursive: true })
-                      .pipe(
-                        Effect.andThen(fs.writeFileString(fileOf(domain), text))
-                      )
-              ),
-              Effect.orDie
-            );
-          },
+            const current = yield* textOf(domain);
+            if (current !== text) {
+              yield* fs.makeDirectory(root, { recursive: true });
+              yield* fs.writeFileString(fileOf(domain), text);
+            }
+          }, Effect.orDie),
         });
       })
     );

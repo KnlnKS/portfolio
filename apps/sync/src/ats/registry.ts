@@ -1,10 +1,8 @@
-import type { Ats } from "@portfolio/core/domain";
-
 import { ashby } from "./ashby.ts";
 import { bamboohr } from "./bamboohr.ts";
 import { breezy } from "./breezy.ts";
 import { comeet } from "./comeet.ts";
-import type { AtsConnector } from "./connector.ts";
+import type { Ats, AtsConnector } from "./connector.ts";
 import { deel } from "./deel.ts";
 import { dover } from "./dover.ts";
 import { gem } from "./gem.ts";

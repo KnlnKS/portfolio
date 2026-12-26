@@ -1,27 +1,5 @@
 import { Schema } from "effect";
 
-export const Ats = Schema.Literals([
-  "greenhouse",
-  "lever",
-  "ashby",
-  "rippling",
-  "gem",
-  "bamboohr",
-  "dover",
-  "comeet",
-  "workable",
-  "workday",
-  "breezy",
-  "smartrecruiters",
-  "deel",
-  "hibob",
-  "leapsome",
-  "recruitee",
-  "teamtailor",
-  "yc",
-]);
-export type Ats = typeof Ats.Type;
-
 export const WORKPLACES = ["remote", "hybrid", "onsite"] as const;
 export const Workplace = Schema.Literals(WORKPLACES);
 export type Workplace = typeof Workplace.Type;
@@ -69,7 +47,6 @@ export const PAY_FLOORS = [100, 150, 200, 250, 300, 400] as const;
 
 export const SORTS = ["newest", "relevance", "salary"] as const;
 export const Sort = Schema.Literals(SORTS);
-export type Sort = typeof Sort.Type;
 
 export const COMPANY_SORTS = ["jobs", "newest", "name"] as const;
 export const CompanySort = Schema.Literals(COMPANY_SORTS);
@@ -79,7 +56,6 @@ export const Investor = Schema.Struct({
   logo: Schema.Boolean,
   name: Schema.String,
   slug: Schema.String,
-  url: Schema.String,
 });
 export type Investor = typeof Investor.Type;
 
@@ -93,9 +69,7 @@ export const CompanyRef = Schema.Struct({
 export type CompanyRef = typeof CompanyRef.Type;
 
 export const JobRow = Schema.Struct({
-  fn: Schema.NullOr(JobFunction),
   key: Schema.String,
-  level: Schema.NullOr(Level),
   location: Schema.String,
   posted: Schema.NullOr(Schema.Int),
   salary: Schema.String,
@@ -127,7 +101,7 @@ const paged = <S extends Schema.Top>(row: S) =>
 export const CompanyList = paged(CompanyRow);
 export type CompanyList = typeof CompanyList.Type;
 
-export const Counts = Schema.Array(Schema.Int);
+const Counts = Schema.Array(Schema.Int);
 
 export const JobGroups = Schema.Struct({
   companies: Schema.Int,

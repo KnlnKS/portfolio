@@ -1,6 +1,6 @@
 import { Effect, Schema } from "effect";
 
-import { capture, fetchJson, fetchText, maybe } from "../http.ts";
+import { fetchJson, fetchMatch, maybe } from "../http.ts";
 import { exitIn, investor, withBoard } from "./connector.ts";
 import type { PortfolioCompany, VcConnector } from "./connector.ts";
 import { consider } from "./consider.ts";
@@ -19,9 +19,8 @@ const SearchIndex = Schema.Record(
 );
 
 const listed = Effect.gen(function* listed() {
-  const index = yield* capture(
+  const index = yield* fetchMatch(
     PAGE,
-    yield* fetchText(PAGE),
     /<meta name="framer-search-index" content="([^"]+)"/u
   );
   const pages = yield* fetchJson(index, SearchIndex);
