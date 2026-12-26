@@ -686,7 +686,7 @@ describe("detect", () => {
   );
 
   it.effect(
-    "takes the company's own pages that list jobs, most first, only when no other board is found or guessed",
+    "takes the three of the company's own pages that list the most jobs, only when no other board is found or guessed",
     () =>
       Effect.gen(function* listing() {
         const roles = (...slugs: readonly string[]) =>
@@ -695,6 +695,7 @@ describe("detect", () => {
           [HOME]: `${link("/careers")}${link("/jobs")}${link("https://elsewhere.com/jobs")}${roles("cook")}`,
           [CAREERS]: `${roles("pilot", "welder")}${script("jobs")}`,
           "https://acme.com/careers/pilot": roles("welder"),
+          "https://acme.com/careers/welder": roles("pilot"),
           "https://acme.com/js/jobs.js": roles("a", "b", "c"),
           "https://acme.com/jobs": roles("pilot", "welder"),
           "https://elsewhere.com/jobs": roles("a", "b", "c"),
