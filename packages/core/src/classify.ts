@@ -32,13 +32,21 @@ const COMPOUNDS: Rules = [
     "clinical",
     /\bbehavio\w* (?:analyst|technician)\b|\bcommunity health\b|\bresearch (?:\w+ )?nurses?\b/u,
   ],
+  [
+    "clinical",
+    /\b(?:\w*therap(?:y|ist)|veterinary|patholog(?:y|ist)|surgical|physician|nursing) assistants?\b/u,
+  ],
   ["trades", /\bengineering tech(?:nician)?s?\b/u],
   ["finance", /\b(?:tax|payroll|sox)(?: (?:&|and|[\w-]+)){0,2} compliance\b/u],
   [
     "operations",
     /\b(?:physical|industrial|site|facility|personnel|special) security\b/u,
   ],
-  ["sales", /\bforward deployed\b|\bbusiness developers?\b/u],
+  [
+    "sales",
+    /\bforward deployed\b|\bbusiness developers?\b|\blegal engineer\w*/u,
+  ],
+  ["finance", /\blegal entity\b/u],
   ["product", /\bproduct managers?\b/u],
   [
     "design",
@@ -46,12 +54,21 @@ const COMPOUNDS: Rules = [
   ],
   [
     "engineering",
-    /\b(?:software (?:engineer\w*|developer|development)|(?:growth|events?|compliance|privacy|ui) (?:software )?(?:engineer\w*|developer))\b/u,
+    /\b(?:software (?:engineer\w*|developer|development)|(?:growth|events?|compliance|regulatory|privacy|ui|talent) (?:(?:software|test) )?(?:engineer\w*|developer))\b/u,
   ],
   [
     "engineering",
-    /\b(?:design (?:[\w&]+ ){0,2}(?:engineer\w*|verification|architect)|(?:rtl|serdes|data center|asic|analog|mask|physical|pcb|ic|chip|silicon|circuit|mixed[- ]signal|soc|fpga|electrical|mechanical|structural) design(?:ers?)?)\b/u,
+    /\b(?:design (?:[\w&]+ ){0,2}(?:engineer\w*|verification|architect)|design (?:for (?:test|manufactur)\w*|rules?|assurance|quality|transfer|automation|methodology)|layout design(?:ers?)?)\b/u,
   ],
+  [
+    "engineering",
+    /\b(?:rtl|serdes|data cent(?:er|re)|asic|analog|mask|physical|pcb|r?fic|p?ic|chip|silicon|circuit|mixed[- ]signal|soc|fpga|vlsi|vehicle|cpu|memory|logic(?:al)?|board|package|cell|photonics?|opt(?:ical|omechanical)|hardware|electr(?:ical|onics)|mechanical|structur(?:al|es)|aerostructures?|propulsion|mission|marine|spaceport|cad|bim|harness|tooling|piping|plant|facility|equipment|machine|motor|manufacturing) (?:(?:digital|engineering|ip|logic) )?design(?:ers?)?\b/u,
+  ],
+  [
+    "people",
+    /\b(?:instructional|learning|curriculum|training) (?:[\w&]+ ){0,2}design(?:ers?)?\b/u,
+  ],
+  ["research", /\b(?:drug|chemistry|protein) design\b/u],
   [
     "engineering",
     /\b(?:(?:rf|radio|satellite|tactical|signals) communications|communications (?:systems|signals))\b/u,
@@ -75,7 +92,7 @@ const TOPICS: Rules = [
   ],
   [
     "people",
-    /\b(?:recruit\w*|talent|sourcer|people (?:&|and|analytics?|analyst|business|experience|onboarding|operations|ops|partner|programs?|systems|team)|(?:chief|director|head|vice president|vp),? (?:of )?people|human resources|hr|hrbp|hris|total rewards|(?:employee|new[- ]hire) onboarding)\b/u,
+    /\b(?:recruit\w*|talent (?:acqui\w*|advisor|attraction|brand|communit\w*|coordinator|development|experience|management|network|operations|partner|programs?|sourc\w*|specialist|strateg\w*)|(?:head|director|vp|vice president|manager|lead),? (?:of )?talent|sourcer|people (?:&|and|analytics?|analyst|business|experience|onboarding|operations|ops|partner|programs?|systems|team)|(?:chief|director|head|vice president|vp),? (?:of )?people|human resources|hr|hrbp|hris|total rewards|(?:employee|new[- ]hire) onboarding)\b/u,
   ],
   [
     "finance",
@@ -95,16 +112,16 @@ const TOPICS: Rules = [
   ],
   [
     "sales",
-    /\b(?:sales|account (?:executive|manager|management|director|development)|business development|bdr|sdr|partnerships?|partner (?:manager|development|sales|account)|alliances?|channel (?:manager|partner|sales|account)|resellers?|distributors?|solutions? (?:engineer|architect|consultant)|go[- ]to[- ]market|gtm|revenue)\b/u,
+    /\b(?:sales|account (?:executive|manager|management|director|development)|business development|bdr|sdr|partnerships?|partner (?:manager|development|sales|account)|alliances?|channel (?:manager|partner|sales|account)|resellers?|distributors?|solutions? (?:engineer|architect|consultant)|go[- ]to[- ]market|gtm|(?<!cost of )revenue)\b/u,
   ],
   [
     "marketing",
-    /\b(?:marketing|marketers?|growth|content|communications|comms|brand|seo|community|developer (?:relations|advocate)|devrel|copywriter|social media|events?)\b/u,
+    /\b(?:marketing|marketers?|content|communications|comms|brand|seo|community|developer (?:relations|advocate)|devrel|copywriter|social media|events?)\b/u,
   ],
   ["design", /\b(?:designer|design|ux|ui|creative|illustrator)\b/u],
   [
     "product",
-    /\b(?:product (?:manager|management|lead|owner|director|operations|analyst)|(?:head|director|vp|vice president|chief),? (?:of )?product|(?:technical )?program manager)\b/u,
+    /\b(?:product (?:manager|management|lead|owner|director|operations|analyst)|(?:head|director|vp|vice president|chief),? (?:of )?product(?! (?:engineering|quality|safety|security|support)))\b/u,
   ],
   [
     "data",
@@ -145,7 +162,7 @@ const TOPICS: Rules = [
   ],
   [
     "operations",
-    /\b(?:operations|ops|supply chain|logistics|chief of staff|strategy|procurement|assistant|executive business partner|office manager|facilities|manufactur\w*|project manager)\b/u,
+    /\b(?:operations|ops|supply chain|logistics|chief of staff|strategy|procurement|(?:administrative|executive|office|personal|virtual) assistants?|executive business partner|office manager|facilities|manufactur\w*|project manager)\b/u,
   ],
 ];
 
@@ -161,7 +178,7 @@ const LAST_RESORTS: Rules = [
   ["sales", /\b(?:renewals?|deals? desk|proposals?)\b/u],
   [
     "retail",
-    /\b(?:merchandis\w*|chefs?(?!(?:\(fe\)|\.fe)? d(?:es?\b|['’]))|cooks?|culinary|dishwasher|piercer|(?:floor|shift) (?:lead|supervisor)|store)\b/u,
+    /\b(?:merchandis\w*|chefs?(?!(?:\(fe\)|\.fe)? d(?:es?\b|['’]))|cooks?|culinary|dishwasher|kitchen|piercer|floor (?:lead|supervisor)|caf[eé]s?|stores?|showrooms?|(?:cash|closet|grocery) assistant)\b/u,
   ],
   [
     "design",
@@ -171,8 +188,11 @@ const LAST_RESORTS: Rules = [
     "marketing",
     /\b(?:public relations|media (?:buyer|planner)|producer|editor|journalist)\b/u,
   ],
-  ["legal", /\b(?:(?:government|public) affairs|policy|kyc|aml|grc)\b/u],
-  ["product", /\b(?:product|program management|technical writer)\b/u],
+  [
+    "legal",
+    /\b(?:(?:government|public) affairs|policy|kyc|aml|grc|law(?! (?:enforcement|firms?|school)))\b/u,
+  ],
+  ["product", /\btechnical writer\b/u],
   [
     "finance",
     /\b(?:billing|credit|collections (?:agent|analyst|associate|manager|representative|specialist)|commissions?|invest(?:ing|ments?)|pricing|trad(?:er|ing))\b/u,
@@ -213,7 +233,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "retail",
-    /\b(?:stylists?|jewelers?|shoppers?|caf[eé]|coffee|food services?|bartender)\b/u,
+    /\b(?:stylists?|jewelers?|shoppers?|coffee|food services?|bartender)\b/u,
   ],
   [
     "legal",
@@ -248,15 +268,12 @@ const WITHOUT_A_DEPARTMENT: Rules = [
     "it",
     /\b(?:(?:salesforce|network|cloud|systems?|platform|crm|sap|applications?|dc) (?:[\w&]+ ){0,2}admin(?:istrator)?|servicedesk)\b/u,
   ],
-  ["design", /\b(?:art|animation)\b/u],
+  ["design", /\b(?:art|animation|3d modeler)\b/u],
   [
     "data",
     /\b(?:(?:head|vp|director) of data|data (?:lead|intern|analysis|quality|governance)|statistical programming)\b/u,
   ],
-  [
-    "product",
-    /\b(?:(?:agent|ai) pm|programme manager|(?<!t[eé]cnico de )producto)\b|产品/u,
-  ],
+  ["product", /\b(?:(?:agent|ai) pm|(?<!t[eé]cnico de )producto)\b|产品/u],
   [
     "sales",
     /\b(?:appointment setter|territory|regional (?:business )?(?:director|manager|vp|vice president)|area (?:vice president|vp)|rvp|country (?:manager|lead|director)|market manager|client (?:partner|executive|director|advisor)|(?:key|major|named|strategic|national) accounts?|accounts? (?:exec(?:utive)?|partner|handler|technical strategist|strategist|representative|specialist)|(?:enterprise|business) development representative|bdrs|sdrs|lead generation|fde)\b/u,
@@ -271,7 +288,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "marketing",
-    /\b(?:demand gen\w*|paid (?:media|social|search|acquisition)|media|crm|social|influencer|affiliates? manager|lifecycle(?! management)|campaigns?|editorial|storyteller|user acquisition|ua manager|pr (?:manager|intern)|website|livestream)\b/u,
+    /\b(?:demand gen\w*|paid (?:media|social|search|acquisition)|media|crm|social|influencer|affiliates? manager|(?<!employee )lifecycle(?! management)|campaigns?|editorial|storyteller|user acquisition|ua manager|pr (?:manager|intern)|website|livestream)\b/u,
   ],
   [
     "customer",
@@ -280,7 +297,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ["trades", /t[eé]cnico|technicien|techniker/u],
   [
     "operations",
-    /\b(?:production|quality|materials?|coordinat(?:or|ion)|supervisor|schedul(?:er|ing)|fleet|travel|category|suppliers?|vendor|purchasing|customs|document control|(?:area|site|shift|project|projects) (?:manager|lead|leader|director)|program administrator|estimator|commissioning|dispatch\w*|property manager)\b/u,
+    /\b(?:production|quality|qc|materials?|coordinat(?:or|ion)|supervisor|schedul(?:er|ing)|fleet|travel|category|suppliers?|vendor|purchasing|customs|document control|(?:area|site|shift|project|projects) (?:manager|lead|leader|director)|program administrator|estimator|commissioning|dispatch\w*|property manager)\b/u,
   ],
   [
     "operations",
@@ -288,6 +305,64 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   ["engineering", /\bnetworking\b/u],
   ["people", /\bhcm\b/u],
+  [
+    "clinical",
+    /\b(?:pharmacovigilance|drug safety|clinicians?|adult day|x-?ray|cardiac|health cent(?:er|re)|therapy (?:lead|manager))\b|fysioterapeut|臨床/u,
+  ],
+  [
+    "finance",
+    /\b(?:drg|(?:inpatient|outpatient|medical|risk) cod(?:er|ing)|general ledger|intercompany|ap ?[/&] ?ar|ar follow-?up|ap & expenses|consolidation|internal controls|private equity|hedge fund|portfolio (?:analyst|manager|management|performance)|post-close|venture (?:fellow(?:ship)?|partner)|transactions?|payments?|collections officer|loan servicing|mergers|trust officer|equity plan|order-to-cash)\b|財務|재무|정산/u,
+  ],
+  [
+    "legal",
+    /\b(?:subcontracts?|contracts?|(?:external|governmental|regulatory) affairs|congressional|ballot initiatives|immigration)\b|法務|政策|ガバナンス/u,
+  ],
+  [
+    "research",
+    /\b(?:(?:pharmaceutical|clinical) development|drug (?:product|substance)|preclinical|(?:early|drug|lead) discovery|synthesis|radiochemistry|genetic(?:s|ist)|genomic|assay|molecules?|biologics|cmc|msat|characterization|bio\w*(?:analytical|informatics|analysis)|biodata|study director|tissue culture|(?<!decision )sciences?|heor|(?:health|healthcare) economics|lab(?:oratory|oratories|s)? (?:manager|director|assistant|associate|supervisor))\b/u,
+  ],
+  [
+    "engineering",
+    /\b(?:sde|mle|\w*engine+r|r&d|applied (?:ai|science)|ciso|intrusion|falcon complete|ndt|systems? integrat\w+|(?:ams|design|formal|hardware) verification|validation|layout|fea|cfd|radar|payloads?|sensors?|opti(?:cs|cal)|turbomachinery|composites|thrusters?|plasma|photonics?|quantum|substrate|yield|fab|wet etch|full chip|inference|(?:foundation|generative) models?|vapt|pen(?:etration)? test\w*|info-?sec|app-?sec|reliability|autonomy|autonomous|physics|weld|transmission|interconnection|technical (?:director|leader)|technology (?:lead|director)|(?:cloud|data) platform|development team|network (?:lead|management|specialist)|cloud)\b/u,
+  ],
+  [
+    "data",
+    /\b(?:data (?:acquisition|collection|enrichment|innovation|integration|intelligence|management|manager|pipelines?|validation)|decision science|(?:business|market|consumer) (?:insights?|intelligence|behavior)|insights)\b/u,
+  ],
+  [
+    "customer",
+    /\b(?:(?:client|patient|borrower|healthcare|enterprise) (?:advoca\w*|delivery|engagement|experience|relations)|call cent(?:er|re)|contact cent(?:er|re)|(?:technical|managed|field|client|account) services?|services delivery|deploy(?:ment|ments|ed)|(?:value|adoption) (?:advisor|manager|management)|client services|relation client|engagement (?:associate|director|manager)|(?:member|partner|payment) experience|care guide)\b|servizio clienti|implementierung|カスタマー/u,
+  ],
+  [
+    "sales",
+    /\b(?:telesales|televendas|cuentas|contas|bd|sellers?|deal (?:lead|manager)|strategic relationships?|relationship management|solutions? advis\w*|market expansion|(?:enterprise|critical|field) accounts|outbound|appoinment setter|setter|admissions|enrollment|outreach|account (?:expansion|manger|rep)|industry advisor|franchising)\b|プリセールス|ソリューションコンサルタント/u,
+  ],
+  [
+    "marketing",
+    /\b(?:sem|search engine|creators?|e-?commerce|\w*writer|competitive intelligence|publications?|filmmaker|\w*journalism|evangelist|direct to consumer)\b|マーケティング/u,
+  ],
+  [
+    "people",
+    /\b(?:training (?:lead|manager|specialist|team)|corporate learning|(?:director|head) of learning|l&d|diversity|hiring|hrm|ta (?:business )?partner)\b/u,
+  ],
+  ["retail", /\b(?:grocery|district manager|apparel|jewell?ery|franchise)\b/u],
+  [
+    "trades",
+    /\b(?:toolmaker|repair|high voltage|composite|tool install)\b|assembleur/u,
+  ],
+  [
+    "operations",
+    /\b(?:mission (?:lead|manager|success)|freight|trucking|drayage|ocean|transport(?:ation)?|motorista|fc (?:associate|management)|clean(?:er|ing)|leasing|lettings|property|mail services|order management|investigat\w*|intelligence analyst|cluster manager|lean|business excellence|operation(?:al)?|hospitality|general affairs|asset|processor|site selection|gsoc|(?:plant|factory) (?:director|manager)|hse|environmental|sustainability|si&op|(?:pre)?construct\w*|critical facilit\w*)\b|倉儲|総務|총무/u,
+  ],
+];
+
+const BARE_WORDS: Rules = [
+  ["engineering", /\btechnical program(?:me)? manage(?:rs?|ment)\b|\btpms?\b/u],
+  ["product", /\bproduct\b/u],
+  ["data", /\bdata\b(?! (?:annotation|cent(?:er|re)|entry))/u],
+  ["marketing", /\bgrowth\b/u],
+  ["people", /\btalent\b/u],
+  ["operations", /\b(?:assistant|program(?:me)? manage(?:rs?|ment))\b/u],
 ];
 
 const TEACHES =
@@ -295,6 +370,8 @@ const TEACHES =
 
 const TITLE_RULES = [...COMPOUNDS, ...TOPICS];
 const GROUP_RULES = [...TITLE_RULES, ...LAST_RESORTS];
+
+const DESIGN_AMONG_OTHERS = /(?:[,&/+]|\band) ?design\b/u;
 
 const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
 
@@ -305,18 +382,26 @@ export const classifyFunction = (
   ...groups: readonly string[]
 ) => {
   const lower = title.toLowerCase();
+  const lead = leadPhrase(lower);
+  const teams = groups.map((group) =>
+    group.toLowerCase().replace(DESIGN_AMONG_OTHERS, "")
+  );
+  const inTeams = (rules: Rules) => teams.map((team) => [team, rules] as const);
   const readings: readonly (readonly [string, Rules])[] = [
     [lower, OPEN_CALLS],
-    [leadPhrase(lower), TITLE_RULES],
+    [lead, TITLE_RULES],
     [lower, TITLE_RULES],
     [lower, LAST_RESORTS],
-    ...groups.map((group) => [group.toLowerCase(), GROUP_RULES] as const),
+    ...inTeams(GROUP_RULES),
     ...(TEACHES.test(lower)
       ? []
       : ([
-          [leadPhrase(lower), WITHOUT_A_DEPARTMENT],
+          [lead, WITHOUT_A_DEPARTMENT],
           [lower, WITHOUT_A_DEPARTMENT],
         ] as const)),
+    ...inTeams(BARE_WORDS),
+    [lower, BARE_WORDS],
+    ...inTeams(WITHOUT_A_DEPARTMENT),
   ];
   for (const [text, rules] of readings) {
     const rule = rules.find(([, pattern]) => pattern.test(text));

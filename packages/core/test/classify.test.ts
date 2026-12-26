@@ -63,6 +63,23 @@ describe("classifyFunction", () => {
     ["Applied AI - Forward Deployed Engineer - Defense", "sales"],
     ["Product Marketer, AI Products", "marketing"],
     ["AI Silicon, Analog Mask Designer", "engineering"],
+    ["PCB Layout Designer III", "engineering"],
+    ["CPU Custom Memory Design - SRAMs", "engineering"],
+    ["Staff, Design For Test", "engineering"],
+    ["Senior Piping Designer", "engineering"],
+    ["Junior Interior Designer", "design"],
+    ["Associate Instructional Designer", "people"],
+    ["Learning Architect & Designer", "people"],
+    ["Medicinal Chemistry Design Lead", "research"],
+    ["Regulatory Engineer", "engineering"],
+    ["Compliance Test Engineer", "engineering"],
+    ["Legal Entity Controller", "finance"],
+    ["Legal Engineer, Mid-Market", "sales"],
+    ["Certified Occupational Therapy Assistant", "clinical"],
+    ["Executive Assistant", "operations"],
+    ["Seasonal Kitchen Assistant", "retail"],
+    ["Director, Product Quality", "operations"],
+    ["VP of Product Engineering", "engineering"],
     ["Executive Business Partner", "operations"],
     ["Business Analyst, Payments", "operations"],
     ["Statistical Analyst", "data"],
@@ -138,8 +155,46 @@ describe("classifyFunction", () => {
     expect(classifyFunction(title, department)).toBe(fn);
   });
 
+  it.each([
+    ["Program Manager", "Human Resources", "people", "operations"],
+    ["Technical Program Manager", "Product", "product", "engineering"],
+    ["Growth Lead, Navy", "Business Development", "sales", "marketing"],
+    ["Product Specialist", "Customer Support", "customer", "product"],
+    ["Assistant Manager", "Controllership & Tax", "finance", "operations"],
+    ["Talent Lead", "Operations", "operations", "people"],
+    ["Shift Lead", "Retail Stores", "retail", "operations"],
+    ["Data Lead", "Clinical Operations", "clinical", "data"],
+  ])(
+    "lets a department outrank the bare word in %s: %s → %s, else %s",
+    (title, department, fn, alone) => {
+      expect(classifyFunction(title, department)).toBe(fn);
+      expect(classifyFunction(title)).toBe(alone);
+    }
+  );
+
+  it("lets what a title names outrank a department that is only a bare word", () => {
+    expect(classifyFunction("Head of Patents", "Growth & Engagement")).toBe(
+      "legal"
+    );
+    expect(classifyFunction("Wizard", "Growth & Engagement")).toBe("marketing");
+  });
+
+  it("counts design in a department only when it does not stand behind another team", () => {
+    expect(classifyFunction("Wizard", "Design & Research")).toBe("design");
+    expect(classifyFunction("Wizard", "Product Design")).toBe("design");
+    expect(classifyFunction("Wizard", "Engineering, Product, and Design")).toBe(
+      "engineering"
+    );
+    expect(classifyFunction("Wizard", "Product & Design")).toBe("product");
+  });
+
   it("falls back to the department", () => {
     expect(classifyFunction("Wizard", "Engineering")).toBe("engineering");
+    expect(classifyFunction("Wizard", "Client Advocacy")).toBe("customer");
+    expect(classifyFunction("Wizard", "Cost of Revenue")).toBeNull();
+    expect(classifyFunction("Program Manager", "Data Center - G&A")).toBe(
+      "operations"
+    );
     expect(classifyFunction("Wizard")).toBeNull();
   });
 
@@ -178,7 +233,6 @@ describe("classifyFunction", () => {
     ["Salesforce Administrator", "it"],
     ["Senior Animation OS Lead", "design"],
     ["Associate Director, Statistical Programming", "data"],
-    ["Senior Technical Programme Manager", "product"],
     ["Solar Appointment Setter", "sales"],
     ["Regional Vice President, Central", "sales"],
     ["Manager, AI Outcomes Leads (Tech, Media & Telecom)", "sales"],
@@ -218,6 +272,20 @@ describe("classifyFunction", () => {
     ["PR Manager", "marketing"],
     ["Senior Manager, Workforce Management", "operations"],
     ["Fulfilment Associate", "operations"],
+    ["Mission Manager", "operations"],
+    ["Plant Manager", "operations"],
+    ["GSOC Manager", "operations"],
+    ["Lead Comcast Account Manger", "sales"],
+    ["Industry Advisor, Healthcare", "sales"],
+    ["Director, Pharmacovigilance Science", "clinical"],
+    ["Molecular Geneticist", "research"],
+    ["Analyst I, Falcon Complete", "engineering"],
+    ["AR Follow-up", "finance"],
+    ["Field Service Representative", "customer"],
+    ["Healthcare Advocate", "customer"],
+    ["Head of E-Commerce", "marketing"],
+    ["Training Specialist", "people"],
+    ["Director, Decision Science", "data"],
   ])("names %s %s when no department does", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
     expect(classifyFunction(title, "Wizardry")).toBe(fn);
@@ -239,8 +307,6 @@ describe("classifyFunction", () => {
     "Director",
     "Vice President, Public Sector",
     "Senior Associate",
-    "Mission Manager",
-    "Head of Mission Success",
     "Staff Mission Formulation Lead",
     "Senior Manager, Lifecycle Management",
     "Commercial Fit-Out Manager",
