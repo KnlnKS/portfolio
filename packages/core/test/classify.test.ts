@@ -117,6 +117,22 @@ describe("classifyFunction", () => {
     ["Site Reliability Internship - Summer 2027", "engineering"],
     ["Java Team Lead", "engineering"],
     ["Fullstack Senior", "engineering"],
+    ["Regional Acct Manager", "sales"],
+    ["Regional Account Mgr", "sales"],
+    ["Nutrition Services Aide", "clinical"],
+    ["Endodontist", "clinical"],
+    ["Fund Services. Intern", "finance"],
+    ["Senior Officer, Depositary", "finance"],
+    ["Assistant Manager - Corporate Secretarial", "legal"],
+    ["In-House Tailor", "retail"],
+    ["エンタープライズセールス", "sales"],
+    ["プロダクトマネージャー(BtoB)", "product"],
+    ["社内SE（インフラ）", "it"],
+    ["Consultora de Experiência do Cliente", "customer"],
+    ["Senior Strategist, Career Development", "people"],
+    ["Chargée ou chargé de projet, Géotechnique", "engineering"],
+    ["Surveillante ou Surveillant de Chantier", "trades"],
+    ["Senior Director, Project Controls", "operations"],
   ])("%s → %s", (title, fn) => {
     expect(classifyFunction(title)).toBe(fn);
   });

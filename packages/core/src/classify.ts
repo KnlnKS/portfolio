@@ -326,6 +326,43 @@ const WITHOUT_A_DEPARTMENT: Rules = [
     "operations",
     /\b(?:mission (?:lead|manager|success)|freight|trucking|drayage|ocean|transport(?:ation)?|motorista|fc (?:associate|management)|clean(?:er|ing)|leasing|lettings|property|mail services|order management|investigat\w*|intelligence analyst|cluster manager|lean|business excellence|operation(?:al)?|hospitality|general affairs|asset|processor|site selection|gsoc|(?:plant|factory) (?:director|manager)|hse|environmental|sustainability|si&op|(?:pre)?construct\w*|critical facilit\w*)\b|倉儲|総務|총무/u,
   ],
+  [
+    "clinical",
+    /\b(?:rehab|therapy|nutrition services?|dietary|\w+odontist|infection prev\w*|unit secretary|hims (?:clerk|tech)|surgical tech|speech pathology|case management|infusion)\b/u,
+  ],
+  [
+    "finance",
+    /\b(?:funds?|depositary|custody|middle office|transfer agency|(?:private|real) assets|aeoi|fatca|taxation|fiscal|gst|debt collector|(?:profee|surgery) coder|coding (?:manager|specialist)|ar (?:manager|specialist)|appraisal|title (?:order|review)|closing disclosure|cost control|record to report|f&a)\b/u,
+  ],
+  [
+    "legal",
+    /\b(?:(?:corporate|company) secretar(?:y|ial)|litigation|governança)\b/u,
+  ],
+  [
+    "retail",
+    /\b(?:style guide|tailor|esth?etician|expo|wellness (?:representative|ambassador)|soap maker|guest (?:services?|sales ?associate))\b/u,
+  ],
+  [
+    "sales",
+    /\b(?:biz ?dev|business (?:advisor|head)|relationship officer|client acquisition|parcerias)\b|セールス|事業開発/u,
+  ],
+  ["product", /プロダクトマネージャー/u],
+  ["it", /\b(?:workday|itsm|sap)\b|社内se/u],
+  ["customer", /experiência do cliente|導入コンサルタント|サポート/u],
+  ["marketing", /\bde branding\b/u],
+  ["people", /\b(?:leadership|career) development\b|\bgente e gest|労務/u],
+  [
+    "engineering",
+    /\bcpi\b|\b(?:chargée?|directeur|directrice) (?:ou (?:chargée?|directeur|directrice) )?(?:de projets?|technique)\b|dessinat(?:eur|rice)|concept(?:eur|rice)|\b(?:drafting|mixed-signal|gis|(?:architectural|project) technologist|reinforcement learning|edge ai|test tech)\b/u,
+  ],
+  [
+    "trades",
+    /surveillante?s? de (?:chantier|travaux)|inspect(?:eur|rice)|montagefacharbeiter|\b(?:fueler|panel builder)\b/u,
+  ],
+  [
+    "operations",
+    /\b(?:packing|water spider|storekeeper|spare parts|(?:branch|station|center|practice) manager|branch head|project controls|permit|(?:economic|land|solar) development|data entry|transportes?)\b|経営企画/u,
+  ],
 ];
 
 const BARE_WORDS: Rules = [
@@ -347,13 +384,21 @@ const DESIGN_AMONG_OTHERS = /(?:[,&/+]|\band) ?design\b/u;
 
 const HEAD = /\s*[,(|]\s*|\s+[-–—]\s+/u;
 
+const LONG_FORMS: Readonly<Record<string, string>> = {
+  acct: "account",
+  mgmt: "management",
+  mgr: "manager",
+};
+const SHORTENED = /\b(?:acct|mgmt|mgr)\b/gu;
+const longForm = (short: string) => LONG_FORMS[short] ?? short;
+
 export const leadPhrase = (title: string) => title.split(HEAD)[0] ?? "";
 
 export const classifyFunction = (
   title: string,
   ...groups: readonly string[]
 ) => {
-  const lower = title.toLowerCase();
+  const lower = title.toLowerCase().replaceAll(SHORTENED, longForm);
   const lead = leadPhrase(lower);
   const teams = groups.map((group) =>
     group.toLowerCase().replace(DESIGN_AMONG_OTHERS, "")
