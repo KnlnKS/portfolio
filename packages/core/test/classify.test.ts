@@ -58,6 +58,7 @@ describe("classifyFunction", () => {
     ["Staff SDET", "engineering"],
     ["Clinical QA Nurse (RN)", "clinical"],
     ["Community Health Worker - Long Beach", "clinical"],
+    ["Associate Director, Drug Safety", "clinical"],
     ["Head of AI (All Genders)", "engineering"],
     ["AI Platform Team Lead", "engineering"],
     ["Applied AI - Forward Deployed Engineer - Defense", "sales"],

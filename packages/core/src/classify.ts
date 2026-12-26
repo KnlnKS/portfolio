@@ -6,7 +6,7 @@ type Rules = readonly (readonly [JobFunction, RegExp])[];
 const COMPOUNDS: Rules = [
   [
     "clinical",
-    /\bbehavio\w* (?:analyst|technician)\b|\bcommunity health\b|\bresearch (?:\w+ )?nurses?\b/u,
+    /\bbehavio\w* (?:analyst|technician)\b|\b(?:community health|drug safety)\b|\bresearch (?:\w+ )?nurses?\b/u,
   ],
   [
     "clinical",
@@ -113,7 +113,7 @@ const TOPICS: Rules = [
   ],
   [
     "clinical",
-    /\b(?:nurs(?:e|es|ing)|physicians?|surgeons?|psychiatr\w*|psycholog\w*|\w*therapists?|clinic\w*|radiolog\w*|sonograph\w*|anesthes\w*|optometrist|veterinarian|chiropract\w*|audiologist|dermatolog\w*|neurologist|paramedic|\w+-language pathologist|language pathologist)\b/u,
+    /\b(?:nurs(?:e|es|ing)|physicians?|surgeons?|psychiatr\w*|psycholog\w*|\w*therapists?|clinic\w*|radiolog\w*|sonograph\w*|anesthes\w*|optometrist|veterinarian|chiropract\w*|audiologist|dermatolog\w*|neurologist|paramedic|language pathologist)\b/u,
   ],
   [
     "clinical",
@@ -192,7 +192,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "clinical",
-    /\b(?:prn|cardiolog\w*|hospice|social work|peer (?:support|recovery|counselor)|health aide|crisis (?:helpline|counselor|clinician)|histolog\w*|cytolog\w*|x-ray tech\w*|rad tech|msl|molecular technologist|specimen|oncology case manager|advanced? practice|(?:advanced|mental health) provider|primary care|prescrib\w+|science liaison|pa?ediatrician|hospitalist|histotech\w*|pathologist|oncologist|urolog\w*|gastroenterolog\w*|case manager)\b/u,
+    /\b(?:prn|cardiolog\w*|hospice|social work|peer (?:support|recovery|counselor)|health aide|crisis (?:helpline|counselor|clinician)|histolog\w*|cytolog\w*|x-ray tech\w*|rad tech|msl|molecular technologist|specimen|advanced? practice|(?:advanced|mental health) provider|primary care|prescrib\w+|science liaison|pa?ediatrician|hospitalist|histotech\w*|pathologist|oncologist|urolog\w*|gastroenterolog\w*|case manager)\b/u,
   ],
   ["engineering", /\b(?:red team|incidents?|dfir|mdr|threat|vulnerability)\b/u],
   [
@@ -217,7 +217,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "finance",
-    /\b(?:corporate development|m&a|capital (?:markets|solutions)|lending|loans?|mortgage|wealth|(?:area |lending )?collections? (?:manager|executive|intern)|lending collections|rcm|escrow|teller|finops|costing|stock plan|reconciliation|accounts receivables|financial services|treasurer|statutory|assurance (?:senior )?(?:associate|intern)|valuations?)\b|contab|comptab|buchhalt|steuer|経理|회계/u,
+    /\b(?:corporate development|m&a|capital (?:markets|solutions)|lending|loans?|mortgage|wealth|(?:area |lending )?collections? (?:manager|executive|intern)|rcm|escrow|teller|finops|costing|stock plan|reconciliation|accounts receivables|financial services|treasurer|statutory|assurance (?:senior )?(?:associate|intern)|valuations?)\b|contab|comptab|buchhalt|steuer|経理|회계/u,
   ],
   [
     "research",
@@ -279,11 +279,11 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ["people", /\bhcm\b/u],
   [
     "clinical",
-    /\b(?:pharmacovigilance|drug safety|clinicians?|adult day|x-?ray|cardiac|health cent(?:er|re)|therapy (?:lead|manager))\b|fysioterapeut|臨床/u,
+    /\b(?:pharmacovigilance|adult day|x-?ray|cardiac|health cent(?:er|re)|therapy (?:lead|manager))\b|fysioterapeut|臨床/u,
   ],
   [
     "finance",
-    /\b(?:drg|(?:inpatient|outpatient|medical|risk) cod(?:er|ing)|general ledger|intercompany|ap ?[/&] ?ar|ar follow-?up|ap & expenses|consolidation|internal controls|private equity|hedge fund|portfolio (?:analyst|manager|management|performance)|post-close|venture (?:fellow(?:ship)?|partner)|transactions?|payments?|collections officer|loan servicing|mergers|trust officer|equity plan|order-to-cash)\b|財務|재무|정산/u,
+    /\b(?:drg|(?:inpatient|outpatient|medical|risk) cod(?:er|ing)|general ledger|intercompany|ap ?[/&] ?ar|ar follow-?up|ap & expenses|consolidation|internal controls|private equity|hedge fund|portfolio (?:analyst|manager|management|performance)|post-close|venture (?:fellow(?:ship)?|partner)|transactions?|payments?|collections officer|mergers|trust officer|equity plan|order-to-cash)\b|財務|재무|정산/u,
   ],
   [
     "legal",
@@ -291,7 +291,7 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "research",
-    /\b(?:(?:pharmaceutical|clinical) development|drug (?:product|substance)|preclinical|(?:early|drug|lead) discovery|synthesis|radiochemistry|genetic(?:s|ist)|genomic|assay|molecules?|biologics|cmc|msat|characterization|bio\w*(?:analytical|informatics|analysis)|biodata|study director|tissue culture|(?<!decision )sciences?|heor|(?:health|healthcare) economics|lab(?:oratory|oratories|s)? (?:manager|director|assistant|associate|supervisor))\b/u,
+    /\b(?:(?:pharmaceutical|clinical) development|drug (?:product|substance)|preclinical|(?:early|drug|lead) discovery|synthesis|radiochemistry|genetic(?:s|ist)|assay|molecules?|biologics|cmc|msat|characterization|bio\w*(?:analytical|informatics|analysis)|biodata|study director|tissue culture|(?<!decision )sciences?|heor|(?:health|healthcare) economics|lab(?:oratory|oratories|s)? (?:manager|director|assistant|associate|supervisor))\b/u,
   ],
   [
     "engineering",
@@ -303,11 +303,11 @@ const WITHOUT_A_DEPARTMENT: Rules = [
   ],
   [
     "customer",
-    /\b(?:(?:client|patient|borrower|healthcare|enterprise) (?:advoca\w*|delivery|engagement|experience|relations)|call cent(?:er|re)|contact cent(?:er|re)|(?:technical|managed|field|client|account) services?|services delivery|deploy(?:ment|ments|ed)|(?:value|adoption) (?:advisor|manager|management)|client services|relation client|engagement (?:associate|director|manager)|(?:member|partner|payment) experience|care guide)\b|servizio clienti|implementierung|カスタマー/u,
+    /\b(?:(?:client|patient|borrower|healthcare|enterprise) (?:advoca\w*|delivery|engagement|experience|relations)|call cent(?:er|re)|contact cent(?:er|re)|(?:technical|managed|field|client|account) services?|services delivery|deploy(?:ment|ments|ed)|(?:value|adoption) (?:advisor|manager|management)|relation client|engagement (?:associate|director|manager)|(?:member|partner|payment) experience|care guide)\b|servizio clienti|implementierung|カスタマー/u,
   ],
   [
     "sales",
-    /\b(?:telesales|televendas|cuentas|contas|bd|sellers?|deal (?:lead|manager)|strategic relationships?|relationship management|solutions? advis\w*|market expansion|(?:enterprise|critical|field) accounts|outbound|appoinment setter|setter|admissions|enrollment|outreach|account (?:expansion|manger|rep)|industry advisor|franchising)\b|プリセールス|ソリューションコンサルタント/u,
+    /\b(?:telesales|televendas|cuentas|contas|bd|sellers?|deal (?:lead|manager)|strategic relationships?|relationship management|solutions? advis\w*|market expansion|(?:enterprise|critical|field) accounts|outbound|setter|admissions|enrollment|outreach|account (?:expansion|manger|rep)|industry advisor|franchising)\b|プリセールス|ソリューションコンサルタント/u,
   ],
   [
     "marketing",
