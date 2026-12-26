@@ -5,10 +5,10 @@ import type { Level } from "./domain.ts";
 const NAMES_NO_LEVEL: readonly RegExp[] = [
   /\s(?:to|for|supporting)\s(?:the |our )?(?:ceo|c[a-z]{1,3}o|chief|co-?founders?|founders?|president|vp|svp|evp|vice president|head of|general manager|executives?|leadership)\b[^,(|–—]*/gu,
   /\boffice of\b[^,(|–—]*|\b(?:ceo|c[a-z]{1,3}o|founders?|founder's)(?:'s)? office\b/gu,
-  /\bmember of (?:the )?(?:\w+ ){0,2}staff\b|\btechnical staff\b|\bmts\b/gu,
+  /\bmember of (?:the )?(?:\w+ ){0,2}staff\b|\b(?:technical|research|gtm|clinical|medical|sales|support|veterinary) (?:field )?staff\b|\bmts\b/gu,
   /\bstaff (?=(?:accountant|attorney|auditor|counsel|nurse|pharmacist|physician|psychiatr\w+|writer)\b)/gu,
   /\b(?:senior|sr\.?) (?=(?:staff|principal)\b)/gu,
-  /\b(?:shift|crew|kitchen) lead(?:er)?\b|\blead gen\w*|\bmid[- ]market\b/gu,
+  /\b(?:shift|crew|kitchen) lead(?:er)?\b|\bcrew chief\b|\blead gen\w*|\bmid[- ]market\b/gu,
   /\b(?:(?:early|emerging) (?:careers?|talent)|university|campus|new grads?|graduate|interns?(?:hips?)?)(?: (?:&|and) [\w ]+?)? (?=recruit|sourc|relations|program manager|hiring)/gu,
 ];
 
@@ -35,6 +35,16 @@ const EXECUTIVE_ROLE = /\b(?:chief|ceo|cfo|cto|coo|cmo|cio|cpo|ciso|chro)\b/u;
 
 const EXECUTIVE =
   /\b(?:[aers]?vp|vice president|head of|president|general manager|director)\b/u;
+
+const SALES_DIRECTOR = /\bsales director\b/u;
+
+const LEADS_SELLERS =
+  /\b(?:lead|manag|coach|hir|recruit|build|develop|oversee|responsible for)\w*\b[^.\n]{0,80}\b(?:team of|sales team|account executives|aes|managers|sellers|reps|your team|direct (?:team|reports?))\b/u;
+
+const LESSER_DIRECTOR = /\bassociate director\b/u;
+
+const RUNS_A_SHOP =
+  /(?:\b(?:caf[eé]|shop|store|restaurant|guest)(?![a-rt-z])[^]*?){3}/u;
 
 const LEADS_PEOPLE =
   /^(?:(?:senior|sr\.?|group|associate) )?manager\b|\b(?:engineering|engineer|design|team|people|store|area|regional|district|site|plant|branch|production|construction|sdr|bdr|sales development|group product|lead) manager\b|\b(?:team lead(?:er)?|supervisor|foreman)\b/u;
@@ -84,16 +94,18 @@ const UNDER_TWENTY = String.raw`1?\d`;
 const FIGURE = String.raw`(?<figure>${UNDER_TWENTY}|${COUNTED.join("|")})\s*(?:\(\d+\)\s*)?`;
 const OF_SOMETHING_ELSE = String.raw`\s+(?:(?:of\s+(?:age|college|residen(?:ce|cy)|runway|tenure)|olds?|ago|ahead|out(?!\s+of))\b|in\s+business\b(?!\s+[\w&]))`;
 const YEAR = String.raw`(?:years?|yrs?)\b(?!${OF_SOMETHING_ELSE})`;
-const NOT_LIVED_OR_TO_COME = String.raw`(?<!\b(?:next|every|cover the past)\s+|\b(?:lived|resid(?:ed|ing)|held|residen\w+ in the u\w+)\b[^.;:]{0,60})`;
+const NOT_LIVED_OR_TO_COME = String.raw`(?<!\b(?:next|every|cover the past|up to)\s+|\b(?:lived|resid(?:ed|ing)|held|residen\w+ in the u\w+|co-?founders|our (?:\w+ )?(?:team|engineers)|we(?: have|['’]ve))\b[^.;:]{0,60})`;
 const OR_MORE = String.raw`(?:\+|plus\b|or more\b|(?:-|–|—|to\b)\s*\w+\s*\+?)\s*${YEAR}`;
 const OF_EXPERIENCE = String.raw`years?['’]?\s*\+?\s+(?:of\s+)?(?:[\w-]+\s+){0,4}?experience`;
 const YEARS_ASKED = new RegExp(
   String.raw`\b(?=at least|minimum|${UNDER_TWENTY}|${COUNTED.join("|")})${NOT_LIVED_OR_TO_COME}(?:(?:at least|minimum(?: of)?)\s+${FIGURE}${YEAR}|${FIGURE}(?:${OR_MORE}|${OF_EXPERIENCE}))`,
   "iu"
 );
+const INSTEAD_OF_SOMETHING_EASIER = /\bor have (?:at least )?$/iu;
 const YEAR_WORD = /(?:years?|yrs?)\b/giu;
 
 const MOST_YEARS_OF_A_JUNIOR = 1;
+const FEWEST_YEARS_OF_A_LEAD = 3;
 const FEWEST_YEARS_OF_A_SENIOR = 5;
 
 const yearsAsked = (description: string): number | undefined => {
@@ -102,12 +114,18 @@ const yearsAsked = (description: string): number | undefined => {
     if (index >= searched) {
       const end = description.indexOf("\n", index);
       searched = end === -1 ? description.length : end;
-      const figure = YEARS_ASKED.exec(
+      const asked = YEARS_ASKED.exec(
         description.slice(description.lastIndexOf("\n", index) + 1, searched)
-      )?.groups?.figure?.toLowerCase();
-      if (figure !== undefined) {
-        const counted = COUNTED.indexOf(figure);
-        return counted === -1 ? Number(figure) : counted;
+      );
+      if (asked) {
+        const { figure = "" } = asked.groups ?? {};
+        const counted = COUNTED.indexOf(figure.toLowerCase());
+        const years = counted === -1 ? Number(figure) : counted;
+        return INSTEAD_OF_SOMETHING_EASIER.test(
+          asked.input.slice(0, asked.index)
+        )
+          ? undefined
+          : years;
       }
     }
   }
@@ -173,13 +191,27 @@ const individual = ({ role, text }: Title) => {
   );
 };
 
+const directing = (text: string, description: string): Level => {
+  const said = description.toLowerCase();
+  if (SALES_DIRECTOR.test(text) && !LEADS_SELLERS.test(said)) {
+    return "senior";
+  }
+  return LESSER_DIRECTOR.test(text) ||
+    (/\bgeneral manager\b/u.test(text) && RUNS_A_SHOP.test(said))
+    ? "manager"
+    : "executive";
+};
+
 const stated = (title: Title, description: string) => {
   const { role, text } = title;
   if (INTERN.test(text)) {
     return "intern";
   }
-  if (EXECUTIVE_ROLE.test(role) || EXECUTIVE.test(text)) {
+  if (EXECUTIVE_ROLE.test(role)) {
     return "executive";
+  }
+  if (EXECUTIVE.test(text)) {
+    return directing(text, description);
   }
   if (leadsPeople(text, description)) {
     return "manager";
@@ -187,6 +219,20 @@ const stated = (title: Title, description: string) => {
   return (
     individual(title) ?? (SALES_DEVELOPMENT.test(role) ? "junior" : undefined)
   );
+};
+
+const LED = /^(?!.*\b(?:senior|sr|snr)\b).*\blead\b/u;
+const ASSOCIATED = /\bassociate\b/u;
+
+const settled = (level: Level, text: string, description: string): Level => {
+  const isLead = level === "senior" && LED.test(text);
+  if (!isLead && !(level === "junior" && ASSOCIATED.test(text))) {
+    return level;
+  }
+  const years = yearsAsked(description);
+  return years !== undefined && isLead === years < FEWEST_YEARS_OF_A_LEAD
+    ? "mid"
+    : level;
 };
 
 const mostOftenAskedOrMid = (
@@ -212,7 +258,7 @@ export const classifyLevels = (
     const level = stated(titled, description);
     return {
       asked: level ? undefined : byYears(description),
-      level,
+      level: level && settled(level, titled.text, description),
       role: titled.role,
     };
   });
