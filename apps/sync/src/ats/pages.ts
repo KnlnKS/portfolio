@@ -2,7 +2,7 @@ import { oneLine } from "@portfolio/core/text";
 import { Effect } from "effect";
 import { decodeHTML } from "entities";
 
-import { fetchPage } from "../http.ts";
+import { fetchPage, isRefusal, missing } from "../http.ts";
 import { incremental } from "./connector.ts";
 import type { Ats, Page, Posting } from "./connector.ts";
 import { asHtml, jobPostingsIn, stated } from "./structured.ts";
@@ -39,10 +39,15 @@ type Links = (link: URL, listing: URL) => boolean;
 
 export const jobsListedOn = (page: Page, isJob: Links) => {
   const listing = new URL(page.url);
-  const linked = linksOn(page)
-    .filter((link) => isJob(link, listing))
-    .map(withoutFragment);
-  return [...[...new Set(linked)].map((id) => ({ id })), ...statedOn(page)];
+  const linked = new Set(
+    linksOn(page)
+      .filter((link) => isJob(link, listing))
+      .map(withoutFragment)
+  );
+  return [
+    ...[...linked].map((id) => ({ id })),
+    ...statedOn(page).filter(({ url }) => !linked.has(url)),
+  ];
 };
 
 const NO_JOB: Told = {
@@ -68,7 +73,11 @@ export const jobPages = (
       if ("title" in job) {
         return job;
       }
-      const page = yield* fetchPage(job.id);
+      const page = yield* fetchPage(job.id).pipe(
+        Effect.catchIf(isRefusal, () =>
+          Effect.fail(missing(job.id, "Nothing here: the page is refused"))
+        )
+      );
       const [posting] = statedOn(page);
       const address = { id: job.id, url: job.id };
       if (posting && posting.description.length >= SHORTEST_DESCRIPTION) {

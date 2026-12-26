@@ -32,6 +32,23 @@ const reading = (pages: Readonly<Record<string, string>>) =>
     .postings(BOARD)
     .pipe(Effect.provide([site(pages).layer, memory().layer]));
 
+const answering = (status: number) =>
+  careers.postings(BOARD).pipe(
+    Effect.provide([
+      web(({ url }) => {
+        if (url.endsWith("/welder")) {
+          return refuse(status);
+        }
+        return new Response(
+          url === BOARD
+            ? links("/careers/engineer", "/careers/welder")
+            : page("Rocket Engineer", JOB)
+        );
+      }).layer,
+      memory().layer,
+    ])
+  );
+
 describe("careers", () => {
   it.effect(
     "reads the jobs its careers page links, by their structured data or by what the page says",
@@ -64,30 +81,26 @@ describe("careers", () => {
     })
   );
 
-  it.effect(
-    "takes no page for a job unless its heading is a role and it speaks of duties, needs and applying",
-    Effect.fnUntraced(function* others() {
-      expect(
-        yield* reading({
-          [BOARD]: links(
-            "/careers/benefits",
-            "/careers/ada",
-            "/careers/crew",
-            "/careers/hire-engineers"
-          ),
-          [`${CAREERS}/ada`]: page(
-            "Rocket Engineer",
-            "Ada tells her story. You have to apply yourself."
-          ),
-          [`${CAREERS}/benefits`]: page("Benefits", JOB),
-          [`${CAREERS}/crew`]: page(
-            `Our crew: ${"engineer, ".repeat(12)}and more`,
-            JOB
-          ),
-          [`${CAREERS}/hire-engineers`]: page("Hire Rocket Engineers", JOB),
-        })
-      ).toStrictEqual([]);
-    })
+  it.effect.each([
+    ["Benefits", JOB],
+    ["Rocket Engineer", "Ada tells her story. You have to apply yourself."],
+    [`The crew: ${"engineer, ".repeat(12)}and more`, JOB],
+    ["Hire Rocket Engineers", JOB],
+    ["9 Lessons from an Engineering Manager", JOB],
+    ["Rocket Engineer career map", JOB],
+    ["Applicant and Contractor Privacy Notice", JOB],
+    ["Scale your Engineer skills", JOB],
+  ] as const)(
+    "takes no page for a job when it is headed %s",
+    ([heading, text]) =>
+      Effect.gen(function* others() {
+        expect(
+          yield* reading({
+            [BOARD]: links("/careers/other"),
+            [`${CAREERS}/other`]: page(heading, text),
+          })
+        ).toStrictEqual([]);
+      })
   );
 
   it.effect(
@@ -140,7 +153,11 @@ describe("careers", () => {
     "reads jobs its careers page itself describes, and what a job page says when its data says little",
     Effect.fnUntraced(function* thin() {
       const postings = yield* reading({
-        [BOARD]: `${links("/careers/pilot")}${posted({ title: "Welder", url: "https://apply.acme.com/1" })}`,
+        [BOARD]: [
+          links("/careers/pilot"),
+          posted({ title: "Pilot", url: `${CAREERS}/pilot` }),
+          posted({ title: "Welder", url: "https://apply.acme.com/1" }),
+        ].join(""),
         [`${CAREERS}/pilot`]: `${posted({ description: "Fly.", title: "Pilot" })}${page("Pilot", JOB)}`,
       });
       expect(postings.map(({ title, url }) => ({ title, url }))).toStrictEqual([
@@ -148,6 +165,16 @@ describe("careers", () => {
         { title: "Welder", url: "https://apply.acme.com/1" },
       ]);
       expect(postings[0]?.description).toContain("build rockets");
+    })
+  );
+
+  it.effect(
+    "leaves out a job whose page is refused, and fails when a page is out of order",
+    Effect.fnUntraced(function* refused() {
+      expect(yield* answering(403)).toMatchObject([
+        { title: "Rocket Engineer" },
+      ]);
+      expect(yield* Effect.flip(answering(500))).toMatchObject({ status: 500 });
     })
   );
 });

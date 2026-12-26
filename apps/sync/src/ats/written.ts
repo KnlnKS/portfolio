@@ -8,8 +8,11 @@ import type { Page, Posting } from "./connector.ts";
 
 const ROLE =
   /\b(?:\p{L}{2,}(?:er|or|ist|yst|ant|ian|ive)|associate|chief|c[eoftm]o|head|intern|lead|nurse|president|staff|svp|vp)s?\b/iu;
-const NOT_A_TITLE =
-  /^(?:become|find|get|hire|how|learn|meet|what|why)\b|[!?]/iu;
+const NOT_A_TITLE = [
+  /^(?:\d+ |(?:as|become|find|get|hire|how|learn|meet|more|what|why)\b)|[!?]/iu,
+  /\bour\b|\byour\b|\bcareers\b|\bcareer (?:map|path)|\binterview questions\b/iu,
+  /\bprivacy (?:act|notice|policy|statement)\b|\bagreement$/iu,
+];
 const LONGEST_TITLE = 100;
 const SPEAKS_OF_A_JOB = [
   /responsibilit|\b(?:the|your) (?:mission|role|tasks)\b|\bwhat you(?:['’]ll| will)\b|\byou(?:['’]ll| will) (?:be|build|lead|own|work)\b|\bday[- ]to[- ]day\b/iu,
@@ -40,7 +43,7 @@ export type Told = Omit<Posting, "description" | "id" | "url">;
 const isRole = (title: string) =>
   title.length <= LONGEST_TITLE &&
   ROLE.test(title) &&
-  !NOT_A_TITLE.test(title) &&
+  !NOT_A_TITLE.some((other) => other.test(title)) &&
   classifyFunction(title) !== null;
 
 export const jobIn = ({ heading, text }: Written): Told | null =>

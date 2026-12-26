@@ -630,12 +630,15 @@ describe("detect", () => {
         const roles = (...slugs: readonly string[]) =>
           slugs.map((slug) => link(`/careers/${slug}`)).join("");
         const pages = {
-          [HOME]: `${link("/careers")}${roles("pilot")}${link("https://elsewhere.com/jobs")}`,
-          [CAREERS]: roles("pilot", "welder"),
+          [HOME]: `${link("/careers")}${link("/jobs")}${link("https://elsewhere.com/jobs")}${roles("cook")}`,
+          [CAREERS]: `${roles("pilot", "welder")}${script("jobs")}`,
           "https://acme.com/careers/pilot": roles("welder"),
+          "https://acme.com/js/jobs.js": roles("a", "b", "c"),
+          "https://acme.com/jobs": roles("pilot", "welder"),
           "https://elsewhere.com/jobs": roles("a", "b", "c"),
         };
-        expect(yield* detected(site(pages))).toStrictEqual({
+        const lands = { "https://acme.com/jobs": CAREERS };
+        expect(yield* detected(site(pages, lands))).toStrictEqual({
           boards: [
             `careers:${CAREERS}`,
             `careers:${HOME}`,
@@ -645,10 +648,13 @@ describe("detect", () => {
         });
         expect(
           yield* detected(
-            site({
-              ...pages,
-              [HOME]: `${pages[HOME]}<a href="https://www.ycombinator.com/companies/acme/jobs">Jobs</a>`,
-            })
+            site(
+              {
+                ...pages,
+                [HOME]: `${pages[HOME]}<a href="https://www.ycombinator.com/companies/acme/jobs">Jobs</a>`,
+              },
+              lands
+            )
           )
         ).toMatchObject({
           boards: [
