@@ -86,6 +86,7 @@ describe("careers", () => {
     ["Rocket Engineer", "Ada tells her story. You have to apply yourself."],
     [`The crew: ${"engineer, ".repeat(12)}and more`, JOB],
     ["Hire Rocket Engineers", JOB],
+    ["Oslo Engineer Meetup", JOB],
     ["9 Lessons from an Engineering Manager", JOB],
     ["Rocket Engineer career map", JOB],
     ["Applicant and Contractor Privacy Notice", JOB],
@@ -156,6 +157,25 @@ describe("careers", () => {
         ),
       });
       expect(job?.locations.map(({ name }) => name)).toStrictEqual(places);
+    })
+  );
+
+  it.effect.each([
+    "We are no longer hiring for this role.",
+    "This position has been filled.",
+    "Status: Closed",
+    "Lorem ipsum",
+  ])("leaves out a job whose page says %s", (notice) =>
+    Effect.gen(function* closed() {
+      expect(
+        yield* reading({
+          [BOARD]: links("/careers/engineer"),
+          [`${CAREERS}/engineer`]: page(
+            "Rocket Engineer",
+            `${notice}</p><p>${JOB}`
+          ),
+        })
+      ).toStrictEqual([]);
     })
   );
 

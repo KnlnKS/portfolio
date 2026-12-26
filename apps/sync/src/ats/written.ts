@@ -10,7 +10,7 @@ import { placesWritten } from "./written-place.ts";
 const ROLE =
   /\b(?:\p{L}{2,}(?:er|or|ist|yst|ant|ian|ive)|associate|chief|c[eoftm]o|head|intern|lead|nurse|president|staff|svp|vp)s?\b/iu;
 const NOT_A_TITLE = [
-  /^(?:\d+ |(?:as|become|find|get|hire|how|learn|meet|more|what|why)\b)|[!?]/iu,
+  /^(?:\d+ |(?:as|become|find|get|hire|how|learn|more|what|why)\b)|\bmeet(?:-?ups?)?\b|[!?]/iu,
   /\bour\b|\byour\b|\bcareers\b|\bcareer (?:map|path)|\binterview questions\b/iu,
   /\bprivacy (?:act|notice|policy|statement)\b|\bagreement$/iu,
 ];
@@ -20,7 +20,8 @@ const SPEAKS_OF_A_JOB = [
   /requirement|qualification|\bwho you are\b|\byou have\b|\byour profile\b|\blooking for\b|\byears\b|\bmust[- ]have|\bnice to have\b|\bskills\b/iu,
   /\bapply(?:ing)?\b|\bapplication\b|\bcv\b|\bresume\b|\brésumé\b/iu,
 ];
-const UNWRITTEN = /\bplaceholder text\b|\blorem ipsum\b/iu;
+const NOT_OPEN =
+  /\bplaceholder text\b|\blorem ipsum\b|^(?:we are no longer hiring\b|this (?:job|position|role) (?:is|has been) (?:now )?(?:closed|filled)\b|status:?\s*closed$)/imu;
 const PRINTED_TWICE = /^(.{4,})\1$/u;
 
 interface Written {
@@ -58,7 +59,7 @@ const isRole = (title: string) =>
 export const jobIn = ({ heading, text }: Written): Told | null =>
   isRole(heading) &&
   SPEAKS_OF_A_JOB.every((said) => said.test(text)) &&
-  !UNWRITTEN.test(text)
+  !NOT_OPEN.test(text)
     ? {
         department: "",
         locations: placesWritten(heading, text),
