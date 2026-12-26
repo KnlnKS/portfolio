@@ -88,7 +88,7 @@ const NOT_LIVED_OR_TO_COME = String.raw`(?<!\b(?:next|every|cover the past)\s+|\
 const OR_MORE = String.raw`(?:\+|plus\b|or more\b|(?:-|–|—|to\b)\s*\w+\s*\+?)\s*${YEAR}`;
 const OF_EXPERIENCE = String.raw`years?['’]?\s*\+?\s+(?:of\s+)?(?:[\w-]+\s+){0,4}?experience`;
 const YEARS_ASKED = new RegExp(
-  String.raw`${NOT_LIVED_OR_TO_COME}\b(?:at least|minimum(?: of)?)\s+${FIGURE}${YEAR}|${NOT_LIVED_OR_TO_COME}\b${FIGURE}(?:${OR_MORE}|${OF_EXPERIENCE})`,
+  String.raw`\b(?=at least|minimum|${UNDER_TWENTY}|${COUNTED.join("|")})${NOT_LIVED_OR_TO_COME}(?:(?:at least|minimum(?: of)?)\s+${FIGURE}${YEAR}|${FIGURE}(?:${OR_MORE}|${OF_EXPERIENCE}))`,
   "iu"
 );
 const YEAR_WORD = /(?:years?|yrs?)\b/giu;
