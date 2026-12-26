@@ -2,7 +2,7 @@ import { classifyWorkplace } from "@portfolio/core/classify";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import { annual, companiesAt, datedOnceSeen, placeName } from "./connector.ts";
+import { annual, companiesAt, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const Postings = Schema.Struct({
@@ -69,7 +69,6 @@ export const pinpoint: AtsConnector = {
           url: job.url,
           workplace: classifyWorkplace(job.workplace_type ?? ""),
         }))
-      ),
-      Effect.flatMap((open) => datedOnceSeen({ ats: "pinpoint", board }, open))
+      )
     ),
 };

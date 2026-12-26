@@ -52,7 +52,7 @@ describe("jobvite", () => {
         ])
       );
       expect(postings).toHaveLength(51);
-      expect(postings.at(-1)).toStrictEqual({
+      expect(postings.at(-1)).toMatchObject({
         department: "Sales",
         description: "Sell",
         id: "oJob52",

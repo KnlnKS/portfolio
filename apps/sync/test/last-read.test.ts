@@ -136,6 +136,86 @@ describe("openBoards", () => {
   );
 
   it.effect(
+    "dates a job its board does not by when it joined a board that had answered, and leaves those already there undated",
+    Effect.fnUntraced(function* dates() {
+      const store = memory();
+      const ref = { ats: "comeet", board: "acme/00.000" } as const;
+      const listing = Effect.fnUntraced(function* listing(
+        at: number,
+        uids: readonly string[] | null
+      ) {
+        yield* TestClock.setTime(at);
+        const positions = uids?.map((uid) => ({ name: "Engineer", uid }));
+        const site = web(() =>
+          positions
+            ? new Response(
+                `COMPANY_POSITIONS_DATA = ${JSON.stringify(positions)};\n`
+              )
+            : refuse(404)
+        );
+        return yield* Effect.gen(function* oneSync() {
+          const boards = yield* openBoards(TODAY);
+          const jobs = yield* boards.read("Acme", ref);
+          yield* boards.save;
+          return jobs.map(({ postedAt }) => postedAt);
+        }).pipe(Effect.provide([site.layer, store.layer, Reading.layer]));
+      });
+      expect(yield* listing(1000, ["A"])).toStrictEqual([undefined]);
+      expect(yield* listing(2000, ["A", "B"])).toStrictEqual([undefined, 2000]);
+      expect(yield* listing(3000, ["B", "A", "C"])).toStrictEqual([
+        2000,
+        undefined,
+        3000,
+      ]);
+      expect(yield* listing(4000, null)).toStrictEqual([]);
+      expect(yield* listing(5000, ["C", "D"])).toStrictEqual([3000, undefined]);
+      expect(yield* listing(6000, [])).toStrictEqual([]);
+      expect(yield* listing(7000, ["E"])).toStrictEqual([7000]);
+    })
+  );
+
+  it.effect(
+    "shows no part of a board that was never read whole, and reads on from there",
+    Effect.fnUntraced(function* partial() {
+      const store = memory();
+      const HOST = "https://jobs.ashbyhq.com/acme";
+      const jobPostings = ["1", "2"].map((id) => ({ id, title: "Engineer" }));
+      const asked: string[] = [];
+      const reads = (closed: string) =>
+        readOn(
+          TODAY,
+          [{ ats: "ashby", board: "acme" }],
+          web(({ url }) => {
+            asked.push(url);
+            if (url === HOST) {
+              return new Response(
+                `window.__appData = ${JSON.stringify({ jobBoard: { jobPostings } })};\n`
+              );
+            }
+            return url === `${HOST}/${closed}` || !url.startsWith(HOST)
+              ? refuse(url.startsWith(HOST) ? 503 : 404)
+              : new Response(
+                  '<script type="application/ld+json">{"@type":"JobPosting"}</script>'
+                );
+          }),
+          store
+        ).pipe(Effect.map(({ ids }) => ids[0]));
+      expect(yield* reads("2")).toStrictEqual([]);
+      expect(yield* reads("2")).toStrictEqual([]);
+      asked.length = 0;
+      expect(yield* reads("none")).toStrictEqual(["1", "2"]);
+      expect(asked).not.toContain(`${HOST}/1`);
+      const down = yield* readOn(
+        TODAY,
+        [{ ats: "ashby", board: "acme" }],
+        web(() => refuse(503)),
+        store
+      );
+      expect(down.ids).toStrictEqual([["1", "2"]]);
+    })
+  );
+
+  it.effect(
     "does not call Workday down over its weekly maintenance, and does an hour after",
     Effect.fnUntraced(function* maintenance() {
       const store = memory();

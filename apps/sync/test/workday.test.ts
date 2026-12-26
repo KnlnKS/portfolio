@@ -231,7 +231,12 @@ describe("Workday", () => {
         );
         const reading = yield* Effect.gen(function* read() {
           const boards = yield* openBoards(20_000);
-          return yield* boards.read("Acme", { ats: "workday", board: BOARD });
+          const jobs = yield* boards.read("Acme", {
+            ats: "workday",
+            board: BOARD,
+          });
+          yield* boards.save;
+          return jobs;
         }).pipe(
           Effect.provideService(
             HttpClient.HttpClient,

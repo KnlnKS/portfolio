@@ -49,7 +49,7 @@ describe("jazzhr", () => {
         [`${BOARD}/18jeNrTY61/Analyst`]: `<div id="job-description">Lend</div><script type="application/ld+json">${posted}</script>`,
         [`${BOARD}/ryX14TVvUZ/Director`]: `<div id="job-description">Lead</div>`,
       });
-      expect(postings).toStrictEqual([
+      expect(postings).toMatchObject([
         {
           department: "Capital",
           description: "Lend",

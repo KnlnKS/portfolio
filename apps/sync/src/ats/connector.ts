@@ -1,11 +1,12 @@
 import { Workplace } from "@portfolio/core/domain";
+import { hash32 } from "@portfolio/core/ids";
 import {
   CURRENCY_SYMBOLS,
   HOURS_A_YEAR,
   Salary,
   usdRate,
 } from "@portfolio/core/salary";
-import { Array as Arr, Clock, Effect, Schema } from "effect";
+import { Array as Arr, Effect, Schema } from "effect";
 import type { HttpClient } from "effect/http";
 
 import { isMissing } from "../http.ts";
@@ -96,6 +97,7 @@ export const Posting = Schema.Struct({
   locations: Schema.Array(Location),
   pay: Schema.Array(Pay),
   postedAt: Schema.optional(Schema.Union([Schema.String, Schema.Number])),
+  row: Schema.optional(Schema.Int),
   team: Schema.optional(Schema.String),
   title: Schema.String,
   url: Schema.String,
@@ -137,62 +139,34 @@ export const postingsFile = ({ ats, board }: BoardRef) =>
 export const incremental = <Item extends { readonly id: string }, R>(
   ats: Ats,
   list: (board: string) => Effect.Effect<readonly Item[], SourceError, R>,
-  detail: (board: string, item: Item) => Effect.Effect<Posting, SourceError, R>,
-  dated: (
-    board: string,
-    open: readonly Posting[],
-    hasNew: boolean
-  ) => Effect.Effect<readonly Posting[], never, R> = (_board, open) =>
-    Effect.succeed(open)
+  detail: (board: string, item: Item) => Effect.Effect<Posting, SourceError, R>
 ) =>
   Effect.fn(`${ats}.postings`)(function* postings(board: string) {
     const store = yield* Store;
     const file = postingsFile({ ats, board });
-    const fetched = new Map(
+    const read = new Map(
       ((yield* store.read(file, Schema.Array(Posting))) ?? []).map(
         (posting) => [posting.id, posting]
       )
     );
-    const [read, failed] = yield* Effect.partition(
-      yield* list(board),
-      (item) => {
-        const posting = fetched.get(item.id);
-        return posting
-          ? Effect.succeed(posting)
-          : detail(board, item).pipe(
-              Effect.catchIf(isMissing, () => Effect.succeed(null))
-            );
-      },
+    const listed = (yield* list(board)).map((item) => ({
+      item,
+      row: hash32(JSON.stringify(item)),
+    }));
+    const open = () => listed.flatMap(({ item }) => read.get(item.id) ?? []);
+    const [, [failure]] = yield* Effect.partition(
+      listed.filter(({ item, row }) => read.get(item.id)?.row !== row),
+      ({ item, row }) =>
+        detail(board, item).pipe(
+          Effect.map((posting) => read.set(item.id, { ...posting, row })),
+          Effect.catchIf(isMissing, () =>
+            Effect.sync(() => read.delete(item.id))
+          )
+        ),
       { concurrency: DETAILS_AT_ONCE }
-    );
-    const listed = read.filter((posting) => posting !== null);
-    const open = yield* dated(
-      board,
-      listed,
-      fetched.size > 0 && listed.some(({ id }) => !fetched.has(id))
-    );
-    yield* store.write(file, open);
-    const [failure] = failed;
-    return failure ? yield* failure : open;
+    ).pipe(Effect.ensuring(Effect.suspend(() => store.write(file, open()))));
+    return failure ? yield* failure : open();
   });
-
-export const datedOnceSeen = Effect.fnUntraced(function* datedOnceSeen(
-  ref: BoardRef,
-  open: readonly Posting[]
-) {
-  const store = yield* Store;
-  const file = postingsFile(ref);
-  const last = yield* store.read(file, Schema.Array(Posting));
-  const seen = new Map(last?.map(({ id, postedAt }) => [id, postedAt]));
-  const now = yield* Clock.currentTimeMillis;
-  const dated = open.map((posting) => ({
-    ...posting,
-    postedAt:
-      last === null || seen.has(posting.id) ? seen.get(posting.id) : now,
-  }));
-  yield* store.write(file, dated);
-  return dated;
-});
 
 export const matches = (
   html: string,

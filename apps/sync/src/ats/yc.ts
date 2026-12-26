@@ -89,13 +89,12 @@ const hasItsTurn = (board: string, now: number) =>
 
 const datedByProfile = Effect.fnUntraced(function* datedByProfile(
   board: string,
-  open: readonly Posting[],
-  hasNew: boolean
+  open: readonly Posting[]
 ) {
   const now = yield* Clock.currentTimeMillis;
   if (
     open.every(({ postedAt }) => postedAt !== undefined) ||
-    !(hasNew || hasItsTurn(board, now))
+    !hasItsTurn(board, now)
   ) {
     return open;
   }
@@ -165,8 +164,7 @@ const postings = incremental(
         workplace: null,
       }))
     );
-  },
-  datedByProfile
+  }
 );
 
 export const yc: AtsConnector = {
@@ -178,6 +176,7 @@ export const yc: AtsConnector = {
   ),
   postings: (board) =>
     postings(board).pipe(
+      Effect.flatMap((open) => datedByProfile(board, open)),
       Effect.map((read) =>
         read.map((posting) => ({
           ...posting,

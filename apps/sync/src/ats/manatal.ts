@@ -1,7 +1,7 @@
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import { annual, datedOnceSeen, locatedAt, matches } from "./connector.ts";
+import { annual, locatedAt, matches } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
 
 const SITE = "https://www.careers-page.com";
@@ -52,7 +52,6 @@ export const manatal: AtsConnector = {
             url: `${SITE}/${board}/job/${job.hash}`,
             workplace: null,
           }))
-      ),
-      Effect.flatMap((open) => datedOnceSeen({ ats: "manatal", board }, open))
+      )
     ),
 };

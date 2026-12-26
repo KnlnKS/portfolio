@@ -3,6 +3,8 @@ import { Effect } from "effect";
 import { TestClock } from "effect/testing";
 
 import { yc } from "../src/ats/yc.ts";
+import { Reading } from "../src/board.ts";
+import { openBoards } from "../src/last-read.ts";
 import { memory, refuse, web } from "./support.ts";
 
 const SITE = "https://www.workatastartup.com";
@@ -44,9 +46,12 @@ const readAt = Effect.fnUntraced(function* readAt(
   store: ReturnType<typeof memory> = memory()
 ) {
   yield* TestClock.setTime(now);
-  const open = yield* yc
-    .postings("acme")
-    .pipe(Effect.provide([site.layer, store.layer]));
+  const open = yield* Effect.gen(function* oneSync() {
+    const boards = yield* openBoards(20_000);
+    const jobs = yield* boards.read("Acme", { ats: "yc", board: "acme" });
+    yield* boards.save;
+    return jobs;
+  }).pipe(Effect.provide([site.layer, store.layer, Reading.layer]));
   return {
     asked: site.asked.filter(({ url }) => url === PROFILE).length,
     daysOld: open.map(({ postedAt }) =>
@@ -72,38 +77,18 @@ describe("yc", () => {
   );
 
   it.effect(
-    "asks at once when a job joins a board read before, and not again once every job is dated",
+    "asks for no age once every job is dated, by its age or by when it joined",
     Effect.fnUntraced(function* joins() {
-      const asked = yield* Effect.forEach(HOURS, (now) =>
-        Effect.gen(function* joined() {
-          const store = memory();
-          yield* readAt(now, boardAged({ 7: "4 days" }), store);
-          const ages = { 7: "4 days", 8: "about 2 hours" };
-          const next = yield* readAt(now, boardAged(ages), store);
-          const last = yield* readAt(now + A_DAY, boardAged(ages), store);
-          const later = yield* readAt(
-            now + 30 * A_DAY,
-            boardAged({ 7: "about 1 month", 8: "30 days", 9: "1 day" }),
-            store
-          );
-          return [
-            next.asked,
-            next.daysOld,
-            last.asked,
-            last.daysOld,
-            later.daysOld,
-          ];
-        })
+      const store = memory();
+      const aged = boardAged({ 7: "4 days" });
+      yield* Effect.forEach(HOURS, (now) => readAt(now, aged, store));
+      expect(aged.asked.filter(({ url }) => url === PROFILE)).toHaveLength(1);
+      const joined = boardAged({ 7: "5 days", 8: "about 2 hours" });
+      const reads = yield* Effect.forEach(HOURS, (now) =>
+        readAt(now + A_DAY, joined, store)
       );
-      expect(asked).toStrictEqual(
-        HOURS.map(() => [
-          1,
-          [4, 2 / 24],
-          0,
-          [5, 1 + 2 / 24],
-          [34, 30 + 2 / 24, 1],
-        ])
-      );
+      expect(reads.every(({ asked }) => asked === 0)).toBe(true);
+      expect(reads.at(-1)?.daysOld[1]).toBe(23 / 24);
     })
   );
 

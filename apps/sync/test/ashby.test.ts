@@ -89,7 +89,7 @@ describe("ashby", () => {
             memory().layer,
           ])
         );
-      expect(postings).toStrictEqual([
+      expect(postings).toMatchObject([
         {
           department: "",
           description: "Build",
