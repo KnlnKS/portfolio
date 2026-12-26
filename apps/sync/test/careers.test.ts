@@ -2,6 +2,9 @@ import { describe, expect, it } from "@effect/vitest";
 import { Effect } from "effect";
 
 import { careers } from "../src/ats/careers.ts";
+import { Reading } from "../src/board.ts";
+import { openBoards } from "../src/last-read.ts";
+import { isOpening } from "../src/openings.ts";
 import { memory, refuse, web } from "./support.ts";
 
 const CAREERS = "https://www.acme.com/careers";
@@ -27,13 +30,15 @@ const site = (pages: Readonly<Record<string, string>>) =>
       : Object.defineProperty(new Response(html), "url", { value: url });
   });
 
+const jobsListed = careers
+  .postings(BOARD)
+  .pipe(Effect.map((pages) => pages.filter(({ title }) => isOpening(title))));
+
 const reading = (pages: Readonly<Record<string, string>>) =>
-  careers
-    .postings(BOARD)
-    .pipe(Effect.provide([site(pages).layer, memory().layer]));
+  jobsListed.pipe(Effect.provide([site(pages).layer, memory().layer]));
 
 const answering = (status: number) =>
-  careers.postings(BOARD).pipe(
+  jobsListed.pipe(
     Effect.provide([
       web(({ url }) => {
         if (url.endsWith("/welder")) {
@@ -188,9 +193,11 @@ describe("careers", () => {
         [`${CAREERS}/engineer`]: page("Rocket Engineer", JOB),
       });
       yield* Effect.gen(function* twice() {
-        yield* careers.postings(BOARD);
-        expect(yield* careers.postings(BOARD)).toHaveLength(1);
-      }).pipe(Effect.provide([layer, memory().layer]));
+        const boards = yield* openBoards(20_000);
+        const ref = { ats: "careers", board: BOARD } as const;
+        yield* boards.read("Acme", ref);
+        yield* boards.read("Acme", ref);
+      }).pipe(Effect.provide([layer, memory().layer, Reading.layer]));
       expect(asked.map(({ url }) => url)).toStrictEqual([
         BOARD,
         `${CAREERS}/benefits`,

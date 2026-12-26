@@ -88,8 +88,8 @@ export const jobPages = (
   ats: Ats,
   listing: (board: string) => string,
   isJob: Links
-) => {
-  const read = incremental(
+) =>
+  incremental(
     ats,
     (board) =>
       Effect.map(pagesOf(listing(board)), (pages) =>
@@ -116,6 +116,3 @@ export const jobPages = (
         : { ...NO_JOB, ...address, description: "" };
     })
   );
-  return (board: string) =>
-    Effect.map(read(board), (pages) => pages.filter(({ title }) => title));
-};

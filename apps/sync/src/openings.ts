@@ -15,5 +15,5 @@ const NO_OPENINGS = [
 
 export const isOpening = (title: string) => {
   const said = oneLine(title).toLowerCase();
-  return !NO_OPENINGS.some((pattern) => pattern.test(said));
+  return said !== "" && !NO_OPENINGS.some((pattern) => pattern.test(said));
 };

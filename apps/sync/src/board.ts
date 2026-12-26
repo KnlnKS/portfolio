@@ -7,6 +7,7 @@ import { connectors, isBackup } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
 import { broken, isMissing, sourceFailure } from "./http.ts";
 import type { SourceError } from "./http.ts";
+import { isOpening } from "./openings.ts";
 import type { Finding } from "./records.ts";
 import { considerHints } from "./vc/consider.ts";
 
@@ -103,7 +104,9 @@ const firstLive = Effect.fn("firstLive")(function* firstLive(
     const result = yield* Effect.result(
       hiring
         ? inTurn(board, hiring(board.board))
-        : Effect.map(readBoard(board), (jobs) => jobs.length > 0)
+        : Effect.map(readBoard(board), (jobs) =>
+            jobs.some(({ title }) => isOpening(title))
+          )
     );
     if (Result.isSuccess(result)) {
       if (result.success) {

@@ -54,6 +54,10 @@ describe("isOpening", () => {
     expect(isOpening(title)).toBe(false);
   });
 
+  it("refuses a page that turned out to be no job, which has no title", () => {
+    expect(isOpening("")).toBe(false);
+  });
+
   it.each([
     "Test Engineer",
     "Product Specialist, Models & Templates",

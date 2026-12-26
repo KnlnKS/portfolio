@@ -97,8 +97,10 @@ export const memory = () => {
       Store,
       Store.of({
         read: (file, schema) =>
-          Schema.decodeEffect(Schema.fromJsonString(schema))(
-            files.get(file) ?? ""
+          Effect.suspend(() =>
+            Schema.decodeEffect(Schema.fromJsonString(schema))(
+              files.get(file) ?? ""
+            )
           ).pipe(Effect.orElseSucceed(() => null)),
         write: (file, value) =>
           Effect.sync(() => {
