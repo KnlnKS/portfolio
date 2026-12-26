@@ -46,8 +46,16 @@ for (const type of INPUT) {
   });
 }
 
+const failAsThisScriptWould = () => {
+  document
+    .querySelector("script[type=module]")
+    ?.dispatchEvent(new Event("error"));
+};
+
 const hydrate = () => {
-  void load().then((app) => app.hydrate(answer, touched.signal));
+  const loading = load();
+  void loading.then((app) => app.hydrate(answer, touched.signal));
+  loading.catch(failAsThisScriptWould);
 };
 
 const link = (to: Partial<HTMLLinkElement>) =>
