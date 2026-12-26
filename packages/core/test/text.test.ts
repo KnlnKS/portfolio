@@ -64,9 +64,18 @@ describe("markWords", () => {
       ["Senior Front-End Engineer", "Sr. Frontend Engineer", "SR FRONT END"],
       ["sr frontend", "Senior front-end", "sr. front end"],
     ],
-    [["SWE", "Software Engineer"], ["software engineer"]],
+    [
+      [
+        "SWE",
+        "Software Engineer",
+        "Engineer, Software",
+        "Software Development Engineer",
+      ],
+      ["software engineer"],
+    ],
     [["C++ Developer"], ["c++"]],
-    [["Développeur"], ["developpeur", "développeur"]],
+    [["Développeur"], ["developpeur", "développeur", "de\u0301veloppeur"]],
+    [["Istanbul"], ["istanbul", "İstanbul"]],
   ])("finds all of %j however they are asked for: %j", (rows, queries) => {
     const decoys = ["SRE", "Srinivas", "Swedish C", "Frontier", "Endpoint"];
     for (const query of queries) {
