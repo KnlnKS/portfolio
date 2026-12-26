@@ -1,4 +1,4 @@
-import { Effect, Schema } from "effect";
+import { Schema } from "effect";
 
 import { fetchJson, paged } from "../http.ts";
 import { cardsIn, investor, statusOf } from "./connector.ts";
@@ -20,23 +20,17 @@ export const obvious: VcConnector = {
       fetchJson("https://obvious.com/wp-admin/admin-ajax.php", Page, {
         form: { action: "portfolio_load_more", paged: String(page + 1) },
       }),
-    (first) => first.data.total_posts / PAGE
-  ).pipe(
-    Effect.map((pages) =>
-      cardsIn(
-        pages.map(({ data }) => data.articles).join(""),
-        ".list-secondary__item",
-        (item) => ({
-          description: item.find(".list-secondary__text").text().trim(),
-          name: item.find(".list-secondary__title strong").text().trim(),
-          status: statusOf(
-            item
-              .find('.list-secondary__meta div:contains("Status:") strong')
-              .text()
-          ),
-          website: item.find("a.list-secondary__link").attr("href"),
-        })
-      )
-    )
+    ({ data }) => data.total_posts / PAGE,
+    ({ data }) =>
+      cardsIn(data.articles, ".list-secondary__item", (item) => ({
+        description: item.find(".list-secondary__text").text().trim(),
+        name: item.find(".list-secondary__title strong").text().trim(),
+        status: statusOf(
+          item
+            .find('.list-secondary__meta div:contains("Status:") strong')
+            .text()
+        ),
+        website: item.find("a.list-secondary__link").attr("href"),
+      }))
   ),
 };

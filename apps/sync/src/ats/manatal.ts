@@ -1,4 +1,4 @@
-import { Effect, Schema } from "effect";
+import { Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
 import { annual, locatedAt, matches } from "./connector.ts";
@@ -35,23 +35,19 @@ export const manatal: AtsConnector = {
     paged(
       (page) =>
         fetchJson(`${SITE}/api/v1.0/c/${board}/jobs/?page=${page + 1}`, Jobs),
-      ({ count, results }) => count / Math.max(results.length, 1)
-    ).pipe(
-      Effect.map((pages) =>
-        pages
-          .flatMap(({ results }) => results)
-          .map((job) => ({
-            department: "",
-            description: job.description ?? "",
-            id: job.hash,
-            locations: [locatedAt(job.city, job.state, job.country)],
-            pay: job.is_salary_visible
-              ? annual(job.salary_min, job.salary_max, job.currency_code)
-              : [],
-            title: job.position_name,
-            url: `${SITE}/${board}/job/${job.hash}`,
-            workplace: null,
-          }))
-      )
+      ({ count, results }) => count / Math.max(results.length, 1),
+      ({ results }) =>
+        results.map((job) => ({
+          department: "",
+          description: job.description ?? "",
+          id: job.hash,
+          locations: [locatedAt(job.city, job.state, job.country)],
+          pay: job.is_salary_visible
+            ? annual(job.salary_min, job.salary_max, job.currency_code)
+            : [],
+          title: job.position_name,
+          url: `${SITE}/${board}/job/${job.hash}`,
+          workplace: null,
+        }))
     ),
 };

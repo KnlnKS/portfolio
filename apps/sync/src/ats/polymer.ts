@@ -43,16 +43,12 @@ export const polymer: AtsConnector = {
     (board) =>
       paged(
         (page) => fetchJson(`${API}/${board}/jobs?page=${page + 1}`, Jobs),
-        ({ meta }) => meta.total
+        ({ meta }) => meta.total,
+        ({ items }) => items.map((job) => ({ ...job, id: String(job.id) }))
       ).pipe(
         Effect.catchIf(
           ({ status }) => status === UNKNOWN_COMPANY,
           ({ url }) => Effect.fail(missing(url, "No such company"))
-        ),
-        Effect.map((pages) =>
-          pages.flatMap(({ items }) =>
-            items.map((job) => ({ ...job, id: String(job.id) }))
-          )
         )
       ),
     Effect.fnUntraced(function* detail(board, job) {

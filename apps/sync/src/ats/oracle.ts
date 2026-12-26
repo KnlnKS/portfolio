@@ -50,17 +50,16 @@ const siteOf = (board: string) => {
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const { api, page: home } = siteOf(board);
   const site = yield* fetchMatch(home, SITE_NUMBER);
-  const pages = yield* paged(
+  return yield* paged(
     (page) =>
       fetchJson(
         `${api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=${site},limit=${JOBS_A_PAGE},offset=${page * JOBS_A_PAGE}`,
         Search,
         IN_ENGLISH
       ).pipe(Effect.map(({ items: [found] }) => found)),
-    ({ TotalJobsCount }) => TotalJobsCount / JOBS_A_PAGE
-  );
-  return pages.flatMap(({ requisitionList }) =>
-    requisitionList.map((job) => ({ ...job, id: job.Id, site }))
+    ({ TotalJobsCount }) => TotalJobsCount / JOBS_A_PAGE,
+    ({ requisitionList }) =>
+      requisitionList.map((job) => ({ ...job, id: job.Id, site }))
   );
 });
 

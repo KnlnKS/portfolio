@@ -79,13 +79,9 @@ export const adp: AtsConnector = {
             `${API}?${centerOf(board)}&$skip=${page * JOBS_A_PAGE + 1}`,
             Requisitions
           ),
-        ({ meta }) => meta.totalNumber / JOBS_A_PAGE
-      ).pipe(
-        Effect.map((pages) =>
-          pages.flatMap(({ jobRequisitions }) =>
-            jobRequisitions.map((job) => ({ ...job, id: job.itemID }))
-          )
-        )
+        ({ meta }) => meta.totalNumber / JOBS_A_PAGE,
+        ({ jobRequisitions }) =>
+          jobRequisitions.map((job) => ({ ...job, id: job.itemID }))
       ),
     Effect.fnUntraced(function* detail(board, job) {
       const center = centerOf(board);

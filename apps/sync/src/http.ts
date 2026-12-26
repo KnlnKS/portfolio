@@ -268,9 +268,10 @@ export const inlined = <A>(
   schema: Schema.Codec<A, unknown>
 ) => fetchMatch(url, script).pipe(Effect.flatMap(parseJson(url, schema)));
 
-export const paged = Effect.fnUntraced(function* paged<A, E, R>(
-  fetch: (page: number) => Effect.Effect<A, E, R>,
-  pages: (first: A) => number
+export const paged = Effect.fnUntraced(function* paged<Page, Item, E, R>(
+  fetch: (page: number) => Effect.Effect<Page, E, R>,
+  pages: (first: Page) => number,
+  itemsOn: (page: Page) => readonly Item[]
 ) {
   const first = yield* fetch(0);
   const rest = yield* Effect.forEach(
@@ -278,7 +279,7 @@ export const paged = Effect.fnUntraced(function* paged<A, E, R>(
     fetch,
     { concurrency: 4 }
   );
-  return [first, ...rest];
+  return [first, ...rest].flatMap(itemsOn);
 });
 
 export const maybe = <S extends Schema.Top>(schema: S) =>

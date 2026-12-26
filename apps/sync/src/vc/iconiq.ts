@@ -15,18 +15,17 @@ const page = Effect.fnUntraced(function* page(at: number) {
 
 export const iconiq: VcConnector = {
   investor: investor("ICONIQ", "https://www.iconiq.com"),
-  portfolio: paged(page, (first) => first.pages).pipe(
-    Effect.map((pages) =>
-      pages.flatMap(({ html }) =>
-        cardsIn(html, ".companies-list_grid-item", (card) => {
-          const title = card.find('[fs-list-field="name"]');
-          return {
-            description: title.next().text().trim(),
-            name: title.text().trim(),
-            website: card.find("a.button-new").attr("href"),
-          };
-        })
-      )
-    )
+  portfolio: paged(
+    page,
+    ({ pages }) => pages,
+    ({ html }) =>
+      cardsIn(html, ".companies-list_grid-item", (card) => {
+        const title = card.find('[fs-list-field="name"]');
+        return {
+          description: title.next().text().trim(),
+          name: title.text().trim(),
+          website: card.find("a.button-new").attr("href"),
+        };
+      })
   ),
 };

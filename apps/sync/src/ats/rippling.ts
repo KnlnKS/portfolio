@@ -68,8 +68,9 @@ export const rippling: AtsConnector = {
     (board) =>
       paged(
         (number) => page(board, number),
-        (first) => first.totalPages
-      ).pipe(Effect.map((lists) => lists.flatMap((list) => list.items))),
+        ({ totalPages }) => totalPages,
+        ({ items }) => items
+      ),
     (board, item) =>
       fetchJson(`${API}/${board}/jobs/${item.id}`, Detail).pipe(
         Effect.map((detail) => ({

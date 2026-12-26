@@ -73,8 +73,9 @@ export const smartrecruiters: AtsConnector = {
             `${API}/${board}/postings?limit=${PAGE_SIZE}&offset=${page * PAGE_SIZE}`,
             Listing
           ),
-        ({ totalFound }) => totalFound / PAGE_SIZE
-      ).pipe(Effect.map((pages) => pages.flatMap(({ content }) => content))),
+        ({ totalFound }) => totalFound / PAGE_SIZE,
+        ({ content }) => content
+      ),
     (board, opening) =>
       fetchJson(`${API}/${board}/postings/${opening.id}`, Detail).pipe(
         Effect.map((detail) => ({

@@ -30,11 +30,11 @@ const JOB_PAGE = `
 
 describe("jobvite", () => {
   it.effect(
-    "reads every page of a board and each job's department and places, leaving out one that closed",
+    "reads every page of a board, a job on two of them once, and each job's department and places, leaving out one that closed",
     Effect.fnUntraced(function* board() {
       const pages: Readonly<Record<string, string>> = {
         [`${HOST}/acme/search?p=0`]: page(1, 50, 52),
-        [`${HOST}/acme/search?p=1`]: page(51, 52, 52),
+        [`${HOST}/acme/search?p=1`]: page(50, 52, 52),
       };
       const postings = yield* jobvite.postings("acme").pipe(
         Effect.provide([

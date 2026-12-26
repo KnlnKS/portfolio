@@ -1,6 +1,6 @@
 import { oneLine } from "@portfolio/core/text";
 import { load } from "cheerio";
-import { Effect } from "effect";
+import { Array as Arr, Effect } from "effect";
 
 import { fetchStaying, paged } from "../http.ts";
 import {
@@ -24,15 +24,13 @@ const boardsIn = linked(
 
 const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
   const site = `${HOST}/${board}/`;
-  const pages = yield* paged(
+  const link = new RegExp(String.raw`/${board}/job/(\w+)`, "giu");
+  const ids = yield* paged(
     (page) => fetchStaying(`${site}search?p=${page}`, site),
-    (first) => Number(TOTAL.exec(first)?.[1] ?? 0) / JOBS_A_PAGE
+    (first) => Number(TOTAL.exec(first)?.[1] ?? 0) / JOBS_A_PAGE,
+    (html) => matches(html, link, ([, id = ""]) => id)
   );
-  return matches(
-    pages.join(""),
-    new RegExp(String.raw`/${board}/job/(\w+)`, "giu"),
-    ([, id = ""]) => id
-  ).map((id) => ({ id }));
+  return Arr.dedupe(ids).map((id) => ({ id }));
 });
 
 export const jobvite: AtsConnector = {
