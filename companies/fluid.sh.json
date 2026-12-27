@@ -1,8 +1,8 @@
 {
   "name": "Fluid",
   "status": "private",
-  "description": "Portable, stateful compute for AI workloads",
-  "describedBy": "y-combinator",
+  "description": "Run training, fine-tuning and simulations on spot GPUs. Pause your Python job, free the GPU and resume from where you left off.",
+  "describedBy": "fluid.sh",
   "investors": [
     "y-combinator"
   ],

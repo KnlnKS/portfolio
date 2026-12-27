@@ -7,5 +7,9 @@
     "y-combinator",
     "pear-vc"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "yc",
+    "board": "acely"
+  },
+  "searched": "2026-12-27"
 }

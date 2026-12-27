@@ -7,5 +7,9 @@
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-13"
+  "board": {
+    "ats": "yc",
+    "board": "runtime"
+  },
+  "searched": "2026-12-27"
 }
