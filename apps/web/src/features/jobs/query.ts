@@ -52,18 +52,22 @@ export const sorting = (search: JobSearch) => {
 export const toJobQuery = (
   search: JobSearch,
   prefs: Prefs,
-  shown: JobQuery["shown"] = {}
+  shown: JobQuery["shown"] = {},
+  held: readonly string[] = []
 ): JobQuery => {
   const [only] = among(PREF_LISTS, search.only);
   return {
     company: search.company ?? "",
     days: stepOf(POSTED_DAYS, search.days),
     fn: among(FUNCTIONS, search.fn),
-    hide: only === "hidden" ? [] : prefs.hidden,
+    hide:
+      only === "hidden"
+        ? []
+        : prefs.hidden.filter((key) => !held.includes(key)),
     investors: list(search.inv),
     level: among(LEVELS, search.level),
     minSalary: stepOf(PAY_FLOORS, search.pay),
-    only: only ? prefs[only] : null,
+    only: only ? [...new Set([...prefs[only], ...held])] : null,
     page: search.page,
     places: list(search.loc),
     q: search.q ?? "",

@@ -70,7 +70,7 @@ export const JobRows = <M>(
     readonly hiding?: {
       readonly hidden: readonly string[];
       readonly onToggle: (keys: readonly string[]) => M;
-      readonly undo: readonly string[];
+      readonly listed: boolean;
     };
     readonly hour: number | null;
     readonly live: boolean;
@@ -89,7 +89,7 @@ export const JobRows = <M>(
     (postings) => {
       const [row, next] = postings;
       const keys = postings.map(({ key }) => key);
-      return hiding?.undo.includes(row.key)
+      return hiding && !hiding.listed && hiding.hidden.includes(row.key)
         ? [
             h.p
               .class("undo", "soft")

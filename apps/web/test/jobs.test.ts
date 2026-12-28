@@ -131,6 +131,39 @@ describe("JobsPage", () => {
       })
   );
 
+  it.effect.each(["saved", "hidden"] as const)(
+    "keeps the last %s job available to toggle back until the address changes",
+    (only) =>
+      Effect.gen(function* held() {
+        const saved = only === "saved";
+        const scene = yield* HtmlScene.make(JobsPage, {
+          ...browsing,
+          prefs: { ...browsing.prefs, [only]: [KEY] },
+          route: AppRoute.Jobs({ search: { only } }),
+        });
+        const asked = () =>
+          scene.current.queryInfo().find(({ name }) => name === "jobs")?.args;
+        scene
+          .keepPending("overview")
+          .loaded("jobs", found)
+          .click(
+            HtmlLocator.role("button", { name: saved ? "Unsave" : "Unhide" })
+          )
+          .emitted(
+            saved
+              ? PageEvent.ToggledSaved({ key: KEY })
+              : PageEvent.ToggledHidden({ keys: [KEY] })
+          )
+          .props((props) => ({ ...props, prefs: browsing.prefs }));
+        expect(asked()).toMatchObject({ only: [KEY] });
+        scene
+          .expect(HtmlLocator.role("button", { name: saved ? "Save" : "Hide" }))
+          .toExist();
+        scene.props((props) => ({ ...props, visit: 1 })).keepPending("jobs");
+        expect(asked()).toMatchObject({ only: [] });
+      })
+  );
+
   it.effect(
     "keeps a job hidden a moment ago in the list, with an Undo, until the address changes",
     () =>

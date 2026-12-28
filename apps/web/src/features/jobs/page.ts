@@ -117,13 +117,22 @@ const unlinked = <E>(jobs: AsyncResult.AsyncResult<JobGroups, E>) =>
       rows.flat().some(({ url }) => url === null) ? [{ slug }] : []
   );
 
-const Undo = Schema.Struct({
+const Held = Schema.Struct({
   keys: Schema.Array(Schema.String),
   visit: Schema.Int,
 });
 
-const undoable = ({ keys, visit }: typeof Undo.Type, now: number) =>
+const heldOn = ({ keys, visit }: typeof Held.Type, now: number) =>
   visit === now ? keys : [];
+
+const holding = (
+  held: typeof Held.Type,
+  visit: number,
+  keys: readonly string[]
+) => ({
+  keys: [...new Set([...heldOn(held, visit), ...keys])],
+  visit,
+});
 
 const JobsMessage = UiSchema.TaggedEnum({
   ChangedFilter: { name: Schema.Literals(JOB_FILTERS), value: Schema.String },
@@ -146,7 +155,7 @@ const JobsPageNoDeps = Html.component({
   model: Schema.Struct({
     opened: Schema.Array(Schema.String),
     shown: Schema.Record(Schema.String, Schema.Int),
-    undo: Undo,
+    held: Held,
   }),
   name: "JobsPage",
   props: Schema.Struct({
@@ -170,21 +179,17 @@ const JobsPageNoDeps = Html.component({
       query: GetCompany,
     },
     jobs: {
-      args: ({ model, props: { live, prefs, route, visit } }) => {
-        const kept = undoable(model.undo, visit);
-        return answerable(
+      args: ({ model, props: { live, prefs, route, visit } }) =>
+        answerable(
           live,
           toJobQuery(
             route.search,
-            {
-              ...prefs,
-              hidden: prefs.hidden.filter((key) => !kept.includes(key)),
-            },
-            model.shown
+            prefs,
+            model.shown,
+            heldOn(model.held, visit)
           ),
           ALL_JOBS
-        );
-      },
+        ),
       query: SearchJobs,
     },
     links: {
@@ -207,7 +212,7 @@ const JobsPageNoDeps = Html.component({
   init: ($) => ({
     opened: [],
     shown: {},
-    undo: { keys: [], visit: $.props.visit },
+    held: { keys: [], visit: $.props.visit },
   }),
   update: {
     ChangedFilter: ($, { name, value }) =>
@@ -219,24 +224,29 @@ const JobsPageNoDeps = Html.component({
         focus(JobTitle.at(next))
       ),
     ClickedPage: ($, { page }) => $.run(goToPage($.props.route, page)),
-    ClickedSave: ($, { key }) => $.emit(PageEvent.ToggledSaved({ key })),
+    ClickedSave: ($, { key }) =>
+      ($.props.route.search.only === "saved"
+        ? $.evolve({ held: holding($.model.held, $.props.visit, [key]) })
+        : $
+      ).emit(PageEvent.ToggledSaved({ key })),
     Reached: ($, { company }) => $.emit(PageEvent.ReachedCompany({ company })),
     ToggledHidden: ($, { keys }) => {
-      const { prefs, visit } = $.props;
+      const { prefs, route, visit } = $.props;
       const [key = ""] = keys;
-      const kept = undoable($.model.undo, visit).filter(
-        (other) => !keys.includes(other)
-      );
-      const hiding = !prefs.hidden.includes(key);
-      return $.evolve({
-        undo: { keys: hiding ? [...kept, ...keys] : kept, visit },
-      })
-        .emit(PageEvent.ToggledHidden({ keys }))
-        .run(hiding ? focus(JobUndo.at(key)) : focus(JobTitle.at(key)));
+      const toggled = $.evolve({
+        held: holding($.model.held, visit, keys),
+      }).emit(PageEvent.ToggledHidden({ keys }));
+      return route.search.only === "hidden"
+        ? toggled
+        : toggled.run(
+            prefs.hidden.includes(key)
+              ? focus(JobTitle.at(key))
+              : focus(JobUndo.at(key))
+          );
     },
   },
-  view: (h, { opened, undo }) => {
-    const { hour, live, prefs, reached, route, visit } = h.props;
+  view: (h, { opened }) => {
+    const { hour, live, prefs, reached, route } = h.props;
     const { search } = route;
     const { about, jobs } = h.queries;
     const described = AsyncResult.isSuccess(about)
@@ -333,7 +343,7 @@ const JobsPageNoDeps = Html.component({
                     hiding: {
                       hidden: prefs.hidden,
                       onToggle: (keys) => JobsMessage.ToggledHidden({ keys }),
-                      undo: undoable(undo, visit),
+                      listed: search.only === "hidden",
                     },
                     hour,
                     live,
