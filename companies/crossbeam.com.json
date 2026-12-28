@@ -10,5 +10,9 @@
     "first-round",
     "firstmark"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/crossbeam"
+  },
+  "searched": "2026-12-26"
 }

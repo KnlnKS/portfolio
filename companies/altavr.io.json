@@ -7,5 +7,9 @@
   "investors": [
     "a16z"
   ],
-  "searched": "2026-12-20"
+  "board": {
+    "ats": "pinpoint",
+    "board": "altavr"
+  },
+  "searched": "2026-12-26"
 }

@@ -9,5 +9,9 @@
     "battery-ventures",
     "cisco-investments"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://thetalake.com/we-are-hiring/"
+  },
   "searched": "2026-12-26"
 }

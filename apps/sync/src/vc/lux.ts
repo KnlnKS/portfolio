@@ -1,4 +1,4 @@
-import { Effect, Schema } from "effect";
+import { Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
 import {
@@ -40,17 +40,16 @@ const search = (page: number) =>
     }
   );
 
-const listed = paged(search, (first) => first.info.page.num_pages).pipe(
-  Effect.map((pages) =>
-    pages.flatMap(({ records }) =>
-      records.page.map(({ body, description, title, url }) => ({
-        description,
-        key: url,
-        name: title,
-        status: exitIn(/Milestones(.*?)Founders/u.exec(body)?.[1]),
-      }))
-    )
-  )
+const listed = paged(
+  search,
+  ({ info }) => info.page.num_pages,
+  ({ records }) =>
+    records.page.map(({ body, description, title, url }) => ({
+      description,
+      key: url,
+      name: title,
+      status: exitIn(/Milestones(.*?)Founders/u.exec(body)?.[1]),
+    }))
 );
 
 const firm = investor("Lux Capital", "https://www.luxcapital.com");

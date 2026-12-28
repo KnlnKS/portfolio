@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "oneoncology"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "acquired",
+    "why": "Cencora completed its purchase of OneOncology on 2 February 2026; it still hires under its own name."
+  }
 }

@@ -5,5 +5,13 @@
   "investors": [
     "tiger-global"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "careers",
+    "board": "https://meshpayments.com/careers/"
+  },
+  "searched": "2026-12-26",
+  "override": {
+    "fallback": "private",
+    "why": "Its site is live and hiring, with a 2026 copyright, and no sale is reported."
+  }
 }

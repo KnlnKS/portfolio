@@ -6,5 +6,9 @@
   "investors": [
     "accel"
   ],
+  "board": {
+    "ats": "keka",
+    "board": "onsitego"
+  },
   "searched": "2026-12-27"
 }

@@ -1,10 +1,15 @@
 {
-  "name": "HEVN, inc",
+  "name": "HEVN",
+  "slug": "hevn-inc",
   "status": "private",
   "description": "Cross-border payments for exporters of physical goods.",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "careers",
+    "board": "https://gethevn.com/jobs"
+  },
+  "searched": "2026-12-26"
 }

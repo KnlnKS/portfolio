@@ -10,5 +10,9 @@
     "ats": "workday",
     "board": "doubleverify.wd5.myworkdayjobs.com/DV_Careers"
   },
-  "searched": "2026-12-21"
+  "searched": "2026-12-21",
+  "override": {
+    "status": "acquired",
+    "why": "Nielsen completed its purchase of DoubleVerify on 30 November 2026."
+  }
 }

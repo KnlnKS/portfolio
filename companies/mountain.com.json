@@ -10,5 +10,10 @@
     "ats": "greenhouse",
     "board": "mntn"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "name": "MNTN",
+    "description": "MNTN is an advertising platform that lets brands create, launch and measure TV commercials on streaming services.",
+    "why": "Its site on 2026-12-26 says so; Qualcomm Ventures describes it as SteelHouse, its name until 2021."
+  }
 }

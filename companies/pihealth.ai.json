@@ -5,7 +5,11 @@
   "investors": [
     "obvious-ventures"
   ],
-  "searched": "2026-12-17",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.pihealth.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."

@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "digitalocean98"
   },
-  "searched": "2026-12-11"
+  "searched": "2026-12-11",
+  "override": {
+    "description": "DigitalOcean is a cloud platform for developers and growing companies, with compute, storage, databases and AI inference.",
+    "why": "Its site on 2026-12-26 says so; Andreessen Horowitz's description has it providing wi-fi."
+  }
 }

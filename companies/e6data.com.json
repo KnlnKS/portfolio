@@ -6,5 +6,9 @@
   "investors": [
     "accel"
   ],
+  "board": {
+    "ats": "zoho",
+    "board": "e6data.zohorecruit.in/jobs/Careers"
+  },
   "searched": "2026-12-26"
 }

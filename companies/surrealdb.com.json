@@ -5,7 +5,11 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-21",
+  "board": {
+    "ats": "pinpoint",
+    "board": "surrealdb"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live and it raised a $23M Series A extension in February 2026."

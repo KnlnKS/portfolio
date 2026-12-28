@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "standardnuclearinc"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "description": "Standard Nuclear makes nuclear fuel for advanced reactors on Earth and in space.",
+    "why": "Its site on 2026-12-26 says so; no investor describes it."
+  }
 }

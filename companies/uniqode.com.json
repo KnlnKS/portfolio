@@ -6,7 +6,11 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-22",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/uniqode"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "aliases": [

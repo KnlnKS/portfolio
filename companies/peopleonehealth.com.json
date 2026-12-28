@@ -5,7 +5,11 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "paylocity",
+    "board": "7278e3f2-2a31-4f66-ab1e-0f7421d11321"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current content, and no sale or shutdown is reported."

@@ -8,5 +8,9 @@
     "ats": "greenhouse",
     "board": "beamtherapeutics"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "description": "Beam Therapeutics develops precision genetic medicines based on base editing.",
+    "why": "Its site on 2026-12-26 says so; no investor describes it."
+  }
 }

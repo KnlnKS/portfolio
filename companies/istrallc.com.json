@@ -11,9 +11,13 @@
   "override": {
     "name": "Istra",
     "description": "Istra is a quantitative trading firm that builds data-driven algorithms and fast technology to trade in financial markets.",
+    "board": {
+      "ats": "comeet",
+      "board": "istraresearch/59.009"
+    },
     "aliases": [
       "istraresearch.com"
     ],
-    "why": "istraresearch.com forwards to istrallc.com, where the firm calls itself Istra (Istra LLC)."
+    "why": "istraresearch.com forwards to istrallc.com, where the firm calls itself Istra (Istra LLC). Its careers page draws its jobs with Comeet's plugin, which gives the company's id but not the name its hosted page needs."
   }
 }

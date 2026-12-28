@@ -6,5 +6,9 @@
   "investors": [
     "pear-vc"
   ],
-  "searched": "2026-12-21"
+  "board": {
+    "ats": "careers",
+    "board": "https://katohq.com/careers/"
+  },
+  "searched": "2026-12-26"
 }

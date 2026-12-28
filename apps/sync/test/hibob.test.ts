@@ -33,7 +33,7 @@ describe("hibob", () => {
       );
       expect(posting).toMatchObject({
         locations: [{ name: "Remote: UK, United Kingdom" }],
-        pay: [{ currency: "GBP", max: 90_000, min: 70_000 }],
+        pay: [{ currency: "GBP", kind: "yearly", max: 90_000, min: 70_000 }],
         url: "https://acme.careers.hibob.com/jobs/a1",
         workplace: "hybrid",
       });

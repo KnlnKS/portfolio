@@ -22,7 +22,6 @@ export const FUNCTIONS = [
   "people",
   "legal",
   "clinical",
-  "general",
 ] as const;
 export const JobFunction = Schema.Literals(FUNCTIONS);
 export type JobFunction = typeof JobFunction.Type;
@@ -93,13 +92,9 @@ export const linked = (
 ) => rows.map(Arr.map((row) => ({ ...row, url: row.url ?? urlOf(row.key) })));
 
 export const CompanyRow = Schema.Struct({
+  ...CompanyRef.fields,
   description: Schema.String,
-  domain: Schema.String,
-  investors: Schema.Array(Schema.String),
   jobs: Schema.Int,
-  logo: Schema.Boolean,
-  name: Schema.String,
-  slug: Schema.String,
   status: CompanyStatus,
 });
 export type CompanyRow = typeof CompanyRow.Type;

@@ -32,19 +32,31 @@ const MOST_ALIKE_DIFFER = 2;
 const DOLLARS = ["USD", "CAD", "AUD", "NZD", "SGD", "HKD"];
 const PESO = "MXN";
 const FEWEST_PESOS_A_YEAR = 250_000;
+const FEWEST_THAT_ARE_NO_DOLLARS = 1_000_000;
+const ON_TARGET =
+  /\b(?:on[- ]target|ote|target(?:ed)? (?:cash|earnings|variable))\b/iu;
 const TOTAL =
-  /\b(?:on[- ]target|ote|total (?:annual|cash|comp\w*|earnings|on|pay)|target(?:ed)? (?:cash|earnings|variable))\b/iu;
+  /\b(?:ttcc?|total (?:annual|cash|comp\w*|earnings|on|pay|target))\b/iu;
 const EXTRA = /\b(?:bonus|commissions?|equity|sign-?on|variable)\b/iu;
 const BASE = /\b(?:base|salary)\b/iu;
+const NOT_ALL_YEAR = String.raw`(?:part[- ]?time|per[- ]diem|prn|1099|contract(?:or)?(?! (?:manag|admin|specialist|manufact))|seasonal|temp(?:orary)?|on[- ]call|casual|fixed[- ]term|freelance|locums?|substitute)\b`;
+const NAMED_CASUAL = new RegExp(
+  String.raw`^(?!.*\bfull[- ]?time\b).*\b${NOT_ALL_YEAR}`,
+  "iu"
+);
+const DESCRIBED_CASUAL = new RegExp(
+  String.raw`\b(?:(?:type|status|schedule|classification)\s?[:–-]\s?${NOT_ALL_YEAR}(?![^.\n]{0,20}\bfull\b)|(?:1099|independent contractor) (?:position|role|opportunity|basis))`,
+  "iu"
+);
 const ELSEWHERE =
   /\b(?:ex|except|excluding|non|not in|other|outside(?: of)?)\b[^);]*/giu;
-const ALSO_CALLED: Readonly<Record<string, string>> = {
-  "Los Angeles, CA": "LA",
-  "New York, NY": "NYC|NY",
-  "San Francisco, CA": "SF|Bay Area",
-  "United Kingdom": "UK",
-  "United States": "US|USA",
-  "Washington, DC": "DC",
+const ALSO_CALLED: Readonly<Record<string, readonly string[]>> = {
+  "Los Angeles, CA": ["LA"],
+  "New York, NY": ["NYC", "NY"],
+  "San Francisco, CA": ["SF", "Bay Area"],
+  "United Kingdom": ["UK"],
+  "United States": ["US", "USA"],
+  "Washington, DC": ["DC"],
 };
 
 const worth = ({ currency, max }: Salary) => max * usdRate(currency);
@@ -84,6 +96,7 @@ const repaired = (pay: Pay): Pay => {
 };
 
 const isAMonthsPay = (pay: Pay, currencies: readonly string[]) =>
+  pay.kind === "yearly" &&
   PAID_MORE_THAN_THAT_A_YEAR.has(pay.currency) &&
   currencies.includes(pay.currency) &&
   worth(pay) >= LOWEST_MONTHLY_PAY_USD &&
@@ -106,30 +119,39 @@ const agreeing = (pay: readonly Pay[]) => {
 };
 
 const isBasePay = ({ label = "" }: Pay) =>
-  !TOTAL.test(label) && (BASE.test(label) || !EXTRA.test(label));
+  !ON_TARGET.test(label) &&
+  !TOTAL.test(label) &&
+  (BASE.test(label) || !EXTRA.test(label));
+
+const isOnTarget = ({ kind, label = "" }: Pay) =>
+  kind === "yearly" && ON_TARGET.test(label) && !/\bbase\b/iu.test(label);
 
 const preferring = (pay: readonly Pay[], wanted: (one: Pay) => boolean) => {
   const kept = pay.filter(wanted);
   return kept.length > 0 ? kept : pay;
 };
 
-const nameIn = (place: Place, depth: number) => {
-  const name = place[depth] ?? "";
-  const other =
-    depth === DEPTH.state
-      ? place[DEPTH.city]?.split(", ")[1]
-      : ALSO_CALLED[name];
-  return [name.split(", ")[0], other].filter(Boolean).join("|");
+const wordsOf = (text: string) =>
+  ` ${text.replaceAll(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+
+const namesIn = (place: Place, depth: number) => {
+  const label = place[depth] ?? "";
+  const [name = ""] = label.split(", ");
+  const stateCode =
+    depth === DEPTH.state ? place[DEPTH.city]?.split(", ")[1] : undefined;
+  return [name, stateCode ?? "", ...(ALSO_CALLED[label] ?? [])]
+    .filter(Boolean)
+    .map(wordsOf);
 };
 
 const payAt = (pay: readonly Pay[], place: Place) => {
   for (const depth of [DEPTH.city, DEPTH.state, DEPTH.country]) {
-    const name = nameIn(place, depth);
-    const named = new RegExp(String.raw`\b(?:${name})\b`, "u");
-    const here = pay.filter(({ label = "" }) =>
-      named.test(label.replaceAll(ELSEWHERE, ""))
-    );
-    if (name && here.length > 0) {
+    const names = namesIn(place, depth);
+    const here = pay.filter(({ label = "" }) => {
+      const words = wordsOf(label.replaceAll(ELSEWHERE, ""));
+      return names.some((name) => words.includes(name));
+    });
+    if (here.length > 0) {
       return here;
     }
   }
@@ -142,13 +164,15 @@ const spanning = (pay: readonly Pay[]): Salary | null => {
     return null;
   }
   const alike = pay.filter(
-    ({ currency, max }) =>
+    ({ currency, kind, max }) =>
       currency === first.currency &&
+      kind === first.kind &&
       max * MOST_ALIKE_DIFFER >= first.max &&
       max <= first.max * MOST_ALIKE_DIFFER
   );
   return {
     currency: first.currency,
+    kind: first.kind,
     max: Math.max(...alike.map(({ max }) => max)),
     min: Math.min(...alike.map(({ min }) => min)),
   };
@@ -158,19 +182,38 @@ const dollarOf = ({ max }: Pay, currencies: readonly string[]) =>
   DOLLARS.find((code) => currencies.includes(code)) ??
   (currencies.includes(PESO) && max >= FEWEST_PESOS_A_YEAR ? PESO : "USD");
 
+const moneyOf = (pay: Pay, currencies: readonly string[]) => {
+  if (pay.currency === SOME_DOLLAR) {
+    return dollarOf(pay, currencies);
+  }
+  const isTheirOwn =
+    pay.currency === "USD" &&
+    pay.max >= FEWEST_THAT_ARE_NO_DOLLARS &&
+    !currencies.includes("USD");
+  return (isTheirOwn && currencies[0]) || pay.currency;
+};
+
+export const casually = (
+  pay: readonly Pay[],
+  title: string,
+  description: string
+): readonly Pay[] =>
+  pay.map((one) =>
+    one.kind === "hourly" &&
+    (NAMED_CASUAL.test(title) ||
+      NAMED_CASUAL.test(one.label ?? "") ||
+      DESCRIBED_CASUAL.test(description))
+      ? { ...one, kind: "casual" }
+      : one
+  );
+
 export const salaryOf = (
   stated: readonly Pay[],
   { currencies, places }: Pick<Located, "currencies" | "places">
 ) => {
   const pay = agreeing(
     stated
-      .map((one) =>
-        repaired(
-          one.currency === SOME_DOLLAR
-            ? { ...one, currency: dollarOf(one, currencies) }
-            : one
-        )
-      )
+      .map((one) => repaired({ ...one, currency: moneyOf(one, currencies) }))
       .map((one) =>
         isAMonthsPay(one, currencies)
           ? {
@@ -181,6 +224,7 @@ export const salaryOf = (
           : one
       )
       .filter(isAYearsPay)
+      .map((one): Pay => (isOnTarget(one) ? { ...one, kind: "onTarget" } : one))
   );
   const base = preferring(
     preferring(pay, ({ currency }) => currencies.includes(currency)),

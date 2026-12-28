@@ -8,5 +8,9 @@
     "norwest",
     "pear-vc"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/stan"
+  },
+  "searched": "2026-12-26"
 }

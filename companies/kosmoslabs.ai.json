@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://kosmoslabs.ai/company/careers/"
+  },
   "searched": "2026-12-26"
 }

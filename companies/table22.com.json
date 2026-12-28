@@ -6,5 +6,9 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.table22.com/careers"
+  },
+  "searched": "2026-12-26"
 }

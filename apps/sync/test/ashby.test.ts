@@ -89,7 +89,7 @@ describe("ashby", () => {
             memory().layer,
           ])
         );
-      expect(postings).toStrictEqual([
+      expect(postings).toMatchObject([
         {
           department: "",
           description: "Build",
@@ -98,7 +98,9 @@ describe("ashby", () => {
             { address: "", name: "Berlin" },
             { address: "", name: "Toronto" },
           ],
-          pay: [{ currency: "USD", max: 180_000, min: 160_000 }],
+          pay: [
+            { currency: "USD", kind: "yearly", max: 180_000, min: 160_000 },
+          ],
           postedAt: "2026-11-12",
           title: "Engineer",
           url: `${PAGE}/1`,

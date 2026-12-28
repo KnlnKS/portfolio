@@ -7,5 +7,9 @@
     "norwest",
     "sapphire-ventures"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://www.uptycs.com/about/career"
+  },
   "searched": "2026-12-27"
 }

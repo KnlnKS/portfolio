@@ -6,5 +6,9 @@
   "investors": [
     "general-atlantic"
   ],
+  "board": {
+    "ats": "hosted",
+    "board": "buff-city-soap.careerplug.com/jobs"
+  },
   "searched": "2026-12-26"
 }

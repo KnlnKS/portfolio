@@ -1,5 +1,6 @@
 {
-  "name": "Sendme, Inc",
+  "name": "Sendme",
+  "slug": "sendme-inc",
   "status": "inactive",
   "description": "On demand provider of meat to households and food businesses",
   "describedBy": "y-combinator",

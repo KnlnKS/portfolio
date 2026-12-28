@@ -3,10 +3,11 @@ import { Context, Effect, Fiber, Layer, Result, Semaphore } from "effect";
 
 import type { BoardRef } from "./ats/connector.ts";
 import { detect, hinted } from "./ats/detect.ts";
-import { connectors } from "./ats/registry.ts";
+import { connectors, isBackup } from "./ats/registry.ts";
 import type { Company } from "./companies.ts";
 import { broken, isMissing, sourceFailure } from "./http.ts";
 import type { SourceError } from "./http.ts";
+import { isOpening } from "./openings.ts";
 import type { Finding } from "./records.ts";
 import { considerHints } from "./vc/consider.ts";
 
@@ -83,8 +84,6 @@ const daysSinceItsTurn = (domain: string, today: number) =>
 export const isDue = (searched: number | null, today: number, domain: string) =>
   searched === null || today - searched > daysSinceItsTurn(domain, today);
 
-const isBackup = ({ ats }: BoardRef) => connectors[ats].backup === true;
-
 const ownAndBackups = (boards: readonly BoardRef[]) =>
   [boards.filter((ref) => !isBackup(ref)), boards.filter(isBackup)] as const;
 
@@ -105,7 +104,9 @@ const firstLive = Effect.fn("firstLive")(function* firstLive(
     const result = yield* Effect.result(
       hiring
         ? inTurn(board, hiring(board.board))
-        : Effect.map(readBoard(board), (jobs) => jobs.length > 0)
+        : Effect.map(readBoard(board), (jobs) =>
+            jobs.some(({ title }) => isOpening(title))
+          )
     );
     if (Result.isSuccess(result)) {
       if (result.success) {

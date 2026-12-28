@@ -8,6 +8,10 @@
   "searched": "2026-12-15",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with current security products, and no sale or shutdown is reported."
+    "board": {
+      "ats": "comeet",
+      "board": "appdome/e6.005"
+    },
+    "why": "Its site is live with current security products, and no sale or shutdown is reported. Its careers page draws its jobs with Comeet's plugin, which gives the company's id but not the name its hosted page needs."
   }
 }

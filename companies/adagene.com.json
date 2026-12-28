@@ -5,5 +5,13 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "hosted",
+    "board": "app.trinethire.com/companies/33812-adagene-incorporated/jobs"
+  },
+  "searched": "2026-12-26",
+  "override": {
+    "fallback": "public",
+    "why": "Its shares trade on Nasdaq as ADAG, with an offering in April 2026."
+  }
 }

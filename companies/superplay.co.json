@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-17"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.superplay.co/careers/"
+  },
+  "searched": "2026-12-26"
 }

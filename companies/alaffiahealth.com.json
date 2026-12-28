@@ -5,7 +5,11 @@
   "investors": [
     "firstmark"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/alaffia"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 footer, and it raised a $55M Series B led by Transformation Capital in February 2026."

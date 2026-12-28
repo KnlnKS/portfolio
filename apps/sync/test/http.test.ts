@@ -246,18 +246,19 @@ describe("capture", () => {
 
 describe("paged", () => {
   it.effect.prop(
-    "fetches the first page, then as many as hold the rows it counts",
+    "gives the items on the first page, then on as many as hold the rows it counts",
     { rows: between(0, 40), size: between(1, 12) },
     Effect.fnUntraced(function* everyPage({ rows, size }) {
       const fetched = yield* paged(
         (page) => Effect.succeed(page),
-        () => rows / size
+        () => rows / size,
+        (page) => [page, page]
       );
       const pages = [0];
       for (let seen = size; seen < rows; seen += size) {
         pages.push(pages.length);
       }
-      expect(fetched).toStrictEqual(pages);
+      expect(fetched).toStrictEqual(pages.flatMap((page) => [page, page]));
     })
   );
 });

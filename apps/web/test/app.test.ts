@@ -11,7 +11,7 @@ import { Data } from "../src/data.ts";
 import { AppRoute, SITE } from "../src/routes.ts";
 import { found, site } from "./support.ts";
 
-const overview = { currencies: [], investors: [], places: [] };
+const overview = { investors: [], payUnits: [], places: [] };
 
 const served = site({
   "jobs.json": JSON.stringify(found),

@@ -6,5 +6,9 @@
   "investors": [
     "salesforce-ventures"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "zoho",
+    "board": "osf-global.zohorecruit.com/jobs/Careers"
+  },
+  "searched": "2026-12-26"
 }

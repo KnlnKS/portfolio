@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "careers",
+    "board": "https://cirsiumbio.com/careers/"
+  },
+  "searched": "2026-12-26"
 }

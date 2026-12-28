@@ -5,9 +5,9 @@
   "investors": [
     "cisco-investments"
   ],
-  "board": {
-    "ats": "workday",
-    "board": "proofpoint.wd5.myworkdayjobs.com/proofpointcareers"
-  },
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "fallback": "acquired",
+    "why": "Proofpoint bought Illusive in December 2022, and its site links the board of Proofpoint."
+  }
 }

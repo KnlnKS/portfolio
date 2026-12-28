@@ -5,7 +5,11 @@
   "investors": [
     "thrive-capital"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "careers",
+    "board": "https://a24films.com/jobs"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current film releases, and it remains an independent private studio."

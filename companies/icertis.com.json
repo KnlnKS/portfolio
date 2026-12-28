@@ -6,5 +6,9 @@
   "investors": [
     "softbank-vision-fund"
   ],
+  "board": {
+    "ats": "oracle",
+    "board": "iaaviz.fa.ocs.oraclecloud.com/Jobs-at-Icertis"
+  },
   "searched": "2026-12-26"
 }

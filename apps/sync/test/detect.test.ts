@@ -182,6 +182,68 @@ describe("findBoards", () => {
     ]);
   });
 
+  it("reads the hosted pages of JazzHR, Jobvite, Breezy and Recruitee, not their own", () => {
+    expect(
+      boards(`
+        <a href="https://acme.applytojob.com/apply/BlyfTc8gcT/Analyst">Role</a>
+        <a href="https://app.applytojob.com/login">Sign in</a>
+        <a href="https://jobs.jobvite.com/careers/nlight/jobs?error=404">Careers</a>
+        <a href="https://jobs.jobvite.com/egnyte/job/oV43Afwm">Role</a>
+        <a href="https://jobs.jobvite.com/support/job-seeker-support">Help</a>
+        <a href="https://acme.breezy.hr/p/1-analyst">Role</a> <img src="https://attachments.breezy.hr/x.png"> <a href="https://app.breezy.hr/signin">Sign in</a>
+        <script src="https://acme.recruitee.com/api/offers/"></script> <script src="https://careers-analytics.recruitee.com/t.js"></script>
+      `)
+    ).toStrictEqual([
+      "breezy:acme",
+      "jazzhr:acme",
+      "jobvite:nlight",
+      "jobvite:egnyte",
+      "recruitee:acme",
+    ]);
+  });
+
+  it("reads the pages and feeds of the systems that serve a few dozen companies each, not their own sites", () => {
+    const id = "3ecffcba-6b5a-4a7e-b71b-bbb54a4527ab";
+    expect(
+      boards(`
+        <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=${id}&#038;ccId=9200_2&#038;lang=en_US">Jobs</a>
+        <a href="https://workforcenow.adp.com/jobs/apply/posting.html?cid=${id}">Jobs</a>
+        <a href="https://careers.kula.ai/acme/1-engineer">Role</a>
+        <a href="https://acme.freshteam.com/jobs">Jobs</a> <a href="https://www.freshteam.com/jobs">Freshteam</a>
+        <a href="https://app.trinethire.com/companies/1-acme/jobs/2-engineer">Role</a>
+        <a href="https://acme.inhire.app/vagas">Jobs</a> fetch("https://api.inhire.app/job-posts")
+        <a href="https://acme.keka.com/careers">Jobs</a> <script src="https://cdn.keka.com/app.js"></script>
+        <a href="https://www.careers-page.com/acme/job/7X73">Role</a>
+        <a href="https://acme.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Acme-Jobs/job/1">Role</a>
+        <iframe src="https://recruitingbypaycor.com/career/iframe.action?clientId=8a78"></iframe>
+        <a href="https://recruiting.paylocity.com/recruiting/jobs/All/${id}/Acme">Jobs</a>
+        <a href="https://acme.jobs.personio.com/job/1">Role</a>
+        <a href="https://acme.pinpointhq.com/postings/1">Role</a>
+        <a href="https://jobs.polymer.co/acme/1">Role</a>
+        <a href="https://recruiting2.ultipro.com/ACM1/JobBoard/${id}/?q=">Jobs</a>
+        <a href="https://acme.zohorecruit.in/jobs/People/1">Role</a> <a href="https://other.zohorecruit.com">Jobs</a>
+      `)
+    ).toStrictEqual([
+      `adp:${id}/9200_2`,
+      `adp:${id}/19000101_000001`,
+      "hosted:careers.kula.ai/acme",
+      "hosted:acme.freshteam.com/jobs",
+      "hosted:app.trinethire.com/companies/1-acme/jobs",
+      "inhire:acme",
+      "keka:acme",
+      "manatal:acme",
+      "oracle:acme.fa.us2.oraclecloud.com/Acme-Jobs",
+      "paycor:8a78",
+      `paylocity:${id}`,
+      "personio:acme",
+      "pinpoint:acme",
+      "polymer:acme",
+      `ukg:recruiting2.ultipro.com/acm1/jobboard/${id}`,
+      "zoho:acme.zohorecruit.in/jobs/People",
+      "zoho:other.zohorecruit.com/jobs/Careers",
+    ]);
+  });
+
   it("reads the board Gem's embed names, not the script that embeds it", () => {
     expect(
       boards(`
@@ -197,6 +259,7 @@ describe("findBoards", () => {
         https://boards.greenhouse.io/embed/job_app?token=1
         https://jobs.ashbyhq.com/api/non-user-graphql
         https://api.lever.co/v0/postings/
+        https://careers.breezy.hr/ https://static.eu.breezy.hr/app.js
       `)
     ).toStrictEqual([]);
   });
@@ -313,6 +376,18 @@ describe("hinted", () => {
 });
 
 describe("detect", () => {
+  it.effect.each([
+    ["/team#careers", "https://acme.com/team"],
+    ["/work?a=1&amp;tab=careers", "https://acme.com/work?a=1&tab=careers"],
+  ] as const)("follows a careers link written %s", ([href, page]) =>
+    Effect.gen(function* followed() {
+      const found = yield* detected(
+        site({ [HOME]: link(href), [page]: lever("acme") })
+      );
+      expect(found.boards).toStrictEqual(["lever:acme"]);
+    })
+  );
+
   it.effect("takes only its namesake from a page on somebody else's site", () =>
     Effect.gen(function* elsewhere() {
       const found = yield* detected(
@@ -391,7 +466,7 @@ describe("detect", () => {
       });
       expect(yield* naming("one", "two", "three", "four")).toStrictEqual({
         boards: [],
-        guessed: true,
+        guessed: false,
       });
       expect(
         yield* naming("one", "two", "three", "four", "acme")
@@ -417,7 +492,7 @@ describe("detect", () => {
   it.effect("guesses a board only when its owner is the company", () =>
     Effect.gen(function* guessed() {
       const found = { boards: ["ashby:acme"], guessed: true };
-      const nothing = { boards: [], guessed: true };
+      const nothing = { boards: [], guessed: false };
       expect(yield* ashby("https://careers.acme.com/")).toStrictEqual(found);
       expect(yield* ashby("https://notacme.com/")).toStrictEqual(nothing);
       expect(yield* ashby("https://acme.com.example.org/")).toStrictEqual(
@@ -431,7 +506,7 @@ describe("detect", () => {
     () =>
       Effect.gen(function* named() {
         const found = { boards: ["greenhouse:acme"], guessed: true };
-        const nothing = { boards: [], guessed: true };
+        const nothing = { boards: [], guessed: false };
         expect(yield* greenhouse({})).toStrictEqual(nothing);
         expect(
           yield* greenhouse({
@@ -526,7 +601,7 @@ describe("detect", () => {
           }
         )
       );
-      expect(found).toStrictEqual({ boards: [], guessed: true });
+      expect(found).toStrictEqual({ boards: [], guessed: false });
     })
   );
 
@@ -583,7 +658,7 @@ describe("detect", () => {
           [HOME]: link("/careers"),
         })
       );
-      expect(found).toStrictEqual({ boards: [], guessed: true });
+      expect(found).toStrictEqual({ boards: [], guessed: false });
     })
   );
 
@@ -607,6 +682,56 @@ describe("detect", () => {
           "https://apply.workable.com/j/1A",
           "https://boards.greenhouse.io/embed/job_app?token=3",
         ]);
+      })
+  );
+
+  it.effect(
+    "takes the three of the company's own pages that list the most jobs, only when no other board is found or guessed",
+    () =>
+      Effect.gen(function* listing() {
+        const roles = (...slugs: readonly string[]) =>
+          slugs.map((slug) => link(`/careers/${slug}`)).join("");
+        const pages = {
+          [HOME]: `${link("/careers")}${link("/jobs")}${link("https://elsewhere.com/jobs")}${roles("cook")}`,
+          [CAREERS]: `${roles("pilot", "welder")}${script("jobs")}`,
+          "https://acme.com/careers/pilot": roles("welder"),
+          "https://acme.com/careers/welder": roles("pilot"),
+          "https://acme.com/js/jobs.js": roles("a", "b", "c"),
+          "https://acme.com/jobs": roles("pilot", "welder"),
+          "https://elsewhere.com/jobs": roles("a", "b", "c"),
+        };
+        const lands = { "https://acme.com/jobs": CAREERS };
+        expect(yield* detected(site(pages, lands))).toStrictEqual({
+          boards: [
+            `careers:${CAREERS}`,
+            `careers:${HOME}`,
+            "careers:https://acme.com/careers/pilot",
+          ],
+          guessed: false,
+        });
+        expect(
+          yield* detected(
+            site(
+              {
+                ...pages,
+                [HOME]: `${pages[HOME]}<a href="https://www.ycombinator.com/companies/acme/jobs">Jobs</a>`,
+              },
+              lands
+            )
+          )
+        ).toMatchObject({
+          boards: [
+            "yc:acme",
+            `careers:${CAREERS}`,
+            `careers:${HOME}`,
+            expect.any(String),
+          ],
+        });
+        expect(
+          yield* detected(
+            site({ ...pages, [CAREERS]: roles("pilot") + lever("acme") })
+          )
+        ).toStrictEqual({ boards: ["lever:acme"], guessed: false });
       })
   );
 });

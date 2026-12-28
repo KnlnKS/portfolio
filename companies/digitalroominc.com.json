@@ -5,7 +5,11 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-14",
+  "board": {
+    "ats": "adp",
+    "board": "61e4df83-941d-4033-a3d3-25c41f88aeaf/19000101_000001"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current marketing-product pages, and no sale or shutdown is reported."

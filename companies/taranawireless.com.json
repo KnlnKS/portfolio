@@ -5,6 +5,10 @@
   "investors": [
     "khosla-ventures"
   ],
+  "board": {
+    "ats": "jazzhr",
+    "board": "taranawireless"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

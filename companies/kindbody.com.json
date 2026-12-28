@@ -5,7 +5,11 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-23",
+  "board": {
+    "ats": "adp",
+    "board": "4b9cd2ac-91a0-403a-8081-1c5a825120fc/19000101_000001"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live (blocks automated access), and no sale or shutdown was found."

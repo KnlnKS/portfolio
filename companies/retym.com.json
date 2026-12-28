@@ -6,5 +6,12 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "board": {
+      "ats": "comeet",
+      "board": "retym/c6.003"
+    },
+    "why": "Its careers page draws its jobs with Comeet's plugin, which gives the company's id but not the name its hosted page needs."
+  }
 }

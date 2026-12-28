@@ -13,9 +13,11 @@
   },
   "searched": "2026-12-08",
   "override": {
+    "name": "RigUp",
+    "description": "RigUp sells source-to-pay software and services to energy companies.",
     "aliases": [
       "workrise.com"
     ],
-    "why": "workrise.com forwards here: RigUp renamed Workrise 2021."
+    "why": "workrise.com forwards here: RigUp called itself Workrise from 2021, and its site is RigUp again. Its site on 2026-12-26 describes software for energy companies; Founders Fund's description is of Workrise."
   }
 }

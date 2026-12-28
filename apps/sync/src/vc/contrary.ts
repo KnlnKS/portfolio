@@ -43,13 +43,17 @@ const listed = Effect.gen(function* listed() {
       }).toString()}`,
       Portcos
     );
-  const pages = yield* paged(search, (first) => first.total_pages);
-  return pages.flatMap(({ results }) =>
-    results.map(({ data: { description, name, site } }): PortfolioCompany => ({
-      description,
-      name,
-      website: site?.url,
-    }))
+  return yield* paged(
+    search,
+    (first) => first.total_pages,
+    ({ results }) =>
+      results.map(
+        ({ data: { description, name, site } }): PortfolioCompany => ({
+          description,
+          name,
+          website: site?.url,
+        })
+      )
   );
 });
 

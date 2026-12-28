@@ -7,5 +7,9 @@
     "general-catalyst",
     "atomico"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "careers",
+    "board": "https://jobs.channelengine.com/"
+  },
+  "searched": "2026-12-26"
 }

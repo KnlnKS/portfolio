@@ -10,5 +10,9 @@
     "board": "artafinance"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "description": "Arta runs a wealth management platform for individuals and financial institutions.",
+    "why": "Its site on 2026-12-26 says so; no investor describes it."
+  }
 }

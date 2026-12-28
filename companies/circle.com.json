@@ -8,5 +8,9 @@
     "general-catalyst",
     "accel"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "workday",
+    "board": "circle.wd1.myworkdayjobs.com/Circle"
+  },
+  "searched": "2026-12-26"
 }

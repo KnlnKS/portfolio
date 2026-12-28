@@ -9,5 +9,9 @@
     "ats": "bamboohr",
     "board": "mi9retail"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "acquired",
+    "why": "Elevate Software bought Mi9 Retail in January 2024."
+  }
 }

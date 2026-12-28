@@ -10,5 +10,9 @@
     "ats": "greenhouse",
     "board": "omenai"
   },
-  "searched": "2026-12-14"
+  "searched": "2026-12-14",
+  "override": {
+    "description": "Omen monitors the coolant of liquid-cooled data centers in real time.",
+    "why": "Its site on 2026-12-26 says so; CRV's description names no product."
+  }
 }

@@ -14,6 +14,22 @@ describe("formatSalary", () => {
     [90, 120, "SEK", "SEK 90–120k"],
     [0, 0, "USD", ""],
   ])("%d–%d thousand %s → %s", (min, max, currency, shown) => {
-    expect(formatSalary(min, max, currency)).toBe(shown);
+    expect(formatSalary(min, max, { currency, kind: "yearly" })).toBe(shown);
+  });
+
+  it("marks pay that takes meeting a target", () => {
+    expect(formatSalary(200, 250, { currency: "USD", kind: "onTarget" })).toBe(
+      "$200–250k OTE"
+    );
+  });
+
+  it.each([
+    [2238, 2542, "$22.38–25.42/hr"],
+    [2000, 2550, "$20–25.50/hr"],
+    [6000, 6000, "$60/hr"],
+  ] as const)("%d–%d cents an hour → %s", (min, max, shown) => {
+    const rate = { currency: "USD", kind: "hourly" } as const;
+    expect(formatSalary(min, max, rate)).toBe(shown);
+    expect(formatSalary(min, max, { ...rate, kind: "casual" })).toBe(shown);
   });
 });

@@ -5,6 +5,10 @@
   "investors": [
     "gv"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://www.mothergames.com/careers"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

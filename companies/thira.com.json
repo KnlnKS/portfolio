@@ -6,5 +6,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-17"
+  "board": {
+    "ats": "rippling",
+    "board": "thira-inc"
+  },
+  "searched": "2026-12-26"
 }

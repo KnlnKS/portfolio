@@ -15,9 +15,10 @@
   "override": {
     "name": "DOOR",
     "status": "private",
+    "description": "DOOR makes smart access, automation and building management products for multifamily housing.",
     "aliases": [
       "latch.com"
     ],
-    "why": "Renamed Latch to DOOR; latch.com forwards to door.com. Latch, now DOOR, was delisted from Nasdaq in 2023 and is quoted only over the counter."
+    "why": "Renamed Latch to DOOR; latch.com forwards to door.com. Latch, now DOOR, was delisted from Nasdaq in 2023 and is quoted only over the counter. Its site on 2026-12-26 says so; Lux Capital's description is of Latch, its former name."
   }
 }

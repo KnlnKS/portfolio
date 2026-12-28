@@ -6,5 +6,9 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "paylocity",
+    "board": "9aab8e15-58f0-4e7a-8f7e-5501079e604a"
+  },
+  "searched": "2026-12-26"
 }

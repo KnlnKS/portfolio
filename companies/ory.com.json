@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "personio",
+    "board": "ory"
+  },
   "searched": "2026-12-27"
 }

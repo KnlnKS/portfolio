@@ -5,7 +5,11 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "lever",
+    "board": "ButterPayments"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with products and a January 2026 press release, and no sale is mentioned."

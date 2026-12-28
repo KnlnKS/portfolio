@@ -23,8 +23,9 @@ const companies = (filter = "") =>
   paged(
     (page) =>
       fetchJson(`${API}/get-companies?page=${page + 1}&sort=az${filter}`, List),
-    (first) => first.max / PAGE
-  ).pipe(Effect.map((lists) => lists.flatMap(({ rows }) => rows)));
+    ({ max }) => max / PAGE,
+    ({ rows }) => rows
+  );
 
 const SIGN_OFF = /\s*For more information.*$/u;
 

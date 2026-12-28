@@ -6,7 +6,11 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.pw.live/pwskills/jobs"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "public",
     "why": "Physics Wallah listed on the Indian stock exchanges after its IPO in November 2025."

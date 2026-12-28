@@ -7,7 +7,11 @@
     "accel",
     "norwest"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "keka",
+    "board": "mensa"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "aliases": [

@@ -5,8 +5,9 @@ import { constTrue } from "effect/Function";
 import { fetchPage, isMissing } from "../http.ts";
 import { companyDomain, isWithin, squash } from "../url.ts";
 import type { ListedStatus } from "../vc/connector.ts";
-import type { BoardRef } from "./connector.ts";
-import { connectors } from "./registry.ts";
+import { careersListings } from "./careers.ts";
+import type { BoardRef, Page } from "./connector.ts";
+import { connectors, isBackup } from "./registry.ts";
 
 interface Prospect {
   readonly domain: string;
@@ -14,18 +15,40 @@ interface Prospect {
   readonly status?: ListedStatus | null;
 }
 
-interface Page {
-  readonly html: string;
+interface Loaded extends Page {
   readonly own: boolean;
-  readonly url: string;
 }
 
-type Read = readonly (readonly Page[])[];
+type Read = readonly (readonly Loaded[])[];
 
-const NOT_BOARDS = new Set(["api", "embed", "jobs", "v0", "v1"]);
+const NOT_BOARDS = new Set([
+  "__assets__",
+  "_next",
+  "api",
+  "app",
+  "assets",
+  "attachments",
+  "careers",
+  "careers-analytics",
+  "cdn",
+  "developers",
+  "embed",
+  "files",
+  "help",
+  "job-boards",
+  "jobs",
+  "oneclick-ui",
+  "sr-jobs",
+  "support",
+  "ui",
+  "v0",
+  "v1",
+  "www",
+]);
 const CAREERS =
   /career|jobs?\b|join[-_ ]?(?:us|the|our)|work[-_ ]?(?:with|at|for)[-_ ]?us|hiring|open[-_ ]?(?:roles|positions)|positions|vacanc/iu;
-const ANCHOR = /<a\b[^>]*?href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/giu;
+const ANCHOR =
+  /<a\b[^>]*?href=["']([^"'#]+)(?:#[^"']*)?["'][^>]*>([\s\S]*?)<\/a>/giu;
 const HOPS = [3, 2];
 const UNNAMED_AT_MOST = 3;
 const LEADS_AT_MOST = 3;
@@ -101,7 +124,7 @@ const careerLinks = ({ html, url: base }: Page) => {
 
   return [...anchors.map(({ href }) => href), "/careers", "/jobs"].flatMap(
     (href) => {
-      const url = URL.parse(href, base);
+      const url = URL.parse(unescape(href), base);
       return url?.protocol.startsWith("http") ? [url.href] : [];
     }
   );
@@ -115,7 +138,7 @@ const load = (
     urls,
     (asked) =>
       fetchPage(asked).pipe(
-        Effect.map(({ html, url }): Page => ({
+        Effect.map(({ html, url }): Loaded => ({
           html,
           own: own(asked, url),
           url,
@@ -129,9 +152,9 @@ const load = (
 const text = (pages: readonly Page[]) =>
   pages.map(({ html, url }) => `${url}\n${html}`).join("\n");
 
-const isOwn = ({ own }: Page) => own;
+const isOwn = ({ own }: Loaded) => own;
 
-const boardsOn = (prospect: Prospect, pages: readonly Page[]) =>
+const boardsOn = (prospect: Prospect, pages: readonly Loaded[]) =>
   candidates(prospect, text(pages.filter(isOwn)), text(pages));
 
 const leadsIn = ({ html }: Page) => {
@@ -195,7 +218,8 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
       constTrue
     );
 
-  const read: Page[][] = [];
+  const read: Loaded[][] = [];
+  const backups: BoardRef[] = [];
   for (const stage of [() => Effect.succeed(home), ...HOPS.map(hop), scripts]) {
     const pages = yield* stage(read);
     read.push(pages);
@@ -204,11 +228,16 @@ const scan = Effect.fn("detect.scan")(function* scan(prospect: Prospect) {
       ...pages,
       ...(yield* load(leads.slice(0, LEADS_AT_MOST), constTrue)),
     ]);
-    if (found.length > 0) {
-      return { found, sites };
+    if (found.some((ref) => !isBackup(ref))) {
+      return { backups, found, sites };
     }
+    backups.push(...found);
   }
-  return { found: [], sites };
+  const allButScripts = read.slice(0, -1).flat();
+  const listings = careersListings(
+    allButScripts.filter(({ url }) => ours(url))
+  );
+  return { backups: [...backups, ...listings], found: [], sites };
 });
 
 export const names = (said: string, site: string) =>
@@ -249,8 +278,12 @@ export const hinted = (prospect: Prospect, hints: readonly string[]) =>
   candidates(prospect, hints.join("\n"));
 
 export const detect = Effect.fn("detect")(function* detect(prospect: Prospect) {
-  const { found, sites } = yield* scan(prospect);
-  return found.length > 0
-    ? { boards: found, guessed: false }
-    : { boards: yield* guess(prospect, sites), guessed: true };
+  const { backups, found, sites } = yield* scan(prospect);
+  if (found.length > 0) {
+    return { boards: found, guessed: false };
+  }
+  const guesses = yield* guess(prospect, sites);
+  return guesses.length > 0
+    ? { boards: guesses, guessed: true }
+    : { boards: backups, guessed: false };
 });

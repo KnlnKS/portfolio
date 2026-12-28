@@ -1,8 +1,10 @@
+import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Array as Arr, Effect, Schema } from "effect";
 
-import { fetchJson, maybe } from "../http.ts";
-import { BOARD_SLUG, linked, locatedAt } from "./connector.ts";
+import { fetchJson, fetchPage, fetchText, maybe } from "../http.ts";
+import { BOARD_SLUG, incremental, linked, locatedAt } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { statedPay } from "./stated-pay.ts";
 
 const NOT_ACCOUNTS = new Set(["apply", "www", "jobs", "resources"]);
 
@@ -22,7 +24,6 @@ const Job = Schema.Struct({
   published_on: maybe(Schema.String),
   shortcode: Schema.String,
   state: maybe(Schema.String),
-  telecommuting: maybe(Schema.Boolean),
   title: Schema.String,
   url: Schema.String,
 });
@@ -43,6 +44,17 @@ const accountsIn = linked(
   String.raw`\bwhr_embed\(\s*(\d+)`
 );
 
+const NUMBERED = /^\d+$/u;
+const WORKPLACE = /^\*\*Workplace:\*\* (.+)$/mu;
+const SALARY = /^\*\*Salary:\*\* (.+)$/mu;
+
+const slugOf = (board: string, jobs: readonly (typeof Job.Type)[]) => {
+  const [job] = jobs;
+  return job && NUMBERED.test(board)
+    ? Effect.map(fetchPage(job.url), ({ url }) => accountsIn(url)[0] ?? board)
+    : Effect.succeed(board);
+};
+
 export const workable: AtsConnector = {
   ats: "workable",
   find: (html) => accountsIn(html).filter((board) => !NOT_ACCOUNTS.has(board)),
@@ -51,25 +63,32 @@ export const workable: AtsConnector = {
       html.matchAll(/apply\.workable\.com\/j\/([\dA-F]+)\b/giu),
       ([, job]) => `https://apply.workable.com/j/${job}`
     ),
-  postings: (board) =>
-    fetchJson(
-      `https://apply.workable.com/api/v1/widget/accounts/${board}?details=true`,
-      Account
-    ).pipe(
-      Effect.map(({ jobs }) =>
-        Object.values(Arr.groupBy(jobs, ({ shortcode }) => shortcode)).map(
-          ([job, ...repeats]) => ({
-            department: job.department ?? "",
-            description: job.description ?? "",
-            id: job.shortcode,
-            locations: [job, ...repeats].flatMap(placesOf),
-            pay: [],
-            postedAt: job.published_on,
-            title: job.title,
-            url: job.url,
-            workplace: job.telecommuting === true ? ("remote" as const) : null,
-          })
-        )
-      )
-    ),
+  postings: incremental(
+    "workable",
+    Effect.fnUntraced(function* list(board: string) {
+      const { jobs } = yield* fetchJson(
+        `https://apply.workable.com/api/v1/widget/accounts/${board}?details=true`,
+        Account
+      );
+      const slug = yield* slugOf(board, jobs);
+      return Object.values(Arr.groupBy(jobs, ({ shortcode }) => shortcode)).map(
+        ([job, ...repeats]) => ({
+          department: job.department ?? "",
+          description: job.description ?? "",
+          id: job.shortcode,
+          locations: [job, ...repeats].flatMap(placesOf),
+          page: `https://apply.workable.com/${slug}/jobs/view/${job.shortcode}.md`,
+          postedAt: job.published_on,
+          title: job.title,
+          url: job.url,
+        })
+      );
+    }),
+    (_board, { page, ...posting }) =>
+      Effect.map(fetchText(page), (text) => ({
+        ...posting,
+        pay: statedPay(SALARY.exec(text)?.[1] ?? ""),
+        workplace: classifyWorkplace(WORKPLACE.exec(text)?.[1] ?? ""),
+      }))
+  ),
 };

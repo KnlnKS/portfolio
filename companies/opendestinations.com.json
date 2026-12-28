@@ -5,6 +5,10 @@
   "investors": [
     "insight-partners"
   ],
+  "board": {
+    "ats": "keka",
+    "board": "opendestinations"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

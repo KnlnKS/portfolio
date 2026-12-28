@@ -6,5 +6,9 @@
   "investors": [
     "norwest"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://www.citcon.com/company/careers"
+  },
   "searched": "2026-12-27"
 }

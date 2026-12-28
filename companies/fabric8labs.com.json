@@ -7,5 +7,9 @@
     "nea",
     "intel-capital"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.fabric8labs.com/careers/"
+  },
+  "searched": "2026-12-26"
 }

@@ -4,10 +4,7 @@
   "status": "public",
   "description": "Bringing portable computing to the world",
   "describedBy": "kleiner-perkins",
-  "investors": [
-    "kleiner-perkins",
-    "nea"
-  ],
+  "investors": [],
   "board": {
     "ats": "workday",
     "board": "hpe.wd5.myworkdayjobs.com/Jobsathpe"
@@ -16,6 +13,10 @@
   "override": {
     "name": "Hewlett Packard Enterprise",
     "description": "Hewlett Packard Enterprise sells servers, storage, networking and hybrid cloud services to businesses.",
-    "why": "Compaq merged into HP in May 2002, and the domain and its jobs belong to Hewlett Packard Enterprise, listed on the NYSE as HPE."
+    "notBackedBy": [
+      "kleiner-perkins",
+      "nea"
+    ],
+    "why": "Compaq merged into HP in May 2002, and the domain and its jobs belong to Hewlett Packard Enterprise, listed on the NYSE as HPE. Kleiner Perkins lists Compaq at this site and NEA lists Silicon Graphics, both bought long after; neither backed HPE."
   }
 }

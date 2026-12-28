@@ -52,7 +52,9 @@ const Override = Schema.Struct({
   description: Schema.optional(Schema.String),
   board: Schema.optional(Schema.NullOr(BoardRef)),
   aliases: Schema.optional(Schema.Array(Schema.String)),
+  notBackedBy: Schema.optional(Schema.Array(Schema.String)),
   departments: Schema.optional(Schema.Array(Schema.String)),
+  place: Schema.optional(Schema.String),
   why: Schema.String,
 });
 
@@ -109,6 +111,14 @@ export const aliasesIn = (records: ReadonlyMap<string, CompanyRecord>) =>
     )
   );
 
+export const notBackedByIn = (records: ReadonlyMap<string, CompanyRecord>) =>
+  new Map(
+    [...records].map(([domain, { override }]) => [
+      domain,
+      override?.notBackedBy ?? [],
+    ])
+  );
+
 export const addressed = (records: ReadonlyMap<string, CompanyRecord>) =>
   withSlugs(
     [...records]
@@ -138,6 +148,7 @@ export const effective = ({ override, ...record }: CompanyRecord) => {
       );
     },
     part: kept.join("\n"),
+    place: override?.place ?? null,
   };
   const board = override?.board;
   return board === undefined ? company : { ...company, board, guessed: false };

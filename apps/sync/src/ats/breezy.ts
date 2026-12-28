@@ -2,10 +2,9 @@ import type { Workplace } from "@portfolio/core/domain";
 import { Array as Arr, Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
-import { matches, placeName, statedPay, unaddressed } from "./connector.ts";
+import { companiesAt, placeName, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
-
-const NOT_COMPANIES = new Set(["api", "app", "assets", "attachments", "www"]);
+import { statedPay } from "./stated-pay.ts";
 
 const Named = Schema.Struct({ name: maybe(Schema.String) });
 
@@ -49,10 +48,8 @@ const workplaceOf = (spot: Spot | undefined): Workplace | null => {
 
 export const breezy: AtsConnector = {
   ats: "breezy",
-  find: (html) =>
-    matches(html, /(?<![\w.-])([a-z0-9][\w-]*)\.breezy\.hr\b/giu).filter(
-      (board) => !NOT_COMPANIES.has(board)
-    ),
+  keepsLast: true,
+  find: companiesAt(String.raw`breezy\.hr`),
   postings: (board) =>
     fetchJsonCached(
       `https://${board}.breezy.hr/json?verbose=true`,

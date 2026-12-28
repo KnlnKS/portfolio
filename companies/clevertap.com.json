@@ -7,5 +7,9 @@
     "accel",
     "tiger-global"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/clevertap"
+  },
+  "searched": "2026-12-26"
 }

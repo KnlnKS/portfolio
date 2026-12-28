@@ -36,6 +36,8 @@ const geography: Geography = {
     ["San Mateo", "San Mateo", "", "US", "CA", 105_000],
     ["San Mateo", "San Mateo", "", "PH", "40", 270_000],
     ["Tokyo", "Tokyo", "", "JP", "40", 8_300_000],
+    ["Kochi", "Kochi", "Cochin", "IN", "13", 634_000],
+    ["Kochi", "Kochi", "", "JP", "20", 332_000],
     ["Hachioji", "Hachioji", "", "JP", "40", 580_000],
     ["Boston", "Boston", "", "US", "MA", 650_000],
     ["Boston", "Boston", "", "US", "NY", 8000],
@@ -55,6 +57,7 @@ const geography: Geography = {
     ["Perth", "Perth", "", "AU", "08", 2_100_000],
     ["Perm", "Perm", "", "RU", "", 1_000_000],
     ["Center", "Center", "", "US", "TX", 5000],
+    ["Continental", "Continental", "", "US", "OH", 1100],
   ],
   countries: [
     ["US", "USA", "United States", 331_000_000, "NA", "USD"],
@@ -97,22 +100,27 @@ const geography: Geography = {
     ["US.CT", "Connecticut", "Connecticut"],
     ["US.IA", "Iowa", "Iowa"],
     ["US.NH", "New Hampshire", "New Hampshire"],
+    ["US.OH", "Ohio", "Ohio"],
     ["US.WA", "Washington", "Washington"],
     ["US.VA", "Virginia", "Virginia"],
     ["GB.ENG", "England", "England"],
     ["CA.08", "Ontario", "Ontario"],
     ["CA.01", "Alberta", "Alberta"],
     ["CA.02", "British Columbia", "British Columbia"],
+    ["CA.05", "Newfoundland and Labrador", "Newfoundland and Labrador"],
     ["IN.19", "Karnataka", "Karnataka"],
     ["DE.16", "State of Berlin", "State of Berlin"],
     ["DE.02", "Bavaria", "Bavaria"],
     ["JP.40", "Tokyo", "Tokyo"],
+    ["JP.20", "Kochi", "Kochi"],
+    ["IN.13", "Kerala", "Kerala"],
     ["PH.40", "Calabarzon", "Calabarzon"],
     ["NL.07", "North Holland", "North Holland"],
     ["AU.05", "South Australia", "South Australia"],
     ["AU.08", "Western Australia", "Western Australia"],
     ["BF.03", "Centre", "Centre"],
     ["CR.08", "San José", "San Jose"],
+    ["PH.NCR", "National Capital Region", "National Capital Region"],
     ["SS.06", "Lakes", "Lakes"],
   ],
 };
@@ -121,13 +129,9 @@ const bare = (names: readonly string[]) =>
   names.map((name) => unaddressed(name));
 
 const seen = (...everywhere: readonly (readonly string[])[]) => {
-  const onBoard = locator(geography)(everywhere.map(bare));
+  const onBoardWith = locator(geography)(everywhere.flatMap(bare));
   return (...postings: readonly (readonly Location[])[]) =>
-    onBoard(postings).at(-1) ?? {
-      countrywide: false,
-      currencies: [],
-      places: [],
-    };
+    onBoardWith(postings.flat())(postings.at(-1) ?? []);
 };
 
 const onBoard = seen();
@@ -325,14 +329,89 @@ describe("locator", () => {
   });
 
   it("reads the regions companies hire across as the four the site groups places in", () => {
-    expect(labels("EMEA", "Remote, AMER", "NAMER", "LATAM")).toStrictEqual([
-      "Europe",
-      "Americas",
-    ]);
+    expect(labels("EMEA", "LATAM")).toStrictEqual(["Europe", "Americas"]);
     expect(labels("Asia Pacific", "Middle East")).toStrictEqual([
       "Asia-Pacific",
       "Middle East & Africa",
     ]);
+  });
+
+  it("reads North America as the United States and Canada, unless a country beside it says which", () => {
+    for (const name of ["Remote, AMER", "NAMER", "North America (Remote)"]) {
+      expect(labels(name)).toStrictEqual(["United States", "Canada"]);
+    }
+    expect(labels("Remote, Any, United States, AMER")).toStrictEqual([
+      "United States",
+    ]);
+    expect(labels("South America, North America")).toStrictEqual([
+      "United States",
+      "Canada",
+    ]);
+  });
+
+  it.each([
+    ["MA-Boston", ["Boston, MA"]],
+    ["CA, Norwalk", ["Norwalk, CA"]],
+    ["VA-Perth", ["Perth, VA"]],
+    ["DE - Berlin", ["Berlin, Germany"]],
+    ["CA-Toronto", ["Toronto, Canada"]],
+    ["CA - Toronto, Vancouver", ["Toronto, Canada", "Vancouver, Canada"]],
+  ])("reads a code written before its town: %s", (name, places) => {
+    expect(labels(name)).toStrictEqual(places);
+  });
+
+  it("reads a code that is a state's and a country's as the state when the town is in both", () => {
+    expect(labels("Ontario, CA")).toStrictEqual(["Ontario, CA"]);
+    expect(labels("London, CA")).toStrictEqual(["London, Canada"]);
+  });
+
+  it("reads a country's code inside a longer name, or after another place, as no country", () => {
+    expect(labels("LS Tower")).toStrictEqual([]);
+    expect(labels("LS - Remote")).toStrictEqual(["Lesotho"]);
+    expect(labels("Office - Bangalore IT/BF Park")).toStrictEqual([
+      "Bengaluru, India",
+    ]);
+    expect(labels("Amsterdam, SS")).toStrictEqual(["Amsterdam, Netherlands"]);
+    expect(labels("Amsterdam, UK")).toStrictEqual([
+      "Amsterdam, Netherlands",
+      "United Kingdom",
+    ]);
+  });
+
+  it("takes no second place from part of a longer name", () => {
+    expect(labels("India - Bangalore (Perth Commerzone)")).toStrictEqual([
+      "Bengaluru, India",
+    ]);
+    expect(labels("B16 - Lakes Perth Boston, MA")).toStrictEqual([
+      "Boston, MA",
+    ]);
+    expect(labels("Toronto Canada, Perth, Boston MA")).toStrictEqual([
+      "Toronto, Canada",
+      "Perth, Australia",
+      "Boston, MA",
+    ]);
+  });
+
+  it("reads no place in what a location leaves out, nor in Eastern Standard Time", () => {
+    expect(labels("United States (Excluding LA, CO)")).toStrictEqual([
+      "United States",
+    ]);
+    expect(labels("Remote - EST")).toStrictEqual([]);
+  });
+
+  it("reads a code run on to the word remote", () => {
+    expect(labels("REMOTENY", "REMOTEDEU")).toStrictEqual([
+      "New York",
+      "Germany",
+    ]);
+  });
+
+  it("reads Manila's region by the names boards give it", () => {
+    for (const name of ["NCR - WGC", "Metro Manila"]) {
+      expect(labels(name)).toStrictEqual([
+        "National Capital Region, Philippines",
+      ]);
+    }
   });
 
   it("keeps the most specific of a job's places, once each", () => {
@@ -545,8 +624,15 @@ describe("locator", () => {
       "Bengaluru, India",
     ]);
     expect(inCountry("Boston Tower", "IN")).toStrictEqual(["India"]);
+    expect(inCountry("El Salvador", "MX")).toStrictEqual(["Mexico"]);
+    expect(
+      lastOf(onBoard([{ address: "London", country: "CA", name: "HQ" }]))
+    ).toStrictEqual(["London, Canada"]);
     expect(inCountry("Toronto, TX", "US")).toStrictEqual(["Toronto, TX"]);
     expect(inCountry("Europe", "DE")).toStrictEqual(["Europe"]);
+    expect(inCountry("Berlin, DE", "DE")).toStrictEqual(["Berlin, Germany"]);
+    expect(inCountry("Toronto, CA", "CA")).toStrictEqual(["Toronto, Canada"]);
+    expect(inCountry("Rome, Italy", "GB")).toStrictEqual(["Rome, Italy"]);
     expect(
       onBoard([{ address: "", country: "IN", name: "India, Boston" }])
         .countrywide
@@ -559,6 +645,7 @@ describe("locator", () => {
     ]);
     expect(labels("Perth, WA, Australia")).toStrictEqual(["Perth, Australia"]);
     expect(labels("Berlin, MA, Germany")).toStrictEqual(["Berlin, Germany"]);
+    expect(labels("Berlin, LA, Germany")).toStrictEqual(["Berlin, Germany"]);
     expect(labels("Berlin, Boston, Germany")).toStrictEqual([
       "Berlin, Germany",
       "Boston, MA",
@@ -575,11 +662,22 @@ describe("locator", () => {
     expect(labels("USA, NY")).toStrictEqual(["New York"]);
   });
 
+  it("reads a code two countries use as the country's before the Canadian province's", () => {
+    expect(labels("Amsterdam, NL")).toStrictEqual(["Amsterdam, Netherlands"]);
+    expect(labels("NL")).toStrictEqual(["Netherlands"]);
+    expect(labels("Remote, AB")).toStrictEqual(["Alberta, Canada"]);
+  });
+
   it("reads the codes of Australia's states where Australia is named, and only there", () => {
     expect(labels("AU - Prescribers - SA")).toStrictEqual([
       "South Australia, Australia",
     ]);
     expect(labels("Remote, WA")).toStrictEqual(["Washington"]);
+  });
+
+  it("reads Kochi as India's, not as the smaller city a Japanese prefecture is named after, unless Japan is named", () => {
+    expect(labels("Kochi")).toStrictEqual(["Kochi, India"]);
+    expect(labels("Kochi, Japan")).toStrictEqual(["Kochi, Japan"]);
   });
 
   it("reads San Jose as California's unless Costa Rica is named", () => {
@@ -595,6 +693,9 @@ describe("locator", () => {
       "United States",
     ]);
     expect(labels("PERM - N/A", "Midwest / Great Lakes")).toStrictEqual([]);
+    expect(labels("Anywhere in the Continental US")).toStrictEqual([
+      "United States",
+    ]);
   });
 
   it("takes no second city from one name outside its address's country, though other countries it lists", () => {
@@ -622,6 +723,12 @@ describe("locator", () => {
         "NZ: Auckland (96 Bay Rd)"
       )
     ).toStrictEqual(["Manchester, UK"]);
+    expect(
+      labels("Toronto - Boston Dr", "1 Oregon Plaza, Austin, TX")
+    ).toStrictEqual(["Toronto, Canada", "Austin, TX"]);
+    expect(
+      labels("Toronto - 45 Church Street", "Toronto 624 Perth Ave")
+    ).toStrictEqual(["Toronto, Canada"]);
   });
 
   it("drops what names no place", () => {

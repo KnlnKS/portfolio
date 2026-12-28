@@ -8,6 +8,7 @@
   "searched": "2026-12-22",
   "override": {
     "fallback": "private",
-    "why": "Its site is live, offering applicant tracking and job board software, with no sale reported."
+    "board": null,
+    "why": "Its site is live, offering applicant tracking and job board software, with no sale reported. Its site shows a customer's Polymer board (motive) as an example; the board polymer does not exist."
   }
 }

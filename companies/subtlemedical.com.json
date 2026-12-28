@@ -6,5 +6,9 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "careers",
+    "board": "https://subtlemedical.com/careers"
+  },
+  "searched": "2026-12-26"
 }

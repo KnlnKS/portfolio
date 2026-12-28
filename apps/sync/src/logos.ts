@@ -8,7 +8,6 @@ import { remembered } from "./store.ts";
 
 export const LOGO_SIZE = 64;
 const ICONS_AT_ONCE = 16;
-const REREAD_AFTER_DAYS = 30;
 
 const ascii = (bytes: Uint8Array, from: number) =>
   String.fromCodePoint(...bytes.subarray(from, from + 4));
@@ -78,7 +77,7 @@ export const logosOf = Effect.fn("logosOf")(function* logosOf(
     domains.filter((domain) => !byHand.has(domain)),
     Webp,
     fromGoogle,
-    { concurrency: ICONS_AT_ONCE, keepFor: REREAD_AFTER_DAYS }
+    ICONS_AT_ONCE
   );
   return new Map(
     domains.flatMap((domain) => {

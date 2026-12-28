@@ -5,7 +5,11 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "workday",
+    "board": "qtsdatacenters.wd5.myworkdayjobs.com/qts"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "aliases": [

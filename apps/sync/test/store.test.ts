@@ -61,7 +61,7 @@ const answerTo = (key: string) => (key.startsWith("ok") ? `${key}.com` : null);
 
 describe("remembered", () => {
   it.effect.prop(
-    "looks a key up until it gets an answer, then never again",
+    "looks a key up until it gets an answer, then not again that day",
     { batches: Schema.Array(Schema.Array(Key)) },
     Effect.fnUntraced(function* lookups({ batches }) {
       const store = memory();
@@ -95,42 +95,36 @@ describe("remembered", () => {
   );
 
   it.effect(
-    "looks up again, oldest first, a share of the answers older than it keeps them",
+    "looks up again, oldest first, a thirtieth of the answers that are a month old",
     Effect.fnUntraced(function* expiring() {
       const store = memory();
-      const keys = ["a", "b", "c", "d", "e", "f"];
+      const keys = Array.from({ length: 60 }, (_, at) => `k${at + 10}`);
       let refuse = false;
       const runOn = Effect.fnUntraced(function* runOn(day: number) {
         yield* TestClock.setTime(day * DAY_MILLIS);
         const asked: string[] = [];
-        const known = yield* remembered(
-          "pages",
-          keys,
-          Schema.String,
-          (key) =>
-            Effect.suspend(() => {
-              asked.push(key);
-              return refuse
-                ? Effect.fail(
-                    new SourceError({ cause: "down", status: 503, url: key })
-                  )
-                : Effect.succeed(`${key}@${day}`);
-            }),
-          { keepFor: 3 }
+        const known = yield* remembered("pages", keys, Schema.String, (key) =>
+          Effect.suspend(() => {
+            asked.push(key);
+            return refuse
+              ? Effect.fail(
+                  new SourceError({ cause: "down", status: 503, url: key })
+                )
+              : Effect.succeed(`${key}@${day}`);
+          })
         ).pipe(Effect.provide(store.layer));
         return { asked, known: Object.fromEntries(known) };
       });
 
       expect((yield* runOn(0)).asked).toStrictEqual(keys);
-      expect((yield* runOn(2)).asked).toStrictEqual([]);
-      expect((yield* runOn(3)).asked).toStrictEqual(["a", "b"]);
-      expect((yield* runOn(4)).asked).toStrictEqual(["c", "d"]);
+      expect((yield* runOn(29)).asked).toStrictEqual([]);
+      expect((yield* runOn(30)).asked).toStrictEqual(["k10", "k11"]);
       refuse = true;
-      const refused = yield* runOn(5);
-      expect(refused.asked).toStrictEqual(["e", "f"]);
-      expect(refused.known).toMatchObject({ a: "a@3", e: "e@0", f: "f@0" });
+      const refused = yield* runOn(31);
+      expect(refused.asked).toStrictEqual(["k12", "k13"]);
+      expect(refused.known).toMatchObject({ k10: "k10@30", k12: "k12@0" });
       refuse = false;
-      expect((yield* runOn(6)).asked).toStrictEqual(["e", "f"]);
+      expect((yield* runOn(32)).asked).toStrictEqual(["k12", "k13"]);
     })
   );
 });

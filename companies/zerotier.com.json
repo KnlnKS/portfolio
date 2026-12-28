@@ -1,5 +1,6 @@
 {
-  "name": "ZeroTier, Inc.",
+  "name": "ZeroTier",
+  "slug": "zerotier-inc",
   "description": "Next-generation connectivity and cybersecurity. ZeroTier One connects any device, anywhere. ZeroTier Quantum delivers post-quantum, CNSA 2.0-aligned networks.",
   "describedBy": "zerotier.com",
   "investors": [

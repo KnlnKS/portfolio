@@ -1,4 +1,4 @@
-import { Array as Arr, Effect, Schema } from "effect";
+import { Array as Arr, Clock, Effect, Schema } from "effect";
 import { HttpClient, HttpClientError } from "effect/http";
 
 import { Posting, postingsFile } from "./ats/connector.ts";
@@ -6,6 +6,7 @@ import type { BoardRef } from "./ats/connector.ts";
 import { connectors } from "./ats/registry.ts";
 import { readBoard, warnUnread } from "./board.ts";
 import { OnLastAnswer, isMissing, sourceFailure, usingLast } from "./http.ts";
+import type { SourceError } from "./http.ts";
 import { Store } from "./store.ts";
 
 export const SHOWN_FOR_DAYS = 7;
@@ -27,31 +28,60 @@ const keptBySystem = (ref: BoardRef) =>
     Effect.orElseSucceed(() => null)
   );
 
-const orLast = Effect.fnUntraced(function* orLast(ref: BoardRef) {
+const datedOnceSeen = (
+  open: readonly Posting[],
+  last: readonly Posting[],
+  now: number | undefined
+) => {
+  const dates = new Map(last.map(({ id, postedAt }) => [id, postedAt]));
+  return open.map((posting) => ({
+    ...posting,
+    postedAt:
+      posting.postedAt ?? (dates.has(posting.id) ? dates.get(posting.id) : now),
+  }));
+};
+
+const readKept = Effect.fnUntraced(function* readKept(ref: BoardRef) {
   const store = yield* Store;
-  const file = postingsFile(ref);
-  const { keepsLast } = connectors[ref.ats];
-  const last = keepsLast
-    ? keptBySystem(ref)
-    : store.read(file, Schema.Array(Posting));
-  return yield* readBoard(ref).pipe(
-    Effect.tap((postings) =>
-      keepsLast ? Effect.void : store.write(file, postings)
-    ),
+  return yield* store.read(postingsFile(ref), Schema.Array(Posting));
+});
+
+const readFresh = Effect.fnUntraced(function* readFresh(
+  ref: BoardRef,
+  hasAnswered: boolean
+) {
+  if (connectors[ref.ats].keepsLast) {
+    return yield* readBoard(ref);
+  }
+  const last = (yield* readKept(ref)) ?? [];
+  const now = yield* Clock.currentTimeMillis;
+  const open = datedOnceSeen(
+    yield* readBoard(ref),
+    last,
+    hasAnswered ? now : undefined
+  );
+  const store = yield* Store;
+  yield* store.write(postingsFile(ref), open);
+  return open;
+});
+
+const orLast = (ref: BoardRef, hasAnswered: boolean) =>
+  readFresh(ref, hasAnswered).pipe(
     Effect.catchIf(
-      (error) => !isMissing(error),
-      (error) =>
-        Effect.flatMap(last, (postings) =>
-          postings
-            ? usingLast(
-                postings,
-                `${ref.ats} board ${ref.board} ${sourceFailure(error)}; using its last jobs`
-              )
-            : Effect.fail(error)
-        )
+      (error) => hasAnswered && !isMissing(error),
+      Effect.fnUntraced(function* unanswered(failure: SourceError) {
+        const last =
+          (connectors[ref.ats].keepsLast ? yield* keptBySystem(ref) : null) ??
+          (yield* readKept(ref));
+        return last
+          ? yield* usingLast(
+              last,
+              `${ref.ats} board ${ref.board} ${sourceFailure(failure)}; using its last jobs`
+            )
+          : yield* failure;
+      })
     )
   );
-});
 
 export const openBoards = Effect.fn("openBoards")(function* openBoards(
   today: number
@@ -72,7 +102,8 @@ export const openBoards = Effect.fn("openBoards")(function* openBoards(
       answered = false;
       day = since;
     };
-    const postings = yield* orLast(ref).pipe(
+    const lastAnswered = before[key] ?? GONE;
+    const postings = yield* orLast(ref, lastAnswered > GONE).pipe(
       Effect.provideService(
         OnLastAnswer,
         Effect.sync(() => {
@@ -80,7 +111,7 @@ export const openBoards = Effect.fn("openBoards")(function* openBoards(
         })
       ),
       Effect.catch((error) => {
-        unanswered(isMissing(error) ? GONE : (before[key] ?? today));
+        unanswered(isMissing(error) ? GONE : lastAnswered);
         return Effect.as(warnUnread(name, ref, error), []);
       })
     );

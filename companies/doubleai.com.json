@@ -8,5 +8,9 @@
     "bessemer",
     "nventures"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://www.doubleai.com/careers"
+  },
   "searched": "2026-12-26"
 }

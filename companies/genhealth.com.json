@@ -6,7 +6,11 @@
   "investors": [
     "craft-ventures"
   ],
-  "searched": "2026-12-23",
+  "board": {
+    "ats": "careers",
+    "board": "https://genhealth.com/jobs"
+  },
+  "searched": "2026-12-26",
   "override": {
     "name": "GenHealth",
     "fallback": "private",

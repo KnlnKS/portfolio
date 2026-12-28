@@ -6,5 +6,9 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "adp",
+    "board": "fbb94cb3-cbb5-4d4b-8225-770829b92d51/19000101_000001"
+  },
+  "searched": "2026-12-26"
 }

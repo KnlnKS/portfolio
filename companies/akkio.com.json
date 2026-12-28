@@ -5,7 +5,11 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-16",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/akkio"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright and a current AI agents for media teams product."

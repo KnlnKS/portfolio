@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "careers",
+    "board": "https://testkube.io/careers"
+  },
+  "searched": "2026-12-26"
 }

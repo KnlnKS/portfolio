@@ -5,6 +5,10 @@
   "investors": [
     "contrary"
   ],
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/maev"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

@@ -6,5 +6,9 @@
   "investors": [
     "y-combinator"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://endla.com/careers/"
+  },
   "searched": "2026-12-27"
 }

@@ -5,6 +5,10 @@
   "investors": [
     "intel-capital"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://zumigo.com/careers/"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

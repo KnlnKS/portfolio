@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "adp",
+    "board": "5154a6eb-14d1-4663-b31c-c91a4fc4a51a/9200096284196_2"
+  },
+  "searched": "2026-12-26"
 }

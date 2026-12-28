@@ -5,6 +5,10 @@
   "investors": [
     "accel"
   ],
+  "board": {
+    "ats": "keka",
+    "board": "simplismarttech"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

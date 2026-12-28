@@ -6,5 +6,9 @@
   "investors": [
     "madrona"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://plusai.com/careers"
+  },
   "searched": "2026-12-27"
 }

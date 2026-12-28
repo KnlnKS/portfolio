@@ -7,12 +7,19 @@
     "sequoia",
     "a16z",
     "thrive-capital",
-    "felicis"
+    "felicis",
+    "spark-capital"
   ],
   "board": {
     "ats": "ashby",
     "board": "formationbio"
   },
   "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "trialspark.com"
+    ],
+    "why": "trialspark.com forwards here: TrialSpark renamed itself Formation Bio."
+  }
 }

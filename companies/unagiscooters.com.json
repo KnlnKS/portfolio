@@ -5,6 +5,10 @@
   "investors": [
     "menlo-ventures"
   ],
+  "board": {
+    "ats": "hosted",
+    "board": "unagiscooters.freshteam.com/jobs"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

@@ -1,13 +1,11 @@
-import { Effect } from "effect";
-
-import { cardsOn, investor } from "./connector.ts";
+import { cardsOn, investor, withBoard } from "./connector.ts";
 import type { VcConnector } from "./connector.ts";
 import { getro } from "./getro.ts";
 
 export const eightVc: VcConnector = {
   investor: investor("8VC", "https://8vc.com"),
-  portfolio: Effect.gen(function* portfolio() {
-    const listed = yield* cardsOn(
+  portfolio: withBoard(
+    cardsOn(
       "https://8vc.com/companies",
       ".companies-collection_item",
       (card) => ({
@@ -19,7 +17,7 @@ export const eightVc: VcConnector = {
           .filter('[href^="http"]')
           .attr("href"),
       })
-    );
-    return [...listed, ...(yield* getro(1005))];
-  }),
+    ),
+    getro(1005)
+  ),
 };

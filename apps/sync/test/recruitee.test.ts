@@ -31,6 +31,7 @@ describe("recruitee", () => {
                   remote: true,
                   salary: {
                     currency: "EUR",
+                    kind: "yearly",
                     max: "5250",
                     min: "3750",
                     period: "month",
@@ -51,7 +52,7 @@ describe("recruitee", () => {
         }))
       ).toStrictEqual([
         {
-          pay: [{ currency: "EUR", max: 63_000, min: 45_000 }],
+          pay: [{ currency: "EUR", kind: "yearly", max: 63_000, min: 45_000 }],
           places: ["Amsterdam, Netherlands", "Berlin, Germany"],
           workplace: "hybrid",
         },
@@ -59,12 +60,4 @@ describe("recruitee", () => {
       ]);
     })
   );
-
-  it("finds a company's Recruitee site but not Recruitee's own hosts", () => {
-    expect(
-      recruitee.find(
-        '<script src="https://acme.recruitee.com/api/offers/"></script><img src="https://app.recruitee.com/x.png"><script src="https://careers-analytics.recruitee.com/t.js"></script>'
-      )
-    ).toStrictEqual(["acme"]);
-  });
 });

@@ -5,7 +5,11 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-21",
+  "board": {
+    "ats": "careers",
+    "board": "https://textql.com/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "TextQL raised about $17M led by Blackstone in April 2026."

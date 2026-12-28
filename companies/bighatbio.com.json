@@ -7,5 +7,9 @@
     "a16z",
     "8vc"
   ],
+  "board": {
+    "ats": "pinpoint",
+    "board": "bighatbiosciences"
+  },
   "searched": "2026-12-26"
 }

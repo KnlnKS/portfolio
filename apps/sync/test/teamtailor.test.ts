@@ -5,7 +5,7 @@ import { teamtailor } from "../src/ats/teamtailor.ts";
 import { isMissing } from "../src/http.ts";
 import { memory, web } from "./support.ts";
 
-const FEED = "https://careers.acme.com/jobs.rss";
+const FEED = "https://careers.acme.com/jobs.rss?per_page=1000";
 
 const item = (remote: string, places: string) => `<item>
   <title>Engineer</title>

@@ -6,5 +6,9 @@
   "investors": [
     "sapphire-ventures"
   ],
-  "searched": "2026-12-21"
+  "board": {
+    "ats": "careers",
+    "board": "https://tesseract.fi/careers/"
+  },
+  "searched": "2026-12-26"
 }

@@ -5,7 +5,11 @@
   "investors": [
     "redpoint"
   ],
-  "searched": "2026-12-24",
+  "board": {
+    "ats": "oracle",
+    "board": "edel.fa.us2.oraclecloud.com/CX_2001"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "public",
     "why": "Trades on Nasdaq as FTNT."

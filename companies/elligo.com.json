@@ -7,7 +7,11 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "paylocity",
+    "board": "5c41c7b4-737b-465f-83f4-21eefc29fe8f"
+  },
+  "searched": "2026-12-26",
   "override": {
     "name": "Elligo",
     "aliases": [

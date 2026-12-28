@@ -6,5 +6,9 @@
   "investors": [
     "gv"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "paycor",
+    "board": "8a7883c698ed62e7019910146586052b"
+  },
+  "searched": "2026-12-26"
 }

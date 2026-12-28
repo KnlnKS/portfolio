@@ -16,9 +16,10 @@
   "override": {
     "name": "Cerebras",
     "status": "public",
+    "description": "Cerebras builds wafer-scale chips and systems that run and train AI models.",
     "aliases": [
       "cerebras.net"
     ],
-    "why": "Renamed Cerebras Systems to Cerebras; cerebras.net forwards to cerebras.ai. Listed on a US exchange as CBRS, in the SEC's list of tickers on 2026-12-21."
+    "why": "Renamed Cerebras Systems to Cerebras; cerebras.net forwards to cerebras.ai. Listed on a US exchange as CBRS, in the SEC's list of tickers on 2026-12-21. Its site on 2026-12-26 says so; Qualcomm Ventures gives it the description of Hugging Face."
   }
 }

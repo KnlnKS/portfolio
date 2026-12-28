@@ -5,5 +5,13 @@
   "investors": [
     "general-atlantic"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "oracle",
+    "board": "fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/CX_1"
+  },
+  "searched": "2026-12-26",
+  "override": {
+    "fallback": "private",
+    "why": "Citco is held by its founding Smeets family, with GIC buying General Atlantic's minority stake in May 2025."
+  }
 }

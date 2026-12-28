@@ -1,5 +1,6 @@
 {
-  "name": "Groupon, Inc.",
+  "name": "Groupon",
+  "slug": "groupon-inc",
   "status": "public",
   "description": "Global leader in local commerce, making it easy for people around the world to search and discover great businesses at unbeatable prices",
   "describedBy": "nea",
@@ -14,9 +15,5 @@
     "board": "groupon"
   },
   "guessed": true,
-  "searched": "2026-12-08",
-  "override": {
-    "name": "Groupon",
-    "why": "An investor lists it by its legal name; its site and its job postings say \"Groupon\"."
-  }
+  "searched": "2026-12-08"
 }

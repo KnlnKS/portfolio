@@ -1,0 +1,50 @@
+import { oneLine } from "@portfolio/core/text";
+import { load } from "cheerio";
+import { Effect } from "effect";
+
+import { fetchStaying, fetchText, missing } from "../http.ts";
+import { companiesAt, incremental, unaddressed } from "./connector.ts";
+import type { AtsConnector } from "./connector.ts";
+import { jobPostingsIn, stated } from "./structured.ts";
+
+const INACTIVE = /<title>\s*JazzHR - Inactive Career Page/u;
+const jobsOn = Effect.fnUntraced(function* jobsOn(board: string) {
+  const url = `https://${board}.applytojob.com/apply`;
+  const html = yield* fetchStaying(url, url);
+  if (INACTIVE.test(html)) {
+    return yield* missing(url, "The career page is switched off");
+  }
+  const $ = load(html);
+  return $(".jobs-list .list-group-item")
+    .toArray()
+    .map((item) => {
+      const link = $(item).find("a").first();
+      const beside = (icon: string) =>
+        oneLine($(item).find(icon).parent().text());
+      const page = link.attr("href") ?? url;
+      return {
+        department: beside(".fa-sitemap"),
+        id: page.replace(`${url}/`, "").split("/")[0] ?? page,
+        locations: [unaddressed(beside(".fa-map-marker"))],
+        title: oneLine(link.text()),
+        url: page,
+      };
+    });
+});
+
+export const jazzhr: AtsConnector = {
+  ats: "jazzhr",
+  find: companiesAt(String.raw`applytojob\.com`),
+  postings: incremental(
+    "jazzhr",
+    jobsOn,
+    Effect.fnUntraced(function* detail(_board, job) {
+      const html = yield* fetchText(job.url);
+      return {
+        ...stated(jobPostingsIn(html)[0] ?? {}),
+        ...job,
+        description: load(html)("#job-description").html() ?? "",
+      };
+    })
+  ),
+};

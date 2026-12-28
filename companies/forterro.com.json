@@ -5,6 +5,10 @@
   "investors": [
     "battery-ventures"
   ],
+  "board": {
+    "ats": "pinpoint",
+    "board": "forterro"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

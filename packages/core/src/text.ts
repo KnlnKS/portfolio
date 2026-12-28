@@ -22,7 +22,8 @@ export const { compare: byName } = new Intl.Collator(undefined, {
   numeric: true,
 });
 
-export const foldable = (value: string) => value.replaceAll("İ", "I");
+export const foldable = (value: string) =>
+  value.normalize("NFC").replaceAll("İ", "I");
 
 export const searchable = (value: string) =>
   value
@@ -72,10 +73,13 @@ const WORD = new RegExp(
 
 const wordsIn = (query: string) =>
   [
-    ...folded(query)
+    ...folded(foldable(query))
       .replaceAll(/(?:[,\s]|\.(?!\S))+/gu, " ")
       .matchAll(WORD),
-  ].map(([word]) => word);
+  ].flatMap(([typed]) => {
+    const others = otherSpellings.get(typed) ?? [];
+    return typed.split(" ").map((word) => ({ others, word }));
+  });
 
 export const HIT = { inside: 1, starts: 2, whole: 3 } as const;
 
@@ -118,17 +122,23 @@ const markHits = (
 };
 
 export const markPhrase = (rows: Strings, query: string) =>
-  markHits(rows, wordsIn(query).join(" "), HIT.starts);
+  markHits(
+    rows,
+    wordsIn(query)
+      .map(({ word }) => word)
+      .join(" "),
+    HIT.starts
+  );
 
 export const markWords = <Name extends string>(
   query: string,
   columns: Readonly<Record<Name, Strings>>
 ) =>
-  wordsIn(query).map((typed) => {
+  wordsIn(query).map(({ others, word }) => {
     const mark = (least: number) =>
       Record.map(columns, (rows) => {
-        const found = markHits(rows, typed, least);
-        for (const other of otherSpellings.get(typed) ?? []) {
+        const found = markHits(rows, word, least);
+        for (const other of others) {
           markHits(rows, other, HIT.whole, found);
         }
         return found;

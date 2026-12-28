@@ -5,14 +5,9 @@ import { decodeHTML } from "entities";
 
 import { capture, fetchStaying, fetchText, maybe, parseJson } from "../http.ts";
 import type { SourceError } from "../http.ts";
-import {
-  BOARD_SLUG,
-  incremental,
-  linked,
-  statedPay,
-  unaddressed,
-} from "./connector.ts";
+import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector, Posting } from "./connector.ts";
+import { statedPay } from "./stated-pay.ts";
 
 const SITE = "https://www.workatastartup.com";
 const PROFILES = "https://www.ycombinator.com/companies";
@@ -89,13 +84,12 @@ const hasItsTurn = (board: string, now: number) =>
 
 const datedByProfile = Effect.fnUntraced(function* datedByProfile(
   board: string,
-  open: readonly Posting[],
-  hasNew: boolean
+  open: readonly Posting[]
 ) {
   const now = yield* Clock.currentTimeMillis;
   if (
     open.every(({ postedAt }) => postedAt !== undefined) ||
-    !(hasNew || hasItsTurn(board, now))
+    !hasItsTurn(board, now)
   ) {
     return open;
   }
@@ -165,8 +159,7 @@ const postings = incremental(
         workplace: null,
       }))
     );
-  },
-  datedByProfile
+  }
 );
 
 export const yc: AtsConnector = {
@@ -178,6 +171,7 @@ export const yc: AtsConnector = {
   ),
   postings: (board) =>
     postings(board).pipe(
+      Effect.flatMap((open) => datedByProfile(board, open)),
       Effect.map((read) =>
         read.map((posting) => ({
           ...posting,

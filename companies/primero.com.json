@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "careers",
+    "board": "https://primero.com/careers?lang=en"
+  },
+  "searched": "2026-12-26"
 }

@@ -5,7 +5,11 @@
   "investors": [
     "intel-capital"
   ],
-  "searched": "2026-12-18",
+  "board": {
+    "ats": "careers",
+    "board": "https://centrical.com/company/careers/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with 2026 press releases, including a new funding round led by Leeds Illuminate and Kingfisher."

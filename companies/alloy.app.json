@@ -8,5 +8,9 @@
     "y-combinator",
     "bain-capital-ventures"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://alloy.app/careers"
+  },
   "searched": "2026-12-26"
 }

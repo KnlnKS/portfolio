@@ -5,5 +5,10 @@
   "investors": [
     "cisco-investments"
   ],
-  "searched": "2026-12-24"
+  "searched": "2026-12-24",
+  "override": {
+    "status": "acquired",
+    "board": null,
+    "why": "EZchip bought Tilera in 2014, and it passed through Mellanox to NVIDIA, where its address now forwards; the jobs there are NVIDIA's."
+  }
 }

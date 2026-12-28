@@ -6,5 +6,9 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "careers",
+    "board": "https://detecttechnologies.com/current-openings"
+  },
+  "searched": "2026-12-26"
 }

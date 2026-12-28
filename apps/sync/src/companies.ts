@@ -110,9 +110,12 @@ const NOTE = /^(.+?)\s*\((.+)\)$/u;
 const RENAMED =
   /^(?:formerly|previously|prev|prior|was|is now|[af]\.?k\.?a\.?|dba)\b\W*(\w.*)/iu;
 
+const LEGAL_FORM = /(?:,?\s+(?:inc|llc|ltd|pte|plc|gmbh|pbc)\.?)+$/iu;
+
 const asListed = (listed: PortfolioCompany) => {
   const named = listed.name.trim();
-  const [, name = named, note = ""] = NOTE.exec(named) ?? [];
+  const [, titled = named, note = ""] = NOTE.exec(named) ?? [];
+  const name = titled.replace(LEGAL_FORM, "");
   const [, renamed] = RENAMED.exec(note) ?? [];
   return {
     name,
@@ -138,7 +141,8 @@ const combine = (known: Company | undefined, next: Company): Company =>
 
 export const mergeCompanies = (
   portfolios: readonly Portfolio[],
-  aliases: ReadonlyMap<string, string>
+  aliases: ReadonlyMap<string, string>,
+  notBackedBy: ReadonlyMap<string, readonly string[]> = new Map()
 ): Company[] => {
   const firms = new Set(portfolios.map(({ investor }) => investor.domain));
   const byDomain = new Map<string, Company>();
@@ -151,6 +155,7 @@ export const mergeCompanies = (
         !domain ||
         firms.has(domain) ||
         !name ||
+        notBackedBy.get(domain)?.includes(investor.slug) ||
         ((listed.exited || hasExited(status)) &&
           !isOnOwnSite({ domain, names }))
       ) {

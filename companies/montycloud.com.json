@@ -6,5 +6,9 @@
   "investors": [
     "madrona"
   ],
+  "board": {
+    "ats": "keka",
+    "board": "montycloud"
+  },
   "searched": "2026-12-27"
 }

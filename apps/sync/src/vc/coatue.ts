@@ -1,4 +1,4 @@
-import { Effect, Schema } from "effect";
+import { Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
 import { investor, statusOf } from "./connector.ts";
@@ -25,16 +25,12 @@ export const coatue: VcConnector = {
         `https://www.coatue.com/api/portfolio-grid-item-list?skip=${page * PAGE}`,
         List
       ),
-    (first) => first.total / PAGE
-  ).pipe(
-    Effect.map((pages) =>
-      pages.flatMap(({ items }) =>
-        items.map(({ name, status, url }): PortfolioCompany => ({
-          name,
-          status: statusOf(status),
-          website: url,
-        }))
-      )
-    )
+    ({ total }) => total / PAGE,
+    ({ items }) =>
+      items.map(({ name, status, url }): PortfolioCompany => ({
+        name,
+        status: statusOf(status),
+        website: url,
+      }))
   ),
 };

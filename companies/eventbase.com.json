@@ -6,5 +6,9 @@
   "investors": [
     "madrona"
   ],
-  "searched": "2026-12-20"
+  "board": {
+    "ats": "pinpoint",
+    "board": "eventbase"
+  },
+  "searched": "2026-12-26"
 }

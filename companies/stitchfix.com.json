@@ -11,6 +11,7 @@
   "searched": "2026-12-25",
   "override": {
     "fallback": "public",
-    "why": "Trades as SFIX and filed a report with the SEC on 10 December 2026."
+    "description": "Stitch Fix is an online personal styling service that sends clothing to customers at home.",
+    "why": "Trades as SFIX and filed a report with the SEC on 10 December 2026. Its site on 2026-12-26 says so; no investor describes it."
   }
 }

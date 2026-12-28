@@ -111,6 +111,7 @@ const Job = Schema.Struct({
   salary: Schema.NullOr(
     Schema.Struct({
       currency: Schema.Literals(["USD", "EUR", "JPY"]),
+      kind: Schema.Literals(["yearly", "onTarget", "hourly", "casual"]),
       max: Schema.Literals(PAY),
       min: Schema.Literals(PAY),
     })
@@ -178,19 +179,25 @@ const keyed = (job: Listed) => keyOfJob(companyOf(job).slug, job);
 const rampKey = (title: string, places: readonly Place[]) =>
   keyOfJob(ramp.slug, { places, title });
 
-const thousands = (amount = 0) => Math.round(amount / 1000);
+const stepOf = ({ salary }: Listed) =>
+  salary?.kind === "hourly" || salary?.kind === "casual" ? 20.8 : 1000;
+
+const stepsOf = (job: Listed, end: "max" | "min") =>
+  Math.round((job.salary?.[end] ?? 0) / stepOf(job));
+
+const worth = (job: Listed, steps: number) =>
+  job.salary && job.salary.kind !== "casual"
+    ? steps * (stepOf(job) / 1000) * usdRate(job.salary.currency)
+    : 0;
 
 const among = <A>(selected: readonly A[], value: A | null) =>
   selected.length === 0 || selected.some((one) => one === value);
 
-const floorOf = ({ salary }: Listed) =>
-  (thousands(salary?.min) || thousands(salary?.max)) *
-  usdRate(salary?.currency ?? "");
+const floorOf = (job: Listed) =>
+  worth(job, stepsOf(job, "min") || stepsOf(job, "max"));
 
-const reaches = ({ salary }: Listed, floor: number) =>
-  (thousands(salary?.max) || thousands(salary?.min)) *
-    usdRate(salary?.currency ?? "") >=
-  floor;
+const reaches = (job: Listed, floor: number) =>
+  worth(job, stepsOf(job, "max") || stepsOf(job, "min")) >= floor;
 
 const NAMED_DEPTHS = [0, 1, 3];
 
@@ -262,9 +269,9 @@ const rowOf = (job: Listed): JobRow => ({
   location: locationOf(job),
   posted: job.postedAtMillis === null ? null : epochHour(job.postedAtMillis),
   salary: formatSalary(
-    thousands(job.salary?.min),
-    thousands(job.salary?.max),
-    job.salary?.currency ?? ""
+    stepsOf(job, "min"),
+    stepsOf(job, "max"),
+    job.salary ?? undefined
   ),
   title: job.title,
   url: null,

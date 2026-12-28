@@ -7,7 +7,11 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-20",
+  "board": {
+    "ats": "careers",
+    "board": "https://careers.xsens.com/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "name": "Xsens",
     "aliases": [

@@ -1,15 +1,10 @@
-import { classifyWorkplace } from "@portfolio/core/classify";
+import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe } from "../http.ts";
-import {
-  BOARD_SLUG,
-  annual,
-  incremental,
-  linked,
-  placeName,
-} from "./connector.ts";
+import { BOARD_SLUG, incremental, linked, placeName } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const PORTALS = "https://jobs.leapsome.com";
 const API = `${PORTALS}/api/ats/public/portal`;

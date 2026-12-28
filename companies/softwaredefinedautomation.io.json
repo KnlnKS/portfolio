@@ -5,7 +5,11 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-17",
+  "board": {
+    "ats": "personio",
+    "board": "sda-software-defined-automation-gmbh"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live, and no sale or shutdown is reported."

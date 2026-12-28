@@ -5,6 +5,10 @@
   "investors": [
     "lightspeed"
   ],
+  "board": {
+    "ats": "oracle",
+    "board": "efpv.fa.us6.oraclecloud.com/CX_1"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

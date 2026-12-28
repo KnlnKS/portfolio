@@ -88,6 +88,10 @@ describe("classifyLevels", () => {
     ["Research Fellow", "junior"],
     ["Technical Fellow, Propulsion", "staff"],
     ["Shift Lead", "mid"],
+    ["Crew Chief", "mid"],
+    ["Substitute - Support Staff", "mid"],
+    ["Senior Research Staff, Adversarial Intelligence", "senior"],
+    ["Associate Director, Regulatory Affairs", "manager"],
     ["AI Resident", "junior"],
     ["Forward Deployment Engineer (Residency Program)", "junior"],
     ["Resident Engineer - Finland", "mid"],
@@ -170,6 +174,29 @@ describe("classifyLevels", () => {
     expect(classifyLevel("Software Engineer", leadsATeam)).toBe("mid");
   });
 
+  it("counts a sales director as an executive only when the description gives them sellers to lead", () => {
+    const title = "Regional Sales Director, Enterprise";
+    expect(classifyLevel(title, "Exceed your own annual quota.")).toBe(
+      "senior"
+    );
+    expect(
+      classifyLevel(title, "Hire and coach a team of Account Executives.")
+    ).toBe("executive");
+    expect(classifyLevel("Director of Sales", "Exceed quota.")).toBe(
+      "executive"
+    );
+  });
+
+  it("counts the general manager of a shop as a manager, and of a business as an executive", () => {
+    const title = "General Manager, London";
+    const shop = "Run the café. Greet guests.\nKeep the shop clean.";
+    expect(classifyLevel(title, shop)).toBe("manager");
+    expect(classifyLevel(title, "Own the P&L of our app store.")).toBe(
+      "executive"
+    );
+    expect(classifyLevel("Director of Retail", shop)).toBe("executive");
+  });
+
   it("takes no word for leading people from a description that says the role has no reports", () => {
     expect(
       classifyLevel(
@@ -222,6 +249,9 @@ describe("classifyLevels", () => {
     ["4 years + experience in a software engineering role", "mid"],
     ["Ship for 7\nyears of experience", "mid"],
     ["Shipped 7 years\nExperience matters", "mid"],
+    ["Up to 5 years of experience in finance", "mid"],
+    ["Our three co-founders have worked together for 12+ years", "mid"],
+    ["3 births OR have at least 5 years of experience\n5+ years", "mid"],
     ["You must be 18+ years of age", "mid"],
     ["Must be at least 18 years of age", "mid"],
     ["At least 16 years old with a valid work permit", "mid"],
@@ -283,9 +313,26 @@ describe("classifyLevels", () => {
         "senior"
       );
       expect(classifyLevel("Software Engineer II", description)).toBe("mid");
-      expect(classifyLevel("Associate Product Manager", description)).toBe(
+      expect(classifyLevel("Junior Product Manager", description)).toBe(
         "junior"
       );
+    }
+  );
+
+  it.prop(
+    "meets a lead or an associate in the middle when the years asked are few for the one or many for the other",
+    { years: between(0, 19) },
+    ({ years }) => {
+      const description = `${years}+ years of experience`;
+      expect([
+        classifyLevel("Partnerships Lead", description),
+        classifyLevel("Senior Lead, Partnerships", description),
+        classifyLevel("Associate, Partnerships", description),
+      ]).toStrictEqual([
+        years < 3 ? "mid" : "senior",
+        "senior",
+        years < 3 ? "junior" : "mid",
+      ]);
     }
   );
 });

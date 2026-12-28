@@ -1,5 +1,6 @@
 {
-  "name": "Helpfeel Inc.",
+  "name": "Helpfeel",
+  "slug": "helpfeel-inc",
   "status": "private",
   "description": "Helpfeel (previously Nota Inc.) provides a search engine designed to focus on helping find what customers need.",
   "describedBy": "salesforce-ventures",

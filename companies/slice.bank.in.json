@@ -7,7 +7,11 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-21",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/slice"
+  },
+  "searched": "2026-12-26",
   "override": {
     "name": "slice",
     "aliases": [

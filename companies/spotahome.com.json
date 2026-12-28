@@ -5,7 +5,11 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "personio",
+    "board": "spotahome"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current listings, and a January 2026 report shows a new CEO."

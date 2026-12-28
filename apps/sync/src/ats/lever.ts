@@ -1,9 +1,10 @@
-import { classifyWorkplace } from "@portfolio/core/classify";
+import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Effect, Schema } from "effect";
 
 import { fetchJsonCached, maybe } from "../http.ts";
-import { annual, matches, unaddressed } from "./connector.ts";
+import { matches, unaddressed } from "./connector.ts";
 import type { AtsConnector, Location } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const Postings = Schema.Array(
   Schema.Struct({

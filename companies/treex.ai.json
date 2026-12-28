@@ -5,7 +5,11 @@
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-20",
+  "board": {
+    "ats": "careers",
+    "board": "https://treex.ai/careers/"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current physical AI field-work products, and no sale or shutdown is reported."

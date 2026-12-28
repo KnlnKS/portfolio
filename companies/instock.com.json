@@ -5,6 +5,10 @@
   "investors": [
     "lux-capital"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://instock.com/en/careers/"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

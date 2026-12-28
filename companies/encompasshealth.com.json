@@ -6,5 +6,13 @@
   "investors": [
     "nea"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "oracle",
+    "board": "ibwsjb.fa.ocs.oraclecloud.com/CX"
+  },
+  "searched": "2026-12-26",
+  "override": {
+    "name": "Encompass Health",
+    "why": "HealthSouth took this name on 2 January 2018 and trades on the NYSE as EHC."
+  }
 }

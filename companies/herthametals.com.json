@@ -7,6 +7,10 @@
     "khosla-ventures",
     "pear-vc"
   ],
+  "board": {
+    "ats": "jazzhr",
+    "board": "herthametals"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

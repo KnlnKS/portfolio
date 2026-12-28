@@ -211,23 +211,28 @@ describe("findBoard", () => {
           const answers: Record<string, Response> = {
             [lever("down")]: refuse(500),
             [lever("hiring")]: Response.json([ROLE]),
+            [lever("pooling")]: Response.json([
+              { ...ROLE, text: "Join our talent pool" },
+            ]),
             [lever("quiet")]: Response.json([]),
           };
           return answers[url] ?? refuse(404);
         });
-        for (const board of ["quiet", "down"]) {
+        for (const board of ["quiet", "pooling", "down"]) {
           const known = recorded({ board: onLever(board), searched: TODAY });
           expect(yield* find(site, known)).toStrictEqual(known);
         }
-        const due = recorded({ board: onLever("quiet"), searched: 1 });
-        expect(yield* find(site, due, hinted("hiring"))).toStrictEqual({
-          ...recorded({ board: onLever("hiring") }),
-          searched: TODAY,
-        });
-        expect(yield* find(site, due)).toStrictEqual({
-          ...due,
-          searched: TODAY,
-        });
+        for (const board of ["quiet", "pooling"]) {
+          const due = recorded({ board: onLever(board), searched: 1 });
+          expect(yield* find(site, due, hinted("hiring"))).toStrictEqual({
+            ...recorded({ board: onLever("hiring") }),
+            searched: TODAY,
+          });
+          expect(yield* find(site, due)).toStrictEqual({
+            ...due,
+            searched: TODAY,
+          });
+        }
       })
   );
 

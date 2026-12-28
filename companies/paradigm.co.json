@@ -5,7 +5,11 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/paradigm"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with trading and stats pages and a 2026 Paradigm Connect Asia Pte. Ltd. footer, and it names no buyer or parent."

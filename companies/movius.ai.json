@@ -6,6 +6,10 @@
   "investors": [
     "nea"
   ],
+  "board": {
+    "ats": "paycor",
+    "board": "8a7883d06e8c9499016e8ebf4a980028"
+  },
   "searched": "2026-12-27",
   "override": {
     "aliases": [

@@ -1,10 +1,15 @@
 {
-  "name": "Shapes Inc",
+  "name": "Shapes",
+  "slug": "shapes-inc",
   "status": "private",
   "description": "Shapes Inc is enabling social interactions with AGI. Shapes are general purpose social agents that blend into your social lives.",
   "describedBy": "lightspeed",
   "investors": [
     "lightspeed"
   ],
-  "searched": "2026-12-24"
+  "board": {
+    "ats": "careers",
+    "board": "https://shapes.inc/careers"
+  },
+  "searched": "2026-12-26"
 }

@@ -10,5 +10,9 @@
     "ats": "lever",
     "board": "hypersonica-prod"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "description": "Hypersonica is an Anglo-German defence and aerospace company developing hypersonic systems.",
+    "why": "Its site on 2026-12-26 says so; General Catalyst describes another company of the same name."
+  }
 }

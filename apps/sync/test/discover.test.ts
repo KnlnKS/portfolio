@@ -1,6 +1,6 @@
 import { NodeServices } from "@effect/platform-node";
 import { describe, expect, it } from "@effect/vitest";
-import { Cause, Effect, Exit, FileSystem, Layer } from "effect";
+import { Cause, Effect, Exit, FileSystem, Layer, Logger } from "effect";
 
 import { Reading } from "../src/board.ts";
 import { discover } from "../src/discover.ts";
@@ -41,36 +41,42 @@ const RECORDED = new Map([
   ["solo.io", SOLO],
 ]);
 
-const discovered = (
+const discovered = Effect.fnUntraced(function* discovered(
   recorded: ReadonlyMap<string, CompanyRecord>,
   answer: Parameters<typeof web>[0],
   runs = 1
-) =>
-  Effect.gen(function* run() {
-    const fs = yield* FileSystem.FileSystem;
-    const root = yield* fs.makeTempDirectoryScoped();
-    const scripted = web(answer);
-    const { exit, kept } = yield* Effect.gen(function* discovering() {
-      const records = yield* Records;
-      yield* Effect.forEach(recorded, ([domain, record]) =>
-        records.write(domain, record)
-      );
-      const ended = yield* Effect.exit(
-        Effect.repeat(discover(FIRMS), { times: runs - 1 })
-      );
-      return { exit: ended, kept: yield* records.read };
-    }).pipe(
-      Effect.provide(
-        Layer.mergeAll(
-          Records.layer(root),
-          memory().layer,
-          Reading.layer,
-          ConsiderBoards.layer
-        ).pipe(Layer.provideMerge(scripted.layer))
-      )
+) {
+  const fs = yield* FileSystem.FileSystem;
+  const root = yield* fs.makeTempDirectoryScoped();
+  const scripted = web(answer);
+  const said: string[] = [];
+  const { exit, kept } = yield* Effect.gen(function* discovering() {
+    const records = yield* Records;
+    yield* Effect.forEach(recorded, ([domain, record]) =>
+      records.write(domain, record)
     );
-    return { asked: scripted.asked.map(({ url }) => url), exit, kept };
-  }).pipe(Effect.provide(NodeServices.layer));
+    const ended = yield* Effect.exit(
+      Effect.repeat(discover(FIRMS), { times: runs - 1 })
+    );
+    return { exit: ended, kept: yield* records.read };
+  }).pipe(
+    Effect.provide(
+      Layer.mergeAll(
+        Records.layer(root),
+        memory().layer,
+        Reading.layer,
+        ConsiderBoards.layer,
+        Logger.layer([Logger.make(({ message }) => said.push(String(message)))])
+      ).pipe(Layer.provideMerge(scripted.layer))
+    )
+  );
+  return {
+    asked: scripted.asked.map(({ url }) => url),
+    exit,
+    kept,
+    said: said.join("\n"),
+  };
+}, Effect.provide(NodeServices.layer));
 
 const landingOn = (url: string) => {
   const response = new Response("<title>Home</title>");
@@ -94,15 +100,13 @@ const southParkListing =
           }))
         )}</script>`
       ),
-      "https://www.southparkcommons.com/jobs": new Response(
-        `<script id="jobs-data">${JSON.stringify(
-          companies.map(({ domain }) => ({
-            companyDomain: domain,
-            companySlug: domain,
-            url: "",
-          }))
-        )}</script>`
-      ),
+      "https://www.southparkcommons.com/jobs-data.json": Response.json({
+        companies: companies.map(({ domain }) => ({
+          companyDomain: domain,
+          companySlug: domain,
+        })),
+        jobs: [],
+      }),
     })[url] ?? refuse(503);
 
 describe("discover", () => {
@@ -121,7 +125,7 @@ describe("discover", () => {
     () =>
       Effect.gen(function* changed() {
         const { exit, kept } = yield* discovered(RECORDED, ({ url }) =>
-          url === "https://www.southparkcommons.com/companies"
+          url.startsWith("https://www.southparkcommons.com/")
             ? new Response('<script id="company-data">[{}]</script>')
             : refuse(503)
         );
@@ -188,6 +192,54 @@ describe("discover", () => {
           ["unlisted.ai", "Unlisted", "unlisted-ai"],
           ["unlisted.com", "Unlisted", null],
         ]);
+      })
+  );
+
+  it.effect(
+    "takes nothing from a firm that lists another company at the site, or at one forwarding there",
+    () =>
+      Effect.gen(function* mistaken() {
+        const { kept } = yield* discovered(
+          new Map([
+            [
+              "acme.com",
+              { ...ACME, override: { notBackedBy: ["accel"], why: "Checked" } },
+            ],
+            ["oldacme.com", { ...ACME, investors: ["accel"] }],
+          ]),
+          ({ url }) =>
+            url === "https://oldacme.com/"
+              ? landingOn("https://acme.com/")
+              : refuse(503)
+        );
+        expect([...kept.keys()]).toStrictEqual(["acme.com"]);
+        expect(kept.get("acme.com")).toMatchObject({
+          description: "",
+          investors: ["insight-partners"],
+        });
+      })
+  );
+
+  it.effect(
+    "names the companies with a board that stay off the site for want of a status",
+    () =>
+      Effect.gen(function* unlabelled() {
+        const board = { ats: "lever", board: "acme" } as const;
+        const { said } = yield* discovered(
+          new Map([
+            ["acme.com", { ...ACME, board, status: null }],
+            [
+              "solo.io",
+              {
+                ...SOLO,
+                board,
+                override: { fallback: "private", why: "Checked" },
+              },
+            ],
+          ]),
+          () => refuse(503)
+        );
+        expect(said).toContain("the jobs on their boards: Acme. Fix:");
       })
   );
 

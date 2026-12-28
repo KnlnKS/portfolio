@@ -5,6 +5,10 @@
   "investors": [
     "initialized"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://vibebio.com/careers/"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

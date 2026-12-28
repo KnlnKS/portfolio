@@ -6,5 +6,9 @@
   "investors": [
     "madrona"
   ],
+  "board": {
+    "ats": "paylocity",
+    "board": "c4347eed-ce12-4d82-bcb0-4172534b8e4e"
+  },
   "searched": "2026-12-26"
 }

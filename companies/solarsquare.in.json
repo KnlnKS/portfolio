@@ -5,6 +5,10 @@
   "investors": [
     "lightspeed"
   ],
+  "board": {
+    "ats": "keka",
+    "board": "solarsquare"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

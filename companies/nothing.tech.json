@@ -7,6 +7,10 @@
     "gv",
     "qualcomm-ventures"
   ],
+  "board": {
+    "ats": "hosted",
+    "board": "careers.kula.ai/nothing"
+  },
   "searched": "2026-12-27",
   "override": {
     "fallback": "private",

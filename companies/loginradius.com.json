@@ -6,5 +6,9 @@
   "investors": [
     "m12"
   ],
-  "searched": "2026-12-16"
+  "board": {
+    "ats": "workday",
+    "board": "wd3.myworkdaysite.com/recruiting/volarisgroup/LoginRadius"
+  },
+  "searched": "2026-12-26"
 }

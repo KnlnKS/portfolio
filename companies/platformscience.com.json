@@ -13,7 +13,7 @@
   },
   "searched": "2026-12-16",
   "override": {
-    "fallback": "acquired",
-    "why": "Trimble agreed to acquire Platform Science; its site is still live with a 2026 copyright."
+    "fallback": "private",
+    "why": "Platform Science bought Trimble's telematics business in February 2025, and Trimble took a stake in it; no sale of Platform Science itself is reported."
   }
 }

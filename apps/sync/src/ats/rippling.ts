@@ -1,15 +1,10 @@
-import { classifyWorkplace } from "@portfolio/core/classify";
+import { classifyWorkplace } from "@portfolio/core/workplace";
 import { Effect, Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
-import {
-  BOARD_SLUG,
-  annual,
-  incremental,
-  linked,
-  unaddressed,
-} from "./connector.ts";
+import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
+import { annual } from "./stated-pay.ts";
 
 const API = "https://api.rippling.com/platform/api/ats/v2/board";
 
@@ -68,8 +63,9 @@ export const rippling: AtsConnector = {
     (board) =>
       paged(
         (number) => page(board, number),
-        (first) => first.totalPages
-      ).pipe(Effect.map((lists) => lists.flatMap((list) => list.items))),
+        ({ totalPages }) => totalPages,
+        ({ items }) => items
+      ),
     (board, item) =>
       fetchJson(`${API}/${board}/jobs/${item.id}`, Detail).pipe(
         Effect.map((detail) => ({

@@ -5,7 +5,11 @@
   "investors": [
     "lux-capital"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "paylocity",
+    "board": "9d59116e-78bb-4f4e-b452-fd9db0de1de6"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current engineered wood products, and no sale or shutdown is reported."

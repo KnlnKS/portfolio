@@ -6,5 +6,13 @@
   "investors": [
     "norwest"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "oracle",
+    "board": "ebwg.fa.us2.oraclecloud.com/CX"
+  },
+  "searched": "2026-12-26",
+  "override": {
+    "name": "ACI Worldwide",
+    "why": "Transaction Systems Architects took this name in July 2007."
+  }
 }

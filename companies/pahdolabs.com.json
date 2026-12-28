@@ -6,5 +6,9 @@
   "investors": [
     "a16z"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://pahdolabs.com/"
+  },
   "searched": "2026-12-27"
 }

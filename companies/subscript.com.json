@@ -5,7 +5,11 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-14",
+  "board": {
+    "ats": "workable",
+    "board": "subscript"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 footer and a Series A announcement, and no sale is reported."

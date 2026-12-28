@@ -6,5 +6,9 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-22"
+  "board": {
+    "ats": "manatal",
+    "board": "waterlily"
+  },
+  "searched": "2026-12-26"
 }

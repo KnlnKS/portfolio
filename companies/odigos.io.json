@@ -1,5 +1,6 @@
 {
-  "name": "Odigos Technologies Inc.",
+  "name": "Odigos Technologies",
+  "slug": "odigos-technologies-inc",
   "status": "private",
   "description": "Enterprise-Grade OpenTelemetry",
   "describedBy": "y-combinator",

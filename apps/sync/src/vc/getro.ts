@@ -1,4 +1,4 @@
-import { Effect, Schema } from "effect";
+import { Schema } from "effect";
 
 import { fetchJson, maybe, paged } from "../http.ts";
 import type { PortfolioCompany } from "./connector.ts";
@@ -26,18 +26,14 @@ export const getro = (collection: number) =>
         Results,
         { body: { filters: { page }, hitsPerPage: PAGE, page, query: "" } }
       ),
-    (first) => first.results.count / PAGE
-  ).pipe(
-    Effect.map((pages) =>
-      pages.flatMap(({ results }) =>
-        results.companies.map(
-          ({ description, domain, name }): PortfolioCompany => ({
-            copy: "getro",
-            description,
-            name,
-            website: domain,
-          })
-        )
+    ({ results }) => results.count / PAGE,
+    ({ results }) =>
+      results.companies.map(
+        ({ description, domain, name }): PortfolioCompany => ({
+          copy: "getro",
+          description,
+          name,
+          website: domain,
+        })
       )
-    )
   );

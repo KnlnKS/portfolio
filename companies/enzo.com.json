@@ -6,5 +6,9 @@
   "investors": [
     "battery-ventures"
   ],
-  "searched": "2026-12-19"
+  "board": {
+    "ats": "adp",
+    "board": "b28f4f01-4e63-421c-aefe-f4fe746a5516/2000097597_2164"
+  },
+  "searched": "2026-12-26"
 }

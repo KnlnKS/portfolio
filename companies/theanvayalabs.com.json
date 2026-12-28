@@ -5,6 +5,10 @@
   "investors": [
     "south-park-commons"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://www.theanvayalabs.com/careers"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

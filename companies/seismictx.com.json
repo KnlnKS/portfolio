@@ -8,5 +8,9 @@
     "bessemer",
     "gv"
   ],
-  "searched": "2026-12-18"
+  "board": {
+    "ats": "adp",
+    "board": "0ec91009-ea18-462b-8742-ee7f8eaaca1c/19000101_000001"
+  },
+  "searched": "2026-12-26"
 }

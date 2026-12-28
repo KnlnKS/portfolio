@@ -5,7 +5,11 @@
   "investors": [
     "union-square-ventures"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "careers",
+    "board": "https://supertake.com/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with a 2026 copyright and the company recently announced a $20M seed round."

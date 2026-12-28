@@ -5,6 +5,10 @@
   "investors": [
     "khosla-ventures"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://www.rubedolife.com/careers/"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

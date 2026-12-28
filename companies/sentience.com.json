@@ -6,7 +6,11 @@
     "south-park-commons",
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-25",
+  "board": {
+    "ats": "careers",
+    "board": "https://sentience.com/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "aliases": [

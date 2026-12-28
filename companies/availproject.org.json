@@ -6,7 +6,11 @@
   "investors": [
     "dragonfly"
   ],
-  "searched": "2026-12-22",
+  "board": {
+    "ats": "keka",
+    "board": "avail"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live and it launched Nexus mainnet and ShieldTX in 2026; no sale or shutdown is reported."

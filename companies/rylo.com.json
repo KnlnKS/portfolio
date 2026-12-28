@@ -1,11 +1,10 @@
 {
   "name": "Rylo",
-  "status": "acquired",
-  "description": "High-definition video video editing software and cameras",
-  "describedBy": "accel",
+  "status": "private",
+  "description": "We are building the future of communication with AI-powered tools that empower Deaf and hard-of-hearing people to communicate. Check out our open positions on rylo.com/careers.",
+  "describedBy": "general-catalyst",
   "investors": [
-    "general-catalyst",
-    "accel"
+    "general-catalyst"
   ],
   "board": {
     "ats": "comeet",
@@ -15,6 +14,9 @@
   "override": {
     "status": "private",
     "description": "Rylo captions phone calls and conversations for deaf and hard-of-hearing people.",
+    "notBackedBy": [
+      "accel"
+    ],
     "why": "Nagish renamed itself Rylo in June 2026 and is private. The camera maker that Accel lists as Rylo is another company."
   }
 }

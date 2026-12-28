@@ -1,5 +1,6 @@
 {
-  "name": "PlexTrac, LLC",
+  "name": "PlexTrac",
+  "slug": "plextrac-llc",
   "status": "private",
   "description": "PlexTrac is a modern collaboration and workflow automation platform for cybersecurity teams.",
   "describedBy": "madrona",

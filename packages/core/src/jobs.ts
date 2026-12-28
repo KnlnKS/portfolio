@@ -21,25 +21,20 @@ import {
   Workplace,
 } from "./domain.ts";
 import type { CompanyRef, JobGroups, JobRow } from "./domain.ts";
-import { counted, countedBy, countsOf, wantedIn } from "./facet.ts";
-import { companyOfKey, hash32, jobKey } from "./ids.ts";
+import { atLeast, countsIn, oneOf, sift, tally, through } from "./facet.ts";
+import { hash32, jobKey, companyOfKey } from "./ids.ts";
+import { backedBy, investorColumns, investorsOf } from "./investors.ts";
+import { listsFrom } from "./lists.ts";
 import {
-  countBacked,
-  investorMasks,
-  investorSlugs,
-  markBacked,
-} from "./mask.ts";
-import {
-  countPlaced,
   decodePlaces,
   encodePlaces,
-  labelOf,
   labelsOf,
+  labelOf,
   locationOf,
-  setsIn,
+  placedIn,
 } from "./places.ts";
 import type { Place } from "./places.ts";
-import { formatSalary, usdRate } from "./salary.ts";
+import { formatSalary, PayUnit, stepsOf, thousandsUsd } from "./salary.ts";
 import type { Salary } from "./salary.ts";
 import {
   code,
@@ -101,8 +96,8 @@ export const ALL_JOBS: JobQuery = {
 };
 
 export const Overview = Schema.Struct({
-  currencies: Schema.Array(Schema.String),
   investors: Schema.Array(Investor),
+  payUnits: Schema.Array(PayUnit),
   places: Schema.Array(Choice),
 });
 export type Overview = typeof Overview.Type;
@@ -149,15 +144,13 @@ export const encodeJobIndex = (input: {
   for (const { company } of jobs) {
     companyJobs[company] = (companyJobs[company] ?? 0) + 1;
   }
-  const currencies = dictionary();
+  const payUnits = dictionary(
+    ({ currency, kind }: PayUnit) => `${kind} ${currency}`
+  );
   const places = encodePlaces(jobs);
 
   const columns = {
     companyDomain: input.companies.map((company) => company.domain),
-    companyInvestors: investorMasks(
-      input.investors,
-      input.companies.map((company) => company.investors)
-    ),
     companyJobs,
     companyLogo: Uint32Array.from(input.companies, (company) =>
       Number(company.logo)
@@ -166,9 +159,6 @@ export const encodeJobIndex = (input: {
     companySlug: input.companies.map((company) => company.slug),
     companyStatus: Uint32Array.from(input.companies, (company) =>
       code(STATUSES, company.status)
-    ),
-    currency: Uint32Array.from(jobs, (job) =>
-      job.salary ? currencies.id(job.salary.currency) : 0
     ),
     fn: Uint32Array.from(jobs, (job) => code(FUNCTIONS, job.fn)),
     level: Uint32Array.from(jobs, (job) => code(LEVELS, job.level)),
@@ -179,20 +169,24 @@ export const encodeJobIndex = (input: {
         ? hourOf(newer) - hourOf(job)
         : hourOf(job);
     }),
-    salaryMax: Uint32Array.from(jobs, (job) =>
-      Math.round((job.salary?.max ?? 0) / 1000)
+    payUnit: Uint32Array.from(jobs, ({ salary }) =>
+      salary ? payUnits.id({ currency: salary.currency, kind: salary.kind }) : 0
     ),
-    salaryMin: Uint32Array.from(jobs, (job) =>
-      Math.round((job.salary?.min ?? 0) / 1000)
+    salaryMax: Uint32Array.from(jobs, ({ salary }) =>
+      salary ? stepsOf(salary, salary.max) : 0
+    ),
+    salaryMin: Uint32Array.from(jobs, ({ salary }) =>
+      salary ? stepsOf(salary, salary.min) : 0
     ),
     title: jobs.map((job) => foldable(job.title)),
     workplace: Uint32Array.from(jobs, (job) => code(WORKPLACES, job.workplace)),
+    ...investorColumns(input.investors, input.companies),
   };
 
   return encodeTable(
     {
-      currencies: currencies.values(),
       investors: input.investors,
+      payUnits: payUnits.values,
       places: places.menu,
     } satisfies Overview,
     { ...columns, ...places.columns }
@@ -200,14 +194,14 @@ export const encodeJobIndex = (input: {
 };
 
 const inUsd = (
-  { currencies }: Overview,
-  currency: Numbers,
+  { payUnits }: Overview,
+  payUnit: Numbers,
   amounts: Numbers,
   otherwise: Numbers
 ) => {
-  const rates = currencies.map(usdRate);
+  const worth = payUnits.map(thousandsUsd);
   return (at: number) =>
-    (amounts[at] || otherwise[at] || 0) * (rates[currency[at] ?? 0] ?? 0);
+    (amounts[at] || otherwise[at] || 0) * (worth[payUnit[at] ?? 0] ?? 0);
 };
 
 const byCompany = (companyJobs: Numbers, postedGap: Numbers) => {
@@ -243,7 +237,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
   const title = strings(table, "title");
   const companyName = strings(table, "companyName");
   const companySlug = strings(table, "companySlug");
-  const currency = numbers(table, "currency");
+  const payUnit = numbers(table, "payUnit");
   const salaryMax = numbers(table, "salaryMax");
   const salaryMin = numbers(table, "salaryMin");
 
@@ -264,21 +258,20 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
           ])
         )
     ),
-    companyInvestors: numbers(table, "companyInvestors"),
+    backers: listsFrom(table, "investors"),
     companyName,
     companyNameFolded: foldedRows(companyName),
     companyLogo: numbers(table, "companyLogo"),
     companySlug,
     companyStatus: numbers(table, "companyStatus"),
     count: title.count,
-    currency,
     fn: numbers(table, "fn"),
     level: numbers(table, "level"),
     location: numbers(table, "location"),
     meta: table.meta,
     payFloor: lazy(() => {
-      const most = inUsd(table.meta, currency, salaryMax, salaryMin);
-      const reached = new Uint8Array(currency.length);
+      const most = inUsd(table.meta, payUnit, salaryMax, salaryMin);
+      const reached = new Uint8Array(payUnit.length);
       for (let at = 0; at < reached.length; at += 1) {
         const pay = most(at);
         let floors = 0;
@@ -289,6 +282,7 @@ export const decodeJobIndex = (buffer: ArrayBuffer) => {
       }
       return reached;
     }),
+    payUnit,
     places: decodePlaces(table),
     posted,
     postedWithin: latest((hour: number) => postedWithin(posted, hour)),
@@ -304,7 +298,7 @@ type JobIndex = ReturnType<typeof decodeJobIndex>;
 
 const companyAt = (index: JobIndex, at: number): CompanyRef => ({
   domain: stringAt(index.companyDomain, at),
-  investors: investorSlugs(index.meta.investors, index.companyInvestors, at),
+  investors: investorsOf(index.meta.investors, index.backers, at),
   logo: index.companyLogo[at] === 1,
   name: stringAt(index.companyName, at),
   slug: stringAt(index.companySlug, at),
@@ -325,7 +319,7 @@ const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => {
     salary: formatSalary(
       index.salaryMin[at] ?? 0,
       index.salaryMax[at] ?? 0,
-      index.meta.currencies[index.currency[at] ?? 0] ?? ""
+      index.meta.payUnits[index.payUnit[at] ?? 0]
     ),
     title,
     url: null,
@@ -335,75 +329,28 @@ const rowAt = (index: JobIndex, at: number, companySlug: string): JobRow => {
 
 type Check = (at: number, owner: number) => boolean;
 
-interface Facet {
-  readonly codes: ArrayLike<number>;
-  readonly counts: Uint32Array;
-  readonly passing: Uint8Array | undefined;
-}
-
-const ofJob = <A>(
-  codes: Numbers,
-  values: readonly A[],
-  selected: readonly A[]
-): Facet => ({
-  codes,
-  counts: new Uint32Array(values.length + 1),
-  passing: wantedIn(values, selected),
+const facetsOf = (index: JobIndex, query: JobQuery, hour: number) => ({
+  ofCompanies: {
+    investors: backedBy(
+      index.company,
+      index.backers,
+      index.meta.investors,
+      query.investors
+    ),
+    status: through(
+      index.company,
+      oneOf(index.companyStatus, STATUSES, query.status)
+    ),
+  },
+  ofJobs: {
+    days: atLeast(index.postedWithin(hour), POSTED_DAYS, query.days),
+    fn: oneOf(index.fn, FUNCTIONS, query.fn),
+    level: oneOf(index.level, LEVELS, query.level),
+    pay: atLeast(index.payFloor(), PAY_FLOORS, query.minSalary),
+    places: placedIn(index.location, index.places, query.places),
+    workplace: oneOf(index.workplace, WORKPLACES, query.workplace),
+  },
 });
-
-const facetsOf = (index: JobIndex, query: JobQuery, hour: number) => {
-  const ofCompany = (passing: Uint8Array | undefined): Facet => ({
-    codes: index.company,
-    counts: new Uint32Array(index.companySlug.count),
-    passing,
-  });
-  const status = wantedIn(STATUSES, query.status);
-  return {
-    days: ofJob(
-      index.postedWithin(hour),
-      POSTED_DAYS,
-      POSTED_DAYS.filter((days) => days <= query.days)
-    ),
-    fn: ofJob(index.fn, FUNCTIONS, query.fn),
-    investors: ofCompany(
-      markBacked(index.meta.investors, index.companyInvestors, query.investors)
-    ),
-    level: ofJob(index.level, LEVELS, query.level),
-    pay: ofJob(
-      index.payFloor(),
-      PAY_FLOORS,
-      query.minSalary === 0
-        ? []
-        : PAY_FLOORS.filter((floor) => floor >= query.minSalary)
-    ),
-    places: {
-      codes: index.location,
-      counts: new Uint32Array(index.places.start.length - 1),
-      passing:
-        query.places.length > 0
-          ? setsIn(index.places, query.places)
-          : undefined,
-    },
-    status: ofCompany(
-      status &&
-        Uint8Array.from(index.companyStatus, (kind) => status[kind] ?? 0)
-    ),
-    workplace: ofJob(index.workplace, WORKPLACES, query.workplace),
-  };
-};
-
-const tally = ({ codes, counts }: Facet, at: number) => {
-  const slot = codes[at] ?? 0;
-  counts[slot] = (counts[slot] ?? 0) + 1;
-};
-
-const countedFrom = (steps: readonly number[], counts: Uint32Array) => {
-  const sums = [...counts];
-  for (let at = sums.length - 2; at >= 0; at -= 1) {
-    sums[at] = (sums[at] ?? 0) + (sums[at + 1] ?? 0);
-  }
-  return countsOf(["", ...steps], sums);
-};
 
 const keyedIn = (index: JobIndex, keys: readonly string[]): Check => {
   const wanted = new Set(keys);
@@ -454,8 +401,8 @@ const scoreFor = (
   words: Words
 ): Score | undefined => {
   if (query.sort === "salary") {
-    const { currency, meta, salaryMax, salaryMin } = index;
-    const least = inUsd(meta, currency, salaryMin, salaryMax);
+    const { meta, payUnit, salaryMax, salaryMin } = index;
+    const least = inUsd(meta, payUnit, salaryMin, salaryMax);
     return (at) => Math.round(least(at));
   }
   if (query.sort === "newest" || words.length === 0) {
@@ -478,54 +425,34 @@ const scoreFor = (
 const matched = (
   index: JobIndex,
   checks: readonly Check[],
-  facets: ReturnType<typeof facetsOf>
+  { ofCompanies, ofJobs }: ReturnType<typeof facetsOf>
 ) => {
-  const ofJobs = [
-    facets.days,
-    facets.fn,
-    facets.level,
-    facets.pay,
-    facets.places,
-    facets.workplace,
-  ];
-  const ofCompanies = [facets.investors, facets.status];
-  const narrowing = [...ofJobs, ...ofCompanies].filter(
-    ({ passing }) => passing !== undefined
-  );
+  const perJob = Object.values(ofJobs);
+  const perCompany = Object.values(ofCompanies);
   const hiring: number[] = [];
   const hits = new Uint32Array(index.count);
   const newest = new Uint32Array(index.companySlug.count);
   const totals = new Uint32Array(index.companySlug.count);
   let found = 0;
-
-  for (let at = 0; at < index.count; at += 1) {
-    const owner = index.company[at] ?? 0;
-    if (checks.every((check) => check(at, owner))) {
-      let missed: Facet | undefined;
-      let misses = 0;
-      for (const facet of narrowing) {
-        if (facet.passing?.[facet.codes[at] ?? 0] !== 1) {
-          missed = facet;
-          misses += 1;
-        }
+  sift(
+    index.count,
+    (at) => checks.every((check) => check(at, index.company[at] ?? 0)),
+    [...perJob, ...perCompany],
+    (at) => {
+      const owner = index.company[at] ?? 0;
+      hits[found] = at;
+      found += 1;
+      if (totals[owner] === 0) {
+        hiring.push(owner);
+        newest[owner] = at;
       }
-      if (misses === 0) {
-        hits[found] = at;
-        found += 1;
-        if (totals[owner] === 0) {
-          hiring.push(owner);
-          newest[owner] = at;
-        }
-        totals[owner] = (totals[owner] ?? 0) + 1;
-        for (const facet of ofJobs) {
-          tally(facet, at);
-        }
-      } else if (misses === 1 && missed) {
-        tally(missed, at);
+      totals[owner] = (totals[owner] ?? 0) + 1;
+      for (const facet of perJob) {
+        tally(facet, at);
       }
     }
-  }
-  for (const { counts } of ofCompanies) {
+  );
+  for (const { counts } of perCompany) {
     for (const [owner, total] of totals.entries()) {
       counts[owner] = (counts[owner] ?? 0) + total;
     }
@@ -595,20 +522,7 @@ export const searchJobs = (
 
   return {
     companies: hiring.length,
-    counts: {
-      days: countedFrom(POSTED_DAYS, facets.days.counts),
-      fn: counted(FUNCTIONS, facets.fn.counts),
-      investors: countBacked(
-        index.meta.investors,
-        index.companyInvestors,
-        facets.investors.counts
-      ),
-      level: counted(LEVELS, facets.level.counts),
-      pay: countedFrom(PAY_FLOORS, facets.pay.counts),
-      places: countPlaced(index.places, facets.places.counts),
-      status: countedBy(STATUSES, index.companyStatus, facets.status.counts),
-      workplace: counted(WORKPLACES, facets.workplace.counts),
-    },
+    counts: countsIn({ ...facets.ofCompanies, ...facets.ofJobs }),
     groups: page.map((owner, place) => {
       const company = companyAt(index, owner);
       const { slug } = company;

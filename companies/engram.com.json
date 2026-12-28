@@ -8,11 +8,18 @@
     "sequoia",
     "general-catalyst",
     "kleiner-perkins",
-    "amplify-partners"
+    "amplify-partners",
+    "neo"
   ],
   "board": {
     "ats": "ashby",
     "board": "engram"
   },
-  "searched": "2026-12-08"
+  "searched": "2026-12-08",
+  "override": {
+    "aliases": [
+      "engram-lab.com"
+    ],
+    "why": "engram-lab.com forwarded here and now to engram.ai, a site of the same continual-learning lab."
+  }
 }

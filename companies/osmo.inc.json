@@ -6,7 +6,11 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-14",
+  "board": {
+    "ats": "careers",
+    "board": "https://osmo.inc/career"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current storytelling products, and no sale or shutdown is reported."

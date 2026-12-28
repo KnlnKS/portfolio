@@ -1,18 +1,10 @@
 import type { Workplace } from "@portfolio/core/domain";
 import { Effect, Schema } from "effect";
 
-import { fetchJsonCached, maybe } from "../http.ts";
-import { annual, locatedAt, matches } from "./connector.ts";
+import { fetchJson, maybe } from "../http.ts";
+import { companiesAt, locatedAt } from "./connector.ts";
 import type { AtsConnector } from "./connector.ts";
-
-const NOT_COMPANIES = new Set([
-  "api",
-  "app",
-  "careers",
-  "careers-analytics",
-  "cdn",
-  "www",
-]);
+import { annual } from "./stated-pay.ts";
 
 const Place = Schema.Struct({
   city: maybe(Schema.String),
@@ -67,12 +59,9 @@ const workplaceOf = ({ hybrid, remote }: Offer): Workplace | null => {
 
 export const recruitee: AtsConnector = {
   ats: "recruitee",
-  find: (html) =>
-    matches(html, /(?<![\w.-])([a-z0-9][\w-]*)\.recruitee\.com\b/giu).filter(
-      (board) => !NOT_COMPANIES.has(board)
-    ),
+  find: companiesAt(String.raw`recruitee\.com`),
   postings: (board) =>
-    fetchJsonCached(`https://${board}.recruitee.com/api/offers/`, Offers).pipe(
+    fetchJson(`https://${board}.recruitee.com/api/offers/`, Offers).pipe(
       Effect.map(({ offers }) =>
         offers.map((offer) => ({
           department: offer.department ?? "",

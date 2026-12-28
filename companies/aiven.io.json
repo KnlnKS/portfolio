@@ -8,5 +8,9 @@
     "ivp",
     "atomico"
   ],
-  "searched": "2026-12-25"
+  "board": {
+    "ats": "careers",
+    "board": "https://aiven.io/careers/job"
+  },
+  "searched": "2026-12-26"
 }

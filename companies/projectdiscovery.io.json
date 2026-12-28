@@ -8,5 +8,12 @@
     "accel",
     "crv"
   ],
-  "searched": "2026-12-15"
+  "searched": "2026-12-15",
+  "override": {
+    "board": {
+      "ats": "ashby",
+      "board": "projectdiscovery"
+    },
+    "why": "The board carries its name and its jobs, but the pages the search reads do not link it."
+  }
 }

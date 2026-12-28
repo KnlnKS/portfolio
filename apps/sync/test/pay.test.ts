@@ -1,12 +1,12 @@
 import { describe, expect, it } from "@effect/vitest";
 import type { Place } from "@portfolio/core/places";
-import { formatSalary } from "@portfolio/core/salary";
+import { formatSalary, stepsOf } from "@portfolio/core/salary";
 import type { Salary } from "@portfolio/core/salary";
 import { Schema } from "effect";
 
 import type { Pay } from "../src/ats/connector.ts";
 import { SOME_DOLLAR } from "../src/described-pay.ts";
-import { salaryOf } from "../src/pay.ts";
+import { casually, salaryOf } from "../src/pay.ts";
 
 const shownAt = (
   pay: readonly Pay[],
@@ -15,7 +15,11 @@ const shownAt = (
 ) => {
   const salary = salaryOf(pay, { currencies, places });
   return salary
-    ? formatSalary(salary.min / 1000, salary.max / 1000, salary.currency)
+    ? formatSalary(
+        stepsOf(salary, salary.min),
+        stepsOf(salary, salary.max),
+        salary
+      )
     : "";
 };
 
@@ -24,6 +28,7 @@ const shown = (pay: readonly Pay[], ...currencies: readonly string[]) =>
 
 const labelled = (label: string, min: number, max: number): Pay => ({
   currency: "USD",
+  kind: "yearly",
   label,
   max: max * 1000,
   min: min * 1000,
@@ -42,9 +47,12 @@ const DENVER: Place = [
   "Denver, CO",
 ];
 const UNITED_STATES: Place = ["North America", "United States"];
+const FLORIDA = [...UNITED_STATES, "Florida"];
+const TEXAS = [...UNITED_STATES, "Texas"];
 
 const flat = (max: number, currency = "USD"): Salary => ({
   currency,
+  kind: "yearly",
   max,
   min: max,
 });
@@ -65,12 +73,17 @@ describe("salaryOf", () => {
     ({ currency, max, min }) => {
       const bottom = Math.min(min, max);
       const top = Math.max(min, max);
-      const salary = salaryOf([{ currency, max, min }], {
+      const salary = salaryOf([{ currency, kind: "yearly", max, min }], {
         currencies: [],
         places: [],
       });
       if (salary && top <= bottom * 4) {
-        expect(salary).toStrictEqual({ currency, max: top, min: bottom });
+        expect(salary).toStrictEqual({
+          currency,
+          kind: "yearly",
+          max: top,
+          min: bottom,
+        });
       }
       if (salary) {
         expect(salary.min).toBeGreaterThanOrEqual(bottom);
@@ -84,37 +97,39 @@ describe("salaryOf", () => {
   );
 
   it("reads a range with a digit lost from one end as the range nearer the pay most jobs offer", () => {
-    expect(shown([{ currency: "USD", max: 124_400, min: 8300 }])).toBe(
-      "$83–124k"
-    );
-    expect(shown([{ currency: "GBP", max: 1_400_000, min: 93_000 }])).toBe(
-      "£93–140k"
-    );
+    expect(
+      shown([{ currency: "USD", kind: "yearly", max: 124_400, min: 8300 }])
+    ).toBe("$83–124k");
+    expect(
+      shown([{ currency: "GBP", kind: "yearly", max: 1_400_000, min: 93_000 }])
+    ).toBe("£93–140k");
   });
 
   it("reads a bottom with its thousands left off as thousands", () => {
-    expect(shown([{ currency: "USD", max: 210_000, min: 134 }])).toBe(
-      "$134–210k"
-    );
-    expect(shown([{ currency: "VND", max: 90_000, min: 70 }])).toBe(
-      "VND 70–90k"
-    );
+    expect(
+      shown([{ currency: "USD", kind: "yearly", max: 210_000, min: 134 }])
+    ).toBe("$134–210k");
+    expect(
+      shown([{ currency: "VND", kind: "yearly", max: 90_000, min: 70 }])
+    ).toBe("VND 70–90k");
   });
 
   it("keeps a range wider than a mistyped digit explains when its bottom is a year's pay", () => {
-    expect(shown([{ currency: "USD", max: 1_000_000, min: 200_000 }])).toBe(
-      "$200k–1M"
-    );
-    expect(shown([{ currency: "USD", max: 350_000, min: 35_000 }])).toBe(
-      "$35–350k"
-    );
+    expect(
+      shown([{ currency: "USD", kind: "yearly", max: 1_000_000, min: 200_000 }])
+    ).toBe("$200k–1M");
+    expect(
+      shown([{ currency: "USD", kind: "yearly", max: 350_000, min: 35_000 }])
+    ).toBe("$35–350k");
   });
 
   it("reads such a range as its top alone when its bottom is no year's pay, or in money it cannot convert", () => {
-    expect(shown([{ currency: "USD", max: 100_000, min: 1200 }])).toBe("$100k");
-    expect(shown([{ currency: "VND", max: 124_400, min: 8300 }])).toBe(
-      "VND 124k"
-    );
+    expect(
+      shown([{ currency: "USD", kind: "yearly", max: 100_000, min: 1200 }])
+    ).toBe("$100k");
+    expect(
+      shown([{ currency: "VND", kind: "yearly", max: 124_400, min: 8300 }])
+    ).toBe("VND 124k");
   });
 
   it("shows no pay below what a year of work pays anywhere, in dollars where it can tell", () => {
@@ -177,6 +192,22 @@ describe("salaryOf", () => {
     ).toBe("$120–180k");
   });
 
+  it.each([
+    ["Malmö", "Malm", ["Europe", "Sweden", "", "Malmö"]],
+    ["ADK (Complexe", "Complex", ["Africa", "Mali", "", "ADK (Complexe"]],
+    ["St Petersburg", "St Paul", [...FLORIDA, "St. Petersburg, FL"]],
+    ["Allen", "McAllen", [...TEXAS, "Allen, TX"]],
+    ["Allen", "Allentown", [...TEXAS, "Allen, TX"]],
+    ["TX, FL", "CO", [...TEXAS, "Allen, TX"]],
+    ["NYC", "SF", NEW_YORK],
+  ])(
+    "takes the range for %j over the one for %j in %j",
+    (here, other, place) => {
+      const pay = [labelled(other, 80, 90), labelled(here, 50, 60)];
+      expect(shownAt(pay, [place])).toBe("$50–60k");
+    }
+  );
+
   it("shows base pay where a board also states what bonuses or equity bring it to", () => {
     const base = labelled("Base Salary", 130, 160);
     expect(
@@ -185,7 +216,22 @@ describe("salaryOf", () => {
     expect(shown([base, labelled("On-target earnings", 200, 250)])).toBe(
       "$130–160k"
     );
-    expect(shown([labelled("OTE", 200, 250)])).toBe("$200–250k");
+  });
+
+  it("says so when a year's pay is what meeting a target would bring", () => {
+    expect(
+      [
+        [labelled("Total Targeted Cash", 200, 250)],
+        [labelled("Annual OTE Salary", 200, 250)],
+        [labelled("On-target earnings or base salary", 200, 250)],
+        [labelled("Total compensation", 200, 250)],
+      ].map((pay) => shown(pay))
+    ).toStrictEqual([
+      "$200–250k OTE",
+      "$200–250k OTE",
+      "$200–250k",
+      "$200–250k",
+    ]);
   });
 
   it("reads a year's pay too low for the country it is in as a month's", () => {
@@ -209,11 +255,19 @@ describe("salaryOf", () => {
     expect(shown([flat(249_999, SOME_DOLLAR)], "MXN")).toBe("$250k");
   });
 
+  it("reads a million or more dollars as the money of the posting's own country", () => {
+    const million = { ...flat(1_500_000), min: 1_000_000 };
+    expect(shown([million], "INR")).toBe("₹1–1.5M");
+    expect(shown([million], "INR", "USD")).toBe("$1–1.5M");
+    expect(shown([million])).toBe("$1–1.5M");
+    expect(shown([{ ...million, max: 999_000 }], "INR")).toBe("$999k–1M");
+  });
+
   it("shows no pay when what a board states in one currency is worth many times what it states in another", () => {
     expect(shown([flat(500_000), flat(100_000, "EUR")])).toBe("$500k");
     expect(shown([flat(800_000), flat(100_000, "EUR")])).toBe("");
     expect(shown([flat(100_000, "EUR"), flat(800_000)], "EUR")).toBe("");
-    expect(shown([flat(1_400_000), flat(230_000_000, "COP")], "MXN")).toBe("");
+    expect(shown([flat(1_400_000), flat(230_000_000, "COP")])).toBe("");
   });
 
   it("lets pay in one currency differ, and pay it cannot convert", () => {
@@ -229,5 +283,28 @@ describe("salaryOf", () => {
     expect(shown(pay)).toBe("$160k");
     expect(shown(pay, "CHF")).toBe("$160k");
     expect(shown([flat(2000), flat(90_000, "GBP")])).toBe("£90k");
+  });
+});
+
+describe("casually", () => {
+  it("takes an hour's pay for less than a year's work as a rate alone, wherever the posting says so", () => {
+    const hourly: Pay = { ...flat(104_000), kind: "hourly" };
+    const kindOf = (title: string, description = "", pay = hourly) =>
+      casually([pay], title, description)[0]?.kind;
+    expect([
+      kindOf("Nurse Practitioner - PRN"),
+      kindOf("Seasonal Retail Associate"),
+      kindOf("Therapist (1099)"),
+      kindOf("Behavior Technician", "Job Type: Part-time"),
+      kindOf("Showing Agent", "This is a 1099 position."),
+      kindOf("Doula", "", { ...hourly, label: "Independent Contractor" }),
+    ]).toStrictEqual(Array.from({ length: 6 }, () => "casual"));
+    expect([
+      kindOf("Machinist"),
+      kindOf("Contracts Manager"),
+      kindOf("Therapist, Full-time or Part-time"),
+      kindOf("Nurse", "Employment type: part-time or full-time"),
+      kindOf("Recruiter (Contract)", "", flat(104_000)),
+    ]).toStrictEqual(["hourly", "hourly", "hourly", "hourly", "yearly"]);
   });
 });

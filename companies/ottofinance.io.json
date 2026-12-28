@@ -5,6 +5,10 @@
   "investors": [
     "sequoia"
   ],
+  "board": {
+    "ats": "careers",
+    "board": "https://ottofinance.io/careers"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

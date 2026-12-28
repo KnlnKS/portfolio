@@ -10,5 +10,11 @@ const OPEN_THERE = new RegExp(
   "u"
 );
 
+const NAMES_THE_COUNTRY = new RegExp(UNITED_STATES, "u");
+
 export const describedCountry = (description: string) =>
-  OPEN_THERE.test(description) ? "United States" : null;
+  description
+    .split("\n")
+    .some((line) => NAMES_THE_COUNTRY.test(line) && OPEN_THERE.test(line))
+    ? "United States"
+    : null;

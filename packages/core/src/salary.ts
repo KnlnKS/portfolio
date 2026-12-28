@@ -1,7 +1,16 @@
 import { Schema } from "effect";
 
-export const Salary = Schema.Struct({
+const PayKind = Schema.Literals(["yearly", "onTarget", "hourly", "casual"]);
+type PayKind = typeof PayKind.Type;
+
+export const PayUnit = Schema.Struct({
   currency: Schema.String,
+  kind: PayKind,
+});
+export type PayUnit = typeof PayUnit.Type;
+
+export const Salary = Schema.Struct({
+  ...PayUnit.fields,
   max: Schema.Number,
   min: Schema.Number,
 });
@@ -57,23 +66,51 @@ export const CONVERTIBLE = Object.keys(USD_RATES);
 
 export const usdRate = (currency: string) => USD_RATES[currency] ?? 0;
 
+const THOUSAND = 1000;
+export const HOURS_A_YEAR = 2080;
+const CENTS = 100;
+
+const isRate = (kind: PayKind) => kind === "hourly" || kind === "casual";
+
+const stepOf = (kind: PayKind) =>
+  isRate(kind) ? HOURS_A_YEAR / CENTS : THOUSAND;
+
+export const stepsOf = ({ kind }: PayUnit, yearly: number) =>
+  Math.round(yearly / stepOf(kind));
+
+export const thousandsUsd = ({ currency, kind }: PayUnit) =>
+  kind === "casual" ? 0 : (stepOf(kind) / THOUSAND) * usdRate(currency);
+
 const compact = (thousands: number) =>
   thousands >= 1000
     ? `${Number((thousands / 1000).toFixed(1))}M`
     : `${Math.round(thousands)}k`;
 
-export const formatSalary = (min: number, max: number, currency: string) => {
+const rate = (cents: number) =>
+  cents % CENTS === 0 ? `${cents / CENTS}` : (cents / CENTS).toFixed(2);
+
+const between = (from: string, to: string) => {
+  if (from === to) {
+    return to;
+  }
+  return from.at(-1) === to.at(-1) && /\D$/u.test(to)
+    ? `${from.slice(0, -1)}–${to}`
+    : `${from}–${to}`;
+};
+
+export const formatSalary = (
+  min: number,
+  max: number,
+  unit: PayUnit | undefined
+) => {
   const high = max || min;
-  if (high <= 0) {
+  if (!unit || high <= 0) {
     return "";
   }
+  const { currency, kind } = unit;
   const symbol = CURRENCY_SYMBOLS[currency] ?? `${currency} `;
   const low = min || high;
-  if (low === high) {
-    return `${symbol}${compact(high)}`;
-  }
-  const [from, to] = [compact(low), compact(high)];
-  return from.at(-1) === to.at(-1)
-    ? `${symbol}${from.slice(0, -1)}–${to}`
-    : `${symbol}${from}–${to}`;
+  return isRate(kind)
+    ? `${symbol}${between(rate(low), rate(high))}/hr`
+    : `${symbol}${between(compact(low), compact(high))}${kind === "onTarget" ? " OTE" : ""}`;
 };

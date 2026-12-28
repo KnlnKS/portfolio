@@ -22,7 +22,9 @@ import {
   addressed,
   aliasesIn,
   corrected,
+  effective,
   isSearchable,
+  notBackedByIn,
 } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { remembered } from "./store.ts";
@@ -30,7 +32,6 @@ import { domainOf } from "./url.ts";
 import type { PortfolioCompany, VcConnector } from "./vc/connector.ts";
 
 const PROGRESS_EVERY = 500;
-const HOMEPAGE_DAYS = 30;
 
 const recordedFor = (
   slug: string,
@@ -100,13 +101,14 @@ const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
   known: ReadonlyMap<string, CompanyRecord>
 ) {
   const aliases = aliasesIn(known);
-  const listed = mergeCompanies(portfolios, aliases);
+  const notBackedBy = notBackedByIn(known);
+  const listed = mergeCompanies(portfolios, aliases, notBackedBy);
   const pages = yield* remembered(
     "homepages",
     listed.map(({ domain }) => domain),
     Homepage,
     homepage,
-    { concurrency: COMPANIES_AT_ONCE, keepFor: HOMEPAGE_DAYS }
+    COMPANIES_AT_ONCE
   );
   const moves = new Map(
     listed.flatMap((company): [string, string][] => {
@@ -122,9 +124,11 @@ const asOnHomepages = Effect.fn("asOnHomepages")(function* asOnHomepages(
     [...pages].map(([domain, page]) => [moves.get(domain) ?? domain, page])
   );
   return {
-    companies: mergeCompanies(portfolios, new Map([...moves, ...aliases])).map(
-      (company) => asOnHomepage(company, pageAt.get(company.domain))
-    ),
+    companies: mergeCompanies(
+      portfolios,
+      new Map([...moves, ...aliases]),
+      notBackedBy
+    ).map((company) => asOnHomepage(company, pageAt.get(company.domain))),
     movedFrom: new Map([...moves].map(([from, to]) => [to, from])),
   };
 });
@@ -175,16 +179,15 @@ export const discover = Effect.fn("discover")(function* discover(
   );
   const { companies, movedFrom } = yield* asOnHomepages(portfolios, known);
   yield* Effect.logInfo(`${companies.length} companies to look over`);
+  const recordedAt = (domain: string) =>
+    known.has(domain) ? domain : (movedFrom.get(domain) ?? domain);
   const held = new Map(
     addressed(known).map(({ domain, slug }) => [domain, slug])
   );
   const atAddresses = withSlugs(
     companies.map((company) => ({
       ...company,
-      slug:
-        held.get(company.domain) ??
-        held.get(movedFrom.get(company.domain) ?? "") ??
-        null,
+      slug: held.get(recordedAt(company.domain)) ?? null,
     })),
     held.values()
   );
@@ -194,9 +197,7 @@ export const discover = Effect.fn("discover")(function* discover(
   const found = yield* Effect.forEach(
     atAddresses,
     Effect.fnUntraced(function* record(listed) {
-      const previous =
-        known.get(listed.domain) ??
-        known.get(movedFrom.get(listed.domain) ?? "");
+      const previous = known.get(recordedAt(listed.domain));
       const override = previous?.override;
       const company = corrected(listed, override);
       const finding = isSearchable(company, override)
@@ -241,6 +242,15 @@ export const discover = Effect.fn("discover")(function* discover(
   if (unanswered > 0) {
     yield* Effect.logWarning(
       `${unanswered} companies got no answer about their board; looking again next run`
+    );
+  }
+  const unlabelled = found
+    .map(effective)
+    .filter(({ board, status }) => board !== null && status === null)
+    .map(({ name }) => name);
+  if (unlabelled.length > 0) {
+    yield* Effect.logWarning(
+      `No investor gives a status for these companies, so the site leaves out the jobs on their boards: ${unlabelled.join(", ")}. Fix: record a fallback for each in companies/.`
     );
   }
   yield* Effect.logInfo(

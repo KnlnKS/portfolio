@@ -5,9 +5,9 @@
   "investors": [
     "general-atlantic"
   ],
-  "board": {
-    "ats": "workday",
-    "board": "globusmedical.wd5.myworkdayjobs.com/GMED_Careers"
-  },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "acquired",
+    "why": "Globus Medical bought Synaptive Medical out of receivership on 4 August 2026, and its site links the board of Globus."
+  }
 }

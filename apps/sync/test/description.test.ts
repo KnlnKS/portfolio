@@ -19,6 +19,12 @@ describe("plainText", () => {
     ).toBe("Requirements\n7+ years\nSaaS");
   });
 
+  it("starts a line at a line break escaped twice, as Workday sends some", () => {
+    expect(plainText("Pay ranges.&amp;#xa;&amp;#xa;NY: $69,800")).toBe(
+      "Pay ranges.\nNY: $69,800"
+    );
+  });
+
   it("drops scripts, styles and empty blocks, and folds whitespace", () => {
     expect(
       plainText(`
@@ -27,5 +33,12 @@ describe("plainText", () => {
         <script>alert(1)</script><style>p{}</style><li> </li>Outro
       `)
     ).toBe("We build rockets & software.\nOutro");
+  });
+
+  it("reads a page nested deeper than calls can go", () => {
+    const deep = 20_000;
+    expect(
+      plainText(`${"<div>".repeat(deep)}Deep${"</div>".repeat(deep)}`)
+    ).toBe("Deep");
   });
 });

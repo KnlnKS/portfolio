@@ -5,6 +5,7 @@
   ],
   "override": {
     "fallback": "private",
+    "description": "Proxima uses AI to discover medicines that change how proteins interact.",
     "board": {
       "ats": "ashby",
       "board": "proxima"
@@ -12,6 +13,6 @@
     "aliases": [
       "proxima.bio"
     ],
-    "why": "Its site is proximabio.com; proxima.bio has been a parking page since at least March 2025. The careers page at proximabio.com links the Ashby board proxima, whose postings describe Proxima, formerly VantAI, and name NVentures. Proxima raised an $80M seed round led by DCVC in January 2026 with NVentures participating."
+    "why": "Its site is proximabio.com; proxima.bio has been a parking page since at least March 2025. The careers page at proximabio.com links the Ashby board proxima, whose postings describe Proxima, formerly VantAI, and name NVentures. Proxima raised an $80M seed round led by DCVC in January 2026 with NVentures participating. Its site on 2026-12-26 says so; no investor describes it."
   }
 }

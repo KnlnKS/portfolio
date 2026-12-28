@@ -5,7 +5,11 @@
   "investors": [
     "neo"
   ],
-  "searched": "2026-12-19",
+  "board": {
+    "ats": "careers",
+    "board": "https://liveohana.ai/careers"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is live with open roles on its own careers pages, after a $3M seed led by Wave Capital in 2024."

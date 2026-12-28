@@ -6,5 +6,9 @@
   "investors": [
     "softbank-vision-fund"
   ],
-  "searched": "2026-12-22"
+  "board": {
+    "ats": "personio",
+    "board": "vivid"
+  },
+  "searched": "2026-12-26"
 }

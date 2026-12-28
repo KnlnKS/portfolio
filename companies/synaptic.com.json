@@ -6,6 +6,10 @@
     "ribbit-capital",
     "8vc"
   ],
+  "board": {
+    "ats": "manatal",
+    "board": "synaptic"
+  },
   "searched": "2026-12-26",
   "override": {
     "fallback": "private",

@@ -7,5 +7,12 @@
     "m12",
     "intel-capital"
   ],
-  "searched": "2026-12-17"
+  "searched": "2026-12-17",
+  "override": {
+    "board": {
+      "ats": "workable",
+      "board": "syntiant"
+    },
+    "why": "The board carries its name and its jobs, but the pages the search reads do not link it."
+  }
 }

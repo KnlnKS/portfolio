@@ -9,5 +9,9 @@
     "ats": "greenhouse",
     "board": "centessapharmaceuticalsinc"
   },
-  "searched": "2026-12-25"
+  "searched": "2026-12-25",
+  "override": {
+    "fallback": "acquired",
+    "why": "Eli Lilly completed its purchase of Centessa on 24 June 2026."
+  }
 }

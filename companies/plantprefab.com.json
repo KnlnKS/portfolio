@@ -5,7 +5,11 @@
   "investors": [
     "obvious-ventures"
   ],
-  "searched": "2026-12-18",
+  "board": {
+    "ats": "paylocity",
+    "board": "21f37abf-7cdd-49ff-b8cb-d366274be35b"
+  },
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "why": "Its site is still live, though no recent news was found either way."

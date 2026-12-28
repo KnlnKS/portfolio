@@ -6,5 +6,9 @@
   "investors": [
     "general-catalyst"
   ],
-  "searched": "2026-12-23"
+  "board": {
+    "ats": "careers",
+    "board": "https://career.pintarnya.com/careers/project-manager/"
+  },
+  "searched": "2026-12-26"
 }

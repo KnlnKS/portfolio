@@ -1,29 +1,33 @@
-import {
-  classifyFunction,
-  classifyWorkplace,
-  settledWorkplace,
-} from "@portfolio/core/classify";
 import { UNSAID_WORKPLACE } from "@portfolio/core/domain";
 import type { Workplace } from "@portfolio/core/domain";
+import { classifyFunction } from "@portfolio/core/function";
 import type { IndexedJob } from "@portfolio/core/jobs";
 import { classifyLevels } from "@portfolio/core/level";
 import type { Place } from "@portfolio/core/places";
 import { oneLine } from "@portfolio/core/text";
+import { namedWorkplace, settledWorkplace } from "@portfolio/core/workplace";
 import { Array, DateTime, Option } from "effect";
+import { decodeHTML } from "entities";
 
 import { unaddressed } from "./ats/connector.ts";
 import type { Location, Pay, Posting } from "./ats/connector.ts";
 import { describedCountry } from "./described-country.ts";
 import { describedPay } from "./described-pay.ts";
 import { plainText } from "./description.ts";
-import { salaryOf } from "./pay.ts";
+import { casually, salaryOf } from "./pay.ts";
 import type { Located } from "./places.ts";
 
-const PLACEHOLDER =
-  /^(?:(?:sample|test|dummy|placeholder|example|template)(?: (?:job|posting|position|role|opening))?$|default template)|\bjob template$|\(template\)$/iu;
+const COPIED = /^Copy of | \(copy\)$/gu;
+const SEAT =
+  /\b(?:[Rr]elocat\w+ to|[Bb]ased in)(?: the)? (\p{Lu}[^()–,;|]*)|(?:[(|–]| -) ?(\p{Lu}[^()–,;|]*?)[ ‑-][Bb]ased\b/u;
 
-export const isPlaceholder = (title: string) =>
-  PLACEHOLDER.test(oneLine(title));
+const bare = (name: string | null | undefined) =>
+  name ? [unaddressed(name)] : [];
+
+const seatIn = (title: string) => {
+  const [, relocated, based] = SEAT.exec(title) ?? [];
+  return bare(relocated ?? based);
+};
 
 const TITLE_TAIL = /^(.*?)\s*(?:\(([^()]*)\)|[-–—|,:]\s*([^-–—|:()]+))$/u;
 const PLACE_FILLER = new Set(["area", "based", "greater", "metro", "region"]);
@@ -45,13 +49,13 @@ export interface NormalizedJob extends Omit<IndexedJob, "company"> {
   readonly url: string;
 }
 
-interface Prepared extends Omit<
-  NormalizedJob,
-  "places" | "role" | "salary" | "workplace"
-> {
-  readonly country: string | null;
+interface Prepared {
   readonly department: string;
+  readonly job: Omit<NormalizedJob, "places" | "role" | "salary" | "workplace">;
+  readonly locations: readonly Location[];
+  readonly otherwiseIn: readonly Location[];
   readonly pay: readonly Pay[];
+  readonly seat: readonly Location[];
   readonly workplace: Workplace | null;
 }
 
@@ -65,12 +69,13 @@ const postedBy = (at: Posting["postedAt"], now: number) =>
 
 export const prepare = (
   postings: readonly Posting[],
-  now: number
+  now: number,
+  place: string | null = null
 ): Prepared[] => {
   const read = postings.map((posting) => ({
     description: plainText(posting.description),
     posting,
-    title: oneLine(posting.title),
+    title: oneLine(decodeHTML(posting.title)).replaceAll(COPIED, ""),
   }));
   return Array.zipWith(
     read,
@@ -78,20 +83,28 @@ export const prepare = (
     ({ description, posting, title }, level) => {
       const department = oneLine(posting.department);
       return {
-        country: describedCountry(description),
         department,
-        fn: classifyFunction(title, oneLine(posting.team ?? ""), department),
-        level,
-        pay: posting.pay.length > 0 ? posting.pay : describedPay(description),
-        postedAtMillis: postedBy(posting.postedAt, now),
-        title,
-        url: posting.url,
+        job: {
+          fn: classifyFunction(title, oneLine(posting.team ?? ""), department),
+          level,
+          postedAtMillis: postedBy(posting.postedAt, now),
+          title,
+          url: posting.url,
+        },
+        locations: posting.locations,
+        otherwiseIn: bare(describedCountry(description) ?? place),
+        pay: casually(
+          posting.pay.length > 0 ? posting.pay : describedPay(description),
+          title,
+          description
+        ),
+        seat: seatIn(title),
         workplace: settledWorkplace(
           posting.workplace ??
-            classifyWorkplace(
+            namedWorkplace(
+              title,
               posting.locations.map(({ name }) => name).join(" ")
-            ) ??
-            classifyWorkplace(title),
+            ),
           description
         ),
       };
@@ -99,34 +112,45 @@ export const prepare = (
   );
 };
 
-export const locatedBy = (
-  locate: (postings: readonly (readonly Location[])[]) => readonly Located[],
-  jobs: readonly Pick<Prepared, "country">[],
-  locations: readonly (readonly Location[])[]
-) =>
-  Array.zipWith(
-    locate(locations),
-    locate(jobs.map(({ country }) => (country ? [unaddressed(country)] : []))),
-    (named, described) =>
-      named.places.length > 0
-        ? named
-        : { ...described, countrywide: named.countrywide }
-  );
+const isWithin = (place: Place, outer: Place) =>
+  outer.every((label, depth) => label === "" || label === place[depth]);
 
-export const placed = (
-  { country: _, department, pay, ...job }: Prepared,
-  { countrywide, currencies, places }: Located
-): NormalizedJob => ({
-  ...job,
-  places,
-  workplace:
-    job.workplace ??
-    (countrywide && job.fn !== "trades" ? "remote" : UNSAID_WORKPLACE),
-  role: [unplaced(job.title, places), department, job.level]
-    .join("\t")
-    .toLowerCase(),
-  salary: salaryOf(pay, { currencies, places }),
-});
+type Locate = (locations: readonly Location[]) => Located;
+
+const located = (
+  locate: Locate,
+  { locations, otherwiseIn, seat }: Prepared
+): Located => {
+  const board = locate(locations);
+  const seated = locate(seat);
+  const elsewhere =
+    seated.places.length > 0 &&
+    !board.places.some((place) =>
+      seated.places.some((outer) => isWithin(place, outer))
+    );
+  if (elsewhere) {
+    return seated;
+  }
+  return board.places.length > 0
+    ? board
+    : { ...locate(otherwiseIn), countrywide: board.countrywide };
+};
+
+export const placed = (locate: Locate, prepared: Prepared): NormalizedJob => {
+  const { department, job, pay, workplace } = prepared;
+  const { countrywide, currencies, places } = located(locate, prepared);
+  return {
+    ...job,
+    places,
+    workplace:
+      workplace ??
+      (countrywide && job.fn !== "trades" ? "remote" : UNSAID_WORKPLACE),
+    role: [unplaced(job.title, places), department, job.level]
+      .join("\t")
+      .toLowerCase(),
+    salary: salaryOf(pay, { currencies, places }),
+  };
+};
 
 const rowOf = ({ places, title }: NormalizedJob) =>
   [

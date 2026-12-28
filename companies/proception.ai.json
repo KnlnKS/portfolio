@@ -1,5 +1,6 @@
 {
-  "name": "Proception Inc",
+  "name": "Proception",
+  "slug": "proception-inc",
   "status": "private",
   "description": "Making humanoids dexterous enough to thread a needle",
   "describedBy": "y-combinator",

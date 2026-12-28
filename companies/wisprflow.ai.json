@@ -5,7 +5,8 @@
   "investors": [
     "menlo-ventures",
     "8vc",
-    "neo"
+    "neo",
+    "nea"
   ],
   "board": {
     "ats": "ashby",
@@ -15,8 +16,9 @@
   "override": {
     "fallback": "private",
     "aliases": [
-      "flowvoice.ai"
+      "flowvoice.ai",
+      "wispr.ai"
     ],
-    "why": "Its site is live with a current product, and no sale or shutdown is reported. flowvoice.ai forwards here: Wispr Flow domain."
+    "why": "Its site is live with a current product, and no sale or shutdown is reported. flowvoice.ai forwards here: Wispr Flow domain. wispr.ai forwards here too: the company is Wispr."
   }
 }

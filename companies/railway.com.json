@@ -8,6 +8,10 @@
   "searched": "2026-12-20",
   "override": {
     "fallback": "private",
-    "why": "Its site is live with a status page and changelog and no acquisition is reported."
+    "board": {
+      "ats": "ashby",
+      "board": "railway"
+    },
+    "why": "Its site is live with a status page and changelog and no acquisition is reported. The board carries its name and its jobs, but the pages the search reads do not link it."
   }
 }

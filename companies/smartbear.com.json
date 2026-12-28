@@ -1,5 +1,6 @@
 {
-  "name": "SmartBear Inc.",
+  "name": "SmartBear",
+  "slug": "smartbear-inc",
   "description": "Maintain control as development accelerates. Enforce application integrity with AI-powered testing and API quality across the SDLC.",
   "describedBy": "smartbear.com",
   "investors": [

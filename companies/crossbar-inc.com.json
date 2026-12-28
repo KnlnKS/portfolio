@@ -6,5 +6,9 @@
   "investors": [
     "kleiner-perkins"
   ],
-  "searched": "2026-12-17"
+  "board": {
+    "ats": "paycor",
+    "board": "8a7883d085cc28960185ea6c52f90d49"
+  },
+  "searched": "2026-12-26"
 }
