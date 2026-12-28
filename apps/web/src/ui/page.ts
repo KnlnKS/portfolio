@@ -4,8 +4,15 @@ import { Head, UiSchema } from "effect/ui";
 import type { View } from "effect/ui";
 import { Html, HtmlHead, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 
+import type { Without } from "../catalog.ts";
 import { dataUrl } from "../data.ts";
-import { ListRoute, clearFilters, filtered, setFilter } from "../routes.ts";
+import {
+  AppRoute,
+  ListRoute,
+  clearFilters,
+  filtered,
+  setFilter,
+} from "../routes.ts";
 import { Icon, focus } from "./controls.ts";
 
 const Band = <M>(
@@ -179,7 +186,7 @@ export const FilterBand = Html.component({
 
 export const Results = <
   M,
-  A,
+  A extends { readonly without: typeof Without.Type },
   E,
   C extends View.Children<M>,
   S extends View.Children<M>,
@@ -187,6 +194,9 @@ export const Results = <
   h: Html.H<M>,
   result: AsyncResult.AsyncResult<A, E>,
   options: {
+    readonly counted: (total: number) => string;
+    readonly names: Readonly<Record<string, string>>;
+    readonly route: typeof ListRoute.Type;
     readonly index: string;
     readonly list: (found: A) => C;
     readonly settings: S;
@@ -196,10 +206,13 @@ export const Results = <
   }
 ) => {
   const searching = `Searching all ${options.things}…`;
-  const found =
-    AsyncResult.isSuccess(result) && options.total(result.value) > 0
-      ? result.value
-      : undefined;
+  const loaded = AsyncResult.isSuccess(result) ? result.value : undefined;
+  const found = loaded && options.total(loaded) > 0 ? loaded : undefined;
+  const ways = (loaded?.without ?? [])
+    .filter(({ total }) => total > 0)
+    .toSorted((one, other) => other.total - one.total);
+  const { route } = options;
+  const list = AppRoute[route._tag];
   return h.div
     .class("body")
     .attrs({
@@ -216,14 +229,37 @@ export const Results = <
                 `The ${options.things} did not load. Reload to try again.`,
               onInitial: () => searching,
               onSuccess: () =>
-                found
-                  ? options.tally(found)
-                  : `No ${options.things} match. Try fewer words or fewer filters.`,
+                found ? options.tally(found) : `No ${options.things} match.`,
             }),
             result.waiting && h.span.class("searching").children(searching)
           ),
         h.span.class("tips", "flush", "settings").children(options.settings)
       ),
-      found && options.list(found)
+      found && options.list(found),
+      loaded &&
+        loaded.without.length > 0 &&
+        !result.waiting &&
+        h.div.class("ways-out").children(
+          ways.map(({ filter, total }) =>
+            h.a
+              .key(filter)
+              .class("way-out")
+              .attr(
+                "href",
+                list.href({
+                  search: { ...route.search, [filter]: undefined, page: 1 },
+                })
+              )
+              .children(
+                h.span(`Without ${options.names[filter] ?? filter}`),
+                " ",
+                h.span.class("soft").children(options.counted(total))
+              )
+          ),
+          h.a
+            .class("way-out")
+            .attr("href", list.href())
+            .children(h.span("Clear all filters"))
+        )
     );
 };

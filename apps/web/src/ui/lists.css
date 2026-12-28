@@ -81,6 +81,31 @@
 }
 
 .row,
+.way-out {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: var(--row);
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: none;
+  color: var(--blue);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.way-out > :first-child {
+  text-decoration: underline 1px;
+  text-underline-offset: 0.25em;
+}
+
+.way-out .soft {
+  color: var(--ink-soft);
+}
+
 .more {
   min-height: var(--row);
   border-top: 1px solid var(--rule);

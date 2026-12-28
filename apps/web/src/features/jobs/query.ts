@@ -8,11 +8,11 @@ import {
   STATUSES,
   WORKPLACES,
 } from "@portfolio/core/domain";
-import { JobQuery } from "@portfolio/core/jobs";
-import { Effect, Struct } from "effect";
+import { ALL_JOBS, JobQuery } from "@portfolio/core/jobs";
+import { Effect, Schema, Struct } from "effect";
 import { Query } from "effect/ui";
 
-import { Catalog } from "../../catalog.ts";
+import { Catalog, Without, orWithoutEachFilter } from "../../catalog.ts";
 import { DataError, staleTime } from "../../data.ts";
 import { Prefs } from "../../prefs.ts";
 import { among, list } from "../../routes.ts";
@@ -22,9 +22,25 @@ export class SearchJobs extends Query.Service<SearchJobs>()("SearchJobs", {
   args: JobQuery.fields,
   error: DataError,
   staleTime,
-  success: JobGroups,
+  success: Schema.Struct({ ...JobGroups.fields, without: Without }),
 }) {
-  static readonly layer = this.toLayer(Effect.map(Catalog, ({ jobs }) => jobs));
+  static readonly layer = this.toLayer(
+    Effect.map(Catalog, ({ jobs }) =>
+      orWithoutEachFilter(jobs, (found) => found.jobs, ALL_JOBS, {
+        inv: "investors",
+        q: "q",
+        status: "status",
+        company: "company",
+        days: "days",
+        fn: "fn",
+        level: "level",
+        loc: "places",
+        only: "only",
+        pay: "minSalary",
+        wp: "workplace",
+      })
+    )
+  );
 }
 
 export const PREF_LISTS = Struct.keys(Prefs.fields);

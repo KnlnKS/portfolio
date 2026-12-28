@@ -28,6 +28,8 @@ import { chipsFor, flat, menusFor, named } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
+const TITLES = { inv: "Investor", status: "Status" } as const;
+
 const SORT_NAMES = {
   jobs: "Most roles first",
   name: "Name, A to Z",
@@ -109,12 +111,15 @@ const CompaniesPageNoDeps = Html.component({
         },
         slots: {
           menus: [
-            menu("inv", "Investor", choices.inv, { search: true }),
-            menu("status", "Status", choices.status),
+            menu("inv", TITLES.inv, choices.inv, { search: true }),
+            menu("status", TITLES.status, choices.status),
           ],
         },
       }),
       Results(h, companies, {
+        route,
+        counted: companyCount,
+        names: { ...TITLES, q: `“${search.q}”` },
         index: COMPANY_DIRECTORY,
         list: (found) => [
           Rows(

@@ -108,6 +108,17 @@ const titleOf = (
     .filter(Boolean)
     .join(", ") || "Jobs at venture-backed companies";
 
+const TITLES = {
+  days: "Date posted",
+  fn: "Function",
+  inv: "Investor",
+  level: "Level",
+  loc: "Location",
+  pay: "Salary",
+  status: "Status",
+  wp: "Workplace",
+} as const;
+
 const SORT_NAMES = {
   newest: "Newest first",
   relevance: "Most relevant first",
@@ -314,25 +325,33 @@ const JobsPageNoDeps = Html.component({
         },
         slots: {
           menus: [
-            menu("loc", "Location", choices.loc, { search: true }),
-            menu("wp", "Workplace", choices.wp),
-            menu("fn", "Function", choices.fn),
-            menu("level", "Level", choices.level),
-            RadioMenu(h, "Salary", choices.pay, search.pay, live, set("pay")),
+            menu("loc", TITLES.loc, choices.loc, { search: true }),
+            menu("wp", TITLES.wp, choices.wp),
+            menu("fn", TITLES.fn, choices.fn),
+            menu("level", TITLES.level, choices.level),
+            RadioMenu(h, TITLES.pay, choices.pay, search.pay, live, set("pay")),
             RadioMenu(
               h,
-              "Date posted",
+              TITLES.days,
               choices.days,
               search.days,
               live,
               set("days")
             ),
-            menu("inv", "Investor", choices.inv, { search: true }),
-            menu("status", "Status", choices.status),
+            menu("inv", TITLES.inv, choices.inv, { search: true }),
+            menu("status", TITLES.status, choices.status),
           ],
         },
       }),
       Results(h, jobs, {
+        route,
+        counted: (total) => counted(total, "job"),
+        names: {
+          ...TITLES,
+          company: nameOf(h.queries.company, search.company ?? ""),
+          only: `the ${search.only} list`,
+          q: `“${search.q}”`,
+        },
         index: JOB_INDEX,
         list: (found) => [
           h.div.class("groups").children(

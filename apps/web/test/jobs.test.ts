@@ -25,7 +25,7 @@ const FOLDED = ["ramp-1", "ramp-2", "ramp-3"] as const;
 
 const opened = (live: boolean, jobs = found) =>
   Effect.map(HtmlScene.make(JobsPage, { ...browsing, live }), (scene) =>
-    scene.keepPending("overview").loaded("jobs", jobs)
+    scene.keepPending("overview").loaded("jobs", { ...jobs, without: [] })
   );
 
 const unlinked = (jobs: JobGroups): JobGroups => ({
@@ -145,7 +145,7 @@ describe("JobsPage", () => {
           scene.current.queryInfo().find(({ name }) => name === "jobs")?.args;
         scene
           .keepPending("overview")
-          .loaded("jobs", found)
+          .loaded("jobs", { ...found, without: [] })
           .click(
             HtmlLocator.role("button", { name: saved ? "Unsave" : "Unhide" })
           )
