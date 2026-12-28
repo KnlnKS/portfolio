@@ -29,7 +29,7 @@ import { FilterBand, Results } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
 const SORT_NAMES = {
-  jobs: "Most jobs first",
+  jobs: "Most roles first",
   name: "Name, A to Z",
   newest: "Newest jobs first",
 } as const;
@@ -135,7 +135,7 @@ const CompaniesPageNoDeps = Html.component({
                 .children(row.name),
               h.span.class("about", "soft").children(row.description),
               h.span.class("status", "soft").children(titled(row.status)),
-              h.span.class("end").children(counted(row.jobs, "job")),
+              h.span.class("end").children(counted(row.jobs, "role")),
             ]
           ),
           Pager(h, search.page, found.total, PAGE_SIZE, companyCount, (page) =>

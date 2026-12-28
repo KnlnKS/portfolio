@@ -10,7 +10,7 @@ import { GetCompany } from "../../company.ts";
 import { PageEvent } from "../../events.ts";
 import { AppRoute, SITE } from "../../routes.ts";
 import { ExternalLink, Logo, TextButton, focus } from "../../ui/controls.ts";
-import { count, titled } from "../../ui/format.ts";
+import { counted, titled } from "../../ui/format.ts";
 import { InvestorMarks, JobRows, JobTitle } from "../../ui/lists.ts";
 import { Heading, Missing } from "../../ui/page.ts";
 
@@ -155,7 +155,7 @@ const CompanyPageNoDeps = Html.component({
                   .children(
                     h.a
                       .attr("href", allJobs)
-                      .children(`All ${count(company.jobs)} jobs`)
+                      .children(`All ${counted(company.jobs, "role")}`)
                   )
             ),
           ];
