@@ -24,7 +24,7 @@ import {
 import { Logo, Pager, SortMenu } from "../../ui/controls.ts";
 import { companyCount, counted, titled } from "../../ui/format.ts";
 import { Rows } from "../../ui/lists.ts";
-import { flat, menusFor, named } from "../../ui/menu.ts";
+import { chipsFor, flat, menusFor, named } from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
 import { SearchCompanies, toCompanyQuery } from "./query.ts";
 
@@ -89,28 +89,28 @@ const CompaniesPageNoDeps = Html.component({
     const counts = AsyncResult.isSuccess(companies)
       ? companies.value.counts
       : undefined;
+    const choices = {
+      inv: flat(
+        listedIn(h.queries.overview, (loaded) => loaded.investors),
+        counts?.investors
+      ),
+      status: named(STATUSES, counts?.status),
+    };
     const menu = menusFor(h, search, set, live);
     return h.main(
       FilterBand(h, {
         key: "filters",
         props: {
           autofocus: false,
+          chips: chipsFor(search, choices),
           hint: "Search companies",
           route,
           title: "Search companies",
         },
         slots: {
           menus: [
-            menu(
-              "inv",
-              "Investor",
-              flat(
-                listedIn(h.queries.overview, (loaded) => loaded.investors),
-                counts?.investors
-              ),
-              { search: true }
-            ),
-            menu("status", "Status", named(STATUSES, counts?.status)),
+            menu("inv", "Investor", choices.inv, { search: true }),
+            menu("status", "Status", choices.status),
           ],
         },
       }),

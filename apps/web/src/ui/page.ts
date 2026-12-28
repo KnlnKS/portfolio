@@ -50,7 +50,18 @@ export const Missing = Html.component({
 export const statusOf = ({ head }: { readonly head: string }) =>
   /<meta [^>]*"noindex"/u.test(head) ? 404 : 200;
 
+const Chip = Schema.Struct({
+  filter: Schema.String,
+  id: Schema.String,
+  name: Schema.String,
+  rest: Schema.String,
+});
+
+const ChipButton = Html.ref("ChipButton", "button");
+const Filters = Html.ref("Filters", "section");
+
 const FilterMessage = UiSchema.TaggedEnum({
+  ClickedChip: { at: Schema.Int },
   ClickedClear: { byTouch: Schema.Boolean },
   PressedSlash: {},
   Typed: { value: Schema.String },
@@ -64,6 +75,7 @@ export const FilterBand = Html.component({
   name: "FilterBand",
   props: Schema.Struct({
     autofocus: Schema.Boolean,
+    chips: Schema.Array(Chip),
     hint: Schema.String,
     route: ListRoute,
     title: Schema.String,
@@ -77,6 +89,16 @@ export const FilterBand = Html.component({
     ]),
   ],
   update: {
+    ClickedChip: ($, { at }) => {
+      const { chips, route } = $.props;
+      const beside = chips[at + 1] ?? chips[at - 1];
+      const chip = chips[at];
+      return chip
+        ? $.run(setFilter(route, chip.filter, chip.rest)).run(
+            beside ? focus(ChipButton.at(beside.id)) : focus(Filters)
+          )
+        : $.model;
+    },
     ClickedClear: ($, { byTouch }) => {
       const cleared = $.run(clearFilters($.props.route));
       return byTouch ? cleared : cleared.run(focus(Search));
@@ -85,7 +107,7 @@ export const FilterBand = Html.component({
     Typed: ($, { value }) => $.run(setFilter($.props.route, "q", value)),
   },
   view: (h) => {
-    const { autofocus, hint, route, title } = h.props;
+    const { autofocus, chips, hint, route, title } = h.props;
     const { q = "" } = route.search;
     return Band(
       h,
@@ -130,8 +152,28 @@ export const FilterBand = Html.component({
               .children(Icon(h, "x"))
           ),
       ],
-      h.div.class("line").children(h.slots.menus)
-    ).attr("role", "search");
+      h.div.class("line").children(h.slots.menus),
+      chips.length > 0 &&
+        h.div
+          .class("line", "chips")
+          .attrs({ "aria-label": "Filters in use", role: "group" })
+          .children(
+            chips.map(({ id, name }, at) =>
+              h.button
+                .key(id)
+                .class("chip")
+                .ref(ChipButton.at(id))
+                .attrs({
+                  type: "button",
+                  "aria-label": `Remove filter: ${name}`,
+                })
+                .on("click", FilterMessage.ClickedChip({ at }))
+                .children(name, Icon(h, "x"))
+            )
+          )
+    )
+      .ref(Filters)
+      .attrs({ role: "search", tabindex: "-1" });
   },
 });
 

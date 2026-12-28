@@ -1,6 +1,6 @@
 .search,
 .pick,
-.applied,
+.chip,
 .text-button,
 .icon-button,
 .clear-button {
@@ -163,7 +163,7 @@
 }
 
 .pick,
-.applied {
+.chip {
   cursor: pointer;
   user-select: none;
 }
@@ -186,14 +186,29 @@
   font-weight: 500;
 }
 
-.applied {
-  padding: 0.1em 0.75em 0.15em;
-  border: 1px solid var(--on-blue);
+.line.chips {
+  gap: var(--space-1);
+  margin-top: calc(var(--space-2) - var(--outline-room));
+  font-size: var(--text-m);
+}
+
+.chip {
+  display: inline-flex;
+  gap: 0.4em;
+  align-items: center;
+  padding: 0.1em 0.6em 0.15em 0.75em;
+  border: 1px solid var(--on-blue-soft);
   border-radius: 999px;
-  background: var(--on-blue);
-  color: var(--blue);
-  font-weight: 500;
-  transition: transform 160ms var(--ease-out);
+  transition:
+    border-color 150ms var(--ease-out),
+    transform 160ms var(--ease-out);
+}
+
+.chip .icon {
+  width: 0.85em;
+  height: 0.85em;
+  color: var(--on-blue-soft);
+  transition: color 150ms var(--ease-out);
 }
 
 .menu {
@@ -375,7 +390,7 @@ main:has(.options:popover-open) > .body {
 }
 
 .pick:active,
-.applied:active,
+.chip:active,
 .text-button:active,
 .clear-button:active {
   transform: scale(0.97);
@@ -500,6 +515,14 @@ main:has(.options:popover-open) > .body {
     background: var(--rule);
   }
 
+  .chip:hover {
+    border-color: var(--on-blue);
+  }
+
+  .chip:hover .icon {
+    color: var(--on-blue);
+  }
+
   .pick:hover,
   .text-button:hover {
     text-decoration-thickness: 2px;
@@ -508,7 +531,8 @@ main:has(.options:popover-open) > .body {
 
 @media (prefers-reduced-motion: reduce) {
   .pick,
-  .applied,
+  .chip,
+  .chip .icon,
   .text-button,
   .icon-button,
   .clear-button,

@@ -103,6 +103,28 @@ const visiting = (url: string) =>
 
 describe("App", () => {
   it.effect(
+    "removes one value at a time and resets the page, even for an unknown place",
+    () =>
+      Effect.gen(function* removed() {
+        const router = yield* Router.Router;
+        const play = yield* HtmlPlay.make(App, { route: AppRoute.Jobs() });
+        yield* router.navigate("/?loc=gone&page=3&wp=remote,hybrid&pay=150");
+        yield* TestHost.settle;
+        const drop = (name: string) =>
+          play.click(
+            HtmlLocator.role("button", { name: `Remove filter: ${name}` })
+          );
+        yield* drop("Remote");
+        expect(router.location().url).toBe("/?loc=gone&pay=150&wp=hybrid");
+        yield* drop("Gone");
+        yield* drop("$150k+");
+        expect(router.location().url).toBe("/?wp=hybrid");
+        yield* drop("Hybrid");
+        expect(router.location().url).toBe("/");
+      }).pipe(Effect.provide(visiting("/")))
+  );
+
+  it.effect(
     "goes back one pick or one search at a time, and returns each tab to the search it was left with",
     () =>
       Effect.gen(function* kept() {

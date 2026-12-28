@@ -1,7 +1,7 @@
 import type { Counts } from "@portfolio/core/domain";
 import { searchable } from "@portfolio/core/text";
 import { Choice, ROOT, depthsOf, markDescendants } from "@portfolio/core/tree";
-import { Schema } from "effect";
+import { Schema, Struct } from "effect";
 import { UiSchema } from "effect/ui";
 import { Html, HtmlKeyboard, HtmlSubscription } from "effect/ui/html";
 import { ListNavigation } from "effect/ui/kit";
@@ -127,6 +127,23 @@ export const pickedIn = (
   );
 };
 
+export const chipsFor = <N extends string>(
+  picks: NoInfer<Readonly<Partial<Record<N, string | undefined>>>>,
+  lists: Readonly<Record<N, readonly Choice[]>>
+) =>
+  Struct.keys(lists).flatMap((filter) => {
+    const list = lists[filter];
+    return [...new Set(listed(picks[filter]))].map((key, _, keys) => {
+      const at = list.findIndex(({ slug }) => slug === key);
+      return {
+        filter,
+        id: `${filter}:${key}`,
+        name: at === -1 ? titled(key) : uniqueName(list, at),
+        rest: keys.filter((kept) => kept !== key).join(","),
+      };
+    });
+  });
+
 const CHECKS = {
   false: "unchecked",
   mixed: "mixed",
@@ -232,9 +249,6 @@ export const Menu = Html.component({
     const rows =
       wanted === "" ? unfolded(list, opened) : matching(list, wanted);
     const chosen = new Set(picked);
-    const names = pickedIn(list, picked);
-    const label =
-      names.length > 2 ? `${title}: ${names.length}` : names.join(", ");
     const stops = [...(search ? [null] : []), ...rows.map(({ slug }) => slug)];
     const [first] = rows;
     const moved = (from: string) => (event: Html.KeyPayload) => {
@@ -251,8 +265,8 @@ export const Menu = Html.component({
     return Popover(
       h,
       title,
-      names.length > 0,
-      Pick(h, label || title)
+      picked.length > 0,
+      Pick(h, title)
         .on("click", MenuMessage.ClickedPick())
         .on(
           "keydown",

@@ -136,13 +136,6 @@ export const TextButton = <M>(
 export const SaveButton = <M>(h: Html.H<M>, saved: boolean, message: M) =>
   IconToggle(h, saved ? "Unsave" : "Save", "star", saved, message, "save");
 
-export const Applied = <M>(h: Html.H<M>, title: string, remove: M) =>
-  h.button
-    .class("applied")
-    .attrs({ "aria-pressed": "true", type: "button" })
-    .on("click", remove)
-    .children(title);
-
 type Button<M> = ReturnType<Html.H<M>["button"]["class"]>;
 
 export const Pick = <M>(h: Html.H<M>, ...label: View.Children<M, never>) =>
@@ -185,7 +178,7 @@ export const RadioMenu = <M>(
   value: string | undefined,
   live: boolean,
   set: (change: Change) => M,
-  trigger = (picked = title) => Pick(h, picked)
+  trigger = (_picked?: string) => Pick(h, title)
 ) => {
   const picked = choices.find(({ slug }) => slug !== "" && slug === value);
   return Popover(

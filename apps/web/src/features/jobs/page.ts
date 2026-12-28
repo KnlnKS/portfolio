@@ -34,7 +34,6 @@ import {
   setFilter,
 } from "../../routes.ts";
 import {
-  Applied,
   IconToggle,
   Pager,
   RadioMenu,
@@ -45,7 +44,14 @@ import {
 import type { IconName } from "../../ui/controls.ts";
 import { companyCount, count, counted } from "../../ui/format.ts";
 import { CompanyGroup, JobRows, JobTitle, JobUndo } from "../../ui/lists.ts";
-import { counting, flat, menusFor, named, pickedIn } from "../../ui/menu.ts";
+import {
+  chipsFor,
+  counting,
+  flat,
+  menusFor,
+  named,
+  pickedIn,
+} from "../../ui/menu.ts";
 import { FilterBand, Results } from "../../ui/page.ts";
 import { PREF_LISTS, SearchJobs, sorting, toJobQuery } from "./query.ts";
 
@@ -289,18 +295,25 @@ const JobsPageNoDeps = Html.component({
         key: "filters",
         props: {
           autofocus: true,
+          chips: [
+            ...(search.company
+              ? [
+                  {
+                    filter: "company",
+                    id: "company",
+                    name: `At ${nameOf(h.queries.company, search.company)}`,
+                    rest: "",
+                  },
+                ]
+              : []),
+            ...chipsFor(search, choices),
+          ],
           hint: "Search jobs",
           route,
           title: "Search titles and companies",
         },
         slots: {
           menus: [
-            search.company &&
-              Applied(
-                h,
-                `At ${nameOf(h.queries.company, search.company)}`,
-                set("company")({ value: "" })
-              ),
             menu("loc", "Location", choices.loc, { search: true }),
             menu("wp", "Workplace", choices.wp),
             menu("fn", "Function", choices.fn),
