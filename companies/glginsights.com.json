@@ -6,7 +6,12 @@
   "investors": [
     "bessemer"
   ],
-  "searched": "2026-12-12",
+  "board": {
+    "ats": "greenhouse",
+    "board": "gersonlehrmangroup"
+  },
+  "guessed": true,
+  "searched": "2026-12-26",
   "override": {
     "fallback": "private",
     "aliases": [

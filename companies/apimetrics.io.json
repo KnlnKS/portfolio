@@ -5,7 +5,7 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-20",
+  "searched": "2026-12-27",
   "override": {
     "fallback": "acquired",
     "why": "APImetrics merged with Contxt in 2023 to form APIContext, and the domain now forwards to apicontext.com."

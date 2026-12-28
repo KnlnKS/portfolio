@@ -10,7 +10,7 @@
     "board": "digit"
   },
   "guessed": true,
-  "searched": "2026-12-20",
+  "searched": "2026-12-27",
   "override": {
     "fallback": "acquired",
     "why": "Oportun acquired Digit in 2021, and digit.co now redirects to Oportun's savings page."
