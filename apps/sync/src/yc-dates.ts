@@ -6,6 +6,7 @@ import type { Posting } from "./ats/connector.ts";
 import { jobPostingsIn } from "./ats/structured.ts";
 import { capture, fetchStaying, parseJson } from "./http.ts";
 import { Store } from "./store.ts";
+import seed from "./yc-seed.json" with { type: "json" };
 
 const YC = "https://www.ycombinator.com";
 const ACCEPTS_HTML = { headers: { accept: "text/html" } };
@@ -51,6 +52,38 @@ export const dateYCBoards = Effect.fn("dateYCBoards")(function* dateYCBoards(
   const unique = [
     ...new Map(boards.map((entry) => [entry.board, entry])).values(),
   ];
+  const dates = yield* Schema.decodeUnknownEffect(
+    Schema.Record(
+      Schema.String,
+      Schema.Record(Schema.String, Schema.DateTimeUtcFromString)
+    )
+  )(seed);
+  let imported = 0;
+  for (const { board, postings } of unique) {
+    const stamps = dates[board];
+    if (!stamps) {
+      continue;
+    }
+    let added = 0;
+    const open = postings.map((job) => {
+      const stamp = stamps[job.id];
+      if (!stamp || typeof job.postedAt === "string") {
+        return job;
+      }
+      added += 1;
+      return { ...job, postedAt: DateTime.formatIso(stamp) };
+    });
+    if (added > 0) {
+      imported += added;
+      const cache = postingsFile({ ats: "yc", board });
+      const saved = yield* store.read(cache, SavedPostings);
+      yield* store.write(cache, { ...saved, published: open });
+      dated.set(board, open);
+    }
+  }
+  yield* Effect.logInfo(
+    `Imported ${imported} YC dates on ${dated.size} boards`
+  );
   const next = yield* store.read("yc-next.json", Schema.String);
   const start = Math.max(
     0,
@@ -60,7 +93,8 @@ export const dateYCBoards = Effect.fn("dateYCBoards")(function* dateYCBoards(
   const checkpoint = yield* Semaphore.make(1);
   const collect = Effect.forEach(
     queue,
-    Effect.fnUntraced(function* collect({ board, postings }, at) {
+    Effect.fnUntraced(function* collect({ board, postings: listed }, at) {
+      const postings = dated.get(board) ?? listed;
       const missing = postings.filter(
         ({ postedAt }) => typeof postedAt !== "string"
       );
