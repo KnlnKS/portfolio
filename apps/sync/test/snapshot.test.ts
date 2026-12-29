@@ -6,9 +6,13 @@ import {
   JobLinks,
   PAGE_SIZE,
 } from "@portfolio/core/domain";
-import { shardPath, shardRecord } from "@portfolio/core/ids";
+import { SHARDS, shardPath, shardRecord } from "@portfolio/core/ids";
 import type { ShardFolder } from "@portfolio/core/ids";
-import { SNAPSHOT_DIRECTORY, gunzip } from "@portfolio/core/snapshot";
+import {
+  FIRST_JOBS,
+  SNAPSHOT_DIRECTORY,
+  gunzip,
+} from "@portfolio/core/snapshot";
 import { Effect, FileSystem, Schema } from "effect";
 
 import type { NormalizedJob } from "../src/normalize.ts";
@@ -30,21 +34,18 @@ const job = (title: string): NormalizedJob => ({
   workplace: "onsite",
 });
 
-const hiring = (count: number) => {
-  const slug = `hires-${count}`;
-  return {
-    company: {
-      describedBy: "",
-      description: "",
-      domain: `${slug}.com`,
-      investors: [],
-      name: slug,
-      slug,
-      status: "private" as const,
-    },
-    jobs: Array.from({ length: count }, (_, at) => job(`${slug} ${at}`)),
-  };
-};
+const hiring = (count: number, slug = `hires-${count}`) => ({
+  company: {
+    describedBy: "",
+    description: "",
+    domain: `${slug}.com`,
+    investors: [],
+    name: slug,
+    slug,
+    status: "private" as const,
+  },
+  jobs: Array.from({ length: count }, (_, at) => job(`${slug} ${at}`)),
+});
 
 describe("writeSnapshot", () => {
   it.effect(
@@ -54,25 +55,56 @@ describe("writeSnapshot", () => {
         const fs = yield* FileSystem.FileSystem;
         const root = yield* fs.makeTempDirectoryScoped();
         const counts = Array.from({ length: LARGEST }, (_, at) => at + 1);
+        const grouped = hiring(PAGE_SIZE + 1, "various-locations");
+        const newest = job("Engineer");
+        grouped.jobs.push(
+          { ...newest, postedAtMillis: 1 },
+          {
+            ...newest,
+            places: [["Europe", "France"]],
+            url: addressOf("Paris"),
+          }
+        );
         yield* writeSnapshot(root, {
           hour: 0,
           investors: [],
           logos: new Map(),
-          results: counts.map(hiring),
+          results: [grouped, ...counts.map((count) => hiring(count))],
         });
+        const data = `${root}/${SNAPSHOT_DIRECTORY}`;
+        for (const folder of ["companies", "links"]) {
+          expect(yield* fs.readDirectory(`${data}/${folder}`)).toHaveLength(
+            SHARDS
+          );
+        }
+        const first = yield* Schema.decodeEffect(
+          Schema.fromJsonString(FIRST_JOBS.schema)
+        )(yield* fs.readFileString(`${data}/${FIRST_JOBS.path}`));
+        expect(first.groups[0]?.rows[0]?.map(({ url }) => url)).toStrictEqual([
+          newest.url,
+          addressOf("Paris"),
+        ]);
         const record = Effect.fnUntraced(function* record<A>(
           folder: ShardFolder,
           slug: string,
           schema: Schema.Codec<A, unknown>
         ) {
           const zipped = yield* fs.readFile(
-            `${root}/${SNAPSHOT_DIRECTORY}/${shardPath(folder, slug)}`
+            `${data}/${shardPath(folder, slug)}`
           );
           const shard = yield* gunzip(new Uint8Array(zipped).buffer);
           return yield* Schema.decodeEffect(Schema.fromJsonString(schema))(
             shardRecord(new TextDecoder().decode(shard), slug) ?? ""
           );
         });
+        const { jobs: page } = yield* record(
+          "companies",
+          "various-locations",
+          CompanyDetail
+        );
+        expect(page.total).toBe(PAGE_SIZE + 2);
+        expect(page.rows).toHaveLength(PAGE_SIZE);
+        expect(page.rows[0]).toStrictEqual(first.groups[0]?.rows[0]);
         for (const count of counts) {
           const slug = `hires-${count}`;
           const { jobs } = yield* record("companies", slug, CompanyDetail);

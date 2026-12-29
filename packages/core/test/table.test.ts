@@ -23,13 +23,18 @@ const UNLABELLED: typeof Meta.Type = { label: "", sizes: [] };
 const roundTrip = (
   columns: Parameters<typeof encodeTable>[1],
   meta = UNLABELLED
-) => decodeTable(encodeTable(meta, columns).buffer, Meta);
+) => {
+  const { buffer } = encodeTable(meta, columns);
+  const table = decodeTable(buffer, Meta);
+  buffer.transfer(0);
+  return table;
+};
 
 const WIDTHS = [2 ** 8, 2 ** 16, 2 ** 32];
 
 describe("table", () => {
   it.prop(
-    "gives back the meta and every column it was given, each string on one line and each number whole at any size",
+    "preserves the metadata, single-line strings and every integer width after releasing the source buffer",
     {
       meta: Meta,
       numbered: upTo(

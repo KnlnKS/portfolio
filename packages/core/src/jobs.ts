@@ -464,6 +464,35 @@ const ranked = (index: JobIndex, hits: Uint32Array, score: Score) => {
   };
 };
 
+const grouped = (
+  index: JobIndex,
+  slug: string,
+  matches: readonly number[],
+  limit: number
+) => {
+  const titles = Map.groupBy(matches, (at) => stringAt(index.title, at));
+  return {
+    rows: [...titles.values()]
+      .filter(Arr.isArrayNonEmpty)
+      .slice(0, limit)
+      .map(Arr.map((at) => rowAt(index, at, slug))),
+    total: titles.size,
+  };
+};
+
+export const companyPage = (
+  index: JobIndex,
+  slug: string,
+  first: number,
+  count: number
+) =>
+  grouped(
+    index,
+    slug,
+    Array.from({ length: count }, (_, at) => first + at),
+    PAGE_SIZE
+  );
+
 export const searchJobs = (
   index: JobIndex,
   query: JobQuery,
@@ -502,19 +531,11 @@ export const searchJobs = (
       const company = companyAt(index, owner);
       const { slug } = company;
       const own = rows[place] ?? [];
-      const titles = Map.groupBy(order ? own.toSorted(order.rows) : own, (at) =>
-        stringAt(index.title, at)
-      );
+      const limit =
+        shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS);
       return {
         company,
-        rows: [...titles.values()]
-          .filter(Arr.isArrayNonEmpty)
-          .slice(
-            0,
-            shown.get(slug) ?? (slug === query.company ? PAGE_SIZE : GROUP_ROWS)
-          )
-          .map(Arr.map((at) => rowAt(index, at, slug))),
-        total: titles.size,
+        ...grouped(index, slug, order ? own.toSorted(order.rows) : own, limit),
       };
     }),
     jobs: hits.length,

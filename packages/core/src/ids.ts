@@ -15,14 +15,13 @@ export const jobKey = (companySlug: string, id: number) =>
 
 export const companyOfKey = (key: string) => key.slice(0, key.lastIndexOf("-"));
 
-const pathOf = (folder: ShardFolder, shard: number) =>
+export const shardFile = (folder: ShardFolder, shard: number) =>
   `${folder}/${shard.toString(16).padStart(4, "0")}.bin`;
 
-export const shardPath = (folder: ShardFolder, key: string) =>
-  pathOf(folder, hash32(key) % SHARDS);
+export const shardNumber = (key: string) => hash32(key) % SHARDS;
 
-export const shardPaths = (folder: ShardFolder) =>
-  Array.from({ length: SHARDS }, (_, shard) => pathOf(folder, shard));
+export const shardPath = (folder: ShardFolder, key: string) =>
+  shardFile(folder, shardNumber(key));
 
 export const shardLine = (key: string, record: unknown) =>
   `\n${key}\t${JSON.stringify(record)}`;

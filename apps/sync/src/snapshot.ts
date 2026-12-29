@@ -4,21 +4,12 @@ import {
   decodeDirectory,
   searchCompanies,
 } from "@portfolio/core/companies";
-import {
-  GROUPS_PER_PAGE,
-  PAGE_SIZE,
-  epochHour,
-  linked,
-} from "@portfolio/core/domain";
-import type {
-  CompanyDetail,
-  JobGroups,
-  JobLinks,
-} from "@portfolio/core/domain";
-import { shardLine, shardPath, shardPaths } from "@portfolio/core/ids";
-import type { ShardFolder } from "@portfolio/core/ids";
+import { epochHour, linked } from "@portfolio/core/domain";
+import type { CompanyDetail, JobLinks } from "@portfolio/core/domain";
+import { SHARDS, shardFile, shardLine, shardNumber } from "@portfolio/core/ids";
 import {
   ALL_JOBS,
+  companyPage,
   decodeJobIndex,
   encodeJobIndex,
   keyOfJob,
@@ -38,7 +29,7 @@ import {
 } from "@portfolio/core/snapshot";
 import type { SnapshotFile } from "@portfolio/core/snapshot";
 import { byName } from "@portfolio/core/text";
-import { Effect, FileSystem, Path, Schema } from "effect";
+import { Array as Arr, Effect, FileSystem, Path, Schema } from "effect";
 
 import type { Listed } from "./claims.ts";
 import type { NormalizedJob } from "./normalize.ts";
@@ -47,17 +38,6 @@ import type { Firm } from "./vc/connector.ts";
 const FILES_AT_ONCE = 32;
 
 const encoder = new TextEncoder();
-
-const sharded = (
-  folder: ShardFolder,
-  records: ReadonlyMap<string, unknown>
-) => {
-  const shards = new Map(shardPaths(folder).map((file) => [file, [""]]));
-  for (const [slug, record] of records) {
-    shards.get(shardPath(folder, slug))?.push(shardLine(slug, record));
-  }
-  return [...shards];
-};
 
 export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   root: string,
@@ -87,19 +67,25 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   const investors = input.investors
     .map((firm) => ({ ...firm, logo: hasLogo(firm) }))
     .toSorted((a, b) => byName(a.name, b.name));
+  let offset = 0;
   const companies = input.results.map(
-    ({ company: { describedBy, ...company }, jobs }) => ({
-      company: {
-        ...company,
-        jobs: new Set(jobs.map(({ role }) => role)).size,
-        logo: hasLogo(company),
-      },
-      describedBy,
-      newestHour: epochHour(
-        Math.max(0, ...jobs.map(({ postedAtMillis }) => postedAtMillis ?? 0))
-      ),
-      postings: jobs,
-    })
+    ({ company: { describedBy, ...company }, jobs }) => {
+      const first = offset;
+      offset += jobs.length;
+      return {
+        first,
+        company: {
+          ...company,
+          jobs: new Set(jobs.map(({ role }) => role)).size,
+          logo: hasLogo(company),
+        },
+        describedBy,
+        newestHour: epochHour(
+          Math.max(0, ...jobs.map(({ postedAtMillis }) => postedAtMillis ?? 0))
+        ),
+        postings: jobs,
+      };
+    }
   );
   const indexBytes = encodeJobIndex({
     companies: companies.map(({ company }) => company),
@@ -115,50 +101,17 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
   );
   const directory = decodeDirectory(directoryBytes.buffer);
 
-  const links = new Map(
-    companies.map(({ company: { slug }, postings }): [string, JobLinks] => [
-      slug,
-      Object.fromEntries(postings.map((job) => [keyOfJob(slug, job), job.url])),
-    ])
+  const firstPage = searchJobs(index, ALL_JOBS, input.hour);
+  const firstGroups = new Map(
+    firstPage.groups.map((group) => [group.company.slug, group])
   );
-  const withLinks = (found: JobGroups): JobGroups => ({
-    ...found,
-    groups: found.groups.map((group) => ({
-      ...group,
-      rows: linked(
-        group.rows,
-        (key) => links.get(group.company.slug)?.[key] ?? null
-      ),
-    })),
-  });
-
-  const shown = Object.fromEntries(
-    companies.map(({ company }) => [company.slug, PAGE_SIZE])
+  const shards = Map.groupBy(companies, ({ company }) =>
+    shardNumber(company.slug)
   );
-  const open = new Map(
-    Array.from(
-      { length: Math.ceil(companies.length / GROUPS_PER_PAGE) },
-      (_, page) =>
-        withLinks(
-          searchJobs(index, { ...ALL_JOBS, page: page + 1, shown }, input.hour)
-        ).groups
-    )
-      .flat()
-      .map(({ company, rows, total }) => [company.slug, { rows, total }])
-  );
-  const details = new Map(
-    companies.map(({ company, describedBy }): [string, CompanyDetail] => [
-      company.slug,
-      {
-        company,
-        describedBy,
-        investors: investors.filter(({ slug }) =>
-          company.investors.includes(slug)
-        ),
-        jobs: open.get(company.slug) ?? { rows: [], total: 0 },
-      },
-    ])
-  );
+  const writeShard = (file: string, lines: string[]) =>
+    gzip(encoder.encode(lines.join(""))).pipe(
+      Effect.flatMap((zipped) => fs.writeFile(path.join(data, file), zipped))
+    );
 
   yield* Effect.forEach(
     [path.join(root, DATA_DIRECTORY), logos],
@@ -171,11 +124,41 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
     { discard: true }
   );
   yield* Effect.forEach(
-    [...sharded("companies", details), ...sharded("links", links)],
-    ([file, lines]) =>
-      gzip(encoder.encode(lines.join(""))).pipe(
-        Effect.flatMap((zipped) => fs.writeFile(path.join(data, file), zipped))
-      ),
+    Arr.range(0, SHARDS - 1),
+    Effect.fnUntraced(function* writePair(shard) {
+      const details: string[] = [];
+      const links: string[] = [];
+      const entries = shards.get(shard) ?? [];
+      for (const { company, describedBy, first, postings } of entries) {
+        const { slug } = company;
+        const urls: JobLinks = Object.fromEntries(
+          postings.map((job) => [keyOfJob(slug, job), job.url])
+        );
+        const urlOf = (key: string) => urls[key] ?? null;
+        const group = firstGroups.get(slug);
+        if (group) {
+          firstGroups.set(slug, { ...group, rows: linked(group.rows, urlOf) });
+        }
+        const { rows, total } = companyPage(
+          index,
+          slug,
+          first,
+          postings.length
+        );
+        const detail: CompanyDetail = {
+          company,
+          describedBy,
+          investors: investors.filter((investor) =>
+            company.investors.includes(investor.slug)
+          ),
+          jobs: { rows: linked(rows, urlOf), total },
+        };
+        details.push(shardLine(slug, detail));
+        links.push(shardLine(slug, urls));
+      }
+      yield* writeShard(shardFile("companies", shard), details);
+      yield* writeShard(shardFile("links", shard), links);
+    }),
     { concurrency: FILES_AT_ONCE, discard: true }
   );
   yield* Effect.forEach(
@@ -192,7 +175,10 @@ export const writeSnapshot = Effect.fn("writeSnapshot")(function* writeSnapshot(
         yield* gzip(directoryBytes)
       ),
       writeJson(FIRST_COMPANIES, searchCompanies(directory, ALL_COMPANIES)),
-      writeJson(FIRST_JOBS, withLinks(searchJobs(index, ALL_JOBS, input.hour))),
+      writeJson(FIRST_JOBS, {
+        ...firstPage,
+        groups: [...firstGroups.values()],
+      }),
       writeJson(OVERVIEW, index.meta),
     ],
     { discard: true }

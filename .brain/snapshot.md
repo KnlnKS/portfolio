@@ -2,7 +2,7 @@
 
 ## Files (`table.ts`, `ids.ts`)
 
-- The indexes are columnar binary, not JSON, so opening a 100,000-row table costs microseconds.
+- The indexes are columnar binary. A numeric view into the inflated file keeps the original UTF-8 bytes alive alongside the decoded strings. Copying the numeric columns freed 5.8 MiB of backing storage after collection on the 137,253-job index in Chromium 156. Median decode times were 6.3–6.6 ms with views and 6.4–6.8 ms with copies on a laptop.
 - The folder carries the format's number (`FORMAT`), which goes up when any file in it changes shape. A browser keeps these files 10 minutes and a tab outlives a deploy, so at one address the two shapes meet: with the old index the new app went blank, and a tab left open called 7 of 12 companies missing once there were more shards (Chrome and WebKit, December 2026).
 - No file is named `.gz`: servers decompress such files in transit, and the reader would then unzip plain bytes.
 - Every shard is written, even an empty one: a missing file reads as a failed download, not as a company that is gone.

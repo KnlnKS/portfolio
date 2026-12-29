@@ -153,7 +153,10 @@ export const decodeTable = <Meta>(
     columns: new Map(
       sections.map(({ count, kind, name, offset, size }): [string, Column] => {
         if (kind !== "str") {
-          return [name, new KINDS[kind](buffer, base + offset, count)];
+          return [
+            name,
+            new KINDS[kind](buffer, base + offset, count).slice(0, count),
+          ];
         }
         const text = decoder.decode(
           new Uint8Array(buffer, base + offset, size)

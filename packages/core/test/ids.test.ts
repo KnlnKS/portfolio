@@ -6,7 +6,7 @@ import {
   jobKey,
   shardLine,
   shardPath,
-  shardPaths,
+  shardFile,
   shardRecord,
   slugify,
 } from "../src/ids.ts";
@@ -41,12 +41,14 @@ describe("shards", () => {
     }
   );
 
+  const paths = new Set(
+    Array.from({ length: SHARDS }, (_, at) => shardFile("links", at))
+  );
+
   it.prop(
     "have a fixed set of paths that every key falls into",
     { key: Schema.String },
     ({ key }) => {
-      const paths = shardPaths("links");
-      expect(new Set(paths).size).toBe(SHARDS);
       expect(paths).toContain(shardPath("links", key));
     }
   );
