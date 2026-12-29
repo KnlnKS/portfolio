@@ -1,8 +1,8 @@
 import { Array as Arr, Clock, Effect, Schema } from "effect";
 import { HttpClient, HttpClientError } from "effect/http";
 
-import { Posting, postingsFile } from "./ats/connector.ts";
-import type { BoardRef } from "./ats/connector.ts";
+import { SavedPostings, postingsFile } from "./ats/connector.ts";
+import type { BoardRef, Posting } from "./ats/connector.ts";
 import { connectors } from "./ats/registry.ts";
 import { readBoard, warnUnread } from "./board.ts";
 import { OnLastAnswer, isMissing, sourceFailure, usingLast } from "./http.ts";
@@ -43,7 +43,7 @@ const datedOnceSeen = (
 
 const readKept = Effect.fnUntraced(function* readKept(ref: BoardRef) {
   const store = yield* Store;
-  return yield* store.read(postingsFile(ref), Schema.Array(Posting));
+  return (yield* store.read(postingsFile(ref), SavedPostings))?.published;
 });
 
 const readFresh = Effect.fnUntraced(function* readFresh(
@@ -53,15 +53,14 @@ const readFresh = Effect.fnUntraced(function* readFresh(
   if (connectors[ref.ats].keepsLast) {
     return yield* readBoard(ref);
   }
-  const last = (yield* readKept(ref)) ?? [];
+  const last = yield* readKept(ref);
   const now = yield* Clock.currentTimeMillis;
-  const open = datedOnceSeen(
-    yield* readBoard(ref),
-    last,
-    hasAnswered ? now : undefined
-  );
+  const read = yield* readBoard(ref);
+  const open = last
+    ? datedOnceSeen(read, last, hasAnswered ? now : undefined)
+    : read;
   const store = yield* Store;
-  yield* store.write(postingsFile(ref), open);
+  yield* store.write(postingsFile(ref), { published: open });
   return open;
 });
 

@@ -3,6 +3,7 @@ import { between } from "@portfolio/core/test/support";
 import { Effect, Fiber, Schema } from "effect";
 import { TestClock } from "effect/testing";
 
+import { postingsFile } from "../src/ats/connector.ts";
 import type { BoardRef } from "../src/ats/connector.ts";
 import { Reading } from "../src/board.ts";
 import { SHOWN_FOR_DAYS, openBoards } from "../src/last-read.ts";
@@ -53,6 +54,7 @@ const readOn = (
     const read = yield* Effect.forEach(refs, (ref) => boards.read("Acme", ref));
     yield* boards.save;
     return {
+      dates: read.flatMap((jobs) => jobs.map(({ postedAt }) => postedAt)),
       down: boards.down(),
       ids: read.map((jobs) => jobs.map(({ id }) => id)),
     };
@@ -136,7 +138,7 @@ describe("openBoards", () => {
   );
 
   it.effect(
-    "dates a job its board does not by when it joined a board that had answered, and leaves those already there undated",
+    "estimates only additions to a known listing, including an empty one, and starts over after cache loss",
     Effect.fnUntraced(function* dates() {
       const store = memory();
       const ref = { ats: "comeet", board: "acme/00.000" } as const;
@@ -153,12 +155,7 @@ describe("openBoards", () => {
               )
             : refuse(404)
         );
-        return yield* Effect.gen(function* oneSync() {
-          const boards = yield* openBoards(TODAY);
-          const jobs = yield* boards.read("Acme", ref);
-          yield* boards.save;
-          return jobs.map(({ postedAt }) => postedAt);
-        }).pipe(Effect.provide([site.layer, store.layer, Reading.layer]));
+        return (yield* readOn(TODAY, [ref], site, store)).dates;
       });
       expect(yield* listing(1000, ["A"])).toStrictEqual([undefined]);
       expect(yield* listing(2000, ["A", "B"])).toStrictEqual([undefined, 2000]);
@@ -171,6 +168,47 @@ describe("openBoards", () => {
       expect(yield* listing(5000, ["C", "D"])).toStrictEqual([3000, undefined]);
       expect(yield* listing(6000, [])).toStrictEqual([]);
       expect(yield* listing(7000, ["E"])).toStrictEqual([7000]);
+      store.files.delete(postingsFile(ref));
+      expect(yield* listing(8000, ["E"])).toStrictEqual([undefined]);
+      store.files.set(
+        postingsFile(ref),
+        JSON.stringify({ published: [{ id: "E" }] })
+      );
+      expect(yield* listing(9000, ["E", "F"])).toStrictEqual([
+        undefined,
+        undefined,
+      ]);
+      expect(yield* listing(10_000, ["F", "G"])).toStrictEqual([
+        undefined,
+        10_000,
+      ]);
+    })
+  );
+
+  it.effect(
+    "never uses an incomplete refresh as the previous listing after cache loss",
+    Effect.fnUntraced(function* partial() {
+      const store = memory();
+      const ref = { ats: "jobvite", board: "acme" } as const;
+      const read = (fail: boolean) => {
+        const site = web(({ url }) => {
+          if (url.includes("/job/")) {
+            return fail && url.endsWith("/B")
+              ? refuse(503)
+              : new Response("<p>Build</p>");
+          }
+          return new Response(
+            '<a href="/acme/job/A">A</a><a href="/acme/job/B">B</a>'
+          );
+        });
+        return readOn(TODAY, [ref], site, store).pipe(
+          Effect.map(({ dates }) => dates)
+        );
+      };
+      expect(yield* read(false)).toStrictEqual([undefined, undefined]);
+      store.files.delete(postingsFile(ref));
+      expect(yield* read(true)).toStrictEqual([]);
+      expect(yield* read(false)).toStrictEqual([undefined, undefined]);
     })
   );
 
@@ -243,11 +281,11 @@ describe("openBoards", () => {
         );
       });
       const ids = [["/job/1"], ["/job/1"]];
-      expect(yield* at("2026-12-26T02:59:00-08:00")).toStrictEqual({
+      expect(yield* at("2026-12-26T02:59:00-08:00")).toMatchObject({
         down: [],
         ids,
       });
-      expect(yield* at("2026-12-26T03:59:00-08:00")).toStrictEqual({
+      expect(yield* at("2026-12-26T03:59:00-08:00")).toMatchObject({
         down: ["workday"],
         ids,
       });

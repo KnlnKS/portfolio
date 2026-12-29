@@ -61,6 +61,7 @@ Boards spelled about 2,000 places 6,128 ways; 99% of job-locations naming a plac
 
 ## A board that does not answer (`last-read.ts`)
 
+- On 28 December 2026 a new required pay field invalidated 827 YC boards while the last successful days still decoded. The next snapshot put 2,494 of 2,699 YC jobs in the same hour. A day proves a board answered, but only a complete listing proves a job was absent. Partial detail reads may resume without replacing that listing.
 - Gem's API answered every board with a 503 from 18:07 UTC on 24 December 2026. The sync read that as 107 boards with no jobs: 97 companies and about 1,250 jobs left the site, their pages answered 404 with `noindex`, and the run was green. So a board's last jobs are shown until it is gone, for a week at most.
 - One board failing says little: in the 59 syncs before it, two Workday boards refused every time and one HiBob board once. Most of a system failing at once is an outage or a changed API, so that fails the run, after the deploy.
 - Greenhouse, Ashby, Lever and Workday keep their own last answers. Keeping their postings as well would store most of the cache (870 MB of answers) twice.

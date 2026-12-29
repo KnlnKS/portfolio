@@ -18,6 +18,7 @@ import { ANSWERS_WITHIN, SentAgainAfter, TOO_MANY_REQUESTS } from "./http.ts";
 import { Store } from "./store.ts";
 import { workdayRequests } from "./workday-client.ts";
 import { workdayTransport } from "./workday-transport.ts";
+import { ycRequests } from "./yc-client.ts";
 
 const RETRIES = 5;
 
@@ -46,7 +47,6 @@ const MILLIS_APART: Readonly<Record<string, number>> = {
   "recruiting.paylocity.com": 300,
   "www.battery.com": 1650,
   "www.insightpartners.com": 1500,
-  "www.ycombinator.com": 400,
 };
 
 const turnsEvery = (apart: number) => {
@@ -106,7 +106,11 @@ const answersNoDifferently = (error: unknown) => {
   );
 };
 
-export const answering = (client: HttpClient.HttpClient) =>
+export const answering = (
+  client: HttpClient.HttpClient,
+  control: (http: HttpClient.HttpClient) => HttpClient.HttpClient = (http) =>
+    http
+) =>
   client.pipe(
     HttpClient.timeout(ANSWERS_WITHIN),
     HttpClient.mapRequest(
@@ -114,6 +118,7 @@ export const answering = (client: HttpClient.HttpClient) =>
     ),
     sendingAgain,
     takingTurns,
+    control,
     HttpClient.filterStatusOk,
     HttpClient.retryTransient({
       schedule: Schedule.exponential("500 millis").pipe(
@@ -127,7 +132,7 @@ export const HttpLive = Layer.effect(
   HttpClient.HttpClient,
   Effect.gen(function* live() {
     return workdayRequests(
-      answering(yield* HttpClient.HttpClient),
+      answering(yield* HttpClient.HttpClient, yield* ycRequests(yield* Store)),
       yield* workdayTransport,
       yield* Store
     );

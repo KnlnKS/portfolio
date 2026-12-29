@@ -42,6 +42,12 @@ To read only some investors, or only the first companies, run the sync from `app
 node src/main.ts sync --only sequoia,a16z --limit 200
 ```
 
+### YC posting dates
+
+After reading boards, sync fills missing YC posting dates from each job's structured data. At most four pages are fetched concurrently. Healthy requests need no fixed delay. A 429 or 503 pauses all YC requests, honors Retry-After, and increases request spacing. Failed recovery attempts lengthen the cooldown; a successful recovery resets that wait while retaining learned spacing. After 100 successful responses, spacing decreases by a quarter. The learned pacing and cooldown survive later runs.
+
+The backfill uses up to 25 minutes per sync, with no page-count cap. It caches profile links and checkpoints each completed date. Later runs resume the backlog and skip completed jobs. While the backlog exists this may add up to 25 minutes per run; completion time depends on the rate YC permits from the runner.
+
 ### Workday
 
 To fill one board locally before recording it in `companies/`, pass the employer’s Workday URL or its host and site path. Localized links and trailing slashes use the same cache as the canonical board.

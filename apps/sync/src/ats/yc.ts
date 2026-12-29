@@ -1,16 +1,12 @@
-import { epochHour } from "@portfolio/core/domain";
-import { hash32 } from "@portfolio/core/ids";
-import { Clock, Effect, Schema } from "effect";
+import { Effect, Schema } from "effect";
 import { decodeHTML } from "entities";
 
-import { capture, fetchStaying, fetchText, maybe, parseJson } from "../http.ts";
-import type { SourceError } from "../http.ts";
+import { capture, fetchStaying, maybe, parseJson } from "../http.ts";
 import { BOARD_SLUG, incremental, linked, unaddressed } from "./connector.ts";
-import type { AtsConnector, Posting } from "./connector.ts";
+import type { AtsConnector } from "./connector.ts";
 import { statedPay } from "./stated-pay.ts";
 
 const SITE = "https://www.workatastartup.com";
-const PROFILES = "https://www.ycombinator.com/companies";
 const ACCEPTS_HTML = { headers: { accept: "text/html" } };
 const PAGE_DATA = /data-page="([^"]*)"/u;
 
@@ -35,80 +31,15 @@ const Job = Schema.Struct({
   }),
 });
 
-const Profile = Schema.Struct({
-  props: Schema.Struct({
-    jobPostings: Schema.Array(
-      Schema.Struct({ createdAt: Schema.String, id: Schema.Number })
-    ),
-  }),
-});
+const htmlAt = (url: string) => fetchStaying(url, url, ACCEPTS_HTML);
 
-const pageData = Effect.fnUntraced(function* pageData<A, R>(
+const listing = Effect.fnUntraced(function* listing<A>(
   url: string,
-  schema: Schema.Codec<A, unknown>,
-  fetched: Effect.Effect<string, SourceError, R>
+  schema: Schema.Codec<A, unknown>
 ) {
-  const html = yield* fetched;
+  const html = yield* htmlAt(url);
   const data = yield* capture(url, html, PAGE_DATA);
   return yield* parseJson(url, schema)(decodeHTML(data));
-});
-
-const listing = <A>(url: string, schema: Schema.Codec<A, unknown>) =>
-  pageData(url, schema, fetchStaying(url, url, ACCEPTS_HTML));
-
-const AGE =
-  /^(?:(?<lean>about|almost|less than|over) )?(?<count>\d+|a) (?<unit>minute|hour|day|month|year)s?$/u;
-const A_DAY = 24 * 60 * 60 * 1000;
-const UNITS: Readonly<Record<string, number>> = {
-  minute: A_DAY / 24 / 60,
-  hour: A_DAY / 24,
-  day: A_DAY,
-  month: (A_DAY * 365) / 12,
-  year: A_DAY * 365,
-};
-const LEANS: Readonly<Record<string, number>> = { almost: -1 / 8, over: 1 / 2 };
-
-const millisIn = (age: string) => {
-  const { lean = "", count, unit = "" } = AGE.exec(age)?.groups ?? {};
-  const length = UNITS[unit];
-  return length === undefined
-    ? undefined
-    : ((count === "a" ? 1 : Number(count)) + (LEANS[lean] ?? 0)) * length;
-};
-
-const HOURS_BETWEEN_TURNS = 24;
-const DATED_WITHIN = "20 seconds";
-
-const hasItsTurn = (board: string, now: number) =>
-  (epochHour(now) + hash32(board)) % HOURS_BETWEEN_TURNS === 0;
-
-const datedByProfile = Effect.fnUntraced(function* datedByProfile(
-  board: string,
-  open: readonly Posting[]
-) {
-  const now = yield* Clock.currentTimeMillis;
-  if (
-    open.every(({ postedAt }) => postedAt !== undefined) ||
-    !hasItsTurn(board, now)
-  ) {
-    return open;
-  }
-  const url = `${PROFILES}/${board}/jobs`;
-  const ages = yield* pageData(url, Profile, fetchText(url, ACCEPTS_HTML)).pipe(
-    Effect.map(({ props }) => props.jobPostings),
-    Effect.timeout(DATED_WITHIN),
-    Effect.orElseSucceed(() => [])
-  );
-  const posted = new Map(
-    ages.flatMap(({ createdAt, id }) => {
-      const age = millisIn(createdAt);
-      return age === undefined ? [] : [[String(id), now - age] as const];
-    })
-  );
-  return open.map((posting) => ({
-    ...posting,
-    postedAt: posting.postedAt ?? posted.get(posting.id),
-  }));
 });
 
 const COUNTRY_NAMES = new Intl.DisplayNames(["en"], { type: "region" });
@@ -152,7 +83,9 @@ const postings = incremental(
         department: "",
         description: props.job.descriptionHtml ?? "",
         id: job.id,
-        locations: (job.location ?? "").split(" / ").map(unaddressed),
+        locations: (job.location ?? "")
+          .split(" / ")
+          .map((name) => unaddressed(spelledOut(name))),
         pay: statedPay(job.salaryRange ?? ""),
         title: job.title,
         url,
@@ -169,16 +102,5 @@ export const yc: AtsConnector = {
     String.raw`workatastartup\.com/companies/${BOARD_SLUG}`,
     String.raw`ycombinator\.com/companies/${BOARD_SLUG}/jobs\b`
   ),
-  postings: (board) =>
-    postings(board).pipe(
-      Effect.flatMap((open) => datedByProfile(board, open)),
-      Effect.map((read) =>
-        read.map((posting) => ({
-          ...posting,
-          locations: posting.locations.map(({ name }) =>
-            unaddressed(spelledOut(name))
-          ),
-        }))
-      )
-    ),
+  postings,
 };

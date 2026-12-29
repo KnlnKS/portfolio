@@ -13,6 +13,7 @@ import { Records, addressed, effective } from "./records.ts";
 import type { CompanyRecord } from "./records.ts";
 import { writeSnapshot } from "./snapshot.ts";
 import { investors } from "./vc/registry.ts";
+import { dateYCBoards } from "./yc-dates.ts";
 
 const isListed = Schema.is(CompanyStatus);
 
@@ -47,7 +48,7 @@ export const sync = Effect.fn("sync")(function* sync(options: {
   yield* Effect.logInfo(`${companies.length} companies to index`);
 
   const boards = yield* openBoards(epochDay(millis));
-  const read = yield* Effect.forEach(
+  const listedBoards = yield* Effect.forEach(
     companies,
     Effect.fnUntraced(function* index({
       board,
@@ -59,22 +60,36 @@ export const sync = Effect.fn("sync")(function* sync(options: {
       ...company
     }) {
       const postings =
-        board === null
-          ? []
-          : (yield* boards.read(company.name, board)).filter(
-              ({ department, title }) => owns(department) && isOpening(title)
-            );
+        board === null ? [] : yield* boards.read(company.name, board);
       return {
         board,
         company,
         guessed,
-        jobs: prepare(postings, millis, place),
+        postings,
+        place,
+        owns,
         part,
       };
     }),
     { concurrency: COMPANIES_AT_ONCE }
   );
   yield* boards.save;
+  const dated = yield* dateYCBoards(
+    listedBoards.flatMap(({ board, postings }) =>
+      board?.ats === "yc" ? [{ board: board.board, postings }] : []
+    )
+  );
+  const read = listedBoards.map(({ postings, place, owns, ...row }) => ({
+    ...row,
+    jobs: prepare(
+      (row.board?.ats === "yc"
+        ? (dated.get(row.board.board) ?? postings)
+        : postings
+      ).filter(({ department, title }) => owns(department) && isOpening(title)),
+      millis,
+      place
+    ),
+  }));
   const onBoardWith = locate(
     read.flatMap(({ jobs }) => jobs.flatMap(({ locations }) => locations))
   );

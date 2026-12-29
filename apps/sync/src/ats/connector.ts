@@ -127,6 +127,11 @@ export interface AtsConnector {
   >;
 }
 
+export const SavedPostings = Schema.Struct({
+  published: Schema.NullOr(Schema.Array(Posting)),
+  pending: Schema.optionalKey(Schema.Array(Posting)),
+});
+
 export const postingsFile = ({ ats, board }: BoardRef) =>
   `postings/${ats}/${encodeURIComponent(board)}.json`;
 
@@ -138,17 +143,19 @@ export const incremental = <Item extends { readonly id: string }, R>(
   Effect.fn(`${ats}.postings`)(function* postings(board: string) {
     const store = yield* Store;
     const file = postingsFile({ ats, board });
+    const saved = yield* store.read(file, SavedPostings);
     const read = new Map(
-      ((yield* store.read(file, Schema.Array(Posting))) ?? []).map(
-        (posting) => [posting.id, posting]
-      )
+      (saved?.pending ?? saved?.published ?? []).map((posting) => [
+        posting.id,
+        posting,
+      ])
     );
     const listed = (yield* list(board)).map((item) => ({
       item,
       row: hash32(JSON.stringify(item)),
     }));
     const open = () => listed.flatMap(({ item }) => read.get(item.id) ?? []);
-    const [, [failure]] = yield* Effect.partition(
+    return yield* Effect.partition(
       listed.filter(({ item, row }) => read.get(item.id)?.row !== row),
       ({ item, row }) =>
         detail(board, item).pipe(
@@ -158,8 +165,18 @@ export const incremental = <Item extends { readonly id: string }, R>(
           )
         ),
       { concurrency: DETAILS_AT_ONCE }
-    ).pipe(Effect.ensuring(Effect.suspend(() => store.write(file, open()))));
-    return failure ? yield* failure : open();
+    ).pipe(
+      Effect.flatMap(([, [failure]]) =>
+        failure ? Effect.fail(failure) : Effect.succeed(open())
+      ),
+      Effect.onError(() =>
+        store.write(file, {
+          published: saved?.published ?? null,
+          pending: open(),
+        })
+      ),
+      Effect.tap((published) => store.write(file, { published }))
+    );
   });
 
 export const matches = (
