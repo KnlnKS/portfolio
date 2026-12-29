@@ -6,11 +6,6 @@
   "investors": [
     "m12"
   ],
-  "board": {
-    "ats": "lever",
-    "board": "edera"
-  },
-  "searched": "2026-12-22",
   "override": {
     "board": {
       "ats": "listings",

@@ -1,15 +1,10 @@
 {
   "name": "Alex",
   "slug": "alexcodes-app",
-  "status": "private",
+  "status": "inactive",
   "description": "The Cursor for Xcode",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"
-  ],
-  "board": {
-    "ats": "yc",
-    "board": "alex"
-  },
-  "searched": "2026-12-15"
+  ]
 }

@@ -6,13 +6,13 @@
     "initialized"
   ],
   "override": {
+    "name": "Grep AI",
     "fallback": "private",
+    "description": "Grep AI uses research agents to help businesses investigate companies and make decisions.",
     "board": {
       "ats": "yc",
       "board": "grep-ai"
     },
-    "why": "The original site https://parcha.ai/ and https://www.ycombinator.com/companies/grep-ai/jobs both identify Grep AI as the current brand.",
-    "name": "Grep AI",
-    "description": "Grep AI uses research agents to help businesses investigate companies and make decisions."
+    "why": "The original site https://parcha.ai/ and https://www.ycombinator.com/companies/grep-ai/jobs both identify Grep AI as the current brand."
   }
 }

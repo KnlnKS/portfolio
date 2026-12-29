@@ -8,16 +8,15 @@
     "y-combinator",
     "cisco-investments"
   ],
-  "searched": "2026-12-14",
   "override": {
     "name": "Dipole",
-    "aliases": [
-      "dipolelabs.com"
-    ],
     "board": {
       "ats": "listings",
       "board": "https://dipole.com/careers"
     },
+    "aliases": [
+      "dipolelabs.com"
+    ],
     "why": "Renamed Dipole Labs to Dipole; dipolelabs.com forwards to dipole.com. The company lists openings at https://dipole.com/careers (checked 2026-12-28)."
   }
 }

@@ -7,7 +7,8 @@
     "ats": "greenhouse",
     "board": "tactilegames"
   },
-  "searched": "2026-12-08",
+  "guessed": true,
+  "searched": "2026-12-29",
   "override": {
     "fallback": "private",
     "description": "Tactile Games makes mobile puzzle games such as Lily's Garden from Copenhagen.",

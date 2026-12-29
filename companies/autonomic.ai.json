@@ -6,5 +6,9 @@
   "investors": [
     "craft-ventures"
   ],
-  "searched": "2026-12-20"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.careers.ford.com/en/search-jobs?acm=9255632,9255664,9260032,9260064,9255744,9388128&alrpm=ALL&ascf=[%7B%22key%22:%22ALL%22,%22value%22:%22%22%7D]"
+  },
+  "searched": "2026-12-29"
 }

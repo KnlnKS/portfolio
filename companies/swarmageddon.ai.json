@@ -1,10 +1,14 @@
 {
-  "name": "Topos",
+  "name": "Swarmageddon",
   "status": "private",
   "description": "Swarmageddon is an applied AI lab building agent swarms to formalize problems and verify reasoning beyond mathematics.",
-  "describedBy": "toposlab.com",
+  "describedBy": "swarmageddon.ai",
   "investors": [
     "y-combinator"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "yc",
+    "board": "swarmageddon"
+  },
+  "searched": "2026-12-29"
 }

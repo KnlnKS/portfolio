@@ -6,11 +6,6 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "yc",
-    "board": "spenmo"
-  },
-  "searched": "2026-12-23",
   "override": {
     "name": "Summit",
     "status": "inactive",

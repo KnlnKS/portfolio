@@ -6,11 +6,6 @@
   "investors": [
     "sequoia"
   ],
-  "board": {
-    "ats": "workday",
-    "board": "cisco.wd5.myworkdayjobs.com/Cisco_Careers"
-  },
-  "searched": "2026-12-16",
   "override": {
     "board": {
       "ats": "phenom",

@@ -5,7 +5,6 @@
   "investors": [
     "sequoia"
   ],
-  "searched": "2026-12-15",
   "override": {
     "fallback": "private",
     "board": {

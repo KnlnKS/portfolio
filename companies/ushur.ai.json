@@ -5,7 +5,11 @@
   "investors": [
     "8vc"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "careers",
+    "board": "https://ushur.ai/careers"
+  },
+  "searched": "2026-12-29",
   "override": {
     "fallback": "private",
     "aliases": [

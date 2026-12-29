@@ -6,5 +6,9 @@
   "investors": [
     "scale-venture-partners"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.aviso.com/careers"
+  },
+  "searched": "2026-12-29"
 }

@@ -5,7 +5,11 @@
   "investors": [
     "bain-capital-ventures"
   ],
-  "searched": "2026-12-14",
+  "board": {
+    "ats": "manatal",
+    "board": "cube-dev"
+  },
+  "searched": "2026-12-29",
   "override": {
     "fallback": "private",
     "why": "Its site is live with current products, and no sale or shutdown is reported."

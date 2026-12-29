@@ -8,5 +8,9 @@
     "accel",
     "initialized"
   ],
-  "searched": "2026-12-14"
+  "board": {
+    "ats": "hosted",
+    "board": "dripcapital.hire.trakstar.com"
+  },
+  "searched": "2026-12-29"
 }

@@ -4,7 +4,7 @@
   "investors": [
     "index-ventures"
   ],
-  "searched": "2026-12-15",
+  "searched": "2026-12-29",
   "override": {
     "fallback": "private",
     "why": "natoma.id no longer resolves, but Natoma, the AI agent security company, is still operating under another domain."

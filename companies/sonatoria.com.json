@@ -1,14 +1,9 @@
 {
   "name": "Sonatoria",
-  "status": "private",
+  "status": "inactive",
   "description": "We turn your insights into a steady stream of content — so prospects already believe in you before the first call.",
   "describedBy": "sonatoria.com",
   "investors": [
     "y-combinator"
-  ],
-  "board": {
-    "ats": "yc",
-    "board": "sonatoria"
-  },
-  "searched": "2026-12-17"
+  ]
 }

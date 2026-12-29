@@ -1,0 +1,14 @@
+{
+  "name": "Archean Sciences",
+  "status": "private",
+  "description": "Engineered neural tissue for human health and biohybrid computing.",
+  "describedBy": "y-combinator",
+  "investors": [
+    "y-combinator"
+  ],
+  "board": {
+    "ats": "yc",
+    "board": "archean-sciences"
+  },
+  "searched": "2026-12-29"
+}

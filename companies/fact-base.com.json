@@ -6,16 +6,15 @@
   "investors": [
     "insight-partners"
   ],
-  "searched": "2026-12-17",
   "override": {
     "name": "Fact Base",
-    "aliases": [
-      "fact-base.jp"
-    ],
     "board": {
       "ats": "listings",
       "board": "https://hrmos.co/pages/fact-base/jobs"
     },
+    "aliases": [
+      "fact-base.jp"
+    ],
     "why": "Renamed Fact Base Inc. to Fact Base; fact-base.jp forwards to fact-base.com. The company lists openings at https://hrmos.co/pages/fact-base/jobs (checked 2026-12-28). The HRMOS job list rendered 26 positions in HTML, though the sync client received HTTP 403."
   }
 }

@@ -6,11 +6,6 @@
   "investors": [
     "softbank-vision-fund"
   ],
-  "board": {
-    "ats": "bamboohr",
-    "board": "enveloprisk"
-  },
-  "searched": "2026-12-16",
   "override": {
     "board": {
       "ats": "listings",

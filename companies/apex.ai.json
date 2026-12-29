@@ -6,11 +6,6 @@
   "investors": [
     "lightspeed"
   ],
-  "board": {
-    "ats": "lever",
-    "board": "apex-ai"
-  },
-  "searched": "2026-12-16",
   "override": {
     "board": {
       "ats": "personio",

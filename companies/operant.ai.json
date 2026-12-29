@@ -6,5 +6,9 @@
   "investors": [
     "felicis"
   ],
-  "searched": "2026-12-15"
+  "board": {
+    "ats": "careers",
+    "board": "https://www.operant.ai/company/careers"
+  },
+  "searched": "2026-12-29"
 }

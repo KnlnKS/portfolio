@@ -6,11 +6,6 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "yc",
-    "board": "procindex"
-  },
-  "searched": "2026-12-19",
   "override": {
     "board": {
       "ats": "listings",

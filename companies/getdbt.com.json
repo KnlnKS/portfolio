@@ -10,11 +10,6 @@
     "iconiq",
     "amplify-partners"
   ],
-  "board": {
-    "ats": "greenhouse",
-    "board": "fivetran"
-  },
-  "searched": "2026-12-17",
   "override": {
     "status": "acquired",
     "board": null,

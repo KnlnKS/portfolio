@@ -6,11 +6,6 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "yc",
-    "board": "legalos"
-  },
-  "searched": "2026-12-15",
   "override": {
     "board": {
       "ats": "listings",

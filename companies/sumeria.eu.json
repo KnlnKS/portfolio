@@ -6,15 +6,14 @@
   "investors": [
     "accel"
   ],
-  "searched": "2026-12-24",
   "override": {
-    "aliases": [
-      "lydia-app.com"
-    ],
-    "why": "lydia-app.com forwards here: Lydia moved its app/brand to Sumeria (Lydia Solutions' neobank) ; same company. Open roles checked on 2026-12-29 at https://jobs.lydia-app.com/",
     "board": {
       "ats": "teamtailor",
       "board": "jobs.lydia-app.com"
-    }
+    },
+    "aliases": [
+      "lydia-app.com"
+    ],
+    "why": "lydia-app.com forwards here: Lydia moved its app/brand to Sumeria (Lydia Solutions' neobank) ; same company. Open roles checked on 2026-12-29 at https://jobs.lydia-app.com/"
   }
 }

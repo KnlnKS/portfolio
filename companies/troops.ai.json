@@ -5,7 +5,11 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-20",
+  "board": {
+    "ats": "careers",
+    "board": "https://www.salesforce.com/company/careers/"
+  },
+  "searched": "2026-12-29",
   "override": {
     "fallback": "acquired",
     "why": "Acquired by Salesforce in 2022 to become part of Slack."

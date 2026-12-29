@@ -6,11 +6,6 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "https://provision.com/careers"
-  },
-  "searched": "2026-12-26",
   "override": {
     "board": {
       "ats": "listings",

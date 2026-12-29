@@ -9,7 +9,7 @@
     "ats": "workable",
     "board": "572079"
   },
-  "searched": "2026-12-11",
+  "searched": "2026-12-29",
   "override": {
     "fallback": "private",
     "why": "Its site is live behind a bot check as shop software, and no sale or shutdown is reported."

@@ -6,11 +6,6 @@
   "investors": [
     "y-combinator"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "latchbio"
-  },
-  "searched": "2026-12-08",
   "override": {
     "status": "acquired",
     "board": null,

@@ -10,9 +10,9 @@
   "searched": "2026-12-09",
   "override": {
     "fallback": "private",
-    "why": "Its site is live under the Hatsu name, and no sale or shutdown is reported. South Park Commons lists the studio at https://www.southparkcommons.com/companies/hatsu-labs/ and its Dover page lists two jobs on 2026-12-29.",
     "backedBy": [
       "south-park-commons"
-    ]
+    ],
+    "why": "Its site is live under the Hatsu name, and no sale or shutdown is reported. South Park Commons lists the studio at https://www.southparkcommons.com/companies/hatsu-labs/ and its Dover page lists two jobs on 2026-12-29."
   }
 }

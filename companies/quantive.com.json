@@ -1,13 +1,12 @@
 {
   "name": "Quantive",
-  "status": "private",
   "description": "Quantive enables your enterprise to orchestrate strategy and deliver business results with OKRs - at scale.",
   "describedBy": "index-ventures",
   "investors": [
     "insight-partners",
     "index-ventures"
   ],
-  "searched": "2026-12-20",
+  "searched": "2026-12-29",
   "override": {
     "status": "acquired",
     "why": "Acquired by WorkBoard in 2025; quantive.com now forwards to workboard.com."

@@ -6,12 +6,6 @@
   "investors": [
     "a16z"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "netris"
-  },
-  "guessed": true,
-  "searched": "2026-12-16",
   "override": {
     "board": {
       "ats": "listings",

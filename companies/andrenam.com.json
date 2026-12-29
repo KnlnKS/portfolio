@@ -5,11 +5,6 @@
   "investors": [
     "first-round"
   ],
-  "board": {
-    "ats": "gem",
-    "board": "andrenam"
-  },
-  "searched": "2026-12-25",
   "override": {
     "fallback": "private",
     "board": {

@@ -11,8 +11,8 @@
   },
   "searched": "2026-12-13",
   "override": {
-    "fallback": "private",
     "name": "Bellhop",
+    "fallback": "private",
     "description": "Bellhop provides local and long-distance moving services and lets customers book movers online.",
     "why": "Its booking site is live with a 2026 copyright, and no sale or shutdown is reported. The company and hiring page both use Bellhop, checked at https://www.getbellhops.com/about/careers/"
   }

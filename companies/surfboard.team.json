@@ -2,9 +2,7 @@
   "name": "Surfboard",
   "description": "Board management software for startups. Surfboard makes it easy to work with your board and investors, so you can focus on building an awesome company.",
   "describedBy": "surfboard.team",
-  "investors": [
-    "south-park-commons"
-  ],
+  "investors": [],
   "searched": "2026-12-23",
   "override": {
     "fallback": "private",

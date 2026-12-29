@@ -5,7 +5,11 @@
   "investors": [
     "first-round"
   ],
-  "searched": "2026-12-15",
+  "board": {
+    "ats": "jazzhr",
+    "board": "shipwell"
+  },
+  "searched": "2026-12-29",
   "override": {
     "fallback": "private",
     "why": "Its site is live with 2026 content and it only sold its brokerage division to CloudTrucks in 2024."

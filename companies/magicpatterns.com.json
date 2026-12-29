@@ -1,15 +1,14 @@
 {
   "name": "Magic Patterns",
   "status": "private",
-  "description": "The design layer of your software facotry.",
-  "describedBy": "y-combinator",
+  "description": "AI design workspace for rapid visual iteration. Explore ideas side by side, prototype with your codebase or design system, and decide what to build.",
+  "describedBy": "magicpatterns.com",
   "investors": [
     "y-combinator"
   ],
   "board": {
-    "ats": "ashby",
-    "board": "magicpatterns"
+    "ats": "yc",
+    "board": "magic-patterns"
   },
-  "guessed": true,
-  "searched": "2026-12-08"
+  "searched": "2026-12-29"
 }

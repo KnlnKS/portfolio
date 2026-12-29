@@ -8,8 +8,9 @@
     "y-combinator"
   ],
   "board": {
-    "ats": "yc",
-    "board": "rollstack-2"
+    "ats": "ashby",
+    "board": "rollstack"
   },
-  "searched": "2026-12-14"
+  "guessed": true,
+  "searched": "2026-12-29"
 }

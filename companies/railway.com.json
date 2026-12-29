@@ -5,7 +5,6 @@
   "investors": [
     "redpoint"
   ],
-  "searched": "2026-12-20",
   "override": {
     "fallback": "private",
     "board": {

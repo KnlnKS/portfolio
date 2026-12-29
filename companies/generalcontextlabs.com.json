@@ -1,5 +1,6 @@
 {
-  "name": "General Context Labs",
+  "name": "General Context",
+  "slug": "general-context-labs",
   "status": "private",
   "description": "Building Products and Datasets for Frontier Models",
   "describedBy": "y-combinator",

@@ -8,11 +8,6 @@
     "general-atlantic",
     "tiger-global"
   ],
-  "board": {
-    "ats": "careers",
-    "board": "https://jobs.bold.co/"
-  },
-  "searched": "2026-12-26",
   "override": {
     "board": {
       "ats": "recruitee",

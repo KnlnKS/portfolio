@@ -1,5 +1,6 @@
 {
   "name": "Cova",
+  "slug": "carewithcova-com",
   "status": "private",
   "description": "Financial infrastructure for family caregiving",
   "describedBy": "y-combinator",
@@ -10,5 +11,5 @@
     "ats": "yc",
     "board": "cova"
   },
-  "searched": "2026-12-22"
+  "searched": "2026-12-29"
 }

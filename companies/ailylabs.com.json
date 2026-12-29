@@ -6,12 +6,6 @@
   "investors": [
     "insight-partners"
   ],
-  "board": {
-    "ats": "ashby",
-    "board": "aily-labs"
-  },
-  "guessed": true,
-  "searched": "2026-12-26",
   "override": {
     "board": {
       "ats": "personio",

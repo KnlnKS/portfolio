@@ -1,7 +1,7 @@
 {
   "name": "Fabraix",
   "status": "private",
-  "description": "The world's frontier hacker of AI agents.",
+  "description": "Offensive AI infra to continuously test, fix, and monitor software.",
   "describedBy": "y-combinator",
   "investors": [
     "y-combinator"

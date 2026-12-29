@@ -2,7 +2,9 @@
   "name": "Melange Labs",
   "description": "Building pharmaceutical superintelligence.",
   "describedBy": "south-park-commons",
-  "investors": [],
+  "investors": [
+    "south-park-commons"
+  ],
   "searched": "2026-12-24",
   "override": {
     "fallback": "private",

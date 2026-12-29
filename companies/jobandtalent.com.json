@@ -7,7 +7,6 @@
     "atomico",
     "softbank-vision-fund"
   ],
-  "searched": "2026-12-27",
   "override": {
     "fallback": "private",
     "board": {

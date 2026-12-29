@@ -8,14 +8,13 @@
     "zeev-ventures",
     "kleiner-perkins"
   ],
-  "searched": "2026-12-17",
   "override": {
     "name": "Chegg",
     "fallback": "public",
-    "why": "Listed on the NYSE as CHGG since its 2013 IPO, and no acquisition is known. The company is Chegg; chegg.com is its domain. Open jobs verified on 2026-12-29 at https://osv-chegg.wd5.myworkdayjobs.com/en-US/Chegg",
     "board": {
       "ats": "workday",
       "board": "osv-chegg.wd5.myworkdayjobs.com/Chegg"
-    }
+    },
+    "why": "Listed on the NYSE as CHGG since its 2013 IPO, and no acquisition is known. The company is Chegg; chegg.com is its domain. Open jobs verified on 2026-12-29 at https://osv-chegg.wd5.myworkdayjobs.com/en-US/Chegg"
   }
 }
